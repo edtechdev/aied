@@ -1,7 +1,7 @@
 ---
 title: "Examining Variation in How Guided AI Tutors Resolve Student Impasses"
 created: "2026-10-01T09:06:32-04:00"
-updated: "2026-10-01T09:06:32-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/guided-ai-tutor-impasse-resolution-2026.md']
 confidence: high
@@ -21,20 +21,23 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** An AI tutor must decide when and how much to help: too early crowds out [[desirable-difficulties|productive struggle]], too late leaves students wheel-spinning. Ahtisham and colleagues analyzed 20,462 student turns from 1,260 authentic sessions with a guided [[intelligent-tutoring|LLM chemistry tutor]], identifying 6,630 impasse turns across 4,170 episodes in three forms: conceptual errors (34.9%), expressed uncertainty (29.7%), and [[help-seeking|help requests]] (35.4%). Replaying 150 impasses through three prompt conditions, they show that prompt specificity shapes [[pedagogy|pedagogy]]: a baseline tutor gave the answer directly in 50.7% of responses, a no-direct-answer tutor asked a follow-up question in 100%, and the deployed guided tutor produced 51 distinct move combinations. In the authentic dialogues, each additional impasse turn lowered the odds of next-turn recovery by 12.7% (AOR = 0.873), and the value of questioning decayed as impasses persisted (scripted question × depth AOR = 0.78) while addressing the student's error grew more useful (AOR = 1.14). Students who abandoned sessions early were caught in repeated concept-elicitation loops before reaching execution. Constraining a tutor with [[guardrails|guardrail prompts]] is not the same as making it adaptive; impasse depth and type are observable signals for [[learning-analytics|learning analytics]] to trigger graduated assistance.
+> **Synthesis:** Ahtisham et al. (2026) report that an AI tutor must decide when and how much to help: too early crowds out [[desirable-difficulties|productive struggle]], too late leaves students wheel-spinning. Ahtisham and colleagues analyzed tens of thousands of student turns from over a thousand authentic sessions with a guided [[intelligent-tutoring|LLM chemistry tutor]], identifying thousands of impasse turns across four thousand episodes in three forms: conceptual errors, expressed uncertainty, and [[help-seeking|help requests]]. Replaying a sample of impasses through three prompt conditions, they show that prompt specificity shapes [[pedagogy|pedagogy]]: a baseline tutor gave the answer directly in about half of responses, a no-direct-answer tutor asked a follow-up question every time, and the deployed guided tutor produced dozens of distinct move combinations. In the authentic dialogues, each additional impasse turn lowered the odds of next-turn recovery, and the value of questioning decayed as impasses persisted while addressing the student's error grew more useful. Students who abandoned sessions early were caught in repeated concept-elicitation loops before reaching execution. Constraining a tutor with [[guardrails|guardrail prompts]] is not the same as making it adaptive; impasse depth and type are observable signals for [[learning-analytics|learning analytics]] to trigger graduated assistance.
 
 ## Key Findings
 
-1. Across 1,260 authentic sessions with a guided [[llm|LLM]] [[chemistry-education|chemistry]] tutor, the authors identified 6,630 impasse turns in 4,170 episodes: 34.9% conceptual errors, 29.7% expressed uncertainty, and 35.4% help requests.
-2. Impasses clustered in planning: 52.3% occurred while identifying relevant concepts, 18.1% during strategy, and 14.5% during execution, with impasse type strongly dependent on the practice (Cramér's V = .42).
-3. Prompt specificity changed pedagogy for the same 150 impasses: the baseline tutor gave a direct answer in 50.7% of responses, the no-direct-answer tutor asked a follow-up question every time with three move combinations, and the guided tutor produced 51.
-4. Recovery fell as impasses persisted, from 39.7% at onset to 26.2% at depth 3 and 18.8% at depth 6 or more; each additional impasse turn lowered next-turn recovery odds by 12.7%.
-5. Questioning lost value with depth (scripted question × depth AOR = 0.78; follow-up question × depth AOR = 0.83) while addressing the student's incorrect answer grew more beneficial (AOR = 1.14).
-6. Early dropouts (252 sessions, 20.0%) never reached execution; from problem definition, 71% of their transitions led back to relevant concepts, whose self-transition probability was .74.
-
+1. Across more than a thousand authentic sessions with a guided [[llm|LLM]] [[chemistry-education|chemistry]] tutor, the authors identified thousands of impasse turns across four thousand episodes: conceptual errors, expressed uncertainty, and help requests.
+2. Impasses clustered in planning: over half occurred while identifying relevant concepts, with smaller shares during strategy and execution, and impasse type strongly dependent on the practice.
+3. Prompt specificity changed pedagogy for the same impasses: the baseline tutor gave a direct answer in about half of responses, the no-direct-answer tutor asked a follow-up question every time, and the guided tutor produced many distinct move combinations.
+4. Recovery fell as impasses persisted, from onset to deeper levels; each additional impasse turn lowered the odds of next-turn recovery.
+5. Questioning lost value with depth while addressing the student's incorrect answer grew more beneficial.
+6. Early dropouts (a fifth of sessions) never reached execution; from problem definition, most of their transitions led back to relevant concepts.
 ## Constraining answers is not the same as teaching
 
 LLM tutors are governed largely by [[prompt-engineering|natural-language system prompts]] rather than an explicit tutoring model. The deployed Guided AI Tutor (GPT-4o) was told never to solve the problem, to ask one question at a time, and to give increasingly specific hints after errors. Replaying 150 impasses through three conditions tested what those instructions buy. The baseline tutor produced the full solution procedure in 50.7% of responses, rising to 70% for conceptual errors. The no-direct-answer tutor asked a follow-up question in 100% of responses with only three distinct move combinations — a rigid questioning policy, not a nuanced pedagogy. The guided tutor drew on the broadest repertoire — scripted questions, checks for understanding, praise, hints, error-directed feedback — with 51 move combinations. Constraining answer-giving and specifying pedagogy are different design problems.

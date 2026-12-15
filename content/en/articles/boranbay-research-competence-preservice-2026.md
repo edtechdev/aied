@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence as a pedagogical tool for developing research competence in preservice English language teachers"
 created: "2026-11-27T01:25:00-05:00"
-updated: "2026-11-27T01:25:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-12"
 doi: "10.3389/feduc.2026.2000554"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -58,9 +62,9 @@ After adjustment, overall research competence was 1.338 points higher in the AI-
 
 Digital and ethical contrasts did not favor the AI cohort. Digital competence showed an adjusted difference of −0.153 points (95% CI [−0.454, 0.148], p = .317, partial η² = .008) and ethical competence −0.247 points (95% CI [−0.532, 0.037], p = .088, partial η² = .022). After Holm correction across the four secondary outcomes, methodological and cognitive competence remained significant at p < .001, while digital (p = .317) and ethical (p = .176) did not. Both confidence intervals included zero, which the authors say establishes neither equivalence nor the absence of an effect.
 
-Within each cohort, all four dimensions rose significantly on Wilcoxon signed-rank tests. In the experimental cohort, 63 of 67 students improved in methodological competence, 62 in cognitive competence and 64 in both digital and ethical competence, with no decreases. In the control cohort, 51 of 66 improved in methodological competence, 37 in cognitive competence, 59 in digital competence and 64 in ethical competence. The authors caution that within-group change is not evidence that one condition was better.
+Within each cohort, all four dimensions rose significantly on Wilcoxon signed-rank tests. Most students in the experimental cohort improved in every dimension, with no decreases, and most students in the control cohort did likewise. The authors caution that within-group change is not evidence that one condition was better.
 
-For scale interpretation, the paper notes that the adjusted overall difference of 1.338 points is about 3.7% of the 36-point range, or roughly 0.112 points per task, and that the cognitive difference of 0.924 points is about 10.3% of the nine-point range, or 0.308 points per task. No validated minimum educationally important difference was established, so practical importance remains uncertain. The proposed [[scaffolding]] mechanism was not directly tested, and the intervention bundled AI access with independent attempts, verification, feedback, reflection and revision.
+For scale interpretation, the paper notes that the adjusted overall difference is small relative to the full score range, and the cognitive difference small relative to its component range. No validated minimum educationally important difference was established, so practical importance remains uncertain. The proposed [[scaffolding]] mechanism was not directly tested, and the intervention bundled AI access with independent attempts, verification, feedback, reflection and revision.
 
 ## What this means for practice
 
@@ -80,4 +84,4 @@ For scale interpretation, the paper notes that the adjusted overall difference o
 
 ## Citation
 
-Boranbay, A., Karbozova, G., Makhanova, Z., and Salybekova, F. (2026). Artificial intelligence as a pedagogical tool for developing research competence in preservice English language teachers. *Frontiers in Education, 11*, Article 2000554. https://doi.org/10.3389/feduc.2026.2000554
+Boranbay, A., Karbozova, G., Makhanova, Z., and Salybekova, F. (2026). [Artificial intelligence as a pedagogical tool for developing research competence in preservice English language teachers](https://doi.org/10.3389/feduc.2026.2000554). *Frontiers in Education, 11*, Article 2000554.

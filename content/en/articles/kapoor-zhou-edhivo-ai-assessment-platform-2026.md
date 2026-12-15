@@ -1,7 +1,7 @@
 ---
 title: "Edhivo: An AI-Native Platform for Scalable Assessment and Instant Feedback in Higher Education"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Kapoor, M.", "Zhou, J."]
 published: "2026-10-27"
@@ -27,19 +27,23 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Kapoor and Zhou (2026) present Edhivo, an [[edtech-platform|AI-native assessment platform]] built at Stony Brook University that separates assessment generation from assessment evaluation: one model drafts multiple-choice and open-ended questions from instructor-uploaded materials, and a second scores open-ended answers against instructor-defined ground truth on correctness, completeness and relevance. The argument is architectural rather than [[pedagogy|pedagogical]] — that the [[feedback|feedback]] gap in [[higher-ed|higher education]] is a problem of authoring cost and feedback latency, not only of [[learning-design|instructional design]]. A Spring 2026 pilot in a graduate course on [[llm|large language models]] (36 students) reports median generation of about 10 seconds against an estimated 30 minutes of manual authoring, a net saving near 25 minutes per assessment after a 5-minute human review, and unanimous agreement from 30 survey respondents that instant feedback improved their learning. Whether the scores are right is still open: the authors are assembling an AI-versus-instructor comparison and name that validation as future work, so the page should be read as an evaluation of feasibility, latency and cost rather than of [[assessment-validity|grading validity]].
 
 ## Key Findings
 
-1. **Two models, two jobs.** Generation runs on Gemini 3 Flash for its context window and evaluation on GLM 4.7 Flash for instruction following, with JSON schemas holding the orchestration layer in a deterministic state.
-2. **Authoring time collapses.** Generation produced questions in a median of about 10 seconds, against an estimated 30 minutes of manual drafting and answer-key writing, a net saving near 25 minutes after a 5-minute review.
-3. **Open-ended grading stops scaling with headcount.** Multiple-choice items grade deterministically, a cohort's open-ended responses are evaluated in roughly 15 to 20 seconds, and a 200-[[assessment|student assessment]] falls from 1,000 minutes to 500 with audit.
+1. **Two models, two jobs.** Generation runs on one Gemini model for its context window and evaluation on a GLM model for instruction following, with JSON schemas holding the orchestration layer in a deterministic state.
+2. **Authoring time collapses.** Generation produced questions in seconds, against an estimated half hour of manual drafting and answer-key writing, a net saving of most of that time after a short review.
+3. **Open-ended grading stops scaling with headcount.** Multiple-choice items grade deterministically, a cohort's open-ended responses are evaluated in a short window, and a large [[assessment|student assessment]] falls from many hours to far fewer with audit.
 4. **The [[rubrics|rubric]] is three criteria at 0 to 5.** Correctness, completeness and relevance are each scored with a chain-of-thought justification before the score, a reason-then-score design meant to reduce arbitrariness and expose its reasoning.
-5. **Unit economics are almost negligible.** At OpenRouter pricing for GLM 4.7 Flash, a 10-question assessment costs \$0.00275 per student, so the 200-student cohort in the scaling table is graded for under \$0.55.
-6. **Students endorsed the loop, not a learning gain.** Of 30 survey respondents, 100 percent agreed or strongly agreed the interface was easy and that instant feedback improved learning; no gain was measured.
-7. **The pedagogy changed with the tool.** Student presenters authored short assessments, typically three multiple-choice questions, run immediately before and after each presentation, about three cycles per 80-minute session.
+5. **Unit economics are almost negligible.** At OpenRouter pricing for the evaluation model, a ten-question assessment costs a fraction of a cent per student, so a large cohort is graded for well under a dollar.
+6. **Students endorsed the loop, not a learning gain.** All survey respondents agreed or strongly agreed the interface was easy and that instant feedback improved learning; no gain was measured.
+7. **The pedagogy changed with the tool.** Student presenters authored short assessments, typically a few multiple-choice questions, run immediately before and after each presentation, several cycles per session.
 
 ## What the pipeline actually does
 

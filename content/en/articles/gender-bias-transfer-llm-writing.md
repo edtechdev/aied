@@ -1,7 +1,7 @@
 ---
 title: "Contaminated Collaboration: Measuring Gender Bias Transfer in LLM-Assisted Student Writing"
 created: "2026-06-17T04:33:04-04:00"
-updated: "2026-09-16T15:52:49-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 ethics: [bias-mitigation]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.15914.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** - In a controlled study with **N = 123 participants**, students wrote career plan essays for paired biographical profiles differing only in gender under three conditions: **no AI assistance, neutral [[llm|LLM]] assistance, or gender-biased LLM assistance**.
+> **Synthesis:** Hossain et al. (2026) report that - In a controlled study with **N = 123 participants**, students wrote career plan essays for paired biographical profiles differing only in gender under three conditions: **no AI assistance, neutral [[llm|LLM]] assistance, or gender-biased LLM assistance**.
 > - Students in the biased condition produced essays with a **significantly larger agentic gap and more gender-stereotypic occupation suggestions** than those in the control and neutral conditions.
 > - Bias transfer was **asymmetric**: agency was suppressed in female-target essays while male-target writing remained largely unaffected.
 > - A verification study of **N = 1,600 LLM-generated essays** (two-way ANOVA, R² = .399) confirmed that a gender-biased prompt induces gender-differentiated language while a neutral prompt does not, with significant main effects of biography gender, prompt condition, and their interaction.

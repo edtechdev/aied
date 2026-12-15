@@ -2,7 +2,7 @@
 title: "AI literacy-related domains and AI-TPACK readiness among preservice mathematics teachers: A factor-informed structural equation modelling study"
 doi: "10.1016/j.caeai.2026.100650"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 research_method: [survey]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/caeai-ai-tpack-math.md']
 confidence: medium
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[ai-literacy|AI literacy]]-related domains and AI-[[tpack|TPACK]] readiness among preservice mathematics teachers: A factor-informed structural equation modeling study
+> **Synthesis:** Mosia and Nannim (2026) report that [[ai-literacy|AI literacy]]-related domains and AI-[[tpack|TPACK]] readiness among preservice mathematics teachers: A factor-informed structural equation modeling study
 
 ## Key Findings
 

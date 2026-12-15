@@ -2,7 +2,7 @@
 title: "A Feasibility and Implementation Integrity Study of the Community Builder (CoBi): An AI-based Collaboration Support System in K-12 Classrooms"
 doi: "10.1007/s40593-025-00509-2"
 created: "2026-09-03T15:00:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 
 foundations: [teacher-role]
@@ -16,9 +16,14 @@ research_method: [user study]
 audience: [instructors, instructional designers]
 level: [k 12, middle school]
 methods: [design-based-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **A Feasibility and Implementation Integrity Study of the Community Builder (CoBi): An AI-based Collaboration Support System in K-12 Classrooms** — This paper introduces the Community Builder (CoBi), a classroom-wide AI system that uses [[speech-and-voice-technologies|speech recognition]] and language understanding to create non-evaluative, privacy-preserving visualizations of uplifting small-group student discourse, intended to support students' [[collaborative-learning|collaborative learning]] skills and community building. Through an interview study with three middle school teachers and 12 students plus two classroom pilots with 61 students across six [[k-12]] classrooms, the authors establish broad student and teacher buy-in, technical feasibility in noisy real-world classrooms, and the central finding that high-integrity use depends on substantial [[professional-training|professional training]] for teachers. The work surfaces transferable design principles around [[teacher-role|teacher role]] facilitation, [[human-in-the-loop-ai|human-in-the-loop]] orchestration, and navigating tensions between [[privacy|privacy]], surveillance, and [[agency|student agency]].
+> **Synthesis:** Breideband et al. (2025) report that **A Feasibility and Implementation Integrity Study of the Community Builder (CoBi): An AI-based Collaboration Support System in K-12 Classrooms** — This paper introduces the Community Builder (CoBi), a classroom-wide AI system that uses [[speech-and-voice-technologies|speech recognition]] and language understanding to create non-evaluative, privacy-preserving visualizations of uplifting small-group student discourse, intended to support students' [[collaborative-learning|collaborative learning]] skills and community building. Through an interview study with three middle school teachers and 12 students plus two classroom pilots with 61 students across six [[k-12]] classrooms, the authors establish broad student and teacher buy-in, technical feasibility in noisy real-world classrooms, and the central finding that high-integrity use depends on substantial [[professional-training|professional training]] for teachers. The work surfaces transferable design principles around [[teacher-role|teacher role]] facilitation, [[human-in-the-loop-ai|human-in-the-loop]] orchestration, and navigating tensions between [[privacy|privacy]], surveillance, and [[agency|student agency]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Automatic Reflection Level Classification in Hungarian Student Essays"
 created: "2026-09-27T07:21:21-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/reflection-level-classification-hungarian-essays-2026.md']
 confidence: high
@@ -22,19 +22,24 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** [[reflection|Reflective writing]] is a core competency in [[teacher-education|teacher training]], but scoring it by hand does not scale. This paper reports the first comprehensive study of automatic reflection level classification for Hungarian student essays, using 1,954 expert-annotated essays written over four consecutive years by students in an [[early-childhood-elementary-ai-education|Early Childhood Education]] program. The authors compare classical [[machine-learning|machine learning]] on TF-IDF features and Qwen3 semantic embeddings against two [[llm-training-and-fine-tuning|fine-tuned]] Hungarian transformers, hubert-base-cc and PULI-BERT-Large. The corpus is severely skewed, with 68% of essays at level 3 and 1.8% at level 0, so much of the paper is an ablation study of imbalance handling. Shallow models reached up to 71% overall score averaged over accuracy, F1 and ROC AUC, while transformers reached 68% but handled minority classes better. The authors frame the payoff practically for [[teacher-role|teachers]]: preliminary [[feedback|feedback]] and workload relief, with final [[assessment|assessment]] kept by educators. The lesson is that more imbalance machinery is not automatically better: model choice should follow the metric you care about.
+> **Synthesis:** Csibi et al. (2026) report that [[reflection|Reflective writing]] is a core competency in [[teacher-education|teacher training]], but scoring it by hand does not scale. This paper reports the first comprehensive study of automatic reflection level classification for Hungarian student essays, using nearly two thousand expert-annotated essays written over four consecutive years by students in an [[early-childhood-elementary-ai-education|Early Childhood Education]] program. The authors compare classical [[machine-learning|machine learning]] on TF-IDF features and Qwen3 semantic embeddings against two [[llm-training-and-fine-tuning|fine-tuned]] Hungarian transformers, hubert-base-cc and PULI-BERT-Large. The corpus is severely skewed toward the middle level, with very few essays at the lowest level, so much of the paper is an ablation study of imbalance handling. Shallow models reached roughly similar overall scores averaged over accuracy, F1, and ROC AUC, while transformers handled minority classes better. The authors frame the payoff practically for [[teacher-role|teachers]]: preliminary [[feedback|feedback]] and workload relief, with final [[assessment|assessment]] kept by educators. The lesson is that more imbalance machinery is not automatically better: model choice should follow the metric you care about.
 
 ## Key Findings
 
-1. On 1,954 Hungarian essays, the best shallow model reached an overall score of 0.7176 and the best transformer 0.6872, averaged over accuracy, F1 and ROC AUC.
-2. The best shallow configuration was SMOTEBoost with Qwen3 embeddings and a decision tree of depth 12: 0.7089 accuracy, 0.6808 F1 and 0.7633 ROC-AUC over 5 folds.
-3. The best transformer was PULI-BERT-Large with cross-entropy loss and backtranslation: 0.7095 accuracy, 0.6762 F1 and 0.6760 ROC-AUC.
-4. Reflection levels are heavily skewed: 68% at level 3, 27.4% at level 2, 2.8% at level 1 and 1.8% at level 0, and most models classified the minority levels poorly while favoring the majority.
-5. Class balancing reduced every metric (0.6672 accuracy without it against 0.6408 with it); oversampling raised F1 (0.6358 against 0.6294) but not accuracy.
+1. On nearly two thousand Hungarian essays, the best shallow model reached a slightly higher overall score than the best transformer, averaged over accuracy, F1, and ROC AUC.
+2. The best shallow configuration was SMOTEBoost with Qwen3 embeddings and a decision tree: strong accuracy, F1, and ROC-AUC across folds.
+3. The best transformer was PULI-BERT-Large with cross-entropy loss and backtranslation: comparable accuracy, F1, and ROC-AUC.
+4. Reflection levels are heavily skewed toward the top level, with very few essays at the lowest levels, and most models classified the minority levels poorly while favoring the majority.
+5. Class balancing reduced every metric; oversampling raised F1 but not accuracy.
 6. Statistical tests found no significant difference between the model families for accuracy and weighted F1, so transformers earn their place through minority-class sensitivity.
+
 
 ## Why reflective writing is hard to score at scale
 

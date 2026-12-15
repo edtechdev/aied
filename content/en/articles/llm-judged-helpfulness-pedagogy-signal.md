@@ -1,7 +1,7 @@
 ---
 title: "Rethinking LLM-Judged Helpfulness as a Pedagogy Signal: A Pre-Registered Audit Across Tutor Models"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [adaptive-learning, intelligent-tutoring, llm]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2607.28128.md']
 confidence: high
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pre-registered study auditing whether general-purpose helpfulness [[rubrics|rubrics]] can distinguish direct answer-giving from [[pedagogy|pedagogical]] guidance in [[llm|LLM]] tutors. Uses deterministic detectors for answer leakage and next-turn independent work across three tutor models. Finds that helpfulness ratings conflate genuine pedagogical [[scaffolding|scaffolding]] with simply giving correct answers.
+> **Synthesis:** Fan et al. (2026) report that Pre-registered study auditing whether general-purpose helpfulness [[rubrics|rubrics]] can distinguish direct answer-giving from [[pedagogy|pedagogical]] guidance in [[llm|LLM]] tutors. Uses deterministic detectors for answer leakage and next-turn independent work across three tutor models. Finds that helpfulness ratings conflate genuine pedagogical [[scaffolding|scaffolding]] with simply giving correct answers.
 
 ## Key Findings
 

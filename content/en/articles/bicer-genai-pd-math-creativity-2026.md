@@ -1,7 +1,7 @@
 ---
 title: "How generative AI guided-professional development supports teachers’ engagement with mathematical creativity, content knowledge, and pedagogical content knowledge"
 created: "2026-09-27T05:25:20-04:00"
-updated: "2026-09-27T05:25:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bicer-genai-pd-math-creativity-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This embedded case study followed eight in-service teachers from rural and under-resourced districts through a [[generative-ai|generative AI]]-guided [[educational-development|professional development]] program of ten interactive modules, asking how teachers engaged with mathematical [[creativity|creativity]] (MC), content knowledge (CK), and [[pedagogy|pedagogical]] content knowledge (PCK), and which AI features shaped that engagement. Teachers worked on proportional reasoning, interpreted simulated student thinking, and revised instructional decisions; dialogue logs, mathematical artifacts and interviews were analyzed through iterative thematic analysis. The authors report three cross-case themes: creative mathematical exploration, conceptual deepening of proportional reasoning, and expansion of pedagogical reasoning. They name six core AI-mediated mechanisms (adaptive and personalized [[prompt-engineering|prompting]], real-time feedback, progressive scaffold fading, simulated student reasoning, conversational nonjudgmental tone, flexible pacing) plus two cross-cutting mechanisms, representational nudges and cycles of creative challenge and [[reflection|reflection]]. Teachers described the AI as a thinking partner rather than a content-delivery tool and credited it with enabling [[desirable-difficulties|productive struggle]] in a psychologically safe environment. The study reports engagement patterns, not measurable gains in [[teacher-role|teacher]] knowledge or student learning.
+> **Synthesis:** Bicer et al. (2026) followed eight in-service teachers from rural and under-resourced districts through a [[generative-ai|generative AI]]-guided [[educational-development|professional development]] program of ten interactive modules, asking how teachers engaged with mathematical [[creativity|creativity]] (MC), content knowledge (CK), and [[pedagogy|pedagogical]] content knowledge (PCK), and which AI features shaped that engagement. Teachers worked on proportional reasoning, interpreted simulated student thinking, and revised instructional decisions; dialogue logs, mathematical artifacts and interviews were analyzed through iterative thematic analysis. The authors report three cross-case themes: creative mathematical exploration, conceptual deepening of proportional reasoning, and expansion of pedagogical reasoning. They name six core AI-mediated mechanisms (adaptive and personalized [[prompt-engineering|prompting]], real-time feedback, progressive scaffold fading, simulated student reasoning, conversational nonjudgmental tone, flexible pacing) plus two cross-cutting mechanisms, representational nudges and cycles of creative challenge and [[reflection|reflection]]. Teachers described the AI as a thinking partner rather than a content-delivery tool and credited it with enabling [[desirable-difficulties|productive struggle]] in a psychologically safe environment. The study reports engagement patterns, not measurable gains in [[teacher-role|teacher]] knowledge or student learning.
 
 ## Key Findings
 

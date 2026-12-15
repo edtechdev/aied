@@ -1,7 +1,7 @@
 ---
 title: "A Critical Epistemological Audit of Early Evidence Syntheses in Generative AI Educational Research: A Systematic Review and Meta-Analysis"
 created: "2026-10-12T09:30:00-04:00"
-updated: "2026-10-12T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [interpreting-and-applying-aied-research, limitations-in-aied-research]
 technology: [generative-ai, llm]
@@ -19,9 +19,13 @@ ai_assist:
     role: drafting
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A wave of meta-analyses followed ChatGPT into education, each reporting an effect on learning. Fütterer and colleagues audit that first wave as evidence rather than treat it as a settled literature: they appraised five meta-analyses synthesizing 87 unique primary studies, then reconstructed the [[quantitative-research|quantitative]] base underneath them. The pooled positive effect they reproduced came with very high heterogeneity and a prediction interval spanning zero. More pointedly, of the classifiable primary studies, 79.7% measured performance and only 11.6% measured learning. The authors conclude that a single pooled estimate is not a stable account of what [[generative-ai|GenAI]] does to learning, and that the field's reporting and screening practices are what make the number look firmer than it is.
+> **Synthesis:** Fütterer et al. (2026) report that a wave of meta-analyses followed ChatGPT into education, each reporting an effect on learning. Fütterer and colleagues audit that first wave as evidence rather than treat it as a settled literature: they appraised five meta-analyses synthesizing 87 unique primary studies, then reconstructed the [[quantitative-research|quantitative]] base underneath them. The pooled positive effect they reproduced came with very high heterogeneity and a prediction interval spanning zero. More pointedly, of the classifiable primary studies, 79.7% measured performance and only 11.6% measured learning. The authors conclude that a single pooled estimate is not a stable account of what [[generative-ai|GenAI]] does to learning, and that the field's reporting and screening practices are what make the number look firmer than it is.
 
 ## Key Findings
 1. **The wave was small and narrow.** Five meta-analyses comprising 87 unique primary studies met inclusion; only 69 primary studies could be classified by outcome, and they were overwhelmingly performance measures.

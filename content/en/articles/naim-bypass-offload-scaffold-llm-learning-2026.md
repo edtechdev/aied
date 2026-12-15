@@ -1,7 +1,7 @@
 ---
 title: "Bypass, Offload, or Scaffold: A Conceptual Model of How Large Language Models Shape Learning"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, prior-knowledge, productive-failure, scaffolding, transfer-of-learning]
@@ -11,19 +11,24 @@ confidence: high
 research_method: [theoretical analysis]
 audience: [researchers, instructional designers, instructors]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lee (2026) proposes the Neuroplasticity-[[student-ai-interaction|AI Interaction]] Model (NAIM), arguing that whether [[llm|LLMs]] help or harm learning depends not on the technology but on what an interaction does to the learner's generative effort on the target skill. It distinguishes three pathways — direct bypass, which eliminates that effort and lowers unassisted performance, [[cognitive-offloading|cognitive offloading]], which is predicted to harm only when the offloaded subprocess *is* the target skill, and [[scaffolding|scaffolded struggle]], which preserves generation and is predicted to protect [[transfer-of-learning|transfer of learning]]. Grounding the account in consolidation theory, [[desirable-difficulties|desirable difficulties]], and [[productive-failure|productive failure]] research, the model explains why randomized studies report both harm (a 48% practice gain paired with a 17% exam deficit) and benefit (a 127% practice gain with the exam deficit largely eliminated) from the same underlying model. Its eight propositions carry explicit falsifiers, and the author is candid that only the bypass-harm and scaffolding-benefit claims currently rest on multiple randomized studies.
 
 ## Key Findings
 
-1. In a field experiment with nearly 1,000 high school [[math-education|mathematics]] students, unrestricted GPT-4 access during practice raised practice scores by 48% but cut scores on a later unassisted [[summative-assessment|examination]] by 17%; constrained to [[teacher-role|teacher]]-designed hints, the same model raised practice by 127% and largely erased that deficit.
-2. Fan et al. (2025) randomized 117 university students to essay writing with ChatGPT, a human expert, a writing [[learning-analytics|analytics]] tool, or no support: the ChatGPT group produced higher-scoring essays but showed no advantage in knowledge gain or transfer, a pattern the authors labeled "metacognitive laziness."
-3. A randomized trial of 900 tutors serving 1,800 [[k-12]] students found that real-time AI suggestions (Tutor CoPilot) raised students' topic mastery by 4 percentage points overall and by 9 percentage points for students of lower-rated tutors.
-4. Kestin et al. (2025) found that a step-at-a-time [[intelligent-tutoring|AI tutor]] produced more than twice the learning gain of a well-run in-class active-learning condition, in less time, among fewer than 200 university [[physics-education|physics]] students.
-5. Gerlich (2025) surveyed 666 adults and found heavier AI tool use went with weaker [[critical-thinking|critical thinking]] and with more [[self-report-measures|self-reported]] cognitive offloading, which in turn went with weaker critical thinking — a close chain of associations, though the design is cross-sectional and self-reported.
-6. Kosmyna et al. (2025) recorded electroencephalography from 54 essay writers and reported the weakest alpha- and beta-band connectivity in the LLM group, with the 18-participant fourth-session crossover showing reduced connectivity for former LLM users; a published commentary contests the study's sample size and methodology.
-7. Two meta-analyses report positive average effects of AI on achievement — a large one across 29 studies with 2,657 participants (Dong et al., 2025) and a smaller but still substantial one across 34 experimental and quasi-experimental studies of [[generative-ai|generative AI]] (Ma & Zhong, 2025) — though neither coded interaction type or whether outcomes were assessed with AI present.
+1. In a field experiment with nearly a thousand high school [[math-education|mathematics]] students, unrestricted GPT-4 access during practice raised practice scores sharply but cut scores on a later unassisted [[summative-assessment|examination]]; constrained to [[teacher-role|teacher]]-designed hints, the same model raised practice much more and largely erased that deficit.
+2. Fan et al. (2025) randomized university students to essay writing with ChatGPT, a human expert, a writing [[learning-analytics|analytics]] tool, or no support: the ChatGPT group produced higher-scoring essays but showed no advantage in knowledge gain or transfer, a pattern the authors labeled "metacognitive laziness."
+3. A randomized trial of many tutors serving many more [[k-12]] students found that real-time AI suggestions (Tutor CoPilot) raised students' topic mastery overall and by more for students of lower-rated tutors.
+4. Kestin et al. (2025) found that a step-at-a-time [[intelligent-tutoring|AI tutor]] produced more than twice the learning gain of a well-run in-class active-learning condition, in less time, among a small university [[physics-education|physics]] sample.
+5. Gerlich (2025) surveyed hundreds of adults and found heavier AI tool use went with weaker [[critical-thinking|critical thinking]] and with more [[self-report-measures|self-reported]] cognitive offloading, which in turn went with weaker critical thinking — a close chain of associations, though the design is cross-sectional and self-reported.
+6. Kosmyna et al. (2025) recorded electroencephalography from essay writers and reported the weakest alpha- and beta-band connectivity in the LLM group, with a small crossover subsample showing reduced connectivity for former LLM users; a published commentary contests the study's sample size and methodology.
+7. Two meta-analyses report positive average effects of AI on achievement — a large one across many studies with thousands of participants (Dong et al., 2025) and a smaller but still substantial one across experimental and quasi-experimental studies of [[generative-ai|generative AI]] (Ma & Zhong, 2025) — though neither coded interaction type or whether outcomes were assessed with AI present.
 
 ## The Neuroplasticity-AI Interaction Model: Three Pathways
 

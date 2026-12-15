@@ -1,7 +1,7 @@
 ---
 title: "A Configurational Approach to Investigating the Use of Artificial Intelligence in Self-Regulated Learning From Needs Satisfaction, Learning Environments and Perceived Affordances"
 created: "2026-11-11T07:41:43-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** There is no single recipe for getting students to regulate their own learning with [[generative-ai|generative AI]]. In a survey of 248 students analyzed by [[qualitative-research|set-theoretic]] configurational methods, no motivational or technology belief was necessary on its own, and a dozen different combinations were enough. The most common combination was support, not ease: students who felt connected to peers and teachers and who had training, access and guidance reported high [[self-regulated-learning|self-regulation]] even when the tool itself felt effortful. A second common route was agentic — autonomy, relatedness and a tool that felt easy. The practical implication is that demanding tools can work when the surrounding [[scaffolding|support]] is strong, and that no campus should assume one pathway fits all students.
+> **Synthesis:** Wu et al. (2026) report that There is no single recipe for getting students to regulate their own learning with [[generative-ai|generative AI]]. In a survey of 248 students analyzed by [[qualitative-research|set-theoretic]] configurational methods, no motivational or technology belief was necessary on its own, and a dozen different combinations were enough. The most common combination was support, not ease: students who felt connected to peers and teachers and who had training, access and guidance reported high [[self-regulated-learning|self-regulation]] even when the tool itself felt effortful. A second common route was agentic — autonomy, relatedness and a tool that felt easy. The practical implication is that demanding tools can work when the surrounding [[scaffolding|support]] is strong, and that no campus should assume one pathway fits all students.
 
 ## Key Findings
 

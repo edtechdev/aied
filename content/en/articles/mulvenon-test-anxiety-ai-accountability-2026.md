@@ -2,7 +2,7 @@
 title: "Test Anxiety in the Age of AI: Revisiting Mulvenon's Multi-Stakeholder Framework Under Algorithmic Accountability"
 doi: "10.46787/ijaipil.v2i1.7290"
 created: "2026-09-29T14:39:22-04:00"
-updated: "2026-10-16T14:32:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/mulvenon-test-anxiety-ai-accountability-2026.md']
 confidence: medium
@@ -21,9 +21,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Sean W. Mulvenon (2026) revisits the multi-stakeholder [[theories-and-frameworks|framework]] of [[anxiety-and-stress|test anxiety]] he and his colleagues set out in 2005, asking what survives when [[assessment|assessment]] moves from episodic high-stakes testing to the continuous, data-driven evaluation that [[adaptive-learning|adaptive systems]], real-time [[feedback|feedback]], and [[generative-ai|generative AI]] make possible. It is a conceptual manuscript, not an empirical study: it re-reads the 2005 findings — student anxiety overstated, teachers the most stressed group, external pressure rather than anxiety tied to weaker performance — against recent AI-in-education and [[learning-analytics|learning analytics]] literature. Its contribution is to name algorithmic accountability as a new pressure system and to propose an AI-Mediated Multi-Stakeholder Anxiety Model built from stakeholders, AI systems, and the pressure mechanisms of immediacy, visibility, and data permanence. The central claim is that AI does not eliminate test anxiety but redistributes it into more diffuse, persistent, and system-driven forms, with consequences for [[learning-design|instructional design]] and [[teacher-role|teacher roles]].
+> **Synthesis:** Mulvenon (2026) reports that Sean W. Mulvenon (2026) revisits the multi-stakeholder [[theories-and-frameworks|framework]] of [[anxiety-and-stress|test anxiety]] he and his colleagues set out in 2005, asking what survives when [[assessment|assessment]] moves from episodic high-stakes testing to the continuous, data-driven evaluation that [[adaptive-learning|adaptive systems]], real-time [[feedback|feedback]], and [[generative-ai|generative AI]] make possible. It is a conceptual manuscript, not an empirical study: it re-reads the 2005 findings — student anxiety overstated, teachers the most stressed group, external pressure rather than anxiety tied to weaker performance — against recent AI-in-education and [[learning-analytics|learning analytics]] literature. Its contribution is to name algorithmic accountability as a new pressure system and to propose an AI-Mediated Multi-Stakeholder Anxiety Model built from stakeholders, AI systems, and the pressure mechanisms of immediacy, visibility, and data permanence. The central claim is that AI does not eliminate test anxiety but redistributes it into more diffuse, persistent, and system-driven forms, with consequences for [[learning-design|instructional design]] and [[teacher-role|teacher roles]].
 
 ## Key Findings
 

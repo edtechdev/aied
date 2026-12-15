@@ -1,7 +1,7 @@
 ---
 title: "AI-generated slides: Are they good? Can students tell?"
 created: "2026-05-14T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.13532.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study evaluated five [[generative-ai|generative AI]] tools for creating instructional slides from instructor-authored course notes: NotebookLM, Claude, M365 Copilot, Cursor, and Claude Code. Educators assessed slides for accuracy, completeness, and [[pedagogy|pedagogical]] soundness.
+> **Synthesis:** Leinonen and Zhang (2026) evaluated five [[generative-ai|generative AI]] tools for creating instructional slides from instructor-authored course notes: NotebookLM, Claude, M365 Copilot, Cursor, and Claude Code. Educators assessed slides for accuracy, completeness, and [[pedagogy|pedagogical]] soundness.
 
 - **Coding assistants (Cursor, Claude Code) produced the best slides** — most accurate, complete, and pedagogically sound.
 - **Students rated AI-generated slides as similar in quality to instructor-created slides.**

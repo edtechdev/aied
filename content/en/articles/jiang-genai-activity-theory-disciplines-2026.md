@@ -1,7 +1,7 @@
 ---
 title: "Generative AI across the disciplines: an activity theory perspective on undergraduate students' AI use and disclosure practices"
 created: "2026-08-25T14:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/jiang-genai-activity-theory-disciplines-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[generative-ai|Generative AI]] across the disciplines** — a multi-[[governance|institutional]] [[quantitative-research|quantitative]] study of **560 undergraduates across five academic domains** examining how academic disciplines function as **activity systems** that shape students' GenAI use and disclosure practices. Jiang, Farag, Lucia, Vetter & Silvestro interpret disciplinary differences in GenAI [[student-engagement|engagement]] through the lens of [[activity-theory-aied|activity theory]].
+> **Synthesis:** Jiang et al. (2026) report that **[[generative-ai|Generative AI]] across the disciplines** — a multi-[[governance|institutional]] [[quantitative-research|quantitative]] study of **560 undergraduates across five academic domains** examining how academic disciplines function as **activity systems** that shape students' GenAI use and disclosure practices. Jiang, Farag, Lucia, Vetter & Silvestro interpret disciplinary differences in GenAI [[student-engagement|engagement]] through the lens of [[activity-theory-aied|activity theory]].
 
 Jiang et al. address the under-studied question of **disciplinary differences** in students' GenAI use and disclosure. Drawing on activity theory, they treat each academic discipline as an activity system in which students, GenAI applications, course policies, and role expectations interact to shape engagement. Survey data were analyzed with descriptive statistics, chi-square tests of association, and ordinal regression.
 

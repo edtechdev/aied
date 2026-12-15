@@ -2,7 +2,7 @@
 title: "Do Cognitive Classifications Predict Empirical Item Behaviour? Aligning Bloom's Taxonomy with the Psychometric Properties of National Centralized Mathematics Items across Grades 4–12"
 doi: "10.5430/jct.v15n4p53"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bloom-taxonomy-llm-item-classification-2026.md']
 confidence: high
@@ -19,21 +19,24 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Using [[educational-measurement|item-analysis records]] for 265 four-option multiple-choice [[math-education|mathematics items]] from centralized examinations across Grades 4–12, this study tested whether an item's intended Bloom's taxonomy level predicts how it actually behaves once administered. Intended cognitive level was related to difficulty in the expected direction, but weakly: it explained under 5% of the variance, so most of what makes an item hard sits outside its Bloom code. Discrimination was flat across cognitive bands. An independent [[llm|LLM]] classification produced by Claude, a form of [[automated-assessment|AI-assisted coding]], agreed with expert coders only fairly — raw agreement sat barely above half at both the six-level and band resolutions — and it systematically pushed items toward the apply/analyze band. The authors caution against replacing expert human coders with current LLMs in high-stakes item classification, while holding that the taxonomy remains useful for coverage planning.
+> **Synthesis:** Altaweel and Moussa (2026) report that using [[educational-measurement|item-analysis records]] for 265 four-option multiple-choice [[math-education|mathematics items]] from centralized examinations across Grades 4–12, this study tested whether an item's intended Bloom's taxonomy level predicts how it actually behaves once administered. Intended cognitive level was related to difficulty in the expected direction, but weakly: it explained under 5% of the variance, so most of what makes an item hard sits outside its Bloom code. Discrimination was flat across cognitive bands. An independent [[llm|LLM]] classification produced by Claude, a form of [[automated-assessment|AI-assisted coding]], agreed with expert coders only fairly — raw agreement sat barely above half at both the six-level and band resolutions — and it systematically pushed items toward the apply/analyze band. The authors caution against replacing expert human coders with current LLMs in high-stakes item classification, while holding that the taxonomy remains useful for coverage planning.
 
 ## Key Findings
 
-1. Of 265 items, 41.5% fell in the remember/understand band, 52.8% in apply/analyze and 5.7% in the higher-order band, against a 40/50/10 blueprint target — a shortfall in higher-order coverage that sat just outside conventional significance.
+1. Of 265 items, most fell in the remember/understand and apply/analyze bands, only a small share in the higher-order band, against the blueprint target — a shortfall in higher-order coverage that sat just outside conventional significance.
 2. Mean difficulty (the proportion of students answering correctly) fell from .718 on remember/understand items to .674 on apply/analyze and .535 on higher-order ones, but intended cognitive level explained under 5% of the variance in difficulty.
 3. Discrimination did not differ across cognitive bands (mean point-biserial of .463, .447 and .468 across the three bands), and difficulty and discrimination were essentially uncorrelated across the pool.
 4. Human–AI agreement was only fair: raw agreement was 51.7% at the six-level resolution and 58.1% at band level, and chance-corrected agreement stayed low under every weighting.
-5. The model compressed the cognitive scale toward the middle band: of 110 items experts coded as remember/understand, 73 were moved into apply/analyze, and of 15 higher-order items it recovered only 2 and placed 10 in apply/analyze.
+5. The model compressed the cognitive scale toward the middle band: most items experts coded as remember/understand were moved into apply/analyze, and of the higher-order items it recovered only a few and placed most in apply/analyze.
 6. Agreement varied widely by form, from worse-than-chance on one Grade 9 form to moderate on a Grade 4 form, with no systematic advantage for either the General or the Advanced track.
 7. General- and Advanced-track items did not differ reliably in difficulty or discrimination.
-
 ## The blueprint assumption, tested on operational items
 
 National [[assessment|test blueprints]] encode a measurement claim as if it were a fact: that an item's intended cognitive level, coded with Bloom's revised taxonomy, is monotonically related to its empirical difficulty and discrimination. In the United Arab Emirates national mathematics program the blueprint fixes roughly 40% of items at remember/understand, 50% at apply/analyze and 10% at higher-order (evaluate/create). The study puts that assumption against real field data — item-analysis records for 265 four-option multiple-choice items from the End-of-Term 1 (2025–2026) centralized mathematics examinations, drawn from thirteen test forms across Grades 4–8 (General track) and Grades 9–12 (both General and Advanced), each form contributing 20 items except the Grade 5 form (25 items). Observed coverage was 41.5%, 52.8% and 5.7% across the three bands, so the higher-order band was underrepresented by roughly four percentage points, and the goodness-of-fit test approached but did not reach significance. The records are aggregate ones: because person-level response vectors were unavailable, option-level distractor analysis, item-response-theory calibration and person-level differential item functioning all fell outside the study's reach.

@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical practices and generative AI integration across the spectrum of learning theories: a systematic review"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-09T10:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [bibliometric]
@@ -18,22 +18,26 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-education]
 pedagogy: [learning-theories, pedagogy]
 technology: [generative-ai]
 methods: [meta-analysis-systematic-review]
 ---
-> **Synthesis:** A [[meta-analysis-systematic-review|systematic review]] of 614 bibliographic records on [[generative-ai|generative AI]] in [[ai-education|education]] and digital learning, narrowed to 163 articles for content analysis, finds a literature that is dense in [[higher-ed|higher education]], thinner in professional education, and almost absent from schools: 93 articles (57.05%) addressed higher education, 60 (36.80%) professional contexts, and 10 (6.13%) school-level teaching. The authors also find that the pedagogical framing is not evenly distributed across [[learning-theories|learning theories]]. Where theory is named, [[constructivist|constructivism]], connectivism, and cognitive accounts do most of the work, and the authors describe a strong intrinsic link between generative AI-integrated practice and those three traditions at the higher education and professional levels; [[behaviorism|Behaviorism]] appears in only a handful of studies, which the review treats as an open gap. The corpus runs 2023–2025, with China's output doubling from 50+ articles in 2024 to 100+ in 2025. The practical conclusion lands on [[pedagogy|pedagogy]]: how a [[teacher-role|teacher]] designs the task around the tool matters more than whether the tool is available.
+> **Synthesis:** Saranya (2026) reports that a [[meta-analysis-systematic-review|systematic review]] of 614 bibliographic records on [[generative-ai|generative AI]] in [[ai-education|education]] and digital learning, narrowed to 163 articles for content analysis, finds a literature that is dense in [[higher-ed|higher education]], thinner in professional education, and almost absent from schools. The authors also find that the pedagogical framing is not evenly distributed across [[learning-theories|learning theories]]. Where theory is named, [[constructivist|constructivism]], connectivism, and cognitive accounts do most of the work, and the authors describe a strong intrinsic link between generative AI-integrated practice and those three traditions at the higher education and professional levels; [[behaviorism|Behaviorism]] appears in only a handful of studies, which the review treats as an open gap. The corpus runs from 2023 to 2025, with China's output doubling over that period. The practical conclusion lands on [[pedagogy|pedagogy]]: how a [[teacher-role|teacher]] designs the task around the tool matters more than whether the tool is available.
 
 ## Key Findings
 
-1. **Generative AI research in education is concentrated in higher education.** Of 163 articles analyzed, 93 (57.05%) addressed higher education, 60 (36.80%) professional contexts, and 10 (6.13%) the [[k-12|school level from kindergarten to grade 12]].
-2. **Adoption dominates the research agenda.** 121 of the 163 articles examined generative AI adoption in academic and self-learning environments (64 higher education, 8 school, 49 professional), against 32 on [[language-learning|language learning]] and 10 on policy and ethical guidelines.
+1. **Generative AI research in education is concentrated in higher education.** Of 163 articles analyzed, 93 addressed higher education, 60 professional contexts, and 10 the [[k-12|school level from kindergarten to grade 12]].
+2. **Adoption dominates the research agenda.** 121 of the 163 articles examined generative AI adoption in academic and self-learning environments, against 32 on [[language-learning|language learning]] and 10 on policy and ethical guidelines.
 3. **Constructivist, connectivist, and cognitive framing carry the theory work.** The review reports a strong intrinsic link between generative AI-integrated approaches and those three traditions, particularly at the higher education and professional levels, and it maps each included study to a theory in its synthesis table.
 4. **Behaviorism is nearly unrepresented.** The authors state that only a few studies specify behavioral learning principles, and they call for further investigation of generative AI integration from a behavioral perspective.
-5. **Within higher education, the field splits four ways.** The 93 articles divide into 59 on adoption and outcome-driven learning, 22 on language learning, 5 on AI [[conversational-ai|chatbots]] and [[adaptive-learning|adaptive learning]], and 7 on ethical use and policy.
-6. **The evidence base is China- and US-dominated.** China's production doubled from 50+ articles in 2024 to 100+ in 2025, the USA moved from around 40 to 60, and *Computer and Education: Artificial Intelligence* led all sources with 31 publications.
+5. **Within higher education, the field splits four ways.** The 93 articles divide into adoption and outcome-driven learning, language learning, AI [[conversational-ai|chatbots]] and [[adaptive-learning|adaptive learning]], and ethical use and policy.
+6. **The evidence base is China- and US-dominated.** China's production doubled over the period and the USA grew more modestly, with *Computer and Education: Artificial Intelligence* leading all sources.
 7. **Proposed pedagogical frameworks remain unvalidated.** The review catalogs the AICE framework, the Generative AI–[[adult-learning|Adult Learning]] Ecology framework, the AI-Generated [[virtual-and-augmented-reality|Metaverse]] Flipped Classroom Model, and Revised [[bloom-taxonomy|Bloom's Taxonomy]] applications, then notes that empirical evidence for their effectiveness remains limited.
 
 ## How the corpus was built

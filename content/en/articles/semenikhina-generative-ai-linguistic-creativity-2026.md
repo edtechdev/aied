@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and linguistic creativity in digitally multilingual higher education"
 created: "2026-11-27T07:42:00-05:00"
-updated: "2026-11-27T07:42:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-24"
 doi: "10.3389/feduc.2026.1931269"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ Within-group paired tests were significant in both groups. The control group cha
 - ChatGPT was used mainly for text-based tasks; [[multimodal]] work with images, audio, video, pronunciation, intonation, or visual rhetoric was not analyzed, and authorship, disclosure, bias, and [[privacy|data protection]] were not separately tested.
 
 ## Citation
-Semenikhina O, Semenog O, Hrona N, Riznyk V and Yurchenko A (2026) Generative AI and linguistic creativity in digitally multilingual higher education. Front. Educ. 11:1931269. doi: 10.3389/feduc.2026.1931269
+Semenikhina, O., Semenog, O., Hrona, N., Riznyk, V., & Yurchenko, A. (2026). [Generative AI and linguistic creativity in digitally multilingual higher education](https://doi.org/10.3389/feduc.2026.1931269). *Frontiers in Education, 11*, 1931269.

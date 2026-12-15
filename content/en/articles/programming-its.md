@@ -1,7 +1,7 @@
 ---
 title: Programming Intelligent Tutoring Systems
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-20T08:26:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, llm, rag]
 assessment: [formative-assessment]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2604.16117.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** SCRIPT (Step-based Coding for [[research-methods-aied|Research]] and Intelligent Programming Tutoring) is a novel [[intelligent-tutoring|intelligent tutoring]] system for **Python** programming built at Bielefeld University, targeting advanced undergraduate and early postgraduate computer-science students in data science and [[machine-learning|machine learning]] courses. It is designed as a dual [[teacher-role|teaching]]-and-research platform that records keystroke-level [[learning-analytics|learning analytics]] data, plugs in [[llm|LLM]]-based hint mechanisms behind a modular inner/outer-loop pedagogy, and — distinctively — is engineered to conform to the demanding German/EU [[regulation|regulatory]] environment ([[privacy|GDPR]], the EU AI Act, and the German Research Foundation ethics framework). Because it self-hosts an open-weight model rather than invoking commercial LLM APIs, SCRIPT treats [[governance|regulatory compliance]], [[ethics|ethics]], and institutional deployment as first-class design constraints rather than afterthoughts.
+> **Synthesis:** Deriyeva and Dannath (2026) report that SCRIPT (Step-based Coding for [[research-methods-aied|Research]] and Intelligent Programming Tutoring) is a novel [[intelligent-tutoring|intelligent tutoring]] system for **Python** programming built at Bielefeld University, targeting advanced undergraduate and early postgraduate computer-science students in data science and [[machine-learning|machine learning]] courses. It is designed as a dual [[teacher-role|teaching]]-and-research platform that records keystroke-level [[learning-analytics|learning analytics]] data, plugs in [[llm|LLM]]-based hint mechanisms behind a modular inner/outer-loop pedagogy, and — distinctively — is engineered to conform to the demanding German/EU [[regulation|regulatory]] environment ([[privacy|GDPR]], the EU AI Act, and the German Research Foundation ethics framework). Because it self-hosts an open-weight model rather than invoking commercial LLM APIs, SCRIPT treats [[governance|regulatory compliance]], [[ethics|ethics]], and institutional deployment as first-class design constraints rather than afterthoughts.
 
 ## Key Findings
 

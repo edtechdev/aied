@@ -1,7 +1,7 @@
 ---
 title: The Effects of Structured LLM-Generated Feedback on Programming Assignment Performance
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-09-20T08:27:34-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [desirable-difficulties, scaffolding]
 technology: [generative-ai, llm, pedagogical-agent, rag]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.16933.md']
 confidence: high
 audience: [instructors, instructional designers, software developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** > This study provides empirical evidence on how the *structure* of LLM-generated [[feedback|feedback]] shapes programming students' [[problem-solving|problem-solving]] efficiency. In an online introductory Web Development course, three LLM feedback types varying in guidance level (General, Single-Issue, Diagnostic) were compared against a compiler-error-only baseline using mixed-effects models on time-to-solution and attempts-to-success. All LLM feedback conditions led to faster time-to-solution, but counterintuitively the less guided formats showed stronger effects: constraining feedback to fewer issues or to diagnostic identification alone generally produced more efficient progress than more directive, explanation-heavy variants. This aligns with [[socratic-method|socratic method]] questioning and the [[desirable-difficulties|desirable difficulties]] framework — too much hand-holding may short-circuit productive struggle — and echoes the discovery-based logic of [[socratic-method|Socratic]] tutoring. Effects did not differ significantly by expertise, and guidance-heavy feedback degraded on course content released after the model's training cutoff, surfacing [[hallucination-risk|hallucination risk]]. Combined with [[ai-tutor-behavioral-evaluation|Niousha et al. (2026)]], which found behavioral [[student-engagement|engagement]] metrics outweigh feedback-quality ratings, this paper strengthens the case for LLM feedback that prompts student action rather than passive consumption, and motivates [[adaptive-learning|adaptive learning]] feedback calibrated to task, history, and behavior.
+> **Synthesis:** Mihaylova et al. (2026) report that > This study provides empirical evidence on how the *structure* of LLM-generated [[feedback|feedback]] shapes programming students' [[problem-solving|problem-solving]] efficiency. In an online introductory Web Development course, three LLM feedback types varying in guidance level (General, Single-Issue, Diagnostic) were compared against a compiler-error-only baseline using mixed-effects models on time-to-solution and attempts-to-success. All LLM feedback conditions led to faster time-to-solution, but counterintuitively the less guided formats showed stronger effects: constraining feedback to fewer issues or to diagnostic identification alone generally produced more efficient progress than more directive, explanation-heavy variants. This aligns with [[socratic-method|socratic method]] questioning and the [[desirable-difficulties|desirable difficulties]] framework — too much hand-holding may short-circuit productive struggle — and echoes the discovery-based logic of [[socratic-method|Socratic]] tutoring. Effects did not differ significantly by expertise, and guidance-heavy feedback degraded on course content released after the model's training cutoff, surfacing [[hallucination-risk|hallucination risk]]. Combined with [[ai-tutor-behavioral-evaluation|Niousha et al. (2026)]], which found behavioral [[student-engagement|engagement]] metrics outweigh feedback-quality ratings, this paper strengthens the case for LLM feedback that prompts student action rather than passive consumption, and motivates [[adaptive-learning|adaptive learning]] feedback calibrated to task, history, and behavior.
 
 ## Key Findings
 

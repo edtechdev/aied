@@ -1,7 +1,7 @@
 ---
 title: "From Answer Generators to Reasoning Facilitators: Designing AI Tutors for Mathematical Reasoning in High-Stakes Environments"
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2607.01692.md']
 confidence: high
 discipline: [math education]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The rapid integration of [[llm|LLM]]s into [[intelligent-tutoring|intelligent tutoring]] threatens to reduce mathematical learning to mere answer generation. This paper presents a design framework for AI tutors that act as reasoning facilitators rather than answer generators, specifically targeting high-stakes exam preparation environments. Through a [[mixed-methods-research|mixed-methods]] study of junior-high students preparing for the Zhongkao exam, the authors find that students actively resist traditional [[socratic-method|Socratic dialogue]] under time pressure and repurpose "answer-first" shortcuts as diagnostic checkpoints, and that features such as layered worked examples, step-linked visual grounding, and [[metacognition|metacognitive]] [[scaffolding|scaffolding]] lower the interaction cost of reasoning repair. The framework provides concrete guidelines for designing [[student-experience|student experience]] patterns that prioritize deep understanding over superficial completion in [[k-12]] [[math-education|mathematics]].
+> **Synthesis:** Feng et al. (2026) report that the rapid integration of [[llm|LLM]]s into [[intelligent-tutoring|intelligent tutoring]] threatens to reduce mathematical learning to mere answer generation. This paper presents a design framework for AI tutors that act as reasoning facilitators rather than answer generators, specifically targeting high-stakes exam preparation environments. Through a [[mixed-methods-research|mixed-methods]] study of junior-high students preparing for the Zhongkao exam, the authors find that students actively resist traditional [[socratic-method|Socratic dialogue]] under time pressure and repurpose "answer-first" shortcuts as diagnostic checkpoints, and that features such as layered worked examples, step-linked visual grounding, and [[metacognition|metacognitive]] [[scaffolding|scaffolding]] lower the interaction cost of reasoning repair. The framework provides concrete guidelines for designing [[student-experience|student experience]] patterns that prioritize deep understanding over superficial completion in [[k-12]] [[math-education|mathematics]].
 
 ## Key Findings
 

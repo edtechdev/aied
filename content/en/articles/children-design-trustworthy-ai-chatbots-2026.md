@@ -1,7 +1,7 @@
 ---
 title: "How Children Design and Reason about Trustworthy AI Chatbots"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-10-19T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/children-design-trustworthy-ai-chatbots-2026.md']
 confidence: high
@@ -20,20 +20,24 @@ ai_assist:
     role: drafting
     date: "2026-10-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Most research on children and [[trust|trust]] in AI positions them as users judging systems adults built. This study reverses that: 115 learners aged 8–18 built 119 [[conversational-ai|chatbots]] in a constructionist environment called LUMI, configuring confidence, transparency, formality, assertiveness, rules, persona, and knowledge sources, then testing and revising them. The headline finding is that children treat [[trust-calibration|trustworthiness]] as an interacting system of design choices rather than a single property. Younger students equated trust with purpose fulfillment — some deliberately built chatbots that gave wrong answers and still called them trustworthy because they did what they were made to do — while older students tied trust to transparent, calibrated design. Students revised rules far more than any other field, and academic chatbots were tuned to be more formal and transparent than hobby ones. A [[rubrics|rubric]]-based fidelity check found purpose alignment was the weakest realized dimension, suggesting that children's intentions about what a chatbot is *for* are the hardest thing to build and the least supported by current tools.
+> **Synthesis:** Ozturk et al. (2026) report that Most research on children and [[trust|trust]] in AI positions them as users judging systems adults built. This study reverses that: 115 learners aged 8–18 built 119 [[conversational-ai|chatbots]] in a constructionist environment called LUMI, configuring confidence, transparency, formality, assertiveness, rules, persona, and knowledge sources, then testing and revising them. The headline finding is that children treat [[trust-calibration|trustworthiness]] as an interacting system of design choices rather than a single property. Younger students equated trust with purpose fulfillment — some deliberately built chatbots that gave wrong answers and still called them trustworthy because they did what they were made to do — while older students tied trust to transparent, calibrated design. Students revised rules far more than any other field, and academic chatbots were tuned to be more formal and transparent than hobby ones. A [[rubrics|rubric]]-based fidelity check found purpose alignment was the weakest realized dimension, suggesting that children's intentions about what a chatbot is *for* are the hardest thing to build and the least supported by current tools.
 
 ## Key Findings
 
-1. Across 115 learners aged 8–18 who created 119 chatbots, the workshop raised [[self-report-measures|self-reported]] AI knowledge, hallucination awareness, confidence in building trustworthy chatbots, and ability beliefs (all *p* < .001).
-2. Rules and Guidelines absorbed 31.1% of all modifications (*M* = 2.50 edits per bot) and were the only field frequently revised for a substantial share of bots (39.5%); every other field, including all four sliders, was never revised by 51–66% of students.
-3. Elementary students (*M* = 2.68) and middle schoolers (*M* = 2.62) set significantly higher Confidence than high schoolers (*M* = 2.29); no elementary chatbot was configured below 2 on the 1–3 scale.
-4. High schoolers set higher Transparency (*M* = 2.59) than elementary (*M* = 2.18) and [[k-12|middle school]] students (*M* = 2.28), and no high school chatbot was configured with low transparency.
-5. Ten of 34 middle school hobby chatbots (29.4%) were deliberately configured to give incorrect or nonsense answers, yet some designers still rated them "pretty trustworthy, because they both do what they're meant to do pretty well."
+1. Across more than a hundred learners aged 8–18 who created chatbots, the workshop raised [[self-report-measures|self-reported]] AI knowledge, hallucination awareness, confidence in building trustworthy chatbots, and ability beliefs (all *p* < .001).
+2. Rules and Guidelines absorbed the largest share of all modifications and were the only field frequently revised for a substantial share of bots, while every other field, including all four sliders, was often left untouched.
+3. Elementary and middle schoolers set significantly higher Confidence than high schoolers; no elementary chatbot was configured at the bottom of the scale.
+4. High schoolers set higher Transparency than elementary and [[k-12|middle school]] students, and no high school chatbot was configured with low transparency.
+5. Ten of 34 middle school hobby chatbots were deliberately configured to give incorrect or nonsense answers, yet some designers still rated them "pretty trustworthy, because they both do what they're meant to do pretty well."
 6. Thematic analysis produced seven design dimensions and 18 codes; every interviewed student mentioned more than one dimension, describing trust as confidence, transparency, rules, knowledge, persona, and purpose working together.
-7. Design fidelity averaged 2.84 on a 1–4 scale across 61 chatbots and 1,568 message turns; Purpose Alignment was lowest (*M* = 2.47), met by only 45% of messages, versus 69% for Persona Alignment and 62% for Rules Alignment.
+7. Design fidelity averaged 2.84 on a four-point scale across dozens of chatbots and over a thousand message turns; Purpose Alignment was lowest, met by fewer than half of messages, versus roughly two-thirds for Persona Alignment and somewhat less for Rules Alignment.
 
 ## Children as designers, not just users
 

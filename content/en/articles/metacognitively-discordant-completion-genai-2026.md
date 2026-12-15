@@ -1,7 +1,7 @@
 ---
 title: "Metacognitively discordant completion and the aware pass-through of non-understanding in generative AI learning"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,9 +12,14 @@ audience: [learners]
 sources: ['raw/papers/metacognitively-discordant-completion-genai-2026.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This theoretical paper names a state it calls *metacognitively discordant completion* (MDC): a learner submits correct, complete work while holding a first-person awareness that understanding has not actually arrived. Arguing that no existing literature holds the three defining conditions together under one name, the author builds the construct by inheritance from [[metacognition|metacognition]] [[research-methods-aied|research]] and by boundary against related concepts, framing [[generative-ai|GenAI]]'s role as amplification rather than invention.
+> **Synthesis:** Jia (2026) names a state it calls *metacognitively discordant completion* (MDC): a learner submits correct, complete work while holding a first-person awareness that understanding has not actually arrived. Arguing that no existing literature holds the three defining conditions together under one name, the author builds the construct by inheritance from [[metacognition|metacognition]] [[research-methods-aied|research]] and by boundary against related concepts, framing [[generative-ai|GenAI]]'s role as amplification rather than invention.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Coauthorship integrity: Reconceptualising assessment validity for the age of generative artificial intelligence"
 doi: "10.1016/j.caeai.2026.100609"
 created: "2026-08-10T17:08:30-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm]
@@ -12,9 +12,14 @@ sources: ['raw/papers/coauthorship-integrity-reconceptualizing-assessment-validi
 confidence: high
 audience: [assessment designers, assessment professionals, instructors]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The paper reframes [[ai-detection|AI detection]] as a [[assessment-validity|assessment validity]] question: when authorship is uncertain, the evidentiary basis for every other validity source is compromised. Coauthorship Integrity asks whether the student is the epistemic agent behind the submitted ideas, a proposition the authors argue is logically prior to the five AERA sources, which assume the test taker authored the response. The AI Viva is a proof-of-concept mechanism for eliciting response-process evidence at scale, not a [[summative-assessment|summative]] solution.
+> **Synthesis:** Ebrahimzadeh and Shibani (2026) reframe [[ai-detection|AI detection]] as a [[assessment-validity|assessment validity]] question: when authorship is uncertain, the evidentiary basis for every other validity source is compromised. Coauthorship Integrity asks whether the student is the epistemic agent behind the submitted ideas, a proposition the authors argue is logically prior to the five AERA sources, which assume the test taker authored the response. The AI Viva is a proof-of-concept mechanism for eliciting response-process evidence at scale, not a [[summative-assessment|summative]] solution.
 
 Ebrahimzadeh, Shibani, and Buckingham Shum argue that when AI support for academic work is ubiquitous and often undetectable, assessment integrity must be reframed from a provenance problem (who wrote the text?) to a validity problem (what can justifiably be inferred from the evidence?). Written artifacts were trusted as proxies for the cognitive processes behind them; capable [[llm|LLM]]s break that link.
 

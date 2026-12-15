@@ -2,7 +2,7 @@
 title: "Teacher feedback vs. AI-assisted peer feedback in L2 writing: A quasi-experimental study in a Chinese university"
 doi: "10.1371/journal.pone.0345976"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/teacher-vs-ai-peer-feedback-l2-writing-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Grounded in Vygotsky's [[sociocultural-learning|sociocultural theory]], this 8-week quasi-experiment treated [[teacher-role|teacher]] feedback and AI-assisted peer feedback as two kinds of [[scaffolding|scaffold]] and compared them within one [[writing-education|writing education]] course at an application-oriented Chinese university. The control class (n = 31) received teacher written annotations; the experimental class (n = 30) worked in pairs, using DeepSeek to check a partner's draft against the same five-dimensional checklist before negotiating revisions. Across 244 graded texts the two modes behaved as "heterogeneous scaffolds": teacher [[feedback|feedback]] offered broader coverage and adapted its focus, while [[peer-assessment|AI-assisted peer feedback]] held a narrower but steadier focus and produced a stable learning-curve in scores — after trailing in the first task it passed the teacher-feedback class in second-task average revision score. Neither mode improved syntactic complexity, and the AI-assisted advantage in lexical diversity faded after the first task. The authors argue for a hybrid "AI-Peer-Teacher" model rather than substitution.
+> **Synthesis:** Tang and Li (2026) report that Grounded in Vygotsky's [[sociocultural-learning|sociocultural theory]], this 8-week quasi-experiment treated [[teacher-role|teacher]] feedback and AI-assisted peer feedback as two kinds of [[scaffolding|scaffold]] and compared them within one [[writing-education|writing education]] course at an application-oriented Chinese university. The control class (n = 31) received teacher written annotations; the experimental class (n = 30) worked in pairs, using DeepSeek to check a partner's draft against the same five-dimensional checklist before negotiating revisions. Across 244 graded texts the two modes behaved as "heterogeneous scaffolds": teacher [[feedback|feedback]] offered broader coverage and adapted its focus, while [[peer-assessment|AI-assisted peer feedback]] held a narrower but steadier focus and produced a stable learning-curve in scores — after trailing in the first task it passed the teacher-feedback class in second-task average revision score. Neither mode improved syntactic complexity, and the AI-assisted advantage in lexical diversity faded after the first task. The authors argue for a hybrid "AI-Peer-Teacher" model rather than substitution.
 
 ## Key Findings
 1. Sixty-one second-year English majors in two intact classes wrote 244 texts over two tasks, and their pretest means were nearly identical (82.68 against 81.56), so the groups started level.

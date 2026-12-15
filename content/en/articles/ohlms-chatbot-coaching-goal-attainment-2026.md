@@ -1,7 +1,7 @@
 ---
 title: "Effects of AI-based chatbot coaching on goal attainment, self-efficacy, and stress: A longitudinal randomized experiment"
 created: "2026-11-11T07:43:15-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A chatbot cannot supply a coach's relationship, but it can supply the structure of coaching. Psychology undergraduates who met an [[llm|LLM]]-based coach for four weekly sessions made more progress toward a self-set study goal than students given curated reading or placed on a waitlist, and the gain appeared only after several sessions. Their [[self-efficacy|self-efficacy]] rose within the coached group, though it beat the comparison groups only at scattered points, and stress did not move at all. The authors read this as evidence that [[conversational-ai|conversational AI]] can support goal pursuit before it touches [[well-being|well-being]], because the part it supplies is planning and accountability rather than a human bond.
+> **Synthesis:** Ohlms and Dunlop (2027) report that a chatbot cannot supply a coach's relationship, but it can supply the structure of coaching. Psychology undergraduates who met an [[llm|LLM]]-based coach for four weekly sessions made more progress toward a self-set study goal than students given curated reading or placed on a waitlist, and the gain appeared only after several sessions. Their [[self-efficacy|self-efficacy]] rose within the coached group, though it beat the comparison groups only at scattered points, and stress did not move at all. The authors read this as evidence that [[conversational-ai|conversational AI]] can support goal pursuit before it touches [[well-being|well-being]], because the part it supplies is planning and accountability rather than a human bond.
 
 ## Key Findings
 

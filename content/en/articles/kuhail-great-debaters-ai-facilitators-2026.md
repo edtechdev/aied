@@ -1,7 +1,7 @@
 ---
 title: "The Great Debaters Meet the Great Facilitators: How Debate Students Evaluate Human Moderators and Their AI Counterparts"
 created: "2026-09-25T21:11:56-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70319"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This [[quantitative-research|quantitative]] experiment compares how university students rate educational debates moderated by a human, by an AI [[conversational-ai|chatbot]], or by each in turn. Thirty-two STEM students from several US universities joined 32 debate sessions across four moderator conditions (Human-Human, Bot-Bot, Human-Bot, Bot-Human), yielding 64 post-debate observations on five-point scales. No statistically significant difference emerged between human and AI moderation on effectiveness, enjoyment, satisfaction, perceived utility or intention to use. What did differ was the route to reuse: under AI moderation, perceived utility was the strong driver of intention to use, whereas under [[human-in-the-loop-ai|human moderation]] satisfaction mattered more, and the effect of moderation quality itself ran only through utility. The authors read the null comparison as a signal that [[human-ai-collaboration|human AI collaboration]] in structured, rule-bound discussion is becoming normalized, not as proof that the two moderator types are equivalent, and they argue for AI moderation as scalable support for [[collaborative-learning|collaborative learning]] under human oversight.
+> **Synthesis:** Kuhail et al. (2026) report that this [[quantitative-research|quantitative]] experiment compares how university students rate educational debates moderated by a human, by an AI [[conversational-ai|chatbot]], or by each in turn. Thirty-two STEM students from several US universities joined 32 debate sessions across four moderator conditions (Human-Human, Bot-Bot, Human-Bot, Bot-Human), yielding 64 post-debate observations on five-point scales. No statistically significant difference emerged between human and AI moderation on effectiveness, enjoyment, satisfaction, perceived utility or intention to use. What did differ was the route to reuse: under AI moderation, perceived utility was the strong driver of intention to use, whereas under [[human-in-the-loop-ai|human moderation]] satisfaction mattered more, and the effect of moderation quality itself ran only through utility. The authors read the null comparison as a signal that [[human-ai-collaboration|human AI collaboration]] in structured, rule-bound discussion is becoming normalized, not as proof that the two moderator types are equivalent, and they argue for AI moderation as scalable support for [[collaborative-learning|collaborative learning]] under human oversight.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Responsible Assessment in the AI Era: Key Insights from a Future-Focused Conference"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [learning-theories]
@@ -15,9 +15,14 @@ sources: ['raw/papers/responsible-assessment-ai-era-stanford-2026.md']
 confidence: high
 level: [higher ed, k 12]
 methods: [ai-ed-evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Responsible [[assessment|assessment]] in the AI era** — assessment grounded in learners' [[sociocultural-learning|sociocultural]] contexts and designed to generate valid, trustworthy, context-specific inferences from accumulated evidence, not one-shot outputs. This Stanford Accelerator for Learning + ETS white paper (McGee, Thille, Choi, Ercikan & Hau, 2026, distilled from a January 2026 convening of ~100 education leaders) argues [[generative-ai|generative AI]] has broken the assumption that final products measure human capability: learners can produce high-quality artifacts without the underlying learning, AI scoring introduces construct-irrelevant variance, and the gap between what is measured and what matters is widening. The field's response is a shift from testing events to systems of inference — continuous and [[formative-assessment|formative assessment]], portfolio- and conversation-based evidence ([[socratic-tests-conversational-assessment|Mikhelson, 2026]]), [[authentic-assessment|authentic assessment]] in real tasks, and [[human-in-the-loop-ai|human-in-the-loop]] design — paired with validity infrastructure for [[automated-assessment|Automated Grading]], shared definitions of emerging constructs like [[ai-literacy|AI literacy]], and sustained attention to [[equity-in-ai-education|equity]], transparency, and trust.
+> **Synthesis:** ASSESSMENT et al. (2026) report that **Responsible [[assessment|assessment]] in the AI era** — assessment grounded in learners' [[sociocultural-learning|sociocultural]] contexts and designed to generate valid, trustworthy, context-specific inferences from accumulated evidence, not one-shot outputs. This Stanford Accelerator for Learning + ETS white paper (McGee, Thille, Choi, Ercikan & Hau, 2026, distilled from a January 2026 convening of ~100 education leaders) argues [[generative-ai|generative AI]] has broken the assumption that final products measure human capability: learners can produce high-quality artifacts without the underlying learning, AI scoring introduces construct-irrelevant variance, and the gap between what is measured and what matters is widening. The field's response is a shift from testing events to systems of inference — continuous and [[formative-assessment|formative assessment]], portfolio- and conversation-based evidence ([[socratic-tests-conversational-assessment|Mikhelson, 2026]]), [[authentic-assessment|authentic assessment]] in real tasks, and [[human-in-the-loop-ai|human-in-the-loop]] design — paired with validity infrastructure for [[automated-assessment|Automated Grading]], shared definitions of emerging constructs like [[ai-literacy|AI literacy]], and sustained attention to [[equity-in-ai-education|equity]], transparency, and trust.
 
 The report synthesizes a future-focused convening (January 29, 2026) on how assessment should evolve as AI reshapes learning, work, and measurement. It defines **responsible assessment** as assessment that is grounded in individuals' sociocultural contexts and designed to produce valid, trustworthy, context-specific inferences from accumulated evidence — a shift toward continuous, context-rich, developmentally oriented practices that leverage AI responsibly (building on Johnson, 2025).
 

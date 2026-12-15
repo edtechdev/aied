@@ -1,7 +1,7 @@
 ---
 title: "Omani college students’ and lecturers’ perceptions of Turnitin and artificial intelligence in relation to academic integrity"
 created: "2026-11-27T05:48:40-05:00"
-updated: "2026-11-27T05:55:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-24"
 doi: "10.3389/feduc.2026.1864395"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -72,4 +76,4 @@ Lecturers offered a fuller definition of integrity. One said that awarding a mar
 - The paper calls for larger homogeneous samples, other detection tools and multi-institution studies; none of those comparisons is provided here.
 
 ## Citation
-Tayebipour F, Siddique M and Hamid A (2026) Omani college students’ and lecturers’ perceptions of Turnitin and artificial intelligence in relation to academic integrity. Front. Educ. 11:1864395. doi: 10.3389/feduc.2026.1864395
+Tayebipour F, Siddique M and Hamid A (2026) [Omani college students’ and lecturers’ perceptions of Turnitin and artificial intelligence in relation to academic integrity](https://doi.org/10.3389/feduc.2026.1864395). Front. Educ. 11:1864395.

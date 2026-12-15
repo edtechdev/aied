@@ -3,7 +3,7 @@ title: "AI Literacy of Teachers: Prompt Engineering and Model Selection as Predi
 doi: "10.2378/peu2026.art10d"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T14:23:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 foundations: [ai-literacy, teacher-ai-competency]
 technology: [generative-ai, llm, prompt-engineering]
 assessment: [ai-feedback-quality, feedback, feedback-literacy]
@@ -15,19 +15,23 @@ discipline: [teacher education]
 level: [higher ed]
 audience: [faculty developers, researchers]
 page_kind: [evaluation, framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Two quasi-experimental studies with 153 German pre-service teachers tested which aspects of [[prompt-engineering|prompt design]] and which [[llm|language model]] produce high-quality [[ai-feedback-quality|AI feedback]] on the learning goals students had written for their own lesson plans. Across 240 feedbacks in Study 1, model choice alone explained 26.9% of the variance in rated [[feedback|feedback]] quality and adding prompt design lifted the model to 42.8%; in Study 2, replicating with the best-performing combinations, model alone explained 18.4% and prompt design added a further 5.7%. The sharpest single result is negative in form: removing domain-specific technical language from the prompt significantly lowered feedback quality, while adding concrete examples and dispensing with chain-of-thought instructions made no significant difference in Study 1. The authors read this as evidence that [[ai-literacy|AI literacy]] for teachers has an instrumental core — knowing what models do well and how to phrase a task so the model can act on subject knowledge — and that prompt engineering belongs in [[teacher-education|teacher education]] as a reflexive competency at the junction of AI literacy and [[feedback-literacy|feedback literacy]], not as a bag of technical tricks.
+> **Synthesis:** Jacobsen et al. (2026) report that two quasi-experimental studies with German pre-service teachers tested which aspects of [[prompt-engineering|prompt design]] and which [[llm|language model]] produce high-quality [[ai-feedback-quality|AI feedback]] on the learning goals students had written for their own lesson plans. Across hundreds of feedbacks in the first study, model choice alone explained a sizable share of the variance in rated [[feedback|feedback]] quality and adding prompt design lifted the model further; in the second, replicating with the best-performing combinations, model alone explained less and prompt design added a smaller increment. The sharpest single result is negative in form: removing domain-specific technical language from the prompt significantly lowered feedback quality, while adding concrete examples and dispensing with chain-of-thought instructions made no significant difference in the first study. The authors read this as evidence that [[ai-literacy|AI literacy]] for teachers has an instrumental core — knowing what models do well and how to phrase a task so the model can act on subject knowledge — and that prompt engineering belongs in [[teacher-education|teacher education]] as a reflexive competency at the junction of AI literacy and [[feedback-literacy|feedback literacy]], not as a bag of technical tricks.
 
 ## Key Findings
-
-1. In Study 1 (N = 240 feedbacks; 20 learning goals per model-and-prompt combination), the language model alone explained 26.9% of the variance in feedback quality, and adding the prompt variants raised the model to 42.8%. Model differences were large and consistent: Claude 3 and Gemini Advanced both produced lower-rated feedback than ChatGPT-4.
-2. In Study 1, Prompt 3 — the baseline prompt with subject-specific terminology and models replaced by everyday-language paraphrases — was the one prompt change that reliably lowered quality, making domain-specific technical language the single prompt feature the study found to matter; Prompt 2 (adding three concrete examples) and Prompt 4 (dropping the explicit step-by-step reasoning instruction) made no reliable difference.
-3. In Study 2 (153 learning goals, 345 feedbacks), the model alone explained 18.4% of the variance and the prompt a further 5.7%, for 24.1% in total; with both predictors entered, model choice grew stronger and Prompt 2 became significantly *positively* associated with quality relative to Prompt 1.
-4. Prompt characteristics were selected empirically: eleven prompt variants (one per 3K-model category, each adding or omitting one component) were tested against ten strategically chosen learning goals across all three models (N = 330 feedbacks), and two authors independently identified the three features consistently linked to better feedback — domain-specific language, examples and deliberate reasoning — for the main experiment.
-5. Feedback quality was rated on nine categories of high-quality feedback (assessment criteria, explanation, subjective perspective, valence, questions, alternatives, explanation of alternatives, specificity, errors), each scored 2/1/0, with three trained coders and substantial agreement between them on a 20% double-coded sample.
+1. In Study 1 (hundreds of feedbacks across learning goals and model-and-prompt combinations), the language model alone explained a sizable share of the variance in feedback quality, and adding the prompt variants raised the model further. Model differences were large and consistent: Claude 3 and Gemini Advanced both produced lower-rated feedback than ChatGPT-4.
+2. In Study 1, the baseline prompt with subject-specific terminology and models replaced by everyday-language paraphrases was the one prompt change that reliably lowered quality, making domain-specific technical language the single prompt feature the study found to matter; adding concrete examples and dropping the explicit step-by-step reasoning instruction made no reliable difference.
+3. In Study 2, the model alone explained a smaller share of the variance and the prompt added a further increment; with both predictors entered, model choice grew stronger and adding concrete examples became significantly *positively* associated with quality relative to the baseline prompt.
+4. Prompt characteristics were selected empirically: prompt variants were tested against ten strategically chosen learning goals across all three models, and two authors independently identified the three features consistently linked to better feedback — domain-specific language, examples, and deliberate reasoning — for the main experiment.
+5. Feedback quality was rated on nine categories of high-quality feedback (assessment criteria, explanation, subjective perspective, valence, questions, alternatives, explanation of alternatives, specificity, errors), each scored, with three trained coders and substantial agreement between them on a double-coded sample.
 6. The authors' explanation for domain specificity is double: technical terms give the model access to relevant regions of its training data, and they implicitly set a professional frame — an effect similar to explicit role prompting — that raises tone and precision. They read the null chain-of-thought result as task-dependent rather than as evidence against the technique, since step-by-step reasoning appears to pay off mainly on complex multi-step tasks and newer models apply it internally anyway.
-7. Both studies are tied to specific model versions and to feedback on learning goals inside lesson planning, with the linguistic form of each prompt category held constant, and Study 1 rests on only 20 learning goals per condition — limits the authors state rather than smooth over.
+7. Both studies are tied to specific model versions and to feedback on learning goals inside lesson planning, with the linguistic form of each prompt category held constant, and Study 1 rests on a small number of learning goals per condition — limits the authors state rather than smooth over.
 
 ## Feedback Quality as the Outcome, AI Literacy as the Input
 

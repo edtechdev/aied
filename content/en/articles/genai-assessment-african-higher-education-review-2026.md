@@ -1,7 +1,7 @@
 ---
 title: "Rethinking assessment in the age of generative AI: A systematic literature review of African higher education"
 created: "2026-09-27T07:33:37-04:00"
-updated: "2026-09-27T07:33:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-assessment-african-higher-education-review-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] asks how educators in African [[higher-ed|higher education]] are redesigning assessment in response to [[generative-ai|generative AI]], and synthesizes ten empirical studies published between 2023 and 2025, mainly from Nigeria and South Africa. Its central finding is a gap: students use generative AI far more than their lecturers do, and institutional guidance lags behind both. Faculty attitudes are mixed rather than hostile, shifting away from [[ai-detection|AI detection]] and prohibition toward redesign. Three strategies recur: AI-resilient tasks demanding contextual reasoning, transparent use of AI as a [[pedagogical-agent|learning partner]], and a shift from product-oriented to [[process-oriented-assessment|process-oriented assessment]]. Only 5 of 26 surveyed South African institutions had publicly available [[educational-policy-ai|AI policies]]. The review frames AI in Africa as a catalyst for [[pedagogy|pedagogical]] change rather than a threat to ban, while warning that uneven infrastructure and thin [[governance|governance]] constrain what is achievable. Its evidence base is small and ChatGPT-centric, so its recommendations are directions rather than settled effects.
+> **Synthesis:** Antwi-Boampong et al. (2026) report that this PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] asks how educators in African [[higher-ed|higher education]] are redesigning assessment in response to [[generative-ai|generative AI]], and synthesizes ten empirical studies published between 2023 and 2025, mainly from Nigeria and South Africa. Its central finding is a gap: students use generative AI far more than their lecturers do, and institutional guidance lags behind both. Faculty attitudes are mixed rather than hostile, shifting away from [[ai-detection|AI detection]] and prohibition toward redesign. Three strategies recur: AI-resilient tasks demanding contextual reasoning, transparent use of AI as a [[pedagogical-agent|learning partner]], and a shift from product-oriented to [[process-oriented-assessment|process-oriented assessment]]. Only 5 of 26 surveyed South African institutions had publicly available [[educational-policy-ai|AI policies]]. The review frames AI in Africa as a catalyst for [[pedagogy|pedagogical]] change rather than a threat to ban, while warning that uneven infrastructure and thin [[governance|governance]] constrain what is achievable. Its evidence base is small and ChatGPT-centric, so its recommendations are directions rather than settled effects.
 
 ## Key Findings
 

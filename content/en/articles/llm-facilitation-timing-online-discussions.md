@@ -1,7 +1,7 @@
 ---
 title: "To facilitate or not to facilitate: Human and LLM facilitator tendencies in online discussions"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [collaborative-learning, student-ai-interaction, student-engagement]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.28643.md']
 confidence: high
 audience: [researchers, instructors, instructional designers]
 discipline: [language learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study asks when (not just how) LLMs should facilitate online discussions, creating PEFK, a corpus standardizing and aggregating facilitation datasets, and running the first survey on facilitation timing with expert facilitators and [[llm|LLM]]-as-a-judge models.
+> **Synthesis:** Tsirmpas and Korre (2026) ask when (not just how) LLMs should facilitate online discussions, creating PEFK, a corpus standardizing and aggregating facilitation datasets, and running the first survey on facilitation timing with expert facilitators and [[llm|LLM]]-as-a-judge models.
 
 Key asymmetry: humans are more cautious while LLMs are excessively eager to facilitate, although both are more certain when judging that facilitation is not needed.
 

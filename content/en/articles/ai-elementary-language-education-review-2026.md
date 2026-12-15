@@ -2,7 +2,7 @@
 title: "Artificial Intelligence (AI) in elementary language education: A systematic review"
 doi: "10.1016/j.caeo.2026.100424"
 created: "2026-10-04T09:06:19-04:00"
-updated: "2026-10-04T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-elementary-language-education-review-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] asks what AI actually does in elementary [[language-learning|language learning]], and the answer is narrower than the field's rhetoric suggests. Across 31 studies published between 2013 and 2025, the work clusters on speaking, literacy and vocabulary, while grammar, listening comprehension and sign language are barely touched. [[conversational-ai]] and natural-language processing are common; [[adaptive-learning|adaptive systems]] and biometric feedback are not. Most studies are [[qualitative-research|qualitative]] or mixed-methods with medium samples and no grade-level specificity, so the review's main contribution is a map of where the evidence is thin — and a call for developmentally appropriate, ethically grounded design rather than more undifferentiated AI-in-education claims.
+> **Synthesis:** Hamasha and Boulhrir (2026) report that this PRISMA-guided [[meta-analysis-systematic-review|systematic review]] asks what AI actually does in elementary [[language-learning|language learning]], and the answer is narrower than the field's rhetoric suggests. Across 31 studies published between 2013 and 2025, the work clusters on speaking, literacy and vocabulary, while grammar, listening comprehension and sign language are barely touched. [[conversational-ai]] and natural-language processing are common; [[adaptive-learning|adaptive systems]] and biometric feedback are not. Most studies are [[qualitative-research|qualitative]] or mixed-methods with medium samples and no grade-level specificity, so the review's main contribution is a map of where the evidence is thin — and a call for developmentally appropriate, ethically grounded design rather than more undifferentiated AI-in-education claims.
 
 ## Key Findings
 

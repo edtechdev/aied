@@ -1,7 +1,7 @@
 ---
 title: "'A bit of chaos and madness': The AI Assessment Scale and the work of assessment reform"
 created: "2026-06-26T04:33:04-04:00"
-updated: "2026-09-19T07:48:34-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai]
@@ -12,8 +12,13 @@ level: [higher ed]
 sources: ['raw/papers/2606.26729.md']
 confidence: high
 institutions: [change-management, educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** This study examines the implementation of the Artificial Intelligence Assessment Scale (AIAS), a structured framework for redesigning [[assessment|university assessment]] in response to [[generative-ai|generative AI]]. Surveying 30 academic staff, the [[research-methods-aied|researchers]] found that while the framework's transparency and guidance were valued, implementation was hampered by departmental inconsistencies, workload pressures, and uncertainty about appropriate AI use levels.
+> **Synthesis:** Perkins et al. (2026) examine the implementation of the Artificial Intelligence Assessment Scale (AIAS), a structured framework for redesigning [[assessment|university assessment]] in response to [[generative-ai|generative AI]]. Surveying 30 academic staff, the [[research-methods-aied|researchers]] found that while the framework's transparency and guidance were valued, implementation was hampered by departmental inconsistencies, workload pressures, and uncertainty about appropriate AI use levels.
 
 The study frames [[assessment|assessment reform]] through the lens of 'assessment security', conceptualizing the work of redesign as a security practice in [[higher-ed|higher education]]. Staff described the process as 'a bit of chaos and madness', capturing both the disruptive potential and the lack of coordinated [[governance|institutional]] support. This connects to broader challenges around [[academic-integrity|academic integrity]] in the age of generative AI.
 

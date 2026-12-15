@@ -2,7 +2,7 @@
 title: "Generative AI in design thinking pedagogy: Enhancing creativity, critical thinking, and ethical reasoning in higher education"
 doi: "10.53761/tjse2f36"
 created: "2026-08-20T08:10:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking, design-thinking]
 pedagogy: [creativity, scaffolding]
@@ -14,9 +14,14 @@ sources: ['raw/papers/rana-genai-design-thinking-2025.md']
 confidence: high
 discipline: [design education]
 audience: [instructors, faculty developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[mixed-methods-research|Mixed-methods]] analysis of 112 student [[reflection|reflections]] from a 12-week course examining how [[generative-ai|generative AI]] tools (ChatGPT, DALL·E) operate across [[design-thinking|design thinking]]'s five stages. Four themes emerged: Perceived Benefits (enhanced [[creativity|creativity]] and [[accessibility|accessibility]]), Ethical Concerns (bias and authorship ambiguity), Hesitance & Acceptance (evolution from skepticism to strategic adoption), and Critical Validation (development of epistemic vigilance). [[affective-computing|Sentiment analysis]] showed 86% positive responses, while [[ethics|ethical]] concerns generated significant negative sentiment (62%). The authors conclude that [[generative-ai|generative AI]], when pedagogically [[scaffolding|scaffolded]], augments rather than replaces [[human-in-the-loop-ai|human judgment]] — students evolved from passive users to critical evaluators. Published in JUTLP, DOI https://doi.org/10.53761/tjse2f36.
+> **Synthesis:** Rana and Verhoeven (2025) report that [[mixed-methods-research|Mixed-methods]] analysis of 112 student [[reflection|reflections]] from a 12-week course examining how [[generative-ai|generative AI]] tools (ChatGPT, DALL·E) operate across [[design-thinking|design thinking]]'s five stages. Four themes emerged: Perceived Benefits (enhanced [[creativity|creativity]] and [[accessibility|accessibility]]), Ethical Concerns (bias and authorship ambiguity), Hesitance & Acceptance (evolution from skepticism to strategic adoption), and Critical Validation (development of epistemic vigilance). [[affective-computing|Sentiment analysis]] showed 86% positive responses, while [[ethics|ethical]] concerns generated significant negative sentiment (62%). The authors conclude that [[generative-ai|generative AI]], when pedagogically [[scaffolding|scaffolded]], augments rather than replaces [[human-in-the-loop-ai|human judgment]] — students evolved from passive users to critical evaluators. Published in JUTLP, DOI https://doi.org/10.53761/tjse2f36.
 
 ## Key Findings
 

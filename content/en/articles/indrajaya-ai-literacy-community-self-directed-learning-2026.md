@@ -1,7 +1,7 @@
 ---
 title: "Transforming Community Education in the Artificial Intelligence Era: Exploring AI Literacy and AI Self-Efficacy in the Development of Self-Directed Learning among Communities in Central Kalimantan Province"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [self-directed-learning, self-efficacy]
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** The paper asks how [[ai-literacy|AI literacy]] and AI [[self-efficacy]] show up in the [[self-directed-learning|self-directed learning]] of community adults in Central Kalimantan, Indonesia, a population earlier work has mostly skipped in favor of university students. Twenty adults, ten urban and ten non-urban, were interviewed, observed and asked for documents, then analyzed with reflexive thematic analysis. Literacy appeared as verification and prompt repair, efficacy as persistence after a bad answer, and self-directed learning as self-initiated use of AI alongside other sources. The design is [[qualitative-research|qualitative]], purposive and single-period, so it describes patterns rather than prevalence.
+> **Synthesis:** Indrajaya (2026) asks how [[ai-literacy|AI literacy]] and AI [[self-efficacy]] show up in the [[self-directed-learning|self-directed learning]] of community adults in Central Kalimantan, Indonesia, a population earlier work has mostly skipped in favor of university students. Twenty adults, ten urban and ten non-urban, were interviewed, observed and asked for documents, then analyzed with reflexive thematic analysis. Literacy appeared as verification and prompt repair, efficacy as persistence after a bad answer, and self-directed learning as self-initiated use of AI alongside other sources. The design is [[qualitative-research|qualitative]], purposive and single-period, so it describes patterns rather than prevalence.
 
 ## Key Findings
 

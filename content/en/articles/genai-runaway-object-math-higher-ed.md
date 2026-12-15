@@ -2,7 +2,7 @@
 title: "GenAI as a runaway object in higher education: A socio-cultural view on AI-influenced academic practice in mathematics"
 doi: "10.1016/j.caeai.2026.100637"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development]
 pedagogy: [learning-theories]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/caeai-genai-runaway-object.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|GenAI]] as a runaway object in higher education: A [[sociocultural-learning|socio-cultural]] view on AI-influenced academic practice in mathematics
+> **Synthesis:** Bakogianni and Liljekvist (2026) report that [[generative-ai|GenAI]] as a runaway object in higher education: A [[sociocultural-learning|socio-cultural]] view on AI-influenced academic practice in mathematics
 
 ## Key Findings
 

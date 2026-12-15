@@ -1,7 +1,7 @@
 ---
 title: "SAVVY: Student attention visualization for video-based learning analysis"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [learning-analytics, multimodal, visualization, edtech-platform]
@@ -11,9 +11,14 @@ audience: [instructors, learning analytics designers]
 level: [higher ed]
 sources: ['raw/papers/2607.29413.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** SAVVY is an interactive [[visualization|visual analytics]] system for [[video-education|video-based learning]] that integrates visual and auditory attention signals from [[multimodal|multimodal]] brain data to support top-down exploration of student attention variation across instructional videos, connecting AI-based attention estimation to instructional-design practice.
+> **Synthesis:** Zhou et al. (2026) report that SAVVY is an interactive [[visualization|visual analytics]] system for [[video-education|video-based learning]] that integrates visual and auditory attention signals from [[multimodal|multimodal]] brain data to support top-down exploration of student attention variation across instructional videos, connecting AI-based attention estimation to instructional-design practice.
 
 ## Key Findings
 

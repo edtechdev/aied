@@ -1,7 +1,7 @@
 ---
 title: Archetypes or ability? Clustering for modelling student mathematical competence
 created: "2026-07-30T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [adaptive-learning, knowledge-tracing, learning-analytics, personalized-learning]
@@ -13,9 +13,14 @@ level: [secondary, k 12, higher ed]
 sources: ['raw/papers/2607.26063.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** On 119,034 students across 13 UK national exams, Bernoulli Mixture Models found few distinct skill clusters — overall ability dominates. A simple explainable model achieved 78% accuracy, competitive with complex approaches. Small personalization gains are possible by accounting for individual question-level strengths, but students don't develop strongly divergent ability profiles across topics.
+> **Synthesis:** Mawdsley et al. (2026) report that On 119,034 students across 13 UK national exams, Bernoulli Mixture Models found few distinct skill clusters — overall ability dominates. A simple explainable model achieved 78% accuracy, competitive with complex approaches. Small personalization gains are possible by accounting for individual question-level strengths, but students don't develop strongly divergent ability profiles across topics.
 
 **Relevance to [[ai-education|AI in Education]]:** This paper contributes to the understanding of [[automated-assessment|automated assessment]], [[personalized-learning|personalized learning]], and [[student-experience|student experience]]. The findings have implications for [[adaptive-learning|adaptive learning]] systems, [[formative-assessment|formative assessment]] design, and the broader [[edtech-platform|edtech platform]] landscape. Future work should explore how these results generalize across [[stem-education|STEM education]] and [[higher-ed|higher education]] contexts.
 

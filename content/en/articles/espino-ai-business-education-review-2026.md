@@ -2,7 +2,7 @@
 title: "Mapping the integration of AI into business education: Insights from a decade of research"
 doi: "10.53761/5yhdnk13"
 created: "2026-08-20T08:10:00-04:00"
-updated: "2026-09-26T07:13:32-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ sources: ['raw/papers/espino-ai-business-education-review-2026.md']
 confidence: high
 audience: [researchers, curriculum designers, administrators]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Espino & Espino (2026), *Journal of University [[teacher-role|Teaching]] and Learning Practice* 23(6). A bibliometric [[meta-analysis-systematic-review|systematic review]] of 213 peer-reviewed articles (2015–2024) drawn from the Dimensions database, analyzed with bibliographic coupling and co-word analysis in VOSviewer. The review maps [[ai-education|AI in education]] as applied specifically to [[business-education|business education]], surfacing **four** major [[research-methods-aied|research]] clusters — (1) AI-driven business-education transformation, (2) innovative digital pedagogies, (3) AI-enhanced personalization of learning, and (4) business education aligned with the digital economy — plus three co-word trends (technological transformation, integration of [[generative-ai|generative AI]] tools, and advancing educational quality). Persistent gaps across clusters center on [[curriculum-design|curriculum]] coherence, educator readiness, and [[assessment|assessment]] validity. The authors reframe AI integration as a structural *[[pedagogy|pedagogical]]* reconfiguration rather than tool adoption.
+> **Synthesis:** Espino & Espino (2026), writing in the *Journal of University [[teacher-role|Teaching]] and Learning Practice*, report a bibliometric [[meta-analysis-systematic-review|systematic review]] of peer-reviewed articles drawn from the Dimensions database, analyzed with bibliographic coupling and co-word analysis in VOSviewer. The review maps [[ai-education|AI in education]] as applied specifically to [[business-education|business education]], surfacing **four** major [[research-methods-aied|research]] clusters — AI-driven business-education transformation, innovative digital pedagogies, AI-enhanced personalization of learning, and business education aligned with the digital economy — plus three co-word trends (technological transformation, integration of [[generative-ai|generative AI]] tools, and advancing educational quality). Persistent gaps across clusters center on [[curriculum-design|curriculum]] coherence, educator readiness, and [[assessment|assessment]] validity. The authors reframe AI integration as a structural *[[pedagogy|pedagogical]]* reconfiguration rather than tool adoption.
 
 ## Key Findings
 

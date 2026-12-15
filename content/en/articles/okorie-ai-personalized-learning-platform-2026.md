@@ -1,7 +1,7 @@
 ---
 title: "Design and Implementation of an Artificial Intelligence-Powered Personalized Online Learning Platform"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, learning-analytics, llm, personalized-learning]
 methods: [usability-research]
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Five researchers at two Nigerian universities built and deployed a personalized learning platform in which Google Gemini supplies every intelligent function: adaptive course content, auto-generated quizzes, a context-aware tutor and progress [[learning-analytics|analytics]]. The paper reports the architecture, a 12-class object model and 8 functional requirements, then spends three sentences on user acceptance testing with student and educator cohorts, giving no sample size, instrument or statistic. It is a [[edtech-platform|platform]] build and demonstration, not an evaluation of learning. Nothing reported here shows that [[personalized-learning|personalization]] improves outcomes; the one effect size in the paper belongs to another study.
+> **Synthesis:** Chinenye et al. (2026) report that Five researchers at two Nigerian universities built and deployed a personalized learning platform in which Google Gemini supplies every intelligent function: adaptive course content, auto-generated quizzes, a context-aware tutor and progress [[learning-analytics|analytics]]. The paper reports the architecture, a 12-class object model and 8 functional requirements, then spends three sentences on user acceptance testing with student and educator cohorts, giving no sample size, instrument or statistic. It is a [[edtech-platform|platform]] build and demonstration, not an evaluation of learning. Nothing reported here shows that [[personalized-learning|personalization]] improves outcomes; the one effect size in the paper belongs to another study.
 
 ## Key Findings
 

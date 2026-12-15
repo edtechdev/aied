@@ -1,7 +1,7 @@
 ---
 title: "A Human Capability Test for Learning Outcomes in the AI Era"
 created: "2026-09-04T09:09:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, academic-integrity]
@@ -11,9 +11,14 @@ research_method: [theoretical analysis]
 audience: [instructors, assessment designers]
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper argues that [[generative-ai|generative AI]] has broken the traditional link between submitted work and student capability, so universities can no longer assume that the quality of submitted work reliably demonstrates what a student can do. The author proposes a human capability test built around three questions: what must a student demonstrate independently, what can be strengthened through AI augmentation, and what must the student verify, defend, and take responsibility for. An engineering material-balance problem illustrates how the test operates at the level of an individual learning outcome. The framework shifts the [[assessment|assessment]] question from whether AI was used to what capability remains the learner's own.
+> **Synthesis:** Saleh (2026) argues that [[generative-ai|generative AI]] has broken the traditional link between submitted work and student capability, so universities can no longer assume that the quality of submitted work reliably demonstrates what a student can do. The author proposes a human capability test built around three questions: what must a student demonstrate independently, what can be strengthened through AI augmentation, and what must the student verify, defend, and take responsibility for. An engineering material-balance problem illustrates how the test operates at the level of an individual learning outcome. The framework shifts the [[assessment|assessment]] question from whether AI was used to what capability remains the learner's own.
 
 ## The Problem
 

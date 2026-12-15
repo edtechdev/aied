@@ -1,7 +1,7 @@
 ---
 title: "Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-07T12:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 page_kind: [synthesis]
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -32,12 +36,12 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **A preregistered, student-level [[rct]] at classroom scale.** 1179 students in Years 8 to 10, across 58 mathematics classes in 10 UK state secondary schools, were randomized within each class to four conditions for 10 weeks. Every arm was compared against an active control, the platform's standard remediation, not against no support.
-2. **Supervised AI met the trial's teaching standard.** Tutors approved 94.7% of 94,385 reviewed drafts unchanged, and 77.1% of sessions ran without any revision. An audit of all 114,935 generated drafts flagged 6 with mathematical errors or tone issues (<0.01%), none of which reached a student.
-3. **Tutoring raised mistake correction and near transfer.** After support, students answered a unit's second diagnostic question correctly 57.7% of the time with an expert tutor, 56.9% with question-context AI, and 56.5% with personalized-context AI, against 43.4% under standard remediation. On [[transfer-of-learning|near transfer]], measured by the first question of the next unit, accuracy ran 59.1%, 58.4%, and 58.3% against 50.5%.
-4. **Gains reached the midtrial quiz, with weaker support.** Quiz accuracy was 59.6% under standard remediation, 61.8% with an expert tutor, 62.1% with question-context AI, and 63.5% with personalized-context AI. The report puts 97.1% probability behind the personalized AI arm beating remediation, but only 81.3% for expert tutoring.
-5. **No condition beat standard remediation on the standardized test.** Star Maths effects were -0.01 SD [-0.15, +0.14] for question-context AI and +0.02 SD [-0.12, +0.16] for personalized-context AI. Expert tutoring came in at -0.09 SD [-0.25, +0.07].
-6. **Depth cost coverage, and gains split by gender.** Median study units completed were 132 under standard remediation, 99 in the AI arms, and 77 with an expert tutor, and each +1 SD in units was associated with +0.09 SD on Star Maths. Boys, 66.1% of the sample, outgained girls by +0.31 SD under remediation, a gap that fell to near zero under all three tutoring arms.
+1. **A preregistered, student-level [[rct]] at classroom scale.** 1179 students in Years 8 to 10, across dozens of mathematics classes in UK state secondary schools, were randomized within each class to four conditions for a ten-week period.
+2. **Supervised AI met the trial's teaching standard.** Tutors approved 94.7% of reviewed drafts unchanged, and 77.1% of sessions ran without any revision. An audit of every generated draft flagged 6 with mathematical errors or tone issues, none of which reached a student.
+3. **Tutoring raised mistake correction and near transfer.** After support, students answered a unit's second diagnostic question correctly 57.7% of the time with an expert tutor and in the mid-fifties with either AI arm, against 43.4% under standard remediation; on [[transfer-of-learning|near transfer]], accuracy ran near 58% against about half.
+4. **Gains reached the midtrial quiz, with weaker support.** Quiz accuracy was 59.6% under standard remediation and rose to 63.5% with personalized-context AI; the report puts 97.1% probability behind the personalized arm beating remediation.
+5. **No condition beat standard remediation on the standardized test.** Star Maths effects were near zero (between −0.01 and +0.02 SD) for both AI arms and −0.09 SD for expert tutoring, with every interval crossing zero.
+6. **Depth cost coverage, and gains split by gender.** Median study units completed were 132 under standard remediation and 77 with an expert tutor, and boys outgained girls by +0.31 SD under remediation, a gap that fell to near zero under all three tutoring arms.
 7. **Personalized context added little.** The AI arms were nearly indistinguishable on learning, attitudes, and approval (94.7% and 94.8%). A platform bug kept earlier chat summaries out of the profile, so this tested a partial version of [[personalized-learning|personalization]].
 
 ## A four-arm test inside ordinary lessons

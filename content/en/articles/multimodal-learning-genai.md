@@ -1,7 +1,7 @@
 ---
 title: Multimodal Learning with Generative AI
 created: "2026-05-07T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [active-learning, scaffolding, self-regulated-learning]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/varga-atkins-educators-guide-multimodal-learning-genai-2025.md']
 confidence: high
 audience: [instructors, instructional designers, faculty developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The guide adopts a middle way between "techno-fixing" and rejecting AI as an existential threat. It argues that:
+> **Synthesis:** Varga-Atkins et al. (2026) report that the guide adopts a middle way between "techno-fixing" and rejecting AI as an existential threat. It argues that:
 
 > A comprehensive educator's guide to integrating [[generative-ai|Generative AI]] into [[multimodal|multimodal]] [[teacher-role|teaching]], learning, and assessment across [[higher-ed|higher education]]. Built on Kress's social semiotic theory of multimodality, the guide positions GenAI as a 'cyber-social' partner that complements—but cannot replace—human meaning-making. It proposes the **MMLD-AI** unifying model (UDL + ABC [[learning-design|Learning Design]]) and the **Dual-Track Cyber-Social Learning Model** for designing effective [[human-ai-collaboration|human-AI collaboration]].^varga-atkins-educators-guide-multimodal-learning-genai-2025
 

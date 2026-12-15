@@ -1,7 +1,7 @@
 ---
 title: "AI-written admissions essays are widespread but penalized"
 created: "2026-09-22T09:32:36-04:00"
-updated: "2026-09-22T09:32:36-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-18"
 sources: ['raw/papers/ai-written-admissions-essays-penalized-2026.md']
@@ -23,15 +23,19 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Across 7,462 applications to a US public policy master's program in six admissions cycles, this study shows how fast [[generative-ai|generative AI]] writing moved through a process that had explicitly banned it. By 2025, 56.1% of applicants submitted at least one essay a commercial detector classified as primarily AI-written — 69.3% of international applicants against 38.6% of domestic ones. The essays improved, mostly on grammar, style, and clarity, yet each flagged essay was associated with a 1.5 percentage point lower admission probability, rising to 2.6 points once essay quality was held constant. An experiment with five admissions officers suggests why: they distinguished AI from human writing above chance and rated essays they believed AI-generated lower, so the penalty ran through [[evaluative-judgment|evaluative judgment]] rather than enforcement.
+> **Synthesis:** Isley and Gaebler (2026) report that across thousands of applications to a US public policy master's program over six admissions cycles, this study shows how fast [[generative-ai|generative AI]] writing moved through a process that had explicitly banned it. By 2025, most applicants submitted at least one essay a commercial detector classified as primarily AI-written, with international applicants far more likely to do so than domestic ones. The essays improved, mostly on grammar, style, and clarity, yet each flagged essay was associated with a lower admission probability, and the estimated penalty grew once essay quality was held constant. An experiment with five admissions officers suggests why: they distinguished AI from human writing above chance and rated essays they believed AI-generated lower, so the penalty ran through [[evaluative-judgment|evaluative judgment]] rather than enforcement.
 
 ## Key Findings
-1. **AI-written essays became the majority behavior.** In the 2025 cycle, 56.1% of applicants submitted at least one essay classified by GPTZero as primarily AI-written, up from 21.8% in 2023 and 45.1% in 2024, against a signed prohibition.
-2. **International applicants used AI far more.** 69.3% of international applicants submitted at least one flagged essay versus 38.6% of domestic applicants, a gap widest among applicants under 24 and not concentrated among weaker applicants.
-3. **The detector barely fired before ChatGPT existed.** Applicant-level false-positive rates for GPTZero's high-confidence "AI written" label were 0.7% in 2020, 0.5% in 2021, and 1.4% in 2022, the calibration the authors rely on.
+1. **AI-written essays became the majority behavior.** In the 2025 cycle, most applicants submitted at least one essay classified by GPTZero as primarily AI-written, up sharply from earlier cycles, against a signed prohibition.
+2. **International applicants used AI far more.** 69.3% of international applicants submitted at least one flagged essay versus 38.6% of domestic applicants, a gap widest among the youngest applicants and not concentrated among weaker applicants.
+3. **The detector barely fired before ChatGPT existed.** Applicant-level false-positive rates for GPTZero's high-confidence "AI written" label stayed below 1% in the pre-ChatGPT cycles, the calibration the authors rely on.
 4. **Essay quality improved, mainly on mechanical dimensions.** LLM-scored grammar, style, and clarity rose sharply after November 2022, with international applicants' mechanical gains roughly double domestic ones by 2025; substantive dimensions moved far less.
 5. **Each flagged essay cost about 1.5 percentage points of admission probability.** Double [[machine-learning|machine learning]] over roughly 400 covariates put the penalty at 1.5 percentage points per AI-written essay and 2.6 points once essay quality was added, both estimates well clear of chance.
 6. **The typical AI user submitted 2.32 flagged essays, so the penalty reached 3.48 to 6.0 percentage points.** The adjusted figure is larger because AI-written essays were stronger, and stronger essays independently improve admission odds.

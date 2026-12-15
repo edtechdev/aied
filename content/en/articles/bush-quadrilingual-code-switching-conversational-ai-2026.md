@@ -1,7 +1,7 @@
 ---
 title: "Beyond Bilingual: Studying Quadrilingual Code-Switching with Conversational AI"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Bush, A.", "Minnaar, M.", "Sultan, S.", "Tashin, M. T. H.", "Bhatt, A.", "Aksoy, M."]
 published: "2026"
@@ -24,9 +24,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Forty-two university students in Curaçao and Aruba, where Dutch, English, Spanish, and Papiamentu/o are all in daily use, each held two five-minute conversations with a chatbot: one about university life, one about local food and culture. The study was preregistered and the conversations were logged rather than recalled. English dominated both conversations, and two-thirds of participants named it as their preferred language for [[conversational-ai|AI]] even though it was not their language for family, friends, or university. When the topic shifted to culture, Papiamentu/o and Spanish rose from 15% to 24% of messages, a difference that reached significance only in the sessions running GPT-5.5 (2.8% to 22.4%). Participants switched between turns rather than within messages, and 89% to 97% of switches followed a new chatbot question. Self-reported comfort switching with a chatbot did not differ from the scale midpoint, but the two comfort items did not cohere, so the study cannot show that comfort with an AI matched comfort with a person.
+> **Synthesis:** Bush et al. (2026) report that Forty-two university students in Curaçao and Aruba, where Dutch, English, Spanish, and Papiamentu/o are all in daily use, each held two five-minute conversations with a chatbot: one about university life, one about local food and culture. The study was preregistered and the conversations were logged rather than recalled. English dominated both conversations, and two-thirds of participants named it as their preferred language for [[conversational-ai|AI]] even though it was not their language for family, friends, or university. When the topic shifted to culture, Papiamentu/o and Spanish rose from 15% to 24% of messages, a difference that reached significance only in the sessions running GPT-5.5 (2.8% to 22.4%). Participants switched between turns rather than within messages, and 89% to 97% of switches followed a new chatbot question. Self-reported comfort switching with a chatbot did not differ from the scale midpoint, but the two comfort items did not cohere, so the study cannot show that comfort with an AI matched comfort with a person.
 
 ## Key Findings
 

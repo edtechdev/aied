@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in University Teaching: Tutor or Shortcut?"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-09T10:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [cognitive-offloading, ai-literacy]
 pedagogy: [active-learning, student-ai-interaction]
@@ -27,7 +31,7 @@ methods: [rct]
 ethics: [differential-effects-across-learner-groups]
 assessment: [academic-integrity]
 ---
-> **Synthesis:** Pham (2026) reviews randomized trials published in 2025 and 2026 and concludes that the same [[generative-ai|generative AI]] can act as a patient tutor or as a shortcut to ready-made answers, and that the outcome depends on how lecturers and institutions design its use rather than on whether students have access. A purpose-built [[intelligent-tutoring|AI tutor]] built on the course's own active-learning materials at Harvard physics (194 students) produced more than twice the learning of the in-class comparison in less time, a median of about 49 versus 75 minutes. A GPT-4o course assistant given to 2,379 University of Maryland students across 30 instructors lowered final grades by 0.37 standard deviations and participation in course activities by 0.90 standard deviations, with [[differential-effects-across-learner-groups|first-generation students]] losing most — even though only about 15% of students used it. Two further higher-education trials found reduced knowledge retention or no significant effects on achievement, interest, self-efficacy or engagement. Pham derives five design principles from the contrast and applies them to Vietnam's Circular 49/2026/TT-BGDĐT, which requires every institution to adopt rules on AI use in teaching and research.
+> **Synthesis:** Pham (2026) reviews randomized trials published in 2025 and 2026 and concludes that the same [[generative-ai|generative AI]] can act as a patient tutor or as a shortcut to ready-made answers, and that the outcome depends on how lecturers and institutions design its use rather than on whether students have access. A purpose-built [[intelligent-tutoring|AI tutor]] built on the course's own active-learning materials at Harvard physics produced more than twice the learning of the in-class comparison in less time. A GPT-4o course assistant given to thousands of University of Maryland students across dozens of instructors lowered final grades and participation in course activities, with [[differential-effects-across-learner-groups|first-generation students]] losing most — even though only about 15% of students used it. Two further higher-education trials found reduced knowledge retention or no significant effects on achievement, interest, self-efficacy or engagement. Pham derives five design principles from the contrast and applies them to Vietnam's Circular 49/2026/TT-BGDĐT, which requires every institution to adopt rules on AI use in teaching and research.
 
 ## Key Findings
 

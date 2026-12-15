@@ -2,7 +2,7 @@
 title: "A systematic review of the roles of agentic AI in higher education"
 doi: "10.1016/j.ssaho.2026.103418"
 created: "2026-09-04T14:13:20-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, educational-development]
 technology: [generative-ai, intelligent-tutoring]
@@ -15,9 +15,14 @@ confidence: high
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review]
 institutions: [governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|PRISMA systematic review]] (Jan 2023 – Mar 2026; **48 studies** from 1247 records) asks what roles [[agentic-ai|agentic AI]] actually plays in [[higher-ed|higher education]] and how those differ from [[generative-ai|generative]] and rule-based AI. It identifies **six discrete roles** and quantifies the evidence for each: [[personalized-learning|personalized learning]] and adaptive tutoring (18/48, the most-evidenced), [[automated-assessment|automated assessment]] and feedback (12), [[teacher-role|teaching]] assistance and augmentation (11), administrative and [[student-support-and-success|student support]] (8), [[curriculum-design|curriculum design]] and workforce alignment (5), and [[research-methods-aied|research]] support and academic operations (4). Reported outcomes cluster on scalable personalization (academic gains 15–25%, [[student-engagement|engagement]] up to +40%), [[assessment|assessment]] efficiency (90–95% human-grader agreement, 50–70% grading-time cuts), and proactive at-risk support — set against risks of [[cognitive-offloading|cognitive dependency]], cultural homogenization, algorithmic [[bias-mitigation|bias]], and low faculty readiness (only 6.5% of faculty in some contexts report direct AI use). The review's central practical contribution is a **tripartite framework for responsible integration**: develop [[ai-literacy|AI literacy]], build [[ethics|ethical]] infrastructure, and deliver competence-based [[educational-development|educator training]].
+> **Synthesis:** Baradziej (2026) reports a [[meta-analysis-systematic-review|PRISMA systematic review]] asking what roles [[agentic-ai|agentic AI]] actually plays in [[higher-ed|higher education]] and how those differ from [[generative-ai|generative]] and rule-based AI. It identifies **six discrete roles** and maps the evidence for each: [[personalized-learning|personalized learning]] and adaptive tutoring (the most-evidenced), [[automated-assessment|automated assessment]] and feedback, [[teacher-role|teaching]] assistance and augmentation, administrative and [[student-support-and-success|student support]], [[curriculum-design|curriculum design]] and workforce alignment, and [[research-methods-aied|research]] support and academic operations. Reported outcomes cluster on scalable personalization, [[student-engagement|engagement]], [[assessment|assessment]] efficiency, and proactive at-risk support — set against risks of [[cognitive-offloading|cognitive dependency]], cultural homogenization, algorithmic [[bias-mitigation|bias]], and low faculty readiness. The review's central practical contribution is a **tripartite framework for responsible integration**: develop [[ai-literacy|AI literacy]], build [[ethics|ethical]] infrastructure, and deliver competence-based [[educational-development|educator training]].
 
 ## A role-based map of agentic AI in higher education
 

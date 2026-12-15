@@ -2,7 +2,7 @@
 title: "Nursing Students' and Faculty Experiences with Artificial Intelligence in Education: A Qualitative Study Using the Technology Acceptance Model"
 doi: "10.1186/s12912-026-04986-1"
 created: "2026-09-08T02:39:31-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [professional-training, well-being]
@@ -16,9 +16,14 @@ level: [higher ed]
 confidence: high
 page_kind: [evaluation]
 methods: [qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A COREQ-guided descriptive [[qualitative-research|qualitative]] study of AI experiences in [[nursing-education|nursing education]]: semi-structured interviews with 28 participants (16 nursing students, 12 faculty) across two universities, analyzed deductively through the [[technology-acceptance-model|Technology Acceptance Model]] (TAM) with inductive extension. Four TAM-aligned categories emerged (perceived ease of use, perceived usefulness, behavioral intention, actual use). Students used AI mainly for presentations, visual content, and clinical case analysis; faculty for course materials, [[writing-education|academic writing]], and administration. Notably, AI was also described as a source of cognitive, instructional, and psychosocial support — a relational dimension TAM does not explicitly capture. Concerns included reduced [[critical-thinking|critical thinking]], misinformation, plagiarism, and unequal access.
+> **Synthesis:** Akbaba (2026) reports that a COREQ-guided descriptive [[qualitative-research|qualitative]] study of AI experiences in [[nursing-education|nursing education]]: semi-structured interviews with 28 participants (16 nursing students, 12 faculty) across two universities, analyzed deductively through the [[technology-acceptance-model|Technology Acceptance Model]] (TAM) with inductive extension. Four TAM-aligned categories emerged (perceived ease of use, perceived usefulness, behavioral intention, actual use). Students used AI mainly for presentations, visual content, and clinical case analysis; faculty for course materials, [[writing-education|academic writing]], and administration. Notably, AI was also described as a source of cognitive, instructional, and psychosocial support — a relational dimension TAM does not explicitly capture. Concerns included reduced [[critical-thinking|critical thinking]], misinformation, plagiarism, and unequal access.
 
 **Relevance to [[ai-education|AI in Education]]:** This study adds qualitative, [[discipline-specific-aied|discipline-specific]] depth to [[technology-acceptance-model|TAM]]-based AI adoption research in [[medical-education|health-professions education]], and surfaces an underexplored psychosocial/emotional dimension of AI use with implications for [[ai-literacy|AI literacy]], student [[well-being|well-being]], and [[equity-in-ai-education|equitable access]].
 

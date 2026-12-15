@@ -2,7 +2,7 @@
 title: "Making sense of AI feedback: how students' feedback literacy moderates the link between ChatGPT acceptance and self-regulated learning"
 doi: "10.1080/01443410.2026.2641521"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning]
@@ -15,9 +15,14 @@ research_method: [survey]
 level: [k 12]
 sources: ['raw/papers/mendoza-ai-feedback-feedback-literacy-srl.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[feedback-literacy|Feedback literacy]] — specifically, students' ability to make sense of AI-generated [[ai-feedback-quality|feedback]] — is the boundary condition that determines whether [[generative-ai|ChatGPT]] acceptance translates into perceived [[self-regulated-learning|self-regulated learning]] benefits.**
+> **Synthesis:** Mendoza and Xiong (2026) report that **[[feedback-literacy|Feedback literacy]] — specifically, students' ability to make sense of AI-generated [[ai-feedback-quality|feedback]] — is the boundary condition that determines whether [[generative-ai|ChatGPT]] acceptance translates into perceived [[self-regulated-learning|self-regulated learning]] benefits.**
 
 ## Core Finding
 

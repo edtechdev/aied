@@ -1,7 +1,7 @@
 ---
 title: "Where LLM Graders Succeed and Break: Evidence from Two Computer-Science Exams"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-graders-computer-science-exams-2026.md']
 confidence: high
@@ -21,18 +21,23 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A Computer Vision exam, dual-graded by fixed human pairs, becomes the testbed for [[automated-assessment|automated assessment]] in [[cs-education|CS education]]: 570 students, 171 configurations spanning closed and open-weights models from 7B to 480B. The best reaches mean absolute error 1.64/35, under the 2.61/35 human graders achieve against each other. The catch is the prompt: a short "strict grader" preamble drives 14 of 17 open-weights models out of the graded band, three stopping grading entirely, while closed flagships of three vendors only shift calibration. The damage traces to two credit-withholding policy sentences, not tone or scale. A 162-configuration replication on an independent [[machine-learning|Machine Learning]] exam (1,038 students) reproduces the vulnerability but not its direction: the same sentence worsens ten models and improves seven whose neutral prompts over-mark. LoRA [[llm-training-and-fine-tuning|fine-tuning]] on the pooled ~3,900 graded examples brings five small [[open-source|open models]] to parity or better with a human grader and nearly erases persona sensitivity. One well-behaved prompt is not evidence of a usable grader — a caution for [[ai-ed-evaluation|AI ed evaluation]] and [[assessment-validity|assessment validity]].
+> **Synthesis:** Habibullah et al. (2026) report that a Computer Vision exam, dual-graded by fixed human pairs, becomes the testbed for [[automated-assessment|automated assessment]] in [[cs-education|CS education]], spanning hundreds of students and a wide sweep of closed and open-weights models. The best reaches mean absolute error well below what human graders achieve against each other. The catch is the prompt: a short "strict grader" preamble drives most open-weights models out of the graded band, with some stopping grading entirely, while closed flagships only shift calibration. The damage traces to two credit-withholding policy sentences, not tone or scale. An independent replication on a [[machine-learning|Machine Learning]] exam reproduces the vulnerability but not its direction: the same sentence worsens some models and improves others whose neutral prompts over-mark. LoRA [[llm-training-and-fine-tuning|fine-tuning]] on the pooled graded examples brings several small [[open-source|open models]] to parity or better with a human grader and nearly erases persona sensitivity. One well-behaved prompt is not evidence of a usable grader — a caution for [[ai-ed-evaluation|AI ed evaluation]] and [[assessment-validity|assessment validity]].
 
 ## Key Findings
 
-1. The best of 171 configurations on the CV exam (570 dual-graded students) reached MAE 1.64/35 against the grader average, under the 2.61/35 human graders achieved.
-2. A short "strict grader" preamble pushed 14 of 17 open-weights models out of the graded band (MAE ≥ 8); Llama-3.1-8B and Mistral-Small-24B awarded 0.00/35, GLM-4-9B 0.56.
-3. The damage traced to two credit-withholding policy sentences, not the adjective: varying STRICT, RIGOROUS and FAIR over identical policy text moved MAE by 0.94 to 2.15 inconsistently.
-4. The collapse replicated on a Machine Learning exam (1,038 students, 162 configurations) but its direction did not: ten models worsened, three left the band and one refused, while seven improved.
-5. One LoRA adapter on the pooled ~3,900 examples brought five 4B–30B models to parity or better with a human grader on both exams, persona drift ≤ 0.32 MAE.
+1. The best of many configurations on the CV exam, dual-graded by human pairs, reached a mean absolute error well below what human graders achieved against each other.
+2. A short "strict grader" preamble pushed most open-weights models out of the graded band; some awarded near-zero scores.
+3. The damage traced to two credit-withholding policy sentences, not the adjective: varying STRICT, RIGOROUS and FAIR over identical policy text moved scores inconsistently.
+4. The collapse replicated on a Machine Learning exam but its direction did not: some models worsened, some left the band and one refused, while others improved.
+5. One LoRA adapter on the pooled graded examples brought several small models to parity or better with a human grader on both exams, with minimal persona drift.
+
 
 ## A vulnerability one sentence wide
 

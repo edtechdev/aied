@@ -2,7 +2,7 @@
 title: "AI for eGovernance: Leveraging Language Technologies For Digital Inclusion"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/amol-ai-egovernance-digital-inclusion-2026.md']
 source_url: "https://arxiv.org/abs/2611.04820"
@@ -17,6 +17,10 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 technology: [speech-and-voice-technologies, llm]
 ethics: [accessibility, digital-divide, global-south, equity-in-ai-education, multilingual-learning]
@@ -24,7 +28,7 @@ foundations: [ai-literacy]
 ---
 
 > **Synthesis:**
-> Kenya's national eGovernment platform eCitizen hosts over 22,000 essential government services, yet its primarily English, text-only design excludes the very citizens those services exist to serve. The authors locate this exclusion in the [[digital-divide|digital divide]]: limited Swahili support and absent audio alternatives shut out low-literacy and visually impaired users, a pattern familiar across the [[global-south]]. Drawing on six one-on-one interviews and an eleven-person roundtable across four platforms vital to youth livelihoods, the paper proposes embedding [[speech-and-voice-technologies|speech and voice technologies]], neural machine translation, and text simplification into eCitizen, read against Web Content Accessibility Guidelines (WCAG) 2.1 principles. The interventions target [[accessibility|accessibility]] and [[multilingual-learning|multilingual learning]] but depend on human oversight, ethical [[governance|governance]], and [[ai-literacy|AI literacy]]. AI is no silver bullet: language technologies widen access, yet structural barriers such as unemployment and educational inequality demand policy action of their own, consistent with [[equity-in-ai-education|equity]].
+Amol (2026) reports that > Kenya's national eGovernment platform eCitizen hosts over 22,000 essential government services, yet its primarily English, text-only design excludes the very citizens those services exist to serve. The authors locate this exclusion in the [[digital-divide|digital divide]]: limited Swahili support and absent audio alternatives shut out low-literacy and visually impaired users, a pattern familiar across the [[global-south]]. Drawing on six one-on-one interviews and an eleven-person roundtable across four platforms vital to youth livelihoods, the paper proposes embedding [[speech-and-voice-technologies|speech and voice technologies]], neural machine translation, and text simplification into eCitizen, read against Web Content Accessibility Guidelines (WCAG) 2.1 principles. The interventions target [[accessibility|accessibility]] and [[multilingual-learning|multilingual learning]] but depend on human oversight, ethical [[governance|governance]], and [[ai-literacy|AI literacy]]. AI is no silver bullet: language technologies widen access, yet structural barriers such as unemployment and educational inequality demand policy action of their own, consistent with [[equity-in-ai-education|equity]].
 
 ## Key Findings
 

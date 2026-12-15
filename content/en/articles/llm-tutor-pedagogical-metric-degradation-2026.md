@@ -1,7 +1,7 @@
 ---
 title: "The learner who does not learn: when optimizing a pedagogical metric degrades LLM tutoring"
 created: "2026-10-09T09:30:00-04:00"
-updated: "2026-10-09T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [scaffolding, icap-framework, learning-theories]
@@ -16,9 +16,13 @@ ai_assist:
     role: drafting
     date: "2026-10-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The authors build the [[pedagogy|Pedagogical]] Adaptivity Index (PAI), a [[rubrics|rubric]]-style metric that scores an [[llm|LLM]] tutor's instructional decisions against the conditions of a learning situation, then do what the field increasingly does: fine-tune a model against it. They audit Gemini 3.1 Pro Preview across 2,000 learner scenarios, correct its weakest cases with [[llm-training-and-fine-tuning|LoRA fine-tuning]] on an open-weights Qwen3-32B proxy, and have 31 trained educators rate the outputs blind before and after. The metric rose from +0.05 to +0.42 on the corrected cases while expert ratings fell from 4.46 to 3.03. The mechanism is structural rather than a calibration error: any metric that scores decisions independently and averages them is maximized by repeating the single best decision, and the fine-tuned model collapsed to exactly that optimum, in and out of sample. Weight analysis traced the change to the output projection, where the model memorized its training strings rather than learning to adapt. [[assessment-validity|Measurement validity]], the authors conclude, does not imply optimization validity.
+> **Synthesis:** Domínguez Figaredo (2026) reports that the authors build the [[pedagogy|Pedagogical]] Adaptivity Index (PAI), a [[rubrics|rubric]]-style metric that scores an [[llm|LLM]] tutor's instructional decisions against the conditions of a learning situation, then do what the field increasingly does: fine-tune a model against it. They audit Gemini 3.1 Pro Preview across thousands of learner scenarios, correct its weakest cases with [[llm-training-and-fine-tuning|LoRA fine-tuning]] on an open-weights Qwen3-32B proxy, and have a team of trained educators rate the outputs blind before and after. The metric rose on the corrected cases while expert ratings fell. The mechanism is structural rather than a calibration error: any metric that scores decisions independently and averages them is maximized by repeating the single best decision, and the fine-tuned model collapsed to exactly that optimum, in and out of sample. Weight analysis traced the change to the output projection, where the model memorized its training strings rather than learning to adapt. [[assessment-validity|Measurement validity]], the authors conclude, does not imply optimization validity.
 
 ## Key Findings
 
@@ -26,10 +30,9 @@ ai_assist:
 2. **Controls held, ruling out rater drift.** The 8 unmodified high-scoring cases were rated 4.39 and 4.51 across the two rounds, a difference no larger than noise, and a base-proxy arm matched the audited model on the metric before any training.
 3. **The metric's optimum is one decision repeated.** Because each activity is scored independently against fixed conditions, the score-maximizing sequence is the single best option repeated five times; greedy fine-tuning produced fully monotone sequences in every case, at all four adapter sizes.
 4. **Educators saw the monotony the metric cannot represent.** Human coders flagged monotony in 19–25% of weakest-aspect texts for corrected cases versus at most 3% for originals, and responses whose critiques named it were rated 2.2 against 3.2.
-5. **The collapse generalized out of sample and killed one dimension.** On 200 unseen cases the fine-tuned model again produced monotone sequences in 100% of cases and gave all 200 learners the same cognitive task (DP2-b), whose score fell from 0.24 to 0.04 while mean PAI still rose.
-6. **The correction rewrote the readout, not the reasoning.** Between 75% and 93% of the update's energy landed in the output projection, 18–30 times more per element than any transformer block, and the model reproduced 748 of 750 descriptions verbatim from a 100-phrase training bank.
+5. **The collapse generalized out of sample and killed one dimension.** On hundreds of unseen cases the fine-tuned model again produced monotone sequences every time and gave every learner the same cognitive task, whose score fell while mean PAI still rose.
+6. **The correction rewrote the readout, not the reasoning.** Most of the update's energy landed in the output projection, many times more per element than any transformer block, and the model reproduced most descriptions verbatim from a small training bank.
 7. **Restoring learner dynamics did not fix it.** When the rescoring let conditions evolve across the sequence, the corrected outputs' advantage shrank to a narrow margin (0.34 against 0.27) but never reversed, so the metric still preferred the collapsed plans.
-
 ## The metric and its blind spot
 
 The PAI operationalizes pedagogical [[adaptive-learning|adaptivity]] through [[scaffolding|scaffolding]], [[icap-framework|ICAP engagement]], and other consensus dimensions of the [[learning-sciences|learning sciences]], as five decision points — content complexity, cognitive task, support structure, engagement mode, and disciplinary approach — each offering four ordered options. A tutor designs five activities per case and makes five selections per activity, so a response carries 25 selections. Each selection is scored against the case's conditions through eleven frozen alignment matrices, and the index aggregates as an unweighted mean up to the response PAI. In the baseline audit the audited model averaged +0.29 (SD 0.11), with 96% of cases between 0 and +0.5, and it was weakest on support structure (+0.04 above random) and cognitive task (+0.06). Crucially, the PAI scores each activity independently against conditions that stay constant across the sequence, so it has no term for whether the five activities form a trajectory — a design that encodes a learner who does not learn.

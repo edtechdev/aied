@@ -1,7 +1,7 @@
 ---
 title: "When predictive models inherit and amplify educational inequity: an intersectional fairness analysis and mitigation study on large-scale learning data"
 created: "2026-11-27T09:13:21-05:00"
-updated: "2026-11-27T09:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026-11-26"
 type: article
 authors: ["Kelei Wang", "Haoran Chen"]
@@ -25,20 +25,25 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang and Chen (2026) ask whether a student-outcome model can be fair when it never sees gender or disability, and answer with a detailed no. Using 31,482 enrollment records from 27,814 students in the [[learning-analytics|Open University Learning Analytics Dataset]], they first show that pass rates are unequal and intersectional: disabled male students pass at 34.4% against 48.9% for non-disabled female students, a 14.5-percentage-point gap. A gradient-boosted model trained without protected attributes amplified that gap, with a selection-rate difference of 17.7 points and an equal-opportunity gap of 20.1 points between passing students who were not disabled and passing students who were disabled. The study's practical contribution is that post-processing threshold optimization cut the equal-opportunity gap by 54%, to 9.2 points, with no statistically detectable change in balanced accuracy.
+> **Synthesis:** Wang and Chen (2026) ask whether a student-outcome model can be fair when it never sees gender or disability, and answer with a detailed no. Using a large multi-cohort enrollment dataset from the [[learning-analytics|Open University Learning Analytics Dataset]], they first show that pass rates are unequal and intersectional: disabled male students pass at a substantially lower rate than non-disabled female students, a gap of more than ten percentage points. A gradient-boosted model trained without protected attributes amplified that gap, with large selection-rate and equal-opportunity gaps between passing students who were not disabled and passing students who were disabled. The study's practical contribution is that post-processing threshold optimization cut the equal-opportunity gap roughly in half, with no statistically detectable change in balanced accuracy.
 
 ## Key Findings
-1. **Outcome disparities were substantial and intersectional.** Disabled male students passed at 34.4% and non-disabled female students at 48.9%, a gap of 14.5 percentage points; the disability penalty was larger for men (11.9 points) than for women (7.7 points).
-2. **Deprivation showed a dose–response gradient.** Pass rates rose from 35.2% in the most deprived decile to 57.5% in the least deprived.
-3. **Fairness through unawareness failed.** A model trained without gender or disability reached 61.5% accuracy and 0.657 ROC-AUC but amplified the observed pass-rate gap from 14.5 to a 17.7-point selection-rate gap, a factor of 1.22.
-4. **The equal-opportunity violation was large.** The model identified 59.0% of non-disabled women who passed but only 39.0% of disabled men who passed, a 20.1-point true-positive-rate gap.
-5. **Post-processing helped at almost no accuracy cost.** Threshold optimization reduced the gap from 20.1 to 9.2 points, a 54% decrease, with balanced accuracy moving from 0.612 to 0.610.
-6. **In-processing helped less.** Exponentiated-gradient equalized odds reduced the gap to 16.1 points, which the authors report honestly as not a significant improvement.
-7. **The pattern survived a stricter split.** Under a student-level grouped split, with no student in both training and test, amplification was 1.30× rather than 1.22×, and mitigation remained effective.
+1. **Outcome disparities were substantial and intersectional.** Disabled male students passed at a much lower rate than non-disabled female students, a gap of more than ten percentage points; the disability penalty was larger for men than for women.
+2. **Deprivation showed a dose–response gradient.** Pass rates rose steadily from the most deprived decile to the least deprived.
+3. **Fairness through unawareness failed.** A model trained without gender or disability reached moderate accuracy but amplified the observed pass-rate gap into a larger selection-rate gap.
+4. **The equal-opportunity violation was large.** The model identified most non-disabled women who passed but far fewer disabled men who passed, a large true-positive-rate gap.
+5. **Post-processing helped at almost no accuracy cost.** Threshold optimization cut the gap roughly in half with balanced accuracy essentially unchanged.
+6. **In-processing helped less.** Exponentiated-gradient equalized odds reduced the gap less, which the authors report honestly as not a significant improvement.
+7. **The pattern survived a stricter split.** Under a student-level grouped split, with no student in both training and test, amplification was slightly larger and mitigation remained effective.
+
 
 ## Why the amplification happens
 

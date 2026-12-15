@@ -2,7 +2,7 @@
 title: "The impact of career adapt-abilities on AI anxiety among English majors: a dual perspective analysis based on core self-evaluations at the person- and variable-centered"
 doi: "10.3389/fpsyg.2026.1767791"
 created: "2026-08-25T07:45:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, self-efficacy, well-being]
@@ -13,9 +13,14 @@ level: [higher ed, adult learning]
 sources: ['raw/papers/wang-career-adapt-abilities-ai-anxiety-english-2026.md']
 confidence: high
 discipline: [english education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[career-development-and-readiness|Career adapt-abilities]] and [[anxiety-and-stress|AI anxiety]]** — a study of 444 English-major undergraduates at four Chinese universities (July–August 2025) showing that **career adapt-abilities significantly and negatively predict AI anxiety**, with **core self-evaluations partially mediating** this relationship. [[latent-profile-analysis|Latent profile analysis]] identified three career adapt-abilities subgroups (low, medium, high): the **low group showed the highest AI anxiety**, the high group the lowest. This is direct empirical evidence that career-related readiness is a protective factor against AI anxiety.
+> **Synthesis:** Wang (2026) reports that **[[career-development-and-readiness|Career adapt-abilities]] and [[anxiety-and-stress|AI anxiety]]** — a study of 444 English-major undergraduates at four Chinese universities (July–August 2025) showing that **career adapt-abilities significantly and negatively predict AI anxiety**, with **core self-evaluations partially mediating** this relationship. [[latent-profile-analysis|Latent profile analysis]] identified three career adapt-abilities subgroups (low, medium, high): the **low group showed the highest AI anxiety**, the high group the lowest. This is direct empirical evidence that career-related readiness is a protective factor against AI anxiety.
 
 Wang (2026) connects the knowledge base's [[anxiety-and-stress|anxiety and stress]] and career-readiness threads: students who feel more adaptable and prepared for their careers experience less AI anxiety. It positions career development as a buffer against the fear that AI will displace or devalue one's professional future.
 

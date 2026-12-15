@@ -1,7 +1,7 @@
 ---
 title: "What Do Digital Traces Predict? Task Effects, Student Differences, and Critical Online Reasoning"
 created: "2026-11-17T09:29:23-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Konca, M.", "Mehler, A."]
 published: "2026"
@@ -23,9 +23,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pooling browsing traces across tasks can make [[learning-analytics|learning analytics]] look more predictive than it is. Konca and Mehler modeled 527 sessions from 424 [[higher-ed|university students]] on four open-Internet [[critical-thinking|critical online reasoning]] tasks and scored every prediction both within and across tasks. None of the twelve prespecified tests was significant, and consulted-page content carried no reliable within-task signal on a held-out task. Pooled correlations ran a median of 0.169 above their within-task counterparts, and for task-specific factual correctness the gap reached 0.415 versus 0.015 — differences between tasks rather than between students. That criterion also showed 64% student-by-task variance against 8% stable student variance. Written responses, not browsing traces, produced the strongest prediction, and [[information-and-media-literacy|information literacy]] traces predicted generic response quality only modestly once sentence embeddings replaced Coh-Metrix indices.
+> **Synthesis:** Konca (2026) reports that Pooling browsing traces across tasks can make [[learning-analytics|learning analytics]] look more predictive than it is. Konca and Mehler modeled 527 sessions from 424 [[higher-ed|university students]] on four open-Internet [[critical-thinking|critical online reasoning]] tasks and scored every prediction both within and across tasks. None of the twelve prespecified tests was significant, and consulted-page content carried no reliable within-task signal on a held-out task. Pooled correlations ran a median of 0.169 above their within-task counterparts, and for task-specific factual correctness the gap reached 0.415 versus 0.015 — differences between tasks rather than between students. That criterion also showed 64% student-by-task variance against 8% stable student variance. Written responses, not browsing traces, produced the strongest prediction, and [[information-and-media-literacy|information literacy]] traces predicted generic response quality only modestly once sentence embeddings replaced Coh-Metrix indices.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Empowerment over enforcement: unpacking the psychological drivers of AI-assisted deep revision in EFL writing"
 doi: "10.3389/fpsyg.2026.1871022"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -13,9 +13,14 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1871022.md']
 confidence: high
 discipline: [writing education, language learning]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Using survey data from 327 Chinese EFL undergraduates and partial least squares structural equation modeling (PLS-SEM), this study tests whether [[ai-literacy|AI prompting literacy]] or top-down external mandates better drive deep-revision engagement in AI-assisted [[writing-education|academic writing]]. It finds that [[prompt-engineering|prompting]] literacy predicts deep revision through the parallel psychological mediators of perceived competence, intrinsic motivation, and [[pedagogical-safety|psychological safety]] — while external mandates show no direct effect — reframing AI adoption from enforcement to [[motivation|internal need satisfaction]].
+> **Synthesis:** Li (2026) reports that using survey data from 327 Chinese EFL undergraduates and partial least squares structural equation modeling (PLS-SEM), this study tests whether [[ai-literacy|AI prompting literacy]] or top-down external mandates better drive deep-revision engagement in AI-assisted [[writing-education|academic writing]]. It finds that [[prompt-engineering|prompting]] literacy predicts deep revision through the parallel psychological mediators of perceived competence, intrinsic motivation, and [[pedagogical-safety|psychological safety]] — while external mandates show no direct effect — reframing AI adoption from enforcement to [[motivation|internal need satisfaction]].
 
 ## Key Findings
 

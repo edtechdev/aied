@@ -1,7 +1,7 @@
 ---
 title: The Main Barrier to AI Adoption in the Public Sector is Lack of Training
 created: "2026-06-02T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, curriculum-design]
 pedagogy: [metacognition, scaffolding]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.01517.md']
 confidence: high
 level: [adult learning]
 institutions: [change-management, educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Through Brazilian government case studies, demonstrates that a four-layer [[pedagogy|pedagogical]] methodology (Literacy, Protocol, Prompt Engineering, Audit) is the key to productivity gains (up to 50%), rather than premium models. This work emphasizes that [[ai-literacy|AI literacy]] is a developmental capacity requiring structured [[scaffolding|scaffolding]] and [[prompt-engineering|prompt engineering]] discipline. It connects to the need for [[curriculum-design|curriculum design]] that targets [[metacognition|metacognition]] and [[agentic-ai|agentic AI]] rather than just syntax mastery.
+> **Synthesis:** Gomes (2026) reports that Through Brazilian government case studies, demonstrates that a four-layer [[pedagogy|pedagogical]] methodology (Literacy, Protocol, Prompt Engineering, Audit) is the key to productivity gains (up to 50%), rather than premium models. This work emphasizes that [[ai-literacy|AI literacy]] is a developmental capacity requiring structured [[scaffolding|scaffolding]] and [[prompt-engineering|prompt engineering]] discipline. It connects to the need for [[curriculum-design|curriculum design]] that targets [[metacognition|metacognition]] and [[agentic-ai|agentic AI]] rather than just syntax mastery.
 
 ## Key Findings
 

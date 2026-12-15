@@ -1,7 +1,7 @@
 ---
 title: "AI-Driven Analytics of Team-Teaching Talk: Acoustic Patterns across Experience, Cohorts and the Learning Design"
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, teacher-role]
 pedagogy: [active-learning]
@@ -13,9 +13,14 @@ level: [higher ed]
 confidence: high
 page_kind: [evaluation]
 sources: ['raw/papers/2606.09831.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents an AI-based speech processing approach to analyze classroom talk in team-teaching settings, grounded in spatial pedagogy theory. Analyzing 36 recorded undergraduate and postgraduate sessions involving 12 teachers, the study extracts acoustic features (voice quality, intonation, loudness) and codes spatial pedagogy behaviors. Results reveal systematic differences most notably in loudness dynamics: high-experience teachers, undergraduate classes, and [[collaborative-learning|collaborative learning]] tasks exhibited greater loudness variation, suggesting more frequent modulation of volume to foreground key information and support [[student-engagement|engagement]]. This is the first large-scale automated analysis of acoustic patterns in team-teaching, demonstrating that AI can scalably capture meaningful teaching-talk features across experience, cohort, and task design. The work contributes to [[learning-analytics|learning analytics]] by extending classroom sensing beyond student-focused clickstream data to teacher vocal behavior, and to [[teacher-role|teacher role]] [[research-methods-aied|research]] by showing how AI can provide [[formative-assessment|formative]] feedback on [[pedagogy|teaching practice]].
+> **Synthesis:** Liu et al. (2026) present an AI-based speech processing approach to analyze classroom talk in team-teaching settings, grounded in spatial pedagogy theory. Analyzing 36 recorded undergraduate and postgraduate sessions involving 12 teachers, the study extracts acoustic features (voice quality, intonation, loudness) and codes spatial pedagogy behaviors. Results reveal systematic differences most notably in loudness dynamics: high-experience teachers, undergraduate classes, and [[collaborative-learning|collaborative learning]] tasks exhibited greater loudness variation, suggesting more frequent modulation of volume to foreground key information and support [[student-engagement|engagement]]. This is the first large-scale automated analysis of acoustic patterns in team-teaching, demonstrating that AI can scalably capture meaningful teaching-talk features across experience, cohort, and task design. The work contributes to [[learning-analytics|learning analytics]] by extending classroom sensing beyond student-focused clickstream data to teacher vocal behavior, and to [[teacher-role|teacher role]] [[research-methods-aied|research]] by showing how AI can provide [[formative-assessment|formative]] feedback on [[pedagogy|teaching practice]].
 
 ## What this means for practice
 

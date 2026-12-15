@@ -1,7 +1,7 @@
 ---
 title: "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education"
 created: "2026-11-24T09:50:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Anonymous"]
 venue: "EdArXiv preprint"
@@ -24,22 +24,26 @@ ai_assist:
     role: drafting
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** This anonymized pilot study (2026) follows first-year students at a Chilean university through a [[critical-thinking|Critical Thinking]] course in which a ChatGPT-based personalized assistant supported independent work, and reports how a [[self-report-measures|self-perception questionnaire]] behaved. Operational digital literacy, measured by a four-action checklist, rose at the cohort level by about 0.37 actions (mean 3.03 to 3.40), with the artificial-intelligence action reaching 100% endorsement after seven students added it. Critical digital literacy, measured by nine Likert items, showed no detectable change, moving just 0.36 points on a 3–15 core with an imprecise estimate that included zero. Scores at the two administrations were nearly uncorrelated, so the results are read as cohort-level shifts rather than individual [[learning-gains|learning gains]], and students who did not return had lower initial scores. The contribution is methodological: a demonstration that an intervention can show a gain on one literacy measure while the instrument intended to capture deeper change remains unmoved.
+> **Synthesis:** Anonymous (2026) reports that this anonymized pilot study follows first-year students at a Chilean university through a [[critical-thinking|Critical Thinking]] course in which a ChatGPT-based personalized assistant supported independent work, and reports how a [[self-report-measures|self-perception questionnaire]] behaved. Operational digital literacy, measured by a four-action checklist, rose at the cohort level by about a third of an action, with the artificial-intelligence action reaching full endorsement after a few students added it. Critical digital literacy, measured by nine Likert items, showed no detectable change, moving only slightly on a restricted core with an imprecise estimate that included zero. Scores at the two administrations were nearly uncorrelated, so the results are read as cohort-level shifts rather than individual [[learning-gains|learning gains]], and students who did not return had lower initial scores. The contribution is methodological: a demonstration that an intervention can show a gain on one literacy measure while the instrument intended to capture deeper change remains unmoved.
 
 *Pilot pre–post design in a first-year Critical Thinking course at Universidad de los Andes, Chile. A self-perception questionnaire was administered in April and June 2025 to 135 and 93 students respectively, yielding 92 matched pairs. Analyses included exact McNemar tests, paired Wilcoxon signed-rank tests, Wilson confidence intervals, and sensitivity checks.*
 
 ## Key Findings
+1. **Operational literacy rose.** The four-action index increased between administrations, driven by more students reporting they could search and share information online, manage cloud documents, and use AI tools.
+2. **The AI action reached everyone.** Endorsement of using artificial intelligence tools reached full participation: a few students added it between administrations and none withdrew it.
+3. **Critical literacy did not move detectably.** The three-item information-search [[self-efficacy]] core shifted slightly on a 3–15 range, with a plausible range that ran from decline to improvement, and alternative composites moved little.
+4. **One subdimension moved in the same direction but not robustly.** Collaboration through digital technologies rose modestly, a difference detectable before adjustment for multiple comparisons but not after, and it moved the same way in every sensitivity cell.
+5. **Test–retest stability was essentially absent.** Correlations across administrations were near zero for the core, the nine-item total, and the operational index; one item held its endorsement rate at both time points while many students changed their answer in both directions.
+6. **Attrition was structural.** Every medical student returned while all non-returners came from four of the other seven disciplines, raising medicine's share of respondents, and non-returners had lower initial scores on both dimensions.
 
-1. **Operational literacy rose.** The four-action index increased from a mean of 3.03 to 3.40, a shift of about 0.37 actions with a plausible range from roughly 0.10 to 0.64, driven by more students reporting they could search and share information online, manage cloud documents, and use AI tools.
-2. **The AI action reached everyone.** Endorsement of using artificial intelligence tools reached 100%: seven students added it between administrations and none withdrew it.
-3. **Critical literacy did not move detectably.** The three-item information-search [[self-efficacy]] core shifted from 11.79 to 12.15 on a 3–15 range, a 0.36-point move whose plausible range ran from decline to improvement, and alternative composites moved little.
-4. **One subdimension moved in the same direction but not robustly.** Collaboration through digital technologies rose by 0.25 scale points, a difference detectable before adjustment for multiple comparisons but not after, and it moved the same way in every sensitivity cell.
-5. **Test–retest stability was essentially absent.** Correlations across administrations were near zero for the core, the nine-item total, and the operational index, averaging zero per item; one item held at 52% endorsement at both time points while 48 of 92 students changed their answer, 24 in each direction.
-6. **Attrition was structural.** Every medical student returned while all 43 non-returners came from four of the other seven disciplines, raising medicine's share from 49% of April respondents to 72% of the paired sample, and non-returners had lower initial scores on both dimensions.
 ## What the two literacy measures captured
 
 The study separates operational digital literacy — knowing how to perform specific actions — from critical digital literacy, which covers evaluative and self-regulatory capacities such as information-search self-efficacy, digital collaboration, reflection and improvement, planning and evaluation of one's own learning, and review of digital resources. The distinction is the point. An assistant embedded in a course plausibly changes what students know how to do, and the checklist detected exactly that. Whether it changes how they judge and regulate their own digital activity is a different question, and the Likert instrument found no movement.

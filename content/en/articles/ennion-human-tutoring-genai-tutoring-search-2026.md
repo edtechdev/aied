@@ -1,7 +1,7 @@
 ---
 title: "Human tutoring, generative AI tutoring and independent internet search: A randomised between-­subjects experiment on students' responses to academic challenge"
 created: "2026-11-14T05:45:00-05:00"
-updated: "2026-11-14T05:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ennion-human-tutoring-genai-tutoring-search-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70100"
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [scaffolding, productive-failure, help-seeking, self-regulated-learning, intelligent-tutoring, anxiety-and-stress]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, studentbench-ai-human-tutoring-gre-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, chatgpt-hints-human-tutor-learning-gains-2024, brcic-effortless-trap-productive-struggle-2026]
@@ -81,4 +85,4 @@ Behavioral challenge-seeking did not differ by condition (p = 0.225) but tracked
 
 ## Citation
 
-Ennion, M., & McLellan, R. (2026). Human tutoring, generative AI tutoring and independent internet search: A randomised between-­subjects experiment on students' responses to academic challenge. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.70100
+Ennion, M., & McLellan, R. (2026). [Human tutoring, generative AI tutoring and independent internet search: A randomised between-subjects experiment on students' responses to academic challenge](https://doi.org/10.1111/bjet.70100). *British Journal of Educational Technology*.

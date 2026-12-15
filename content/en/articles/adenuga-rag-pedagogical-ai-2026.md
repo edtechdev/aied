@@ -1,7 +1,7 @@
 ---
 title: "Retrieval-augmented generation for pedagogically aware educational AI: an expert-rated comparison of a prompt-only LLM tutor and an integrated, learner-state-aware RAG tutor"
 created: "2026-11-27T01:34:00-05:00"
-updated: "2026-11-27T01:34:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-17"
 doi: "10.3389/feduc.2026.1896839"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -72,4 +76,4 @@ Unsupported content appeared in 13 of 192 rating cells for the integrated tutor 
 - The findings are exploratory expert-rating evidence, not proof of broad pedagogical superiority or classroom effectiveness.
 
 ## Citation
-Adenuga JA (2026) Retrieval-augmented generation for pedagogically aware educational AI: an expert-rated comparison of a prompt-only LLM tutor and an integrated, learner-state-aware RAG tutor. Front. Educ. 11:1896839. doi: 10.3389/feduc.2026.1896839.
+Adenuga JA (2026) [Retrieval-augmented generation for pedagogically aware educational AI: an expert-rated comparison of a prompt-only LLM tutor and an integrated, learner-state-aware RAG tutor](https://doi.org/10.3389/feduc.2026.1896839). Front. Educ. 11:1896839.

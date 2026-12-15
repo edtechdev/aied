@@ -1,7 +1,7 @@
 ---
 title: "Constructing Epistemic AI Literacy: Detecting Epistemic Aims and Processes in Student-AI Co-Programming"
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, student-ai-interaction]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.00211.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Epistemic thinking — understanding how knowledge is constructed and justified — plays a central role in [[ai-literacy|AI literacy]], particularly when students co-program with [[generative-ai|generative AI]]. This paper introduces a framework for detecting epistemic aims and processes in [[student-experience|student experience]] during programming activities. The analysis reveals that students engage in question construction, AI output evaluation, and solution integration as distinct epistemic processes. These findings inform [[scaffolding|scaffolding]] design for [[cs-education|programming education]] and connect to broader discussions of [[agentic-education-coding|Naboulsi (2026)]] where students maintain agency while leveraging AI assistance.
+> **Synthesis:** Wu (2026) reports that Epistemic thinking — understanding how knowledge is constructed and justified — plays a central role in [[ai-literacy|AI literacy]], particularly when students co-program with [[generative-ai|generative AI]]. This paper introduces a framework for detecting epistemic aims and processes in [[student-experience|student experience]] during programming activities. The analysis reveals that students engage in question construction, AI output evaluation, and solution integration as distinct epistemic processes. These findings inform [[scaffolding|scaffolding]] design for [[cs-education|programming education]] and connect to broader discussions of [[agentic-education-coding|Naboulsi (2026)]] where students maintain agency while leveraging AI assistance.
 
 ## Key Findings
 

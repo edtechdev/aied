@@ -2,7 +2,7 @@
 title: "Impacts of artificial intelligence on willingness to communicate and its key antecedents in EFL contexts: a systematic review (2015–2026)"
 doi: "10.3389/feduc.2026.1927432"
 created: "2026-09-23T12:50:00-04:00"
-updated: "2026-09-23T12:50:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [theories-and-frameworks]
 pedagogy: [anxiety-and-stress, motivation, self-efficacy]
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 
 ---
@@ -30,11 +34,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **73 empirical studies** published between January 2015 and February 2026 were synthesized; **52 (71.2%) appeared in 2025**, and none before 2021.
+1. **73 empirical studies** published over the past decade were synthesized; most appeared in 2025, and none before 2021.
 2. Every study that measured willingness to communicate as a primary outcome reported **positive effects of AI**; 26 studies were mapped to direct promotion of WTC.
 3. The review proposes **four indirect pathways**: Affective Foundation (anxiety reduction), Motivational Propensity, Communicative Capacity, and Contextual Affordance, anchored in MacIntyre et al.'s pyramid model.
-4. Counter-evidence is coded separately: **technical instability in 8 studies, negative emotional impacts in 4, over-reliance on AI in 3, and contextual contingency in 1**.
-5. Quality appraisal with the MMAT rated **28 studies (38.4%) high, 39 (53.4%) medium, and 6 (8.2%) low quality** across 38 mixed-methods, 31 [[quantitative-research|quantitative]], and 4 [[qualitative-research|qualitative]] designs.
+4. Counter-evidence is coded separately: **technical instability, negative emotional impacts, over-reliance on AI, and contextual contingency**.
+5. Quality appraisal with the MMAT rated **28 studies high, 39 medium, and 6 low quality** across mixed-methods, [[quantitative-research|quantitative]], and [[qualitative-research|qualitative]] designs.
 6. The review identifies **five interrelated gaps** (methodological, contextual, population, technological, theoretical) and calls for longitudinal designs, triangulated WTC measures, and comparative tool research.
 
 ## Willingness to communicate and its antecedents

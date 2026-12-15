@@ -1,7 +1,7 @@
 ---
 title: "Revisiting Pedagogical Content Knowledge (PCK) development for the age of generative AI"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-08T09:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [theoretical analysis]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [theory-development-aied, teacher-ai-competency, teacher-role]
 pedagogy: [reflection]
@@ -28,7 +32,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education]
 methods: []
 ---
 
-> **Synthesis:** Webb et al. (2026), a team of eleven researchers and teacher educators, analyzed three researcher-constructed vignettes through the Refined Consensus Model (RCM) of pedagogical content knowledge: a Year 5 (9–10) science lesson in New Zealand, a Year 10 (14–15) history chatbot activity, and a Year 11 (15–16) English marking task in the United Kingdom. They argue that [[generative-ai|GenAI]] can amplify teachers' PCK when its output is critically evaluated, but that it also manufactures *pseudo-cPCK*: output that resembles collectively validated professional knowledge while lacking the community validation that defines it. The distinction that makes the paper worth a page is that the risk is not primarily factual error but a corrupted boundary between personal and collectively warranted knowledge — and it falls hardest on novices, whose personal PCK is still forming.
+> **Synthesis:** Webb et al. (2026), a team of eleven researchers and teacher educators, analyzed three researcher-constructed vignettes through the Refined Consensus Model (RCM) of pedagogical content knowledge: a primary science lesson in New Zealand, a secondary history chatbot activity, and a senior English marking task in the United Kingdom. They argue that [[generative-ai|GenAI]] can amplify teachers' PCK when its output is critically evaluated, but that it also manufactures *pseudo-cPCK*: output that resembles collectively validated professional knowledge while lacking the community validation that defines it. The distinction that makes the paper worth a page is that the risk is not primarily factual error but a corrupted boundary between personal and collectively warranted knowledge — and it falls hardest on novices, whose personal PCK is still forming.
 
 ## Key Findings
 

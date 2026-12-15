@@ -1,7 +1,7 @@
 ---
 title: "SupplyNet: Supporting Visual Exploratory Learning in Supply Chain via Contextual Multi-Agent Simulation"
 created: "2026-06-24T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, professional-training]
 technology: [generative-ai, intelligent-tutoring, llm, simulation, visualization]
@@ -12,9 +12,14 @@ confidence: high
 discipline: [business education]
 audience: [instructional designers]
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** SupplyNet is a [[game-based-learning|gamified]] visual simulation system that uses a contextual graph-based [[llm|LLM]] [[agentic-ai|multi-agent]] framework to model interdependent supply chain dynamics. Designed for [[professional-training|professional training]] in supply chain management (SCM), it replaces traditional abstract [[simulation|simulations]] with a manipulable decision space combining an interactive network view, a branching timeline for "what-if" exploration, and a task-oriented analysis console.
+> **Synthesis:** Li et al. (2026) report that SupplyNet is a [[game-based-learning|gamified]] visual simulation system that uses a contextual graph-based [[llm|LLM]] [[agentic-ai|multi-agent]] framework to model interdependent supply chain dynamics. Designed for [[professional-training|professional training]] in supply chain management (SCM), it replaces traditional abstract [[simulation|simulations]] with a manipulable decision space combining an interactive network view, a branching timeline for "what-if" exploration, and a task-oriented analysis console.
 
 ## Key Features
 

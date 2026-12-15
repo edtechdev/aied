@@ -1,7 +1,7 @@
 ---
 title: "A qualitative inquiry on redefining students’ assessments in the age of artificial intelligence: academicians’ viewpoint"
 created: "2026-11-27T05:51:00-05:00"
-updated: "2026-11-27T05:51:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-05"
 doi: "10.3389/feduc.2026.1914870"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -68,4 +72,4 @@ The discussion treats these themes as one organizational and professional change
 - AI tools and institutional responses change quickly, so the account of roles and coping strategies captures a particular moment.
 
 ## Citation
-Saleem MS, Awan MI, Mueen F, Naji AS, Naji GMA and Manu P (2026) A qualitative inquiry on redefining students’ assessments in the age of artificial intelligence: academicians’ viewpoint. Front. Educ. 11:1914870. doi: 10.3389/feduc.2026.1914870
+Saleem MS, Awan MI, Mueen F, Naji AS, Naji GMA, and Manu P (2026) [A qualitative inquiry on redefining students’ assessments in the age of artificial intelligence: academicians’ viewpoint](https://doi.org/10.3389/feduc.2026.1914870). Front. Educ. 11:1914870.

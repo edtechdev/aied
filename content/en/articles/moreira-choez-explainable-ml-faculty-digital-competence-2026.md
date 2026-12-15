@@ -1,7 +1,7 @@
 ---
 title: "Explainable machine learning for predicting self-reported digital competence levels among university faculty"
 created: "2026-11-12T05:30:00-05:00"
-updated: "2026-11-12T05:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 pedagogy: [tpack, professional-training, self-efficacy]
 technology: [machine-learning, learning-analytics, student-modeling]
@@ -28,7 +32,7 @@ ethics: [explainable-ai]
 foundations: [teacher-ai-competency, limitations-in-aied-research, interpreting-and-applying-aied-research]
 ---
 
-> **Synthesis:** Moreira-Choez and colleagues asked whether [[machine-learning|supervised machine learning]] could sort university faculty into low, medium, and high levels of self-reported [[teacher-ai-competency|digital competence]], and whether [[explainable-ai|SHAP explanations]] could say which characteristics drove those assignments. The sample was 315 faculty at two Ecuadorian public universities, the Technical University of Manabí (UTM) and the State University of Milagro (UNEMI), who completed a 300-item Likert questionnaire spanning teaching, research, outreach, and academic management. With seven predictors that exclude every questionnaire item, eight of nine algorithms classified 314 of 315 cases correctly (accuracy = 0.9968, MCC = 0.9924), while Naive Bayes managed 294 of 315 (accuracy = 0.9333). The authors are unusually candid that this is not a competence test: the three classes were percentile cuts on the same self-report scores, the exact cutoffs were never archived, and every prediction is internal resampling rather than external validation. The useful contribution is how easily a self-report outcome can be predicted almost perfectly — and how much interpretive discipline that requires.
+> **Synthesis:** Moreira-Choez and colleagues asked whether [[machine-learning|supervised machine learning]] could sort university faculty into low, medium, and high levels of self-reported [[teacher-ai-competency|digital competence]], and whether [[explainable-ai|SHAP explanations]] could say which characteristics drove those assignments. The sample was 315 faculty at two Ecuadorian public universities, the Technical University of Manabí (UTM) and the State University of Milagro (UNEMI), who completed a long Likert questionnaire spanning teaching, research, outreach, and academic management. With seven predictors that exclude every questionnaire item, most algorithms classified almost every case correctly, while Naive Bayes misclassified about one case in fifteen. The authors are unusually candid that this is not a competence test: the three classes were percentile cuts on the same self-report scores, the exact cutoffs were never archived, and every prediction is internal resampling rather than external validation. The useful contribution is how easily a self-report outcome can be predicted almost perfectly — and how much interpretive discipline that requires.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Did Alice Do Wrong? Cross-Cultural Differences in Student Perceptions of Generative AI Use in University Computing Education
 created: "2026-07-23T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 research_method: [survey]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.19699.md']
 confidence: high
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A scenario-based survey (Fall 2024) comparing how computing students at Canadian and South Korean universities judged the ethicality and policy compliance of AI-assisted coding practices. Despite functionally identical [[governance|institutional]] policies, Canadian students were consistently and significantly more likely to rate [[generative-ai|GenAI]] use as unethical and against the rules (Mann-Whitney U tests across nearly all scenarios). Culture, not policy text, drove the perceived wrongness of identical behaviors.
+> **Synthesis:** Harrington et al. (2026) report that a scenario-based survey (Fall 2024) comparing how computing students at Canadian and South Korean universities judged the ethicality and policy compliance of AI-assisted coding practices. Despite functionally identical [[governance|institutional]] policies, Canadian students were consistently and significantly more likely to rate [[generative-ai|GenAI]] use as unethical and against the rules (Mann-Whitney U tests across nearly all scenarios). Culture, not policy text, drove the perceived wrongness of identical behaviors.
 
 The result complicates the knowledge base's [[academic-integrity|academic integrity]] thread: policy harmonization does not produce perception harmonization, so multi-national or culturally diverse cohorts will interpret the same rules differently — an [[equity-in-ai-education|equity]] concern for enforcement and grading. It extends [[student-perception-ai-use-collaboration|Graf et al. (2026)]] and [[genai-impact-chinese-students-hss|Fan et al. (2026)]] with direct cross-national comparison in computing education, and argues that [[genai-policies-higher-ed-computing|Ganguly et al. (2026)]] need culturally aware communication, worked examples, and scenario-based clarification rather than abstract rule statements.
 

@@ -1,7 +1,7 @@
 ---
 title: "Design Principles and Observable Indicators for AI-Enabled Pedagogical Accompaniment: Evidence from the Amico Dual-Mode Prototype in Italy and China"
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding]
@@ -15,9 +15,14 @@ sources: ['raw/papers/2605.20665.md']
 confidence: high
 discipline: [vocational education]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** Benedetti (2026) argues that the value of AI-enabled educational systems depends less on technological sophistication than on accountable [[pedagogy|pedagogical]] mediation: transparent limits, bounded interaction, and an explicit orientation toward human relationships. Adopting a "human-in-command" stance — rather than merely [[human-in-the-loop-ai|human-in-the-loop]] — the paper defines AI-enabled pedagogical accompaniment as a directional, temporary, and safeguarded mediation operationalized through the concept of a *relational bridge*: a sequence of micro-mediations that lowers the threshold of access to the educational relationship and facilitates transitions toward meaningful human contact. The Amico dual-mode prototype ([[intelligent-tutoring|AmicoMio]] for structured guidance, AmicoTuo for reflective support) maps five design principles to observable indicators, with exploratory Italy–China pilot evidence suggesting feasibility and [[technology-acceptance-model|perceived usefulness]] in vocational education.
+> **Synthesis:** Benedetti (2026) argues that the value of AI-enabled educational systems depends less on technological sophistication than on accountable [[pedagogy|pedagogical]] mediation: transparent limits, bounded interaction, and an explicit orientation toward human relationships. Adopting a "human-in-command" stance — rather than merely [[human-in-the-loop-ai|human-in-the-loop]] — the paper defines AI-enabled pedagogical accompaniment as a directional, temporary, and safeguarded mediation operationalized through the concept of a *relational bridge*: a sequence of micro-mediations that lowers the threshold of access to the educational relationship and facilitates transitions toward meaningful human contact. The Amico dual-mode prototype ([[intelligent-tutoring|AmicoMio]] for structured guidance, AmicoTuo for reflective support) maps five design principles to observable indicators, with exploratory Italy–China pilot evidence suggesting feasibility and [[technology-acceptance-model|perceived usefulness]] in vocational education.
 
 ## Key Findings
 1. Pedagogical value is a function of accountable mediation, not "human-likeness": participants recognized Amico as a bounded support tool rather than an autonomous tutor or relational substitute, and transparency mechanisms appeared to prevent anthropomorphic misinterpretation across contexts.

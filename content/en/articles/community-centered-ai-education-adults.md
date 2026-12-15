@@ -1,7 +1,7 @@
 ---
 title: "Co-Designing Community-Centered AI Education for Adults: A Midwestern Case Study"
 created: "2026-06-26T04:33:04-04:00"
-updated: "2026-09-17T02:30:30-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 methods: [design-based-research]
@@ -13,9 +13,14 @@ level: [adult learning, higher ed, k 12]
 sources: ['raw/papers/2606.26565.md']
 confidence: high
 technology: [edtech-platform]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This case study reports on a community-based participatory [[research-methods-aied|research]] project that co-designed an [[ai-literacy|AI literacy]] program for 54 adults (48 in-person and 6 virtual) in a predominantly African American community in the Midwestern United States. The program covered fundamental AI concepts, societal implications, and practical applications, using hands-on activities and concrete examples over abstract technical explanations.
+> **Synthesis:** Lyu et al. (2026) report on a community-based participatory [[research-methods-aied|research]] project that co-designed an [[ai-literacy|AI literacy]] program for 54 adults (48 in-person and 6 virtual) in a predominantly African American community in the Midwestern United States. The program covered fundamental AI concepts, societal implications, and practical applications, using hands-on activities and concrete examples over abstract technical explanations.
 
 Key findings highlight that [[equity-in-ai-education|equity-oriented]] [[ai-education|AI education]] for underserved adult populations must address foundational digital literacy gaps, build trust around [[privacy|data privacy]], and connect AI concepts to everyday lived experiences. This challenges the dominant focus on formal [[higher-ed|higher education]] settings for AI literacy initiatives and points toward more inclusive [[lifelong-learning|lifelong learning]] models.
 

@@ -2,7 +2,7 @@
 title: "From traditional classroom to AI-enhanced flipped classroom: a three-year pedagogical evolution for international students in pharmacology"
 doi: "10.1186/s12909-026-09608-7"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-enhanced-flipped-classroom-three-year-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A three-year quasi-experiment at one Chinese medical university compared traditional, flipped, and AI-enhanced flipped instruction in pharmacology for 68 international clinical-medicine undergraduates across three cohorts (n = 21 in 2023, n = 16 in 2024, n = 31 in 2025). [[generative-ai|Generative AI]] was layered onto the flipped model as a [[scaffolding|cognitive scaffold]] for pre-class preparation and presentation work — retrieving, outlining, and explaining concepts — with students required to verify, rewrite, and take responsibility for every output. The AI-enhanced cohort showed the strongest classroom numbers, and unlike the standard flipped cohort it also beat the traditional classroom on assignment accuracy; yet it did not surpass the flipped cohort on in-class presentation or deep mastery of professional knowledge. The pattern positions [[human-ai-collaboration|human–AI collaboration]] as a process accelerator that frees instructor time for [[critical-thinking|higher-order]] work rather than a substitute for it.
+> **Synthesis:** Liu et al. (2026) report that a three-year quasi-experiment at one Chinese medical university compared traditional, flipped, and AI-enhanced flipped instruction in pharmacology for 68 international clinical-medicine undergraduates across three cohorts (n = 21 in 2023, n = 16 in 2024, n = 31 in 2025). [[generative-ai|Generative AI]] was layered onto the flipped model as a [[scaffolding|cognitive scaffold]] for pre-class preparation and presentation work — retrieving, outlining, and explaining concepts — with students required to verify, rewrite, and take responsibility for every output. The AI-enhanced cohort showed the strongest classroom numbers, and unlike the standard flipped cohort it also beat the traditional classroom on assignment accuracy; yet it did not surpass the flipped cohort on in-class presentation or deep mastery of professional knowledge. The pattern positions [[human-ai-collaboration|human–AI collaboration]] as a process accelerator that frees instructor time for [[critical-thinking|higher-order]] work rather than a substitute for it.
 
 ## Key Findings
 

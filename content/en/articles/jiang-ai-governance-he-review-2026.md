@@ -1,7 +1,7 @@
 ---
 title: "AI-enabled governance in higher education: a systematic review of applications, outcomes, and emerging implications"
 created: "2026-11-27T05:32:00-05:00"
-updated: "2026-11-27T05:32:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-22"
 doi: "10.3389/feduc.2026.1856440"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ The three mechanisms are anticipatory modeling, infrastructural coordination and
 - Links to professional learning communities and university competitiveness are explicitly framed as conceptual extensions; the review reports no direct causal evidence for them.
 
 ## Citation
-Jiang X and Abdullah Z (2026) AI-enabled governance in higher education: a systematic review of applications, outcomes, and emerging implications. Front. Educ. 11:1856440. doi: 10.3389/feduc.2026.1856440
+Jiang X and Abdullah Z (2026) [AI-enabled governance in higher education: a systematic review of applications, outcomes, and emerging implications](https://doi.org/10.3389/feduc.2026.1856440). Front. Educ. 11:1856440

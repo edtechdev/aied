@@ -1,7 +1,7 @@
 ---
 title: "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-10T18:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [quasi-experiment, secondary analysis]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [limitations-in-aied-research]
 pedagogy: [scaffolding]
@@ -29,7 +33,7 @@ institutions: []
 ethics: [equity-in-ai-education, differential-effects-across-learner-groups]
 ---
 
-> **Synthesis:** One public charter school in the upper Midwest gave every first- and second-grade teacher access to a web-based [[intelligent-tutoring|AI tutor]] for phonics and fluency, then left use to each teacher's discretion. The 95 students were sorted by logged minutes into High (n = 21), Low (n = 45) and No dosage (n = 29) groups, and fall-to-winter oral reading fluency was modeled with teacher as the Level 2 unit and fall fluency plus lunch eligibility as covariates. High dosage outgained low dosage (*g* = 0.56); the high-versus-no-dosage contrast was larger (*g* = 0.65) but landed at *p* = .026, outside the corrected .025 threshold, and is reported as non-significant. Students below the 25th percentile in the fall showed the widest gap, *g* = 0.89 for high versus no dosage. The pattern fits [[learning-gains|growth]] from [[adaptive-learning|adaptive]], [[personalized-learning|personalized]] reading practice, but cannot be separated from the teachers who chose to use the program.
+> **Synthesis:** Burns and Morton (2026) report that one public charter school in the upper Midwest gave every first- and second-grade teacher access to a web-based [[intelligent-tutoring|AI tutor]] for phonics and fluency, then left use to each teacher's discretion. Students were sorted by logged minutes into High, Low, and No dosage groups, and fall-to-winter oral reading fluency was modeled with teacher as the Level 2 unit and fall fluency plus lunch eligibility as covariates. High dosage outgained low dosage; the high-versus-no-dosage contrast was larger but did not clear the authors' corrected significance threshold and is reported as non-significant. Students below the 25th percentile in the fall showed the widest gap. The pattern fits [[learning-gains|growth]] from [[adaptive-learning|adaptive]], [[personalized-learning|personalized]] reading practice, but cannot be separated from the teachers who chose to use the program.
 
 ## Key Findings
 

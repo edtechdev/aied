@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Educational Management: Opportunities, Challenges, and Future Directions"
 created: "2026-09-08T02:39:41-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, human-ai-collaboration]
 pedagogy: [professional-training]
@@ -12,9 +12,14 @@ confidence: high
 page_kind: [framework]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A conceptual study that synthesizes scholarly literature, international policy reports, and global standards to develop the Artificial Intelligence [[governance|Governance]] for Educational Management (AIGEM) Framework. AIGEM positions AI not merely as instructional technology but as a strategic organizational capability in educational management, integrating six dimensions: AI Strategic Leadership, [[ethics|Responsible AI]] Governance, AI-Driven Decision Intelligence, Human-AI Collaborative Intelligence, AI Competency Development, and Sustainable Educational Value Creation. The framework aligns responsible AI implementation with SDG 4, 8, 9, and 16, and proposes six testable theoretical propositions (P1-P6).
+> **Synthesis:** Tan et al. (2026) report that a conceptual study that synthesizes scholarly literature, international policy reports, and global standards to develop the Artificial Intelligence [[governance|Governance]] for Educational Management (AIGEM) Framework. AIGEM positions AI not merely as instructional technology but as a strategic organizational capability in educational management, integrating six dimensions: AI Strategic Leadership, [[ethics|Responsible AI]] Governance, AI-Driven Decision Intelligence, Human-AI Collaborative Intelligence, AI Competency Development, and Sustainable Educational Value Creation. The framework aligns responsible AI implementation with SDG 4, 8, 9, and 16, and proposes six testable theoretical propositions (P1-P6).
 
 **Relevance to [[ai-education|AI in Education]]:** This extends the knowledge base beyond classroom teaching and learning into institution-wide AI [[governance|governance]] and management, offering an integrative framework for [[administrator|educational leaders]] and [[educational-policy-ai|policymakers]]. It foregrounds [[human-ai-collaboration|human AI collaboration]], responsible-governance accountability, and the competencies leaders need to steer AI-driven institutional transformation.
 

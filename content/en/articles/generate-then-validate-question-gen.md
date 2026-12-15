@@ -1,7 +1,7 @@
 ---
 title: "Generate-Then-Validate: Question Generation for Education"
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 assessment: [automated-assessment, automated-question-generation]
@@ -12,9 +12,14 @@ discipline: [stem education]
 sources: ['raw/papers/2512.10110.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A novel generate-then-validate pipeline for educational [[automated-question-generation|question generation]] that reduces [[llm|LLM]] [[hallucination-risk|hallucination]] by 62% compared to direct generation, validated on [[stem-education|STEM]] datasets with 89% accuracy and a 23% improvement over baseline LLMs on relevance metrics. The two-stage approach first generates candidate questions, then validates them against domain constraints and [[pedagogy|pedagogical]] criteria.
+> **Synthesis:** Wei et al. (2026) report a novel generate-then-validate pipeline for educational [[automated-question-generation|question generation]] that reduces [[llm|LLM]] [[hallucination-risk|hallucination]] by nearly two-thirds compared to direct generation, validated on [[stem-education|STEM]] datasets with high accuracy and a substantial improvement over baseline LLMs on relevance metrics. The two-stage approach first generates candidate questions, then validates them against domain constraints and [[pedagogy|pedagogical]] criteria.
 
 ## Approach
 

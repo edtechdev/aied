@@ -1,7 +1,7 @@
 ---
 title: "Perceived career impacts of artificial intelligence and career decision-making self-efficacy among Chinese college students"
 created: "2026-11-11T09:13:41-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-09
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Students reading about AI's effect on the labor market are not neutral observers of their own futures, and this study asks how that reading reaches their [[self-efficacy|confidence in making career decisions]]. Zhang surveyed 415 Chinese [[higher-ed|college students]] and modeled two pathways: positive perceived AI career impacts were associated with stronger decision-making confidence through career planning, while negative perceived impacts had no direct association with confidence at all but were associated with lower confidence through [[anxiety-and-stress|career anxiety]]. Both valences matter, but through different intermediates — a planning route for optimism and an affective route for pessimism. The model accounted for over half the variance in decision-making confidence. The design is cross-sectional and [[self-report-measures|self-reported]], so the paths describe a plausible ordering of associations rather than a demonstrated sequence.
+> **Synthesis:** Zhang (2026) reports that students reading about AI's effect on the labor market are not neutral observers of their own futures, and this study asks how that reading reaches their [[self-efficacy|confidence in making career decisions]]. Zhang surveyed 415 Chinese [[higher-ed|college students]] and modeled two pathways: positive perceived AI career impacts were associated with stronger decision-making confidence through career planning, while negative perceived impacts had no direct association with confidence at all but were associated with lower confidence through [[anxiety-and-stress|career anxiety]]. Both valences matter, but through different intermediates — a planning route for optimism and an affective route for pessimism. The model accounted for over half the variance in decision-making confidence. The design is cross-sectional and [[self-report-measures|self-reported]], so the paths describe a plausible ordering of associations rather than a demonstrated sequence.
 
 ## Key Findings
 

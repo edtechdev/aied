@@ -2,7 +2,7 @@
 title: "AI-Generated Interactive Fiction for Educational Use: A Pilot Study of Perceived Comprehensibility, Coherence, and Engagement"
 doi: "10.21125/edulearn.2026.1075"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design]
 pedagogy: [student-engagement]
@@ -13,9 +13,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2608.10818.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This pilot study (N = 22 [[stem-education|STEM]] higher-education students) evaluates AI-generated interactive fiction as an educational medium. Narrative clarity and length acceptance rated positively, engagement hovered near neutral, and story-content coherence was the weakest dimension — with quiz integration emerging as the main [[usability-research|usability]] bottleneck. The authors derive concrete design implications for interactive, narrative learning experiences.
+> **Synthesis:** Rogosch (2026) reports that this pilot study (N = 22 [[stem-education|STEM]] higher-education students) evaluates AI-generated interactive fiction as an educational medium. Narrative clarity and length acceptance rated positively, engagement hovered near neutral, and story-content coherence was the weakest dimension — with quiz integration emerging as the main [[usability-research|usability]] bottleneck. The authors derive concrete design implications for interactive, narrative learning experiences.
 
 ## Key Findings
 

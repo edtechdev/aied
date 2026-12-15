@@ -2,7 +2,7 @@
 title: "From Classroom Design to Newsroom Practice: Assessment Intervention Designing GenAI"
 doi: "10.53761/4281ht04"
 created: "2026-08-20T08:40:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [experiential-learning]
 technology: [generative-ai]
@@ -15,9 +15,14 @@ sources: ['raw/papers/ying-genai-journalism-assessment-2026.md']
 confidence: medium
 discipline: [writing education]
 audience: [instructors, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents a practice-based [[curriculum-design|curriculum]] intervention that embeds [[generative-ai|generative AI (GenAI)]] into an undergraduate journalism [[assessment|assessment]] item, framed by an ethical model integrating Colin Beard's [[experiential-learning|experiential learning design]] with Bloom's revised taxonomy. GenAI promises efficiencies and new creative possibilities for students yet threatens [[academic-integrity|academic integrity]], [[agency|authorship]], and the core values of the profession. The triadic **values–processes–competencies** framework [[scaffolding|scaffolds]] students from human-only reporting to AI-integrated work and critical [[reflection|reflection]], converting their intuitive concerns into explicit competencies in ethical decision-making, [[prompt-engineering|prompt engineering]] and verification. [[qualitative-research|Qualitative]] data from a second-year journalism unit at an Australian global campus in Sarawak, Malaysia show students already use GenAI strategically but hold deep concerns about accuracy, originality and disclosure.
+> **Synthesis:** Ngu (2026) presents a practice-based [[curriculum-design|curriculum]] intervention that embeds [[generative-ai|generative AI (GenAI)]] into an undergraduate journalism [[assessment|assessment]] item, framed by an ethical model integrating Colin Beard's [[experiential-learning|experiential learning design]] with Bloom's revised taxonomy. GenAI promises efficiencies and new creative possibilities for students yet threatens [[academic-integrity|academic integrity]], [[agency|authorship]], and the core values of the profession. The triadic **values–processes–competencies** framework [[scaffolding|scaffolds]] students from human-only reporting to AI-integrated work and critical [[reflection|reflection]], converting their intuitive concerns into explicit competencies in ethical decision-making, [[prompt-engineering|prompt engineering]] and verification. [[qualitative-research|Qualitative]] data from a second-year journalism unit at an Australian global campus in Sarawak, Malaysia show students already use GenAI strategically but hold deep concerns about accuracy, originality and disclosure.
 
 ## Key Findings
 

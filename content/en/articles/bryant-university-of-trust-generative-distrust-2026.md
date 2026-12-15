@@ -1,7 +1,7 @@
 ---
 title: "Rebuilding and rehumanising the University of Trust in an era of generative distrust"
 created: "2026-11-30T07:15:33-05:00"
-updated: "2026-11-30T07:15:33-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Bryant, P."]
 published: "2026"
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 ---
 
@@ -79,4 +83,4 @@ Applied to technology, the actions become a test. Systems should be evaluated no
 
 ## Citation
 
-Bryant, P. (2026). *Rebuilding and rehumanising the University of Trust in an era of generative distrust*. *ASCILITE 2026: The Future is Connection*, 73–83. https://doi.org/10.65106/apubs.2026.3341
+Bryant, P. (2026). [*Rebuilding and rehumanising the University of Trust in an era of generative distrust*](https://doi.org/10.65106/apubs.2026.3341). *ASCILITE 2026: The Future is Connection*, 73–83.

@@ -1,7 +1,7 @@
 ---
 title: "Incorporating Cognitive Load and Knowledge Transfer for Multi-Domain Knowledge Tracing"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, generative-ai, knowledge-tracing, learning-analytics, student-modeling]
 methods: [benchmark]
@@ -9,9 +9,14 @@ sources: ['raw/papers/cognitive-load-transfer-knowledge-tracing-2026.md']
 confidence: high
 audience: [researchers, software developers, learning analytics designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[knowledge-tracing|Knowledge tracing]] aims to assess students' dynamic knowledge states from their learning histories, but most existing methods focus on single-domain learning despite real-world scenarios involving multiple domains simultaneously. Zhang and colleagues introduce two critical factors for multi-domain settings: [[cognitive-offloading|cognitive load]] arising from managing learning across domains in temporal and knowledge dimensions, and [[transfer-of-learning|knowledge transfer]] where knowledge states in one domain influence related states both within and across domains. Their proposed LT-MKT method integrates textual information from questions and their associations to bridge isolated domains, improving knowledge state assessment in multi-domain learning scenarios.
+> **Synthesis:** Zhang et al. (2026) report that [[knowledge-tracing|Knowledge tracing]] aims to assess students' dynamic knowledge states from their learning histories, but most existing methods focus on single-domain learning despite real-world scenarios involving multiple domains simultaneously. Zhang and colleagues introduce two critical factors for multi-domain settings: [[cognitive-offloading|cognitive load]] arising from managing learning across domains in temporal and knowledge dimensions, and [[transfer-of-learning|knowledge transfer]] where knowledge states in one domain influence related states both within and across domains. Their proposed LT-MKT method integrates textual information from questions and their associations to bridge isolated domains, improving knowledge state assessment in multi-domain learning scenarios.
 
 ## Key Findings
 

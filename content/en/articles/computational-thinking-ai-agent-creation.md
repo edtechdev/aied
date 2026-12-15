@@ -1,7 +1,7 @@
 ---
 title: "Computational thinking development in AI agent creation: A mixed-methods study"
 created: "2026-05-15T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,9 +12,14 @@ discipline: [stem education]
 level: [k 12, secondary]
 sources: ['raw/papers/2605.14330.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[mixed-methods-research|mixed-methods]] study examines how **93 pre-high school students** develop [[computational-thinking|computational thinking]] skills through a five-day [[agentic-ai|AI agent]] creation workshop using CocoFlow, a no-code platform. The study integrates pre-post assessments, behavioral logs, and interviews to trace learning trajectories.
+> **Synthesis:** Sun et al. (2026) report that this [[mixed-methods-research|mixed-methods]] study examines how **93 pre-high school students** develop [[computational-thinking|computational thinking]] skills through a five-day [[agentic-ai|AI agent]] creation workshop using CocoFlow, a no-code platform. The study integrates pre-post assessments, behavioral logs, and interviews to trace learning trajectories.
 
 **Key [[quantitative-research|quantitative]] findings:**
 - **Abstract thinking:** significant improvement (d = 0.71)

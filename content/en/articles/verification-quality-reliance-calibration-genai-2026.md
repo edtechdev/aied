@@ -2,7 +2,7 @@
 title: "Beyond checking: verification quality, reliance calibration, and learning in generative AI-assisted higher education"
 doi: "10.3389/fpsyg.2026.1965371"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1965371.md']
 confidence: high
 level: [higher ed]
 page_kind: [synthesis, framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This Mini Review argues that “critical” or “responsible” AI use is an over-broad label that collapses seven analytically separable measurement targets: epistemic evaluation, verification initiation, process quality, verification success, reliance decisions, immediate task performance, and independent learning. It defines [[trust-calibration|reliance calibration]] as a judgment about whether a reliance decision was appropriate given the actual quality of the AI output — an output-contingent classification, not a stage on a timeline, and not the same thing as [[trust|trust]]. Across 493 deduplicated records and 14 priority empirical studies, no study measured verification success and the following reliance decision together against an independently adjudicated standard of output quality, and few looked past immediate performance to delayed retention or transfer.
+> **Synthesis:** Wei (2026) reports that this Mini Review argues that “critical” or “responsible” AI use is an over-broad label that collapses seven analytically separable measurement targets: epistemic evaluation, verification initiation, process quality, verification success, reliance decisions, immediate task performance, and independent learning. It defines [[trust-calibration|reliance calibration]] as a judgment about whether a reliance decision was appropriate given the actual quality of the AI output — an output-contingent classification, not a stage on a timeline, and not the same thing as [[trust|trust]]. Across 493 deduplicated records and 14 priority empirical studies, no study measured verification success and the following reliance decision together against an independently adjudicated standard of output quality, and few looked past immediate performance to delayed retention or transfer.
 
 ## Key Findings
 

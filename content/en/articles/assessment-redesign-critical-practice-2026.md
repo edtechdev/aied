@@ -2,7 +2,7 @@
 title: "Supporting assessment redesign in the age of AI: a critical practice-based framework for equitable change"
 doi: "10.1080/13562517.2026.2670362"
 created: "2026-10-10T14:05:00-04:00"
-updated: "2026-10-10T14:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 ethics: [equity-in-ai-education]
@@ -18,9 +18,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper argues that [[generative-ai|generative AI]] necessitates reimagining [[higher-ed|higher education]] [[assessment|assessment]] beyond [[academic-integrity|integrity]] concerns toward critical, equity-focused redesign. Prue Laidlaw (Charles Sturt University) develops a theoretical framework integrating the Theory of Practice Architectures with [[critical-pedagogy|critical pedagogy]] to guide AI-integrated assessment reform, informed by participatory action research in an Australian university. Assessment redesign is conceptualized as a multidimensional practice requiring simultaneous attention to three dimensions: cultural-discursive elements (the language and assumptions that shape practice), material-economic arrangements (resources, tools, infrastructure), and social-political factors ([[governance|governance]] and power). A four-phase implementation matrix — [[critical-thinking|critical analysis]], intervention design, equity-focused implementation, and evaluation — operationalizes the framework, positioning [[teacher-role|educators]] as critical agents shaping AI integration rather than passive recipients of technological change.
+> **Synthesis:** Laidlaw and Prue (2026) argue that [[generative-ai|generative AI]] necessitates reimagining [[higher-ed|higher education]] [[assessment|assessment]] beyond [[academic-integrity|integrity]] concerns toward critical, equity-focused redesign. Prue Laidlaw (Charles Sturt University) develops a theoretical framework integrating the Theory of Practice Architectures with [[critical-pedagogy|critical pedagogy]] to guide AI-integrated assessment reform, informed by participatory action research in an Australian university. Assessment redesign is conceptualized as a multidimensional practice requiring simultaneous attention to three dimensions: cultural-discursive elements (the language and assumptions that shape practice), material-economic arrangements (resources, tools, infrastructure), and social-political factors ([[governance|governance]] and power). A four-phase implementation matrix — [[critical-thinking|critical analysis]], intervention design, equity-focused implementation, and evaluation — operationalizes the framework, positioning [[teacher-role|educators]] as critical agents shaping AI integration rather than passive recipients of technological change.
 
 The central argument is that technical solutions alone are insufficient: sustainable redesign requires cultural-discursive, material-economic, and social-political change to occur simultaneously, and when these dimensions remain misaligned — particularly when resources flow through existing power structures without explicit equity attention — even well-intentioned initiatives risk amplifying existing inequities. The framework identifies the resource-power intersection as both the greatest leverage point and the greatest risk for reform. In practice, successful redesign required participatory governance, critical [[ai-literacy|AI literacy]] development, and explicit attention to resource-power intersections to maintain authenticity and [[pedagogy|pedagogical]] integrity. The author explicitly values incremental change, critical literacy development, and productive tension as legitimate outcomes, challenging narratives that privilege rapid, frictionless transformation.
 

@@ -2,7 +2,7 @@
 title: "The nature of science in the age of generative artificial intelligence: Epistemic authority, materiality, and a synergetic response"
 doi: "10.29333/ejmste/19481"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/nature-of-science-generative-ai-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This conceptual [[meta-analysis-systematic-review|literature review]] asks how the knowledge-producing character of text-based [[generative-ai|generative AI]] diverges from institutional science, and what that divergence means for teaching the nature of science in secondary and undergraduate [[science-education|science]]. Using the family resemblance approach, it compares science and [[conversational-ai|conversational models]] across aims and values, methods, practices, knowledge, and social-institutional systems. The authors argue that a single feature—openness to material feedback—organizes the differences: science is an open system in continuous evidential exchange with material reality, whereas a model reorganizes a corpus closed to new evidence at inference. Through synergetic, they propose a coupled-system model in which the classroom verification norm is the order parameter, the [[teacher-role|teacher]]-set verification requirement is the control parameter, and materiality is the boundary condition. Five testable propositions follow, the last a falsifiable prediction of threshold behavior and hysteresis. The contribution is a design-oriented middle ground between adopting and banning AI: the [[pedagogy|pedagogical]] task is to keep [[critical-thinking|critical evaluation]] and evidential accountability alive, not to decide whether the technology belongs in the classroom.
+> **Synthesis:** Muminova et al. (2026) report that this conceptual [[meta-analysis-systematic-review|literature review]] asks how the knowledge-producing character of text-based [[generative-ai|generative AI]] diverges from institutional science, and what that divergence means for teaching the nature of science in secondary and undergraduate [[science-education|science]]. Using the family resemblance approach, it compares science and [[conversational-ai|conversational models]] across aims and values, methods, practices, knowledge, and social-institutional systems. The authors argue that a single feature—openness to material feedback—organizes the differences: science is an open system in continuous evidential exchange with material reality, whereas a model reorganizes a corpus closed to new evidence at inference. Through synergetic, they propose a coupled-system model in which the classroom verification norm is the order parameter, the [[teacher-role|teacher]]-set verification requirement is the control parameter, and materiality is the boundary condition. Five testable propositions follow, the last a falsifiable prediction of threshold behavior and hysteresis. The contribution is a design-oriented middle ground between adopting and banning AI: the [[pedagogy|pedagogical]] task is to keep [[critical-thinking|critical evaluation]] and evidential accountability alive, not to decide whether the technology belongs in the classroom.
 
 ## Key Findings
 1. **GenAI diverges from science in every family-resemblance category.** Aims and values, methods, practices, knowledge, and social-institutional systems all differ, and each difference traces back to openness to material feedback.

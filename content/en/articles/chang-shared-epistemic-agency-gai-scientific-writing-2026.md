@@ -2,7 +2,7 @@
 title: "Investigating Secondary School Students' Shared Epistemic Agency with GAI in Online Scientific Explanation Writing"
 doi: "10.1016/j.compedu.2026.105769"
 created: "2026-10-16T07:00:00-04:00"
-updated: "2026-10-16T13:16:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/chang-shared-epistemic-agency-gai-scientific-writing-2026.md']
 confidence: medium
@@ -23,20 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Chang and colleagues report how 122 seventh graders in Taiwan enacted [[agency|epistemic agency]] while writing scientific explanations in English with a [[generative-ai|ChatGPT]]-based teaching assistant embedded in a bilingual inquiry unit on photosynthesis. Coding 6,788 conversation turns produced a 14-category scheme: seven ways of reaching student–GAI shared epistemic agency (SEA), seven falling short of it, and 59% of turns at the shared level. Over 80% of students reached SEA at least once, yet among five prior measures only English midterm performance remained correlated with agency frequency after adjustment, and a four-profile clustering of prior proficiency and [[self-efficacy|self-efficacy]] explained SEA differences in just one of four activities. The contribution is a design argument — [[prompt-engineering|prompt engineering]] can be engineered to withhold answers and preserve room for students — alongside candid evidence that enacted agency is activity-specific rather than a stable learner trait, and the authors are explicit that the study identified associations, not causal effects.
 
 ## Key Findings
-
-1. Participants were 122 [[k-12|junior high]] school students (57 female, ages 12–13) in four classes at a public school in Taiwan. They worked through an adapted Web-based Inquiry Science Environment (WISE) unit across three 45-minute sessions, and the analysis focused on four activities (6, 10, 11, and 12) in which students wrote English scientific explanations with the GAI assistant.
-2. Coding 6,788 student–GAI turns yielded 14 categories: seven indicating SEA and seven indicating non-SEA (three "some EA" and four "little EA"). Overall, 59% of student turns were coded as SEA and 41% as non-shared EA.
-3. More than 80% of students demonstrated SEA at least once across the four activities; the highest proportion was Activity 11 (93%). About two-thirds of students showed SEA more frequently than non-shared EA, meaning SEA was the dominant form of agency for most of the sample.
+1. Participants were [[k-12|junior high]] school students in several classes at a public school in Taiwan. They worked through an adapted Web-based Inquiry Science Environment (WISE) unit across three sessions, and the analysis focused on four activities in which students wrote English scientific explanations with the GAI assistant.
+2. Coding thousands of student–GAI turns yielded fourteen categories: seven indicating SEA and seven indicating non-SEA (some EA and little EA). Overall, most student turns were coded as SEA and the rest as non-shared EA.
+3. More than most students demonstrated SEA at least once across the four activities; the highest proportion was Activity 11. About two-thirds of students showed SEA more frequently than non-shared EA, meaning SEA was the dominant form of agency for most of the sample.
 4. Students' EA frequency showed small positive correlations with all five prior measures. After adjustment for multiple comparisons within construct domains, only prior English midterm examination performance remained significant.
-5. A k-means clustering retained a four-profile solution (28 confident high achievers, 38 English-oriented learners, 32 science-confident learners, 24 less-confident learners), with the profiles cleanly separated. After adjustment, only Activity 11 showed an association between learner profile and ever achieving SEA.
-6. Prompt implementation fidelity was high. Of 1,049 GAI turns from one randomly selected class, none took a dominant role by supplying answers directly, and only 12 (approximately 1.1%) failed to identify students' needs and give the intended feedback — an overall 98.9% consistency between intended and observed GAI performance.
-7. Roughly 20% of student–GAI interactions involved either directly copying GAI-generated text as an answer or stating that they did not know the answer in hopes the GAI would supply it. The authors treat this as limited rather than pervasive [[cognitive-offloading|cognitive offloading]], and decline to frame the near-40% of turns with little EA as a failure to be extinguished.
+5. A k-means clustering retained a four-profile solution (confident high achievers, English-oriented learners, science-confident learners, less-confident learners), with the profiles cleanly separated. After adjustment, only Activity 11 showed an association between learner profile and ever achieving SEA.
+6. Prompt implementation fidelity was high. Of over a thousand GAI turns from one randomly selected class, none took a dominant role by supplying answers directly, and only a small fraction failed to identify students' needs and give the intended feedback — an overall near-total consistency between intended and observed GAI performance.
+7. Roughly a fifth of student–GAI interactions involved either directly copying GAI-generated text as an answer or stating that they did not know the answer in hopes the GAI would supply it. The authors treat this as limited rather than pervasive [[cognitive-offloading|cognitive offloading]], and decline to frame the near-two-fifths of turns with little EA as a failure to be extinguished.
 
 ## Engineering prompts that withhold answers
 

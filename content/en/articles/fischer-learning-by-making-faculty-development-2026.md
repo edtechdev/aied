@@ -2,7 +2,7 @@
 title: "Learning by Making With Generative AI: A Faculty Development Design Case"
 doi: "10.14434/ijdl.v17i1.41648"
 created: "2026-11-14T21:27:00-05:00"
-updated: "2026-11-14T21:27:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/fischer-learning-by-making-faculty-development-2026.md']
 source_depth: full text
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A teaching-focused US university assembled a committee on [[generative-ai|generative AI]], met twice, and then left each instructor to decide acceptable use alone. Fischer's response was a three-session faculty workshop series built on [[constructivist|constructionism]]: 50 minutes each, no prerequisites, and tasks that moved from playful [[prompt-engineering|prompting]] to teaching materials participants could reuse. Across sessions 20 to 25 faculty attended, 10 to 15 at a time. Some left energized; others wanted a conceptual briefing before the experimenting. The case reports no outcome measures, so what it offers is a design rationale and a set of facilitation problems worth planning for.
+> **Synthesis:** Fischer (2026) reports that a teaching-focused US university assembled a committee on [[generative-ai|generative AI]], met twice, and then left each instructor to decide acceptable use alone. Fischer's response was a three-session faculty workshop series built on [[constructivist|constructionism]]: 50 minutes each, no prerequisites, and tasks that moved from playful [[prompt-engineering|prompting]] to teaching materials participants could reuse. Across sessions 20 to 25 faculty attended, 10 to 15 at a time. Some left energized; others wanted a conceptual briefing before the experimenting. The case reports no outcome measures, so what it offers is a design rationale and a set of facilitation problems worth planning for.
 
 ## Key Findings
 
@@ -60,4 +64,4 @@ Two smaller lessons travel well. The first is cultural: an [[metaphors-and-analo
 
 ## Citation
 
-Fischer, M. R. (2026). Learning by making with generative AI: A faculty development design case. *International Journal of Designs for Learning, 17*(1), 71–82. https://doi.org/10.14434/ijdl.v17i1.41648
+Fischer, M. R. (2026). [Learning by making with generative AI: A faculty development design case](https://doi.org/10.14434/ijdl.v17i1.41648). *International Journal of Designs for Learning, 17*(1), 71–82.

@@ -1,7 +1,7 @@
 ---
 title: "Incremental Predictive Value of LLM Tutoring Interactions for Student Performance"
 created: "2026-10-27T09:35:00-04:00"
-updated: "2026-10-27T09:35:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Dong, Z.", "Kuada, M. K.", "Holley Buchakjian-Tweedy, A.", "Aljabea, I."]
 published: "2026"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Knowing that students talked to an [[intelligent-tutoring|LLM tutor]] a lot says surprisingly little about how they did. This study turns 16,851 student–assistant exchanges from two offerings of an [[higher-ed|undergraduate]] AI course into semester-level [[learning-analytics|interaction features]] and asks whether those features beat a constant baseline in predicting assignment scores. They barely do: the best model (Gradient Boosting) reduces student-level mean absolute error from 3.138 to 3.023 grade points, a difference whose 95% interval crosses zero. The paper's contribution is methodological, not predictive. Because 160 of 175 matched students scored above 90, a ceiling leaves almost nothing to explain, and error is concentrated in a small low-scoring stratum. The authors argue that [[interpreting-and-applying-aied-research|learning analytics studies]] must report against baselines and name the students who carry the model's error, not just quote accuracy.
+> **Synthesis:** Dong et al. (2026) report that knowing how much students talked to an [[intelligent-tutoring|LLM tutor]] says surprisingly little about how they did. This study turns 16,851 student–assistant exchanges from two offerings of an [[higher-ed|undergraduate]] AI course into semester-level [[learning-analytics|interaction features]] and asks whether those features beat a constant baseline in predicting assignment scores. They barely do: the best model reduces student-level mean absolute error only slightly, a difference whose interval crosses zero. The paper's contribution is methodological, not predictive. Because most matched students scored above 90, a ceiling leaves almost nothing to explain, and error is concentrated in a small low-scoring stratum. The authors argue that [[interpreting-and-applying-aied-research|learning analytics studies]] must report against baselines and name the students who carry the model's error, not just quote accuracy.
 
 ## Key Findings
 

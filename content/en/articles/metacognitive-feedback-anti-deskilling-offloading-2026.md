@@ -1,7 +1,7 @@
 ---
 title: "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants"
 created: "2026-09-21T09:21:46-04:00"
-updated: "2026-09-21T09:21:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/metacognitive-feedback-anti-deskilling-offloading-2026.md']
 confidence: high
@@ -15,9 +15,14 @@ technology: [llm, generative-ai]
 assessment: [learning-gains]
 methods: [rct]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A preregistered online experiment with 704 participants tested two ways of reducing [[cognitive-offloading|cognitive offloading]] to an [[llm|LLM]] assistant without restricting access to it. [[metacognition|Metacognitive]] feedback, which made the consequences of offloading explicit, roughly halved the odds that participants offloaded an answer and raised the odds of answering a later unaided test item correctly by about half again; an effort-based reward changed neither outcome. Because a ten-percentage-point rise in offloading was associated with 32% lower odds of unaided success, the feedback intervention worked on the mechanism that matters, and it did so as a design choice rather than a rule.
+> **Synthesis:** Maier et al. (2026) report that a preregistered online experiment with 704 participants tested two ways of reducing [[cognitive-offloading|cognitive offloading]] to an [[llm|LLM]] assistant without restricting access to it. [[metacognition|Metacognitive]] feedback, which made the consequences of offloading explicit, roughly halved the odds that participants offloaded an answer and raised the odds of answering a later unaided test item correctly by about half again; an effort-based reward changed neither outcome. Because a ten-percentage-point rise in offloading was associated with 32% lower odds of unaided success, the feedback intervention worked on the mechanism that matters, and it did so as a design choice rather than a rule.
 
 ## Key Findings
 1. **Metacognitive feedback reduced offloading and improved unaided performance.** Participants told, at the moment of choice, what asking for a full solution would cost their own learning were roughly half as likely to offload, and about one and a half times as likely to answer a later unaided test item correctly.

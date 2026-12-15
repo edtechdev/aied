@@ -1,7 +1,7 @@
 ---
 title: "What do you mean by human-AI collaboration: Prerequisite functions and the affordances needed to achieve it"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [active-learning, scaffolding]
@@ -12,9 +12,14 @@ level: [k 12]
 sources: ['raw/papers/2606.15509.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Asks what is gained and lost when 'collaboration' is applied freely to human-[[student-ai-interaction|AI interaction]]. Argues true collaboration requires symmetric/negotiated relationship, shared goals, low and shifting division of labor, interactive exchange, and mutual modeling. Introduces a 5-level diagnostic taxonomy: Transactional, Situational, Operational, Praxical, and Synergistic. Only Synergistic satisfies full collaborative conditions. Most current human-AI interaction is consultation, [[governance|governance]], delegation, or instruction.
+> **Synthesis:** Cukurova (2026) asks what is gained and lost when 'collaboration' is applied freely to human-[[student-ai-interaction|AI interaction]]. Argues true collaboration requires symmetric/negotiated relationship, shared goals, low and shifting division of labor, interactive exchange, and mutual modeling. Introduces a 5-level diagnostic taxonomy: Transactional, Situational, Operational, Praxical, and Synergistic. Only Synergistic satisfies full collaborative conditions. Most current human-AI interaction is consultation, [[governance|governance]], delegation, or instruction.
 
 - Introduces a 5-level taxonomy of human-AI teaming; most current AI interaction is consultation/delegation, not true collaboration.
 

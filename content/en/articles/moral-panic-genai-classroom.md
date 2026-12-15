@@ -2,7 +2,7 @@
 title: "Navigating the moral panic: encouraging appropriate use of GenAI in the classroom rather than condemning innovation as disruption"
 doi: "10.1080/02602938.2026.2686727"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-09-20T03:44:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, rag]
@@ -13,9 +13,14 @@ research_method: [quasi-experiment]
 level: [higher ed]
 sources: ['raw/papers/tandf-2026-moral-panic-genai.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A **natural-experiment / design-based study** tracking eight iterations of a lower-division *[[visualization|Data Visualization]] in the Social Sciences* course (n = 921 across six years) to test whether — and how — [[generative-ai|GenAI]] changes student [[learning-gains|learning]]. The authors frame faculty [[anxiety-and-stress|anxiety]] about GenAI as the latest in a series of "moral panics" (calculators, word processors, search engines, [[online-teaching-and-learning|e-learning]]) and argue the productive response is to **teach and embed GenAI use**, not ban it. They compare three instructional conditions on two quiz types (knowledge vs. applied):
+> **Synthesis:** Krebsbach and Cross (2026) report that a **natural-experiment / design-based study** tracking eight iterations of a lower-division *[[visualization|Data Visualization]] in the Social Sciences* course (n = 921 across six years) to test whether — and how — [[generative-ai|GenAI]] changes student [[learning-gains|learning]]. The authors frame faculty [[anxiety-and-stress|anxiety]] about GenAI as the latest in a series of "moral panics" (calculators, word processors, search engines, [[online-teaching-and-learning|e-learning]]) and argue the productive response is to **teach and embed GenAI use**, not ban it. They compare three instructional conditions on two quiz types (knowledge vs. applied):
 > - **pre-GenAI** (2019–2020, n = 3 cohorts)
 > - **GenAI-available** (2023–2024, n = 3) — GenAI present but no [[pedagogy|pedagogical]] adaptation; some students used it, often ineffectively/unethically
 > - **GenAI-integrated** (2025, n = 2) — explicit instruction + encouragement to use GenAI on the *applied* portion; GenAI banned on the *knowledge* portion (paper quiz)

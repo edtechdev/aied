@@ -2,7 +2,7 @@
 title: "Fostering machine learning literacy in senior primary education: Evaluating a structured pedagogical course design"
 doi: "10.1016/j.caeai.2026.100631"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, computational-thinking, learning-design]
 technology: [machine-learning]
@@ -13,9 +13,14 @@ level: [k 12, primary education]
 sources: ['raw/papers/caeai-ml-literacy-primary.md']
 confidence: medium
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Fostering [[machine-learning|machine learning]] literacy in senior [[early-childhood-elementary-ai-education|primary education]]: Evaluating a structured [[pedagogy|pedagogical]] [[learning-design|course design]]
+> **Synthesis:** Kong (2026) reports that Fostering [[machine-learning|machine learning]] literacy in senior [[early-childhood-elementary-ai-education|primary education]]: Evaluating a structured [[pedagogy|pedagogical]] [[learning-design|course design]]
 
 ## Key Findings
 

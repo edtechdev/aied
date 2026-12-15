@@ -1,7 +1,7 @@
 ---
 title: "Beyond Operational Fluency: A Three-Tier AI Literacy Architecture for Reskilling and Upskilling in Strategic Talent Development"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [professional-training, career-development-and-readiness, lifelong-learning]
 technology: []
@@ -21,9 +21,13 @@ ai_assist:
     role: drafting
     date: "2026-11-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[professional-training|Reskilling]] scholarship assumes that the technology delivering training is causally independent of the skill shift it answers. Ke argues that AI breaks the assumption, because the same absorption of cognitive work that makes a skill obsolete is what delivers its replacement. Five failure modes follow: velocity without capability, a deskilling loop in which the instrument reproduces the condition it was funded to remedy, personalization that fragments collective capability, stratified access, and the erosion of entry-level roles where capability used to form. The remedy is [[governance|governance]], organized through the author's HUMAN framework—[[human-in-the-loop-ai|human oversight]], [[lifelong-learning|upskilling]] for [[ai-literacy|AI literacy]], meaningful augmentation, accountability and audit, networked learning—and extended into a three-tier literacy architecture: operational fluency, evaluative literacy, and complementary capability. The tiers depreciate in inverse order to the investment they attract, so the cheapest and most measurable layer is the most perishable. Five propositions specify how each claim would be tested; none has been.
+> **Synthesis:** Ke (2026) reports that [[professional-training|Reskilling]] scholarship assumes that the technology delivering training is causally independent of the skill shift it answers. Ke argues that AI breaks the assumption, because the same absorption of cognitive work that makes a skill obsolete is what delivers its replacement. Five failure modes follow: velocity without capability, a deskilling loop in which the instrument reproduces the condition it was funded to remedy, personalization that fragments collective capability, stratified access, and the erosion of entry-level roles where capability used to form. The remedy is [[governance|governance]], organized through the author's HUMAN framework—[[human-in-the-loop-ai|human oversight]], [[lifelong-learning|upskilling]] for [[ai-literacy|AI literacy]], meaningful augmentation, accountability and audit, networked learning—and extended into a three-tier literacy architecture: operational fluency, evaluative literacy, and complementary capability. The tiers depreciate in inverse order to the investment they attract, so the cheapest and most measurable layer is the most perishable. Five propositions specify how each claim would be tested; none has been.
 
 ## Key Findings
 

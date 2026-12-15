@@ -1,7 +1,7 @@
 ---
 title: "Teaching students to question the machine: An AI literacy intervention improves students' regulation of LLM use in a science task"
 created: "2026-09-17T02:58:21-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,9 +13,14 @@ level: [k 12, secondary]
 discipline: [science education]
 confidence: medium
 sources: ['raw/papers/clerc-ai-literacy-workshop-llm-regulation-2026.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Clerc and colleagues (2026) ask whether a two-hour AI literacy workshop changes how middle-school students regulate their interaction with a [[generative-ai|generative AI]] system, and measure the answer in behavior rather than in attitudes. Of 116 French students in grades 8–9 (ages 13–15) solving six [[llm|LLM]]-supported science problems, those who had attended the workshop accepted underspecified prompts less often (51.5% vs. 66.7% of trials), asked follow-up questions far more often after a weak response (59.2% vs. 27.9%), and judged response correctness more sensitively to prompt quality. They also scored modestly higher on final answers. Crucially, both [[generative-ai|GenAI]] and [[metacognition|metacognitive]] self-report scores predicted neither behavior nor performance, which positions the applied, regulatory dimension of [[ai-literacy|AI literacy]] as something that must be trained and [[assessment|assessed]] directly. The design tests short-term regulation only: the retention, transfer, and durable learning questions stay open.
+> **Synthesis:** Clerc and colleagues (2026) ask whether a two-hour AI literacy workshop changes how middle-school students regulate their interaction with a [[generative-ai|generative AI]] system, and measure the answer in behavior rather than attitudes. Among students ages 13–15 solving [[llm|LLM]]-supported science problems, those who had attended the workshop accepted underspecified prompts less often, asked follow-up questions far more often after a weak response, and judged response correctness more sensitively to prompt quality. They also scored modestly higher on final answers. Crucially, both [[generative-ai|GenAI]] and [[metacognition|metacognitive]] self-report scores predicted neither behavior nor performance, which positions the applied, regulatory dimension of [[ai-literacy|AI literacy]] as something that must be trained and [[assessment|assessed]] directly. The design tests short-term regulation only: the retention, transfer, and durable learning questions stay open.
 
 ## The intervention: teaching regulation rather than tool facts
 

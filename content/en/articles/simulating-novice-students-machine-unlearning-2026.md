@@ -1,7 +1,7 @@
 ---
 title: "Simulating Novice Students Using Machine Unlearning and Relearning in Large Language Models"
 created: "2026-10-01T18:37:01-04:00"
-updated: "2026-10-01T18:37:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/2603.26142.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Song, Guo, and Lin (2026) attack a specific failure of [[simulating-students|simulated students]] built by [[prompt-engineering|prompting]]: because [[llm|LLMs]] are broadly capable, an agent told to "act like a novice" still produces expert-level explanations, so it drifts above the knowledge level it is supposed to occupy. Their alternative is to change what the model *knows* rather than how it is asked to behave. Using machine unlearning on 2,074 Python multiple-choice questions, they selectively suppress 16 targeted knowledge components in Mistral-7B-Instruct, producing an agent whose accuracy falls from about 0.75 at a 10% forgetting ratio to below 0.5 at 40%, while the unmodified base model holds near 0.85. The suppressed knowledge is not destroyed: the agent recovers a measurable portion of it through both supervised relearning and coach-guided dialogue, and a worked dialogue shows an incorrect mental model of Python exception chaining being corrected rather than an answer merely being swapped. The authors position the method as infrastructure for [[learning-by-teaching|learning by teaching]] and for assessing students by how well they teach.
+> **Synthesis:** Song, Guo, and Lin (2026) attack a specific failure of [[simulating-students|simulated students]] built by [[prompt-engineering|prompting]]: because [[llm|LLMs]] are broadly capable, an agent told to "act like a novice" still produces expert-level explanations, so it drifts above the knowledge level it is supposed to occupy. Their alternative is to change what the model *knows* rather than how it is asked to behave. Using machine unlearning on a set of Python multiple-choice questions, they selectively suppress 16 targeted knowledge components in Mistral-7B-Instruct, producing an agent whose accuracy falls sharply as the forgetting ratio rises, while the unmodified base model holds near its original accuracy. The suppressed knowledge is not destroyed: the agent recovers a measurable portion of it through both supervised relearning and coach-guided dialogue, and a worked dialogue shows an incorrect mental model of Python exception chaining being corrected rather than an answer merely being swapped. The authors position the method as infrastructure for [[learning-by-teaching|learning by teaching]] and for assessing students by how well they teach.
 
 ## Key Findings
 

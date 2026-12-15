@@ -1,7 +1,7 @@
 ---
 title: "Curriculum as Code: An AI-Assisted Architecture for Instructional Design in STEM Education"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, curriculum-design, learning-design]
 pedagogy: [project-based-learning]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2608.07364.md']
 confidence: high
 audience: [instructional designers, instructors, faculty developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents a six-phase AI-assisted instructional design architecture based on the Curriculum as Code paradigm, integrating [[generative-ai|Generative AI]] with LaTeX and Python to automate the creation of reproducible, visually consistent, and technically precise materials for [[stem-education|STEM education]]. Validated over one year across 8 modules and 28 project contexts in a [[project-based-learning|Project-Based Learning]] environment, the architecture significantly reduced instructor workload. Materials achieved high quality ratings from 8.5 to 9.9/10 based on over 600 voluntary student evaluations, suggesting viability for broad STEM educational applications.
+> **Synthesis:** Paiva (2026) presents a six-phase AI-assisted instructional design architecture based on the Curriculum as Code paradigm, integrating [[generative-ai|Generative AI]] with LaTeX and Python to automate the creation of reproducible, visually consistent, and technically precise materials for [[stem-education|STEM education]]. Validated over one year across 8 modules and 28 project contexts in a [[project-based-learning|Project-Based Learning]] environment, the architecture significantly reduced instructor workload. Materials achieved high quality ratings from 8.5 to 9.9/10 based on over 600 voluntary student evaluations, suggesting viability for broad STEM educational applications.
 
 ## Key Findings
 

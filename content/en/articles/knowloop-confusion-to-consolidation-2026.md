@@ -2,7 +2,7 @@
 title: "From Confusion to Consolidation: A Staged Conversational Workflow for Post-Lecture Review"
 doi: "10.1145/3816046.3816288"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-10-28T00:58:26-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [learning-by-teaching, scaffolding]
@@ -13,9 +13,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/knowloop-confusion-to-consolidation-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** KnowLoop, a dual-agent conversational system for post-lecture review, structures learning around three stages—Recognize (mark in-situ confusion during lectures), Resolve ([[teacher-role|Teaching]] Assistant provides context-grounded clarification), and Consolidate (Peer [[scaffolding|scaffolds]] reflective [[learning-by-teaching|teach-back]]). A 22-participant study shows confusion points serve as [[personalized-learning|personalized]] review anchors, lecture-grounded clarification enables more targeted support than general-purpose AI, and teach-back prompts learners to reveal conceptual gaps and connect ideas across the lecture.
+> **Synthesis:** Fang (2026) reports that KnowLoop, a dual-agent conversational system for post-lecture review, structures learning around three stages—Recognize (mark in-situ confusion during lectures), Resolve ([[teacher-role|Teaching]] Assistant provides context-grounded clarification), and Consolidate (Peer [[scaffolding|scaffolds]] reflective [[learning-by-teaching|teach-back]]). A 22-participant study shows confusion points serve as [[personalized-learning|personalized]] review anchors, lecture-grounded clarification enables more targeted support than general-purpose AI, and teach-back prompts learners to reveal conceptual gaps and connect ideas across the lecture.
 
 ## Study Design
 

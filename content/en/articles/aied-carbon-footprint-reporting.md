@@ -1,7 +1,7 @@
 ---
 title: "The Environmental Cost of LLMs in AIED: Reporting and Practices"
 created: "2026-06-11T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [generative-ai, llm, open-source]
@@ -12,9 +12,14 @@ confidence: high
 audience: [researchers, software developers, institutions]
 page_kind: [evaluation]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[llm|LLM]] usage has become pervasive in the [[stanford-evidence-base-ai-k12-2026|AIED]] community, but the computational and environmental costs of deploying these models remain almost entirely unreported. This paper systematically reviews the [[ai-education|AIED]] 2025 conference proceedings and finds that while most projects use LLMs, nearly none report computational resources or discuss environmental impacts as an [[ethics|ethical]] concern.
+> **Synthesis:** Eimler et al. (2026) report that [[llm|LLM]] usage has become pervasive in the [[stanford-evidence-base-ai-k12-2026|AIED]] community, but the computational and environmental costs of deploying these models remain almost entirely unreported. This paper systematically reviews the [[ai-education|AIED]] 2025 conference proceedings and finds that while most projects use LLMs, nearly none report computational resources or discuss environmental impacts as an [[ethics|ethical]] concern.
 
 ## Key Findings
 

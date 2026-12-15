@@ -1,7 +1,7 @@
 ---
 title: "Learning to Prompt: Improving Student Engagement with Adaptive LLM-based High-School Tutoring"
 created: "2026-06-19T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [adaptive-learning, intelligent-tutoring, llm, personalized-learning, prompt-engineering]
@@ -12,9 +12,14 @@ audience: [learners, software developers]
 level: [k 12, secondary]
 sources: ['raw/papers/2606.20138.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Adaptive [[llm|LLM]] tutoring with subject-aware prompt routing based on 14 [[pedagogy|pedagogical]] features. An A/B test on 656 conversations from 359 Dutch high-school students showed [[simulation|simulation]]-to-real transfer. A stochastic router lifted exercise conversion from roughly one conversation in five to more than one in four, cut about three interaction turns, and held pedagogical quality steady.
+> **Synthesis:** Chang et al. (2026) report that Adaptive [[llm|LLM]] tutoring with subject-aware prompt routing based on 14 [[pedagogy|pedagogical]] features. An A/B test on 656 conversations from 359 Dutch high-school students showed [[simulation|simulation]]-to-real transfer. A stochastic router lifted exercise conversion from roughly one conversation in five to more than one in four, cut about three interaction turns, and held pedagogical quality steady.
 
 ## Key Findings
 

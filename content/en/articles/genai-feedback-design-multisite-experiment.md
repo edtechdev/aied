@@ -2,7 +2,7 @@
 title: "Human-centered GenAI feedback design in higher education: A multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation"
 doi: "10.1186/s41239-026-00614-9"
 created: "2026-08-07T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, critical-thinking]
 pedagogy: [self-regulated-learning, transfer-of-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/genai-feedback-design-multisite-experiment.md']
 confidence: high
 discipline: [science education]
 audience: [instructors, faculty developers, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A multisite, cluster-randomized field experiment (1,176 first-year undergraduates, 48 sections, 4 universities, 3 science domains) compares four [[feedback|feedback]] designs for scientific argumentation: peer-only, direct [[generative-ai|GenAI]], reflective GenAI ([[self-assessment|self-evaluation]] then AI critique), and hybrid (self-evaluation + peer + GenAI). The hybrid condition produced the highest argument-quality gains and clearest advantage on conceptual learning; reflective and hybrid designs both outperformed direct GenAI on delayed AI-free [[transfer-of-learning|transfer]]. Findings suggest that GenAI's educational value depends less on AI access than on preserving student [[agency|agency]], [[evaluative-judgment|evaluative judgment]], and ownership during revision.
+> **Synthesis:** Ateş (2026) reports that a multisite, cluster-randomized field experiment (1,176 first-year undergraduates, 48 sections, 4 universities, 3 science domains) compares four [[feedback|feedback]] designs for scientific argumentation: peer-only, direct [[generative-ai|GenAI]], reflective GenAI ([[self-assessment|self-evaluation]] then AI critique), and hybrid (self-evaluation + peer + GenAI). The hybrid condition produced the highest argument-quality gains and clearest advantage on conceptual learning; reflective and hybrid designs both outperformed direct GenAI on delayed AI-free [[transfer-of-learning|transfer]]. Findings suggest that GenAI's educational value depends less on AI access than on preserving student [[agency|agency]], [[evaluative-judgment|evaluative judgment]], and ownership during revision.
 
 ## Study Design
 

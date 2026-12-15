@@ -2,7 +2,7 @@
 title: "How university students work on assessment tasks with generative AI: matters of judgement"
 doi: "10.1080/02602938.2025.2570328"
 created: "2026-08-25T14:00:00-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/walton-bearman-assessment-judgment-2025.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[qualitative-research|qualitative]], [[multimodal|multimodal]] interview study reconstructing judgment from students' own GenAI traces, showing that working with GenAI on [[assessment|assessment]] is a continuous act of judgment: about the tool's knowledge, about its limits, and, most consequentially, about what the student themselves contributed.
+> **Synthesis:** Walton et al. (2025) report that a [[qualitative-research|qualitative]], [[multimodal|multimodal]] interview study reconstructing judgment from students' own GenAI traces, showing that working with GenAI on [[assessment|assessment]] is a continuous act of judgment: about the tool's knowledge, about its limits, and, most consequentially, about what the student themselves contributed.
 
 Walton, Bearman, Crawford, Tai and Boud (2025) ask how university students exercise judgment while working with [[generative-ai|generative AI]] on [[assessment|assessment]] tasks. They conducted **26 interviews** with undergraduates at one large Australian university, mainly using a scroll-back approach that revisits traces of students' historical GenAI interactions, then analyzed the material with a holistic definition of judgment and narrative analysis.
 

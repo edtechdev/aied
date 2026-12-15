@@ -1,7 +1,7 @@
 ---
 title: "Human-LLM collaborative inductive coding for conceptualizing K-12 educator AI use"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role, teacher-ai-competency]
 technology: [generative-ai, llm]
@@ -11,9 +11,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/2607.28889.md']
 confidence: high
 methods: [ai-ed-evaluation, qualitative-research, research-methods-aied]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A multi-phase human-[[llm|LLM]] collaborative pipeline adapted open, axial, and selective coding to build a hierarchical codebook from 45,000 messages exchanged between [[k-12|K-12 educators]] and a [[generative-ai|generative AI]] platform — an instance of LLMs as analytic assistants at a scale manual coding cannot match.
+> **Synthesis:** Liu et al. (2026) report that a multi-phase human-[[llm|LLM]] collaborative pipeline adapted open, axial, and selective coding to build a hierarchical codebook from 45,000 messages exchanged between [[k-12|K-12 educators]] and a [[generative-ai|generative AI]] platform — an instance of LLMs as analytic assistants at a scale manual coding cannot match.
 
 LLMs generated candidate labels and structured annotations at scale across three phases, while human [[research-methods-aied|researchers]] retained conceptual authority over category definitions, merging decisions, and interpretive frameworks — a [[human-in-the-loop-ai|human-in-the-loop]] division of labor.
 

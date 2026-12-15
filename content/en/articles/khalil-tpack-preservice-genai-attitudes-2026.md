@@ -1,7 +1,7 @@
 ---
 title: "The Role of Integrated TPACK in Empowering Pre-Service Teachers and Shaping Their Attitudes Toward Generative AI in Teaching"
 created: "2026-11-04T09:20:30-05:00"
-updated: "2026-11-04T12:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-ai-competency, ai-literacy]
 technology: [generative-ai]
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [tpack]
 ---
 
-> **Synthesis:** Can [[tpack|TPACK]] — [[teacher-role|teacher]] knowledge as an integration of technology, pedagogy, and content — be specified for [[generative-ai|generative AI]], and does that integrated knowledge travel with pre-service teachers' attitudes? This [[quantitative-research|survey]] of 988 pre-service teachers in Egypt and Oman answers both questions with a four-factor structural model, and the answer is qualified. The model fits the data acceptably and integrated TPACK strongly predicts a single attitude item. Yet the four knowledge constructs refuse to separate empirically — their intercorrelations run high enough that they behave as one general factor. Technological knowledge alone does not predict integrated TPACK, while technological [[pedagogy|pedagogical]] and content knowledge do, which the authors read as support for [[teacher-ai-competency|teacher AI competency]] built through [[discipline-specific-aied|subject-specific]] pedagogy. Read it as a measurement caution for [[ai-literacy|AI literacy]] work in [[teacher-education|teacher education]]: near-ceiling self-ratings may reflect one general confidence factor, not four competences.
+> **Synthesis:** Khalil et al. (2026) report that Can [[tpack|TPACK]] — [[teacher-role|teacher]] knowledge as an integration of technology, pedagogy, and content — be specified for [[generative-ai|generative AI]], and does that integrated knowledge travel with pre-service teachers' attitudes? This [[quantitative-research|survey]] of 988 pre-service teachers in Egypt and Oman answers both questions with a four-factor structural model, and the answer is qualified. The model fits the data acceptably and integrated TPACK strongly predicts a single attitude item. Yet the four knowledge constructs refuse to separate empirically — their intercorrelations run high enough that they behave as one general factor. Technological knowledge alone does not predict integrated TPACK, while technological [[pedagogy|pedagogical]] and content knowledge do, which the authors read as support for [[teacher-ai-competency|teacher AI competency]] built through [[discipline-specific-aied|subject-specific]] pedagogy. Read it as a measurement caution for [[ai-literacy|AI literacy]] work in [[teacher-education|teacher education]]: near-ceiling self-ratings may reflect one general confidence factor, not four competences.
 
 ## Key Findings
 1. In a cross-sectional survey of 988 pre-service teachers in Egypt and Oman, the four-factor AI-integrated TPACK model fit the data acceptably, with strong loadings on every item.

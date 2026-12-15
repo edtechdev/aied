@@ -1,7 +1,7 @@
 ---
 title: "Research on the correlation of artificial intelligence painting tools with adolescents' art learning motivation and creative effect"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-24"
 authors: ["Tengfei Wang"]
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang surveyed 342 Chinese adolescents aged 12 to 18 who were already studying art, splitting them by prior tool use into an AI painting group (n = 174, at least two hours a week for six months) and a traditional-media group (n = 168), then reweighted both with inverse probability weighting. The weighted AI group scored higher on total [[motivation|motivation]] (144.24 versus 133.47), intrinsic motivation (60.27 versus 54.86) and creative [[self-efficacy|self-efficacy]] (88.60 versus 81.44), with effect sizes from 0.62 to 0.70, and reported lower art learning burnout. But exposure and every outcome came from a single retrospective questionnaire, so the comparison describes who uses these tools, not what the tools do.
+> **Synthesis:** Wang surveyed 342 Chinese adolescents aged 12 to 18 who were already studying art, splitting them by prior tool use into an AI painting group and a traditional-media group, then reweighted both with inverse probability weighting. The weighted AI group scored higher on total [[motivation|motivation]], intrinsic motivation and creative [[self-efficacy|self-efficacy]], with moderate effect sizes, and reported lower art learning burnout. But exposure and every outcome came from a single retrospective questionnaire, so the comparison describes who uses these tools, not what the tools do.
 
 ## Key Findings
 

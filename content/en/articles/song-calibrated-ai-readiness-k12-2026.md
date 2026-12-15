@@ -1,7 +1,7 @@
 ---
 title: "Toward calibrated AI readiness in K-12 school-based practice: the roles of AI-related epistemic vigilance capacity and governance clarity"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -23,13 +23,17 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, teacher-ai-competency]
 methods: [quantitative-research]
 institutions: [governance]
 ethics: [trust-calibration, automation-bias]
 ---
-> **Synthesis:** What separates [[k-12|K-12]] professionals who are ready to use AI responsibly is not enthusiasm but the capacity to judge what an AI output is worth, together with clarity about what their organization expects. Among 425 school psychologists, counselors, supervisors, teachers and [[special-education|special education]] staff, evaluative capacity was the strongest correlate of calibrated readiness; [[governance|governance]] clarity followed, and [[motivation|motivation]] to learn about AI responsibly added nothing. A month-long pilot with 25 psychologists and counselors then raised self-reported readiness sharply while leaving the quality of their reasoning on scenario tasks unchanged. Feeling readier and reasoning better came apart, which is the warning for anyone buying or building AI professional development.
+> **Synthesis:** Song (2026) reports that What separates [[k-12|K-12]] professionals who are ready to use AI responsibly is not enthusiasm but the capacity to judge what an AI output is worth, together with clarity about what their organization expects. Among 425 school psychologists, counselors, supervisors, teachers and [[special-education|special education]] staff, evaluative capacity was the strongest correlate of calibrated readiness; [[governance|governance]] clarity followed, and [[motivation|motivation]] to learn about AI responsibly added nothing. A month-long pilot with 25 psychologists and counselors then raised self-reported readiness sharply while leaving the quality of their reasoning on scenario tasks unchanged. Feeling readier and reasoning better came apart, which is the warning for anyone buying or building AI professional development.
 
 ## Key Findings
 

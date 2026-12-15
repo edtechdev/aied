@@ -2,7 +2,7 @@
 title: "Transforming curriculum design with generative AI: a model for assessing teacher digital competence"
 doi: "10.1007/s11423-026-10647-6"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design, teacher-ai-competency]
 pedagogy: [self-efficacy]
@@ -14,9 +14,14 @@ confidence: high
 audience: [faculty developers, institutions]
 discipline: [teacher education]
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PLS-SEM study of 434 in-service [[teacher-role|teachers]] in the Dominican Republic designs and psychometrically validates an extended [[technology-acceptance-model|Technology Acceptance Model]] (TAM) instrument for assessing teacher digital competence in integrating [[generative-ai|generative AI]] tools into curriculum planning. All 12 hypothesized paths were supported, and **behavioral intention emerged as the main predictor of digital competence**, with [[self-efficacy|self-efficacy]] exerting the largest effect on perceived enjoyment. The model demonstrated strong reliability, convergent and discriminant validity, and good explanatory power, positioning behavioral intention as a strategic priority for [[teacher-ai-competency|teacher AI competency]] development.
+> **Synthesis:** Guillén-Gámez et al. (2026) of 434 in-service [[teacher-role|teachers]] in the Dominican Republic designs and psychometrically validates an extended [[technology-acceptance-model|Technology Acceptance Model]] (TAM) instrument for assessing teacher digital competence in integrating [[generative-ai|generative AI]] tools into curriculum planning. All 12 hypothesized paths were supported, and **behavioral intention emerged as the main predictor of digital competence**, with [[self-efficacy|self-efficacy]] exerting the largest effect on perceived enjoyment. The model demonstrated strong reliability, convergent and discriminant validity, and good explanatory power, positioning behavioral intention as a strategic priority for [[teacher-ai-competency|teacher AI competency]] development.
 
 ## Core Finding
 

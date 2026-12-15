@@ -1,7 +1,7 @@
 ---
 title: "EduBehaviors: Assertion-based Schemas for Auditable Coding of Educational Dialogues"
 created: "2026-09-24T09:11:53-04:00"
-updated: "2026-09-24T09:11:53-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/edubehaviors-auditable-coding-educational-dialogues-2026.md']
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-09-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Direct [[llm|LLM]] [[prompt-engineering|prompting]] has become a default way to annotate educational dialogue, but a single construct label hides the reasoning that produced it. EduBehaviors splits the job in two: language models judge a bank of human-readable *assertions* about each utterance — observable behaviors such as "utterance is spoken by a student" — and a transparent classifier maps those binary judgments into the construct label. On the expert-labeled TalkMoves mathematics corpus the approach reaches a macro-F1 of 0.673 with Cohen's κ of 0.688, beating published direct-prompting baselines while trailing a fine-tuned RoBERTa classifier. For [[educational-measurement|educational measurement]] this reframes model annotation as an auditable chain of evidence rather than an opaque label, though the authors concede that cross-model agreement is a proxy for assertion quality, not proof of it.
+> **Synthesis:** Bernado et al. (2026) report that Direct [[llm|LLM]] [[prompt-engineering|prompting]] has become a default way to annotate educational dialogue, but a single construct label hides the reasoning that produced it. EduBehaviors splits the job in two: language models judge a bank of human-readable *assertions* about each utterance — observable behaviors such as "utterance is spoken by a student" — and a transparent classifier maps those binary judgments into the construct label. On the expert-labeled TalkMoves mathematics corpus the approach reaches a macro-F1 of 0.673 with Cohen's κ of 0.688, beating published direct-prompting baselines while trailing a fine-tuned RoBERTa classifier. For [[educational-measurement|educational measurement]] this reframes model annotation as an auditable chain of evidence rather than an opaque label, though the authors concede that cross-model agreement is a proxy for assertion quality, not proof of it.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Problem-based learning and the structural conditions for productive AI integration"
 doi: "10.35542/osf.io/haet3_v1"
 created: "2026-08-20T06:50:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, learning-design]
 pedagogy: [problem-based-learning]
@@ -13,9 +13,14 @@ level: [higher ed, adult learning]
 sources: ['raw/papers/pbl-structural-conditions-ai-2026.md']
 confidence: high
 audience: [instructors, curriculum designers, administrators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual essay (method: conceptual synthesis, producing theoretical warrant rather than empirical proof) argues that the structural features of [[problem-based-learning|problem-based learning]] — problem-driven inquiry, [[collaborative-learning|collaborative]] knowledge construction, facilitation over instruction, and [[metacognition|metacognitive]] reflection — are the same conditions under which [[generative-ai|AI]] integration is educationally productive rather than substitutive. AI breaks the artifact-as-proxy for learning but not learning itself, and [[student-engagement|engagement]] remains the surviving observable proxy. The alignment is structural (PBL's founding rationale predates AI), AI raises the ceiling on problem complexity to widen access to wicked problems, and the analysis generalizes to any [[pedagogy|pedagogy]] sharing these features.
+> **Synthesis:** Rowe (2026) reports that this conceptual essay (method: conceptual synthesis, producing theoretical warrant rather than empirical proof) argues that the structural features of [[problem-based-learning|problem-based learning]] — problem-driven inquiry, [[collaborative-learning|collaborative]] knowledge construction, facilitation over instruction, and [[metacognition|metacognitive]] reflection — are the same conditions under which [[generative-ai|AI]] integration is educationally productive rather than substitutive. AI breaks the artifact-as-proxy for learning but not learning itself, and [[student-engagement|engagement]] remains the surviving observable proxy. The alignment is structural (PBL's founding rationale predates AI), AI raises the ceiling on problem complexity to widen access to wicked problems, and the analysis generalizes to any [[pedagogy|pedagogy]] sharing these features.
 
 ## Key Findings
 - **Structural, not retrospective, alignment:** PBL was designed around conditions — [[collaborative-learning|collaborative knowledge construction]], facilitation over instruction, [[reflection|metacognitive reflection]], and learner-directed inquiry — long before AI existed; these same conditions determine whether AI supports learner development or substitutes for it. The alignment is traceable in PBL's founding design logic, not a post-hoc reinterpretation.

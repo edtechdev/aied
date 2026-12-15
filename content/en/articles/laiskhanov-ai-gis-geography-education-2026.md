@@ -2,7 +2,7 @@
 title: "A model for enhancing the quality of geography education based on the integration of Artificial Intelligence and Geographic Information Systems"
 doi: "10.3389/feduc.2026.1990735"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/laiskhanov-ai-gis-geography-education-2026.md']
 confidence: high
@@ -23,19 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional survey of 100 geography students at al-Farabi Kazakh National University found that 67% called themselves ready to use [[ai-technologies|AI]] and GIS together in lessons — 12% fully ready, 55% ready only with further training. Familiarity ran well ahead of capability: 68% knew AI well against 26% for GIS and 8% for GeoAI, and 99% had used ChatGPT or a similar tool, yet 6% had ever applied the combination in teaching practice. The paper's five-component model is built from these self-reports and has not been tested.
+> **Synthesis:** Laiskhanov et al. (2026) report that a cross-sectional survey of 100 geography students at al-Farabi Kazakh National University found that roughly two-thirds called themselves ready to use [[ai-technologies|AI]] and GIS together in lessons — a minority fully ready, the majority ready only with further training. Familiarity ran well ahead of capability: about 68% knew AI well against about a quarter for GIS and 8% for GeoAI, and nearly all had used ChatGPT or a similar tool, yet only 6% had ever applied the combination in teaching practice. The paper's five-component model is built from these self-reports and has not been tested.
 
 ## Key Findings
 
-1. The sample was 100 [[higher-ed|university]] geography students — 63% female, 91% aged 20–29, 79% bachelor's, 13% master's and 8% doctoral — surveyed online in May–June 2026, all taught in Kazakh; they described their AI familiarity as high, their GIS familiarity as moderate and their GeoAI knowledge as thin, with 37% never having heard the term.
-2. Readiness to use AI-GIS as a future teacher split four ways: 12% fully ready, 55% ready but needing more training, 28% expecting difficulty, 5% seeing no need — the 67% figure the paper reports.
-3. Tool use was broad but shallow. ChatGPT, Gemini or Claude had been used by 99%, alternative [[generative-ai|generative AI]] tools by 35%, Copilot by 26% and Midjourney or DALL-E by 14%; ArcGIS led GIS platforms at 66%, ahead of QGIS (33%), Google Earth (30%), ArcGIS Online (14%) and Sentinel Hub (13%), and 15% had used none.
-4. Readiness tracked GIS skill, not AI familiarity. It rose with GIS familiarity, GIS proficiency and GeoAI knowledge but not with AI familiarity or computer literacy, and differed sharply by study level — 43% of master's and doctoral students fully ready against 4% of bachelor's students — while gender made no difference.
-5. Practice lagged far behind intention. Only 6% had actively used AI-GIS during teaching practice and 31% partially, while 41% had not yet done practice and 22% had no opportunity. Just 3% could build an AI-GIS lesson plan independently, 37% could with support, 37% only with difficulty and 23% could not. Eighteen percent understood how to combine AI-GIS with [[project-based-learning|project-based]], problem-based, case and interdisciplinary teaching; 56% understood partially and 26% not at all.
-6. [[ethics|Ethical awareness]] was the weakest area. Sixty-seven percent were not familiar with [[bias-mitigation|algorithmic bias]] (4% very, 14% somewhat, 15% had heard of it); for [[privacy|data-privacy]] risk the figures were 13%, 24%, 29% and 34%. Even so, 88% said AI-GIS integration improves or significantly improves lesson quality, 89% rated the knowledge important for a future geography teacher and 78% said teachers must critically evaluate AI outputs. Only 43% judged the university's instruction in these technologies adequate, 47% partial and 10% inadequate.
+1. **The sample was 100 [[higher-ed|university]] geography students**, mostly female, mostly in their twenties and mostly bachelor's-level, surveyed online in 2026 and all taught in Kazakh; they described their AI familiarity as high, their GIS familiarity as moderate and their GeoAI knowledge as thin, with over a third never having heard the term.
+2. **Readiness to use AI-GIS as a future teacher split four ways:** a minority fully ready, the majority ready but needing more training, some expecting difficulty, and a few seeing no need.
+3. **Tool use was broad but shallow.** Almost all had used ChatGPT, Gemini or Claude, fewer had tried alternative [[generative-ai|generative AI]] tools, Copilot, or image generators; ArcGIS led GIS platforms ahead of QGIS, Google Earth, ArcGIS Online and Sentinel Hub.
+4. Readiness tracked GIS skill, not AI familiarity. It rose with GIS familiarity, GIS proficiency and GeoAI knowledge but not with AI familiarity or computer literacy, and differed sharply by study level — master's and doctoral students were far more often fully ready than bachelor's students — while gender made no difference.
+5. **Practice lagged far behind intention.** Only 6% had actively used AI-GIS during teaching practice and under a third partially, while many had not yet done practice or had no opportunity. Just 3% could build an AI-GIS lesson plan independently, about a third could with support, about a third only with difficulty and the rest could not. Few understood how to combine AI-GIS with [[project-based-learning|project-based]], problem-based, case and interdisciplinary teaching.
+6. [[ethics|Ethical awareness]] was the weakest area. Most were not familiar with [[bias-mitigation|algorithmic bias]] and fewer still with [[privacy|data-privacy]] risk. Even so, large majorities said AI-GIS integration improves lesson quality, rated the knowledge important for a future geography teacher, and said teachers must critically evaluate AI outputs. Only 43% judged the university's instruction in these technologies adequate.
 7. The seven-item index held together well enough to read as a general indicator, but its items split into two related aspects rather than one construct, and the authors present it that way rather than as a validated single scale.
 
 ## What the study measured, and what it did not

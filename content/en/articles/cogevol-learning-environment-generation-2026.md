@@ -1,7 +1,7 @@
 ---
 title: "CogEvol: Towards Efficient and Reliable Learning Environment Generation"
 created: "2026-09-01T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education, curriculum-design, teacher-role]
 technology: [generative-ai, llm, multimodal]
@@ -12,9 +12,14 @@ confidence: high
 research_method: [system development]
 page_kind: [implementation]
 audience: [instructional designers, software developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** CogEvol is a family of [[llm|large language models]] trained specifically for **learning environment generation** — turning a course brief into a finished learning artifact (structured-JSON slides or self-contained interactive HTML pages) in a single pass. Across 220k production requests, it completes a slide in a median of 17 seconds and an interactive page in 59, replacing minutes-long multi-turn [[agentic-ai|agent]] [[scaffolding|scaffolding]]. Reliability is enforced through a production-grounded pipeline that converts real failures into verified SFT samples and a hybrid rule-plus-VLM reward driving GRPO-based reinforcement learning, hardened after a reward-hacking episode. CogEvol-27B scores 83.7 on slide quality and 63.7 on an interactive-HTML [[benchmark|benchmark]] with 26.9× fewer parameters than flagship coding models, and the 4B model is released openly under Apache 2.0.
+> **Synthesis:** Tu et al. (2026) report that CogEvol is a family of [[llm|large language models]] trained specifically for **learning environment generation** — turning a course brief into a finished learning artifact (structured-JSON slides or self-contained interactive HTML pages) in a single pass. Across 220k production requests, it completes a slide in a median of 17 seconds and an interactive page in 59, replacing minutes-long multi-turn [[agentic-ai|agent]] [[scaffolding|scaffolding]]. Reliability is enforced through a production-grounded pipeline that converts real failures into verified SFT samples and a hybrid rule-plus-VLM reward driving GRPO-based reinforcement learning, hardened after a reward-hacking episode. CogEvol-27B scores 83.7 on slide quality and 63.7 on an interactive-HTML [[benchmark|benchmark]] with 26.9× fewer parameters than flagship coding models, and the 4B model is released openly under Apache 2.0.
 
 ## Single-pass learning artifact generation
 

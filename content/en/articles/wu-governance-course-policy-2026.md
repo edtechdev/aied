@@ -1,7 +1,7 @@
 ---
 title: "Governing generative AI in digital education: how institutional guidance becomes course-level policy"
 created: "2026-11-27T01:17:00-05:00"
-updated: "2026-11-27T01:17:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-19"
 doi: "10.3389/feduc.2026.1886876"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A [[qualitative-research|qualitative]] comparative document analysis of 35 course syllabi from one large US public research [[higher-ed|university]] shows how institutional guidance on [[generative-ai|generative AI]] becomes student-facing rules. The university delegated substantial authority to instructors and set five recurring principles: instructor discretion, clear communication, disclosure and attribution, student responsibility, and compliance with privacy and data-security expectations. Course-level enactment was highly uneven. Eleven syllabi were silent on [[student-ai-interaction|student AI use]], 11 were prohibitive, five permitted specified uses, two broadly permitted AI with responsibility safeguards, and six treated AI or [[machine-learning|machine learning]] as an object of learning. Six syllabi were explicitly aligned with institutional guidance, seven implicitly aligned, eight elaborated it, three were minimal and 11 were silent; none contradicted a specific institutional requirement. Authentic or independently produced work was the most common rationale, appearing in 18 of the 24 non-silent syllabi. Governance patterns crossed disciplinary boundaries, while all six [[pedagogy|pedagogical]] cases were in AI-adjacent courses. The study documents formal rules only; it has no evidence about classroom enactment or student interpretation.
+> **Synthesis:** Wu (2026) reports that a [[qualitative-research|qualitative]] comparative document analysis of 35 course syllabi from one large US public research [[higher-ed|university]] shows how institutional guidance on [[generative-ai|generative AI]] becomes student-facing rules. The university delegated substantial authority to instructors and set five recurring principles: instructor discretion, clear communication, disclosure and attribution, student responsibility, and compliance with privacy and data-security expectations. Course-level enactment was highly uneven. Eleven syllabi were silent on [[student-ai-interaction|student AI use]], 11 were prohibitive, five permitted specified uses, two broadly permitted AI with responsibility safeguards, and six treated AI or [[machine-learning|machine learning]] as an object of learning. Six syllabi were explicitly aligned with institutional guidance, seven implicitly aligned, eight elaborated it, three were minimal and 11 were silent; none contradicted a specific institutional requirement. Authentic or independently produced work was the most common rationale, appearing in 18 of the 24 non-silent syllabi. Governance patterns crossed disciplinary boundaries, while all six [[pedagogy|pedagogical]] cases were in AI-adjacent courses. The study documents formal rules only; it has no evidence about classroom enactment or student interpretation.
 
 ## Key Findings
 1. **Institutional guidance is delegated, not uniform.** The university recognized multiple acceptable course-level approaches and left instructors free to set their own rules under five recurring principles.
@@ -73,4 +77,4 @@ Group differences were smaller than expected. Seven of 22 Education syllabi were
 - All classifications reflect one researcher's interpretation; the study contains no direct evidence about instructor reasoning, student interpretation or professional behavior.
 
 ## Citation
-Wu E (2026) Governing generative AI in digital education: how institutional guidance becomes course-level policy. Front. Educ. 11:1886876. doi: 10.3389/feduc.2026.1886876.
+Wu E (2026) [Governing generative AI in digital education: how institutional guidance becomes course-level policy](https://doi.org/10.3389/feduc.2026.1886876). Front. Educ. 11:1886876.

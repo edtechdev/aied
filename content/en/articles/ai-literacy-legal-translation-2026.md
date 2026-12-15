@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy for Legal Translation: Developing Digital Resilience"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2608.04641.md']
 confidence: high
 discipline: [language learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Proposes a four-component AI literacy framework for legal translation professionals: conceptual AI knowledge, technical operational skills, [[critical-thinking|critical evaluation]] competencies, and [[ethics|ethical]] [[governance|governance]] awareness. Argues generative AI extends rather than replaces professional translation competence. Identifies linguistic, technical, legal, ethical and cognitive risks of AI in legal translation and maps them to literacy components. Framework applicable beyond legal domain to other professional education contexts where AI augments expert judgment. [[ai-literacy|AI literacy]], [[generative-ai|generative AI]], [[professional-training|professional training]], [[human-in-the-loop-ai|human-in-the-loop]], and [[higher-ed|higher education]].
+> **Synthesis:** Biel (2026) proposes a four-component AI literacy framework for legal translation professionals: conceptual AI knowledge, technical operational skills, [[critical-thinking|critical evaluation]] competencies, and [[ethics|ethical]] [[governance|governance]] awareness. Argues generative AI extends rather than replaces professional translation competence. Identifies linguistic, technical, legal, ethical and cognitive risks of AI in legal translation and maps them to literacy components. Framework applicable beyond legal domain to other professional education contexts where AI augments expert judgment. [[ai-literacy|AI literacy]], [[generative-ai|generative AI]], [[professional-training|professional training]], [[human-in-the-loop-ai|human-in-the-loop]], and [[higher-ed|higher education]].
 Proposes a four-component AI literacy framework for legal translation professionals: conceptual AI knowledge, technical operational skills, critical evaluation competencies, and ethical governance awareness. Argues generative AI extends rather than replaces professional translation competence. Identifies linguistic, technical, legal, ethical and cognitive risks of AI in legal translation and maps them to literacy components. Framework applicable beyond legal domain to other professional education contexts where AI augments expert judgment.
 
 ## What this means for practice

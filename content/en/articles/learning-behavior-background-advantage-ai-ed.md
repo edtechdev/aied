@@ -1,7 +1,7 @@
 ---
 title: Learning behavior accounts for background-related advantage in AI-assisted education
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, personalized-learning, rag, learning-analytics]
 assessment: [learning-gains]
@@ -9,9 +9,14 @@ ethics: [equity-in-ai-education]
 audience: [learners]
 sources: ['raw/papers/2607.10101.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Investigates why AI-for-education shows inconsistent average effects, arguing that learning behavior explains background-related advantage: students from advantaged backgrounds engage with AI tools in ways that compound gains, while others do not. Prior ed-tech [[research-methods-aied|research]] shows average effects mask heterogeneity; this paper quantifies the behavioral mechanism.
+> **Synthesis:** Yi et al. (2026) investigate why AI-for-education shows inconsistent average effects, arguing that learning behavior explains background-related advantage: students from advantaged backgrounds engage with AI tools in ways that compound gains, while others do not. Prior ed-tech [[research-methods-aied|research]] shows average effects mask heterogeneity; this paper quantifies the behavioral mechanism.
 
 Links [[generative-ai|generative AI]] use to learning-gains, [[personalized-learning|personalized learning]], and [[student-experience|student experience]], with strong [[equity-in-ai-education|equity]] implications: AI assistance may widen gaps unless designed to shift behavior. Connects to [[ai-assisted-learning-modes-eeg|Khurana et al. (2026)]] and the [[cognitive-offloading|Over-Reliance]] literature on differential benefit.
 

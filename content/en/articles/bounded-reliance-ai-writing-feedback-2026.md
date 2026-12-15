@@ -1,7 +1,7 @@
 ---
 title: "Bounded reliance: A source credibility perspective on EFL students' engagement with AI-generated writing feedback"
 created: "2026-09-22T07:26:00-04:00"
-updated: "2026-09-22T07:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-18"
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This [[qualitative-research|qualitative]] case study asks not whether [[feedback|AI-generated feedback]] is accurate but how learners appraise it as a *source*. Seventeen undergraduate [[english-education|English as a foreign language]] students in a Turkish translation department used GROK across a fifteen-week academic writing course and were interviewed about the experience. Read through Source Credibility Theory, their accounts split along the theory's three dimensions: they granted the system high **expertise**, describing it as competent on vocabulary, grammar, structure and coherence and valuing the explanations it gave for its suggestions; they doubted its **trustworthiness**, mainly over what happened to their data; and they questioned its **goodwill**, finding the feedback impersonal and at times demotivating. The three judgments dissociated, and it was the latter two — not competence — that set the limit on how far students would rely on the tool. What they settled on was a division of labor: AI for broad language concerns, instructors for individualized and relational guidance.
+> **Synthesis:** Serpil and Mor (2026) report that this [[qualitative-research|qualitative]] case study asks not whether [[feedback|AI-generated feedback]] is accurate but how learners appraise it as a *source*. Seventeen undergraduate [[english-education|English as a foreign language]] students in a Turkish translation department used GROK across a fifteen-week academic writing course and were interviewed about the experience. Read through Source Credibility Theory, their accounts split along the theory's three dimensions: they granted the system high **expertise**, describing it as competent on vocabulary, grammar, structure and coherence and valuing the explanations it gave for its suggestions; they doubted its **trustworthiness**, mainly over what happened to their data; and they questioned its **goodwill**, finding the feedback impersonal and at times demotivating. The three judgments dissociated, and it was the latter two — not competence — that set the limit on how far students would rely on the tool. What they settled on was a division of labor: AI for broad language concerns, instructors for individualized and relational guidance.
 
 ### Overview
 

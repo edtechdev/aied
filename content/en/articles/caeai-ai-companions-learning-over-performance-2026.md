@@ -2,7 +2,7 @@
 title: "Building AI Companions that Prioritize Learning over Performance"
 doi: "10.1016/j.caeai.2026.100680"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-09-19T22:08:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, framing-ai-use-for-students, cognitive-offloading, agentic-ai, teacher-role, teacher-ai-competency]
 pedagogy: [self-regulated-learning, metacognition, productive-failure, scaffolding, transfer-of-learning]
@@ -15,9 +15,14 @@ page_kind: [commentary]
 sources: ['raw/papers/caeai2026-ai-companions-learning-over-performance.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The argument of this position paper is that the problem with generative [[ai-education|AI in education]] is not weak [[prompt-engineering|prompting]] but a design objective: general-purpose models are built and tuned for task completion, so the better they get at helping, the more reliably they absorb the cognitive work through which capability develops. The paper responds not with another set of [[guardrails|guardrails]] but with a definition and a design framework for [[agentic-ai|AI learning companions]], deliberately distinguishing companionship from assistance. It identifies three limits of prompt-level scaffolds that explain why they produce near-null learning effects, derives eight design commitments from them, organizes those commitments into [[pedagogy|pedagogical]], adaptive and responsible design foundations, then reads five real deployments against the framework and finds that the adaptive loop, durable-learning evidence and inclusivity are where current systems fall short.
+> **Synthesis:** Khosravi et al. (2026) report that the argument of this position paper is that the problem with generative [[ai-education|AI in education]] is not weak [[prompt-engineering|prompting]] but a design objective: general-purpose models are built and tuned for task completion, so the better they get at helping, the more reliably they absorb the cognitive work through which capability develops. The paper responds not with another set of [[guardrails|guardrails]] but with a definition and a design framework for [[agentic-ai|AI learning companions]], deliberately distinguishing companionship from assistance. It identifies three limits of prompt-level scaffolds that explain why they produce near-null learning effects, derives eight design commitments from them, organizes those commitments into [[pedagogy|pedagogical]], adaptive and responsible design foundations, then reads five real deployments against the framework and finds that the adaptive loop, durable-learning evidence and inclusivity are where current systems fall short.
 
 ## Key Findings
 

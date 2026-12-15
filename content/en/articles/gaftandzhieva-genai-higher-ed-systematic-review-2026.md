@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in higher education: a systematic literature review on applications, quality assurance, and ethical governance"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1957370"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A [[meta-analysis-systematic-review|systematic review]] of 53 empirical studies published between January 2020 and May 2026 finds that [[generative-ai|generative AI]] in [[higher-ed|higher education]] is documented far more thoroughly as an application than as a validated improvement. The reviewed literature clusters on automated content creation, [[intelligent-tutoring|intelligent tutoring]] and automated grading; quality assurance work measures accuracy, [[hallucination-risk|hallucination]] and text quality, usually by adding human review; [[governance|governance]] work names bias archetypes and recommends audits without testing them in a live institution. The review's argument is that adoption has outrun the evidence, and that [[assessment-validity|assessment validity]], [[bias-mitigation|fairness auditing]] and human oversight should gate expansion rather than follow it.
+> **Synthesis:** Gaftandzhieva et al. (2026) report that a [[meta-analysis-systematic-review|systematic review]] of 53 empirical studies published between January 2020 and May 2026 finds that [[generative-ai|generative AI]] in [[higher-ed|higher education]] is documented far more thoroughly as an application than as a validated improvement. The reviewed literature clusters on automated content creation, [[intelligent-tutoring|intelligent tutoring]] and automated grading; quality assurance work measures accuracy, [[hallucination-risk|hallucination]] and text quality, usually by adding human review; [[governance|governance]] work names bias archetypes and recommends audits without testing them in a live institution. The review's argument is that adoption has outrun the evidence, and that [[assessment-validity|assessment validity]], [[bias-mitigation|fairness auditing]] and human oversight should gate expansion rather than follow it.
 
 ## Key Findings
 

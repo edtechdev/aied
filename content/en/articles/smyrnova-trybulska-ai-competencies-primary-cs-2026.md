@@ -2,7 +2,7 @@
 title: "Polish and Ukrainian Future and Early-Career Educators' Perspectives on AI Competencies and Curriculum Priorities in Primary Computer Science Education"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/smyrnova-trybulska-ai-competencies-primary-cs-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111877"
@@ -19,12 +19,16 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 foundations: [ai-literacy, teacher-ai-competency, computational-thinking, critical-thinking, curriculum-design]
 technology: [educational-robotics, prompt-engineering]
 methods: [mixed-methods-research]
 ---
-> **Synthesis:** Primary computer science classrooms increasingly ask teachers to cultivate [[ai-literacy|AI literacy]] in young learners, making [[teacher-ai-competency|teacher AI competency]] a curriculum problem as much as a technical one. This cross-sectional, [[mixed-methods-research|mixed-methods]] survey compared 64 future and early-career educators from Poland and Ukraine (32 per country) on curriculum priorities, pupils' AI-related competencies, and professional-development needs in [[cs-education|primary computer science education]]. Critical evaluation of AI-generated content and understanding AI-related risks were among the highest-rated competencies, while [[prompt-engineering|prompt development]] drew comparatively less emphasis; Ukrainian respondents rated prompt development higher, but that advantage did not survive correction for multiple comparisons. After that correction, cross-national differences remained only for robotics and STEAM, both rated more highly by Ukrainian respondents. Both samples placed considerable importance on digital safety, online interaction, foundational computer skills, and AI-related education as curriculum areas. The results support a human-centered, competency-based [[teacher-education|teacher education]] approach pairing [[critical-thinking|critical evaluation]] and [[computational-thinking|computational thinking]] with responsible [[ethics|AI use]] in primary [[curriculum-design|curriculum design]].
+> **Synthesis:** Smyrnova-Trybulska et al. (2026) report that Primary computer science classrooms increasingly ask teachers to cultivate [[ai-literacy|AI literacy]] in young learners, making [[teacher-ai-competency|teacher AI competency]] a curriculum problem as much as a technical one. This cross-sectional, [[mixed-methods-research|mixed-methods]] survey compared 64 future and early-career educators from Poland and Ukraine (32 per country) on curriculum priorities, pupils' AI-related competencies, and professional-development needs in [[cs-education|primary computer science education]]. Critical evaluation of AI-generated content and understanding AI-related risks were among the highest-rated competencies, while [[prompt-engineering|prompt development]] drew comparatively less emphasis; Ukrainian respondents rated prompt development higher, but that advantage did not survive correction for multiple comparisons. After that correction, cross-national differences remained only for robotics and STEAM, both rated more highly by Ukrainian respondents. Both samples placed considerable importance on digital safety, online interaction, foundational computer skills, and AI-related education as curriculum areas. The results support a human-centered, competency-based [[teacher-education|teacher education]] approach pairing [[critical-thinking|critical evaluation]] and [[computational-thinking|computational thinking]] with responsible [[ethics|AI use]] in primary [[curriculum-design|curriculum design]].
 
 ## Key Findings
 1. In a cross-sectional comparative mixed-methods study with 64 respondents (32 Poland, 32 Ukraine), ratings were analyzed with descriptive statistics, Mann-Whitney U tests with Holm adjustment, rank-biserial correlations, and [[qualitative-research|qualitative thematic analysis]].

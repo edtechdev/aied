@@ -2,7 +2,7 @@
 title: "University students’ overreliance on generative AI feedback in the learning process: the effects of perceived cognitive load, cognitive offloading, and metacognitive monitoring"
 doi: "10.3389/fpsyg.2026.1998976"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-11-04T15:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/guo-overreliance-genai-feedback-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A survey of 600 undergraduates at one Chinese university models overreliance on [[generative-ai|generative AI]] [[feedback|feedback]] as a cognitive-resource pathway rather than a technology-acceptance one. Perceived cognitive load predicts [[cognitive-offloading|cognitive offloading]], offloading predicts overreliance, and load predicts overreliance directly as well. Splitting the sample by [[metacognition|metacognitive monitoring]] changes the mix of those pathways, not their existence: the load-to-offloading path is nearly identical in both groups, while the direct path is stronger for weaker monitors and the offloading path is stronger for stronger ones.
+> **Synthesis:** Guo (2026) reports that a survey of 600 undergraduates at one Chinese university models overreliance on [[generative-ai|generative AI]] [[feedback|feedback]] as a cognitive-resource pathway rather than a technology-acceptance one. Perceived cognitive load predicts [[cognitive-offloading|cognitive offloading]], offloading predicts overreliance, and load predicts overreliance directly as well. Splitting the sample by [[metacognition|metacognitive monitoring]] changes the mix of those pathways, not their existence: the load-to-offloading path is nearly identical in both groups, while the direct path is stronger for weaker monitors and the offloading path is stronger for stronger ones.
 
 ## Key Findings
 

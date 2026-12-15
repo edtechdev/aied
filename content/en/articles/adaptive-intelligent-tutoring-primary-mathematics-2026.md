@@ -2,7 +2,7 @@
 title: "Effectiveness of adaptive versus non-adaptive intelligent tutoring systems in early primary mathematics"
 doi: "10.1016/j.caeo.2026.100420"
 created: "2026-09-20T09:23:31-04:00"
-updated: "2026-09-20T09:23:31-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [mastery-learning, motivation, prior-knowledge, self-regulated-learning]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, student-modeling]
@@ -16,9 +16,14 @@ audience: [instructors, researchers]
 confidence: high
 sources: ['raw/papers/adaptive-intelligent-tutoring-primary-mathematics-2026.md']
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A field experiment isolates one adaptive mechanism, dynamic task difficulty, by comparing two versions of the same second-grade mathematics tutor. Both were built by the research team on the CTAT+TutorShop platform and were identical in content, interface, feedback, and spoken hints; they differed only in whether task selection followed a [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimate. N = 132 second-grade students (mean age 7.66 years) were randomly assigned to the adaptive (n = 65) or non-adaptive (n = 67) version, practiced for 30 min, and completed paper-based pre- and posttests. Against the hypothesis, the adaptive version produced no detectable difference in posttest performance, mental effort, subjective difficulty, or enjoyment. Exploratory log analyses showed non-adaptive students reaching higher average mastery probabilities, the reverse of the expected direction, and conscientiousness moderating perceptions but not achievement.
+> **Synthesis:** Sibley and Berner (2026) report that a field experiment isolates one adaptive mechanism, dynamic task difficulty, by comparing two versions of the same second-grade mathematics tutor. Both were built by the research team on the CTAT+TutorShop platform and were identical in content, interface, feedback, and spoken hints; they differed only in whether task selection followed a [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimate. N = 132 second-grade students (mean age 7.66 years) were randomly assigned to the adaptive (n = 65) or non-adaptive (n = 67) version, practiced for 30 min, and completed paper-based pre- and posttests. Against the hypothesis, the adaptive version produced no detectable difference in posttest performance, mental effort, subjective difficulty, or enjoyment. Exploratory log analyses showed non-adaptive students reaching higher average mastery probabilities, the reverse of the expected direction, and conscientiousness moderating perceptions but not achievement.
 
 ## Key Findings
 

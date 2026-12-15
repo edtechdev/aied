@@ -2,7 +2,7 @@
 title: "Reframing Educational Value in EdTech for Neuro-Inclusive Primary School Classrooms: A Scoping Review"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/gibson-neuro-inclusive-edtech-scoping-2026.md']
 source_url: "https://osf.io/xeqfg"
@@ -17,6 +17,10 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 technology: [educational-robotics, virtual-and-augmented-reality]
 methods: [meta-analysis-systematic-review]
@@ -24,16 +28,16 @@ ethics: [neurodiversity, inclusive-learning, universal-design-for-learning, acce
 ---
 
 > **Synthesis:**
-> Educational technologies are increasingly used to support neurodivergent learners in primary classrooms, yet their educational value remains difficult to establish across diverse learners, technologies, and contexts. This [[meta-analysis-systematic-review|scoping review]] screened 3,340 records across six databases and included 93 studies to examine not whether EdTech works, but what counts as success, how it is established, and for whom. The evidence base is uneven, concentrated on autistic learners, individualized academic and cognitive support, and emerging technologies such as [[virtual-and-augmented-reality|virtual and augmented reality]], [[educational-robotics|educational robotics]], and artificial intelligence, while social, communicative, and peer-interaction outcomes received less attention. Design and evaluation were frequently researcher-led or unreported, participation from children was limited, and intended goals often misaligned with evaluated outcomes. The authors argue that educational value is constructed across conceptual, operational, and endorsed dimensions, and propose two complementary frameworks grounded in [[neurodiversity|neurodiversity]] and [[universal-design-for-learning|universal design for learning]]. The reframing matters for [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]]: value claims validated predominantly by researchers can detach from the priorities of classroom users.
+Gibson et al. (2026) report that > Educational technologies are increasingly used to support neurodivergent learners in primary classrooms, yet their educational value remains difficult to establish across diverse learners, technologies, and contexts. This [[meta-analysis-systematic-review|scoping review]] screened 3,340 records across six databases and included 93 studies to examine not whether EdTech works, but what counts as success, how it is established, and for whom. The evidence base is uneven, concentrated on autistic learners, individualized academic and cognitive support, and emerging technologies such as [[virtual-and-augmented-reality|virtual and augmented reality]], [[educational-robotics|educational robotics]], and artificial intelligence, while social, communicative, and peer-interaction outcomes received less attention. Design and evaluation were frequently researcher-led or unreported, participation from children was limited, and intended goals often misaligned with evaluated outcomes. The authors argue that educational value is constructed across conceptual, operational, and endorsed dimensions, and propose two complementary frameworks grounded in [[neurodiversity|neurodiversity]] and [[universal-design-for-learning|universal design for learning]]. The reframing matters for [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]]: value claims validated predominantly by researchers can detach from the priorities of classroom users.
 
 ## Key Findings
 
 1. **A large but concentrated corpus.** The review screened 3,340 records across six databases and included 93 studies.
-2. **Autism dominates the evidence.** Autism was the most studied learner profile (n = 37, 39.8%), ahead of intellectual/cognitive disabilities (n = 22, 23.7%), ADHD (n = 16, 17.2%), and dyslexia (n = 15, 16.1%).
-3. **Emerging technologies lead.** Extended reality was the most studied category (n = 26, 28.0%), ahead of robotics (n = 14, 15.1%) and AI-driven systems (n = 12, 12.9%).
-4. **Design is researcher-led or unreported.** Design processes were unreported in 43.0% of articles (n = 40); researcher-led design (39.8%, n = 37) outnumbered co-design (17.2%, n = 16); only one study (1.1%) made children design partners.
-5. **Goals and outcomes misalign.** Academic goals were intended in 74% of studies (n = 69) but evaluated in 51% (n = 47); stakeholder perception, the most common focus (43%, n = 40), was never a stated goal.
-6. **Children are measured, not consulted.** Children took part in evaluation in 89% of studies (n = 83) but never as consultants or partners; individual use dominated adoption (n = 57, 61.3%).
+2. **Autism dominates the evidence.** Autism was the most studied learner profile (n = 37), ahead of intellectual/cognitive disabilities, ADHD, and dyslexia.
+3. **Emerging technologies lead.** Extended reality was the most studied category (n = 26), ahead of robotics and AI-driven systems.
+4. **Design is researcher-led or unreported.** Design processes were unreported in 43.0% of articles; researcher-led design outnumbered co-design, and only one study made children design partners.
+5. **Goals and outcomes misalign.** Academic goals were intended in 74% of studies but evaluated in 51%; stakeholder perception, the most common focus, was never a stated goal.
+6. **Children are measured, not consulted.** Children took part in evaluation in 89% of studies but never as consultants or partners; individual use dominated adoption.
 
 ## Why educational value is hard to establish
 

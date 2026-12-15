@@ -1,7 +1,7 @@
 ---
 title: "Student-AI collaboration in peer feedback: Effects on perceived feedback quality, emotional responses, and feedback literacy development"
 created: "2026-10-25T00:00:00-04:00"
-updated: "2026-10-25T00:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Wang, H.", "Guo, K."]
 published: "2026-07-21"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang and Guo (2026) report a quasi-experiment in which 60 Chinese undergraduates (30 experimental, 30 control) in a 16-week College English course completed three cycles of argumentative writing and anonymous peer review, with the experimental group using [[generative-ai|generative AI]] (Doubao) to refine their review comments and the control group working unaided. Thematic analysis of 90 student-AI chat histories showed reviewers overwhelmingly sought linguistic help (104 coded instances) and mostly submitted bare comment drafts as prompts (52 of 90 dialogues). Feedback recipients rated the experimental group significantly higher than the control group on four of five quality dimensions by the third cycle, with large effects for constructiveness and affect, and the experimental group also reported significantly higher task enjoyment, lower anxiety, and gains on all four [[feedback-literacy|feedback literacy]] dimensions. The authors frame [[generative-ai|generative AI]] as a [[scaffolding|scaffold]] that lightens the emotional and cognitive load of [[peer-assessment|peer assessment]], while noting the gains were short-term and self-reported.
+> **Synthesis:** Wang and Guo (2026) report a quasi-experiment in which Chinese undergraduates in a College English course, split into experimental and control groups, completed cycles of argumentative writing and anonymous peer review, with the experimental group using [[generative-ai|generative AI]] (Doubao) to refine their review comments and the control group working unaided. Thematic analysis of student-AI chat histories showed reviewers overwhelmingly sought linguistic help and mostly submitted bare comment drafts as prompts. Feedback recipients rated the experimental group significantly higher than the control group on most quality dimensions by the third cycle, with large effects for constructiveness and affect, and the experimental group also reported significantly higher task enjoyment, lower anxiety, and gains on all four [[feedback-literacy|feedback literacy]] dimensions. The authors frame [[generative-ai|generative AI]] as a [[scaffolding|scaffold]] that lightens the emotional and cognitive load of [[peer-assessment|peer assessment]], while noting the gains were short-term and self-reported.
 
 ## Key Findings
 

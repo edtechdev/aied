@@ -2,7 +2,7 @@
 title: "Same construct, same conclusion? A construct-observability perspective on self-report and non-self-report indicators in AI education research: a two-phase systematic review"
 doi: "10.1186/s41239-026-00631-8"
 created: "2026-10-19T16:24:56-04:00"
-updated: "2026-10-19T16:24:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1186_s41239-026-00631-8.md']
 confidence: high
@@ -21,21 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-10-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Fan and colleagues ask a question that sits underneath most claims in this field: when a study measures the same construct with a [[self-report-measures|self-report]] instrument and with a test, rating or trace, do the two reach the same conclusion? Phase 1 mapped [[educational-measurement|measurement]] methods across 2,099 title/abstract records; Phase 2 examined 51 same-construct entries from 47 reports, of which 30 were concordant, 11 discordant and 10 mixed. The authors' proposed explanation — construct observability, defined at the level of sub-skills by output externality, feedback immediacy and criterion explicitness — did not reach significance in any of their comparisons, and the descriptive ordering reversed between analyses. The contribution is therefore not a measurement hierarchy but a conditional rule: measurement should follow the claim, and both kinds of instrument need their own [[assessment-validity|validity]] argument.
+> **Synthesis:** Fan and colleagues ask a question that sits underneath most claims in this field: when a study measures the same construct with a [[self-report-measures|self-report]] instrument and with a test, rating or trace, do the two reach the same conclusion? The first phase mapped [[educational-measurement|measurement]] methods across thousands of title/abstract records; the second examined same-construct entries from dozens of reports, a majority of which were concordant, with the rest split between discordant and mixed. The authors' proposed explanation — construct observability, defined at the level of sub-skills by output externality, feedback immediacy and criterion explicitness — did not reach significance in any of their comparisons, and the descriptive ordering reversed between analyses. The contribution is therefore not a measurement hierarchy but a conditional rule: measurement should follow the claim, and both kinds of instrument need their own [[assessment-validity|validity]] argument.
 
 ## Key Findings
 
-1. **Dual-method designs are common; same-construct comparisons are not.** Of 2,099 records, 38.6% used both self-report and non-self-report measures, yet only 508 of the 811 dual-method records were candidate same-construct pairs at abstract level, and 120 of 178 full texts screened out.
-2. **Same-construct pairs disagreed in two cases out of five.** Among 51 entries from 47 reports, 30 (58.8%) reported concordant conclusions, 11 (21.6%) discordant and 10 (19.6%) mixed — 21 of 51, or 41.2%, discordant or mixed.
-3. **The observability hypothesis did not reach significance.** Low-observability entries were discordant or mixed in 14 of 31 cases against 6 of 17 high-observability ones — a gap small enough to be chance; a stricter paired subset of nine entries pointed the same way.
-4. **The direction reversed between the two analyses**, from 14/31 versus 6/17 in the complete synthesis to 1/4 versus 3/5 in the restricted subset, so the review declines to claim any stable ordering.
+1. **Dual-method designs are common; same-construct comparisons are not.** Many records used both self-report and non-self-report measures, yet only a smaller subset were candidate same-construct pairs at abstract level, and many full texts screened out.
+2. **Same-construct pairs disagreed in two cases out of five.** Among the entries examined, most reported concordant conclusions, with the rest split between discordant and mixed — a large minority discordant or mixed.
+3. **The observability hypothesis did not reach significance.** Low-observability entries were discordant or mixed somewhat more often than high-observability ones — a gap small enough to be chance; a stricter paired subset pointed the same way.
+4. **The direction reversed between the two analyses**, from the complete synthesis to the restricted subset, so the review declines to claim any stable ordering.
 5. **Discordance is not mainly self-report inflation.** Among the contrasts carrying a clear direction, five paired a non-significant self-report result with a positive performance result, against only two showing the reverse.
-6. **Constructs behaved very unevenly.** Critical- and [[computational-thinking|computational thinking]] entries were discordant or mixed in 13/23 cases, while engagement (0/4), [[self-regulated-learning|self-regulated learning]] (0/2) and [[collaborative-learning|collaboration]] (0/1) were concordant throughout.
-7. **Authors mostly explained disagreement in study-specific terms.** Construct complexity (43%) and instrument features (24%) dominated their accounts, and three quarters of the 21 explanations sat far or moderate from the review's own framework.
-
+6. **Constructs behaved very unevenly.** Critical- and [[computational-thinking|computational thinking]] entries were often discordant or mixed, while engagement, [[self-regulated-learning|self-regulated learning]] and [[collaborative-learning|collaboration]] were concordant throughout.
+7. **Authors mostly explained disagreement in study-specific terms.** Construct complexity and instrument features dominated their accounts, and most explanations sat far or moderate from the review's own framework.
 ## The assumption underneath a self-report item
 
 A [[self-report-measures|self-report]] measure of learning assumes that a learner can introspect on a cognitive operation and judge its quality. The review does not dismiss that premise but treats it as conditional, drawing on calibration work in which accuracy varies by domain and task rather than being fixed in a person. Its move is to change what the condition is attached to: where that literature asks who is self-assessing, this review asks what is being self-assessed. It proposes that operations differ in how far a learner can observe them along three dimensions — output externality, whether the operation leaves an inspectable product; feedback immediacy, whether quality can be monitored during the work; and criterion explicitness, whether a standard exists to judge against. Spelling and vocabulary selection sit high on all three; grammatical internalisation and depth of reasoning sit low. The gradient is deliberately a property of sub-skills rather than of constructs, which distinguishes it from coarser schemes assigning one value to a whole construct. [[critical-thinking|Critical thinking]] is not uniformly unobservable, because pattern recognition and abstract reasoning occupy different positions, and [[writing-education|writing]] is not uniformly observable for the same reason. The paper is explicit that [[metacognition|calibration]] research motivates this account without validating it.

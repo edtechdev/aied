@@ -1,7 +1,7 @@
 ---
 title: "A taxonomy of metacognitive learning scenarios in professional contexts: Integrating systems theory with empirical constraints"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [lifelong-learning, metacognition, professional-training, scaffolding, self-regulated-learning]
 technology: [adaptive-learning, llm]
@@ -11,9 +11,14 @@ confidence: high
 audience: [instructional designers, researchers]
 level: [adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper addresses a fundamental gap in [[metacognition|metacognition]] [[research-methods-aied|research]]: the lack of systematic integration of metacognitive theories into scenario taxonomies capable of guiding AI-enhanced [[educational-development|professional development]]. By synthesizing four major [[theories-and-frameworks|theoretical frameworks]] into a six-node open systems model, the authors create a rigorous taxonomy of metacognitive learning scenarios.
+> **Synthesis:** Gibson and Azukas (2026) address a fundamental gap in [[metacognition|metacognition]] [[research-methods-aied|research]]: the lack of systematic integration of metacognitive theories into scenario taxonomies capable of guiding AI-enhanced [[educational-development|professional development]]. By synthesizing four major [[theories-and-frameworks|theoretical frameworks]] into a six-node open systems model, the authors create a rigorous taxonomy of metacognitive learning scenarios.
 
 ## Systems Model & Scenario Generation
 The six-node open systems model (Environment, Input, Processes, Structures, Output, Feedback) was used for combinatorial enumeration, generating 216 mathematically possible learning scenarios. Four sequential constraint-based filters — psychological plausibility, educational relevance, measurement feasibility, and intervention potential — reduced this to **24 priority scenarios**.

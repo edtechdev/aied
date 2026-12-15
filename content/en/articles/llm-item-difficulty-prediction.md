@@ -1,7 +1,7 @@
 ---
 title: Cognitive Episodes in LLM Reasoning Traces Enable Interpretable Human Item Difficulty Prediction
 created: "2026-06-29T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 assessment: [assessment]
@@ -10,9 +10,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2606.28186.md']
 confidence: high
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper introduces Epi2Diff (Episode to Difficulty), a framework that maps [[llm|LLM]] reasoning traces into cognitively grounded episode sequences for predicting human [[item-response-theory|item difficulty]] in [[assessment|educational assessment]]. The authors argue that difficulty should be viewed not only as a property of item text but also as an observable consequence of [[problem-solving|problem-solving]] burden. By analyzing reasoning traces from large reasoning models (LRMs), Epi2Diff extracts compact cognitive episodes that capture reasoning scale, effort allocation, and state transitions — enabling interpretable [[student-modeling|student modeling]] without costly human calibration.
+> **Synthesis:** Wang et al. (2026) introduce Epi2Diff (Episode to Difficulty), a framework that maps [[llm|LLM]] reasoning traces into cognitively grounded episode sequences for predicting human [[item-response-theory|item difficulty]] in [[assessment|educational assessment]]. The authors argue that difficulty should be viewed not only as a property of item text but also as an observable consequence of [[problem-solving|problem-solving]] burden. By analyzing reasoning traces from large reasoning models (LRMs), Epi2Diff extracts compact cognitive episodes that capture reasoning scale, effort allocation, and state transitions — enabling interpretable [[student-modeling|student modeling]] without costly human calibration.
 
 The work connects to [[huang-interpretable-knowledge-tracing-2026|knowledge tracing and IRT]] by offering a process-level view of item difficulty that complements traditional outcome-based models. It has implications for [[adaptive-learning|adaptive learning systems]], where more precise difficulty estimates enable better [[personalized-learning|personalized item selection]], and for [[learning-analytics|learning analytics]], where reasoning trace analysis can provide instructors with fine-grained diagnostic information about which cognitive steps students find challenging.
 

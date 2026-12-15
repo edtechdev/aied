@@ -1,7 +1,7 @@
 ---
 title: "Fast and Forgettable: A Controlled Study of Novices’ Performance, Learning, Workload, and Emotion in AI-Assisted and Human Pair Programming Paradigms"
 created: "2026-11-11T07:39:58-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Pairing with GitHub Copilot made novice programmers faster and lighter-loaded in the moment, but a week later they had learned less than peers who paired with a person. Twenty-two students each solved HumanEval tasks once with a human partner and once with Copilot, then again alone a week later. The AI advantage in session performance vanished from absolute retest scores, and the drop from session one was much larger after AI. The human partner also produced more positive, more arousing engagement. A fast, low-effort partner can replace the thinking that makes practice stick; [[collaborative-learning|pair programming]] with a person remains the stronger learning arrangement.
+> **Synthesis:** Gardella et al. (2026) report that Pairing with GitHub Copilot made novice programmers faster and lighter-loaded in the moment, but a week later they had learned less than peers who paired with a person. Twenty-two students each solved HumanEval tasks once with a human partner and once with Copilot, then again alone a week later. The AI advantage in session performance vanished from absolute retest scores, and the drop from session one was much larger after AI. The human partner also produced more positive, more arousing engagement. A fast, low-effort partner can replace the thinking that makes practice stick; [[collaborative-learning|pair programming]] with a person remains the stronger learning arrangement.
 
 ## Key Findings
 

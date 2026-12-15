@@ -1,7 +1,7 @@
 ---
 title: "Metacognitive Ownership in Human-AI Regulation: Construct Definition, Boundaries, and a Research Agenda"
 created: "2026-09-30T09:09:01-04:00"
-updated: "2026-09-30T09:09:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/metacognitive-ownership-human-ai-regulation-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This conceptual paper introduces **metacognitive ownership**: learner governance of the standards, evaluative judgments, and actions in a learning episode where AI or another external source contributes to at least one of them. Drawing on [[self-regulated-learning|self-regulated learning]], hybrid human–[[regulation|AI regulation]], [[agency|agency]], and [[evaluative-judgment|evaluative judgment]], the authors define three components — standards appropriation (which criterion actually guided the learner), monitoring-judgment governance (how the learner reached an evaluation), and control authorization (what guided the next action, and whether a realistic alternative existed). A running hypothetical example, Lina, responds to the same AI advice in three ways: confidence-based copying, genuine evaluation, and evaluation that reaches a wrong conclusion. From this, the paper develops four interpretive principles and two tentative propositions about later advice decisions and continued regulation when support is reduced. Correctness, advice acceptance, and formal approval cannot establish ownership; the work is a research agenda whose value depends on whether episode profiles prove reproducible and add information beyond existing constructs. No [[generative-ai|GenAI]] tool is evaluated and no empirical data are reported.
+> **Synthesis:** Lin (2026) introduces **metacognitive ownership**: learner governance of the standards, evaluative judgments, and actions in a learning episode where AI or another external source contributes to at least one of them. Drawing on [[self-regulated-learning|self-regulated learning]], hybrid human–[[regulation|AI regulation]], [[agency|agency]], and [[evaluative-judgment|evaluative judgment]], the authors define three components — standards appropriation (which criterion actually guided the learner), monitoring-judgment governance (how the learner reached an evaluation), and control authorization (what guided the next action, and whether a realistic alternative existed). A running hypothetical example, Lina, responds to the same AI advice in three ways: confidence-based copying, genuine evaluation, and evaluation that reaches a wrong conclusion. From this, the paper develops four interpretive principles and two tentative propositions about later advice decisions and continued regulation when support is reduced. Correctness, advice acceptance, and formal approval cannot establish ownership; the work is a research agenda whose value depends on whether episode profiles prove reproducible and add information beyond existing constructs. No [[generative-ai|GenAI]] tool is evaluated and no empirical data are reported.
 
 ## Key Findings
 

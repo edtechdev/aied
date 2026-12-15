@@ -2,7 +2,7 @@
 title: "Integrating AI into computational thinking: development and validation of an assessment tool for higher education students"
 doi: "10.1186/s40594-026-00623-0"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/zhang-ct-ai-training-test-2026.md']
 confidence: high
 audience: [assessment designers, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study develops and validates the Computational Thinking in AI Training Test (CTAT) — a 34-item multiple-choice instrument built with the Evidence-Centered Design framework and validated via expert review, cognitive interviews, and a field test with 461 higher-education students (analyzed with [[item-response-theory|IRT]]). CTAT shows robust psychometric properties for assessing [[computational-thinking|computational thinking]] within AI-training contexts, and reveals that students struggle most with data representation, logical-operator sequencing, and loop structures.
+> **Synthesis:** Zhang (2026) develops and validates the Computational Thinking in AI Training Test (CTAT) — a 34-item multiple-choice instrument built with the Evidence-Centered Design framework and validated via expert review, cognitive interviews, and a field test with 461 higher-education students (analyzed with [[item-response-theory|IRT]]). CTAT shows robust psychometric properties for assessing [[computational-thinking|computational thinking]] within AI-training contexts, and reveals that students struggle most with data representation, logical-operator sequencing, and loop structures.
 
 ## Key Findings
 

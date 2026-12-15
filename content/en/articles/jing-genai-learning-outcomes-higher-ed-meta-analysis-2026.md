@@ -1,7 +1,7 @@
 ---
 title: "The Impact of Generative Artificial Intelligence on Learning Outcomes in Higher Education: A Meta-Analysis"
 created: "2026-09-25T20:37:50-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70329"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2022 and 2024 to estimate how [[generative-ai|generative AI]] affects undergraduates' learning outcomes across three dimensions: [[learning-gains|academic performance]], professional skills and emotional attitude. Across 175 effect sizes the pooled effect was moderate to large, largest for professional skills, then academic performance and emotional attitude, each of which was a moderate gain. Effects were not uniform: intervention duration moderated all three dimensions, while GenAI interaction method and teaching model moderated academic performance and emotional attitude but not professional skills. Discipline type and learning method were not significant moderators. The very large estimates from short interventions and small subgroups are treated as descriptive rather than generalizable, and the authors caution against reading GenAI as a uniform boost across teaching contexts. They also report that possible publication bias, funnel-plot asymmetry and small-study effects should be considered when interpreting the academic performance and professional skills findings.
+> **Synthesis:** Jing et al. (2026) report that this [[meta-analysis-systematic-review|meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2022 and 2024 to estimate how [[generative-ai|generative AI]] affects undergraduates' learning outcomes across three dimensions: [[learning-gains|academic performance]], professional skills and emotional attitude. Across 175 effect sizes the pooled effect was moderate to large, largest for professional skills, then academic performance and emotional attitude, each of which was a moderate gain. Effects were not uniform: intervention duration moderated all three dimensions, while GenAI interaction method and teaching model moderated academic performance and emotional attitude but not professional skills. Discipline type and learning method were not significant moderators. The very large estimates from short interventions and small subgroups are treated as descriptive rather than generalizable, and the authors caution against reading GenAI as a uniform boost across teaching contexts. They also report that possible publication bias, funnel-plot asymmetry and small-study effects should be considered when interpreting the academic performance and professional skills findings.
 
 ## Key Findings
 

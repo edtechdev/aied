@@ -2,7 +2,7 @@
 title: "Artificial intelligence in professionally oriented physics education: patterns of use and perceived learning support among future engineers"
 doi: "10.3389/feduc.2026.1989485"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/nauryzbayeva-ai-physics-education-future-engineers-2026.md']
 confidence: high
@@ -21,18 +21,22 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional anonymous survey of 209 engineering students at six [[higher-ed|universities]] in Kazakhstan asked how often they use AI while studying [[physics-education|physics]] and specialized disciplines, and how much support they believe it gives them. Among 208 valid responses, 36.1% reported regular use and 31.7% occasional use; activity-level use ranged from 43.5% for written assignments to 55.1% for clarifying difficult topics. Perceived support for [[problem-solving|independent problem solving]] was reported by 44.0% and for [[engineering-education|engineering thinking]] by 61.1%. More frequent use was associated with more favorable ratings on all six perception items, but this is a [[self-report-measures|self-report]] pattern, not evidence that AI improved physics learning.
+> **Synthesis:** Nauryzbayeva et al. (2026) report that a cross-sectional anonymous survey of engineering students at [[higher-ed|universities]] in Kazakhstan asked how often they use AI while studying [[physics-education|physics]] and specialized disciplines, and how much support they believe it gives them. Among valid responses, about a third reported regular use and about a third occasional use; activity-level use was highest for clarifying difficult topics and lowest for written assignments. Perceived support for [[problem-solving|independent problem solving]] was reported by about two-fifths and for [[engineering-education|engineering thinking]] by about three-fifths. More frequent use was associated with more favorable ratings on all six perception items, but this is a [[self-report-measures|self-report]] pattern, not evidence that AI improved physics learning.
 
 ## Key Findings
 
-1. The sample was 209 students from engineering-related programs across six Kazakh universities, recruited by voluntary participation and surveyed online; 208 gave a valid response to the general AI-use item, and valid counts varied by item (n = 203–208) with no imputation.
+1. The sample was 209 students from engineering-related programs across six Kazakh universities, recruited by voluntary participation and surveyed online; nearly all gave a valid response to the general AI-use item, and valid counts varied slightly by item with no imputation.
 2. General academic AI use was common but not dominant, with 36.1% reporting regular use and 31.7% occasional use, while use inside physics and specialized disciplines was thinner at the intensive end: only 20.2% reported very frequent use there.
-3. Reported use by activity was 55.1% for clarifying difficult topics or answering instructors' questions, 51.4% for homework, 50.2% for project activities, 48.3% for examination preparation, 44.7% for laboratory reports and documentation, 44.2% for presentations and 43.5% for written assignments.
+3. Reported use by activity was highest for clarifying difficult topics or answering instructors' questions, followed by homework, project activities, examination preparation, laboratory reports and documentation, presentations, and written assignments.
 4. Perceived contribution was highest for engineering thinking, endorsed by 61.1%, and lowest for applying physical laws, where only 42.5% saw a positive contribution; data interpretation and independent problem solving fell in between, with roughly a quarter to a third of respondents seeing no contribution.
-5. Overall, 48.3% rated AI's influence on physics learning positively, 36.2% neutral and 15.5% negative; 48.3% judged AI appropriate for professional preparation, 29.8% partially appropriate and 22.0% not appropriate.
+5. Overall, nearly half rated AI's influence on physics learning positively, about a third neutral and a small share negative; nearly half judged AI appropriate for professional preparation, with the rest split between partially and not appropriate.
 6. AI-use frequency moved with every perception item: the strongest association was for interpreting computational and experimental data, followed by applying physical laws, professional preparation, independent problem solving, engineering thinking and overall influence on learning, and all six were statistically reliable.
 7. Excluding the 43 respondents (20.7%) who reported no AI use in physics and specialized disciplines left all six associations in the same direction but noticeably weaker, so the user–non-user contrast had inflated the full-sample figures.
 

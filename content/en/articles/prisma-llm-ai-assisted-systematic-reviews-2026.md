@@ -1,7 +1,7 @@
 ---
 title: "PRISMA-LLM: An Empirical Reporting Framework for AI-Assisted Systematic Reviews"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [limitations-in-aied-research]
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag]
@@ -12,20 +12,25 @@ research_method: [bibliometric, secondary analysis]
 audience: [researchers]
 page_kind: [framework]
 methods: [meta-analysis-systematic-review, research-methods-aied]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zabaleta and Lin analyze SciLitBench, a corpus of 888 review-automation papers carrying 14,726 annotation items, to show that [[meta-analysis-systematic-review|systematic review]] automation has shifted toward [[llm|LLM]]- and software-facing workflows while the information needed to audit those workflows is reported unevenly. Their central finding is a persistent accountability gap: since 2023, 38.0% of software/product papers reported no evaluation at all, compared with 9.3% of LLM papers, and [[generative-ai|generative AI]] adoption in [[biology-education|life sciences]] and [[medical-education|medicine]] approached 60% in recent months. A second finding is that favorable assessments and unmet reliability requirements routinely coexist — 52% of the 118 positive-only LLM papers still reported at least one concern that the workflow fell below the bar required for its intended role. From these patterns the authors derive PRISMA-LLM, a three-layer framework that separates implementation disclosure from consequence-sensitive evaluation, and treat its five levels as disclosure tiers rather than risk tiers — a position that speaks directly to [[ai-use-disclosure|AI use disclosure]], [[human-in-the-loop-ai|human-in-the-loop AI]], and the wider problem of [[limitations-in-aied-research|reporting limitations]] in [[ai-assisted-educational-research|AI-assisted research]].
+> **Synthesis:** Zabaleta and Lin analyze SciLitBench, a corpus of hundreds of review-automation papers carrying thousands of annotation items, to show that [[meta-analysis-systematic-review|systematic review]] automation has shifted toward [[llm|LLM]]- and software-facing workflows while the information needed to audit those workflows is reported unevenly. Their central finding is a persistent accountability gap: since 2023, a large share of software/product papers reported no evaluation at all, compared with a much smaller share of LLM papers, and [[generative-ai|generative AI]] adoption in [[biology-education|life sciences]] and [[medical-education|medicine]] approached three-fifths in recent months. A second finding is that favorable assessments and unmet reliability requirements routinely coexist — about half of the positive-only LLM papers still reported at least one concern that the workflow fell below the bar required for its intended role. From these patterns the authors derive PRISMA-LLM, a three-layer framework that separates implementation disclosure from consequence-sensitive evaluation, and treat its five levels as disclosure tiers rather than risk tiers — a position that speaks directly to [[ai-use-disclosure|AI use disclosure]], [[human-in-the-loop-ai|human-in-the-loop AI]], and the wider problem of [[limitations-in-aied-research|reporting limitations]] in [[ai-assisted-educational-research|AI-assisted research]].
 
 ## Key Findings
 
-1. Publication volume in review automation rose sharply after ChatGPT's release at the end of 2022; a log-linear fit to positive monthly counts from January 2020 through June 2025 implies an estimated 4.7% monthly growth rate.
-2. The corpus is concentrated in life sciences and medicine, which supplies 548 of 888 papers (61.7%), followed by engineering and technology at 140 (15.8%) and social sciences and management at 115 (13.0%); natural sciences contributes 21 (2.4%) and arts and [[humanities-education|humanities]] only 2 (0.2%).
-3. Reporting richness — a descriptive 0–15 index over five evaluation and limitation dimensions — averaged 3.3 for software/product papers since 2023, against 6.3 for LLM papers and 6.0 for traditional, deep-learning, and BERT-oriented work.
-4. Among papers published from 2023 onward, software/product-only papers had the lowest mean reporting richness at 2.6 and 44.4% reported no evaluation, while engineered or structured LLM papers averaged 8.4 (1.7% with no evaluation) and retrieval, adapted, or agentic LLM papers averaged 9.1 with none annotated as reporting no evaluation.
-5. Across the LLM method-complexity split in the latest rolling window ending June 2025, prompt-only LLM use was 34.0%, software/product-only 29.2%, engineered or structured LLM 14.2%, retrieval/adapted/agentic LLM 8.5%, neural non-LLM 7.5%, and rule or traditional ML 6.6%.
-6. Model access remains overwhelmingly proprietary: 84.1% of LLM usage relied on proprietary or hosted systems, 11.0% was mixed, and only 4.9% was open-weight, with domain differences that were not statistically significant.
-7. Among 118 LLM papers with positive-only overall evaluations, 52% reported at least one unmet high-bar concern; the share rose to 67% among 57 positive-with-caveats papers and 79% among 38 mixed/negative papers, while only 14% of the 35 descriptive or unclear papers did.
-8. Limitation profiles differ by method: 54% of LLM papers reported an unmet high bar, 40% reported parameter or prompt sensitivity, 32% reported limited validation, and 45% reported small or narrow data, versus 26%, 15%, 24%, and 34% for software/product papers.
+1. Publication volume in review automation rose sharply after ChatGPT's release at the end of 2022, with a log-linear fit implying sustained monthly growth.
+2. The corpus is concentrated in life sciences and medicine, which supplies about three-fifths of papers, followed by engineering and technology and social sciences and management; natural sciences and arts and [[humanities-education|humanities]] contribute very little.
+3. Reporting richness — a descriptive index over five evaluation and limitation dimensions — averaged much lower for software/product papers since 2023 than for LLM papers or traditional, deep-learning, and BERT-oriented work.
+4. Among papers published from 2023 onward, software/product-only papers had the lowest mean reporting richness and a large share reported no evaluation, while engineered, retrieval, adapted, or agentic LLM papers scored much higher and almost never reported no evaluation.
+5. Across the method-complexity split in the latest rolling window, prompt-only LLM use was the most common mode, followed by software/product-only and engineered or structured LLM, with retrieval/adapted/agentic LLM, neural non-LLM, and rule or traditional ML far behind.
+6. Model access remains overwhelmingly proprietary: most LLM usage relied on proprietary or hosted systems, a small share was mixed, and only a small fraction was open-weight, with no significant domain differences.
+7. Among LLM papers with positive-only overall evaluations, about half reported at least one unmet high-bar concern; the share rose among positive-with-caveats and mixed/negative papers, while few descriptive or unclear papers did.
+8. Limitation profiles differ by method: LLM papers more often reported an unmet high bar, parameter or prompt sensitivity, and limited validation, while software/product papers more often reported small or narrow data.
 
 ## Growth, Method Shift, and the Accountability Gap
 

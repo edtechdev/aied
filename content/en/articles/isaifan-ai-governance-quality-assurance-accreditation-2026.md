@@ -1,7 +1,7 @@
 ---
 title: "Quality Assurance Framework for AI Governance and Integration in Higher Education Accreditation: A First Operational Model for Safe AI Integration"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: []
 technology: [generative-ai]
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[governance|Governance guidance]] for AI in higher education has produced a shelf of principles—transparency, accountability, fairness, [[human-in-the-loop-ai|human oversight]]—and almost no procedure for demonstrating compliance with any of them. Isaifan and Hasna argue that the fix belongs where quality claims already become auditable: the accreditation cycle. Their framework decomposes that cycle into ten stages, assigns each a permission level for AI (Safe, Limited, Restricted, or Not Permitted), and reserves compliance findings, ratings, and the final accreditation outcome for humans. Permission is set by five risk dimensions—data sensitivity, system reliability, deployment conditions, error consequences, and the capacity of an output to steer reviewer judgment—rather than by stage alone, and the most restrictive applicable rule wins. The contribution is procedural, not empirical: it converts ethical commitments into stage-specific rules an agency could inspect, and reframes AI adoption as a governance problem rather than a technology procurement one. They cover the first of two dimensions: how AI is used during a review, not how institutions govern it.
+> **Synthesis:** Isaifan and Hasna (2026) report that [[governance|Governance guidance]] for AI in higher education has produced a shelf of principles—transparency, accountability, fairness, [[human-in-the-loop-ai|human oversight]]—and almost no procedure for demonstrating compliance with any of them. Isaifan and Hasna argue that the fix belongs where quality claims already become auditable: the accreditation cycle. Their framework decomposes that cycle into ten stages, assigns each a permission level for AI (Safe, Limited, Restricted, or Not Permitted), and reserves compliance findings, ratings, and the final accreditation outcome for humans. Permission is set by five risk dimensions—data sensitivity, system reliability, deployment conditions, error consequences, and the capacity of an output to steer reviewer judgment—rather than by stage alone, and the most restrictive applicable rule wins. The contribution is procedural, not empirical: it converts ethical commitments into stage-specific rules an agency could inspect, and reframes AI adoption as a governance problem rather than a technology procurement one. They cover the first of two dimensions: how AI is used during a review, not how institutions govern it.
 
 ## Key Findings
 

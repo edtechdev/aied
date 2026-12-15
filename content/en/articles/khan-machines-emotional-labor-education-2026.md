@@ -2,7 +2,7 @@
 title: "Can Machines Perform Emotional Labor in Education? Tracing Debates in Early Philosophy of Artificial Intelligence"
 doi: "10.1111/edth.70110"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/khan-machines-emotional-labor-education-2026.md']
 confidence: medium
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Can an artificial system perform the emotional labor of teaching, or only reproduce its outward signs? Noah Khan argues that the second does not justify the first. Drawing on debates about machinic emotion between 1950 and 1996 — Ziff, Smart, and Putnam on whether feeling requires biological life; Weiss, Scriven, and Danto on whether relation, honesty, or language can evidence it; Dyer, Ortony et al., and Arbib on whether cognition-first computation captures embodied affect — the article reconstructs three justificatory questions about ontology, evidence, and embodiment. Its contribution is a shared vocabulary that separates representation, simulation, and mimicry from warranted claims that a system has emotion and performs emotional labor, and that lets educators state which premise a benchmark, design feature, or classroom exchange actually settles.
+> **Synthesis:** Khan (2026) reports that Can an artificial system perform the emotional labor of teaching, or only reproduce its outward signs? Noah Khan argues that the second does not justify the first. Drawing on debates about machinic emotion between 1950 and 1996 — Ziff, Smart, and Putnam on whether feeling requires biological life; Weiss, Scriven, and Danto on whether relation, honesty, or language can evidence it; Dyer, Ortony et al., and Arbib on whether cognition-first computation captures embodied affect — the article reconstructs three justificatory questions about ontology, evidence, and embodiment. Its contribution is a shared vocabulary that separates representation, simulation, and mimicry from warranted claims that a system has emotion and performs emotional labor, and that lets educators state which premise a benchmark, design feature, or classroom exchange actually settles.
 
 ## Key Findings
 

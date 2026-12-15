@@ -2,7 +2,7 @@
 title: "Sustained use of generative artificial intelligence (GenAI) in programming education: A systematic review of empirical evidence on adoption, learning outcomes, and continuance intention"
 published: "2026-10-31"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-11-02T10:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/yalwa-genai-programming-education-sustained-use-2026.md']
 source_url: "https://doi.org/10.1080/2331186X.2026.2745324"
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [scaffolding, student-engagement]
 technology: [generative-ai, llm]
@@ -30,13 +34,14 @@ methods: [meta-analysis-systematic-review]
 
 ## Key Findings
 
-1. The review screened 3,160 records from Scopus, Web of Science, IEEE Xplore, SpringerLink, and Google Scholar, retaining 45 empirical studies published between January 2023 and November 2025.
-2. Publication peaked in 2024 with 24 studies (53.3%), against 18 in 2023 (40.0%) and only three in 2025 (6.7%), leaving continuance evidence thin.
-3. ChatGPT and ChatGPT-based applications dominated the corpus at 23 studies (51.1%); GPT-3 or GPT-4 models appeared in 8 (17.8%), and Copilot or Codex in 6 (13.3%).
-4. Research concentrated in the United States (12 studies, 26.7%) and in the United Kingdom and New Zealand (5 each, 11.1%), with developing regions barely represented.
-5. Studies most often examined assessment, feedback, debugging, and code explanation (12, 26.7%), followed by perceptions, trust, and [[ethics|ethics]] (10, 22.2%).
+1. The review screened thousands of records from Scopus, Web of Science, IEEE Xplore, SpringerLink, and Google Scholar, retaining 45 empirical studies published between January 2023 and November 2025.
+2. Publication peaked in 2024, with fewer the year before and only a few in 2025, leaving continuance evidence thin.
+3. ChatGPT and ChatGPT-based applications dominated the corpus at about half the studies; earlier GPT models and Copilot or Codex appeared in smaller shares.
+4. Research concentrated in the United States and in the United Kingdom and New Zealand, with developing regions barely represented.
+5. Studies most often examined assessment, feedback, debugging, and code explanation, followed by perceptions, trust, and [[ethics|ethics]].
 6. Improved task completion was widely reported, but several studies found students accepting generated solutions without verification, creating dependency and weaker independent reasoning.
-7. Coding agreement reached 92%; the corpus split into 19 [[quantitative-research|quantitative]] (42.22%), 13 [[qualitative-research|qualitative]], and 13 mixed-method studies.
+7. Coding agreement reached high levels; the corpus split into [[quantitative-research|quantitative]], [[qualitative-research|qualitative]], and mixed-method studies.
+
 
 ## What the 45 studies actually cover
 

@@ -1,7 +1,7 @@
 ---
 title: "Impact of Multimodal and Conversational AI on Learning Outcomes and Experience"
 created: "2026-11-11T07:36:03-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A [[rct|randomized controlled trial]] with 124 US adults who had majored in [[biology-education|biology]] compared three ways of learning meiosis from the same OpenStax textbook chapter: a conversational system that answered with interleaved text and the textbook's own figures, the same system with the figures stripped out, and a semantic search tool that only highlighted relevant passages. Students scored highest with the multimodal tutor, and the text-only chatbot produced the lowest scores even though students found it just as engaging and easy to use. The authors read the pattern as [[cognitive-offloading|reduced effort]] without the [[multimodal|visual-verbal integration]] that builds durable [[learning-gains|learning]], and warn that a fluent conversation can inflate how much students think they have understood.
+> **Synthesis:** Taneja et al. (2026) report that a [[rct|randomized controlled trial]] with 124 US adults who had majored in [[biology-education|biology]] compared three ways of learning meiosis from the same OpenStax textbook chapter: a conversational system that answered with interleaved text and the textbook's own figures, the same system with the figures stripped out, and a semantic search tool that only highlighted relevant passages. Students scored highest with the multimodal tutor, and the text-only chatbot produced the lowest scores even though students found it just as engaging and easy to use. The authors read the pattern as [[cognitive-offloading|reduced effort]] without the [[multimodal|visual-verbal integration]] that builds durable [[learning-gains|learning]], and warn that a fluent conversation can inflate how much students think they have understood.
 
 ## Key Findings
 

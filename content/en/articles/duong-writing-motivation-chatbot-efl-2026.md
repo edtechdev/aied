@@ -1,7 +1,7 @@
 ---
 title: "Writing Motivation and Self-Efficacy in AI-Chatbot-Supported EFL Writing: Exploratory Insights Across Proficiency Levels"
 created: "2026-11-27T12:10:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70356"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ The authors align these experiences with the theories that shaped the tool: comp
 - The sample was small, came from one Vietnamese IELTS writing course, and the authors call for controlled studies to establish causal effects.
 
 ## Citation
-Duong T-N-A and Chen H-L (2026) Writing Motivation and Self-Efficacy in AI-Chatbot-Supported EFL Writing: Exploratory Insights Across Proficiency Levels. Journal of Computer Assisted Learning 42:e70356. https://doi.org/10.1002/jcal.70356
+Duong T-N-A and Chen H-L (2026) [Writing Motivation and Self-Efficacy in AI-Chatbot-Supported EFL Writing: Exploratory Insights Across Proficiency Levels](https://doi.org/10.1002/jcal.70356). Journal of Computer Assisted Learning 42:e70356.

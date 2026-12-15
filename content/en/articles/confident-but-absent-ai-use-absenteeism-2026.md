@@ -2,7 +2,7 @@
 title: "Confident but absent: AI use, self-efficacy for independent learning, and student absenteeism in higher education"
 doi: "10.1016/j.jjimei.2026.100449"
 created: "2026-10-05T10:22:00-04:00"
-updated: "2026-10-05T10:22:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/confident-but-absent-ai-use-absenteeism-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional survey of 291 Portuguese university students, analyzed with partial least squares structural equation modeling (PLS-SEM), asks whether general AI use travels with students' sense of [[self-efficacy|self-efficacy for independent learning]] and with their absence from in-person classes. Drawing on digital displacement theory alongside locus of control and self-efficacy theory, the model accounts for just over a third of the variation in absenteeism and in self-efficacy. General AI use was positively associated with both — with self-efficacy for independent learning and, more weakly, with absenteeism — which is the paper's "confident but absent" pattern. The absenteeism association is small and secondary to [[social-norms-ai-use|peer influence]], the strongest correlate of skipping class, and to time management, which lowered it. Self-efficacy itself did not predict absenteeism. The design is a single-country, self-report, cross-sectional survey, so it supports association claims only: the paper is explicit that it cannot show AI caused either confidence or absenteeism, and it did not measure whether AI was used as a complement to or a substitute for in-person learning.
+> **Synthesis:** Franco and Naranjo-Zolotov (2026) report that a cross-sectional survey of 291 Portuguese university students, analyzed with partial least squares structural equation modeling (PLS-SEM), asks whether general AI use travels with students' sense of [[self-efficacy|self-efficacy for independent learning]] and with their absence from in-person classes. Drawing on digital displacement theory alongside locus of control and self-efficacy theory, the model accounts for just over a third of the variation in absenteeism and in self-efficacy. General AI use was positively associated with both — with self-efficacy for independent learning and, more weakly, with absenteeism — which is the paper's "confident but absent" pattern. The absenteeism association is small and secondary to [[social-norms-ai-use|peer influence]], the strongest correlate of skipping class, and to time management, which lowered it. Self-efficacy itself did not predict absenteeism. The design is a single-country, self-report, cross-sectional survey, so it supports association claims only: the paper is explicit that it cannot show AI caused either confidence or absenteeism, and it did not measure whether AI was used as a complement to or a substitute for in-person learning.
 
 ## Key Findings
 

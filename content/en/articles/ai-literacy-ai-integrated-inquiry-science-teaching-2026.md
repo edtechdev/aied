@@ -2,7 +2,7 @@
 title: "From AI literacy to AI-integrated inquiry-based science teaching: the serial mediating roles of AI-TPACK and science teaching self-efficacy among Chinese pre-service science teachers"
 doi: "10.3389/fpsyg.2026.1911909"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role, teacher-ai-competency]
 pedagogy: [inquiry-based-learning, pedagogy, self-efficacy, tpack]
@@ -12,9 +12,14 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1911909.md']
 confidence: high
 discipline: [science education, teacher education]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A survey of 548 Chinese pre-service science teachers tested how [[ai-literacy|AI literacy]] becomes the intention to teach science through inquiry with AI. The study found a serial chain in which AI literacy strengthens [[tpack|AI-TPACK]], AI-TPACK in turn builds [[self-efficacy|science teaching self-efficacy]], and that confidence predicts the intention to integrate AI — suggesting that general AI literacy is a necessary but not sufficient foundation for AI-integrated [[inquiry-based-learning|inquiry-based]] science teaching.
+> **Synthesis:** Zou et al. (2026) report that a survey of 548 Chinese pre-service science teachers tested how [[ai-literacy|AI literacy]] becomes the intention to teach science through inquiry with AI. The study found a serial chain in which AI literacy strengthens [[tpack|AI-TPACK]], AI-TPACK in turn builds [[self-efficacy|science teaching self-efficacy]], and that confidence predicts the intention to integrate AI — suggesting that general AI literacy is a necessary but not sufficient foundation for AI-integrated [[inquiry-based-learning|inquiry-based]] science teaching.
 
 ## Key Findings
 

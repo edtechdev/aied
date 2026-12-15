@@ -1,7 +1,7 @@
 ---
 title: "Awareness of Technological Isomorphism: Integrating AI into Elementary Mathematics Teaching on Data and Prediction — A Case Study of the Compound Line Graph"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding]
@@ -14,9 +14,14 @@ level: [k 12, primary education]
 sources: ['raw/papers/2606.09598.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Introduces a novel core concept, **"Awareness of Technological Isomorphism,"** defined as a student's [[metacognition|metacognitive]] realization that their own mathematical cognitive operations (observing trends, inducing patterns, making predictions) share an underlying logical structure with AI technical operations (pattern recognition, predictive modeling). This awareness facilitates [[transfer-of-learning|cognitive transfer from disciplinary mathematics to AI comprehension]].
+> **Synthesis:** Li (2026) introduces a novel core concept, **"Awareness of Technological Isomorphism,"** defined as a student's [[metacognition|metacognitive]] realization that their own mathematical cognitive operations (observing trends, inducing patterns, making predictions) share an underlying logical structure with AI technical operations (pattern recognition, predictive modeling). This awareness facilitates [[transfer-of-learning|cognitive transfer from disciplinary mathematics to AI comprehension]].
 
 The paper proposes a **three-stage [[pedagogy|pedagogical]] pathway** — Perception → Comprehension → Creation — validated through a case study on compound line graphs with fifth-grade students in China. This framework bridges elementary [[math-education|mathematics education]] with [[ai-literacy|AI literacy]], offering a replicable model for deep convergence of disciplinary instruction and AI understanding. The concept is distinguished from [[computational-thinking|computational thinking]]: it focuses on the isomorphic interface between domain knowledge and AI operations rather than programming skills.
 

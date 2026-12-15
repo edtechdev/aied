@@ -1,7 +1,7 @@
 ---
 title: "The generative AI learning penalty: Evidence from Chinese secondary education"
 created: "2026-08-19T17:12:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, reducing-ai-misuse]
 pedagogy: [active-learning]
@@ -14,8 +14,13 @@ sources: ['raw/papers/stromberg-generative-ai-learning-penalty-secondary-2026.md
 confidence: high
 audience: [policymakers, instructors, administrators]
 methods: [rct]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Strömberg, Lei, and Wu (2026) provide large-scale quasi-experimental evidence of a **"[[generative-ai|generative AI]] learning penalty."** Using 30 months of panel data on 26,811 Chinese secondary students (grades 7–12), they exploit staggered generative-AI adoption in a difference-in-differences design. AI adoption raises homework scores by 18% and cuts homework completion time by 30%, but *lowers* monthly [[summative-assessment|closed-book exam]] scores by 20% within six months, and high-stakes entrance-exam scores by 18–24% only after about two years. The learning losses are concentrated among the roughly 81% of AI users whose behavior indicates **homework outsourcing**; AI users who keep homework time comparable to non-users learn as efficiently.
+> **Synthesis:** Strömberg, Lei, and Wu (2026) provide large-scale quasi-experimental evidence of a **"[[generative-ai|generative AI]] learning penalty."** Using a multi-year panel of tens of thousands of Chinese secondary students in grades 7–12, they exploit staggered generative-AI adoption in a difference-in-differences design. AI adoption raises homework scores and cuts homework completion time, but *lowers* monthly [[summative-assessment|closed-book exam]] scores within six months, and high-stakes entrance-exam scores only after about two years. The learning losses are concentrated among the large majority of AI users whose behavior indicates **homework outsourcing**; AI users who keep homework time comparable to non-users learn as efficiently.
 
 ## Key Findings
 - **Task productivity diverges sharply from learning:** generative AI boosts homework performance (scores +18%, completion time −30%, from 64 to 45 min) while *reducing* closed-book exam performance (−20% of baseline mean, ≈1.4 SD) within six months.

@@ -1,7 +1,7 @@
 ---
 title: "Misalignment Between Educators' Testing and End Users' Behavior: What 17,000+ Chatbot Messages Reveal About AI Literacy Training for Teachers"
 created: "2026-11-24T09:35:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Ruiwei Xiao", "Jiayi Wang", "Miina Koyama", "Yue Wang", "Qing Xiao", "Xinying Hou", "Norman Bier", "John Stamper"]
 venue: "arXiv preprint (cs.HC)"
@@ -24,22 +24,28 @@ ai_assist:
     role: drafting
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xiao and colleagues (2026) report an instrumented [[ai-literacy]] course, *AI for Learning*, that trained 87 higher-education educators to build, test, and deploy [[conversational-ai|chatbots]] for their own practice. Because the artifacts were real rather than hypothetical, the authors could analyze the 214 resulting bots and the 17,407 messages in 1,740 conversations spanning February 2025 to July 2026. Three patterns stand out: educators specified what bots should do far more often than what they should not; they adopted templated [[prompt-engineering|prompt components]] while rarely using unsupported strategies such as chain-of-thought; and they tested routine use but seldom iterated, leaving 74% of end users' adversarial use untested. Still, 36 bots (17%) reached end users and 63 (29%) were adopted by peers. The study connects [[teacher-ai-competency|teacher AI competency]] to the behavior of the learners who actually meet what teachers build.
+> **Synthesis:** Xiao and colleagues (2026) report an instrumented [[ai-literacy]] course, *AI for Learning*, that trained dozens of higher-education educators to build, test, and deploy [[conversational-ai|chatbots]] for their own practice. Because the artifacts were real rather than hypothetical, the authors could analyze the resulting bots and the thousands of messages exchanged in their conversations. Three patterns stand out: educators specified what bots should do far more often than what they should not; they adopted templated [[prompt-engineering|prompt components]] while rarely using unsupported strategies such as chain-of-thought; and they tested routine use but seldom iterated, leaving most end users' adversarial use untested. Still, some bots reached end users and some were adopted by peers. The study connects [[teacher-ai-competency|teacher AI competency]] to the behavior of the learners who actually meet what teachers build.
 
 *Asynchronous online course with 87 higher-education educators who each authored at least one chatbot (median 1, range 1–13). [[llm]]-assisted coding of system prompts and conversations, validated against a hand-coded 10% sample; inter-rater reliability κ = 0.77–0.93 across learning outcomes.*
 
 ## Key Findings
 
-1. **Educators specified capabilities more readily than prohibitions.** Prompts described what the bot should do far more often than what it should not; 71.1% addressed at least one limitation, usually by constraining accuracy or scope (57.2%), while only 32.6% instructed the bot to withhold direct answers.
-2. **The template did the work the course taught, and stopped there.** Role (88%), context (90%), and workflow (87%) were near-universal; style (66%) and guardrails (50%) appeared less often and were frequently left as the stock text supplied by the starter template.
-3. **Unsupported prompt strategies rarely transferred.** Few-shot prompting appeared in 31% of prompts (33% of builders); chain-of-thought prompting appeared in five prompts (2%).
-4. **Testing stayed shallow.** Iterative refinement covered 30 bots (14%), limited evaluation 61 (29%), opportunistic exploration 83 (39%), and no testing 40 (19%), leaving 74% of end users' adversarial use untested.
-5. **[[ethics]] code was sparse.** Only 40.1% of prompts contained any ethics code, almost entirely diversity and inclusion (39.6%); confidentiality appeared in 1.6%, and 34 prompts (18.2%) addressed neither limitations nor ethics.
-6. **Most bots were student-facing and tutoring-oriented.** 133 bots (62%) were designed for students; tutoring and coaching was the most common purpose (42.8%), followed by content generation (35.3%) and feedback and improvement (32.1%). [[personalized-learning|Personalization]] (2.7%) and [[learning-analytics|analytics]] or prediction (0.5%) were almost absent.
+1. **Educators specified capabilities more readily than prohibitions.** Prompts described what the bot should do far more often than what it should not; most addressed at least one limitation, usually by constraining accuracy or scope, while only about a third instructed the bot to withhold direct answers.
+2. **The template did the work the course taught, and stopped there.** Role, context, and workflow were near-universal; style and guardrails appeared less often and were frequently left as the stock text supplied by the starter template.
+3. **Unsupported prompt strategies rarely transferred.** Few-shot prompting appeared in about a third of prompts, and chain-of-thought prompting in only a handful.
+4. **Testing stayed shallow.** Iterative refinement covered a small share of bots, limited evaluation and opportunistic exploration more, and no testing still a fifth, leaving most end users' adversarial use untested.
+5. **[[ethics]] code was sparse.** Only about four in ten prompts contained any ethics code, almost entirely diversity and inclusion; confidentiality appeared rarely, and many prompts addressed neither limitations nor ethics.
+6. **Most bots were student-facing and tutoring-oriented.** Most bots were designed for students; tutoring and coaching was the most common purpose, followed by content generation and feedback and improvement. [[personalized-learning|Personalization]] and [[learning-analytics|analytics]] or prediction were almost absent.
+
+
 ## What the artifacts show
 
 The course is an unusual research instrument because the deliverable is public. Educators had to produce a working bot on a no-code authoring platform, which means the prompt text, the conversation logs, and the deployment record are all observable. That converts a training evaluation from a [[self-report-measures|self-report]] exercise into an artifact review. Where workshop evaluations typically end with confidence scales, this one can ask whether the prompt an educator wrote contains a guardrail, whether they tried an adversarial input, and whether anyone other than the builder ever used the result.

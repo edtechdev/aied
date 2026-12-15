@@ -1,7 +1,7 @@
 ---
 title: "Evaluating AI Tutoring at the Speed of Innovation: Practitioner-Led Micro-Randomised Trials of an AI Tutoring Platform in GCSE Science"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [intelligent-tutoring, edtech-platform]
 assessment: [assessment, learning-gains]
@@ -12,9 +12,14 @@ audience: [instructors, researchers]
 level: [secondary, k 12]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, rct, mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This four-week multisite [[rct|randomized controlled evaluation]] tested Medly, an AI-powered [[intelligent-tutoring|intelligent tutoring]] platform for GCSE [[science-education|science education]] revision, against business-as-usual [[self-directed-learning|self-directed]] revision in English secondary schools. Of 929 students completing baseline [[assessment|assessment]], 644 completed post-testing, and allocation to the platform raised attainment on [[curriculum-design|curriculum]]-aligned questions by a modest but reliable margin, with positive estimates in [[physics-education|Physics]], [[chemistry-education|Chemistry]] and [[biology-education|Biology]]. The authors read this as a provisional causal signal rather than a definitive effect, given 30.7% attrition and curriculum-aligned rather than standardized outcomes. Their wider argument is that practitioner-led micro-RCTs matter for [[ai-ed-evaluation|AI ed evaluation]] not because they are small, but because they make causal estimation repeatable as the technology itself changes.
+> **Synthesis:** Harrison et al. (2026) report that this four-week multisite [[rct|randomized controlled evaluation]] tested Medly, an AI-powered [[intelligent-tutoring|intelligent tutoring]] platform for GCSE [[science-education|science education]] revision, against business-as-usual [[self-directed-learning|self-directed]] revision in English secondary schools. Of 929 students completing baseline [[assessment|assessment]], 644 completed post-testing, and allocation to the platform raised attainment on [[curriculum-design|curriculum]]-aligned questions by a modest but reliable margin, with positive estimates in [[physics-education|Physics]], [[chemistry-education|Chemistry]] and [[biology-education|Biology]]. The authors read this as a provisional causal signal rather than a definitive effect, given 30.7% attrition and curriculum-aligned rather than standardized outcomes. Their wider argument is that practitioner-led micro-RCTs matter for [[ai-ed-evaluation|AI ed evaluation]] not because they are small, but because they make causal estimation repeatable as the technology itself changes.
 
 ## Key Findings
 

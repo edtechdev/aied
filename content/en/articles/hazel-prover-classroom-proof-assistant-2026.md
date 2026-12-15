@@ -1,7 +1,7 @@
 ---
 title: "Hazel Prover: A Classroom Proof Assistant for Learning Structural Induction"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [intelligent-tutoring]
@@ -14,9 +14,14 @@ discipline: [cs education, math education]
 sources: ['raw/papers/hazel-prover-classroom-proof-assistant-2026.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Proof assistants offer instant [[feedback|feedback]] and incremental proof [[scaffolding|scaffolding]], long-promising features for [[math-education|mathematics]] education, but have been difficult to deploy in classrooms because students struggle with full-scale tools and transfer to on-paper assessment is weak. Keenan and colleagues present Hazel Prover, a classroom proof assistant for [[teacher-role|teaching]] equational and inductive reasoning about programs, designed around criteria encompassing ease-of-use, [[student-engagement|student engagement]] with underlying mathematical ideas, [[transfer-of-learning|knowledge transfer]] to pen-and-paper proof, and classroom logistics. Through iterative design and evaluation in two classes, with fine-grained usage logs, survey data, and student work, the tool aims to support structural induction learning in computing and mathematics classrooms.
+> **Synthesis:** Keenan et al. (2026) report that Proof assistants offer instant [[feedback|feedback]] and incremental proof [[scaffolding|scaffolding]], long-promising features for [[math-education|mathematics]] education, but have been difficult to deploy in classrooms because students struggle with full-scale tools and transfer to on-paper assessment is weak. Keenan and colleagues present Hazel Prover, a classroom proof assistant for [[teacher-role|teaching]] equational and inductive reasoning about programs, designed around criteria encompassing ease-of-use, [[student-engagement|student engagement]] with underlying mathematical ideas, [[transfer-of-learning|knowledge transfer]] to pen-and-paper proof, and classroom logistics. Through iterative design and evaluation in two classes, with fine-grained usage logs, survey data, and student work, the tool aims to support structural induction learning in computing and mathematics classrooms.
 
 ## Key Findings
 

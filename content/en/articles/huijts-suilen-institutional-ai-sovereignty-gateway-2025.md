@@ -1,7 +1,7 @@
 ---
 title: "Institutional AI Sovereignty Through Gateway Architecture: Implementation Report from Fontys ICT"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T11:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/huijts-suilen-institutional-ai-sovereignty-gateway-2025.md']
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Fontys ICT, a Dutch university of applied sciences, replaced a patchwork of personal AI subscriptions with an institutional platform during a six-month, 300-user pilot. Three layers separate concerns: a [[generative-ai|ChatGPT]]-style frontend behind institutional single sign-on, a Portkey gateway that enforces access, budget, and hosting policy, and a provider catalog where each model carries an institutional model card and consent flow. Routing defaults to EU infrastructure — GPT-4o through Azure's Swedish region, Mistral through Azure Germany, open-source models through Scaleway's French datacenters — while US-hosted Claude requires a documented, acknowledged exception. The authors report no [[privacy|privacy]] incidents, a \$500 monthly cap never breached, and \$10 API allocations per approved user. Their claim is that architecture is [[governance|governance]]: institutional values encoded in configuration, and that encoding demands a dedicated AI Officer.
+> **Synthesis:** Huijts (2025) reports that Fontys ICT, a Dutch university of applied sciences, replaced a patchwork of personal AI subscriptions with an institutional platform during a six-month, 300-user pilot. Three layers separate concerns: a [[generative-ai|ChatGPT]]-style frontend behind institutional single sign-on, a Portkey gateway that enforces access, budget, and hosting policy, and a provider catalog where each model carries an institutional model card and consent flow. Routing defaults to EU infrastructure — GPT-4o through Azure's Swedish region, Mistral through Azure Germany, open-source models through Scaleway's French datacenters — while US-hosted Claude requires a documented, acknowledged exception. The authors report no [[privacy|privacy]] incidents, a \$500 monthly cap never breached, and \$10 API allocations per approved user. Their claim is that architecture is [[governance|governance]]: institutional values encoded in configuration, and that encoding demands a dedicated AI Officer.
 
 ## Key Findings
 1. **A three-layer gateway preserved model diversity without surrendering policy control.** OpenWebUI, Portkey, and an external provider catalog let the institution add or retire models by configuration while access scopes, spending ceilings, and routing stayed institutional.

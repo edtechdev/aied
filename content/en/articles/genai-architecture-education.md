@@ -1,7 +1,7 @@
 ---
 title: "Gen-AI-tecture: using generative AI to support architectural students in design tasks"
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [constructivist, professional-training]
@@ -15,6 +15,11 @@ level: [higher ed]
 sources: ['raw/papers/2605.21361.md']
 confidence: high
 discipline: [design education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Kapsalis (2026) presents one of the first empirical studies of [[generative-ai|generative AI]] integration in [[design-education|architectural design education]], using a locally executed, [[discipline-specific-aied|discipline-specific]] tool within a [[mixed-methods-research|mixed-methods]] focus-group design. The study addresses three objectives: [[creativity|creativity]] impact, inclusivity enhancement, and [[career-development-and-readiness|employability]] preparation. Results showed enhanced creative fluency, broadened participation across diverse learner profiles, and strengthened student confidence in AI-supported workflows.
@@ -29,9 +34,9 @@ The emphasis on locally executed (non-cloud) AI is also noteworthy for [[educati
 
 ## Key Findings
 
-1. Creativity: students reported strongly enhanced idea generation (4.5 of 5) and experimentation (4.2), and those ratings tracked the qualitative indices of divergent exploration closely — more ideas than usual and experimenting beyond their usual repertoire — though refinement of final decisions (3.7) was less uniformly supported.
+1. Creativity: students reported strongly enhanced idea generation (4.5) and experimentation (4.2), and those ratings tracked the qualitative indices of divergent exploration closely — more ideas than usual and experimenting beyond their usual repertoire — though refinement of final decisions (3.7) was less uniformly supported.
 2. Inclusivity: the workflow operated as a modest equalizing mechanism — inclusivity items clustered high (3.8–4.1) and tracked feeling the session was "approachable/welcoming" and that they were "keeping up regardless of prior AI use" closely, with students less confident in drawing or with limited AI experience reporting they did not feel disadvantaged.
-3. AI-handling and employability: in-session procedural confidence rose (3.7 and 3.5 of 5), but confidence in transferring these skills beyond the studio was markedly lower (2.6), exposing a gap requiring sustained, [[curriculum-design|curriculum]]-level provision.
+3. AI-handling and employability: in-session procedural confidence rose (3.7 and 3.5), but confidence in transferring these skills beyond the studio was markedly lower (2.6), exposing a gap requiring sustained, [[curriculum-design|curriculum]]-level provision.
 4. [[student-engagement|Engagement]]: students produced roughly 80 images per session (~10 each) with acceptance rates above 60%, and used all three operation modes substantively — a modest preference for text-only [[prompt-engineering|prompting]] (Mode A) combined with continued reliance on reference-image and hybrid modes.
 
 ## Background and Research Gap

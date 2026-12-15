@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence as a pedagogical agent for education for sustainable development: a scoping review"
 created: "2026-11-19T09:28:26-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-17"
 doi: "10.3389/feduc.2026.1998715"
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Gutierrez and colleagues map 25 studies, reported across 26 publications from 2024 to 2026, in which a generative system acts as a [[pedagogical-agent|pedagogical agent]] mediating learning about [[sustainability|sustainability]]. Following Joanna Briggs Institute methodology under PRISMA-ScR, the review screened 172 records from Scopus, Web of Science and ERIC. The corpus is unusually well embedded in teaching — 20 of 21 implemented interventions sit inside a course — but structurally weak on evidence: 19 of 25 studies invoke no sustainability competency framework, measured change in learners appears in ten, and only five compare against an alternative condition. A scoping review can map what has been attempted and how it was measured; it cannot show that generative agents improve sustainability learning, and the authors do not claim otherwise.
+> **Synthesis:** Gutierrez and colleagues (2026) map 25 studies, reported across 26 publications from 2024 to 2026, in which a generative system acts as a [[pedagogical-agent|pedagogical agent]] mediating learning about [[sustainability|sustainability]]. Following Joanna Briggs Institute methodology under PRISMA-ScR, the review screened 172 records from Scopus, Web of Science, and ERIC. The corpus is unusually well embedded in teaching — nearly all implemented interventions sit inside a course — but structurally weak on evidence: most studies invoke no sustainability competency framework, measured change in learners appears in a minority, and only five compare against an alternative condition. A scoping review can map what has been attempted and how it was measured; it cannot show that generative agents improve sustainability learning, and the authors do not claim otherwise.
 
 ## Key Findings
 
@@ -74,4 +78,4 @@ Start from the competency, not the tool. Name the two or three capabilities a un
 
 ## Citation
 
-Gutierrez, R., Govea, J., & Valencia-Silva, E. (2026). [*Generative artificial intelligence as a pedagogical agent for education for sustainable development: a scoping review*](https://doi.org/10.3389/feduc.2026.1998715). Frontiers in Education, 11. https://doi.org/10.3389/feduc.2026.1998715
+Gutierrez, R., Govea, J., & Valencia-Silva, E. (2026). [*Generative artificial intelligence as a pedagogical agent for education for sustainable development: a scoping review*](https://doi.org/10.3389/feduc.2026.1998715). Frontiers in Education, 11

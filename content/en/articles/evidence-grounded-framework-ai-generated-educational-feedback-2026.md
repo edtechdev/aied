@@ -1,7 +1,7 @@
 ---
 title: An Evidence-Grounded Framework for Evaluating AI-Generated Educational Feedback
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-10-21T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/evidence-grounded-framework-ai-generated-educational-feedback-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Xinqi Yang examined 68 empirical studies of AI-generated educational [[feedback|feedback]] to ask how its quality is actually evaluated, and found the literature converging on three dimensions of [[ai-feedback-quality|AI feedback quality]] that studies weight very unevenly: Evidence Validity appeared in 47 studies, [[rubrics|Rubric]] and Task Alignment in 19, and [[pedagogy|Pedagogical]] Usefulness in 58, with 46 studies covering more than one. The review's argument is that each dimension rests on different evidence, and that those evidence types answer different questions — [[automated-assessment|automated assessment]] and expert rubrics speak to accuracy and criterion coverage, while learner ratings, revision traces, and outcome measures speak to whether feedback is understood and used. Human-based evaluation appeared in 62 studies and learner- or outcome-based evidence in 66, whereas automated evaluation appeared in 38, paired with another source in 37 of them. Yang's contribution is a three-layer framework binding each quality dimension to an evaluation question and to the evidence able to answer it, shifting emphasis from accuracy toward learner response once a system enters real teaching. The paper proposes this framework; it does not test it.
+> **Synthesis:** Xinqi Yang examined empirical studies of AI-generated educational [[feedback|feedback]] to ask how its quality is actually evaluated, and found the literature converging on three dimensions of [[ai-feedback-quality|AI feedback quality]] that studies weight very unevenly: Evidence Validity, [[rubrics|Rubric]] and Task Alignment, and [[pedagogy|Pedagogical]] Usefulness, with many studies covering more than one. The review's argument is that each dimension rests on different evidence, and that those evidence types answer different questions — [[automated-assessment|automated assessment]] and expert rubrics speak to accuracy and criterion coverage, while learner ratings, revision traces, and outcome measures speak to whether feedback is understood and used. Human-based evaluation and learner- or outcome-based evidence were common, whereas automated evaluation appeared less often and was frequently paired with another source. Yang's contribution is a three-layer framework binding each quality dimension to an evaluation question and to the evidence able to answer it, shifting emphasis from accuracy toward learner response once a system enters real teaching. The paper proposes this framework; it does not test it.
 
 ## Key Findings
 1. **Three dimensions recur, unevenly weighted.** Pedagogical Usefulness appeared in 58 of the 68 studies, Evidence Validity in 47, and Rubric and Task Alignment in only 19; 46 studies covered more than one dimension.

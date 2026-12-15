@@ -2,7 +2,7 @@
 title: "Adoption of generative artificial intelligence by university marketing students"
 doi: "10.3389/feduc.2026.1892057"
 created: "2026-11-04T15:12:40-05:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/pinedo-genai-adoption-marketing-students-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional [[quantitative-research|survey]] of 310 marketing students at two private Latin American universities tested a [[technology-acceptance-model|UTAUT2]] model of [[generative-ai|GenAI]] adoption with PLS-SEM. Habit was the strongest predictor of both behavioral intention and self-reported use, while performance expectancy, effort expectancy and social influence were statistically indistinguishable from zero. The authors read that pattern as evidence that GenAI has passed the novelty stage and settled into routine academic practice.
+> **Synthesis:** Pinedo et al. (2026) report that a cross-sectional [[quantitative-research|survey]] of 310 marketing students at two private Latin American universities tested a [[technology-acceptance-model|UTAUT2]] model of [[generative-ai|GenAI]] adoption with PLS-SEM. Habit was the strongest predictor of both behavioral intention and self-reported use, while performance expectancy, effort expectancy and social influence were statistically indistinguishable from zero. The authors read that pattern as evidence that GenAI has passed the novelty stage and settled into routine academic practice.
 
 ## Key Findings
 

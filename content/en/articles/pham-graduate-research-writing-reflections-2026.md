@@ -1,7 +1,7 @@
 ---
 title: "Critical reflections on AI integration in graduate research writing"
 created: "2026-11-27T01:30:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-23"
 doi: "10.3389/feduc.2026.1877950"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ For the third research question, students attributed their critical orientation 
 - Evidence is entirely [[self-report-measures|self-reported]] interview data with no triangulating artifacts, observations or independent coding; formal member checking, intercoder reliability and a dedicated reflexive journal were not used.
 
 ## Citation
-Pham VPH and Nguyen NHV (2026) Critical reflections on AI integration in graduate research writing. Front. Educ. 11:1877950. doi: 10.3389/feduc.2026.1877950.
+Pham VPH and Nguyen NHV (2026) [Critical reflections on AI integration in graduate research writing](https://doi.org/10.3389/feduc.2026.1877950). Front. Educ. 11:1877950

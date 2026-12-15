@@ -1,7 +1,7 @@
 ---
 title: "From effectiveness to sustainable use: understanding university students’ adoption of generative AI for academic writing through an extended UTAUT mixed-methods study"
 created: "2026-11-27T01:31:00-05:00"
-updated: "2026-11-27T01:31:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-04"
 doi: "10.3389/feduc.2026.1920168"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yang and colleagues combined an online survey of 1,084 Chinese [[higher-ed|university]] students with 15 interviews to study not just adoption of [[generative-ai|generative AI]] for [[writing-education|academic writing]] but "sustainable use". In an extended [[technology-acceptance-model|UTAUT]] model, performance expectancy, effort expectancy, social influence, perceived enjoyment and perceived [[creativity]] support were positively associated with behavioral intention, while perceived risk was negatively associated but weak. Facilitating conditions and intention predicted actual use. Perceived trust did not predict intention, the one hypothesis that failed. Interviews identified three dimensions of sustainable use: long-term continuance, balanced and moderate use, and responsible and ethical use. Because the survey was cross-sectional and [[self-report-measures|self-reported]] and the interviews were volunteer, the results describe associations and perceptions rather than durable change.
+> **Synthesis:** Yang and colleagues combined an online survey of 1,084 Chinese [[higher-ed|university]] students with 15 interviews to study not just adoption of [[generative-ai|generative AI]] for [[writing-education|academic writing]] but "sustainable use". In an extended [[technology-acceptance-model|UTAUT]] model, performance expectancy, effort expectancy, social influence, perceived enjoyment and perceived [[creativity]] support were positively associated with behavioral intention, while perceived risk was negatively associated but weak. Facilitating conditions and intention predicted actual use. Perceived trust did not predict intention, the one hypothesis that failed. Interviews identified three dimensions of sustainable use: long-term continuance, balanced and moderate use, and responsible and ethical use. Because the survey was cross-sectional and [[self-report-measures|self-reported]] and the interviews were volunteer, the results describe associations and perceptions rather than durable change. The model's contribution is thus to separate what drives initial adoption from what would make use sustainable over time.
 
 ## Key Findings
 1. **Several positive predictors shaped intention.** Performance expectancy, effort expectancy, social influence, enjoyment and creativity support were all positively associated with students' intention to use GenAI for writing.
@@ -43,7 +47,7 @@ verified: [citation, numbers]
 
 ## Survey sample and measurement
 
-The questionnaire was piloted with 20 students and distributed through the Tencent Questionnaire platform in November 2025 to Chinese university students who reported prior GenAI use for academic writing. Of 1,222 responses, 138 were excluded as invalid, including completions under four minutes and incomplete submissions, leaving 1,084 for analysis. The sample included 603 male respondents (55.63%) and 481 female respondents (44.37%); 708 were undergraduates (65.31%) and 376 postgraduates (34.69%). STEM disciplines accounted for 50.83%, Humanities and [[social-sciences-education|Social Sciences]] for 20.76%, and Economics, Management and Law for 18.73%. DeepSeek was the most frequently used tool (43.54%), followed by ChatGPT (23.06%), Doubao AI (20.11%) and ERNIE Bot (9.96%).
+The questionnaire was piloted with 20 students and distributed through the Tencent Questionnaire platform in November 2025 to Chinese university students who reported prior GenAI use for academic writing. Of the responses, invalid completions were excluded, including very fast completions and incomplete submissions, leaving 1,084 for analysis. The sample was nearly balanced by gender and included both undergraduates and postgraduates. STEM disciplines, Humanities and [[social-sciences-education|Social Sciences]], and Economics, Management and Law were represented, and DeepSeek was the most frequently used tool, followed by ChatGPT, Doubao AI, and ERNIE Bot.
 
 The instrument measured ten constructs with items rated on a five-point Likert scale, from four items for performance expectancy to five for facilitating conditions and behavioral intention. Cronbach's alpha coefficients ranged from 0.824 to 0.893, composite reliability from 0.824 to 0.891, and average variance extracted from 0.539 to 0.644; all heterotrait-monotrait ratios were below 0.85. A Harman single-factor test on 42 items assigned 39.0% of variance to the first factor, below the stated 50% threshold. The follow-up interviews used 10 open-ended questions, continued until thematic saturation, and included 15 volunteers: seven males and eight females, nine undergraduates and six postgraduates. Each lasted approximately 25 minutes, was conducted in Chinese, transcribed and translated for reporting.
 
@@ -67,4 +71,4 @@ Moderation appeared in several places. The performance-expectancy path was stron
 - The three dimensions of sustainable use came from interview accounts; the study did not test a measure of sustainable use or link those dimensions to observed writing behavior.
 
 ## Citation
-Yang Y, Zhang C, Meng H and Shen J (2026) From effectiveness to sustainable use: understanding university students’ adoption of generative AI for academic writing through an extended UTAUT mixed-methods study. Front. Educ. 11:1920168. doi: 10.3389/feduc.2026.1920168.
+Yang Y, Zhang C, Meng H and Shen J (2026) [From effectiveness to sustainable use: understanding university students’ adoption of generative AI for academic writing through an extended UTAUT mixed-methods study](https://doi.org/10.3389/feduc.2026.1920168). Front. Educ. 11:1920168.

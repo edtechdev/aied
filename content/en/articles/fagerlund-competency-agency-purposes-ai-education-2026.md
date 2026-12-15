@@ -1,7 +1,7 @@
 ---
 title: "From Competency to Agency: Teachers' Views of the Purposes of AI Education"
 created: "2026-09-25T20:37:06-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70302"
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This [[qualitative-research|qualitative]] interview study asks how teachers describe the purposes of [[ai-education|AI education]] and the ways they implement them. Thirteen Finnish teachers from preschool through grade 9, recruited through two national Innokas Network AI development projects run in 2022 to 2024, were interviewed at the midpoint about why students should be taught about and with AI. Interpreting their accounts through Gert Biesta's three domains of educational purpose (qualification, socialization, subjectification), the authors find an exploratory phase of AI education in which skills dominate: qualification was the clearest and most concrete purpose, and it operated even as a pathway to the other two domains. Teachers also wanted students to adopt favorable stances toward AI and to see themselves as future AI-savvy workers, while subjectification, meaning self-determined and personally meaningful engagement with AI, was acknowledged as important but lacked concrete [[pedagogy|instructional strategies]]. The authors propose informed AI [[agency|agency]], a heuristic that places subjectification at the center while treating competencies as its foundation, as a way to seek synergy among the three domains.
+> **Synthesis:** Fagerlund et al. (2026) report that this [[qualitative-research|qualitative]] interview study asks how teachers describe the purposes of [[ai-education|AI education]] and the ways they implement them. Thirteen Finnish teachers from preschool through grade 9, recruited through two national Innokas Network AI development projects run in 2022 to 2024, were interviewed at the midpoint about why students should be taught about and with AI. Interpreting their accounts through Gert Biesta's three domains of educational purpose (qualification, socialization, subjectification), the authors find an exploratory phase of AI education in which skills dominate: qualification was the clearest and most concrete purpose, and it operated even as a pathway to the other two domains. Teachers also wanted students to adopt favorable stances toward AI and to see themselves as future AI-savvy workers, while subjectification, meaning self-determined and personally meaningful engagement with AI, was acknowledged as important but lacked concrete [[pedagogy|instructional strategies]]. The authors propose informed AI [[agency|agency]], a heuristic that places subjectification at the center while treating competencies as its foundation, as a way to seek synergy among the three domains.
 
 ## Key Findings
 

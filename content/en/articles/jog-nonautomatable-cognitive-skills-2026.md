@@ -1,7 +1,7 @@
 ---
 title: "Non-automatable cognitive skills in higher education in the age of generative AI"
 created: "2026-11-27T05:47:00-05:00"
-updated: "2026-11-27T05:47:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-27"
 doi: "10.3389/feduc.2026.1827610"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -68,4 +72,4 @@ At assessment level, recurring design features are [[authentic-assessment|authen
 - Measures of critical thinking vary across studies, making comparisons difficult; the authors describe the synthesis as provisional and unable to settle edge cases such as whether generative AI can teach values or [[creativity]].
 
 ## Citation
-Jog S (2026) Non-automatable cognitive skills in higher education in the age of generative AI. Front. Educ. 11:1827610. doi: 10.3389/feduc.2026.1827610
+Jog S (2026) [Non-automatable cognitive skills in higher education in the age of generative AI](https://doi.org/10.3389/feduc.2026.1827610). Front. Educ. 11:1827610.

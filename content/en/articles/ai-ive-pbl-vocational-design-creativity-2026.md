@@ -2,7 +2,7 @@
 title: "Cultivating design creativity of vocational students: A model of project-based learning in AI-enabled immersive virtual environments"
 doi: "10.58459/rptel.2027.22029"
 created: "2026-09-16T00:58:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, design-thinking]
 pedagogy: [collaborative-learning, creativity, embodied-learning, professional-training, project-based-learning, student-engagement]
@@ -13,9 +13,14 @@ discipline: [vocational education]
 research_method: [quasi-experiment]
 audience: [instructors, instructional designers, researchers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study proposes and tests an instructional model — **AI-IVE-PBL** — that combines [[project-based-learning|project-based learning]] with an AI-enabled immersive virtual environment ([[virtual-and-augmented-reality|VR]] headsets, a 3D modeling tool, and an [[llm|LLM]]-backed AI teaching assistant rendered as a [[ai-avatars-and-synthetic-instructors|digital human]]) in a first-year vocational interior design course. The model is specified as four dimensions (teachers, students, agents, teaching phases) driving a five-phase closed loop — discovery, envisioning, modeling, communication, refinement — with *sustained idea-developing discourse* (SIDD) as the cognitive engine. In a 12-week two-group quasi-experiment (63 valid responses; AI-IVE-PBL n = 31 vs. traditional PBL n = 32), the immersive-plus-agent condition raised design ability and creative ability under ANCOVA, lifted cognitive and behavioral [[student-engagement|engagement]], raised [[motivation|motivation]] and satisfaction, and *lowered* reported [[cognitive-offloading|cognitive load]]. Two outcomes moved in the hypothesized direction without reaching significance: innovative thinking and [[affective-computing|affective]] engagement. All outcomes are [[self-report-measures|self-report]].
+> **Synthesis:** Jin et al. (2027) propose and tests an instructional model — **AI-IVE-PBL** — that combines [[project-based-learning|project-based learning]] with an AI-enabled immersive virtual environment ([[virtual-and-augmented-reality|VR]] headsets, a 3D modeling tool, and an [[llm|LLM]]-backed AI teaching assistant rendered as a [[ai-avatars-and-synthetic-instructors|digital human]]) in a first-year vocational interior design course. The model is specified as four dimensions (teachers, students, agents, teaching phases) driving a five-phase closed loop — discovery, envisioning, modeling, communication, refinement — with *sustained idea-developing discourse* (SIDD) as the cognitive engine. In a 12-week two-group quasi-experiment (63 valid responses; AI-IVE-PBL n = 31 vs. traditional PBL n = 32), the immersive-plus-agent condition raised design ability and creative ability under ANCOVA, lifted cognitive and behavioral [[student-engagement|engagement]], raised [[motivation|motivation]] and satisfaction, and *lowered* reported [[cognitive-offloading|cognitive load]]. Two outcomes moved in the hypothesized direction without reaching significance: innovative thinking and [[affective-computing|affective]] engagement. All outcomes are [[self-report-measures|self-report]].
 
 ## Key Findings
 

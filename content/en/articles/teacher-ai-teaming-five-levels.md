@@ -1,7 +1,7 @@
 ---
 title: Towards Synergistic Teacher-AI Interactions with Generative Artificial Intelligence
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role]
 technology: [generative-ai]
@@ -13,8 +13,13 @@ confidence: high
 discipline: [teacher education]
 level: [adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Drawing on a systematic [[meta-analysis-systematic-review|literature review]], this UCL chapter proposes a five-level framework of [[human-ai-collaboration|teacher-AI teaming]]—transactional, situational, operational, praxical, and synergistic—to capture how [[generative-ai|GenAI]] interactions may replace, complement, or augment teacher competence. The framework moves beyond task division toward [[human-ai-collaboration|collaborative decision-making]] where teachers and AI engage in negotiation, constructive challenge, and co-reasoning.
+> **Synthesis:** Cukurova et al. (2025) report that drawing on a systematic [[meta-analysis-systematic-review|literature review]], this UCL chapter proposes a five-level framework of [[human-ai-collaboration|teacher-AI teaming]]—transactional, situational, operational, praxical, and synergistic—to capture how [[generative-ai|GenAI]] interactions may replace, complement, or augment teacher competence. The framework moves beyond task division toward [[human-ai-collaboration|collaborative decision-making]] where teachers and AI engage in negotiation, constructive challenge, and co-reasoning.
 
 ## Five Levels of Teacher-AI Teaming
 

@@ -2,7 +2,7 @@
 title: "Is using artificial intelligence tools for academic work cheating? Student perceptions, ethics, and the impact on academic performance and critical thinking"
 doi: "10.70593/deepsci.0202038"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-10-16T13:17:33-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 ethics: [ai-misuse-learning-harm, ethics]
@@ -13,9 +13,14 @@ confidence: medium
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
 assessment: [academic-integrity]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] synthesizes recent [[research-methods-aied|research]] on whether students regard AI-assisted academic work as cheating, finding that student perceptions sit on a spectrum—ranging from viewing AI as a legitimate learning resource to seeing it as misconduct—depending on task type, transparency, and assessment design. A key theme is the persistent gap between student and faculty interpretations of acceptable AI use, alongside evidence that over-dependence on AI can drive [[cognitive-offloading|cognitive offloading]], reduced independent reasoning, and altered academic behavior. The review argues that the future of [[higher-ed|higher education]] lies in concrete [[ethics|ethical]] standards, promoted [[ai-literacy|AI literacy]], and reshaped [[assessment|assessment]] design that fosters [[generative-ai|generative AI]] collaboration without compromising originality, [[equity-in-ai-education|equity]], or intellectual growth.
+> **Synthesis:** Padhy (2026) reports that this PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] synthesizes recent [[research-methods-aied|research]] on whether students regard AI-assisted academic work as cheating, finding that student perceptions sit on a spectrum—ranging from viewing AI as a legitimate learning resource to seeing it as misconduct—depending on task type, transparency, and assessment design. A key theme is the persistent gap between student and faculty interpretations of acceptable AI use, alongside evidence that over-dependence on AI can drive [[cognitive-offloading|cognitive offloading]], reduced independent reasoning, and altered academic behavior. The review argues that the future of [[higher-ed|higher education]] lies in concrete [[ethics|ethical]] standards, promoted [[ai-literacy|AI literacy]], and reshaped [[assessment|assessment]] design that fosters [[generative-ai|generative AI]] collaboration without compromising originality, [[equity-in-ai-education|equity]], or intellectual growth.
 
 ## Key Findings
 

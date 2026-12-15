@@ -2,7 +2,7 @@
 title: Fair and explainable educational recommendations with a hybrid Graph-GRU framework
 doi: "10.1016/j.caeai.2026.100643"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-20T08:08:49-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [learning-analytics, personalized-learning]
@@ -12,9 +12,14 @@ audience: [software developers]
 sources: ['raw/papers/caeai-fair-recommendations.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Fair and explainable educational recommendations with a hybrid Graph-GRU framework
+> **Synthesis:** Evangelista and Bukhari (2026) report that Fair and explainable educational recommendations with a hybrid Graph-GRU framework
 
 ## Key Findings
 

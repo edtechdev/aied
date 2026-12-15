@@ -1,7 +1,7 @@
 ---
 title: "Confidence Estimation in Automatic Short Answer Grading with LLMs"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [rag]
 assessment: [assessment, automated-assessment, psychometrically-aware-ai]
@@ -11,9 +11,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/cong-confidence-asag-2026.md']
 confidence: medium
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Confidence-Aware ASAG** — A hybrid confidence estimation framework for Automatic Short Answer Grading with LLMs that fuses model-based confidence signals (verbalized, latent, consistency-based) with dataset-derived aleatoric uncertainty via Random Forest + Platt scaling, enabling reliable selective prediction and principled [[human-in-the-loop-ai|human-in-the-loop]] review workflows.
+> **Synthesis:** Cong et al. (2026) report that **Confidence-Aware ASAG** — A hybrid confidence estimation framework for Automatic Short Answer Grading with LLMs that fuses model-based confidence signals (verbalized, latent, consistency-based) with dataset-derived aleatoric uncertainty via Random Forest + Platt scaling, enabling reliable selective prediction and principled [[human-in-the-loop-ai|human-in-the-loop]] review workflows.
 
 ## Key Findings
 

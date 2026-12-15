@@ -2,7 +2,7 @@
 title: "Disruptive Partnerships: Collaborating with Students to Create Empowering Learning Experiences in Information Studies"
 doi: "10.21900/j.alise.2025.2017"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 
 foundations: [agency, ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -15,9 +15,14 @@ confidence: high
 research_method: [case study, thematic analysis]
 audience: [instructors, curriculum designers, faculty developers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Faculty at Purdue University's School of Information Studies employ a [[pedagogical-partnerships|pedagogical partnerships]] (Students as Partners) approach to co-design learning experiences with students, disrupting traditional top-down power dynamics in [[higher-ed|higher education]]. The paper documents three programs — SPIRaL, PAL (Partners for Algorithmic Literacy), and ISRA — each repositioning students as collaborators rather than consumers of expert knowledge. PAL is a direct alternative to deficit-based narratives about student misuse of generative AI, co-producing AI course policies, AI-integrated [[group-work|group projects]], and specialized [[conversational-ai|chatbots]]. Grounded in Cook-Sather's values of respect, reciprocity, and responsibility, the work links [[pedagogical-partnerships|pedagogical partnerships]] to decolonizing and [[critical-thinking|critical thinking]]-oriented [[critical-pedagogy|critical pedagogy]] and critical information literacy.
+> **Synthesis:** Maybee and LeGrand (2025) report that Faculty at Purdue University's School of Information Studies employ a [[pedagogical-partnerships|pedagogical partnerships]] (Students as Partners) approach to co-design learning experiences with students, disrupting traditional top-down power dynamics in [[higher-ed|higher education]]. The paper documents three programs — SPIRaL, PAL (Partners for Algorithmic Literacy), and ISRA — each repositioning students as collaborators rather than consumers of expert knowledge. PAL is a direct alternative to deficit-based narratives about student misuse of generative AI, co-producing AI course policies, AI-integrated [[group-work|group projects]], and specialized [[conversational-ai|chatbots]]. Grounded in Cook-Sather's values of respect, reciprocity, and responsibility, the work links [[pedagogical-partnerships|pedagogical partnerships]] to decolonizing and [[critical-thinking|critical thinking]]-oriented [[critical-pedagogy|critical pedagogy]] and critical information literacy.
 
 ## Background and Framework
 

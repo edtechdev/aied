@@ -1,7 +1,7 @@
 ---
 title: "Stop Writing for Me: Generative Refusal in AI Tools for Thought"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [learning-theories, scaffolding]
@@ -11,9 +11,14 @@ discipline: [writing education]
 sources: ['raw/papers/2607.24751.md']
 confidence: medium
 audience: [instructional designers, instructors]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Position paper exploring "Generative Refusal" — AI tools that strategically withhold text generation to demand user articulation, functioning as a Maieutic Partner rather than a [[cognitive-offloading|cognitive offloading]] tool. Argues that in domains where the labor of articulation is central to craft, AI should enhance rather than bypass human cognition.
+> **Synthesis:** Kang (2026) reports that Position paper exploring "Generative Refusal" — AI tools that strategically withhold text generation to demand user articulation, functioning as a Maieutic Partner rather than a [[cognitive-offloading|cognitive offloading]] tool. Argues that in domains where the labor of articulation is central to craft, AI should enhance rather than bypass human cognition.
 
 ## Key Findings
 

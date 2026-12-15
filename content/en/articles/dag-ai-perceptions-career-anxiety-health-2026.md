@@ -2,7 +2,7 @@
 title: "Artificial intelligence perceptions and career anxiety among health sciences students"
 doi: "10.1038/s41598-026-42030-z"
 created: "2026-08-25T07:48:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, social-emotional-learning]
@@ -12,9 +12,14 @@ level: [higher ed, adult learning]
 sources: ['raw/papers/dag-ai-perceptions-career-anxiety-health-2026.md']
 confidence: high
 discipline: [medical education, nursing education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **AI perceptions and career anxiety among health sciences students** — a cross-sectional study of **821 health sciences students** across Turkish universities showing a moderate, positive association between **[[anxiety-and-stress|AI anxiety]] and job search anxiety**; AI anxiety remained a significant predictor of job search anxiety even after controlling for socio-demographic variables.
+> **Synthesis:** Nal and Demir (2026) report that **AI perceptions and career anxiety among health sciences students** — a cross-sectional study of **821 health sciences students** across Turkish universities showing a moderate, positive association between **[[anxiety-and-stress|AI anxiety]] and job search anxiety**; AI anxiety remained a significant predictor of job search anxiety even after controlling for socio-demographic variables.
 
 Dağ, Nal, Topuz, Kılınç, Demir, & Bektaş (2026) extend the career-anxiety evidence base to **[[medical-education|health professions]]**, showing that AI anxiety is not merely an attitude toward technology but a psychological factor shaping students' perceptions of their professional futures and fear of unemployment. This is the fourth empirical career-anxiety study linked to the [[career-development-and-readiness|career development and readiness]] concept.
 

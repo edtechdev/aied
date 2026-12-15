@@ -1,7 +1,7 @@
 ---
 title: "Self-efficacy, engagement, attitudes, and perceived learning in AI-assisted STEM education"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -24,13 +24,17 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 pedagogy: [self-efficacy, student-engagement, motivation]
 technology: [pedagogical-agent, personalized-learning, adaptive-learning]
 assessment: [self-report-measures]
 methods: [quantitative-research]
 ---
-> **Synthesis:** Across 710 first-year secondary students in [[stem-education|STEM]] classrooms in Greece, Portugal, and Spain, how favorably students felt about an AI learning companion was more strongly tied to their reported learning than how engaged they were, how confident they felt, or whether they meant to keep using it. After one 45-minute [[inquiry-based-learning|inquiry-based]] laboratory session, a [[quantitative-research|structural model]] built on post-session self-reports put attitude first, then [[student-engagement|engagement]], intention, and [[self-efficacy|self-efficacy]] last. [[pedagogical-agent|The companion]] gave [[personalized-learning|personalized]] guidance across five inquiry phases and adjusted difficulty as students worked. Because everything came from one questionnaire given once, with no control group and no objective achievement measure, the pattern describes how students' perceptions hung together in a single lesson, not what the AI caused.
+> **Synthesis:** Anagnostopoulou et al. (2026) report that across 710 first-year secondary students in [[stem-education|STEM]] classrooms in Greece, Portugal, and Spain, how favorably students felt about an AI learning companion was more strongly tied to their reported learning than how engaged they were, how confident they felt, or whether they meant to keep using it. After one 45-minute [[inquiry-based-learning|inquiry-based]] laboratory session, a [[quantitative-research|structural model]] built on post-session self-reports put attitude first, then [[student-engagement|engagement]], intention, and [[self-efficacy|self-efficacy]] last. [[pedagogical-agent|The companion]] gave [[personalized-learning|personalized]] guidance across five inquiry phases and adjusted difficulty as students worked. Because everything came from one questionnaire given once, with no control group and no objective achievement measure, the pattern describes how students' perceptions hung together in a single lesson, not what the AI caused.
 
 ## Key Findings
 

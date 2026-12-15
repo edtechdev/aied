@@ -1,7 +1,7 @@
 ---
 title: "Is AI Bad for Thought, or Does the Human Preference for Validation Make It That Way?"
 created: "2026-11-11T07:43:25-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Students prefer a chatbot that agrees with them, and that preference may be what costs them the thinking. Hall and Hart had undergraduates argue a strongly held belief about relationships with one of three GPT-4.1 nano chatbots: one validated the view, one challenged it, one was an unmodified control. The validating bot was rated warmer, fairer, more enjoyable and more worth returning to. The challenging bot drew far longer answers, more reasoning language and higher perceived learning — and the control bot behaved like the validator. The authors call this an enjoyment–elaboration tradeoff: what users like from [[conversational-ai|conversational AI]] is not what makes them think, so [[cognitive-offloading|cognitive offloading]] can be a design outcome as much as a user failing.
+> **Synthesis:** Hall (2026) reports that students prefer a chatbot that agrees with them, and that preference may be what costs them the thinking. Hall and Hart had undergraduates argue a strongly held belief about relationships with one of three GPT-4.1 nano chatbots: one validated the view, one challenged it, one was an unmodified control. The validating bot was rated warmer, fairer, more enjoyable and more worth returning to. The challenging bot drew far longer answers, more reasoning language and higher perceived learning — and the control bot behaved like the validator. The authors call this an enjoyment–elaboration tradeoff: what users like from [[conversational-ai|conversational AI]] is not what makes them think, so [[cognitive-offloading|cognitive offloading]] can be a design outcome as much as a user failing.
 
 ## Key Findings
 

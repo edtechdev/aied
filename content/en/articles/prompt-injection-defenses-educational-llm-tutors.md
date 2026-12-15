@@ -1,7 +1,7 @@
 ---
 title: "Evaluating prompt injection defenses for educational LLM tutors: Security-usability-latency trade-offs"
 created: "2026-05-15T04:33:04-04:00"
-updated: "2026-09-20T08:50:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, intelligent-tutoring, llm]
 methods: [benchmark]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.06669.md']
 confidence: medium
 page_kind: [evaluation, framework]
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper addresses a fundamental tension in educational [[llm|LLM]] deployment: tutors must be both **secure** (resist prompt injection attacks) and **usable** (not block legitimate educational interactions). The author presents a systematic evaluation methodology using a **480-query [[benchmark|benchmark]]** (369 injection, 111 benign) with statistically rigorous comparison.
+> **Synthesis:** Maiorano (2026) addresses a fundamental tension in educational [[llm|LLM]] deployment: tutors must be both **secure** (resist prompt injection attacks) and **usable** (not block legitimate educational interactions). The author presents a systematic evaluation methodology using a **480-query [[benchmark|benchmark]]** (369 injection, 111 benign) with statistically rigorous comparison.
 
 **Defense methods compared:**
 

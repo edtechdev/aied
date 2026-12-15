@@ -1,7 +1,7 @@
 ---
 title: "Peers4U: Designing Learner-Centered Virtual Peers for Children's Multimodal Mathematics Learning"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Zheng, Z.", "Liu, B.", "Chen, W.", "Luo, L.", "Mei, Y.", "Cai, J.", "Yu, C.", "Shi, Y."]
 published: "2026-10-27"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Peers4U asks what a peer should be when the learners are six to eight years old and the mathematics is concrete. Zheng and colleagues built a [[multimodal|multimodal]] workspace in which a child solves a subtraction problem with virtual manipulatives, drawing, writing, and speech, then joins four [[llm|LLM]]-driven virtual peers whose solution artifacts — and the full construction process behind each — can be replayed and questioned. A formative study with 8 children and 5 experienced teachers produced four design goals: artifacts as the medium of interaction, peers heterogeneous relative to the learner, flexible initiative, and progressive orchestration of topics. In a between-subjects [[usability-research|user study]] with 22 children aged 6–8 (11 per condition), children grouped with four Leading Peers authored significantly more additional solution artifacts than those in Mixed Groups, while children in Mixed Groups were significantly more willing to learn with the same peers again. Two expert teachers rated the learner-centered topic messages higher for [[pedagogy|pedagogical]] appropriateness than persona-centered alternatives generated from the same interaction context, and the gap was reliable. The contribution is a design account of [[collaborative-learning|peer learning]] as artifact exchange rather than conversation, tested at the scale a lab session with young children allows.
+> **Synthesis:** Zheng et al. (2026) report that Peers4U asks what a peer should be when the learners are six to eight years old and the mathematics is concrete. Zheng and colleagues built a [[multimodal|multimodal]] workspace in which a child solves a subtraction problem with virtual manipulatives, drawing, writing, and speech, then joins four [[llm|LLM]]-driven virtual peers whose solution artifacts — and the full construction process behind each — can be replayed and questioned. A formative study with 8 children and 5 experienced teachers produced four design goals: artifacts as the medium of interaction, peers heterogeneous relative to the learner, flexible initiative, and progressive orchestration of topics. In a between-subjects [[usability-research|user study]] with 22 children aged 6–8 (11 per condition), children grouped with four Leading Peers authored significantly more additional solution artifacts than those in Mixed Groups, while children in Mixed Groups were significantly more willing to learn with the same peers again. Two expert teachers rated the learner-centered topic messages higher for [[pedagogy|pedagogical]] appropriateness than persona-centered alternatives generated from the same interaction context, and the gap was reliable. The contribution is a design account of [[collaborative-learning|peer learning]] as artifact exchange rather than conversation, tested at the scale a lab session with young children allows.
 
 ## Key Findings
 1. **Learner-centered orchestration outscored a persona baseline.** Two expert teachers rated the learner-centered topic messages higher for pedagogical appropriateness than persona-centered alternatives from the same interaction context, and the gap was reliable.

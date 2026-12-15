@@ -1,7 +1,7 @@
 ---
 title: "Widely Used, Unevenly Evaluated? Generative AI Use, AI-Output Evaluation, and Their Association with Socioeconomic Background Across 59 Countries (PISA 2025)"
 created: "2026-11-24T09:40:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Eileen Richter", "Sebastian Roehl", "Joshua Weidlich", "Luisa Köhler", "Ada Jung", "Korbinian Moeller", "Markus W. H. Spitzer"]
 venue: "PsyArXiv preprint"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Richter and colleagues (2026) use PISA 2025 data from 500,851 students across 59 countries to ask whether 15-year-olds who [[generative-ai|use generative AI]] for schoolwork are also taught to evaluate what it produces. On average, 57.5% of students used [[conversational-ai|AI chatbots]] for schoolwork at least weekly and about 90% reported any use, yet only 35.3% said they were often or very often asked to evaluate AI output in class, while 33.2% were asked never or almost never. Use and evaluation were positively associated in every country, a modest pooled relationship that shrank when non-users were excluded, and 25.4% of at-least-weekly users still reported no or almost no evaluation. A one-standard-deviation advantage in socioeconomic status was associated with a B = 0.09 increase in reported evaluation frequency, independent of how much students used AI. The study is a large-scale account of an [[ai-literacy]] practice that remains unevenly distributed.
+> **Synthesis:** Richter and colleagues (2026) use PISA 2025 data from hundreds of thousands of students across dozens of countries to ask whether 15-year-olds who [[generative-ai|use generative AI]] for schoolwork are also taught to evaluate what it produces. On average, a majority of students used [[conversational-ai|AI chatbots]] for schoolwork at least weekly and nearly all reported any use, yet only about a third said they were often or very often asked to evaluate AI output in class, while a similar share were asked never or almost never. Use and evaluation were positively associated in every country, a modest pooled relationship that shrank when non-users were excluded, and about a quarter of at-least-weekly users still reported no or almost no evaluation. A one-standard-deviation advantage in socioeconomic status was associated with a small increase in reported evaluation frequency, independent of how much students used AI. The study is a large-scale account of an [[ai-literacy]] practice that remains unevenly distributed.
 
 *PISA 2025 secondary analysis; 500,851 students in 59 countries, with 16,031 schools in the 55 countries carrying school identifiers. Within-country estimates used final student weights and 80 balanced repeated replication weights, pooled by REML random-effects [[meta-analysis-systematic-review|meta-analysis]] with Knapp–Hartung confidence intervals.*
 

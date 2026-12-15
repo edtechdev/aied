@@ -1,7 +1,7 @@
 ---
 title: "Kutti AI: A Voice-First, Offline-Capable Learning Companion with Real-Time Struggle Detection for Visually-Impaired Children"
 created: "2026-07-27T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, personalized-learning]
 ethics: [equity-in-ai-education]
@@ -11,9 +11,14 @@ page_kind: [implementation]
 level: [special education, k 12]
 sources: ['raw/papers/2607.22377.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kutti AI addresses a persistent [[equity-in-ai-education|equity]] gap in educational technology: nearly all edtech assumes a visual interface, excluding an estimated 1.4 million blind children worldwide. The system inverts this assumption entirely, making spoken conversation the primary and sufficient learning modality — children hear [[curriculum-design|curriculum]] content, answer aloud, and receive spoken feedback with no visual dependency, positioning it within the [[special-education|special education]] and [[accessibility|accessibility]] strand of [[adaptive-learning|adaptive learning]] [[research-methods-aied|research]].
+> **Synthesis:** Fadurudeen (2026) reports that Kutti AI addresses a persistent [[equity-in-ai-education|equity]] gap in educational technology: nearly all edtech assumes a visual interface, excluding an estimated 1.4 million blind children worldwide. The system inverts this assumption entirely, making spoken conversation the primary and sufficient learning modality — children hear [[curriculum-design|curriculum]] content, answer aloud, and receive spoken feedback with no visual dependency, positioning it within the [[special-education|special education]] and [[accessibility|accessibility]] strand of [[adaptive-learning|adaptive learning]] [[research-methods-aied|research]].
 
 Three engineering contributions make this practical on commodity mobile hardware. First, a multi-signal struggle-detection engine fuses response latency, wrong-attempt counts, and keyword-based hesitation cues to decide in real time when to offer hints or simplify questions — a lightweight alternative to the learner-modeling machinery of full [[intelligent-tutoring|intelligent tutoring]]. Second, a cross-language answer-matching pipeline (translation/transliteration, Levenshtein fuzzy matching, text normalization) ensures children are not penalized for code-switching or pronunciation variation, an important [[bias-mitigation|fairness]] property for [[multilingual-learning|multilingual]] learners and a concrete instance of [[equity-in-ai-education|equity]]-aware design. Third, an offline-first on-device ASR pipeline removes the connectivity requirement, extending [[personalized-learning|personalized learning]] to low-resource settings where cloud-dependent tutors fail.
 

@@ -1,7 +1,7 @@
 ---
 title: Generative AI Availability, Grades, and Student Satisfaction at a Large University
 created: "2026-07-24T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm, learning-analytics]
 assessment: [learning-gains]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.21534.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This large-scale observational study tests the "GenAI substitution hypothesis" — the concern that students offload cognitive effort to [[generative-ai|generative AI]] and earn inflated grades without learning. Using syllabus and administrative data from a large U.S. university (2015–2025; 156,135 students; 87,936 course offerings), the authors measure each course's GenAI susceptibility with a human-validated [[llm|LLM]] pipeline that extracts assessment types from syllabi, then apply a difference-in-differences design comparing outcomes before and after ChatGPT's release while modeling COVID-19 effects as persistent or transient. They find **no significant differential effect** of GenAI availability on grades overall or among previously lower-performing students, and no significant effect on [[self-report-measures|self-reported]] understanding; effects on subject interest are significant only under a transient-pandemic assumption. The findings temper alarm about grade inflation and satisfaction erosion, complementing [[ai-availability-student-motivation|Tran et al., 2026]] and the mixed picture in [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]. The null result is notable against theoretical worries about [[cognitive-offloading|cognitive offloading]] and situates [[student-experience|student experience]] concerns in [[higher-ed|higher education]] on firmer empirical ground.
+> **Synthesis:** Dumlao et al. (2026) test the "GenAI substitution hypothesis" — the concern that students offload cognitive effort to [[generative-ai|generative AI]] and earn inflated grades without learning. Using a decade of syllabus and administrative data from a large U.S. university, the authors measure each course's GenAI susceptibility with a human-validated [[llm|LLM]] pipeline that extracts assessment types from syllabi, then apply a difference-in-differences design comparing outcomes before and after ChatGPT's release while modeling COVID-19 effects as persistent or transient. They find **no significant differential effect** of GenAI availability on grades overall or among previously lower-performing students, and no significant effect on [[self-report-measures|self-reported]] understanding; effects on subject interest are significant only under a transient-pandemic assumption. The findings temper alarm about grade inflation and satisfaction erosion, complementing [[ai-availability-student-motivation|Tran et al., 2026]] and the mixed picture in [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]. The null result is notable against theoretical worries about [[cognitive-offloading|cognitive offloading]] and situates [[student-experience|student experience]] concerns in [[higher-ed|higher education]] on firmer empirical ground.
 
 ## What this means for practice
 

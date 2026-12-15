@@ -1,7 +1,7 @@
 ---
 title: "Unchecked or falsely accused? Evaluating AI-generated text detectors on Kazakh"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/kazakh-ai-text-detectors-2026.md']
 confidence: high
@@ -18,20 +18,24 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Ozaman (2026) asks whether the [[ai-detection|AI-text detectors]] an institution can download today can be trusted on Kazakh, and finds they fail in both directions. The study releases AINA-KK, a [[benchmark|benchmark]] of 3,811 human passages whose existence before [[generative-ai|ChatGPT]]'s release is provable, plus 5,597 machine and gray-zone passages from nine generators, including the Kazakh-built KazLLM and Sherkala. It documents unchecked accusations — TMR RoBERTa flags 81.4% of human passages and Desklib DeBERTa flags 79.6% of published student essays — and unchecked machine text, because the same detectors recalibrated to a 1% false-positive rate catch at most 1.3% of it. Most of these failures, the paper argues, have fixable causes rather than needing new data, and it packages the fixes as AINA-KK-Det, which flags 0.9% of human passages while catching 85.2% of machine text from known generators. For [[academic-integrity|academic integrity]] practice the conclusion is blunt: no detector of this kind should stand alone as evidence of misconduct in Kazakh.
+> **Synthesis:** Ozaman (2026) asks whether the [[ai-detection|AI-text detectors]] an institution can download today can be trusted on Kazakh, and finds they fail in both directions. The study releases AINA-KK, a [[benchmark|benchmark]] of nearly four thousand human passages whose existence before [[generative-ai|ChatGPT]]'s release is provable, plus thousands of machine and gray-zone passages from nine generators, including the Kazakh-built KazLLM and Sherkala. It documents unchecked accusations — TMR RoBERTa flags four in five human passages and Desklib DeBERTa flags an even higher share of published student essays — and unchecked machine text, because the same detectors recalibrated to a low false-positive rate catch at most a tiny fraction of it. Most of these failures, the paper argues, have fixable causes rather than needing new data, and it packages the fixes as AINA-KK-Det, which flags under one percent of human passages while catching most machine text from known generators. For [[academic-integrity|academic integrity]] practice the conclusion is blunt: no detector of this kind should stand alone as evidence of misconduct in Kazakh.
 
 ## Key Findings
 
-1. Five English-trained public detectors run as released accuse honest Kazakh writers: TMR RoBERTa flags 81.4% of human passages, Fakespot 25.5%, and Desklib DeBERTa 79.6% of published student essays.
-2. Recalibrating those detectors to a 1% false-positive rate on Kazakh development text does not rescue them: none catches more than 1.3% of machine passages, while four still flag 1.6–2.5% of test humans.
-3. Calibrated zero-shot detectors hold human error to 0.6–1.4% on unseen text but leave machine text unchecked; the best, Gemma-4-E2B Binoculars, catches only 50.3% of in-distribution machine passages.
-4. Fine-tuned encoders rank machine from human text almost perfectly (AUROC 0.998), yet at the default threshold mDeBERTa flags 24.4% of 50-word human excerpts against 7.6% at full length.
-5. Kazakh-built generators evade: calibrated mDeBERTa catches at least 96.8% of every global generator's passages but only 47.1% of KazLLM and 62.7% of Sherkala, and adding them to training is not a dependable fix.
-6. Machine-transliterated Latin-2021 text defeats every calibrated threshold without script handling: 17 of 20 detectors catch at most 0.5% of it, and mDeBERTa's ranking inverts to AUROC 0.384.
-7. AINA-KK-Det combines script canonicalization, script-augmented and length-matched training, length-specific thresholds and an OR with a zero-shot scorer to flag 0.9% of human passages and catch 85.2% of known-generator machine text.
+1. **Five English-trained public detectors run as released accuse honest Kazakh writers:** TMR RoBERTa and Desklib DeBERTa flag most human passages, and Fakespot flags a quarter.
+2. **Recalibrating those detectors to a low false-positive rate on Kazakh development text does not rescue them:** none catches more than a tiny fraction of machine passages, while most still flag some test humans.
+3. **Calibrated zero-shot detectors hold human error low on unseen text but leave machine text unchecked;** the best catches only about half of in-distribution machine passages.
+4. **Fine-tuned encoders rank machine from human text almost perfectly,** yet at the default threshold mDeBERTa flags nearly a quarter of short human excerpts against far fewer at full length.
+5. **Kazakh-built generators evade:** calibrated mDeBERTa catches almost all of every global generator's passages but fewer than half of KazLLM's and most of Sherkala's, and adding them to training is not a dependable fix.
+6. **Machine-transliterated Latin-2021 text defeats every calibrated threshold without script handling:** almost all detectors catch nearly none of it, and mDeBERTa's ranking inverts.
+7. **AINA-KK-Det combines script canonicalization, script-augmented and length-matched training, length-specific thresholds and an OR with a zero-shot scorer to flag 0.9% of human passages and catch 85.2% of known-generator machine text.**
 
 ## How AINA-KK makes human authorship checkable
 

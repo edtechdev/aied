@@ -1,7 +1,7 @@
 ---
 title: "Security Education in Higher Education through AI-Powered Gamification"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [game-based-learning, motivation, student-engagement]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ sources: ['raw/papers/ai-gamification-security-education-2026.md']
 confidence: high
 discipline: [information technology]
 audience: [instructors, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cybersecurity education faces increasing challenges as AI-driven attacks become more realistic and harder to detect, while traditional [[video-education|video-based]] training in [[higher-ed|higher education]] suffers from low [[student-engagement|engagement]] and limited effectiveness. Li and colleagues explore AI-powered [[game-based-learning|gamification]] in cybersecurity education through several short, mobile-friendly games covering topics from password security to text and phone scam recognition, incorporating quiz-based, narrative-based, and [[simulation|simulation]]-based designs as well as interactive formats such as TikTok Mini-Games. A two-tiered evaluation with 59 college students (9 technical experts and 50 general users) indicates the potential of AI-powered gamification to improve engagement and increase attention to cybersecurity topics in higher education.
+> **Synthesis:** Li et al. (2026) report that Cybersecurity education faces increasing challenges as AI-driven attacks become more realistic and harder to detect, while traditional [[video-education|video-based]] training in [[higher-ed|higher education]] suffers from low [[student-engagement|engagement]] and limited effectiveness. Li and colleagues explore AI-powered [[game-based-learning|gamification]] in cybersecurity education through several short, mobile-friendly games covering topics from password security to text and phone scam recognition, incorporating quiz-based, narrative-based, and [[simulation|simulation]]-based designs as well as interactive formats such as TikTok Mini-Games. A two-tiered evaluation with 59 college students (9 technical experts and 50 general users) indicates the potential of AI-powered gamification to improve engagement and increase attention to cybersecurity topics in higher education.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "The Pedagogy of AI Mistakes: Fostering Higher-Order Thinking"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, metacognition, socratic-method]
@@ -12,13 +12,18 @@ discipline: [stem education]
 level: [higher ed]
 sources: ['raw/papers/2605.05472.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Hosseini (2026) presents a design-oriented study reframing AI errors, [[hallucination-risk|hallucinations]], and limitations as pedagogical opportunities rather than flaws. In an undergraduate database design course, an AI-integrated syllabus deliberately leveraged AI-generated mistakes to foster higher-order thinking aligned with [[bloom-taxonomy|Bloom's taxonomy]]. A [[mixed-methods-research|mixed-methods]] study (n=13) found that structured interaction with AI errors supported metacognitive [[student-engagement|engagement]], reinforced disciplinary rigor, and produced significant [[learning-gains|learning gains]] in subject-matter competency (pre/post mean 4.25→6.83, Cohen's *d*=1.49, *p*<.001).
+> **Synthesis:** Hosseini (2026) presents a design-oriented study reframing AI errors, [[hallucination-risk|hallucinations]], and limitations as pedagogical opportunities rather than flaws. In an undergraduate database design course, an AI-integrated syllabus deliberately leveraged AI-generated mistakes to foster higher-order thinking aligned with [[bloom-taxonomy|Bloom's taxonomy]]. A [[mixed-methods-research|mixed-methods]] study with a small single-section cohort found that structured interaction with AI errors supported metacognitive [[student-engagement|engagement]], reinforced disciplinary rigor, and produced large [[learning-gains|learning gains]] in subject-matter competency. The design treats an incorrect model output as a prompt for diagnosis, comparison, and repair rather than as a failure to hide. Students first predict or inspect what the system produced, identify where the reasoning breaks, and then explain how a correct design would differ, so the error becomes the object of study. The authors also connect this stance to prior work on critical [[ai-literacy|AI literacy]] and reflective practice, while noting that the evidence comes from one course and one instructor.
 
 ## Key Findings
 
-1. **Substantial subject-matter learning gains.** On seven identical pre/post questions, mean performance rose from 4.25 to 6.83 out of 7 (*t*(12)≈5.10, *p*<.001), with a large effect size (Cohen's *d*=1.49) — a practically as well as statistically meaningful gain in [[learning-gains|database competency]].
+1. **Substantial subject-matter learning gains.** On identical pre/post questions, mean performance rose substantially, with a large effect size — a practically as well as statistically meaningful gain in [[learning-gains|database competency]].
 2. **[[teacher-ai-competency|AI competency]] does not track perceived AI literacy.** Objective AI competency varied by domain (conceptual knowledge 75%, prompt engineering 62.5%, [[llm-training-and-fine-tuning|model adaptation]] 75%), while [[self-report-measures|self-reported]] AI literacy correlated weakly and negatively with objective scores (*r*=−0.39, *p*≈0.21) — evidence of a [[trust-calibration|calibration gap]] in which students may overestimate their own AI abilities.
 3. **Critique of erroneous AI output drove metacognitive engagement.** [[qualitative-research|Qualitative]] evidence showed students inspecting AI outputs, diagnosing errors, and revising designs against database principles — [[metacognition|metacognitive monitoring]] rather than passive acceptance of AI suggestions.
 4. **The result is a design-based rather than causal claim.** The absence of a control group and the small single-section cohort (n=13) position the study as evidence of instructional feasibility and directional effects, not comparative efficacy.

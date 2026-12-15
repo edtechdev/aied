@@ -2,7 +2,7 @@
 title: "Measuring undergraduate students' reliance on generative AI during problem-solving: Scale development and validation"
 doi: "10.1016/j.compedu.2025.105329"
 created: "2026-10-23T09:21:12-04:00"
-updated: "2026-10-23T09:45:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, cognitive-surrender, human-ai-collaboration]
 pedagogy: [problem-based-learning, problem-solving, student-ai-interaction, collaborative-learning, metacognition]
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-10-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Most instruments that measure reliance on AI infer it from outcomes — whether a user followed advice that turned out to be correct — which presumes a task with a checkable answer. Hou and colleagues (2025) argue that [[problem-solving|problem-solving]] inside [[problem-based-learning|problem-based learning]] has no such shape, and so they built and [[assessment-validity|validated]] a 16-item [[self-report-measures|self-report]] scale that asks undergraduates how they used [[generative-ai|generative AI]] across the three stages of a task without tying any item to correctness. An exploratory factor analysis on 800 responses from a 3D maze activity returned four factors — reflective use, cautious use, thoughtless use and collaborative use — with strong internal consistency overall, and two confirmatory factor analyses on 730 and 1,173 responses from differently shaped tasks fit adequately. Reflective use was the most frequent behavior and cautious use the least, and thoughtless use correlated positively with reflective use, which undercuts the habit of reading [[cognitive-offloading|overreliance]] as a fixed property of a student rather than a moment in a task.
+> **Synthesis:** Hou et al. (2025) report that Most instruments that measure reliance on AI infer it from outcomes — whether a user followed advice that turned out to be correct — which presumes a task with a checkable answer. Hou and colleagues (2025) argue that [[problem-solving|problem-solving]] inside [[problem-based-learning|problem-based learning]] has no such shape, and so they built and [[assessment-validity|validated]] a 16-item [[self-report-measures|self-report]] scale that asks undergraduates how they used [[generative-ai|generative AI]] across the three stages of a task without tying any item to correctness. An exploratory factor analysis on 800 responses from a 3D maze activity returned four factors — reflective use, cautious use, thoughtless use and collaborative use — with strong internal consistency overall, and two confirmatory factor analyses on 730 and 1,173 responses from differently shaped tasks fit adequately. Reflective use was the most frequent behavior and cautious use the least, and thoughtless use correlated positively with reflective use, which undercuts the habit of reading [[cognitive-offloading|overreliance]] as a fixed property of a student rather than a moment in a task.
 
 ## Key Findings
 1. **Four factors, not one reliance trait.** The EFA on 800 responses from the 3D Maze week retained 16 items, four per factor: reflective, cautious, thoughtless and collaborative use.

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence Literacy and Professional Practice of Post-Secondary Teachers in Quebec"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-10T18:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey, interviews]
@@ -18,6 +18,10 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, teacher-ai-competency, educational-development]
 pedagogy: [professional-training, pedagogy]
@@ -28,12 +32,12 @@ institutions: []
 ethics: []
 ---
 
-> **Synthesis:** A questionnaire answered by 345 teachers in 27 Quebec CEGEPs, paired with 27 interviews in 10 of them, finds that [[generative-ai|GenAI]] has entered [[higher-ed|post-secondary]] professional work far faster than it has entered teaching: 94.7% of coded answers described professional use, time-saving led the reasons at 42.6%, and the open-ended data produced no classroom-use category at all. On a reduced twelve-item French version of the SNAIL instrument, [[ai-literacy|AI literacy]] separated by dimension — technical understanding averaged 2.706 out of 5 against 3.758 for critical evaluation and 3.646 for practical applications — and by group, with men significantly ahead on two components and discipline groups differing on technical understanding. What makes the study useful for [[professional-training|training design]] is a mismatch: teachers asked for discipline-specific practical applications, not the technical grounding the instrument identified as their weakest area. Giachini and colleagues read that preference through [[technology-acceptance-model|perceived usefulness]] and argue for multilevel courses that embed first principles inside the tools teachers actually want, rather than treating self-reported demand as a needs assessment.
+> **Synthesis:** Giachini et al. (2026) report that a questionnaire answered by 345 teachers in Quebec CEGEPs, paired with interviews in some of them, finds that [[generative-ai|GenAI]] has entered [[higher-ed|post-secondary]] professional work far faster than it has entered teaching: 94.7% of coded answers described professional use, time-saving led the reasons at 42.6%, and the open-ended data produced no classroom-use category at all. On a reduced French version of the SNAIL instrument, [[ai-literacy|AI literacy]] separated by dimension — technical understanding was the weakest, well below critical evaluation and practical applications — and by group, with men significantly ahead on two components and discipline groups differing on technical understanding. What makes the study useful for [[professional-training|training design]] is a mismatch: teachers asked for discipline-specific practical applications, not the technical grounding the instrument identified as their weakest area. Giachini and colleagues read that preference through [[technology-acceptance-model|perceived usefulness]] and argue for multilevel courses that embed first principles inside the tools teachers actually want, rather than treating self-reported demand as a needs assessment.
 
 ## Key Findings
 
 1. **Professional use was near-universal in the sample.** Of 857 answers describing situations, 94.7% concerned AI use in a professional context, while 45 answers (5.3%) reported no situation at all.
-2. **Time-saving dominated the reasons given.** It accounted for 156 of 366 answers (42.6%), ahead of more variety and productivity (19.4%) and getting inspiration (15.6%) — a usefulness-driven profile.
+2. **Time-saving dominated the reasons given.** It accounted for more than two-fifths of answers, ahead of more variety and productivity and getting inspiration — a usefulness-driven profile.
 3. **Preparation was the work AI entered.** 74.5% of situation answers concerned lessons or teaching materials, led by creating questions, exercises and activities at 23.2% of all answers.
 4. **The classroom stayed mostly out of it.** The questionnaire produced no classroom-use subcategory, and interviews surfaced only rare, cautious examples, which participants tied to missing discipline-specific training.
 5. **Technical understanding was the weakest dimension at 2.706 of 5**, against 3.758 for critical evaluation and 3.646 for practical applications, and it carried the widest spread of scores.

@@ -1,7 +1,7 @@
 ---
 title: "Modernizing Ground Truth: Four Shifts Toward Improving Reliability and Validity in AI in Education"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-16T15:48:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2603.29141.md']
 confidence: high
 page_kind: [evaluation, framework]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The [[ai-education|AIED]] community over-relies on **inter-rater reliability (IRR)** — typically a single Cohen's κ coefficient — as a mechanical gatekeeper for "ground truth." This practice is insufficient and potentially misleading for the complex, noisy realities of educational data. The authors propose **four practical shifts** to strengthen the [[assessment-validity|validity]] and reliability of the evidence base of labeled AIED datasets.
+> **Synthesis:** Thomas et al. (2026) report that the [[ai-education|AIED]] community over-relies on **inter-rater reliability (IRR)** — typically a single Cohen's κ coefficient — as a mechanical gatekeeper for "ground truth." This practice is insufficient and potentially misleading for the complex, noisy realities of educational data. The authors propose **four practical shifts** to strengthen the [[assessment-validity|validity]] and reliability of the evidence base of labeled AIED datasets.
 
 ## Core Argument
 

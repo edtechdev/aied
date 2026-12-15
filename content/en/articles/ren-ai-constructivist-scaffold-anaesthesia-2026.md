@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence as a constructivist scaffold in anaesthesia education: a mini review"
 created: "2026-11-27T05:31:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-06"
 doi: "10.3389/feduc.2026.1893582"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ Cognitive apprenticeship supplies the human-side structure: modeling, coaching, 
 - The evidence for simulation, structured debriefing and AI technical performance cannot be converted into a claim of AI educational effectiveness without a study that actually tests the added AI component.
 
 ## Citation
-Ren X, Lian H, Xu Z and Wang F (2026) Artificial intelligence as a constructivist scaffold in anaesthesia education: a mini review. Front. Educ. 11:1893582. doi: 10.3389/feduc.2026.1893582
+Ren X, Lian H, Xu Z and Wang F (2026) [Artificial intelligence as a constructivist scaffold in anaesthesia education: a mini review](https://doi.org/10.3389/feduc.2026.1893582). Front. Educ. 11:1893582.

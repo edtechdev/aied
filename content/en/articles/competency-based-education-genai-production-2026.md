@@ -1,7 +1,7 @@
 ---
 title: "Knowledge, skills, attitudes, production: Competency-based education after generative AI"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design]
 technology: [generative-ai]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/competency-based-education-genai-production-2026.md']
 confidence: medium
 audience: [assessment designers, institutions, curriculum designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual paper proposes adding *production* — the capability to deliver professional-standard work by directing tools and other people — as a fourth attribute of competency-based education (CBE), alongside knowledge, skills, and attitudes/values. The proposal responds to a construct-validity problem: [[generative-ai|generative AI]] has severed the inference from a student-produced artifact to the student's own knowledge and skill, and production supplies the missing interpretation for the "open lane" of two-lane [[assessment|assessment]] architectures.
+> **Synthesis:** Hughes (2026) proposes adding *production* — the capability to deliver professional-standard work by directing tools and other people — as a fourth attribute of competency-based education (CBE), alongside knowledge, skills, and attitudes/values. The proposal responds to a construct-validity problem: [[generative-ai|generative AI]] has severed the inference from a student-produced artifact to the student's own knowledge and skill, and production supplies the missing interpretation for the "open lane" of two-lane [[assessment|assessment]] architectures.
 
 ## Key Findings
 

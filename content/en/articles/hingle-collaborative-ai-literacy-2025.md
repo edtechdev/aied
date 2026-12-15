@@ -1,7 +1,7 @@
 ---
 title: "Systematic review of collaborative learning activities for promoting AI literacy"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, learning-design]
 pedagogy: [collaborative-learning]
@@ -11,9 +11,14 @@ audience: [instructors, researchers]
 level: [k 12, higher ed]
 sources: ['raw/papers/hingle-collaborative-ai-literacy-2025.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[meta-analysis-systematic-review|Systematic review]] of collaborative learning for AI literacy** — SEFI 2025. A theory-driven, PRISMA-guided systematic review of 9 studies (2015–2023) examining how [[collaborative-learning|collaborative learning]] (CL) approaches can be harnessed to build [[ai-literacy|AI literacy]]. Using the [[icap-framework|ICAP framework]] (Interactive–Constructive–Active–Passive) as an analytical lens, the review finds that CL effectively increases AI literacy across a range of activities, settings, and learner groups, and that successful interventions engaged learners at multiple ICAP modes.
+> **Synthesis:** Hingle (2025) reports that **[[meta-analysis-systematic-review|Systematic review]] of collaborative learning for AI literacy** — SEFI 2025. A theory-driven, PRISMA-guided systematic review of 9 studies (2015–2023) examining how [[collaborative-learning|collaborative learning]] (CL) approaches can be harnessed to build [[ai-literacy|AI literacy]]. Using the [[icap-framework|ICAP framework]] (Interactive–Constructive–Active–Passive) as an analytical lens, the review finds that CL effectively increases AI literacy across a range of activities, settings, and learner groups, and that successful interventions engaged learners at multiple ICAP modes.
 
 ## Background: why collaborative learning for AI literacy
 

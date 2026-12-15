@@ -2,7 +2,7 @@
 title: "As effective as the teacher, but less motivating: A randomized controlled comparison of AI-generated and teacher feedback on students' writing performance and intrinsic motivation"
 doi: "10.3389/fpsyg.2026.1918748"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/liu-ai-generated-teacher-feedback-writing-motivation-rct-2026.md']
 confidence: high
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A three-arm [[rct|randomized trial]] assigned 312 first-year university writers to AI-generated [[feedback|feedback]], instructor [[feedback|feedback]], or a no-substantive-feedback control, and 287 completed the single revise-and-resubmit cycle. Both feedback sources improved revised-essay quality by the same margin — *d* = 0.60 for AI and *d* = 0.59 for the instructor — and the two were statistically equivalent within a pre-specified ±0.35 SD band. The difference appeared in [[motivation|motivation]]: instructor feedback raised intrinsic motivation more than [[ai-feedback-quality|AI feedback]], and perceived relatedness to the feedback source accounted for that gap.
+> **Synthesis:** Liu (2026) reports that a three-arm [[rct|randomized trial]] assigned 312 first-year university writers to AI-generated [[feedback|feedback]], instructor [[feedback|feedback]], or a no-substantive-feedback control, and 287 completed the single revise-and-resubmit cycle. Both feedback sources improved revised-essay quality by the same margin — *d* = 0.60 for AI and *d* = 0.59 for the instructor — and the two were statistically equivalent within a pre-specified ±0.35 SD band. The difference appeared in [[motivation|motivation]]: instructor feedback raised intrinsic motivation more than [[ai-feedback-quality|AI feedback]], and perceived relatedness to the feedback source accounted for that gap.
 
 ## Key Findings
 

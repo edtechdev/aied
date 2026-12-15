@@ -2,7 +2,7 @@
 title: "You've Got AI Friend in Me: LLMs as Collaborative Learning Partners"
 doi: "10.1007/s40593-025-00521-6"
 created: "2026-09-03T14:12:57-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [collaborative-learning, self-efficacy, student-ai-interaction]
@@ -14,9 +14,14 @@ confidence: medium
 discipline: [writing education]
 audience: [instructors, instructional designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **You've Got AI Friend in Me: LLMs as Collaborative Learning Partners** — This exploratory classroom study (n = 154) tested whether [[llm|Large Language Models]] can serve as [[collaborative-learning|collaborative learning]] partners. Across one semester, introductory social science students wrote argumentative essays, had them critiqued by LLMs such as ChatGPT, Gemini, or Claude, and either incorporated or rebutted the critiques. Students engaged deeply with the LLMs, enjoyed the work, and showed gains in argumentative writing, [[prompt-engineering|prompt engineering]], response-to-[[ai-feedback-quality|feedback quality]], and [[self-efficacy|self-efficacy]] for working with [[generative-ai|generative AI]].
+> **Synthesis:** Oppenheimer et al. (2025) report that **You've Got AI Friend in Me: LLMs as Collaborative Learning Partners** — This exploratory classroom study (n = 154) tested whether [[llm|Large Language Models]] can serve as [[collaborative-learning|collaborative learning]] partners. Across one semester, introductory social science students wrote argumentative essays, had them critiqued by LLMs such as ChatGPT, Gemini, or Claude, and either incorporated or rebutted the critiques. Students engaged deeply with the LLMs, enjoyed the work, and showed gains in argumentative writing, [[prompt-engineering|prompt engineering]], response-to-[[ai-feedback-quality|feedback quality]], and [[self-efficacy|self-efficacy]] for working with [[generative-ai|generative AI]].
 
 ## Key Findings
 

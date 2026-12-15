@@ -2,7 +2,7 @@
 title: "The Role of Artificial Intelligence Anxiety and Attitudes Toward Artificial Intelligence in University Students' Job Finding Anxiety"
 doi: "10.17275/per.26.23.13.2"
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [anxiety-and-stress, social-emotional-learning]
 research_method: [survey]
@@ -11,9 +11,14 @@ sources: ['raw/papers/ustun-ai-anxiety-job-finding-anxiety-2026.md']
 confidence: high
 audience: [administrators, instructors]
 technology: [technology-acceptance-model]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[anxiety-and-stress|AI anxiety]], attitudes, and job-finding anxiety** — a large correlational survey of **1,057 university students across 35 Turkish universities** showing that higher AI anxiety and **negative attitudes toward AI are positively associated with job-finding anxiety**. Female students, social-science majors, and second-year students reported higher anxiety levels.
+> **Synthesis:** Üstün (2026) reports that **[[anxiety-and-stress|AI anxiety]], attitudes, and job-finding anxiety** — a large correlational survey of **1,057 university students across 35 Turkish universities** showing that higher AI anxiety and **negative attitudes toward AI are positively associated with job-finding anxiety**. Female students, social-science majors, and second-year students reported higher anxiety levels.
 
 Üstün & Danacıoğlu (2026) scale up the career-anxiety evidence base, linking AI-related anxiety and attitudes directly to post-graduation **job-finding anxiety**. It complements the mechanism-focused studies ([[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]], [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang et al.]]) with population-level correlational breadth and demographic patterning.
 

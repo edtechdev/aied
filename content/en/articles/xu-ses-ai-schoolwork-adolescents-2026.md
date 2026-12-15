@@ -1,7 +1,7 @@
 ---
 title: "Socioeconomic Status and AI Use for Schoolwork in Relation to Adolescents’ School Belonging and Loneliness in Four Chinese Regions"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.3390/bs16112202"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ The family-support interaction with ESCS was not significant for loneliness (B =
 
 ## Citation
 
-Xu J, Gao K, Zhang A, and Luo J (2026) Socioeconomic Status and AI Use for Schoolwork in Relation to Adolescents’ School Belonging and Loneliness in Four Chinese Regions. *Behavioral Sciences*, 16, 2202. https://doi.org/10.3390/bs16112202
+Xu, J., Gao, K., Zhang, A., & Luo, J. (2026). [Socioeconomic Status and AI Use for Schoolwork in Relation to Adolescents’ School Belonging and Loneliness in Four Chinese Regions](https://doi.org/10.3390/bs16112202). *Behavioral Sciences, 16*, 2202.

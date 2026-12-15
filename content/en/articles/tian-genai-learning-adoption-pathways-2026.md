@@ -2,7 +2,7 @@
 title: "Decoding symmetric and asymmetric pathways in generative AI learning adoption: a multi-method study"
 doi: "10.1186/s41239-026-00613-w"
 created: "2026-08-23T14:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [motivation, student-engagement]
@@ -15,9 +15,14 @@ audience: [administrators, policymakers, instructors]
 page_kind: [framework]
 methods: [mixed-methods-research]
 institutions: [change-management]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This multi-method study of 842 students in Lesotho's low-resource [[higher-ed|higher education]] system integrates [[technology-acceptance-model|UTAUT3]] and Keller's ARCS [[motivation|motivation]] model to explain [[generative-ai|GenAI]] adoption. Using PLS-SEM, fsQCA, and importance-performance mapping, the authors find that cognitive beliefs (performance expectancy, effort expectancy, social influence, hedonic motivation, habit) explain intention, while ARCS motivational dimensions are stronger determinants of actual use. Multiple equifinal configurational pathways lead to high adoption, with motivation, enjoyment, and habit as core conditions. The study advances a hybrid logic of adoption — cognitive beliefs enable acceptance, motivational experiences sustain engagement, and habit normalizes use — and highlights the contextual sensitivity of acceptance theory in resource-constrained settings.
+> **Synthesis:** Tian et al. (2026) of 842 students in Lesotho's low-resource [[higher-ed|higher education]] system integrates [[technology-acceptance-model|UTAUT3]] and Keller's ARCS [[motivation|motivation]] model to explain [[generative-ai|GenAI]] adoption. Using PLS-SEM, fsQCA, and importance-performance mapping, the authors find that cognitive beliefs (performance expectancy, effort expectancy, social influence, hedonic motivation, habit) explain intention, while ARCS motivational dimensions are stronger determinants of actual use. Multiple equifinal configurational pathways lead to high adoption, with motivation, enjoyment, and habit as core conditions. The study advances a hybrid logic of adoption — cognitive beliefs enable acceptance, motivational experiences sustain engagement, and habit normalizes use — and highlights the contextual sensitivity of acceptance theory in resource-constrained settings.
 
 ## Core Finding
 

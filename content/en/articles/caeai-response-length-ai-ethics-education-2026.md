@@ -2,7 +2,7 @@
 title: "Response-Length Confounding in Participant–Morpheme Networks: A Length-Controlled Test in AI Ethics Education"
 doi: "10.1016/j.caeai.2026.100685"
 created: "2026-10-04T10:39:01-04:00"
-updated: "2026-10-04T10:39:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caeai-response-length-ai-ethics-education-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A single-group proof-of-concept on an [[ethics|AI ethics]] case discussion asks whether shared vocabulary among learners grows after deliberation, and shows that the obvious answer can be an artifact of how much people write. Descriptively, the shared-term share of bipartite participant-morpheme networks rose, but post-discussion responses were only about 0.65 times as long, and a naive permutation test would have called the rise significant. Under MELE's length-controlled within-participant token-permutation test, neither rise held up: both fell inside the range that a length-matched null produces by chance. The only corrected-significant item effect, perceived fairness, is floor-sensitive and reported as preliminary. The paper's contribution is methodological: for the [[network-analysis|participant-morpheme statistic]] it targets, degree-preserving nulls are degenerate and convergence tests are confounded by response length, so discourse-analytic claims need length-conditioned inference. MELE reports item, lexical co-use, and BERT polarity analyses side by side as separate, hypothesis-generating layers rather than one construct of ethical learning.
+> **Synthesis:** Shao et al. (2026) report that a single-group proof-of-concept on an [[ethics|AI ethics]] case discussion asks whether shared vocabulary among learners grows after deliberation, and shows that the obvious answer can be an artifact of how much people write. Descriptively, the shared-term share of bipartite participant-morpheme networks rose, but post-discussion responses were only about 0.65 times as long, and a naive permutation test would have called the rise significant. Under MELE's length-controlled within-participant token-permutation test, neither rise held up: both fell inside the range that a length-matched null produces by chance. The only corrected-significant item effect, perceived fairness, is floor-sensitive and reported as preliminary. The paper's contribution is methodological: for the [[network-analysis|participant-morpheme statistic]] it targets, degree-preserving nulls are degenerate and convergence tests are confounded by response length, so discourse-analytic claims need length-conditioned inference. MELE reports item, lexical co-use, and BERT polarity analyses side by side as separate, hypothesis-generating layers rather than one construct of ethical learning.
 
 ## Key Findings
 

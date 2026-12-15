@@ -2,7 +2,7 @@
 title: Bayesian Consensus Calibration of Continuously Evolving IRT Item Banks
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T10:16:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 technology: [adaptive-learning, educational-nlp, learning-analytics, llm]
 assessment: [assessment-validity, automated-question-generation, educational-measurement, item-response-theory, psychometrically-aware-ai]
 sources: ['raw/papers/bayesian-consensus-irt-item-banks-2026.md']
@@ -10,6 +10,11 @@ confidence: high
 level: [adult learning]
 audience: [assessment professionals, researchers]
 discipline: [language learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Jewsbury and colleagues at Duolingo address an operational problem created by [[generative-ai|AI]]-based [[automated-question-generation|item generation]]: when a [[llm|language-model]]-driven pipeline supplies new items and predicts their parameters from content, the bank grows continuously, and refitting the entire accumulated response history at every update becomes both expensive and, at contemporary bank sizes, potentially impossible to hold in memory. Their proposal, *consensus calibration*, calibrates each time period independently and reconstructs the posterior that a single pooled analysis would have produced, using a divide-and-conquer [[item-response-theory|IRT]] aggregation with two distinguishing features — each period is linked to a common metric by a robust characteristic-curve criterion solved *separately for every posterior draw*, and the population prior contributed by each period is subtracted out and replaced by a single prior obtained by consensus across periods. Evaluated against a pooled single-run [[benchmark|benchmark]] on operational Duolingo English Test data spanning four quarterly calibration periods, the consensus aggregate reproduced pooled posterior means almost exactly (r = .998 and .991) and posterior dispersions closely (r = .970 and .920), while an exposure-stratified diagnostic confirmed the prior-de-duplication correction works in the direction intended. The contribution is a computational-[[educational-measurement|psychometric]] scaling property rather than a new measurement claim: an update costs what the new period costs, not what the whole history costs.
@@ -42,7 +47,7 @@ The benchmark is a pooled single-run fit, deliberately configured to avoid confo
 
 1. Posterior means agreed closely between the consensus aggregate and the pooled benchmark: r = .998 with RMSE 0.129 for the difficulty parameter d, and r = .991 with RMSE 0.081 for log a₁ — evidence that per-draw linking and precision-weighted aggregation introduce no systematic distortion of location.
 2. Posterior standard deviations also agreed: r = .970 with RMSE 0.066 for d and r = .920 with RMSE 0.036 for log a₁, showing that the prior correction recovers most of the pooled posterior's *dispersion*, not merely its center.
-3. The uncertainty-by-exposure diagnostic behaved as the theory predicts but left a residual. Mean ratios of consensus to pooled posterior SD were 0.91 / 0.94 / 0.94 for d and 0.96 / 0.95 / 0.98 for log a₁ across low, mid and high per-period exposure tertiles — mild under-dispersion at every exposure level, worst in the lowest tertile, which is the signature of residue from prior over-counting rather than of added linking variability.
+3. The uncertainty-by-exposure diagnostic behaved as the theory predicts but left a residual. Mean ratios of consensus to pooled posterior SD stayed slightly below one across low, mid, and high per-period exposure tertiles for both parameters — mild under-dispersion at every exposure level, worst in the lowest tertile, which is the signature of residue from prior over-counting rather than of added linking variability.
 4. Linking was independently corroborated at the ability level: per-period ability means implied by the linked calibrations differed by at most 0.08 reference-metric units, and the ratio of corresponding ability standard deviations ranged from 0.98 to 1.07.
 5. The update-cost claim is architectural rather than measured: because each period is calibrated once and combined with already-computed earlier posteriors, the cost of an update scales with the new period rather than the accumulated history, and the full history need not be held in memory at once.
 

@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Large Language Model Performance on Open-Ended Questions: Answering and Marking Capabilities"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-10-16T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-open-ended-questions-biology-statistics-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Three [[llm|large language models]] — GPT-4, Gemini 2.0, and Llama 3.1 — were set against 20 graduate students on 1,344 answers to 336 unique open-ended [[biology-education|biological statistics]] questions spanning [[bloom-taxonomy|Bloom's taxonomy]], and Claude Sonnet 4.0 was separately tested as an [[automated-assessment|automated marker]] against an instructor with more than 20 years of teaching experience. Both [[quantitative-research|Friedman tests]] rated every model above the pooled student group, whose scores sat about a quarter of a point below the grand mean, but the advantage was not uniform: the Type 7 evaluative questions drew the lowest score from the human grader and the longest answers from every respondent. Inter-rater reliability was poor — only Type 2 and Type 3 reached close statistical agreement, and no student reached even fair agreement — while the LLM grader compressed its marks into 3-4. The authors read the score gap as partly stylistic, and treat the model's sub-hour marking run against the instructor's more-than-a-week as useful but not yet parity.
+> **Synthesis:** Nguyen et al. (2026) report that three [[llm|large language models]] — GPT-4, Gemini, and Llama — were set against graduate students on over a thousand answers to hundreds of unique open-ended [[biology-education|biological statistics]] questions spanning [[bloom-taxonomy|Bloom's taxonomy]], and Claude Sonnet was separately tested as an [[automated-assessment|automated marker]] against an experienced instructor. Both [[quantitative-research|Friedman tests]] rated every model above the pooled student group, whose scores sat below the grand mean, but the advantage was not uniform: the evaluative questions drew the lowest score from the human grader and the longest answers from every respondent. Inter-rater reliability was poor — only two question types reached close statistical agreement, and no student reached even fair agreement — while the LLM grader compressed its marks into a narrow range. The authors read the score gap as partly stylistic, and treat the model's rapid marking run against the instructor's much slower one as useful but not yet parity.
 
 ## Key Findings
 

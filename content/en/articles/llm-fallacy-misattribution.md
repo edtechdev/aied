@@ -1,7 +1,7 @@
 ---
 title: "The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows"
 created: "2026-05-07T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,9 +13,14 @@ sources: ['raw/papers/kim-llm-fallacy-misattribution-2026.md']
 confidence: high
 audience: [assessment designers, instructors]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Three system properties enable the fallacy via two cognitive mediators:
+> **Synthesis:** Kim and Yu (2026) report that Three system properties enable the fallacy via two cognitive mediators:
 
 > The [[llm|LLM]] fallacy is a **cognitive attribution error** in which users misinterpret LLM-assisted outputs as evidence of their own independent competence, producing a systematic divergence between **perceived and actual capability** (∆C). It is independent of output correctness — it persists whether the AI is accurate or hallucinating.
 

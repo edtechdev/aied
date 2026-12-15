@@ -1,7 +1,7 @@
 ---
 title: "Access Timing as Scaffolding: A Reinforcement Learning Approach to GenAI in Education"
 created: "2026-11-11T07:37:53-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Always-on access to a chatbot may be the wrong default. Rotter and colleagues built a [[reinforcement-learning|reinforcement learning]] agent that decides, question by question, when a student may open an off-the-shelf [[llm|LLM]], and compared it with unrestricted and fully withheld access in a lab study with 105 university students in Barcelona. Students under timed access scored higher on an unassisted post-test than those with unrestricted access, and matched students who never had the tool at all. They also judged their own answers more accurately, without any prompt to reflect, though [[self-report-measures|self-reported]] metacognitive awareness did not move. The authors treat access timing as an implicit [[scaffolding|scaffold]]: cheaper than a ban, and it keeps some [[productive-failure|productive struggle]] while limiting [[cognitive-offloading|cognitive offloading]].
+> **Synthesis:** Rotter and Montobbio (2026) report that Always-on access to a chatbot may be the wrong default. Rotter and colleagues built a [[reinforcement-learning|reinforcement learning]] agent that decides, question by question, when a student may open an off-the-shelf [[llm|LLM]], and compared it with unrestricted and fully withheld access in a lab study with 105 university students in Barcelona. Students under timed access scored higher on an unassisted post-test than those with unrestricted access, and matched students who never had the tool at all. They also judged their own answers more accurately, without any prompt to reflect, though [[self-report-measures|self-reported]] metacognitive awareness did not move. The authors treat access timing as an implicit [[scaffolding|scaffold]]: cheaper than a ban, and it keeps some [[productive-failure|productive struggle]] while limiting [[cognitive-offloading|cognitive offloading]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Risks of Using Large Language Models in Grading: LLMs and Humans Prefer LLM-Generated Writing Over Human's but LLMs Show a Stronger Systematic Bias"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-09-19T14:23:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, generative-ai]
 assessment: [automated-assessment, assessment, ai-detection, automated-essay-scoring, academic-integrity]
@@ -13,9 +13,14 @@ audience: [researchers, assessment designers, instructors, administrators]
 page_kind: [evaluation]
 sources: ['raw/papers/llm-grading-self-preference-bias-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Mak (University of Warwick) asks whether an [[llm|LLM]] can grade student work fairly when the work it is judging may itself have been written by an LLM. Study 1 had four evaluators — GPT-4.1, GPT-5, Gemma3:1b and Qwen3:4b — score 1,426 authentic undergraduate psychology dissertations alongside GPT-4.1 and GPT-5 rewrites of each and fully GPT-generated versions prompted from the student abstracts. Every evaluator gave student-authored dissertations the lowest scores, rewrites intermediate scores and fully generated dissertations the highest, with very large effects. Study 2 replicated the graded pattern on 50 abstracts for three of the four model evaluators and, in the paper's key contribution, ran a preregistered experiment with 300 human raters. Humans rated student-authored and GPT-rewritten abstracts as equivalent and preferred fully GPT-generated abstracts only moderately, while the equivalent model contrasts were clearly larger, with z-tests confirming the preference was significantly stronger in LLMs. Because fully generated texts beat mere rewrites, the bias is not purely stylistic; it rewards characteristic LLM organization and reasoning. The implication is that [[automated-assessment|automated grading]] may advantage AI-assisted work and needs [[bias-mitigation|bias auditing]] before deployment.
+> **Synthesis:** Mak (University of Warwick) asks whether an [[llm|LLM]] can grade student work fairly when the work it is judging may itself have been written by an LLM. Study 1 had four LLM evaluators score authentic undergraduate psychology dissertations alongside model rewrites of each and fully GPT-generated versions prompted from the student abstracts. Every evaluator gave student-authored dissertations the lowest scores, rewrites intermediate scores and fully generated dissertations the highest, with very large effects. Study 2 replicated the graded pattern on a smaller abstract set for three of the four evaluators and, in the paper's key contribution, ran a preregistered experiment with human raters. Humans rated student-authored and GPT-rewritten abstracts as equivalent and preferred fully GPT-generated abstracts only moderately, while the equivalent model contrasts were clearly larger, with z-tests confirming the preference was significantly stronger in LLMs. Because fully generated texts beat mere rewrites, the bias is not purely stylistic; it rewards characteristic LLM organization and reasoning. The implication is that [[automated-assessment|automated grading]] may advantage AI-assisted work and needs [[bias-mitigation|bias auditing]] before deployment.
 
 ## Key Findings
 

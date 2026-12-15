@@ -1,7 +1,7 @@
 ---
 title: "Data Plus Theory Equals Codebook: Leveraging LLMs for Human-AI Codebook Development"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/zambrano-llm-human-ai-codebook-development-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zambrano and colleagues evaluate whether [[llm|GPT-4o]] can build theory-grounded [[qualitative-research|qualitative codebooks]] in collaboration with human researchers. Across two studies — think-aloud data coded through [[self-regulated-learning|self-regulated learning (SRL)]] theory and Minecraft interviews coded through Hidi and Renninger's four-phase model of interest development — the model produced theory-aligned constructs, but prompt design and human refinement decided whether the result was usable. Naming the theory without supplying its papers produced the most practical codebook, a finding with direct implications for [[prompt-engineering|prompt design]] in research practice.
+> **Synthesis:** Zambrano and colleagues (2026) evaluate whether [[llm|GPT-4o]] can build theory-grounded [[qualitative-research|qualitative codebooks]] in collaboration with human researchers. Across two studies — think-aloud data coded through [[self-regulated-learning|self-regulated learning (SRL)]] theory and Minecraft interviews coded through Hidi and Renninger's four-phase model of interest development — the model produced theory-aligned constructs, but prompt design and human refinement decided whether the result was usable. The model's own knowledge of established frameworks was accurate enough to cover all but one phase of the target SRL model; adding the dataset filled that gap and dropped constructs the data could not support. Naming the theory in the prompt, without pasting its papers, produced the most usable codebooks, while supplying full texts reproduced the theory's stages as codes too broad to apply to individual utterances. Quantity did not track quality: approaches that generated more constructs also varied more across runs. The authors conclude that prompt design is a research-method decision, not a formatting detail, a finding with direct implications for [[prompt-engineering|prompt design]] in research practice.
 
 ## Key Findings
 
@@ -32,7 +36,7 @@ reviewed_by: [editor]
 3. **Human refinement was still essential.** The final SRL codebook contains 11 constructs; two human coders merged overlapping GPT proposals such as Planning versus Goal Setting, Monitoring versus Evaluation, and Outcome versus Process Evaluation, and the authors found no hallucinations (GPT-invented example sentences) in this study.
 4. **The interest-development context was harder.** Replicating the procedure on 144 interview transcripts from 14 middle-school students in a 5-day (15 hour) Minecraft summer camp produced codes mirroring the four phases of Hidi and Renninger's model — categories human reviewers judged too broad to apply to individual utterances.
 5. **Naming the theory beat supplying the papers.** Across four prompting strategies — Atheoretical, Theory Named, Full References Given, and Papers Provided — Theory Named received the highest ratings in six of the seven dimensions rated by 5 human raters; Papers Provided won only theoretical alignment (4.60 versus 3.60) while reproducing the four model stages despite explicit instructions not to.
-6. **More codes did not mean better codes.** Full References Given and Atheoretical yielded the most final constructs (14 of 15 and 13 of 15) but with less consistency across the 3 iterations each approach ran; Theory Named produced the same 11 constructs in every iteration. The final human-refined interest codebook contains 15 constructs.
+6. **More codes did not mean better codes.** Full References Given and Atheoretical yielded the most final constructs but with less consistency across the iterations each approach ran; Theory Named produced the same 11 constructs in every iteration. The final human-refined interest codebook contains 15 constructs.
 
 ## A three-step SRL codebook process
 

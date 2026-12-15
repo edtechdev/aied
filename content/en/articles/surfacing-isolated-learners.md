@@ -1,7 +1,7 @@
 ---
 title: Surfacing Isolated Learners with Outcome-Independent Mediation of Feedback between Teachers and Students Using AI
 created: "2026-06-01T04:33:04-04:00"
-updated: "2026-09-16T15:51:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [help-seeking]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.29240.md']
 confidence: medium
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An **interpretable decision layer** that ranks course topics needing instructor attention without using grades or post-hoc outcome labels. The system combines three process-level signals to identify which topics (and which students) need intervention before formal [[assessment|assessments]].
+> **Synthesis:** Park et al. (2026) report that an **interpretable decision layer** that ranks course topics needing instructor attention without using grades or post-hoc outcome labels. The system combines three process-level signals to identify which topics (and which students) need intervention before formal [[assessment|assessments]].
 
 ## What It Is
 

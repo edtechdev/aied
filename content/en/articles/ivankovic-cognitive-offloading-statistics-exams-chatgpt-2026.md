@@ -1,7 +1,7 @@
 ---
 title: "Cognitive Offloading in the Classroom: Evidence from Written and Oral Statistics Exams Before and After ChatGPT"
 created: "2026-12-03T06:18:50-05:00"
-updated: "2026-12-03T06:18:50-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ivankovic-cognitive-offloading-statistics-exams-chatgpt-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -32,12 +36,12 @@ verified: [citation, numbers]
 > **Synthesis:** Comparing eight academic years of grades in one introductory statistics course at a Croatian [[business-education|business school]], Marija Ivanković reports that written midterm scores fell relative to oral exam scores after ChatGPT's release in November 2022, with a difference-in-differences estimate of −0.211 points on a 0–1 scale. Because the [[oral-assessment|oral exam]] requires unaided, real-time reasoning and the written midterms do not, the divergence is read as [[cognitive-offloading|cognitive offloading]]: preparation with [[generative-ai|generative AI]] left less understanding than written scores had implied. Ivanković states plainly that student-level AI use was never observed, so the mechanism remains plausible rather than demonstrated. The result bears on [[statistics-and-data-science-education|statistics education]], where written problem sets remain the default evidence of competence.
 
 ## Key Findings
-1. **The formats moved in opposite directions.** Mean written scores fell from 0.684 to 0.462 on the first midterm (MT1) and from 0.569 to 0.379 on the second (MT2), while the oral exam rose from 0.600 to 0.704. Every test on the written drops was significant at conventional levels, and the oral rise held under all three tests the author reports.
-2. **The differential estimate is the headline.** The treated × post interaction is −0.211, the largest term in the model. Neither the treated term (0.027) nor the post term (0.003) is distinguishable from zero, so there was no baseline written–oral gap and no common post-2022 shift.
-3. **The gap widened at the release date rather than drifting.** Event-study estimates run −0.222 (2018/19), −0.149 (2019/20), and −0.273 (2020/21) before ChatGPT, then −0.537 (2022/23), −0.668 (2023/24), −0.254 (2024/25), and −0.448 (2025/26), against a 2017/18 baseline of zero.
-4. **Dropping the examiner-change years barely moves it.** Re-estimated without 2022/23 and 2023/24, the interaction is −0.201, against −0.211 in the full model.
-5. **Failure did not become relatively more likely; perfection did become rarer.** The logit for a zero score gives 0.455, not significant, while the logit for a perfect score gives −1.161.
-6. **The oral exam's own controls absorbed much of its movement.** The examiner-change indicator enters at 0.221, and the share of oral scores at exactly 1.0 rose to 81% in both 2022/23 and 2023/24 before falling to around 21% in 2024/25–2025/26.
+1. **The formats moved in opposite directions.** Mean written scores fell on both midterms, while the oral exam rose. Every test on the written drops was significant at conventional levels, and the oral rise held under all three tests the author reports.
+2. **The differential estimate is the headline.** The treated × post interaction is large and negative, the largest term in the model. Neither the treated term nor the post term is distinguishable from zero, so there was no baseline written–oral gap and no common post-2022 shift.
+3. **The gap widened at the release date rather than drifting.** Event-study estimates were small and negative before ChatGPT, then much larger in the years after, against an early baseline of zero.
+4. **Dropping the examiner-change years barely moves it.** Re-estimated without those years, the interaction is almost unchanged from the full model.
+5. **Failure did not become relatively more likely; perfection did become rarer.** The logit for a zero score is positive and not significant, while the logit for a perfect score is substantially negative.
+6. **The oral exam's own controls absorbed much of its movement.** The examiner-change indicator enters positively, and the share of oral scores at exactly 1.0 rose sharply in the two release years before falling to around a fifth later.
 
 ## What the study actually measured
 

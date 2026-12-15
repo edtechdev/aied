@@ -1,7 +1,7 @@
 ---
 title: "Introducing HAIML: A Human-Centered AI Metacognitive Learning Model — A Framework for Human Agency and Reflective Learning"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-11-10T18:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning, student-ai-interaction]
@@ -16,10 +16,15 @@ source_depth: full text
 confidence: high
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 
-> **Synthesis:** HAIML is a human-centered framework for learning in AI-supported environments that preserves human agency, metacognitive awareness, ethical reasoning, and personal responsibility. Grounded in self-efficacy, [[self-regulated-learning|self-regulated learning]], [[experiential-learning|experiential learning]], [[metacognition|metacognition]], and automation-bias [[research-methods-aied|research]], the model spans three interconnected layers — Experiential AI Use, Metacognitive Reflection, and Ethical Decision-Making — guiding learners from direct [[student-engagement|engagement]] with AI to reflection on how AI shapes their thinking and then to responsible judgment. A companion set of Four AI Use Levels aligns AI permission with an assignment's objectives rather than ranking assignments, with [[reflection|metacognitive reflection]] required at every level, including Level 1. The distinction worth keeping: [[ai-literacy|AI literacy]] frameworks ask what learners know about and can do with AI, while HAIML asks how AI changes their thinking, confidence, and decisions. The paper reports no sample, no outcome measures, and no test of the model, so its claims are design guidance rather than evidence.
+> **Synthesis:** Reardon (2026) reports that HAIML is a human-centered framework for learning in AI-supported environments that preserves human agency, metacognitive awareness, ethical reasoning, and personal responsibility. Grounded in self-efficacy, [[self-regulated-learning|self-regulated learning]], [[experiential-learning|experiential learning]], [[metacognition|metacognition]], and automation-bias [[research-methods-aied|research]], the model spans three interconnected layers — Experiential AI Use, Metacognitive Reflection, and Ethical Decision-Making — guiding learners from direct [[student-engagement|engagement]] with AI to reflection on how AI shapes their thinking and then to responsible judgment. A companion set of Four AI Use Levels aligns AI permission with an assignment's objectives rather than ranking assignments, with [[reflection|metacognitive reflection]] required at every level, including Level 1. The distinction worth keeping: [[ai-literacy|AI literacy]] frameworks ask what learners know about and can do with AI, while HAIML asks how AI changes their thinking, confidence, and decisions. The paper reports no sample, no outcome measures, and no test of the model, so its claims are design guidance rather than evidence.
 
 ## Key Findings
 

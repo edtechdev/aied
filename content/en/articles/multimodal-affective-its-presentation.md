@@ -2,7 +2,7 @@
 title: An Interpretable Closed-Loop Intelligent Tutoring System for Multimodal Affective Feedback in Asynchronous Presentation Training
 doi: "10.1109/TLT.2026.3693864"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [affective-computing, intelligent-tutoring, learning-analytics, llm, multimodal, rag]
 pedagogy: [professional-training]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.17468.md']
 confidence: high
 audience: [instructors, instructional designers, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Suen & Hung (2026) present one of the most comprehensive closed-loop [[intelligent-tutoring|intelligent tutoring]] systems for soft-skill training, targeting asynchronous on-camera oral presentation at scale. The system operationalizes a seven-dimensional Behaviorally Anchored Rating Scale (BARS) across facial, vocal, textual, and oculomotor inputs, using an [[llm|LLM]]-agnostic XGBoost backbone for interpretable scoring that approaches expert-rater reliability. A three-layer feedback architecture — [[rubrics|rubric]]-aligned scoring, audience-expressive diagnostics, and [[rag|RAG]] conversational coaching — creates a complete deliberate-practice loop. With 204 [[adult-learning|adult learners]] and Cohen's d of 0.39–0.90 across all seven dimensions over a 30-day window, this is among the stronger efficacy signals in ITS research. The explicit interpretability requirement (feedback traceable to observable cues) directly addresses concerns raised in [[educational-llm-alignment|Hardy et al. (2026)]] about opaque [[ai-feedback-quality|AI feedback]], while the [[multimodal|multimodal]] approach extends beyond text-only systems like [[cyberscholar-genai-writing-feedback|Zheldibayeva et al. (2026)]]. The closed-loop architecture shares [[philosophy-of-ai-in-education|philosophical]] ground with [[ai-tutor-behavioral-evaluation|Niousha et al. (2026)]]'s call for behavioral feedback loops, and the retrieval-augmented coaching component parallels [[retrieval-augmented-tutoring-algorithm-kite|Jain et al. (2026)]]'s approach to grounded tutoring.
+> **Synthesis:** Suen & Hung (2026) present one of the most comprehensive closed-loop [[intelligent-tutoring|intelligent tutoring]] systems for soft-skill training, targeting asynchronous on-camera oral presentation at scale. The system operationalizes a seven-dimensional Behaviorally Anchored Rating Scale (BARS) across facial, vocal, textual, and oculomotor inputs, using an [[llm|LLM]]-agnostic XGBoost backbone for interpretable scoring that approaches expert-rater reliability. A three-layer feedback architecture — [[rubrics|rubric]]-aligned scoring, audience-expressive diagnostics, and [[rag|RAG]] conversational coaching — creates a complete deliberate-practice loop. With a cohort of [[adult-learning|adult learners]] and large effects across all seven dimensions, this is among the stronger efficacy signals in ITS research. The explicit interpretability requirement (feedback traceable to observable cues) directly addresses concerns raised in [[educational-llm-alignment|Hardy et al.]] about opaque [[ai-feedback-quality|AI feedback]], while the [[multimodal|multimodal]] approach extends beyond text-only systems like [[cyberscholar-genai-writing-feedback|Zheldibayeva et al.]]. The closed-loop architecture shares [[philosophy-of-ai-in-education|philosophical]] ground with [[ai-tutor-behavioral-evaluation|Niousha et al.]]'s call for behavioral feedback loops, and the retrieval-augmented coaching component parallels [[retrieval-augmented-tutoring-algorithm-kite|Jain et al.]]'s approach to grounded tutoring.
 
 ## Key Findings
 

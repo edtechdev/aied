@@ -1,7 +1,7 @@
 ---
 title: "Critical thinking as a predictor of task functionality and artificial intelligence use among university students. A PLSSEM approach"
 created: "2026-11-27T01:33:12-05:00"
-updated: "2026-11-27T01:37:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-24"
 doi: "10.3389/feduc.2026.1898749"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sabando-García and colleagues surveyed 401 students at one Ecuadorian campus and modeled how four dimensions of critical thinking relate to perceived task functionality and reported frequency of artificial intelligence use. The final model gives partial support: epistemic awareness was associated with task functionality, and task functionality was the strongest supported predictor of AI use frequency. Critical reflection and evaluation, active evidence seeking and disposition toward independent thinking showed no stable direct association with either outcome once bootstrap confidence intervals were applied. Because the data were cross-sectional and self-reported, these are predictive associations within one sample, not causal effects and not evidence that frequent AI use reflects stronger critical thinking.
+> **Synthesis:** Sabando-García and colleagues surveyed 401 students at one Ecuadorian campus and modeled how four dimensions of critical thinking relate to perceived task functionality and reported frequency of artificial intelligence use. The final model gives partial support: epistemic awareness was associated with task functionality, and task functionality was the strongest supported predictor of AI use frequency. Critical reflection and evaluation, active evidence seeking and disposition toward independent thinking showed no stable direct association with either outcome once bootstrap confidence intervals were applied. Because the data were cross-sectional and self-reported, these are predictive associations within one sample, not causal effects and not evidence that frequent AI use reflects stronger critical thinking. The pattern also cautions against treating critical thinking as a single trait that straightforwardly predicts responsible AI use; the dimensions behaved differently.
 
 ## Key Findings
 1. **Four critical-thinking dimensions were modeled separately.** Reflection and evaluation, active evidence seeking, epistemic awareness and independent thinking were entered as distinct antecedents rather than as one higher-order construct.
@@ -70,4 +74,4 @@ The paper contains a tension in how these paths are reported. An earlier table o
 - The measurement and structural model has not been replicated in an independent sample.
 
 ## Citation
-Sabando-García ÁR, Llacsaguache-Calle DMP, Villota-Oyarvide WR, Loor-Ávila BA, Chunga-Palomino SL, Panta-Ipanaqué JM, López-López HL, Martinez-Aberga WA, Lazo-Bravo CS and Moreira-Choez JS (2026) Critical thinking as a predictor of task functionality and artificial intelligence use among university students. A PLSSEM approach. Front. Educ. 11:1898749. doi: 10.3389/feduc.2026.1898749.
+Sabando-García ÁR, Llacsaguache-Calle DMP, Villota-Oyarvide WR, Loor-Ávila BA, Chunga-Palomino SL, Panta-Ipanaqué JM, López-López HL, Martinez-Aberga WA, Lazo-Bravo CS and Moreira-Choez JS (2026) [Critical thinking as a predictor of task functionality and artificial intelligence use among university students. A PLSSEM approach](https://doi.org/10.3389/feduc.2026.1898749). Front. Educ. 11:1898749.

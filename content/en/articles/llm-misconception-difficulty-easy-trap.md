@@ -1,7 +1,7 @@
 ---
 title: "The Easy Trap: Why LLMs Underestimate Misconception-Driven Difficulty"
 created: "2026-07-30T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 technology: [adaptive-learning, llm, personalized-learning]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.26067.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LLMs systematically underestimate the difficulty of [[misconceptions|misconception]]-driven items ('The Easy Trap'). While [[llm|LLM]] ratings show moderate rank correlation with empirical student difficulty (rho=0.52-0.70), they misclassify several fraction items as easy that are among the hardest for students (e.g., 34% correct). LLMs approximate [[curriculum-design|curricular]] rather than cognitive difficulty.
+> **Synthesis:** Guanliang Chen (2026) reports that LLMs systematically underestimate the difficulty of [[misconceptions|misconception]]-driven items ('The Easy Trap'). While [[llm|LLM]] ratings show moderate rank correlation with empirical student difficulty (rho=0.52-0.70), they misclassify several fraction items as easy that are among the hardest for students (e.g., 34% correct). LLMs approximate [[curriculum-design|curricular]] rather than cognitive difficulty.
 
 **Relevance to [[ai-education|AI in Education]]:** This paper contributes to the understanding of [[automated-assessment|automated assessment]], [[personalized-learning|personalized learning]], and [[student-experience|student experience]]. The findings have implications for [[adaptive-learning|adaptive learning]] systems, [[formative-assessment|formative assessment]] design, and the broader [[edtech-platform|edtech platform]] landscape. Future work should explore how these results generalize across [[stem-education|STEM education]] and [[higher-ed|higher education]] contexts.
 

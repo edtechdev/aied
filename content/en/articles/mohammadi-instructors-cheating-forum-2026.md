@@ -1,7 +1,7 @@
 ---
 title: "Mapping Instructors' Attitudes Towards Cheating with AI: An Exploratory Analysis Using Forum Analysis"
 created: "2026-11-11T09:12:30-05:00"
-updated: "2026-11-11T09:14:54-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-09
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Most accounts of AI cheating ask what students do. This one asks what instructors say to each other about it. Mohammadi and colleagues searched r/Professors for posts and comments on AI use, [[academic-integrity|academic honesty]] and detection after [[generative-ai|ChatGPT]]'s release — about 2.01 million posts and comments in all — drew a random sample of 2,000, and coded them thematically. Three motivations emerged: protecting students' learning, protecting [[teacher-role|instructors]]' own [[well-being|well-being]], and upholding values of integrity and [[equity-in-ai-education|equity]]. Three strategy families followed: [[pedagogy|pedagogical]] and [[assessment|assessment]] redesign, technological control, and communication with students. The contribution is the instructor-side taxonomy and the tension inside it — between strategies that make learning visible and strategies that make authorship verifiable — which the authors read through a [[learning-sciences|learning sciences]] lens as a question about what should count as evidence of learning in a course.
+> **Synthesis:** Mohammadi and Keramati (2026) report that Most accounts of AI cheating ask what students do. This one asks what instructors say to each other about it. Mohammadi and colleagues searched r/Professors for posts and comments on AI use, [[academic-integrity|academic honesty]] and detection after [[generative-ai|ChatGPT]]'s release — about 2.01 million posts and comments in all — drew a random sample of 2,000, and coded them thematically. Three motivations emerged: protecting students' learning, protecting [[teacher-role|instructors]]' own [[well-being|well-being]], and upholding values of integrity and [[equity-in-ai-education|equity]]. Three strategy families followed: [[pedagogy|pedagogical]] and [[assessment|assessment]] redesign, technological control, and communication with students. The contribution is the instructor-side taxonomy and the tension inside it — between strategies that make learning visible and strategies that make authorship verifiable — which the authors read through a [[learning-sciences|learning sciences]] lens as a question about what should count as evidence of learning in a course.
 
 ## Key Findings
 

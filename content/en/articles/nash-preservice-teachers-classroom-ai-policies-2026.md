@@ -2,7 +2,7 @@
 title: "Writing the rules for generative machines: Tensions and entanglements in preservice teachers' classroom AI policies"
 doi: "10.1002/rrq.70136"
 created: "2026-09-14T06:10:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -15,9 +15,14 @@ confidence: high
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 assessment: [academic-integrity]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Nash and Burriss (2026) offer a [[qualitative-research|qualitative]] instrumental case study of how 27 preservice English language arts teachers in the final year of a secondary [[teacher-education|teacher preparation]] program wrote their own classroom [[educational-policy-ai|AI policies]] for 6-12 English classrooms. Framed by postdigital theory, [[sociocultural-learning|sociocultural]] literacy theory, and a process view of writing, the study treats the 27 course policies as discursive texts that expose how early-career teachers negotiate competing discourses about [[generative-ai|generative AI]] in [[english-education|English]] instruction. Grounded-theory coding of the policies and their accompanying reflections produced five findings: policies (1) reflected ambivalence and ambiguity about AI-mediated ideation, (2) located the central work of thinking in text production and disallowed AI composition, (3) cautiously invited AI for checking, citing, and feedback, (4) largely failed to address reading, and (5) largely permitted AI for research and inquiry. The authors surface a persistent contradiction: participants unanimously sought to protect students as [[critical-thinking|critical thinkers]], yet allowed AI for the ideation and revision tasks they themselves described as thinking, while locating "real" thinking in final written products. A noticeable technodeterminism runs through the policies, with even skeptical teachers arguing that AI integration was unavoidable for students' futures. The study's key contribution is [[research-methods-aied|methodological]] — policy writing as a window into [[writing-education|writing pedagogy]], [[ai-literacy|AI literacy]], and the shifting boundaries of what it means to read, think, and compose.
+> **Synthesis:** Nash and Burriss (2026) offer a [[qualitative-research|qualitative]] instrumental case study of how preservice English language arts teachers in the final year of a secondary [[teacher-education|teacher preparation]] program wrote their own classroom [[educational-policy-ai|AI policies]] for secondary English classrooms. Framed by postdigital theory, [[sociocultural-learning|sociocultural]] literacy theory, and a process view of writing, the study treats the course policies as discursive texts that expose how early-career teachers negotiate competing discourses about [[generative-ai|generative AI]] in [[english-education|English]] instruction. Grounded-theory coding of the policies and their accompanying reflections produced five findings: policies reflected ambivalence and ambiguity about AI-mediated ideation; located the central work of thinking in text production and disallowed AI composition; cautiously invited AI for checking, citing, and feedback; largely failed to address reading; and largely permitted AI for research and inquiry. The authors surface a persistent contradiction: participants unanimously sought to protect students as [[critical-thinking|critical thinkers]], yet allowed AI for the ideation and revision tasks they themselves described as thinking, while locating "real" thinking in final written products. A noticeable technodeterminism runs through the policies, with even skeptical teachers arguing that AI integration was unavoidable for students' futures. The study's key contribution is [[research-methods-aied|methodological]] — policy writing as a window into [[writing-education|writing pedagogy]], [[ai-literacy|AI literacy]], and the shifting boundaries of what it means to read, think, and compose.
 
 ## Key Findings
 

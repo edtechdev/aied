@@ -1,7 +1,7 @@
 ---
 title: "Using AI-Generated Feedback to Improve Critical Thinking and Writing Proficiency"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, critical-thinking]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2608.05177.md']
 confidence: high
 discipline: [writing education]
 audience: [instructors, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study developed the Writing Improvement and Smart Evaluation Agent (WISE Agent), an [[ai-feedback-quality|AI feedback]] tool targeting textual logic and perspective biases in student essays. A three-month intervention with 260 Chinese sixth-grade students found structural optimizations in [[critical-thinking|critical thinking]] dimensions rather than a uniform increase in total scores. Lower-performing students advanced in evidence selection while higher-performing students excelled in perspective diversification, suggesting WISE Agent serves as an effective [[scaffolding|cognitive scaffold]] for incremental critical thinking development through personalized [[feedback|feedback loops]].
+> **Synthesis:** Zhu et al. (2026) developed the Writing Improvement and Smart Evaluation Agent (WISE Agent), an [[ai-feedback-quality|AI feedback]] tool targeting textual logic and perspective biases in student essays. A three-month intervention with 260 Chinese sixth-grade students found structural optimizations in [[critical-thinking|critical thinking]] dimensions rather than a uniform increase in total scores. Lower-performing students advanced in evidence selection while higher-performing students excelled in perspective diversification, suggesting WISE Agent serves as an effective [[scaffolding|cognitive scaffold]] for incremental critical thinking development through personalized [[feedback|feedback loops]].
 
 ## Key Findings
 

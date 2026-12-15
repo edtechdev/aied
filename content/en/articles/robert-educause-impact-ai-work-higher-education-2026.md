@@ -1,7 +1,7 @@
 ---
 title: "The Impact of AI on Work in Higher Education"
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-12T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/robert-educause-impact-ai-work-higher-education-2026.md']
@@ -21,20 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** EDUCAUSE's 2026 national survey of 1,960 [[higher-ed|higher education]] employees finds that work-related AI use has become ordinary while the institutional [[scaffolding|scaffolding]] around it has not caught up. Nearly all respondents (94%) used AI tools for work in the past six months, yet only 54% were aware of policies and guidelines meant to guide that use, and 56% used tools their institution does not provide. Institutions report strategies at scale — 92% have a work-related AI strategy — but only 13% measure return on investment, and fewer than half of respondents feel their policies give them clarity. The report pairs this governance gap with a stable emotional profile: 81% feel enthusiastic or a mix of caution and enthusiasm, and majorities simultaneously rate many risks as urgent and many opportunities as promising. Read as an evaluation of institutional readiness rather than of learning outcomes, the study locates the near-term problem in [[governance|governance]], communication, and [[ai-literacy|AI literacy]] rather than in tool availability, and it shows that [[institutional-ai-infrastructure|institutional AI infrastructure]] decisions about approved tools, data handling, and [[privacy|privacy]] are being made in practice by employees acting without clear guidance.
+> **Synthesis:** Robert (2026) reports that EDUCAUSE's national survey of 1,960 [[higher-ed|higher education]] employees finds that work-related AI use has become ordinary while the institutional [[scaffolding|scaffolding]] around it has not caught up. Nearly all respondents used AI tools for work in the past six months, yet only about half were aware of policies and guidelines meant to guide that use, and a majority used tools their institution does not provide. Institutions report strategies at scale — most have a work-related AI strategy — but only about one in eight measures return on investment, and fewer than half of respondents feel their policies give them clarity. The report pairs this governance gap with a stable emotional profile: most feel enthusiastic or a mix of caution and enthusiasm, and majorities simultaneously rate many risks as urgent and many opportunities as promising. Read as an evaluation of institutional readiness rather than of learning outcomes, the study locates the near-term problem in [[governance|governance]], communication, and [[ai-literacy|AI literacy]] rather than in tool availability, and it shows that [[institutional-ai-infrastructure|institutional AI infrastructure]] decisions about approved tools, data handling, and [[privacy|privacy]] are being made in practice by employees acting without clear guidance.
 
 ## Key Findings
 
-1. **Work-related AI use is near-universal and mostly voluntary.** 94% of respondents reported using AI tools for work in the past six months; of those, 73% use them daily or weekly. Only 11% said they are required to use AI tools, while 64% said they are not required and do not expect to be.
-2. **Policy awareness lags far behind adoption.** Just 54% of respondents were aware of policies and guidelines for work-related AI use, leaving 46% unaware. Even 38% of executive leaders, 43% of managers and directors, 35% of technology professionals, and 30% of cybersecurity and privacy professionals reported no awareness.
-3. **Strategies are widespread but measurement is thin.** 92% of respondents said their institution has a work-related AI strategy, and only 5% said it has none. Yet just 13% said their institution measures the return on investment for work-related AI tools, and most of those respondents said they were not sure how it was done.
-4. **Use spans a wide range of tasks, not a single workflow.** More than half of respondents (54%) reported using AI for eight or more of 30 listed task types. The most common were brainstorming (63%), drafting emails (62%), summarizing long documents or meetings (61%), proofreading or copyediting (56%), and creating presentations (47%).
-5. **Risk concern and opportunity optimism coexist at similar breadth.** 67% of respondents rated six or more risks as urgent, and 67% rated five or more opportunities as most promising. The leading risks were increased misinformation (55%), use of data without consent (52%), loss of fundamental skills requiring independent thought (51%), and insufficient data protection (51%); the leading opportunities were automating repetitive processes (70%), offloading administrative burdens and mundane tasks (65%), and analyzing large datasets (60%).
-6. **Institutions favor [[lifelong-learning|upskilling]] over new hires.** Among respondents whose institution's strategy includes increasing AI-related workforce skills, 69% said the institution is doing so primarily by upskilling or [[professional-training|reskilling]] existing staff and faculty. Within that group, 80% said the institution encourages employees to develop skills on their own and 71% cited in-house professional learning.
-7. **Access gaps and unapproved tools shape the real environment.** 51% of respondents said their institution provides some but not all of the AI tools they want, 39% said it provides all of them plus some, and 10% said it provides none. Nearly a quarter of faculty respondents (23%) said their institution provides none of the tools they want, and 56% of all respondents reported using tools not provided by their institution.
+1. **Work-related AI use is near-universal and mostly voluntary.** 94% of respondents reported using AI tools for work in the past six months; of those, 73% use them daily or weekly, and only 11% said they are required to do so.
+2. **Policy awareness lags far behind adoption.** Just 54% of respondents were aware of policies and guidelines for work-related AI use, and substantial shares of executive leaders, managers, technology professionals, and cybersecurity staff reported no awareness.
+3. **Strategies are widespread but measurement is thin.** 92% of respondents said their institution has a work-related AI strategy, yet just 13% said it measures return on investment for those tools.
+4. **Use spans a wide range of tasks, not a single workflow.** More than half of respondents reported using AI for eight or more of 30 listed task types, most commonly brainstorming, drafting emails, summarizing long documents or meetings, proofreading, and creating presentations.
+5. **Risk concern and opportunity optimism coexist at similar breadth.** 67% of respondents rated six or more risks as urgent, and 67% rated five or more opportunities as most promising; misinformation, data use without consent, and loss of fundamental skills led the risks, while automating repetitive processes and offloading administrative burdens led the opportunities.
+6. **Institutions favor [[lifelong-learning|upskilling]] over new hires.** Among respondents whose institution's strategy includes increasing AI-related workforce skills, 69% said the institution is doing so primarily by upskilling or [[professional-training|reskilling]] existing staff and faculty.
+7. **Access gaps and unapproved tools shape the real environment.** About half of respondents said their institution provides some but not all of the AI tools they want, and 56% reported using tools not provided by their institution.
 
 ## Adoption outruns policy
 

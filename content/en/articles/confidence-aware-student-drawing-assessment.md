@@ -1,7 +1,7 @@
 ---
 title: Confidence-Aware Automated Assessment of Student-Drawn Scientific Models
 created: "2026-06-19T04:33:04-04:00"
-updated: "2026-09-20T08:08:49-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 assessment: [assessment-validity, automated-assessment, formative-assessment]
 research_method: [experiment]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2606.20264.md']
 confidence: high
 audience: [instructors, assessment designers, researchers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A Vision Transformer (ViT) with [[llm-training-and-fine-tuning|LoRA]] adaptation for [[automated-assessment|automated scoring]] of student-drawn scientific models on six NGSS-aligned middle school [[k-12|assessment]] items. A confidence-aware framework derives response-level confidence from test-time predictive distributions, enabling **selective automation**: high-confidence responses are auto-scored, uncertain cases are deferred for human review. Improves [[assessment-validity|scoring reliability]] while supporting a practical trade-off between automated coverage and scoring risk.
+> **Synthesis:** Fang et al. (2026) report that a Vision Transformer (ViT) with [[llm-training-and-fine-tuning|LoRA]] adaptation for [[automated-assessment|automated scoring]] of student-drawn scientific models on six NGSS-aligned middle school [[k-12|assessment]] items. A confidence-aware framework derives response-level confidence from test-time predictive distributions, enabling **selective automation**: high-confidence responses are auto-scored, uncertain cases are deferred for human review. Improves [[assessment-validity|scoring reliability]] while supporting a practical trade-off between automated coverage and scoring risk.
 
 ## Key Findings
 

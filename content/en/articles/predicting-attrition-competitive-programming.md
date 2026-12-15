@@ -1,7 +1,7 @@
 ---
 title: "Predicting Student Attrition in Competitive Programming: A Large-Scale Study Integrating Survey Insights and Global Behavioral Logs"
 created: "2026-09-02T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [motivation, self-efficacy, student-engagement]
 technology: [learning-analytics, personalized-learning]
@@ -14,9 +14,14 @@ discipline: [cs education]
 audience: [instructors, learning analytics designers, institutions]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A dual-layer predictive framework for understanding student [[student-engagement|attrition]] in [[cs-education|competitive programming]], combining large-scale Codeforces behavioral logs (n = 1,816 after filtering and balancing) with a multi-institutional psychographic survey from 10 universities in Bangladesh (n = 64 for predictive modeling).
+> **Synthesis:** Ruhan et al. (2026) report that a dual-layer predictive framework for understanding student [[student-engagement|attrition]] in [[cs-education|competitive programming]], combining large-scale Codeforces behavioral logs (n = 1,816 after filtering and balancing) with a multi-institutional psychographic survey from 10 universities in Bangladesh (n = 64 for predictive modeling).
 
 ### Behavioral findings: what precedes attrition
 

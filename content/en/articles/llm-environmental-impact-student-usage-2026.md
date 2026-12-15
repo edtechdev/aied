@@ -1,7 +1,7 @@
 ---
 title: "When LLMs Slow Down: How Environmental Impacts Mediate University Students' LLM Usage"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 ethics: [ethics]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/llm-environmental-impact-student-usage-2026.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Large language models' carbon and water footprints raise important [[sustainability|sustainability]] concerns, particularly with adoption rates exceeding 80% among university students despite limited insight into the environmental impacts of individual usage. Kim and colleagues design and deploy an eco-feedback interface that visualizes latency-carbon trade-offs during live [[llm|LLM]] interactions, studying its use with 89 undergraduate [[cs-education|computer science]] students in a computing [[ethics|ethics]] course. They find that the likelihood of choosing the eco-feedback system is significantly shaped by sustainability awareness, providing an empirical look at how a technically sophisticated and values-oriented user population responds to sustainability-aware AI interfaces.
+> **Synthesis:** Kim et al. (2026) report that Large language models' carbon and water footprints raise important [[sustainability|sustainability]] concerns, particularly with adoption rates exceeding 80% among university students despite limited insight into the environmental impacts of individual usage. Kim and colleagues design and deploy an eco-feedback interface that visualizes latency-carbon trade-offs during live [[llm|LLM]] interactions, studying its use with 89 undergraduate [[cs-education|computer science]] students in a computing [[ethics|ethics]] course. They find that the likelihood of choosing the eco-feedback system is significantly shaped by sustainability awareness, providing an empirical look at how a technically sophisticated and values-oriented user population responds to sustainability-aware AI interfaces.
 
 ## Key Findings
 

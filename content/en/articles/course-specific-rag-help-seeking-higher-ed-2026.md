@@ -1,7 +1,7 @@
 ---
 title: "Reducing Barriers to Academic Support: Evaluating a Course-Specific RAG System for Addressing Help-Seeking Disparities in Higher Education"
 created: "2026-09-21T09:24:09-04:00"
-updated: "2026-10-01T20:36:14-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/course-specific-rag-help-seeking-higher-ed-2026.md']
 confidence: medium
@@ -15,9 +15,14 @@ technology: [rag, llm]
 ethics: [equity-in-ai-education]
 methods: [usability-research, mixed-methods-research]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Fifteen [[cs-education|computing]] students and four academics evaluated Beacon, a course-specific [[rag|retrieval-augmented generation]] assistant built from a single programming module's approved teaching materials. Students rated its answers highly relevant to the course (89%), found it clear (88% very or somewhat clear) and intuitive (73.3%), and most said it supported rather than replaced their learning (66.7%). The study's argument is about [[help-seeking|help-seeking]]: 62.5% of respondents said they sometimes avoided asking for help even when they needed it, and the authors position a private, module-grounded tool as a first rung for students who hesitate to approach a lecturer.
+> **Synthesis:** Gray (2026) reports that Fifteen [[cs-education|computing]] students and four academics evaluated Beacon, a course-specific [[rag|retrieval-augmented generation]] assistant built from a single programming module's approved teaching materials. Students rated its answers highly relevant to the course (89%), found it clear (88% very or somewhat clear) and intuitive (73.3%), and most said it supported rather than replaced their learning (66.7%). The study's argument is about [[help-seeking|help-seeking]]: 62.5% of respondents said they sometimes avoided asking for help even when they needed it, and the authors position a private, module-grounded tool as a first rung for students who hesitate to approach a lecturer.
 
 ## Key Findings
 1. **Alignment with course materials was the strongest result.** 89% of participants rated the system's responses as highly aligned with course materials, and 56% found outputs consistently logical.

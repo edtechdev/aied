@@ -1,7 +1,7 @@
 ---
 title: "Mind the Trust Gap: Identifying (Mis)alignments in Teacher-Student Views Toward Control and Agency in K-12 Classroom AI"
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding, student-ai-interaction]
@@ -13,9 +13,14 @@ audience: [instructors, learners]
 level: [k 12]
 sources: ['raw/papers/2607.01506.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As [[ai-technologies|AI technologies]] enter [[k-12]] classrooms, understanding how different stakeholders perceive these tools is critical. This paper identifies a significant trust gap between [[teacher-role|teacher role]] and [[student-experience|student experience]] perspectives on control and agency in classroom AI systems. Students generally desire greater autonomy and flexibility when interacting with AI tools, while teachers prioritize oversight, monitoring, and structured control to maintain [[pedagogy|pedagogical]] alignment. These misalignments have direct implications for [[ai-literacy|AI literacy]] programs that must address both stakeholder perspectives to build effective [[student-experience|student experience]] in learning environments.
+> **Synthesis:** Nagashima et al. (2026) report that as [[ai-technologies|AI technologies]] enter [[k-12]] classrooms, understanding how different stakeholders perceive these tools is critical. This paper identifies a significant trust gap between [[teacher-role|teacher role]] and [[student-experience|student experience]] perspectives on control and agency in classroom AI systems. Students generally desire greater autonomy and flexibility when interacting with AI tools, while teachers prioritize oversight, monitoring, and structured control to maintain [[pedagogy|pedagogical]] alignment. These misalignments have direct implications for [[ai-literacy|AI literacy]] programs that must address both stakeholder perspectives to build effective [[student-experience|student experience]] in learning environments.
 
 ## Key Findings
 

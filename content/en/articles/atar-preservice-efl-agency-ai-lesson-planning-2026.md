@@ -1,7 +1,7 @@
 ---
 title: "Catalysts, Not Only Constraints: Pre-Service EFL Teacher Agency in Generative AI-Assisted Lesson Planning"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T15:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-26"
 doi: "10.3390/bs16111998"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -68,4 +72,4 @@ Tool-level differences were modest. Lack of contextualization was reported 34 ti
 - The agreement checks covered only four essays, the findings rest on aggregate counts rather than a cross-tabulation of agency by tool, and the specific tools will change as models evolve.
 
 ## Citation
-Atar C and Tekin S (2026) Catalysts, Not Only Constraints: Pre-Service EFL Teacher Agency in Generative AI-Assisted Lesson Planning. Behavioral Sciences 16:1998. https://doi.org/10.3390/bs16111998
+Atar C and Tekin S (2026) [Catalysts, Not Only Constraints: Pre-Service EFL Teacher Agency in Generative AI-Assisted Lesson Planning](https://doi.org/10.3390/bs16111998). Behavioral Sciences 16:1998.

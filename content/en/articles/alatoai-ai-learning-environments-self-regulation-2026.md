@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Impact of AI-Based Learning Environments on Student Self-Regulation and Adaptive STEM Learning"
 created: "2026-09-25T20:37:23-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70297"
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This study asks how AI-supported STEM environments shape secondary students' [[self-regulated-learning|self-regulation]], and which [[metacognition|metacognitive]] components best predict adaptive STEM performance. Working with 649 secondary students in Saudi Arabia (338 male, 311 female; mean age 15.99 years) who learned through the national Madrasati platform, the authors built and validated the AI-STEM-MLCS, a 45-item instrument with four dimensions: AI-based metacognitive awareness (AMA), AI-enhanced self-regulated learning (ASRL), [[transfer-of-learning|cognitive transfer and adaptability]] (CTA), and creative and critical AI-STEM reasoning (CCAR). Confirmatory factor analysis supported this four-factor structure with excellent fit on every index, and every subscale showed strong internal consistency. [[network-analysis|Network analysis]] placed CTA and ASRL at the structural center of the meta-learning network, and regression modeling showed the four dimensions predicted about two thirds of the variance in self-regulated learning performance, with AMA strongest. The authors conclude that [[ai-feedback-quality|AI feedback]] supports STEM learning mainly by strengthening metacognitive awareness and strategic transfer, and caution that the scale's Saudi-specific validation limits direct transfer of its structure and coefficients.
+> **Synthesis:** Alatoai et al. (2026) ask how AI-supported STEM environments shape secondary students' [[self-regulated-learning|self-regulation]], and which [[metacognition|metacognitive]] components best predict adaptive STEM performance. Working with 649 secondary students in Saudi Arabia (338 male, 311 female; mean age 15.99 years) who learned through the national Madrasati platform, the authors built and validated the AI-STEM-MLCS, a 45-item instrument with four dimensions: AI-based metacognitive awareness (AMA), AI-enhanced self-regulated learning (ASRL), [[transfer-of-learning|cognitive transfer and adaptability]] (CTA), and creative and critical AI-STEM reasoning (CCAR). Confirmatory factor analysis supported this four-factor structure with excellent fit on every index, and every subscale showed strong internal consistency. [[network-analysis|Network analysis]] placed CTA and ASRL at the structural center of the meta-learning network, and regression modeling showed the four dimensions predicted about two thirds of the variance in self-regulated learning performance, with AMA strongest. The authors conclude that [[ai-feedback-quality|AI feedback]] supports STEM learning mainly by strengthening metacognitive awareness and strategic transfer, and caution that the scale's Saudi-specific validation limits direct transfer of its structure and coefficients.
 
 ## Key Findings
 

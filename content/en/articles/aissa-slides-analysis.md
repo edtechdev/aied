@@ -1,7 +1,7 @@
 ---
 title: "AISSA: AI-based Student Slides Analysis Tool for Academic Presentations"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-09-20T08:29:17-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [human-in-the-loop-ai, learning-analytics, llm, visualization]
 assessment: [automated-assessment, automated-question-generation, formative-assessment]
@@ -12,9 +12,14 @@ confidence: medium
 discipline: [engineering education]
 audience: [instructors, assessment designers, instructional designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A web-based system that uses [[llm|LLMs]] and [[learning-analytics|Learning Analytics]] dashboards to provide [[automated-assessment|automated, rubric-based feedback]] on student presentation slides. Developed by Becerra et al. (2026), AISSA addresses the scalability challenge of providing timely [[formative-assessment|formative feedback]] in large university courses.
+> **Synthesis:** Becerra and Gomez (2026) report that a web-based system that uses [[llm|LLMs]] and [[learning-analytics|Learning Analytics]] dashboards to provide [[automated-assessment|automated, rubric-based feedback]] on student presentation slides. Developed by Becerra et al. (2026), AISSA addresses the scalability challenge of providing timely [[formative-assessment|formative feedback]] in large university courses.
 
 ## Key Findings
 1. AISSA combines [[llm|LLMs]] (ChatGPT 5.2) with [[learning-analytics|Learning Analytics]] dashboards to deliver [[automated-assessment|rubric-based scoring]] and structured [[feedback|feedback]] on presentation slides before students present.

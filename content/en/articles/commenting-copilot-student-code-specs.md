@@ -1,7 +1,7 @@
 ---
 title: "Commenting with Copilot: A Taxonomy and Multi-Year Analysis of Student Code-Generation Specifications"
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [llm, rag, learning-analytics]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2607.10674.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Analyzes how students specify intended behavior in natural language to AI code tools (Copilot) across multiple years, deriving a taxonomy of code-generation specifications expressed through comments. As AI tools shift emphasis from writing code to specifying behavior, the study documents what students actually ask of these systems.
+> **Synthesis:** Giacaman et al. (2026) analyze how students specify intended behavior in natural language to AI code tools (Copilot) across multiple years, deriving a taxonomy of code-generation specifications expressed through comments. As AI tools shift emphasis from writing code to specifying behavior, the study documents what students actually ask of these systems.
 
 Situates in [[llm|LLM]]-assisted [[programming-its|Deriyeva et al. (2026)]] and [[student-experience|student experience]] within [[cs-education|CS education]] and [[higher-ed|higher education]], extending [[reshaping-cs-education-genai|Lee et al. (2026)]] by characterizing the new 'specification' literacy. It informs [[ai-literacy|AI literacy]] for coding and the design of tools that [[scaffolding|scaffold]] rather than replace student reasoning.
 

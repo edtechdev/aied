@@ -1,7 +1,7 @@
 ---
 title: "Assessing Human-AI Collaboration in Design Education: A Process-Oriented Rubric Grounded in an Extended AI-TPACK Framework"
 created: "2026-09-30T09:09:25-04:00"
-updated: "2026-09-30T09:09:25-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/human-ai-collaboration-design-education-rubric-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This EdArXiv preprint reports the design principles and expert validation of the Merit Report, a process-oriented [[rubrics|rubric]] for assessing [[human-ai-collaboration|human-AI collaborative]] design work. The authors argue that grading a finished artifact no longer discriminates between critical and uncritical use of [[generative-ai|generative AI]], and that a process instrument must itself be warranted by an instructor competency. To that end they extend Mishra and Koehler's [[tpack|TPACK]] model with a fourth, domain-general competency, AI-Validation Knowledge — the capacity to subject probabilistic AI output to deterministic, [[discipline-specific-aied|discipline-specific]] verification. The Merit Report operationalizes this as a four-criterion analytic [[process-oriented-assessment|process-oriented rubric]]: documented curatorial will, tectonic translation, rule-based technical validation, and peer audit. Within a Design and Development Research (Type 2) program, five senior academics reviewed the instrument and triggered one traceable revision, replacing an exhaustive prompt log with a bounded input-output comparison. A panel member also judged the rubric's documentation logic consistent with Turkish architectural accreditation criteria. The paper closes by examining, criterion by criterion, which components transfer beyond architecture and which need a new domain-specific substrate.
+> **Synthesis:** Orhon and Cekerol (2026) report that this EdArXiv preprint reports the design principles and expert validation of the Merit Report, a process-oriented [[rubrics|rubric]] for assessing [[human-ai-collaboration|human-AI collaborative]] design work. The authors argue that grading a finished artifact no longer discriminates between critical and uncritical use of [[generative-ai|generative AI]], and that a process instrument must itself be warranted by an instructor competency. To that end they extend Mishra and Koehler's [[tpack|TPACK]] model with a fourth, domain-general competency, AI-Validation Knowledge — the capacity to subject probabilistic AI output to deterministic, [[discipline-specific-aied|discipline-specific]] verification. The Merit Report operationalizes this as a four-criterion analytic [[process-oriented-assessment|process-oriented rubric]]: documented curatorial will, tectonic translation, rule-based technical validation, and peer audit. Within a Design and Development Research (Type 2) program, five senior academics reviewed the instrument and triggered one traceable revision, replacing an exhaustive prompt log with a bounded input-output comparison. A panel member also judged the rubric's documentation logic consistent with Turkish architectural accreditation criteria. The paper closes by examining, criterion by criterion, which components transfer beyond architecture and which need a new domain-specific substrate.
 
 ## Key Findings
 

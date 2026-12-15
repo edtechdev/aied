@@ -1,7 +1,7 @@
 ---
 title: "Tag, You Are It: Evaluating AI and Faculty Alignment in Question Categorization Across Four Competency Frameworks"
 created: "2026-11-10T19:39:31-05:00"
-updated: "2026-11-10T22:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/stewart-tag-question-categorization-competency-2026.md']
 source_url: "https://openprairie.sdstate.edu/ijrpld/15"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Stewart and colleagues (2026) tested whether an AI curricular-mapping tool could reproduce faculty tags on pharmacy assessment items. They compared CompetencyGenie's single recommended tag against faculty tags for 62 pharmacotherapy questions across four frameworks: [[bloom-taxonomy|Bloom's Taxonomy]], COEPA subdomains, ACPE didactic topics and disease states. Agreement ranged from poor to substantial — 59.7% (κ = 0.57) for Bloom's, 47.3% (κ = 0.24) for COEPA, 71.7% (κ = 0.30) for didactic topics and 71.7% (κ = 0.69) for disease states — and the authors read the pattern as support for AI-assisted tagging under faculty review, not for autonomous mapping. The study is a single-course case report with a structural asymmetry: faculty could assign multiple tags per domain while the tool could assign only one, and any single overlap counted as agreement.
+> **Synthesis:** Stewart and colleagues (2026) tested whether an AI curricular-mapping tool could reproduce faculty tags on pharmacy assessment items. They compared CompetencyGenie's single recommended tag against faculty tags for 62 pharmacotherapy questions across four frameworks: [[bloom-taxonomy|Bloom's Taxonomy]], COEPA subdomains, ACPE didactic topics and disease states. Agreement ranged from poor to substantial, strongest for disease states and weakest for COEPA, and the authors read the pattern as support for AI-assisted tagging under faculty review, not for autonomous mapping. The study is a single-course case report with a structural asymmetry: faculty could assign multiple tags per domain while the tool could assign only one, and any single overlap counted as agreement.
 
 ## Key Findings
 

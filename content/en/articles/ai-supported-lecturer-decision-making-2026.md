@@ -12,10 +12,15 @@ audience: [instructors, researchers, administrators, instructional designers]
 level: [higher ed]
 page_kind: [framework]
 created: "2026-09-13T08:04:56-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A PRISMA-guided [[meta-analysis-systematic-review|systematic review]] of 27 empirical studies published between 2016 and 2025 develops an empirically grounded taxonomy of AI-supported lecturer decision-making, organized across four interdependent dimensions: decision types, AI system types, student data and [[learning-gains|learning outcomes]]. Eight decision types are identified, but AI support clusters tightly in three of them — instructional, [[feedback|feedback]] and [[assessment|assessment]] decisions — while emotional, [[ethics|ethical]], administrative, [[curriculum-design|curriculum]] and learning-environment decisions remain underrepresented. [[learning-analytics|Learning analytics]] [[visualization|dashboards]] were the most frequently reported system type, and they overwhelmingly made textual and log data visible. Read socio-technically, the reviewed systems rendered behavioral student data actionable and thereby channelled lecturers' attention toward behavioral outcomes, leaving motivation, [[metacognition|metacognition]], emotion and learning-environment concerns comparatively unsupported.
+> **Synthesis:** Mayrhofer et al. (2026) report that a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] of 27 empirical studies published between 2016 and 2025 develops an empirically grounded taxonomy of AI-supported lecturer decision-making, organized across four interdependent dimensions: decision types, AI system types, student data and [[learning-gains|learning outcomes]]. Eight decision types are identified, but AI support clusters tightly in three of them — instructional, [[feedback|feedback]] and [[assessment|assessment]] decisions — while emotional, [[ethics|ethical]], administrative, [[curriculum-design|curriculum]] and learning-environment decisions remain underrepresented. [[learning-analytics|Learning analytics]] [[visualization|dashboards]] were the most frequently reported system type, and they overwhelmingly made textual and log data visible. Read socio-technically, the reviewed systems rendered behavioral student data actionable and thereby channelled lecturers' attention toward behavioral outcomes, leaving motivation, [[metacognition|metacognition]], emotion and learning-environment concerns comparatively unsupported.
 
 ## Key Findings
 1. Eight lecturer decision types were identified inductively: instructional, curriculum, assessment, feedback, learning-environment management, emotional support, administrative and ethical decisions. Decision timing was also coded as pre-interaction, real-time or post-interaction.

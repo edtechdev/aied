@@ -1,7 +1,7 @@
 ---
 title: "Your Programming Students' Cognition with ChatGPT: Higher Performance, Lower Retention, and Reduced Ownership"
 created: "2026-09-21T09:21:46-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/chatgpt-programming-performance-retention-ownership-2026.md']
 confidence: high
@@ -16,9 +16,14 @@ technology: [generative-ai]
 assessment: [learning-gains]
 methods: [quantitative-research]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In a controlled between-subjects experiment, 55 [[higher-ed|undergraduate]] [[cs-education|computer science]] students at one university completed three introductory C programming tasks with or without ChatGPT-4.5. The AI-assisted group scored 20 points higher on the coding assessment (89% vs. 69%) yet recalled less of the same material immediately (41% vs. 53%) and 48 hours later (39% vs. 52%), and attributed only 45% of the submitted code to themselves against 81% in the no-AI group. Because the loss of recall information over 48 hours did not differ between conditions, the gap reads as weaker encoding during [[cognitive-offloading|AI-assisted work]] rather than faster forgetting, which puts [[generative-ai|generative AI]] assistance and artifact-based [[assessment|assessment]] in direct tension.
+> **Synthesis:** Bergh et al. (2026) report that in a controlled between-subjects experiment, [[higher-ed|undergraduate]] [[cs-education|computer science]] students at one university completed three introductory C programming tasks with or without ChatGPT-4.5. The AI-assisted group scored far higher on the coding assessment yet recalled less of the same material immediately and 48 hours later, and attributed a much smaller share of the submitted code to themselves than the no-AI group did. Because the loss of recall over time did not differ between conditions, the gap reads as weaker encoding during [[cognitive-offloading|AI-assisted work]] rather than faster forgetting, which puts [[generative-ai|generative AI]] assistance and artifact-based [[assessment|assessment]] in direct tension.
 
 The retention gap is the cleanest classroom case of [[deskilling|deskilling]] the corpus holds.
 

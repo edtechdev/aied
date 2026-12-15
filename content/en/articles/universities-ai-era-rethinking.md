@@ -1,7 +1,7 @@
 ---
 title: "The University AI Didn't Replace: Rethinking Universities in the AI Era"
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development, teacher-role, teacher-ai-competency]
 assessment: [assessment-validity]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.07056.md']
 confidence: medium
 page_kind: [framework]
 institutions: [change-management, educational-policy-ai, regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Rather than replacing universities, [[generative-ai|generative AI]] **redefines their essential functions** — this paper proposes a four-level framework of [[governance|institutional]] AI adoption and argues that the central challenge is moving from isolated, individual-driven experimentation to strategic integration, supported by workload and recognition systems.
+> **Synthesis:** Binkowski (2026) reports that Rather than replacing universities, [[generative-ai|generative AI]] **redefines their essential functions** — this paper proposes a four-level framework of [[governance|institutional]] AI adoption and argues that the central challenge is moving from isolated, individual-driven experimentation to strategic integration, supported by workload and recognition systems.
 
 ## Core Argument
 

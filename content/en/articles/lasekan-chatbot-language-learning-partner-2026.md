@@ -1,7 +1,7 @@
 ---
 title: "From chatbot to language-learning partner: learner–LLM configuration, affordances, and regulatory demands in foreign language learning"
 created: "2026-11-12T06:36:55-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation, framework]
 research_method: [secondary analysis]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, agency]
 pedagogy: [self-directed-learning, self-regulated-learning, student-ai-interaction]
@@ -31,7 +35,7 @@ technology: [conversational-ai, speech-and-voice-technologies, personalized-lear
 assessment: [feedback]
 ethics: [hallucination-risk, privacy]
 ---
-> **Synthesis:** Learners who write publicly about using a [[llm|large language model]] to study a language describe something more deliberate than chatting: they treat it as a [[language-learning|language learning]] partner, give it a role, choose a mode, and aim it at a task. Across 117 first-person accounts, the commonest setup was a conversation partner, often paired with a corrector or explainer; voice users practiced speaking while text users worked on vocabulary and writing. Learners who planned, set memory and tracked progress reported more [[personalized-learning|personalization]] and convenience, and also more breakdowns, concentrated where they leaned on the tool: accuracy in correction, continuity in conversation, reliability in speech. The authors frame this as a [[self-regulated-learning|self-regulation]] demand the learner must meet, and caution that the accounts record described [[pedagogy|practice]], not measured proficiency.
+> **Synthesis:** Lasekan et al. (2026) report that Learners who write publicly about using a [[llm|large language model]] to study a language describe something more deliberate than chatting: they treat it as a [[language-learning|language learning]] partner, give it a role, choose a mode, and aim it at a task. Across 117 first-person accounts, the commonest setup was a conversation partner, often paired with a corrector or explainer; voice users practiced speaking while text users worked on vocabulary and writing. Learners who planned, set memory and tracked progress reported more [[personalized-learning|personalization]] and convenience, and also more breakdowns, concentrated where they leaned on the tool: accuracy in correction, continuity in conversation, reliability in speech. The authors frame this as a [[self-regulated-learning|self-regulation]] demand the learner must meet, and caution that the accounts record described [[pedagogy|practice]], not measured proficiency.
 
 ## Key Findings
 

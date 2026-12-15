@@ -1,7 +1,7 @@
 ---
 title: "A study on the synergistic effects of teacher–student interaction patterns and an AI-based emotional feedback system"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment, thematic analysis]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 technology: [affective-computing, affective-tutoring]
 pedagogy: [inquiry-based-learning, student-ai-interaction, student-engagement]
@@ -31,7 +35,7 @@ assessment: [feedback]
 methods: [mixed-methods-research, quantitative-research]
 ---
 
-> **Synthesis:** An AI system built to detect and calm distress in the [[virtual-labs|chemistry laboratory]] coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[k-12|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
+> **Synthesis:** Liu and Li (2026) report that an AI system built to detect and calm distress in the [[virtual-labs|chemistry laboratory]] coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[k-12|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
 
 ## Key Findings
 

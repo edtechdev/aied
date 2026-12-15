@@ -1,7 +1,7 @@
 ---
 title: "From Heuristics to Analytics: Forecasting Effort and Progress in Online Learning"
 created: "2026-05-20T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, student-engagement]
 technology: [intelligent-tutoring, learning-analytics, rag]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.12788.md']
 confidence: high
 discipline: [math education]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper tackles a core ITS challenge: predicting when students will disengage so tutors can intervene before it's too late. It introduces **[[student-engagement|engagement]] forecasting** as a supervised prediction task with two complementary targets: minutes practiced per week (effort) and new skills mastered per week (progress).
+> **Synthesis:** Qiu et al. (2026) tackle a core ITS challenge: predicting when students will disengage so tutors can intervene before it's too late. It introduces **[[student-engagement|engagement]] forecasting** as a supervised prediction task with two complementary targets: minutes practiced per week (effort) and new skills mastered per week (progress).
 
 ## Overview
 

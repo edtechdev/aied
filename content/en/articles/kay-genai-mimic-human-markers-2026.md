@@ -1,7 +1,7 @@
 ---
 title: "Can GenAI be trained to mimic human markers of extended written assignments in higher education?"
 created: "2026-11-13T16:24:05-05:00"
-updated: "2026-11-13T16:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: 2026-08-11
 doi: "10.1080/02602938.2026.2710688"
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
-> **Synthesis:** Whether an [[llm|LLM]] can stand in for a human marker matters to any program tempted to give students an early, [[formative-assessment|formative]] estimate of how an essay would score. Kay and colleagues had two versions of ChatGPT mark the same 50 [[biology-education|bioscience]] essays against the real [[rubrics|rubric]] under four prompting conditions, comparing averages and spreads with the original human marks. The averages often looked close enough to invite adoption; the spread did not, and supplying human marks and feedback never repaired the scale, so a composite average is the wrong basis for approving [[automated-assessment|automated marking]].
+> **Synthesis:** Kay et al. (2026) report that Whether an [[llm|LLM]] can stand in for a human marker matters to any program tempted to give students an early, [[formative-assessment|formative]] estimate of how an essay would score. Kay and colleagues had two versions of ChatGPT mark the same 50 [[biology-education|bioscience]] essays against the real [[rubrics|rubric]] under four prompting conditions, comparing averages and spreads with the original human marks. The averages often looked close enough to invite adoption; the spread did not, and supplying human marks and feedback never repaired the scale, so a composite average is the wrong basis for approving [[automated-assessment|automated marking]].
 
 ## Key Findings
 

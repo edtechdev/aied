@@ -1,7 +1,7 @@
 ---
 title: "WIP: Bridging the Gap Between Instructional Design and Pedagogical Use: A Framework for Mathematics Educators"
 created: "2026-06-23T07:38:00-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ level: [k 12, secondary, higher ed]
 confidence: medium
 page_kind: [framework]
 sources: ['raw/papers/2606.20934.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The contribution is a translation layer, not a system: [[constructivist|constructivism]], [[sociocultural-learning|sociocultural]], meaningful-learning, APOS, and semiotic-representation principles become four metadata variables: Mathematical Content Addressed, [[prior-knowledge|Prior Knowledge]] Requirements, Predominant Representation, and Type of Conceptual Construction. The backing [[meta-analysis-systematic-review|literature review]] screened 276 records, reviewed 33 in full text, and retained 14, finding theory use at justification and analytical levels and none at operational implementation. The framework sits between theory and practice, informing but not replacing [[teacher-role|teacher]] judgment, and is unevaluated in real contexts.
+> **Synthesis:** Castillo Ventura and Solis Lastra (2026) report that the contribution is a translation layer, not a system: [[constructivist|constructivism]], [[sociocultural-learning|sociocultural]], meaningful-learning, APOS, and semiotic-representation principles become four metadata variables: Mathematical Content Addressed, [[prior-knowledge|Prior Knowledge]] Requirements, Predominant Representation, and Type of Conceptual Construction. The backing [[meta-analysis-systematic-review|literature review]] screened 276 records, reviewed 33 in full text, and retained 14, finding theory use at justification and analytical levels and none at operational implementation. The framework sits between theory and practice, informing but not replacing [[teacher-role|teacher]] judgment, and is unevaluated in real contexts.
 
 This work-in-progress paper argues that the growing supply of digital [[math-education|mathematics]] resources does not by itself improve learning outcomes: their impact depends on selection and integration processes that often lack explicit pedagogical criteria. [[learning-theories|Learning theories]] are used as frameworks for justification, analysis, or design, the authors find, but are rarely operationalized into functional components of technological systems — so the decisions fall on teachers.
 

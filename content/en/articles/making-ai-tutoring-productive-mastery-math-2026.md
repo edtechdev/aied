@@ -1,7 +1,7 @@
 ---
 title: "Making AI tutoring productive: Evidence from a mastery-based math practice experiment"
 created: "2026-08-17T17:56:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [help-seeking, metacognition]
@@ -13,9 +13,14 @@ confidence: high
 audience: [instructional designers, instructors]
 page_kind: [evaluation]
 sources: [raw/papers/making-ai-tutoring-productive-mastery-math-2026.md]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Making [[intelligent-tutoring|AI tutoring]] productive depends on the structure that surrounds it** — not just the model. In a randomized field experiment with 6,000+ [[k-12|middle-school]] students using NUMI, a [[research-methods-aied|research]]-based [[edtech-platform|computer-assisted learning platform]], students assigned to AI support progressed more slowly and attempted fewer questions, but answered more accurately and — the clearest mechanism — **improved their next-attempt correctness after mistakes**, needing fewer attempts to return to a correct answer while spending more time on each structured question. This is a "productive slowdown": AI that coaches rather than gives answers takes time, but turns mistakes into learning. Notably, a mastery rule (three-correct-in-a-row) sharply increased platform-defined success without by itself improving delayed learning — a short-run streak is **not** the same as durable understanding. The strongest delayed-test evidence emerged when AI was embedded in the mastery workflow, concentrated on practiced material.
+> **Synthesis:** Oreopoulos et al. (2026) report that **Making [[intelligent-tutoring|AI tutoring]] productive depends on the structure that surrounds it** — not just the model. In a randomized field experiment with 6,000+ [[k-12|middle-school]] students using NUMI, a [[research-methods-aied|research]]-based [[edtech-platform|computer-assisted learning platform]], students assigned to AI support progressed more slowly and attempted fewer questions, but answered more accurately and — the clearest mechanism — **improved their next-attempt correctness after mistakes**, needing fewer attempts to return to a correct answer while spending more time on each structured question. This is a "productive slowdown": AI that coaches rather than gives answers takes time, but turns mistakes into learning. Notably, a mastery rule (three-correct-in-a-row) sharply increased platform-defined success without by itself improving delayed learning — a short-run streak is **not** the same as durable understanding. The strongest delayed-test evidence emerged when AI was embedded in the mastery workflow, concentrated on practiced material.
 
 ## Key Findings
 

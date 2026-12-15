@@ -1,7 +1,7 @@
 ---
 title: "Programming Language Policy as an AI Literacy Equity Problem: A 15-Nation Comparative Analysis"
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role]
 ethics: [equity-in-ai-education]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.11314.md']
 confidence: high
 discipline: [cs education]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Across 15 nations, the paper examines how secondary computer-[[science-education|science education]] embeds [[ai-literacy|AI literacy]] into general-track subjects (Digital Literacy, ICT, TIC, SNT) rather than specialized tracks, creating structural inequities in who develops AI capability. The comparative analysis shows that policy choices about which programming language and subject bears 'universal' AI literacy determine differential access to computational futures.
+> **Synthesis:** Dumitran and Popescu (2026) report that across 15 nations, the paper examines how secondary computer-[[science-education|science education]] embeds [[ai-literacy|AI literacy]] into general-track subjects (Digital Literacy, ICT, TIC, SNT) rather than specialized tracks, creating structural inequities in who develops AI capability. The comparative analysis shows that policy choices about which programming language and subject bears 'universal' AI literacy determine differential access to computational futures.
 
 Frames AI literacy 'for all' as an [[equity-in-ai-education|equity]] problem rooted in [[k-12]] [[curriculum-design|curriculum]] policy, with direct relevance to [[educational-policy-ai|educational AI policy]] and [[teacher-role|teacher role]] decisions. It ties to [[ai-literacy|AI literacy]] as a civil competency and to [[educational-development|educational development]] for teacher preparedness, arguing that without equitable language/policy grounding, AI literacy widens rather than closes gaps in [[higher-ed|higher education]] readiness.
 

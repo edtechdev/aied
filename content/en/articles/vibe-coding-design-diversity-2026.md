@@ -1,7 +1,7 @@
 ---
 title: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity"
 created: "2026-10-01T09:07:20-04:00"
-updated: "2026-10-01T09:07:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/vibe-coding-design-diversity-2026.md']
 confidence: high
@@ -21,20 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Boussioux, Zhao, and Cho (2026) ask what happens to design diversity when a shared [[generative-ai|generative]], [[llm|LLM]]-driven tool produces the whole artifact. Seventy-three graduate students each built a website for a different real business on the [[vibe-coding|vibe coding]] platform Lovable, under a [[rubrics|rubric]] that explicitly rewarded "creative and original design that avoids generic AI aesthetics." Embedding every homepage with DINOv3 and comparing 2,628 pairs, they find 73 briefs collapsing into roughly a dozen designs: six archetypes absorb 88% of sites, and a median builder's closest look-alike shares 49 index points against a 22.8-point average. A nine-session think-aloud subsample traces the mechanism: one shared generate-and-check script, 29% of voiced intentions never typed, originality in only 3.4% of 440 verdicts. Most strikingly, [[agency|felt authorship]], satisfaction, and perceived quality show no detectable association with measured originality — builders converged while believing they had not. The authors call this authored ignorance and contribute a joint outcome–process–perception strategy ([[mixed-methods-research|mixed-methods research]]).
+> **Synthesis:** Boussioux, Zhao, and Cho (2026) ask what happens to design diversity when a shared [[generative-ai|generative]], [[llm|LLM]]-driven tool produces the whole artifact. Graduate students each built a website for a different real business on the [[vibe-coding|vibe coding]] platform Lovable, under a [[rubrics|rubric]] that explicitly rewarded "creative and original design that avoids generic AI aesthetics." Embedding every homepage with a vision model and comparing all pairs, they find dozens of briefs collapsing into roughly a dozen designs: a handful of archetypes absorb most sites, and a median builder's closest look-alike is far closer than the average pair. A think-aloud subsample traces the mechanism: one shared generate-and-check script, many voiced intentions never typed, originality almost absent from the graded verdicts. Most strikingly, [[agency|felt authorship]], satisfaction, and perceived quality show no detectable association with measured originality — builders converged while believing they had not. The authors call this authored ignorance and contribute a joint outcome–process–perception strategy ([[mixed-methods-research|mixed-methods research]]).
 
 ## Key Findings
 
-1. Across 2,628 DINOv3 comparisons of 73 homepages built for distinct businesses, mean visual similarity was 22.8 index points, yet the median nearest neighbour scored 49.
-2. A representative UMAP–HDBSCAN partition assigned 88% of sites to six archetypes — Card-Grid, Whitespace, Full-Bleed Photo, Menu, Product Catalog, Editorial — while 60 configurations returned three to twelve clusters.
-3. The convergence was not explained by the briefs: the 31 business types spanned an effective diversity of 21.6, roughly twice the 12.0 effective number of distinct designs.
+1. Across thousands of visual-similarity comparisons of homepages built for distinct businesses, mean similarity was moderate, yet the median nearest neighbour was much closer.
+2. A representative clustering partition assigned most sites to six archetypes — Card-Grid, Whitespace, Full-Bleed Photo, Menu, Product Catalog, Editorial — while other configurations returned a range of cluster counts.
+3. The convergence was not explained by the briefs: the business types spanned much greater effective diversity than the distinct designs.
 4. Nine recorded think-aloud sessions showed one shared script: every chat-driven builder exceeded a shuffled null on generate-and-check conformance, with [[prompt-engineering|prompting]] peaking early and inspection dominating.
-5. Human specification was thin and thinning: 29% of voiced intentions were dropped before typing, build requests fell from 100% of opening prompts to 11%, and 61% of generation time was dead waiting.
-6. The acceptance test almost never asked the graded question: originality appeared in 3.4% of 440 verdicts, 26% of cycles got no verdict, and 37% of 92 flagged defects were never confirmed fixed.
-7. Felt authorship (67/100), satisfaction (6.4/7), and perceived quality (6.1/7) were internally coherent but uncorrelated with measured originality (r ≤ +0.13, n = 57–58).
+5. Human specification was thin and thinning: many voiced intentions were dropped before typing, build requests fell sharply across prompts, and much of generation time was dead waiting.
+6. The acceptance test almost never asked the graded question: originality appeared rarely in the verdicts, many cycles got no verdict, and many flagged defects were never confirmed fixed.
+7. Felt authorship, satisfaction, and perceived quality were internally coherent but uncorrelated with measured originality.
 
 ## What the cohort's artifacts showed
 

@@ -2,7 +2,7 @@
 title: "GAI hallucinations and user dependence: cognitive-affective responses and individual differences"
 doi: "10.3389/fpsyg.2026.1939367"
 created: "2026-10-11T08:05:00-04:00"
-updated: "2026-10-11T08:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/frontiers-gai-hallucination-dependence-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A between-subjects experiment with 546 participants showed that the same [[generative-ai|generative AI]] dialogue produced lower [[trust|trust]] and perceived controllability, higher cognitive dissonance and frustration, and lower GAI dependence when it was labeled as containing fabricated information than when it was labeled as verified accurate. The headline is that a [[hallucination-risk|hallucination risk]] label did not intensify reliance: reported dependence fell modestly under the label. The parallel model split into three negative indirect associations and one positive one through dissonance, so evaluations of an unreliable answer did not move dependence in a single direction. Only higher [[ai-literacy|AI literacy]] weakened the controllability–dependence link; the other seven moderation hypotheses failed the multiplicity-adjusted criteria.
+> **Synthesis:** Liu and Jiang (2026) report that a between-subjects experiment with 546 participants showed that the same [[generative-ai|generative AI]] dialogue produced lower [[trust|trust]] and perceived controllability, higher cognitive dissonance and frustration, and lower GAI dependence when it was labeled as containing fabricated information than when it was labeled as verified accurate. The headline is that a [[hallucination-risk|hallucination risk]] label did not intensify reliance: reported dependence fell modestly under the label. The parallel model split into three negative indirect associations and one positive one through dissonance, so evaluations of an unreliable answer did not move dependence in a single direction. Only higher [[ai-literacy|AI literacy]] weakened the controllability–dependence link; the other seven moderation hypotheses failed the multiplicity-adjusted criteria.
 
 ## Key Findings
 1. In a two-condition between-subjects experiment, 546 participants (273 per condition) viewed the identical GAI dialogue labeled either as verified accurate or as containing fabricated information, so the accuracy label, not the dialogue, varied.

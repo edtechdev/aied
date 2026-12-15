@@ -2,7 +2,7 @@
 title: "Amid an Epistemic Iteration: How AI Methodologies May Transform the Nature of Science Education Research"
 doi: "10.1007/s11191-026-00789-7"
 created: "2026-10-05T10:22:00-04:00"
-updated: "2026-10-05T10:22:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-methodologies-science-education-research-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This is a conceptual and methodological article, not an empirical study: it proposes and then applies a seven-phase framework for reflecting on how [[machine-learning|machine learning]], [[educational-nlp|natural language processing]], and [[generative-ai|generative AI]] may transform the nature of [[science-education|science education]] research. The authors ground the framework in Hasok Chang's notion of epistemic iteration — successive stages of knowledge that build iteratively on one another toward specific epistemic aims — and illustrate it with the roughly 150-year historical development of thermometers. Their central claim is that the field may currently be amid an epistemic iteration, in which AI methodologies may advance inquiry while also shifting which epistemic aims, criteria, and practices the field prioritizes. They are explicit that AI methodologies do not directly measure student learning; they analyze data produced by separate assessment instruments, such as [[self-report-measures|questionnaires]], think-aloud protocols, or interviews. The article reports no data and establishes no learning effects; it offers a reflective framework and an argument.
+> **Synthesis:** Martin et al. (2026) report that this is a conceptual and methodological article, not an empirical study: it proposes and then applies a seven-phase framework for reflecting on how [[machine-learning|machine learning]], [[educational-nlp|natural language processing]], and [[generative-ai|generative AI]] may transform the nature of [[science-education|science education]] research. The authors ground the framework in Hasok Chang's notion of epistemic iteration — successive stages of knowledge that build iteratively on one another toward specific epistemic aims — and illustrate it with the roughly 150-year historical development of thermometers. Their central claim is that the field may currently be amid an epistemic iteration, in which AI methodologies may advance inquiry while also shifting which epistemic aims, criteria, and practices the field prioritizes. They are explicit that AI methodologies do not directly measure student learning; they analyze data produced by separate assessment instruments, such as [[self-report-measures|questionnaires]], think-aloud protocols, or interviews. The article reports no data and establishes no learning effects; it offers a reflective framework and an argument.
 
 ## Key Findings
 

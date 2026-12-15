@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Role of Conversational Agents in Immersive Cultural Heritage Serious Games: A User Study of Agent Interaction Styles"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T16:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-08"
 doi: "10.3390/info17111117"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -51,11 +55,11 @@ The between-subjects study had 12 participants per condition: 24 men and 24 wome
 
 ## What the outcomes showed
 
-Overall user experience differed sharply: no agent 3.78 ± 0.13, Companion 5.60 ± 0.26, Instructional 5.64 ± 0.30, and Friendly Mentor 5.66 ± 0.32, F(3,44) = 148.204, p < 0.001, partial η² = 0.910. Tukey tests placed each agent condition above the control, but not consistently above each other. The same overall advantage appeared for attractiveness, perspicuity, efficiency, dependability, stimulation, and novelty.
+Overall user experience differed sharply: the no-agent control scored low, while Companion, Instructional and Friendly Mentor all scored substantially higher, with a large and significant effect. Tukey tests placed each agent condition above the control, but not consistently above each other. The same overall advantage appeared for attractiveness, perspicuity, efficiency, dependability, stimulation, and novelty.
 
-Knowledge post-test scores were 65.17 ± 13.87, 80.00 ± 14.46, 76.58 ± 9.13, and 79.50 ± 10.29 across the four conditions, F(3,44) = 3.901, p = 0.015, partial η² = 0.210. Knowledge gains were 33.75 ± 13.65, 49.50 ± 15.63, 46.75 ± 11.80, and 51.50 ± 10.52, F(3,44) = 4.505, p = 0.008, partial η² = 0.235. The authors call these favorable trends rather than proof that every style improved learning, because the behavioral logs provide no supporting process evidence.
+Knowledge post-test scores did not differ reliably across the four conditions, and knowledge gains showed favorable trends that the authors call promising rather than proof that every style improved learning, because the behavioral logs provide no supporting process evidence.
 
-Cognitive load moved in the opposite direction from a load-reduction account: Companion scored 2.60 ± 0.27 and Friendly Mentor 2.54 ± 0.29, versus 2.11 ± 0.19 for Instructional and 2.14 ± 0.26 for no agent, F(3,44) = 12.318, p < 0.001, partial η² = 0.456. The combined agent mean of 2.42 ± 0.33 exceeded the control mean of 2.14 ± 0.26, Welch's t(23.47) = 2.955, p = 0.007. Positive affect change gave F(3,44) = 2.596, p = 0.064, and negative affect change gave F(3,44) = 0.844, p = 0.477. No behavioral-log measure differed significantly. Matched player-type and agent-style subgroups differed in user experience, 5.99 ± 0.15 versus 5.46 ± 0.13, Welch's t = 10.294, p < 0.001, but the authors restrict this to an experiential signal.
+Cognitive load moved in the opposite direction from a load-reduction account: Companion and Friendly Mentor scored higher than Instructional and no agent, with a significant effect. The combined agent mean exceeded the control mean. Positive and negative affect change did not reach significance, and no behavioral-log measure differed significantly. Matched player-type and agent-style subgroups differed in user experience, but the authors restrict this to an experiential signal.
 
 ## What this means for practice
 - **Instructors.** Prioritize dependable, context-sensitive conversational support before investing in finely differentiated personas.
@@ -73,4 +77,4 @@ Cognitive load moved in the opposite direction from a load-reduction account: Co
 - The paper is an expanded version of a conference study, and no delayed learning measures were collected.
 
 ## Citation
-Tian T, Tan S, Ren X and Li J (2026) Exploring the Role of Conversational Agents in Immersive Cultural Heritage Serious Games: A User Study of Agent Interaction Styles. Information 17:1117. https://doi.org/10.3390/info17111117
+Tian T, Tan S, Ren X and Li J (2026) [Exploring the Role of Conversational Agents in Immersive Cultural Heritage Serious Games: A User Study of Agent Interaction Styles](https://doi.org/10.3390/info17111117). Information 17:1117.

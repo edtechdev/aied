@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence and the marginalization of minoritized knowledges in higher education: The case of disability"
 created: "2026-05-27T07:38:00-04:00"
-updated: "2026-09-20T08:15:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ audience: [learners, instructors]
 level: [higher ed, special education]
 confidence: high
 sources: ['raw/papers/genai-minoritized-knowledges-disability.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper argues that [[generative-ai|generative AI]] systems in [[higher-ed|higher education]] are not epistemically neutral — they actively marginalize non-hegemonic ways of knowing. Drawing on educational sciences, critical technology studies, and disability studies, Tali-Otmani demonstrates how predominantly Anglophone and Western-centric training data reinforces epistemic coloniality. The situation of persons with disabilities provides a particularly clear illustration, where technological architectures confine them to reductive stereotypes or exclude them from the [[design-thinking|design process]] entirely.
+> **Synthesis:** Tali-Otmani (2026) argues that [[generative-ai|generative AI]] systems in [[higher-ed|higher education]] are not epistemically neutral — they actively marginalize non-hegemonic ways of knowing. Drawing on educational sciences, critical technology studies, and disability studies, Tali-Otmani demonstrates how predominantly Anglophone and Western-centric training data reinforces epistemic coloniality. The situation of persons with disabilities provides a particularly clear illustration, where technological architectures confine them to reductive stereotypes or exclude them from the [[design-thinking|design process]] entirely.
 
 ## Double Marginalization
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Tutoring is Not a Monolith: What We Actually Know"
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [intelligent-tutoring]
 assessment: [learning-gains]
@@ -14,9 +14,14 @@ confidence: high
 audience: [policymakers, administrators]
 page_kind: [synthesis]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[intelligent-tutoring|AI tutoring]] is not a monolith** — a Stanford SCALE / National [[student-support-and-success|Student Support]] Accelerator (NSSA) policy brief (August 2026) mapping AI tutoring models along a "relational intensity" spectrum and weighing them against the evidence base for high-impact tutoring. The brief's core message: high-impact tutoring remains defined by live human-led instruction with strong student-tutor relationships; AI is best used to *enhance tutor effectiveness and educator capacity*, not to replace human-led high-impact tutoring. AI-led software offers potential for supplemental practice but does not yet meet the evidence base or definition of high-impact tutoring — and its effectiveness depends as much on integration (teachers in classrooms, [[parents-and-families|parents]] at home) as on software quality.
+> **Synthesis:** Turano et al. (2026) report that **[[intelligent-tutoring|AI tutoring]] is not a monolith** — a Stanford SCALE / National [[student-support-and-success|Student Support]] Accelerator (NSSA) policy brief (August 2026) mapping AI tutoring models along a "relational intensity" spectrum and weighing them against the evidence base for high-impact tutoring. The brief's core message: high-impact tutoring remains defined by live human-led instruction with strong student-tutor relationships; AI is best used to *enhance tutor effectiveness and educator capacity*, not to replace human-led high-impact tutoring. AI-led software offers potential for supplemental practice but does not yet meet the evidence base or definition of high-impact tutoring — and its effectiveness depends as much on integration (teachers in classrooms, [[parents-and-families|parents]] at home) as on software quality.
 
 ## Key Findings
 

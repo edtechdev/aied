@@ -1,7 +1,7 @@
 ---
 title: "Beyond Tool Adoption: A Practical Five-Stage Developmental Continuum for AI Literacy in Higher Education"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design, learning-design]
 pedagogy: [mastery-learning, scaffolding]
@@ -12,9 +12,14 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 sources: ['raw/papers/2606.00038.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Proposes a five-stage developmental continuum (Not Engaged, Uncritical Use, Informed Use, [[critical-thinking|Critical Evaluation]], Improvement) for AI literacy at NC State; the continuum doubles as a diagnostic tool for moving students beyond fluent-but-uncritical tool adoption. Found that reaching higher stages requires discipline-embedded experiences. [[ai-literacy|AI literacy]], [[higher-ed|higher education]], [[ethics|ethics]], [[educational-development|educational development]], [[student-experience|student experience]].
+> **Synthesis:** Liu and Levy (2026) propose a five-stage developmental continuum (Not Engaged, Uncritical Use, Informed Use, [[critical-thinking|Critical Evaluation]], Improvement) for AI literacy at NC State; the continuum doubles as a diagnostic tool for moving students beyond fluent-but-uncritical tool adoption. Found that reaching higher stages requires discipline-embedded experiences. [[ai-literacy|AI literacy]], [[higher-ed|higher education]], [[ethics|ethics]], [[educational-development|educational development]], [[student-experience|student experience]].
 
 ## Key Findings
 

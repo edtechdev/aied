@@ -1,7 +1,7 @@
 ---
 title: Engagement Intensity as a Learner-Modeling Signal for Adaptive AI Ethics Instruction
 created: "2026-06-18T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [student-engagement]
@@ -13,9 +13,14 @@ audience: [researchers, instructors]
 level: [higher ed]
 sources: ['raw/papers/2606.18548.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study investigates whether simple intake measures can serve as learner-modeling signals for adaptive [[ethics|AI ethics]] instruction. Drawing on data from 93 bioscience graduate and postdoctoral trainees enrolled in a required [[research-methods-aied|research]] ethics course, the authors compare three candidate intake features — self-reported [[llm|LLM]] usage frequency, self-rated LLM familiarity, and prior [[ai-education|AI education]] — against five baseline perception outcomes: accuracy trust, evaluation capability, complex-task trust, [[cognitive-offloading|over-reliance]] risk, and training interest. The results position simple [[student-engagement|behavioral engagement]] measures as promising, lightweight inputs for profiling learners before instruction begins, with direct relevance for [[personalized-learning|personalized learning]] and [[adaptive-learning|adaptive learning]] design.
+> **Synthesis:** Oh et al. (2026) investigate whether simple intake measures can serve as learner-modeling signals for adaptive [[ethics|AI ethics]] instruction. Drawing on data from 93 bioscience graduate and postdoctoral trainees enrolled in a required [[research-methods-aied|research]] ethics course, the authors compare three candidate intake features — self-reported [[llm|LLM]] usage frequency, self-rated LLM familiarity, and prior [[ai-education|AI education]] — against five baseline perception outcomes: accuracy trust, evaluation capability, complex-task trust, [[cognitive-offloading|over-reliance]] risk, and training interest. The results position simple [[student-engagement|behavioral engagement]] measures as promising, lightweight inputs for profiling learners before instruction begins, with direct relevance for [[personalized-learning|personalized learning]] and [[adaptive-learning|adaptive learning]] design.
 
 ## Key Findings
 

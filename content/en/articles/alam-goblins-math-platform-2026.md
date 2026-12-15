@@ -2,7 +2,7 @@
 title: "Teacher-mediated multimodal platform and math achievement: Evidence from Goblins' yearlong district implementation"
 doi: "10.26300/vcdh-yc23"
 created: "2026-10-12T10:33:55-04:00"
-updated: "2026-10-12T10:33:55-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [intelligent-tutoring, generative-ai, conversational-ai]
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Alam, Dominguez-Mel, and Liu (2026) evaluate a full-district rollout of Goblins, a [[teacher-role|teacher]]-mediated [[multimodal|multimodal AI]] math platform (type, draw, speak, with personalized feedback), in a large Arizona district during 2025–26 using a weighted propensity design on 6,065 grades 6–8 students. Usage was associated with a **0.11 SD** increase in within-district MAP math scores (0.24 SD on the national Conditional Growth Index), but effects concentrated almost entirely in sustained users: students solving 10–19 and 20+ problems per week gained 0.18 SD and 0.31 SD, while the district's "5 Percent Problem" framing (engagement thresholds met by only ~50% of students here) shows implementation fidelity is the binding constraint on [[intelligent-tutoring|AI tutoring]] effects. Exploratory subgroup analyses show larger associations for students with IEPs (+0.122 SD), Hispanic students (+0.084 SD), and [[multilingual-learning|English learners]] (+0.191 SD) — consistent with multimodal/multilingual supports reducing barriers, though not causal evidence for the accessibility features themselves.
+> **Synthesis:** Alam, Dominguez-Mel, and Liu (2026) evaluate a full-district rollout of Goblins, a [[teacher-role|teacher]]-mediated [[multimodal|multimodal AI]] math platform that accepts typing, drawing, and speech and returns personalized feedback, in a large Arizona district during 2025–26 using a weighted propensity design with thousands of middle-school students. Usage was associated with a modest increase in within-district MAP math scores and a larger gain on the national Conditional Growth Index, but effects concentrated almost entirely in sustained users: students solving problems regularly gained substantially more, while the district's engagement threshold was met by only about half of students. The authors treat implementation fidelity, not access alone, as the binding constraint on [[intelligent-tutoring|AI tutoring]] effects. Exploratory subgroup analyses show larger associations for students with IEPs, Hispanic students, and [[multilingual-learning|English learners]] — consistent with multimodal and multilingual supports reducing barriers, though not causal evidence for the accessibility features themselves.
 
 ## Summary
 
@@ -59,4 +63,4 @@ The study used the full grades 6–8 population of a large Arizona district (Dee
 
 ## Citation
 
-Alam, A., Dominguez-Mel, N., & Liu, J. (2026). [*Teacher-mediated multimodal platform and math achievement: Evidence from Goblins' yearlong district implementation*](https://doi.org/10.26300/vcdh-yc23). EdWorkingPaper No. 26-1611. Annenberg Institute at Brown University. https://doi.org/10.26300/vcdh-yc23
+Alam, A., Dominguez-Mel, N., & Liu, J. (2026). [*Teacher-mediated multimodal platform and math achievement: Evidence from Goblins' yearlong district implementation*](https://doi.org/10.26300/vcdh-yc23). EdWorkingPaper No. 26-1611. Annenberg Institute at Brown University.

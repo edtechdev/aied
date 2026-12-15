@@ -2,7 +2,7 @@
 title: "Development of an AI literacy self-assessment questionnaire in upper primary school students"
 doi: "10.1016/j.ssaho.2025.102424"
 created: "2026-09-21T12:17:00-04:00"
-updated: "2026-09-21T12:17:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [assessment, assessment-validity, educational-measurement, self-report-measures, self-assessment]
@@ -13,9 +13,14 @@ level: [primary education, k 12]
 confidence: high
 sources: ['raw/papers/ai-literacy-self-assessment-questionnaire-primary-2025.md']
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Thianwan and Srikoon (2025) build and validate the AI Literacy Self-Assessment Questionnaire (AIL-SAQ), a 15-item [[self-report-measures|self-report]] instrument for students in Grades 4 to 6 (ages 9 to 12) in Khon Kaen Province, Thailand. The scale covers Learning About AI (LAI), Learning About How AI Works (HAI), and Learning for Life with AI (FAI), and is framed explicitly as [[self-assessment|self-assessment]] of perceived [[ai-literacy|AI literacy]] rather than a benchmark of competence. Study 1 (n = 335) used exploratory factor analysis to recover a three-factor structure; Study 2 (n = 579) confirmed it with excellent fit and an overall Cronbach's alpha of .934. The developmental case is the paper's real argument: children at this stage reason about systems and fairness well enough to report on their own emerging understanding, and a validated instrument gives teachers a formative diagnostic they otherwise lack. The authors are also unusually careful about the genre's limit, stating that self-assessment accuracy is constrained by children's developing [[metacognition|metacognitive abilities]] and that scores index perceived rather than demonstrated competence.
+> **Synthesis:** Thianwan and Srikoon (2025) build and validate the AI Literacy Self-Assessment Questionnaire (AIL-SAQ), a brief [[self-report-measures|self-report]] instrument for upper-primary students in Thailand. The scale covers Learning About AI (LAI), Learning About How AI Works (HAI), and Learning for Life with AI (FAI), and is framed explicitly as [[self-assessment|self-assessment]] of perceived [[ai-literacy|AI literacy]] rather than a benchmark of competence. Exploratory and confirmatory factor analyses recovered and confirmed a three-factor structure with strong internal consistency. The developmental case is the paper's real argument: children at this stage reason about systems and fairness well enough to report on their own emerging understanding, and a validated instrument gives teachers a formative diagnostic they otherwise lack. The authors are also unusually careful about the genre's limit, stating that self-assessment accuracy is constrained by children's developing [[metacognition|metacognitive abilities]] and that scores index perceived rather than demonstrated competence.
 
 ## Key Findings
 

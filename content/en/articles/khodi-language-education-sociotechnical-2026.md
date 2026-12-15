@@ -1,7 +1,7 @@
 ---
 title: "Designing and governing generative AI for language education: a testable sociotechnical framework (RAiLE)"
 created: "2026-11-27T01:28:00-05:00"
-updated: "2026-11-27T01:28:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-08"
 doi: "10.3389/feduc.2026.1806184"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -71,4 +75,4 @@ The research agenda is explicitly revisable. [[design-based-research|Design-base
 - It does not claim guaranteed proficiency gains, and its indicators remain candidates rather than a validated measurement model.
 
 ## Citation
-Khodi A and Curle S (2026) Designing and governing generative AI for language education: a testable sociotechnical framework (RAiLE). Front. Educ. 11:1806184. doi: 10.3389/feduc.2026.1806184.
+Khodi A and Curle S (2026) [Designing and governing generative AI for language education: a testable sociotechnical framework (RAiLE)](https://doi.org/10.3389/feduc.2026.1806184). Front. Educ. 11:1806184.

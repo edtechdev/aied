@@ -1,7 +1,7 @@
 ---
 title: "Bespoke: Generating MOOC-Quality Industry-Personalized Lecture Videos at Scale"
 created: "2026-09-23T09:29:49-04:00"
-updated: "2026-09-23T09:29:49-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/bespoke-industry-personalized-lecture-videos-2026.md']
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Bespoke takes a human instructor's existing [[video-education|lecture]] transcript and regenerates the whole lecture — slides, narration, and charts — for a stated professional audience and duration. From 31 graduate lectures it produced 209 videos across healthcare, finance, energy, and a generic audience, at about \$0.22 of API cost per minute. Twenty-five domain-matched experts rated 92 of them on a five-point [[rubrics|rubric]] anchored at "a standard MOOC lecture's quality," judging 87% at or above that bar (mean 3.42 out of 5). Quality held across industries, durations, and a 21-lecture held-out set; voice, slide timing, and layout were the recurring defects.
+> **Synthesis:** Puech et al. (2026) report that Bespoke takes a human instructor's existing [[video-education|lecture]] transcript and regenerates the whole lecture — slides, narration, and charts — for a stated professional audience and duration. From a set of graduate lectures it produced videos across healthcare, finance, energy, and a generic audience, at about \$0.22 of API cost per minute. Twenty-five domain-matched experts rated a subset of them on a five-point [[rubrics|rubric]] anchored at "a standard MOOC lecture's quality," judging 87% at or above that bar. Quality held across industries, durations, and a held-out set of lectures; voice, slide timing, and layout were the recurring defects.
 
 ## Key Findings
 1. **Experts judged most regenerated lectures MOOC-comparable.** Reviewers placed 87% of the 92 videos at or above the rubric midpoint, defined as comparable to a standard [[online-teaching-and-learning|MOOC]] lecture.
-2. **Overall [[ai-ed-evaluation|quality]] averaged 3.42 out of 5.** Nearly half the videos scored 4 or above, so the set sat above the midpoint rather than merely at it.
-3. **Content was the strongest dimension.** Accuracy and scope averaged just over 4 out of 5, with 99% of videos at 3 or above and 82% at 4 or above; factual errors were rarely flagged.
+2. **Overall [[ai-ed-evaluation|quality]] averaged 3.42 out of 5.** Nearly half the videos scored at the top of the scale, so the set sat above the midpoint rather than merely at it.
+3. **Content was the strongest dimension.** Accuracy and scope averaged just over 4 out of 5, with nearly all videos at or above the midpoint and most at 4 or above; factual errors were rarely flagged.
 4. **Personalization depth ran ahead of audience calibration.** [[personalized-learning|Industry framing]] averaged 3.86 against 3.52 for the audience dimension, and naming a specific industry added about a third of a point.
-5. **Production was weakest, and voice drove it down.** Production averaged 3.41 out of 5, with voice the lowest-rated item, and 29% of videos fell below 3 on it.
+5. **Production was weakest, and voice drove it down.** Production averaged 3.41 out of 5, with voice the lowest-rated item, and nearly a third of videos fell below the midpoint on it.
 6. **Quality held on the held-out set.** Lectures unused during development scored 3.36 against 3.51 for the development set, and medium and long videos did not differ reliably.
-7. **A video minute cost about \$0.22 in API calls.** Generation ran Claude Sonnet 4.6 against GPT-5.2 with a bound of three refinement iterations; a typical video cost about \$5.
+7. **A video minute cost about \$0.22 in API calls.** Generation ran Claude Sonnet against GPT with a bound of three refinement iterations; a typical video cost about \$5.
 
 ## A pipeline that compiles artifacts instead of pixels
 Bespoke is a directed acyclic graph with a fixed stage order and one branch: a generate–validate–refine loop that always terminates. Five stages write audience-specific objectives, plan the lecture around a retrieved domain paper, write narration, build slides and charts in parallel, and reveal slide elements as the narrator reaches them. Objectives precede content, following [[learning-design|backward design]], and Mayer's multimedia principles serve as generation prompts and named validation criteria. Nothing is rendered as pixel video: slides are HTML with rendered math and charts are generated code, because text-to-video models struggle with equations. Cross-model review has Claude Sonnet 4.6 generating and GPT-5.2 checking, so no model grades only its own output.

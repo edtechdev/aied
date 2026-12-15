@@ -2,7 +2,7 @@
 title: "Designing Human-Centered Assessment in an AI World: A Framework for Making Student Thinking Visible"
 doi: "10.61669/001c.169458"
 created: "2026-10-04T09:06:19-04:00"
-updated: "2026-10-04T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/human-centered-assessment-ai-world-2026.md']
 confidence: medium
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This conceptual paper argues that the generative-AI [[assessment|assessment]] debate has been framed around the wrong question. Detection and [[academic-integrity|academic integrity]] enforcement, it contends, do not answer what evidence is needed to make valid judgments about student learning. Building on [[authentic-assessment|authentic assessment]] and evidence-centered assessment, it proposes Human-Centered Assessment — an approach organized around authentic voice, reflection, judgment, context, process transparency and [[ethics|ethical AI]] integration — and supplies three complementary frameworks that move faculty from principle to assignment redesign. The shift it recommends is from detecting AI to designing assessments that produce richer evidence of thinking, in a world where the artifact alone no longer certifies the learning.
+> **Synthesis:** Cruz (2026) argues that the generative-AI [[assessment|assessment]] debate has been framed around the wrong question. Detection and [[academic-integrity|academic integrity]] enforcement, it contends, do not answer what evidence is needed to make valid judgments about student learning. Building on [[authentic-assessment|authentic assessment]] and evidence-centered assessment, it proposes Human-Centered Assessment — an approach organized around authentic voice, reflection, judgment, context, process transparency and [[ethics|ethical AI]] integration — and supplies three complementary frameworks that move faculty from principle to assignment redesign. The shift it recommends is from detecting AI to designing assessments that produce richer evidence of thinking, in a world where the artifact alone no longer certifies the learning.
 
 ## Key Findings
 

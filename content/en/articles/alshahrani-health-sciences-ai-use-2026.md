@@ -1,7 +1,7 @@
 ---
 title: "Bridging technology and pedagogy: a cross-sectional analysis of AI use, self-reported academic effects, and ethical concerns among students across diverse health science curricula"
 created: "2026-11-04T09:20:30-05:00"
-updated: "2026-11-04T12:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm]
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A [[quantitative-research|cross-sectional survey]] of 310 [[medical-education|health science]] students at a Saudi university documents the pattern that now defines [[generative-ai|generative AI]] in professional education: near-universal [[llm|LLM]] use without formal preparation. Ninety percent (n = 279) had used ChatGPT, yet 82.6% had received no formal instruction in AI and mean self-rated knowledge sat only slightly above the midpoint of a five-point scale, a gap between use and instruction that is the paper's most policy-relevant result. Usage frequency was associated with higher GPA, but 61% reported ethical concerns, and those concerns varied by gender and by program. The authors read this as a case for [[professional-training|professional training]] that pairs technical instruction with [[ai-literacy|AI literacy]] and [[ethics|ethical literacy]] — including [[automation-bias|automation bias]] — and for [[academic-integrity|academic integrity]] rules students can actually apply. For [[nursing-education|nursing]] and medical programs, adoption has outrun the [[curriculum-design|curriculum]], and self-reported study gains are not evidence of learning.
+> **Synthesis:** Alshahrani et al. (2026) report that a [[quantitative-research|cross-sectional survey]] of 310 [[medical-education|health science]] students at a Saudi university documents the pattern that now defines [[generative-ai|generative AI]] in professional education: near-universal [[llm|LLM]] use without formal preparation. Ninety percent (n = 279) had used ChatGPT, yet 82.6% had received no formal instruction in AI and mean self-rated knowledge sat only slightly above the midpoint of a five-point scale, a gap between use and instruction that is the paper's most policy-relevant result. Usage frequency was associated with higher GPA, but 61% reported ethical concerns, and those concerns varied by gender and by program. The authors read this as a case for [[professional-training|professional training]] that pairs technical instruction with [[ai-literacy|AI literacy]] and [[ethics|ethical literacy]] — including [[automation-bias|automation bias]] — and for [[academic-integrity|academic integrity]] rules students can actually apply. For [[nursing-education|nursing]] and medical programs, adoption has outrun the [[curriculum-design|curriculum]], and self-reported study gains are not evidence of learning.
 
 ## Key Findings
 1. The study surveyed 310 students across health-related programs using a stratified two-stage cluster sample and interviewer-administered [[self-report-measures|questionnaires]] at the University of Bisha in Saudi Arabia.

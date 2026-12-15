@@ -2,7 +2,7 @@
 title: "ChatGPT for interdisciplinary learning: Does it equally benefit STEM and non-STEM students"
 doi: "10.1016/j.caeai.2026.100681"
 created: "2026-10-11T08:05:00-04:00"
-updated: "2026-10-11T08:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caeai-chatgpt-interdisciplinary-stem-nonstem-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This two-week quasi-experiment with 130 undergraduates at a Singapore university asked whether [[generative-ai|ChatGPT]] benefits STEM and non-STEM students equally during interdisciplinary learning, and the answer is no. Non-STEM students reported greater [[student-engagement|cognitive engagement]] than their STEM peers, and the effect of the tool on physical engagement flipped by discipline: STEM students invested more effort with ChatGPT, non-STEM students more without it. Student notes produced without ChatGPT scored higher on diversity and integration of disciplinary ideas, suggesting the [[conversational-ai|conversational AI]] assistant sometimes substituted for rather than supported [[critical-thinking|critical thinking]]. The authors frame the pattern as a question of [[equity-in-ai-education|equity]] and argue that disciplinary background must be treated as a design variable rather than a demographic footnote.
+> **Synthesis:** Zhu et al. (2026) report that this two-week quasi-experiment with 130 undergraduates at a Singapore university asked whether [[generative-ai|ChatGPT]] benefits STEM and non-STEM students equally during interdisciplinary learning, and the answer is no. Non-STEM students reported greater [[student-engagement|cognitive engagement]] than their STEM peers, and the effect of the tool on physical engagement flipped by discipline: STEM students invested more effort with ChatGPT, non-STEM students more without it. Student notes produced without ChatGPT scored higher on diversity and integration of disciplinary ideas, suggesting the [[conversational-ai|conversational AI]] assistant sometimes substituted for rather than supported [[critical-thinking|critical thinking]]. The authors frame the pattern as a question of [[equity-in-ai-education|equity]] and argue that disciplinary background must be treated as a design variable rather than a demographic footnote.
 
 ## Key Findings
 

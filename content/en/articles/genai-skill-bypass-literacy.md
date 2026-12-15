@@ -1,7 +1,7 @@
 ---
 title: "The GenAI Skill Bypass: Mapping Divergent Pathways of University Students and Staff AI Literacy"
 created: "2026-07-09T04:33:04-04:00"
-updated: "2026-09-21T11:27:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, educational-development]
 technology: [generative-ai, llm, rag]
@@ -11,9 +11,14 @@ audience: [faculty developers]
 level: [higher ed]
 sources: ['raw/papers/2607.05411.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Higher education institutions are increasingly expected to ensure that both students and staff develop [[generative-ai|Generative AI]] (GenAI) literacies. In response, they are introducing professional development programs and embedding GenAI skills within student curricula. However, current educational frameworks typically assume a linear progression of GenAI literacy, implying that foundational technical understanding must precede creative application. This paper challenges such an assumption through a psychometric analysis of a taxonomy-based [[self-assessment|self-assessment]] instrument (n = 158). We applied Rasch [[educational-measurement|measurement theory]] and Guttman ordering to map the latent perceived order of difficulty of GenAI skills across students, academics, and professional staff. Results reveal a fundamental divergence in perceived competence profiles: while academics follow a more traditional linear path, students exhibit an inverted profile, frequently mastering high-level creation tasks before acquiring foundational conceptual understanding. Furthermore, the correlation of skill difficulty between students and academics was weak. We argue that this skill bypass creates a fragile sense of fluency, where high [[self-efficacy|self-efficacy]] in [[prompt-engineering|prompting]] masks low literacy in AI mechanics. These findings challenge the one-size-fits-all curricula and provide the empirical basis for diagnostic-driven, modular interventions that foster genuine human-AI synergy.
+> **Synthesis:** Oliveira et al. (2026) report that Higher education institutions are increasingly expected to ensure that both students and staff develop [[generative-ai|Generative AI]] (GenAI) literacies. In response, they are introducing professional development programs and embedding GenAI skills within student curricula. However, current educational frameworks typically assume a linear progression of GenAI literacy, implying that foundational technical understanding must precede creative application. This paper challenges such an assumption through a psychometric analysis of a taxonomy-based [[self-assessment|self-assessment]] instrument (n = 158). We applied Rasch [[educational-measurement|measurement theory]] and Guttman ordering to map the latent perceived order of difficulty of GenAI skills across students, academics, and professional staff. Results reveal a fundamental divergence in perceived competence profiles: while academics follow a more traditional linear path, students exhibit an inverted profile, frequently mastering high-level creation tasks before acquiring foundational conceptual understanding. Furthermore, the correlation of skill difficulty between students and academics was weak. We argue that this skill bypass creates a fragile sense of fluency, where high [[self-efficacy|self-efficacy]] in [[prompt-engineering|prompting]] masks low literacy in AI mechanics. These findings challenge the one-size-fits-all curricula and provide the empirical basis for diagnostic-driven, modular interventions that foster genuine human-AI synergy.
 
 Rasch analysis of n=158 GenAI-literacy self-assessments reveals students show an inverted skill profile (mastering creation before conceptual foundations), weak correlation with academics (r=0.188); a skill bypass gives fragile fluency where prompting self-efficacy masks low AI-mechanics literacy, arguing against one-size-fits-all curricula.
 

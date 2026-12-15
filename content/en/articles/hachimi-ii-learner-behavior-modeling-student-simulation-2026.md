@@ -1,7 +1,7 @@
 ---
 title: "HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-10-16T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/hachimi-ii-learner-behavior-modeling-student-simulation-2026.md']
 confidence: high
@@ -23,19 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[simulating-students|Simulated students]] let researchers evaluate [[intelligent-tutoring|tutoring systems]] before real learners are available, but the usual approach — [[prompt-engineering|prompting]] a [[llm|large language model]] to role-play a student of a given level — fails in a specific way the authors call competence leakage. The model already knows the content the student is supposed to lack, so it either solves the item despite its role or inserts an error the learner would never make, and every simulated learner ends up with the model's own ability. HACHIMI-II reframes the task as third-person prediction: a [[student-modeling|student model]] built from the learner's history supplies a prior, a learner state is inferred for the current item or tutor turn, and a deterministic behavior harness compiles that state into constraints on the next action. On three [[item-response-theory|item-response]] datasets the simulated ability distribution sits 2.4–8.4× closer to the real one by Wasserstein-1 distance than the strongest baseline, and on two dialogue datasets it reproduces real errors with matching structure 1.8–5.1× more often. Ablations trace the gains mainly to the explicit learner state.
+> **Synthesis:** Jiang et al. (2026) report that [[simulating-students|Simulated students]] let researchers evaluate [[intelligent-tutoring|tutoring systems]] before real learners are available, but the usual approach — [[prompt-engineering|prompting]] a [[llm|large language model]] to role-play a student of a given level — fails in a specific way the authors call competence leakage. The model already knows the content the student is supposed to lack, so it either solves the item despite its role or inserts an error the learner would never make, and every simulated learner ends up with the model's own ability. HACHIMI-II reframes the task as third-person prediction: a [[student-modeling|student model]] built from the learner's history supplies a prior, a learner state is inferred for the current item or tutor turn, and a deterministic behavior harness compiles that state into constraints on the next action. On three [[item-response-theory|item-response]] datasets the simulated ability distribution sits 2.4–8.4× closer to the real one by Wasserstein-1 distance than the strongest baseline, and on two dialogue datasets it reproduces real errors with matching structure 1.8–5.1× more often. Ablations trace the gains mainly to the explicit learner state.
 
 ## Key Findings
-1. Role-prompted simulators show competence leakage: each baseline scores near 0.50 on XES3G5M, where the real mean is 0.83, and near 0.82 on ENEM, where the real mean is 0.39.
-2. HACHIMI-II cuts the Wasserstein-1 distance between simulated and real per-student accuracy to 0.039, 0.046, and 0.169 on XES3G5M, Eedi, and ENEM, 2.4–8.4× below the strongest baseline.
+1. Role-prompted simulators show competence leakage: each baseline scores near chance on XES3G5M, where the real mean is high, and near 0.82 on ENEM, where the real mean is low.
+2. HACHIMI-II cuts the Wasserstein-1 distance between simulated and real per-student accuracy substantially below the strongest baseline on XES3G5M, Eedi, and ENEM.
 3. It recovers the ordering of individual learners, matching their real accuracy ranking closely on all three datasets (rank correlations between 0.668 and 0.703), while Direct Role-Play lands at essentially zero.
-4. On dialogue, F1 of error-state prediction is 0.561 on Eedi QATD2k and 0.464 on Khan/CoMTA, 2.3× and 2.5× the strongest baseline.
-5. It reproduces 31.5% and 56.5% of real errors with all three structure labels matching, 1.8× and 5.1× the strongest baseline's rate.
-6. Removing learner state inference raises simulated ENEM accuracy from 0.384 to 0.802 against a real 0.394, and grows W1 1.9–2.5× across the three item-response datasets.
-7. Splitting students into thirds by real accuracy, HACHIMI-II simulates the ENEM groups at 15%, 39%, and 68% against real values of 22%, 39%, and 61%.
+4. On dialogue, F1 of error-state prediction is 0.561 on Eedi QATD2k and 0.464 on Khan/CoMTA, both well above the strongest baseline.
+5. It reproduces a substantial share of real errors with all three structure labels matching, far above the strongest baseline's rate.
+6. Removing learner state inference raises simulated ENEM accuracy toward the real value and grows the distance across the three item-response datasets.
+7. Splitting students into thirds by real accuracy, HACHIMI-II tracks the simulated ENEM groups against real values reasonably closely.
 
 ## Competence leakage under role prompting
 

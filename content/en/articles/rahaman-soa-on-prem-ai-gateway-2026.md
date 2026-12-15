@@ -2,7 +2,7 @@
 title: "Service-Oriented Architecture for an On-Premises AI Gateway Without an On-Premises Cloud"
 doi: "10.1145/3785462.3815802"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T13:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/rahaman-soa-on-prem-ai-gateway-2026.md']
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Production [[llm|LLM]] services are usually described as a service-oriented architecture on Kubernetes or OpenShift, an assumption that excludes high performance computing centers allocating GPUs through a batch scheduler. Georgia Tech's Partnership for an Advanced Computing Environment built SPIN, a fully on-premises AI gateway running LiteLLM and PostgreSQL as a Podman pod on a CPU-only virtual machine, with vLLM and Triton inference servers running as Apptainer jobs under Slurm and rescheduled every 5 minutes by scrontab. Clients see one OpenAI-compatible endpoint and never learn an inference server's hostname, port, or key, so the serving tier can change beneath them. In load tests against a mock engine, an 8-vCPU VM reached 76% of the ideal aggregate response rate and a bare metal host reached 98% in the reported table. The contribution is an architectural recipe for [[institutional-ai-infrastructure|institutional AI infrastructure]] that avoids sequestering GPU nodes into a private cloud.
+> **Synthesis:** Rahaman et al. (2026) report that Production [[llm|LLM]] services are usually described as a service-oriented architecture on Kubernetes or OpenShift, an assumption that excludes high performance computing centers allocating GPUs through a batch scheduler. Georgia Tech's Partnership for an Advanced Computing Environment built SPIN, a fully on-premises AI gateway running LiteLLM and PostgreSQL as a Podman pod on a CPU-only virtual machine, with vLLM and Triton inference servers running as Apptainer jobs under Slurm and rescheduled every 5 minutes by scrontab. Clients see one OpenAI-compatible endpoint and never learn an inference server's hostname, port, or key, so the serving tier can change beneath them. In load tests against a mock engine, an 8-vCPU VM reached 76% of the ideal aggregate response rate and a bare metal host reached 98% in the reported table. The contribution is an architectural recipe for [[institutional-ai-infrastructure|institutional AI infrastructure]] that avoids sequestering GPU nodes into a private cloud.
 
 ## Key Findings
 

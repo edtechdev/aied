@@ -1,7 +1,7 @@
 ---
 title: "Why do students differ in AI competence? Examining the role of attitudes across academic pathways"
 created: "2026-12-04T18:10:00-05:00"
-updated: "2026-12-04T18:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/sultana-ai-attitudes-competence-academic-tracks-2027.md']
 source_url: "https://doi.org/10.1016/j.ijer.2026.103156"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-12-04"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Across 1,519 [[secondary-education|high school]] students in a three-track system, attitudes toward AI — exploration, determination, collaboration — were positively associated with perceived AI competence, and the association was moderate to large: attitudes accounted for about a quarter of the variance in competence. The study's real point is not that attitudes matter but that they matter unevenly. The association was strongest in Social Science and weakest in Technology, and only the Social Science–General Science gap cleared significance. The authors read that pattern as tracks indexing different opportunities to learn — curricular exposure, [[ai-technologies|AI tool]] use, instructional emphasis — rather than evidence that students in some pathways are more capable.
+> **Synthesis:** Sultana et al. (2027) report that across 1,519 [[secondary-education|high school]] students in a three-track system, attitudes toward AI — exploration, determination, collaboration — were positively associated with perceived AI competence, and the association was moderate to large: attitudes accounted for about a quarter of the variance in competence. The study's real point is not that attitudes matter but that they matter unevenly. The association was strongest in Social Science and weakest in Technology, and only the Social Science–General Science gap cleared significance. The authors read that pattern as tracks indexing different opportunities to learn — curricular exposure, [[ai-technologies|AI tool]] use, instructional emphasis — rather than evidence that students in some pathways are more capable.
 
 ## Key Findings
 

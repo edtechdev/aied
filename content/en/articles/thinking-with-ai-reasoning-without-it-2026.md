@@ -2,7 +2,7 @@
 title: "Thinking with AI, reasoning without it: Cognitive offloading to generative AI weakens effort regulation"
 doi: "10.31234/osf.io/83jum_v1"
 created: "2026-09-18T15:20:00-04:00"
-updated: "2026-09-21T03:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, desirable-difficulties]
@@ -14,18 +14,23 @@ audience: [researchers, instructors]
 page_kind: [evaluation]
 sources: ['raw/papers/thinking-with-ai-reasoning-without-it-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ratajczyk and colleagues ask what most genAI-in-education research dodges: not whether [[generative-ai|ChatGPT]] helps while the window is open, but what is left of a learner's reasoning once it closes. Their preregistered experiment (final N = 193) ran a 15-entity relational network through chunk-based reasoning, a harder network-level task on the same material, and a memory test, with ChatGPT available only in Stage 1 and incentives crossed against it. Access raised Stage 1 accuracy (77.85% vs 72.72%) and lowered perceived difficulty, yet the unaided Stage 2 showed no aggregate gap; item-level modeling, however, linked prior genAI use to roughly 32% lower odds of a correct answer. The starker result was motivational: incentives lengthened time on difficult Stage 2 items for those who had worked alone but not for tool users — [[cognitive-offloading|cognitive offloading]] weakening [[self-regulated-learning|effort regulation]], not reasoning capacity.
+> **Synthesis:** Ratajczyk and colleagues ask what most genAI-in-education research dodges: not whether [[generative-ai|ChatGPT]] helps while the window is open, but what is left of a learner's reasoning once it closes. Their preregistered experiment (final N = 193) ran a relational network through chunk-based reasoning, a harder network-level task on the same material, and a memory test, with ChatGPT available only in the first stage and incentives crossed against it. Access raised first-stage accuracy (77.85% vs 72.72%) and lowered perceived difficulty, yet the unaided second stage showed no aggregate gap; item-level modeling, however, linked prior genAI use to roughly 32% lower odds of a correct answer. The starker result was motivational: incentives lengthened time on difficult problems for those who had worked alone but not for tool users — [[cognitive-offloading|cognitive offloading]] weakening [[self-regulated-learning|effort regulation]], not reasoning capacity.
 
 ## Key Findings
 
-1. **A five-condition preregistered lab experiment, not a classroom study.** 2 (genAI access) × 2 (performance incentive) between subjects plus a control condition on an unrelated network; final sample 193, mean age 25.1 years.
-2. **GenAI helped immediately, and the incentives did not.** Stage 1 accuracy was 77.85% with ChatGPT against 72.72% without it, and perceived difficulty fell from 4.71 to 4.17. Incentives added time but no accuracy.
-3. **Unassisted reasoning slipped, but only at the item level.** Stage 2 accuracy was 61.6% with no aggregate effect of prior genAI access, yet an exploratory item-level model found that students had roughly 32% lower odds of answering a given question correctly after prior tool use.
-4. **Effort regulation is where the difference concentrated, and only on hard problems.** Stage 2 time rose with incentives (874.6 s vs 751.5 s) and interacted with prior genAI access: without the tool, incentives stretched completion from 707.4 s to 941.2 s; with prior genAI there was no adjustment. The three-way interaction held only on hard items (126.4 s vs 84.7 s).
-5. **Memory showed nothing.** Stage 3 accuracy was 57.5%; the one difference was meta-level, with incentivized tool users rating the memory test harder.
-6. **Offloading came in different shapes; neither [[cognitive-psychology|working memory]] nor incentives predicted it.** Of 78 codable conversations, 31 barely used the tool, 28 mostly copied questions and 16 used it exploratorily.
+1. **A five-condition preregistered lab experiment, not a classroom study.** GenAI access and performance incentive were crossed between subjects, plus a control condition on an unrelated network; final sample 193, mean age about 25 years.
+2. **GenAI helped immediately, and the incentives did not.** First-stage accuracy was 77.85% with ChatGPT against 72.72% without it, and perceived difficulty fell; incentives added time but no accuracy.
+3. **Unassisted reasoning slipped, but only at the item level.** Second-stage accuracy was 61.6% with no aggregate effect of prior genAI access, yet an exploratory item-level model found that students had roughly 32% lower odds of answering a given question correctly after prior tool use.
+4. **Effort regulation is where the difference concentrated, and only on hard problems.** Second-stage time rose with incentives and interacted with prior genAI access: without the tool, incentives stretched completion times substantially, while with prior genAI there was no adjustment. The three-way interaction held only on hard items.
+5. **Memory showed nothing.** Third-stage accuracy did not differ; the one difference was meta-level, with incentivized tool users rating the memory test harder.
+6. **Offloading came in different shapes; neither [[cognitive-psychology|working memory]] nor incentives predicted it.** Of the codable conversations, some barely used the tool, most copied questions, and the rest used it exploratorily.
 
 ## The three-stage task and what each stage isolates
 

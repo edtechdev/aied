@@ -2,7 +2,7 @@
 title: "Rapidly Prototyping a Generative AI Escape Room for K-12 Cybersecurity Training"
 doi: "10.14434/ijdl.v17i1.40912"
 created: "2026-11-14T21:44:00-05:00"
-updated: "2026-11-14T21:44:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/na-yang-escape-room-cybersecurity-2026.md']
 source_depth: full text
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A six-person team built a browser-based 3D [[game-based-learning|escape room]] for K-12 cybersecurity in two months, using Unity and a [[generative-ai|GPT-4o]] chat panel that appears in the game as a robot students can question. The design targets accessibility: no install, no headset, playable in a browser so a low-resource school can use it. Teachers were brought in as co-designers in the second iteration and changed the gameplay, including a fix for shortcut learning. The case documents the design tensions of a rushed build, not what students learned.
+> **Synthesis:** Na (2026) reports that a six-person team built a browser-based 3D [[game-based-learning|escape room]] for K-12 cybersecurity in two months, using Unity and a [[generative-ai|GPT-4o]] chat panel that appears in the game as a robot students can question. The design targets accessibility: no install, no headset, playable in a browser so a low-resource school can use it. Teachers were brought in as co-designers in the second iteration and changed the gameplay, including a fix for shortcut learning. The case documents the design tensions of a rushed build, not what students learned.
 
 ## Key Findings
 
@@ -55,4 +59,4 @@ The case is useful precisely because it is not a clean design story. The learnin
 
 ## Citation
 
-Na, H., & Yang, M. (2026). Rapidly prototyping an immersive 3D escape room game empowered by generative AI for cybersecurity training. *International Journal of Designs for Learning, 17*(1), 28–39. https://doi.org/10.14434/ijdl.v17i1.40912
+Na, H., & Yang, M. (2026). [Rapidly prototyping an immersive 3D escape room game empowered by generative AI for cybersecurity training](https://doi.org/10.14434/ijdl.v17i1.40912). *International Journal of Designs for Learning, 17*(1), 28–39.

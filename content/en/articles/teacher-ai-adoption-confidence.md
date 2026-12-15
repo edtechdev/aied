@@ -1,7 +1,7 @@
 ---
 title: "AI adoption among teachers: Insights on concerns, support, confidence, and attitudes"
 created: "2026-05-14T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 research_method: [survey]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2605.00343.md']
 confidence: high
 page_kind: [framework]
 institutions: [change-management]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A survey of 260 teachers in Pampanga, the Philippines, finds that [[governance|institutional]] support predicts both [[teacher-role|teacher]] confidence and positive attitudes toward AI adoption, and that confidence *fully mediates* the support–attitude link: support shapes attitudes mainly by building confidence rather than directly. Teacher concerns neither moderated nor directly predicted either outcome.
+> **Synthesis:** Sibug et al. (2026) report that a survey of 260 teachers in Pampanga, the Philippines, finds that [[governance|institutional]] support predicts both [[teacher-role|teacher]] confidence and positive attitudes toward AI adoption, and that confidence *fully mediates* the support–attitude link: support shapes attitudes mainly by building confidence rather than directly. Teacher concerns neither moderated nor directly predicted either outcome.
 
 ## Overview
 

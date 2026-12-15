@@ -1,7 +1,7 @@
 ---
 title: "Why this AI app? The impact of generative artificial intelligence on educators’ choices in educational apps"
 created: "2026-11-11T07:41:09-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Telling educators that an app uses [[generative-ai|generative AI]] barely changes what they would choose, and most do not appear to register the disclosure at all. Two experiments each showed 101 K-6 educators from Canada, the US and the UK realistic app-store pages. In the first, disclosure made no difference. In the second, apps without a GenAI mention drew slightly higher [[assessment|star ratings]], while stated download likelihood and willingness to pay were unchanged. Cluster analysis found a minority who preferred AI apps, a smaller group who avoided them, and a majority with no preference. The practical worry is not hostility but inattention — the [[ai-literacy|AI literacy]] gap schools need to close.
+> **Synthesis:** Liptrot et al. (2026) report that Telling educators that an app uses [[generative-ai|generative AI]] barely changes what they would choose, and most do not appear to register the disclosure at all. Two experiments each showed 101 K-6 educators from Canada, the US and the UK realistic app-store pages. In the first, disclosure made no difference. In the second, apps without a GenAI mention drew slightly higher [[assessment|star ratings]], while stated download likelihood and willingness to pay were unchanged. Cluster analysis found a minority who preferred AI apps, a smaller group who avoided them, and a majority with no preference. The practical worry is not hostility but inattention — the [[ai-literacy|AI literacy]] gap schools need to close.
 
 ## Key Findings
 

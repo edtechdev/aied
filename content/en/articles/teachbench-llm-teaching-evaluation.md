@@ -1,7 +1,7 @@
 ---
 title: TeachBench - Evaluating LLM Teaching Ability
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-16T17:22:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 technology: [llm, personalized-learning]
@@ -13,9 +13,14 @@ discipline: [math education, physics education, chemistry education]
 level: [secondary]
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** While LLMs are increasingly used as [[teacher-role|teaching]] assistants, their teaching capability remains insufficiently evaluated — a critical gap in current [[ai-education|AIED]] [[research-methods-aied|research]].
+> **Synthesis:** Li et al. (2026) report that while LLMs are increasingly used as [[teacher-role|teaching]] assistants, their teaching capability remains insufficiently evaluated — a critical gap in current [[ai-education|AIED]] [[research-methods-aied|research]].
 
 > Syllabus-grounded framework for measuring [[llm|LLM]] teaching capability via student performance improvement after multi-turn instruction.
 

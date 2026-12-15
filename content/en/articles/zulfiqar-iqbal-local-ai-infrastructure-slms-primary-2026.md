@@ -2,7 +2,7 @@
 title: "Conceptualising local AI infrastructure using small language models (SLMs) for primary education"
 doi: "10.3389/friot.2026.1886609"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T13:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026.md']
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A primary school that adopts a cloud [[llm|large language model]] hands a vendor the prompts, the responses, and the retention rules for its students' learning interactions. Zulfiqar and Iqbal argue that this is a poor exchange for institutions serving children aged five to 12, and propose instead a school-hosted server running a small language model (SLM) of 1B–13B parameters, reachable only from the school's own network, with outbound transmission architecturally prohibited. Their contribution is a framework rather than a trial: hardware, [[open-source|open source]] serving software, network topology, and governance policy are specified, and the educational case rests on the fit between SLM limits and the structure of primary instruction. The authors' criterion for adoption is institutional appropriateness — whether school leaders can explain and control what happens to children's data — rather than model capability. No deployment, cost accounting, or learning outcome is reported.
+> **Synthesis:** Zulfiqar (2026) reports that a primary school that adopts a cloud [[llm|large language model]] hands a vendor the prompts, the responses, and the retention rules for its students' learning interactions. Zulfiqar and Iqbal argue that this is a poor exchange for institutions serving children aged five to 12, and propose instead a school-hosted server running a small language model (SLM) of 1B–13B parameters, reachable only from the school's own network, with outbound transmission architecturally prohibited. Their contribution is a framework rather than a trial: hardware, [[open-source|open source]] serving software, network topology, and governance policy are specified, and the educational case rests on the fit between SLM limits and the structure of primary instruction. The authors' criterion for adoption is institutional appropriateness — whether school leaders can explain and control what happens to children's data — rather than model capability. No deployment, cost accounting, or learning outcome is reported.
 
 ## Key Findings
 

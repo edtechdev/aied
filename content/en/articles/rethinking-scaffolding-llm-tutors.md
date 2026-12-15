@@ -1,7 +1,7 @@
 ---
 title: "Rethinking Scaffolding in LLM Tutors: The Interactional Mismatch Between Benchmarks and Real-World Deployments"
 created: "2026-06-17T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [help-seeking, scaffolding]
 technology: [intelligent-tutoring, llm]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2606.15766.md']
 confidence: high
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Alignment and evaluation methods for embedding [[scaffolding|scaffolding]] behavior into [[conversational-ai|chatbots]] rest on an implicit assumption: that students will take up the scaffolding and engage in the conversation.
+> **Synthesis:** Neagu et al. (2026) report that Alignment and evaluation methods for embedding [[scaffolding|scaffolding]] behavior into [[conversational-ai|chatbots]] rest on an implicit assumption: that students will take up the scaffolding and engage in the conversation.
 
 ## Key Findings
 

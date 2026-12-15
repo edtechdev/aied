@@ -2,7 +2,7 @@
 title: "Artificial intelligence in vocational education and training: A systematic review of educational purposes, theoretical conceptualizations, and empirical effectiveness"
 doi: "10.1016/j.caeai.2026.100628"
 created: "2026-08-01T04:33:04-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [constructivist, professional-training]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, simulation]
@@ -14,9 +14,14 @@ level: [adult learning]
 page_kind: [synthesis, evaluation]
 institutions: [regulation]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** First [[meta-analysis-systematic-review|systematic review]] of AI in [[vocational-education|vocational education and training]], identifying 26 empirical studies (2015–2026) via ERIC, Web of Science, and Elicit, analyzed with a theory-informed coding scheme under PRISMA guidelines.
+> **Synthesis:** Deutscher et al. (2026) report that First [[meta-analysis-systematic-review|systematic review]] of AI in [[vocational-education|vocational education and training]], identifying 26 empirical studies (2015–2026) via ERIC, Web of Science, and Elicit, analyzed with a theory-informed coding scheme under PRISMA guidelines.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "The impact of an LLM-based educational agent on learning achievement, cognitive dynamics, and student perceptions in computer science education"
 doi: "10.1186/s40594-026-00641-y"
 created: "2026-08-22T05:20:54-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -15,9 +15,14 @@ sources: ['raw/papers/li-dbagent-llm-educational-agent-cs-2026.md']
 confidence: high
 audience: [instructors, instructional designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This large-scale quasi-experiment (N = 313 sophomores, four authentic classes, four weeks) evaluated DBagent — a [[discipline-specific-aied|domain-specific]] [[llm|LLM]]-based educational agent for an undergraduate database course with tool use, memory, and goal-directed reasoning. The agent-enriched environment significantly improved learning [[learning-gains|achievement]], but [[learning-analytics|lag sequential analysis]] of interaction logs revealed a distinctive cognitive profile: high-frequency lower-order engagement (Remember/Understand, ~54.5%) driven by [[pedagogical-safety|psychological safety]], organized around a "Query-Evaluation-Query" verification loop — with only 3.92% of interactions reaching higher-order cognition. SEM confirmed positive perceptions sustain engagement via satisfaction.
+> **Synthesis:** Li et al. (2026) report that this large-scale quasi-experiment (N = 313 sophomores, four authentic classes, four weeks) evaluated DBagent — a [[discipline-specific-aied|domain-specific]] [[llm|LLM]]-based educational agent for an undergraduate database course with tool use, memory, and goal-directed reasoning. The agent-enriched environment significantly improved learning [[learning-gains|achievement]], but [[learning-analytics|lag sequential analysis]] of interaction logs revealed a distinctive cognitive profile: high-frequency lower-order engagement (Remember/Understand, ~54.5%) driven by [[pedagogical-safety|psychological safety]], organized around a "Query-Evaluation-Query" verification loop — with only 3.92% of interactions reaching higher-order cognition. SEM confirmed positive perceptions sustain engagement via satisfaction.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Characterizing diverse student behaviors, interactions, and perceptions with GAI-augmented learning analytics tool"
 created: "2026-10-31T09:25:00-04:00"
-updated: "2026-10-31T09:25:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1057/s41599-026-09564-z"
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A multimethod study of 27 Educational Technology sophomores in a mandatory Python Programming course asks how students used GaLAT, a learner-facing [[learning-analytics|learning analytics]] tool attached to a [[generative-ai|GAI-supported]] programming platform. Stage-specific clustering of seven clickstream indicators produced three recurring profiles, Deep, Self-Oriented, and Peer-Oriented Explorers, plus a final-stage Limited Explorers profile holding 13 of the 27 students. [[network-analysis|Epistemic network analysis]] showed the profiles differed in how superficial, medium, and deep knowledge and feedback inquiries co-occurred in [[student-ai-interaction|student-GAI interaction]]. Perceptions of GAI were favorable across all four profiles with no significant differences, which the authors read as an acceptance-enactment gap rather than evidence that [[student-engagement|engagement]] follows from positive attitudes.
+> **Synthesis:** Sun et al. (2026) report that a multimethod study of 27 Educational Technology sophomores in a mandatory Python Programming course asks how students used GaLAT, a learner-facing [[learning-analytics|learning analytics]] tool attached to a [[generative-ai|GAI-supported]] programming platform. Stage-specific clustering of seven clickstream indicators produced three recurring profiles, Deep, Self-Oriented, and Peer-Oriented Explorers, plus a final-stage Limited Explorers profile holding 13 of the 27 students. [[network-analysis|Epistemic network analysis]] showed the profiles differed in how superficial, medium, and deep knowledge and feedback inquiries co-occurred in [[student-ai-interaction|student-GAI interaction]]. Perceptions of GAI were favorable across all four profiles with no significant differences, which the authors read as an acceptance-enactment gap rather than evidence that [[student-engagement|engagement]] follows from positive attitudes.
 
 ## Key Findings
 

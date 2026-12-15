@@ -1,7 +1,7 @@
 ---
 title: "Powerful Learning with Emerging Technology"
 created: "2026-09-22T04:05:00-04:00"
-updated: "2026-09-22T04:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025-11"
 foundations: [learning-design, theories-and-frameworks, ai-literacy, educational-development]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This Digital Promise report is a design framework rather than a study: a landscape scan — 59 expert interviews and focus groups, a review of 238 articles, and a mapping of 30 existing edtech frameworks — condensed into three principles that emerging technology for learning should satisfy. **Evidence-Based** asks products to apply research, measure learning meaningfully, and be built with the people who hold relevant expertise. **Learner-Centered** asks for [[agency|agency]], [[metacognition|metacognition]] and [[accessibility|accessibility]] by design, with [[privacy|privacy]], [[explainable-ai|explainability]] and fairness treated as safety obligations rather than features. **Skill-Building** asks that tools develop the durable human capacities — [[critical-thinking|critical thinking]], [[creativity|creativity]], [[collaborative-learning|collaboration]] — instead of completing the thinking on the learner's behalf. Each principle carries practices and strategies for both developers and educators, illustrated by product spotlights the publisher explicitly labels as illustrations rather than endorsements.
+> **Synthesis:** Mills et al. (2025) are a design framework rather than a study: a landscape scan — 59 expert interviews and focus groups, a review of 238 articles, and a mapping of 30 existing edtech frameworks — condensed into three principles that emerging technology for learning should satisfy. **Evidence-Based** asks products to apply research, measure learning meaningfully, and be built with the people who hold relevant expertise. **Learner-Centered** asks for [[agency|agency]], [[metacognition|metacognition]] and [[accessibility|accessibility]] by design, with [[privacy|privacy]], [[explainable-ai|explainability]] and fairness treated as safety obligations rather than features. **Skill-Building** asks that tools develop the durable human capacities — [[critical-thinking|critical thinking]], [[creativity|creativity]], [[collaborative-learning|collaboration]] — instead of completing the thinking on the learner's behalf. Each principle carries practices and strategies for both developers and educators, illustrated by product spotlights the publisher explicitly labels as illustrations rather than endorsements.
 
 ### Overview
 

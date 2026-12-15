@@ -1,7 +1,7 @@
 ---
 title: "The Six-Facet Artificial Intelligence Literacy Questionnaire (SFAILQ): Assessing AI Literacy in Adolescents, Young Adults, and Midlife Adults"
 created: "2026-09-30T11:20:00-04:00"
-updated: "2026-09-30T11:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071110.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Liu and colleagues developed and validated the Six-Facet [[ai-literacy|Artificial Intelligence Literacy]] Questionnaire (SFAILQ), a 32-item [[self-report-measures|self-report]] instrument built on a six-facet model—affective experiences, usage skills, cognitive evaluation, ethical norms, responsible use, and self-development—that adds two factors, responsible use and self-development, to the affective, behavioral, cognitive, and ethical dimensions of earlier AI literacy frameworks. Data came from 2,443 Chinese participants aged 12 to 60 years, split at random into an item-reduction half of 1,217 and a validation half of 1,226. Exploratory and confirmatory factor analyses supported a six-factor structure, and the authors report high reliability and satisfactory convergent, discriminant, and criterion-related validity. The single most important qualification is that this is a first validation of a brand-new scale in a convenience and snowball sample drawn entirely from China, so it establishes promise rather than a ready instrument for deployment.
+> **Synthesis:** Liu and colleagues (2026) developed and validated the Six-Facet [[ai-literacy|Artificial Intelligence Literacy]] Questionnaire (SFAILQ), a 32-item [[self-report-measures|self-report]] instrument built on a six-facet model—affective experiences, usage skills, cognitive evaluation, ethical norms, responsible use, and self-development—that adds two factors, responsible use and self-development, to the affective, behavioral, cognitive, and ethical dimensions of earlier AI literacy frameworks. Data came from a large sample of Chinese participants spanning adolescents to older adults, split at random into an item-reduction half and a validation half. Exploratory and confirmatory factor analyses supported a six-factor structure, and the authors report high reliability and satisfactory convergent, discriminant, and criterion-related validity. The single most important qualification is that this is a first validation of a brand-new scale in a convenience and snowball sample drawn entirely from China, so it establishes promise rather than a ready instrument for deployment.
 
 ## Key Findings
 

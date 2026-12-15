@@ -2,7 +2,7 @@
 title: "Artificial intelligence and collaborative learning: Impacts on creativity, critical thinking, and problem-solving"
 doi: "10.5590/JERAP.2025.15.2120"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [collaborative-learning, creativity, problem-solving]
@@ -12,9 +12,14 @@ sources: ['raw/papers/jerap-ai-collab-skills.md']
 confidence: high
 audience: [instructors, instructional designers]
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Artificial Intelligence and [[collaborative-learning|Collaborative Learning]]: Impacts on [[creativity|creativity]], [[critical-thinking|Critical Thinking]], and [[problem-solving|problem-solving]]
+> **Synthesis:** Agnaou (2025) reports that Artificial Intelligence and [[collaborative-learning|Collaborative Learning]]: Impacts on [[creativity|creativity]], [[critical-thinking|Critical Thinking]], and [[problem-solving|problem-solving]]
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "AI-Mediated Continuous Assessment Infrastructure (AIM-CAI): Connecting Learning Evidence Across Contexts and Time"
 doi: "10.3390/info17080806"
 created: "2026-10-10T19:38:00-04:00"
-updated: "2026-12-09T17:58:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [framework]
@@ -29,9 +29,13 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[assessment|Educational assessment]] still summarizes learning through examinations, assignments, grades, and credentials — efficient snapshots of a process that actually unfolds across platforms, workplaces, and AI-mediated environments. McNamara and Hasnine argue that the evidence needed to interpret that process already exists but remains fragmented across systems that cannot read one another. AIM-CAI is their answer: a conceptual sociotechnical framework organized into six functional layers that generate, represent, translate, interpret, accumulate, and govern learning evidence. Its wager is architectural rather than technical. Semantic translation by AI replaces the search for universal standards, learner models remain probabilistic and uncertainty-aware, and governance is built into the infrastructure instead of appended as policy. The paper is explicit that this is a reference architecture and research agenda, not a deployed system or a validated intervention.
+> **Synthesis:** McNamara and Hasnine (2026) report that [[assessment|Educational assessment]] still summarizes learning through examinations, assignments, grades, and credentials — efficient snapshots of a process that actually unfolds across platforms, workplaces, and AI-mediated environments. McNamara and Hasnine argue that the evidence needed to interpret that process already exists but remains fragmented across systems that cannot read one another. AIM-CAI is their answer: a conceptual sociotechnical framework organized into six functional layers that generate, represent, translate, interpret, accumulate, and govern learning evidence. Its wager is architectural rather than technical. Semantic translation by AI replaces the search for universal standards, learner models remain probabilistic and uncertainty-aware, and governance is built into the infrastructure instead of appended as policy. The paper is explicit that this is a reference architecture and research agenda, not a deployed system or a validated intervention.
 
 ## Key Findings
 

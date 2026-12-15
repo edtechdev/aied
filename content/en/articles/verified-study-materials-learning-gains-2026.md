@@ -1,7 +1,7 @@
 ---
 title: "Verified, not generated: expert-verified AI study materials and the distribution of learning gains in a university course"
 created: "2026-10-07T09:30:00-04:00"
-updated: "2026-10-07T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role, cognitive-offloading]
 pedagogy: [retrieval-spacing-interleaving, prior-knowledge]
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-10-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study asks which students actually gain when a university course issues [[generative-ai|generative AI]] study materials, and argues the answer depends on who bears the checking. In a compulsory first-year economics course, one half received AI-generated podcasts, FAQs, and quiz-based study guides produced with a source-grounded [[rag|RAG]] model and verified by a named graduate teaching assistant before release. Access was associated with a 2.34-mark advantage on a 50-mark examination component, but roughly three-quarters of that gain arose in the bottom quintile and the share of marks below the 60% classification boundary fell by 24.7 percentage points. The authors conclude that moving the checking burden from students to an accountable tutor lets verified materials reach the weaker students they are meant to help.
+> **Synthesis:** Dang (2026) asks which students actually gain when a university course issues [[generative-ai|generative AI]] study materials, and argues the answer depends on who bears the checking. In a compulsory first-year economics course, one half received AI-generated podcasts, FAQs, and quiz-based study guides produced with a source-grounded [[rag|RAG]] model and verified by a named graduate teaching assistant before release. Access was associated with a 2.34-mark advantage on a 50-mark examination component, but roughly three-quarters of that gain arose in the bottom quintile and the share of marks below the 60% classification boundary fell by 24.7 percentage points. The authors conclude that moving the checking burden from students to an accountable tutor lets verified materials reach the weaker students they are meant to help.
 
 ## Key Findings
 1. A two-cohort difference-in-differences design found that access to expert-verified AI study materials was associated with a 2.34-mark advantage on a 50-mark examination component, roughly a third to two-fifths of a standard deviation.

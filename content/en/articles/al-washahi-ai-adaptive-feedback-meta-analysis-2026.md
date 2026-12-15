@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence tools as adaptive feedback systems in higher education a systematic review and meta analysis"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026-11-21"
 type: article
 authors: ["Maryam Al Washahi"]
@@ -28,11 +28,15 @@ ai_assist:
     role: drafting
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Al Washahi (2026) synthesizes a decade of research on AI tools used as adaptive [[feedback|feedback]] systems in [[higher-ed|higher education]]. From 6,086 database records, 44 primary empirical studies (approximately 28,400 students across 19 countries) met the eligibility criteria and entered a random-effects [[meta-analysis-systematic-review|meta-analysis]] that followed PRISMA 2020 across five databases. The pooled effect on learning outcomes was moderate, but the disaggregated results were sharply graded: grammar and surface accuracy improved most, then mechanics, while argumentation quality showed no significant effect. Effects were largest for [[automated-essay-scoring|automated writing evaluation]] and grammar checkers, in English-as-a-foreign-language contexts, and in interventions longer than 16 weeks, with high heterogeneity and an attenuated trim-and-fill estimate. The review concludes that surface accuracy gains do not transfer to higher-order writing and derives a framework positioning instructor [[scaffolding]], learner [[trust]], and [[self-regulated-learning|self-regulation]] as the mechanisms that convert feedback into learning.
+> **Synthesis:** Al Washahi (2026) synthesizes a decade of research on AI tools used as adaptive [[feedback|feedback]] systems in [[higher-ed|higher education]]. From 6,086 database records, 44 primary empirical studies met the eligibility criteria and entered a random-effects [[meta-analysis-systematic-review|meta-analysis]] that followed PRISMA 2020 across five databases. The pooled effect on learning outcomes was moderate, but the disaggregated results were sharply graded: grammar and surface accuracy improved most, then mechanics, while argumentation quality showed no significant effect. Effects were largest for [[automated-essay-scoring|automated writing evaluation]] and grammar checkers, in English-as-a-foreign-language contexts, and in interventions longer than 16 weeks, with high heterogeneity and an attenuated trim-and-fill estimate. The review concludes that surface accuracy gains do not transfer to higher-order writing and derives a framework positioning instructor [[scaffolding]], learner [[trust]], and [[self-regulated-learning|self-regulation]] as the mechanisms that convert feedback into learning.
 
 *Systematic review and meta-analysis of 44 primary empirical studies (approximately 28,400 students) published between 2015 and 2024; six prior reviews supplied narrative context only and contributed no effect sizes.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Toward Partnership Ethics for Generative Artificial Intelligence in Higher Education"
 created: "2026-10-25T02:55:12-04:00"
-updated: "2026-10-25T06:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Gillette, M.", "Wackenhut, A.", "Olsson, E."]
 published: "2026-03-16"
@@ -31,9 +31,13 @@ ai_assist:
     role: revision
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[mixed-methods-research|mixed methods]] study at one Swedish university asked what [[ethics|ethical]] concerns actually shaped how students and teachers used, or declined to use, [[generative-ai|generative AI]]. A census survey of roughly 10,000 students and 800 teachers in a social science faculty returned 541 student and 128 teacher responses, followed by five focus groups with 13 students and two teachers. The sharpest number is a gap: 80% of students had used genAI in their studies, but only 20% of teachers had actively integrated it into teaching, so the practice had outrun the institution's response. Ethics came up unprompted for 31% of participants (209 of 669), and those concerns ran well past [[academic-integrity|academic integrity]]: participants worried about [[critical-thinking|critical thinking]], [[creativity|creativity]] and [[agency|autonomy]], about moral character, and about a tendency to treat model output as objective. The authors read these findings through environmental ethicist Carolyn Merchant's *partnership ethics* (mutual interdependence, respect for diversity, inclusiveness, accountability and a shared commitment to long-term [[sustainability|sustainability]]) and argue it offers a better frame for institutional decisions than a compliance-and-detection stance.
+> **Synthesis:** Gillette et al. (2026) report that a [[mixed-methods-research|mixed methods]] study at one Swedish university asked what [[ethics|ethical]] concerns actually shaped how students and teachers used, or declined to use, [[generative-ai|generative AI]]. A census survey of the social science faculty returned 541 student and 128 teacher responses, followed by five focus groups with 13 students and two teachers. The sharpest number is a gap: 80% of students had used genAI in their studies, but only 20% of teachers had actively integrated it into teaching, so the practice had outrun the institution's response. Ethics came up unprompted for 31% of participants, and those concerns ran well past [[academic-integrity|academic integrity]]: participants worried about [[critical-thinking|critical thinking]], [[creativity|creativity]] and [[agency|autonomy]], about moral character, and about a tendency to treat model output as objective. The authors read these findings through environmental ethicist Carolyn Merchant's *partnership ethics* (mutual interdependence, respect for diversity, inclusiveness, accountability and a shared commitment to long-term [[sustainability|sustainability]]) and argue it offers a better frame for institutional decisions than a compliance-and-detection stance.
 
 ## Key Findings
 

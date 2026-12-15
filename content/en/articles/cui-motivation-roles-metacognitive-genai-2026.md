@@ -1,7 +1,7 @@
 ---
 title: "How motivation and roles influence metacognitive engagement in student-GenAI interaction"
 created: "2026-08-23T14:00:00-04:00"
-updated: "2026-11-30T02:42:57-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Cui, Y.", "Yan, W.", "Chiu, T. K. F.", "Nakajima, T."]
 published: "2026"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Twenty-four Chinese undergraduates from 20 majors narrated their own chat histories turn by turn, across 120 [[student-ai-interaction|GenAI conversations]] (688 messages, 344 student-initiated). Each student message was coded for six metacognitive activities; each log for [[motivation|motivational orientation]] and for the role assigned to the tool. Evaluation and elaboration made up 25.2% of intrinsically motivated messages against 9.4% of extrinsically motivated ones, and only logs treating GenAI as a [[human-ai-collaboration|collaborator]] produced a complete sequential chain from orientation through elaboration. What GenAI does to [[metacognition|metacognitive engagement]], the authors argue, depends on why a student opened it and what they took it to be.
+> **Synthesis:** Cui et al. (2026) report that Twenty-four Chinese undergraduates from 20 majors narrated their own chat histories turn by turn, across 120 [[student-ai-interaction|GenAI conversations]] (688 messages, 344 student-initiated). Each student message was coded for six metacognitive activities; each log for [[motivation|motivational orientation]] and for the role assigned to the tool. Evaluation and elaboration made up 25.2% of intrinsically motivated messages against 9.4% of extrinsically motivated ones, and only logs treating GenAI as a [[human-ai-collaboration|collaborator]] produced a complete sequential chain from orientation through elaboration. What GenAI does to [[metacognition|metacognitive engagement]], the authors argue, depends on why a student opened it and what they took it to be.
 
 Research on GenAI and thinking usually asks whether the tool helps or harms higher-order cognition, and answers with an average across users. Most evidence comes from researcher-assigned tasks captured by the platform, with no access to the reasoning behind a prompt. A student who pasted in an assignment and one who pasted it in to check a teacher's answer look identical in the data.
 

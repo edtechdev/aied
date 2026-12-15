@@ -2,7 +2,7 @@
 title: "Artificial intelligence in distance education: a systematic review of emerging pedagogical, cognitive and institutional dynamics"
 doi: "10.1108/QRDE-12-2025-0027"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -15,9 +15,14 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
 institutions: [governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review]] of 56 peer-reviewed articles (2020–2025) on AI in [[online-teaching-and-learning|distance education]] identifies four interrelated themes: AI-driven [[personalized-learning|personalization]] and adaptive support, AI-mediated [[feedback|assessment and feedback]], human–[[student-ai-interaction|AI interaction]] and [[pedagogy|pedagogical]] transformation, and AI [[governance|governance]], [[bias-mitigation|fairness]], integrity and [[equity-in-ai-education|equity]]. Collectively the findings show that AI is not merely a tool but a participant that reorganizes relationships among learners, teachers and institutions. The evidence base remains limited by a lack of longitudinal [[research-methods-aied|research]], with most studies being short-term or cross-sectional.
+> **Synthesis:** Corry (2026) reports that this [[meta-analysis-systematic-review|systematic review]] of 56 peer-reviewed articles (2020–2025) on AI in [[online-teaching-and-learning|distance education]] identifies four interrelated themes: AI-driven [[personalized-learning|personalization]] and adaptive support, AI-mediated [[feedback|assessment and feedback]], human–[[student-ai-interaction|AI interaction]] and [[pedagogy|pedagogical]] transformation, and AI [[governance|governance]], [[bias-mitigation|fairness]], integrity and [[equity-in-ai-education|equity]]. Collectively the findings show that AI is not merely a tool but a participant that reorganizes relationships among learners, teachers and institutions. The evidence base remains limited by a lack of longitudinal [[research-methods-aied|research]], with most studies being short-term or cross-sectional.
 
 ## Key Findings
 - **AI-driven personalization, [[student-modeling|learner modeling]] and adaptive support** (24 studies): AI generates personalized [[recommender-systems-and-learning-paths|learning pathways]], constructs learner models and provides adaptive support, improving alignment between [[learning-design|instructional design]] and learner needs; effectiveness depends heavily on data quality and representativeness, with risks of over-automation that can undermine learner [[agency|agency]].

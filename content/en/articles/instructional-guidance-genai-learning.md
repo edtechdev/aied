@@ -1,7 +1,7 @@
 ---
 title: "The Role of Instructional Guidance in Generative AI-Assisted Learning: Empirical Evidence from Construction Engineering Education"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-10-28T01:06:31-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, scaffolding]
 technology: [llm, personalized-learning]
@@ -13,9 +13,14 @@ confidence: high
 discipline: [engineering education]
 audience: [instructors, instructional designers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Investigates how instructional guidance shapes [[student-ai-interaction|student-AI interaction]] in [[higher-ed|construction engineering education]]. Introduces a **five-step [[prompt-engineering|prompting]] framework** grounded in Generative [[learning-gains|Learning]] Theory (GLT) to guide learner interaction during review activities. Three conditions tested in a controlled experiment: slide-based learning, unprompted AI-supported learning, and prompted AI-supported learning.
+> **Synthesis:** Hou et al. (2026) investigate how instructional guidance shapes [[student-ai-interaction|student-AI interaction]] in [[higher-ed|construction engineering education]]. Introduces a **five-step [[prompt-engineering|prompting]] framework** grounded in Generative [[learning-gains|Learning]] Theory (GLT) to guide learner interaction during review activities. Three conditions tested in a controlled experiment: slide-based learning, unprompted AI-supported learning, and prompted AI-supported learning.
 
 **Key findings:** Performance differences concentrated on tasks requiring explanation and reasoning (higher-order cognitive outcomes). The prompted condition achieved significantly higher open-ended scores (≈2–3 points on 18-point scale, p<0.01). No significant differences in multiple-choice recall across conditions. Unprompted AI use did not outperform traditional slide-based review.
 

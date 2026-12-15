@@ -1,7 +1,7 @@
 ---
 title: "AI advice suppresses people's willingness to say \"I don't know\", even when the advice is wrong and accuracy is incentivized"
 created: "2026-08-21T13:30:00-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking, human-ai-collaboration, reducing-ai-misuse]
 pedagogy: [metacognition]
@@ -13,9 +13,14 @@ research_method: [experiment]
 sources: ['raw/papers/ai-advice-suppresses-ikt-suspension-2026.md']
 confidence: medium
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In five experiments (N = 3,132; four preregistered, one direct replication), **merely having access to AI advice nearly eliminated people's willingness to suspend judgment** — to say "I don't know" — even when the AI advice was systematically wrong and accuracy was rewarded. Participants answered more questions but were correct about **a third as often** as when [[generative-ai|generative AI]] was unavailable, while their **confidence nearly doubled**. The effect persisted whether advice was actively requested or automatically displayed, and monetary incentives only partly corrected it. AI access doesn't just change what people answer; it changes the metacognitive threshold at which they decide they know enough to answer.
+> **Synthesis:** Marcoccia and Quattrociocchi (2026) report that in five experiments (N = 3,132; four preregistered, one direct replication), **merely having access to AI advice nearly eliminated people's willingness to suspend judgment** — to say "I don't know" — even when the AI advice was systematically wrong and accuracy was rewarded. Participants answered more questions but were correct about **a third as often** as when [[generative-ai|generative AI]] was unavailable, while their **confidence nearly doubled**. The effect persisted whether advice was actively requested or automatically displayed, and monetary incentives only partly corrected it. AI access doesn't just change what people answer; it changes the metacognitive threshold at which they decide they know enough to answer.
 
 ## Core Finding
 

@@ -1,7 +1,7 @@
 ---
 title: Self-Efficacy and Favorability Shape Learning from Tutoring Systems and Paper Practice
 created: "2026-06-17T04:33:04-04:00"
-updated: "2026-09-16T17:22:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning]
 technology: [intelligent-tutoring, personalized-learning]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.17470.md']
 confidence: high
 discipline: [math education]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Students with lower baseline [[self-efficacy|self-efficacy]] achieved greater learning gains regardless of practice format.
+> **Synthesis:** Cen et al. (2026) report that students with lower baseline [[self-efficacy|self-efficacy]] achieved greater learning gains regardless of practice format.
 
 ## Key Findings
 

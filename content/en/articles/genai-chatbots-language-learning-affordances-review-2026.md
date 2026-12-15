@@ -2,7 +2,7 @@
 title: "GenAI chatbots in language learning: A systematic review of emerging affordances"
 doi: "10.64152/10125/73700"
 created: "2026-10-23T09:40:33-04:00"
-updated: "2026-10-23T09:40:33-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [theories-and-frameworks]
 pedagogy: [scaffolding, self-efficacy, student-engagement, sociocultural-learning]
@@ -22,17 +22,21 @@ ai_assist:
     role: drafting
     date: "2026-10-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lopez and Arabadzhy (2026) review 24 empirical studies of [[generative-ai|GenAI]] chatbots in [[language-learning|language classrooms]] published between 2022 and 2025, coding them against the usefulness framework from computer-supported [[collaborative-learning|collaborative learning]]. Their central move is taxonomic rather than experimental: they show that all 11 sub-affordances catalogued for pre-GenAI chatbots still appear, add three new ones (sequential workflow, exploration, translanguaging), and argue for a fourth category they call **emotional affordances** — engagement, safety, and self-efficacy — nested under utility. The reviewed studies mostly report learners' [[self-report-measures|self-reported]] experience of [[conversational-ai|chatbot conversation]], so the framework describes what teachers and students say the tools enable, not what they have been shown to improve. The result is a useful map for designing tasks around [[scaffolding|scaffolding]] and [[self-efficacy|self-efficacy]], and a clear statement that the emotional layer is a hypothesis the field has not yet tested.
 
 ## Key Findings
-1. **The evidence base is 24 empirical studies from 2022 to 2025.** Searches of four EBSCOhost databases returned 541 records; after removing 64 duplicates and 339 off-criteria titles, 68 went to full-text screening and 24 met all criteria.
+1. **The evidence base is 24 empirical studies from 2022 to 2025.** Searches of four EBSCOhost databases returned over five hundred records; after removing duplicates and off-criteria titles, sixty-eight went to full-text screening and 24 met all criteria.
 2. **All 11 earlier sub-affordances recur, even when authors never cite the framework.** Timeliness, ease of use, [[personalized-learning|personalization]], interlocutor, simulation, transmission, helpline, recommendation, and the three communication sub-affordances all reappear in post-2022 classrooms.
 3. **Three new sub-affordances appear within the existing categories.** Sequential workflow (a roadmap of steps, or scaffolded guidance), exploration (unstructured inquiry beyond the assigned task), and translanguaging (asking for contextualized phrases rather than word-by-word translation).
 4. **A fourth category is proposed: emotional affordances.** Engagement, safety, and self-efficacy do not fit technological, [[pedagogy|pedagogical]], or social affordances, so the authors nest them under utility and ground them in Bandura's reciprocal determinism.
-5. **The corpus is narrow in skill and grouping.** Speaking accounts for 11 studies (45.8%) and writing for 9 (37.5%), reading for 1 (4.2%); in 22 studies (91.7%) learners worked individually all the time.
-6. **Coding was collaborative and checked.** Both authors coded 5 articles (21%) independently before discussing categories, then split the rest, reporting inter-coder agreement above 90%.
+5. **The corpus is narrow in skill and grouping.** Speaking accounts for 11 studies and writing for 9, with reading rare; in almost every study learners worked individually all the time.
+6. **Coding was collaborative and checked.** Both authors coded a sample of articles independently before discussing categories, then split the rest, reporting inter-coder agreement above 90%.
 
 ## From usability to utility, then a fourth branch
 

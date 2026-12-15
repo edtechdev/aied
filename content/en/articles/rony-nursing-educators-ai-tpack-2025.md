@@ -1,7 +1,7 @@
 ---
 title: "Nursing educators' perspectives on the integration of artificial intelligence into academic settings"
 created: "2026-10-31T14:20:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1177/23779608251342931"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A [[tpack|TPACK]]-framed phenomenological study of nursing educators in Bangladesh finds that the case for AI in [[nursing-education|nursing education]] is made almost entirely in the language of time and attention. Grading, progress tracking, and [[simulation|simulation]] free educators for mentorship, while [[personalized-learning|personalized learning]] and [[learning-analytics|early warning]] about struggling students are valued for what they let a [[teacher-role|teacher]] do next. Set against that, the barriers participants described are not about belief but about capacity and [[governance|governance]]: no training, unreliable connectivity, and unanswered questions about who holds student data and whether an algorithm judges students fairly. The authors read their five themes as evidence that adoption depends less on tool quality than on [[teacher-ai-competency|teacher AI competency]] and [[educational-policy-ai|institutional policy]].
+> **Synthesis:** Rony et al. (2025) report that a [[tpack|TPACK]]-framed phenomenological study of nursing educators in Bangladesh finds that the case for AI in [[nursing-education|nursing education]] is made almost entirely in the language of time and attention. Grading, progress tracking, and [[simulation|simulation]] free educators for mentorship, while [[personalized-learning|personalized learning]] and [[learning-analytics|early warning]] about struggling students are valued for what they let a [[teacher-role|teacher]] do next. Set against that, the barriers participants described are not about belief but about capacity and [[governance|governance]]: no training, unreliable connectivity, and unanswered questions about who holds student data and whether an algorithm judges students fairly. The authors read their five themes as evidence that adoption depends less on tool quality than on [[teacher-ai-competency|teacher AI competency]] and [[educational-policy-ai|institutional policy]].
 
 ## Key Findings
 

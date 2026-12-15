@@ -2,7 +2,7 @@
 title: "Generative AI-supported instruction as a cognitive scaffold: Effects on senior high school students' geometric reasoning and proof construction"
 doi: "10.3389/feduc.2026.1869961"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-cognitive-scaffold-geometric-reasoning-2026.md']
 confidence: medium
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This quasi-experimental pre-test/post-test study with 86 senior high school students in Ghana tested [[generative-ai|generative AI]] as a cognitive and representational [[scaffolding|scaffold]] for geometry, built to prompt and question rather than solve. The experimental group outscored the control on a geometry reasoning and proof test, and the advantage held after adjusting for baseline performance. [[visualization|Visualization]] alone does not build proof skill, so the paper positions AI as the bridge from visual intuition to deductive argument, reading the result through Van Hiele's levels and [[cognitive-load-theory|Cognitive Load Theory]]. Perceptions of [[feedback|feedback]] and [[explainable-ai|explanation quality]] were favorable, but only the experimental group was surveyed and the paper never names the GenAI model or the data-collection window, so read it as evidence that a well-scaffolded [[math-education|mathematics]] intervention worked, not that a particular tool did.
+> **Synthesis:** Davor (2026) reports that this quasi-experimental pre-test/post-test study with 86 senior high school students in Ghana tested [[generative-ai|generative AI]] as a cognitive and representational [[scaffolding|scaffold]] for geometry, built to prompt and question rather than solve. The experimental group outscored the control on a geometry reasoning and proof test, and the advantage held after adjusting for baseline performance. [[visualization|Visualization]] alone does not build proof skill, so the paper positions AI as the bridge from visual intuition to deductive argument, reading the result through Van Hiele's levels and [[cognitive-load-theory|Cognitive Load Theory]]. Perceptions of [[feedback|feedback]] and [[explainable-ai|explanation quality]] were favorable, but only the experimental group was surveyed and the paper never names the GenAI model or the data-collection window, so read it as evidence that a well-scaffolded [[math-education|mathematics]] intervention worked, not that a particular tool did.
 
 ## Key Findings
 1. **Design.** A quasi-experimental pre-test/post-test nonequivalent control group study of 86 students from two intact Ghanaian senior high school classes, 43 per group, drawn from a population of 558.

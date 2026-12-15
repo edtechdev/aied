@@ -1,7 +1,7 @@
 ---
 title: "Cheating in the second year of generative AI chatbots: a follow-up study on high school student cheating behaviors"
 created: "2026-12-05T09:32:00-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -22,17 +22,21 @@ ai_assist:
     role: drafting
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen and colleagues (2026) resurveyed 4,354 students across six US [[secondary-education|high schools]] in the 2023–24 year, one and a half years after ChatGPT's release, using the same instrument as their first post-ChatGPT study. Overall self-reported cheating was 72.06%, inside both the historical baseline of roughly 60% to 75% and the 59.9% and 69.5% their prior study found, which is the paper's headline: access to [[generative-ai|generative AI]] did not move the prevalence of [[academic-integrity|academic dishonesty]] at these schools. What moved was composition. The share reporting AI or another digital device as an unauthorized aid rose to 24.27% from 6.44% and 15.20% at the two schools that asked the question the year before, while students drew a sharp line at the other end, with 82.73% saying a [[conversational-ai|chatbot]] should never be allowed to complete an entire assignment. The design is descriptive by the authors' own choice, since different schools were surveyed each year, so the trend is a comparison of snapshots rather than a measured change.
+> **Synthesis:** Chen and colleagues (2026) resurveyed 4,354 students across six US [[secondary-education|high schools]], one and a half years after ChatGPT's release, using the same instrument as their first post-ChatGPT study. Overall self-reported cheating was 72.06%, inside both the historical baseline of roughly 60% to 75% and the range their prior study found, which is the paper's headline: access to [[generative-ai|generative AI]] did not move the prevalence of [[academic-integrity|academic dishonesty]] at these schools. What moved was composition. The share reporting AI or another digital device as an unauthorized aid rose sharply against the two schools that asked the question the year before, while students drew a sharp line at the other end, with 82.73% saying a [[conversational-ai|chatbot]] should never be allowed to complete an entire assignment. The design is descriptive by the authors' own choice, since different schools were surveyed each year, so the trend is a comparison of snapshots rather than a measured change.
 
 ## Key Findings
 
-1. **Cheating prevalence held steady.** Of 4,354 respondents, 72.06% reported at least one academically dishonest behavior in the previous month, against 59.9% and 69.5% in the prior study and a historical baseline the authors place around 52% for exam cheating and 75% for homework copying.
+1. **Cheating prevalence held steady.** Of 4,354 respondents, 72.06% reported at least one academically dishonest behavior in the previous month, inside the range of the prior study and the historical baseline.
 2. **Rates varied by school type but not in a simple order.** Charter schools reported the highest rate (78.99%), public schools 74.69% and private schools 61.22%, a spread the authors treat as context rather than as a school-effect finding.
-3. **Unauthorized AI use rose sharply.** On the item naming AI or a digital device as an unauthorized aid, 24.27% reported using one, against 6.44% and 15.20% at the two schools that asked it the year before, while the rate of copying sentences without citation stayed close to its earlier range.
+3. **Unauthorized AI use rose sharply.** On the item naming AI or a digital device as an unauthorized aid, 24.27% reported using one, up sharply on the two schools that asked it the year before, while the rate of copying sentences without citation stayed close to its earlier range.
 4. **Exposure became near-universal.** More than 90% of respondents knew about or had used a chatbot, and reported use ranged from 44.00% of public school students to 70.02% of private school students.
 5. **Support tasks dominate.** Among those who used a chatbot, 81.63% used it to explain concepts, 68.65% for idea generation and 59.21% for summarizing readings, while completing an entire assignment ranged from 9.16% to 15.50%.
 6. **Students police the far end themselves.** 82.73% said a chatbot should never be allowed to complete an entire paper or assignment, and 59.87% said it should always be allowed to explain a concept, with only 8.06% saying never.

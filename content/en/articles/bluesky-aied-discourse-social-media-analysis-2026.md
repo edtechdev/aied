@@ -2,7 +2,7 @@
 title: "Analyzing Artificial Intelligence in Education Discourse on Bluesky: A Computational Social Media Analysis"
 doi: "10.21203/rs.3.rs-11013514/v1"
 created: "2026-10-16T07:00:00-04:00"
-updated: "2026-10-16T07:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bluesky-aied-discourse-social-media-analysis-2026.md']
 confidence: medium
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -27,13 +31,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 98,730 English-language posts collected between June 2023 and September 2025, sentiment toward AIEd remained predominantly negative; after a sharp mid-2023 decline it stabilized between −0.10 and −0.15 through 2024, and the 30-day rolling average rarely crossed the neutral threshold.
-2. Post volume moved inversely to sentiment: daily volume grew steadily through 2024 and 2025, frequently exceeding 100 posts and peaking above 700 by mid-2025, so rising engagement reflected growing attention rather than growing approval.
-3. Topic modeling retained the 30 largest clusters (Topics 0–29, about 45% of the dataset, n = 23,117) and grouped them into five categories: creative and entertainment uses, instructional support, academic integrity, ethical and policy concerns, and technical capabilities.
-4. Academic integrity topics produced the strongest negative sentiment in the corpus (Topics 14 and 15, n = 443 and n = 413, often below −0.40), while creative applications produced the most positive (Topic 29, approximately +0.40).
+1. Across a large corpus of English-language posts collected from mid-2023 to 2025, sentiment toward AIEd remained predominantly negative; after a sharp mid-2023 decline it stabilized, and the rolling average rarely crossed the neutral threshold.
+2. Post volume moved inversely to sentiment: daily volume grew steadily, frequently exceeding 100 posts and peaking above 700 by mid-2025, so rising engagement reflected growing attention rather than growing approval.
+3. Topic modeling retained the 30 largest clusters and grouped them into five categories: creative and entertainment uses, instructional support, academic integrity, ethical and policy concerns, and technical capabilities.
+4. Academic integrity topics produced the strongest negative sentiment in the corpus, while creative applications produced the most positive.
 5. Integrating topic, sentiment, temporal, and engagement analyses yielded seven recurring discourse patterns — two relatively positive (productive educational use and creative applications) and five critical (academic integrity, [[ethics|ethics]] and governance, effects on student learning, AI system limitations, and educator replacement or burnout).
-6. Among the 200 most engaged posts — each liked more than 400 times, reposted at least 78 times, and carrying seven or more replies — the dominant tone was critical or cautionary, with calls for ethical use, clear policy, and considered integration rather than unrestricted adoption.
-7. A direct model comparison showed RoBERTa and VADER disagreeing sharply on the same post: "I'm an optimist, but AI is effectively ruining any hope I have for the future…" scored 0.9413 (strongly positive) under VADER and −0.9209 (strongly negative) under RoBERTa.
+6. Among the 200 most engaged posts — each liked and reposted hundreds of times and carrying multiple replies — the dominant tone was critical or cautionary, with calls for ethical use, clear policy, and considered integration rather than unrestricted adoption.
+7. A direct model comparison showed RoBERTa and VADER disagreeing sharply on the same post: "I'm an optimist, but AI is effectively ruining any hope I have for the future…" scored strongly positive under VADER and strongly negative under RoBERTa.
 
 ## A negative baseline that only briefly lifted
 

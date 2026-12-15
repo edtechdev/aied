@@ -1,7 +1,7 @@
 ---
 title: "Enhancing School Students’ Self-Regulated Learning through Generative AI Support: A Randomized Controlled Trial"
 created: "2026-11-11T07:37:46-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Can a [[conversational-ai|chatbot]] teach secondary students to manage their own learning? Fütterer and colleagues gave 371 students in Grades 7–9 four lessons with one of three GPT-4o systems: prompts that connected content to students' own lives, prompts that pushed learning-by-explaining, or plain ChatGPT with no [[pedagogy|pedagogical]] [[prompt-engineering|prompting]]. Only the first held its ground, and only by preventing a decline — students' sense of the material's usefulness fell in the explaining condition and stayed flat in the other two. No condition beat plain ChatGPT on interest, effort, strategy use or knowledge. Students who used the bot substantively kept more interest. Brief prompting, the authors conclude, can protect [[motivation|motivation]] but not build [[self-regulated-learning|self-regulated learning]] — and [[generative-ai|generative AI]] without pedagogical design may do neither.
+> **Synthesis:** Fütterer et al. (2026) report that Can a [[conversational-ai|chatbot]] teach secondary students to manage their own learning? Fütterer and colleagues gave 371 students in Grades 7–9 four lessons with one of three GPT-4o systems: prompts that connected content to students' own lives, prompts that pushed learning-by-explaining, or plain ChatGPT with no [[pedagogy|pedagogical]] [[prompt-engineering|prompting]]. Only the first held its ground, and only by preventing a decline — students' sense of the material's usefulness fell in the explaining condition and stayed flat in the other two. No condition beat plain ChatGPT on interest, effort, strategy use or knowledge. Students who used the bot substantively kept more interest. Brief prompting, the authors conclude, can protect [[motivation|motivation]] but not build [[self-regulated-learning|self-regulated learning]] — and [[generative-ai|generative AI]] without pedagogical design may do neither.
 
 ## Key Findings
 

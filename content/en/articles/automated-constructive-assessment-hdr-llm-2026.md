@@ -1,7 +1,7 @@
 ---
 title: "Automating Constructive Assessment with Large Language Models: Toward Scalable and Repeated Evaluation of Practical Competence"
 created: "2026-09-23T09:16:20-04:00"
-updated: "2026-09-23T09:24:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/automated-constructive-assessment-hdr-llm-2026.md']
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Takahashi and colleagues automate hierarchical diagnostic reasoning (HDR), an [[authentic-assessment|applied-competence task]] in which learners find and explain deliberately embedded errors in a short case. Using GPT-4o and [[prompt-engineering|prompt design]] alone, with no [[llm-training-and-fine-tuning|fine-tuning]], the team generated new problems, [[automated-assessment|scored descriptive answers]], and produced structured [[feedback|feedback]]. Model-written problems matched human-authored ones on internal consistency (Cronbach's α = 0.78) and difficulty, and human–model scoring agreement reached 98%–100% once the prompt carried worked examples from human grading. Model feedback matched instructors on persuasiveness and usefulness, though usefulness ran lower.
 
 ## Key Findings
-1. **Generated problems reproduced human difficulty.** GPT-4o-created and original HDR problems both yielded Cronbach's α = 0.78, and Fisher's exact tests found no significant difference in their score distributions across 100 participants.
-2. **HDR measured applied judgment, not reading.** Correlation with the reading-comprehension control was low (α = 0.36 and 0.41) against 0.78 between the two HDR problems.
-3. **Scoring accuracy hinged on worked examples in the prompt.** Without hints, Q2 precision fell to 0.42; with human-scored correct and incorrect examples added, agreement reached 98% or higher on every question.
-4. **Two of three questions reached perfect agreement.** Under the hint condition Q1 and Q2 both hit 100% accuracy, and GPT scoring its own generated problem gave Fleiss' κ of 1.00 for both.
-5. **Human grading carried a measurable cost.** Five expert graders spent 138 minutes scoring 117 responses plus 30 minutes of consensus, about 1 minute and 30 seconds per learner, against near-instant model scoring.
-6. **Feedback matched instructors on both rated dimensions.** Human and [[generative-ai|ChatGPT]] feedback scored 3.67–4.05 for persuasiveness and 2.95–3.54 for usefulness, with no significant difference on the Wilcoxon signed-rank test.
-7. **Feedback creation dominated the human workload.** Preparing, drafting, and re-checking feedback for 117 questions took 860 minutes, and the full human loop reached about 11 minutes and 30 seconds per learner.
+1. **Generated problems reproduced human difficulty.** GPT-4o-created and original HDR problems showed comparable reliability and no significant difference in score distributions across the participant sample.
+2. **HDR measured applied judgment, not reading.** Correlation with the reading-comprehension control was low, against a substantially higher correlation between the two HDR problems.
+3. **Scoring accuracy hinged on worked examples in the prompt.** Without hints, precision on the second question fell; with human-scored correct and incorrect examples added, agreement reached near ceiling on every question.
+4. **Separate questions reached perfect agreement.** Under the hint condition two questions both hit full accuracy, and GPT scoring its own generated problem gave perfect agreement for both.
+5. **Human grading carried a measurable cost.** Expert graders spent over two hours scoring responses plus consensus time, about a minute and a half per learner, against near-instant model scoring.
+6. **Feedback matched instructors on both rated dimensions.** Human and [[generative-ai|ChatGPT]] feedback scored at similar levels for persuasiveness and usefulness, with no significant difference on the Wilcoxon signed-rank test.
+7. **Feedback creation dominated the human workload.** Preparing, drafting, and re-checking feedback for the full question set took hours, and the full human loop reached over ten minutes per learner.
 
 ## The task structure that makes automation possible
 HDR asks learners to read a scenario, identify the embedded error, and explain why it is wrong. The original problem is a seven-paragraph Segmentation-Targeting-Positioning case about an electronics manufacturer carrying three embedded errors. Each of the three questions scores one point for the multiple-choice selection and one for the description, for a 0–6 total. Because answers are anchored to a predefined frame, learner responses converge and grading becomes reproducible. The authors argue that pairing a [[critical-thinking|higher-order thinking]] demand with a constrained response format gives HDR its affinity with a general-purpose [[llm|LLM]]: it yields structured prose about identifiable [[misconceptions|misconceptions]], exactly the material a language model handles well.

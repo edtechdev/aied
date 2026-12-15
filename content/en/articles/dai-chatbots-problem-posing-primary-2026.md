@@ -2,7 +2,7 @@
 title: "Inquiry-based learning in STEM education: the impact of generative AI-based chatbots on primary school students' problem posing ability in science"
 doi: "10.1186/s40594-026-00631-0"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [inquiry-based-learning]
 technology: [conversational-ai, generative-ai, learning-analytics]
@@ -14,9 +14,14 @@ confidence: high
 audience: [instructors, curriculum designers]
 page_kind: [evaluation]
 methods: [network-analysis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This quasi-experimental study of 97 Chinese third-graders, split by class, compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] improved problem quality and overall problem posing ability, produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-offloading|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
+> **Synthesis:** Dai et al. (2026) of 97 Chinese third-graders, split by class, compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] improved problem quality and overall problem posing ability, produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-offloading|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
 
 ## Key Findings
 

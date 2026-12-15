@@ -1,7 +1,7 @@
 ---
 title: "GenAI-supported self-explanation and its effects on metacognitive monitoring and critical reading comprehension: evidence from two experimental studies"
 created: "2026-11-29T08:20:00-05:00"
-updated: "2026-11-29T08:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Liu, C.", "Xin, T.", "Cai, Z."]
 published: "2026"
@@ -29,9 +29,13 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Two experiments with Chinese university students tested different forms of [[generative-ai|GenAI]] support wrapped around [[metacognition|self-explanation]] while reading conflicting science texts. In the first (N = 119), personalized GenAI [[feedback|feedback]] after an integrative self-explanation raised [[critical-thinking|critical reading comprehension]] to 11.4 from 9.2 with self-explanation alone and 8.6 with reading only, yet it left absolute monitoring accuracy unchanged and pushed learners from overestimating their comprehension to underestimating it. In the second (N = 113), a two-step [[scaffolding|prompt]] before error-based self-explanation produced markedly better explanations (1.87 against 1.40 and 1.10) and better monitoring accuracy than no prompt, but no comprehension gain. The same tool improved the product in one design and the process in the other, not both at once.
+> **Synthesis:** Liu and Xin (2026) report that Two experiments with Chinese university students tested different forms of [[generative-ai|GenAI]] support wrapped around [[metacognition|self-explanation]] while reading conflicting science texts. In the first (N = 119), personalized GenAI [[feedback|feedback]] after an integrative self-explanation raised [[critical-thinking|critical reading comprehension]] to 11.4 from 9.2 with self-explanation alone and 8.6 with reading only, yet it left absolute monitoring accuracy unchanged and pushed learners from overestimating their comprehension to underestimating it. In the second (N = 113), a two-step [[scaffolding|prompt]] before error-based self-explanation produced markedly better explanations than the comparison conditions and better monitoring accuracy than no prompt, but no comprehension gain. The same tool improved the product in one design and the process in the other, not both at once.
 
 Self-explanation is one of the better-supported generative learning activities: explaining material in your own words forces integration, and it is exactly the activity a chatbot can tutor at scale. What has been missing is evidence about which part of that support does the work, and whether improving the explanation also improves comprehension and the learner's judgment of it.
 

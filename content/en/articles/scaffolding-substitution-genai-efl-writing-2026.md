@@ -2,7 +2,7 @@
 title: "From Scaffolding to Substitution? Generative AI, Self-Regulation, and Learner Agency in EFL Academic Writing in Benin"
 doi: "10.21203/rs.3.rs-10935405-v1"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/scaffolding-substitution-genai-efl-writing-2026.md']
 confidence: high
@@ -23,19 +23,24 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This explanatory sequential [[mixed-methods-research|mixed-methods]] study examined how [[generative-ai|generative AI]] enters the [[writing-education|academic writing]] process among 186 undergraduate EFL students in Benin, integrating questionnaire data with thematic frequencies from 24 English lecturers. It distinguishes frequency of use from breadth of platform use, and examines support across pre-writing, drafting, revising, and proofreading alongside [[self-regulated-learning|self-regulated writing]] and risk awareness. ChatGPT was the most widely used platform (86.0%), but platform breadth was unrelated to perceived writing benefit. Frequency of use, by contrast, was strongly associated with perceived benefit, writing confidence, and self-regulated writing. Support was concentrated in revising and proofreading, and a benefit-risk coupling emerged: students reporting greater benefit also reported stronger concerns about [[cognitive-offloading|overreliance]], verification, and integrity. Lecturer themes converged, emphasizing linguistic scaffolding, revision support, overreliance, and authorship concerns. The authors frame GenAI as regulated [[scaffolding|scaffolding]] whose educational value depends on learners' capacity to plan, monitor, evaluate, and retain ownership of their writing. Because the design is cross-sectional and self-report, it claims neither objective writing gains nor causal effects.
+> **Synthesis:** Toboula et al. (2026) report that this explanatory sequential [[mixed-methods-research|mixed-methods]] study examined how [[generative-ai|generative AI]] enters the [[writing-education|academic writing]] process among 186 undergraduate EFL students in Benin, integrating questionnaire data with thematic frequencies from 24 English lecturers. It distinguishes frequency of use from breadth of platform use, and examines support across pre-writing, drafting, revising, and proofreading alongside [[self-regulated-learning|self-regulated writing]] and risk awareness. ChatGPT was the most widely used platform (86.0%), but platform breadth was unrelated to perceived writing benefit. Frequency of use, by contrast, was strongly associated with perceived benefit, writing confidence, and self-regulated writing. Support was concentrated in revising and proofreading, and a benefit-risk coupling emerged: students reporting greater benefit also reported stronger concerns about [[cognitive-offloading|overreliance]], verification, and integrity. Lecturer themes converged, emphasizing linguistic scaffolding, revision support, overreliance, and authorship concerns. The authors frame GenAI as regulated [[scaffolding|scaffolding]] whose educational value depends on learners' capacity to plan, monitor, evaluate, and retain ownership of their writing. Because the design is cross-sectional and self-report, it claims neither objective writing gains nor causal effects.
 
 ## Key Findings
+
 1. **Intensity, not platform breadth, matters.** Students used an average of 2.51 [[edtech-platform|platforms]], but how many platforms they used was unrelated to perceived benefit or to self-regulated writing.
-2. **ChatGPT dominated but was not the whole picture.** [[conversational-ai|ChatGPT]] was reported by 160 of 186 students (86.0%), followed by Grammarly (60.8%), Gemini (32.3%), QuillBot (28.5%), Microsoft Copilot (22.0%), and Claude (21.0%).
-3. **Support concentrated in revision and proofreading.** Revising and proofreading both scored 4.16 on a five-point scale, well above pre-writing at 3.79 and drafting at 3.71 in a comparison of the four stages.
+2. **ChatGPT dominated but was not the whole picture.** [[conversational-ai|ChatGPT]] was reported by 160 of 186 students, followed by Grammarly, Gemini, QuillBot, Microsoft Copilot, and Claude in descending order.
+3. **Support concentrated in revision and proofreading.** Revising and proofreading both scored highest on a five-point scale, well above pre-writing and drafting.
 4. **Frequency was strongly associated with outcomes.** Students who used AI more often reported more perceived benefit, greater [[self-efficacy|writing confidence]] and stronger self-regulated writing — and, tellingly, more challenges as well.
 5. **Benefit and risk rose together.** Students reporting greater benefit also reported stronger concerns, and mean challenge scores climbed from 2.40 among rare users to 4.25 among frequent users.
 6. **Academic level did not explain the pattern.** Perceived benefit, self-regulation, confidence and challenges were much the same across the three academic levels, so year of study carried none of the variation.
-7. **Lecturers converged on a scaffolding-substitution tension.** Twenty-one of 24 lecturers (87.5%) identified linguistic scaffolding and 22 (91.7%) identified revision support, while 20 (83.3%) raised overreliance and 19 (79.2%) raised integrity concerns.
+7. **Lecturers converged on a scaffolding-substitution tension.** Most of the 24 lecturers identified linguistic scaffolding and revision support, while the great majority raised overreliance and integrity concerns.
 
 ## What GenAI actually supports in EFL writing
 The study separates tool accumulation from engagement intensity. Students reported using several platforms, yet the number of platforms was unrelated to perceived benefit and self-regulation; frequency of use, in contrast, was strongly associated with both. Support was unevenly distributed across the writing process: grammar revision was the strongest single stage-related item (M = 4.24), followed by proofreading accuracy (M = 4.16) and vocabulary revision (M = 4.08). This suggests students experience GenAI most consistently as a revision and language-polishing resource, even though substantial use also occurs earlier. Crucially, cognitive support was also high (M = 3.98), and lecturers frequently identified idea generation and organization. Once AI participates in deciding what to say and how to structure it, questions of authorship and learner [[agency|agency]] become pressing. The [[pedagogy|pedagogical]] challenge is not to classify GenAI as either a grammar tool or a ghostwriter, but to recognize that it moves along that continuum within a single writing task.

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Legal Education: A Scoping Review"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-07T12:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1080/03069400.2025.2592440"
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -33,13 +37,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **The evidence base is recent, international, and mostly non-empirical.** Of 82 included works, 74% appeared between 2023 and 16 April 2025. Lead authors were affiliated with institutions in 26 countries, led by the United States (38), China (7), and the United Kingdom (5). The sample covers 53 common law and 27 civil law studies plus two mixed systems, and 22 empirical studies, 17 of them experimental.
-2. **Unaided models pass but underperform.** GPT-3.5 earned grades from C- to B on four US law school exams while ranking in the bottom 10th percentile of each class. GPT-4 earned C- to B across six US law courses, and in an Australian study four model responses fell below the 15th percentile.
-3. **Format decides the result.** Models do better on multiple-choice questions and open-ended essays than on fact patterns and issue spotters. In the Australian study they scored 47% on fact patterns against 66% for students, but 78% on short answers and essays against 68% for students. A randomized controlled trial found GPT-4 access raised multiple-choice scores by 28.9 percentage points with no statistically significant gain on essays or issue spotters.
-4. **Prompting and supplied authority change performance, within limits.** Detailed response instructions plus relevant case law lifted grades from 28-48% to 50-78% in the Australian study, and an IRAC exercise produced Claude 90%, Copilot 83%, GPT-3.5 77%, Gemini 74%, and Lexis+ AI 73%. Yet loading a 585-page patent law textbook into three models still yielded fully accurate and error-free answers only 49% of the time for ChatGPT-4o, 56% for Claude 3.5, and 37% for NotebookLM, with erroneous answers to 12-18% of questions the textbook addressed.
+1. **The evidence base is recent, international, and mostly non-empirical.** Of 82 included works, most appeared in the final years of the search window. Lead authors were affiliated with institutions in dozens of countries, and the sample covered common law, civil law, and mixed systems, including a modest number of empirical and experimental studies.
+2. **Unaided models pass but underperform.** GPT-3.5 and GPT-4 earned passing grades on US law school exams while ranking near the bottom of each class, and an Australian study placed model responses well below the 15th percentile.
+3. **Format decides the result.** Models do better on multiple-choice questions and open-ended essays than on fact patterns and issue spotters, and a randomized controlled trial found GPT-4 access raised multiple-choice scores with no statistically significant gain on essays or issue spotters.
+4. **Prompting and supplied authority change performance, within limits.** Detailed response instructions plus relevant case law lifted grades substantially, yet even with a full textbook loaded, models still gave many inaccurate answers.
 5. **The literature offers four concrete teaching uses.** AI can draft exam questions, syllabi, and curriculum review plans; run interactive exercises such as simulated discovery, clients, and opposing counsel; coach legal writing and brainstorming; and teach AI skills, including a seven-part prompting sequence.
-6. **Passive reliance is the pedagogical risk, and assessment is where it bites.** [[automation-bias|Automation bias]], biased training data, and a tendency to present the legal status quo as objectively correct all push students toward accepting outputs. Detection is weak: none of the five tutors marking the Australian AI-generated papers suspected them, and current [[ai-detection|detectors]] cannot support misconduct findings.
-7. **Gains are unevenly distributed.** Both randomized trials by Choi and colleagues found GPT-4 helped lower-performing students most, while top students gained little and in one study fell nearly 20 percentile points. AI may raise the floor without lifting the ceiling.
+6. **Passive reliance is the pedagogical risk, and assessment is where it bites.** [[automation-bias|Automation bias]], biased training data, and a tendency to present the legal status quo as objectively correct all push students toward accepting outputs. Detection is weak: none of the tutors marking the Australian AI-generated papers suspected them, and current [[ai-detection|detectors]] cannot support misconduct findings.
+7. **Gains are unevenly distributed.** Both randomized trials by Choi and colleagues found GPT-4 helped lower-performing students most, while top students gained little and in one study fell sharply.
 
 ## How the review was built
 

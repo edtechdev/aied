@@ -1,7 +1,7 @@
 ---
 title: "Human-written and AI-generated revisions: An appraisal analysis of dialogic positioning in argumentative writing"
 created: "2026-09-30T06:07:03-04:00"
-updated: "2026-09-30T06:07:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1904852.md']
 confidence: high
@@ -22,18 +22,22 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Zhao and Ji compare three versions of the same [[writing-education|argumentative essay]] — the student's first draft, the revision made after [[peer-assessment|peer feedback]], and a revision produced by [[generative-ai|ChatGPT]]-4 from that same first draft — using Appraisal Theory, which maps the evaluative language a text uses to position itself against other voices. Across 168 essays written by 14 undergraduate English majors in China, the AI revisions carried the most appraisal resources overall, mostly through Attitude and Graduation, while the frequency of Engagement resources stayed flat across all three draft types. What separated the conditions was not how *much* engagement language appeared but how it was configured: peer-feedback revisions became more **contractive** (more Counter and Endorse, less Entertain), whereas the AI revisions kept a **more balanced** Contract/Expand mix. The authors read this non-competitively — the two routes display different [[critical-thinking|stance-taking]] strategies, so the AI text's [[pedagogy|pedagogical]] value is as a comparison object that makes dialogic positioning visible.
 
 ## Key Findings
-1. The corpus was 14 undergraduate English majors (11 female, 3 male; average age 19) at one Chinese university, each writing four argumentative tasks over nine weeks — a first draft, a revision after anonymous peer feedback (two reviewers given, two received per task), and an AI-generated revision — for 168 essays: 56 of each draft type, containing 58,854 tokens and 2,883 sentence units.
+1. The corpus was a small class of undergraduate English majors at one Chinese university, each writing four argumentative tasks over nine weeks — a first draft, a revision after anonymous peer feedback (two reviewers given, two received per task), and an AI-generated revision — yielding essays of each draft type and a sizable token and sentence count.
 2. The AI revisions were produced by ChatGPT-4 from each student's *own first draft* using one standardized three-step prompt (criteria for organization, development, cohesion and coherence, sentence structure, vocabulary and mechanics; then the writing prompt; then the draft), so all three conditions shared one instructional context and criteria set.
 3. Total appraisal resources rose across the three conditions — lowest in first drafts, higher after peer feedback, highest in AI-generated revisions — driven by Attitude and Graduation resources, while Engagement resources did not differ reliably by draft type.
 4. Within Engagement, Heteroglossic resources dominated Monoglossic ones in every condition by a wide margin, and that split held steady across draft types.
 5. The Contract/Expand balance *did* shift by condition: peer-feedback revisions became more contractive, leaning on contracting resources over expanding ones, while AI-generated revisions kept the two closer to even, much as first drafts had.
-6. At the subcategory level, Counter increased in both revision conditions (0.840 → 1.241 → 1.338), Endorse rose sharply in peer-feedback revisions (0.131 → 0.384) but fell in AI-generated ones (0.100), Pronounce declined in both (0.547 → 0.461 → 0.361), and Entertain was the most frequent resource throughout (2.551 → 2.001 → 2.367).
+6. At the subcategory level, Counter increased in both revision conditions, Endorse rose sharply in peer-feedback revisions but fell in AI-generated ones, Pronounce declined in both, and Entertain was the most frequent resource throughout.
 7. The authors explain the AI pattern through documented [[conversational-ai|chatbot]] tendencies — hedging and expansive resources from human-feedback alignment, alongside contrastive devices such as "however" and "while" — and note that the balanced mix resembles what the literature associates with more proficient argumentation; the same balance did not appear in a comparison study of essays generated from scratch rather than revised from a student draft.
 
 ## Reading revision as dialogic positioning

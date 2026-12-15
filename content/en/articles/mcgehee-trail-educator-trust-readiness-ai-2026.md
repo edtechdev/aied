@@ -1,7 +1,7 @@
 ---
 title: "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning"
 created: "2026-11-17T09:29:23-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["McGehee, N."]
 published: "2026"
@@ -26,9 +26,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** TRAIL is a 30-item instrument that measures ten conditions shaping whether educators take up [[generative-ai|generative AI]], built by operationalizing a prior meta-analytic synthesis and validated with 106 educators at a statewide virtual [[k-12|K-12]] school plus 13 interviews. The [[technology-acceptance-model|Technology Acceptance Model]] core, perceived usefulness, dominated every criterion: it was the only significant predictor of adoption intention, and each scale point was associated with nearly eightfold odds of being an active user. [[trust|Trust]] proved a separate condition with a narrow role, predicting co-creative "thought partner" use but not adoption itself, while self-efficacy predicted how deeply educators used AI rather than whether they started. Subjective norm predicted nothing, and the facilitating-conditions subscale measured general technology provision rather than the constraint that actually gated use, which was whether an educator's role contained tasks AI could perform. The evidence comes from one nonprofit organization, and its criteria are [[self-report-measures|self-reported]].
+> **Synthesis:** McGehee (2026) reports that TRAIL is a 30-item instrument that measures ten conditions shaping whether educators take up [[generative-ai|generative AI]], built by operationalizing a prior meta-analytic synthesis and validated with 106 educators at a statewide virtual [[k-12|K-12]] school plus 13 interviews. The [[technology-acceptance-model|Technology Acceptance Model]] core, perceived usefulness, dominated every criterion: it was the only significant predictor of adoption intention, and each scale point was associated with nearly eightfold odds of being an active user. [[trust|Trust]] proved a separate condition with a narrow role, predicting co-creative "thought partner" use but not adoption itself, while self-efficacy predicted how deeply educators used AI rather than whether they started. Subjective norm predicted nothing, and the facilitating-conditions subscale measured general technology provision rather than the constraint that actually gated use, which was whether an educator's role contained tasks AI could perform. The evidence comes from one nonprofit organization, and its criteria are [[self-report-measures|self-reported]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Multimodal item parameter estimation using simulated response probabilities"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, multimodal, student-modeling]
 assessment: [automated-assessment, educational-measurement, item-response-theory, psychometrically-aware-ai]
@@ -10,9 +10,14 @@ sources: ['raw/papers/2608.10154.md']
 confidence: high
 discipline: [math education]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper fine-tunes a [[multimodal|multimodal]] [[llm|large language model]] (Qwen3.5-based) to reconstruct multiple-choice model (MCM) and three-parameter logistic (3PL) item characteristic curves. By learning to reproduce students' systematic error patterns across a range of ability levels, the LLM implicitly captures underlying response probabilities and can approximate [[item-response-theory|item difficulty]] on held-out test items directly from predicted option probabilities.
+> **Synthesis:** Ormerod (2026) fine-tunes a [[multimodal|multimodal]] [[llm|large language model]] (Qwen3.5-based) to reconstruct multiple-choice model (MCM) and three-parameter logistic (3PL) item characteristic curves. By learning to reproduce students' systematic error patterns across a range of ability levels, the LLM implicitly captures underlying response probabilities and can approximate [[item-response-theory|item difficulty]] on held-out test items directly from predicted option probabilities.
 
 ## Key Findings
 

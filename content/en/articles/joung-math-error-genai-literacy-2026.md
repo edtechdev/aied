@@ -1,7 +1,7 @@
 ---
 title: "Building critical GenAI literacy through mathematical error analysis"
 created: "2026-11-27T01:35:00-05:00"
-updated: "2026-11-27T01:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-31"
 doi: "10.3389/feduc.2026.1892310"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Joung tested a semester-long error-analysis activity in an [[higher-ed|undergraduate]] [[quantitative-research|quantitative]] reasoning course. Students worked in small groups on worked solutions that the instructor had generated with GPT-4o and deliberately seeded with errors across fractions, decimals and percents, order of operations and introductory algebra. They judged each solution, explained the error and corrected it, then kept a personal verification checklist. Scores on both mathematical computation and GenAI error detection rose from pretest to posttest, with the larger gain on error detection. Students described checking their own reasoning before trusting AI output and saw the skill as useful elsewhere. With no comparison group, the gains are preliminary evidence consistent with a dual-development account, not a causal effect of the activity.
+> **Synthesis:** Joung tested a semester-long error-analysis activity in an [[higher-ed|undergraduate]] [[quantitative-research|quantitative]] reasoning course. Students worked in small groups on worked solutions that the instructor had generated with GPT-4o and deliberately seeded with errors across fractions, decimals and percents, order of operations and introductory algebra. They judged each solution, explained the error and corrected it, then kept a personal verification checklist. Scores on both mathematical computation and GenAI error detection rose from pretest to posttest, with the larger gain on error detection. Students described checking their own reasoning before trusting AI output and saw the skill as useful elsewhere. With no comparison group, the gains are preliminary evidence consistent with a dual-development account, not a causal effect of the activity. That makes the activity a promising routine for building critical GenAI literacy, not yet a demonstrated intervention with durable effects.
 
 ## Key Findings
 1. **Each weekly task mixed correct and incorrect solutions.** Students had to decide whether a worked solution was sound and justify the decision rather than simply correct a known error.
@@ -43,7 +47,7 @@ verified: [citation, numbers]
 
 ## What the study measured
 
-Twenty of 30 enrolled students consented during the Spring 2026 semester: 11 male (55.0%) and 9 female (45.0%), aged 19 to 54 years (M = 23.6). Fourteen were under 25 (70.0%), five were between 25 and 34 (25.0%) and one was 54 (5.0%). Eighteen of the 20 completed both tests and entered the quantitative analysis. Most reported no prior GenAI use in a mathematics course (n = 18, 90.0%), while 16 (80.0%) reported using GenAI for schoolwork sometimes or often.
+Twenty students consented from the enrolled class during the Spring 2026 semester, with a mix of genders and a wide age range. Eighteen completed both tests and entered the quantitative analysis. Most reported no prior GenAI use in a mathematics course, while many reported using GenAI for schoolwork sometimes or often.
 
 The weekly activities ran in class from January to April, about three and a half months, in groups of three or four students and lasted approximately 40 minutes. The instructor generated materials with GPT-4o between December 2025 and April 2026, reviewed them before use and told students how many errors to find when a solution contained more than one. Students classified each error as computational, conceptual or contextual and refined a personal verification checklist across the semester. Graded worksheets were collected into a portfolio binder checked at mid-semester and at the end.
 
@@ -55,7 +59,7 @@ Mathematical computation rose from M = 2.78 (SD = 2.05) to M = 6.39 (SD = 2.20),
 
 Portfolio completion averaged 97.50% (SD = 4.29%) at mid-semester and 94.61% (SD = 10.95%) at the end; 14 students (70.0%) achieved perfect completion at each checkpoint and 11 (55.0%) at both, with no significant change between checkpoints (W = 16.000, p = .441).
 
-Among 20 survey responses, 14 students (70.0%) described working independently first, 2 (10.0%) relied on group collaboration and 4 (20.0%) reported other approaches. Skipped steps were named by 7 (35.0%), order of operations and fraction errors by 6 each (30.0%) and calculation errors by 3 (15.0%). Ten students (50.0%) said the activity improved understanding, 8 (40.0%) reported partial benefit and 1 (5.0%) reported none, leaving 18 (90.0%) who found it at least partly helpful. Sixteen (80.0%) expected the skill to transfer, 3 (15.0%) were uncertain and 1 (5.0%) saw limited domain-specific value.
+Among survey respondents, most described working independently first, a few relied on group collaboration, and a few reported other approaches. Skipped steps were the most common error type, followed by order-of-operations and fraction errors and then calculation errors. Most students said the activity improved understanding or offered partial benefit, while few reported none. Most expected the skill to transfer, while a few were uncertain or saw limited domain-specific value.
 
 ## What this means for practice
 - **Instructors.** Give students mixed sets of correct and incorrect worked solutions and require an explanation of the error, not only a corrected answer.
@@ -71,4 +75,4 @@ Among 20 survey responses, 14 students (70.0%) described working independently f
 - Transfer was [[self-report-measures|self-reported]]. Performance in other courses or careers was not measured, and the authors treat transfer as perceived rather than demonstrated.
 
 ## Citation
-Joung E (2026) Building critical GenAI literacy through mathematical error analysis. Front. Educ. 11:1892310. doi: 10.3389/feduc.2026.1892310.
+Joung E (2026) [Building critical GenAI literacy through mathematical error analysis](https://doi.org/10.3389/feduc.2026.1892310). Front. Educ. 11:1892310.

@@ -1,7 +1,7 @@
 ---
 title: "AILitHub: Building AI Literacy Infrastructure to Situate Frameworks into Practice"
 created: "2026-10-04T07:47:11-04:00"
-updated: "2026-10-16T15:33:10-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ailithub-ai-literacy-case-infrastructure-2026.md']
 confidence: low
@@ -21,21 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[ai-literacy|AI literacy]] frameworks describe what teachers should know but stay abstract, and framework authors have no steady supply of real classroom cases to test them against. AILitHub addresses both ends by having teachers submit their own AI-related cases and tag them with stakeholders and OECD framework competencies. In a first deployment with 200+ teachers in a professional-development program, 53 usable cases came in — and the pattern is the finding: teachers wrote fluent, detailed accounts of AI helping them teach, but struggled to supply the negative examples that frameworks also need.
+> **Synthesis:** Wang et al. (2026) report that [[ai-literacy|AI literacy]] frameworks describe what teachers should know but stay abstract, and framework authors have no steady supply of real classroom cases to test them against. AILitHub addresses both ends by having teachers submit their own AI-related cases and tag them with stakeholders and OECD framework competencies. In a first deployment with 200+ teachers in a professional-development program, 53 usable cases came in — and the pattern is the finding: teachers wrote fluent, detailed accounts of AI helping them teach, but struggled to supply the negative examples that frameworks also need.
 
 ## Key Findings
 
 1. AILitHub is a multilingual web system (English, Spanish, Simplified and Traditional Chinese) where teachers submit a narrative case from their practice, label it AI Literate or Not AI Literate, name the stakeholders involved, and map it to one or more competencies from the OECD AI Literacy Framework.
 2. In an online livestream professional-development program with over 200 in-service teachers in an East Asian context, 69 submissions yielded 53 complete cases from 53 unique teachers after invalid responses were excluded.
-3. The participant group was largely outside the technology fold: 51 of 53 taught disciplines other than information technology, only 13 percent (N = 7) reported prior AI-related training, 75 percent were female, and 62 percent taught in public schools.
-4. Teachers and students dominated the cases as stakeholders (N = 47 and N = 41), and the teacher-and-student pairing appeared in 26 cases (49 percent); [[parents-and-families|parents]] (N = 9) and community members (N = 6) trailed far behind, and only two cases involved neither teachers nor students.
+3. The participant group was largely outside the technology fold: most taught disciplines other than information technology, few reported prior AI-related training, three-quarters were female, and most taught in public schools.
+4. Teachers and students dominated the cases as stakeholders, and the teacher-and-student pairing appeared in about half of cases; [[parents-and-families|parents]] and community members trailed far behind, and very few cases involved neither.
 5. Competency mapping clustered on practical judgment: every case carried at least two competencies (mean 7.52), with the top selections being evaluating whether AI outputs should be accepted, revised or rejected (N = 38) and describing how AI systems can be designed to solve a community problem (N = 31).
 6. The competencies that frameworks emphasize for critical understanding were the ones teachers rarely reached for — societal bias (N = 5), ethical alignment (N = 6), AI's energy and resource use (N = 9), and data curation (N = 9).
 7. Teachers submitted 43 AI-literate cases against only 10 non-AI-literate ones, and half of those ten closely echoed the example already in the tool, which the authors read as a sign that the [[scaffolding|scaffolding]] shaped the responses rather than teachers' own situated judgment.
-
 ## How the system works
 
 The design starts from a two-sided gap. Frameworks such as the OECD's define competencies but are hard to apply in daily teaching decisions, while the people refining those frameworks lack timely cases spanning the range of classroom situations. AILitHub sits in between as collection infrastructure rather than a course: teachers contribute a case, and their annotation is what turns one teacher's anecdote into structured evidence about how framework concepts show up in practice.

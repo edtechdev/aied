@@ -1,7 +1,7 @@
 ---
 title: "SRJudge: Empowering Large Language Models with Selective Reasoning for Fine-Grained Knowledge Concept Tagging"
 created: "2026-09-30T09:08:58-04:00"
-updated: "2026-09-30T09:08:58-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/srjudge-knowledge-concept-tagging-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Tagging exercises with the knowledge concepts they test is a prerequisite for [[knowledge-tracing|knowledge tracing]], [[cognitive-diagnosis|cognitive diagnosis]], and [[recommender-systems-and-learning-paths|recommendation]] on [[online-teaching-and-learning|online learning]] [[edtech-platform|platforms]], but existing taggers struggle to pick one concept out of a large set of similar candidates. SRJudge is a three-stage framework that gives a [[llm|large language model]] selective reasoning instead of asking it to choose across the whole concept inventory at once. A fine-tuned BERT Selector narrows the inventory to a top-5 shortlist, a lightweight Qwen2.5-1.5B Reasoner trained with a customized [[reinforcement-learning|GRPO]] objective recommends one concept with reasons, and a frozen Qwen3-32B Judger reviews that reasoning before issuing the final label. Across S Math and the two datasets the authors built, S Bio and S Phy, SRJudge reaches macro F1 of 0.7602, 0.6987, and 0.6643, ahead of the strongest baseline on all three [[benchmark|benchmarks]], while a pruning mechanism cuts the Reasoner's training time roughly in half at no cost to accuracy.
+> **Synthesis:** Yang et al. (2026) report that Tagging exercises with the knowledge concepts they test is a prerequisite for [[knowledge-tracing|knowledge tracing]], [[cognitive-diagnosis|cognitive diagnosis]], and [[recommender-systems-and-learning-paths|recommendation]] on [[online-teaching-and-learning|online learning]] [[edtech-platform|platforms]], but existing taggers struggle to pick one concept out of a large set of similar candidates. SRJudge is a three-stage framework that gives a [[llm|large language model]] selective reasoning instead of asking it to choose across the whole concept inventory at once. A fine-tuned BERT Selector narrows the inventory to a top-5 shortlist, a lightweight Qwen2.5-1.5B Reasoner trained with a customized [[reinforcement-learning|GRPO]] objective recommends one concept with reasons, and a frozen Qwen3-32B Judger reviews that reasoning before issuing the final label. Across S Math and the two datasets the authors built, S Bio and S Phy, SRJudge reaches macro F1 of 0.7602, 0.6987, and 0.6643, ahead of the strongest baseline on all three [[benchmark|benchmarks]], while a pruning mechanism cuts the Reasoner's training time roughly in half at no cost to accuracy.
 
 ## Key Findings
 1. SRJudge reaches macro F1 of 0.7602 on S Math, 0.6987 on S Bio, and 0.6643 on S Phy, ahead of the strongest baseline, LGCEL, on all three datasets.

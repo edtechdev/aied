@@ -1,7 +1,7 @@
 ---
 title: "It's Complicated: Factors Influencing the Effectiveness of LLM-Generated Feedback in a Live Programming Course"
 created: "2026-10-24T08:41:00-04:00"
-updated: "2026-10-24T08:41:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Mihaylova, T.", "Hellas, A.", "Akram, B.", "Norouzi, N.", "Brusilovsky, P.", "Leinonen, J."]
 published: "2026-10-18"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** A live introductory web development course at Aalto University ran three consecutive deployments of [[llm|LLM]]-generated hints on failed submissions: o3-mini in autumn 2025, GPT-5-mini in spring 2026 and GPT-5.5 in summer 2026, across 79,438, 83,374 and 10,420 logged submissions in its three periods, and three [[feedback|feedback]] formats. Feedback helped, but not in the way the deployment had assumed. Getting a hint was associated with higher odds that the next submission was correct in Period 1, in both of the two feedback formats, and with fewer attempts to solve in the first two periods, yet the associations moved by period, by outcome and by message format. The strongest single predictor in the pooled models was not the model version but message length: per standard deviation of 204.9 characters, longer feedback predicted lower next-submission correctness. The finding the authors flag hardest is a negative one. Students who had received feedback on an earlier step of the same course part were less likely to solve their final-project step (95.6% against 98.1% observed), which the design cannot attribute to feedback rather than to who needed it.
+> **Synthesis:** Mihaylova et al. (2026) report that a live introductory web development course at Aalto University ran three consecutive deployments of [[llm|LLM]]-generated hints on failed submissions across three periods and three [[feedback|feedback]] formats. Feedback helped, but not in the way the deployment had assumed. Getting a hint was associated with higher odds that the next submission was correct in the first period, in both of the two feedback formats, and with fewer attempts to solve in the first two periods, yet the associations moved by period, by outcome and by message format. The strongest single predictor in the pooled models was not the model version but message length: longer feedback predicted lower next-submission correctness. The finding the authors flag hardest is a negative one. Students who had received feedback on an earlier step of the same course part were less likely to solve their final-project step, which the design cannot attribute to feedback rather than to who needed it.
 
 ## Key Findings
 

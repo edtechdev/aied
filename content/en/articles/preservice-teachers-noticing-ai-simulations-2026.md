@@ -2,7 +2,7 @@
 title: "Preservice mathematics teachers' noticing in AI-based simulations: transitions among attending, interpreting, and shaping"
 doi: "10.1007/s11858-026-01805-4"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/preservice-teachers-noticing-ai-simulations-2026.md']
 confidence: high
@@ -23,18 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This three-week [[simulating-students|student-simulation]] intervention studied how 17 preservice mathematics teachers moved among the dimensions of [[teacher-role|teacher]] noticing — attending, interpreting, shaping — while talking with [[conversational-ai|chatbot]] students about the equal sign. Coding 304 noticing statements from weekly [[reflection|reflections]] and modeling them with [[network-analysis|epistemic network analysis]] showed that noticing was organized through recurring transitions, not a fixed sequence. Interpreting and shaping were the most tightly coupled dimensions each week; attending and interpreting were least consistently linked. The strongest within-dimension transition shifted weekly — attending in Week 1, interpreting in Week 2, shaping in Week 3 — evidence, the authors argue, that noticing is [[situated-learning|situated]] and responsive to task design. For [[teacher-education|teacher education]], [[generative-ai|generative AI]] [[simulation|simulations]] can make that iterative coordination visible.
+> **Synthesis:** Galiç et al. (2026) report that this three-week [[simulating-students|student-simulation]] intervention studied how 17 preservice mathematics teachers moved among the dimensions of [[teacher-role|teacher]] noticing — attending, interpreting, shaping — while talking with [[conversational-ai|chatbot]] students about the equal sign. Coding 304 noticing statements from weekly [[reflection|reflections]] and modeling them with [[network-analysis|epistemic network analysis]] showed that noticing was organized through recurring transitions, not a fixed sequence. Interpreting and shaping were the most tightly coupled dimensions each week; attending and interpreting were least consistently linked. The strongest within-dimension transition shifted weekly — attending in Week 1, interpreting in Week 2, shaping in Week 3 — evidence, the authors argue, that noticing is [[situated-learning|situated]] and responsive to task design. For [[teacher-education|teacher education]], [[generative-ai|generative AI]] [[simulation|simulations]] can make that iterative coordination visible.
 
 ## Key Findings
+
 1. Seventeen preservice mathematics teachers — seven Austrian, seven Turkish, three Uruguayan — completed the intervention; of 24 volunteers, seven submitting incomplete work or late tasks were excluded.
 2. Each week followed four phases — watching a video of a student's misconception, interacting with a student chatbot, reflecting on the conversation, receiving mentor-chatbot feedback — yielding 51 cases.
-3. Coding produced 304 noticing statements as the unit of analysis; Krippendorff's α was .803, above the adopted α ≥ .80 threshold.
-4. Pooled agreement across the five overlapping cases was κ = 0.937 (95% CI 0.88–0.99); coders fell below their 0.85 recalibration threshold after Case 18 (κ = 0.821) and Case 27 (κ = 0.825), re-coded the disputed statements, and needed no recalibration after Cases 36, 45, and 51.
+3. Coding produced 304 noticing statements as the unit of analysis; Krippendorff's α was .803, above the adopted threshold.
+4. Pooled agreement was high (κ = 0.937); coders fell below their recalibration threshold after two later cases, re-coded the disputed statements, and needed no recalibration thereafter.
 5. Within-dimension transitions dominated, but the dominant one changed weekly: attending→attending in Week 1 (dominant for six PTs), interpreting→interpreting in Week 2, shaping→shaping in Week 3.
-6. In the ENA models, interpreting–shaping was the strongest co-occurrence in all three weeks (0.57, 0.54, 0.63); attending–shaping was stable (0.47, 0.46, 0.46), while attending–interpreting was weakest and most variable (0.30, 0.54, 0.23).
+6. In the ENA models, interpreting–shaping was the strongest co-occurrence in all three weeks, attending–shaping was stable, while attending–interpreting was weakest and most variable.
 7. Attending→shaping transitions outnumbered attending→interpreting ones, so PTs often moved directly from noticing something to probing it.
 
 ## What teacher noticing looks like as a sequence

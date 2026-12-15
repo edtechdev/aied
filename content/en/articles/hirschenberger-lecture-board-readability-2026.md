@@ -1,7 +1,7 @@
 ---
 title: "Lecture Board Readability as an AI-Measurable Predictor of Perceived Teaching Clarity"
 created: "2026-11-23T10:25:00-05:00"
-updated: "2026-11-23T10:25:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Nachshon Hirschenberger", "Roni Segal", "Yossi Ben Zion"]
 venue: "arXiv preprint"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Hirschenberger, Segal, and Ben Zion (2026) test whether a [[multimodal|vision-language model]] can score something instructors rarely measure about themselves — how readable their lecture-board writing is — and whether that score relates to how students experience the course. From archival recordings of 56 [[higher-ed|university]] [[physics-education|physics]] and applied-mathematics courses taught by 18 lecturers, they extracted 2,645 board images and scored each one 50 times with Claude 3.5 Sonnet on readability, organization and visual elements. Course-level readability was associated with student-rated clarity (r = .434) and organization (r = .455), and it survived as the only significant predictor of the composite survey score once class size, mean course grade and study year were controlled. The associations held when only one or two images per lecture were used. The authors are explicit that the measure tracks perceived clarity rather than learning, and that [[educational-measurement|measurement]] reliability is not the same as pedagogical relevance — the dimension raters agreed on most, visual richness, was the one least related to student ratings. The result is a proof of concept for [[formative-assessment|formative]] feedback in STEM teaching, not a new summative instrument.
+> **Synthesis:** Hirschenberger, Segal, and Ben Zion (2026) test whether a [[multimodal|vision-language model]] can score something instructors rarely measure about themselves — how readable their lecture-board writing is — and whether that score relates to how students experience the course. From archival recordings of dozens of [[higher-ed|university]] [[physics-education|physics]] and applied-mathematics courses taught by a small group of lecturers, they extracted thousands of board images and scored each one repeatedly with Claude 3.5 Sonnet on readability, organization and visual elements. Course-level readability was associated with student-rated clarity and organization, and it survived as the only significant predictor of the composite survey score once class size, mean course grade and study year were controlled. The associations held when only a few images per lecture were used. The authors are explicit that the measure tracks perceived clarity rather than learning, and that [[educational-measurement|measurement]] reliability is not the same as pedagogical relevance — the dimension raters agreed on most, visual richness, was the one least related to student ratings. The result is a proof of concept for [[formative-assessment|formative]] feedback in STEM teaching, not a new summative instrument.
 
 *Correlational study of 2,645 board images from 56 course instances, each image scored 50 times by Claude 3.5 Sonnet (version 20241022), compared with institutional student evaluation scores at course level.*
 

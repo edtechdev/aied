@@ -1,7 +1,7 @@
 ---
 title: "Designing for What Cannot Be Seen: Supporting Embodied String Learning for Musicians with Blindness and Low-Vision"
 created: "2026-07-22T04:33:04-04:00"
-updated: "2026-09-20T03:44:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [equity-in-ai-education]
 pedagogy: [professional-training]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2607.18598.md']
 confidence: high
 audience: [instructors, instructional designers]
 methods: [design-based-research, qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Bowed string performance depends on fine bodily coordination usually taught through visual demonstration, creating persistent barriers for musicians with blindness and low-vision (BLV). This design study worked with four advanced BLV string musicians and three instructors using practice-video analysis, lesson observation, and expert [[reflection|reflection]] to surface embodied, non-visual learning strategies.
+> **Synthesis:** Shi et al. (2026) report that Bowed string performance depends on fine bodily coordination usually taught through visual demonstration, creating persistent barriers for musicians with blindness and low-vision (BLV). This design study worked with four advanced BLV string musicians and three instructors using practice-video analysis, lesson observation, and expert [[reflection|reflection]] to surface embodied, non-visual learning strategies.
 
 The work extends [[special-education|special education]] and special-education-ai by centering disability-led, embodied design rather than retrofitted [[accessibility|accessibility]]. It complements [[inclusive-learning|inclusive learning]] and [[neurodivergent-computing-students|Zastudil et al. (2026)]] [[research-methods-aied|research]] on inclusive interfaces, and frames the instructor role through [[equity-in-ai-education|equity]] in one-on-one music training, with implications for [[higher-ed|higher education]] and pre-professional contexts where tactile and kinesthetic cues must substitute for demonstration.
 

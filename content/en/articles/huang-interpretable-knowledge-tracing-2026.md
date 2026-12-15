@@ -1,7 +1,7 @@
 ---
 title: Interpretable Knowledge Tracing
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, rag, student-modeling]
 assessment: [item-response-theory]
@@ -11,9 +11,14 @@ sources: ['raw/papers/huang-interpretable-knowledge-tracing-2026.md']
 confidence: medium
 page_kind: [framework, evaluation]
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Interpretable [[knowledge-tracing|Knowledge Tracing]]** — A novel framework for dialogue-based Knowledge Tracing that explicitly models both student ability and tutor-turn difficulty using [[item-response-theory|Item Response Theory]], producing interpretable cognitive quantities from [[llm|LLM]] output logits. Addresses two critical gaps in prior work: ignored question difficulty and opaque latent representations that undermine tutor trust.
+> **Synthesis:** Huang et al. (2026) report that **Interpretable [[knowledge-tracing|Knowledge Tracing]]** — A novel framework for dialogue-based Knowledge Tracing that explicitly models both student ability and tutor-turn difficulty using [[item-response-theory|Item Response Theory]], producing interpretable cognitive quantities from [[llm|LLM]] output logits. Addresses two critical gaps in prior work: ignored question difficulty and opaque latent representations that undermine tutor trust.
 
 **Shuyan Huang, Alexander Scarlatos, Jaewook Lee, Andrew Lan** (UMass Amherst) — arXiv:2605.01097, May 2026.
 

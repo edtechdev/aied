@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in Higher Education Instructional Design: A Systematic Review of AI Roles, Educator Competences, and Professional Development Approaches"
 created: "2026-10-26T04:10:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-22"
 doi: "10.3390/computers15110745"
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A PRISMA-guided [[qualitative-research|qualitative]] [[meta-analysis-systematic-review|systematic review]] of 78 studies (2022–2026) finds that documented AI-supported instructional design clusters overwhelmingly in the *Design* phase of ADDIE — 95% of studies — while Implementation (9%) and Evaluation (13%) go largely unexamined, and **no study examined AI support across the complete cycle**. Most of the corpus (76%) applies no named competence framework, so findings cannot accumulate; human oversight is an explicit commitment in 58% of studies but examined empirically in only 27%. The review's organizing claim is that the educator's [[learning-design|design expertise]], not the technology's generative fluency, remains the center of the practice — and that [[educational-development|professional development]] should therefore teach evaluation, [[pedagogy|pedagogical]] decision-making and accountable oversight rather than tool operation.
+> **Synthesis:** Spyropoulou and Kameas (2026) report that a PRISMA-guided [[qualitative-research|qualitative]] [[meta-analysis-systematic-review|systematic review]] of 78 studies finds that documented AI-supported instructional design clusters overwhelmingly in the *Design* phase of ADDIE, while Implementation and Evaluation go largely unexamined, and **no study examined AI support across the complete cycle**. Most of the corpus applies no named competence framework, so findings cannot accumulate; human oversight is an explicit commitment in many studies but examined empirically in far fewer. The review's organizing claim is that the educator's [[learning-design|design expertise]], not the technology's generative fluency, remains the center of the practice — and that [[educational-development|professional development]] should therefore teach evaluation, [[pedagogy|pedagogical]] decision-making, and accountable oversight rather than tool operation. The review therefore shifts attention from tool adoption to the evaluative and pedagogical work that adoption leaves undone.
 
 ## Study Design
 

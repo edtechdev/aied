@@ -1,7 +1,7 @@
 ---
 title: "GenAI literacy and online learning resilience among Chinese university students: the mediating role of selfefficacy"
 created: "2026-11-27T01:18:00-05:00"
-updated: "2026-11-27T01:18:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-08"
 doi: "10.3389/feduc.2026.1860024"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A cross-sectional survey of 306 students at five [[higher-ed|universities]] in Xinjiang reports that [[generative-ai|generative AI]] literacy is positively associated with online learning resilience, and that self-efficacy carries part of that association. Literacy was measured as four dimensions — cognitive awareness, usage ability, evaluation ability and ethical awareness — and resilience as learning persistence, reflection and [[help-seeking]], and emotional reaction. In the authors' structural model, literacy predicted resilience and self-efficacy, and self-efficacy predicted resilience; bootstrap tests supported an indirect pathway alongside a direct one. The paper proposes a literacy–efficacy–resilience pathway and argues that access to tools alone is insufficient. Because the sample was one of convenience, the data were cross-sectional and all constructs came from the same respondents at one time point, the results describe associations rather than causal effects and should not be generalized to Chinese university students as a whole.
+> **Synthesis:** Dauyen and Zhubaniyazova (2026) report that a cross-sectional survey of 306 students at five [[higher-ed|universities]] in Xinjiang reports that [[generative-ai|generative AI]] literacy is positively associated with online learning resilience, and that self-efficacy carries part of that association. Literacy was measured as four dimensions — cognitive awareness, usage ability, evaluation ability and ethical awareness — and resilience as learning persistence, reflection and [[help-seeking]], and emotional reaction. In the authors' structural model, literacy predicted resilience and self-efficacy, and self-efficacy predicted resilience; bootstrap tests supported an indirect pathway alongside a direct one. The paper proposes a literacy–efficacy–resilience pathway and argues that access to tools alone is insufficient. Because the sample was one of convenience, the data were cross-sectional and all constructs came from the same respondents at one time point, the results describe associations rather than causal effects and should not be generalized to Chinese university students as a whole.
 
 ## Key Findings
 1. **Literacy and resilience moved together.** Students reporting stronger generative AI literacy also reported stronger online learning resilience in the fitted structural model.
@@ -72,4 +76,4 @@ The discussion interprets this as evidence that [[online-teaching-and-learning]]
 - The direct effect attributed to literacy is reported with two different values in different parts of the results, so the size of that path should be read with care.
 
 ## Citation
-Dauyen D and Zhubaniyazova U (2026) GenAI literacy and online learning resilience among Chinese university students: the mediating role of selfefficacy. Front. Educ. 11:1860024. doi: 10.3389/feduc.2026.1860024.
+Dauyen D and Zhubaniyazova U (2026) [GenAI literacy and online learning resilience among Chinese university students: the mediating role of selfefficacy](https://doi.org/10.3389/feduc.2026.1860024). Front. Educ. 11:1860024.

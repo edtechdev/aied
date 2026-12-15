@@ -1,7 +1,7 @@
 ---
 title: "\"It felt a bit eerie\": Exploring humanlike interactions during collaborative writing with an artificial agent"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 research_method: [user study]
@@ -10,9 +10,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2605.24729.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This comparative user study (n=48) examines how the temporal and visual dimensions of AI collaboration shape the experience of [[writing-education|writing tasks]], revealing that humanlike design features in [[agentic-ai|AI agents]] create both positive social expectations and unexpected social costs.
+> **Synthesis:** Yin et al. (2026) report that this comparative user study (n=48) examines how the temporal and visual dimensions of AI collaboration shape the experience of [[writing-education|writing tasks]], revealing that humanlike design features in [[agentic-ai|AI agents]] create both positive social expectations and unexpected social costs.
 
 ## The Humanlike-to-Machinelike Spectrum
 Three AI-assisted text editor variants were tested along two dimensions:

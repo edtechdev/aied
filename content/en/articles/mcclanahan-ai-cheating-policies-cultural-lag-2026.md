@@ -1,7 +1,7 @@
 ---
 title: "A criminological mixed-methods analysis of university policies and strategies against AI cheating: A case study of novel deviance and cultural lag"
 created: "2026-11-11T07:43:10-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Universities have bet that clearer [[academic-integrity|academic integrity]] rules and harsher penalties will stop students from using [[generative-ai|generative AI]] to cheat. This vignette experiment with thousands of US and UK [[higher-ed|college students]] suggests the bet is largely misplaced. Students who believed they would be caught, or that a penalty would hurt, said they were less likely to cheat, but none of the policy and instructor cues reliably shifted those beliefs or the stated likelihood of cheating once prior behavior was accounted for. Students who had cheated before were far likelier to do it again and discounted both detection and punishment. The authors' explanation is cultural lag: the technology arrived before any shared definition of cheating, so students judge the risk of an [[assessment|assignment]] for themselves.
+> **Synthesis:** McClanahan (2026) reports that Universities have bet that clearer [[academic-integrity|academic integrity]] rules and harsher penalties will stop students from using [[generative-ai|generative AI]] to cheat. This vignette experiment with thousands of US and UK [[higher-ed|college students]] suggests the bet is largely misplaced. Students who believed they would be caught, or that a penalty would hurt, said they were less likely to cheat, but none of the policy and instructor cues reliably shifted those beliefs or the stated likelihood of cheating once prior behavior was accounted for. Students who had cheated before were far likelier to do it again and discounted both detection and punishment. The authors' explanation is cultural lag: the technology arrived before any shared definition of cheating, so students judge the risk of an [[assessment|assignment]] for themselves.
 
 ## Key Findings
 

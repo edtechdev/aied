@@ -2,7 +2,7 @@
 title: "Chemistry teachers' research competence following AI-supported professional development: a mixed-methods pre-post study"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-12T18:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ussenbay-chemistry-teachers-ai-professional-development-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1961742"
@@ -19,13 +19,17 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [professional-training, social-emotional-learning]
 technology: [generative-ai]
 methods: [mixed-methods-research]
 foundations: [teacher-ai-competency, educational-development]
 ---
-> **Synthesis:** Teachers are increasingly expected to act as practitioner-researchers, which makes [[teacher-ai-competency|teacher AI competency]] part of the research dimension of professional expertise. This mixed-methods study traced 105 chemistry teachers through a six-week, AI-supported [[educational-development|professional development]] program built around [[generative-ai|generative AI]] tools. Research competence moved closely with [[social-emotional-learning|social-emotional monitoring]] practices and with readiness to use AI, and every measured dimension improved significantly from pre-test to post-test, with small-to-moderate standardized gains. Qualitatively, teachers shifted from seeing AI as a tool for information retrieval and writing to viewing it as support for research planning and data-informed decision-making in [[ai-assisted-educational-research|AI-assisted educational research]]. The study proposes an empirically informed conceptual model integrating teacher inquiry, social-emotional monitoring, and AI-supported research practices for [[chemistry-education|chemistry education]], grounding AI-supported research practices in teachers' everyday inquiry and positioning AI as an analytic partner for evidence-informed [[pedagogy|pedagogy]].
+> **Synthesis:** Ussenbay et al. (2026) report that teachers are increasingly expected to act as practitioner-researchers, which makes [[teacher-ai-competency|teacher AI competency]] part of the research dimension of professional expertise. This mixed-methods study traced 105 chemistry teachers through a six-week, AI-supported [[educational-development|professional development]] program built around [[generative-ai|generative AI]] tools. Research competence moved closely with [[social-emotional-learning|social-emotional monitoring]] practices and with readiness to use AI, and every measured dimension improved significantly from pre-test to post-test, with small-to-moderate standardized gains. Qualitatively, teachers shifted from seeing AI as a tool for information retrieval and writing to viewing it as support for research planning and data-informed decision-making in [[ai-assisted-educational-research|AI-assisted educational research]]. The study proposes an empirically informed conceptual model integrating teacher inquiry, social-emotional monitoring, and AI-supported research practices for [[chemistry-education|chemistry education]], grounding AI-supported research practices in teachers' everyday inquiry and positioning AI as an analytic partner for evidence-informed [[pedagogy|pedagogy]].
 
 ## Key Findings
 1. Data came from 105 chemistry teachers, using closed-ended questionnaire scales and two open-ended questions administered before and after a six-week AI-supported professional development program.

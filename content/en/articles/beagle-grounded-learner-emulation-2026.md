@@ -1,7 +1,7 @@
 ---
 title: "BEAGLE: Behavior-Enforced Agent for Grounded Learner Emulation"
 created: "2026-10-01T19:37:00-04:00"
-updated: "2026-10-01T19:37:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/2602.13280.md']
 confidence: high
@@ -19,21 +19,24 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Wang and colleagues (2026) name a failure mode that runs through most [[llm|LLM]] [[simulating-students|student simulation]]: **competency bias**, where a model optimizes for efficient correctness instead of the erratic, iterative struggle that characterizes a novice. Their answer is architectural rather than rhetorical. BEAGLE is a neuro-symbolic framework that imposes [[self-regulated-learning|self-regulated learning]] theory on the generator — a semi-Markov model controls when cognitive and [[metacognition|metacognitive]] behaviors occur, [[knowledge-tracing|Bayesian knowledge tracing]] with explicit flaw injection creates realistic gaps and "unknown unknowns", and a decoupled Strategist/Executor split stops the model from silently fixing the errors it was supposed to make. On Python [[problem-solving|problem-solving]] tasks it reproduces authentic trajectories better than [[prompt-engineering|prompting]], rule-based, and agentic baselines (DKL = 0.31 against a best baseline of 0.53), and in a human Turing test 71 raters could not tell its traces from real student data (52.8% accuracy, d′ = 0.15). The paper's sharpest result is an ablation: injecting BEAGLE's own metacognitive vocabulary into baselines never beat DKL = 0.63, and removing the symbolic controller while keeping the prompts pushed DKL to 6.81 — sequence-level student simulation, they argue, cannot be recovered by context engineering alone.
 
 ## Key Findings
-
-1. Competency bias is the target: prompted LLMs solve the task too well to stand in for novices, and the paper measures this directly — Vanilla and chain-of-thought baselines reach 100% solve rates where real students do not.
-2. BEAGLE reaches the lowest behavioral divergence from real student traces, DKL = 0.31 ± 0.05 against 0.53 ± 0.18 for chain-of-thought, 0.83 ± 0.22 for an [[rubrics|exemplar]]-conditioned LLM simulator, and 0.95 ± 0.04 for rule-based SimStudent.
-3. It reproduces error recurrence at 86.2 ± 21.3%, the epistemic metric that operationalizes the paper's core objective — the next error should follow the pattern real students show, not appear at random.
-4. Perceptual fidelity follows: BEAGLE scores 2.44 ± 0.85 on the judge-rated realism scale against 1.64 ± 0.59 for the best baseline, and its solve rate of 10.00 ± 4.24% with 29 ± 4 steps is the profile of a struggling learner rather than a capable model.
-5. In a human Turing test with 71 raters, classification accuracy between BEAGLE traces and real student traces was 52.8% — statistically equivalent to chance (d′ = 0.15, pTOST = 0.038).
-6. Prompt-level fixes do not close the gap: baselines given BEAGLE's own metacognitive prompt never beat DKL = 0.63 or realism 1.64, and removing the semi-Markov controller while preserving the prompts pushed DKL to 6.81.
-7. The evaluation spans four tasks — Particle Simulator (projectile motion with gravity and drag), Bouncing Ball, Inclined Plane, and an out-of-distribution Gradient Descent task — sharing 24 knowledge components (11 coding, 8 physics, 5 math), with 11 to 14 invoked per problem.
-8. Results hold across six frontier backbones (Gemini 2.0/2.5/3 Flash, GPT-4o-mini, GPT-4.1-mini, Claude Haiku 4.5), with the main table run at N = 50 [[simulation|simulations]] and T = 30 steps on Gemini 2.0 Flash.
+1. Competency bias is the target: prompted LLMs solve the task too well to stand in for novices, and the paper measures this directly — Vanilla and chain-of-thought baselines reach full solve rates where real students do not.
+2. BEAGLE reaches the lowest behavioral divergence from real student traces, below chain-of-thought, an [[rubrics|exemplar]]-conditioned LLM simulator, and rule-based SimStudent.
+3. It reproduces error recurrence at about five-sixths, the epistemic metric that operationalizes the paper's core objective — the next error should follow the pattern real students show, not appear at random.
+4. Perceptual fidelity follows: BEAGLE scores higher on the judge-rated realism scale than the best baseline, and its low solve rate with many steps is the profile of a struggling learner rather than a capable model.
+5. In a human Turing test with dozens of raters, classification accuracy between BEAGLE traces and real student traces was at chance.
+6. Prompt-level fixes do not close the gap: baselines given BEAGLE's own metacognitive prompt never matched it, and removing the semi-Markov controller while preserving the prompts worsened divergence sharply.
+7. The evaluation spans four tasks — Particle Simulator (projectile motion with gravity and drag), Bouncing Ball, Inclined Plane, and an out-of-distribution Gradient Descent task — sharing dozens of knowledge components across coding, physics, and math, with many invoked per problem.
+8. Results hold across six frontier backbones (Gemini, GPT-4o-mini, GPT-4.1-mini, Claude Haiku), with the main table run at a modest number of [[simulation|simulations]] and steps on Gemini 2.0 Flash.
 
 ## Three mechanisms, and why the architecture matters
 

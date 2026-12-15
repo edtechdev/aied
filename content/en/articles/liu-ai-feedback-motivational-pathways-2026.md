@@ -1,7 +1,7 @@
 ---
 title: "AI-Assisted Feedback in Higher Education: Mechanisms, Efficacy, and Motivational Pathways — A Mixed-Methods Investigation"
 created: "2026-11-11T07:42:02-05:00"
-updated: "2026-11-14T09:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -22,10 +22,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** AI [[feedback|feedback]] that students rate as good works through three separate motivational routes: it makes them feel capable, in control, and accompanied. Liu et al. tested twelve combinations of feedback focus and depth inside an eight-week [[intelligent-tutoring|tutoring system]] across three Chinese university courses. What the feedback was *about* decided which route carried the effect: process and [[self-regulated-learning|self-regulation]] prompts built autonomy, person-level feedback built relatedness, and elaborated feedback built competence. Each route fed a different outcome, so "better feedback" is three levers rather than one, and a tool that always emits the same dense commentary leaves most of them unused — which matters for how [[motivation|motivation]] becomes [[learning-gains|achievement]].
+> **Synthesis:** Liu et al. (2026) report that AI [[feedback|feedback]] that students rate as good works through three separate motivational routes: it makes them feel capable, in control, and accompanied. Liu et al. tested twelve combinations of feedback focus and depth inside an eight-week [[intelligent-tutoring|tutoring system]] across three Chinese university courses. What the feedback was *about* decided which route carried the effect: process and [[self-regulated-learning|self-regulation]] prompts built autonomy, person-level feedback built relatedness, and elaborated feedback built competence. Each route fed a different outcome, so "better feedback" is three levers rather than one, and a tool that always emits the same dense commentary leaves most of them unused — which matters for how [[motivation|motivation]] becomes [[learning-gains|achievement]].
 
 ## Key Findings
 1. **Feedback quality moved all three needs, competence most.** Students who rated the AI feedback as higher quality felt more capable, more in control of their work and more accompanied. The competence effect was the strongest of the three; relatedness stayed the weakest need in the environment.

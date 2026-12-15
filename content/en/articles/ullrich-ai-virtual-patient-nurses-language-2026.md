@@ -1,7 +1,7 @@
 ---
 title: "AI-based virtual patient interactions improve professional language proficiency in international nurses"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T09:25:09-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ullrich-ai-virtual-patient-nurses-language-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -32,12 +36,13 @@ verified: [citation, numbers]
 > **Synthesis:** Ullrich and colleagues added an AI virtual-patient platform to an existing 600-hour German-language course for internationally trained nurses, and measured what the licensing exam cares about: first-attempt failure on the B2 for Nursing examination. In a 25-person controlled study, three of twelve intervention participants failed the examination against six of nine controls; counting early contract terminations as failures the gap held, with roughly half the control failure rate. Overall exam scores were higher for the intervention group, and nearly all of that difference sat in active speaking. The mechanism the authors describe is practice with [[simulation|simulated]] clinical conversation in a [[multilingual-learning|second language]], reinforced by classroom debriefings of recorded transcripts; dropout did not rise, which is the practical objection this design answers.
 
 ## Key Findings
+
 1. **First-attempt failure fell by more than half.** 25.0% failed in the intervention group (3 of 12) against 66.7% in the control group (6 of 9) on the per-protocol analysis.
 2. **The intention-to-treat analysis held the direction.** Counting early departures as failures, 30.8% of the intervention group (4 of 13) and 66.7% of controls (8 of 12) failed.
 3. **Overall scores differed by about 15 points.** The intervention group averaged 140.2 against 125.5 for the control group on the exam total, with a similar spread within each group.
 4. **Active speaking carried the effect.** That dimension averaged 89 against 77, a gap of about 11 points, while receptive and writing differences were small and not reliable.
-5. **The extra training did not raise dropout.** Attrition was 1 of 13 in the intervention group against 2 of 12 in the control group.
-6. **Use rose when the tool was integrated.** Weekly active users reached 62–100% during the three structured classroom phases against 0–62% in other weeks.
+5. **The extra training did not raise dropout.** Attrition was very low in both arms — one intervention participant and two controls left.
+6. **Use rose when the tool was integrated.** Weekly active users reached a clear majority during the three structured classroom phases against a much lower share in other weeks.
 7. **Supervisors reported less [[anxiety-and-stress|language anxiety]].** All four clinical supervisors interviewed described more confident team and patient communication among intervention participants.
 
 ## What the intervention actually added

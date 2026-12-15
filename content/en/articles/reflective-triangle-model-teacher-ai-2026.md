@@ -1,7 +1,7 @@
 ---
 title: "The Reflective Triangle Model: AI as a Cognitive Mediator in Teachers' Professional Learning and Learning-Community Development"
 created: "2026-08-24T09:10:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, educational-development, teacher-role, teacher-ai-competency]
 pedagogy: [professional-training]
@@ -12,9 +12,14 @@ confidence: high
 discipline: [teacher education]
 level: [k 12]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This practice-based study, presented at the Vietnam Deeper Learning Conference 2026 and authored by a doctoral candidate at TU Dresden who is also a standing member of the Olympia Schools academic board, proposes the **Reflective Triangle Model** as a way to connect individual [[reflection|teacher reflection]] to shared professional knowledge inside learning communities. AI is framed as a **cognitive mediator** — a [[cognitive-offloading|cognitive tool]] that surfaces evidence, prompts inquiry, and enables dialogue — rather than as an evaluator that judges teaching. The model integrates three interacting dimensions — [[reflection|self-reflection]], [[reflection|collaborative reflection]], and community reflection within a Professional Learning Community (PLC) — with AI mediating across all three levels. It is tested through a four-week illustrative case (N = 6 teachers at one school) aimed at feasibility rather than generalization, positioning AI as a supportive instrument for [[teacher-ai-competency|teacher AI competency]] and [[professional-training|professional learning]] while preserving human professional judgment and [[agency|agency]].
+> **Synthesis:** Nguyen (2026) reports that this practice-based study, presented at the Vietnam Deeper Learning Conference 2026 and authored by a doctoral candidate at TU Dresden who is also a standing member of the Olympia Schools academic board, proposes the **Reflective Triangle Model** as a way to connect individual [[reflection|teacher reflection]] to shared professional knowledge inside learning communities. AI is framed as a **cognitive mediator** — a [[cognitive-offloading|cognitive tool]] that surfaces evidence, prompts inquiry, and enables dialogue — rather than as an evaluator that judges teaching. The model integrates three interacting dimensions — [[reflection|self-reflection]], [[reflection|collaborative reflection]], and community reflection within a Professional Learning Community (PLC) — with AI mediating across all three levels. It is tested through a four-week illustrative case (N = 6 teachers at one school) aimed at feasibility rather than generalization, positioning AI as a supportive instrument for [[teacher-ai-competency|teacher AI competency]] and [[professional-training|professional learning]] while preserving human professional judgment and [[agency|agency]].
 
 The study begins from a practical problem: post-teaching reflection in schools is often memory-dependent, subjective, and easily truncated by workload, so it rarely becomes systematic professional learning. A second problem concerns the transfer of knowledge from the individual to the collective — personal insights do not automatically become shared professional knowledge in a PLC. In this context, the paper argues that [[generative-ai|generative AI]] need not only generate materials or automate tasks, but can genuinely participate in how teachers think about their own practice, positioning AI within a [[ai-education|human-centered AI]] approach that supports rather than replaces [[teacher-education|teacher professional expertise]].
 

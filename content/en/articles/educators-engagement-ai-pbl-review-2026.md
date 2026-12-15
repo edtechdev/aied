@@ -2,7 +2,7 @@
 title: "A systematic review of educators' engagement with AI in problem-based learning"
 doi: "10.55197/qjssh.v7i1.787"
 created: "2026-08-20T06:50:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [problem-based-learning]
@@ -14,9 +14,14 @@ confidence: high
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review, usability-research]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] (50 peer-reviewed articles, 2015–2024) examines how educators engage with AI-driven [[problem-based-learning|Problem-Based Learning]] (PBL) tools through a [[human-ai-collaboration|Human–Computer Interaction]] (HCI) lens, aligned with SDG 4 (Quality Education). Three dominant themes emerge: AI-enhanced PBL environments strengthen educator–student collaboration via [[feedback|real-time feedback]], [[scaffolding|intelligent scaffolding]], and data-informed decisions; AI supports adaptive and [[personalized-learning|personalized learning]] that improves [[student-engagement|engagement]] and [[problem-solving|problem-solving]]; yet persistent [[ethics|ethical]] concerns ([[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], educator autonomy) and underdeveloped AI-based [[assessment|assessment]] practices limit adoption. The authors propose an AI-Enhanced Academic Interaction Model (AEAIM) integrating the [[technology-acceptance-model|Technology Acceptance Model]], [[constructivist|Constructivist]] [[learning-theories|Learning Theory]], and Krashen's Input Hypothesis, and stress that AI must empower rather than replace educator [[agency|agency]].
+> **Synthesis:** Amdan et al. (2026) report that this PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] (50 peer-reviewed articles, 2015–2024) examines how educators engage with AI-driven [[problem-based-learning|Problem-Based Learning]] (PBL) tools through a [[human-ai-collaboration|Human–Computer Interaction]] (HCI) lens, aligned with SDG 4 (Quality Education). Three dominant themes emerge: AI-enhanced PBL environments strengthen educator–student collaboration via [[feedback|real-time feedback]], [[scaffolding|intelligent scaffolding]], and data-informed decisions; AI supports adaptive and [[personalized-learning|personalized learning]] that improves [[student-engagement|engagement]] and [[problem-solving|problem-solving]]; yet persistent [[ethics|ethical]] concerns ([[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], educator autonomy) and underdeveloped AI-based [[assessment|assessment]] practices limit adoption. The authors propose an AI-Enhanced Academic Interaction Model (AEAIM) integrating the [[technology-acceptance-model|Technology Acceptance Model]], [[constructivist|Constructivist]] [[learning-theories|Learning Theory]], and Krashen's Input Hypothesis, and stress that AI must empower rather than replace educator [[agency|agency]].
 
 ## Key Findings
 - AI-driven PBL environments enhance educator and student collaboration through real-time feedback, intelligent scaffolding, and data-informed instructional decisions.

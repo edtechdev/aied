@@ -1,7 +1,7 @@
 ---
 title: "Teacher Mediation and the Contingent Promise of Generative AI in Mathematics Education"
 created: "2026-09-25T20:37:17-04:00"
-updated: "2026-09-25T21:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70307"
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This eight-week [[qualitative-research|qualitative]] multiple-case study examined how ten secondary mathematics teachers in two contrasting public schools used [[generative-ai|ChatGPT]]-4 to scaffold learning, and what happened to classroom authority and [[equity-in-ai-education|equity]] when they did. Five teacher-mediated practices were identified: provoking inquiry with AI-generated problems, sequencing hint-based scaffolds, facilitating critical comparison of AI output, customizing prompts for diverse learners, and using AI as a reflective dialogue partner. Where teachers enacted these practices, AI output became an artifact for critique rather than an answer key, and student activity shifted toward conjecture and metacognitive questioning. Where mediation was absent, authority migrated toward the algorithm and teachers became validators rather than first sources of knowledge. An exploratory comparison of 300 model responses found the free-tier model inaccurate in 32.7% of instances against 12% for the premium model, a gap far wider than chance would produce. The paper concludes that GenAI amplifies existing [[pedagogy|pedagogical]] conditions, and that its equitable promise is contingent on critical mediation and systemic support.
+> **Synthesis:** Canonigo and Mesa (2026) report that this eight-week [[qualitative-research|qualitative]] multiple-case study examined how ten secondary mathematics teachers in two contrasting public schools used [[generative-ai|ChatGPT]]-4 to scaffold learning, and what happened to classroom authority and [[equity-in-ai-education|equity]] when they did. Five teacher-mediated practices were identified: provoking inquiry with AI-generated problems, sequencing hint-based scaffolds, facilitating critical comparison of AI output, customizing prompts for diverse learners, and using AI as a reflective dialogue partner. Where teachers enacted these practices, AI output became an artifact for critique rather than an answer key, and student activity shifted toward conjecture and metacognitive questioning. Where mediation was absent, authority migrated toward the algorithm and teachers became validators rather than first sources of knowledge. An exploratory comparison of 300 model responses found the free-tier model inaccurate in 32.7% of instances against 12% for the premium model, a gap far wider than chance would produce. The paper concludes that GenAI amplifies existing [[pedagogy|pedagogical]] conditions, and that its equitable promise is contingent on critical mediation and systemic support.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing"
 created: "2026-09-02T09:00:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [cognitive-psychology, socratic-method, student-engagement]
 technology: [affective-computing, generative-ai, intelligent-tutoring]
@@ -10,9 +10,14 @@ sources: ['raw/papers/socratic-nuclear-ai-learning.md']
 confidence: high
 research_method: [experiment]
 audience: [instructional designers, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A randomized study of 50 participants comparing three designs for user-[[generative-ai|AI]] interaction in a learning context using [[affective-computing|brain sensing]] (a Muse [[sensor-and-gaze-analytics|EEG]] headband): (1) an unrestricted conversational bot like ChatGPT, (2) a pedagogically constrained [[socratic-method|Socratic]]-mode bot that guides through hints without giving final answers, and (3) an adaptive mode that limits the number of questions the user can ask.
+> **Synthesis:** Clin Deffarges and Kosmyna (2026) report that a randomized study of 50 participants comparing three designs for user-[[generative-ai|AI]] interaction in a learning context using [[affective-computing|brain sensing]] (a Muse [[sensor-and-gaze-analytics|EEG]] headband): (1) an unrestricted conversational bot like ChatGPT, (2) a pedagogically constrained [[socratic-method|Socratic]]-mode bot that guides through hints without giving final answers, and (3) an adaptive mode that limits the number of questions the user can ask.
 
 ### Learning outcomes
 

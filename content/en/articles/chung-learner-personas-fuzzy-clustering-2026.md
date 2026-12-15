@@ -1,7 +1,7 @@
 ---
 title: "Are Learner Personas Warranted? A Fuzzy-Clustering Diagnostic of Level and Shape in Learning-Attitude Profiles"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T15:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-20"
 doi: "10.3390/info17101046"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ Bootstrap resampling with 1000 replicates gave an adjusted Rand index of 0.891 f
 - The three criteria and their thresholds are proposals rather than established standards, and the support-priority vector lacks independent validation or intervention evidence.
 
 ## Citation
-Chung K-Y and Wang Y-C (2026) Are Learner Personas Warranted? A Fuzzy-Clustering Diagnostic of Level and Shape in Learning-Attitude Profiles. Information 17:1046. https://doi.org/10.3390/info17101046
+Chung K-Y and Wang Y-C (2026) [Are Learner Personas Warranted? A Fuzzy-Clustering Diagnostic of Level and Shape in Learning-Attitude Profiles](https://doi.org/10.3390/info17101046). Information 17:1046

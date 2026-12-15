@@ -1,7 +1,7 @@
 ---
 title: "HANS: A Handwritten Answer Sheet Dataset for Noisy Hybrid Document Parsing"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/hans-handwritten-answer-sheet-parsing-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Intelligent [[automated-assessment|automated grading]] has to read more than a final answer: it must transcribe a student's whole [[problem-solving|problem-solving]] process, including interleaved prose, equations, and hand-drawn tables, even when the page is layered with corrections. This paper introduces HANS, the first [[benchmark|dataset]] built explicitly for real-world educational answer sheets, drawn from eighth-grade mathematics assessments and containing 5,213 answer images from 745 students across 18 problem types, annotated for both full transcriptions and noise regions such as strikethroughs and erasures. The authors also propose NA-GOT, an end-to-end framework that extends a document-parsing model with a Lightweight Noise Suppression Module and a noise-aware attention mechanism, suppressing noise at both the feature and decoding stages. On HANS, NA-GOT reaches a BLEU of 0.594 and an F1-score of 0.810, outperforming general and specialized vision-vision-[[llm|language models]] and showing that noisy handwriting remains a substantial barrier for [[educational-nlp|educational NLP]] and [[machine-learning|machine learning]] systems aimed at authentic [[assessment|assessment]].
+> **Synthesis:** Wu et al. (2026) report that Intelligent [[automated-assessment|automated grading]] has to read more than a final answer: it must transcribe a student's whole [[problem-solving|problem-solving]] process, including interleaved prose, equations, and hand-drawn tables, even when the page is layered with corrections. This paper introduces HANS, the first [[benchmark|dataset]] built explicitly for real-world educational answer sheets, drawn from eighth-grade mathematics assessments and containing 5,213 answer images from 745 students across 18 problem types, annotated for both full transcriptions and noise regions such as strikethroughs and erasures. The authors also propose NA-GOT, an end-to-end framework that extends a document-parsing model with a Lightweight Noise Suppression Module and a noise-aware attention mechanism, suppressing noise at both the feature and decoding stages. On HANS, NA-GOT reaches a BLEU of 0.594 and an F1-score of 0.810, outperforming general and specialized vision-vision-[[llm|language models]] and showing that noisy handwriting remains a substantial barrier for [[educational-nlp|educational NLP]] and [[machine-learning|machine learning]] systems aimed at authentic [[assessment|assessment]].
 
 ## Key Findings
 1. HANS is the first dataset built for real-world student answer sheets: 5,213 answer images from 745 students, 18 problem types, and three semesters of eighth-grade mathematics quality assessments.

@@ -2,7 +2,7 @@
 title: "Aligning ChatGPT with e-portfolio assessment as EFL learning model: its effect on students' speaking performance and feedback literacy"
 doi: "10.29140/tltl.2026.103616"
 created: "2026-08-20T08:10:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 assessment: [assessment, automated-assessment, eportfolio, feedback-literacy]
@@ -13,9 +13,14 @@ sources: ['raw/papers/sutama-chatgpt-eportfolio-speaking-2026.md']
 confidence: high
 audience: [instructors, assessment designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This quasi-experimental study (N=60, first-semester vocational EFL students at Politeknik Negeri Bali) is the first to empirically test the *combined* effect of aligning ChatGPT with e-[[eportfolio|portfolio assessment]] (the "CEA" model) on both speaking performance and [[feedback-literacy|feedback literacy]], which prior [[research-methods-aied|research]] had studied only separately. One-way MANOVA found a large simultaneous effect: the experimental group outperformed the control on both speaking performance and feedback literacy. Thematic analysis of 27 interviews surfaced seven themes, including digital peer synergy, digital confidence [[scaffolding|scaffolding]], tech-enhanced autonomy, and [[metacognition|metacognitive]] awareness enhancement. The authors argue that e-portfolios support speaking ability and the metacognitive ability to use feedback, and that pedagogically structured AI integration adds value beyond raw AI access.
+> **Synthesis:** Laksana et al. (2026) report that this quasi-experimental study (N=60, first-semester vocational EFL students at Politeknik Negeri Bali) is the first to empirically test the *combined* effect of aligning ChatGPT with e-[[eportfolio|portfolio assessment]] (the "CEA" model) on both speaking performance and [[feedback-literacy|feedback literacy]], which prior [[research-methods-aied|research]] had studied only separately. One-way MANOVA found a large simultaneous effect: the experimental group outperformed the control on both speaking performance and feedback literacy. Thematic analysis of 27 interviews surfaced seven themes, including digital peer synergy, digital confidence [[scaffolding|scaffolding]], tech-enhanced autonomy, and [[metacognition|metacognitive]] awareness enhancement. The authors argue that e-portfolios support speaking ability and the metacognitive ability to use feedback, and that pedagogically structured AI integration adds value beyond raw AI access.
 
 ## Key Findings
 

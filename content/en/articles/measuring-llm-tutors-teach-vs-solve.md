@@ -1,7 +1,7 @@
 ---
 title: "Measuring Whether LLM Tutors Teach or Solve: A Diagnostic for Educational Impact"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2606.16206.md']
 confidence: high
 page_kind: [evaluation, framework]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Studies whether public [[llm|LLM]] tutoring benchmarks distinguish learning-supportive behavior from mere answer production. Proposes a lightweight diagnostic based on the gap between solving-oriented and [[pedagogy|pedagogy]]-oriented [[benchmark|benchmark]] performance. Using MathTutorBench, shows only a moderate correlation between solving and pedagogy composites across 8 models, with several models shifting rank when evaluated on pedagogy. Benchmarks reward guiding questions, calibrated hints, and non-disclosive [[scaffolding|scaffolding]]. Recommends reporting solving and pedagogy scores separately.
+> **Synthesis:** Yao et al. (2026) report that Studies whether public [[llm|LLM]] tutoring benchmarks distinguish learning-supportive behavior from mere answer production. Proposes a lightweight diagnostic based on the gap between solving-oriented and [[pedagogy|pedagogy]]-oriented [[benchmark|benchmark]] performance. Using MathTutorBench, shows only a moderate correlation between solving and pedagogy composites across 8 models, with several models shifting rank when evaluated on pedagogy. Benchmarks reward guiding questions, calibrated hints, and non-disclosive [[scaffolding|scaffolding]]. Recommends reporting solving and pedagogy scores separately.
 
 ## Key Findings
 

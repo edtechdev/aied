@@ -2,7 +2,7 @@
 title: "Reshaping higher education designs and futures: Postdigital co-design with generative artificial intelligence"
 doi: "10.1007/s42438-025-00595-4"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-11-02T04:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -20,9 +20,13 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Nineteen authors and three open reviewers ask what happens to co-design — the inclusive, iterative, relational practice of designing curricula, environments and institutions together — when [[generative-ai|GenAI]] is treated not as a tool but as a collaborator in the [[design-thinking|design process]]. The article is structured in three parts: a [[meta-analysis-systematic-review|literature review]] of co-design, GenAI and postdigital theory; eleven situated contributions from educators, researchers and designers in ten countries; and a discussion of implications for [[higher-ed|higher education]]'s design futures. Its central move is to [[agency|distribute agency]]: where most AI-in-education work asks whether the technology helps or harms, this asks what [[learning-design|design practice]] becomes when knowledge production, narrative construction and iterative [[reflection|reflection]] are co-produced with a non-human participant. Two claims run through it — that GenAI simultaneously pluralises perspectives and defers to normative ones, so language fluency must not be read as breadth of knowing, and that the entanglement intensifies rather than removes the need for human interpretation and care.
+> **Synthesis:** Zeivots et al. (2025) report that Nineteen authors and three open reviewers ask what happens to co-design — the inclusive, iterative, relational practice of designing curricula, environments and institutions together — when [[generative-ai|GenAI]] is treated not as a tool but as a collaborator in the [[design-thinking|design process]]. The article is structured in three parts: a [[meta-analysis-systematic-review|literature review]] of co-design, GenAI and postdigital theory; eleven situated contributions from educators, researchers and designers in ten countries; and a discussion of implications for [[higher-ed|higher education]]'s design futures. Its central move is to [[agency|distribute agency]]: where most AI-in-education work asks whether the technology helps or harms, this asks what [[learning-design|design practice]] becomes when knowledge production, narrative construction and iterative [[reflection|reflection]] are co-produced with a non-human participant. Two claims run through it — that GenAI simultaneously pluralises perspectives and defers to normative ones, so language fluency must not be read as breadth of knowing, and that the entanglement intensifies rather than removes the need for human interpretation and care.
 
 *A collective forum account, reporting discussion rather than a study. It reports no experiment and collects no data: the evidence it offers is nineteen authors' practice-based accounts, plus three open reviews published alongside them.*
 

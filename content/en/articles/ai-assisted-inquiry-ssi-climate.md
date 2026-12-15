@@ -2,7 +2,7 @@
 title: "Can AI-Assisted Inquiry Enhance Students' Decision-Making Skills in Socio-Scientific Issues? A Three-Group Experimental Study on Climate Change"
 doi: "10.62225/2583049X.2026.6.3.6516"
 created: "2026-09-02T09:00:00-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [inquiry-based-learning, situated-learning, student-engagement]
@@ -14,9 +14,14 @@ research_method: [quasi-experiment]
 discipline: [science education, environmental education]
 audience: [instructors, curriculum designers, researchers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A three-group quasi-experimental pretest-posttest study examining whether [[generative-ai|AI-assisted]] [[inquiry-based-learning|inquiry]] strengthens students' decision-making on a climate-change socio-scientific issue (SSI). Climate change is a quintessential SSI — it rests on science but cannot be settled by science alone, forcing learners to weigh costs, values, and competing interests under uncertainty.
+> **Synthesis:** Gousopoulos (2026) reports that a three-group quasi-experimental pretest-posttest study examining whether [[generative-ai|AI-assisted]] [[inquiry-based-learning|inquiry]] strengthens students' decision-making on a climate-change socio-scientific issue (SSI). Climate change is a quintessential SSI — it rests on science but cannot be settled by science alone, forcing learners to weigh costs, values, and competing interests under uncertainty.
 
 ### Design
 

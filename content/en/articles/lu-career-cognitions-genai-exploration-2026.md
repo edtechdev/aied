@@ -1,7 +1,7 @@
 ---
 title: "Career-related psychological cognitions and career exploration behavior among Chinese college students: statistical indirect pathways through generative artificial intelligence use"
 created: "2026-11-12T06:36:55-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026"
 type: article
 page_kind: [evaluation]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 pedagogy: [career-development-and-readiness, self-efficacy, student-support-and-success]
 technology: [generative-ai, technology-acceptance-model]
@@ -31,7 +35,7 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Students who judged [[generative-ai|generative AI]] useful for career preparation used it more, and used it more alongside [[career-development-and-readiness|career exploration]] — but that describes belief and behavior at one moment, not benefit. Confidence in one's own career decision-making had the strongest direct link to exploration, with or without the tool in the picture. Worry about the job market was unrelated to AI use once other beliefs were accounted for, so anxious students are not a separate adoption market. In [[technology-acceptance-model|acceptance]] terms, usefulness did the work; in career terms, [[self-efficacy|confidence]] did. Teach purposeful, verified use and keep building job-search confidence, and read the [[quantitative-research|pathways]] as associations from a single [[self-report-measures|self-report]] questionnaire.
+> **Synthesis:** Lü et al. (2026) report that students who judged [[generative-ai|generative AI]] useful for career preparation used it more, and used it more alongside [[career-development-and-readiness|career exploration]] — but that describes belief and behavior at one moment, not benefit. Confidence in one's own career decision-making had the strongest direct link to exploration, with or without the tool in the picture. Worry about the job market was unrelated to AI use once other beliefs were accounted for, so anxious students are not a separate adoption market. In [[technology-acceptance-model|acceptance]] terms, usefulness did the work; in career terms, [[self-efficacy|confidence]] did. Teach purposeful, verified use and keep building job-search confidence, and read the [[quantitative-research|pathways]] as associations from a single [[self-report-measures|self-report]] questionnaire.
 
 ## Key Findings
 

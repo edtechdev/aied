@@ -2,7 +2,7 @@
 title: "Research on the optimization of the training system of university faculty development centers in the context of GenAI: a comparative analysis based on Chinese and Kazakhstani universities"
 doi: "10.3389/fpsyg.2026.1890508"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [prompt-engineering]
 methods: [mixed-methods-research]
@@ -14,9 +14,14 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1890508.md']
 confidence: high
 discipline: [teacher education]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[mixed-methods-research|mixed-methods]] field study compared [[generative-ai|GenAI]] pedagogical readiness among faculty at three Chinese and two Kazakhstani universities, then tested whether a structured [[prompt-engineering|prompt-task]] training cycle outperformed conventional GenAI workshops in a quasi-experimental subsample. Kazakhstani faculty reported higher baseline readiness on all seven dimensions, but that country advantage shrank to nothing once GenAI exposure, recent AI training, institutional support, perceived permission, [[multilingual-learning|multilingual resource access]], policy clarity, and risk sensitivity were taken into account. The structured group improved far more than the conventional group, especially in prompt design and critical judgment, and only the structured group's prompt-design gains held up at delayed testing. The authors frame [[educational-development|faculty development]] for GenAI as course-level [[professional-training|professional learning]] embedded in real course artifacts rather than tool familiarization.
+> **Synthesis:** Bi et al. (2026) report that a [[mixed-methods-research|mixed-methods]] field study compared [[generative-ai|GenAI]] pedagogical readiness among faculty at three Chinese and two Kazakhstani universities, then tested whether a structured [[prompt-engineering|prompt-task]] training cycle outperformed conventional GenAI workshops in a quasi-experimental subsample. Kazakhstani faculty reported higher baseline readiness on all seven dimensions, but that country advantage shrank to nothing once GenAI exposure, recent AI training, institutional support, perceived permission, [[multilingual-learning|multilingual resource access]], policy clarity, and risk sensitivity were taken into account. The structured group improved far more than the conventional group, especially in prompt design and critical judgment, and only the structured group's prompt-design gains held up at delayed testing. The authors frame [[educational-development|faculty development]] for GenAI as course-level [[professional-training|professional learning]] embedded in real course artifacts rather than tool familiarization.
 
 ## Key Findings
 

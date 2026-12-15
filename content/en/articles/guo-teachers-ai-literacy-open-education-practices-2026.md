@@ -2,7 +2,7 @@
 title: "The association between teachers' artificial intelligence literacy and open education teaching practices in China: a moderated mediation analysis of teachers' innovative behavior and school support"
 published: "2026"
 created: "2026-10-28T18:18:15-04:00"
-updated: "2026-10-28T18:18:15-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 institutions: [change-management]
@@ -20,11 +20,15 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Guo, Lu, and Gao (2026) asked how teachers' [[ai-literacy|AI literacy]] relates to open education teaching in Chinese open universities, whether innovative behavior carries part of that relation, and whether school support conditions it. They collected a cross-sectional survey from teachers across 30 provinces on November 17-18, 2025, kept 512 of 535 responses (about 95.7%), and fitted a moderated mediation model with PROCESS Model 15 and 5,000 bootstrap samples. AI literacy predicted open education teaching directly and indirectly through innovative behavior. School support interacted negatively with both predictors, and the indirect path weakened as support rose, losing significance above the mean. The design is single-wave and single-source, so causal order is not established and the comfort-zone explanation was never measured.
+> **Synthesis:** Guo, Lu, and Gao (2026) asked how teachers' [[ai-literacy|AI literacy]] relates to open education teaching in Chinese open universities, whether innovative behavior carries part of that relation, and whether school support conditions it. They collected a cross-sectional survey from teachers across China in late 2025, kept about 512 of 535 responses, and fitted a moderated mediation model with PROCESS. AI literacy predicted open education teaching directly and indirectly through innovative behavior. School support interacted negatively with both predictors, and the indirect path weakened as support rose, losing significance above the mean. The design is single-wave and single-source, so causal order is not established and the comfort-zone explanation was never measured.
 
 ## Key Findings
 

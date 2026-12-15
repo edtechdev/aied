@@ -1,7 +1,7 @@
 ---
 title: "Effectiveness of AI-Supported Game-Based Learning: A Systematic Review of Outcomes, Challenges, and Future Directions"
 created: "2026-09-30T12:34:39-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071050.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Kaşarcı and Yurt synthesized 55 peer-reviewed empirical studies of AI-supported [[game-based-learning|game-based learning]] (AI-GBL) published between 2021 and 2026, identified through Web of Science and Scopus and screened by two independent reviewers (κ = 0.89) under PRISMA 2020. Because effect sizes, outcome measures, AI mechanisms and comparison conditions were too heterogeneous to pool, they used thematic synthesis rather than meta-analysis: the review reports patterns, not a pooled effect. Across the included studies the evidence generally points to positive effects on knowledge acquisition, intrinsic [[motivation|motivation]] and affective engagement, with stealth assessment models reaching AUCs of 0.848–0.913. The most important qualification is evidential: only four of the 55 studies (7%) met the review's High-quality threshold, and the authors argue that effectiveness turns on alignment between AI mechanism and [[learning-theories|learning theory]] rather than algorithmic sophistication.
+> **Synthesis:** Kaşarcı and Yurt synthesized 55 peer-reviewed empirical studies of AI-supported [[game-based-learning|game-based learning]] (AI-GBL) published over the last five years and identified through two major databases under PRISMA guidance. Because effect sizes, outcome measures, AI mechanisms and comparison conditions were too heterogeneous to pool, they used thematic synthesis rather than meta-analysis: the review reports patterns, not a pooled effect. Across the included studies the evidence generally points to positive effects on knowledge acquisition, intrinsic [[motivation|motivation]] and affective engagement, with stealth assessment models reaching high predictive accuracy. The most important qualification is evidential: only a small fraction of the studies met the review's High-quality threshold, and the authors argue that effectiveness turns on alignment between AI mechanism and [[learning-theories|learning theory]] rather than algorithmic sophistication.
 
 ## Key Findings
 

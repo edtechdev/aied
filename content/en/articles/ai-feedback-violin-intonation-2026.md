@@ -2,7 +2,7 @@
 title: "AI AI Tell Me: A Model Study on the Effect of Artificial Intelligence-Assisted Feedback on Intonation in Violin Education"
 doi: "10.31811/ojomus.1897062"
 created: "2026-10-04T05:10:00-04:00"
-updated: "2026-10-04T05:10:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-feedback-violin-intonation-2026.md']
 confidence: low
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Twelve violin students at one Turkish university practiced for four weeks while their pitch was measured in cents and handed to [[generative-ai|generative AI]] for analysis instead of to their [[teacher-role|teacher]]. Intonation scores rose significantly, and students described the analysis as detailed, personalized and motivating. The authors frame the models as a "digital mirror" that supplements rather than replaces studio teaching, and they are explicit that twelve students, one institution and one skill limit what the result can support.
+> **Synthesis:** Aksoy (2026) reports that Twelve violin students at one Turkish university practiced for four weeks while their pitch was measured in cents and handed to [[generative-ai|generative AI]] for analysis instead of to their [[teacher-role|teacher]]. Intonation scores rose significantly, and students described the analysis as detailed, personalized and motivating. The authors frame the models as a "digital mirror" that supplements rather than replaces studio teaching, and they are explicit that twelve students, one institution and one skill limit what the result can support.
 
 ## Key Findings
 

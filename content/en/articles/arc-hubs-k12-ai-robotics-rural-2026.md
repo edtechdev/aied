@@ -2,7 +2,7 @@
 title: "Teaching AI, Robotics, & Community: A Hubs-Based K-12 Education Framework for Reaching Rural Schools"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-21T12:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 pedagogy: [career-development-and-readiness, learning-by-teaching]
 technology: [educational-robotics]
 ethics: [digital-divide, equity-in-ai-education]
@@ -12,9 +12,14 @@ research_method: [design and evaluation study]
 level: [k 12]
 audience: [instructors, administrators]
 discipline: [cs education, stem education, teacher education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Barriers to [[k-12|K–12]] robotics and [[ai-education|AI education]] are usually framed as [[curriculum-design|curriculum]] or kit-access problems; ARC's diagnosis is narrower — the binding constraint is sustained local technical mentorship, distributed geographically. Rural FIRST LEGO League participation in Indiana fell in the 2020 remote season and never recovered; urban participation did. In ARC, colleges train [[higher-ed|undergraduates]] as mentors and host workshops for nearby teams; mature school programs become secondary hubs that mentor further schools. A one-university trial created three rural teams and raised mentoring confidence; a spatially explicit Markov [[simulation|simulation]] projects far greater reach. The evidence is feasibility-level, not causal.
+> **Synthesis:** Jacobson et al. (2026) report that Barriers to [[k-12|K–12]] robotics and [[ai-education|AI education]] are usually framed as [[curriculum-design|curriculum]] or kit-access problems; ARC's diagnosis is narrower — the binding constraint is sustained local technical mentorship, distributed geographically. Rural FIRST LEGO League participation in Indiana fell in the 2020 remote season and never recovered; urban participation did. In ARC, colleges train [[higher-ed|undergraduates]] as mentors and host workshops for nearby teams; mature school programs become secondary hubs that mentor further schools. A one-university trial created three rural teams and raised mentoring confidence; a spatially explicit Markov [[simulation|simulation]] projects far greater reach. The evidence is feasibility-level, not causal.
 
 ## The rural robotics access gap in Indiana
 
@@ -39,12 +44,12 @@ Mentor gains clustered around teaching capability and community connection: comm
 ## Key Findings
 
 1. Feasibility holds on both sides of the loop: undergraduates can be prepared in a short course to mentor directly, a new rural program can run on regular hub support, and two of three teams reached the upper half of a 29-team qualifier.
-2. Undergraduate gains were largest where the design aims them: community connection rose 2.14 points, ahead of teaching technical concepts (+1.29), adapting explanations (+1.14) and small-group management (+1.00).
-3. Parent reports moved most on resources rather than commitment: programming-resource access rose 2.25 points and robot programming knowledge 2.00, while plans to continue and further-STEM interest moved 0.25 each.
-4. Natural growth is slow: a 0.01229 start probability, 0.28947 early-to-mature maturation and 0.23684 early closure yield 161 programs after 40 years across 1,925 Indiana schools.
-5. At optimism level 6 the simulation yields 992 programs and reaches 1,415 schools, with 61% of rural schools and 341 rural programs, against 60 with ARC off and 118 with primary hubs alone.
-6. At the most favorable level 12 it yields 1,638 programs (about 85% of schools) and reaches 1,829 (about 95%), over ten times natural growth; level 1 still yields 338.
-7. Ablations show the mechanisms are complementary: at level 6, primary hubs alone give 323 programs, a primary hub with secondary-hub formation 551, and both 992; sensitivity testing ranks supported secondary-hub formation the strongest long-term driver, with support capacity and reach radius shifting year-40 counts by roughly 430 and 302 schools.
+2. Undergraduate gains were largest where the design aims them: community connection rose most, ahead of teaching technical concepts, adapting explanations, and small-group management.
+3. Parent reports moved most on resources rather than commitment: programming-resource access and robot programming knowledge rose most, while plans to continue and further-STEM interest barely moved.
+4. Natural growth is slow: with the fitted start, maturation, and closure probabilities, the simulation yields only 161 programs after 40 years across nearly two thousand Indiana schools.
+5. At a mid optimism level, the simulation yields 992 programs and reaches many more schools than the baseline, against far fewer with ARC off and with primary hubs alone.
+6. At the most favorable level it yields over ten times natural growth; even the lowest level still yields 338.
+7. Ablations show the mechanisms are complementary: primary hubs alone or with secondary-hub formation fall well short of both together, and sensitivity testing ranks supported secondary-hub formation the strongest long-term driver.
 
 ## Modeling regional growth: what the simulation supports
 

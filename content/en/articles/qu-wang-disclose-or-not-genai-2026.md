@@ -2,7 +2,7 @@
 title: "To disclose or not to disclose: Peer influence and psychological factors in students' use of generative artificial intelligence"
 doi: "10.1111/bjep.70086"
 created: "2026-08-25T09:50:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories]
 technology: [generative-ai]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/qu-wang-disclose-or-not-genai-2026.md']
 confidence: high
 audience: [instructors, administrators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **To disclose or not to disclose** — a [[mixed-methods-research|mixed-methods]] study of 409 Singaporean undergraduates examining why students conceal their [[generative-ai|generative AI]] use despite [[governance|institutional]] disclosure mandates. Guided by Bandura's Social Cognitive Theory, it finds disclosure is primarily predicted by *relational and social* variables — perceived peer disclosure and comfort with instructors were the strongest predictors, while moral disengagement had weaker effects. Non-disclosure reflects strategic adaptation to perceived peer norms and low interpretive [[trust|trust]] in instructors, not moral negligence.
+> **Synthesis:** Qu (2026) reports that **To disclose or not to disclose** — a [[mixed-methods-research|mixed-methods]] study of 409 Singaporean undergraduates examining why students conceal their [[generative-ai|generative AI]] use despite [[governance|institutional]] disclosure mandates. Guided by Bandura's Social Cognitive Theory, it finds disclosure is primarily predicted by *relational and social* variables — perceived peer disclosure and comfort with instructors were the strongest predictors, while moral disengagement had weaker effects. Non-disclosure reflects strategic adaptation to perceived peer norms and low interpretive [[trust|trust]] in instructors, not moral negligence.
 
 Qu & Wang (2026) reframe GenAI non-disclosure in [[higher-ed|higher education]] as a *relationally embedded* practice rather than simple cheating. Despite mandates, students frequently conceal their GenAI use, reflecting [[ethics|ethical]] uncertainty and relational risk. The study moves the focus from compliance toward the social environments that make transparency possible.
 

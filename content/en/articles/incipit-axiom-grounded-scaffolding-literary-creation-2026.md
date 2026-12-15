@@ -1,7 +1,7 @@
 ---
 title: "Literary Axioms: A Conceptual Framework for Literary Creation, Interpretation, and Evaluation"
 created: "2026-09-23T09:13:54-04:00"
-updated: "2026-10-16T13:16:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/incipit-axiom-grounded-scaffolding-literary-creation-2026.md']
@@ -23,17 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The paper asks how a work's conceptual commitments connect creation, interpretation and [[evaluative-judgment|evaluation]], and answers with an intermediate unit: a proposition-like axiom realized through characters, events, language and form, then reconstructed differently by situated readers. It turns that account into an inspectable artifact — 1,455 axiom records, 1,464 mappings to 149 works, 472 typed links — and audits it. The audit confirms structural integrity and names gaps: the context taxonomy cannot separate Types C and D, cross-work reuse is sparse, and provenance is absent. Five dimensions and five falsifiable predictions are offered as a research program, not results.
+> **Synthesis:** Liu (2026) asks how a work's conceptual commitments connect creation, interpretation and [[evaluative-judgment|evaluation]], and answers with an intermediate unit: a proposition-like axiom realized through characters, events, language and form, then reconstructed differently by situated readers. It turns that account into an inspectable artifact — 1,455 axiom records, 1,464 mappings to 149 works, 472 typed links — and audits it. The audit confirms structural integrity and names gaps: the context taxonomy cannot separate Types C and D, cross-work reuse is sparse, and provenance is absent. Five dimensions and five falsifiable predictions are offered as a research program, not results.
 
 ## Key Findings
 1. **The unit of analysis is a premise, not a theme.** Each of the 1,455 axiom identifiers states a provisional organizing proposition and carries at least one literary example and one work mapping.
-2. **Relations, not membership, carry the organization.** The 472 typed links comprise 350 complements, 55 tensions, 39 specializations, 21 evolutions and 7 contradictions; curator-supplied strengths average 0.839 (range 0.70–0.93).
-3. **The ontology is work-local, not cross-work.** 1,464 mappings cover 149 works — 432 primary, 507 secondary, 525 technique roles — yet 1,448 of the 1,455 axioms map to exactly one work.
-4. **Content records outnumber formal ones.** The snapshot holds 933 content records (64.1%) against 522 form records (35.9%), labeled 482 fundamental, 871 intermediate and 102 specific across 11 primary domains.
-5. **The context taxonomy does not work as coded.** All 1,189 Type A records carry empty era and region lists, and all 47 Type C records populate both, so the stored fields cannot distinguish Type C from Type D.
+2. **Relations, not membership, carry the organization.** The typed links are mainly complements, then tensions, specializations, evolutions, and contradictions; curator-supplied strengths run high.
+3. **The ontology is work-local, not cross-work.** Over a thousand mappings cover about 149 works in primary, secondary, and technique roles, yet nearly every axiom maps to exactly one work.
+4. **Content records outnumber formal ones.** The snapshot holds content records against fewer form records, labeled fundamental, intermediate, and specific across 11 primary domains.
+5. **The context taxonomy does not work as coded.** Type A records carry empty era and region lists, and Type C records populate both, so the stored fields cannot distinguish Type C from Type D.
 6. **The empirical claims are predictions, not findings.** No expert or reader study was run; the protocol proposes five raters on a 35-record stratified sample, and H1–H5 each state what would count against them.
+
 
 ## Four claims and the level between theme and text
 The framework rests on four claims. Configurational organization treats a work as a selected set of premises and relations. Realization mediates meaning: choices of character, event, affect, language and form can qualify, test or transform a premise rather than illustrate it. Reading reconstructs and differentiates, so a reconstruction can recover an organizing commitment while altering its scope or relations. Evaluation is relational and multidimensional. Together they define an intermediate level between an abstract theme and a particular text — the level at which a writer revising [[creativity|literary creation]] can change an organizing commitment, a reader can justify a reconstruction, and a critic can compare two works. The care-and-autonomy miniature is invented, not observed; it shows that attribution and relation do explanatory work a premise inventory cannot, and that the configuration [[scaffolding|scaffolds]] revision rather than dictating it.

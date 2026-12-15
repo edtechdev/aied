@@ -1,7 +1,7 @@
 ---
 title: "Technology-Enhanced Tabletop Exercises for Cybersecurity Education: Lessons Learned"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, professional-training]
 research_method: [system development, case study]
@@ -12,9 +12,14 @@ confidence: high
 audience: [instructors, curriculum designers]
 page_kind: [evaluation]
 technology: [edtech-platform]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Innovative practice paper examining the integration of technology-enhanced tabletop exercises into cybersecurity curricula. Addresses the gap between professional TTX practice and university adoption, presenting lessons learned from implementation in [[cs-education|computing education]] contexts.
+> **Synthesis:** Vykopal et al. (2026) report that Innovative practice paper examining the integration of technology-enhanced tabletop exercises into cybersecurity curricula. Addresses the gap between professional TTX practice and university adoption, presenting lessons learned from implementation in [[cs-education|computing education]] contexts.
 
 ## Key Findings
 

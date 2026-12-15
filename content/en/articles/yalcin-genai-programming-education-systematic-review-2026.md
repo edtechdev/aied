@@ -1,7 +1,7 @@
 ---
 title: "Mapping Research on Generative Artificial Intelligence for Programming Education: A Systematic Review"
 created: "2026-09-25T21:06:17-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70341"
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yalçın, Bakır-Yalçın, İslamoğlu and Ursavaş [[meta-analysis-systematic-review|systematically review]] 46 peer-reviewed empirical studies of [[generative-ai|generative AI]] in [[higher-ed|higher education]] [[cs-education|programming education]], following PRISMA guidelines. A Web of Science and Scopus search returned 151 records (54 and 97 respectively); after 48 duplicates and five books or book sections were removed, 98 records were screened and 46 studies published no later than January 31, 2025 were included. ChatGPT appeared in 35 of the 46 studies, and the corpus concentrated on [[llm|large language model]] tools applied to Java (14 studies) and Python (11). Research came from 28 countries, led by the United States with 10 studies, and was published mostly in conference proceedings (32 studies). Tutoring, [[feedback|feedback]] and support was the most common stated objective (14 studies). Twenty-six of the 46 studies gave no usable description of their instructional approach, and concerns recur about [[academic-integrity|academic integrity]], [[ai-misuse-learning-harm|over-reliance]] and reduced conceptual understanding.
+> **Synthesis:** Yalçın, Bakır-Yalçın, İslamoğlu, and Ursavaş [[meta-analysis-systematic-review|systematically review]] 46 peer-reviewed empirical studies of [[generative-ai|generative AI]] in [[higher-ed|higher education]] [[cs-education|programming education]], following PRISMA guidelines. Screening a Web of Science and Scopus search that returned 151 records, and removing duplicates, book chapters, and ineligible items, left 46 studies published no later than January 2025. ChatGPT appeared in 35 of them, and the corpus concentrated on [[llm|large language model]] tools applied to Java and Python. Research came from 28 countries, led by the United States, and was published mostly in conference proceedings. Tutoring, [[feedback|feedback]] and support was the most common stated objective. Most of the studies gave no usable description of their instructional approach, and concerns recur about [[academic-integrity|academic integrity]], [[ai-misuse-learning-harm|over-reliance]] and reduced conceptual understanding.
 
 ## Key Findings
 

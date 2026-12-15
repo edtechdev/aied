@@ -1,7 +1,7 @@
 ---
 title: "Human Intelligence (HQ) in the Age of Generative AI: A “Human First” Psychological Framework for Agency, Development, and Cognitive Responsibility"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/appel-human-intelligence-hq-cognitive-responsibility-2026.md']
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** This is a conceptual paper, and it reports no empirical data: no sample, no measure, no trial, no results. Appel and Kim-Appel propose Human Intelligence (HQ) as the developmental construct a "Human First" approach to [[generative-ai|generative AI]] should protect, and assemble psychological and educational sources — Gardner on intelligence, Mayer on emotional understanding, Bandura on [[agency]], Ryan and Deci on [[self-determination-theory|self-determination]], Bjork on [[desirable-difficulties|desirable difficulties]], Kapur on [[productive-failure|productive failure]] — into an argument about what AI can extend and what it can substitute. Its working parts are a five-mode Appel AI Use Continuum, [[cognitive-offloading|cognitive offloading]] and [[cognitive-surrender|cognitive surrender]], the Cognitive Responsibility Boundary marking when delegation becomes developmentally harmful or unethical, cognitive ownership, and a "Goldilocks Zone" of assistance that keeps the learner doing the work. A proposed Human-Grounded Developmental Assessment is offered as a way to gather evidence of development; the authors state plainly that it has not been validated and that the framework has no scoring system.
+> **Synthesis:** Appel (2026) reports that this is a conceptual paper, and it reports no empirical data: no sample, no measure, no trial, no results. Appel and Kim-Appel propose Human Intelligence (HQ) as the developmental construct a "Human First" approach to [[generative-ai|generative AI]] should protect, and assemble psychological and educational sources — Gardner on intelligence, Mayer on emotional understanding, Bandura on [[agency]], Ryan and Deci on [[self-determination-theory|self-determination]], Bjork on [[desirable-difficulties|desirable difficulties]], Kapur on [[productive-failure|productive failure]] — into an argument about what AI can extend and what it can substitute. Its working parts are a five-mode Appel AI Use Continuum, [[cognitive-offloading|cognitive offloading]] and [[cognitive-surrender|cognitive surrender]], the Cognitive Responsibility Boundary marking when delegation becomes developmentally harmful or unethical, cognitive ownership, and a "Goldilocks Zone" of assistance that keeps the learner doing the work. A proposed Human-Grounded Developmental Assessment is offered as a way to gather evidence of development; the authors state plainly that it has not been validated and that the framework has no scoring system.
 
 ## Key Findings
 1. **HQ names a construct, not a test score.** It covers analytical reasoning, emotional understanding, interpersonal functioning, ethical reasoning, creativity, and the judgment to decide when AI extends rather than replaces thinking.

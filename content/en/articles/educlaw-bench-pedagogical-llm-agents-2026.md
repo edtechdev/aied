@@ -1,7 +1,7 @@
 ---
 title: "EduClaw-Bench: A Long-Horizon Benchmark for Pedagogical LLM Agents with Simulated Learners"
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, curriculum-design]
 technology: [intelligent-tutoring, knowledge-tracing, llm, simulation, student-modeling]
@@ -10,6 +10,11 @@ page_kind: [evaluation]
 sources: ['raw/papers/2608.03206.md']
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lee et al. (2026) introduce EduClaw-Bench, a **30-day long-horizon [[benchmark|benchmark]]** for [[pedagogy|pedagogical]] LLM agents that places an agent tutor in a sustained relationship with a [[simulation|simulated learner]] grounded in [[knowledge-tracing|knowledge tracing]]. Evaluating 10 agent adapters over three base-model tiers yields two findings that single-session evaluation cannot reach: **tutoring quality belongs to the base model and the agent harness together rather than either alone**, and **almost no combination sustains good tutoring over the full 30-day horizon** — every agent plateaus within 5–10 days far below ideal steady learning. A calibration check (ECE = 0.049) and a live-classroom field study confirm that the simulated learner and its measurements track reality.
@@ -20,13 +25,12 @@ methods: [ai-ed-evaluation, benchmark]
 
 ## Key Findings
 
-1. **Tutoring quality is jointly owned by base model and agent harness.** No adapter leads the learning-gain axis on more than one base-model tier (e.g., openclaw on Solar-pro3 +0.36%, zeroclaw on Codex-gpt5.5 −0.08%, metaclaw on Qwen3 +0.64%), so base model and harness interact rather than contribute separably — and a single-tier leaderboard mis-ranks the same systems.
+1. **Tutoring quality is jointly owned by base model and agent harness.** No adapter leads the learning-gain axis on more than one base-model tier, so base model and harness interact rather than contribute separably — and a single-tier leaderboard mis-ranks the same systems.
 2. **Almost no combination sustains good tutoring over the full horizon.** Every adapter plateaus by day 5–10 far below the ideal-learning reference (e.g., openclaw's learning-gain stops near 0.28–0.29), so an agent that looks good in a short session can fail to produce durable [[learning-gains|learning]] over weeks.
 3. **The simulated learner tracks reality.** A calibration check on the AKT-predicted mastery against observed probe accuracy hugs the diagonal (ECE 0.049, Brier 0.033 over 1.19M attempts), and a live-classroom field study confirms the simulator's measurements transfer to real students.
-4. **Failure modes are specific and diagnosable.** Tutor failures decompose into four pedagogical modes dominated by no-curriculum (48.5% of runs) and no-learning-gain (53.3%), while answer disclosure is essentially absent (≈0%). Even the best curriculum-design scores (Gagné ≈1.93 against a 5.0 ceiling) show that exposing the KT belief through the LMS does not force curriculum coherence.
+4. **Failure modes are specific and diagnosable.** Tutor failures decompose into four pedagogical modes dominated by no-curriculum and no-learning-gain, while answer disclosure is essentially absent. Even the best curriculum-design scores show that exposing the KT belief through the LMS does not force curriculum coherence.
 5. **The five axes are largely independent.** Pairwise correlations among the axes on the openclaw adapter were near zero, so a scalar composite would discard signal; a naive "one number" benchmark would hide which capability is failing.
 6. **Reinforcement [[llm-training-and-fine-tuning|fine-tuning]] can silently degrade pedagogy.** LoRA RFT on the Small tier drove metaclaw-rft to near-zero learning gain while holding helpfulness flat (4.73 → 4.76), but openclaw-rl-rft collapsed in helpfulness (3.19 → 2.30) with no loss of responsiveness — a collapse invisible to leak- or refusal-based checks, surfacing only on the pedagogy axes.
-
 ## What this means for practice
 
 - **Designers.** Benchmark a tutor over a sustained relationship before shipping it, not in a single session: every adapter plateaued by day 5–10, and openclaw's learning gain stalled near 0.28–0.29 against the ideal-learning reference.

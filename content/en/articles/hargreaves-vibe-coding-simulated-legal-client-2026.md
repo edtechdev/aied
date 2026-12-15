@@ -2,7 +2,7 @@
 title: "(Vibe) coding a simulated legal client using generative AI"
 doi: "10.1186/s41239-026-00635-4"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-06T09:36:13-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/hargreaves-vibe-coding-simulated-legal-client-2026.md']
 confidence: high
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-12-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 evidence_context: educational
 source_depth: full text
 ---
 
-> **Synthesis:** Clinical [[legal-education|legal education]] gives students real clients to interview, but the model does not scale to a class of eighty without actors, supervisors or vulnerable people willing to be practiced on. Hargreaves, a legal academic with no programming experience, built an alternative with AI coding tools: a voice-driven simulated client, "Alex Wong", that students interview in a first-year constitutional law tutorial, followed in a second iteration by automated rubric-based feedback on their written memoranda. The design keeps the factual role-play with the client and legal analysis with the student, and the article reports the build process, the design constraints and a qualitative reading of transcripts alongside descriptive survey results. Twenty-three of 71 students responded; 78% said the exercise helped them apply the proportionality test and 87% wanted more simulated clients. The paper is candid that this establishes feasibility and perceived usefulness, not improved learning — which is the right claim for a build that cost about 500 USD.
+> **Synthesis:** Hargreaves (2026) reports that Clinical [[legal-education|legal education]] gives students real clients to interview, but the model does not scale to a class of eighty without actors, supervisors or vulnerable people willing to be practiced on. Hargreaves, a legal academic with no programming experience, built an alternative with AI coding tools: a voice-driven simulated client, "Alex Wong", that students interview in a first-year constitutional law tutorial, followed in a second iteration by automated rubric-based feedback on their written memoranda. The design keeps the factual role-play with the client and legal analysis with the student, and the article reports the build process, the design constraints and a qualitative reading of transcripts alongside descriptive survey results. Twenty-three of 71 students responded; 78% said the exercise helped them apply the proportionality test and 87% wanted more simulated clients. The paper is candid that this establishes feasibility and perceived usefulness, not improved learning — which is the right claim for a build that cost about 500 USD.
 
 ## Key Findings
 1. **A non-programmer built a working voice client.** The author used AI coding tools to develop the web interface and a conversational voice agent, with no prior programming experience, and documents the sequence of prompts, errors and revisions rather than presenting a finished product.

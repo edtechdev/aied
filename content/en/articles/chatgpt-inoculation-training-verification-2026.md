@@ -2,7 +2,7 @@
 title: "Student engagement with ChatGPT for educational tasks: Effects of inoculation training on verification intentions and behavior"
 doi: "10.1016/j.caeo.2026.100335"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [student-engagement]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/chatgpt-inoculation-training-verification-2026.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Vu, Cummings, and Park (2026) investigate whether an inoculation message can enhance students' intentions to verify [[generative-ai|ChatGPT]]-provided information and encourage actual verification behavior. Using a mixed factorial design (2×2×2: domestic vs. international [[language-learning|language learning]] student status × inoculated vs. non-inoculated × pre-test vs. post-test, with a 48-hour gap between parts) with 100 U.S.-based students (40 domestic, 60 international EFL; mean age about 21; 57% Asian), a generic forewarning inoculation message (relying on the [[motivation|motivational]]-threat mechanism rather than detailed refutations, to avoid reactance) was shown immediately before two tasks — an academic-source-summary task (find a scholarly article on social media and [[well-being|mental health]]) and a [[math-education|math education]] quiz exposing ChatGPT's known weaknesses in exponentiation and large-number multiplication. Screen-recorded verification behavior showed that inoculated students were roughly twice as likely to verify the academic-source-summary task (34% against 18%), even though [[self-report-measures|self-reported]] verification intentions were not significantly affected by inoculation, highlighting a gap between stated intention and enacted behavior.
+> **Synthesis:** Vu, Cummings, and Park (2026) investigate whether an inoculation message can enhance students' intentions to verify [[generative-ai|ChatGPT]]-provided information and encourage actual verification behavior. Using a mixed factorial design that crossed domestic and international [[language-learning|language learning]] students, inoculation condition, and pre-test versus post-test across a two-part session, with 100 U.S.-based students, a generic forewarning inoculation message relying on the [[motivation|motivational]]-threat mechanism rather than detailed refutations, to avoid reactance, was shown immediately before two tasks — an academic-source-summary task (find a scholarly article on social media and [[well-being|mental health]]) and a [[math-education|math education]] quiz exposing ChatGPT's known weaknesses in exponentiation and large-number multiplication. Screen-recorded verification behavior showed that inoculated students were roughly twice as likely to verify the academic-source-summary task, even though [[self-report-measures|self-reported]] verification intentions were not significantly affected by inoculation, highlighting a gap between stated intention and enacted behavior.
 
 ## Key Findings
 
@@ -47,4 +52,4 @@ page_kind: [evaluation]
 
 ## Citation
 
-Vu, C. B., Cummings, J. J., & Park, D. Y. (2026). [*Student engagement with ChatGPT for educational tasks: Effects of inoculation training on verification intentions and behavior*](https://doi.org/10.1016/j.caeo.2026.100335). *Computers and Education Open*, 100335. https://doi.org/10.1016/j.caeo.2026.100335
+Vu, C. B., Cummings, J. J., & Park, D. Y. (2026). [*Student engagement with ChatGPT for educational tasks: Effects of inoculation training on verification intentions and behavior*](https://doi.org/10.1016/j.caeo.2026.100335). *Computers and Education Open*, 100335.

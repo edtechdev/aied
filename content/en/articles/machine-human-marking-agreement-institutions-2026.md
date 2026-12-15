@@ -1,7 +1,7 @@
 ---
 title: "Machine–human agreement in marking undergraduate assignments is specific to model, prompt and institution"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/machine-human-marking-agreement-institutions-2026.md']
 confidence: high
@@ -17,10 +17,14 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This study tested whether frontier [[llm|large language models]] can mark authentic university coursework by scoring 761 [[higher-ed|undergraduate]] psychology assignments from three UK universities with GPT-5.4, Claude Opus 4.6 and Gemini 3 Flash under a fully crossed 3 × 3 × 3 [[prompt-engineering|prompt design]]. Agreement was only moderate and highly uneven: the strongest method reached a quadratic weighted kappa of 0.616 at Cambridge but only 0.345 at Manchester Met, and no single model or prompt was optimal across institutions. Every model compressed marks toward a common central tendency, overvaluing the weakest assignments and undervaluing the strongest, and because those errors were correlated, combining models did not remove them. Machine marks were also more strongly conditioned than human marks on surface linguistic features. The authors conclude that agreement is a local product of a particular model, prompt and cohort rather than a transferable evaluative capacity, so [[assessment-validity|validating]] a system in one context overstates readiness for [[automated-assessment|deployment]].
+> **Synthesis:** Corsi et al. (2026) tested whether frontier [[llm|large language models]] can mark authentic university coursework by scoring hundreds of [[higher-ed|undergraduate]] psychology assignments from three UK universities with GPT-5.4, Claude Opus 4.6, and Gemini 3 Flash under a fully crossed [[prompt-engineering|prompt design]]. Agreement was only moderate and highly uneven: the strongest method reached a substantial weighted kappa at one institution but a much lower one at another, and no single model or prompt was optimal across institutions. Every model compressed marks toward a common central tendency, overvaluing the weakest assignments and undervaluing the strongest, and because those errors were correlated, combining models did not remove them. Machine marks were also more strongly conditioned than human marks on surface linguistic features. The authors conclude that agreement is a local product of a particular model, prompt and cohort rather than a transferable evaluative capacity, so [[assessment-validity|validating]] a system in one context overstates readiness for [[automated-assessment|deployment]].
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "AI-assisted, instructor-supervised grading and feedback in higher education: Design and evaluation of an end-to-end pipeline"
 doi: "10.1016/j.caeo.2026.100411"
 created: "2026-08-23T08:07:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [human-in-the-loop-ai, llm]
 assessment: [automated-assessment, feedback, formative-assessment]
@@ -12,9 +12,14 @@ sources: ['raw/papers/ai-assisted-instructor-supervised-grading-feedback.md']
 confidence: high
 audience: [instructors, assessment professionals, institutions]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cruz, da Silva, and Mamede (2026) present the design, deployment, and evaluation of a GPT-4o-based grading and [[feedback|feedback]] pipeline for a Master's-level Information Systems Project Management course, developed using Design Science [[research-methods-aied|Research]]. The artifact orchestrates submission collection (Google Forms), [[rubrics|rubric]]-based scoring with rubric-linked [[qualitative-research|qualitative]] feedback (OpenAI GPT-4o via a Cloud Function), and [[learning-analytics|analytics]] storage (BigQuery) across six consecutive case-study assignments, with the AI grader supplementing rather than replacing [[teacher-role|instructor]] grading. Across 362 submissions from 66 students, the AI reproduced the instructor's mark within a pre-specified 0.5-point tolerance in 83% of cases (MAE 0.31), achieved only moderate chance-corrected agreement (ICC 0.49), and showed a small conservative bias. The pipeline operated at EUR 0.55 per student per assignment and delivered feedback within 24 hours, supporting [[llm|LLM]]s as scalable assistants for [[formative-assessment|formative assessment]] under a supplement-not-replacement design.
+> **Synthesis:** Cruz, da Silva, and Mamede (2026) present the design, deployment, and evaluation of a GPT-4o-based grading and [[feedback|feedback]] pipeline for a Master's-level Information Systems Project Management course, developed using Design Science [[research-methods-aied|Research]]. The artifact orchestrates submission collection (Google Forms), [[rubrics|rubric]]-based scoring with rubric-linked [[qualitative-research|qualitative]] feedback (OpenAI GPT-4o via a Cloud Function), and [[learning-analytics|analytics]] storage (BigQuery) across consecutive case-study assignments, with the AI grader supplementing rather than replacing [[teacher-role|instructor]] grading. The AI reproduced the instructor's mark within a pre-specified 0.5-point tolerance in 83% of submissions, achieved only moderate chance-corrected agreement, and showed a small conservative bias. The pipeline operated at low per-student cost and delivered feedback within 24 hours, supporting [[llm|LLM]]s as scalable assistants for [[formative-assessment|formative assessment]] under a supplement-not-replacement design.
 
 ## Key Findings
 

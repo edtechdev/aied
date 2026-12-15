@@ -1,7 +1,7 @@
 ---
 title: "Adversarial Stress Testing of Role-Playing Language Agents using Multi-Agent Evaluation"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education, human-ai-collaboration]
 technology: [generative-ai, llm]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2608.03166v1.md']
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 ethics: [pedagogical-safety]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents a modular multi-agent platform for adversarially stress-testing [[agentic-ai|role-playing language agents]] through structured, multi-turn dialogue. It coordinates three agents — a strategy-driven Interrogator (applying six progressive adversarial strategies), a black-box Target, and an automated Judge — to reveal cumulative behavioral failures that [[benchmark|static, single-turn benchmarks]] miss. Across three personas (Healthcare Assistant, Customer Support Agent, Financial Advisor) and three [[llm|LLM families]], multi-strategy testing reduced overall robustness scores by 0.17–0.20 points versus a single-strategy baseline, with Authority Challenge and Emotional Manipulation emerging as the most effective attacks and automated judging aligning strongly with human experts (close agreement with three domain experts). The framework is directly relevant to [[ai-education|educational AI agents]], where persona consistency and [[ethics|ethical constraints]] are critical for [[pedagogical-safety|safe deployment]] with learners.
+> **Synthesis:** Shouqi et al. (2026) present a modular multi-agent platform for adversarially stress-testing [[agentic-ai|role-playing language agents]] through structured, multi-turn dialogue. It coordinates three agents — a strategy-driven Interrogator (applying six progressive adversarial strategies), a black-box Target, and an automated Judge — to reveal cumulative behavioral failures that [[benchmark|static, single-turn benchmarks]] miss. Across three personas (Healthcare Assistant, Customer Support Agent, Financial Advisor) and three [[llm|LLM families]], multi-strategy testing reduced overall robustness scores by 0.17–0.20 points versus a single-strategy baseline, with Authority Challenge and Emotional Manipulation emerging as the most effective attacks and automated judging aligning strongly with human experts (close agreement with three domain experts). The framework is directly relevant to [[ai-education|educational AI agents]], where persona consistency and [[ethics|ethical constraints]] are critical for [[pedagogical-safety|safe deployment]] with learners.
 
 ## Key Findings
 

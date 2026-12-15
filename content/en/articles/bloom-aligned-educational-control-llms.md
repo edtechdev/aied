@@ -1,7 +1,7 @@
 ---
 title: "From Execution to Education: A Bloom-Aligned Framework for Measuring Educational Control in LLMs"
 created: "2026-07-10T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding, self-regulated-learning]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.08009.md']
 confidence: high
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Introduces a Bloom-aligned framework for measuring 'educational control' in LLMs: the ability to preserve a task's instructional intent while shifting its cognitive demand toward higher-order Bloom levels, offering a metric for evaluating whether AI assistance scaffolds or shortcuts learning. The work connects to broader debates about how [[generative-ai|generative AI]] systems reshape [[student-experience|student experience]] and the conditions under which AI support [[scaffolding|scaffolds]] rather than undermines learning. It has direct implications for [[pedagogy-ai-mistakes|Hosseini (2026)]] and the risk of [[cognitive-offloading|Over-Reliance]] when assistants absorb too much of the cognitive load. Findings also bear on [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]], and on how institutions should govern [[student-experience|student experience]] and [[academic-integrity|academic integrity]]. Practitioners in [[higher-ed|higher education]] and [[teacher-role|teachers]] can use the evidence to calibrate when to deploy [[llm|LLM]]-based help and how to pair it with [[feedback|feedback]] that preserves [[learning-gains|learning gains]].
+> **Synthesis:** Bekkouch et al. (2026) introduce a Bloom-aligned framework for measuring 'educational control' in LLMs: the ability to preserve a task's instructional intent while shifting its cognitive demand toward higher-order Bloom levels, offering a metric for evaluating whether AI assistance scaffolds or shortcuts learning. The work connects to broader debates about how [[generative-ai|generative AI]] systems reshape [[student-experience|student experience]] and the conditions under which AI support [[scaffolding|scaffolds]] rather than undermines learning. It has direct implications for [[pedagogy-ai-mistakes|Hosseini (2026)]] and the risk of [[cognitive-offloading|Over-Reliance]] when assistants absorb too much of the cognitive load. Findings also bear on [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]], and on how institutions should govern [[student-experience|student experience]] and [[academic-integrity|academic integrity]]. Practitioners in [[higher-ed|higher education]] and [[teacher-role|teachers]] can use the evidence to calibrate when to deploy [[llm|LLM]]-based help and how to pair it with [[feedback|feedback]] that preserves [[learning-gains|learning gains]].
 
 ## What this means for practice
 

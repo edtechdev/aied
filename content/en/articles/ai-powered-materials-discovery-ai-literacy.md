@@ -1,7 +1,7 @@
 ---
 title: "Preparing students for AI-powered materials discovery: A workflow-aligned framework for AI literacy, equity, and scientific judgment"
 created: "2026-05-12T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education, ai-literacy, curriculum-design]
 pedagogy: [metacognition]
@@ -11,9 +11,14 @@ research_method: [theoretical analysis]
 discipline: [stem education]
 sources: ['raw/papers/2605.09624.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents a workflow-aligned framework for preparing students to use AI in materials discovery. The authors argue that in materials science, the limiting factor is no longer only algorithmic capability but **[[human-ai-collaboration|human-AI collaboration]] competence**. Students need to develop scientific judgment about when to trust AI predictions and how to integrate them into [[research-methods-aied|research]] workflows.
+> **Synthesis:** Mei and Moore (2026) present a workflow-aligned framework for preparing students to use AI in materials discovery. The authors argue that in materials science, the limiting factor is no longer only algorithmic capability but **[[human-ai-collaboration|human-AI collaboration]] competence**. Students need to develop scientific judgment about when to trust AI predictions and how to integrate them into [[research-methods-aied|research]] workflows.
 > The framework connects [[ai-literacy|AI literacy]] to equity and scientific judgment, emphasizing that students from under-resourced backgrounds may lack exposure to AI-powered research workflows. This intersects with broader [[equity-in-ai-education|equity]] and [[stem-education|STEM education]] concerns.
 
 ## Connections to AIED

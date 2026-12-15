@@ -1,7 +1,7 @@
 ---
 title: "Advancing university teachers’ digital competence through AI pedagogy and emerging technologies for sustainable higher education in Paraguay"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:39:18-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02441-6"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Cáceres Troche and colleagues used a sequential explanatory [[mixed-methods-research|mixed-methods design]] to assess university teachers’ digital competence and AI-related practice in Paraguay, combining a 40-item questionnaire completed by 800 teachers at eight [[higher-ed|higher education]] institutions with 25 interviews, 18 reflective teaching portfolios and 18 classroom observations. The survey covered five competence dimensions adapted from DigCompEdu plus 10 items on [[ai-literacy|AI literacy]], attitudes toward [[generative-ai|generative AI]], ethics and confidence, and teachers reported moderate overall competence on a five-point scale, strongest in information and data literacy and weakest in digital security. Generative AI was the most widely used emerging technology, reported by 72% of respondents, against 45% for [[adaptive-learning|adaptive learning]] platforms, 30% for [[learning-analytics|learning analytics]] dashboards and 18% for virtual or augmented reality. The qualitative strand produced four themes linking AI to pedagogical innovation, [[ethics|ethical]] risk, unmet training needs and sustainable practice. Every competence figure is a [[self-report-measures|self-report]] gathered once between March and June 2026, and the paper prints no test statistics for its group comparisons.
+> **Synthesis:** Cáceres Troche and colleagues used a sequential explanatory [[mixed-methods-research|mixed-methods design]] to assess university teachers’ digital competence and AI-related practice in Paraguay, combining a 40-item questionnaire completed by 800 teachers at eight [[higher-ed|higher education]] institutions with 25 interviews, 18 reflective teaching portfolios and 18 classroom observations. The survey covered five competence dimensions adapted from DigCompEdu plus items on [[ai-literacy|AI literacy]], attitudes toward [[generative-ai|generative AI]], ethics and confidence, and teachers reported moderate overall competence on a five-point scale, strongest in information and data literacy and weakest in digital security. Generative AI was the most widely used emerging technology, well ahead of [[adaptive-learning|adaptive learning]] platforms, [[learning-analytics|learning analytics]] dashboards and virtual or augmented reality. The qualitative strand produced four themes linking AI to pedagogical innovation, [[ethics|ethical]] risk, unmet training needs and sustainable practice. Every competence figure is a [[self-report-measures|self-report]] gathered once in 2026, and the paper prints no test statistics for its group comparisons.
 
 ## Key Findings
 1. **Overall digital competence was moderate.** Across 800 teachers in eight institutions the mean was 3.07 on a five-point scale — just above the midpoint — and the spread was wide enough that the authors read it as variation rather than uniform readiness.

@@ -1,7 +1,7 @@
 ---
 title: "Do LLM Tutors Actually Teach? A Process-Centered Synthesis of the Tutoring Loop"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-tutors-process-synthesis-2026.md']
 confidence: high
@@ -17,17 +17,22 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Adak, Hazra, Mukherjee, Bose & Banerjee (2026) reframe the [[llm|LLM]] tutoring literature as a single process — a *tutoring loop* that runs from learner-state inference (L1) to [[pedagogy|pedagogical]] action (L2), wrapped by tutor training, evaluation, and student [[simulation|simulation]]. They code 88 studies and find that the parts are common but the joints are not: [[intelligent-tutoring|tutoring]] components appear widely, yet only 9 of 88 studies (10.2%) connect a learner state, a learner-conditioned intervention, an explicit policy, and a downstream outcome. Evidence thins sharply as claims strengthen, and human studies return a conditional positive answer — LLM tutors can improve learning, but benefits depend on pedagogical structure, [[student-engagement|engagement]], and how learning is measured. Three fast-moving threads get particular scrutiny: dialogue-native [[student-modeling|learner modeling]], reinforcement-learning policies that must assign credit across turns, and [[simulating-students|simulated students]] that serve as the environment for both training and evaluation. The authors' thesis is that progress depends on validating the interfaces between stages rather than adding more components.
 
 ## Key Findings
-1. Across the coded corpus of 88 studies, pedagogical evaluation (77/88, 87.5%) and an explicit pedagogical policy (62/88, 70.5%) are widespread, whereas learner-state modeling (20/88, 22.7%) and tutoring-specific optimization (15/88, 17.0%) are substantially less common.
-2. Only 9 of 88 studies (10.2%) jointly contain learner-state estimation, learner-conditioned intervention, an explicit pedagogical policy, and a downstream outcome — the corpus's "core adaptive path."
-3. The bottleneck is not simply ignored learner states: 14 of the 20 studies with an explicit learner state (70.0%) use it to condition a later action, so the sharper gap is connecting the stages.
-4. Evidence thins steeply with claim strength: 76 of 88 studies (86.4%) reach at least pedagogical-quality evidence, 27 (30.7%) reach downstream task or interaction evidence, 10 (11.4%) measure human learning, and one reaches transfer or delayed retention.
-5. Of the 34 studies reporting a downstream learner or task outcome, 10 (29.4%) reach direct human-learning evidence and only one (2.9%) meets the strict transfer or delayed-retention criterion.
+
+1. Across the coded corpus of 88 studies, pedagogical evaluation and an explicit pedagogical policy are widespread, whereas learner-state modeling and tutoring-specific optimization are substantially less common.
+2. Only 9 of 88 studies jointly contain learner-state estimation, learner-conditioned intervention, an explicit pedagogical policy, and a downstream outcome — the corpus's "core adaptive path."
+3. The bottleneck is not simply ignored learner states: most of the studies with an explicit learner state use it to condition a later action, so the sharper gap is connecting the stages.
+4. Evidence thins steeply with claim strength: most of the 88 studies reach at least pedagogical-quality evidence, far fewer reach downstream task or interaction evidence, ten measure human learning, and one reaches transfer or delayed retention.
+5. Of the studies reporting a downstream learner or task outcome, ten reach direct human-learning evidence and only one meets the strict transfer or delayed-retention criterion.
 6. Human studies support a conditional yes: LLM-based tutoring can improve learning when assistance is pedagogically structured or adapted, but a system that increased engagement produced no significant short-term learning advantage over reading.
 7. Student simulation, used for repeatable and counterfactual rollouts, carries five recurring validity hazards — fake confusion, competence or answer leakage, profile leakage, simulator–judge circularity, and mismatched learning dynamics.
 

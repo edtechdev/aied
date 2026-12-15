@@ -1,7 +1,7 @@
 ---
 title: "Mapping the Authorized Boundary: A Comparative Policy-Vignette Study of Generative AI Governance in Australian Higher Education"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-governance-australian-higher-ed-2026.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Australian universities regulate student use of [[generative-ai|generative AI]] through a layered mix of binding instruments and official guidance, yet identical conduct can be classified differently across institutions. This study applied 15 standardized vignettes to the public policy environments of 20 Australian universities, producing 300 university-case classifications. Each combination was coded from clearly permitted to indeterminate, and cross-university divergence was measured with normalized Shannon entropy. No combination met the strict threshold for clearly permitted; the largest group was clearly prohibited and a substantial minority stayed indeterminate. Binding instruments stayed silent on GenAI in 100 combinations, and guidance resolved 88 of them. An independent human second coder matched the primary classifications only moderately often. Written [[governance|governance]] supports a defensible classification only when it states a default, names who may vary it, and specifies a fallback — a question of [[educational-policy-ai|educational AI policy]] design rather than of permissiveness alone.
+> **Synthesis:** Poudyal (2026) reports that Australian universities regulate student use of [[generative-ai|generative AI]] through a layered mix of binding instruments and official guidance, yet identical conduct can be classified differently across institutions. This study applied 15 standardized vignettes to the public policy environments of 20 Australian universities, producing 300 university-case classifications. Each combination was coded from clearly permitted to indeterminate, and cross-university divergence was measured with normalized Shannon entropy. No combination met the strict threshold for clearly permitted; the largest group was clearly prohibited and a substantial minority stayed indeterminate. Binding instruments stayed silent on GenAI in 100 combinations, and guidance resolved 88 of them. An independent human second coder matched the primary classifications only moderately often. Written [[governance|governance]] supports a defensible classification only when it states a default, names who may vary it, and specifies a fallback — a question of [[educational-policy-ai|educational AI policy]] design rather than of permissiveness alone.
 
 ## Key Findings
 1. Across 300 university-case combinations, 120 were classified as clearly prohibited, 97 as potential policy breaches, 27 as permitted with conditions, and 56 as indeterminate; none reached clearly permitted.

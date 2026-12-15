@@ -2,7 +2,7 @@
 title: "Factors influencing university students' intention to use and reliance on generative artificial intelligence: An extended technology acceptance model with critical use"
 doi: "10.1016/j.caeai.2026.100618"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [generative-ai, technology-acceptance-model]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/10.1016_j.caeai.2026.100618.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Trang H. Nguyen, Long T. Truong, & Nhu H.T. Nguyen (2026) investigated factors influencing university students' intention to use and reliance on [[generative-ai|generative AI]] among [[engineering-education|Engineering]] and [[cs-education|Computer Science/IT]] (CS/IT) students. Drawing on an extended [[technology-acceptance-model|Technology Acceptance Model (TAM)]], the study integrates the construct of **critical use** and conceptualizes reliance across four functional domains relevant to engineering and CS/[[information-technology|IT education]].
+> **Synthesis:** Nguyen et al. (2026) report that Trang H. Nguyen, Long T. Truong, & Nhu H.T. Nguyen (2026) investigated factors influencing university students' intention to use and reliance on [[generative-ai|generative AI]] among [[engineering-education|Engineering]] and [[cs-education|Computer Science/IT]] (CS/IT) students. Drawing on an extended [[technology-acceptance-model|Technology Acceptance Model (TAM)]], the study integrates the construct of **critical use** and conceptualizes reliance across four functional domains relevant to engineering and CS/[[information-technology|IT education]].
 
 ## Key Findings
 

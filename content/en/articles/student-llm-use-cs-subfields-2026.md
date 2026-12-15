@@ -1,7 +1,7 @@
 ---
 title: "Understanding Student Use of Large Language Models Across Computer Science Subfields"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/student-llm-use-cs-subfields-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This full research paper reports a cross-subfield analysis of how 211 [[higher-ed|undergraduates]] used [[llm|large language models]] across seven assignments in a single [[problem-solving|problem-solving]] course at a large R1 university in Fall 2025. Building on a demystify, use, and reflect intervention, the authors compared prompt-count intensity, [[student-ai-interaction|role conceptualization]], and verification behavior across [[cs-education|computer science]] subfields including algorithms, software engineering, networking, web development, HCI, databases, and [[machine-learning|machine learning]]. Adoption varied sharply by assignment — highest in algorithms (89.6%) and web development (80.6%), lowest in software engineering (15.2%). Students framed the LLM predominantly as an assistant rather than an expert, and almost all reported some checking, most often [[metacognition|manual reasoning]] combined with testing. The form of verification tracked the task: testing dominated structured, executable work, while web search rose in open-ended design and conceptual tasks. The authors conclude that assignment design, not the subfield label, shapes how students engage with and evaluate LLMs.
+> **Synthesis:** Nizamani et al. (2026) report a cross-subfield analysis of how 211 [[higher-ed|undergraduates]] used [[llm|large language models]] across seven assignments in a single [[problem-solving|problem-solving]] course at a large R1 university in Fall 2025. Building on a demystify, use, and reflect intervention, the authors compared prompt-count intensity, [[student-ai-interaction|role conceptualization]], and verification behavior across [[cs-education|computer science]] subfields including algorithms, software engineering, networking, web development, HCI, databases, and [[machine-learning|machine learning]]. Adoption varied sharply by assignment — highest in algorithms (89.6%) and web development (80.6%), lowest in software engineering (15.2%). Students framed the LLM predominantly as an assistant rather than an expert, and almost all reported some checking, most often [[metacognition|manual reasoning]] combined with testing. The form of verification tracked the task: testing dominated structured, executable work, while web search rose in open-ended design and conceptual tasks. The authors conclude that assignment design, not the subfield label, shapes how students engage with and evaluate LLMs.
 
 ## Key Findings
 
@@ -33,8 +37,8 @@ source_depth: full text
 2. A Kruskal–Wallis test found prompt-count distributions differed significantly across assignments, with moderate prompting (3–5 prompts) the most common pattern for 29–46% of users.
 3. Students predominantly conceptualized the LLM as an assistant (61.6% in algorithms, 63.0% in web development), while expert use stayed low (0.0%–9.0%) and role distribution differed significantly across assignments.
 4. Verification was nearly universal: 93%–100% of LLM users reported at least one method, and manual reasoning was the most consistent (70.7%–82.4%) with no significant difference across assignments.
-5. Testing varied by task, highest in algorithms (87.8%) and lowest in HCI (27.5%); web search was highest in HCI (56.0%) and lowest in databases (32.5%).
-6. Most students combined strategies — 49.7% used exactly two methods and 15.6% used three — with manual reasoning plus tests the most common combination (27.5%).
+5. Testing varied by task, highest in algorithms and lowest in HCI, while web search was highest in HCI and lowest in databases.
+6. Most students combined strategies, typically two or three methods, with manual reasoning plus tests the most common combination.
 
 ## Adoption Tracks Task Demands
 

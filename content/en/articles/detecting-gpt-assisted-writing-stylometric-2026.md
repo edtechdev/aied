@@ -1,7 +1,7 @@
 ---
 title: "Detecting GPT-Assisted Writing Using Interpretable Stylometric Features"
 created: "2026-09-23T09:13:42-04:00"
-updated: "2026-09-23T09:13:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/detecting-gpt-assisted-writing-stylometric-2026.md']
@@ -22,18 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study asks whether nine interpretable stylometric features, computed from submitted text alone, can support [[ai-detection|detection]] of [[generative-ai|ChatGPT-assisted]] student [[writing-education|writing]]. The data are 180 samples from 90 participants who wrote the same prompts twice, once unaided and once paraphrasing GPT-generated content. Eight [[machine-learning|classifiers]] were trained on 72 participants and tested on 18 unseen ones, using 250-word windows and a median-probability rule for document-level calls. Random Forest reached an ROC-AUC of 0.870 and an F1-score of 0.842 on 36 held-out documents, but flagged 4 of 18 independently authored documents as GPT-assisted. [[explainable-ai|SHAP]] attribution puts the weight on lexical features, especially hapax ratio and non-stopword ratio. The authors present this as decision support for [[academic-integrity|academic integrity]] review, not proof of misconduct.
+> **Synthesis:** Kumar and Siddiqui (2026) ask whether nine interpretable stylometric features, computed from submitted text alone, can support [[ai-detection|detection]] of [[generative-ai|ChatGPT-assisted]] student [[writing-education|writing]]. The data are 180 samples from 90 participants who wrote the same prompts twice, once unaided and once paraphrasing GPT-generated content. Eight [[machine-learning|classifiers]] were trained on most participants and tested on unseen ones, using 250-word windows and a median-probability rule for document-level calls. Random Forest reached an ROC-AUC of 0.87 on held-out documents, but flagged some independently authored documents as GPT-assisted. [[explainable-ai|SHAP]] attribution puts the weight on lexical features, especially hapax ratio and non-stopword ratio. The authors present this as decision support for [[academic-integrity|academic integrity]] review, not proof of misconduct. The authors therefore treat scores as a triage signal for human review rather than a determination of misconduct.
 
 ## Key Findings
-1. **Interpretable features carry real signal.** On 36 held-out documents from 18 participants the model had never seen, Random Forest ranked GPT-assisted text above independent writing with an ROC-AUC of 0.87 and an F1 of 0.84.
-2. **The false positives are the headline risk.** Four of 18 independently authored documents were flagged as GPT-assisted, a 22.2% false-positive rate, and two of 18 GPT-assisted documents were missed, 11.1%.
+
+1. **Interpretable features carry real signal.** On held-out documents from participants the model had never seen, Random Forest ranked GPT-assisted text above independent writing with an ROC-AUC of 0.87 and an F1 of 0.84.
+2. **The false positives are the headline risk.** A substantial minority of independently authored documents were flagged as GPT-assisted, and a smaller number of GPT-assisted documents were missed.
 3. **Lexical features did most of the work.** Feature-group ablations showed lexical features carried most of the discriminative signal, then part-of-speech features, while Sentence-Length Variability alone performed near chance.
-4. **GPT-assisted text was more lexically diverse.** It scored higher on type-token ratio (0.65 vs. 0.60), hapax ratio (0.51 vs. 0.44), word entropy (6.94 vs. 6.74) and non-stopword ratio (0.64 vs. 0.59).
-5. **Disjoint users and fixed windows guard against inflated scores.** Training drew on 72 participants (144 samples, 595 windows), testing on 18 (36 documents, 127 windows), in 250-word windows with a 125-word stride.
+4. **GPT-assisted text was more lexically diverse.** It scored higher on type-token ratio, hapax ratio, word entropy and non-stopword ratio.
+5. **Disjoint users and fixed windows guard against inflated scores.** Training and test sets drew on different participants, in 250-word windows with a 125-word stride.
 6. **SHAP ranked hapax ratio highest.** Hapax Ratio was most influential, followed by non-stopword ratio, noun ratio, adverb ratio and type-token ratio; adjective ratio contributed least.
-7. **Document length explains part of the pattern.** Independently authored responses averaged 620 words against 515 for GPT-assisted ones, and a classifier given nothing but word count still reached an ROC-AUC of 0.68 under cross-validation.
+7. **Document length explains part of the pattern.** Independently authored responses were longer than GPT-assisted ones, and a classifier given nothing but word count still reached an ROC-AUC of 0.68 under cross-validation.
 
 ## What the nine features measure
 The detector rests on nine window-level [[educational-measurement|measures]]: type-token ratio, hapax legomena ratio, word entropy, non-stopword ratio, noun, verb, adjective and adverb ratios, and sentence-length variability, computed through a [[educational-nlp|text-analysis]] pipeline of quanteda, udpipe's English EWT part-of-speech model, and a 175-word Snowball stop list. Across the 90 participants, GPT-assisted responses were lexically richer and more noun-heavy: type-token ratio 0.65 against 0.60, hapax ratio 0.51 against 0.44, word entropy 6.94 against 6.74, noun ratio 0.27 against 0.24. Independently authored text ran higher on adverb ratio (0.05 against 0.04) and sentence-length variability (14.67 against 13.07).

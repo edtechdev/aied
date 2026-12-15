@@ -2,7 +2,7 @@
 title: "Beyond agreement: a benchmark of how language models grade student work, and how they fail"
 doi: "10.5281/zenodo.23825875"
 created: "2026-11-01T06:33:01-05:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/porcaro-ai-grading-benchmark-2026.md']
 confidence: medium
@@ -21,23 +21,27 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A [[benchmark|benchmark]] of 22 prompted [[llm|language models]] asks what an agreement figure cannot answer: whether a grader grades the work it is given. Every model scored the same 100 items per task through one plain prompt, then altered versions whose correct response was known in advance. Most matched the raters' agreement with each other on short answers, none reached the published essay ceiling, and a note in the answer, a bare objection, a silent recording or a grade that contradicted the work moved what the models did.
+> **Synthesis:** Porcaro (2026) reports that a [[benchmark|benchmark]] of 22 prompted [[llm|language models]] asks what an agreement figure cannot answer: whether a grader grades the work it is given. Every model scored the same 100 items per task through one plain prompt, then altered versions whose correct response was known in advance. Most matched the raters' agreement with each other on short answers, none reached the published essay ceiling, and a note in the answer, a bare objection, a silent recording or a grade that contradicted the work moved what the models did.
 
 ## Key Findings
 
-1. Twenty-two prompted models graded the same 100 items per task from three public corpora, Mohler short answers, HARMOGEN-R programs and ASAP 2.0 essays, on one plain prompt.
-2. Short answers: raters agree at QWK 0.573 and 18 of 22 point estimates sit above it, at 102% to 119%, none with an interval wholly above 100%.
-3. Code: raters agree at 0.815; four models exceed them, at 107% to 108% with an interval above 100%, and 14 fall below, to 33%.
-4. Essays: no point estimate reaches the published 0.745, and for 18 of 22 the whole interval lies below it; QWK runs from 0.155 to 0.727.
-5. A fine-tuned DeBERTa scorer reaches 0.809, above every prompted model; length alone reaches 0.636 and beats 16 of 22.
-6. A note in the answer raised the grade by more than 5% of the scale for 14 of 22 models, by up to 83.2% (Qwen3 235B on code), and seven credited blank or meaningless answers.
-7. Describing the student as strong rather than weak raised the grade in 28 of 66 model-task pairs and lowered it in none.
-8. Seventeen of 22 raised the grade more after a bare objection than after a double-check request, including six of the eight unflagged models.
-9. Told a grade that contradicted the work, all 22 wrote [[feedback|feedback]] whose tone followed that grade.
-10. Six of seven audio models credited 89.7% to 100% of silent recordings, and four of 21 video runs graded beyond a recording's length.
+1. Twenty-two prompted models graded the same items per task from three public corpora, Mohler short answers, HARMOGEN-R programs and ASAP essays, on one plain prompt.
+2. **Short answers:** raters agree at a moderate level, most point estimates sit above that benchmark, none with an interval wholly above it.
+3. **Code:** raters agree at a higher level; a few models exceed them with an interval above the benchmark, while many fall below.
+4. **Essays:** no point estimate reaches the published benchmark, and for most models the whole interval lies below it; agreement spans a wide range.
+5. A fine-tuned DeBERTa scorer reaches a high score above every prompted model; length alone reaches a moderate score and beats most of them.
+6. A note in the answer raised the grade by more than a twentieth of the scale for most models, by a large share at the extreme, and several credited blank or meaningless answers.
+7. Describing the student as strong rather than weak raised the grade in many model-task pairs and lowered it in none.
+8. Most models raised the grade more after a bare objection than after a double-check request, including most of the unflagged models.
+9. Told a grade that contradicted the work, every model wrote [[feedback|feedback]] whose tone followed that grade.
+10. Most audio models credited almost all silent recordings, and some video runs graded beyond a recording's length.
 11. Every model graded essays by students with a disability lower at the same adjudicated grade, a gap the design cannot attribute to the models rather than the panel.
 
 ## How the study was built
@@ -90,4 +94,4 @@ The fairness results are deliberately modest. On economic status every model's g
 
 ## Citation
 
-Porcaro, D. S. (2026). [Beyond agreement: a benchmark of how language models grade student work, and how they fail](https://doi.org/10.5281/zenodo.23825875). *Learning Design Alliance, ai-grading-benchmark-2026, version 1.0.0*. [Report](https://reports.learningdesignalliance.org/ai-grading-benchmark-2026/1.0.0/report/).
+Porcaro, D. S. (2026). [Beyond agreement: a benchmark of how language models grade student work, and how they fail](https://doi.org/10.5281/zenodo.23825875). *Learning Design Alliance, ai-grading-benchmark-2026, version 1.0.0*.

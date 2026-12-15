@@ -1,7 +1,7 @@
 ---
 title: "When Legacy Curriculum Meets Artificial Intelligence: A Theoretical Framework for Institutional Renewal in Career and Technical Education"
 created: "2026-10-27T13:18:25-04:00"
-updated: "2026-10-27T13:18:25-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Wang, V."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[vocational-education|Career and technical education]] does not become current by adding [[generative-ai|generative AI]] assignments to courses it already offers. Wang argues that AI compresses the useful life of a curriculum, which moves the governing question from whether a course can still be scheduled to whether its inclusion can be justified by contemporary occupational knowledge, degree-level rigor, and external evidence. The Adaptive CTE Renewal Framework answers that with four foundations, five dimensions, six leadership tests, and three institutional states, and it replaces periodic program review with continuous curriculum intelligence.
+> **Synthesis:** Wang (2026) reports that [[vocational-education|Career and technical education]] does not become current by adding [[generative-ai|generative AI]] assignments to courses it already offers. Wang argues that AI compresses the useful life of a curriculum, which moves the governing question from whether a course can still be scheduled to whether its inclusion can be justified by contemporary occupational knowledge, degree-level rigor, and external evidence. The Adaptive CTE Renewal Framework answers that with four foundations, five dimensions, six leadership tests, and three institutional states, and it replaces periodic program review with continuous curriculum intelligence.
 
 ## Key Findings
 

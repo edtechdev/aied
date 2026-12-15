@@ -2,7 +2,7 @@
 title: "Is hands-on learning still necessary in the age of AI? A thematic review"
 doi: "10.3389/fpsyg.2026.1897168"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, design-thinking, human-ai-collaboration]
 pedagogy: [active-learning, creativity, embodied-learning, experiential-learning, metacognition, pedagogy]
@@ -12,9 +12,14 @@ sources: ['raw/papers/10.3389_fpsyg.2026.1897168.md']
 confidence: high
 level: [higher ed]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A thematic review of 32 studies argues that [[generative-ai|generative AI]] does not eliminate hands-on learning in [[design-education|design education]] but reorganizes its forms into two complementary strands: **Embodied Hands-on** (bodily action, tools, materials) and **Cognitive Hands-on** (language, judgment, and human–AI iteration). Both share a cycle of action, [[feedback|feedback]], reflection, and refinement grounded in [[experiential-learning|experiential learning]] and [[embodied-learning|embodied learning]], yet rely on different sources of feedback and are not educationally interchangeable, with rapid generation raising concerns about compressed [[creativity|creativity]] processes and growing [[human-ai-collaboration|human AI collaboration]] demands on [[evaluative-judgment|evaluative judgment]] and [[metacognition|metacognition]].
+> **Synthesis:** Yu and Liu (2026) report that a thematic review of 32 studies argues that [[generative-ai|generative AI]] does not eliminate hands-on learning in [[design-education|design education]] but reorganizes its forms into two complementary strands: **Embodied Hands-on** (bodily action, tools, materials) and **Cognitive Hands-on** (language, judgment, and human–AI iteration). Both share a cycle of action, [[feedback|feedback]], reflection, and refinement grounded in [[experiential-learning|experiential learning]] and [[embodied-learning|embodied learning]], yet rely on different sources of feedback and are not educationally interchangeable, with rapid generation raising concerns about compressed [[creativity|creativity]] processes and growing [[human-ai-collaboration|human AI collaboration]] demands on [[evaluative-judgment|evaluative judgment]] and [[metacognition|metacognition]].
 
 ## Key Findings
 

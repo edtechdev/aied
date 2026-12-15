@@ -2,7 +2,7 @@
 title: Students' multimodal prompting practices as epistemic work in AI literacy development
 doi: "10.1016/j.caeai.2026.100635"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-16T17:22:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, multimodal, prompt-engineering]
@@ -12,9 +12,14 @@ research_method: [case study]
 level: [higher ed]
 sources: ['raw/papers/caeai-multimodal-prompting.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Students' [[multimodal|multimodal]] prompting practices as epistemic work in [[ai-literacy|AI literacy]] development
+> **Synthesis:** Hashemi (2026) reports that Students' [[multimodal|multimodal]] prompting practices as epistemic work in [[ai-literacy|AI literacy]] development
 
 ## Key Findings
 

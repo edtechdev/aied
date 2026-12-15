@@ -1,7 +1,7 @@
 ---
 title: "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/peh-ai-floor-work-sample-tests-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -32,13 +36,13 @@ verified: [citation, numbers]
 > **Synthesis:** Peh and colleagues give a psychometric foundation for tests that allow a live AI assistant, starting from the problem that makes such tests hard: on many items the assistant can complete the task alone, so a candidate who pastes the task and returns the reply can score like a skilled user. They define the item's AI floor as the strongest cheap strategy's success rate, which enters the [[item-response-theory|three-parameter logistic model]] as a lower asymptote and multiplies the item's information by 1 − c/P(θ): a floor of 0.50 keeps a third of the information at the item's difficulty and needs 3.00 items for equal precision. Because the AI can be simulated, the floor is estimated before any candidate sees the item, with exact binomial bounds that fix the runs needed. In about 700 runs, conflicting figures, planted draft errors and side-panel facts were all handled by the AI alone. Nothing was measured with students or teachers; the framework is for employer work samples, and its educational use is an application whose [[assessment-validity|validity]] is untested.
 
 ## Key Findings
-1. **Copying sets a floor, not a chance rate.** The floor is the strongest cheap strategy's success rate, so the lower asymptote can sit anywhere from 0 to 1.
-2. **A high floor costs information and items.** Information is multiplied by 1 − c/P(θ): a floor of 0.50 keeps 0.33 at the item's difficulty and needs 3.00 items for equal precision; 0.10 keeps 0.82 and needs 1.22.
-3. **The floor can be measured before use.** Five clean copier runs bound it only below 0.45, ten below 0.26, and 29 clean runs below 0.10, so small budgets certify loose ceilings.
+1. **Copying sets a floor, not a chance rate.** The floor is the strongest cheap strategy's success rate, so the lower asymptote can sit anywhere from zero to one.
+2. **A high floor costs information and items.** Information is multiplied by one minus the ratio of floor to item probability: a mid-range floor keeps a third of the information at the item's difficulty and needs several times as many items for equal precision; a low floor keeps most and needs barely more than one.
+3. **The floor can be measured before use.** A few clean copier runs bound it only loosely, more runs below a lower ceiling, and many clean runs below a tight ceiling, so small budgets certify loose ceilings.
 4. **The strongest cheap strategy counts, not the plainest.** Only three of the ten bank items admitted against the plain copier stayed admissible in every condition; four fell back on the residue.
-5. **A current model neutralized familiar difficulty devices.** It noticed conflicting figures in 10 of 10 runs, corrected planted draft errors in 10 of 10 and 5 of 5, and kept a stated rule in 10 of 10.
-6. **Habit-based floors shift with the item's surface.** Adding six facts cut one habit rate from 9 in 10 to 4 in 10 in full pastes, while pasting in pieces still produced it 10 in 10.
-7. **Scoring separates the product from the person.** Under the bands and ceilings, of 155 plain-copier runs one reached the passing standard, 85 the basic band and 69 fell below.
+5. **A current model neutralized familiar difficulty devices.** It noticed conflicting figures in every run, corrected planted draft errors in all or most runs, and kept a stated rule in every run.
+6. **Habit-based floors shift with the item's surface.** Adding several facts cut one habit rate sharply in full pastes, while pasting in pieces still produced it in every run.
+7. **Scoring separates the product from the person.** Under the bands and ceilings, of the plain-copier runs a small handful reached the passing standard, most the basic band, and the rest fell below.
 
 ## What earlier tool-allowed tests had to do
 

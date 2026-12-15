@@ -1,7 +1,7 @@
 ---
 title: "E3Sense: Head-Confined Multimodal Sensing of Learner Engagement"
 created: "2026-09-23T09:15:59-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/e3sense-multimodal-learner-engagement-sensing-2026.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** E3Sense co-locates three consumer-grade sensors on the head — a dry-electrode EEG headband, [[sensor-and-gaze-analytics|eye-tracking]] glasses, and forehead electrodermal electrodes — and asks whether signals gathered entirely there predict how engaged a learner is during an educational [[video-education|video]]. Thirty [[higher-ed|university]] participants rated five segments per video, yielding 450 segment-level [[student-engagement|student engagement]] ratings on a five-level ordinal scale. On fifteen held-out forehead participants, AdaBoost over a fused [[multimodal|multimodal]] representation reached 75.0% balanced within-one-level accuracy against 63.0% for always predicting the training fold's most common rating. In a separate exploratory analysis, conditioning on learners' own definitions of engagement lifted that same measure by about seven points across 18 participants. The paper is a feasibility proof, not deployment: [[self-report-measures|self-reported]] engagement is predictable from head-confined physiological [[affective-computing|sensing]], and what a learner counts as engagement carries information the [[machine-learning|sensor scores]] alone do not.
+> **Synthesis:** Anupkrishnan et al. (2026) report that E3Sense co-locates three consumer-grade sensors on the head — a dry-electrode EEG headband, [[sensor-and-gaze-analytics|eye-tracking]] glasses, and forehead electrodermal electrodes — and asks whether signals gathered entirely there predict how engaged a learner is during an educational [[video-education|video]]. Thirty [[higher-ed|university]] participants rated five segments per video, yielding 450 segment-level [[student-engagement|student engagement]] ratings on a five-level ordinal scale. On fifteen held-out forehead participants, AdaBoost over a fused [[multimodal|multimodal]] representation reached 75.0% balanced within-one-level accuracy against 63.0% for always predicting the training fold's most common rating. In a separate exploratory analysis, conditioning on learners' own definitions of engagement lifted that same measure by about seven points across 18 participants. The paper is a feasibility proof, not deployment: [[self-report-measures|self-reported]] engagement is predictable from head-confined physiological [[affective-computing|sensing]], and what a learner counts as engagement carries information the [[machine-learning|sensor scores]] alone do not.
 
 ## Key Findings
 1. **Head-confined sensing beat every sensor-free reference.** AdaBoost on the fused representation reached about three quarters balanced within-one-level accuracy, twelve percentage points above the baseline that always predicts the most common rating.

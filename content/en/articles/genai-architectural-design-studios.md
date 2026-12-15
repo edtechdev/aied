@@ -1,7 +1,7 @@
 ---
 title: Development and applications of Generative AI in architectural design studios
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.24752.md']
 confidence: medium
 discipline: [design education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Examines the integration of deep generative models into [[design-education|architectural design education]]. The findings, based on students' views and observations in design studios, suggest that [[generative-ai|GenAI]] supports the exploration of creative ideas — serving as visual stimuli and inspirational resources in early design stages — while also highlighting the competencies students need to differentiate between GenAI models and use them effectively.
+> **Synthesis:** Gül et al. (2026) examine the integration of deep generative models into [[design-education|architectural design education]]. The findings, based on students' views and observations in design studios, suggest that [[generative-ai|GenAI]] supports the exploration of creative ideas — serving as visual stimuli and inspirational resources in early design stages — while also highlighting the competencies students need to differentiate between GenAI models and use them effectively.
 
 ## Key Findings
 

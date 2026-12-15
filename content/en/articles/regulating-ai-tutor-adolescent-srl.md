@@ -1,7 +1,7 @@
 ---
 title: "Regulating the AI Tutor: Intentions, Help-Seeking, and Self-Regulated Learning in Adolescent GenAI Use"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
 technology: [llm]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.08568.md']
 confidence: high
 discipline: [math education]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Examines how 98 Grade-9 students across three German Gymnasium schools regulated their use of a Mistral-Large [[generative-ai|GenAI]] tutor while preparing for a math exam. Despite overwhelmingly selecting scaffolded support before the session, students' actual interactions were dominated by instrumental requests (asking for answers) with almost no explicit monitoring or evaluation of their own learning.
+> **Synthesis:** Abdelghani and Kaiser (2026) examine how 98 Grade-9 students across three German Gymnasium schools regulated their use of a Mistral-Large [[generative-ai|GenAI]] tutor while preparing for a math exam. Despite overwhelmingly selecting scaffolded support before the session, students' actual interactions were dominated by instrumental requests (asking for answers) with almost no explicit monitoring or evaluation of their own learning.
 
 **Critical finding:** Post-test performance was significantly lower than pre-test, and higher extraneous cognitive load predicted lower post-[[learning-gains|test scores]] after controlling for [[prior-knowledge|prior knowledge]]. This reveals an **intention-behavior gap** — students intend to use AI for learning but default to answer-seeking, undermining [[self-regulated-learning|self-regulated learning]] processes.
 

@@ -1,7 +1,7 @@
 ---
 title: "How artificial intelligence is reshaping information literacy in academic libraries: A global Scientometric analysis (2020–2025)"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-05T04:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-03-18"
 doi: "10.1016/j.acalib.2026.103221"
@@ -20,21 +20,25 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [information-and-media-literacy, libraries, ai-literacy, librarians, meta-analysis-systematic-review, generative-ai]
 ---
 
-> **Synthesis:** Jabeen and Lux map the literature that joins AI and [[information-and-media-literacy|information literacy]] in academic libraries, drawing 1,669 publications from five databases covering 2020 to 2025 and analyzing them with CiteSpace and VOSviewer. The map shows a field anchored on information literacy rather than displaced by it — 811 keyword occurrences against 413 for libraries and 301 for librarians — with AI, ChatGPT and [[generative-ai|generative AI]] layered on as the fast-rising terms. Output is concentrated in a small set of library journals and dominated by the United States, with 179 publications against 30 for Australia, 21 for Pakistan and 20 for China. Author co-citation resolves into three discourses with no unified model, and the authors are explicit that citation visibility is not evidence of changed library practice.
+> **Synthesis:** Jabeen and Lux map the literature that joins AI and [[information-and-media-literacy|information literacy]] in academic libraries, drawing 1,669 publications from five databases covering 2020 to 2025 and analyzing them with CiteSpace and VOSviewer. The map shows a field anchored on information literacy rather than displaced by it — keyword occurrences for information literacy far outnumber those for libraries and librarians — with AI, ChatGPT and [[generative-ai|generative AI]] layered on as the fast-rising terms. Output is concentrated in a small set of library journals and dominated by the United States, ahead of Australia, Pakistan and China. Author co-citation resolves into three discourses with no unified model, and the authors are explicit that citation visibility is not evidence of changed library practice.
 
 ## Key Findings
 
-1. The dataset moved from 6,500 identified records to 5,112 after preliminary screening and deduplication, 1,886 at eligibility and 1,669 included.
-2. The *Journal of Academic Librarianship* is the most productive outlet with 92 publications (5.5%) and the central node of a journal co-citation network of 116 journals and 444 links.
-3. *Communications in Information Literacy* follows with 65 (3.9%) and the *Journal of Information Literacy* with 56 (3.4%); *College & Research Libraries* has 43 (2.6%) and the *Journal of Librarianship & Information Science* 42 (2.5%).
-4. The United States leads national output with 179 publications, ahead of Australia (30), Pakistan (21), China (20), India (19), Nigeria (16), Canada (16), South Africa (13), Bangladesh (12) and Malaysia (10).
-5. South–South collaboration is visible: Nigeria–South Africa appears in 8 papers, Indonesia–Malaysia in 5 and Jordan–Malaysia in 4.
-6. Information literacy remains the dominant keyword at 811 occurrences, against 413 for libraries and 301 for librarians; AI, ChatGPT and generative AI are the rising terms rather than replacements.
+1. **The corpus narrowed sharply through screening.** The dataset moved from thousands of identified records to a much smaller set after preliminary screening and deduplication, eligibility checking, and final inclusion.
+2. **The *Journal of Academic Librarianship* is the most productive outlet**, with 92 publications and the central node of a journal co-citation network.
+3. **Three other library journals follow closely**, with *Communications in Information Literacy* and the *Journal of Information Literacy* next, then *College & Research Libraries* and the *Journal of Librarianship & Information Science*.
+4. **The United States leads national output by a wide margin**, ahead of Australia, Pakistan, China, India, Nigeria, Canada, South Africa, Bangladesh and Malaysia.
+5. **South–South collaboration is visible:** Nigeria–South Africa, Indonesia–Malaysia and Jordan–Malaysia each appear in a handful of papers.
+6. **Information literacy remains the dominant keyword**, well ahead of libraries and librarians; AI, ChatGPT and generative AI are the rising terms rather than replacements.
 7. Author co-citation forms three clusters: AI literacy as measurable competence (Wang, Ng, Cetindamar), classic digital literacy (Martin, Bawden) and AI literacy in academic-library practice (Hervieux, Wheatley, Cox, with Massis also prominent) — the third and largest.
-8. The most-cited recent work by time-normalized citation is instrument and framework building: Wang et al.'s AI literacy scale (TGC/t 99.33), Okunlaya et al.'s conceptual framework (93.25) and Harisanty et al.'s systematic review (74.00).
+8. **The most-cited recent work by time-normalized citation is instrument and framework building:** Wang et al.'s AI literacy scale and Okunlaya et al.'s conceptual framework lead, with Harisanty et al.'s systematic review close behind.
 9. Keyword structure splits into an intellectual core (IL, AI, ChatGPT, chatbots, LIS, librarians, students), a practice and pedagogy cluster (academic libraries, digital literacy, curriculum, teaching methodologies, media literacy) and a methods and situations cluster (surveys, questionnaires, self-efficacy, COVID-19, online education, health literacy).
 10. Ethical concerns — algorithmic bias, privacy, responsible generative-AI use, human oversight — are treated as core information-literacy content rather than an add-on.
 

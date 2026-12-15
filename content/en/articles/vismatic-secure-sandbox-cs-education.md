@@ -1,7 +1,7 @@
 ---
 title: "Securing the Sandbox: A Rootless Containerized Framework for Process-Oriented Monitoring in Computer Graphics Education"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 assessment: [formative-assessment, academic-integrity]
@@ -13,9 +13,14 @@ confidence: high
 audience: [software developers, instructors, administrators]
 page_kind: [framework]
 technology: [edtech-platform]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Addresses a critical tension in [[cs-education|CS education]]: the widespread adoption of [[generative-ai|generative AI]] makes it impossible to distinguish authentic student effort from AI code synthesis by evaluating final submissions alone. The paper presents **VISMATIC**, a rootless containerized framework that pairs robust environment isolation with explicit user-interaction tracking at the API level.
+> **Synthesis:** Arroyo et al. (2026) address a critical tension in [[cs-education|CS education]]: the widespread adoption of [[generative-ai|generative AI]] makes it impossible to distinguish authentic student effort from AI code synthesis by evaluating final submissions alone. The paper presents **VISMATIC**, a rootless containerized framework that pairs robust environment isolation with explicit user-interaction tracking at the API level.
 
 **Key innovation:** VISMATIC captures macro-level behavioral metrics (keystroke patterns, command execution timing, copy-paste behavior) that successfully flag statistical anomalies indicative of automated or off-platform workflows — while preserving student anonymity. Unlike JupyterHub, which exposes the host system to arbitrary shell commands, VISMATIC's rootless containers prevent lateral movement and host compromise.
 

@@ -1,7 +1,7 @@
 ---
 title: "Evaluating LLM-Generated Feedback on Handwritten Mathematics: Feedback Quality and Subsequent Exam Performance"
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-10-21T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-feedback-handwritten-mathematics-exam-performance-2026.md']
 confidence: high
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Can a [[llm|large language model]] turn a student's photographed handwritten mathematics into feedback worth reading? This evaluation reports a semester-long deployment in one [[higher-ed|undergraduate]] mathematics course at the Vrije Universiteit Brussel, where GPT-5.1 generated individualized comments and two practice exercises from scanned answer sheets and verified [[automated-assessment|LLM-assisted grades]], for an English cohort (n = 343) and a Dutch cohort (n = 236). Six reviewers scored 157 messages on six criteria from 0 to 3; the practice exercises drew the strongest [[ai-feedback-quality|feedback quality]] ratings, while diagnostic specificity and clarity lagged, and feedback on the weakest answers was judged less actionable. A randomized crossover on two of the six weekly bonus tests found no statistically significant difference on linked exam questions after adjustment, and the two cohorts sat separate exams graded by different people. Attendance and cumulative feedback exposure tracked higher exam scores, but the authors could not separate that contribution from attendance and practice, so the [[feedback|feedback]] effect on later performance stays unresolved.
+> **Synthesis:** Vanhoyweghen et al. (2026) report that Can a [[llm|large language model]] turn a student's photographed handwritten mathematics into feedback worth reading? This evaluation reports a semester-long deployment in one [[higher-ed|undergraduate]] mathematics course at the Vrije Universiteit Brussel, where GPT-5.1 generated individualized comments and two practice exercises from scanned answer sheets and verified [[automated-assessment|LLM-assisted grades]], for an English cohort (n = 343) and a Dutch cohort (n = 236). Six reviewers scored 157 messages on six criteria from 0 to 3; the practice exercises drew the strongest [[ai-feedback-quality|feedback quality]] ratings, while diagnostic specificity and clarity lagged, and feedback on the weakest answers was judged less actionable. A randomized crossover on two of the six weekly bonus tests found no statistically significant difference on linked exam questions after adjustment, and the two cohorts sat separate exams graded by different people. Attendance and cumulative feedback exposure tracked higher exam scores, but the authors could not separate that contribution from attendance and practice, so the [[feedback|feedback]] effect on later performance stays unresolved.
 
 ## Key Findings
-1. **Practice exercises were the strongest output.** Reviewers gave the highest rating to 300 of 314 exercise ratings (95.5%), with one weak and no deficient ratings.
-2. **Mathematical accuracy was high but not clean.** 195 of 314 ratings (62.1%) rated the evaluation of the student's work as strong, while 26 (8.3%) were deficient.
-3. **Diagnosis and communication scored far lower.** Strong ratings were 129 of 314 (41.1%) for diagnostic specificity and 105 of 314 (33.4%) for clarity and tone, which also drew 61 weak ratings and one deficient rating (19.7%).
-4. **Feedback on the weakest answers was less actionable.** For students scoring 0 or 1 out of 10, the first reviewer gave the top actionability rating to 16 of 28 messages (57.1%), against 115 of 127 (90.6%) above 1/10.
-5. **The randomized crossover found no stable exam-question effect.** Across four linked-question comparisons the smallest unadjusted difference appeared in the Dutch cohort, but after correction for multiple comparisons none was significant.
-6. **Attendance tracked exam performance more clearly than feedback did.** Attendance correlated moderately with total exam score in both the English and Dutch cohorts, and within attendance strata more feedback exposure came with higher medians.
+1. **Practice exercises were the strongest output.** Reviewers gave the highest rating to almost all exercise ratings, with one weak and no deficient ratings.
+2. **Mathematical accuracy was high but not clean.** Most ratings of the evaluation of the student's work were strong, while a small share were deficient.
+3. **Diagnosis and communication scored far lower.** Strong ratings were much lower for diagnostic specificity and for clarity and tone, which also drew many weak ratings and one deficient rating.
+4. **Feedback on the weakest answers was less actionable.** For students scoring at the bottom of the scale, the first reviewer gave the top actionability rating to a little over half of messages, against nine in ten above that level.
+5. **The randomized crossover found no stable exam-question effect.** Across the linked-question comparisons the smallest unadjusted difference appeared in one cohort, but after correction for multiple comparisons none was significant.
+6. **Attendance tracked exam performance more clearly than feedback did.** Attendance correlated moderately with total exam score in both cohorts, and within attendance strata more feedback exposure came with higher medians.
 
 ## How feedback was generated from handwritten answers
 This work extends a [[human-in-the-loop-ai|human-in-the-loop]] grading pipeline: answer sheets were scanned and anonymized, then GPT-5.1 (Reasoning High), a [[llm|large language model]], scored each response five times against a [[rubrics|rubric]]-style grading key, and a human grader verified the maximum as the provisional grade. Only once grades were final did a separate generation step produce feedback, using the question text, a cropped image of the student's answer, the official worked solution, and the final numerical grade, with no names or identifiers. The [[prompt-engineering|prompt]] required strengths and mistakes to be named, adherence to the official method without citing it, no mention of the score, and two practice exercises with final solutions only — no hints or intermediate steps. LaTeX was flattened into plain text, and the output was screened for dangerous content, none of which was found. Feedback arrived by email with the grade and answer image, about one and a half week after each test, labeled as AI-generated.

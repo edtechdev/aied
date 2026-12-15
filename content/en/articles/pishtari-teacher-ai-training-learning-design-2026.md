@@ -2,7 +2,7 @@
 title: "When Teachers Use AI Chatbots and Are Trained for It: Impact on Learning Design Quality and Cognitive Effort"
 doi: "10.1007/978-3-032-29770-9_28"
 created: "2026-09-08T02:38:58-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development, learning-design, teacher-role]
 technology: [generative-ai, prompt-engineering]
@@ -13,9 +13,14 @@ audience: [instructors, faculty developers, researchers, instructional designers
 discipline: [teacher education]
 level: [higher ed]
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In a within-subjects study, 13 higher-education teachers designed learning activities across three conditions — no AI, with a chatbot, and with a chatbot after receiving training on pedagogically grounded AI-interaction strategies. AI access significantly improved design quality (most clearly by raising attainment of higher-order Bloom's tasks) and lowered perceived cognitive effort; the training did not further improve design quality but slightly increased cognitive effort, likely reflecting deliberate application of newly learned strategies. Teachers rated the training as useful and reported strong adoption intentions.
+> **Synthesis:** Pishtari and Gnadlinger (2026) report that in a within-subjects study, 13 higher-education teachers designed learning activities across three conditions — no AI, with a chatbot, and with a chatbot after receiving training on pedagogically grounded AI-interaction strategies. AI access significantly improved design quality (most clearly by raising attainment of higher-order Bloom's tasks) and lowered perceived cognitive effort; the training did not further improve design quality but slightly increased cognitive effort, likely reflecting deliberate application of newly learned strategies. Teachers rated the training as useful and reported strong adoption intentions.
 
 **Relevance to [[ai-education|AI in Education]]:** This study empirically examines whether and how AI support and guidance shift teachers' [[learning-design|learning design]] quality and the cognitive effort behind it, operationalizing a teacher-AI [[human-ai-collaboration|complementarity]] question. It speaks to [[teacher-role|teacher role]] and teacher training ([[teacher-education|teacher education]]), [[prompt-engineering|prompting]], and the risk of [[cognitive-offloading|cognitive offloading]] as teachers offload [[pedagogy|pedagogical]] decisions to [[conversational-ai|chatbots]].
 

@@ -1,7 +1,7 @@
 ---
 title: "I'm Sorry, Dave. I'm Afraid This Feedback is not Constructive: Human Perspectives Versus ChatGPT Evaluations of Feedback in an Era of Artificial Intelligence"
 created: "2026-10-31T09:25:00-04:00"
-updated: "2026-10-31T09:25:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1016/j.caeo.2026.100429"
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fong and colleagues ask whether ChatGPT judges the constructiveness of [[feedback|feedback]] the way undergraduates do, and they answer with two linked studies. In Study 1, ChatGPT 3.5-turbo ranked 45 instructor-written feedback statements, and that ordering was compared with one built from 48 undergraduates' 1 to 4 ratings and 392 undergraduates' pairwise choices; the two lists correlated at only .34. The unexpected gap pushed the team into Study 2, five focus groups with 20 students at a large public university in the U.S. southwest in fall 2024. Students' working theory of [[ai-feedback-quality|AI feedback quality]] matched the model on specificity and actionability but not on encouragement or timeliness, and they read instructor feedback as relational, personalized and expert-driven work, treating purely machine-generated feedback on their essays as impersonal and potentially unfair while accepting [[human-in-the-loop-ai|human-in-the-loop]] arrangements.
+> **Synthesis:** Fong and colleagues ask whether ChatGPT judges the constructiveness of [[feedback|feedback]] the way undergraduates do, and they answer with two linked studies. In the first, ChatGPT ranked 45 instructor-written feedback statements, and that ordering was compared with one built from undergraduates' ratings and pairwise choices; the two lists correlated at only .34. The unexpected gap pushed the team into a second study of five focus groups with students at a large public university in the U.S. southwest. Students' working theory of [[ai-feedback-quality|AI feedback quality]] matched the model on specificity and actionability but not on encouragement or timeliness, and they read instructor feedback as relational, personalized and expert-driven work, treating purely machine-generated feedback on their essays as impersonal and potentially unfair while accepting [[human-in-the-loop-ai|human-in-the-loop]] arrangements.
 
 ## Key Findings
 

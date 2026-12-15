@@ -1,7 +1,7 @@
 ---
 title: "Natural Language Processing for Aligning Readings with Learning Objectives and Assessing Topic Balance in Dental Education"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/nlp-reading-lists-dental-education-2026.md']
 confidence: high
@@ -18,20 +18,24 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Curriculum teams rarely have time to check whether every assigned reading actually supports the objective it is meant to serve, and [[curriculum-design|curriculum alignment]] in professional programs is usually verified by hand. This study tests whether [[educational-nlp|natural language processing]] can make that review faster in dental education, treating a pool of PubMed abstracts as a proxy reading list. The workflow ranks candidate readings for each objective with PubMedBERT embeddings and cosine similarity, filters the top matches with a natural language inference evidence check, and summarizes topic coverage with Latent Dirichlet Allocation. Across 3,837 objective–abstract pairs, similarity alone retrieved plausible matches but also on-topic yet unsupportive ones; adding the evidence check raised accuracy on an expert-labeled validation set from 0.69 to 0.73 while cutting false positives from 12 to 8. The authors frame the pipeline as a screening and decision-support tool that narrows large reading pools for expert review rather than replacing [[evaluative-judgment|expert judgment]].
+> **Synthesis:** Yasmin and Firoozi (2026) report that Curriculum teams rarely have time to check whether every assigned reading actually supports the objective it is meant to serve, and [[curriculum-design|curriculum alignment]] in professional programs is usually verified by hand. This study tests whether [[educational-nlp|natural language processing]] can make that review faster in dental education, treating a pool of PubMed abstracts as a proxy reading list. The workflow ranks candidate readings for each objective with PubMedBERT embeddings and cosine similarity, filters the top matches with a natural language inference evidence check, and summarizes topic coverage with Latent Dirichlet Allocation. Across 3,837 objective–abstract pairs, similarity alone retrieved plausible matches but also on-topic yet unsupportive ones; adding the evidence check raised accuracy on an expert-labeled validation set from 0.69 to 0.73 while cutting false positives from 12 to 8. The authors frame the pipeline as a screening and decision-support tool that narrows large reading pools for expert review rather than replacing [[evaluative-judgment|expert judgment]].
 
 ## Key Findings
 
-1. PubMedBERT sentence embeddings produced consistently strong top matches: across 13 course-level dental objectives the median similarity score for the best-matched abstract ran from 0.86 to 0.91 on a 0-to-1 scale.
-2. Similarity alone was insufficient — an NLI evidence check classified 22.9% of high-similarity pairs as neutral or contradictory, made up of 16.8% neutral and 6.1% contradiction.
-3. Cosine retrieval is sensitive but imprecise: on the 49-pair expert-labeled set it identified 19 supported pairs correctly while raising 12 false positives and missing 3.
-4. Adding the entailment threshold to a high similarity cut-off made retrieval more precise at the cost of coverage: false positives fell from 12 to 8, and correctly identified supportive pairs fell from 19 to 17.
+1. **PubMedBERT sentence embeddings produced consistently strong top matches:** across course-level dental objectives the median similarity score for the best-matched abstract ran from 0.86 to 0.91.
+2. **Similarity alone was insufficient** — an NLI evidence check classified about a quarter of high-similarity pairs as neutral or contradictory.
+3. **Cosine retrieval is sensitive but imprecise:** on the expert-labeled set it identified most supported pairs correctly while raising false positives and missing a few.
+4. **Adding the entailment threshold to a high similarity cut-off made retrieval more precise at the cost of coverage:** false positives and correctly identified supportive pairs both fell.
 5. Cosine similarity and entailment probability were only moderately correlated, which supports NLI as a related but non-redundant post-retrieval check.
-6. LDA topic mass was distributed rather than dominated by one topic — Topic 1 led at 16.6%, Topic 3 at 13.5% and Topic 4 at 12.4%, with the top three topics together accounting for 42.5%.
-7. At domain level, coverage concentrated in one or two topics — dental implants sat mostly in Topic 1 (56%) and endodontics in Topic 6 (42%) — a broad but uneven mix of themes.
+6. **LDA topic mass was distributed rather than dominated by one topic** — the top three topics together accounted for under half the mass.
+7. **At domain level, coverage concentrated in one or two topics** — dental implants and endodontics each sat mostly in one topic — a broad but uneven mix of themes.
 
 ## The review burden the workflow targets
 

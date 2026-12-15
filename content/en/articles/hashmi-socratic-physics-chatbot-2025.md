@@ -1,7 +1,7 @@
 ---
 title: "Analyzing Undergraduate Problem-Solving in Physics Through Interaction With an AI Chatbot"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [socratic-method]
@@ -13,9 +13,14 @@ confidence: medium
 audience: [instructors, researchers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A custom Socratic AI [[conversational-ai|chatbot]] deployed in a large-enrollment introductory mechanics course with 150 first-year STEM majors, demonstrating that AI-driven [[socratic-method|Socratic dialogue]] can foster expert-like reasoning while generating fine-grained [[learning-analytics|learning analytics]] for [[physics-education|physics education]] [[research-methods-aied|research]].
+> **Synthesis:** Hashmi (2025) reports that a custom Socratic AI [[conversational-ai|chatbot]] deployed in a large-enrollment introductory mechanics course with 150 first-year STEM majors, demonstrating that AI-driven [[socratic-method|Socratic dialogue]] can foster expert-like reasoning while generating fine-grained [[learning-analytics|learning analytics]] for [[physics-education|physics education]] [[research-methods-aied|research]].
 
 ## Key Findings
 

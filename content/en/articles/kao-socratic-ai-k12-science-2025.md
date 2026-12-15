@@ -1,7 +1,7 @@
 ---
 title: "Socratic AI in K–12 Science Classrooms: Effects on Critical Thinking, Motivation, and Self-Regulation in a Randomized Controlled Trial"
 created: "2026-11-11T07:38:01-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Adding a Socratic chatbot to argument-based inquiry produced better scientific argumentation, stronger [[critical-thinking|critical thinking]], more confidence and more engagement than the same inquiry lesson without it — and better argumentation than ordinary coursework. That matters because the comparison was good teaching, not a placebo: what students gained came from being questioned, not from using a computer. The exception was [[metacognition|metacognitive]] self-regulation, which did not improve, suggesting the tutor may have done the planning and monitoring students would otherwise have practiced. Treat the tool as an addition to [[science-education|science education]] rather than a substitute for teaching strategy, and expect to teach self-regulation separately. The authors call this the first experimental evidence that a widely available [[generative-ai|generative AI]] tutor can lift adolescents' reasoning in a real classroom.
+> **Synthesis:** Kao and Grant (2025) report that Adding a Socratic chatbot to argument-based inquiry produced better scientific argumentation, stronger [[critical-thinking|critical thinking]], more confidence and more engagement than the same inquiry lesson without it — and better argumentation than ordinary coursework. That matters because the comparison was good teaching, not a placebo: what students gained came from being questioned, not from using a computer. The exception was [[metacognition|metacognitive]] self-regulation, which did not improve, suggesting the tutor may have done the planning and monitoring students would otherwise have practiced. Treat the tool as an addition to [[science-education|science education]] rather than a substitute for teaching strategy, and expect to teach self-regulation separately. The authors call this the first experimental evidence that a widely available [[generative-ai|generative AI]] tutor can lift adolescents' reasoning in a real classroom.
 
 ## Key Findings
 

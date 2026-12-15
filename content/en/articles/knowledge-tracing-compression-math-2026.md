@@ -1,7 +1,7 @@
 ---
 title: "Compressing student history in mathematics knowledge tracing"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/knowledge-tracing-compression-math-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This study asks how complicated a representation of a student's past performance must be to predict the next response, using 1,927,265 [[math-education|mathematics]] responses from 8,996 Finnish students and evaluating every model on students entirely excluded from fitting. A [[knowledge-tracing|knowledge tracing]] baseline that used item identity alone reached an AUC of .8362; adding one dynamically updated measure of recent performance, expressed relative to [[item-response-theory|item difficulty]], raised it to .8669 — recovering 93.5% of the gain achieved by a query-conditioned transformer at .8690. Expanding the explicit [[student-modeling|learner state]] to 50 dimensions lifted that share to 97.1%, while a 128-dimensional transformer over a common history summary reached .8687. The authors conclude that knowing whether a student recently performed above or below expectation captures most of what richer sequence representations buy for next-response prediction, so [[adaptive-learning|adaptive systems]] can often get near-transformer accuracy from a single, interpretable number. Because the split holds out entire students and reserves test outcomes until after model selection, the compression estimate is not an artifact of leakage.
+> **Synthesis:** Lahtinen (2026) asks how complicated a representation of a student's past performance must be to predict the next response, using [[math-education|mathematics]] responses from Finnish students and evaluating every model on students entirely excluded from fitting. A [[knowledge-tracing|knowledge tracing]] baseline that used item identity alone already worked well; adding one dynamically updated measure of recent performance, expressed relative to [[item-response-theory|item difficulty]], recovered most of the gain achieved by a query-conditioned transformer. Expanding the explicit [[student-modeling|learner state]] to 50 dimensions lifted that share further, while a 128-dimensional transformer over a common history summary bought almost nothing over the one-dimensional recency model. The authors conclude that knowing whether a student recently performed above or below expectation captures most of what richer sequence representations buy for next-response prediction, so [[adaptive-learning|adaptive systems]] can often get near-transformer accuracy from a single, interpretable number. Because the split holds out entire students and reserves test outcomes until after model selection, the compression estimate is not an artifact of leakage.
 
 ## Key Findings
 

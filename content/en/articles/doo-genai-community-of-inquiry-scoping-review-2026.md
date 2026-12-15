@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and the Community of Inquiry Framework: A Scoping Review of Teaching, Social, and Cognitive Presence"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-11-07T14:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/doo-genai-community-of-inquiry-scoping-review-2026.md']
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Doo and Park (2026) report a PRISMA-guided [[meta-analysis-systematic-review|scoping review]] of 21 empirical studies published between November 2022 and July 2026 on how [[generative-ai|generative AI]] relates to teaching, social, and cognitive presence in the [[community-of-inquiry|Community of Inquiry]] framework. The map is uneven. Social presence appears in 13 of the 21 studies (61.9%), cognitive presence in 10 (47.6%), and teaching presence in only 5 (23.8%), and no study examined teaching presence on its own. Cognitive presence was most often associated with exploration and integration while resolution remained the least evident phase, social presence responded to anthropomorphic design cues, and teaching presence surfaced mainly when AI was assigned an explicit instructional role. The authors read generative AI as a design-sensitive pedagogical mediator rather than a uniform support for CoI, and they pool no effects across studies.
+> **Synthesis:** Doo and Park (2026) report a PRISMA-guided [[meta-analysis-systematic-review|scoping review]] of 21 empirical studies published since late 2022 on how [[generative-ai|generative AI]] relates to teaching, social, and cognitive presence in the [[community-of-inquiry|Community of Inquiry]] framework. The map is uneven. Social presence appears in roughly three-fifths of the studies, cognitive presence in about half, and teaching presence in only a quarter, and no study examined teaching presence on its own. Cognitive presence was most often associated with exploration and integration while resolution remained the least evident phase, social presence responded to anthropomorphic design cues, and teaching presence surfaced mainly when AI was assigned an explicit instructional role. The authors read generative AI as a design-sensitive pedagogical mediator rather than a uniform support for CoI, and they pool no effects across studies.
 
 ## Key Findings
 
 1. **Twenty-one studies, mapped rather than pooled.** The review retained 21 peer-reviewed empirical studies published from November 2022 through July 2026, drawn from 16 journals and 8 countries, with 7 studies added during manuscript revision.
-2. **The evidence base is concentrated.** The United States supplied 8 studies (38.1%) and China 6 (28.6%), 16 of the 21 studies (76.2%) involved undergraduates, and ChatGPT was the named tool in 7 studies (33.3%) while chatbots accounted for 4 (19.0%).
+2. **The evidence base is concentrated.** Most studies came from the United States and China, most involved undergraduates, and ChatGPT was the most frequently named tool, with chatbots a distant second.
 3. **Cognitive presence clusters in the middle phases.** Generative AI was most consistently associated with exploration and integration, and resolution was the least evident phase across the studies that coded all four phases of the practical inquiry model.
-4. **Research attention is structurally uneven.** Social presence was examined in 13 of 21 studies (61.9%), cognitive presence in 10 (47.6%), and teaching presence in 5 (23.8%); every teaching-presence study examined it alongside another presence.
+4. **Research attention is structurally uneven.** Social presence was examined in most studies, cognitive presence in about half, and teaching presence in a quarter; every teaching-presence study examined it alongside another presence.
 5. **Teaching presence appears when AI is given an instructional role.** It was strengthened when AI acted as a tutor, as a co-facilitator beside a teacher, or as the source of [[learning-analytics|learning analytics]], and it did not move when only the type of AI [[feedback|feedback]] changed.
 6. **Instructional configuration sorts the outcomes.** Discussion-based and task-based designs were most often associated with cognitive presence, embodied AI instructor designs with social presence, and self-regulated learning designs with social presence acting as a pathway to learner autonomy.
 

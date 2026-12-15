@@ -1,7 +1,7 @@
 ---
 title: "The Effects of K-12 Artificial Intelligence Education in Enhancing AI Literacy: A Meta-Analysis"
 created: "2026-09-25T21:10:33-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70308"
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yu, Kim, Chang, and Huang meta-analyze 16 empirical studies that taught artificial intelligence itself, rather than using AI to support instruction, to [[k-12]] learners. Searching 8 databases from January 2014 to March 2024 and extending the search by snowballing through October 2025, they identified 57 effect sizes covering 3,837 students in studies published between 2021 and 2025. The pooled effect of [[ai-education|AI education]] classes on [[ai-literacy|AI literacy]] was large by conventional criteria, and every one of the 57 individual effect sizes was positive, from a modest gain to one several times the size of the pooled figure. The studies disagreed far more than sampling error would explain, yet moderators by publication source, publication year, and school level showed no significant differences, and an adjustment for possible missing null results left the effect positive and significant. The authors read the consistency as support for teaching AI concepts to younger learners, and the unexplained variability as evidence that the field has not agreed on how to measure AI literacy.
+> **Synthesis:** Yu, Kim, Chang, and Huang (2026) meta-analyze empirical studies that taught artificial intelligence itself, rather than using AI to support instruction, to [[k-12]] learners. Searching multiple databases from January 2014 through 2025, they identified 57 effect sizes covering thousands of students. The pooled effect of [[ai-education|AI education]] classes on [[ai-literacy|AI literacy]] was large by conventional criteria, and every individual effect size was positive, from a modest gain to one several times the size of the pooled figure. The studies disagreed far more than sampling error would explain, yet moderators by publication source, publication year, and school level showed no significant differences, and an adjustment for possible missing null results left the effect positive and significant. The authors read the consistency as support for teaching AI concepts to younger learners, and the unexplained variability as evidence that the field has not agreed on how to measure AI literacy.
 
 ## Key Findings
 
@@ -63,4 +67,4 @@ Three moderator analyses came back null, and the authors treat that nullity as i
 
 ## Citation
 
-Yu, Wonjin; Kim, Nari; Chang, Ammi; Huang, Wanju. (2026). *[The Effects of K-12 Artificial Intelligence Education in Enhancing AI Literacy: A Meta-Analysis](https://doi.org/10.1002/jcal.70308)*. Journal of Computer Assisted Learning, 42, e70308. https://doi.org/10.1002/jcal.70308
+Yu, Wonjin; Kim, Nari; Chang, Ammi; Huang, Wanju. (2026). *[The Effects of K-12 Artificial Intelligence Education in Enhancing AI Literacy: A Meta-Analysis](https://doi.org/10.1002/jcal.70308)*. Journal of Computer Assisted Learning, 42, e70308.

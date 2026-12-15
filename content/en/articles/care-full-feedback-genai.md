@@ -2,7 +2,7 @@
 title: The care-full craft of feedback in an age of generative AI
 doi: "10.1080/02602938.2026.2643333"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, teacher-role]
 pedagogy: [learning-theories]
@@ -14,9 +14,14 @@ audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/tandf-2026-care-full-feedback-genai.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A conceptual/position paper arguing that [[feedback|feedback]] in an age of [[generative-ai|GenAI]] must be understood as **"matters of care"** — [[ethics|ethical]], relational practices rather than information transmission. It builds on a ten-principle **Manifesto for Feedback in the Age of GenAI** (Winstone et al. 2025, Copenhagen Feedback Symposium) and distils **four core values** for integrating GenAI into a [[multimodal|multimodal]] feedback landscape: (1) feedback processes should support **meaning-making**, (2) build **educative relationships**, (3) be **trustworthy**, and (4) be respected as a **professional craft**.
+> **Synthesis:** Winstone et al. (2026) report that a conceptual/position paper arguing that [[feedback|feedback]] in an age of [[generative-ai|GenAI]] must be understood as **"matters of care"** — [[ethics|ethical]], relational practices rather than information transmission. It builds on a ten-principle **Manifesto for Feedback in the Age of GenAI** (Winstone et al. 2025, Copenhagen Feedback Symposium) and distils **four core values** for integrating GenAI into a [[multimodal|multimodal]] feedback landscape: (1) feedback processes should support **meaning-making**, (2) build **educative relationships**, (3) be **trustworthy**, and (4) be respected as a **professional craft**.
 
 ## Core arguments
 

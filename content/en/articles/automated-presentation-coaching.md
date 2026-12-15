@@ -1,7 +1,7 @@
 ---
 title: "A Survey of Automated Presentation Coaching: Systems, Methods, and Open Challenges"
 created: "2026-06-29T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [professional-training, scaffolding]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2606.27380.md']
 confidence: high
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This survey provides the first [[meta-analysis-systematic-review|systematic review]] of automated presentation coaching systems, organizing them along a five-dimensional task taxonomy: segmental pronunciation, lexical stress, suprasegmental prosody, pacing, and content faithfulness. The authors review systems spanning pronunciation tutors, fluency and prosody coaches, [[multimodal|multimodal]] trainers, and conference Q&A practice tools, identifying coverage gaps in pacing and content [[feedback|feedback]] dimensions.
+> **Synthesis:** Liang et al. (2026) provide the first [[meta-analysis-systematic-review|systematic review]] of automated presentation coaching systems, organizing them along a five-dimensional task taxonomy: segmental pronunciation, lexical stress, suprasegmental prosody, pacing, and content faithfulness. The authors review systems spanning pronunciation tutors, fluency and prosody coaches, [[multimodal|multimodal]] trainers, and conference Q&A practice tools, identifying coverage gaps in pacing and content [[feedback|feedback]] dimensions.
 
 The survey connects to [[intelligent-tutoring|intelligent tutoring systems]] by examining how real-time [[feedback|feedback delivery]] mechanisms in coaching systems mirror educational feedback principles. The taxonomy serves as a framework for [[professional-training|professional skills training]], particularly for [[language-learning|second language learners]], and highlights the role of [[scaffolding|scaffolded feedback]] in skill development.
 

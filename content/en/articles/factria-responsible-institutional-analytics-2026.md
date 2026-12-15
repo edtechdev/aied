@@ -1,7 +1,7 @@
 ---
 title: "Responsible Institutional Analytics: Interpreting Bias with AI Support"
 created: "2026-10-07T09:30:00-04:00"
-updated: "2026-10-07T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [theories-and-frameworks, human-ai-collaboration]
 pedagogy: [scaffolding, metacognition]
@@ -21,9 +21,13 @@ ai_assist:
     role: drafting
     date: "2026-10-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Institutional analytics dashboards inform decisions across a university, yet their indicators are shaped by data limitations, analytical choices, and contextual factors that readers often overlook. This paper introduces FACTRIA, a framework that organizes those biasing factors into four areas — the analytics pipeline, institutional context, course-level characteristics, and demographics — and operationalizes it in a [[generative-ai|generative AI]] chatbot that uses framework-bound [[rag|RAG]] to prompt reflection rather than supply answers. In a qualitative think-aloud study with 11 [[stakeholders|stakeholders]] across four authentic analytics cases, participants addressed an average of 1.41 relevant sub-factors without the chatbot and 3.45 with it, and a [[network-analysis|transition network analysis]] showed the assistant's [[reflection|reflective prompts]] driving the change. The authors present the work as a proof of concept for supporting more responsible, context-aware interpretation of [[learning-analytics|learning analytics]].
+> **Synthesis:** Marques et al. (2026) report that Institutional analytics dashboards inform decisions across a university, yet their indicators are shaped by data limitations, analytical choices, and contextual factors that readers often overlook. This paper introduces FACTRIA, a framework that organizes those biasing factors into four areas — the analytics pipeline, institutional context, course-level characteristics, and demographics — and operationalizes it in a [[generative-ai|generative AI]] chatbot that uses framework-bound [[rag|RAG]] to prompt reflection rather than supply answers. In a qualitative think-aloud study with 11 [[stakeholders|stakeholders]] across four authentic analytics cases, participants addressed an average of 1.41 relevant sub-factors without the chatbot and 3.45 with it, and a [[network-analysis|transition network analysis]] showed the assistant's [[reflection|reflective prompts]] driving the change. The authors present the work as a proof of concept for supporting more responsible, context-aware interpretation of [[learning-analytics|learning analytics]].
 
 ## Key Findings
 1. FACTRIA organizes the factors that condition responsible interpretation of institutional analytics into four areas — the analytics pipeline, institutional context, course characteristics, and demographics — each broken into specific sub-factors.

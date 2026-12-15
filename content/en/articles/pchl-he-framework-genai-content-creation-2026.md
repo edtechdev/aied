@@ -1,7 +1,7 @@
 ---
 title: "From Prompts to Verified Loops: The PCHL-HE Framework for Generative AI-Assisted Educational and Research Content Creation in Higher Education"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, learning-design]
 technology: [generative-ai, prompt-engineering]
@@ -13,9 +13,14 @@ sources: ['raw/papers/pchl-he-framework-genai-content-creation-2026.md']
 confidence: medium
 methods: [ai-ed-evaluation]
 assessment: [academic-integrity]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual preprint develops the Prompt-Context-Harness-Loop Framework for [[higher-ed|Higher Education]] (PCHL-HE), a pedagogically grounded vocabulary that differentiates four increasingly complex configurations of generative-[[student-ai-interaction|AI interaction]] — prompt, context, harness, and verified loop — across eight dimensions of control, grounding, orchestration, and oversight. It introduces the **minimally sufficient layer principle** (use the least complex configuration capable of a verifiable result), a four-part verification architecture (output, evidence, process, and human-decision validity), parallel taxonomies for educational and [[research-methods-aied|research]] content, and eight testable propositions with a staged empirical research agenda.
+> **Synthesis:** Nalyvaiko (2026) reports that this conceptual preprint develops the Prompt-Context-Harness-Loop Framework for [[higher-ed|Higher Education]] (PCHL-HE), a pedagogically grounded vocabulary that differentiates four increasingly complex configurations of generative-[[student-ai-interaction|AI interaction]] — prompt, context, harness, and verified loop — across eight dimensions of control, grounding, orchestration, and oversight. It introduces the **minimally sufficient layer principle** (use the least complex configuration capable of a verifiable result), a four-part verification architecture (output, evidence, process, and human-decision validity), parallel taxonomies for educational and [[research-methods-aied|research]] content, and eight testable propositions with a staged empirical research agenda.
 
 ## Key Findings
 

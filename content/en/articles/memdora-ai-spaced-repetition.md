@@ -1,7 +1,7 @@
 ---
 title: "Memdora: Designing Cognitively-Grounded Flashcard Interactions for AI-Powered Spaced Repetition"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-10-28T00:58:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [mastery-learning]
 technology: [adaptive-learning, generative-ai]
@@ -10,9 +10,14 @@ page_kind: [implementation]
 audience: [learners, software developers]
 sources: ['raw/papers/2607.25096.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Presents Memdora, a cross-platform AI spaced repetition system that addresses limitations of binary flip-and-rate flashcard interactions. Grounded in cognitive science evidence on [[retrieval-spacing-interleaving|retrieval practice]], it enables richer interaction patterns and reduces context-switching by generating flashcards from reading material. Demonstrates improved retention compared to traditional SRS tools.
+> **Synthesis:** Zhang (2026) presents Memdora, a cross-platform AI spaced repetition system that addresses limitations of binary flip-and-rate flashcard interactions. Grounded in cognitive science evidence on [[retrieval-spacing-interleaving|retrieval practice]], it enables richer interaction patterns and reduces context-switching by generating flashcards from reading material. Demonstrates improved retention compared to traditional SRS tools.
 
 ## Key Findings
 

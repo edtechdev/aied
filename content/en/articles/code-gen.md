@@ -1,7 +1,7 @@
 ---
 title: "CODE-GEN: A Human-in-the-Loop RAG-Based Agentic AI System for Multiple-Choice Question Generation"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [generative-ai, human-in-the-loop-ai, llm, rag]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2604.03926.md']
 confidence: high
 discipline: [cs education]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** CODE-GEN is a **dual-agent [[rag|RAG]]-based [[agentic-ai|agentic AI]] system** for generating and validating coding-comprehension multiple-choice questions, evaluated by 6 SMEs across 7 [[pedagogy|pedagogical]] dimensions (N=288 questions, 2,016 rating pairs). AI excels at criteria-matching and computational verification ([[ai-ed-evaluation|concept alignment 98.6%]], code validity 95.5%), but human expertise remains essential for distractor quality (79.9%) and pedagogically rich feedback — providing an evidence-based division of labor for [[human-in-the-loop-ai|human-in-the-loop]] educational content generation. Its distinctive move is treating the automated Validator's judgment as an *empirical object of study* rather than an assumed capability.
+> **Synthesis:** Duan and Nwanganga (2026) report that CODE-GEN is a **dual-agent [[rag|RAG]]-based [[agentic-ai|agentic AI]] system** for generating and validating coding-comprehension multiple-choice questions, evaluated by subject-matter experts across several [[pedagogy|pedagogical]] dimensions. AI excels at criteria-matching and computational verification ([[ai-ed-evaluation|concept alignment]] and code validity scores were very high), but human expertise remains essential for distractor quality and pedagogically rich feedback — providing an evidence-based division of labor for [[human-in-the-loop-ai|human-in-the-loop]] educational content generation. Its distinctive move is treating the automated Validator's judgment as an *empirical object of study* rather than an assumed capability.
 
 **Venue:** [[ai-education|AIED]] 2026 (short paper)
 **ArXiv:** 2604.03926

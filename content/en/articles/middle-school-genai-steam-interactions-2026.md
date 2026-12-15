@@ -1,7 +1,7 @@
 ---
 title: "Exploring Middle School Students' Interactions and Perceptions of Using Generative AI in STEAM Learning Environments"
 created: "2026-09-30T12:00:00-04:00"
-updated: "2026-09-30T12:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16091626.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -31,13 +35,14 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Information requests dominated the recorded interactions.** Of 310 prompts, 303 (97.7%) were information requests and only 5 (1.6%) were review requests.
-2. **STEAM knowledge and information was the largest content category,** at 51.1% of 370 coded content entries, followed by [[problem-solving|problem-solving]] process at 24.9% and inquiry plan at 15.7%; analysis and results reached 4.3%, presentation and display 3.5%, and evaluation and reflection only 0.5%. Result verification and future inquiry directions were never coded at all.
-3. **Exact copying of the instructor's instruction was the most frequent student standpoint,** at 47.1% of 310 prompts, ahead of spontaneous inquiry at 28.7% and summary of instruction at 21.3%; copying GenAI's own recommendations was rare at 2.3%.
-4. **Direct retrieval/review prompts made up 64.4% of 315 coded prompts,** with optimization prompts at 33.0% and non-functional scope prompts at 1.9%.
-5. **Satisfaction was high, at 4.75 on a 5-point retrospective rating.** Trust was lower but still positive, at 3.91. Interview accounts described satisfaction either rising with familiarity or fluctuating with specific outputs.
+1. **Information requests dominated the recorded interactions.** Of 310 prompts, almost all were information requests and only a handful were review requests.
+2. **STEAM knowledge and information was the largest content category,** at about half of coded content entries, followed by [[problem-solving|problem-solving]] process and inquiry plan; analysis and results, presentation and display, and evaluation and reflection were rare. Result verification and future inquiry directions were never coded at all.
+3. **Exact copying of the instructor's instruction was the most frequent student standpoint,** at nearly half of prompts, ahead of spontaneous inquiry and summary of instruction; copying GenAI's own recommendations was rare.
+4. **Direct retrieval/review prompts made up most coded prompts,** with optimization prompts about a third and non-functional scope prompts rare.
+5. **Satisfaction was high on a five-point retrospective rating.** Trust was lower but still positive. Interview accounts described satisfaction either rising with familiarity or fluctuating with specific outputs.
 6. **Students named eight distinct roles for GenAI, four positive and four neutral.** Information retrieval/integration assistant and slide generation were each mentioned by all twelve students (positive), while research plan evaluation/refinement and contextual awareness and memory were the most-cited neutral roles.
-7. **Module ratings differed slightly:** satisfaction was 4.65 for the mathematics-engineering module and 4.54 for mathematics-arts. Seven students reported no module difference in trust, four favored mathematics-engineering and one favored mathematics-arts; seven considered GenAI more suitable for mathematics-engineering, one for mathematics-arts and four saw no difference.
+7. **Module ratings differed slightly:** satisfaction favored the mathematics-engineering module over mathematics-arts. Seven students reported no module difference in trust, four favored mathematics-engineering and one favored mathematics-arts; seven considered GenAI more suitable for mathematics-engineering, one for mathematics-arts and four saw no difference.
+
 
 ## What the interaction logs showed
 

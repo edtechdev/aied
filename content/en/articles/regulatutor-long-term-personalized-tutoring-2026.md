@@ -1,7 +1,7 @@
 ---
 title: "RegulaTutor: A Theory-Informed Framework for Long-Term Personalized Learning"
 created: "2026-10-12T09:30:00-04:00"
-updated: "2026-10-12T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [self-regulated-learning, metacognition, motivation]
@@ -20,15 +20,19 @@ ai_assist:
     role: drafting
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Long-term personalized tutoring asks a [[llm|language model]] to turn a learner's accumulated history into instruction, and most systems do this with memory and retrieval while leaving the [[pedagogy|pedagogical]] rationale implicit. RegulaTutor makes that rationale explicit: a staged harness in which learner-facing teaching policies are derived from, and stay linked to, the historical evidence that supports them, guided by [[self-regulated-learning|self-regulated learning]] research and a cognitive, affective, [[metacognition|metacognitive]] and [[motivation|motivational]] (CAMM) framework. Across six backbones evaluated on a 1,000-case human-annotated tutoring [[benchmark|benchmark]], adding the harness raised historical-evidence accuracy by a mean of 25.7 points and learner diagnosis by 21.8 points on local Qwen checkpoints, while the effect on the judged quality of teaching was small and uneven. The gains concentrate on weaker backbones and can reverse on stronger ones.
+> **Synthesis:** Li et al. (2026) report that Long-term personalized tutoring asks a [[llm|language model]] to turn a learner's accumulated history into instruction, and most systems do this with memory and retrieval while leaving the [[pedagogy|pedagogical]] rationale implicit. RegulaTutor makes that rationale explicit: a staged harness in which learner-facing teaching policies are derived from, and stay linked to, the historical evidence that supports them, guided by [[self-regulated-learning|self-regulated learning]] research and a cognitive, affective, [[metacognition|metacognitive]] and [[motivation|motivational]] (CAMM) framework. Across six backbones evaluated on a 1,000-case human-annotated tutoring [[benchmark|benchmark]], adding the harness raised historical-evidence accuracy by a mean of 25.7 points and learner diagnosis by 21.8 points on local Qwen checkpoints, while the effect on the judged quality of teaching was small and uneven. The gains concentrate on weaker backbones and can reverse on stronger ones.
 
 ## Key Findings
-1. **The harness lifted evidence acquisition sharply on weaker models.** Qwen3.5-4B scored 20.0 on historical evidence alone and 56.2 with RegulaTutor (a 36.2-point gain), with a paired 95% interval excluding zero.
+1. **The harness lifted evidence acquisition sharply on weaker models.** Qwen3.5-4B scored low on historical evidence alone and much higher with RegulaTutor (a large point gain), with a paired 95% interval excluding zero.
 2. **Diagnosis improved as much as evidence.** The same backbone moved from 29.7 to 50.8 on four-class learner diagnosis, and the mean gain across four local Qwen checkpoints was 21.8 points.
 3. **Teaching quality moved only slightly.** The mean gain on the 1–5 teaching [[rubrics|rubric]] across the local checkpoints was 0.016, so better evidence handling did not automatically translate into better instruction.
-4. **Stronger backbones gained less, and two lost ground on evidence.** DeepSeek-v4-pro gained 10.9 points on evidence, Gemini-3.7-flash 18.2, but GPT-5.6-sol fell 4.87 points and Kimi-k3 was flat (−1.23).
+4. **Stronger backbones gained less, and two lost ground on evidence.** DeepSeek-v4-pro gained on evidence and Gemini-3.7-flash more, but GPT-5.6-sol fell and Kimi-k3 was flat.
 5. **Diagnosis could regress even where evidence improved.** Gemini-3.7-flash gained 18.2 points on evidence while its diagnosis fell 7.9 points, showing the stages do not move together.
 6. **Refinement was driven by failure routing.** PairRoute distinguished harness, model and mixed failures, revised the harness first, and only then built reviewed supervision for the model failures that survived under the selected harness.
 

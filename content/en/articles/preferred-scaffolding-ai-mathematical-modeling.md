@@ -2,7 +2,7 @@
 title: "Preferred scaffolding does not lead to better learning performance: Empirical evidence from AI-supported mathematical modelling"
 doi: "10.1016/j.caeai.2026.100669"
 created: "2026-08-23T08:07:04-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding, student-engagement]
 technology: [generative-ai, pedagogical-agent]
@@ -13,9 +13,14 @@ confidence: high
 audience: [instructional designers, instructors]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Treating AI roles as [[scaffolding|scaffolding]] configurations rather than social labels, this experiment found the roles students liked most were not the roles that produced the best performance. Peer and Teaching Assistant configurations, which distributed epistemic agency and required learners to articulate their own reasoning, produced superior Model Abstraction and [[reflection|reflection]] & Iteration scores, while preferred directive roles reduced the cognitive work left to the learner. Because all four competent roles were rated similarly on usefulness, ease of use, and self-efficacy, learner preference proved a poor proxy for scaffolding effectiveness.
+> **Synthesis:** Zhu and Yang (2026) report that Treating AI roles as [[scaffolding|scaffolding]] configurations rather than social labels, this experiment found the roles students liked most were not the roles that produced the best performance. Peer and Teaching Assistant configurations, which distributed epistemic agency and required learners to articulate their own reasoning, produced superior Model Abstraction and [[reflection|reflection]] & Iteration scores, while preferred directive roles reduced the cognitive work left to the learner. Because all four competent roles were rated similarly on usefulness, ease of use, and self-efficacy, learner preference proved a poor proxy for scaffolding effectiveness.
 
 Zhu, Yang, and Yang (2026) tested five [[student-ai-interaction|AI interaction]] roles — Tutor, Teaching Assistant (TA), Peer, Excellent Student, and Struggling Student — as distinct [[scaffolding|scaffolding]] configurations in AI-assisted mathematical modeling (MM). In a randomized within-subjects experiment, 26 university students completed an unassisted baseline plus five comparable modeling tasks (4-min limit each), the AI assuming a different role per round, with role order counterbalanced across five groups by a 5 × 5 Latin square. Responses came from DeepSeek-V3.1, and competency was rated from the interaction logs against a four-dimension [[rubrics|rubric]].
 

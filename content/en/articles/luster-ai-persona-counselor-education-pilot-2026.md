@@ -1,7 +1,7 @@
 ---
 title: "Facilitated AI Persona Engagement and Empathic Responding: A Pilot Study for Counselor Education"
 created: "2026-11-27T13:10:00-05:00"
-updated: "2026-11-27T13:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.3390/bs16112196"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** An exploratory pilot asked whether counselor-facilitated encounters with AI-generated personas could support empathic responding. Ten adults, four of them [[graduate-education|graduate]] counseling students, completed one session containing two text-based persona encounters. An eight-item [[self-assessment]] drawn from the Perspective Taking and Empathic Concern subscales rose from 23.10 to 25.80 on a 0–32 scale, a mean change of 2.70 points, and nine of ten participants reached the deepest tier of an embedded disclosure system. Transcript coding showed frequent perspective taking and empathic concern, with substantial agreement between two coders. With no comparison group and measurement immediately after one session, the results describe short-term in-session responding rather than lasting change or an effect attributable to the personas alone.
+> **Synthesis:** Luster and Smith (2026) report that an exploratory pilot asked whether counselor-facilitated encounters with AI-generated personas could support empathic responding. Ten adults, four of them [[graduate-education|graduate]] counseling students, completed one session containing two text-based persona encounters. An eight-item [[self-assessment]] drawn from the Perspective Taking and Empathic Concern subscales rose from 23.10 to 25.80 on a 0–32 scale, a mean change of 2.70 points, and nine of ten participants reached the deepest tier of an embedded disclosure system. Transcript coding showed frequent perspective taking and empathic concern, with substantial agreement between two coders. With no comparison group and measurement immediately after one session, the results describe short-term in-session responding rather than lasting change or an effect attributable to the personas alone.
 
 ## Key Findings
 1. **Ten adults completed the protocol.** Eleven were recruited and one was excluded for incomplete participation and post-test data.
@@ -70,4 +74,4 @@ Nine participants reached Tier 3 and one reached Tier 2. In the coded excerpts, 
 - Outcomes were measured immediately after one session with no [[longitudinal-research|longitudinal]] follow-up or assessment of transfer to interactions with people.
 
 ## Citation
-Luster RJ and Smith A (2026) Facilitated AI Persona Engagement and Empathic Responding: A Pilot Study for Counselor Education. Behavioral Sciences 16:2196. https://doi.org/10.3390/bs16112196
+Luster RJ and Smith A (2026) [Facilitated AI Persona Engagement and Empathic Responding: A Pilot Study for Counselor Education](https://doi.org/10.3390/bs16112196). Behavioral Sciences 16:2196.

@@ -2,7 +2,7 @@
 title: "LLM-generated formative feedback in education: A qualitative systematic literature review"
 doi: "10.1016/j.caeo.2026.100374"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning]
 technology: [generative-ai, llm]
@@ -13,9 +13,14 @@ confidence: high
 audience: [instructors, researchers]
 level: [higher ed]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Maier, Seibold, and Klotz (2026) conduct a [[qualitative-research|qualitative]] systematic [[meta-analysis-systematic-review|literature review]] following PRISMA 2020 guidelines, synthesizing 47 peer-reviewed empirical studies (2023–2026: 3 in 2023, 13 in 2024, 24 in 2025, 7 in 2026) containing 121 distinct research questions on [[generative-ai|LLM-generated formative feedback]]. The search covered ERIC, Scopus, IEEE Xplore, SpringerLink, and ScienceDirect (an initial November 2025 pass yielded 268 unique records; an expanded February 2026 pass produced 638 unique documents, reduced to 429 peer-reviewed journal articles, 69 full texts examined, and 47 retained). Using deductive and inductive qualitative content analysis (Mayring), the review maps three research questions spanning theory, methodology, and empirical findings. The literature is grounded in five broad theoretical families — formative [[feedback|feedback]] theory, [[self-regulated-learning|self-regulated learning]] and motivational–[[affective-computing|affective]] theories, general [[learning-theories|learning theories]], [[discipline-specific-aied|domain-specific]] frameworks, and technology-acceptance/human–AI frameworks — and is dominated by short-term experiments, quasi-experimental classroom studies, and expert evaluations, mostly in [[higher-ed|higher education]]. Most studies use proprietary GPT-3.5/GPT-4 with context-enriched, role-based zero-shot or few-shot prompting; fine-tuned, [[open-source|open source]], and [[agentic-ai|multi-agent]] approaches are emerging. Empirically, [[llm|LLM]] feedback consistently beats no-feedback conditions, improving revision quality, [[motivation|motivation]], and short-term learning, sometimes approaching [[teacher-role|teacher]] feedback under well-designed prompting — but recurring risks ([[hallucination-risk|hallucinations]], over-positivity, misclassification) call for mitigation via instruction [[llm-training-and-fine-tuning|fine-tuning]], grounding prompts in student artifacts, and teacher-in-the-loop oversight.
+> **Synthesis:** Maier, Seibold, and Klotz (2026) conduct a [[qualitative-research|qualitative]] systematic [[meta-analysis-systematic-review|literature review]] following PRISMA guidelines, synthesizing peer-reviewed empirical studies published over a recent multi-year window and containing well over a hundred distinct research questions on [[generative-ai|LLM-generated formative feedback]]. The search covered ERIC, Scopus, IEEE Xplore, SpringerLink, and ScienceDirect, with successive search passes narrowed from hundreds of records to a final set of dozens of full texts. Using deductive and inductive qualitative content analysis (Mayring), the review maps three research questions spanning theory, methodology, and empirical findings. The literature is grounded in five broad theoretical families — formative [[feedback|feedback]] theory, [[self-regulated-learning|self-regulated learning]] and motivational–[[affective-computing|affective]] theories, general [[learning-theories|learning theories]], [[discipline-specific-aied|domain-specific]] frameworks, and technology-acceptance/human–AI frameworks — and is dominated by short-term experiments, quasi-experimental classroom studies, and expert evaluations, mostly in [[higher-ed|higher education]]. Most studies use proprietary GPT-3.5/GPT-4 with context-enriched, role-based zero-shot or few-shot prompting; fine-tuned, [[open-source|open source]], and [[agentic-ai|multi-agent]] approaches are emerging. Empirically, [[llm|LLM]] feedback consistently beats no-feedback conditions, improving revision quality, [[motivation|motivation]], and short-term learning, sometimes approaching [[teacher-role|teacher]] feedback under well-designed prompting — but recurring risks ([[hallucination-risk|hallucinations]], over-positivity, misclassification) call for mitigation via instruction [[llm-training-and-fine-tuning|fine-tuning]], grounding prompts in student artifacts, and teacher-in-the-loop oversight.
 
 ## Key Findings
 

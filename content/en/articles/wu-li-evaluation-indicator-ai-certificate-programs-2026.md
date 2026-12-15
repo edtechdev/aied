@@ -2,7 +2,7 @@
 title: "Evaluation indicator system for AI certificate programs"
 doi: "10.1186/s41239-026-00604-x"
 created: "2026-09-06T08:14:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design]
 technology: [adaptive-learning]
@@ -16,9 +16,14 @@ discipline: [teacher education]
 level: [higher ed]
 page_kind: [evaluation, framework]
 pedagogy: [tpack]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zijing Wu and Qiang Li (2026) developed an expert-weighted evaluation indicator system for [[higher-ed|AI certificate programs]], grounded in the [[tpack|Technological Pedagogical Content Knowledge (TPACK)]] framework, using a hybrid Analytic Hierarchy Process / Fuzzy AHP methodology with Monte Carlo [[simulation|simulation]] (N=10,000) for robustness verification and pairwise ratings from 18 domain experts across Chinese universities. Five dimensions were identified and prioritized — curriculum design, instructional implementation, faculty expertise, technological support, and cross-cultural adaptability — with a clear expert hierarchy: student [[teacher-ai-competency|AI competency]] achievement (weight 0.1438, rank stability 99.8%) and [[curriculum-design|curriculum alignment]] with AI frontiers (0.1056, 98.5%) emerged as paramount, while cross-cultural adaptability received the lowest weight (0.0735), signaling a technology-first bias in early-stage credential development. Notably, faculty professional competence showed the largest gap between its high perceived importance (0.1976) and low current satisfaction (3.2171), challenging the assumption that technological infrastructure is the primary barrier to [[ai-education|AI education]].
+> **Synthesis:** Zijing Wu and Qiang Li (2026) developed an expert-weighted evaluation indicator system for [[higher-ed|AI certificate programs]], grounded in the [[tpack|Technological Pedagogical Content Knowledge (TPACK)]] framework, using a hybrid Analytic Hierarchy Process / Fuzzy AHP methodology with Monte Carlo [[simulation|simulation]] for robustness verification and pairwise ratings from 18 domain experts across Chinese universities. Five dimensions were identified and prioritized — curriculum design, instructional implementation, faculty expertise, technological support, and cross-cultural adaptability — with a clear expert hierarchy: student [[teacher-ai-competency|AI competency]] achievement and [[curriculum-design|curriculum alignment]] with AI frontiers emerged as paramount, while cross-cultural adaptability received the lowest weight, signaling a technology-first bias in early-stage credential development. Notably, faculty professional competence showed the largest gap between its high perceived importance and low current satisfaction, challenging the assumption that technological infrastructure is the primary barrier to [[ai-education|AI education]].
 
 ## Key Findings
 

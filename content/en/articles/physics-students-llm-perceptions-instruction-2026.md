@@ -1,7 +1,7 @@
 ---
 title: "Skepticism vs. Convenience: Physics Students' Perceptions and Use of Large Language Models Before and After Instruction"
 created: "2026-09-21T09:21:46-04:00"
-updated: "2026-09-21T09:21:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/physics-students-llm-perceptions-instruction-2026.md']
 confidence: medium
@@ -15,9 +15,14 @@ technology: [llm]
 assessment: [self-report-measures]
 methods: [quantitative-research]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** First-year physics majors at Virginia Tech answered anonymous surveys before and after a reflective lesson on how large language models work and how they affect learning. Skepticism rose sharply — 88% came to believe that [[llm|LLMs]] can leave students with a false sense of confidence, up from 58% — and agreement that an LLM outperforms the average physics student fell from 54% to 32%. Use did not follow perception: convenience and deadline pressure remained the dominant reasons for turning to these tools, and the authors describe the result as a standing tension between recognized risk and convenient practice.
+> **Synthesis:** O'Brien et al. (2026) report that First-year physics majors at Virginia Tech answered anonymous surveys before and after a reflective lesson on how large language models work and how they affect learning. Skepticism rose sharply — 88% came to believe that [[llm|LLMs]] can leave students with a false sense of confidence, up from 58% — and agreement that an LLM outperforms the average physics student fell from 54% to 32%. Use did not follow perception: convenience and deadline pressure remained the dominant reasons for turning to these tools, and the authors describe the result as a standing tension between recognized risk and convenient practice.
 
 ## Key Findings
 1. **Instruction raised skepticism about false confidence.** 88% of students agreed after the lesson that LLMs can leave them with a false sense of confidence about their understanding, up from 58% before it.

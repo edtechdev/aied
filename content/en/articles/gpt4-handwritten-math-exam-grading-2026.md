@@ -2,7 +2,7 @@
 title: "AI-assisted automated short answer grading of handwritten university-level mathematics exam"
 doi: "10.1093/teamat/hrag010"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-09-19T22:08:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, multimodal]
 assessment: [automated-assessment, assessment-validity, summative-assessment]
@@ -15,19 +15,24 @@ page_kind: [evaluation]
 sources: ['raw/papers/teamat2026-handwritten-math-grading.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Automated [[assessment|assessment]] of handwritten mathematics is a two-stage problem, and this study locates the failure in both stages at once. GPT-4 first has to read German-language handwriting that mixes prose, algebra and integrals, then has to apply grading rules that were originally written for teaching assistants. On a voluntary undergraduate mock exam, the best workflows reached an agreement with human graders, measured by Krippendorff's alpha, of only 0.22 to 0.44 and an accuracy of 0.59 to 0.62, which the authors state plainly is not acceptable for high-stakes [[summative-assessment|summative]] use. The paper's most useful contribution is diagnostic rather than technical: it separates transcription failure from grading-rule failure, shows that a probabilistic confidence filter meant to flag doubtful grades for human re-checking did not recover reliability because its average false-positive rate was 0.27, and derives exam-design lessons that any institution planning [[multimodal|multimodal]] grading of pen-and-paper work should read before collecting data.
+> **Synthesis:** Liu et al. (2026) report that Automated [[assessment|assessment]] of handwritten mathematics is a two-stage problem, and this study locates the failure in both stages at once. GPT-4 first has to read German-language handwriting that mixes prose, algebra and integrals, then has to apply grading rules that were originally written for teaching assistants. On a voluntary undergraduate mock exam, the best workflows reached an agreement with human graders, measured by Krippendorff's alpha, of only 0.22 to 0.44 and an accuracy of 0.59 to 0.62, which the authors state plainly is not acceptable for high-stakes [[summative-assessment|summative]] use. The paper's most useful contribution is diagnostic rather than technical: it separates transcription failure from grading-rule failure, shows that a probabilistic confidence filter meant to flag doubtful grades for human re-checking did not recover reliability because its average false-positive rate was 0.27, and derives exam-design lessons that any institution planning [[multimodal|multimodal]] grading of pen-and-paper work should read before collecting data.
 
 ## Key Findings
 
 1. The study graded a voluntary German undergraduate mathematics mock exam taken by 105 students, 54 of whom consented to the use of their answers. Problems were semi-open: students produced written reasoning and mathematics rather than selecting options, and wrote their answers in designated boxes on the exam sheet.
 2. Two extraction routes were compared: pre-cut answer boxes and whole graded pages. Two transcription engines were compared: Mathpix and GPT-4 with vision. Two [[prompt-engineering|prompting]] modes were compared: the original [[rubrics|rubric]] formulations written for human staff and an itemised multi-criteria rewrite.
-3. Agreement with human-assigned grades on the most promising workflows averaged a Krippendorff's alpha of 0.22 with the original rubric and 0.31 with itemised rules on the pre-cut box route, and 0.30 and 0.40 respectively on the whole-page route. Accuracy across the same four workflows averaged 0.62, 0.44, 0.60 and 0.31.
+3. **Agreement with human-assigned grades was modest on every workflow.** Krippendorff's alpha ranged from 0.22 to 0.40 across the pre-cut box and whole-page routes, and accuracy ranged from 0.31 to 0.62.
 4. Grading without a rubric was clearly worse: accuracy 0.50 and alpha 0.32 when taking a single GPT-4 judgment, 0.51 and 0.34 under majority or averaged aggregation, against 0.69 and 0.60 for the best rubric-based approach.
 5. Itemising the grading rules helped unevenly. It improved alpha only on the partial-credit problem and did not rescue the overall picture, which the authors read as evidence that the bottleneck is not prompt detail but the model's grasp of mathematical substance.
 6. The system was robust to rewording. Five GPT-4-generated paraphrases of the itemised rules graded with a Krippendorff's alpha of 0.88 among themselves, so prompt-sensitivity to phrasing is not the limiting factor.
-7. The confidence filter failed in the direction that matters. Using the standard deviation of the model's probabilistic grade estimate as a reliability flag, the criterion identified correct grades with an accuracy between 0.44 and 0.94 per problem, averaging 0.69 once problems with too few correct answers were dropped, but the average false-positive rate was 0.27: roughly a quarter of the grades it marked reliable did not match the human grade, with per-problem rates from 7% to 41%.
+7. **The confidence filter failed in the direction that matters.** Using the standard deviation of the model's probabilistic grade estimate as a reliability flag, the criterion identified correct grades with reasonable per-problem accuracy, but the average false-positive rate was 0.27: roughly a quarter of the grades it marked reliable did not match the human grade, with wide variation across problems.
 8. Transcription quality drove the rest. The average transcription success rate across problems was 83%, and the weakest problems were those where students wrote across answer-box borders or worked outside the box, which the pre-cut route simply lost.
 9. Per-problem agreement was extremely uneven, from .91 in the confidence-criterion table down to 0.27, so exam-level averages hide items on which [[automated-assessment|automated grading]] is effectively unusable. The authors also warn against supplying the question text with the grading prompt as a general fix, because earlier experiments showed the model "fixing" student answers, seeing what it expects.
 

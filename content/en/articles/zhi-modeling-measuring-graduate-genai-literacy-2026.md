@@ -2,7 +2,7 @@
 title: "Modeling and measuring graduate students’ generative AI literacy: a study based on Marzano’s taxonomy"
 doi: "10.3389/fpsyg.2026.1883978"
 created: "2026-09-23T12:50:00-04:00"
-updated: "2026-09-23T13:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, theories-and-frameworks, critical-thinking]
 pedagogy: [metacognition, professional-training]
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Zhi, Yang, and Huang (2026) build and test a model of [[ai-literacy|generative AI literacy]] for graduate students, organized by Marzano’s taxonomy of educational objectives. Interviews with 14 professors, analyzed through grounded theory procedures, yielded 329 raw labels that condensed into 96 initial concepts, 15 categories, and five dimensions: cognitive foundation, operational skills, [[critical-thinking|higher-order thinking]], metacognitive [[reflection|reflection]], and ethical responsibility. The authors mapped those dimensions onto Marzano’s cognitive, metacognitive, and self-systems and operationalized them as a 15-item, 5-point Likert scale for graduate students. Exploratory factor analysis on half of the 308 valid [[self-report-measures|questionnaires]] recovered the expected five factors, parallel analysis agreed, and confirmatory factor analysis on the second half showed acceptable fit, with reliability coefficients from 0.796 to 0.842. The instrument is proof of concept: it measures perceived literacy rather than performance on authentic tasks, and the authors call for multi-item and performance-based measures next.
+> **Synthesis:** Zhi, Yang, and Huang (2026) build and test a model of [[ai-literacy|generative AI literacy]] for graduate students, organized by Marzano’s taxonomy of educational objectives. Interviews with 14 professors, analyzed through grounded theory procedures, yielded hundreds of raw labels that condensed into initial concepts, categories, and five dimensions: cognitive foundation, operational skills, [[critical-thinking|higher-order thinking]], metacognitive [[reflection|reflection]], and ethical responsibility. The authors mapped those dimensions onto Marzano’s cognitive, metacognitive, and self-systems and operationalized them as a 15-item, five-point Likert scale for graduate students. Exploratory factor analysis on one half of the valid [[self-report-measures|questionnaires]] recovered the expected five factors, parallel analysis agreed, and confirmatory factor analysis on the second half showed acceptable fit, with reliability coefficients in the high .7 to .8 range. The instrument is proof of concept: it measures perceived literacy rather than performance on authentic tasks, and the authors call for multi-item and performance-based measures next.
 
 ## Key Findings
 

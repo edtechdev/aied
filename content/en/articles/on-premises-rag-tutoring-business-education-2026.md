@@ -1,7 +1,7 @@
 ---
 title: "On-Premises Multi-Course RAG Tutoring for Business Education: Hardware–Software Trade-offs in a Campus AI Tutor"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/on-premises-rag-tutoring-business-education-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Campus [[intelligent-tutoring|AI tutors]] built on [[rag|retrieval-augmented generation]] must ground answers in assigned course materials while keeping textbooks and student dialogue on institutional infrastructure. CourseChat is an on-premises, multi-course tutor for undergraduate [[business-education|business education]], deployed behind a campus web gateway and intended for Moodle-embedded use. Six isolated offerings, each keyed by its own course reference number, share twin edge hosts running a FastAPI service, a local vector database, and a [[llm|local large language model]] served by Ollama. The authors report two generation-model bake-off rounds, a separate fixed-evidence source-fidelity comparison, and conversation and quiz audits. Larger models failed a classroom speed gate of +30% latency, while a 12B model and a 7B alternative passed it; a mixture-of-experts candidate improved some corrections but introduced new factual and continuity errors. The team retained the 8B production model pending a demonstrated overall improvement. 435 prebuilt questions across 65 modules decouple practice from live generation. The results treat model choice, evidence selection, serving compatibility, and product design as one joint engineering decision, and do not establish [[learning-gains|learning gains]].
+> **Synthesis:** Shapiro (2026) reports that Campus [[intelligent-tutoring|AI tutors]] built on [[rag|retrieval-augmented generation]] must ground answers in assigned course materials while keeping textbooks and student dialogue on institutional infrastructure. CourseChat is an on-premises, multi-course tutor for undergraduate [[business-education|business education]], deployed behind a campus web gateway and intended for Moodle-embedded use. Six isolated offerings, each keyed by its own course reference number, share twin edge hosts running a FastAPI service, a local vector database, and a [[llm|local large language model]] served by Ollama. The authors report two generation-model bake-off rounds, a separate fixed-evidence source-fidelity comparison, and conversation and quiz audits. Larger models failed a classroom speed gate of +30% latency, while a 12B model and a 7B alternative passed it; a mixture-of-experts candidate improved some corrections but introduced new factual and continuity errors. The team retained the 8B production model pending a demonstrated overall improvement. 435 prebuilt questions across 65 modules decouple practice from live generation. The results treat model choice, evidence selection, serving compatibility, and product design as one joint engineering decision, and do not establish [[learning-gains|learning gains]].
 
 ## Key Findings
 1. **One shared generator can serve isolated courses.** Six offerings keyed by course reference number share twin edge hosts and one 8B model, while separate collections, data trees, and request routing keep course boundaries intact.

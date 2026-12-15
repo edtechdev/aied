@@ -1,7 +1,7 @@
 ---
 title: "CLARA: An AI-Augmented Analytics Dashboard for Collaboration Literacy"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning]
 technology: [generative-ai, knowledge-tracing, learning-analytics, llm, rag, visualization, edtech-platform]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.17259.md']
 confidence: high
 audience: [learning analytics designers, instructors, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LLM-generated 7C collaboration assessments fall within the range of human expert variability: the model's overall scores tracked the human consensus closely, and adding the LLM as an additional analyst did not reduce agreement between the human raters.
+> **Synthesis:** Xie et al. (2026) report that LLM-generated 7C collaboration assessments fall within the range of human expert variability: the model's overall scores tracked the human consensus closely, and adding the LLM as an additional analyst did not reduce agreement between the human raters.
 
 ## Key Findings
 

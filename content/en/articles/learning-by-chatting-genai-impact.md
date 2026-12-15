@@ -1,7 +1,7 @@
 ---
 title: Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning
 created: "2026-06-11T04:33:04-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.11669.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In an 8-day field experiment comparing [[generative-ai|ChatGPT]] vs. Google Search for informal learning, participants using ChatGPT experienced diminished agency, offloaded information selection to AI, and suffered greater [[metacognition|meta-cognitive]] load — resulting in worse [[learning-gains|learning outcomes]], particularly for higher-order [[critical-thinking|critical thinking]]. The study identifies two key distortions in ChatGPT-mediated information access: output bias toward solution-oriented artifacts over principled knowledge, and a conversational interaction paradigm that reduces exploration of the broader knowledge space.
+> **Synthesis:** Mittal et al. (2026) report that in an 8-day field experiment comparing [[generative-ai|ChatGPT]] vs. Google Search for informal learning, participants using ChatGPT experienced diminished agency, offloaded information selection to AI, and suffered greater [[metacognition|meta-cognitive]] load — resulting in worse [[learning-gains|learning outcomes]], particularly for higher-order [[critical-thinking|critical thinking]]. The study identifies two key distortions in ChatGPT-mediated information access: output bias toward solution-oriented artifacts over principled knowledge, and a conversational interaction paradigm that reduces exploration of the broader knowledge space.
 
 ## Key Findings
 

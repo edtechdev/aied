@@ -1,7 +1,7 @@
 ---
 title: "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial"
 created: "2026-09-30T07:02:00-04:00"
-updated: "2026-09-30T07:02:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.26300_y3f8-vh05.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Liu and colleagues ran a group-[[rct|randomized trial]] of a course-integrated [[generative-ai|generative AI]] tutor at a large U.S. public university: 2,379 undergraduates and 30 instructors across 13 randomization blocks, 11 of the university's 12 schools, and course levels from 100 to 400. The Virtual Study Assistant was a GPT-4o [[conversational-ai|chatbot]] with [[rag|retrieval-augmented generation]] over each instructor's own course materials, embedded in the [[learning-analytics|LMS]] and citable to source slides and lecture timestamps — a technically well-integrated tool. The results are adverse. In the exact-match sample (sections of the same course), access to the tutor lowered final grades by 4.12 points, about a third of a standard deviation, and GPA-scale letter grades by a smaller margin, while the full sample showed no significant achievement effect. Behavioral effects were larger and consistent across both samples: page views, active days and recorded participations all fell, the last by roughly a standard deviation. Only about 15% of students in treated classrooms ever used the tool, users averaged roughly four sessions, and first-generation students carried the largest academic losses. The authors read the pattern as a deployment risk rather than a verdict on tutoring: the tool was technically integrated but not instructionally integrated, and what it displaced — practice, feedback-seeking, and contact with instructors — is what the course was built on.
+> **Synthesis:** Liu and colleagues ran a group-[[rct|randomized trial]] of a course-integrated [[generative-ai|generative AI]] tutor at a large U.S. public university: 2,379 undergraduates and 30 instructors across 13 randomization blocks and course levels from introductory to advanced. The Virtual Study Assistant was a commercial [[conversational-ai|chatbot]] with [[rag|retrieval-augmented generation]] over each instructor's own course materials, embedded in the [[learning-analytics|LMS]] and citable to source slides and lecture timestamps — a technically well-integrated tool. The results are adverse. In the exact-match sample (sections of the same course), access to the tutor lowered final grades by 4.12 points, about a third of a standard deviation, and GPA-scale letter grades by a smaller margin, while the full sample showed no significant achievement effect. Behavioral effects were larger and consistent across both samples: page views, active days and recorded participations all fell, the last by roughly a standard deviation. Only a minority of students in treated classrooms ever used the tool, users averaged only a few sessions, and first-generation students carried the largest academic losses. The authors read the pattern as a deployment risk rather than a verdict on tutoring: the tool was technically integrated but not instructionally integrated, and what it displaced — practice, feedback-seeking, and contact with instructors — is what the course was built on.
 
 ## Key Findings
 

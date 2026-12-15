@@ -2,7 +2,7 @@
 title: "The Illusion of Cognitive Independence in the Age of Generative AI: Unpacking GenAI Literacy and Learner Profiles"
 doi: "10.3389/feduc.2026.1861548"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [self-regulated-learning, student-engagement]
@@ -11,9 +11,14 @@ research_method: [survey]
 sources: ['raw/papers/10.3389_feduc.2026.1861548.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In a survey of 848 academic learners recruited internationally, the researchers examined how [[generative-ai|GenAI]] literacy shapes the way students actually engage with AI tools. GenAI literacy—particularly critical-[[ethics|ethical]] awareness—worked through a dual pathway: it promoted critical monitoring of GenAI outputs while also enabling strategic reliance on GenAI as a cognitive shortcut. Cluster analysis distinguished three learner profiles whose patterns revealed an "illusion of cognitive independence," in which learners report strong independent thinking even while offloading core cognitive work to the machine.
+> **Synthesis:** Amzalag and Zviel-Girshin (2026) report that in a survey of 848 academic learners recruited internationally, the researchers examined how [[generative-ai|GenAI]] literacy shapes the way students actually engage with AI tools. GenAI literacy—particularly critical-[[ethics|ethical]] awareness—worked through a dual pathway: it promoted critical monitoring of GenAI outputs while also enabling strategic reliance on GenAI as a cognitive shortcut. Cluster analysis distinguished three learner profiles whose patterns revealed an "illusion of cognitive independence," in which learners report strong independent thinking even while offloading core cognitive work to the machine.
 
 ## Key Findings
 

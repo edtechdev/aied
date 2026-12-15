@@ -2,7 +2,7 @@
 title: "Generative AI and student motivation: an SDT-guided systematic review of learning activities, motivational regulation, and measurement"
 doi: "10.3389/fpsyg.2026.1984018"
 created: "2026-11-01T09:08:54-05:00"
-updated: "2026-11-02T06:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/pan-generative-ai-student-motivation-sdt-review-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Thirty-nine empirical studies, published 2023 to 2025 and drawn from Web of Science and Scopus, ask what [[generative-ai|generative AI]] does for [[motivation|student motivation]]. Read through [[self-determination-theory|Self-Determination Theory]], the corpus is lopsided. Competence activities outnumber autonomy and relatedness ones, feedback and explanation dominate, and nobody tests whether an activity filed under a need actually satisfies it. Motivation is measured almost entirely by questionnaire, and motivational regulation, the part of the theory that asks why a student engages, is barely studied at all.
+> **Synthesis:** Pan and Abuhassna (2026) report that Thirty-nine empirical studies, published 2023 to 2025 and drawn from Web of Science and Scopus, ask what [[generative-ai|generative AI]] does for [[motivation|student motivation]]. Read through [[self-determination-theory|Self-Determination Theory]], the corpus is lopsided. Competence activities outnumber autonomy and relatedness ones, feedback and explanation dominate, and nobody tests whether an activity filed under a need actually satisfies it. Motivation is measured almost entirely by questionnaire, and motivational regulation, the part of the theory that asks why a student engages, is barely studied at all.
 
 ## Key Findings
 
@@ -92,4 +96,4 @@ That omission matters when reading the tables. Seventeen studies measuring basic
 
 ## Citation
 
-Pan, Q., Abuhassna, H., & Jiang, C. (2026). *Generative AI and student motivation: an SDT-guided systematic review of learning activities, motivational regulation, and measurement*. Frontiers in Psychology, 17, 1984018. https://doi.org/10.3389/fpsyg.2026.1984018
+Pan, Q., Abuhassna, H., & Jiang, C. (2026). [*Generative AI and student motivation: an SDT-guided systematic review of learning activities, motivational regulation, and measurement*](https://doi.org/10.3389/fpsyg.2026.1984018). *Frontiers in Psychology, 17*, 1984018.

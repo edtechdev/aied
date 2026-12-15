@@ -1,7 +1,7 @@
 ---
 title: "Edu-QuRating: Multi-Dimensional Educational Data Curation with Distilled Pairwise Judgements"
 created: "2026-09-29T17:53:57-04:00"
-updated: "2026-09-29T17:53:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/garrod-edu-qurating-educational-data-curation-2026.md']
 confidence: high
@@ -20,18 +20,22 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 foundations: [misconceptions]
 ---
 
-> **Synthesis:** Garrod and colleagues at Fab AI introduce Edu-QuRating, which adapts QuRating's preference distillation to [[educational-nlp|educational data curation]], replacing a single "is this educational?" score with separate dimensions of text quality. It defines 20 [[rubrics|rubric]] dimensions — six core criteria such as factual accuracy, [[pedagogy|pedagogical]] structure and level suitability, plus student- and teacher-facing foundational-literacy dimensions modeled on the GEEAP reading report — and has GPT-4.1-mini compare document pairs under each rubric, distilling those preferences into Edu-QuRaters that score one text at a time. Trained on 200k judgments, the best scorer recovers held-out judge preferences with mean accuracy 0.917 (Gemma-3-4B-PT) against 0.895 for Sheared-LLaMA-1.3B. The scorers then labeled 322.25M FineWeb-Edu-Fortified documents for [[llm-training-and-fine-tuning|small-model pre-training]], where filtered mixtures beat the FineWeb-Edu baseline on nine-[[benchmark|benchmark]] accuracy (0.3962 vs 0.3806), and as [[reinforcement-learning|GRPO]] rewards they produced responses preferred over Qwen3-4B.
+> **Synthesis:** Garrod and colleagues at Fab AI introduce Edu-QuRating, which adapts QuRating's preference distillation to [[educational-nlp|educational data curation]], replacing a single "is this educational?" score with separate dimensions of text quality. It defines 20 [[rubrics|rubric]] dimensions — six core criteria such as factual accuracy, [[pedagogy|pedagogical]] structure and level suitability, plus student- and teacher-facing foundational-literacy dimensions modeled on the GEEAP reading report — and has a small GPT model compare document pairs under each rubric, distilling those preferences into Edu-QuRaters that score one text at a time. Trained on thousands of judgments, the best scorer recovers held-out judge preferences with high mean accuracy, and the scorers then labeled hundreds of millions of FineWeb-Edu-Fortified documents for [[llm-training-and-fine-tuning|small-model pre-training]], where filtered mixtures beat the FineWeb-Edu baseline on nine-[[benchmark|benchmark]] accuracy, and as [[reinforcement-learning|GRPO]] rewards they produced responses preferred over Qwen3-4B.
 
 ## Key Findings
-1. **One distilled scorer replaces the judge at scale.** Edu-QuRaters trained on 200k GPT-4.1-mini pairwise judgments recover held-out preferences from single-text scores with mean accuracy 0.917 (Gemma-3-4B-PT) and 0.895 (Sheared-LLaMA-1.3B), above 0.86 on every criterion.
+1. **One distilled scorer replaces the judge at scale.** Edu-QuRaters trained on 200k pairwise judgments from a small GPT model recover held-out preferences from single-text scores with high mean accuracy (best with Gemma-3-4B-PT), above threshold on every criterion.
 2. **Twenty inspectable dimensions replace one scalar.** The core model scores six criteria; the foundational-literacy models add seven student-facing and seven teacher-facing dimensions, so accuracy, sequencing, engagement and level suitability can be inspected separately.
-3. **200k pairwise examples is the practical training scale.** Validation loss on held-out preferences falls from 0.307 at 20k examples to 0.264 at 100k and 0.245 at 200k; 300k and 400k add almost nothing.
-4. **Scoring the corpus cost about 2,300 GPU hours.** The Gemma-3-4B-PT scorer labeled all 322.25M rows of FineWeb-Edu-Fortified on 32 H200 GPUs in roughly 72 hours; a conjunctive 50-50-50 filter kept 51.94M rows, 16.12 percent.
-5. **Filtered pre-training mixtures reached higher observed endpoints, unevenly.** At 30k steps the FineWeb-Edu baseline scored 0.3806 across nine benchmarks, the 50-50-50 mixture 0.3903 and the stricter-pedagogy mixture 0.3962, with ARC-CF and HellaSwag gaining three to five points.
-6. **Combining rewards beat either alone after GRPO.** Against the Qwen3-4B base model, Edu-QuRater plus answer-structure rewards won 81.08 percent on pedagogical quality and 68.24 percent on instruction following; Edu-QuRater rewards alone won 77.70 percent but fell below parity (40.54 percent) on instruction following.
+3. **200k pairwise examples is the practical training scale.** Validation loss on held-out preferences falls steadily up to 200k examples, after which more data adds almost nothing.
+4. **Scoring the corpus cost about 2,300 GPU hours.** The Gemma-3-4B-PT scorer labeled the whole corpus on a cluster of H200 GPUs over a few days; a conjunctive filter kept a small fraction of rows.
+5. **Filtered pre-training mixtures reached higher observed endpoints, unevenly.** After a fixed training run the FineWeb-Edu baseline trailed both filtered mixtures across the benchmark suite, with ARC-CF and HellaSwag gaining several points.
+6. **Combining rewards beat either alone after GRPO.** Against the Qwen3-4B base model, Edu-QuRater plus answer-structure rewards won a clear majority on pedagogical quality and instruction following; Edu-QuRater rewards alone also won but fell below parity on instruction following.
 
 ## Twenty rubric dimensions, not one educational score
 

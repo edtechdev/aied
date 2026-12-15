@@ -1,7 +1,7 @@
 ---
 title: "Analysis of Types of Inquiries in Student-AI Interaction: A case study of two CS2 tasks"
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [problem-solving, student-ai-interaction]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2608.17919.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study analyzes the **types of questions** students ask [[generative-ai|generative AI]] systems during programming problem solving, classifying 830 interactions of CS2 students across two tasks using the Graesser et al. 18-type inquiry taxonomy via a [[llm|few-shot]] classifier. It finds that a small subset of question types — chiefly assertion, verification, and instrumental/procedural prompts — accounts for the majority of student inquiries, and that the types of questions students ask shift substantially as a task progresses, from confusion-reporting toward more directive, procedural use. A second, descriptive finding distinguishes first-generation from continuing-generation students: continuing-generation students treated the AI as an active [[problem-solving|problem-solving]] partner, while first-generation students adopted a more confirmatory, validation-oriented role and asked fewer questions overall. The work connects [[cs-education|CS education]], [[prompt-engineering|prompt engineering]], and [[learning-analytics|learning analytics]] to the under-explored question of what students actually ask AI, with implications for [[intelligent-tutoring|intelligent tutoring]] design, [[help-seeking|help-seeking]] scaffolds, and the cognitive character of [[cognitive-offloading|over-reliance]] on AI.
+> **Synthesis:** Amoozadeh (2026) analyzes the **types of questions** students ask [[generative-ai|generative AI]] systems during programming problem solving, classifying 830 interactions of CS2 students across two tasks using the Graesser et al. 18-type inquiry taxonomy via a [[llm|few-shot]] classifier. It finds that a small subset of question types — chiefly assertion, verification, and instrumental/procedural prompts — accounts for the majority of student inquiries, and that the types of questions students ask shift substantially as a task progresses, from confusion-reporting toward more directive, procedural use. A second, descriptive finding distinguishes first-generation from continuing-generation students: continuing-generation students treated the AI as an active [[problem-solving|problem-solving]] partner, while first-generation students adopted a more confirmatory, validation-oriented role and asked fewer questions overall. The work connects [[cs-education|CS education]], [[prompt-engineering|prompt engineering]], and [[learning-analytics|learning analytics]] to the under-explored question of what students actually ask AI, with implications for [[intelligent-tutoring|intelligent tutoring]] design, [[help-seeking|help-seeking]] scaffolds, and the cognitive character of [[cognitive-offloading|over-reliance]] on AI.
 
 ## Key Findings
 

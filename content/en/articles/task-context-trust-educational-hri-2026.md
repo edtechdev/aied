@@ -1,7 +1,7 @@
 ---
 title: "What robots do matters more than what they look like: Task context shapes trust in educational HRI"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories]
 technology: [educational-robotics]
@@ -12,9 +12,14 @@ sources: ['raw/papers/discobot-task-context-trust-educational-hri-2026.md']
 confidence: high
 audience: [instructional designers, instructors]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This Discobot project study (2026) examines how robot appearance and task type jointly influence [[trust|trust]] in socially assistive robots (SARs) in educational and information-sharing contexts. Using a within-subjects [[video-education|video-based]] experiment (N = 81), participants evaluated three robots with distinct appearances while performing three educationally relevant tasks: [[teacher-role|teaching]], procedural instruction, and personal-information discussion. Repeated-measures analyses showed a strong main effect of task on trust, with participants reporting the highest trust during instructional tasks — indicating that what a robot does matters more than what it looks like.
+> **Synthesis:** Velentza et al. (2026) study (2026) examines how robot appearance and task type jointly influence [[trust|trust]] in socially assistive robots (SARs) in educational and information-sharing contexts. Using a within-subjects [[video-education|video-based]] experiment (N = 81), participants evaluated three robots with distinct appearances while performing three educationally relevant tasks: [[teacher-role|teaching]], procedural instruction, and personal-information discussion. Repeated-measures analyses showed a strong main effect of task on trust, with participants reporting the highest trust during instructional tasks — indicating that what a robot does matters more than what it looks like.
 
 ## Key Findings
 

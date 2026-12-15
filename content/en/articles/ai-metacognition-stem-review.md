@@ -2,7 +2,7 @@
 title: "Mapping the Scaffolding of Metacognition and Learning by AI Tools in STEM Classrooms: A Bibliometric–Systematic Review Approach (2005–2025)"
 doi: "10.3390/jintelligence13110148"
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [learning-theories, metacognition]
@@ -13,9 +13,14 @@ discipline: [stem education]
 page_kind: [synthesis]
 sources: ['raw/papers/mdpi-metacognition-ai-stem-2025.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A bibliometric–[[meta-analysis-systematic-review|systematic review]] of AI tools in [[stem-education|STEM education]]:
+> **Synthesis:** Tsakeni et al. (2025) report that a bibliometric–[[meta-analysis-systematic-review|systematic review]] of AI tools in [[stem-education|STEM education]]:
 
 > Systematic review (2005–2025) mapping how AI tools scaffold and co-regulate [[metacognition|metacognitive]] development in STEM classrooms through bibliometric and [[qualitative-research|qualitative]] synthesis.
 

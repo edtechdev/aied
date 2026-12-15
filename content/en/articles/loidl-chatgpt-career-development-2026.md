@@ -2,7 +2,7 @@
 title: "How Do Undergraduate Students Use ChatGPT for Career Development? An Explanatory Mixed-Methods Study of Employability-Related Activities"
 doi: "10.46787/ijaipil.v2i1.7284"
 created: "2026-09-29T14:39:22-04:00"
-updated: "2026-10-16T14:32:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, agency]
 pedagogy: [career-development-and-readiness, student-ai-interaction]
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Loidl, Cao, and Huang report an explanatory sequential [[mixed-methods-research|mixed-methods]] study of how undergraduates in one College of Liberal Arts and Sciences at a Midwestern R1 university used [[generative-ai|ChatGPT]] for [[career-development-and-readiness|career development]], surveying 102 students between August 2024 and January 2025 and following up with 25 in focus groups. The design pairs the [[technology-acceptance-model|Technology Acceptance Model]] with a three-item measure of perceived ethical considerations, so [[trust|trust]] and responsible use sit beside usefulness and ease of use. About 81% had used it for employability-related activities in the previous 12 months, most often for resumes (52.94%), workplace communication (38.24%), and cover letters (35.29%). Only attitude toward the tool and behavioral intention to use it predicted perceived usefulness in the final regression, with attitude the stronger of the two. Interviews show students treating it as a [[prompt-engineering|prompting]]-heavy revision and rehearsal partner, wary of accuracy and [[cognitive-offloading|overreliance]].
+> **Synthesis:** Loidl, Cao, and Huang report an explanatory sequential [[mixed-methods-research|mixed-methods]] study of how undergraduates in one College of Liberal Arts and Sciences at a Midwestern R1 university used [[generative-ai|ChatGPT]] for [[career-development-and-readiness|career development]], surveying 102 students between August 2024 and January 2025 and following up with 25 in focus groups. The design pairs the [[technology-acceptance-model|Technology Acceptance Model]] with a three-item measure of perceived ethical considerations, so [[trust|trust]] and responsible use sit beside usefulness and ease of use. About 81% had used it for employability-related activities in the previous year, most often for resumes (52.94%), workplace communication (38.24%), and cover letters (35.29%). Only attitude toward the tool and behavioral intention to use it predicted perceived usefulness in the final regression, with attitude the stronger of the two. Interviews show students treating it as a [[prompt-engineering|prompting]]-heavy revision and rehearsal partner, wary of accuracy and [[cognitive-offloading|overreliance]].
 
 ## Key Findings
 

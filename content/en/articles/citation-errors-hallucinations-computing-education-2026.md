@@ -1,7 +1,7 @@
 ---
 title: "Testing Our Foundations: Citation Trends, Errors, and Emerging Hallucinations in the Computing Education Literature"
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 assessment: [peer-assessment, academic-integrity]
@@ -14,9 +14,14 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review, quantitative-research, ai-assisted-educational-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Denny et al. (2026) audit reference integrity across the entire ACM Digital Library — 723,930 publications and 15,872,533 references — to ask whether [[hallucination-risk|hallucinated references]] have arrived in the [[cs-education|computing education]] literature. Tracing 113,588 references from 5,225 computing education papers published since 2021, they manually verify 828 suspicious records and identify 30 references containing verifiably fabricated bibliographic information across 14 papers, all from 2025 and 2026. At the SIGCSE Technical Symposium alone the count rises from 3 in 2025 to 17 in 2026, appearing in 2.3% of 2026 proceedings papers, and hallucinated references appear across five SIGCSE-sponsored or in-cooperation venues in 2025. The authors stress that most suspicious references turn out to be ACM metadata mismatches or valid variants rather than fabrications, that their count is a deliberate lower bound, and that the burden this places on [[peer-assessment|peer assessment]] cannot be met by reviewers alone — [[academic-integrity|academic integrity]] here becomes a shared responsibility of authors using [[generative-ai|generative AI]] [[llm|writing tools]], reviewers, and publishers.
+> **Synthesis:** Denny et al. (2026) audit reference integrity across the ACM Digital Library to ask whether [[hallucination-risk|hallucinated references]] have arrived in the [[cs-education|computing education]] literature. Tracing references from computing education papers published since 2021, they manually verify suspicious records and identify references containing verifiably fabricated bibliographic information across several papers, all from 2025 and 2026. At the SIGCSE Technical Symposium the count rises sharply between 2025 and 2026, and hallucinated references appear across five SIGCSE-sponsored or in-cooperation venues. The authors stress that most suspicious references turn out to be ACM metadata mismatches or valid variants rather than fabrications, that their count is a deliberate lower bound, and that the burden this places on [[peer-assessment|peer assessment]] cannot be met by reviewers alone — [[academic-integrity|academic integrity]] here becomes a shared responsibility of authors using [[generative-ai|generative AI]] [[llm|writing tools]], reviewers, and publishers.
 
 ## The dataset: the ACM Digital Library at scale
 

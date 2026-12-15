@@ -1,7 +1,7 @@
 ---
 title: "A Prompt-Engineering Approach to Develop Scalable, Flexible, and Real-Time Hybrid Micro-Level Personalization in a General Purpose AI Teaching Assistant"
 created: "2026-09-07T09:09:07-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, llm, personalized-learning, prompt-engineering, rag]
 sources: ['raw/papers/2609.03402.md']
@@ -10,9 +10,14 @@ research_method: [system development, user study]
 page_kind: [framework]
 audience: [researchers, instructional designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This IAAI-27 paper presents a [[prompt-engineering|prompt engineering]] framework for real-time, micro-level [[personalized-learning|personalization]] of the [[intelligent-tutoring|Jill Watson]] [[llm|LLM]]/RAG-based AI [[teacher-role|teaching]] assistant. By conditioning responses on six learner dimensions ([[metacognition|metacognitive]] [[self-assessment|self-assessment]], abstraction, verbosity, perception, processing, understanding) and classifying each query's cognitive demand with [[cognitive-diagnosis|Bloom's Taxonomy]], the framework yields 96 distinct learner profiles and adapts the *form* of responses (abstraction, structure, verbosity, framing) without retraining the model. NLP analyses of 2,910 responses and a human study with five evaluators found measurable, perceptible response differences across personalization conditions, with abstraction and processing preferences most consistently aligned with their intended effects. It offers a scalable, modular route to [[adaptive-learning|hybrid adaptability-and-adaptivity]] in AI tutoring.
+> **Synthesis:** Basu and Kakar (2026) report that this IAAI-27 paper presents a [[prompt-engineering|prompt engineering]] framework for real-time, micro-level [[personalized-learning|personalization]] of the [[intelligent-tutoring|Jill Watson]] [[llm|LLM]]/RAG-based AI [[teacher-role|teaching]] assistant. By conditioning responses on six learner dimensions ([[metacognition|metacognitive]] [[self-assessment|self-assessment]], abstraction, verbosity, perception, processing, understanding) and classifying each query's cognitive demand with [[cognitive-diagnosis|Bloom's Taxonomy]], the framework yields 96 distinct learner profiles and adapts the *form* of responses (abstraction, structure, verbosity, framing) without retraining the model. NLP analyses of 2,910 responses and a human study with five evaluators found measurable, perceptible response differences across personalization conditions, with abstraction and processing preferences most consistently aligned with their intended effects. It offers a scalable, modular route to [[adaptive-learning|hybrid adaptability-and-adaptivity]] in AI tutoring.
 
 ## From content adaptation to response-form adaptation
 

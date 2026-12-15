@@ -2,7 +2,7 @@
 title: "AI in institutional workflows: Learning from higher education to unlock new affordances for education systems and institutions"
 doi: "10.1787/bbeca162-en"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T13:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/pardos-borchers-institutional-workflows-oecd-2026.md']
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Most discussion of [[ai-education|AI in education]] centers on the learner at the keyboard. Pardos and Borchers argue that the more consequential site of change is the institutional back office — the systems deciding which credits transfer, which courses a student is advised to take, how curricula are classified against standards, and how assessments are produced and calibrated. The through-line is representational rather than conversational: embeddings of courses, syllabi, transcripts, and learning resources do the heavy lifting, while generative models enter as authors, translators, and synthetic respondents. The evidence is largely the authors' own studies and adjacent prototypes rather than a [[meta-analysis-systematic-review|systematic review]], ranging from validated articulation matches to a single small advising experiment. The chapter's contribution is to reframe [[institutional-ai-infrastructure|institutional AI infrastructure]] as where [[equity-in-ai-education|equity]] in mobility, workload, and curricular alignment is won or lost — and to warn that adoption depends less on model accuracy than on how recommendations reach the experts who hold approval authority.
+> **Synthesis:** Pardos (2026) reports that Most discussion of [[ai-education|AI in education]] centers on the learner at the keyboard. Pardos and Borchers argue that the more consequential site of change is the institutional back office — the systems deciding which credits transfer, which courses a student is advised to take, how curricula are classified against standards, and how assessments are produced and calibrated. The through-line is representational rather than conversational: embeddings of courses, syllabi, transcripts, and learning resources do the heavy lifting, while generative models enter as authors, translators, and synthetic respondents. The evidence is largely the authors' own studies and adjacent prototypes rather than a [[meta-analysis-systematic-review|systematic review]], ranging from validated articulation matches to a single small advising experiment. The chapter's contribution is to reframe [[institutional-ai-infrastructure|institutional AI infrastructure]] as where [[equity-in-ai-education|equity]] in mobility, workload, and curricular alignment is won or lost — and to warn that adoption depends less on model accuracy than on how recommendations reach the experts who hold approval authority.
 
 ## Key Findings
 1. **Course embeddings recover curricular structure from enrollment alone.** A model trained only on historical course sequences placed Econometrics and Advanced Econometrics apart along a linear-algebra axis and answered the distinguishing question correctly, without access to catalog text or a general corpus.
@@ -77,4 +81,4 @@ Coverage is skewed toward US higher education and the authors' own research prog
 
 ## Citation
 
-Pardos, Z. A., & Borchers, C. (2026). AI in institutional workflows: Learning from higher education to unlock new affordances for education systems and institutions. In *OECD Digital Education Outlook 2026* (Chapter 11, pp. 200–214). OECD Publishing. https://doi.org/10.1787/bbeca162-en
+Pardos, Z. A., & Borchers, C. (2026). [AI in institutional workflows: Learning from higher education to unlock new affordances for education systems and institutions](https://doi.org/10.1787/bbeca162-en). In *OECD Digital Education Outlook 2026* (Chapter 11, pp. 200–214). OECD Publishing.

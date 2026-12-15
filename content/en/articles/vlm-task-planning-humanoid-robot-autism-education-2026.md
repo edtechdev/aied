@@ -1,7 +1,7 @@
 ---
 title: Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-10-21T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/vlm-task-planning-humanoid-robot-autism-education-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** In [[educational-robotics|robot-assisted education]] a robot must understand how a task is completed before it can guide a student through it. This paper presents a solver that uses a [[multimodal|vision–language model]] to read photographs of a Shoebox Task — a visually structured activity used in the education of individuals with [[neurodiversity|autism]] spectrum disorder — and to plan actions a Nao humanoid can execute or demonstrate. Its two additions over earlier work are a PDDL validator that forces regeneration when the [[llm|large language model]] falsely refuses, and an image-comparison step that detects a sequence of executed actions rather than a single action. Across six Shoebox Tasks and ten runs per task, [[generative-ai|ChatGPT]]-4o responded in 8.5 s to 12.0 s and ChatGPT-5 in 40.7 s to 86.4 s, with comparable correctness. The evaluation covers the solver alone — no students participated — so the results support claims about plan generation, not about learning.
+> **Synthesis:** Kudlackova (2026) reports that in [[educational-robotics|robot-assisted education]] a robot must understand how a task is completed before it can guide a student through it. This paper presents a solver that uses a [[multimodal|vision–language model]] to read photographs of a Shoebox Task — a visually structured activity used in the education of individuals with [[neurodiversity|autism]] spectrum disorder — and to plan actions a Nao humanoid can execute or demonstrate. Its two additions over earlier work are a PDDL validator that forces regeneration when the [[llm|large language model]] falsely refuses, and an image-comparison step that detects a sequence of executed actions rather than a single action. Across six Shoebox Tasks and ten runs per task, [[generative-ai|ChatGPT]]-4o responded in 8.5 s to 12.0 s and ChatGPT-5 in 40.7 s to 86.4 s, with comparable correctness. The evaluation covers the solver alone — no students participated — so the results support claims about plan generation, not about learning.
 
 ## Key Findings
 1. **The planner is the model itself.** No external PDDL planner: a photograph, a general PDDL domain, an example problem and analysis rules yield a problem instance with the action plan as a comment.

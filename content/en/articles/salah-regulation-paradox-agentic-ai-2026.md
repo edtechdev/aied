@@ -1,7 +1,7 @@
 ---
 title: "The regulation paradox: agentic AI, bounded autonomy, and self-regulated learning in higher education"
 created: "2026-11-26T13:05:00-05:00"
-updated: "2026-11-26T13:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-12"
 doi: "10.3389/feduc.2026.1902833"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-26"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -76,4 +80,4 @@ Governance is described at multiple levels. Instructor agency covers defining ou
 
 ## Citation
 
-Salah, M., Al-Busaidi, R., Al-Ghawi, A., & Shawky, W. (2026). The regulation paradox: agentic AI, bounded autonomy, and self-regulated learning in higher education. *Front. Educ. 11:1902833*. doi: 10.3389/feduc.2026.1902833
+Salah, M., Al-Busaidi, R., Al-Ghawi, A., & Shawky, W. (2026). [The regulation paradox: agentic AI, bounded autonomy, and self-regulated learning in higher education](https://doi.org/10.3389/feduc.2026.1902833). *Front. Educ. 11:1902833*.

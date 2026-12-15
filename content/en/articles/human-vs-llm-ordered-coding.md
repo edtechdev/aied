@@ -2,7 +2,7 @@
 title: "Comparing human and LLM ordered coding of qualitative data: How coding differences cascade through temporal analysis"
 doi: "10.1016/j.caeai.2026.100649"
 created: "2026-08-01T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories]
 technology: [educational-nlp, generative-ai, learning-analytics, llm]
@@ -13,9 +13,14 @@ confidence: high
 audience: [researchers, learning analytics designers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Misiejuk and colleagues (2026) test whether a modern generative [[llm|LLM]] can automate **ordered** coding of learner text, where a single utterance may carry several codes and the assignment order matters — a case classic language models such as BERT cannot handle. Coded by two researchers and by gemini-2.5-flash under a sliding five-message context window, **6,013 Discord messages** from three master's-level courses reveal systematic, statistically significant differences between machine and human coding across structural, transitional and code-level metrics: the model over-assigned Reaction (2,107 vs. 823) and Discussion (1,092 vs. 756) while humans produced far more Monitoring (1,185 vs. 283) and CoRegulation (1,352 vs. 770), binary accuracy stayed at 0.693–0.888 with very low recall for Feedback (0.131) and Monitoring (0.100), and the model detected far more multi-step transition patterns than its human counterparts. The paper contributes two [[ai-ed-evaluation|evaluation]] approaches for ordered coding and a consistent-context prompting method.
+> **Synthesis:** Misiejuk and colleagues (2026) test whether a modern generative [[llm|LLM]] can automate **ordered** coding of learner text, where a single utterance may carry several codes and the assignment order matters — a case classic language models such as BERT cannot handle. Coded by two researchers and by gemini-2.5-flash under a sliding five-message context window, thousands of Discord messages from three master's-level courses reveal systematic, statistically significant differences between machine and human coding across structural, transitional and code-level metrics: the model over-assigned Reaction and Discussion while humans produced far more Monitoring and CoRegulation, accuracy stayed moderate with very low recall for Feedback and Monitoring, and the model detected far more multi-step transition patterns than its human counterparts. The paper contributes two [[ai-ed-evaluation|evaluation]] approaches for ordered coding and a consistent-context prompting method.
 
 ## Key Findings
 

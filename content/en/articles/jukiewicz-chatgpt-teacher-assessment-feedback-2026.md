@@ -2,7 +2,7 @@
 title: Can ChatGPT Replace the Teacher in Assessment? A Review of Research on the Use of Large Language Models in Grading and Providing Feedback
 doi: "10.3390/app16020680"
 created: "2026-09-03T14:31:40-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 assessment: [assessment, feedback]
@@ -12,9 +12,14 @@ confidence: high
 audience: [assessment designers, instructors]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Can [[generative-ai|ChatGPT]] Replace the Teacher in Assessment? A Review of Research on the Use of Large Language Models in Grading and Providing Feedback** — This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] of 42 empirical studies (2023–2025) evaluates whether [[llm|large language models]] (LLMs) can replace teachers in [[assessment|assessment]] and [[feedback|feedback]]. The authors conclude that LLMs match human raters on short, well-structured tasks with detailed [[rubrics|rubrics]], but cannot fully replace human judgment on complex, open-ended, or subjective work, recommending a [[human-in-the-loop-ai|human-in-the-loop]] hybrid model. Prompt quality, rubric detail, model version, and assessment language are the dominant determinants of [[ai-feedback-quality|grading and feedback quality]].
+> **Synthesis:** Jukiewicz (2026) reports that **Can [[generative-ai|ChatGPT]] Replace the Teacher in Assessment? A Review of Research on the Use of Large Language Models in Grading and Providing Feedback** — This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] of 42 empirical studies (2023–2025) evaluates whether [[llm|large language models]] (LLMs) can replace teachers in [[assessment|assessment]] and [[feedback|feedback]]. The authors conclude that LLMs match human raters on short, well-structured tasks with detailed [[rubrics|rubrics]], but cannot fully replace human judgment on complex, open-ended, or subjective work, recommending a [[human-in-the-loop-ai|human-in-the-loop]] hybrid model. Prompt quality, rubric detail, model version, and assessment language are the dominant determinants of [[ai-feedback-quality|grading and feedback quality]].
 
 ## Key Findings
 - LLMs perform well on closed-ended tasks and short-answer questions, often achieving accuracy comparable to human evaluators, but struggle with complex, open-ended, or subjective assignments requiring in-depth analysis or [[creativity|creativity]] ([[automated-assessment|automated assessment]]).

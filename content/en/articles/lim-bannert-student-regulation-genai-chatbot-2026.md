@@ -1,7 +1,7 @@
 ---
 title: "How Do Students Regulate Their Learning With a GenAI Chatbot?"
 created: "2026-08-27T06:30:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,9 +13,16 @@ source_url: 'https://doi.org/10.20851/ll.v8.61'
 doi: "10.20851/ll.v8.61"
 confidence: high
 audience: [instructional designers, instructors]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **How do students regulate their learning with a [[generative-ai|genAI]] [[conversational-ai|chatbot]]?** — an exploratory trace-based study of 30 university students who read texts and wrote an essay with an integrated ChatGPT chatbot. Most students (73%) voluntarily used the chatbot, mainly for seeking information, and chatbot users achieved higher essay scores than non-users — but [[qualitative-research|qualitative]] evidence showed students offloading comprehension and synthesis to the chatbot, outsourcing key regulatory decisions.
+
+> **Synthesis:** Lim and Bannert (2026) trace how university students regulate their learning when a [[generative-ai|genAI]] [[conversational-ai|chatbot]] is available alongside a reading-and-essay task. In their exploratory trace-based study, most students voluntarily used the chatbot, mainly as an information source and a helper on surface tasks, and chatbot users achieved higher essay scores than non-users. The [[qualitative-research|qualitative]] evidence complicates that benefit: students asked the chatbot to summarize paragraphs or extract main ideas, offloading comprehension and synthesis and outsourcing key regulatory decisions about what to read and what matters. Even students with sufficient [[self-regulated-learning|self-regulated learning]] knowledge and skill engaged in almost no planning or monitoring, suggesting the tool can substitute for the reading that builds a knowledge base. The authors read this as a production deficit — regulation students possess but do not spontaneously use.
 
 ## Key Findings
 

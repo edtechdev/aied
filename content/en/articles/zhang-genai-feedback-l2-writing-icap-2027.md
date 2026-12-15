@@ -1,7 +1,7 @@
 ---
 title: "Engaging with generative AI-generated feedback in L2 writing: An interactive, constructive, active, passive (ICAP) perspective"
 created: "2026-11-30T02:43:01-05:00"
-updated: "2026-11-30T02:43:01-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Zhang, Z.", "Guo, Z.", "Liu, Y.", "Chiu, T. K. F."]
 published: "2027"
@@ -29,9 +29,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang and colleagues followed 347 L1 Chinese learners preparing for IELTS across 24 weeks on a GenAI writing platform, coded 2,077 feedback-revision episodes for [[icap-framework|ICAP mode]] from dialogue logs and revision traces, clustered learners into engagement profiles, and modeled growth in scores on unassisted first drafts. Passive engagement was the most common mode (48.68%) and interactive co-construction was rare (4.62%) even though 278 of the 347 learners used the [[conversational-ai|chatbot]] at least once. Profiles containing learner-generated constructive or interactive work gained 0.107 band points per week more than the passive-dominant reference, while the High Interactive profile grew no faster than the Active-Constructive one. Whether the learner or the tool performs the generative work of revision is what predicts improvement.
+> **Synthesis:** Zhang and colleagues followed L1 Chinese learners preparing for IELTS over a long course on a GenAI writing platform, coded feedback-revision episodes for [[icap-framework|ICAP mode]] from dialogue logs and revision traces, clustered learners into engagement profiles, and modeled growth in scores on unassisted first drafts. Passive engagement was the most common mode and interactive co-construction was rare even though most learners used the [[conversational-ai|chatbot]] at least once. Profiles containing learner-generated constructive or interactive work gained more band points per week than the passive-dominant reference, while the High Interactive profile grew no faster than the Active-Constructive one. That null contrast complicates the graded ICAP claim that interaction must add value beyond construction. Whether the learner or the tool performs the generative work of revision is what predicts improvement.
 
 Feedback does not teach anyone until the learner does something with it, and automated versions of [[feedback|feedback]] have always been suspected of buying revision without the processing behind it. [[generative-ai|GenAI]] sharpens both sides of that problem at once: it can explain a comment, take a challenge and argue back, and it can also hand over a rewritten paragraph that is easier to accept than to reconstruct. Research on [[student-engagement|engagement]] with these tools has stayed at self-report or the single case, leaving [[writing-education|L2 writing instruction]] without an answer to the question that decides adoption: which forms of engagement travel into the learner's next essay.
 

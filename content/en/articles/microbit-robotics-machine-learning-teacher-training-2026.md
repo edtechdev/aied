@@ -2,7 +2,7 @@
 title: "Coding, robots, computational concepts, and machine learning using the microbit card and the Maqueen and Nezha kits. A study in initial teacher training"
 doi: "10.1016/j.caeo.2026.100366"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 technology: [educational-robotics, machine-learning]
@@ -13,9 +13,14 @@ confidence: high
 audience: [faculty developers, curriculum designers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Sáez-López, García-Jiménez, and de Lara García-Cervigón (2026) report a quasi-experimental study of an integrated [[educational-robotics|educational robotics]] intervention in initial [[teacher-education|teacher education]], run with 144 first-year [[early-childhood-elementary-ai-education|Primary Education]] undergraduates from three Spanish public universities (experimental n = 105 at the University of La Laguna and the University of Oviedo; control n = 39 at the Complutense University of Madrid; 90.5% female, mean age 19.14, none with a computing/engineering background). Nine one-hour sessions (April–May 2025) combined Micro:bit with [[cs-education|MakeCode visual block programming]], the Maqueen robot, and the Nezha kit (Lego Technic) — with projects such as a dice, a light-sensitive "Light Car," and an automatic traffic-light barrier — plus an introductory [[machine-learning|machine learning]] task (the "Shy Panda" supervised image-classification project in Scratch 3.0 and Machine Learning for Kids). Using the 10-item Coding, Robotics, and Machine Learning Test (CRMT) and three four-point Likert attitude scales, the experimental group significantly outperformed the control on computational-concepts knowledge — roughly six items correct against four and a half for the control. The group also reported significant gains on machine learning, [[creativity|creativity]], and perceived benefits in [[math-education|math education]] and art. The authors conclude that coding and robotics are essential in initial teacher training, where programming exposure remains limited.
+> **Synthesis:** Sáez-López, García-Jiménez, and de Lara García-Cervigón (2026) report a quasi-experimental study of an integrated [[educational-robotics|educational robotics]] intervention in initial [[teacher-education|teacher education]], run with 144 first-year [[early-childhood-elementary-ai-education|Primary Education]] undergraduates from three Spanish public universities — a large experimental group at the University of La Laguna and the University of Oviedo and a smaller control group at the Complutense University of Madrid, almost all women and none with a computing or engineering background. A block of one-hour sessions combined Micro:bit with [[cs-education|MakeCode visual block programming]], the Maqueen robot, and the Nezha kit (Lego Technic) — with projects such as a dice, a light-sensitive "Light Car," and an automatic traffic-light barrier — plus an introductory [[machine-learning|machine learning]] task (the "Shy Panda" supervised image-classification project in Scratch and Machine Learning for Kids). Using a short knowledge test and Likert attitude scales, the experimental group significantly outperformed the control on computational-concepts knowledge. The group also reported significant gains on machine learning, [[creativity|creativity]], and perceived benefits in [[math-education|math education]] and art. The authors conclude that coding and robotics are essential in initial teacher training, where programming exposure remains limited.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Teachers’ attitudes and behavioural intentions towards AI integration in Chinese higher education: a qualitative interview study"
 created: "2026-11-12T06:08:21-05:00"
-updated: "2026-11-12T18:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [interviews, thematic analysis]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, teacher-ai-competency, teacher-role, cognitive-offloading, critical-thinking, agency]
 pedagogy: [anxiety-and-stress, professional-training, student-ai-interaction]
@@ -28,7 +32,7 @@ ethics: [ai-misuse-learning-harm, trust]
 methods: [qualitative-research]
 assessment: [academic-integrity]
 ---
-> **Synthesis:** Fourteen university teachers across four Chinese [[higher-ed|higher education]] institutions describe [[generative-ai|generative AI]] less as a rival than as an assistant whose limits they are still negotiating. Interviewed for approximately 40–60 min each, the 6 female and 8 male participants produced five interrelated themes, and the through-line is a shift in what "threat" means: their strongest concerns were not about their own replacement but about what AI use does to students' independent thinking, reasoning, originality, and authentic understanding. Acceptance was [[teacher-role|conditional and bounded]] — shaped by pedagogical purpose, disciplinary context, student readiness, and the wish to keep teacher control — and the support teachers asked for went past general encouragement, toward [[ai-literacy|AI literacy]], discipline-sensitive tools, and infrastructure.
+> **Synthesis:** Xiong et al. (2026) report that Fourteen university teachers across four Chinese [[higher-ed|higher education]] institutions describe [[generative-ai|generative AI]] less as a rival than as an assistant whose limits they are still negotiating. Interviewed for approximately 40–60 min each, the 6 female and 8 male participants produced five interrelated themes, and the through-line is a shift in what "threat" means: their strongest concerns were not about their own replacement but about what AI use does to students' independent thinking, reasoning, originality, and authentic understanding. Acceptance was [[teacher-role|conditional and bounded]] — shaped by pedagogical purpose, disciplinary context, student readiness, and the wish to keep teacher control — and the support teachers asked for went past general encouragement, toward [[ai-literacy|AI literacy]], discipline-sensitive tools, and infrastructure.
 
 ## Key Findings
 

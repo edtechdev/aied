@@ -1,7 +1,7 @@
 ---
 title: Comprehensive Review of Intelligent Tutoring Systems
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [adaptive-learning, educational-nlp, intelligent-tutoring, pedagogical-agent, llm-training-and-fine-tuning]
@@ -10,9 +10,14 @@ sources: ['raw/papers/zerkouk-comprehensive-review-its-2025.md']
 confidence: medium
 audience: [researchers, instructional designers]
 page_kind: [synthesis, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Comprehensive Review of [[intelligent-tutoring|Intelligent Tutoring Systems]]** — Journal of Computers in Education (2025). A systematic literature review covering 2010–2025 that analyzes the deployment and effectiveness of Intelligent Tutoring Systems (ITS) in real educational settings. The review examines the full landscape of ITS research — [[pedagogy|pedagogical]] strategies, [[educational-nlp|natural language processing]], [[adaptive-learning|adaptive learning]] mechanisms, student modeling approaches, and [[discipline-specific-aied|domain-specific]] applications — and arrives at a nuanced verdict: the evidence for ITS effectiveness is mixed, revealing a complex landscape of genuine advancements alongside persistent challenges in scientific rigor and real-world impact.
+> **Synthesis:** Zerkouk and Mihoubi (2025) report that **Comprehensive Review of [[intelligent-tutoring|Intelligent Tutoring Systems]]** — Journal of Computers in Education (2025). A systematic literature review covering 2010–2025 that analyzes the deployment and effectiveness of Intelligent Tutoring Systems (ITS) in real educational settings. The review examines the full landscape of ITS research — [[pedagogy|pedagogical]] strategies, [[educational-nlp|natural language processing]], [[adaptive-learning|adaptive learning]] mechanisms, student modeling approaches, and [[discipline-specific-aied|domain-specific]] applications — and arrives at a nuanced verdict: the evidence for ITS effectiveness is mixed, revealing a complex landscape of genuine advancements alongside persistent challenges in scientific rigor and real-world impact.
 
 ## Key Findings
 

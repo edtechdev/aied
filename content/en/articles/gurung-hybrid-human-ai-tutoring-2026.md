@@ -1,7 +1,7 @@
 ---
 title: Improving hybrid human-AI tutoring by differentiating human tutor roles based on student needs
 created: "2026-10-10T18:56:00-04:00"
-updated: "2026-11-09T07:16:29-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [intelligent-tutoring, personalized-learning, learning-analytics]
@@ -18,9 +18,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study tests a differentiated human-[[intelligent-tutoring|AI tutoring]] policy: lower-performing students (below the within-grade median on prior state tests) get **proactive** tutoring — the human tutor initiates support — while higher-performing students get **reactive**, on-demand support. Using a difference-in-discontinuities design (fall AI-only period vs. spring hybrid period, 635 students in grades 5–8, IXL as the AI tutor), the authors find that hybrid human-AI tutoring produces large overall gains over the AI-only baseline: **25% more time on task, 36% higher skill proficiency, and 61% greater academic growth** (standardized MAP). Crucially, proactive and reactive tutoring produce *comparable* time-on-task and skill-proficiency gains — the two groups achieve similar outcomes through different support mechanisms. No significant MAP-growth difference appears at the cutoff itself, though proactive tutoring shows marginally higher average growth, concentrated among students farther below the cutoff; the pattern narrows [[learning-gains|achievement gaps]] rather than just raising averages. The policy implication is a cost-scaling lever: one tutor per session can serve more students if the high performers opt into reactive support, without sacrificing their outcomes.
+> **Synthesis:** Gurung et al. (2026) test a differentiated human-[[intelligent-tutoring|AI tutoring]] policy: lower-performing students (below the within-grade median on prior state tests) get **proactive** tutoring — the human tutor initiates support — while higher-performing students get **reactive**, on-demand support. Using a difference-in-discontinuities design (fall AI-only period vs. spring hybrid period, 635 students in grades 5–8, IXL as the AI tutor), the authors find that hybrid human-AI tutoring produces large overall gains over the AI-only baseline: **25% more time on task, 36% higher skill proficiency, and 61% greater academic growth** (standardized MAP). Crucially, proactive and reactive tutoring produce *comparable* time-on-task and skill-proficiency gains — the two groups achieve similar outcomes through different support mechanisms. No significant MAP-growth difference appears at the cutoff itself, though proactive tutoring shows marginally higher average growth, concentrated among students farther below the cutoff; the pattern narrows [[learning-gains|achievement gaps]] rather than just raising averages. The policy implication is a cost-scaling lever: one tutor per session can serve more students if the high performers opt into reactive support, without sacrificing their outcomes.
 
 The mechanism story is coherent with the prior evidence the paper builds on: automated tutors (ITS) are less effective for lower-performing students (Steenbergen-Hu & Cooper [[meta-analysis-systematic-review|meta-analysis]]) because some needs — accountability, motivation — exceed what software provides, while higher performers are better equipped to use [[adaptive-learning|adaptive systems]] independently. Proactive support supplies exactly the [[motivation|motivational]]/accountability dimension for the students who need it; reactive support preserves pace and autonomy for those who don't. The result also replicates Borchers et al.'s engagement findings (25% time-on-task, 38% skill proficiency) but adds the differentiated-policy contrast. The honest limits are the design: DiDC is quasi-experimental (the authors name an [[rct]] of policy vs. business-as-usual as the stronger test, complicated ethically once you know proactive support helps), the allocation is dichotomous (a single median cutoff misses within-group nuance), and the 75% proactive advantage is marginal (p = .065). A secondary finding worth noting: students showed greater benefits with female tutors, pointing at relational dynamics that neither the policy nor the platform currently models.
 

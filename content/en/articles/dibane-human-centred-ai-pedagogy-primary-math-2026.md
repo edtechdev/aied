@@ -1,7 +1,7 @@
 ---
 title: "Human-centred AI pedagogy in primary mathematics: a theoretical framework for agency and sense-making"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.3389/feduc.2026.2043389"
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -35,11 +39,12 @@ verified: [citation, numbers]
 1. **Reduced teacher direction is ambiguous until the destination of the decision is named.** A mathematical decision can sit with the teacher, the child, or the AI-supported arrangement, so less intervention is not evidence of agency handover, and more teacher control is not automatically less learner agency.
 2. **Decision drift is the diagnostic, not a validated construct.** Drift is suggested when an AI-selected strategy is adopted without the child explaining its basis, especially if the pattern survives the withdrawal of assistance. The paper reads Bastani et al.'s (2025) high school field experiment and Darvishi et al.'s (2024) peer-feedback study with 1,625 university students across 10 courses as compatible with drift; neither measured it.
 3. **The five dimensions carry different jobs.** [[pedagogy|Pedagogical]] intentionality is the prerequisite; teacher agency is both enabling condition and mediating process; learner agency is a developing process; sense-making is the proximal outcome; ethical and relational responsibility bounds everything, including implementations that raise scores. Language, devices and expertise moderate; they are not a sixth dimension.
-4. **Mathematics sets the standard for understanding.** Decisions concern strategies, representations, relationships and warrants, and explanations are judged against structure, so a child may enjoy an activity without explaining why 346 is 300 + 40 + 6. Errors can reveal an interpretation, and reasoning may be spoken, drawn or shown with objects — fluency of speech is not a measure of it.
+4. **Mathematics sets the standard for understanding.** Decisions concern strategies, representations, relationships, and warrants, and explanations are judged against structure, so a child may enjoy an activity without explaining why 346 is 300 + 40 + 6. Errors can reveal an interpretation, and reasoning may be spoken, drawn or shown with objects — fluency of speech is not a measure of it.
 5. **Agency handover is not [[scaffolding|scaffolding]] renamed.** It borrows contingent support and fading, and overlaps with gradual release and [[self-regulated-learning|self-regulated learning]], but adds a third possible holder of the decision. It is no timetable or age threshold, and a child who requests a specific hint and then justifies a decision is not dependent.
-6. **Two worked designs keep AI away from the child.** In the Grade 3 place-value lesson, children use base-ten blocks and record reasoning before any AI output appears, and flawed AI examples are checked by the teacher in advance. In the Grade 5 pattern task, 1 square needs 4 matchsticks, 2 need 7 and 3 need 10; the rules 4 + 3(n − 1) and 3n + 1 give 31 for 10 squares and 151 for 50.
+6. **Two worked designs keep AI away from the child.** In the Grade 3 place-value lesson, children use base-ten blocks and record reasoning before any AI output appears, and flawed AI examples are checked by the teacher in advance. In the Grade 5 pattern task, square grids grow by a constant step; the general rule matches the pattern and yields answers for ten and fifty squares.
 7. **AI's contribution is conditional.** Neither illustration needs AI for its central mathematics. [[generative-ai|Generative models]] may help a teacher prepare varied examples faster, but verification time, wrong number names and fluent errors can cancel the gain, and omission is a legitimate design decision.
 8. **The propositions can fail.** Matched teacher-created and AI-generated materials producing similar outcomes would support the pedagogy but not a distinctive AI benefit; falling tool use without maintained unaided reasoning would challenge the handover prediction rather than confirm it.
+
 
 ## What human-centered means in a primary mathematics lesson
 
@@ -76,4 +81,4 @@ Start with goal alignment rather than the tool. The first proposition predicts t
 
 ## Citation
 
-Dibane, Z. (2026). [*Human-centred AI pedagogy in primary mathematics: a theoretical framework for agency and sense-making*](https://doi.org/10.3389/feduc.2026.2043389). Frontiers in Education, 11. https://doi.org/10.3389/feduc.2026.2043389
+Dibane, Z. (2026). [*Human-centred AI pedagogy in primary mathematics: a theoretical framework for agency and sense-making*](https://doi.org/10.3389/feduc.2026.2043389). Frontiers in Education, 11

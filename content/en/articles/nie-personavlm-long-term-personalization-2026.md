@@ -1,7 +1,7 @@
 ---
 title: "PersonaVLM: Long-Term Personalized Multimodal LLMs"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [affective-tutoring, intelligent-tutoring, llm, personalized-learning, rag, student-modeling]
 methods: [benchmark]
@@ -11,9 +11,14 @@ sources: ['raw/papers/nie-personavlm-long-term-personalization-2026.md']
 confidence: medium
 page_kind: [framework]
 level: [k 12]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **PersonaVLM** introduces an agent framework for long-term [[personalized-learning|personalization]] of [[multimodal|multimodal]] LLMs, enabling AI tutors to remember, reason about, and align with a learner's evolving preferences across hundreds of interaction turns. Tested on 2,000+ cases across 200 personas in the Persona-MME [[benchmark|benchmark]], it outperforms GPT-4o by 5.2% in personalization accuracy while running entirely without proprietary API dependencies. Its two-stage loop — retrieve memories and answer, then asynchronously update memory and personality — maps directly onto the longitudinal [[student-modeling|student model]] that tutoring systems have long lacked. Most [[intelligent-tutoring|AI tutoring]] personalizes to a snapshot of preference; PersonaVLM maintains Core, Semantic, Episodic, and Procedural memory alongside a per-turn Big Five profile smoothed by an Exponential Moving Average. The educational payoff remains contested, though: Persona-MME tests a general assistant, not a tutor, and optimizing for user satisfaction can conflict with [[desirable-difficulties|productive struggle]] and [[learning-gains|learning outcomes]]. For [[ai-education|AIEd]] the contribution is architectural — a reusable recipe for persistent, privacy-preserving learner memory.
+> **Synthesis:** Nie et al. (2026) report that **PersonaVLM** introduces an agent framework for long-term [[personalized-learning|personalization]] of [[multimodal|multimodal]] LLMs, enabling AI tutors to remember, reason about, and align with a learner's evolving preferences across hundreds of interaction turns. Tested on 2,000+ cases across 200 personas in the Persona-MME [[benchmark|benchmark]], it outperforms GPT-4o by 5.2% in personalization accuracy while running entirely without proprietary API dependencies. Its two-stage loop — retrieve memories and answer, then asynchronously update memory and personality — maps directly onto the longitudinal [[student-modeling|student model]] that tutoring systems have long lacked. Most [[intelligent-tutoring|AI tutoring]] personalizes to a snapshot of preference; PersonaVLM maintains Core, Semantic, Episodic, and Procedural memory alongside a per-turn Big Five profile smoothed by an Exponential Moving Average. The educational payoff remains contested, though: Persona-MME tests a general assistant, not a tutor, and optimizing for user satisfaction can conflict with [[desirable-difficulties|productive struggle]] and [[learning-gains|learning outcomes]]. For [[ai-education|AIEd]] the contribution is architectural — a reusable recipe for persistent, privacy-preserving learner memory.
 
 **Nie et al. (Nanjing University & ByteDance), CVPR 2026** · arXiv: 2604.13074 · [Project Page](https://personavlm.github.io/)
 

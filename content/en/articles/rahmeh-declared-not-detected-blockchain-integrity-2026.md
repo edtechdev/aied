@@ -2,7 +2,7 @@
 title: "Declared, Not Detected: A Blockchain-Anchored, Agentic Framework for Academic Integrity in the Generative AI Era"
 doi: "10.3390/info17111094"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/rahmeh-declared-not-detected-blockchain-integrity-2026.md']
 confidence: medium
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -27,11 +31,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 1. **The offence is reframed as misdeclaration.** SCRIBE pairs a five-level assistance ladder with a signed attestation of own authorship, so the reportable act is a declaration that does not match how the work was produced rather than the use of a tool.
-2. **The procedure is encoded, not promised.** Seven smart contracts bind the declaration to policy versions, deadlines, panel decisions, and appeals; the authors report that all 59 contract tests pass, each procedural guarantee having a named adverse-path test.
-3. **Within a 0.5% budget, recall is modest and precision high.** In the synthetic test partition SCRIBE refers 30.6% of misdeclarations at 97.1% precision, with a measured false accusation rate of 0.33% — 73 of 22,131 truthful submissions — whereas a simulated detector refers 0.3% at the same budget.
-4. **Process evidence has a hard ceiling.** The process channel's likelihood ratio saturates at 4.29 against prior odds of 0.356, so process evidence alone cannot exceed a posterior of 0.604, below the 0.837 referral threshold; without the oral probe, SCRIBE refers no case at all.
-5. **Evasion splits into two very different threats.** Retyping purchased text leaves referral essentially unchanged at 30.7%, but replaying a plausible writing trace cuts it to 7.2%; bypassing the editor unexpectedly raises referral to 36.4%, though under a 20% oral-capacity limit it falls to 22.9%.
-6. **The equity gain is real but incomplete.** The simulated detector wrongly accuses 61.7% of the least fluent writers at its default threshold, against 0.71% for SCRIBE and 0.44% under a fluency-aware [[rubrics|rubric]]; the residual between-group ratio is 3.9.
+2. **The procedure is encoded, not promised.** Seven smart contracts bind the declaration to policy versions, deadlines, panel decisions, and appeals; the authors report that all contract tests pass, each procedural guarantee having a named adverse-path test.
+3. **Within a tight budget, recall is modest and precision high.** In the synthetic test partition SCRIBE refers less than a third of misdeclarations at high precision, with a very low measured false accusation rate, whereas a simulated detector refers far fewer at the same budget.
+4. **Process evidence has a hard ceiling.** The process channel's likelihood ratio saturates against prior odds, so process evidence alone cannot reach the referral threshold; without the oral probe, SCRIBE refers no case at all.
+5. **Evasion splits into two very different threats.** Retyping purchased text leaves referral essentially unchanged, but replaying a plausible writing trace cuts it sharply; bypassing the editor unexpectedly raises referral, though under an oral-capacity limit it falls.
+6. **The equity gain is real but incomplete.** The simulated detector wrongly accuses most of the least fluent writers at its default threshold, against a tiny fraction for SCRIBE and under a fluency-aware [[rubrics|rubric]]; a residual between-group ratio remains.
 
 ## The design: declaration, ledger, adjudication
 

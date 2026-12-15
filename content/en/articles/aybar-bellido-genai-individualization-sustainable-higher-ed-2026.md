@@ -1,7 +1,7 @@
 ---
 title: "Generative AI for Learning Individualization and Student Support in Sustainable Higher Education: A Systematic Review of Creative Agency, Equitable Learning, and Implications for SDG 4 and SDG 10"
 created: "2026-11-11T08:04:11-05:00"
-updated: "2026-11-11T08:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -32,13 +36,14 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Sixty-one studies, unevenly distributed.** The search covered Scopus, ERIC, ScienceDirect and the MDPI platform, yielding 3,405 records and, after screening, 61 studies in 63 reports from 37 countries. Publication years were skewed to the present: 33 from 2026, 25 from 2025, two from 2024 and one from 2023. Disciplines were mostly multidisciplinary (22), with STEM and computing (14), language and writing (13), health sciences (7) and [[teacher-education|teacher education]] (5) behind them.
-2. **"Individualization" usually means the student decides.** Learner-directed control was coded in 46 of 61 studies (75.4%): students chose timing, focus, prompts or pace. Purpose-built or course-customized systems appeared in ten (16.4%), system-driven adaptive [[personalized-learning|personalization]] in five (8.2%), and educator-designed differentiation in one (1.6%). The authors are explicit that [[agency|learner control]] is not evidence of system adaptation.
-3. **Support functions cluster around explanation and feedback.** Explanation and tutoring appeared in 52 studies (85.2%), writing and task [[feedback|feedback]] in 40 (65.6%), self-regulatory and emotional support in 24 (39.3%), practice, [[assessment|assessment]] and simulation in 20 (32.8%), and programming or [[problem-solving|problem-solving]] in 17 (27.9%). Functions co-occurred: 53 studies (86.9%) reported at least two.
-4. **Creative agency results are mixed within the same studies.** Critical, reflective or problem-solving thinking was reported in 41 studies, autonomy over creative work in 39 and idea generation in 33 — alongside overreliance and reduced independent thinking in 39 (63.9%), loss of voice or authorship in 8, and reduced originality or homogenized output in 8. In one writing experiment, about 71% of AI-assisted introductions consisted of directly copied model text, and participants reported lower perceived control and ownership.
-5. **Equity findings are thinner and rarely comparative.** Thirty-five studies contributed equity evidence: disability-related accessibility in 11, linguistic support in 10, targeted support for identifiable groups or lower-prior-achievement learners in 9. The reviewers note that these show assistance, not reduced disparities; one dyslexia-focused survey did not record participants' diagnoses, and differentiated materials prepared by prospective teachers were never evaluated with the pupils they were designed for.
-6. **The evidence base is methodologically soft in ways that matter.** Dual appraisal with the [[mixed-methods-research|Mixed Methods]] Appraisal Tool reached κ = 0.664 (82.9% agreement). Of 675 applicable judgments, 55.9% were "Yes", 24.9% "Can't tell" and 19.3% "No". Confounding control was rated "No" in all 16 non-randomized appraisals; representativeness was "No" in 18 of 24 [[quantitative-research|quantitative]] descriptive studies; integrated interpretation was "No" in 15 of 37 mixed-methods studies.
-7. **The SDG connection is interpretive, not measured.** Seven studies framed their work around SDG 4 and one around SDG 10; only one named a specific target (4.5), and no study measured an official SDG indicator. A sensitivity analysis temporarily removing 39 of 61 studies (63.9%) left the themes represented but sharply narrower — system-driven adaptation fell from five studies to one — which the authors read as persistence of themes rather than robustness.
+1. **Sixty-one studies, unevenly distributed.** The search covered Scopus, ERIC, ScienceDirect, and the MDPI platform, yielding thousands of records and, after screening, 61 studies in 63 reports from 37 countries. Publication years clustered in the most recent two years, and disciplines were mostly multidisciplinary, followed by STEM and computing, language and writing, health sciences, and [[teacher-education|teacher education]].
+2. **"Individualization" usually means the student decides.** Learner-directed control was coded in most studies: students chose timing, focus, prompts, or pace. Purpose-built or course-customized systems appeared in a small minority, system-driven adaptive [[personalized-learning|personalization]] in fewer still, and educator-designed differentiation in one. The authors are explicit that [[agency|learner control]] is not evidence of system adaptation.
+3. **Support functions cluster around explanation and feedback.** Explanation and tutoring appeared in most studies, writing and task [[feedback|feedback]] in about two-thirds, self-regulatory and emotional support in about two-fifths, practice, [[assessment|assessment]], and simulation in about a third, and programming or [[problem-solving|problem-solving]] in just over a quarter. Functions co-occurred: most studies reported at least two.
+4. **Creative agency results are mixed within the same studies.** Critical, reflective, or problem-solving thinking was reported in a large share of studies, autonomy over creative work and idea generation in somewhat fewer, alongside overreliance and reduced independent thinking in many, loss of voice or authorship in a handful, and reduced originality or homogenized output in another handful. In one writing experiment, about seventy per cent of AI-assisted introductions consisted of directly copied model text, and participants reported lower perceived control and ownership.
+5. **Equity findings are thinner and rarely comparative.** About thirty-five studies contributed equity evidence: disability-related accessibility in a small group, linguistic support in another, targeted support for identifiable groups or lower-prior-achievement learners in a handful. The reviewers note that these show assistance, not reduced disparities; one dyslexia-focused survey did not record participants' diagnoses, and differentiated materials prepared by prospective teachers were never evaluated with the pupils they were designed for.
+6. **The evidence base is methodologically soft in ways that matter.** Dual appraisal with the [[mixed-methods-research|Mixed Methods]] Appraisal Tool produced only moderate agreement. Of the applicable judgments, roughly half were "Yes", a quarter "Can't tell", and the rest "No". Confounding control was rated "No" in every non-randomized appraisal; representativeness was "No" in most [[quantitative-research|quantitative]] descriptive studies; integrated interpretation was "No" in many mixed-methods studies.
+7. **The SDG connection is interpretive, not measured.** A handful of studies framed their work around SDG 4 and one around SDG 10; only one named a specific target and no study measured an official SDG indicator. A sensitivity analysis temporarily removing most studies left the themes represented but sharply narrower — system-driven adaptation fell to a single study — which the authors read as persistence of themes rather than robustness.
+
 
 ## What the review did
 

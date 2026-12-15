@@ -1,7 +1,7 @@
 ---
 title: "The 5P Reflection Model for Education in the Generative Artificial Intelligence (GenAI) Era"
 created: "2026-09-07T09:09:07-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency]
 pedagogy: [metacognition, self-regulated-learning]
@@ -14,9 +14,14 @@ research_method: [theoretical analysis]
 audience: [instructors, instructional designers, researchers]
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As [[generative-ai|generative AI]] makes it hard to authenticate student [[reflection|reflection]] — a student's reflection may be authored by an AI rather than by the learner — this [[design-based-research|design-based research]] paper argues that traditional reflection models (Kolb, Gibbs, DIEP, Schön, Mezirow, Boud) lack strategies for the GenAI era and proposes a GenAI-aware **5P Reflection Model** (Purpose, Process, Product, Pitfalls, Plan). The model fuses features from experiential, transformative, reflective-practitioner, emotional, and [[self-regulated-learning|self-regulated learning]] theories, embeds explicit handling of GenAI risks ([[hallucination-risk|hallucination]], plagiarism, [[cognitive-offloading|over-reliance]], [[privacy|privacy]]), and embodies a "process over product" philosophy that documents prompts, iterations, and validation rather than just the final output. It positions structured reflection as a way to preserve authenticity, [[agency|learner agency]], and [[academic-integrity|integrity]] when learners co-create meaning with AI.
+> **Synthesis:** Kadel et al. (2026) report that as [[generative-ai|generative AI]] makes it hard to authenticate student [[reflection|reflection]] — a student's reflection may be authored by an AI rather than by the learner — this [[design-based-research|design-based research]] paper argues that traditional reflection models (Kolb, Gibbs, DIEP, Schön, Mezirow, Boud) lack strategies for the GenAI era and proposes a GenAI-aware **5P Reflection Model** (Purpose, Process, Product, Pitfalls, Plan). The model fuses features from experiential, transformative, reflective-practitioner, emotional, and [[self-regulated-learning|self-regulated learning]] theories, embeds explicit handling of GenAI risks ([[hallucination-risk|hallucination]], plagiarism, [[cognitive-offloading|over-reliance]], [[privacy|privacy]]), and embodies a "process over product" philosophy that documents prompts, iterations, and validation rather than just the final output. It positions structured reflection as a way to preserve authenticity, [[agency|learner agency]], and [[academic-integrity|integrity]] when learners co-create meaning with AI.
 
 ## Why reflection models must change
 

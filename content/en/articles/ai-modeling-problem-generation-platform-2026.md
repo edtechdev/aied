@@ -2,7 +2,7 @@
 title: "Creating an AI-powered platform for generating modelling problems: A case study on direct variation in secondary school mathematics"
 doi: "10.1016/j.caeai.2026.100640"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 methods: [mixed-methods-research]
 sources: ['raw/papers/ai-modeling-problem-generation-platform-2026.md']
@@ -14,9 +14,14 @@ page_kind: [implementation]
 discipline: [math education]
 audience: [instructors, curriculum designers, instructional designers]
 level: [secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Grounding [[generative-ai|generative AI]] in explicit modeling design principles and a small base of expert-vetted [[rubrics|exemplars]] yielded classroom-ready, [[curriculum-design|curriculum]]-aligned tasks: students made large, statistically significant short-term gains in both school mathematics and modeling competencies, and teachers rated the resources positively on all five evaluation dimensions. The same design also bounded the result. Cognitive engagement was unrelated to achievement, discourse stayed instructor-led with limited student-initiated contributions, and accuracy problems persisted: unrealistic numerical values, oversimplified assumptions, and distorted AI-generated images. The authors therefore frame the platform as a human-AI co-design partner rather than a replacement for [[teacher-role|teacher]] expertise.
+> **Synthesis:** Lo et al. (2026) report that Grounding [[generative-ai|generative AI]] in explicit modeling design principles and a small base of expert-vetted [[rubrics|exemplars]] yielded classroom-ready, [[curriculum-design|curriculum]]-aligned tasks: students made large, statistically significant short-term gains in both school mathematics and modeling competencies, and teachers rated the resources positively on all five evaluation dimensions. The same design also bounded the result. Cognitive engagement was unrelated to achievement, discourse stayed instructor-led with limited student-initiated contributions, and accuracy problems persisted: unrealistic numerical values, oversimplified assumptions, and distorted AI-generated images. The authors therefore frame the platform as a human-AI co-design partner rather than a replacement for [[teacher-role|teacher]] expertise.
 
 Lo and colleagues report the design, development, and evaluation of an AI-powered platform that generates mathematical modeling problems together with teacher-facing [[pedagogy|pedagogical]] recommendations for [[k-12|secondary school]] mathematics. The work responds to two gaps identified in the literature: teachers lack the time and suitable resources to design high-quality modeling tasks, and existing [[generative-ai|generative AI]] tools typically generate conventional word problems or routine mathematics exercises rather than tasks that build modeling competencies such as making assumptions and identifying relevant factors. The platform was built through the ADDIE (Analysis, Design, Development, Implementation, Evaluation) approach, integrating seven published design principles for mathematical modeling instruction with [[rag|retrieval-augmented generation]] over expert-crafted exemplar tasks. Direct variation was chosen as an accessible, curriculum-aligned case.
 
@@ -25,12 +30,12 @@ The empirical component is an in-depth [[mixed-methods-research|mixed-methods]] 
 
 ## Key Findings
 
-1. **Large short-term [[learning-gains|learning gains]].** Students (n = 49) scored far higher on the post-test (median 15.00) than the pre-test (median 7.00), with modeling items climbing from a median of 1.00 to 8.00. The authors caution that the same-day pre-/post-test design and the similarity between lecture examples and test items may have inflated the gains.
-2. **Modeling competencies improved markedly.** On the post-test, over 90% of the students provided correct solutions for making assumptions in both linear and exponential relationships, and about 70% correctly identified relevant factors. Even so, over 25% of the students were still unable to provide correct solutions on some items; identifying factors in the exponential context reached 85.7% correct.
+1. **Large short-term [[learning-gains|learning gains]].** Students (n = 49) scored far higher on the post-test than on the pre-test, with modeling items climbing steeply from a low baseline. The authors caution that the same-day pre-/post-test design and the similarity between lecture examples and test items may have inflated the gains.
+2. **Modeling competencies improved markedly.** On the post-test, most students provided correct solutions for making assumptions in both linear and exponential relationships, and a clear majority correctly identified relevant factors. Even so, a substantial minority were still unable to provide correct solutions on some items.
 3. **Engagement dimensions behaved differently.** [[student-engagement|Behavioral engagement]] predicted post-test scores and emotional engagement predicted learning gains, each explaining roughly a tenth of the variance, while cognitive engagement predicted neither. Only 63.3% of students reported joining class discussions.
-4. **Classroom discourse stayed instructor-led.** Coding of 151 speech turns across five lecture episodes, using a mathematics-discourse-in-instruction framework, showed the resources structured the "I do, we do, you do" progression through naming, legitimations, examples, and tasks. The instructor's MDI moves decreased from 20 (I do) and 18 (we do) to 15 (you do) speech turns, while student responses accounted for only 2 to 6 speech turns in each [[problem-solving|problem-solving]] episode, leaving opportunities for extended, student-initiated contributions limited.
-5. **Teachers rated the resources positively.** All five evaluative dimensions exceeded 4.0 on a five-point scale, and over 80% of the 36 teachers rated each aspect "good" or "very good"; inclusivity and [[ethics|ethics]] was the weakest at 4.08 with 80.6% agreement, and [[qualitative-research|qualitative]] coding reached high inter-coder agreement.
-6. **Data realism and task variety were the recurrent weaknesses.** Both expert and teacher feedback flagged numerical values adjusted for computational convenience; one generated context cited a petrol price of HKD 18 per litre when the market rate was around HKD 30 at the time of content generation. Fifteen teachers praised the everyday-life scenarios, while three cited oversimplified assumptions, three cited weak data realism, and five cited limited variety and difficulty, with few tasks involving inverse or joint variations.
+4. **Classroom discourse stayed instructor-led.** Coding of lecture speech turns, using a mathematics-discourse-in-instruction framework, showed the resources structured the "I do, we do, you do" progression through naming, legitimations, examples, and tasks. The instructor carried most of the talk while student responses were few in each [[problem-solving|problem-solving]] episode, leaving opportunities for extended, student-initiated contributions limited.
+5. **Teachers rated the resources positively.** Every evaluative dimension scored above the midpoint of the five-point scale, and most of the 36 teachers rated each aspect "good" or "very good"; inclusivity and [[ethics|ethics]] was the weakest, and [[qualitative-research|qualitative]] coding reached high inter-coder agreement.
+6. **Data realism and task variety were the recurrent weaknesses.** Both expert and teacher feedback flagged numerical values adjusted for computational convenience; one generated context cited a petrol price well below the market rate at the time of content generation. Several teachers praised the everyday-life scenarios, while others cited oversimplified assumptions, weak data realism, and limited variety and difficulty, with few tasks involving inverse or joint variations.
 
 ## Platform design and development
 

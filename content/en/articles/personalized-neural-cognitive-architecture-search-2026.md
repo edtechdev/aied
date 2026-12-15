@@ -2,7 +2,7 @@
 title: "Personalized neural cognitive architecture search"
 doi: "10.1016/j.caeai.2026.100620"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ["raw/papers/personalized-neural-cognitive-architecture-search-2026.md"]
 technology: [adaptive-learning, cognitive-diagnosis, learning-analytics, personalized-learning]
@@ -12,6 +12,11 @@ research_method: [system development]
 audience: [assessment designers, learning analytics designers, researchers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Jia and Dong propose an AutoML-driven framework for automated generation of personalized neural [[cognitive-diagnosis|cognitive diagnosis]] models, addressing the difficulty of turning large-scale, multi-source learning-process data into valid diagnostic evidence for heterogeneous learner profiles. The framework connects three [[ai-technologies|technologies]]: heterogeneous information network (HIN) representation to fuse [[multimodal|multi-modal]] educational data into dynamic learner profiles, a hierarchical neural architecture search (NAS) space constrained by the functional structure of cognitive diagnosis, and differentiable architecture search accelerated by a variational Bayesian performance predictor. In their taxonomy, [[student-modeling|learner modeling]] supplies the representational foundation, cognitive diagnosis infers mastery states and [[misconceptions|misconceptions]], while recommendation and [[teacher-role|teaching]] quality monitoring are treated as downstream applications rather than optimization targets.
@@ -22,7 +27,7 @@ The system was evaluated on a proprietary [[governance|institutional]] dataset o
 
 ## Key Findings
 
-- Achieves AUC of 89.1%, accuracy of 85.3%, and F1-score of 84.7%, outperforming traditional psychometric baselines (IRT: 68.5% AUC, DINA: 72.3%), neural cognitive diagnosis models (NCDM: 85.6%, DKVMN: 87.2%), and general AutoML baselines (AutoKeras: 88.7%, TPOT: 87.9%).
+- Achieves an AUC of 89.1%, accuracy of 85.3%, and F1-score of 84.7%, outperforming traditional psychometric, neural cognitive diagnosis, and general AutoML baselines.
 - The advantage over AutoKeras (a 0.4 percentage-point AUC advantage reported as statistically significant) comes with fewer parameters (642k vs 678k) and lower inference latency (3.9 ms vs 4.5 ms), reflecting an accuracy–efficiency balance rather than predictive gains alone.
 - An education-constrained search space contributes meaningfully: the same algorithm under a neutral (unconstrained) space reaches 87.8% AUC, versus 89.1% with the constrained space, indicating gains come from both the search algorithm and domain-aligned architecture design.
 - Ablation shows the HIN representation matters most: removing it drops knowledge mastery rate and learning efficiency by five to six percentage points; behavioral-sequence processing contributes ~30% and bottleneck feedforward modules ~25% of the total performance gain, with meta-path attention alone accounting for ~45%.

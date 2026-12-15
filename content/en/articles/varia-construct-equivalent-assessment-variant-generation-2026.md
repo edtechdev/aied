@@ -2,7 +2,7 @@
 title: "VARIA: Benchmarking Frontier LLMs on Construct-Equivalent Assessment Variant Generation"
 doi: "10.35542/osf.io/u6xef_v2"
 created: "2026-09-07T09:09:07-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 assessment: [assessment-validity, authentic-assessment, automated-assessment, academic-integrity]
@@ -11,9 +11,14 @@ sources: ['raw/papers/varia-construct-equivalent-assessment-variant-generation-2
 confidence: high
 audience: [assessment designers, researchers, institutions]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** AI-Integrated [[authentic-assessment|Authentic Assessment]] (AIAA) frameworks propose to replace surveillance-based [[academic-integrity|proctoring]] with per-student task variation — each examinee gets a unique-but-equivalent performance task — but this "no-surveillance" integrity guarantee depends on an unverified capability: that [[llm|LLMs]] can generate variants that are simultaneously surface-distinct, [[assessment-validity|construct-equivalent]], [[rubrics|rubric]]-applicable, and difficulty-matched. This paper introduces **VARIA**, a [[benchmark|benchmark]] that operationalizes this presumption as four measurable properties of a generated variant set. A pilot of 600 variants across 60 condition cells found frontier models cluster tightly on a composite integrity score (joint 𝒥 = 0.81–0.88) while non-frontier references collapse to 0.50–0.55 — a large capability-tier gap — with [[prompt-engineering|prompting strategy]] selecting an operating point on the diversity-equivalence-readability surface rather than a uniformly best protocol.
+> **Synthesis:** Lee (2026) reports that AI-Integrated [[authentic-assessment|Authentic Assessment]] (AIAA) frameworks propose to replace surveillance-based [[academic-integrity|proctoring]] with per-student task variation — each examinee gets a unique-but-equivalent performance task — but this "no-surveillance" integrity guarantee depends on an unverified capability: that [[llm|LLMs]] can generate variants that are simultaneously surface-distinct, [[assessment-validity|construct-equivalent]], [[rubrics|rubric]]-applicable, and difficulty-matched. This paper introduces **VARIA**, a [[benchmark|benchmark]] that operationalizes this presumption as four measurable properties of a generated variant set. A pilot of 600 variants across 60 condition cells found frontier models cluster tightly on a composite integrity score (joint 𝒥 = 0.81–0.88) while non-frontier references collapse to 0.50–0.55 — a large capability-tier gap — with [[prompt-engineering|prompting strategy]] selecting an operating point on the diversity-equivalence-readability surface rather than a uniformly best protocol.
 
 ## The variation-at-scale presumption
 

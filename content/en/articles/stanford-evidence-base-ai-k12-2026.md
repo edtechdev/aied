@@ -1,7 +1,7 @@
 ---
 title: "The Evidence Base on AI in K-12: A November 2026 Review"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-11-11T06:58:29-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, sociocultural-learning]
@@ -15,9 +15,14 @@ doi: "10.26300/80wn-ca81"
 source_depth: full text
 confidence: high
 page_kind: [synthesis, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Stanford's AI Hub for Education has doubled its causal evidence base in eight months. The March 2026 review found 20 studies that met What Works Clearinghouse standards among 818 papers; the November 2026 update adds 32 more — 28 student-facing and four educator-facing — for a total of 52, drawn from a repository that now holds 1,686 papers. Five of the new student studies were conducted in U.S. K-12 settings, against none in March. The update does not overturn the March conclusions so much as split them: using AI to produce work still predicts worse unaided performance, using it to explain and guide can predict better, and neither pattern is consistent. The most actionable new evidence is about design and delivery — adaptive sequencing, required mastery, and guidance on how to use the tool — and the most sobering is a randomized study in which giving teachers a broad AI teaching assistant reduced student motivation and confidence.
+> **Synthesis:** Walker et al. (2026) report that Stanford's AI Hub for Education has doubled its causal evidence base in eight months. The March review found a couple of dozen studies that met What Works Clearinghouse standards among hundreds of papers; the November update adds many more — mostly student-facing, with some educator-facing — for a total in the dozens, drawn from a repository that now holds over a thousand papers. A handful of the new student studies were conducted in U.S. K-12 settings, against none in March. The update does not overturn the March conclusions so much as split them: using AI to produce work still predicts worse unaided performance, using it to explain and guide can predict better, and neither pattern is consistent. The most actionable new evidence is about design and delivery — adaptive sequencing, required mastery, and guidance on how to use the tool — and the most sobering is a randomized study in which giving teachers a broad AI teaching assistant reduced student motivation and confidence.
 
 **Stanford SCALE Initiative, AI Hub for Education** — March 2026 review and November 2026 update. The update covers papers published October 2025 to June 2026.
 

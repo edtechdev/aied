@@ -2,7 +2,7 @@
 title: "Fifty years of topic development, thematic combination, and AI's evolving reach in Computers & Education"
 doi: "10.1016/j.compedu.2026.105755"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/wu-fifty-years-ai-reach-computers-education-2026.md']
 confidence: medium
@@ -19,18 +19,22 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Wu and colleagues model the first fifty years of *Computers & Education* — 5,739 records assembled, 5,387 eligible articles and reviews — with an eighteen-topic structural topic model, tracing prevalence across five historical periods and the ordered pairing of primary and secondary topics inside each article. The ten most frequent topic pairs covered nearly three-quarters of documents in 1976–1989 and only about a sixth by 2010–2019, a diversification the authors treat as the journal's real intellectual history. A dictionary-based, human-validated AI corpus of 390 records (7.2%) spreads across 17 of the 18 topics, and annual AI prevalence accelerates sharply after 2018. The authors insist this records research attention, not demonstrated effectiveness.
+> **Synthesis:** Wu and colleagues model the first fifty years of *Computers & Education* — from its founding through mid-2026 — with an eighteen-topic structural topic model, tracing prevalence across historical periods and the ordered pairing of primary and secondary topics inside each article. The most frequent topic pairs covered nearly three-quarters of documents in the early decades and only about a sixth by the 2010s, a diversification the authors treat as the journal's real intellectual history. A dictionary-based, human-validated AI corpus of 390 records spreads across most topics, and annual AI prevalence accelerates sharply after 2018. The authors insist this records research attention, not demonstrated effectiveness. The historical point is that newer AI work arrived on top of established topics rather than replacing them, even as the journal's topic mix became more varied.
 
 ## Key Findings
-1. **A fifty-year corpus, modeled as eighteen topics.** The authors assembled 5,739 records, retained 5,387 eligible articles and reviews, and fitted an eighteen-topic structural topic model over 2,412 terms and 471,226 tokens.
+1. **A fifty-year corpus, modeled as eighteen topics.** The authors assembled thousands of records, retained eligible articles and reviews, and fitted an eighteen-topic structural topic model over a large vocabulary and token set.
 2. **Four concerns anchor the topic structure.** The four most prevalent topics — learning achievement, teacher integration, computer-assisted learning in engineering and mathematics, and educational tool design — account for about a third of modeled text, led by technology interventions and learning achievement at just under a tenth.
-3. **Within-article combinations diversified sharply.** The ten most frequent primary–secondary topic pairs represented nearly three-quarters of documents in 1976–1989 but only about a sixth in 2010–2019, while observed ordered pairs rose from 67 to 261.
-4. **The recent period is slightly less diverse, not more concentrated.** In 2020–partial 2026 the archive shows 211 observed pairs and a top-ten share of about a fifth, a modest decline from the 2010s peak that the authors attribute partly to the shorter window.
-5. **AI is distributed across the curriculum of concerns.** The validated AI corpus contains 390 records and appears in 17 of the 18 topics; [[self-regulated-learning|self-regulated learning]] and personalized support carries the largest share, followed by intelligent tutoring, learning analytics and language learning.
-6. **AI publication prevalence turned upward after 2018.** The annual odds that an article was AI-related rose by about a fifth a year through the late 1980s, declined slightly until 2018, then increased by about two-fifths a year to 2025, reaching a share of about a third in 2025 and a majority in partial 2026.
+3. **Within-article combinations diversified sharply.** The ten most frequent primary–secondary topic pairs represented nearly three-quarters of documents in the early period but only about a sixth by the 2010s, while observed ordered pairs rose severalfold.
+4. **The recent period is slightly less diverse, not more concentrated.** In the latest window the archive shows fewer observed pairs and a top-ten share of about a fifth, a modest decline from the 2010s peak that the authors attribute partly to the shorter window.
+5. **AI is distributed across the curriculum of concerns.** The validated AI corpus appears in most of the eighteen topics; [[self-regulated-learning|self-regulated learning]] and personalized support carries the largest share, followed by intelligent tutoring, learning analytics, and language learning.
+6. **AI publication prevalence turned upward after 2018.** The annual odds that an article was AI-related rose through the late 1980s, declined slightly until 2018, then increased sharply through 2025, reaching a substantial share and then a majority in the partial final year.
 
 ## A journal history told through topic mixtures
 

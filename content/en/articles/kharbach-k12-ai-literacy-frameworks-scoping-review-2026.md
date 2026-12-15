@@ -1,7 +1,7 @@
 ---
 title: "K-12 AI literacy frameworks after generative AI: A scoping review"
 created: "2026-11-01T09:09:38-05:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026"
 doi: "10.30935/ijpdll/19665"
 type: article
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A [[meta-analysis-systematic-review|scoping review]] of 50 K-12 [[ai-literacy|AI literacy]] frameworks published in 2024 and 2025 finds a field producing structure faster than it produces agreement. The frameworks sort into four clusters, lean heavily on self-report scales, and share a five-dimension vocabulary whose labels do not line up. Grade progression is proposed almost everywhere and evidenced nowhere: no study followed the same students across bands. [[generative-ai|Generative AI]], the reason most of this work exists, stays at the edge of the instruments meant to measure it.
+> **Synthesis:** Kharbach and Woodworth (2026) report that a [[meta-analysis-systematic-review|scoping review]] of 50 K-12 [[ai-literacy|AI literacy]] frameworks published in 2024 and 2025 finds a field producing structure faster than it produces agreement. The frameworks sort into four clusters, lean heavily on self-report scales, and share a five-dimension vocabulary whose labels do not line up. Grade progression is proposed almost everywhere and evidenced nowhere: no study followed the same students across bands. [[generative-ai|Generative AI]], the reason most of this work exists, stays at the edge of the instruments meant to measure it.
 
 ## Key Findings
 
@@ -92,4 +96,4 @@ Subject integration offers a cheaper entry point than a standalone course. Smysl
 
 ## Citation
 
-Kharbach, M., Woodworth, J., & Sawchuk, S. (2026). K-12 AI literacy frameworks after generative AI: A scoping review. *International Journal of Professional Development, Learners and Learning, 8*(2), Article e2618. https://doi.org/10.30935/ijpdll/19665
+Kharbach, M., Woodworth, J., & Sawchuk, S. (2026). [K-12 AI literacy frameworks after generative AI: A scoping review](https://doi.org/10.30935/ijpdll/19665). *International Journal of Professional Development, Learners and Learning, 8*(2), Article e2618.

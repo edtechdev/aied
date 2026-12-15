@@ -2,7 +2,7 @@
 title: "Navigating uncertainty: university teachers' experiences and perceptions of generative artificial intelligence in teaching and learning"
 doi: "10.1080/03075079.2025.2550766"
 created: "2026-09-03T12:22:25-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development, teacher-role, theory-development-aied]
 technology: [generative-ai]
@@ -16,9 +16,14 @@ confidence: high
 discipline: [writing education]
 page_kind: [framework]
 methods: [qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Navigating uncertainty** — a [[qualitative-research|qualitative]] study of 24 Swedish university teachers ([[higher-ed|higher education]], disciplines centered on long-form [[writing-education|writing]]: philosophy, law, sociology, education) who took part in [[assessment|assessment]] workshops with [[generative-ai|GAI]] outputs followed by focus-group interviews. Drawing on **postphenomenology and technological mediation theory**, the authors find that the emergence of GAI was experienced as *alarming and overwhelming*, inducing a *state of vulnerability* and *ethical challenges* (fairness, unequal access, bias), while [[prompt-engineering|prompting]] teachers to *rethink assessment*, *re-evaluate teaching priorities* (especially [[critical-thinking|critical thinking]]), and worry that *student learning is at risk* (weakening of skills, desocialisation of learning). The study contributes a technology-mediation account of how [[teacher-role|teachers' roles]] and confidence are unsettled when GAI enters established educational practice.
+> **Synthesis:** Farazouli et al. (2026) report that **Navigating uncertainty** — a [[qualitative-research|qualitative]] study of 24 Swedish university teachers ([[higher-ed|higher education]], disciplines centered on long-form [[writing-education|writing]]: philosophy, law, sociology, education) who took part in [[assessment|assessment]] workshops with [[generative-ai|GAI]] outputs followed by focus-group interviews. Drawing on **postphenomenology and technological mediation theory**, the authors find that the emergence of GAI was experienced as *alarming and overwhelming*, inducing a *state of vulnerability* and *ethical challenges* (fairness, unequal access, bias), while [[prompt-engineering|prompting]] teachers to *rethink assessment*, *re-evaluate teaching priorities* (especially [[critical-thinking|critical thinking]]), and worry that *student learning is at risk* (weakening of skills, desocialisation of learning). The study contributes a technology-mediation account of how [[teacher-role|teachers' roles]] and confidence are unsettled when GAI enters established educational practice.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "An Empirical Study to Understand How Students Use ChatGPT for Writing Essays"
 doi: "10.1145/3772318.3791056"
 created: "2026-11-01T06:47:19-05:00"
-updated: "2026-11-01T13:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/jelson-students-chatgpt-essay-writing-2026.md']
 confidence: medium
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Instead of asking students what they did with [[generative-ai|ChatGPT]], this study watched. Every query, keystroke and paste from 77 college essay writers was logged on an instrumented platform, so use could be coded against the writing process itself. The trace shows delegation that self-report hides: requests handing over whole passages were the most common category, one in five students submitted essays with no typed words of their own, and students with lower writing confidence queried more. Yet most still felt the essay was theirs.
+> **Synthesis:** Jelson et al. (2026) report that Instead of asking students what they did with [[generative-ai|ChatGPT]], this study watched. Every query, keystroke and paste from 77 college essay writers was logged on an instrumented platform, so use could be coded against the writing process itself. The trace shows delegation that self-report hides: requests handing over whole passages were the most common category, one in five students submitted essays with no typed words of their own, and students with lower writing confidence queried more. Yet most still felt the essay was theirs.
 
 ## Key Findings
 
-1. Seventy-seven US college students wrote one argumentative essay on an ACT-style automation prompt, on a platform that logged every ChatGPT query, its response, and keystroke-level editor activity including copy and paste. They sent 361 messages, 320 of which fell into the four coding categories and yielded 26 unique codes.
-2. Planning queries were used by 35 of the 77 participants, Reviewing by 34, and Translating by only 10, "the least common query type in our dataset"; all-type requests, handing over planning, translating and reviewing at once, were the most common category, at 137 queries from more than half the students.
-3. Twenty participants asked for an entire essay (AL01), "the most frequently used code among all query types", and 15 (19.5%) submitted essays 100% written by ChatGPT.
+1. Seventy-seven US college students wrote one argumentative essay on an ACT-style automation prompt, on a platform that logged every ChatGPT query, its response, and keystroke-level editor activity including copy and paste. They sent hundreds of messages, most falling into the coding categories and yielding 26 unique codes.
+2. Planning queries were used by 35 of the 77 participants, Reviewing by 34, and Translating by only 10, "the least common query type in our dataset"; all-type requests were the most common category.
+3. Twenty participants asked for an entire essay (AL01), "the most frequently used code among all query types", and 15 submitted essays entirely written by ChatGPT.
 4. Use was bimodal: 39 of the 77 asked at most twice, six never used the tool, and the heaviest participant submitted 27 queries.
-5. K-means at K = 6 produced No Query (n = 6), Planning (16), Translating (5), Reviewing (9), All (25) and Mixed (16); Group A's queries were 95.1% All-type, Group P's 93.0% Planning, Group M's split across Planning (33.2%), Reviewing (37.6%) and All (26.1%).
+5. Cluster analysis produced six groups — No Query, Planning, Translating, Reviewing, All, and Mixed — whose query profiles differed sharply, with Group A and Group P dominated by single types.
 6. Lower writing confidence went with more requests for prose, not more requests for ideas. Students who doubted their writing sent more queries overall, and the association ran through Translating and Reviewing, the categories tied to producing and correcting prose, while Planning and whole-essay requests showed none.
 7. Delegating the whole task came with a weaker sense of authorship. Groups A and M pasted far more ChatGPT text than the other clusters and Group A's essays read more easily, yet only Group A reported lower perceived ownership, while the Mixed group reported more exploration support and the Planning group deeper immersion than the whole-essay users.
 

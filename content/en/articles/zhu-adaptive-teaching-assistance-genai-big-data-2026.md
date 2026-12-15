@@ -2,7 +2,7 @@
 title: "Adaptive teaching assistance model combining generative AI and big data analytics"
 doi: "10.3389/fpsyg.2026.1844703"
 created: "2026-09-23T13:20:00-04:00"
-updated: "2026-09-23T13:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [mastery-learning, scaffolding]
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Zhu, Luo, and Li (2026) propose an adaptive teaching assistance model that joins [[generative-ai|generative AI]] with big data analytics in a single closed loop for [[music-education|music education]]. A cross modal transformer aligns performance audio with symbolic score features under a contrastive loss, and a Proximal Policy Optimization layer turns the resulting error signals into rewards that steer generated practice tracks. The authors test the pipeline in a 12 week quasi-experiment with 120 undergraduate music majors, 60 receiving system feedback and 60 receiving traditional [[teacher-role|teacher]]-led guidance. Peak cosine similarity between generated tracks and learner skill profiles reached 0.962, rhythm error recall reached 91.2%, and the PPO policy stabilized at a cumulative reward of 95.12. A linear mixed model found a significant Group x Time interaction favoring the experimental group, whose mean score reached 77.9 against 68.8 for controls. The authors frame the results as technical feasibility and preliminary educational potential, not established [[pedagogy|pedagogical]] effectiveness.
+> **Synthesis:** Zhu, Luo, and Li (2026) propose an adaptive teaching assistance model that joins [[generative-ai|generative AI]] with big data analytics in a single closed loop for [[music-education|music education]]. A cross modal transformer aligns performance audio with symbolic score features under a contrastive loss, and a Proximal Policy Optimization layer turns the resulting error signals into rewards that steer generated practice tracks. The authors test the pipeline in a twelve-week quasi-experiment with undergraduate music majors, half receiving system feedback and half receiving traditional [[teacher-role|teacher]]-led guidance. Peak cosine similarity between generated tracks and learner skill profiles exceeded 0.96, rhythm error recall was high, and the PPO policy stabilized at a high cumulative reward. A linear mixed model found a significant Group x Time interaction favoring the experimental group, whose mean score reached 77.9 against 68.8 for controls. The authors frame the results as technical feasibility and preliminary educational potential, not established [[pedagogy|pedagogical]] effectiveness.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT-Assisted script concordance testing in anesthesiology education: a validity study of scenario generation and automated scoring"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10903-6"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Keskin and colleagues tested ChatGPT in two roles at once: drafting pediatric anesthesiology Script Concordance Test scenarios and standing in for the expert panel that turns responses into a scoring key. GPT-4 produced six clinical scenarios and 24 items in 170 minutes, and a six-member expert review removed one item, leaving 23 administered to 79 anesthesiology residents. Two keys were then built — one from 15 board-certified specialists, one from a GPT-4 simulation of 15 virtual experts — and applied to the same responses. The AI key held together less well: Cronbach's alpha was 0.27 for experts and 0.43 for residents against 0.55 and 0.59 for the expert key, agreement between keys was poor for experts (ICC = 0.385) and moderate for residents (ICC = 0.722), and only the expert key separated specialists from trainees. The authors conclude that [[generative-ai|generative AI]] is a workable drafting aid for [[automated-question-generation|item generation]] under expert supervision, but that a simulated panel cannot yet carry the [[assessment-validity|validity]] weight of a human reference panel in [[summative-assessment|summative]] use.
+> **Synthesis:** Keskin and colleagues tested ChatGPT in two roles at once: drafting pediatric anesthesiology Script Concordance Test scenarios and standing in for the expert panel that turns responses into a scoring key. GPT-4 produced clinical scenarios and items in under three hours, and an expert review removed one item before administration to anesthesiology residents. Two keys were then built — one from board-certified specialists, one from a GPT-4 simulation of virtual experts — and applied to the same responses. The AI key held together less well: internal consistency was lower for both experts and residents than under the expert key, agreement between keys was poor for experts and moderate for residents, and only the expert key separated specialists from trainees. The authors conclude that [[generative-ai|generative AI]] is a workable drafting aid for [[automated-question-generation|item generation]] under expert supervision, but that a simulated panel cannot yet carry the [[assessment-validity|validity]] weight of a human reference panel in [[summative-assessment|summative]] use.
 
 ## Key Findings
 1. **Item generation was fast and mostly acceptable.** Six scenarios and 24 items took 170 minutes, and expert review rated 108 items (75.0%) scientifically appropriate before removing one, leaving 23.

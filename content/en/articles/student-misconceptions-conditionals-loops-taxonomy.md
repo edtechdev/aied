@@ -1,7 +1,7 @@
 ---
 title: "How Students (Mis)understand Conditionals and Loops – A Taxonomy"
 created: "2026-05-27T07:38:00-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ confidence: high
 page_kind: [synthesis]
 sources: ['raw/papers/2605.26966.md']
 methods: [benchmark, mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Rather than treating every wrong answer as one undifferentiated error, this paper splits novice difficulties with conditionals and loops by the concept students fail to grasp and by how they fail to grasp it. The hierarchy, 5 error categories for selection and 7 for iteration, gives [[cs-education|CS education]] researchers and tool builders a shared vocabulary for [[misconceptions|misconceptions]], and shows how one visible error can mask distinct mental models.
+> **Synthesis:** Eckert (2026) reports that Rather than treating every wrong answer as one undifferentiated error, this paper splits novice difficulties with conditionals and loops by the concept students fail to grasp and by how they fail to grasp it. The hierarchy, 5 error categories for selection and 7 for iteration, gives [[cs-education|CS education]] researchers and tool builders a shared vocabulary for [[misconceptions|misconceptions]], and shows how one visible error can mask distinct mental models.
 
 Eckert and Kautz (Hamburg University of Technology) present a fine-grained taxonomy of novice programmers' difficulties reading and understanding two control-flow constructs: selection and iteration. It was built through the Extended Taxonomy [[design-thinking|Design Process]] (ETDP), which alternates between existing literature and the authors' own data — semi-structured interviews and written tests in introductory programming courses — and aims to give a harmonized framework for classifying student errors and judging whether a discovered error is new or a known facet.
 

@@ -1,7 +1,7 @@
 ---
 title: "LoRA Fine-Tuned Models for Control Systems Course Q&A: A Multidimensional Evaluation of Model Scale and Rank Effects"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T09:08:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-ai-interaction]
 technology: [adaptive-learning, conversational-ai, educational-nlp, llm, llm-training-and-fine-tuning]
@@ -13,9 +13,14 @@ discipline: engineering education
 audience: [instructors, researchers]
 level: higher ed
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study asks whether low-rank adaptation (LoRA) can align [[open-source|open source]] instruction-tuned [[llm|LLM]] models with the response conventions of a single university course, and how that alignment interacts with model size and adapter rank. From a Linear Control Systems course the authors built 360 system-user-assistant dialogues with reference answers restructured into a Solution-Method-Teaching-Points format, then fine-tuned Qwen2.5-3B-Instruct and Qwen2.5-7B-Instruct at several adapter ranks under one fixed protocol. LoRA improved both reference-answer similarity and template stability: 7B-r16 reached ROUGE-L 0.4093 and BERTScore-F1 0.8643, and bootstrap 95% confidence intervals for the ROUGE-L gains stayed above zero. The authors are explicit that these metrics capture textual similarity and formatting consistency only, and that formula accuracy and derivational rigor in [[engineering-education|engineering education]] still require expert judgment.
+> **Synthesis:** Lu et al. (2026) ask whether low-rank adaptation (LoRA) can align [[open-source|open source]] instruction-tuned [[llm|LLM]] models with the response conventions of a single university course, and how that alignment interacts with model size and adapter rank. From a Linear Control Systems course the authors built 360 system-user-assistant dialogues with reference answers restructured into a Solution-Method-Teaching-Points format, then fine-tuned Qwen2.5-3B-Instruct and Qwen2.5-7B-Instruct at several adapter ranks under one fixed protocol. LoRA improved both reference-answer similarity and template stability: 7B-r16 reached ROUGE-L 0.4093 and BERTScore-F1 0.8643, and bootstrap 95% confidence intervals for the ROUGE-L gains stayed above zero. The authors are explicit that these metrics capture textual similarity and formatting consistency only, and that formula accuracy and derivational rigor in [[engineering-education|engineering education]] still require expert judgment.
 
 ## Key Findings
 1. The dataset contains 360 English question-answer dialogues built from Linear Control Systems exercises, split into 270 training (75%), 36 validation (10%) and 54 test samples (15%) by stratified random sampling on knowledge point and question type, with no exact duplicates across subsets.

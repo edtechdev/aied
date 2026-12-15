@@ -2,7 +2,7 @@
 title: "Trusting AI too much? Psychological correlates of overtrust and the role of AI literacy"
 doi: "10.1186/s40359-026-05797-4"
 created: "2026-11-01T09:08:37-05:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/kim-overtrust-ai-literacy-2026.md']
 confidence: medium
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A survey of 300 South Korean university students found that the learners most likely to overtrust ChatGPT were not the uncertain ones. [[self-efficacy|Academic self-efficacy]] and [[motivation|intrinsic motivation]] both predicted higher overtrust, contrary to the authors' hypotheses. [[ai-literacy|AI literacy]] correlated with overtrust hardly at all, yet inside a serial mediation model it carried a negative association once performance expectancy was held constant. High expectations combined with high literacy predicted lower overtrust across all three traits.
+> **Synthesis:** Kim and Kim (2026) report that a survey of 300 South Korean university students found that the learners most likely to overtrust ChatGPT were not the uncertain ones. [[self-efficacy|Academic self-efficacy]] and [[motivation|intrinsic motivation]] both predicted higher overtrust, contrary to the authors' hypotheses. [[ai-literacy|AI literacy]] correlated with overtrust hardly at all, yet inside a serial mediation model it carried a negative association once performance expectancy was held constant. High expectations combined with high literacy predicted lower overtrust across all three traits.
 
 ## Key Findings
 

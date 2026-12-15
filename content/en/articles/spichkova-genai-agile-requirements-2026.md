@@ -1,7 +1,7 @@
 ---
 title: "Does GenAI Perform Better than Students and Novice Software Developers in Agile/Scrum Requirements Engineering Tasks?"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-12T09:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [case study, thematic analysis]
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 pedagogy: [professional-training, problem-solving]
 technology: [generative-ai, llm]
@@ -27,14 +31,14 @@ assessment: [assessment]
 methods: [qualitative-research]
 ---
 
-> **Synthesis:** Spichkova analyzed [[feedback|marking feedback]] on product backlogs built by 211 student teams — 144 Bachelor's and 67 Master's — across four semesters of an Agile/Scrum course, and derived 17 recurring mistake types in six categories, packaged as a checklist for students and junior developers. Priorities were the most common failure (81% of Bachelor's teams, 67% of Master's), followed by backlog scope and content (74% vs 39%), effort estimation (45% vs 33%), [[reading-education|readability]] and style (44% vs 37%) and user-story format (42% vs 31%). Teams that attended a workshop introducing the checklist made mistakes in 1.67 categories against 2.6 for absent Master's teams. She then gave the same elicitation notes to five [[llm|LLMs]] under a zero-shot [[prompt-engineering|prompt]]: GPT-6.1 Sol Medium produced 26–33 items and, on her reading, outperformed the teams on scope, user-story format, priorities and effort, while Val and Gemini 2.0 Flash produced weaker backlogs. The comparison is descriptive, coded by the author alone, and grounded in marking feedback rather than raw submissions.
+> **Synthesis:** Spichkova analyzed [[feedback|marking feedback]] on product backlogs built by 211 student teams across four semesters of an Agile/Scrum course, and derived 17 recurring mistake types in six categories, packaged as a checklist for students and junior developers. Priorities were the most common failure, followed by backlog scope and content, effort estimation, [[reading-education|readability]] and style, and user-story format, and Master's teams outperformed Bachelor's teams on most of these. Teams that attended a workshop introducing the checklist made mistakes in fewer categories than teams that did not. She then gave the same elicitation notes to five [[llm|LLMs]] under a zero-shot [[prompt-engineering|prompt]]: GPT-6.1 Sol Medium produced 26–33 items and, on her reading, outperformed the teams on scope, user-story format, priorities and effort, while Val and Gemini 2.0 Flash produced weaker backlogs. The comparison is descriptive, coded by the author alone, and grounded in marking feedback rather than raw submissions.
 
 ## Key Findings
 
 1. **Priorities were the most common mistake.** 81% of Bachelor's teams and 67% of Master's teams had priority-related issues, often reading "low priority" as a should-have rather than a nice-to-have.
-2. **Scope and content separated the cohorts most.** 74% of Bachelor's teams and 39% of Master's teams had scope or content issues; 31% and 15% respectively omitted functionalities, usually low-priority ones.
-3. **Effort estimates were present but not credible.** 45% of Bachelor's teams and 33% of Master's teams had effort issues; only 1% omitted estimates entirely, while 34% and 25% gave unrealistic ones.
-4. **The checklist workshop tracked with fewer mistakes.** Attending Master's teams averaged 1.67 mistake categories against 2.6 (35.90% better) and 48.81% fewer mistake types; Bachelor's teams averaged 2.52 against 3.13.
+2. **Scope and content separated the cohorts most.** Scope and content issues affected Bachelor's teams far more than Master's teams; a minority omitted functionalities, usually low-priority ones.
+3. **Effort estimates were present but not credible.** Effort issues affected about a third of both cohorts; a few teams omitted estimates entirely while others gave unrealistic ones.
+4. **The checklist workshop tracked with fewer mistakes.** Attending Master's teams averaged fewer mistake categories and fewer mistake types than non-attending teams, and Bachelor's teams showed the same pattern.
 5. **A current [[generative-ai|GenAI]] model beat the teams on most criteria.** Under one zero-shot prompt, GPT-6.1 Sol Medium generated 26–33 items and matched or exceeded the student teams on scope, user-story format, priorities and effort.
 6. **Older models missed whole functionalities.** Val generated 9–14 items and missed seven functionalities in one case; Gemini 2.0 Flash generated 17–37, some of them page descriptions rather than user stories.
 

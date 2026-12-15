@@ -2,7 +2,7 @@
 title: "Motivational organization in AI-supported writing: A self-determination perspective"
 doi: "10.1016/j.caeo.2026.100430"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-11-01T08:06:18-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/schweder-motivational-organization-ai-writing-sdt-2026.md']
 confidence: high
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Four hundred and six students in Grades 5–8 at three German [[k-12|secondary schools]] wrote two comparable creative-narrative tasks — one with no digital tools, one with [[generative-ai|GenAI]] optionally available — and reported their [[motivation|motivation]] regulation after each. Mean levels barely moved, which is what a conventional analysis would have concluded. Person-centered [[latent-profile-analysis|latent profile analysis]] found five motivational configurations at both occasions, substantial redistribution between them, and one psychological need that did drop: autonomy satisfaction fell by 0.28 on the scale. How much a student used the AI did not predict which profile they belonged to.
+> **Synthesis:** Schweder (2026) reports that Four hundred and six students in Grades 5–8 at three German [[k-12|secondary schools]] wrote two comparable creative-narrative tasks — one with no digital tools, one with [[generative-ai|GenAI]] optionally available — and reported their [[motivation|motivation]] regulation after each. Mean levels barely moved, which is what a conventional analysis would have concluded. Person-centered [[latent-profile-analysis|latent profile analysis]] found five motivational configurations at both occasions, substantial redistribution between them, and one psychological need that did drop: autonomy satisfaction fell by 0.28 on the scale. How much a student used the AI did not predict which profile they belonged to.
 
 ## Key Findings
 

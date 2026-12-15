@@ -1,7 +1,7 @@
 ---
 title: "From potential to practice: A critical realist exploration of GenAI use in Australian early childhood education and care"
 created: "2026-12-04T08:02:18-05:00"
-updated: "2026-12-04T08:02:18-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2027"
 doi: "10.1016/j.compedu.2026.105791"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Seventy-five Australian early childhood educators answered an anonymous online survey about how they use [[generative-ai|generative AI]] at work. Forty-nine used it at work and twenty-six did not; the users described between one and four purposes, across administration, planning and assessment, family communication, and [[educational-development|professional development]], and those counts sort them into four patterns. Read through a critical realist lens, breadth brings benefit and cost together: educators gain [[scaffolding]] and time, and accumulate worries about [[privacy|child privacy]], voice, deskilling, and [[governance|data governance]] as they widen use. None reported using these tools while working directly with children.
+> **Synthesis:** Tehrani et al. (2027) report that Seventy-five Australian early childhood educators answered an anonymous online survey about how they use [[generative-ai|generative AI]] at work. Forty-nine used it at work and twenty-six did not; the users described between one and four purposes, across administration, planning and assessment, family communication, and [[educational-development|professional development]], and those counts sort them into four patterns. Read through a critical realist lens, breadth brings benefit and cost together: educators gain [[scaffolding]] and time, and accumulate worries about [[privacy|child privacy]], voice, deskilling, and [[governance|data governance]] as they widen use. None reported using these tools while working directly with children.
 
 ## Key Findings
 

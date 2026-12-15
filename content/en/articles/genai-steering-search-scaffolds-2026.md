@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Steering and Human Authoring: Complementary Search-as-Learning Scaffolds in Cross-Session Aggregated Academic Search"
 created: "2026-10-12T09:30:00-04:00"
-updated: "2026-10-12T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, learning-design]
 pedagogy: [scaffolding, student-engagement]
@@ -19,9 +19,13 @@ ai_assist:
     role: drafting
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Academic search rarely fits in one sitting, so learners must reconstruct context when they return. Momeni and Hoeber compare two consolidation [[scaffolding|scaffolds]] for that moment: STAIS, which drafts [[generative-ai|GenAI]] summaries the learner can correct, reorganize and fact-check, and NT, a rich-text note editor where the learner authors the consolidation. In a controlled between-subjects study (n = 36) run across two sessions one week apart, the scaffolds did not make learners uniformly better or worse — they supported different facets. STAIS cut time to reacquaintance (0:55 vs 1:35) and raised precision of saved resources, while NT produced richer connections between concepts. The authors frame the division of consolidation labor between system and learner as a design variable rather than a settled good.
+> **Synthesis:** Momeni (2026) reports that Academic search rarely fits in one sitting, so learners must reconstruct context when they return. Momeni and Hoeber compare two consolidation [[scaffolding|scaffolds]] for that moment: STAIS, which drafts [[generative-ai|GenAI]] summaries the learner can correct, reorganize and fact-check, and NT, a rich-text note editor where the learner authors the consolidation. In a controlled between-subjects study (n = 36) run across two sessions one week apart, the scaffolds did not make learners uniformly better or worse — they supported different facets. STAIS cut time to reacquaintance (0:55 vs 1:35) and raised precision of saved resources, while NT produced richer connections between concepts. The authors frame the division of consolidation labor between system and learner as a design variable rather than a settled good.
 
 ## Key Findings
 1. **STAIS shortened reacquaintance and sharpened resource precision.** Time to reacquaintance was 0:55 with STAIS against 1:35 with NT, and the resources participants saved were more precisely on target.

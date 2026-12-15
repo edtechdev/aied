@@ -2,7 +2,7 @@
 title: "Moving research meetings from data updates to cognitive windows in the age of artificial intelligence"
 published: "2026-10-23"
 created: "2026-10-28T16:52:00-04:00"
-updated: "2026-10-28T16:52:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, professional-training, collaborative-learning, scaffolding]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** When a generative system can produce the analysis, the polished product stops being evidence that a trainee understands the reasoning behind it. Prunuske and Adams-Phillips propose that laboratory research meetings act as "cognitive windows" that make reasoning visible across three dimensions: metacognitive calibration, conceptual explanation, and collaborative sensemaking. Through an illustrative case, a confident AI summary that never saw the incubator's temperature logs and a technician who stayed silent about it, they argue that what needs restructuring is the meeting, not the deliverable.
+> **Synthesis:** Prunuske and Adams-Phillips (2026) report that when a generative system can produce the analysis, the polished product stops being evidence that a trainee understands the reasoning behind it. Prunuske and Adams-Phillips propose that laboratory research meetings act as "cognitive windows" that make reasoning visible across three dimensions: metacognitive calibration, conceptual explanation, and collaborative sensemaking. Through an illustrative case, a confident AI summary that never saw the incubator's temperature logs and a technician who stayed silent about it, they argue that what needs restructuring is the meeting, not the deliverable.
 
 *Perspective piece: the authors propose a framework for research meetings and illustrate it with a hypothetical case. No data were collected or analyzed, so claims here are arguments, not findings.*
 

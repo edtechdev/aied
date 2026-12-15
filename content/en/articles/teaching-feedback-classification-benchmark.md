@@ -1,7 +1,7 @@
 ---
 title: A Durability and Cross-Language Transfer Benchmark for a Validated Teaching-Feedback Classification Protocol
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development, teacher-role]
 assessment: [automated-assessment, feedback, formative-assessment]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.11873.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Re-running a previously validated Spanish teaching-feedback classification protocol across three representation generations — sparse lexical features, frozen transformer embeddings, and prompted LLMs — shows that the *procedure* survives as models change, while the choice of model is a cost-and-auditability deployment decision. The 2026 frontier model wins the hardest Spanish thematic task but buys no sentiment advantage over a cheaper model in either Spanish or English.
+> **Synthesis:** Barajas (2026) reports that Re-running a previously validated Spanish teaching-feedback classification protocol across three representation generations — sparse lexical features, frozen transformer embeddings, and prompted LLMs — shows that the *procedure* survives as models change, while the choice of model is a cost-and-auditability deployment decision. The 2026 frontier model wins the hardest Spanish thematic task but buys no sentiment advantage over a cheaper model in either Spanish or English.
 
 Institutions collect far more open-ended teaching-evaluation feedback than they read, and automated classification is what makes that corpus actionable for improving teaching. This work sits at the intersection of [[feedback|Feedback Loop]], [[formative-assessment|Formative Assessment]], [[automated-assessment|Automated Grading]], and [[teacher-role|teacher role]] support in [[higher-ed|higher education]], and it doubles as a reusable [[benchmark|benchmark]] for [[educational-nlp|educational NLP]] — connecting to [[educational-development|educational development]], [[educational-measurement|educational measurement]], and the [[ai-feedback-quality|AI feedback quality]] stub.
 
@@ -37,7 +42,7 @@ That result invites two objections, and the paper is organized around answering 
 
 ## Key Findings
 
-- **The protocol is durable across representation generations.** On the Spanish 233-comment held-out set (single stratified split, seed 20260616): TF-IDF + LinearSVC reached thematic wF1 0.602 / macro 0.459 and sentiment wF1 0.814; frozen BETO-2019 reached 0.744 / 0.681 / 0.838; the modern e5 encoder reached 0.740 / 0.678 / 0.859; Haiku 4.5 zero-shot 0.854 / 0.832 / 0.923 and few-shot 0.841 / 0.817 / 0.922; Opus 4.8 zero-shot 0.874 / 0.854 / 0.884 and few-shot 0.886 / 0.864 / 0.910; Qwen2.5-1.5B zero-shot 0.307 / 0.354 / 0.761 and few-shot 0.626 / 0.567 / 0.819.
+- **The protocol is durable across representation generations.** On the Spanish 233-comment held-out set (single stratified split), thematic weighted F1 rose from 0.602 for TF-IDF to 0.744 for the frozen BETO-2019 encoder and 0.740 for the modern e5 encoder, then to between 0.841 and 0.886 for the LLM arms; sentiment weighted F1 rose from 0.814 for TF-IDF to above 0.92 at best.
 - **The biggest gain is in thematic macro F1**, which rises from 0.46 for TF-IDF to about 0.68 for the BETO encoder and then to roughly 0.82–0.86 for the LLM arms — newer representations mostly rescue the rare thematic classes.
 - **The frontier model shows no sentiment advantage in Spanish.** On the hardest thematic task Opus 4.8 posts the best figure, but on sentiment the *cheap* Haiku 4.5 zero-shot reaches 0.923 against Opus 4.8 zero-shot at 0.884 (head-to-head McNemar b = 13, c = 4 in Haiku's favor), and across the benchmark Opus cost about 7.7× as much as Haiku.
 - **A task/label ceiling may explain the missing frontier gain.** Weighted F1 already sits near 0.92 on this 233-item Spanish set, so a ceiling — more than capability — could account for the frontier model's failure to pull ahead.

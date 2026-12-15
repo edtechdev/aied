@@ -1,7 +1,7 @@
 ---
 title: "K-12 in-service teachers' beliefs about generative AI in classrooms: insights from the United States, India, Qatar, Colombia, and the Philippines"
 created: "2026-09-30T11:43:40-04:00"
-updated: "2026-09-30T14:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1929017.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** A cross-sectional survey of 1,405 in-service K-12 teachers in the United States (n = 539), India (n = 316), Qatar (n = 284), Colombia (n = 165) and the Philippines (n = 101), framed by [[self-determination-theory|self-determination theory]] and attribution theory and analyzed with three multiple regressions. AI Readiness was the strongest predictor of positive beliefs about GenAI's instructional value, followed by institutional support and behavioral use of [[generative-ai|generative AI]], and that model explained half the variance. The same predictors explained only a small fraction of the variance in [[academic-integrity|plagiarism]] and [[creativity|creativity]] concern, which instead tracked national context and education level, and AI Readiness reversed direction in the creativity model. The central qualification: the design is cross-sectional and [[self-report-measures|self-reported]], so no causal direction is established and the two concern models leave most variance unaccounted for.
+> **Synthesis:** Xiu et al. (2026) report that a cross-sectional survey of 1,405 in-service K-12 teachers in the United States, India, Qatar, Colombia and the Philippines, framed by [[self-determination-theory|self-determination theory]] and attribution theory and analyzed with three multiple regressions. AI Readiness was the strongest predictor of positive beliefs about GenAI's instructional value, followed by institutional support and behavioral use of [[generative-ai|generative AI]], and that model explained half the variance. The same predictors explained only a small fraction of the variance in [[academic-integrity|plagiarism]] and [[creativity|creativity]] concern, which instead tracked national context and education level, and AI Readiness reversed direction in the creativity model. The central qualification: the design is cross-sectional and [[self-report-measures|self-reported]], so no causal direction is established and the two concern models leave most variance unaccounted for.
 
 ## Key Findings
 

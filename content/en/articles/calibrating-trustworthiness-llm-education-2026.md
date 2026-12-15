@@ -1,7 +1,7 @@
 ---
 title: "Calibrating Trustworthiness: Co-Designing Metrics and Visualizations for Evaluating LLMs in Education"
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design]
 technology: [human-in-the-loop-ai, llm, visualization, edtech-platform]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2608.04006.md']
 confidence: high
 audience: [instructional designers, researchers]
 methods: [ai-ed-evaluation, design-based-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Calibrating [[trust|Trustworthiness]]: Co-Designing Metrics and [[visualization|Visualizations]] for Evaluating LLMs in Education** — Longitudinal co-design with learning engineers building an LLM-powered digital textbook. Co-constructed five trustworthiness metrics with 20 measures tailored to [[pedagogy|pedagogical]] use. Designed visualizations mapping trustworthiness violations onto LLM res... [[llm|LLM]] [[ai-ed-evaluation|AI ed evaluation]] [[cognitive-offloading|Over-Reliance]] [[human-in-the-loop-ai|human-in-the-loop]] [[learning-design|learning design]] [[edtech-platform|edtech platform]]
+> **Synthesis:** Coscia et al. (2026) report that **Calibrating [[trust|Trustworthiness]]: Co-Designing Metrics and [[visualization|Visualizations]] for Evaluating LLMs in Education** — Longitudinal co-design with learning engineers building an LLM-powered digital textbook. Co-constructed five trustworthiness metrics with 20 measures tailored to [[pedagogy|pedagogical]] use. Designed visualizations mapping trustworthiness violations onto LLM res... [[llm|LLM]] [[ai-ed-evaluation|AI ed evaluation]] [[cognitive-offloading|Over-Reliance]] [[human-in-the-loop-ai|human-in-the-loop]] [[learning-design|learning design]] [[edtech-platform|edtech platform]]
 
 Longitudinal co-design with learning engineers building an LLM-powered digital textbook. Co-constructed five trustworthiness metrics with 20 measures tailored to pedagogical use. Designed visualizations mapping trustworthiness violations onto LLM responses. Making trustworthiness explicit increased inter-rater reliability and helped learning engineers resolve conflicting objectives and produce more consistent judgments. Proposes design guidelines for future LLM evaluation tools that enable pedagogically-aligned learning tools.
 

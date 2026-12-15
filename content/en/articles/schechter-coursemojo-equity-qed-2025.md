@@ -1,7 +1,7 @@
 ---
 title: "Enhancing English Language Arts Achievement Through Coursemojo's AI-Driven Instruction"
 created: "2026-11-11T07:37:45-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** The Texas companion to the Tennessee evaluation asked whether the same [[intelligent-tutoring|AI literacy assistant]] produced different results in a district where most students were economically disadvantaged and about half were [[multilingual-learning|English learners]]. Two treatment schools were compared with eleven comparison schools. More students passed the state reading test, but the adjusted scale-score gain was tiny and a computer-adaptive reading test showed no overall difference. Students receiving [[special-education|special education]] made the largest standardized gain on the adaptive test, and economically disadvantaged students outscored comparison peers on the state test. The report's practical message is about dosage: benefits concentrated among students who used the platform for at least twelve weeks.
+> **Synthesis:** Schechter et al. (2025) report that the Texas companion to the Tennessee evaluation asked whether the same [[intelligent-tutoring|AI literacy assistant]] produced different results in a district where most students were economically disadvantaged and about half were [[multilingual-learning|English learners]]. Two treatment schools were compared with eleven comparison schools. More students passed the state reading test, but the adjusted scale-score gain was tiny and a computer-adaptive reading test showed no overall difference. Students receiving [[special-education|special education]] made the largest standardized gain on the adaptive test, and economically disadvantaged students outscored comparison peers on the state test. The report's practical message is about dosage: benefits concentrated among students who used the platform for at least twelve weeks.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: AI-based scoring systematically underestimates conceptual understanding of linguistically weak students' explanations in physics
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 assessment: [assessment-validity, automated-assessment, educational-measurement]
 ethics: [bias-mitigation, equity-in-ai-education, multilingual-learning]
@@ -10,8 +10,13 @@ sources: ['raw/papers/2607.28210.md']
 confidence: high
 audience: [assessment professionals, researchers]
 level: [secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** This study examined whether AI-based scoring can assess students' conceptual understanding **independently of the linguistic quality** of their text-based explanations in [[physics-education|physics]]. The [[research-methods-aied|researchers]] compared scores from **9 [[machine-learning|machine learning]] (ML) approaches and 2 large language model ([[llm|LLM]]) approaches** against human expert scores for 116 secondary-school students' physics explanations.
+> **Synthesis:** Feser and Tschisgale (2026) examined whether AI-based scoring can assess students' conceptual understanding **independently of the linguistic quality** of their text-based explanations in [[physics-education|physics]]. The [[research-methods-aied|researchers]] compared scores from **9 [[machine-learning|machine learning]] (ML) approaches and 2 large language model ([[llm|LLM]]) approaches** against human expert scores for 116 secondary-school students' physics explanations.
 
 ### The Language Bias Problem
 - **Systematic underestimation**: Explanations of lower linguistic quality were systematically more likely to receive lower AI-generated conceptual understanding scores than experts assigned — a bias that emerged across **every single AI-based scoring approach** tested.

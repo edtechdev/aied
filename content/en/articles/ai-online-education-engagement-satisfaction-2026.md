@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Online Education: A Systematic Review of Its Impact on Learner Engagement and Satisfaction"
 doi: "10.3390/educsci16030389"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning, student-engagement]
 technology: [conversational-ai, intelligent-tutoring]
@@ -12,9 +12,14 @@ confidence: high
 level: [higher ed]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic literature review]] (30 peer-reviewed studies, 2020–2025) examines how AI [[ai-technologies|technologies]]—chatbots, [[intelligent-tutoring|intelligent tutoring systems]] (ITS), [[affective-computing|sentiment analysis]], [[sensor-and-gaze-analytics|gaze]] tracking, and [[learning-analytics|predictive analytics]]—support [[student-engagement|learner engagement]] and satisfaction in [[higher-ed|higher education]] [[online-teaching-and-learning|online courses]] across cognitive, emotional, behavioral, and social dimensions. Guided by three research questions, the review finds that [[adaptive-learning|adaptive learning]], real-time [[feedback|feedback]], and [[affective-tutoring|emotion-aware]] systems contribute positively to [[personalized-learning|personalized learning]] and [[motivation|motivation]], while persistent concerns around [[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], [[cognitive-offloading|over-reliance]] on automation, and system [[usability-research|usability]] temper these gains. Experimental and quasi-experimental designs, [[machine-learning|machine learning]], [[mixed-methods-research|mixed methods]], and surveys dominate the methodological landscape.
+> **Synthesis:** Katalinic and Slavuj (2026) report that this [[meta-analysis-systematic-review|systematic literature review]] (30 peer-reviewed studies, 2020–2025) examines how AI [[ai-technologies|technologies]]—chatbots, [[intelligent-tutoring|intelligent tutoring systems]] (ITS), [[affective-computing|sentiment analysis]], [[sensor-and-gaze-analytics|gaze]] tracking, and [[learning-analytics|predictive analytics]]—support [[student-engagement|learner engagement]] and satisfaction in [[higher-ed|higher education]] [[online-teaching-and-learning|online courses]] across cognitive, emotional, behavioral, and social dimensions. Guided by three research questions, the review finds that [[adaptive-learning|adaptive learning]], real-time [[feedback|feedback]], and [[affective-tutoring|emotion-aware]] systems contribute positively to [[personalized-learning|personalized learning]] and [[motivation|motivation]], while persistent concerns around [[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], [[cognitive-offloading|over-reliance]] on automation, and system [[usability-research|usability]] temper these gains. Experimental and quasi-experimental designs, [[machine-learning|machine learning]], [[mixed-methods-research|mixed methods]], and surveys dominate the methodological landscape.
 
 ## Key Findings
 - **Personalization drives engagement:** AI-driven adaptive pathways and personalized feedback (e.g., [[generative-ai|ChatGPT]], ITS with fuzzy rule-based personalization, ALEKS, Squirrel AI, AISAR) tailor content and pacing to individual needs, increasing satisfaction and intrinsic [[motivation|motivation]] across learner populations.

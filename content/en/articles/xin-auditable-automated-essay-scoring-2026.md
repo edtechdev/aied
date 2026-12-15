@@ -1,7 +1,7 @@
 ---
 title: "Auditable Automated Essay Scoring and Formative Feedback: A Rubric-Grounded Pipeline for Secondary and Higher Education"
 created: "2026-11-10T19:10:44-05:00"
-updated: "2026-11-10T20:50:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/xin-auditable-automated-essay-scoring-2026.md']
 source_url: "https://doi.org/10.66053/jaaie.v2i1.348"
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xin (2026) argues that [[automated-essay-scoring|automated essay scoring]] should be evaluated as a deployable assessment pipeline rather than as a leaderboard entry, and builds RG-Score to match: a [[rubrics|rubric]]-grounded scorer that produces a calibrated holistic score, weak-trait signals, evidence anchors tied to the essay, and a teacher-controlled review flag from one integrated architecture. On the public ASAP corpus of 12,976 essays across eight prompts, a prompt-adaptive centroid regressor (PACR) reaches the highest macro QWK at 0.739, and RG-Score is effectively tied at 0.738 while adding calibration, audit control, and trait grounding. The [[feedback|feedback]] layer is the paper's most educationally significant result: a rubric-grounded evidence template reaches a Trait Recall@2 of 0.829, a valid evidence rate of 0.912, and an auditability index of 0.893, against an auditability index of 0.250 for generic holistic feedback. The trade the paper defends is explicit — sacrificing 0.001 macro QWK for a traceable decision path that a teacher can inspect.
+> **Synthesis:** Xin (2026) argues that [[automated-essay-scoring|automated essay scoring]] should be evaluated as a deployable assessment pipeline rather than as a leaderboard entry, and builds RG-Score to match: a [[rubrics|rubric]]-grounded scorer that produces a calibrated holistic score, weak-trait signals, evidence anchors tied to the essay, and a teacher-controlled review flag from one integrated architecture. On the public ASAP corpus, a prompt-adaptive centroid regressor reaches the highest macro QWK, and RG-Score is effectively tied while adding calibration, audit control, and trait grounding. The [[feedback|feedback]] layer is the paper's most educationally significant result: a rubric-grounded evidence template reaches high trait recall, a high valid evidence rate, and a much higher auditability index than generic holistic feedback. The trade the paper defends is explicit — sacrificing a negligible amount of macro QWK for a traceable decision path that a teacher can inspect.
 
 ## Key Findings
 
-1. **A rubric-grounded scorer is competitive without being the top scorer.** PACR's macro QWK of 0.739 beat the length-only baseline (0.665) and a handcrafted rubric forest (0.718); RG-Score's 0.738 was a near tie, which the authors treat as a rational price for auditability.
-2. **Prompt matters as much as model.** Per-prompt QWK ranged from 0.66 to 0.82 across the RG-Score, with Prompt 1 easiest (0.83 for both rubric forest and PACR) and Prompt 3 hardest (0.66 under RG-Score). Prompt 3's narrow 0–3 scale and source dependence, and Prompt 8's combination of the widest score range with the smallest sample, are named as the reasons.
-3. **Rubric structure helps most on open writing.** Relative to length-only, the rubric forest improved Prompt 7 by 0.10 and Prompt 8 by 0.12; PACR added its largest gains on Prompts 7 (+0.14) and 6 (+0.13), and RG-Score recovered Prompt 3, where PACR alone fell below the rubric forest.
-4. **Analytic trait scoring is weaker than holistic scoring.** Trait-level QWK was 0.623 for Prompt 2 domain2, 0.604 on average for Prompt 7 traits, and 0.506 for Prompt 8 traits, so the trait channel that feeds feedback is less reliable than the overall score.
-5. **Evidence-backed feedback is the difference between advice and audit.** The rubric-only template reached Trait Recall@2 of 0.823 but a valid evidence rate of zero; adding essay-specific evidence raised Trait Recall@2 to 0.829, valid evidence to 0.912, and the auditability index from 0.663 to 0.893.
+1. **A rubric-grounded scorer is competitive without being the top scorer.** A prompt-adaptive centroid regressor beat the length-only baseline and a handcrafted rubric forest; RG-Score was a near tie, which the authors treat as a rational price for auditability.
+2. **Prompt matters as much as model.** Per-prompt QWK ranged widely across RG-Score, with one prompt easiest and another hardest. The authors name narrow score scales, source dependence, and small samples as reasons.
+3. **Rubric structure helps most on open writing.** Relative to length-only, the rubric forest improved the later prompts substantially, PACR added its largest gains there, and RG-Score recovered a prompt where PACR alone fell below the rubric forest.
+4. **Analytic trait scoring is weaker than holistic scoring.** Trait-level QWK was lower across the examined prompts, so the trait channel that feeds feedback is less reliable than the overall score.
+5. **Evidence-backed feedback is the difference between advice and audit.** The rubric-only template reached good trait recall but a valid evidence rate of zero; adding essay-specific evidence kept trait recall, raised valid evidence sharply, and lifted the auditability index substantially.
 6. **The review flag is part of the measurement, not an add-on.** Calibration, scorer disagreement, and weak-trait signals are combined into a teacher-controllable selector, so the system recommends review rather than silently deciding.
 
 ## Why auditable scoring is a different target

@@ -1,7 +1,7 @@
 ---
 title: "When should teachers control AI generation for mathematics visuals?"
 created: "2026-05-12T04:33:04-04:00"
-updated: "2026-09-20T08:50:26-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education, curriculum-design, teacher-role]
 pedagogy: [pedagogy]
@@ -11,9 +11,14 @@ discipline: [stem education, math education]
 audience: [instructors]
 sources: ['raw/papers/2605.10672.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] can help teachers rapidly create classroom-ready visual materials, particularly in [[math-education|mathematics]] where diagrams and visual representations must be **pedagogically meaningful and instructionally correct**. This paper investigates when and how teachers should control AI generation of mathematical visuals.
+> **Synthesis:** Li et al. (2026) report that [[generative-ai|Generative AI]] can help teachers rapidly create classroom-ready visual materials, particularly in [[math-education|mathematics]] where diagrams and visual representations must be **pedagogically meaningful and instructionally correct**. This paper investigates when and how teachers should control AI generation of mathematical visuals.
 > The study identifies key decision points where teacher input is essential: ensuring [[pedagogy|pedagogical]] correctness of visual representations, alignment with [[curriculum-design|curriculum]] goals, and appropriateness for student levels. The authors propose a framework for teacher-AI collaboration in visual material creation that balances AI efficiency with pedagogical control.
 
 ## Connections to AIED

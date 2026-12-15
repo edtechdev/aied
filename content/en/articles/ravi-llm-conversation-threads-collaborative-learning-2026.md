@@ -1,7 +1,7 @@
 ---
 title: "Leveraging Large Language Models to Identify Conversation Threads for Collaborative Learning Analysis"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ravi-llm-conversation-threads-collaborative-learning-2026.md']
 confidence: high
@@ -18,6 +18,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -25,18 +29,18 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Full-transcript prompting fails at threading; sliding windows recover it.** Zero-shot threading of an entire transcript produced mean accuracies of 0.10-0.40 and macro F1 below 0.35 across all seven models, and one- or three-shot examples added only marginal gains. Prompting with fixed windows of 20 utterances raised accuracies to roughly 0.50-0.65, with gpt-4.1 best at a Cohen's kappa of 0.6523 and a peak of 0.6746 at window size 10.
-2. **Thread labels transform downstream coding.** For the E (Elicit) code of the ABCDE framework, adding LLM-generated thread labels to an all-at-once prompt raised Cohen's kappa from 0.0502 to 0.6325. The strongest condition overall was LLM threads with a sliding window (F1 = 0.7409, kappa = 0.6395), about 0.13 kappa above the strongest prior baseline.
-3. **LLM-generated threads match human-annotated threads.** With a sliding window, LLM threads reached a kappa of 0.6395 against 0.6239 for human threads; all-at-once, the figures were 0.6325 and 0.6192. Human annotations therefore defined the reliability target rather than an unreachable ceiling.
-4. **Thread types differ sharply in difficulty.** gpt-4.1 agreed strongly with human coders on adjacency pairs (kappa = 0.9034), explicit coherence relations (0.9384), and backchannels (0.9578), but nearly failed on topic transitions (0.2567) and self-continuations (0.4309).
-5. **Automation is dramatically cheaper and faster.** Threading one hour of transcript took human coders at least 1.5 hours, about \$25 at US minimum wage, versus seconds to a couple of minutes and under \$1 per transcript for LLM threading.
-6. **Reasoning-benchmark strength did not transfer.** o3-mini, which scores 87.3% on AIME and 71.7% on SWE-bench, did not beat gpt-4.1 on threading or coding — domain-specific evaluation, not general benchmarks, predicted performance.
+1. **Full-transcript prompting fails at threading; sliding windows recover it.** Zero-shot threading of an entire transcript produced low accuracies and macro F1 across all seven models, and one- or three-shot examples added only marginal gains. Prompting with fixed windows of 20 utterances raised accuracies substantially, with gpt-4.1 best at a Cohen's kappa of 0.6523.
+2. **Thread labels transform downstream coding.** For the E (Elicit) code of the ABCDE framework, adding LLM-generated thread labels to an all-at-once prompt raised Cohen's kappa from near chance to 0.6325. The strongest condition overall was LLM threads with a sliding window (kappa = 0.6395), well above the strongest prior baseline.
+3. **LLM-generated threads match human-annotated threads.** With a sliding window, LLM threads reached a kappa close to that of human threads; all-at-once, the gap was similarly small. Human annotations therefore defined the reliability target rather than an unreachable ceiling.
+4. **Thread types differ sharply in difficulty.** gpt-4.1 agreed strongly with human coders on adjacency pairs, explicit coherence relations, and backchannels, but nearly failed on topic transitions and self-continuations.
+5. **Automation is dramatically cheaper and faster.** Threading one hour of transcript took human coders at least an hour and a half, at US minimum wage rates, versus seconds to a couple of minutes and a fraction of the cost per transcript for LLM threading.
+6. **Reasoning-benchmark strength did not transfer.** o3-mini, strong on general reasoning benchmarks, did not beat gpt-4.1 on threading or coding — domain-specific evaluation, not general benchmarks, predicted performance.
 
 ## A guidebook for threading synchronous talk
 
 The paper's first contribution is operational: a guidebook, refined through iterative social moderation by three trained researchers, for identifying threads in synchronous multi-party transcripts. A thread is a sequence of connected utterances on the same topic organized across speaker turns; a single turn can carry several contributions belonging to different threads. Coders start from the immediate previous utterance and work backward within a window of N utterances, link consensus statements to the most recent relevant utterance, treat backchannels as non-substantive, and split multi-topic utterances across threads.
 
-Human annotation validated the guidebook across 575 utterances in four transcripts (82, 85, 208, and 200 utterances per round), reaching a Cohen's kappa of 0.89 on the final 200-utterance transcript. The corpus itself spans two settings: six high school students in grades 10-12 working in two groups of three during a five-day virtual data science workshop, each group joined by an AI peer agent named Oscar, and a face-to-face consensus-building exercise in which two adults ranked survival items with an agent named Red Morgan. Among the 2,371 utterances and 31,615 words, the authors identified 315 thread trees; 267 utterances had no parent node, 187 of them starting new threads and 80 standing entirely alone, typically irrelevant agent contributions nobody answered. Linked utterances averaged 1.28 turns apart, at most 13. Implicit coherence relations dominated the data (51.95% of threaded utterances), followed by adjacency pairs (18.14%), topic transitions (9.69%), and backchannels (8.65%), with explicit coherence (5.56%), self-continuation (4.94%), and consensus information (1.03%) rarer.
+Human annotation validated the guidebook across 575 utterances in four transcripts, reaching a Cohen's kappa of 0.89 on the final transcript. The corpus itself spans two settings: six high school students working in two groups of three during a five-day virtual data science workshop, each group joined by an AI peer agent named Oscar, and a face-to-face consensus-building exercise in which two adults ranked survival items with an agent named Red Morgan. Among the 2,371 utterances, the authors identified 315 thread trees; many utterances had no parent node, some starting new threads and some standing entirely alone, typically irrelevant agent contributions nobody answered. Implicit coherence relations dominated the data, followed by adjacency pairs, topic transitions, and backchannels, with explicit coherence, self-continuation, and consensus information rarer.
 
 ## Threading before and after sliding windows
 

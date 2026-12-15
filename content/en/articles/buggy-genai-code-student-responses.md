@@ -1,7 +1,7 @@
 ---
 title: "When AI Is Wrong on Purpose: How Students Respond to Buggy GenAI Code"
 created: "2026-07-07T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -13,9 +13,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2607.05068.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As generative AI becomes central to software development, CS education is shifting toward prompt-centered workflows where students describe intended behavior in natural language to elicit code. But professional practice demands careful review of GenAI output that may look correct yet harbor subtle faults — a challenge in CS1, where current models solve tasks correctly and dull students' incentive to inspect generated code. Padurean et al. (2026) investigate how prompt-centered programming activities can be designed to deliberately surface buggy GenAI code, forcing students to practice verification rather than blind trust. The work speaks directly to the [[cognitive-offloading|Over-Reliance]] problem and the [[cognitive-offloading|cognitive offloading]] temptation of strong code models, and complements [[code-review-genai-cs1|Fowles et al. (2026)]], which found oral code review preserves [[learning-gains|learning outcomes]] under rising AI use. By intentionally injecting faults, the approach reframes [[generative-ai|generative AI]] in [[cs-education|CS education]] as a metacognitive training ground rather than an answer engine, reinforcing [[ai-literacy|AI literacy]] and [[metacognition|metacognition]]. Implications for [[student-experience|student experience]] and [[formative-assessment|formative assessment]] design suggest that 'wrong-on-purpose' perturbations are a scalable way to build debugging habits in an era where [[reshaping-cs-education-genai|Lee et al. (2026)]] is already underway.
+> **Synthesis:** Padurean et al. (2026) report that as generative AI becomes central to software development, CS education is shifting toward prompt-centered workflows where students describe intended behavior in natural language to elicit code. But professional practice demands careful review of GenAI output that may look correct yet harbor subtle faults — a challenge in CS1, where current models solve tasks correctly and dull students' incentive to inspect generated code. Padurean et al. (2026) investigate how prompt-centered programming activities can be designed to deliberately surface buggy GenAI code, forcing students to practice verification rather than blind trust. The work speaks directly to the [[cognitive-offloading|Over-Reliance]] problem and the [[cognitive-offloading|cognitive offloading]] temptation of strong code models, and complements [[code-review-genai-cs1|Fowles et al. (2026)]], which found oral code review preserves [[learning-gains|learning outcomes]] under rising AI use. By intentionally injecting faults, the approach reframes [[generative-ai|generative AI]] in [[cs-education|CS education]] as a metacognitive training ground rather than an answer engine, reinforcing [[ai-literacy|AI literacy]] and [[metacognition|metacognition]]. Implications for [[student-experience|student experience]] and [[formative-assessment|formative assessment]] design suggest that 'wrong-on-purpose' perturbations are a scalable way to build debugging habits in an era where [[reshaping-cs-education-genai|Lee et al. (2026)]] is already underway.
 
 ## What this means for practice
 

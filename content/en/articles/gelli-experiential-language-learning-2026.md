@@ -1,7 +1,7 @@
 ---
 title: "GELLI: A Generator for Experiential Language Learning Interactions"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-10-26T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/gelli-experiential-language-learning-2026.md']
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -34,7 +38,7 @@ verified: [citation, numbers, links]
 1. **Generated practice beat authored videos on vocabulary recall.** Post-test scores rose from 4.40 to 8.60 after GELLI and from 4.40 to 7.75 after the videos, a significant advantage for generated practice of moderate size.
 2. **Confidence also rose more after generated practice.** Confidence in conversing in the practiced context increased sharply in both conditions, more steeply after GELLI, and was significantly higher there than after the authored videos.
 3. **Speaking performance did not differ significantly.** Task completion improved in both conditions, with no reliable difference between them.
-4. **Scenes staged most goals, but not all.** Of 841 goals assigned across 232 scenes, 760 (90.4%) provided an opportunity to practice, and learners attempted 622 (74.0%), or 81.8% of the goals for which an opportunity existed.
+4. **Scenes staged most goals, but not all.** Of 841 goals assigned across 232 scenes, most provided an opportunity to practice, and learners attempted about four-fifths of the goals for which an opportunity existed.
 5. **Uptake varied sharply by goal type.** Communicative tasks were both most reliably staged (95.3% with an opportunity) and most often attempted (89.6%), compared with 70.4% for vocabulary goals and 51.4% for grammar goals.
 6. **Generated feedback was mostly warranted.** Of 154 analyzable feedback instances, 137 (89.0%) responded to actual errors, and 99.3% of warranted instances modeled the correct answer.
 7. **Generated narrative mostly held together.** Across 148 scene transitions, 105 (70.9%) meaningfully continued the previous scene, and only four (2.7%) broke continuity.

@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor: Towards Agentic Personalized Tutoring"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-09-20T17:36:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning, rag]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2604.26962.md']
 confidence: high
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** DeepTutor is a fully [[open-source|open source]] [[agentic-ai|agentic AI]] tutoring framework that closes the loop between citation-grounded problem tutoring and difficulty-calibrated [[automated-question-generation|question generation]] through a **hybrid [[personalized-learning|personalization]] engine** coupling Static Knowledge Grounding (SKG) with Dynamic Personal Memory (DPM). The engine's **trace forest** — a three-level hierarchical memory distilled by specialized agents into an evolving learner profile — captures *how* a student errs, not just what they got wrong. Evaluated via a new student-centric [[benchmark|benchmark]] (TutorBench) across five university disciplines, DeepTutor improves personalized metrics by **10.8%** on average and strengthens general agentic reasoning across five backbone models by **29.4%**. It addresses a root cause both prior tutoring and question-generation systems share: a lack of a fine-grained, evolving model of the learner.
+> **Synthesis:** Zhao et al. (2026) report that DeepTutor is a fully [[open-source|open source]] [[agentic-ai|agentic AI]] tutoring framework that closes the loop between citation-grounded problem tutoring and difficulty-calibrated [[automated-question-generation|question generation]] through a **hybrid [[personalized-learning|personalization]] engine** coupling Static Knowledge Grounding (SKG) with Dynamic Personal Memory (DPM). The engine's **trace forest** — a three-level hierarchical memory distilled by specialized agents into an evolving learner profile — captures *how* a student errs, not just what they got wrong. Evaluated via a new student-centric [[benchmark|benchmark]] (TutorBench) across five university disciplines, DeepTutor improves personalized metrics by **10.8%** on average and strengthens general agentic reasoning across five backbone models by **29.4%**. It addresses a root cause both prior tutoring and question-generation systems share: a lack of a fine-grained, evolving model of the learner.
 
 **ArXiv:** 2604.26962 (v3, July 2026)
 **Code:** [github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)

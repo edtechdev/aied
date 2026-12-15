@@ -2,7 +2,7 @@
 title: "LUDIA: A Design and Evidence Statement"
 doi: "10.35542/osf.io/3nmgp_v1"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, learning-design]
 ethics: [accessibility, equity-in-ai-education, universal-design-for-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/ludia-udl-ai-thought-partner-2026.md']
 confidence: high
 audience: [instructional designers, instructors]
 technology: [edtech-platform]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LUDIA is a no-cost, private, multilingual AI thought partner that connects educators with the [[universal-design-for-learning|universal design for learning]] (UDL) framework. The August 2026 relaunch was rebuilt from the ground up for privacy (no accounts, no cookies, no data collection), [[accessibility|accessibility]] (WCAG 2.2 Level AA), and scale (13 languages, public-good architecture). Rather than a solution engine, LUDIA is deliberately positioned as a thought partner, and its authors read it against four 2026 guides — UNICEF's EdTech for Good Framework, the European Commission's [[ethics|ethical]] AI guidelines, the EdTech Quality Indicators, and the European EdTech Alliance's Needs-Based Evidence Mapping — while explicitly disclaiming any evidence that LUDIA improves learning. The document's central move is to replace a claim of impact with a culture of "proof of trust."
+> **Synthesis:** Stark (2026) reports that LUDIA is a no-cost, private, multilingual AI thought partner that connects educators with the [[universal-design-for-learning|universal design for learning]] (UDL) framework. The August 2026 relaunch was rebuilt from the ground up for privacy (no accounts, no cookies, no data collection), [[accessibility|accessibility]] (WCAG 2.2 Level AA), and scale (13 languages, public-good architecture). Rather than a solution engine, LUDIA is deliberately positioned as a thought partner, and its authors read it against four 2026 guides — UNICEF's EdTech for Good Framework, the European Commission's [[ethics|ethical]] AI guidelines, the EdTech Quality Indicators, and the European EdTech Alliance's Needs-Based Evidence Mapping — while explicitly disclaiming any evidence that LUDIA improves learning. The document's central move is to replace a claim of impact with a culture of "proof of trust."
 
 ## Key Findings
 

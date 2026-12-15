@@ -2,7 +2,7 @@
 title: "TeachArena: Are language agents ready for realistic teaching work?"
 doi: "10.48550/arXiv.2605.14322"
 created: "2026-09-24T02:29:46-04:00"
-updated: "2026-11-17T08:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/chen-teacharena-language-agents-realistic-teaching-2026.md']
 confidence: medium
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 reviewed_by: [editor]
 foundations: [ai-education, agentic-ai, teacher-role, human-ai-collaboration, limitations-in-aied-research, misconceptions]
@@ -22,7 +26,7 @@ discipline: [stem education]
 audience: [researchers, instructors, educational technology developers]
 page_kind: [evaluation]
 ---
-> **Synthesis:** Chen and colleagues ask whether language agents are ready for realistic teaching work, not for answering questions about teaching. TeachArena holds 354 audited tasks across three surfaces: professional [[pedagogy|pedagogical]] judgment under packaged evidence, situated multi-turn tutoring with a [[simulating-students|simulated learner]], and end-to-end workflows in a Canvas-style [[edtech-platform|learning management system]]. The tasks span six [[teacher-role|teacher]]-work capabilities: diagnosing, designing, creating, teaching, communicating, and evaluating. Success means satisfying an evidence-to-trace contract, not matching a preferred answer style, and across 17 frontier models bounded judgment is largely manageable (mean 0.893) while situated tutoring and institutional action are not: rankings reshuffle and workflow scores top out at 0.704. The authors name this the knowing, teaching, and acting gap.
+> **Synthesis:** Chen and colleagues ask whether language agents are ready for realistic teaching work, not for answering questions about teaching. TeachArena holds 354 audited tasks across three surfaces: professional [[pedagogy|pedagogical]] judgment under packaged evidence, situated multi-turn tutoring with a [[simulating-students|simulated learner]], and end-to-end workflows in a Canvas-style [[edtech-platform|learning management system]]. The tasks span six [[teacher-role|teacher]]-work capabilities: diagnosing, designing, creating, teaching, communicating, and evaluating. Success means satisfying an evidence-to-trace contract, not matching a preferred answer style, and across 17 frontier models bounded judgment is largely manageable (mean 0.893) while situated tutoring and institutional action are not: rankings reshuffle and workflow scores top out at 0.704. The authors name this the knowing, teaching, and acting gap. The benchmark therefore separates what a model knows about teaching from what it can carry out with a learner or inside an institution.
 
 ## Key Findings
 
@@ -36,7 +40,7 @@ The paper has been revised five times since its May 2026 posting, and the fifth 
 
 ## What the benchmark measures, and how tasks are grounded
 
-Stage 1 supplies the evidence and asks for the warranted decision plus its mechanism, with tools frozen to isolate teacher reasoning; its 117 tasks comprise 26 MathDial transformations, 17 MathTutorBench transformations, 22 OER/literature-grounded cases, and 52 authored evidence contracts. Stage 2 fixes the target concept and the learner's starting state but leaves the path open; its 100 tasks span 13 disciplines, 64 new scenarios and 36 adaptations, and replies come from Qwen3-Max at T = 0 under a hidden profile the tutor never sees. Stage 3 spreads records across a deterministic Canvas-style LMS (126 learners, 432 course enrollments, 222 assignment records, 1,058 quiz attempts, 13 editable presentations) and requires the agent to carry an instructor's objective to a verified intervention. Grounding is insight-first: source evidence, published pedagogy, or deterministic data fixes the target mechanism before the prompt is written, and verifier coverage is declared per stage: 117 semantic assertions and 100 response anchors in Stage 1; tutor turn, trajectory, and learner outcome in Stage 2 (100, 100, and 98 tasks); environment and semantic checks across all 137 Stage 3 tasks, with process (123), goal state (87), and artifact quality (83) subsets.
+Stage 1 supplies the evidence and asks for the warranted decision plus its mechanism, with tools frozen to isolate teacher reasoning; its tasks combine MathDial transformations, MathTutorBench transformations, OER/literature-grounded cases, and authored evidence contracts. Stage 2 fixes the target concept and the learner's starting state but leaves the path open; its tasks span 13 disciplines and include both new scenarios and adaptations, and replies come from Qwen3-Max at T = 0 under a hidden profile the tutor never sees. Stage 3 spreads records across a deterministic Canvas-style LMS (learners, course enrollments, assignment records, quiz attempts, editable presentations) and requires the agent to carry an instructor's objective to a verified intervention. Grounding is insight-first: source evidence, published pedagogy, or deterministic data fixes the target mechanism before the prompt is written, and verifier coverage is declared per stage: semantic assertions and response anchors in Stage 1; tutor turn, trajectory, and learner outcome in Stage 2; environment and semantic checks across all Stage 3 tasks, with process, goal state, and artifact quality subsets.
 
 ## What the model evaluation revealed
 
@@ -62,4 +66,4 @@ Two failure modes recur. The strategic surface learner is the lowest-scoring of 
 
 ## Citation
 
-Chen, Z., Liu, P., Sheng, R., Li, H., Tu, J., Deng, X., Shum, K., Liu, D., & Qu, H. (2026). [*TeachArena: Are language agents ready for realistic teaching work?*](https://arxiv.org/abs/2605.14322). arXiv:2605.14322v5 (8 November 2026); accepted at NeurIPS 2026. arXiv:2605.14322 (version 3, revised August 2026). https://doi.org/10.48550/arXiv.2605.14322
+Chen, Z., Liu, P., Sheng, R., Li, H., Tu, J., Deng, X., Shum, K., Liu, D., & Qu, H. (2026). [*TeachArena: Are language agents ready for realistic teaching work?*](https://arxiv.org/abs/2605.14322). arXiv:2605.14322v5 (8 November 2026); accepted at NeurIPS 2026. arXiv:2605.14322 (version 3, revised August 2026).

@@ -1,7 +1,7 @@
 ---
 title: "Impact of ChatGPT on case creation efficiency and learning quality in case-based learning for undergraduate nursing students"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1016/j.teln.2024.10.002"
@@ -27,11 +27,15 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A feasibility study at one Japanese university tested whether [[generative-ai|ChatGPT]] could write the clinical cases that drive [[case-based-learning|case-based learning]] in [[nursing-education|nursing education]], and whether students noticed. Eight faculty members each created a case by hand and with ChatGPT; nine fourth-year students then discussed the resulting cases in a blinded nonrandomized crossover. Case creation time fell from a median of 106.0 minutes to 71.0 minutes, while measured discussion quality showed no significant difference. The study is small and underpowered, so it establishes a plausible time saving rather than an equivalence between generated and hand-written cases.
+> **Synthesis:** Higashitsuji and Otsuka (2025) report that a feasibility study at one Japanese university tested whether [[generative-ai|ChatGPT]] could write the clinical cases that drive [[case-based-learning|case-based learning]] in [[nursing-education|nursing education]], and whether students noticed. Eight faculty members each created a case by hand and with ChatGPT; nine fourth-year students then discussed the resulting cases in a blinded nonrandomized crossover. Case creation time fell from a median of 106.0 minutes to 71.0 minutes, while measured discussion quality showed no significant difference. The study is small and underpowered, so it establishes a plausible time saving rather than an equivalence between generated and hand-written cases.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Providing On-Prem GenAI Inference Services to a Campus Community"
 doi: "10.1145/3708035.3736039"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T11:50:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/rodenbeck-purdue-on-prem-genai-inference-2025.md']
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Research computing centers face a build-or-buy decision when their campuses ask for [[llm|large language models]]. Purdue's Rosen Center for Advanced Computing chose to build, releasing AnvilGPT for the national Anvil community and Purdue [[generative-ai|GenAI]] Studio for the campus community in the fall of 2024, both assembled from [[open-source|open source]] components and hosted entirely on premises. The two services support over 1000 users working with 10+ open-source models, run on approximately \$100,000 (total) in hardware, and are free to researchers. The architecture pairs Open WebUI as the interface and API layer with Ollama for serving and Postgres for persistence, across three Kubernetes deployments. The paper is an operating account, not an outcome evaluation: it documents the customization work a campus release demands, the serving-engine and hardware trade-offs, and a "grow as you go" strategy built on existing hardware, but reports no learning outcomes, no user-satisfaction measures, and no per-user cost.
+> **Synthesis:** Rodenbeck et al. (2025) report that Research computing centers face a build-or-buy decision when their campuses ask for [[llm|large language models]]. Purdue's Rosen Center for Advanced Computing chose to build, releasing AnvilGPT for the national Anvil community and Purdue [[generative-ai|GenAI]] Studio for the campus community in the fall of 2024, both assembled from [[open-source|open source]] components and hosted entirely on premises. The two services support over 1000 users working with 10+ open-source models, run on approximately \$100,000 (total) in hardware, and are free to researchers. The architecture pairs Open WebUI as the interface and API layer with Ollama for serving and Postgres for persistence, across three Kubernetes deployments. The paper is an operating account, not an outcome evaluation: it documents the customization work a campus release demands, the serving-engine and hardware trade-offs, and a "grow as you go" strategy built on existing hardware, but reports no learning outcomes, no user-satisfaction measures, and no per-user cost.
 
 ## Key Findings
 1. **Two services reached over 1000 combined users with about 40% monthly activity.** Both were released in the fall of 2024, and the paper reports a combined user base of over 1000, with about 40% active every month.

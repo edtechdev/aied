@@ -1,7 +1,7 @@
 ---
 title: "Code as Anchor, Memory and Metaphor as Support: Learner Experiences with Multi-View Visualizations"
 created: "2026-06-19T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, scaffolding]
 technology: [personalized-learning, visualization]
@@ -13,9 +13,14 @@ audience: [learners]
 sources: ['raw/papers/2606.19570.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Students spent ~47% of [[sensor-and-gaze-analytics|gaze]] time on code despite [[scaffolding|visual scaffolds]]. Three factors shape selective engagement with multi-representational tools: **[[agency|Agency]]** (students want control over cognitive effort), **Representational Fit** (the same design feels helpful to some and overwhelming to others), and **Legitimacy** ([[metaphors-and-analogies|metaphorical]] scaffolds are perceived as childish at university level).
+> **Synthesis:** Sibia et al. (2026) report that students spent ~47% of [[sensor-and-gaze-analytics|gaze]] time on code despite [[scaffolding|visual scaffolds]]. Three factors shape selective engagement with multi-representational tools: **[[agency|Agency]]** (students want control over cognitive effort), **Representational Fit** (the same design feels helpful to some and overwhelming to others), and **Legitimacy** ([[metaphors-and-analogies|metaphorical]] scaffolds are perceived as childish at university level).
 
 ## Key Findings
 

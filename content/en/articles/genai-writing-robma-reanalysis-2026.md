@@ -1,7 +1,7 @@
 ---
 title: "Is GenAI helpful for writing? A re-analysis using robust Bayesian meta-analysis (RoBMA)"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [limitations-in-aied-research]
 technology: [generative-ai, llm]
@@ -12,18 +12,22 @@ audience: [researchers, instructors]
 page_kind: [synthesis]
 sources: ['raw/papers/genai-writing-robma-reanalysis-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Shawn Hemelstrand's short re-analysis note takes one headline number from a published [[meta-analysis-systematic-review|meta-analysis]] and asks what survives when the estimation method changes. Dong (2026) reported a large effect of [[generative-ai|generative AI]] on writing, Hedge's *g* = 0.76 [0.18, 1.35], from only 13 studies, alongside strong heterogeneity, publication bias and an extreme outlier (one study at *g* = 3.752 [2.52, 4.98]); the original author applied trim-and-fill and leave-one-out as robustness checks, techniques the re-analysis notes "do not always help and can sometimes even harm the trustworthiness of results." Hemelstrand instead runs robust Bayesian meta-analysis (RoBMA), which averages over publication-bias models and priors rather than committing to one. The effect collapses: *g* = .018 [−0.377, 0.553], Bayes factor 0.320, while heterogeneity is near-certain (posterior probability 100%) and publication bias probable (98.6%). Removing the outlier weakens the bias evidence (BF = 1.74) but leaves heterogeneity high, with a weak effect indistinguishable from noise (*g* = 0.245 [−0.128, 0.87]). The note's contribution is methodological: a large claim about writing does not survive a method better suited to the conditions that produced it. Confidence in this page reflects faithful reporting of the source, not endorsement of its conclusion.
+> **Synthesis:** Shawn Hemelstrand's short re-analysis note takes one headline number from a published [[meta-analysis-systematic-review|meta-analysis]] and asks what survives when the estimation method changes. Dong (2026) reported a large effect of [[generative-ai|generative AI]] on writing from a small set of studies, alongside strong heterogeneity, publication bias and an extreme outlier; the original author applied trim-and-fill and leave-one-out as robustness checks, techniques the re-analysis notes "do not always help and can sometimes even harm the trustworthiness of results." Hemelstrand instead runs robust Bayesian meta-analysis (RoBMA), which averages over publication-bias models and priors rather than committing to one. The effect collapses to near zero, while heterogeneity is near-certain and publication bias probable. Removing the outlier weakens the bias evidence but leaves heterogeneity high, with a weak effect indistinguishable from noise. The note's contribution is methodological: a large claim about writing does not survive a method better suited to the conditions that produced it. Confidence in this page reflects faithful reporting of the source, not endorsement of its conclusion.
 
 ## Key Findings
-
-1. **The original claim being re-examined.** Dong's meta-analysis reported that generative AI has a large impact on writing outcomes, Hedge's *g* = 0.76 [0.18, 1.35] — characterized in this note as a "strong impact" and treated as the target of the re-analysis.
-2. **The original analysis was already flagged as fragile by its own results.** It reported strong heterogeneity, publication bias, extreme outliers (one study at *g* = 3.752 [2.52, 4.98]) and only *k* = 13 studies. The original author's robustness techniques, trim-and-fill and leave-one-out meta-analysis, are described here as sometimes harming rather than helping trustworthiness.
-3. **Under RoBMA the average effect essentially disappears.** The initial model put the effect of GenAI on writing at *g* = .018 [−0.377, 0.553] with a Bayes factor of 0.320 — "substantially lower" than the original estimate and evidence in favor of the null rather than the effect.
-4. **Heterogeneity was the dominant feature of the model.** Posterior probability for heterogeneity reached 100% (BF > 49,999), and publication bias was also probable (PP = 98.6%, BF = 71.254). Evidence for selection bias specifically was very low, and model fitness checks (autocorrelation and trace plots) were acceptable.
-5. **The result hinged on a small-study-bias model and one outlier.** The outcome appeared driven mainly by the PEESE model and the outlier study. With the outlier removed, evidence for publication bias weakened to BF = 1.74 and PEESE became less influential, yet heterogeneity stayed high and the effect was *g* = 0.245 [−0.128, 0.87], a weak effect indiscernible from statistical noise.
-6. **The priors were mostly RoBMA defaults, with one explicit informative prior.** Defaults "assume bias and draw parameter estimates closer to zero." Only the average-effect parameter was set explicitly: μ ~ Normal(.40, 1), justified by Hattie's finding that educational intervention effects across more than 2,000 effect sizes usually center near *d* = .40. Estimation used 10,000 samples and 5 chains to raise the effective sample size.
+1. **The original claim being re-examined.** Dong's meta-analysis reported that generative AI has a large impact on writing outcomes — characterized in this note as a "strong impact" and treated as the target of the re-analysis.
+2. **The original analysis was already flagged as fragile by its own results.** It reported strong heterogeneity, publication bias, extreme outliers, and only a small number of studies. The original author's robustness techniques, trim-and-fill and leave-one-out meta-analysis, are described here as sometimes harming rather than helping trustworthiness.
+3. **Under RoBMA the average effect essentially disappears.** The initial model put the effect of GenAI on writing near zero with a Bayes factor favoring the null rather than the effect — "substantially lower" than the original estimate.
+4. **Heterogeneity was the dominant feature of the model.** Posterior probability for heterogeneity reached near certainty, and publication bias was also probable. Evidence for selection bias specifically was very low, and model fitness checks (autocorrelation and trace plots) were acceptable.
+5. **The result hinged on a small-study-bias model and one outlier.** The outcome appeared driven mainly by the PEESE model and the outlier study. With the outlier removed, evidence for publication bias weakened and PEESE became less influential, yet heterogeneity stayed high and the effect was weak and indiscernible from statistical noise.
+6. **The priors were mostly RoBMA defaults, with one explicit informative prior.** Defaults "assume bias and draw parameter estimates closer to zero." Only the average-effect parameter was set explicitly, justified by Hattie's finding that educational intervention effects across thousands of effect sizes usually center near a small positive value. Estimation used many samples and chains to raise the effective sample size.
 7. **The frequentist results were reproduced before the Bayesian re-analysis.** The original frequentist analysis was reproduced with the `metafor` package using the author's publicly available data; the software or code used for the original analysis was not detailed in the original article. Conclusion stated plainly: after correcting for heterogeneity and small-study bias, the re-analysis "doesn't support the original claim of strong effects."
 
 ## What question the note asks, and which analysis it re-examines

@@ -1,7 +1,7 @@
 ---
 title: An exploratory behavioral and electroencephalographic study of artificial intelligence-assisted learning modes in high school students
 created: "2026-06-26T04:33:04-04:00"
-updated: "2026-09-19T07:48:34-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, scaffolding, student-engagement]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [k 12, secondary]
 sources: ['raw/papers/2606.26579.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study investigates how different modes of [[student-ai-interaction|AI interaction]] affect cognitive [[student-engagement|engagement]] and [[learning-gains|learning outcomes]] in high school students. Using a within-subjects design with 48 students, the [[research-methods-aied|researchers]] compared three conditions: **Auto mode** (AI solves problems independently), **Interactive mode** (student-AI collaboration with [[scaffolding|scaffolding]]), and **Manual mode** (no AI assistance). The Interactive mode produced the highest cognitive engagement and task accuracy, while the Auto mode led to reduced engagement and potential [[cognitive-offloading|Over-Reliance]].
+> **Synthesis:** Khurana and Liew (2026) investigate how different modes of [[student-ai-interaction|AI interaction]] affect cognitive [[student-engagement|engagement]] and [[learning-gains|learning outcomes]] in high school students. Using a within-subjects design with 48 students, the [[research-methods-aied|researchers]] compared three conditions: **Auto mode** (AI solves problems independently), **Interactive mode** (student-AI collaboration with [[scaffolding|scaffolding]]), and **Manual mode** (no AI assistance). The Interactive mode produced the highest cognitive engagement and task accuracy, while the Auto mode led to reduced engagement and potential [[cognitive-offloading|Over-Reliance]].
 
 The use of [[affective-computing|electroencephalography (EEG)]] provides a neurophysiological dimension to understanding AI's impact on learning. Though EEG results did not reach statistical significance, descriptive patterns suggested differences in neural activity across the three AI interaction modes. This connects to broader debates about [[student-ai-interaction|student-AI interaction]] design in [[k-12]] classrooms.
 

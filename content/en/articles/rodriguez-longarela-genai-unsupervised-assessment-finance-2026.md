@@ -1,7 +1,7 @@
 ---
 title: "Vanity metrics but no real gains the role of generative AI in unsupervised assessments in finance"
 created: "2026-11-18T05:23:03-05:00"
-updated: "2026-11-18T05:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: "2026-11-17"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -34,13 +38,14 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Unsupervised scores rose after [[generative-ai|generative AI]] arrived; supervised scores did not.** The quiz coefficient is 0.090 (a 9 percentage point open-book advantage before GAI), the quiz x GAI interaction is 0.089, and the GAI dummy on supervised questions is -0.002 — indistinguishable from zero (0.000 for the 2024 cohorts, -0.004 for 2023).
+1. **Unsupervised scores rose after [[generative-ai|generative AI]] arrived; supervised scores did not.** The quiz coefficient shows a substantial open-book advantage before GAI, the quiz x GAI interaction is nearly as large, and the GAI dummy on supervised questions is indistinguishable from zero.
 2. **GAI doubled an advantage that open-book conditions had already produced.** The interaction is "nearly identical" to the quiz coefficient, so GAI doubles the initial unsupervised advantage rather than creating a new one.
-3. **The effect grew as the tools improved.** Restricting treatment to the 2023 cohorts gives a GAI effect of 5.9 percentage points, roughly one third below the full-sample 8.9 points; the 2024 cohorts give 11.4 percentage points, roughly one third above.
-4. **Theoretical questions carry almost all of the gain, reversing the pre-GAI pattern.** For calculation questions the open-book effect is 12.1 percentage points and the GAI effect 4.9 points; for theoretical questions the open-book effect is negative (-3.1 percentage points) and the GAI effect is 25.1 percentage points, roughly five times the calculation estimate.
-5. **The reversal is visible cohort by cohort.** The theoretical-question gap jumps from a flat, slightly negative pre-GAI baseline to +10.5 percentage points in HT2023 and over +28 points in both 2024 cohorts, and every post-GAI cohort exceeds every pre-GAI cohort of the same semester type.
-6. **Scaled against the remaining margin, about 60% of the exploitable advantage is realized.** The adjusted total effect reaches 60% for the whole sample, around 50% for the 2023 GAI cohorts and 70% one year later, against roughly 36% recomputed for the proctored versus non-proctored comparison in Daffin and Jones (2018).
-7. **The distortion is broad-based, with one exception and no gender gap.** The quiz effect falls from 0.189 for students with an F in the preceding accounting course to 0.002 for those with an A, the adjusted total effect is around 25% for the highest-ability group, and separate models give 0.088 for female and 0.089 for male students.
+3. **The effect grew as the tools improved.** Restricting treatment to the earliest GAI cohorts gives a smaller GAI effect, roughly a third below the full sample, while the latest cohorts give a larger one, roughly a third above.
+4. **Theoretical questions carry almost all of the gain, reversing the pre-GAI pattern.** For calculation questions the open-book effect is positive and the GAI effect modest; for theoretical questions the open-book effect is negative and the GAI effect much larger, roughly five times the calculation estimate.
+5. **The reversal is visible cohort by cohort.** The theoretical-question gap jumps from a flat, slightly negative pre-GAI baseline to large positive values in every post-GAI cohort, and every post-GAI cohort exceeds every pre-GAI cohort of the same semester type.
+6. **Scaled against the remaining margin, about 60% of the exploitable advantage is realized.** The adjusted total effect reaches about three-fifths for the whole sample, around half for the 2023 GAI cohorts and seven-tenths a year later, against roughly a third recomputed for the proctored versus non-proctored comparison in Daffin and Jones (2018).
+7. **The distortion is broad-based, with one exception and no gender gap.** The quiz effect falls sharply from students with an F in the preceding accounting course to those with an A, the adjusted total effect is around a quarter for the highest-ability group, and separate models give nearly equal values for female and male students.
+
 
 ## What the study did
 

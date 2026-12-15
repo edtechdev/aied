@@ -1,7 +1,7 @@
 ---
 title: Behaviorally Adaptive Visual Diversion for Inclusive and Resilient Digital Assessment Delivery
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning]
 assessment: [assessment, academic-integrity]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2608.03531.md']
 confidence: high
 audience: [assessment designers, institutions]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Behaviorally Adaptive Visual Diversion for Inclusive and Resilient Digital Assessment Delivery** — Proposes BAVD, a theoretical framework for adaptive visual diversion in digital assessment that resists screen-capture cheating while accommodating learners with visual-processing accommodations. Formulates the model using coupled dynamical systems (... [[assessment]] [[inclusive-learning|inclusive learning]] [[privacy|privacy]] [[academic-integrity|academic integrity]] [[equity-in-ai-education|equity]] [[adaptive-learning|adaptive learning]]
+> **Synthesis:** Raj et al. (2026) report that **Behaviorally Adaptive Visual Diversion for Inclusive and Resilient Digital Assessment Delivery** — Proposes BAVD, a theoretical framework for adaptive visual diversion in digital assessment that resists screen-capture cheating while accommodating learners with visual-processing accommodations. Formulates the model using coupled dynamical systems (... [[assessment]] [[inclusive-learning|inclusive learning]] [[privacy|privacy]] [[academic-integrity|academic integrity]] [[equity-in-ai-education|equity]] [[adaptive-learning|adaptive learning]]
 
 Proposes BAVD, a theoretical framework for adaptive visual diversion in digital assessment that resists screen-capture cheating while accommodating learners with visual-processing accommodations. Formulates the model using coupled dynamical systems (Diversion Field Generator, Rendering Tensor, Behavior Tensor, Multi-dimensional Entropy Model). Establishes theoretical properties for content fidelity, rendering stability, entropy boundedness, and closed-loop adaptation stability. Explicitly addresses the trade-off between [[accessibility|accessibility]] and capture resistance.
 

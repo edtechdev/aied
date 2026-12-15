@@ -1,7 +1,7 @@
 ---
 title: "TACT: Taxonomy-Aligned Post-Training for Pedagogically Adaptive English Tutoring"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -14,14 +14,19 @@ sources: ['raw/papers/2608.03952v1.md']
 confidence: high
 level: [adult learning]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** TACT (Taxonomy-Aligned Conversational Tutor) presents a human-grounded framework for training and evaluating pedagogically adaptive ESL tutors powered by [[llm|LLMs]]. Built on a Tutor-Strategy Taxonomy (13 strategies) and a Student-Move Taxonomy drawn from authentic tutoring [[research-methods-aied|research]], TACT produces TACTutor — a model that improves over its Qwen3.5-4B backbone by 20.30 points on a strategy-balanced [[benchmark|benchmark]] and outperforms all evaluated proprietary baselines under the same protocol. Rather than treating tutoring as generic dialogue generation, TACT reframes post-training as an explicit [[pedagogy|pedagogical]] decision: whether a learner turn warrants intervention and which of 13 strategies to apply. The framework represents a significant advance in [[scaffolding|pedagogically grounded]] [[intelligent-tutoring|AI tutoring]], shifting the objective from imitating the next teacher utterance toward selecting and realizing an appropriate feedback action for the learner's current state.
+> **Synthesis:** Yang et al. (2026) report that TACT (Taxonomy-Aligned Conversational Tutor) presents a human-grounded framework for training and evaluating pedagogically adaptive ESL tutors powered by [[llm|LLMs]]. Built on a Tutor-Strategy Taxonomy (13 strategies) and a Student-Move Taxonomy drawn from authentic tutoring [[research-methods-aied|research]], TACT produces TACTutor — a model that improves over its Qwen3.5-4B backbone by 20.30 points on a strategy-balanced [[benchmark|benchmark]] and outperforms all evaluated proprietary baselines under the same protocol. Rather than treating tutoring as generic dialogue generation, TACT reframes post-training as an explicit [[pedagogy|pedagogical]] decision: whether a learner turn warrants intervention and which of 13 strategies to apply. The framework represents a significant advance in [[scaffolding|pedagogically grounded]] [[intelligent-tutoring|AI tutoring]], shifting the objective from imitating the next teacher utterance toward selecting and realizing an appropriate feedback action for the learner's current state.
 
 ## Key Findings
 
 1. **Taxonomy-grounded decision making.** TACT replaces reference imitation with explicit modeling of the pedagogical decision, operationalizing "whether to intervene and how" through two complementary representations — a Tutor-Strategy Taxonomy (13 strategies) and a two-axis Student-Move Taxonomy — that link learner state to the instructional function of the next tutor turn.
-2. **Strong in-domain gains.** On TACTBench, a strategy-balanced diagnostic of 78 authentic tutoring contexts, TACTutor improves 20.30 points over its Qwen3.5-4B backbone (TACT_Overall 0.629 → 0.832), with the accept rate rising from 0.603 to 0.872 and leak-or-overhelp falling from 0.346 to 0.026, outperforming all evaluated proprietary baselines.
+2. **Strong in-domain gains.** On TACTBench, a strategy-balanced diagnostic of 78 authentic tutoring contexts, TACTutor improves 20.30 points over its Qwen3.5-4B backbone, with accept rates rising and leak-or-overhelp falling sharply, outperforming all evaluated proprietary baselines.
 3. **Transfer preserved.** TACTutor matches or exceeds its backbone on external educational [[benchmark|benchmarks]] (MRBench, TutorBench, LongTutor, DeepTutor), indicating the taxonomy-aligned training improves in-domain ESL tutoring without over-specializing.
 4. **Learners perceive the shift.** In a blinded, within-participant study with 50 learners (200 conversations), TACTutor earned the highest overall mean rating (5.54/7), beating its backbone on all four [[teacher-role|teaching]]-behavior dimensions, with gains concentrated in encouragement (+0.58) and guiding (+0.40).
 5. **Open foundation.** Data (TACTCorpus), benchmark (TACTBench), and model weights are released publicly, providing an open basis for [[llm-training-and-fine-tuning|pedagogically grounded]] language tutoring at scale.

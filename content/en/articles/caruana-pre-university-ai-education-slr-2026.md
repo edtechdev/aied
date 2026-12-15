@@ -2,7 +2,7 @@
 title: "Preparing Learners and Teachers for an AI-Driven Future: Emerging Trends, Pedagogical Challenges, and Critical Perspectives in Pre-University AI Education: A Systematic Literature Review"
 doi: "10.3390/su18178827"
 created: "2026-08-28T09:15:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, curriculum-design, teacher-role]
 technology: [generative-ai]
@@ -13,8 +13,13 @@ level: [k 12]
 sources: ['raw/papers/caruana-pre-university-ai-education-slr-2026.md']
 confidence: high
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Caruana, Gilar-Corbí, and Palomar (2026) present a PRISMA-guided systematic [[meta-analysis-systematic-review|literature review]] of **42 studies (2009–2026)** on AI integration in **pre-university (K-12) education**, motivated by **Sustainable Development Goal 4** and the principles of **[[sustainability|Education for Sustainable Development]]**. Thematic synthesis identifies four major [[research-methods-aied|research]] areas: **[[teacher-education|teacher education]] for AI integration** (n=16), **[[curriculum-design|curriculum development]] and [[pedagogy|pedagogical]] foundations** (n=13), **[[ai-literacy|AI literacy]] and [[ethics|ethical]] competencies** (n=15), and **the pedagogical and ethical implications of [[generative-ai|generative AI]]** (n=9). The evidence consistently indicates that effective AI integration hinges on teacher preparedness, structured interdisciplinary curricula, and critical, ethical approaches that foster responsible digital citizenship — with significant gaps in longitudinal evidence, classroom-based empirical research, and standardized AI-literacy assessment instruments.
+> **Synthesis:** Caruana, Gilar-Corbí, and Palomar (2026) present a PRISMA-guided systematic [[meta-analysis-systematic-review|literature review]] on AI integration in **pre-university education**, motivated by **Sustainable Development Goal 4** and the principles of **[[sustainability|Education for Sustainable Development]]**. Thematic synthesis identifies four major [[research-methods-aied|research]] areas: **[[teacher-education|teacher education]] for AI integration**, **[[curriculum-design|curriculum development]] and [[pedagogy|pedagogical]] foundations**, **[[ai-literacy|AI literacy]] and [[ethics|ethical]] competencies**, and **the pedagogical and ethical implications of [[generative-ai|generative AI]]**. The evidence consistently indicates that effective AI integration hinges on teacher preparedness, structured interdisciplinary curricula, and critical, ethical approaches that foster responsible digital citizenship — with significant gaps in longitudinal evidence, classroom-based empirical research, and standardized AI-literacy assessment instruments.
 
 ## Key Findings
 1. **Teacher education is the linchpin.** The most consensus-heavy finding is that effective and responsible AI integration depends on [[teacher-role|teachers']] pedagogical and technological preparedness. AI-focused [[educational-development|professional development]] is positively associated with instructional quality (cognitive activation, classroom management, [[personalized-learning|personalized learning]]), and frameworks such as Intelligent-[[tpack|TPACK]] and AI-TPACK predict teachers' readiness, with AI literacy, algorithmic ethics, and digital competence as core ingredients.

@@ -1,7 +1,7 @@
 ---
 title: "Between cognitive offloading and critical autonomy: a systematic review of the epistemic implications of generative AI in higher education"
 created: "2026-11-27T01:29:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-03"
 doi: "10.3389/feduc.2026.1878665"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** This PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] synthesized 26 empirical studies of [[generative-ai|generative AI]] in [[higher-ed|higher education]], identified through searches of Scopus, the Web of Science Core Collection and databases accessed through EBSCOhost up to May 2, 2026. The included studies run from 2024 to 2026 and are dominated by [[qualitative-research|qualitative]] work and by studies conducted in the [[global-south|Global South]]. Across the studies, structured and verification-oriented AI use is associated with [[feedback-literacy|feedback literacy]], conceptual clarification, reflective engagement and [[self-regulated-learning|self-regulated learning]], while convenience-driven or weakly supervised use is associated with [[cognitive-offloading|cognitive offloading]], [[automation-bias|automation bias]], superficial processing and weaker [[evaluative-judgment|evaluative judgment]]. The authors conclude that pedagogy, [[ai-literacy|AI literacy]] and [[assessment|assessment design]] mediate the consequences more than the technology itself, and offer HEEP-HE as a provisional four-domain framework rather than a validated intervention.
+> **Synthesis:** IC et al. (2026) report that this PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] synthesized 26 empirical studies of [[generative-ai|generative AI]] in [[higher-ed|higher education]], identified through searches of Scopus, the Web of Science Core Collection and databases accessed through EBSCOhost up to May 2, 2026. The included studies run from 2024 to 2026 and are dominated by [[qualitative-research|qualitative]] work and by studies conducted in the [[global-south|Global South]]. Across the studies, structured and verification-oriented AI use is associated with [[feedback-literacy|feedback literacy]], conceptual clarification, reflective engagement and [[self-regulated-learning|self-regulated learning]], while convenience-driven or weakly supervised use is associated with [[cognitive-offloading|cognitive offloading]], [[automation-bias|automation bias]], superficial processing and weaker [[evaluative-judgment|evaluative judgment]]. The authors conclude that pedagogy, [[ai-literacy|AI literacy]] and [[assessment|assessment design]] mediate the consequences more than the technology itself, and offer HEEP-HE as a provisional four-domain framework rather than a validated intervention.
 
 ## Key Findings
 1. **The included evidence is recent.** Of the 26 studies, three were published in 2024, fourteen in 2025 and nine in 2026; no eligible study appeared in 2022 or 2023.
@@ -68,4 +72,4 @@ Framework synthesis mapped these patterns onto four domains, which were then ref
 - Thematic and framework synthesis involved interpretive judgment, so HEEP-HE remains a provisional, evidence-informed framework open to alternative readings.
 
 ## Citation
-Suazo Galdames IC, Santiesteban Velázquez M, Saracostti M and Chaple Gil AM (2026) Between cognitive offloading and critical autonomy: a systematic review of the epistemic implications of generative AI in higher education. Front. Educ. 11:1878665. doi: 10.3389/feduc.2026.1878665.
+Suazo Galdames IC, Santiesteban Velázquez M, Saracostti M, and Chaple Gil AM (2026) [Between cognitive offloading and critical autonomy: a systematic review of the epistemic implications of generative AI in higher education](https://doi.org/10.3389/feduc.2026.1878665). Front. Educ. 11:1878665.

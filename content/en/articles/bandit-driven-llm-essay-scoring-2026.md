@@ -1,7 +1,7 @@
 ---
 title: "Learning to Grade Efficiently: A Bandit-Driven Prompt-Selection Framework for Low-Cost LLM Essay Scoring"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, edtech-platform]
 assessment: [assessment, automated-assessment, feedback]
@@ -10,9 +10,14 @@ audience: [software developers]
 discipline: [writing education]
 sources: ['raw/papers/bandit-driven-llm-essay-scoring-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Large language models demonstrate strong capability in [[automated-essay-scoring|automated essay scoring]], but contemporary approaches typically employ fixed prompt selection that fails to address operational cost concerns and evolving optimal configurations. Manakina and Bogdanov propose a cost-aware multi-armed bandit controller that treats each prompt type as an arm, enabling adaptive selection of optimal [[prompt-engineering|prompting]] strategies during inference. On IELTS Writing Task 2 essays, the framework achieves comparable scoring accuracy to exhaustive grid search while reducing [[llm|LLM]] calls by 78.4%. The multi-step [[assessment|assessment]] approach with calibration examples achieves the highest accuracy, and the work produces the first cost-reliability learning curves for essay scoring.
+> **Synthesis:** Manakina and Bogdanov (2026) report that Large language models demonstrate strong capability in [[automated-essay-scoring|automated essay scoring]], but contemporary approaches typically employ fixed prompt selection that fails to address operational cost concerns and evolving optimal configurations. Manakina and Bogdanov propose a cost-aware multi-armed bandit controller that treats each prompt type as an arm, enabling adaptive selection of optimal [[prompt-engineering|prompting]] strategies during inference. On IELTS Writing Task 2 essays, the framework achieves comparable scoring accuracy to exhaustive grid search while reducing [[llm|LLM]] calls by 78.4%. The multi-step [[assessment|assessment]] approach with calibration examples achieves the highest accuracy, and the work produces the first cost-reliability learning curves for essay scoring.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "AI-Assisted Social Story Intervention for Special Education: The Design of AdaptED Stories"
 created: "2026-09-22T09:36:43-04:00"
-updated: "2026-09-22T09:36:43-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-21"
 sources: ['raw/papers/adapted-stories-social-story-intervention-2026.md']
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** AdaptED Stories lets [[special-education|special education]] practitioners draft, personalize, and deliver Social Stories for autistic children: a student profile of comprehension level, interests, and challenges steers an [[llm|LLM]] that writes the narrative, while a cartoon avatar built from the child's photo makes the child the protagonist of the visuals. Nineteen [[neurodiversity|autism]] practitioners co-designed the system across four phases, and seven who used the refined version returned a mean System [[usability-research|Usability]] Scale score of 86.8. Expert review of 21 generated stories rated coherence, empathy, and grammaticality at 4.90 of 5, yet practitioners described the images as generically Western and the behavior tracker as mismatched to how they judge progress. The design argument: review alone is insufficient, and practitioners also need controls expressing cultural and clinical intent before the model generates.
+> **Synthesis:** Enkhjargal and Lalwani (2026) report that AdaptED Stories lets [[special-education|special education]] practitioners draft, personalize, and deliver Social Stories for autistic children: a student profile of comprehension level, interests, and challenges steers an [[llm|LLM]] that writes the narrative, while a cartoon avatar built from the child's photo makes the child the protagonist of the visuals. Nineteen [[neurodiversity|autism]] practitioners co-designed the system across four phases, and seven who used the refined version returned a mean System [[usability-research|Usability]] Scale score of 86.8. Expert review of 21 generated stories rated coherence, empathy, and grammaticality at 4.90 of 5, yet practitioners described the images as generically Western and the behavior tracker as mismatched to how they judge progress. The design argument: review alone is insufficient, and practitioners also need controls expressing cultural and clinical intent before the model generates.
 
 ## Key Findings
 1. **Practitioners rated the system highly usable.** Seven special-education practitioners in the UAE completed five think-aloud tasks, returning a mean System Usability Scale score of 86.8, an "A" grade.

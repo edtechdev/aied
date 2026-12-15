@@ -1,7 +1,7 @@
 ---
 title: "The effect of the frequency of use of an intelligent tutoring system on learning gains in mathematics in schools in challenging social circumstances"
 created: "2026-11-26T13:00:00-05:00"
-updated: "2026-11-26T13:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-07"
 doi: "10.3389/feduc.2026.1842708"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A one-semester [[longitudinal-research|longitudinal study]] followed 587 Grade 8 and 9 students in 60 mathematics classes at German [[k-12|schools]] serving socially disadvantaged communities, recording their actual interactions with an [[intelligent-tutoring|intelligent tutoring system]] instead of relying on [[self-report-measures|self-report]]. Implementation was uneven and delayed: only 41 classes used the system at all, and many were not registered until the fall break. Users averaged under ten minutes a week. Across the sample, mathematics performance barely changed between pretest and post-test. Classes that spent more time with the system did not gain more than classes that spent less, but students who used it more than their classmates, especially during lessons, showed slightly higher post-test performance. Students whose extra time came at home showed no such advantage. Work ethic, gender, students' evaluations of the system, and [[teacher-role|teacher]] experience predicted how much it was used; device access and digital competence did not. The findings suggest that availability alone does not translate into learning gains, and that supervised in-class use matters more than accumulated minutes.
+> **Synthesis:** Schaaf et al. (2026) report that a one-semester [[longitudinal-research|longitudinal study]] followed 587 Grade 8 and 9 students in 60 mathematics classes at German [[k-12|schools]] serving socially disadvantaged communities, recording their actual interactions with an [[intelligent-tutoring|intelligent tutoring system]] instead of relying on [[self-report-measures|self-report]]. Implementation was uneven and delayed: only 41 classes used the system at all, and many were not registered until the fall break. Users averaged under ten minutes a week. Across the sample, mathematics performance barely changed between pretest and post-test. Classes that spent more time with the system did not gain more than classes that spent less, but students who used it more than their classmates, especially during lessons, showed slightly higher post-test performance. Students whose extra time came at home showed no such advantage. Work ethic, gender, students' evaluations of the system, and [[teacher-role|teacher]] experience predicted how much it was used; device access and digital competence did not. The findings suggest that availability alone does not translate into learning gains, and that supervised in-class use matters more than accumulated minutes.
 
 ## Key Findings
 1. **Uneven and delayed implementation.** Only 41 of 60 classes ever used the system, and about half of the participating classes were not registered until the fall break, midway between the two test occasions.
@@ -72,4 +76,4 @@ In the separate models predicting usage itself, variance was split almost evenly
 - Class-level power and home conditions were constrained. With few classes and teachers, only moderate to large class effects were detectable, and [[parents-and-families|home learning]] conditions and novelty effects were not measured directly.
 
 ## Citation
-Schaaf, J., Rolfes, T., Nagy, G., and Heinze, A. (2026). The effect of the frequency of use of an intelligent tutoring system on learning gains in mathematics in schools in challenging social circumstances. *Frontiers in Education, 11*, 1842708. https://doi.org/10.3389/feduc.2026.1842708
+Schaaf, J., Rolfes, T., Nagy, G., and Heinze, A. (2026). [The effect of the frequency of use of an intelligent tutoring system on learning gains in mathematics in schools in challenging social circumstances](https://doi.org/10.3389/feduc.2026.1842708). *Frontiers in Education, 11*, 1842708

@@ -1,7 +1,7 @@
 ---
 title: Report on CHIIR 2026 Workshop on Generative AI and Academic Search (GAI&AS)
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ confidence: medium
 page_kind: [synthesis]
 sources: ['raw/papers/2606.08936.md']
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This report maps an early research agenda, not measured outcomes. Its three clusters (foundations and principles, applications and opportunities, and search-as-learning) converge on one worry: GenAI search optimizes efficiency while absorbing the interpretive work through which people learn. The classroom-relevant thread is search-as-learning and its notion of "friction," asking which (meta)cognitive processes should not be offloaded, a question tied to [[ai-literacy|AI literacy]], [[critical-thinking|critical thinking]], [[cognitive-offloading|cognitive offloading]], [[scaffolding|scaffolding]], and [[self-regulated-learning|self-regulated learning]].
+> **Synthesis:** Liu et al. (2026) map an early research agenda, not measured outcomes. Its three clusters (foundations and principles, applications and opportunities, and search-as-learning) converge on one worry: GenAI search optimizes efficiency while absorbing the interpretive work through which people learn. The classroom-relevant thread is search-as-learning and its notion of "friction," asking which (meta)cognitive processes should not be offloaded, a question tied to [[ai-literacy|AI literacy]], [[critical-thinking|critical thinking]], [[cognitive-offloading|cognitive offloading]], [[scaffolding|scaffolding]], and [[self-regulated-learning|self-regulated learning]].
 
 The CHIIR 2026 Workshop on Generative AI and Academic Search (GAI&AS) was held on 26 March 2026; its report, by Yifan Liu, Jaime Arguello, Orland Hoeber and colleagues, appears in *ACM SIGIR Forum*. It gathered researchers in human information interaction and retrieval to examine how [[generative-ai|generative AI]] is reshaping academic search and scholarly practice.
 

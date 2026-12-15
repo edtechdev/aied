@@ -1,7 +1,7 @@
 ---
 title: "StudentBench: AI and human tutoring yield equivalent GRE learning gains"
 created: "2026-09-24T09:11:55-04:00"
-updated: "2026-09-24T09:11:55-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-23"
 sources: ['raw/papers/studentbench-ai-human-tutoring-gre-2026.md']
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** StudentBench is a public platform and evaluation suite testing whether general-purpose [[llm|large language models]] match expert human tutoring on GRE [[quantitative-research|Quantitative]] and Verbal questions. Across 2,469 sessions from 2,383 adults, pooled [[intelligent-tutoring|AI tutoring]] proved statistically equivalent to human tutoring, and both beat a no-tutoring control by about six percentage points. AI tutors were also separated on lesson planning, practice-problem creation, conversational [[pedagogy|pedagogy]], cost, and engagement: one model matched human gains at 918× lower cost per percentage point. The authors present this as the first condition of recursive human self-improvement, not as a case for replacing teachers.
+> **Synthesis:** Northcutt et al. (2026) report that StudentBench is a public platform and evaluation suite testing whether general-purpose [[llm|large language models]] match expert human tutoring on GRE [[quantitative-research|Quantitative]] and Verbal questions. Across 2,469 sessions from 2,383 adults, pooled [[intelligent-tutoring|AI tutoring]] proved statistically equivalent to human tutoring, and both beat a no-tutoring control by about six percentage points. AI tutors were also separated on lesson planning, practice-problem creation, conversational [[pedagogy|pedagogy]], cost, and engagement: one model matched human gains at 918× lower cost per percentage point. The authors present this as the first condition of recursive human self-improvement, not as a case for replacing teachers.
 
 ## Key Findings
 

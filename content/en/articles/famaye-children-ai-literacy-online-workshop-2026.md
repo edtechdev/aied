@@ -1,7 +1,7 @@
 ---
 title: "“They Have to be More Specific, or AI isn't Gonna Get What You Are Saying”: Exploring AI with Children in an Online AI Literacy Workshop"
 created: "2026-12-03T06:18:50-05:00"
-updated: "2026-12-03T06:18:50-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.22318/icls2026.497466"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Seven children aged 7 to 12, all Black and living in the United States, spent five days on Zoom working out what AI is and how it behaves, with the AI4K12 Five Big Ideas as the spine and Day of AI materials as [[curriculum-design|curriculum]]. They trained cat-and-dog image classifiers in Teachable Machine, generated story illustrations in Canva, and argued over what counts as AI, why a model trained on one picture per class fails, and who is left out when AI is expensive. The authors read the week as evidence that [[ai-literacy|AI literacy]] at this age grows from handling the tools and talking about them with peers, with the clearest gains in children's judgments about data and about generated images.
+> **Synthesis:** Famaye et al. (2026) report that Seven children aged 7 to 12, all Black and living in the United States, spent five days on Zoom working out what AI is and how it behaves, with the AI4K12 Five Big Ideas as the spine and Day of AI materials as [[curriculum-design|curriculum]]. They trained cat-and-dog image classifiers in Teachable Machine, generated story illustrations in Canva, and argued over what counts as AI, why a model trained on one picture per class fails, and who is left out when AI is expensive. The authors read the week as evidence that [[ai-literacy|AI literacy]] at this age grows from handling the tools and talking about them with peers, with the clearest gains in children's judgments about data and about generated images.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Inquiry-based learning patterns in large language model-driven learning environments: an exploratory study from Bloom's perspective"
 doi: "10.14742/ajet.9051"
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [inquiry-based-learning, metacognition, self-efficacy, self-regulated-learning]
@@ -13,9 +13,14 @@ sources: ['raw/papers/luo-ibl-patterns-llm-bloom-2026.md']
 confidence: high
 audience: [instructional designers, instructors, researchers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This exploratory study of students interacting with [[llm|LLMs]] during an [[inquiry-based-learning|inquiry-based learning]] data-science writing task used [[bloom-taxonomy|Bloom's taxonomy]] to analyze behavioral patterns across cognitive levels. Thematic analysis of 117 interview transcripts, 370 interaction records, and 1,694 minutes of screen recordings identified **14 interaction patterns** at different levels of [[prior-knowledge|prior knowledge]]. The study highlights how [[self-efficacy|self-efficacy]] and [[metacognition|metacognitive]] monitoring shape LLM use in IBL and calls for guiding planning frameworks and [[scaffolding|scaffolding]] to mitigate AI reliance.
+> **Synthesis:** Luo et al. (2026) of students interacting with [[llm|LLMs]] during an [[inquiry-based-learning|inquiry-based learning]] data-science writing task used [[bloom-taxonomy|Bloom's taxonomy]] to analyze behavioral patterns across cognitive levels. Thematic analysis of 117 interview transcripts, 370 interaction records, and 1,694 minutes of screen recordings identified **14 interaction patterns** at different levels of [[prior-knowledge|prior knowledge]]. The study highlights how [[self-efficacy|self-efficacy]] and [[metacognition|metacognitive]] monitoring shape LLM use in IBL and calls for guiding planning frameworks and [[scaffolding|scaffolding]] to mitigate AI reliance.
 
 ## Key Findings
 

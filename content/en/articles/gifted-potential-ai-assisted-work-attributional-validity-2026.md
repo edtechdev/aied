@@ -1,7 +1,7 @@
 ---
 title: "Inferring Gifted Potential from AI-Assisted Work: An Attributional Validity Framework for Gifted Education"
 created: "2026-09-23T09:13:45-04:00"
-updated: "2026-09-23T09:13:45-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-18"
 sources: ['raw/papers/gifted-potential-ai-assisted-work-attributional-validity-2026.md']
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An AI-assisted product can be excellent and still say almost nothing about the learner who produced it, and this conceptual article names that problem [[assessment-validity|attributional validity]] for gifted education. Sak treats the relation from capability to product as many-to-one: learner competence, model capability, the learner's direction, human–AI fit, and context combine differently to yield equivalent artifacts. The framework separates four targets of inference — independent competence, intellectual [[agency|agency]], hybrid capability, and developmental carryover — and names three errors that follow when one target's evidence is read as another's: overattribution, developmental illusion, and presumed capability equivalence. Programs should name the capability they mean to identify, document how the work was produced, and require later evidence of [[transfer-of-learning|transfer]].
+> **Synthesis:** Sak (2026) reports that an AI-assisted product can be excellent and still say almost nothing about the learner who produced it, and this conceptual article names that problem [[assessment-validity|attributional validity]] for gifted education. Sak treats the relation from capability to product as many-to-one: learner competence, model capability, the learner's direction, human–AI fit, and context combine differently to yield equivalent artifacts. The framework separates four targets of inference — independent competence, intellectual [[agency|agency]], hybrid capability, and developmental carryover — and names three errors that follow when one target's evidence is read as another's: overattribution, developmental illusion, and presumed capability equivalence. Programs should name the capability they mean to identify, document how the work was produced, and require later evidence of [[transfer-of-learning|transfer]].
 
 ## Key Findings
 1. **Product quality cannot recover learner competence.** Hybrid performance varies with learner competence, AI capability, the learner's direction, human–AI fit, and context, so different configurations produce equivalent products.

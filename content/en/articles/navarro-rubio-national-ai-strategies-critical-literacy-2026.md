@@ -1,7 +1,7 @@
 ---
 title: "From policy agendas to critical AI literacy: a normative evaluation of forty-three national AI strategies and the cultivation deficit in education"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-11-26T09:48:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1946408"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,7 +40,7 @@ verified: [citation, numbers]
 
 1. **Procedural content crowds out cultivation.** Reflexivity reaches 25.2% of its maximum across the corpus and the cultivation dimension 9.6%, a gap the authors call proceduralization.
 2. **Critical override authority is thin.** The indicator closest to critical AI literacy, whether learners may question and override AI, lags well behind transparency and awareness provisions.
-3. **Creativity is near-absent.** Creativity scores 0.32 out of 3 on average, 29 of 43 strategies (67%) score exactly zero, and 41 of 43 (95%) score 1 or below; coding full documents leaves 36 of 41 at or below 1 (88%).
+3. **Creativity is near-absent.** Creativity scores 0.32 out of 3 on average, and most strategies score at or near zero under both the profile and raw-document coding.
 4. **Scores are low in absolute terms but condition-dependent.** Mean total is 4.83 of 33 (14.6%), median 4.25, and no strategy reaches half the scale under profile coding; raw-document coding gives a mean of 13.4.
 5. **Educational reputation does not predict policy content.** Finland (1.75), Germany (2.75), Singapore (2.00) and the United Kingdom (1.00) all score below 3, while Greece scores highest at 12.5.
 6. **No regional, income or cohort differences were detected.** The authors caution that statistical power is low, so this is an absence of evidence rather than evidence of uniformity.

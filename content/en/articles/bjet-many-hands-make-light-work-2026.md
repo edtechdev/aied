@@ -2,7 +2,7 @@
 title: "Many hands make light work? Individual and collaborative interaction with a GenAI-powered multi-agent system: Effects on learning performance and critical thinking"
 doi: "10.1111/bjet.70089"
 created: "2026-10-04T10:42:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bjet-many-hands-make-light-work-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** An eight-week quasi-experiment with 87 undergraduates tests what changes when learners work alone versus in pairs with a [[generative-ai|GenAI]]-powered [[agentic-ai|multi-agent]] system in an [[learning-design|instructional design]] course. The headline is a split rather than a clean win for collaboration: pairing with the system produced the strongest final design projects, while working alone with it produced the largest gains in critical thinking awareness — and collaboration actually nudged awareness slightly down. Process analyses trace the divergence: solo learners moved from recognizing a problem straight into analytical and evaluative processing, whereas pairs reasoned in a wider, more distributed way centered on shared understanding, with more off-task talk. Neither configuration beat the no-AI peer group on a basic knowledge test. In this study, then, the [[human-ai-collaboration|human AI collaboration]] configuration seems to steer which kind of [[critical-thinking|thinking]] gets activated rather than to raise thinking overall.
+> **Synthesis:** Chu and Dai (2026) report that an eight-week quasi-experiment with 87 undergraduates tests what changes when learners work alone versus in pairs with a [[generative-ai|GenAI]]-powered [[agentic-ai|multi-agent]] system in an [[learning-design|instructional design]] course. The headline is a split rather than a clean win for collaboration: pairing with the system produced the strongest final design projects, while working alone with it produced the largest gains in critical thinking awareness — and collaboration actually nudged awareness slightly down. Process analyses trace the divergence: solo learners moved from recognizing a problem straight into analytical and evaluative processing, whereas pairs reasoned in a wider, more distributed way centered on shared understanding, with more off-task talk. Neither configuration beat the no-AI peer group on a basic knowledge test. In this study, then, the [[human-ai-collaboration|human AI collaboration]] configuration seems to steer which kind of [[critical-thinking|thinking]] gets activated rather than to raise thinking overall.
 
 ## Key Findings
 

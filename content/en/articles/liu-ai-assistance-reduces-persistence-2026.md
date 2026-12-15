@@ -1,7 +1,7 @@
 ---
 title: "AI Assistance Reduces Persistence and Hurts Independent Performance"
 created: "2026-10-03T12:10:37-04:00"
-updated: "2026-10-12T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/2604.04721.md']
 confidence: high
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A tutor who scaffolds a learner's effort and one who simply supplies answers look identical while the answer is being supplied; they diverge only after it is removed. Liu and colleagues test that divergence directly in three randomized experiments with 1,222 online participants, giving one group a GPT-5 sidebar that already knows each problem's solution, then withdrawing it without warning. AI assistance raised performance during the assisted phase, but once it was gone the assisted group solved fewer problems and skipped more of them than controls — the signature of reduced persistence rather than of lost skill alone. The authors argue the mechanism is a shift in expectations and a lost [[metacognition|calibration]] that unaided work used to supply.
+> **Synthesis:** Liu et al. (2026) report that a tutor who scaffolds a learner's effort and one who simply supplies answers look identical while the answer is being supplied; they diverge only after it is removed. Liu and colleagues test that divergence directly in three randomized experiments with 1,222 online participants, giving one group a GPT-5 sidebar that already knows each problem's solution, then withdrawing it without warning. AI assistance raised performance during the assisted phase, but once it was gone the assisted group solved fewer problems and skipped more of them than controls — the signature of reduced persistence rather than of lost skill alone. The authors argue the mechanism is a shift in expectations and a lost [[metacognition|calibration]] that unaided work used to supply.
 
 ## Key Findings
 

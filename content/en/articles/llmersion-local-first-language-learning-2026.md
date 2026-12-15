@@ -1,7 +1,7 @@
 ---
 title: "LLMersion: A Local-First AI Agent Framework for Low-Cost Home Language Learning toward Educational Equity"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llmersion-local-first-language-learning-2026.md']
 confidence: medium
@@ -20,19 +20,24 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** LLMersion is a position paper, not a study. Its claim is that the binding constraint on [[equity-in-ai-education|equitable]] [[language-learning|language learning]] is no longer hardware but software, and proposes a scheme for running the complete four-skill loop locally, at the cost of electricity. The authors assemble evidence of scarcity — 44 million additional teachers by 2030, 2.6 billion people offline, and a randomized evaluation of One Laptop per Child across 318 Peruvian schools that moved no mathematics or language score — then distill it into eight difficulties and four constraints. They argue the fourth, that capable software has never run on cheap hardware, has dissolved: the complete synthesis–recognition–translation stack fits under 4 GB and community measurements put a 3B model at 4–9 tokens per second on an \$80 single-board computer. LLMersion-1, a released [[open-source|open source]] prototype, implements four principles. No learning outcome is claimed; a 20-item [[self-report-measures|self-report]] instrument is designed but not administered.
+> **Synthesis:** Guo et al. (2026) report that LLMersion is a position paper, not a study. Its claim is that the binding constraint on [[equity-in-ai-education|equitable]] [[language-learning|language learning]] is no longer hardware but software, and proposes a scheme for running the complete four-skill loop locally, at the cost of electricity. The authors assemble evidence of scarcity — millions of additional teachers needed by 2030, billions of people offline, and a randomized evaluation of One Laptop per Child across hundreds of Peruvian schools that moved no mathematics or language score — then distill it into several difficulties and constraints. They argue that the constraint that capable software has never run on cheap hardware has dissolved: the complete synthesis–recognition–translation stack fits within a few gigabytes and community measurements put a small model at interactive speed on a low-cost single-board computer. LLMersion-1, a released [[open-source|open source]] prototype, implements four principles. No learning outcome is claimed; a [[self-report-measures|self-report]] instrument is designed but not administered.
 
 ## Key Findings
 
 1. This is a design proposal with a released prototype, not an evaluation: no learner outcomes are reported and the 20-item instrument is designed but not yet administered.
-2. The documented need includes 44 million additional teachers by 2030, 2.6 billion people offline, and a randomized One Laptop per Child trial across 318 Peruvian schools that raised computers per student tenfold without moving mathematics or language test scores.
+2. The documented need includes millions of additional teachers by 2030, billions of people offline, and a randomized One Laptop per Child trial across hundreds of Peruvian schools that raised computers per student sharply without moving mathematics or language test scores.
 3. Four constraints: the oral provision is expensive, substitutes presuppose connectivity and recurring payment, content is fixed, and capable software has never run on cheap hardware.
-4. The last constraint, they argue, has dissolved: a 1B tutor quantizes to 808 MB, a 3B tutor to 2.02 GB, and the stack totals under 4 GB.
-5. Throughput rests on attributed community measurement, not peer review: 4–9 tokens per second on an \$80 single-board computer, against silent reading at 238 words per minute.
-6. Marginal cost is electricity: 1,825 hours at 60 W and 16.5 cents per kWh is about \$18, or roughly \$245 with a dated \$227 device snapshot.
+4. The last constraint, they argue, has dissolved: small tutors fit within a few gigabytes and the stack totals under 4 GB.
+5. Throughput rests on attributed community measurement, not peer review: interactive token rates on an \$80 single-board computer, against silent reading speed.
+6. Marginal cost is electricity: about \$18 on a single-board computer, or a few hundred dollars with a dated device snapshot.
+
 
 ## The case the paper builds
 

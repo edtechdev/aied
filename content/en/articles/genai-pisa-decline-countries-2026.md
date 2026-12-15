@@ -1,7 +1,7 @@
 ---
 title: "Generative AI use and the 2022–2025 decline in PISA performance across countries"
 created: "2026-10-09T09:30:00-04:00"
-updated: "2026-10-09T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 technology: [generative-ai, llm]
@@ -22,18 +22,22 @@ ai_assist:
     role: drafting
     date: "2026-10-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Guerra and Aslanov ask whether the countries where [[generative-ai|generative AI]] spread furthest are the same ones whose 15-year-olds lost the most ground in PISA between 2022 and 2025. In a preregistered country-level study, four independent national AI-use measures correlated positively with 2025 achievement, moderately to strongly, yet negatively with the 2022–2025 change, with all 12 correlations pointing the same way. The association with change was no longer detectable after adjusting for 2018 performance, before generative AI existed. Reading fell 14 points and mathematics 9 points over the period, and the spread of country means — stable since 2015 — narrowed by 6.8% to 8.5% as upper-middle performers lost ground. This is an ecological correlation: it shows that countries moved together, not that AI use caused any individual student's decline.
+> **Synthesis:** Guerra and Aslanov ask whether the countries where [[generative-ai|generative AI]] spread furthest are the same ones whose 15-year-olds lost the most ground in PISA between 2022 and 2025. In a preregistered country-level study, independent national AI-use measures correlated positively with 2025 achievement, moderately to strongly, yet negatively with the 2022–2025 change, with every correlation pointing the same way. The association with change was no longer detectable after adjusting for 2018 performance, before generative AI existed. Reading and mathematics fell over the period, and the spread of country means — stable since 2015 — narrowed as upper-middle performers lost ground. This is an ecological correlation: it shows that countries moved together, not that AI use caused any individual student's decline.
 
 ## Key Findings
 1. **AI use tracked higher 2025 scores.** Countries where the tools had spread furthest scored higher in 2025 in every domain: strongly on the Microsoft measure, nearly as strongly on OpenAI's message ranks, and most strongly of all on Anthropic's usage per capita. The 34-country Eurostat self-report measure gave only a weak association.
-2. **AI use tracked larger 2022–2025 declines.** All 12 correlations ran the other way: the wider a country's AI use, the larger its fall between 2022 and 2025, with the Anthropic measure weakest in reading.
+2. **AI use tracked larger 2022–2025 declines.** Every correlation ran the other way: the wider a country's AI use, the larger its fall between 2022 and 2025, with the Anthropic measure weakest in reading.
 3. **Adjusting for 2018 erased the link.** Once each country's 2018 mean, from before ChatGPT existed, was taken into account, the Microsoft and Anthropic associations shrank to near zero, and the OpenAI and Eurostat estimates were small and statistically indistinguishable from zero.
 4. **Before the pandemic there was no such association.** For 2015–2018 no measure moved with the change in any domain, so high-AI countries were not already on a worse trajectory.
 5. **The pandemic window showed a weaker, mathematics-heavy signal.** Between 2018 and 2022 the association was weaker than in 2022–2025, and held statistically only in mathematics for two measures and in reading for one.
-6. **Country means converged 2022–2025.** The spread of country means shrank by roughly 7% to 8.5% across the three domains, the smallest spread of four PISA cycles, against near-unchanged spreads earlier.
-7. **The narrowing came from the bottom and the upper-middle.** The lowest quarter of countries changed about 8 to 9 points more favorably than average, the upper-middle quarter 5 to 9 points less favorably, with gains concentrated in Georgia, Montenegro, Thailand and Jordan.
+6. **Country means converged 2022–2025.** The spread of country means shrank across the three domains, the smallest spread of four PISA cycles, against near-unchanged spreads earlier.
+7. **The narrowing came from the bottom and the upper-middle.** The lowest quarter of countries changed more favorably than average, the upper-middle quarter less favorably, with gains concentrated in Georgia, Montenegro, Thailand and Jordan.
 
 ## What the study measured
 

@@ -1,7 +1,7 @@
 ---
 title: "Gamification and self-regulated learning in digital educational environments: a systematic review using an engagement dynamics–systems integration lens"
 created: "2026-11-27T01:16:00-05:00"
-updated: "2026-11-27T01:16:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-05"
 doi: "10.3389/feduc.2026.1939666"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A [[meta-analysis-systematic-review|systematic review]] of 44 empirical studies from 2020 through 2025 finds that [[game-based-learning|gamification]] can support motivation, self-regulated learning and achievement in digital educational environments, but only conditionally. The most frequently reported outcomes were motivation and engagement, self-regulated learning development, and knowledge retention and achievement. Results varied with implementation context, [[personalized-learning|personalization]], feedback timing and whether mechanics were aligned with learning goals. The review reports an enabling configuration of adaptive challenge, meaningful learner choice, immediate goal-referenced feedback and [[teacher-role|teacher]] facilitation, alongside an undermining configuration of sustained competition, reward salience and limited personalization. Because the evidence was heterogeneous, the authors synthesized it narratively and pooled no effect sizes. They offer a mid-range explanatory model of four supportive pathways and a dark-side pathway, two design configurations, six boundary conditions and eight propositions, while stressing that the field's strongest claims rest on its weakest research designs.
+> **Synthesis:** Latha and Shekhar (2026) report that a [[meta-analysis-systematic-review|systematic review]] of 44 empirical studies from 2020 through 2025 finds that [[game-based-learning|gamification]] can support motivation, self-regulated learning and achievement in digital educational environments, but only conditionally. The most frequently reported outcomes were motivation and engagement, self-regulated learning development, and knowledge retention and achievement. Results varied with implementation context, [[personalized-learning|personalization]], feedback timing and whether mechanics were aligned with learning goals. The review reports an enabling configuration of adaptive challenge, meaningful learner choice, immediate goal-referenced feedback and [[teacher-role|teacher]] facilitation, alongside an undermining configuration of sustained competition, reward salience and limited personalization. Because the evidence was heterogeneous, the authors synthesized it narratively and pooled no effect sizes. They offer a mid-range explanatory model of four supportive pathways and a dark-side pathway, two design configurations, six boundary conditions and eight propositions, while stressing that the field's strongest claims rest on its weakest research designs.
 
 ## Key Findings
 1. **The corpus is small but appraised.** The review retained 44 peer-reviewed studies from five databases, all published between 2020 and 2025, and assessed every one with the [[mixed-methods-research|Mixed Methods]] Appraisal Tool.
@@ -43,19 +47,19 @@ verified: [citation, numbers]
 
 ## What the review measured and how
 
-Searches were run in Scopus, Web of Science, ERIC, IEEE Xplore and the ACM Digital Library on 31 December 2025, covering records from 1 January 2020 to 31 December 2025. They returned 399 records; 52 duplicates were removed, leaving 347 for title and abstract screening. A total of 218 records were excluded at that stage, 129 reports were sought and retrieved in full, and 85 were excluded after full-text assessment, yielding the 44 included studies. Two reviewers screened independently; agreement at full text was Cohen's κ = 0.87, and a second researcher re-coded a 20% random subsample at the framework stage with 92% agreement.
+Searches were run in Scopus, Web of Science, ERIC, IEEE Xplore and the ACM Digital Library at the end of 2025, covering records from the start of 2020 through the end of 2025. They returned a few hundred records; duplicates were removed before title and abstract screening, a large group was excluded at that stage, reports were sought and retrieved in full, and further exclusions after full-text assessment yielded the included studies. Two reviewers screened independently; agreement at full text was high, and a second researcher re-coded a random subsample at the framework stage with high agreement.
 
-The authors explicitly declined to pool results. Given heterogeneity in designs, interventions and measures, they followed Synthesis Without Meta-analysis guidance; all [[quantitative-research|quantitative]] values are counts of studies or effect estimates as reported by primary authors. Counting used a denominator of 44 for implementation and outcome categories, and categories were not mutually exclusive, so percentages do not sum to 100.
+The authors explicitly declined to pool results. Given heterogeneity in designs, interventions and measures, they followed Synthesis Without Meta-analysis guidance; all [[quantitative-research|quantitative]] values are counts of studies or effect estimates as reported by primary authors. Counting used a fixed denominator for implementation and outcome categories, and categories were not mutually exclusive, so percentages do not sum to 100.
 
-Quality appraisal found 18 studies (40.9%) meeting all five Mixed Methods Appraisal Tool criteria, 16 (36.4%) meeting four, 8 (18.2%) meeting three, and 2 (4.5%) meeting two or fewer. Non-random sampling, uncontrolled confounding and incomplete outcome reporting were the commonest limitations. No study was rejected for quality; appraisal informed the weighting of findings.
+Quality appraisal found that a sizable minority met all five Mixed Methods Appraisal Tool criteria, while smaller shares met four, three, or two or fewer. Non-random sampling, uncontrolled confounding and incomplete outcome reporting were the commonest limitations. No study was rejected for quality; appraisal informed the weighting of findings.
 
 ## Where the evidence is strong and where it is thin
 
-Outcome counts were led by motivation and engagement (n = 11; 25.0%), then [[self-regulated-learning]] development (n = 10; 22.7%), academic performance and knowledge retention (n = 9; 20.5%), personalized [[learning-gains|learning effectiveness]] (n = 7; 15.9%), [[critical-thinking|critical thinking]] and [[problem-solving|problem solving]] (n = 5; 11.4%), social and emotional development (n = 3; 6.8%) and [[educational-development|teacher development]] (n = 2; 4.5%). Primary-study estimates ranged from d = 0.42 to d = 0.78 for motivation and from d = 0.54 to d = 0.67 for achievement, and a cited meta-analysis put gamification's [[motivation|motivational]] effect at g = 0.36. The review warns that these figures come from different designs and instruments and must not be read comparatively.
+Outcome counts were led by motivation and engagement, then [[self-regulated-learning]] development, academic performance and knowledge retention, personalized [[learning-gains|learning effectiveness]], [[critical-thinking|critical thinking]] and [[problem-solving|problem solving]], social and emotional development and [[educational-development|teacher development]]. Primary-study estimates ranged widely for motivation and achievement, and a cited meta-analysis put gamification's [[motivation|motivational]] effect at a modest positive value. The review warns that these figures come from different designs and instruments and must not be read comparatively.
 
-The sharpest diagnostic is a cross-tabulation of outcome against design. Controlled designs underwrite 6 of the 9 studies claiming achievement gains (66.7%) but only 2 of the 10 claiming self-regulated learning gains (20.0%). The review turns this asymmetry into proposition P7: estimated effects on self-regulated learning vary systematically by measurement modality, with self-report instruments yielding larger estimates than behavioral-trace or performance-based measures. It calls for a multitrait–multimethod test or a meta-regression with measurement modality as a moderator.
+The sharpest diagnostic is a cross-tabulation of outcome against design. Controlled designs underwrite most of the studies claiming achievement gains but only a small share of those claiming self-regulated learning gains. The review turns this asymmetry into proposition P7: estimated effects on self-regulated learning vary systematically by measurement modality, with self-report instruments yielding larger estimates than behavioral-trace or performance-based measures. It calls for a multitrait–multimethod test or a meta-regression with measurement modality as a moderator.
 
-The strongest positive pattern is configurational. Engagement-focused elements appeared in 15 studies (34.1%), personalized implementations in 12 (27.3%), [[online-teaching-and-learning|virtual learning]] environment integration in 10 (22.7%) and problem-based or collaborative designs in 7 (15.9%). [[higher-ed|Higher education]] was the largest stratum (n = 17; 38.6%), followed by [[k-12]] (n = 14; 31.8%), teacher preparation (n = 6; 13.6%) and [[adult-learning|adult education]] (n = 5; 11.4%). Mixed-methods designs predominated (n = 21; 47.7%); experimental or quasi-experimental designs appeared in 12 studies (27.3%).
+The strongest positive pattern is configurational. Engagement-focused elements appeared in a substantial share of studies, personalized implementations in many, [[online-teaching-and-learning|virtual learning]] environment integration in some and problem-based or collaborative designs in a smaller group. [[higher-ed|Higher education]] was the largest stratum, followed by [[k-12]], teacher preparation and [[adult-learning|adult education]]. Mixed-methods designs predominated; experimental or quasi-experimental designs appeared in a minority.
 
 ## What this means for practice
 - **Instructors.** Begin with a needs assessment that identifies a specific engagement or self-regulation problem before choosing game mechanics.
@@ -73,4 +77,4 @@ The strongest positive pattern is configurational. Engagement-focused elements a
 - Coding was of published reports rather than of interventions as delivered, so implementation fidelity could not be appraised.
 
 ## Citation
-Latha RH and Shekhar SK (2026) Gamification and self-regulated learning in digital educational environments: a systematic review using an engagement dynamics–systems integration lens. Front. Educ. 11:1939666. doi: 10.3389/feduc.2026.1939666.
+Latha RH and Shekhar SK (2026) [Gamification and self-regulated learning in digital educational environments: a systematic review using an engagement dynamics–systems integration lens](https://doi.org/10.3389/feduc.2026.1939666). Front. Educ. 11:1939666.

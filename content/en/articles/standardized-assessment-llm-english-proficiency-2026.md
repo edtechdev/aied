@@ -2,7 +2,7 @@
 title: "Standardized Assessment of LLM English Proficiency"
 doi: "10.21203/rs.3.rs-8820245/v1"
 created: "2026-10-04T05:14:00-04:00"
-updated: "2026-10-04T05:14:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/standardized-assessment-llm-english-proficiency-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Asking whether a [[llm|language model]] "knows English" is usually answered with an accuracy number that no [[teacher-role|teacher]] can interpret. This preprint builds CSEBench — 624 expert-annotated items mapped to China's Standards of English Language Ability — and reports model results as proficiency levels instead. Closed-source models reach CSE Level 6; most open-source baselines sit at Levels 3–4; and a [[cognitive-diagnosis|cognitive diagnostic]] pass locates the [[open-source|open models]]' weakest subskill in phonology, where targeted enhancement narrows the gap.
+> **Synthesis:** Min et al. (2026) report that Asking whether a [[llm|language model]] "knows English" is usually answered with an accuracy number that no [[teacher-role|teacher]] can interpret. This preprint builds CSEBench — 624 expert-annotated items mapped to China's Standards of English Language Ability — and reports model results as proficiency levels instead. Closed-source models reach CSE Level 6; most open-source baselines sit at Levels 3–4; and a [[cognitive-diagnosis|cognitive diagnostic]] pass locates the [[open-source|open models]]' weakest subskill in phonology, where targeted enhancement narrows the gap.
 
 ## Key Findings
 

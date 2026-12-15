@@ -1,7 +1,7 @@
 ---
 title: "AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensive Evaluation Framework for Algorithm Analysis and Complexity Theory"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [problem-solving]
@@ -15,21 +15,26 @@ discipline: cs education
 audience: [instructors, researchers]
 level: higher ed
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** AlgoRAG is a purpose-built [[rag|RAG]] system for theoretical computer science (TCS) courses that couples a [[llm|large language model]] with a curated knowledge base of textbooks, 847 lecture slides, 312 solved practice problems, 156 worked proof templates and 89 complexity worksheets, adding mathematical entity recognition, notation-aware retrieval and [[pedagogy|pedagogical]] re-ranking. On 179 instructor-authored exam-style questions spanning seven topics it answered every item within the timeout (100% success rate) at a mean of 38.0 seconds — but that headline number measures completion, not correctness. Surface metrics were weak (BLEU-4 = 0.0000 on all 179 questions, ROUGE-1 F1 = 0.0963, semantic similarity 0.0752) while a six-criterion [[rubrics|rubric]] gave pedagogical quality 0.7620, and the authors argue at length that the zero BLEU is a property of n-gram matching on mathematical proofs rather than evidence of system failure. The paper positions RAG as a viable architecture for personalized [[higher-ed|higher education]] [[cs-education|CS education]] support, while conceding that no controlled study has yet shown that its richer explanations produce [[learning-gains|learning gains]].
+> **Synthesis:** Adhikari (2026) reports that AlgoRAG is a purpose-built [[rag|RAG]] system for theoretical computer science courses that couples a [[llm|large language model]] with a curated knowledge base of textbooks, lecture slides, solved practice problems, worked proof templates and complexity worksheets, adding mathematical entity recognition, notation-aware retrieval and [[pedagogy|pedagogical]] re-ranking. On instructor-authored exam-style questions spanning several topics it answered every item within the timeout — but headline completion measures success, not correctness. Surface metrics were weak (near-zero BLEU, low lexical overlap and semantic similarity) while a six-criterion [[rubrics|rubric]] rated pedagogical quality more favorably, and the authors argue that the weak surface scores reflect n-gram matching on mathematical proofs rather than system failure. The paper positions RAG as a viable architecture for personalized [[higher-ed|higher education]] [[cs-education|CS education]] support, while conceding that no controlled study has yet shown that its richer explanations produce [[learning-gains|learning gains]].
 
 ## Key Findings
-1. All 179 curated questions across seven TCS topics were answered inside the 240-second timeout, giving a 100.0% success rate; the topic breakdown was Asymptotic Analysis 89, Recurrence Relations 17, Dynamic Programming 17, Graph Algorithms 21, NP-Completeness 21, Divide-and-Conquer 8 and Sorting 6.
-2. Mean response time was 38.0 seconds per question and the full evaluation run took approximately 1.9 hours of continuous generation on a Google Colab harness.
-3. BLEU-4 was 0.0000 on every one of the 179 questions — the authors interpret this as evidence that logically equivalent proofs routinely differ in notation, variable names and proof strategy, not as a system failure.
-4. Aggregate overlap scores were ROUGE-1 F1 = 0.0963, ROUGE-2 F1 = 0.0285, ROUGE-L F1 = 0.0683 and embedding cosine similarity = 0.0752; ROUGE-1 stayed inside a narrow 0.0876–0.1285 band across all seven topics.
-5. The composite pedagogical quality score, the mean of six binary rubric criteria, was 0.7620 overall and varied far more by topic (0.6629–0.8250) than any lexical metric did.
-6. Per-criterion breakdown: roughly 65% of responses had fully enumerated reasoning steps, 78% used correctly formatted mathematical notation, only 42% included a concrete [[worked-examples|worked example]], an average 71% of key sub-questions were addressed, and about 80% were rated satisfactory on explanation depth.
-7. NP-Completeness produced the highest ROUGE-1 F1 (0.1285) and Graph Algorithms the best pedagogical quality among topics with n ≥ 20 (0.8086); Recurrence Relations was weakest pedagogically (0.6629).
-8. Sorting Algorithms recorded the single highest pedagogical quality score (0.8250) on only six test items, consistent with the highly standardized structure of comparison-sort lower-bound arguments.
-9. The knowledge base contains 847 lecture slides grouped into 15 topic clusters, 312 practice problems with full solutions, 156 worked proofs and 89 complexity worksheets; retrieval uses all-mpnet-base-v2 768-dimensional embeddings in ChromaDB over 500-token chunks with 50-token overlap.
-10. The 42% worked-example rate is the rubric's weakest criterion, and the authors attribute it to the retrieval pipeline under-exploiting the 312-item practice-problem component — their first stated near-term fix.
+1. All curated questions across seven TCS topics were answered inside the timeout, giving a full success rate; the topic breakdown spanned Asymptotic Analysis, Recurrence Relations, Dynamic Programming, Graph Algorithms, NP-Completeness, Divide-and-Conquer, and Sorting.
+2. Mean response time was under a minute per question and the full evaluation run took a couple of hours of continuous generation on a Google Colab harness.
+3. BLEU-4 was zero on every question — the authors interpret this as evidence that logically equivalent proofs routinely differ in notation, variable names, and proof strategy, not as a system failure.
+4. Aggregate overlap scores were all low across ROUGE-1, ROUGE-2, ROUGE-L and embedding cosine similarity; ROUGE-1 stayed inside a narrow band across all seven topics.
+5. The composite pedagogical quality score, the mean of six binary rubric criteria, was high overall and varied far more by topic than any lexical metric did.
+6. Per-criterion breakdown: roughly two-thirds of responses had fully enumerated reasoning steps, most used correctly formatted mathematical notation, fewer than half included a concrete [[worked-examples|worked example]], about seven in ten key sub-questions were addressed, and most were rated satisfactory on explanation depth.
+7. NP-Completeness produced the highest ROUGE-1 F1 and Graph Algorithms the best pedagogical quality among topics with enough items; Recurrence Relations was weakest pedagogically.
+8. Sorting Algorithms recorded the single highest pedagogical quality score on only a handful of test items, consistent with the highly standardized structure of comparison-sort lower-bound arguments.
+9. The knowledge base contains hundreds of lecture slides grouped into topic clusters, hundreds of practice problems with full solutions, worked proofs, and complexity worksheets; retrieval uses dense embeddings in ChromaDB over overlapping chunks.
+10. The worked-example rate is the rubric's weakest criterion, and the authors attribute it to the retrieval pipeline under-exploiting the practice-problem component — their first stated near-term fix.
 
 ## System Design
 AlgoRAG runs a five-stage pipeline: query analysis, hybrid dense-plus-sparse retrieval, pedagogical re-ranking, context-grounded generation, and notation post-processing. Query analysis uses a scientific-text named-entity model to distinguish O(n) as Big-O notation from the letter O as a variable and to detect proof markers such as "by induction" or "assume for contradiction", which route the query to the matching proof-template subset of the [[knowledge-graph|knowledge graph]].

@@ -2,7 +2,7 @@
 title: "Comparing GPT and human raters in essay assessment: Variability, bias, and the potential of LLM-based scoring"
 doi: "10.1016/j.caeo.2026.100341"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm]
 assessment: [assessment, automated-essay-scoring]
@@ -13,9 +13,14 @@ discipline: [writing education, language learning]
 sources: ['raw/papers/gpt-human-rater-essay-assessment-2026.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wu, Chu, and Hsu (2026) [[benchmark|benchmark]] a GPT-4-based [[automated-essay-scoring|automated essay scoring]] system against 20 human raters — 10 native English-speaking (NES, from the UK) and 10 non-native English-speaking (NNES, from Taiwan, all CEFR C1+ with IELTS 8.0+) — in rating 181 university [[language-learning|language learning]] essays across three tasks (an article summary, 81 Chinese-to-English translations, and an agree/disagree prompt). Using a Many-Facet Rasch Measurement (MFRM) model fitted in FACETS 3.86.0, with GPT-4 (July 2024 build; temperature 0, top_p 1.0, max_tokens 150) prompted to score Content, Organization, Grammar, and Vocabulary on a 0–5 [[rubrics|rubric]], the study locates all 21 raters on a common logit scale. Humans varied widely in severity — from −0.70 (a lenient NNES rater) to 4.40 (a severe NES rater), with NES most severe, NNES intermediate, and GPT least severe (roughly −1.2 logits vs. NES and −0.4 to −0.5 vs. NNES) — while GPT showed near-ideal model fit (infit = 0.89, outfit = 0.93). A rater×criterion bias analysis flagged 16 effects, concentrated on Content and Organization; GPT displayed a stricter tendency on Content alone. Across criteria, GPT–human alignment was moderate, strongest on Vocabulary and Organization and weakest on Grammar, with range compression at the upper end. The authors conclude GPT-based AES can supplement, not replace, [[human-in-the-loop-ai|human judgment]] — a calibrated consistency stabilizer whose stricter content stance needs [[prompt-engineering|prompt engineering]] and [[llm-training-and-fine-tuning|fine-tuning]].
+> **Synthesis:** Wu, Chu, and Hsu (2026) [[benchmark|benchmark]] a GPT-4-based [[automated-essay-scoring|automated essay scoring]] system against twenty human raters — native and non-native English speakers — in rating university [[language-learning|language learning]] essays across three tasks (an article summary, Chinese-to-English translations, and an agree/disagree prompt). Using a Many-Facet Rasch Measurement (MFRM) model, with GPT-4 prompted to score Content, Organization, Grammar, and Vocabulary on a 0–5 [[rubrics|rubric]], the study locates all raters on a common logit scale. Humans varied widely in severity — from a lenient non-native rater to a severe native rater, with native speakers most severe, non-native speakers intermediate, and GPT least severe — while GPT showed near-ideal model fit. A rater×criterion bias analysis flagged several effects, concentrated on Content and Organization; GPT displayed a stricter tendency on Content alone. Across criteria, GPT–human alignment was moderate, strongest on Vocabulary and Organization and weakest on Grammar, with range compression at the upper end. The authors conclude GPT-based AES can supplement, not replace, [[human-in-the-loop-ai|human judgment]] — a calibrated consistency stabilizer whose stricter content stance needs [[prompt-engineering|prompt engineering]] and [[llm-training-and-fine-tuning|fine-tuning]].
 
 ## Key Findings
 

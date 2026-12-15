@@ -1,7 +1,7 @@
 ---
 title: "AI implementation in higher education in Latin America and the Caribbean"
 created: "2026-11-29T06:40:00-05:00"
-updated: "2026-11-29T07:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 venue: "UNESCO IESALC Working Papers (Working Paper 16)"
@@ -22,18 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A UNESCO IESALC survey of 200 higher education institutions in 19 Latin American and Caribbean countries, fielded August to October 2025, finds [[generative-ai|AI]] in use almost everywhere and governed almost nowhere. 87% report AI in at least one area, led by teaching and learning at 74%, but only 26% have a formal strategy that includes AI, 8% a dedicated AI budget and 9% formal evaluation. Senior leaders often cannot see the adoption beneath them: 23% do not know whether AI is used in research at their own institution. The report reads this as adoption first, [[governance|governance]] later — a lag AI's speed makes unusually costly.
+> **Synthesis:** Valentini and Arianna (2026) report that a UNESCO IESALC survey of hundreds of higher education institutions across Latin America and the Caribbean, fielded in late 2025, finds [[generative-ai|AI]] in use almost everywhere and governed almost nowhere. Most report AI in at least one area, led by teaching and learning, but only about a quarter have a formal strategy that includes AI, and very few report a dedicated AI budget or formal evaluation. Senior leaders often cannot see the adoption beneath them: roughly one in four do not know whether AI is used in research at their own institution. The report reads this as adoption first, [[governance|governance]] later — a lag AI's speed makes unusually costly.
 
 ## Key Findings
 
-1. **Adoption is broad but ordered by access, not strategy.** Use runs from teaching and learning (74%) to research (57%), administration (34%) and community engagement (20%), tracking how close each function sits to the tools faculty and students already use.
-2. **Governance infrastructure is marginal everywhere.** 26% have a formal AI-inclusive strategy, 8% a dedicated AI budget, 19% institution-wide policies, 18% a designated office and 9% formal [[ai-ed-evaluation|evaluation]] mechanisms; 57% monitor nothing.
-3. **Public and specialized institutions trail.** Private non-profit universities are almost three times as likely to hold a formal AI strategy (39% vs 14%) and report higher teaching adoption (84% vs 68%), while 63% of specialized institutions have no strategy.
-4. **Training reaches academic staff, not students or administrators.** 83% train academic staff and 41% administrative and technical staff, while 35% offer no centrally organized student training.
-5. **Policy absence surfaces as integrity confusion.** 49% report increased student confusion about appropriate AI use and 35% increased plagiarism, while only 24% have integrity guidelines that are clear and actively communicated.
-6. **People, not structures, carry adoption.** Internal champions (71%), staff training (66%) and management commitment (52%) outrank national policy incentives (9%) and funding availability (3%) — both momentum and fragility.
+1. **Adoption is broad but ordered by access, not strategy.** Use runs from teaching and learning to research, administration, and community engagement, tracking how close each function sits to the tools faculty and students already use.
+2. **Governance infrastructure is marginal everywhere.** About a quarter have a formal AI-inclusive strategy, fewer have a dedicated AI budget, institution-wide policies, a designated office, or formal [[ai-ed-evaluation|evaluation]] mechanisms; most monitor nothing.
+3. **Public and specialized institutions trail.** Private non-profit universities are several times as likely to hold a formal AI strategy and report higher teaching adoption, while most specialized institutions have no strategy.
+4. **Training reaches academic staff, not students or administrators.** Most train academic staff and many train administrative and technical staff, while over a third offer no centrally organized student training.
+5. **Policy absence surfaces as integrity confusion.** About half report increased student confusion about appropriate AI use and about a third increased plagiarism, while only about a quarter have integrity guidelines that are clear and actively communicated.
+6. **People, not structures, carry adoption.** Internal champions, staff training, and management commitment outrank national policy incentives and funding availability — both momentum and fragility.
+
 
 ## The adoption hierarchy follows the tools
 

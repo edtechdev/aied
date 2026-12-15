@@ -1,7 +1,7 @@
 ---
 title: "The Path to Conversational AI Tutors: Integrating Tutoring Best Practices and Targeted Technologies to Produce Scalable AI Agents"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-16T15:49:45-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2602.19303.md']
 confidence: high
 audience: [researchers, software developers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Synthesizes [[intelligent-tutoring|intelligent tutoring systems]] research and [[generative-ai|generative AI]] into a keep/change/center/study framework for conversational tutoring systems, arguing proven ITS [[ai-technologies|technologies]] should anchor generative tutors while centering student meaning-making and agency.
+> **Synthesis:** Vanacore et al. (2026) synthesize [[intelligent-tutoring|intelligent tutoring systems]] research and [[generative-ai|generative AI]] into a keep/change/center/study framework for conversational tutoring systems, arguing proven ITS [[ai-technologies|technologies]] should anchor generative tutors while centering student meaning-making and agency.
 
 ## Key Findings
 

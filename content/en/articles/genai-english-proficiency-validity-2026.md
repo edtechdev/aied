@@ -1,7 +1,7 @@
 ---
 title: "Has the Target Moved Again? GenAI and the Validity of English Proficiency Scores"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-english-proficiency-validity-2026.md']
 confidence: medium
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This commentary argues that high-stakes English proficiency tests — TOEFL iBT, IELTS, PTE Academic, and the Duolingo English Test — still require unaided, timed reading and writing, while students now routinely use [[generative-ai|GenAI]] for the same tasks in academic life, and that this gap is a [[assessment-validity|validity]] problem rather than only a design issue. Drawing on Kane's argument-based approach, the author locates the difficulty in the extrapolation inference, the step from unaided scores to real [[learning-gains|academic performance]], because test tasks and conditions no longer resemble the target domain for writing and reading. A review of recent studies suggests AI supports writing and reading most, listening somewhat less, and speaking least, with uneven evidence across the four skills. After considering two strong objections, the author offers three tentative directions: reframe unaided proficiency as a foundation for supervising AI output, treat AI-mediated performance as a separate construct, and investigate the question through predictive validity research. The piece is explicitly early brainstorming and closes with its own limitations.
+> **Synthesis:** Gönülal (2026) argues that high-stakes English proficiency tests — TOEFL iBT, IELTS, PTE Academic, and the Duolingo English Test — still require unaided, timed reading and writing, while students now routinely use [[generative-ai|GenAI]] for the same tasks in academic life, and that this gap is a [[assessment-validity|validity]] problem rather than only a design issue. Drawing on Kane's argument-based approach, the author locates the difficulty in the extrapolation inference, the step from unaided scores to real [[learning-gains|academic performance]], because test tasks and conditions no longer resemble the target domain for writing and reading. A review of recent studies suggests AI supports writing and reading most, listening somewhat less, and speaking least, with uneven evidence across the four skills. After considering two strong objections, the author offers three tentative directions: reframe unaided proficiency as a foundation for supervising AI output, treat AI-mediated performance as a separate construct, and investigate the question through predictive validity research. The piece is explicitly early brainstorming and closes with its own limitations.
 
 ## Key Findings
 

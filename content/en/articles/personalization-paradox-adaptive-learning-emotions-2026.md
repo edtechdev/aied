@@ -2,7 +2,7 @@
 title: "The personalization paradox: how AI-driven adaptive learning environments are associated with college students' academic emotions and self-regulation learning—a moderated mediation model"
 doi: "10.3389/fpsyg.2026.1915839"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, ai-literacy]
 pedagogy: [metacognition, motivation, self-regulated-learning]
@@ -12,9 +12,14 @@ research_method: [longitudinal study, structural equation modeling]
 sources: ['raw/papers/10.3389_fpsyg.2026.1915839.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This three-wave longitudinal study of 486 Chinese [[higher-ed|undergraduates]] found that perceiving one's [[adaptive-learning|AI-adaptive learning environment]] as highly personalized was negatively associated with [[self-regulated-learning|self-regulated learning]], evidencing the "[[personalized-learning|personalization]] paradox." Changes in academic emotions—reduced enjoyment and increased [[anxiety-and-stress|anxiety]] and boredom—mediated more than half of this effect, while [[ai-literacy|AI literacy]] buffered the emotional harm, moderating the first stage of the pathway.
+> **Synthesis:** Li and Lin (2026) of 486 Chinese [[higher-ed|undergraduates]] found that perceiving one's [[adaptive-learning|AI-adaptive learning environment]] as highly personalized was negatively associated with [[self-regulated-learning|self-regulated learning]], evidencing the "[[personalized-learning|personalization]] paradox." Changes in academic emotions—reduced enjoyment and increased [[anxiety-and-stress|anxiety]] and boredom—mediated more than half of this effect, while [[ai-literacy|AI literacy]] buffered the emotional harm, moderating the first stage of the pathway.
 
 ## Key Findings
 

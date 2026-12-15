@@ -1,7 +1,7 @@
 ---
 title: "TutorLoop: Regulating Student Learning Behaviors via Sensor-in-the-Loop Generative Feedback"
 created: "2026-10-08T09:15:00-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [online-teaching-and-learning, student-engagement, self-regulated-learning, transfer-of-learning, anxiety-and-stress]
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-10-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** TutorLoop is a sensor-in-the-loop tutor that reads real-time cognitive states — attention and workload — from ordinary webcam gaze data and uses a [[reinforcement-learning|deep reinforcement learning]] agent to choose among four feedback types across a whole learning session, with an [[llm|LLM]] refining the wording and tone of the chosen message. Unlike prior [[intelligent-tutoring|AI tutors]] grounded in course-specific content, TutorLoop takes only sensor-derived signals as input, so a policy trained offline against an [[simulating-students|LLM-based student simulator]] could be deployed to new learners and a new task without retraining. In a between-subjects study with N=187 participants, the integrated system produced less frequent but more effective interventions than a control and two baselines, improving attention, lowering workload, sustaining engagement, and raising learning outcomes. The study also found that attention alone weakly predicts learning while workload correlates strongly and negatively, supporting the view that [[feedback|feedback]] should regulate a cognitive tradeoff rather than maximize a single signal.
+> **Synthesis:** Xu (2026) reports that TutorLoop is a sensor-in-the-loop tutor that reads real-time cognitive states — attention and workload — from ordinary webcam gaze data and uses a [[reinforcement-learning|deep reinforcement learning]] agent to choose among four feedback types across a whole learning session, with an [[llm|LLM]] refining the wording and tone of the chosen message. Unlike prior [[intelligent-tutoring|AI tutors]] grounded in course-specific content, TutorLoop takes only sensor-derived signals as input, so a policy trained offline against an [[simulating-students|LLM-based student simulator]] could be deployed to new learners and a new task without retraining. In a between-subjects study with N=187 participants, the integrated system produced less frequent but more effective interventions than a control and two baselines, improving attention, lowering workload, sustaining engagement, and raising learning outcomes. The study also found that attention alone weakly predicts learning while workload correlates strongly and negatively, supporting the view that [[feedback|feedback]] should regulate a cognitive tradeoff rather than maximize a single signal.
 
 ## Key Findings
 

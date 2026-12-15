@@ -1,7 +1,7 @@
 ---
 title: "Not All Students Engage Alike: Multi-Institution Patterns in GenAI Tutor Use"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-16T15:49:45-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, rag]
@@ -10,9 +10,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2602.00447.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Large-scale analysis (N=11,406 students, 200 classes, 10 institutions) of [[generative-ai|GenAI]] tutor [[student-engagement|engagement]] identifies four session-level engagement types — Deep, Shallow, Routine-[[learning-gains|Learning]], and Exam-Driven — with 10.4% of sessions being shallow copy-paste use and deeper engagement more common at selective institutions.
+> **Synthesis:** Chen et al. (2026) report that Large-scale analysis (N=11,406 students, 200 classes, 10 institutions) of [[generative-ai|GenAI]] tutor [[student-engagement|engagement]] identifies four session-level engagement types — Deep, Shallow, Routine-[[learning-gains|Learning]], and Exam-Driven — with 10.4% of sessions being shallow copy-paste use and deeper engagement more common at selective institutions.
 
 ## Summary
 

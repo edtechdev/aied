@@ -1,7 +1,7 @@
 ---
 title: "From Generative AI to Agentic Learning Systems: A Human-AI Collaboration Framework for the Future of Distance Higher Education"
 created: "2026-12-03T06:18:50-05:00"
-updated: "2026-12-03T06:18:50-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -33,10 +37,10 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Constrained AI tutoring produced the largest gains in the record; unconstrained access produced losses.** A GPT-4 tutor built on expert-written solutions raised [[learning-gains|learning gains]] 0.73 to 1.3 standard deviations above in-class [[active-learning|active learning]] among 194 Harvard physics students at a median 49 minutes against 60. Among about 1,000 Turkish high school students, a standard chat interface raised practice scores by 48% but exam scores later fell 17%; a tutor version raised practice scores by 127% and largely avoided the harm.
+1. **Constrained AI tutoring produced the largest gains in the record; unconstrained access produced losses.** A GPT-4 tutor built on expert-written solutions raised [[learning-gains|learning gains]] well above in-class [[active-learning|active learning]] among 194 Harvard physics students. Among about a thousand Turkish high school students, a standard chat interface raised practice scores but exam scores later fell, while a tutor version largely avoided the harm.
 2. **A better product did not mean more learning.** With 117 university students, [[generative-ai|ChatGPT]] support improved essay scores more than a human expert but did not improve knowledge gain or transfer, a pattern the authors call "[[metacognition|metacognitive]] laziness." A survey of 319 knowledge workers found greater confidence in AI associated with less [[critical-thinking|critical thinking]].
-3. **Student use is close to universal while training is not.** In the United Kingdom, 92% of 1,041 full-time undergraduates used AI at the end of 2024, up from 66% a year earlier, and 95% did by 2026; only 36% reported [[ai-literacy|AI skills]] training. Among Uzbek samples, 72% of 257 Tashkent students used AI academically and more than 60% of 200 students at three universities used it frequently.
-4. **The distance system is too large for individual attention.** Correspondence and distance students number 582,145, or 32% of enrollment, with 36 students per teacher; one consultation hour per student per month would need 11.4 hours from every teacher in the country.
+3. **Student use is close to universal while training is not.** In the United Kingdom, 92% of full-time undergraduates used AI at the end of 2024, up from two-thirds a year earlier, and only 36% reported [[ai-literacy|AI skills]] training. Among Uzbek samples, most students used AI academically and a majority at three universities used it frequently.
+4. **The distance system is too large for individual attention.** Correspondence and distance students make up about a third of enrollment, with dozens of students per teacher; a single consultation hour per student each month would require far more hours than every teacher in the country could provide.
 5. **No task is given full autonomy.** Of nine tasks, two reach the tutor-agent level, one reaches the orchestrating level and one only for alerts, four are capped at the assistant level, one stays a tool, and none reaches autonomous; all three EU AI Act high-risk groups sit at level 2 or below.
 
 ## How the framework was built

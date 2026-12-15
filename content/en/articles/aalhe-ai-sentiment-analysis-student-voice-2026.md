@@ -1,7 +1,7 @@
 ---
 title: "AI-Assisted Sentiment Analysis of Student Voice: A Human-Validated Comparison of Lexicon and Transformer-Based Tools"
 created: "2026-10-25T08:30:00-04:00"
-updated: "2026-11-02T07:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.61669/001c.172638"
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -33,13 +37,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **No off-the-shelf tool reached agreement sufficient for unsupervised use.** On the full labeled sample (N = 1,220), accuracy ran from .63 (TextBlob) to .79 (BERT-nlptown), but Cohen's κ ran from .21 to .42, and only BERT-nlptown approached the moderate band.
-2. **Lexicon coverage, not sentiment judgment, drove most lexicon errors.** TextBlob missed 21.3% of responses (n = 260) and VADER 21.6% (n = 277); 29.5% (n = 360) were missed by either tool and 13.4% (n = 164) by both, defaulting to a neutral/mixed label.
-3. **The neutral/mixed class was weakest for every tool.** Per-class F1 ranged from .26 (VADER) to .37 (BERT-nlptown) on the full sample; on the 860-response lexicon-hits-only subset, VADER's neutral/mixed F1 fell to .14 and it correctly identified only 13 of the 168 ground-truth neutral/mixed responses.
-4. **Transformer errors were systematic, not random.** BERT-nlptown labeled 66% of truly neutral/mixed and 31% of truly negative responses as positive, while RoBERTa-cardiffnlp assigned neutral/mixed to 23% of positive and 59% of negative responses — patterns the authors trace to product-review and Twitter training data.
-5. **Even the best model missed about half the negative cases.** BERT-nlptown's negative recall was .47 on the full sample and .45 on the lexicon-hits-only subset, which the authors call problematic for institutional assessment, where detecting student dissatisfaction is operationally important.
-6. **Accuracy alone misleads on an imbalanced corpus.** Manual labels were 76.5% positive (933 responses), 10.7% mixed (130), 8.0% negative (97), and 4.9% neutral (60), so the authors report macro F1 and κ alongside accuracy to avoid rewarding majority-class prediction.
-7. **Human coding was consensual rather than reliability-estimated.** Following consensual [[qualitative-research|qualitative research]], the lead author coded and the second author audited; no inter-rater reliability was computed, and two pilots (n = 11 students, n = 31 community members) found Fleiss's κ = .11 and .19 on ambiguous terms.
+1. **No off-the-shelf tool reached agreement sufficient for unsupervised use.** On the full labeled sample, accuracy ran from .63 (TextBlob) to .79 (BERT-nlptown), but Cohen's κ ran from .21 to .42, and only BERT-nlptown approached the moderate band.
+2. **Lexicon coverage, not sentiment judgment, drove most lexicon errors.** TextBlob missed 21.3% of responses and VADER 21.6%; 29.5% were missed by either tool and 13.4% by both, defaulting to a neutral/mixed label.
+3. **The neutral/mixed class was weakest for every tool.** Per-class F1 ranged from .26 (VADER) to .37 (BERT-nlptown) on the full sample; on the lexicon-hits-only subset, VADER's neutral/mixed F1 fell to .14 and it correctly identified only a fraction of the ground-truth neutral/mixed responses.
+4. **Transformer errors were systematic, not random.** BERT-nlptown labeled 66% of truly neutral/mixed and 31% of truly negative responses as positive, while RoBERTa-cardiffnlp over-assigned neutral/mixed to both positive and negative responses — patterns the authors trace to product-review and Twitter training data.
+5. **Even the best model missed about half the negative cases.** BERT-nlptown's negative recall was .47 on the full sample and similar on the lexicon-hits-only subset, which the authors call problematic for institutional assessment, where detecting student dissatisfaction is operationally important.
+6. **Accuracy alone misleads on an imbalanced corpus.** Manual labels were 76.5% positive, 10.7% mixed, 8.0% negative, and 4.9% neutral, so the authors report macro F1 and κ alongside accuracy to avoid rewarding majority-class prediction.
+7. **Human coding was consensual rather than reliability-estimated.** Following consensual [[qualitative-research|qualitative research]], the lead author coded and the second author audited; no inter-rater reliability was computed, and two pilots with student and community cohorts found Fleiss's κ = .11 and .19 on ambiguous terms.
 
 ## Validity as the frame for automated classification
 

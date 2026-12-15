@@ -1,7 +1,7 @@
 ---
 title: "ProPRL: Property-Aware Prerequisite Relation Learning in Educational Knowledge Graphs"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, knowledge-tracing, llm, personalized-learning, student-modeling]
@@ -11,9 +11,14 @@ confidence: high
 audience: [researchers, software developers]
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** ProPRL advances [[adaptive-learning|prerequisite relation learning]] by going beyond conventional link prediction to adaptively integrate complementary educational evidence from concept-resource hypergraphs and directed learning-behavior graphs. The Irreversibility Constraint — an anti-symmetry regularizer that penalizes contradictory bidirectional predictions — addresses a fundamental issue in [[knowledge-tracing|educational knowledge graphs]]: the asymmetry of prerequisite relationships. Experiments on multiple real-world educational datasets demonstrate state-of-the-art performance, with ablations confirming that multi-hop behavioral propagation, pair-conditioned fusion, and directional regularization each contribute to the gains.
+> **Synthesis:** Cheng et al. (2026) report that ProPRL advances [[adaptive-learning|prerequisite relation learning]] by going beyond conventional link prediction to adaptively integrate complementary educational evidence from concept-resource hypergraphs and directed learning-behavior graphs. The Irreversibility Constraint — an anti-symmetry regularizer that penalizes contradictory bidirectional predictions — addresses a fundamental issue in [[knowledge-tracing|educational knowledge graphs]]: the asymmetry of prerequisite relationships. Experiments on multiple real-world educational datasets demonstrate state-of-the-art performance, with ablations confirming that multi-hop behavioral propagation, pair-conditioned fusion, and directional regularization each contribute to the gains.
 
 ## Key Findings
 

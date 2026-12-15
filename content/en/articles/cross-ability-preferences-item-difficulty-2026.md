@@ -2,7 +2,7 @@
 
 title: "CAP: Cross-Ability Preferences to Align Student Simulators for Item Difficulty Prediction"
 created: "2026-10-10T13:45:00-04:00"
-updated: "2026-10-10T13:45:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, simulation, student-modeling, reinforcement-learning]
 assessment: [assessment, formative-assessment]
@@ -17,9 +17,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents CAP (Cross-Ability Preferences), a method that aligns an [[llm|LLM]] student simulator for predicting the difficulty of open-ended [[assessment|assessment]] items using direct preference optimization. The core insight is that a simulator finetuned only to imitate real student responses (supervised finetuning) conditions only weakly on the prompted ability, because its objective rewards reproducing response text rather than tying response quality to ability. CAP instead forms [[reinforcement-learning|preference]] pairs directly from students' [[desirable-difficulties|ability]] gaps: conditioned on a student's ability, that student's real response is preferred over a response by a student of a sufficiently different ability on the same item. On the CodeWorkout [[cs-education|programming]] dataset, CAP surpasses all direct text-based difficulty-prediction baselines, and at the 1B scale it outperforms the state-of-the-art simulator SMART on every difficulty metric while generating more distributionally realistic responses; at 3B it performs comparably.
+> **Synthesis:** Fernandez et al. (2026) present CAP (Cross-Ability Preferences), a method that aligns an [[llm|LLM]] student simulator for predicting the difficulty of open-ended [[assessment|assessment]] items using direct preference optimization. The core insight is that a simulator finetuned only to imitate real student responses (supervised finetuning) conditions only weakly on the prompted ability, because its objective rewards reproducing response text rather than tying response quality to ability. CAP instead forms [[reinforcement-learning|preference]] pairs directly from students' [[desirable-difficulties|ability]] gaps: conditioned on a student's ability, that student's real response is preferred over a response by a student of a sufficiently different ability on the same item. On the CodeWorkout [[cs-education|programming]] dataset, CAP surpasses all direct text-based difficulty-prediction baselines, and at the 1B scale it outperforms the state-of-the-art simulator SMART on every difficulty metric while generating more distributionally realistic responses; at 3B it performs comparably.
 
 The method matters most in the low-resource setting, where an item must be calibrated before any student has answered it — the [[formative-assessment|cold-start]] problem that makes traditional field testing inapplicable. By coupling the item's content with simulated response behavior, [[simulation|simulation]]-based methods recover difficulty even when only a handful of labeled items exist, which direct text-based methods cannot do because their only training signal is the observed item difficulties. The work advances [[simulating-students|student simulation]] as a [[research-methods-aied|methodological]] tool and connects to [[student-modeling|student modeling]], where tying a simulated response's quality to the prompted ability is the central validity requirement. It also bears on [[adaptive-learning|adaptive testing]] and item recommendation, where more faithful difficulty estimates underpin downstream decisions.
 

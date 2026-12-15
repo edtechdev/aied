@@ -1,7 +1,7 @@
 ---
 title: "Explaining too much? Understanding how large language model reasoning traces influence performance and metacognition"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -10,9 +10,14 @@ research_method: [experiment]
 audience: [learners]
 sources: ['raw/papers/2605.25856.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This preregistered between-subjects study (N=559) provides the first rigorous evidence that [[llm|LLM]] reasoning traces — increasingly common in AI interfaces — do not improve performance and can actively impair it. More critically, they create a dangerous [[metacognition|metacognitive]] blind spot: participants substantially overestimate their performance regardless of trace format.
+> **Synthesis:** Fernandes et al. (2026) report that this preregistered between-subjects study (N=559) provides the first rigorous evidence that [[llm|LLM]] reasoning traces — increasingly common in AI interfaces — do not improve performance and can actively impair it. More critically, they create a dangerous [[metacognition|metacognitive]] blind spot: participants substantially overestimate their performance regardless of trace format.
 
 ## Key Findings
 - **Summary traces** preserved task performance at the no-trace baseline while elevating trust and hedonic appeal — changing how users *feel* without helping them perform.

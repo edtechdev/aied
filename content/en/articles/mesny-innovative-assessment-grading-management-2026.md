@@ -2,7 +2,7 @@
 title: "Innovative assessment and grading practices in higher education: A critical exploration for management educators"
 doi: "10.1016/j.ijme.2025.101307"
 created: "2026-09-03T15:00:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [mastery-learning]
 assessment: [assessment, authentic-assessment, feedback, formative-assessment, summative-assessment, academic-integrity]
@@ -12,9 +12,14 @@ research_method: [literature review]
 discipline: [business education]
 audience: [faculty developers, instructors, curriculum designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Innovative assessment and grading practices in higher education: A critical exploration for management educators** — The paper argues that [[assessment|assessment]] and grading are among the most influential factors shaping learning in [[higher-ed|higher education]], yet traditional, [[summative-assessment|summative]]-heavy and norm-referenced approaches undermine deep learning, well-being, equity, and [[academic-integrity|academic integrity]] in the [[generative-ai|generative AI]] era. Synthesizing the wider higher-education literature, it identifies five innovative practices aligned with the "assessment for learning" ([[formative-assessment|formative assessment]]) paradigm — [[authentic-assessment|authentic assessment]], self- and [[peer-assessment|peer assessment]], reassessment, [[mastery-learning|standards-based grading]], and ungrading — and reviews their uptake across 58 articles from four leading management education journals. It finds self- and peer-assessment dominate that discourse while the other practices remain marginal, and urges [[business-education|management educators]] to engage more actively and reciprocally with assessment and grading innovation.
+> **Synthesis:** Mesny and Roberge-Maltais (2026) report that **Innovative assessment and grading practices in higher education: A critical exploration for management educators** — The paper argues that [[assessment|assessment]] and grading are among the most influential factors shaping learning in [[higher-ed|higher education]], yet traditional, [[summative-assessment|summative]]-heavy and norm-referenced approaches undermine deep learning, well-being, equity, and [[academic-integrity|academic integrity]] in the [[generative-ai|generative AI]] era. Synthesizing the wider higher-education literature, it identifies five innovative practices aligned with the "assessment for learning" ([[formative-assessment|formative assessment]]) paradigm — [[authentic-assessment|authentic assessment]], self- and [[peer-assessment|peer assessment]], reassessment, [[mastery-learning|standards-based grading]], and ungrading — and reviews their uptake across 58 articles from four leading management education journals. It finds self- and peer-assessment dominate that discourse while the other practices remain marginal, and urges [[business-education|management educators]] to engage more actively and reciprocally with assessment and grading innovation.
 
 ## Key Findings
 

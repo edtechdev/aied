@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Higher Education (2019–2026): A Systematic Review of Applications and an Evidence-Derived Multi-Axial Taxonomy"
 doi: "10.1016/j.compedu.2026.105761"
 created: "2026-10-15T21:21:00-04:00"
-updated: "2026-10-15T21:21:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1016_j.compedu.2026.105761.md']
 confidence: high
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -30,14 +34,13 @@ verified: [citation, numbers, links]
 > **Synthesis:** Ranieri and Biagini (2026) [[meta-analysis-systematic-review|systematically review]] 228 peer-reviewed publications (January 2019–March 2026) and test whether the four-category [[ai-education|AI in higher education]] taxonomy of Zawacki-Richter et al. (2019) survives the [[generative-ai|generative-AI]] wave. Restricting the test to the 154 publications with a classifiable application function, 90 (58.4%) fall outside the original four categories and require three added domains: AI-enabled [[student-support-and-success|student support]], content creation and [[learning-design|instructional design]], and institutional [[learning-analytics|analytics]] and management. The authors propose a configurational four-axis framework — functional domain, degree of [[agency|agency]], epistemic position and implicit [[pedagogy|pedagogical]] paradigm — with [[ethics|ethics]] and [[equity-in-ai-education|equity]] as a transversal layer, showing that functionally similar applications differ in how much initiative they take, how their output is treated as knowledge, and what pedagogy they presuppose. The framework is offered as diagnostic vocabulary rather than a predictor of learning outcomes, and its autonomous endpoint remains theoretical: no reviewed publication was coded as operating without routine human intervention.
 
 ## Key Findings
-1. **The 2019 functional taxonomy no longer covers the field.** Among 154 publications with a classifiable application function, 64 (41.6%) fit the original four categories, while 90 (58.4%) required one of three added domains.
-2. **Three domains joined the functional axis.** AI-enabled student support services (47; 20.6% of the 228-study corpus), institutional analytics and management (25; 11.0%) and content creation and instructional design (18; 7.9%) recur in both search sessions.
-3. **Conversational LLMs now dominate the technology profile.** Generative AI was the primary technology in 114 studies (50.0%), against 52 (22.8%) for intelligent tutoring and adaptive systems and 13 (5.7%) for predictive or [[machine-learning|machine learning]] models.
+1. **The 2019 functional taxonomy no longer covers the field.** Among publications with a classifiable application function, a minority fit the original four categories, while the majority required one of three added domains.
+2. **Three domains joined the functional axis.** AI-enabled student support services, institutional analytics and management, and content creation and instructional design recur in both search sessions.
+3. **Conversational LLMs now dominate the technology profile.** Generative AI was the primary technology in about half of studies, against smaller shares for intelligent tutoring and adaptive systems and for predictive or [[machine-learning|machine learning]] models.
 4. **Agency, epistemic position and pedagogy vary inside functions.** Function and [[agency|agency]] were only partially associated (Cramér's V = 0.44), and AI-enabled student support spanned all five epistemic positions.
 5. **The autonomous endpoint is theoretical, not observed.** The corpus supports an assistive–augmentative–delegative gradient (assistive n = 2; augmentative 124; delegative 84), but no publication was coded fully autonomous.
 6. **Ethics and equity sit across the taxonomy, not inside it.** Seventy-one publications (31.1% of the mapped corpus) foreground ethics, equity or [[governance|governance]] as the dominant focus, yet that set names no distinct application and is modeled as a transversal layer.
-7. **The pattern survives the 2023 concentration.** Removing every 2023 publication left the result essentially unchanged (39 of 67, 58.2%), and all three added domains persisted in the 2026 holdout.
-
+7. **The pattern survives the 2023 concentration.** Removing every 2023 publication left the result essentially unchanged, and all three added domains persisted in the 2026 holdout.
 ## Testing the functional taxonomy against a post-2022 corpus
 
 For the full mapping corpus, 164 of 228 publications (71.9%) lie outside the four categories of the 2019 review, but that figure includes 71 publications whose dominant focus is transversal ethics and governance and three on scholarly research practice, neither of which is a functional application. The authors therefore restrict the adequacy test to the 154 publications carrying a classifiable application function: only 64 (41.6%) fit the original four categories of [[assessment|assessment]] and evaluation, profiling and prediction, [[adaptive-learning|adaptive learning]] and [[intelligent-tutoring|intelligent tutoring]], while 90 (58.4%) require one of three added domains. Vocabulary alone did not decide this. Promotion required a domain to recur across both search sessions, be named in the prior literature, be reliably codable (Axis 1 κ = 0.98), and identify a distinct locus of deployment rather than a concern that qualifies applications everywhere.

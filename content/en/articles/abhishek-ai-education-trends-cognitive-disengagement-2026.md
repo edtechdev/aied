@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in education: mapping research trends, engagement and cognitive disengagement with evidence from global and Asian contexts"
 created: "2026-11-27T12:20:00-05:00"
-updated: "2026-11-27T12:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1108/RESEP-04-2026-0009"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -66,4 +70,4 @@ The disengagement sub-corpus contained 2,692 papers. Within it, student engageme
 - The authors call for empirical, [[longitudinal-research|longitudinal]] and cross-cultural work, and for a comparison against an unfiltered AI-in-education corpus to test representativeness.
 
 ## Citation
-Abhishek N and Martis R (2026) Artificial intelligence in education: mapping research trends, engagement and cognitive disengagement with evidence from global and Asian contexts. RESEP 1(1):22-52. https://doi.org/10.1108/RESEP-04-2026-0009
+Abhishek N and Martis R (2026) [Artificial intelligence in education: mapping research trends, engagement and cognitive disengagement with evidence from global and Asian contexts](https://doi.org/10.1108/RESEP-04-2026-0009). RESEP 1(1):22-52.

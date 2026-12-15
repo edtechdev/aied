@@ -2,7 +2,7 @@
 title: "VETTING: A dual-LLM framework for in-loop safety verification via policy isolation in educational AI"
 doi: "10.1016/j.caeai.2026.100646"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-20T08:16:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 ethics: [pedagogical-safety]
@@ -12,9 +12,14 @@ level: [k 12, middle school]
 sources: ['raw/papers/caeai-vetting-safety.md']
 confidence: medium
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** VETTING: A dual-[[llm|LLM]] framework for in-loop safety verification via policy isolation in educational AI
+> **Synthesis:** Li et al. (2026) report that VETTING: A dual-[[llm|LLM]] framework for in-loop safety verification via policy isolation in educational AI
 
 ## Key Findings
 

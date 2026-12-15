@@ -2,7 +2,7 @@
 title: "Metacognitive training and AI-based Socratic scaffolding in pre-service teachers' reflective practice: a dual-study experimental design"
 doi: "10.3389/fpsyg.2026.1960962"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/metacognitive-training-ai-socratic-scaffolding-preservice-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Does [[metacognition|metacognitive]] preparation make [[generative-ai|generative AI]] a more productive partner for [[teacher-role|teacher]] reflection, or is tool access enough? Zhang and colleagues answer with two linked studies. Study 1 randomized 60 pre-service teachers in a 2 × 2 between-subjects [[rct|experiment]] crossing metacognitive strategy training against a placebo module, with a [[llm|large language model]] configured as a [[socratic-method|Socratic]] reflection partner versus traditional digital tools. Written reflection quality at post-test was analyzed by ANCOVA with pre-test performance as covariate. Both main effects were significant, but the interaction was the headline: under metacognitive training the Socratic system produced a model-estimated advantage of 0.56 points over traditional tools, while without that training the tool difference vanished (ΔM = −0.03). Study 2 analyzed 487 dialogue prompts and found trained users generated 44.1% higher-order prompts versus 12.2% for placebo-trained peers. The authors conclude that learner [[self-regulated-learning|self-regulation]] preparation, not tool access, conditions whether dialogic AI supports deeper [[critical-thinking|reflective]] practice, and they frame the finding as bounded rather than a general AI effect.
+> **Synthesis:** Zhang et al. (2026) ask whether [[metacognition|metacognitive]] preparation makes [[generative-ai|generative AI]] a more productive partner for [[teacher-role|teacher]] reflection, or whether tool access is enough. They answer with two linked studies. Study 1 randomized 60 pre-service teachers in a between-subjects [[rct|experiment]] crossing metacognitive strategy training against a placebo module, with a [[llm|large language model]] configured as a [[socratic-method|Socratic]] reflection partner versus traditional digital tools. Both main effects were significant, but the interaction was the headline: under metacognitive training the Socratic system produced a model-estimated advantage over traditional tools, while without that training the tool difference vanished. Study 2 analyzed 487 dialogue prompts and found trained users generated far more higher-order prompts than placebo-trained peers. The authors conclude that learner [[self-regulated-learning|self-regulation]] preparation, not tool access, conditions whether dialogic AI supports deeper [[critical-thinking|reflective]] practice, and they frame the finding as bounded rather than a general AI effect.
 
 ## Key Findings
 1. In the randomized two-by-two study of sixty pre-service teachers, the size of the AI tool's advantage depended on whether students had received metacognitive training, a reliable interaction in the quality of their written reflection.

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence and Grade Inflation"
 created: "2026-09-02T04:31:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, summative-assessment, academic-integrity]
@@ -11,9 +11,14 @@ audience: [instructors, administrators, researchers, policymakers]
 level: [higher ed]
 sources: ['raw/papers/chirikov-ai-grade-inflation-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Artificial intelligence and grade inflation** — a quasi-experimental study by Igor Chirikov (2026) analyzing **500,000+ grades** across a balanced panel of 319 courses (84 departments) at a large research university, 2018–2025. Using a **difference-in-differences** design, it finds that after ChatGPT's release, courses with more AI-exposed tasks (writing, coding) saw the **share of A grades rise by 13 percentage points (~30% relative to baseline)** and GPA by 0.12 points, with grade-distribution compression. A triple-differences analysis shows the effect is concentrated in **homework-heavy courses** — evidence that AI-driven **[[cognitive-offloading|task displacement]]**, not broad [[learning-gains|learning gains]], is the primary mechanism.
+> **Synthesis:** **Artificial intelligence and grade inflation** — a quasi-experimental study by Igor Chirikov (2026) analyzing half a million grades across a balanced panel of 319 courses at a large research university. Using a **difference-in-differences** design, it finds that after ChatGPT's release, courses with more AI-exposed tasks (writing, coding) saw the **share of A grades rise by 13 percentage points** and GPA by 0.12 points, with grade-distribution compression. A triple-differences analysis shows the effect is concentrated in **homework-heavy courses** — evidence that AI-driven **[[cognitive-offloading|task displacement]]**, not broad [[learning-gains|learning gains]], is the primary mechanism.
 
 ## Overview
 

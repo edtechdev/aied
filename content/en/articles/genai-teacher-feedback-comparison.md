@@ -2,7 +2,7 @@
 title: "Comparing Generative AI and teacher feedback: Student perceptions of usefulness and trustworthiness"
 doi: "10.1080/02602938.2025.2502582"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [student-engagement]
@@ -13,9 +13,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/tandf-2026-genai-teacher-feedback-comparison.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The largest study in the AEHE 51(5) special issue: a **cross-sectional survey across four Australian universities** (≈192,000 invited; 10,132 volunteered; this paper analyses **6,960 students** who answered the [[feedback|feedback]] items). It combines [[quantitative-research|quantitative]] comparison of perceived helpfulness/[[trust|trustworthiness]] of [[generative-ai|GenAI]] vs [[teacher-role|teacher]] feedback with **thematic analysis of 8,642 open-ended responses** (11,903 coded instances, 48 codes). Core conclusion: **GenAI and teacher feedback serve different needs — complementary but not interchangeable**.
+> **Synthesis:** Henderson et al. (2026) report a **cross-sectional survey across four Australian universities** that compares students' perceptions of [[feedback|feedback]] from [[generative-ai|GenAI]] and from [[teacher-role|teachers]]. Combining [[quantitative-research|quantitative]] comparisons of perceived helpfulness and [[trust|trustworthiness]] with thematic analysis of thousands of open-ended responses, the authors find that the two sources serve different needs — complementary but not interchangeable. Students rated teacher feedback more trustworthy and more contextual, specific, and expert, while they valued GenAI for accessible, fast, low-stakes sense-making before submission. Students who had not sought GenAI feedback often cited not knowing how, trust concerns, or a preference for human connection. The authors conclude that GenAI should supplement rather than replace teacher feedback, and that students need evaluative judgment to use it well. The contrast is therefore less about which source is better than about which purpose each serves in a student's workflow.
 
 ## Quantitative findings
 

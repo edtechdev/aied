@@ -2,7 +2,7 @@
 title: "Generative AI configurations across creative phases: a 2 x 2 experiment on creative performance and immediate knowledge in art and design education"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/wei-genai-configurations-creative-phases-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1971021"
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [creativity]
 technology: [generative-ai, multimodal]
@@ -26,7 +30,7 @@ foundations: [design-thinking]
 assessment: [learning-gains]
 methods: [quantitative-research]
 ---
-> **Synthesis:** As [[generative-ai|generative AI]] tools move into creative classrooms, the question has shifted from whether to use them to which configuration helps at which stage of the creative process. This randomized 2 x 2 experiment assigned 120 art and design students (30 per condition) to four AI sequences — Text-to-Text, Text-to-Image, Image-to-Text, Image-to-Image — across divergent exploration and convergent development. Text-based AI during divergence produced clearly higher divergent creative performance than image-generative AI, whereas image-generative AI during convergence improved aesthetic quality only before the correction for multiple comparisons. The hypothesized Text-to-Image sequence did not significantly outperform the alternatives in overall creative performance, but it did raise baseline-adjusted immediate post-task knowledge. The findings reposition [[creativity|creativity]], [[design-thinking|design thinking]], and [[learning-gains|learning gains]] within an outcome-contingent view of AI orchestration for [[arts-and-media-education|art and design education]].
+> **Synthesis:** Wei (2026) reports that as [[generative-ai|generative AI]] tools move into creative classrooms, the question has shifted from whether to use them to which configuration helps at which stage of the creative process. This randomized 2 x 2 experiment assigned 120 art and design students (30 per condition) to four AI sequences — Text-to-Text, Text-to-Image, Image-to-Text, Image-to-Image — across divergent exploration and convergent development. Text-based AI during divergence produced clearly higher divergent creative performance than image-generative AI, whereas image-generative AI during convergence improved aesthetic quality only before the correction for multiple comparisons. The hypothesized Text-to-Image sequence did not significantly outperform the alternatives in overall creative performance, but it did raise baseline-adjusted immediate post-task knowledge. The findings reposition [[creativity|creativity]], [[design-thinking|design thinking]], and [[learning-gains|learning gains]] within an outcome-contingent view of AI orchestration for [[arts-and-media-education|art and design education]].
 
 ## Key Findings
 1. In a randomized 2 x 2 between-subjects experiment, 120 art and design students (30 per condition) completed a standardized cultural-heritage chromatic reconstruction task.

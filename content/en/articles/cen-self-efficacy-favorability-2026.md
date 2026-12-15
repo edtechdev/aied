@@ -1,7 +1,7 @@
 ---
 title: Self-efficacy and favorability shape learning from tutoring systems and paper practice
 created: "2026-10-10T19:04:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories, self-regulated-learning]
 technology: [intelligent-tutoring]
@@ -17,9 +17,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Do [[motivation|motivational]] profiles decide whether students learn more from [[intelligent-tutoring|ITS]]-based or paper-based practice? In a counterbalanced within-subject study (97 ninth-graders; graph interpretation and graph construction units, content-matched across formats), tutor practice beat paper overall. Counterintuitively, students with **lower baseline [[self-efficacy|self-efficacy]] gained more** whatever the format, the usual pattern of more headroom for lower starters. The interesting interaction: among low-self-efficacy students, **favorability toward the tutor predicts larger gains in tutor practice specifically** — those who like the tutor benefit most from it — while paper practice differs. And a sobering null: ITS practice did **not** improve [[llm-training-and-fine-tuning|post-training]] self-efficacy relative to paper, despite the theory that step-level success feedback builds mastery experiences. The authors blame the short intervention, two 40-minute sessions, but it stands against the assumption that tutor practice is motivationally self-reinforcing.
+> **Synthesis:** Cen et al. (2026) report that Do [[motivation|motivational]] profiles decide whether students learn more from [[intelligent-tutoring|ITS]]-based or paper-based practice? In a counterbalanced within-subject study (97 ninth-graders; graph interpretation and graph construction units, content-matched across formats), tutor practice beat paper overall. Counterintuitively, students with **lower baseline [[self-efficacy|self-efficacy]] gained more** whatever the format, the usual pattern of more headroom for lower starters. The interesting interaction: among low-self-efficacy students, **favorability toward the tutor predicts larger gains in tutor practice specifically** — those who like the tutor benefit most from it — while paper practice differs. And a sobering null: ITS practice did **not** improve [[llm-training-and-fine-tuning|post-training]] self-efficacy relative to paper, despite the theory that step-level success feedback builds mastery experiences. The authors blame the short intervention, two 40-minute sessions, but it stands against the assumption that tutor practice is motivationally self-reinforcing.
 
 The design strength is content-matching: both formats practiced the same skills with matched problem sets, so the format effect isn't confounded by difficulty differences, and counterbalancing controls order. The practical upshot is format-tailoring: a student's baseline self-efficacy and attitude toward the technology are actionable signals for format assignment — low-self-efficacy students who are favorable toward the tutor are the highest-leverage group for tutor-based practice, and the null self-efficacy result warns against expecting tutor practice to *build* motivation in the short run; it capitalizes on existing favorability rather than creating it. The honest limits: n = 97 in one suburban school, two math units, two short sessions — the self-efficacy-change null could easily be a dose problem rather than a real absence, and the three-way interaction is the kind of higher-order effect that small samples render fragile.
 

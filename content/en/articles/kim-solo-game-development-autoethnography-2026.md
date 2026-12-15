@@ -1,7 +1,7 @@
 ---
 title: "Entering a New Domain in the Era of Generative AI: An Autoethnography of Solo Game Development as a Bioinformatics Educator"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-09T10:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [case study]
@@ -19,12 +19,16 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [learner-identity, agency]
 pedagogy: [experiential-learning]
 technology: [generative-ai, vibe-coding]
 ---
-> **Synthesis:** Over 73 days in the summer of 2026, a bioinformatics educator with no game-development experience built a create-your-own-adventure game about bioinformatics and kept a public journal of the attempt. Kim's autoethnography analyzes 25 entries totaling 14,844 words, written between May 24 and August 5, 2026, and finds that [[generative-ai|generative AI]] made the domain enterable — Anthropic's Fable 5 built a retro game from a zero-shot prompt in less than 10 minutes — while the [[learner-identity|identity]] work moved at a different speed. Communities of practice, not the model, were the primary source of information, and they were also where the practitioner learned that open GenAI use carried stigma in game development. Prior expertise did unexpected work: data-structures knowledge reframed the branching design, and evolutionary [[biology-education|biology]] supplied the lens for reading claims about artificial [[machine-learning|neural networks]]. The paper's claim is not that the [[agency|agency]] GenAI conferred was illusory, but that being enabled to enter a domain is not the same as [[belonging|belonging to it]], and belonging is what formed the new identity.
+> **Synthesis:** Kim (2026) reports that over a summer, a bioinformatics educator with no game-development experience built a create-your-own-adventure game about bioinformatics and kept a public journal of the attempt. Kim's autoethnography analyzes the journal entries, written during the summer of 2026, and finds that [[generative-ai|generative AI]] made the domain enterable — Anthropic's Fable 5 built a retro game from a zero-shot prompt in minutes — while the [[learner-identity|identity]] work moved at a different speed. Communities of practice, not the model, were the primary source of information, and they were also where the practitioner learned that open GenAI use carried stigma in game development. Prior expertise did unexpected work: data-structures knowledge reframed the branching design, and evolutionary [[biology-education|biology]] supplied the lens for reading claims about artificial [[machine-learning|neural networks]]. The paper's claim is not that the [[agency|agency]] GenAI conferred was illusory, but that being enabled to enter a domain is not the same as [[belonging|belonging to it]], and belonging is what formed the new identity.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: Where Artificial Intelligence Enters Teacher Work
 doi: "10.35542/osf.io/a39rp_v1"
 created: "2026-09-21T09:24:09-04:00"
-updated: "2026-09-21T09:24:09-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/where-ai-enters-teacher-work-2026.md']
 confidence: high
@@ -17,9 +17,14 @@ technology: [generative-ai]
 assessment: [automated-assessment]
 methods: [quantitative-research]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Using TALIS 2024 data from 56,669 teachers, with a primary allocation analysis of 24,058 AI users across 46 education systems, this study separates [[generative-ai|AI]] adoption from task allocation: which parts of a [[teacher-role|teacher]]'s work the tool actually enters. AI use rises with perceived task demand, and within a teacher it tracks the task they find harder — but the pattern is not uniform. Lesson planning and [[special-education|special education]] support attract AI, while [[assessment|assessment]] and marking pull away from it, the opposite of what a simple effort-reduction story predicts.
+> **Synthesis:** Holster (2026) reports that using TALIS 2024 data from 56,669 teachers, with a primary allocation analysis of 24,058 AI users across 46 education systems, this study separates [[generative-ai|AI]] adoption from task allocation: which parts of a [[teacher-role|teacher]]'s work the tool actually enters. AI use rises with perceived task demand, and within a teacher it tracks the task they find harder — but the pattern is not uniform. Lesson planning and [[special-education|special education]] support attract AI, while [[assessment|assessment]] and marking pull away from it, the opposite of what a simple effort-reduction story predicts.
 
 ## Key Findings
 1. **Adoption rises with demand but only modestly.** A teacher who rated their work as more demanding overall was somewhat more likely to report using AI at all, but the increase was small.

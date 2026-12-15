@@ -1,7 +1,7 @@
 ---
 title: "Chat as Learning: Student-AI Conversations as Discipline-Associated Cognitive Engagement Patterns"
 created: "2026-09-01T12:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 assessment: [educational-measurement]
 methods: [quantitative-research]
@@ -12,9 +12,14 @@ technology: [generative-ai, prompt-engineering, learning-analytics]
 confidence: medium
 audience: [researchers, instructional designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper proposes a "Chat as Learning" measurement paradigm that treats student prompts to AI [[teacher-role|teaching]] assistants as observable externalizations of in-progress learning cognition, complementing outcome-based assessment with a process-level signal. Analyzing over 60,000 student messages from 116 courses across four universities (Semesters 3 and 4 of the Uedu platform), the authors combine automated [[bloom-taxonomy|Bloom's Taxonomy]] classification with a within-person, cross-discipline design in which the same students serve as their own controls across courses in different disciplines. The findings show that [[student-ai-interaction|student-ai interaction]] reflects discipline-associated cognitive engagement patterns rather than fixed individual traits, with implications for how [[generative-ai|generative AI]] teaching assistants should be designed and evaluated in [[higher-ed|higher education]].
+> **Synthesis:** Chang and Li (2026) propose a "Chat as Learning" measurement paradigm that treats student prompts to AI [[teacher-role|teaching]] assistants as observable externalizations of in-progress learning cognition, complementing outcome-based assessment with a process-level signal. Analyzing over 60,000 student messages from 116 courses across four universities (Semesters 3 and 4 of the Uedu platform), the authors combine automated [[bloom-taxonomy|Bloom's Taxonomy]] classification with a within-person, cross-discipline design in which the same students serve as their own controls across courses in different disciplines. The findings show that [[student-ai-interaction|student-ai interaction]] reflects discipline-associated cognitive engagement patterns rather than fixed individual traits, with implications for how [[generative-ai|generative AI]] teaching assistants should be designed and evaluated in [[higher-ed|higher education]].
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Advancing problem-based learning in biomedical engineering in the era of generative AI"
 doi: "10.1109/TE.2026.3658007"
 created: "2026-08-20T06:50:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design]
 pedagogy: [problem-based-learning]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/pbl-biomedical-engineering-genai-2026.md']
 confidence: medium
 audience: [curriculum designers, instructors, medical educators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This article presents a modularized, implementation-ready [[problem-based-learning|problem-based learning]] (PBL) framework tailored to biomedical AI, positioning [[generative-ai|generative AI]] (GenAI) as a guarded knowledge-summarization and coding-support module rather than an answer engine. A three-year case study (2021–2023) across Georgia Tech and Emory University engaged 248 students in interdisciplinary teams on real biomedical AI problems, with GenAI governed by disclosure, source-anchoring, verification, and version-logging policies. The framework reframes GenAI as a [[scaffolding|scaffold]] that accelerates baseline learning and frees students for higher-order [[critical-thinking|critical thinking]] and innovation. A portable replication package (syllabi, milestones, [[rubrics|rubrics]], team procedures, and AI-usage templates) accompanies the design for adoption under variable resources.
+> **Synthesis:** Nnamdi et al. (2026) present a modularized, implementation-ready [[problem-based-learning|problem-based learning]] (PBL) framework tailored to biomedical AI, positioning [[generative-ai|generative AI]] (GenAI) as a guarded knowledge-summarization and coding-support module rather than an answer engine. A three-year case study (2021–2023) across Georgia Tech and Emory University engaged 248 students in interdisciplinary teams on real biomedical AI problems, with GenAI governed by disclosure, source-anchoring, verification, and version-logging policies. The framework reframes GenAI as a [[scaffolding|scaffold]] that accelerates baseline learning and frees students for higher-order [[critical-thinking|critical thinking]] and innovation. A portable replication package (syllabi, milestones, [[rubrics|rubrics]], team procedures, and AI-usage templates) accompanies the design for adoption under variable resources.
 
 ## Key Findings
 

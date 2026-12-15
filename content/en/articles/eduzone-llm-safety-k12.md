@@ -1,7 +1,7 @@
 ---
 title: "EduZone: A Framework for Evaluating LLM Safety for K-12 Students and Teachers"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm]
 audience: [software developers]
@@ -12,9 +12,14 @@ page_kind: [evaluation]
 methods: [benchmark]
 institutions: [governance]
 ethics: [pedagogical-safety]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **EduZone is an automated evaluation framework that generates contextually grounded adversarial interactions to probe [[llm|LLM]] safety in [[k-12|K-12 education]], revealing that models are more vulnerable to education-specific harms and dynamic multi-turn conversations than existing [[guardrails|guardrails]] address.**
+> **Synthesis:** Park et al. (2026) report that **EduZone is an automated evaluation framework that generates contextually grounded adversarial interactions to probe [[llm|LLM]] safety in [[k-12|K-12 education]], revealing that models are more vulnerable to education-specific harms and dynamic multi-turn conversations than existing [[guardrails|guardrails]] address.**
 
 **Junyeong Park, Jieun Han, Haneul Yoo, So-Yeon Ahn, Jinsung Yoon, Alice Oh** — arXiv (cs.CY / cs.AI) preprint, 2026 (KAIST, Google Cloud AI [[research-methods-aied|Research]], NYU).
 

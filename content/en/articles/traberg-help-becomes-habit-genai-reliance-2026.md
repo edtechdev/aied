@@ -1,10 +1,9 @@
 ---
 title: "When Help Becomes Habit: The Development of Self-Reinforcing GenAI Reliance in Academic Learning Practices"
 created: "2026-11-28T15:22:51-05:00"
-updated: "2026-11-28T19:55:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/traberg-help-becomes-habit-genai-reliance-2026.md']
-source_url: ""
 published: "2026"
 confidence: medium
 evidence_context: educational
@@ -22,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Traberg and colleagues interviewed 15 Norwegian [[higher-ed|university]] students about how [[generative-ai|generative AI]] moved from occasional help to routine practice, and describe a self-reinforcing loop rather than a single decision to depend on it. Academic friction made the tool attractive; repeated useful assistance lowered the deliberation before the next use; and recurrent AI-assisted practice changed how students experienced working without it. Two themes in their analysis are the counterweight — students drawing lines around what they would delegate, and efforts to protect what they called their thinking self. The design implication is that reliance is not a trait to screen for but a trajectory set by how often the tool is available when work gets hard.
+> **Synthesis:** Traberg and colleagues interviewed 15 Norwegian [[higher-ed|university]] students about how [[generative-ai|generative AI]] moved from occasional help to routine practice, and describe a self-reinforcing loop rather than a single decision to depend on it. Academic friction made the tool attractive; repeated useful assistance lowered the deliberation before the next use; and recurrent AI-assisted practice changed how students experienced working without it. Two themes in their analysis are the counterweight — students drawing lines around what they would delegate, and efforts to protect what they called their thinking self. The design implication is that reliance is not a trait to screen for but a trajectory set by how often the tool is available when work gets hard. The authors therefore frame reliance as a pattern that emerges from repeated choices and changing self-perceptions, not as a stable individual trait.
 
 ## Key Findings
 

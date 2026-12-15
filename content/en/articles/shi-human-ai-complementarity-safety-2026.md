@@ -1,7 +1,7 @@
 ---
 title: "AI assistance made people worse at catching the AI's mistakes"
 created: "2026-11-11T06:30:28-05:00"
-updated: "2026-11-11T07:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 evidence_context: non_educational
@@ -22,21 +22,25 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Shi and colleagues (2026) asked 416 paid raters to judge 3,957 safety-relevant items, some alone and some with model assistance, and collected 35,613 judgments. Humans alone reached 62.5% accuracy against 65.3% for the model, but they were right where the model was wrong on 12.7% of items, so an oracle choosing between them would have reached 78.0%. The assistance tested did not capture that opportunity: it raised human accuracy on items the model already got right while cutting human accuracy on items the model got wrong from 36.7% to 20.6% (Top-NN with Sonnet) and from 36.2% to 21.8% (iterative subtask delegation with Gemini). Routing between human and model answers added nothing on average. The finding is about oversight of AI, not about classrooms, but it is the cleanest demonstration available that [[trust-calibration|checking an AI's work]] inside the AI's own interface can degrade the check.
+> **Synthesis:** Shi and colleagues (2026) asked several hundred paid raters to judge thousands of safety-relevant items, some alone and some with model assistance, and collected tens of thousands of judgments. Humans alone reached somewhat lower accuracy than the model, but they were right where the model was wrong on a substantial minority of items, so an oracle choosing between them would have done much better. The assistance tested did not capture that opportunity: it raised human accuracy on items the model already got right while cutting human accuracy on items the model got wrong, in the two assistance modes tested. Routing between human and model answers added nothing on average. The finding is about oversight of AI, not about classrooms, but it is the cleanest demonstration available that [[trust-calibration|checking an AI's work]] inside the AI's own interface can degrade the check.
 
 ## Key Findings
 
-1. **The complementarity opportunity is large.** Human committees and the model scored 62.5% and 65.3% respectively, with humans correct where Sonnet was wrong on 12.7% of the 3,957 items and where Gemini was wrong on 13.2%. Oracle selection would have reached 78.0% and 76.6%.
-2. **The two sources fail on different items.** Human and model errors overlapped only weakly, whereas the two models failed on much the same items, and pairing a human with a model produced a higher oracle ceiling (78.1–79.1%) than pairing the two models (74.9%).
-3. **Assistance barely moved the average.** Committee accuracy went from 62.5% unassisted to 61.7% with Top-NN assistance and 64.5% with iterative subtask delegation, and the averages hide swings of more than 30 points in both directions across domains.
-4. **Assistance cut the corrections that matter most.** On items the model got wrong, committee accuracy fell from 36.7% to 20.6% under Top-NN and from 36.2% to 21.8% under subtask delegation. On items the model got right, accuracy rose by 7.3 and 11.5 points. Assistance made raters agree with the model.
-5. **Raters rarely found the correct alternative.** When Top-NN's leading candidate was wrong but another candidate was right, only 11% of candidate selections on Liar's Bench and 16% on Attune took the correct alternative, with rankings hidden.
-6. **Subtask delegation mostly pre-filled the answer.** On CulturalBench the model supplied answers for 96% of subtasks and 86.5% of sessions had no unanswered subtasks, so raters reviewed model answers rather than producing their own.
-7. **The loss lands on the risky cases.** On detailed unsafe SafeAgentBench plans, accuracy fell from 89.7% to 81.2% (Top-NN) and 84.9% (subtask delegation), while accuracy on safe plans rose.
-8. **Routing did not recover the opportunity.** Across 260 dataset–signal–calibration–pairing configurations, the best test-performing routing policy averaged −0.3 percentage points against the better single source. The models' confidence signals told right from wrong more reliably than the human committee's agreement did, and better calibration lowered the error in predicted confidence without improving that discrimination.
+1. **The complementarity opportunity is large.** Human committees and the model scored at similar levels, with humans correct where the model was wrong on a substantial share of items; oracle selection would have reached a much higher ceiling.
+2. **The two sources fail on different items.** Human and model errors overlapped only weakly, whereas the two models failed on much the same items, and pairing a human with a model produced a higher oracle ceiling than pairing the two models.
+3. **Assistance barely moved the average.** Committee accuracy changed little with either assistance mode, and the averages hide swings of more than thirty points in both directions across domains.
+4. **Assistance cut the corrections that matter most.** On items the model got wrong, committee accuracy fell substantially under both assistance modes. On items the model got right, accuracy rose. Assistance made raters agree with the model.
+5. **Raters rarely found the correct alternative.** When the model's leading candidate was wrong but another candidate was right, only a small share of candidate selections took the correct alternative, with rankings hidden.
+6. **Subtask delegation mostly pre-filled the answer.** On one benchmark the model supplied answers for almost all subtasks and most sessions had no unanswered subtasks, so raters reviewed model answers rather than producing their own.
+7. **The loss lands on the risky cases.** On detailed unsafe plans, accuracy fell under both assistance modes, while accuracy on safe plans rose.
+8. **Routing did not recover the opportunity.** Across hundreds of dataset–signal–calibration–pairing configurations, the best test-performing routing policy averaged slightly below the better single source. The models' confidence signals told right from wrong more reliably than the human committee's agreement did, and better calibration lowered the error in predicted confidence without improving that discrimination.
 
 ## What the study measured
 
@@ -83,4 +87,4 @@ The study is a laboratory-style evaluation with paid raters on a curated item su
 
 ## Citation
 
-Shi, S. L., Christ, M. A., Modesitt, E., Louis, A., Cheng, K., Tran, B. T., Lee, S., Pawar, R., Molinaro, G., Bain, J., Donthi, N., Pavlovic, M., Dahmani, A., Bianco, F., Shah, A., Crosse, T., Singh, A., Huang, K., Krishna, S., Voudouris, K., Africa, D. D., Jacob, J., & Jain, R. (2026). [*Towards Human-AI Complementarity for AI Safety*](https://arxiv.org/abs/2610.24969). arXiv:2610.24969v2. https://doi.org/10.48550/arXiv.2610.24969
+Shi, S. L., Christ, M. A., Modesitt, E., Louis, A., Cheng, K., Tran, B. T., Lee, S., Pawar, R., Molinaro, G., Bain, J., Donthi, N., Pavlovic, M., Dahmani, A., Bianco, F., Shah, A., Crosse, T., Singh, A., Huang, K., Krishna, S., Voudouris, K., Africa, D. D., Jacob, J., & Jain, R. (2026). [*Towards Human-AI Complementarity for AI Safety*](https://arxiv.org/abs/2610.24969). arXiv:2610.24969v2.

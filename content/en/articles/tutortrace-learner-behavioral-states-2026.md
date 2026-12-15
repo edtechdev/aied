@@ -1,7 +1,7 @@
 ---
 title: "TutorTrace: A dataset and taxonomy for classifying learner behavioral states during AI-assisted programming education"
 created: "2026-08-28T09:06:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [help-seeking, student-ai-interaction, student-engagement]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2608.26184.md']
 confidence: high
 level: [higher ed]
 page_kind: [evaluation, framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Barron et al. (2026) present **TutorTrace**, a dataset and behavioral-abstraction pipeline that makes learners' behavioral context visible and computable in real time from low-level IDE telemetry during AI-assisted [[cs-education|programming education]]. Across four deployments in two introductory Python courses (N=480), the system captures ~180K telemetry events, 13,633 behavioral segments, and 27 continuously computed metrics, from which it derives a taxonomy of learner activity before the first AI query, between consecutive queries, and across the full session. In a preliminary classroom evaluation, behavior-aware prompts reduced intervals between queries with no independent work from 50.0% to 20.7%, and the data support held-out prediction of imminent queries (AUROC=.726) and guided versus dependent [[help-seeking|help-seeking]] (AUROC=.717). The work shows how behavioral context can enable adaptive [[intelligent-tutoring|AI tutoring]] at scale.
+> **Synthesis:** Barron et al. (2026) present **TutorTrace**, a dataset and behavioral-abstraction pipeline that makes learners' behavioral context visible and computable in real time from low-level IDE telemetry during AI-assisted [[cs-education|programming education]]. Across four deployments in two introductory Python courses, the system captures a large volume of telemetry events, thousands of behavioral segments, and dozens of continuously computed metrics, from which it derives a taxonomy of learner activity before the first AI query, between consecutive queries, and across the full session. In a preliminary classroom evaluation, behavior-aware prompts reduced intervals between queries with no independent work sharply, and the data support held-out prediction of imminent queries and guided versus dependent [[help-seeking|help-seeking]]. The work shows how behavioral context can enable adaptive [[intelligent-tutoring|AI tutoring]] at scale.
 
 ## From learner queries to learner behavior
 
@@ -23,7 +28,7 @@ AI programming tutors provide scalable support but lack the behavioral context h
 
 ## Dataset and behavioral-abstraction pipeline
 
-TutorTrace was deployed across four course offerings in two introductory Python courses (N=480 learners). It captures approximately 180,000 telemetry events, 13,633 behavioral segments, and 27 continuously computed metrics. The pipeline abstracts raw IDE events into meaningful behavioral states — distinguishing, for example, periods of independent work from periods of inactivity before an AI query. From this foundation, the authors derive a taxonomy of learner activity in three temporal windows:
+TutorTrace was deployed across four course offerings in two introductory Python courses (N=480 learners). It captures approximately 180K telemetry events, 13,633 behavioral segments, and 27 continuously computed metrics. The pipeline abstracts raw IDE events into meaningful behavioral states — distinguishing, for example, periods of independent work from periods of inactivity before an AI query. From this foundation, the authors derive a taxonomy of learner activity in three temporal windows:
 
 - **Before the first AI query** — establishing the learner's baseline engagement and independent-work behavior.
 - **Between consecutive queries** — capturing whether the learner worked independently in the gap between help-seeking moments or simply waited.

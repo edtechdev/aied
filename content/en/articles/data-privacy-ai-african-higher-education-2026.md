@@ -2,7 +2,7 @@
 title: "Rethinking data privacy for AI adoption in African higher education: A meta-synthesis of stakeholder perceptions and policy implications"
 doi: "10.1016/j.caeo.2026.100408"
 created: "2026-09-20T09:23:32-04:00"
-updated: "2026-09-20T09:23:32-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [privacy, trust, ethics, global-south, legal-issues-and-risks, equity-in-ai-education, digital-divide]
 institutions: [governance, regulation, educational-policy-ai]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/data-privacy-ai-african-higher-education-2026.md']
 confidence: medium
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Duncan (2026) conducted a [[meta-analysis-systematic-review|qualitative meta-synthesis]] of 18 studies published between 2020 and 2025 on how students and educators in Sub-Saharan African [[higher-ed|higher education]] perceive [[privacy|data privacy]] in AI-enhanced learning and how that shapes adoption. Following PRISMA 2020 and the ENTREQ framework, a search of ERIC and PubMed identified 103 records; after duplicate removal 94 unique studies remained, 70 were excluded at title-and-abstract screening, 24 went to full-text assessment, and 6 more were excluded, leaving 18. Coding in ATLAS.ti used open, axial, and selective coding, interpreted through Privacy Calculus Theory and Contextual Integrity Theory. Students clustered around data security and control, transparency and consent, fear of misuse and surveillance, and infrastructural and data-literacy vulnerability. Educators emphasized institutional accountability, consent and student rights, capacity and training, and risk–benefit balancing. Both groups recognized risk and demanded stronger safeguards, but students foregrounded personal control while educators foregrounded [[governance|governance]] and compliance, with privacy concerns reducing [[trust|trust]] and constraining adoption.
+> **Synthesis:** Duncan (2026) conducted a [[meta-analysis-systematic-review|qualitative meta-synthesis]] of 18 studies on how students and educators in Sub-Saharan African [[higher-ed|higher education]] perceive [[privacy|data privacy]] in AI-enhanced learning and how that shapes adoption. Following PRISMA 2020 and the ENTREQ framework, a search of ERIC and PubMed identified records that were screened for duplicates and eligibility, leaving 18 studies for synthesis. Coding in ATLAS.ti used open, axial, and selective coding, interpreted through Privacy Calculus Theory and Contextual Integrity Theory. Students clustered around data security and control, transparency and consent, fear of misuse and surveillance, and infrastructural and data-literacy vulnerability. Educators emphasized institutional accountability, consent and student rights, capacity and training, and risk–benefit balancing. Both groups recognized risk and demanded stronger safeguards, but students foregrounded personal control while educators foregrounded [[governance|governance]] and compliance, with privacy concerns reducing [[trust|trust]] and constraining adoption.
 
 ## Key Findings
 1. **Students named four privacy concerns.** Data security and control, transparency and consent, fear of misuse and surveillance, and infrastructural and data-literacy vulnerability recurred, with safeguards often seen as inadequate.

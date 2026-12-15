@@ -1,7 +1,7 @@
 ---
 title: "Cost-of-ethics crisis: Beliefs, decisions, and justifications in the job searches of computer science students in Canada and the United States"
 created: "2026-05-12T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, educational-development, teacher-ai-competency]
 ethics: [equity-in-ai-education, ethics, pedagogical-safety]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.09680.md']
 confidence: high
 level: [higher ed]
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study examines the disconnect between **ethics education** and real-world decision-making among 129 [[cs-education|computer science]] students and recent graduates during their job searches. Despite receiving contemporary CS ethics education, most students prioritize compensation, location, and workplace culture over [[ethics|ethical]] and social concerns when choosing employers.
+> **Synthesis:** Abdalla et al. (2026) examine the disconnect between **ethics education** and real-world decision-making among 129 [[cs-education|computer science]] students and recent graduates during their job searches. Despite receiving contemporary CS ethics education, most students prioritize compensation, location, and workplace culture over [[ethics|ethical]] and social concerns when choosing employers.
 > Even when expressing ethical concerns, respondents justified taking contradictory actions through shared explanations: desire to make money or perceived inability to avoid unethical workplaces. This highlights a critical gap in how CS ethics education translates to actual behavioral change.
 > The findings have significant implications for **[[pedagogical-safety|AI safety in education]]**: [[teacher-role|teaching]] ethical reasoning about autonomous systems without connecting to students' material circumstances may be insufficient. This connects to broader debates about [[pedagogical-safety-rl|Olukolaa et al. (2026)]], [[teacher-ai-competency|teacher AI competency]], and [[equity-in-ai-education|equity]] in shaping student values.
 

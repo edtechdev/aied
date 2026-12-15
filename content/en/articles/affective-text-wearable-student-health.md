@@ -1,7 +1,7 @@
 ---
 title: "A formative study of brief affective text as a complement to wearable sensing for longitudinal student health monitoring"
 created: "2026-05-17T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [affective-computing, affective-tutoring, learning-analytics, llm]
 research_method: [secondary analysis, longitudinal study]
@@ -10,9 +10,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.14360.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** > A year-long study of 458 university students (3,610 person-waves) wearing Oura rings tested whether **ultra-brief naturalistic concern text** — median three-word answers to a bimonthly "what concerns you most?" prompt — could add psychological context that passive physiological sensing alone cannot recover. Comparing dictionary-based (SEANCE), general pretrained (RoBERTa-base), and domain-adapted (MentalRoBERTa) NLP pipelines against nine sleep and physical-activity outcomes in within-person mixed-effects models, the authors found that **emotional register, not topical content, carries the physiologically relevant signal**: weeks dominated by academic concern framing tracked lower physical activity, and emotional-exhaustion language tracked poorer sleep quality and lower heart rate variability. Zero-shot classification of concern topics produced no significant associations, while affective dimensions were consistently predictive across all three NLP methods. General pretrained embeddings generally outperformed domain-adapted models, which showed a relative advantage only for autonomic outcomes. The result is a design argument: low-burden affective text prompts can meaningfully enrich the interpretability of passive physiological data at negligible participant cost.
+> **Synthesis:** Harry et al. (2026) report that > A year-long study of 458 university students (3,610 person-waves) wearing Oura rings tested whether **ultra-brief naturalistic concern text** — median three-word answers to a bimonthly "what concerns you most?" prompt — could add psychological context that passive physiological sensing alone cannot recover. Comparing dictionary-based (SEANCE), general pretrained (RoBERTa-base), and domain-adapted (MentalRoBERTa) NLP pipelines against nine sleep and physical-activity outcomes in within-person mixed-effects models, the authors found that **emotional register, not topical content, carries the physiologically relevant signal**: weeks dominated by academic concern framing tracked lower physical activity, and emotional-exhaustion language tracked poorer sleep quality and lower heart rate variability. Zero-shot classification of concern topics produced no significant associations, while affective dimensions were consistently predictive across all three NLP methods. General pretrained embeddings generally outperformed domain-adapted models, which showed a relative advantage only for autonomic outcomes. The result is a design argument: low-burden affective text prompts can meaningfully enrich the interpretability of passive physiological data at negligible participant cost.
 
 ## Key Findings
 

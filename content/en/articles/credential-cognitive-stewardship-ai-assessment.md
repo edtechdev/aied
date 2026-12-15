@@ -1,7 +1,7 @@
 ---
 title: What Does the Credential Still Certify? Cognitive Stewardship for AI-Mediated Education
 created: "2026-07-23T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm, rag]
 assessment: [assessment-validity, formative-assessment]
@@ -12,17 +12,22 @@ confidence: high
 audience: [administrators, institutions, policymakers]
 page_kind: [framework]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] undermines a basic premise of educational assessment: that submitted work reliably evidences the human capacities a credential certifies. Yao (2026) develops **cognitive stewardship**, a framework linking four elements — the learning claim, the delegation boundary, the evidence standard, and safeguards — to reason about what remains inferable about learning once cognitive work is delegated to AI. The paper then audits verified public GenAI assessment guidance from 30 universities across five English-speaking systems, finding that institutions are getting better at *classifying* AI use than at explaining what evidence of learning remains valid under each class.
+> **Synthesis:** Yao (2026) reports that [[generative-ai|Generative AI]] undermines a basic premise of educational assessment: that submitted work reliably evidences the human capacities a credential certifies. Yao (2026) develops **cognitive stewardship**, a framework linking four elements — the learning claim, the delegation boundary, the evidence standard, and safeguards — to reason about what remains inferable about learning once cognitive work is delegated to AI. The paper then audits verified public GenAI assessment guidance from 30 universities across five English-speaking systems, finding that institutions are getting better at *classifying* AI use than at explaining what evidence of learning remains valid under each class.
 
 ## Key Findings
 
-1. **The boundary–evidence asymmetry.** Across 30 audited university policy packages, the mean **delegation-boundary score was 2.47/4** but the mean **evidence-standard score was only 1.89/4** — 22 policies scored higher on boundary than evidence, 3 tied, and only 5 reversed the gap. Public guidance draws lines around what AI *may* do more often than it explains what evidence of learning must *remain*.
-2. **Safeguards are present but sparse.** Packages contained a mean of **2.75 of 8 possible safeguards**: privacy was most visible (67%), followed by detection caution (47%), [[accessibility|accessibility]] (42%), appeal/[[legal-issues-and-risks|due process]] (33%), tool-access [[equity-in-ai-education|equity]] (32%), vendor governance (29%), non-AI alternatives (22%), and workload/proportionality (4%). Institutions ask for disclosure more often than they provide protection, recourse, or alternatives.
-3. **Policies are clearest for final-output substitution.** Substitution averaged **2.49/4** actionability with clear answers in **83%** of packages, while the other five scenarios (access, [[feedback|feedback]] support, process, output-verification, programming workflow) ranged from 1.17 to 2.32. Guidance is strongest when AI use resembles cheating and weakest when it resembles learning support or authentic professional workflow.
-4. **Output-verification support is the thinnest scenario.** Only **23%** of packages directly covered the capacity to inspect, challenge, and correct AI output — arguably one of the strongest reasons to teach with AI. Only **31%** required evidence connecting access support back to the assessed claim.
-5. **Four policy archetypes.** Nine packages were higher-clarity (connecting permission to evidence and safeguards), four were boundary-forward (visible AI-use categories with thin evidence/safeguards), eight had limited evidence visibility, and nine were partially connected. The framework identifies a design gradient, not a compliant/noncompliant binary.
+1. **The boundary–evidence asymmetry.** Across thirty audited university policy packages, the mean **delegation-boundary score** (2.47/4) was well above the mean **evidence-standard score** (1.89/4): most policies scored higher on boundary than evidence, and only a handful reversed the gap. Public guidance draws lines around what AI *may* do more often than it explains what evidence of learning must *remain*.
+2. **Safeguards are present but sparse.** Packages contained on average fewer than three of eight possible safeguards: privacy was most visible, followed by detection caution, [[accessibility|accessibility]], appeal/[[legal-issues-and-risks|due process]], tool-access [[equity-in-ai-education|equity]], vendor governance, non-AI alternatives, and workload/proportionality. Institutions ask for disclosure more often than they provide protection, recourse, or alternatives.
+3. **Policies are clearest for final-output substitution.** Substitution averaged the highest actionability, with clear answers in most packages, while the other five scenarios (access, [[feedback|feedback]] support, process, output-verification, programming workflow) scored lower. Guidance is strongest when AI use resembles cheating and weakest when it resembles learning support or authentic professional workflow.
+4. **Output-verification support is the thinnest scenario.** Fewer than a quarter of packages directly covered the capacity to inspect, challenge, and correct AI output — arguably one of the strongest reasons to teach with AI. Only about a third required evidence connecting access support back to the assessed claim.
+5. **Four policy archetypes.** Some packages were higher-clarity (connecting permission to evidence and safeguards), some boundary-forward (visible AI-use categories with thin evidence/safeguards), some had limited evidence visibility, and others were partially connected. The framework identifies a design gradient, not a compliant/noncompliant binary.
 
 ## The educational delegation problem
 

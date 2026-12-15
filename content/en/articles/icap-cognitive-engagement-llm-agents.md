@@ -1,7 +1,7 @@
 ---
 title: "Measuring Cognitive Engagement in Collaborative Discourse with an Extended ICAP Framework: Comparing Human Annotation, In-Context Learning, and Reflective LLM Agents"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning, metacognition, student-ai-interaction]
 technology: [intelligent-tutoring, learning-analytics, llm]
@@ -13,18 +13,23 @@ audience: [researchers, learning analytics designers]
 level: [higher ed]
 page_kind: [evaluation]
 discipline: [language learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study applies an extended 7-point [[icap-framework|ICAP]] framework (Interactive, Constructive, Active, Passive) to characterize variation in cognitive [[student-engagement|engagement]] during collaborative [[problem-solving|problem-solving]], then compares how reliably trained human annotators versus [[llm|LLM]]-based labeling approaches — in-context learning (ICL), zero-shot prompting, and self-reflective agents — can code that engagement. Human interrater reliability was robust across framework-refinement stages (QWK = 0.906–0.998), far exceeding ICL-based annotation (QWK = 0.541–0.655). Crucially, the refinements that improved human agreement (ΔQWK = 0.10) gave only modest gains to LLMs (ΔQWK < 0.04), and ICL offered no advantage over zero-shot prompting. A novel self-reflective LLM agent reached substantial agent–agent agreement (QWK = 0.841) and independently revised the coding framework, but human–machine agreement remained moderate throughout.
+> **Synthesis:** Do et al. (2026) apply an extended 7-point [[icap-framework|ICAP]] framework (Interactive, Constructive, Active, Passive) to characterize variation in cognitive [[student-engagement|engagement]] during collaborative [[problem-solving|problem-solving]], then compare how reliably trained human annotators versus [[llm|LLM]]-based labeling approaches — in-context learning (ICL), zero-shot prompting, and self-reflective agents — can code that engagement. Human interrater reliability was robust across framework-refinement stages, far exceeding ICL-based annotation. Crucially, the refinements that improved human agreement gave only modest gains to LLMs, and ICL offered no advantage over zero-shot prompting. A novel self-reflective LLM agent reached substantial agent–agent agreement and independently revised the coding framework, but human–machine agreement remained moderate throughout.
 
 ## Key Findings
 
-1. **The 7-point extension improves measurement.** Introducing intermediate levels between the four ICAP modes substantially improved interrater reliability between LLMs (ΔQWK = 0.261, ΔRandolph's κ = 0.427, ΔKrippendorff's α = 0.352 vs. original four-mode ICAP), showing that finer-grained scales can support more consistent annotation of engagement.
-2. **Humans remain far more reliable coders.** Human annotators reached very high agreement (overall QWK = 0.974; Krippendorff's α = 0.966), rising from 0.906 in Stage 1 to 0.998 by Stage 3 as the framework was refined. LLM-based human–machine agreement stayed moderate (QWK ≈ 0.59–0.66).
-3. **Human-refined criteria do not transfer to LLMs.** The framework revisions that boosted human agreement (Δκ = 0.10) produced only small, inconsistent changes for ICL annotators (Δκ < 0.04), indicating that criteria optimized for human interpretation do not translate to models through prompt modifications alone.
+1. **The 7-point extension improves measurement.** Introducing intermediate levels between the four ICAP modes substantially improved interrater reliability between LLMs, showing that finer-grained scales can support more consistent annotation of engagement.
+2. **Humans remain far more reliable coders.** Human annotators reached very high agreement overall, rising across framework-refinement stages. LLM-based human–machine agreement stayed moderate.
+3. **Human-refined criteria do not transfer to LLMs.** The framework revisions that boosted human agreement produced only small, inconsistent changes for ICL annotators, indicating that criteria optimized for human interpretation do not translate to models through prompt modifications alone.
 4. **ICL does not beat zero-shot prompting.** Few-shot examples drawn from human consensus annotations added no consistency benefit over clear task instructions; in several conditions zero-shot slightly outperformed ICL.
-5. **Self-reflective agents show promise for scalability.** An agent that labeled samples while reflecting on and revising the framework reached substantial agent–agent agreement (QWK = 0.841) and autonomously refined the mid-level categories, though it never added, merged, or deleted levels.
-6. **Mid-level categories are the ambiguous zone.** Both humans and agents concentrated their disagreements and revisions on Levels 3–5 (24% of human disagreements were between Levels 4 and 5), suggesting that refining mid-scale boundaries is where future extended-ICAP work should focus.
+5. **Self-reflective agents show promise for scalability.** An agent that labeled samples while reflecting on and revising the framework reached substantial agent–agent agreement and autonomously refined the mid-level categories, though it never added, merged, or deleted levels.
+6. **Mid-level categories are the ambiguous zone.** Both humans and agents concentrated their disagreements and revisions on the middle levels (about a quarter of human disagreements were between adjacent mid-scale levels), suggesting that refining mid-scale boundaries is where future extended-ICAP work should focus.
 
 ## Background: engagement, ICAP, and LLM annotation
 

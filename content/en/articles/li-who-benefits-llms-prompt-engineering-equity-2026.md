@@ -2,7 +2,7 @@
 title: "Who benefits from LLMs? Prompt engineering competence and equity in higher education"
 doi: "10.1186/s41239-026-00633-6"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-11-01T08:06:18-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/li-who-benefits-llms-prompt-engineering-equity-2026.md']
 confidence: high
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Two linked studies ask where the benefit of [[llm|large language models]] actually accrues. In a survey of 380 Chinese undergraduates, [[prompt-engineering|prompt engineering competence]] tracked perceived academic gains closely but perceived [[equity-in-ai-education|educational inequity]] hardly at all, and family digital capital worked largely *through* competence rather than alongside it. A second, within-subject experiment then showed that a five-component prompt scaffold — Role, Goal, Input, Process, Output — lifted rated output quality from 3.318 to 4.603 on a five-point scale across four model families and four task types, which is what makes competence teachable rather than a fixed endowment.
+> **Synthesis:** Li et al. (2026) report that Two linked studies ask where the benefit of [[llm|large language models]] actually accrues. In a survey of 380 Chinese undergraduates, [[prompt-engineering|prompt engineering competence]] tracked perceived academic gains closely but perceived [[equity-in-ai-education|educational inequity]] hardly at all, and family digital capital worked largely *through* competence rather than alongside it. A second, within-subject experiment then showed that a five-component prompt scaffold — Role, Goal, Input, Process, Output — lifted rated output quality from 3.318 to 4.603 on a five-point scale across four model families and four task types, which is what makes competence teachable rather than a fixed endowment.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Combining AI and corpus technology in language teaching: Professional development and knowledge co-construction using the CoI framework"
 doi: "10.1016/j.compedu.2026.105728"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ma-ai-corpus-language-teaching-coi-2026.md']
 confidence: high
@@ -21,17 +21,21 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** As corpus technology and [[generative-ai|generative AI]] reshape language education, teachers need evidence-based ways to integrate both. Ma, Mei, Crosthwaite, and Ma report an explanatory sequential mixed-methods study of a 20-week online professional development program in which over 150 pre- and in-service language teachers from 28 countries co-developed AI-empowered [[tpack|TPACK]] for corpus technology (AI-TPACK-CT) inside a [[community-of-inquiry|Community of Inquiry]]. [[network-analysis|Social network analysis]] of six discussion threads, CoI coding of the most active workshop, lesson-plan comparisons, and interviews with one central and two peripheral teachers link interaction patterns to design outcomes. The headline result is that posting volume and network centrality did not determine learning: peripheral teachers constructed substantial pedagogical knowledge by reading, reflecting, and revising their designs.
+> **Synthesis:** Ma et al. (2026) report that as corpus technology and [[generative-ai|generative AI]] reshape language education, teachers need evidence-based ways to integrate both. Ma, Mei, Crosthwaite, and Ma report an explanatory sequential mixed-methods study of a 20-week online professional development program in which over 150 pre- and in-service language teachers from 28 countries co-developed AI-empowered [[tpack|TPACK]] for corpus technology (AI-TPACK-CT) inside a [[community-of-inquiry|Community of Inquiry]]. [[network-analysis|Social network analysis]] of six discussion threads, CoI coding of the most active workshop, lesson-plan comparisons, and interviews with one central and two peripheral teachers link interaction patterns to design outcomes. The headline result is that posting volume and network centrality did not determine learning: peripheral teachers constructed substantial pedagogical knowledge by reading, reflecting, and revising their designs.
 
 ## Key Findings
 
-1. Workshop 1 was the most active of the eight discussion threads, with 51 posts, 6881 words, 15 participants, and 36 connections.
-2. CoI coding of that thread yielded 137 social-presence units against 80 cognitive-presence units, and only 5 resolution instances against 49 exploration units.
-3. Olivia was the central teacher with 23 posts and 20 connections, while Jessica (8 posts, 4 connections) and Tessa (2 posts, 2 connections) were peripheral.
-4. Olivia's 53 coded units concentrated in learning and practice (21/53), Tessa's 53 in pedagogical language knowledge (15/53), and Jessica's 58 in learning and practice (21/58).
+1. The first workshop was the most active of the eight discussion threads, by posts, words, participants, and connections.
+2. CoI coding of that thread yielded more social-presence than cognitive-presence units, and many exploration units against very few resolution instances.
+3. Olivia was the central teacher by posts and connections, while Jessica and Tessa were peripheral.
+4. Olivia's coded units concentrated in learning and practice, Tessa's in pedagogical language knowledge, and Jessica's in learning and practice.
 5. Interviews showed that the peripheral teachers learned substantially by reading and revising, so post counts understated their AI-TPACK-CT growth.
 
 ## A 20-week design-based community

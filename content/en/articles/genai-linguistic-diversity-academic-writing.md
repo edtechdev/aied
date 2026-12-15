@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and linguistic diversity in academic writing and publishing: Perspectives from World Englishes"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 ethics: [equity-in-ai-education]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.28505.md']
 confidence: high
 audience: [instructors, researchers, policymakers]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Structured scholarly dialogue among five sociolinguists examining how [[generative-ai|GenAI]] tools influence [[writing-education|academic writing]] practices, reinforce or disrupt linguistic hierarchies, and impact the legitimacy of diverse English varieties in global scholarly communication. Raises concerns about linguistic homogenization and the marginalization of World Englishes.
+> **Synthesis:** Ugwuanyi et al. (2026) report that Structured scholarly dialogue among five sociolinguists examining how [[generative-ai|GenAI]] tools influence [[writing-education|academic writing]] practices, reinforce or disrupt linguistic hierarchies, and impact the legitimacy of diverse English varieties in global scholarly communication. Raises concerns about linguistic homogenization and the marginalization of World Englishes.
 
 ## Key Findings
 

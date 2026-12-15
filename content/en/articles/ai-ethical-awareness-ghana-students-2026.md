@@ -2,7 +2,7 @@
 title: "Artificial intelligence ethical awareness of university students in Ghana: A network and latent profile analyses"
 doi: "10.1016/j.caeai.2026.100652"
 created: "2026-09-20T08:15:50-04:00"
-updated: "2026-09-20T09:23:48-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [ethics, global-south]
 technology: [generative-ai]
@@ -12,15 +12,20 @@ level: [higher ed]
 sources: ['raw/papers/ai-ethical-awareness-ghana-students-2026.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Acquah and colleagues (2026) assessed the artificial-intelligence ethical awareness (AIEA) of 509 undergraduates at the University of Cape Coast, Ghana — 295 (58 percent) male, 214 (42 percent) female — across human autonomy, beneficence, and fairness, using a nine-item scale developed in Hong Kong. Confirmatory factor analysis supported the three-factor structure, though human autonomy's average variance extracted of 0.382 fell short of the 0.50 threshold. [[network-analysis|Network analysis]] linked the items through 30 of 36 possible connections, with the item holding that AI "can never replace ultimate human responsibility" bridging most strongly to concerns about benefits outweighing risks. [[latent-profile-analysis|Latent profile analysis]] retained five profiles, from "Comprehensive Very High" (26.1 percent) to "Low Ethical Awareness" (4.5 percent, beneficence 2.06), while gender made no meaningful difference. The authors frame AI ethical awareness as coherent yet unevenly distributed, with implications for [[ethics|AI ethics]] curricula in [[global-south|Ghana]].
+> **Synthesis:** Acquah and colleagues (2026) assessed the artificial-intelligence ethical awareness of undergraduates at the University of Cape Coast, Ghana, across human autonomy, beneficence, and fairness, using a scale developed in Hong Kong. Confirmatory factor analysis supported the three-factor structure, though human autonomy fell short of the conventional convergent-validity threshold. [[network-analysis|Network analysis]] linked the items through most possible connections, with the item holding that AI "can never replace ultimate human responsibility" bridging most strongly to concerns about benefits outweighing risks. [[latent-profile-analysis|Latent profile analysis]] retained five profiles, from a comprehensive very-high group to a small low-awareness group scoring in the rejecting range on beneficence, while gender made no meaningful difference. The authors frame AI ethical awareness as coherent yet unevenly distributed, with implications for [[ethics|AI ethics]] curricula in [[global-south|Ghana]].
 
 ## Key Findings
-1. **The three-factor structure replicates, with one weak factor.** Confirmatory factor analysis supported human autonomy, beneficence, and fairness as distinct dimensions among the 509 undergraduates, but average variance extracted reached 0.592 for beneficence and 0.574 for fairness against only 0.382 for human autonomy, below the 0.50 threshold.
-2. **Awareness sits in the high band, unevenly.** Construct means were 4.17 for human autonomy, 4.06 for beneficence, and 4.12 for fairness, placing the sample just inside the top band while leaving beneficence the weakest dimension.
-3. **The dimensions form a relay-like network.** The network contained nine items and 30 nonzero connections out of a theoretical maximum of 36; the item asserting that AI "can never replace ultimate human responsibility" carried the highest cross-construct weight at 0.273, linking autonomy to the benefits-outweigh-risks item, while the harm-minimization item bridged toward social justice.
-4. **Five latent profiles span comprehensive to low awareness.** Profiles were "Comprehensive Very High" (133 students, 26.1 percent), the largest "Very High Autonomy-High Ethical" (180, 35.4 percent), "Fairness-Oriented High" (78, 15.3 percent), "Moderate Awareness" (95, 18.7 percent), and "Low Ethical Awareness" (23, 4.5 percent), whose beneficence score of 2.06 fell in the rejecting range.
+1. **The three-factor structure replicates, with one weak factor.** Confirmatory factor analysis supported human autonomy, beneficence, and fairness as distinct dimensions among the undergraduates, but human autonomy failed the average-variance-extracted threshold while the other two passed.
+2. **Awareness sits in the high band, unevenly.** Construct means placed the sample in the high band, with beneficence the weakest dimension.
+3. **The dimensions form a relay-like network.** The network linked the items through most possible connections; the item asserting that AI "can never replace ultimate human responsibility" carried the highest cross-construct weight, linking autonomy to the benefits-outweigh-risks item, while the harm-minimization item bridged toward social justice.
+4. **Five latent profiles span comprehensive to low awareness.** Profiles included "Comprehensive Very High," the largest "Very High Autonomy-High Ethical" group, "Fairness-Oriented High," "Moderate Awareness," and "Low Ethical Awareness," whose beneficence score fell in the rejecting range.
 5. **Close to a quarter of students fall below the headline averages.** The two lowest-scoring profiles together account for close to a quarter of the sample, so aggregate means obscure a meaningful minority well below the construct averages.
 6. **Gender adds no meaningful variation.** A one-way multivariate analysis of variance found no statistically significant difference between male and female students.
 

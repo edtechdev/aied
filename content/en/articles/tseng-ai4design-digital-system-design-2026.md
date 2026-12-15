@@ -1,7 +1,7 @@
 ---
 title: "AI4Design: A Human-Centred, Cross-Domain Framework for Generative AI in Digital System Design Education"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-09T10:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [design and evaluation study]
@@ -20,13 +20,17 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [cognitive-offloading, ai-literacy, learning-design]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm]
 assessment: [authentic-assessment, oral-assessment, process-oriented-assessment]
 ---
-> **Synthesis:** Tseng (2026) argues that the question about [[generative-ai|generative AI]] in digital system design is not whether students may use it but which decisions they may delegate, which evidence adjudicates the result, and how that authority changes as competence grows. AI4Design is a design-science framework with three layers — an executable tool substrate, a pedagogic orchestration layer with four bounded model roles, and an assurance layer that turns artifacts and traces into grades — governed by six principles that begin with oracle primacy: no generated artifact is accepted on its generator's judgment. A proposed fourteen-week undergraduate course gives students 10% of consequential decisions in week 1 and 100% in week 14, with AI contribution peaking mid-term and withdrawn for the capstone; assessment weights executable acceptance at 35%, a process portfolio at 25%, [[oral-assessment|oral examinations]] at 25%, and an unassisted [[transfer-of-learning|transfer task]] at 15%. The only empirical result is a ten-task [[benchmark|benchmark]] on two local models: Qwen3.5-2B passed 2/10 tasks at first attempt and 4/10 after one repair, Qwen3.5-0.8B passed 0/10 and 1/10, and no students were studied.
+> **Synthesis:** Tseng (2026) argues that the question about [[generative-ai|generative AI]] in digital system design is not whether students may use it but which decisions they may delegate, which evidence adjudicates the result, and how that authority changes as competence grows. AI4Design is a design-science framework with three layers — an executable tool substrate, a pedagogic orchestration layer with four bounded model roles, and an assurance layer that turns artifacts and traces into grades — governed by six principles that begin with oracle primacy: no generated artifact is accepted on its generator's judgment. A proposed undergraduate course gives students little consequential decision authority early on and full authority by the end of the semester, with AI contribution peaking mid-term and withdrawn for the capstone; assessment weights executable acceptance, a process portfolio, [[oral-assessment|oral examinations]], and an unassisted [[transfer-of-learning|transfer task]]. The only empirical result is a ten-task [[benchmark|benchmark]] on two local models: the larger model passed a few tasks at first attempt and more after one repair, the smaller model passed almost none, and no students were studied.
 
 ## Key Findings
 

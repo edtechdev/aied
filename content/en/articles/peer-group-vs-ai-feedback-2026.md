@@ -1,7 +1,7 @@
 ---
 title: "Comparative analysis of peer group and AI-generated feedback in peer assessment: Insights into feedback quality and student perceptions in higher education"
 created: "2026-09-22T07:44:00-04:00"
-updated: "2026-09-22T07:44:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-17"
 foundations: [critical-thinking, human-ai-collaboration]
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This [[mixed-methods-research|mixed-methods]] study puts a [[conversational-ai|chat assistant]] and student groups side by side in the same [[peer-assessment|peer assessment]] task, and the most useful result is that the comparison does not hold still. In the first of two three-week rounds, [[feedback|feedback]] from peer groups, rated blind on effectiveness, constructiveness, accuracy, completeness and concreteness, scored no differently from [[generative-ai|ChatGPT]]-4o's. In the second round the model pulled ahead on constructiveness, accuracy and concreteness. What students said about the two sources also divided cleanly: group feedback was comprehensive, context-sensitive and sometimes subjective; model feedback was constructive, criteria-faithful and objective, but formulaic and occasionally robotic. Both sources were adopted at high rates — 85.09% of 127 revisions drew on one or both — and the students who accepted [[ai-feedback-quality|AI feedback]] most readily ended up with stronger designs. The paper's own framing is the useful discipline here: use AI as a supplementary feedback source under [[human-in-the-loop-ai|human oversight]], and treat its fluency as unvalidated.
+> **Synthesis:** Li and Zhang (2026) report that this [[mixed-methods-research|mixed-methods]] study puts a [[conversational-ai|chat assistant]] and student groups side by side in the same [[peer-assessment|peer assessment]] task, and the most useful result is that the comparison does not hold still. In the first of two three-week rounds, [[feedback|feedback]] from peer groups, rated blind on effectiveness, constructiveness, accuracy, completeness and concreteness, scored no differently from [[generative-ai|ChatGPT]]-4o's. In the second round the model pulled ahead on constructiveness, accuracy and concreteness. What students said about the two sources also divided cleanly: group feedback was comprehensive, context-sensitive and sometimes subjective; model feedback was constructive, criteria-faithful and objective, but formulaic and occasionally robotic. Both sources were adopted at high rates — 85.09% of 127 revisions drew on one or both — and the students who accepted [[ai-feedback-quality|AI feedback]] most readily ended up with stronger designs. The paper's own framing is the useful discipline here: use AI as a supplementary feedback source under [[human-in-the-loop-ai|human oversight]], and treat its fluency as unvalidated.
 
 ### Overview
 

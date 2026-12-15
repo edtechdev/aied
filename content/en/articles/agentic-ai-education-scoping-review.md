@@ -2,7 +2,7 @@
 title: "A scoping review of generative AI-powered agentic AI in education: Research landscape, agentic capabilities, and insights from the frontier agent paradigm, exemplified by OpenClaw"
 doi: "10.1016/j.caeai.2026.100653"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [learning-theories, scaffolding]
@@ -13,8 +13,13 @@ level: [higher ed]
 sources: ['raw/papers/agentic-ai-education-scoping-review-2026.md']
 confidence: high
 page_kind: [synthesis, framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** This scoping [[meta-analysis-systematic-review|review]] systematically maps **474 studies** (January 2020 – May 2026) of [[generative-ai|generative-AI-powered]] [[agentic-ai|agentic AI]] in [[ai-education|education]], the most comprehensive synthesis of the field to date. Analyzing publication characteristics, study designs, agent roles, model architectures, six dimensions of agentic capability, and the extent of [[learning-theories|educational theory]] integration, it finds rapid post-2025 expansion concentrated in [[higher-ed|higher education]], [[stem-education|STEM]], and text-based [[intelligent-tutoring|tutoring]], but modest capability levels: systems rarely exhibit strong tool orchestration, embedded [[governance|governance]], or persistent memory. The review exposes a disciplinary divide — only **138 of 474 studies (29%)** drew on educational theory — and converges on priorities of longitudinal validation, stronger [[pedagogy|pedagogical]] grounding, and more governed adoption of frontier agent infrastructures.
+> **Synthesis:** Wang et al. (2026) report that this scoping [[meta-analysis-systematic-review|review]] systematically maps **474 studies** (January 2020 – May 2026) of [[generative-ai|generative-AI-powered]] [[agentic-ai|agentic AI]] in [[ai-education|education]], the most comprehensive synthesis of the field to date. Analyzing publication characteristics, study designs, agent roles, model architectures, six dimensions of agentic capability, and the extent of [[learning-theories|educational theory]] integration, it finds rapid post-2025 expansion concentrated in [[higher-ed|higher education]], [[stem-education|STEM]], and text-based [[intelligent-tutoring|tutoring]], but modest capability levels: systems rarely exhibit strong tool orchestration, embedded [[governance|governance]], or persistent memory. The review exposes a disciplinary divide — only **138 of 474 studies (29%)** drew on educational theory — and converges on priorities of longitudinal validation, stronger [[pedagogy|pedagogical]] grounding, and more governed adoption of frontier agent infrastructures.
 
 ## Summary
 

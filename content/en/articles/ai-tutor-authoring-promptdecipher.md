@@ -1,7 +1,7 @@
 ---
 title: "PromptDecipher: Supporting AI Tutor Authoring Through Editable Simulated Interactions"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, educational-development, teacher-role]
 technology: [intelligent-tutoring, llm, edtech-platform]
@@ -13,9 +13,14 @@ confidence: high
 discipline: [teacher education]
 level: [higher ed]
 page_kind: [implementation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** PromptDecipher addresses a critical gap in AI tutor deployment: teacher quality assurance. A [[formative-assessment|formative]] study of 121 [[conversational-ai|chatbots]] created by instructors in an "AI for Educators" [[online-teaching-and-learning|MOOC]] revealed that educators authoring [[intelligent-tutoring|AI tutoring]] chatbots virtually never systematically test them before student deployment — a finding with serious implications for [[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]] and educational quality, particularly for K–12 learners. The system shifts the authoring paradigm from abstract system-prompt writing to direct correction-based interaction: teachers edit undesirable bot responses in a live simulated chat, and an automated pipeline analyzes the correction, infers the [[pedagogy|pedagogical]] intent, proposes a targeted [[prompt-engineering|system prompt]] rewrite, and validates it across previously passed test scenarios. This bridges the [[teacher-role|teacher role]] gap between classroom practitioner and AI system designer — a tension also explored in [[ai-tpack-teacher-multi-agent-workflow|Sun et al. (2026)]], which found that effective AI integration requires systems thinking beyond simple tool use. By embedding testing directly into the authoring workflow, PromptDecipher scaffolds teachers in roles they would otherwise skip, resonating with the [[agentic-ai|agentic AI]] paradigm of AI-scaffolded work. The design also mitigates the kind of diagnostic failures identified in [[yasir-llm-tutoring-agents-2026|Yasir et al., 2026]], where LLMs struggle precisely where feedback matters most.
+> **Synthesis:** Koyama and Xiao (2026) report that PromptDecipher addresses a critical gap in AI tutor deployment: teacher quality assurance. A [[formative-assessment|formative]] study of 121 [[conversational-ai|chatbots]] created by instructors in an "AI for Educators" [[online-teaching-and-learning|MOOC]] revealed that educators authoring [[intelligent-tutoring|AI tutoring]] chatbots virtually never systematically test them before student deployment — a finding with serious implications for [[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]] and educational quality, particularly for K–12 learners. The system shifts the authoring paradigm from abstract system-prompt writing to direct correction-based interaction: teachers edit undesirable bot responses in a live simulated chat, and an automated pipeline analyzes the correction, infers the [[pedagogy|pedagogical]] intent, proposes a targeted [[prompt-engineering|system prompt]] rewrite, and validates it across previously passed test scenarios. This bridges the [[teacher-role|teacher role]] gap between classroom practitioner and AI system designer — a tension also explored in [[ai-tpack-teacher-multi-agent-workflow|Sun et al. (2026)]], which found that effective AI integration requires systems thinking beyond simple tool use. By embedding testing directly into the authoring workflow, PromptDecipher scaffolds teachers in roles they would otherwise skip, resonating with the [[agentic-ai|agentic AI]] paradigm of AI-scaffolded work. The design also mitigates the kind of diagnostic failures identified in [[yasir-llm-tutoring-agents-2026|Yasir et al., 2026]], where LLMs struggle precisely where feedback matters most.
 
 ## Key Findings
 1. In a formative study of 121 teacher-authored chatbots, nearly all instructors successfully specified learning content but virtually none systematically tested their bots before publishing them to students.

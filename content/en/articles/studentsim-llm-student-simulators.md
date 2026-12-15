@@ -1,7 +1,7 @@
 ---
 title: "StudentSim: Training LLM-based Student Simulators"
 created: "2026-09-02T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, intelligent-tutoring, llm, personalized-learning, reinforcement-learning, simulating-students, student-modeling]
 methods: [benchmark]
@@ -10,9 +10,14 @@ confidence: high
 research_method: [system development]
 audience: [researchers, instructional designers, learning analytics designers]
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A training framework for per-student AI [[simulating-students|student simulation]] built on two joint requirements: **behavioral fidelity (F)** — how well the [[simulation|simulator]] matches a student's own responses — and **guidance responsiveness (R)** — how reliably it updates toward where tutor guidance leads. The accompanying [[benchmark|benchmark]], StudentSimEval, casts public learner corpora (chess, second-language English writing, mathematics) into a standardized per-student protocol, then fits and scores any simulator on the same held-out records.
+> **Synthesis:** Yang et al. (2026) report that a training framework for per-student AI [[simulating-students|student simulation]] built on two joint requirements: **behavioral fidelity (F)** — how well the [[simulation|simulator]] matches a student's own responses — and **guidance responsiveness (R)** — how reliably it updates toward where tutor guidance leads. The accompanying [[benchmark|benchmark]], StudentSimEval, casts public learner corpora (chess, second-language English writing, mathematics) into a standardized per-student protocol, then fits and scores any simulator on the same held-out records.
 
 ### Two-stage pooled-then-specialized pipeline
 

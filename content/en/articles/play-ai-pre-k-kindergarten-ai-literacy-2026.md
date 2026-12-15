@@ -1,7 +1,7 @@
 ---
 title: "Play with AI (PL-AI): A play-centered, design-based curriculum for AI literacy in pre-K and kindergarten"
 created: "2026-09-01T12:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ["raw/papers/play-ai-pre-k-kindergarten-ai-literacy-2026.md"]
 foundations: [ai-literacy]
@@ -11,9 +11,14 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 level: [preschool]
 methods: [design-based-research, qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[design-based-research|design-based research]] study reports on the design, implementation, and refinement of Play With AI (PL-AI), a developmentally appropriate [[curriculum-design|curriculum]] introducing foundational [[ai-literacy|AI literacy]] concepts to pre-kindergarten and kindergarten children. Two pre-K and two kindergarten teachers co-designed, piloted, and refined seven sequenced activities that progress from unplugged play (e.g., composing and testing "how-to" algorithms), to tangible coding (programming Bee-Bot or Ozobot), to guided dialogue with a social AI robot (Miko). Drawing on [[educational-robotics|educational robotics]], [[game-based-learning|play-based learning]], and the AI4K12 "Big Ideas" aligned with NAEYC's developmentally appropriate practice, PL-AI positions AI as a human-designed, instruction-following system rather than something autonomous or magical, embedding concepts like algorithms, data, and [[bias-mitigation|fairness]] within familiar centers, [[storytelling-in-education|storytelling]], and movement routines.
+> **Synthesis:** Lee (2026) reports that this [[design-based-research|design-based research]] study reports on the design, implementation, and refinement of Play With AI (PL-AI), a developmentally appropriate [[curriculum-design|curriculum]] introducing foundational [[ai-literacy|AI literacy]] concepts to pre-kindergarten and kindergarten children. Two pre-K and two kindergarten teachers co-designed, piloted, and refined seven sequenced activities that progress from unplugged play (e.g., composing and testing "how-to" algorithms), to tangible coding (programming Bee-Bot or Ozobot), to guided dialogue with a social AI robot (Miko). Drawing on [[educational-robotics|educational robotics]], [[game-based-learning|play-based learning]], and the AI4K12 "Big Ideas" aligned with NAEYC's developmentally appropriate practice, PL-AI positions AI as a human-designed, instruction-following system rather than something autonomous or magical, embedding concepts like algorithms, data, and [[bias-mitigation|fairness]] within familiar centers, [[storytelling-in-education|storytelling]], and movement routines.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "LLM-based Multimodal Feedback Produces Equivalent Learning and Better Student Perceptions than Educator Feedback"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm, multimodal, rag]
 assessment: [automated-assessment, feedback, formative-assessment]
@@ -9,9 +9,14 @@ research_method: [experiment, survey]
 audience: [learners]
 sources: ['raw/papers/2601.15280.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The authors built a real-time AI-facilitated [[multimodal|multimodal]] [[feedback|feedback]] system integrating structured text, relevant slide references, and streaming AI audio narration. In a crowdsourced experiment, they compared it against fixed "business-as-usual" educator feedback.
+> **Synthesis:** Zhao et al. (2026) report that the authors built a real-time AI-facilitated [[multimodal|multimodal]] [[feedback|feedback]] system integrating structured text, relevant slide references, and streaming AI audio narration. In a crowdsourced experiment, they compared it against fixed "business-as-usual" educator feedback.
 
 ## Core Finding
 

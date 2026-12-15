@@ -1,7 +1,7 @@
 ---
 title: "Adaptive Scaffolding Needs Contingency: An AI Tutor That Escalates and Fades on What the Learner Does"
 created: "2026-09-22T09:23:08-04:00"
-updated: "2026-09-22T09:23:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-19"
 sources: ['raw/papers/adaptive-scaffolding-contingency-comet-tutor-2026.md']
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** The usual fix for AI-assisted [[cognitive-offloading|cognitive offloading]] is to give less away, which conflates two quantities: the cognitive load a system carries and the [[metacognition|metacognitive demand]] a learner faces before help arrives. This paper separates them and builds CoMeT, whose support climbs one rung each time a learner does not use it at a decision point and drops to the lightest rung on take-up. Across three Python tasks, 131 [[adult-learning|adult learners]] met CoMeT, an unrestricted assistant, and a question-only tutor. CoMeT matched the withholding tutor's demand, delivered an artifact twice as often as the answer-on-request tutor, sat between the baselines on frustration, and surrendered the full answer once in sixteen sessions. Fading held when the learner's turn was aimed at the decision under support, whatever its depth — an answer to what a [[scaffolding|scaffolding]] system must read.
+> **Synthesis:** Hou et al. (2026) report that the usual fix for AI-assisted [[cognitive-offloading|cognitive offloading]] is to give less away, which conflates two quantities: the cognitive load a system carries and the [[metacognition|metacognitive demand]] a learner faces before help arrives. This paper separates them and builds CoMeT, whose support climbs one rung each time a learner does not use it at a decision point and drops to the lightest rung on take-up. Across three Python tasks, 131 [[adult-learning|adult learners]] met CoMeT, an unrestricted assistant, and a question-only tutor. CoMeT matched the withholding tutor's demand, delivered an artifact twice as often as the answer-on-request tutor, sat between the baselines on frustration, and surrendered the full answer once in sixteen sessions. Fading held when the learner's turn was aimed at the decision under support, whatever its depth — an answer to what a [[scaffolding|scaffolding]] system must read.
 
 ## Key Findings
 1. **Contingency separated demand from load.** CoMeT reproduced the withholding tutor's metacognitive demand — learners rated approach effort as equivalent within a quarter of a scale point — while perceived task and germane load did not separate any pair of tutors.

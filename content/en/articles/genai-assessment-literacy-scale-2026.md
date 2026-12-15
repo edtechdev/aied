@@ -2,7 +2,7 @@
 title: "Development and Validation of the Generative AI Assessment Literacy Scale for Higher Education Students: Psychometric Evidence and Associations with Feedback Engagement and Academic Integrity"
 doi: "10.3389/feduc.2026.1934632"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [assessment, educational-measurement, feedback, academic-integrity]
@@ -11,9 +11,14 @@ research_method: "instrument development"
 sources: [raw/papers/10.3389_feduc.2026.1934632.md]
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study develops and validates the Generative AI [[assessment|Assessment]] Literacy Scale (GAA-LS), an 18-item measure of how well higher education students can use [[generative-ai|generative AI]] responsibly in assessed work. Validation across two samples supports its five-dimension structure, its reliability, and its [[assessment-validity|construct validity]]. GAA-LS scores rise with [[feedback|feedback]] engagement, [[academic-integrity|academic integrity]] intention, and [[ethics|responsible AI]] use intention, and the association with academic integrity intention runs partly through feedback engagement.
+> **Synthesis:** Nie et al. (2026) develop and validates the Generative AI [[assessment|Assessment]] Literacy Scale (GAA-LS), an 18-item measure of how well higher education students can use [[generative-ai|generative AI]] responsibly in assessed work. Validation across two samples supports its five-dimension structure, its reliability, and its [[assessment-validity|construct validity]]. GAA-LS scores rise with [[feedback|feedback]] engagement, [[academic-integrity|academic integrity]] intention, and [[ethics|responsible AI]] use intention, and the association with academic integrity intention runs partly through feedback engagement.
 
 ## Key Findings
 

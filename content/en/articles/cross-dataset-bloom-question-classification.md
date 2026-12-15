@@ -1,7 +1,7 @@
 ---
 title: "Cross-Dataset Bloom Question Classification: Supervised Models and Prompted LLMs"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 technology: [learning-analytics, llm]
@@ -12,9 +12,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2606.13684.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Evaluates cross-dataset generalization of ML/DL methods and LLMs for automatic [[bloom-taxonomy|Bloom's taxonomy]] classification of assessment questions across five datasets. Supervised ML/DL models degraded substantially on unseen datasets, while LLMs with tailored prompting (in-context examples + course-specific action verbs) showed stable performance. A lightweight UI was developed for instructors to classify large question banks, with [[usability-research|usability]] study indicating low workload and high usability.
+> **Synthesis:** Faraji et al. (2026) evaluate cross-dataset generalization of ML/DL methods and LLMs for automatic [[bloom-taxonomy|Bloom's taxonomy]] classification of assessment questions across five datasets. Supervised ML/DL models degraded substantially on unseen datasets, while LLMs with tailored prompting (in-context examples + course-specific action verbs) showed stable performance. A lightweight UI was developed for instructors to classify large question banks, with [[usability-research|usability]] study indicating low workload and high usability.
 
 - LLMs with tailored prompting generalize better than supervised models for cross-dataset Bloom's taxonomy classification of assessment questions.
 
