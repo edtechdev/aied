@@ -1,7 +1,8 @@
+
 ---
 title: "Approaching Faculty Professional Development for Generative AI in Higher Education: A Targeted Narrative Review"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-15T10:35:30-05:00"
 type: article
 published: "2026-12-15"
 authors: ["Ang, F."]
@@ -30,13 +31,17 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ang (2026) reviews 15 studies published between 2024 and 2026 on how [[higher-ed|higher education]] institutions can approach faculty professional development for [[generative-ai|generative AI]]. Most sources say this [[educational-development|faculty development]] should center on pedagogy, critical judgment and ethics rather than tool operation alone, and most recommend [[collaborative-learning|peer-based formats]]. No study in the set measured change in teaching practice or student outcomes: only one used a comparison group, and its improvements in readiness and prompt design were self-reported. The review finds that uptake depends on support, [[educational-policy-ai|clear policy]] and permission to experiment, so training alone is unlikely to change practice. It also argues that faculty development should make room for faculty identity and voice, not just skills. The practical message is that the direction of the literature is consistent but untested; institutions should treat these recommendations as a starting point for their own programs and evaluate them over time. The review offers a starting map for institutions, not a tested prescription.
 
 ## Key Findings
 
-1. **The direction is consistent; the evidence is thin.** The 15 sources broadly agree that faculty development should center pedagogy, critical judgment and ethics, but their recommendations rest on argument and self-report rather than tested results.
+1. **The direction is consistent; the evidence is thin.** The 15 sources broadly agree that [[educational-development|faculty development]] should center pedagogy, critical judgment and ethics, but their recommendations rest on argument and self-report rather than tested results.
 2. **Peer formats are recommended more than tested.** Most sources favor peer learning, communities of practice, discipline cohorts or mentoring, yet no study compares these formats with alternatives or measures their effect on teaching.
 3. **Sustained, differentiated programs remain proposals.** Several sources argue for continuous programs matched to experience, but no study compares durations or tests differentiated against one-size-fits-all delivery.
 4. **Institutional conditions shape uptake.** Most sources link faculty use of GenAI to support, clear policy, permission to experiment and funding, though only one study tested this relationship statistically.
@@ -52,7 +57,7 @@ The review was limited to studies published in English between 2024 and 2026, wi
 
 ## What the studies say professional development should build
 
-Across the 15 sources, the most consistent message is that faculty development should center pedagogy, critical judgment and ethics rather than tool operation alone: 9 of 15 sources support this position. One study in a graduate program reported that about 92% of respondents wanted training with a critical approach based on ethics, epistemology and pedagogical design (Sartor-Harada & Ulloa-Guerra, 2026). The emphasis is not anti-technical: Cha et al. (2024) place tool skill alongside pedagogical and digital capabilities, while Caspari-Sadeghi (2026) argues that "the selection of AI tools or software should be pedagogically-driven to match both subject-matter and educational levels."
+Across the 15 sources, the most consistent message is that faculty development should center [[pedagogy|pedagogy]], critical judgment and ethics rather than tool operation alone: 9 of 15 sources support this position. One study in a graduate program reported that about 92% of respondents wanted training with a critical approach based on ethics, epistemology and pedagogical design (Sartor-Harada & Ulloa-Guerra, 2026). The emphasis is not anti-technical: Cha et al. (2024) place tool skill alongside pedagogical and digital capabilities, while Caspari-Sadeghi (2026) argues that "the selection of AI tools or software should be pedagogically-driven to match both subject-matter and educational levels."
 
 Evidence from blended programs is modest but consistent. A review of 11 higher education studies of language educators found gains in knowledge, skill, confidence, professional identity and a shift from viewing GenAI as a replacement risk to viewing it as an augmenter when training blended technical skill-building with pedagogical goals (Li et al., 2026). In a quasi-experimental study, faculty reported feeling more ready after training, with the largest gain in prompt design when prompting was practiced on their own course materials and outputs were checked (Bi et al., 2026). Jones and Simmalavong (2025) make the same case in program terms, arguing for "the value of integrating AI capability into pedagogical initiatives rather than treating AI as a stand-alone technical skill."
 
@@ -60,7 +65,7 @@ Evidence from blended programs is modest but consistent. A review of 11 higher e
 
 Delivery recommendations are less tested than aims. Most sources (9 of 15) recommend peer-based formats — peer champions, communities of practice, discipline cohorts and mentoring — but these are design recommendations rather than tested findings. Five sources argue for continuous, university-wide programs instead of "one-off technical tutorials," yet no study compares durations. Bi et al. (2026) compared two training designs of equal length and found that prompt-design gains held at a three-month follow-up in the structured training group, suggesting that design may matter as much as duration. Sources also recommend matching professional development to experience or skill level, and one study concluded that "a single GenAI workshop design serves faculty unevenly," but no study compared differentiated with non-differentiated provision.
 
-A second theme concerns conditions for uptake. Most sources (8 of 15) link faculty use to institutional conditions such as support, clear policy, permission to experiment and funding, although only one tested this statistically. The same body of work reports that formal training and guidance are often missing: in one survey about 89% of respondents had received no formal training on the pedagogical use of AI, and one cited study reported 95.6% had no official training (Li et al., 2026; Sartor-Harada & Ulloa-Guerra, 2026). Al-Ali and Miles (2025) found that no participant knew of an institutional GenAI policy, while Soleimani et al. (2025) reported that unclear policy on privacy and academic integrity discouraged confident use.
+A second theme concerns conditions for uptake. Most sources (8 of 15) link faculty use to institutional conditions such as support, clear policy, permission to experiment and funding, although only one tested this statistically. The same body of work reports that formal training and guidance are often missing: in one survey about 89% of respondents had received no formal training on the pedagogical use of AI, and one cited study reported 95.6% had no official training (Li et al., 2026; Sartor-Harada & Ulloa-Guerra, 2026). Al-Ali and Miles (2025) found that no participant knew of an institutional GenAI policy, while Soleimani et al. (2025) reported that unclear policy on privacy and [[academic-integrity|academic integrity]] discouraged confident use.
 
 Method shapes what sources conclude. Surveys that offer a menu of training topics tend to return training needs, while panel and focus-group evidence and single-author reflection bring out identity and power. Bannister and Carver (2025) argue that faculty need institutional development, not only professional development, and propose institutionally transformative development led by student-facing academics. Laidlaw (2026) argues that professional development must address identity as well as skills, citing faculty who ask, "What is the point of teaching in a GenAI world? Have I already been made redundant?" A middle ground is space for reflection: one social sciences teacher said, "We don't need tutorials, we need spaces for reflection, where we can think about how to educate with these technologies."
 
