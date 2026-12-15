@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-15T06:05:00-05:00"
+updated: "2026-12-15T06:30:00-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"
@@ -53,7 +53,7 @@ audience: [instructors, researchers, assessment designers]
 
 The argument targets a long-standing inference: that producing a text reliably indexes the reasoning behind it. [[generative-ai|Generative AI]] did not create that inference, but it made detachment routine, so the gap is now an assessment validity problem and policy aimed at provenance addresses the wrong object.
 
-Kilby draws on other researchers' results. A controlled study by Balcerzak and colleagues found higher average performance under AI access alongside compressed score variance and reduced reliability, weakening a test's capacity to discriminate independent ability. That result belongs to that study. The claim here is narrower than a ban: writing remains central for inquiry, making reasons explicit, and keeping a record, but the finished product no longer stands alone. [[ai-detection|AI detection]] and prohibition-centered [[academic-integrity|academic integrity]] practice therefore sit at the edge.
+Kilby draws on other researchers' results. A controlled study by [[balcerzak-genai-task-performance-decision-making-2025|Balcerzak and colleagues]] found higher average performance under AI access alongside compressed score variance and reduced reliability, weakening a test's capacity to discriminate independent ability. That result belongs to that study. The claim here is narrower than a ban: writing remains central for inquiry, making reasons explicit, and keeping a record, but the finished product no longer stands alone. [[ai-detection|AI detection]] and prohibition-centered [[academic-integrity|academic integrity]] practice therefore sit at the edge.
 
 ## What dialogue makes assessable, and what it costs
 
