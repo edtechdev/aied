@@ -1,7 +1,7 @@
 ---
 title: "Does Using AI Actually Help My Students Learn?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-14T09:05:00-05:00"
+updated: "2026-12-15T08:33:13-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -32,6 +32,11 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 A student tells you the AI tutor is the reason they finally understood the material, and you have no way to check the claim. Or a pilot lands on your desk with a satisfaction survey and a screenshot of rising assignment grades, and someone wants a decision on the license by the end of the month. Or you are standing in front of a class wondering whether the tool you just told them to open is helping them practice or helping them avoid practice.
@@ -123,6 +128,8 @@ Inspect the feedback students actually receive, too. A fluent response can misdi
 Platform metrics are the easiest evidence to carry into a procurement decision, and the easiest to overread. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|an evaluation of eight AI teaching agents]] in [[medical-education|medical education]], rankings by the platform's own score diverged from an expert-validated teaching-quality rubric. The agent ranked third by the platform ranked last on rubric quality, because the platform score tracked student performance during the interaction rather than the agent's teaching behavior. A built-in metric is a hypothesis to validate.
 
 The same skepticism applies to the evidence you generate yourself. A satisfaction survey measures satisfaction, and perceived learning is a [[self-report-measures|self-report measure]] that drifts a long way from measured learning. Assignment grades measure the assignment. Neither tells you what a student can do in three weeks with the tool closed, and [[evaluating-ai-interventions-methods]] sets out the comparison designs that get you closer.
+
+Perceptions of help also depend on who is judging. In Handa et al.'s (2026) survey of Claude users, 74% of students' accounts said AI helped their own use, but only 14% of teachers' accounts said it helped students; parents at 62% and students discussing classmates at 34% fell between ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). A satisfaction or perceived-learning measure therefore records a perspective as much as a learning outcome, and no perspective in that survey was an unassisted test.
 
 ## What instructors get wrong about this
 

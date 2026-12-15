@@ -1,7 +1,7 @@
 ---
 title: "How Do I Keep Students from Over-Relying on AI?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T02:45:00-05:00"
+updated: "2026-12-15T08:33:13-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -148,6 +148,8 @@ The student-facing version of that routine is in [[study-with-ai]].
 Age and habit correlate with the same pattern. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] found participants aged 17-25 showed higher AI dependence and offloading and lower critical thinking than those aged 46 and over, and that attainment predicted better critical thinking regardless of AI use (r = +0.34), with a significant interaction indicating that attainment mitigates the negative effect. [[genai-over-reliance-learning-2026|Gao, Sun and Khan (2026)]] found polychronicity, a tendency to multitask, moderates the pathway, with high-polychronicity students at greater risk.
 
 For a section, that argues for watching the students with the weakest preparation most closely, and for checking whether your own task has created the conditions where checking stops. A demanding task paired with a capable model is the combination Biswas's model flags for the most regret, and it is easy to create by accident.
+
+The worry is widespread even where the evidence is thin. In Handa et al.'s (2026) survey of Claude users, 215,038 people raised over-reliance; of those, 62% said they had seen it (30% only in themselves, 22% only in others, 10% in both), and 38% worried it would happen ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). The share mentioning "losing skills or thinking less" rose from 16% to 29% between December 2025 and October 2026, though the later questions prompted worries more directly and the samples are not directly comparable. These are self-reports from Claude users, so they establish that the pattern is widely noticed, not how common it is in a classroom.
 
 Context matters as much as person, and your course controls part of the context. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] shows that task difficulty and AI quality set the baseline: over-reliance rises from about 0.02 to 0.38 with difficulty, and on hard tasks it runs at 0.38 with poor AI against 0.16 with good AI. The highest regret comes from high-quality AI on hard tasks (0.441), because agents over-defer and rarely self-rely. Social proof compounds it: as visible use rises from 0 to 0.6, verification collapses from 0.29 to 0.002. Checking stops exactly where the model is strongest and the task is hardest, which is rarely where an instructor looks first.
 
