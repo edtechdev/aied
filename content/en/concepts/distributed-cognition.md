@@ -1,7 +1,7 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-15T13:09:30-05:00"
+updated: "2026-12-15T16:52:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
@@ -46,7 +46,7 @@ Generative and interactive AI systems redistribute cognitive work in ways earlie
 
 - **Extended cognition as a design choice, not a tool property.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] argue that generative AI is substitutive by default because it performs the cognitive task, but the same system becomes complementary when it critiques a draft or supplies [[feedback|feedback]] the learner must evaluate. Their extended-mind frame makes the unit of analysis the artifact plus its use, which is the normative version of the distribution question.
 
-**LLMs as a limiting case of the extended mind.** Grechkosei (2027) argues that LLMs meet the availability, access and endorsement conditions of an extended cognitive resource but diverge from Clark and Chalmers's notebook: their content is generated at query time rather than endorsed in advance, and they may perform the inferential step themselves ([[grechkosei-cognitive-offloading-llms-2027|Grechkosei (2027)]]). Whether that makes LLMs a qualitative break or one more coupled resource remains an interpretive question; the paper treats replacement uses, where the task is handed over, as the sharper test of the user's own reasoning.
+**LLMs as a limiting case of the extended mind.** [[grechkosei-cognitive-offloading-llms-2027|Grechkosei (2027)]] argues that LLMs meet the availability, access and endorsement conditions of an extended cognitive resource but diverge from Clark and Chalmers's notebook: their content is generated at query time rather than endorsed in advance, and they may perform the inferential step themselves. Whether that makes LLMs a qualitative break or one more coupled resource remains an interpretive question; the paper treats replacement uses, where the task is handed over, as the sharper test of the user's own reasoning.
 
 ## Distributed cognition and related perspectives
 

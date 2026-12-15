@@ -1,7 +1,7 @@
 ---
 title: "Cognitive offloading via large language models: Implications for human problem-solving development"
 created: "2026-12-15T13:08:18-05:00"
-updated: "2026-12-15T13:08:18-05:00"
+updated: "2026-12-15T16:52:00-05:00"
 published: "2027"
 type: article
 evidence_context: non_educational
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Grechkosei (2027) offers a theoretical account of [[cognitive-offloading|cognitive offloading]] to [[llm|large language models (LLMs)]] and asks how permanent delegation of reasoning might reshape human problem-solving development. The paper argues that LLMs are a limiting case for the extended-mind framework: they meet the availability and access conditions of an external cognitive resource, but their content is generated at query time and the model can perform the inferential step itself. It distinguishes replacement uses, which hand the task to the model, from [[scaffolding|scaffolding]] uses, which keep the user as the primary reasoner, and treats [[self-regulated-learning|self-regulated offloading]] and AI literacy as ways to protect cognitive engagement. The paper reports no new data, maps claims across behavioral, cognitive, metacognitive and neurological levels, and explicitly frames its 2030 scenarios as speculative; its practical contribution is a vocabulary for separating the [[cognitive-surrender|cognitive surrender]] end of use from ordinary assistance.
@@ -41,7 +45,7 @@ ai_assist:
 
 ## What the paper argues
 
-Grechkosei begins with calculators and internet search as earlier cases of tool-based cognition. Calculators changed what mathematical work could be done mentally while raising the risk that basic skills would fade; search changed memory from internal recall toward knowing where to find information, with the "digital amnesia" pattern documented mainly for internet search rather than for LLMs. The paper then turns to Clark and Chalmers's extended-mind account, in which an external resource can count as part of a cognitive process when it plays the same functional role as an internal process and is tightly coupled to the agent. The paper argues that LLMs stress two features of that account. Their content is generated at the moment of the query, so it has not been endorsed in advance, and the model may perform the inferential work rather than merely store or simplify the user's own reasoning. The author treats this as an interpretive claim: a continuity reading, in which LLMs are one more coupled resource whose reliability the user must judge, remains defensible.
+Grechkosei begins with calculators and internet search as earlier cases of tool-based cognition. Calculators changed what mathematical work could be done mentally while raising the risk that basic skills would fade; search changed memory from internal recall toward knowing where to find information, with the "digital amnesia" pattern documented mainly for internet search rather than for LLMs. The paper then turns to Clark and Chalmers's [[distributed-cognition|extended-mind]] account, in which an external resource can count as part of a cognitive process when it plays the same functional role as an internal process and is tightly coupled to the agent. The paper argues that LLMs stress two features of that account. Their content is generated at the moment of the query, so it has not been endorsed in advance, and the model may perform the inferential work rather than merely store or simplify the user's own reasoning. The author treats this as an interpretive claim: a continuity reading, in which LLMs are one more coupled resource whose reliability the user must judge, remains defensible.
 
 To keep the argument tied to offloading, the paper defines a cluster of neighbouring constructs: digital amnesia as reduced retention of externally available information; retrieval fluency as the ease of access and strength of storage as durable internal encoding; metacognitive regulation as monitoring and control of one's own thinking; cognitive surrender as accepting AI output with little or no scrutiny; interface cognition as quick retrieval in place of effortful learning; and cognitive debt as the accumulated cost of replacing effortful encoding. It then proposes a pathway across behavioral, cognitive, metacognitive and neurological levels. Offloading reduces the practice of retrieval and reasoning; reduced practice is hypothesized to produce shallower processing and weaker encoding; handing evaluation to a fluent system is expected to lower monitoring and verification; and any lasting neural change would be a downstream and speculative consequence. The paper's own evidence-status table explicitly ranks those claims rather than presenting them as equally supported.
 
