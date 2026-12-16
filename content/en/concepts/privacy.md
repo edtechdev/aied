@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T09:12:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 reviewed_by: [editor]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, chan-child-rights-aiedtech-audit-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -25,6 +25,11 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -71,6 +76,8 @@ A two-stage verifier lifted precision to 0.8893 where false positives would corr
 ## Child safety and K-12 protections
 
 [[k-12]] settings demand stronger privacy safeguards because learners are minors. This extends privacy beyond data protection into [[pedagogical-safety|pedagogical safety]]: the tools children use must not merely protect their data but also protect them from harm. [[child-safety-genai|Child safety research]] shows that general-purpose safety classifiers often fail to detect education-related unsafe prompts from children, warning that schools cannot assume standard model safeguards protect younger users — they need child-specific evaluation, incident-grounded testing, and [[human-in-the-loop-ai|human oversight]]. The framing connects privacy to [[equity-in-ai-education|equity]]: who is protected by default safety and privacy practices reflects whose safety and autonomy a system treats as non-negotiable.
+
+Across five teacher-facing K-12 GenAI tools, every provider restricted advertising and third-party sharing, yet every one was rated only partially supported on privacy defaults, retention and deletion, and data provenance was not evidenced for any ([[chan-child-rights-aiedtech-audit-2026|Chan and Franqueira (2026)]]). Provider commitments and the settings a user encounters diverged.
 
 - **Age thresholds are statutory, not contractual.** A product whose terms say "13 or older" does not thereby escape COPPA: the rule attaches when a service is directed to children or the provider has actual knowledge that a user is under 13, so age-screening and data minimization belong in the deployment terms rather than in the vendor's copy. Under GDPR Articles 8 and 12 the comparable floor is generally 16 for verifiable parental consent, with age-appropriate notice ([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
 

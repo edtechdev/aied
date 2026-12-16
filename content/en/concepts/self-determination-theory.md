@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-16T09:15:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -27,7 +27,8 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026]
+
 ---
 
 > **Self-Determination Theory (SDT)** — a psychological theory of human motivation positing that intrinsic motivation and [[well-being|well-being]] depend on satisfying three basic psychological needs: autonomy, competence, and relatedness. In [[ai-education|AI in education]], SDT provides a framework for designing AI tools and professional development that support rather than undermine [[learners|learners']] and teachers' motivation.
@@ -63,6 +64,8 @@ A configurational test sharpens the point: among 498 medical [[undergraduate-edu
 At the collective level, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] classified 18 ChatGPT-4o-mediated mathematical modeling activities against collective autonomy, competence and relatedness, alongside [[sociocultural-learning|socially shared regulation]] features. ChatGPT-4o was judged effective for competence and autonomy but limited on relatedness, and few activities directly targeted it.
 
 **Dual pathways from learning climate to AI use.** [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]] integrate SDT with the Hook model of behavioral engagement to explain why GenAI use ranges from constructive support to compulsive dependence. In cross-sectional survey data from **508 university students** with different high-school backgrounds and current contexts (China and Thailand), retrospective reports of **high-school pressure vs. autonomy support** differentially predicted which of two pathways students followed into university — one toward constructive, autonomous GenAI use and another toward compulsive dependence. The results were consistent across cross-contextual multi-group analyses. The model links SDT motivational processes to perceived quality of AI-supported learning, framing autonomy support as a lever that steers students toward productive rather than dependent AI use.
+
+**AI as a source of autonomy support.** Students can experience a GenAI tool's responsiveness as autonomy support, not only as an object of engagement ([[liu-ai-autonomy-support-agency-crowding-out-2026|Liu (2026)]]). Across 684 Chinese undergraduates followed for eight weeks, that support was associated with more agency toward the tool and less in class, unless teachers themselves were highly autonomy-supportive.
 
 Autonomy's lever is the meaning students attach to the tool, not the room to choose by itself. Among 333 design undergraduates, perceived autonomy predicted [[ethics|AI ethics]] (beta = .584), AI for social good (.558) and positive attitude to AI (.533) more strongly than anything else in the model. Its indirect path to [[self-regulated-learning|self-regulated learning]] (.287) ran larger than its direct path (.203), while [[critical-thinking|critical thinking]] fed the same perceptions far more weakly (.180 to .287). Autonomy support therefore reaches regulated AI study through what students believe the tool is worth, a representational route that need-satisfaction accounts leave unspecified ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 

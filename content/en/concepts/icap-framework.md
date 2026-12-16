@@ -1,7 +1,7 @@
 ---
 title: ICAP Framework
 created: "2026-08-14T04:33:38-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T09:08:00-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -10,11 +10,15 @@ technology: [educational-nlp, learning-analytics]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
-connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025]
+connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025, tian-coders-disagree-icap-feedback-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -51,6 +55,8 @@ ICAP reframes the central design question for AI in education: an AI tool that *
 ### An evaluation lens for AI agents
 
 ICAP also serves as a [[educational-measurement|measurement]] framework. In one study, researchers extended ICAP to a 7-point scale to characterize cognitive engagement in collaborative dialogue, then compared trained human annotators with [[llm|LLM]]-based labeling (in-context learning, zero-shot [[prompt-engineering|prompting]], and reflective agents). Human interrater reliability (kappa = 0.906–0.998) far exceeded LLM annotation (kappa = 0.541–0.609), highlighting ICAP's role — and current limits — in automated engagement measurement for [[learning-analytics|learning analytics]] pipelines.([[icap-cognitive-engagement-llm-agents|Do et al., 2026]])
+
+ICAP can also describe the cognitive demand a feedback message asks of a student ([[tian-coders-disagree-icap-feedback-2026|Tian et al. (2026)]]). Applied to AI writing feedback, however, two coders agreed at only κ = 0.48, and 25 of 27 disputes fell at the Active–Constructive boundary on requests to add or explain examples. The rubric decided those cases by wording, while ICAP's criterion asks whether the requested content is given or must be generated.
 
 ### Guiding collaborative-dialogue facilitation
 
