@@ -8,39 +8,39 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "en": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.epub",
-      "bytes": 3631594
+      "bytes": 3716138
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pdf",
-      "bytes": 9699975
+      "bytes": 9970650
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.txt",
-      "bytes": 1988986
+      "bytes": 2005503
     },
     "llmsConcepts1": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-1.txt",
-      "bytes": 1820782
+      "bytes": 1881680
     },
     "llmsConcepts2": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-2.txt",
-      "bytes": 1820848
+      "bytes": 1874136
     },
     "llmsConcepts3": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-3.txt",
-      "bytes": 1810357
+      "bytes": 1884447
     },
     "llmsFaqs": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-faqs.txt",
-      "bytes": 902552
+      "bytes": 907472
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts.txt",
-      "bytes": 5451520
+      "bytes": 5639796
     },
     "llmsFull": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-full.txt",
-      "bytes": 32372445
+      "bytes": 32674749
     }
   },
   "es": {
