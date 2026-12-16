@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automated Question Generation
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-16T14:58:12-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -11,7 +11,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 reviewed_by: [editor]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
-connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026, chen-geometry-diagram-item-models-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -90,7 +94,7 @@ The largest field test of iterative refinement points the other way: across 91 [
 
 - **Item-type collapse, measured against a human reference:** the strongest evidence so far compares the *distribution* of what generated items ask, not their correctness. Across 1,477 Illustrative Mathematics problems and matched generations from six models, compute problems were about 49% of the human set but 81% of directly prompted output, and compute plus construct accounted for roughly 96% of generated items while analyze and connect each fell below 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Two [[prompt-engineering|diversity-prompting]] methods and post-training on human demonstrations reduced compute only to 64% and left the underrepresented types where they were: the generation pipeline reproduces the modal routine of its training data, so item-type composition has to be specified and checked, not assumed from a prompt that asks for variety.
 
-- **Item-writing [[rubrics|rubrics]] pass before alignment does.** Twenty-seven GPT-4-generated [[chemistry-education|chemistry]] items met 87.71% of 22 binary item-writing criteria on average, but only 33.33% reduced specialized language and 48.15% balanced option length, and competence-level alignment reached 25.93% exact agreement against Rasch-implied difficulty ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). The check that matters is empirical difficulty, not the checklist.
+- **Item-writing [[rubrics|rubrics]] pass before alignment does.** Twenty-seven GPT-4-generated [[chemistry-education|chemistry]] items met 87.71% of 22 binary item-writing criteria on average, but only 33.33% reduced specialized language and 48.15% balanced option length, and competence-level alignment reached 25.93% exact agreement against Rasch-implied difficulty ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). The check that matters is empirical difficulty, not the checklist. A machine-checkable key faces the same limit from the other side: it can be incomplete. [[chen-geometry-diagram-item-models-2026|Chen and Stein (2026)]] have a symbolic geometry engine compute exact coordinates and check 15 geometric relations, yet their automatic checker passed 36 of 200 diagrams human graders failed because the item checklist omitted stated angles. Computing the answer key tightens the check; it does not make the checklist complete.
 
 - **Auto-labeling cognitive level does not transfer to generated items.** A Bloom taxonomy classifier trained on a curated item bank collapsed on AI-generated questions. Its macro F1 fell from 0.88 in distribution to 0.48 and 0.20 out of it. Generated items average far more words (18.2 versus 9.3) and share only a median 10.5% of their Bloom trigger verbs with the curated corpus, against 35.1% for a closer set. Retraining on labeled out-of-distribution data was the largest single gain, at a threshold of roughly N > 1,000 labeled samples ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash generated 1,260 semantic distractors for 315 Python data-science Parsons problems, and 750 (59.52%) passed every inclusion check: just over half compiled, while 90.78% of those that compiled also changed the program's output ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
