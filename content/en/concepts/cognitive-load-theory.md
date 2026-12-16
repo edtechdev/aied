@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-16T12:08:24-05:00"
+updated: "2026-12-16T13:41:20-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -89,7 +89,7 @@ A quasi-experiment with 86 senior [[secondary-education|high school]] students i
 
 Designing for load, in other words, does not require the newest delivery mechanism. The static worked example already implements the theory's prescription, and the conversational version did not add measurable learning.
 
-[[ye-ai-verification-burden-academic-exhaustion-2026|Ye and Zhao (2026)]] separate two costs of AI-assisted study in a three-wave survey of 538 Chinese university students: verification burden, the effort of establishing whether a claim is credible, and interaction fragmentation, the disruption of task continuity. All three output features raised both, contradiction most strongly (0.300 and 0.273). Verification burden showed the stronger association with overload (0.329 against 0.226), and emotional exhaustion the strongest direct path to disengagement (0.286). Perceived domain knowledge buffered the burden-to-overload paths only slightly (−0.093 and −0.071).
+Help also becomes load when verifying it costs more than the task itself. In a three-wave survey of 538 Chinese university students, [[ye-ai-verification-burden-academic-exhaustion-2026|Ye and Zhao (2026)]] separate two costs of AI-assisted study: verification burden, the effort of establishing whether a claim is credible, and interaction fragmentation, the disruption of task continuity. All three output features raised both, contradiction most strongly (0.300 and 0.273); verification burden showed the stronger association with overload (0.329 against 0.226), and emotional exhaustion the strongest direct path to disengagement (0.286). Perceived domain knowledge buffered the burden-to-overload paths only slightly (−0.093 and −0.071).
 
 ## Designing for load with AI
 

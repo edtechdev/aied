@@ -1,7 +1,7 @@
 ---
 title: Career Development and Readiness
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-12-16T13:16:20-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
@@ -9,7 +9,7 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026, borger-human-ai-workforce-higher-ed-2026]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -18,10 +18,6 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -64,7 +60,6 @@ Readiness claims that ignore [[deskilling|deskilling]] can outlive the skills th
 - Part of readiness is a performance that can be bought: the spoken technical interview is a hiring gate, and human coaching for it costs \$150-\$300 per hour, which prices rehearsal out for most students while coding platforms train algorithms in silence. A [[agentic-ai|multi-agent]] rehearsal platform is therefore framed as an equity measure, though the evidence is a 30-minute laboratory study of [[usability-research|usability]] and stress rather than of hiring outcomes ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
 
 - **Rehearsal with an AI interview agent was valued as preparation, not replacement.** Across 952 reflective diaries from 136 business students in Vietnam and Türkiye, [[meletiadou-ai-interview-agents-employability-2026|Meletiadou (2026)]] found repeated practice and [[feedback|feedback]] prominent, while 72.1% of diaries named the limits of simulation and the continuing value of a human interview.
-- **Academic careers need redesign, not only student readiness.** [[borger-human-ai-workforce-higher-ed-2026|Borger (2026)]] argues that academic workforce planning should move from linear doctoral-to-leadership pipelines toward hybrid roles and portfolio careers across research, education, translation, governance, and external engagement, built by upskilling and redeploying existing staff. Early- and mid-career researchers need credible progression into those roles. The paper is conceptual with no new data, and it cites a survey of 658 Australian early- and mid-career researchers in which 48.9% named job insecurity as a reason to leave.
 
 ## Career readiness as a protective and developmental goal
 

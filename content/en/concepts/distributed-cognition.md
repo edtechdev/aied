@@ -1,22 +1,18 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-16T13:18:25-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027, patarakin-objects-to-think-with-human-ai-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -44,7 +40,6 @@ Generative and interactive AI systems redistribute cognitive work in ways earlie
 - **The efficiency–regulation tension.** Empirical work shows a trade-off: human–AI systems that distribute reasoning most efficiently (e.g., via delegated reasoning) achieve higher task performance but may reduce learners' self-regulatory [[student-engagement|engagement]].([[hao-human-ai-collaborative-problem-solving-cognition|Hao et al., 2026]]) This is the empirical face of the [[cognitive-offloading|cognitive offloading]] and [[cognitive-offloading|over-reliance]] risks.
 - **Mediation in collaboration.** AI can act as a *[[pedagogy|pedagogical]] mediator* that orchestrates interaction, epistemic sense-making, and regulatory processes in [[collaborative-learning|collaborative learning]], redistributing agency, authority, and responsibility across human and non-human actors.([[niari-ai-pedagogical-mediator-collaborative-learning|Niari, 2026]])
 - **Access configuration distributes cognition within the group.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] show that *how* a team shares GenAI determines the distribution of cognition: synchronous work on a single shared interface sustains a common cognitive model (collective prompts, shared external memory), whereas asynchronous private use fragments it, with outputs selectively re-labeled before sharing. GenAI thereby functions as both a distributed cognitive participant and an interactive collaborative space whose permeability must be designed (shared context flows in, private insights do not auto-flow back).
-- **Trace-based coordination can operate without a shared mental model.** [[patarakin-objects-to-think-with-human-ai-2026|Patarakin (2026)]] formalizes two levers in a co-editing medium: stigmergy coordinates where contributors work through persistent traces in the artifact, while mutualism sustains their investment through returned benefit. AI co-builders read and leave the same traces but hold no shared mental model and stand outside mutualism; in simulated replacement teams, team-level indicators stayed flat while human-to-human continuation fell.
 - **Teachers too experience AI-dominant versus complementary distribution.** The same efficiency–regulation logic applies to the [[teacher-role|teacher]] side of lesson design: [[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] found that novice teachers delegate a large share of instructional-design [[cognitive-load-theory|cognitive load]] to the AI system (an AI-dominant distribution, largely accepting responses), whereas experienced, AI-proficient teachers reach a complementary distribution in which pedagogical expertise and AI's computational support mutually reinforce. Because [[generative-ai|GenAI]] generates and co-constructs rather than merely stores information, they frame this as *participatory shared cognition*, not mere tool use.
 - **Interaction types, not outcomes, as the unit.** [[cognitive-distribution-student-genai-interaction-2026|Willcox, Lane, and Arikan (2026)]] built the **Cognitive Distribution Framework** from 53 logs of [[self-directed-learning|self-directed]] ChatGPT use: five interaction types (extension, outsourcing, alignment, transformation, decoupling) and four user roles, so the same student can offload in one exchange and co-think in the next.
 - **Transactive memory gives the distribution a measured mechanism.** Among 891 [[higher-ed|college students]] in the United States and Türkiye, neither self-appraised thinking ability nor confidence in the AI partnership predicted [[critical-thinking|critical thinking]] directly. Both worked through accumulated GenAI experience, which mattered only via specialization and coordination of labor (b = 0.636) and reflective transformation of output (b = 0.367) ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Those two mediators then predicted critical thinking (b = 0.230 and 0.175) with no direct path left, so what a human-AI system thinks with is the arrangement of the work, not the amount of use.

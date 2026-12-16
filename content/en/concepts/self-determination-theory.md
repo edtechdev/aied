@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-16T12:10:40-05:00"
+updated: "2026-12-16T13:41:20-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026, guo-ali-genai-use-student-engagement-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, liu-ai-autonomy-support-agency-crowding-out-2026]
 
 ---
 
@@ -60,8 +60,6 @@ A single-site interview study of fifteen people at one UK [[higher-ed|university
 Autonomy, not ease, carried the motivational gain here. A three-arm [[rct|RCT]] found that a hint-withholding tutor, which kept learners building their own solution, was the only arm to raise intrinsic motivation (2.82 vs 2.42), while unrestricted ChatGPT, which supplies the answer, did not (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
 A configurational test sharpens the point: among 498 medical [[undergraduate-education|undergraduates]], GAI use was only weakly associated with need satisfaction (β = 0.155) and proved unnecessary for high engagement, while competence need satisfaction was the core condition in the strongest configuration ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
-
-Among 327 undergraduates in a three-wave survey, the indirect path from GenAI use to engagement through basic psychological need satisfaction (0.237) dwarfed the route through human–AI co-creation (0.066); self-regulation strengthened GenAI's links to both mediators, but moderated mediation held only through co-creation ([[guo-ali-genai-use-student-engagement-2026|Guo and Ali (2026)]]).
 
 At the collective level, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] classified 18 ChatGPT-4o-mediated mathematical modeling activities against collective autonomy, competence and relatedness, alongside [[sociocultural-learning|socially shared regulation]] features. ChatGPT-4o was judged effective for competence and autonomy but limited on relatedness, and few activities directly targeted it.
 

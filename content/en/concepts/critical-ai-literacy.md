@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-16T10:25:44-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -23,12 +23,8 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026, weichert-critical-pedagogy-ai-literacy-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026]
 ---
 
 > **Critical AI Literacy** — an educational orientation that probes the power, assumptions, and consequences underlying artificial intelligence systems and their use in learning. It prepares learners to ask who benefits, whose knowledge is centered, and when refusal is justified.
@@ -56,8 +52,6 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 **The unit is the arrangement, not the learner.** Boison's Freirean framework replaces the isolated learner with the educational arrangement of learners, faculty, institutions, and communities. Its four dimensions are AI World-Reading, Contradiction Naming, Critical Praxis, and Solidary Conscientization. Competency lists can specify ethical content without explaining how a learner moves from recognizing a problem to acting on it; Boison reads that gap as a banking model of education. The framework is conceptual and reports no evaluation ([[boison-freirean-critical-ai-literacy-framework-2026|Boison, 2026]]).
 
 **Resistance is a legitimate stance.** Li and Mroziak argue that critical AI literacy should include resisting AI when the dominant discourse treats adoption as inevitable. Their account centers techsolutionism, extractive labor, and community-rooted [[critical-pedagogy|dialogic pedagogy]]. The aim is collective [[agency|agency]]: communities imagining and building alternative technological futures rather than adapting to a given order ([[li-mroziak-reorienting-critical-ai-literacy|Li & Mroziak, 2026]]).
-
-**Critical courses can welcome refusal as a disposition, not a problem.** Weichert, Lee, and Alterman argue that AI literacy courses often presuppose adoption and treat skepticism as something to correct. They cross attitudes toward AI with engagement in AI content to distinguish curious, enthusiastic, avoidant, and critical students, and propose course questions of provenance, power, and possibility: rightsizing models, making energy and water costs visible, examining classroom and supply-chain power, protecting human interaction, and allowing refusal. The framework is conceptual and offers no evaluation ([[weichert-critical-pedagogy-ai-literacy-2026|Weichert et al., 2026]]).
 
 **Accountability cannot be delegated with the task.** Hosseini's Critical AI Engagement Framework separates [[cognitive-offloading]] from epistemic offloading. The first delegates effort; the second delegates work that forms, interprets, or justifies a knowledge claim. An AI system can mimic dialogue and accompaniment, but it has no scholarly standing at stake, so responsibility remains with the researcher or student. The framework's dimensions are epistemic posture, structural consciousness, and epistemic accompaniment ([[hosseini-critical-ai-engagement-framework-2026|Hosseini et al., 2026]]).
 
