@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const hi: ResourcesStrings = {
   h1: 'मुफ़्त उपकरण और संसाधन',
   introHtml: [
     'शिक्षा में AI के लिए चयनित मुफ़्त उपकरण, संग्रह, साधन और प्रारूप: ऐसी चीज़ें जिन्हें आप आज ही उपयोग कर सकते हैं, न कि वह शोध जिसे पहले पढ़ना पड़े। इन्हें मुख्य रूप से शिक्षकों, अनुदेशात्मक डिज़ाइनरों, पुस्तकालयाध्यक्षों और शोधकर्ताओं ने बनाया है, और इनमें से कई ऐसे लोगों ने AI की सहायता से बनाए हैं जो पेशेवर डेवलपर नहीं हैं।',
-    'यहाँ सब कुछ इंटरैक्टिव नहीं है। ब्राउज़र उपकरणों और AI शिक्षकों के साथ आपको तैयार प्रॉम्प्ट के संग्रह, कक्षा गतिविधियों के संग्रह, ब्रीफ़िंग और नीति दस्तावेज़, मूल्यांकन साधन और खुले फ़ाइल प्रारूप भी मिलेंगे। प्रत्येक प्रविष्टि उपकरण के बारे में एक पृष्ठ से जुड़ती है: इसे किसने बनाया, यह किस प्रकार की चीज़ है, क्या इसका स्रोत कोड खुला है, इसके उपयोग पर क्या खर्च आता है, और इसका लिंक आखिरी बार कब जाँचा गया था।',
-    'प्रत्येक प्रविष्टि किसी बाहरी साइट से जुड़ती है, जिसे यह ज्ञान आधार नियंत्रित नहीं करता, और लिंक की समय-समय पर दोबारा जाँच होती है। प्रत्येक पृष्ठ वह तारीख दिखाता है जब उसका लिंक आखिरी बार पुष्ट किया गया था। यदि कोई उपकरण स्थान बदल चुका है, बंद हो गया है, या यहाँ होने योग्य है पर मौजूद नहीं है, तो रिपॉज़िटरी पर <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">एक इश्यू खोलें</a>।',
   ],
   empty: 'अभी कोई संसाधन नहीं है।',
   groupLabels: {
@@ -64,6 +64,7 @@ const hi: ResourcesStrings = {
   },
   listUi: {
     search: 'संसाधन खोजें',
+    browseCategory: 'श्रेणियाँ',
     all: 'सभी',
     cost: 'लागत',
     free: 'मुफ़्त',
@@ -76,6 +77,8 @@ const hi: ResourcesStrings = {
     openLicensed: 'खुला लाइसेंस',
 
     sort: 'इसके अनुसार क्रमबद्ध करें',
+
+    sortAdded: 'नवीनतम जोड़े गए',
     sortName: 'नाम (A–Z)',
     sortUpdated: 'हाल ही में अपडेट किए गए',
     showing: '{total} में से {shown} दिखाए जा रहे हैं',

@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const tl: ResourcesStrings = {
   h1: 'Mga Libreng Tool at Mapagkukunan',
   introHtml: [
     'Isang piniling set ng mga libreng tool, koleksyon, instrumento at format para sa AI sa edukasyon: mga bagay na magagamit mo ngayon sa halip na pananaliksik na kailangan mo pang basahin. Karamihan ay gawa ng mga guro, instructional designer, librarian at mananaliksik, at marami ang binuo sa tulong ng AI ng mga taong hindi propesyonal na developer.',
-    'Hindi lahat ng narito ay interactive. Bukod sa mga browser tool at AI tutor, may mga aklatan ng handa nang prompt, koleksyon ng gawaing pangklase, dokumentong nagbibigay-kaalaman at patakaran, instrumento sa pagtatasa, at bukas na format ng file. Ang bawat entry ay nag-uugnay sa isang pahina tungkol sa tool: kung sino ang gumawa, anong uri ito, kung bukas ang source code, magkano ang halaga, at kailan huling nasuri ang link nito.',
-    'Ang bawat entry ay nag-uugnay sa isang panlabas na site na hindi kontrolado ng base ng kaalamang ito, at pana-panahong sinusuri ang mga link; ipinapakita ng bawat pahina ang petsa kung kailan huling nakumpirma ang link nito. Kung lumipat, nagsara, o nawawala ang isang tool at dapat sana narito, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">magbukas ng isyu</a> sa repository.',
   ],
   empty: 'Wala pang mapagkukunan.',
   groupLabels: {
@@ -64,6 +64,7 @@ const tl: ResourcesStrings = {
   },
   listUi: {
     search: 'Maghanap ng mapagkukunan',
+    browseCategory: 'Mga Kategorya',
     all: 'Lahat',
     cost: 'Gastos',
     free: 'Libre',
@@ -76,6 +77,8 @@ const tl: ResourcesStrings = {
     openLicensed: 'Bukas na lisensya',
 
     sort: 'Iyakin ayon sa',
+
+    sortAdded: 'Kamakailang idinagdag',
     sortName: 'Pangalan (A–Z)',
     sortUpdated: 'Kamakailang na-update',
     showing: 'Ipinapakita ang {shown} sa {total}',

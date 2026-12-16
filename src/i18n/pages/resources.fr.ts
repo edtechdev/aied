@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const fr: ResourcesStrings = {
   h1: 'Outils et ressources gratuits',
   introHtml: [
     'Une sélection de ressources gratuites : outils, collections, instruments et formats pour l\'IA en éducation, autrement dit des choses que vous pouvez utiliser dès aujourd\'hui plutôt que des recherches qu\'il faut d\'abord lire. Elles sont majoritairement créées par des enseignants, des concepteurs pédagogiques, des bibliothécaires et des chercheurs, et beaucoup ont été réalisées avec l\'aide de l\'IA par des personnes qui ne sont pas développeurs professionnels.',
-    'Tout ce qui figure ici n\'est pas interactif. À côté des outils utilisables dans un navigateur et des tuteurs d\'IA, vous trouverez des bibliothèques de consignes prêtes à l\'emploi, des collections d\'activités de classe, des documents d\'information et de politique, des instruments d\'évaluation et des formats de fichiers ouverts. Chaque entrée renvoie à une page consacrée à l\'outil : qui l\'a créé, de quel type de ressource il s\'agit, si le code source est ouvert, ce que coûte son utilisation et quand son lien a été vérifié pour la dernière fois.',
-    'Chaque entrée renvoie à un site externe que cette base de connaissances ne contrôle pas, et les liens sont vérifiés périodiquement ; chaque page affiche la date de la dernière vérification de son lien. Si un outil a déménagé, a fermé, ou mérite de figurer ici et en est absent, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">ouvrez une issue</a> sur le dépôt.',
   ],
   empty: 'Aucune ressource pour le moment.',
   groupLabels: {
@@ -64,6 +64,7 @@ const fr: ResourcesStrings = {
   },
   listUi: {
     search: 'Rechercher des ressources',
+    browseCategory: 'Catégories',
     all: 'Tous',
     cost: 'Coût',
     free: 'Gratuit',
@@ -76,6 +77,8 @@ const fr: ResourcesStrings = {
     openLicensed: 'Licence ouverte',
 
     sort: 'Trier par',
+
+    sortAdded: 'Ajoutés récemment',
     sortName: 'Nom (A–Z)',
     sortUpdated: 'Mis à jour récemment',
     showing: 'Affichage {shown} sur {total}',

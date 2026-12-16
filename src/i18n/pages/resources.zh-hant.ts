@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const zhHant: ResourcesStrings = {
   h1: '免費工具與資源',
   introHtml: [
     '這裡匯集了一組精心挑選、面向教育中人工智慧的免費工具、資料集、評量工具與檔案格式：都是今天就能使用的東西，而不是需要先讀一遍的研究。它們大多由教育工作者、教學設計者、圖書館員與研究者製作，其中許多是由並非專業開發者的人借助 AI 完成。',
-    '這裡的內容並非全都是互動式的。除了瀏覽器工具與 AI 輔導工具，還有現成的 prompt 庫、課堂活動集、簡報與政策文件、評量工具，以及開放的檔案格式。每一筆項目都連結到介紹該工具的頁面：它由誰製作、屬於哪一類東西、原始碼是否開放、費用是多少，以及連結最後一次查核的時間。',
-    '每一筆項目都會連結到本站無法控制的外部網站，這些連結會定期查核；每個頁面都會顯示連結最後確認的日期。如果某個工具已經遷移、已經關閉，或者本該在這裡卻遺漏了，請在程式碼儲存庫上<a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">提出一個 issue</a>。',
   ],
   empty: '尚無資源。',
   groupLabels: {
@@ -64,6 +64,7 @@ const zhHant: ResourcesStrings = {
   },
   listUi: {
     search: '搜尋資源',
+    browseCategory: '分類',
     all: '全部',
     cost: '費用',
     free: '免費',
@@ -76,6 +77,8 @@ const zhHant: ResourcesStrings = {
     openLicensed: '開放授權',
 
     sort: '排序方式',
+
+    sortAdded: '最近新增',
     sortName: '名稱 (A–Z)',
     sortUpdated: '最近更新',
     showing: '顯示 {shown}／{total}',

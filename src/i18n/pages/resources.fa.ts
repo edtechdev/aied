@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const fa: ResourcesStrings = {
   h1: 'ابزارها و منابع رایگان',
   introHtml: [
     'مجموعه‌ای گزیده از ابزارها، مجموعه‌ها، ابزارهای سنجش و قالب‌های رایگان برای هوش مصنوعی در آموزش: چیزهایی که می‌توانید همین امروز به کار ببرید، نه پژوهش‌هایی که نخست باید بخوانید. بیشتر آن‌ها را مدرسان، طراحان آموزشی، کتابداران و پژوهشگران ساخته‌اند و بسیاری با کمک هوش مصنوعی و به دست کسانی ساخته شده‌اند که توسعه‌دهندهٔ حرفه‌ای نیستند.',
-    'همهٔ آنچه اینجا هست تعاملی نیست. در کنار ابزارهای مرورگر و آموزشگرهای هوش مصنوعی، کتابخانه‌هایی از پرسمان‌های آماده، مجموعه‌هایی از فعالیت‌های کلاسی، اسناد توجیهی و سیاستی، ابزارهای ارزیابی و قالب‌های پروندهٔ باز نیز وجود دارد. هر مدخل به صفحه‌ای دربارهٔ آن ابزار پیوند می‌دهد: سازندهٔ آن، گونهٔ آن، باز بودن یا نبودن کد منبع، هزینهٔ آن، و زمان آخرین بررسی پیوند آن.',
-    'هر مدخل به سایتی بیرونی پیوند می‌دهد که این پایگاه دانش بر آن نظارتی ندارد، و پیوندها به‌طور دوره‌ای بررسی می‌شوند؛ هر صفحه تاریخ آخرین تأیید پیوند خود را نشان می‌دهد. اگر ابزاری جابه‌جا شده، بسته شده یا در اینجا نیست و باید باشد، <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">یک مورد را در مخزن باز کنید</a>.',
   ],
   empty: 'هنوز منبعی وجود ندارد.',
   groupLabels: {
@@ -64,6 +64,7 @@ const fa: ResourcesStrings = {
   },
   listUi: {
     search: 'جستجوی منابع',
+    browseCategory: 'دسته‌بندی‌ها',
     all: 'همه',
     cost: 'هزینه',
     free: 'رایگان',
@@ -76,6 +77,8 @@ const fa: ResourcesStrings = {
     openLicensed: 'مجوز باز',
 
     sort: 'مرتب‌سازی بر اساس',
+
+    sortAdded: 'جدیدترین اضافه‌شده‌ها',
     sortName: 'نام (A–Z)',
     sortUpdated: 'اخیراً به‌روزرسانی‌شده',
     showing: 'نمایش {shown} از {total}',

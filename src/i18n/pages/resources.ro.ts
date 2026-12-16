@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ro: ResourcesStrings = {
   h1: 'Instrumente și resurse gratuite',
   introHtml: [
     'Un set selectat de instrumente, colecții, instrumente de măsurare și formate gratuite pentru inteligența artificială în educație: lucruri pe care le poți folosi imediat, în loc să fie cercetare pe care trebuie s-o citești mai întâi. Majoritatea sunt realizate de educatori, designeri instrucționali, bibliotecari și cercetători, iar multe au fost construite cu ajutorul AI de către persoane care nu sunt dezvoltatori profesioniști.',
-    'Nu tot ce se află aici este interactiv. Alături de instrumente pentru browser și tutorii AI există biblioteci de prompturi gata făcute, colecții de activități de clasă, documente de informare și de politică, instrumente de evaluare și formate de fișiere deschise. Fiecare intrare leagă o pagină despre instrument, care spune cine l-a realizat, ce fel de lucru este, dacă codul sursă este deschis, ce costă și când a fost verificat ultima dată linkul.',
-    'Fiecare intrare leagă un site extern pe care această bază de cunoștințe nu îl controlează, iar linkurile sunt verificate periodic; fiecare pagină arată data la care linkul său a fost confirmat ultima dată. Dacă un instrument s-a mutat, a fost închis sau lipsește și ar trebui să fie aici, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">deschide o problemă</a> în depozitul de cod.',
   ],
   empty: 'Nicio resursă încă.',
   groupLabels: {
@@ -64,6 +64,7 @@ const ro: ResourcesStrings = {
   },
   listUi: {
     search: 'Căutați resurse',
+    browseCategory: 'Categorii',
     all: 'Toate',
     cost: 'Cost',
     free: 'Gratuit',
@@ -76,6 +77,8 @@ const ro: ResourcesStrings = {
     openLicensed: 'Licență deschisă',
 
     sort: 'Sortare după',
+
+    sortAdded: 'Adăugate recent',
     sortName: 'Nume (A–Z)',
     sortUpdated: 'Actualizate recent',
     showing: 'Se afișează {shown} din {total}',

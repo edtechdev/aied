@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const nl: ResourcesStrings = {
   h1: 'Gratis tools en bronnen',
   introHtml: [
     'Een samengestelde verzameling gratis tools, collecties, instrumenten en formaten voor AI in het onderwijs: dingen die je vandaag kunt gebruiken, in plaats van onderzoek dat je eerst moet lezen. Ze zijn grotendeels gemaakt door docenten, ontwerpers van onderwijs, bibliothecarissen en onderzoekers, en veel ervan zijn met hulp van AI gebouwd door mensen die geen professionele ontwikkelaars zijn.',
-    'Niet alles hier is interactief. Naast browsertools en AI-tutoren vind je hier bibliotheken met kant-en-klare prompts, collecties met klasactiviteiten, briefing- en beleidsdocumenten, toetsinstrumenten en open bestandsformaten. Elk item linkt naar een pagina over de tool: wie het heeft gemaakt, wat voor soort ding het is, of de broncode open is, wat het kost, en wanneer de link voor het laatst is gecontroleerd.',
-    'Elk item linkt naar een externe site die deze kennisbank niet beheert, en de links worden periodiek gecontroleerd; elke pagina toont de datum waarop de link voor het laatst is bevestigd. Als een tool is verhuisd, offline is gegaan, of hier thuishoort maar ontbreekt, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">open dan een issue</a> in de repository.',
   ],
   empty: 'Nog geen bronnen.',
   groupLabels: {
@@ -64,6 +64,7 @@ const nl: ResourcesStrings = {
   },
   listUi: {
     search: 'Bronnen zoeken',
+    browseCategory: 'Categorieën',
     all: 'Alle',
     cost: 'Kosten',
     free: 'Gratis',
@@ -76,6 +77,8 @@ const nl: ResourcesStrings = {
     openLicensed: 'Open licentie',
 
     sort: 'Sorteren op',
+
+    sortAdded: 'Nieuw toegevoegd',
     sortName: 'Naam (A–Z)',
     sortUpdated: 'Onlangs bijgewerkt',
     showing: '{shown} van {total} weergegeven',

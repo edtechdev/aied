@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const pt: ResourcesStrings = {
   h1: 'Ferramentas e recursos gratuitos',
   introHtml: [
     'Uma seleção curada de ferramentas, coleções, instrumentos e formatos gratuitos para IA na educação: coisas que você pode usar hoje, em vez de pesquisa que precisa ler antes. A maioria é feita por educadores, designers instrucionais, bibliotecários e pesquisadores, e muitas foram construídas com ajuda de IA por pessoas que não são desenvolvedoras profissionais.',
-    'Nem tudo aqui é interativo. Ao lado de ferramentas de navegador e tutores de IA há bibliotecas de prompts prontos, coleções de atividades de sala de aula, documentos de orientação e de política, instrumentos de avaliação e formatos de arquivo abertos. Cada entrada linka para uma página sobre a ferramenta: quem a fez, que tipo de coisa é, se o código-fonte é aberto, quanto custa e quando seu link foi verificado pela última vez.',
-    'Cada entrada linka para um site externo que esta base de conhecimento não controla, e os links são verificados periodicamente; cada página mostra a data em que seu link foi confirmado pela última vez. Se uma ferramenta mudou de lugar, foi encerrada ou está faltando e deveria estar aqui, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">abra uma issue</a> no repositório.',
   ],
   empty: 'Ainda não há recursos.',
   groupLabels: {
@@ -64,6 +64,7 @@ const pt: ResourcesStrings = {
   },
   listUi: {
     search: 'Pesquisar recursos',
+    browseCategory: 'Categorias',
     all: 'Todos',
     cost: 'Custo',
     free: 'Grátis',
@@ -76,6 +77,8 @@ const pt: ResourcesStrings = {
     openLicensed: 'Licença aberta',
 
     sort: 'Ordenar por',
+
+    sortAdded: 'Adicionados recentemente',
     sortName: 'Nome (A–Z)',
     sortUpdated: 'Atualizados recentemente',
     showing: 'Mostrando {shown} de {total}',

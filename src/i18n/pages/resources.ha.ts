@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ha: ResourcesStrings = {
   h1: 'Kayan Aiki da Albarkatu Kyauta',
   introHtml: [
     'Tarin kayan aiki, albarkatu, naʼurori da tsare-tsare kyauta da aka zaɓa don AI a ilimi: abubuwan da za ka iya amfani da su yau maimakon binciken da za ka fara karantawa. Yawancinsu malamai ne, masu tsara koyarwa, maʼaikatan ɗakin karatu da masu bincike suka ƙirƙira, kuma da yawa an gina su da taimakon AI daga mutanen da ba ƙwararrun masu haɓakawa ba.',
-    'Ba kowane abu a nan ne mai muʼamala ba. Tare da kayan aikin burauza da mataimakan AI akwai ɗakunan ajiya na prompt ɗin shirye-shirye, tarin ayyukan aji, takardun bayani da manufofi, naʼurorin aunawa, da buɗaɗɗun tsare-tsaren fayil. Kowane shigarwa yana danganta zuwa shafi kan kayan aikin: wanda ya ƙirƙira shi, irin abin da yake, ko lambar tushe a buɗe take, kuɗin da yake yi, da lokacin da aka ƙarshe duba hanyar haɗinsa.',
-    'Kowane shigarwa yana danganta zuwa waje da wannan rijiyar ilimi ba ta mallaka, kuma ana duba hanyoyin haɗi lokaci-lokaci; kowane shafi yana nuna ranar da aka ƙarshe tabbatar da hanyar haɗinsa. Idan kayan aiki ya ƙaura, ya rufe, ko babu shi kuma ya kamata ya kasance a nan, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">buɗe batun</a> a kan maʼajin ajiya.',
   ],
   empty: 'Babu albarkatu tukuna.',
   groupLabels: {
@@ -64,6 +64,7 @@ const ha: ResourcesStrings = {
   },
   listUi: {
     search: 'Nemo albarkatu',
+    browseCategory: 'Rukunoni',
     all: 'Duka',
     cost: 'Kud’i',
     free: 'Kyauta',
@@ -76,6 +77,8 @@ const ha: ResourcesStrings = {
     openLicensed: 'Buɗaɗɗen lasisi',
 
     sort: 'Tsara bisa ga',
+
+    sortAdded: 'An ƙara kwanan nan',
     sortName: 'Suna (A–Z)',
     sortUpdated: 'Sabbin abubuwa',
     showing: 'Nuna {shown} cikin {total}',

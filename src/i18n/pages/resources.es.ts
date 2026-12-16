@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const es: ResourcesStrings = {
   h1: 'Herramientas y recursos gratuitos',
   introHtml: [
     'Una selección de herramientas, colecciones, instrumentos y formatos gratuitos para la IA en la educación: cosas que puedes usar hoy mismo en lugar de investigación que primero hay que leer. La mayoría las crean docentes, diseñadores instruccionales, bibliotecarios e investigadores, y muchas se construyeron con ayuda de la IA por personas que no son desarrolladoras profesionales.',
-    'No todo lo que hay aquí es interactivo. Junto a las herramientas de navegador y los tutores de IA hay bibliotecas de prompts ya preparados, colecciones de actividades para el aula, documentos informativos y de política, instrumentos de evaluación y formatos de archivo abiertos. Cada entrada enlaza a una página sobre la herramienta: quién la hizo, de qué tipo de cosa se trata, si el código fuente está abierto, cuánto cuesta y cuándo se comprobó su enlace por última vez.',
-    'Todas las entradas enlazan a un sitio externo que esta base de conocimiento no controla, y los enlaces se revisan periódicamente; cada página muestra la fecha de la última comprobación de su enlace. Si una herramienta ha cambiado de dirección, ha cerrado o falta y debería estar aquí, <a href=\"https://github.com/edtechdev/aied/issues\" target=\"_blank\" rel=\"noopener\">abre una incidencia</a> en el repositorio.',
   ],
   empty: 'Todavía no hay recursos.',
   groupLabels: {
@@ -64,6 +64,7 @@ const es: ResourcesStrings = {
   },
   listUi: {
     search: 'Buscar recursos',
+    browseCategory: 'Categorías',
     all: 'Todos',
     cost: 'Coste',
     free: 'Gratis',
@@ -76,6 +77,8 @@ const es: ResourcesStrings = {
     openLicensed: 'Licencia abierta',
 
     sort: 'Ordenar por',
+
+    sortAdded: 'Añadidos recientemente',
     sortName: 'Nombre (A–Z)',
     sortUpdated: 'Actualizados recientemente',
     showing: 'Mostrando {shown} de {total}',

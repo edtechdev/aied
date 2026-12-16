@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const zh: ResourcesStrings = {
   h1: '免费工具与资源',
   introHtml: [
     '这里汇集了一组精心挑选的、面向教育中的人工智能的免费工具、资料集、测评工具和文件格式：都是可以今天就去使用的东西，而不是需要先读一遍的研究。它们大多由教育工作者、教学设计者、图书馆员和研究者制作，其中许多是由并非专业开发者的人借助 AI 完成的。',
-    '这里的内容并非全部都是交互式的。除了浏览器工具和 AI 辅导工具，还有现成的提示词库、课堂活动集、简报与政策文件、测评工具，以及开放的文件格式。每条条目都链接到一个介绍该工具的页面：它由谁制作、属于哪一类东西、源代码是否开放、费用是多少，以及链接最后一次核查的时间。',
-    '每条条目都会链接到本站无法控制的外部网站，这些链接会定期核查；每个页面都会显示链接最后确认的日期。如果某个工具已经迁移、已经关闭，或者本该在这里却缺失，请在代码仓库上<a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">提交一个 issue</a>。',
   ],
   empty: '暂无资源。',
   groupLabels: {
@@ -64,6 +64,7 @@ const zh: ResourcesStrings = {
   },
   listUi: {
     search: '搜索资源',
+    browseCategory: '分类',
     all: '全部',
     cost: '费用',
     free: '免费',
@@ -76,6 +77,8 @@ const zh: ResourcesStrings = {
     openLicensed: '开放许可',
 
     sort: '排序方式',
+
+    sortAdded: '最近添加',
     sortName: '名称 (A–Z)',
     sortUpdated: '最近更新',
     showing: '显示 {shown} / {total}',

@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const fi: ResourcesStrings = {
   h1: 'Ilmaiset työkalut ja resurssit',
   introHtml: [
     'Huolella valittu joukko ilmaisia työkaluja, kokoelmia, instrumentteja ja formaatteja tekoälyä varten koulutuksessa: asioita, joita voi heti ryhtyä käyttämään, eikä tutkimusta, joka on ensin luettava. Niitä ovat tehneet enimmäkseen kasvattajat, oppimissuunnittelijat, kirjastonhoitajat ja tutkijat, ja monet on rakennettu tekoälyn avustuksella sellaisten ihmisten toimesta, jotka eivät ole ammattimaisia kehittäjiä.',
-    'Kaikki täällä ei ole interaktiivista. Selaintyökalujen ja tekoälytuutorien lisäksi löydät valmiiden kehotteiden kirjastoja, luokkahuoneaktiviteettien kokoelmia, tiedote- ja käytäntöasiakirjoja, arviointivälineitä ja avoimia tiedostomuotoja. Jokainen merkintä linkittää sivulle, jolla kerrotaan työkalusta: kuka sen on tehnyt, minkälainen asia se on, onko lähdekoodi avoin, mitä sen käyttö maksaa ja milloin sen linkki tarkistettiin viimeksi.',
-    'Jokainen merkintä linkittää ulkoiselle sivustolle, jota tämä tietopankki ei hallinnoi, ja linkit tarkistetaan säännöllisesti; jokainen sivu näyttää päivämäärän, jona sen linkki vahvistettiin viimeksi. Jos työkalu on siirtynyt, lopettanut tai jos se kuuluisi tänne mutta puuttuu, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">avaa issue</a> repositoriossa.',
   ],
   empty: 'Resursseja ei ole vielä.',
   groupLabels: {
@@ -64,6 +64,7 @@ const fi: ResourcesStrings = {
   },
   listUi: {
     search: 'Hae resursseja',
+    browseCategory: 'Kategoriat',
     all: 'Kaikki',
     cost: 'Hinta',
     free: 'Ilmainen',
@@ -76,6 +77,8 @@ const fi: ResourcesStrings = {
     openLicensed: 'Avoin lisenssi',
 
     sort: 'Järjestä:',
+
+    sortAdded: 'Uusimmat',
     sortName: 'Nimi (A–Z)',
     sortUpdated: 'Viimeksi päivitetyt',
     showing: 'Näytetään {shown}/{total}',

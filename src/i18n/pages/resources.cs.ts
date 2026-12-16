@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const cs: ResourcesStrings = {
   h1: 'Bezplatné nástroje a zdroje',
   introHtml: [
     'Pečlivě vybraná sada bezplatných nástrojů, sbírek, instrumentů a formátů pro AI ve vzdělávání: věci, které můžete hned použít, místo výzkumu, který musíte nejprve číst. Většinou je vytvářejí pedagogové, návrháři výuky, knihovníci a badatelé a mnohé vznikly za pomoci AI z rukou lidí, kteří nejsou profesionálními vývojáři.',
-    'Ne všechno tu je interaktivní. Vedle nástrojů prohlížečů a AI tutorů jsou tu knihovny hotových výzev, sbírky učebních aktivit, dokumenty pro informování a politiku, nástroje hodnocení a otevřené formáty souborů. Každá položka odkazuje na stránku o nástroji: kdo ho vytvořil, o jaký typ věci jde, zda je zdrojový kód otevřený, kolik jeho používání stojí a kdy byl jeho odkaz naposledy zkontrolován.',
-    'Každá položka odkazuje na externí web, který tato znalostní báze neovládá, a odkazy jsou pravidelně kontrolovány; každá stránka zobrazuje datum, kdy byl její odkaz naposledy potvrzen. Pokud se nástroj přestěhoval, zanikl nebo tu chybí, ačkoli by tu měl být, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">otevřete issue</a> v repozitáři.',
   ],
   empty: 'Zatím žádné zdroje.',
   groupLabels: {
@@ -64,6 +64,7 @@ const cs: ResourcesStrings = {
   },
   listUi: {
     search: 'Hledat zdroje',
+    browseCategory: 'Kategorie',
     all: 'Vše',
     cost: 'Cena',
     free: 'Zdarma',
@@ -76,6 +77,8 @@ const cs: ResourcesStrings = {
     openLicensed: 'Otevřená licence',
 
     sort: 'Seřadit podle',
+
+    sortAdded: 'Nejnověji přidané',
     sortName: 'Název (A–Z)',
     sortUpdated: 'Nedávno aktualizované',
     showing: 'Zobrazeno {shown} z {total}',

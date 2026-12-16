@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const sr: ResourcesStrings = {
   h1: 'Бесплатне алатке и ресурси',
   introHtml: [
     'Одабрани скуп бесплатних алатки, збирки, инструмената и формата за вештачку интелигенцију у образовању: ствари које можете користити данас, а не истраживања која прво морате прочитати. Већину су направили наставници, дизајнери наставе, библиотекари и истраживачи, а многе су уз помоћ AI направили људи који нису професионални програмери.',
-    'Није све овде интерактивно. Уз алатке у прегледачу и AI туторе постоје и библиотеке готових prompt-ова, збирке активности за учионицу, брифинг документи и документи о политикама, инструменти за процену и отворени формати датотека. Сваки запис води до странице о алатки: ко ју је направио, каква је то врста ствари, је ли изворни код отворен, колико кошта и када је њена веза последњи пут проверена.',
-    'Сваки запис води на спољни сајт који ова база знања не контролише, а везе се повремено проверавају; свака страница приказује датум када је њена веза последњи пут потврђена. Ако се алатка преселила, престала да ради, или је нема, а требало би да буде овде, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">отворите пријаву</a> у репозиторијуму.',
   ],
   empty: 'Још нема ресурса.',
   groupLabels: {
@@ -64,6 +64,7 @@ const sr: ResourcesStrings = {
   },
   listUi: {
     search: 'Претражи ресурсе',
+    browseCategory: 'Категорије',
     all: 'Сви',
     cost: 'Цена',
     free: 'Бесплатно',
@@ -76,6 +77,8 @@ const sr: ResourcesStrings = {
     openLicensed: 'Отворена лиценца',
 
     sort: 'Сортирај по',
+
+    sortAdded: 'Недавно додато',
     sortName: 'Назив (A–Z)',
     sortUpdated: 'Недавно ажурирано',
     showing: 'Приказано {shown} од {total}',

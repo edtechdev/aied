@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const de: ResourcesStrings = {
   h1: 'Kostenlose Werkzeuge und Ressourcen',
   introHtml: [
     'Eine kuratierte Sammlung kostenloser Werkzeuge, Sammlungen, Instrumente und Formate für KI in der Bildung: Dinge, die Sie heute nutzen können, statt Forschung, die Sie erst lesen müssen. Die meisten stammen von Lehrkräften, Instructional Designern, Bibliothekarinnen und Bibliothekaren sowie Forschenden, und viele wurden mit KI-Unterstützung von Menschen erstellt, die keine professionellen Entwickler sind.',
-    'Nicht alles hier ist interaktiv. Neben Browser-Werkzeugen und KI-Tutoren gibt es Bibliotheken mit fertigen Prompts, Sammlungen von Unterrichtsaktivitäten, Briefing- und Richtliniendokumente, Bewertungsinstrumente und offene Dateiformate. Jeder Eintrag verlinkt auf eine Seite über das Werkzeug: wer es erstellt hat, um welche Art von Sache es sich handelt, ob der Quellcode offen ist, was es kostet und wann der Link zuletzt geprüft wurde.',
-    'Jeder Eintrag verweist auf eine externe Website, die diese Wissensbasis nicht kontrolliert, und die Links werden regelmäßig geprüft; jede Seite zeigt das Datum, an dem ihr Link zuletzt bestätigt wurde. Wenn ein Werkzeug umgezogen oder eingestellt worden ist oder fehlt und hier eigentlich stehen sollte, <a href=\"https://github.com/edtechdev/aied/issues\" target=\"_blank\" rel=\"noopener\">öffnen Sie ein Issue</a> im Repository.',
   ],
   empty: 'Noch keine Ressourcen.',
   groupLabels: {
@@ -64,6 +64,7 @@ const de: ResourcesStrings = {
   },
   listUi: {
     search: 'Ressourcen durchsuchen',
+    browseCategory: 'Kategorien',
     all: 'Alle',
     cost: 'Kosten',
     free: 'Kostenlos',
@@ -76,6 +77,8 @@ const de: ResourcesStrings = {
     openLicensed: 'Offene Lizenz',
 
     sort: 'Sortieren nach',
+
+    sortAdded: 'Neu hinzugefügt',
     sortName: 'Name (A–Z)',
     sortUpdated: 'Zuletzt aktualisiert',
     showing: 'Zeige {shown} von {total}',

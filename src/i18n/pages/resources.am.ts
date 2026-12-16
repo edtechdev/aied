@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const am: ResourcesStrings = {
   h1: 'ነፃ መሣሪያዎችና ሀብቶች',
   introHtml: [
     'ለትምህርት ውስጥ AI የተመረጡ ነፃ መሣሪያዎች፣ ስብስቦች፣ መለኪያዎችና ቅርጸቶች፦ መጀመሪያ ማንበብ ከሚያስፈልጋቸው ምርምሮች ይልቅ ዛሬውኑ ሊጠቀሙባቸው የሚችሉ ነገሮች። አብዛኞቹ በአስተማሪዎች፣ በማስተማሪያ ንድፍ አውጪዎች፣ በቤተ-መጽሐፍት ሠራተኞችና በተመራማሪዎች የተሠሩ ናቸው፤ ብዙዎቹም ሙያዊ የሶፍትዌር ገንቢዎች ባልሆኑ ሰዎች በ AI እገዛ ተገንብተዋል።',
-    'እዚህ ያለው ሁሉ በይነተገናኝ አይደለም። ከአሳሽ መሣሪያዎችና ከ AI አስተማሪዎች ጎን ለጎን የተዘጋጁ prompts ቤተ-መጽሐፍት፣ የክፍል እንቅስቃሴዎች ስብስቦች፣ የመረጃና የፖሊሲ ሰነዶች፣ የግምገማ መለኪያዎችና ክፍት የፋይል ቅርጸቶች አሉ። እያንዳንዱ መዝገብ ስለ መሣሪያው ወደሚያሳውቅ ገጽ ያገናኛል፦ ማን እንደሠራው፣ ምን ዓይነት ነገር እንደሆነ፣ ምንጭ ኮዱ ክፍት ስለመሆኑ፣ ምን እንደሚያስከፍልና አገናኙ መጨረሻ የተረጋገጠበት ቀን።',
-    'እያንዳንዱ መዝገብ ይህ የእውቀት መሠረት የማይቆጣጠረውን የውጭ ድረ-ገጽ ያገናኛል፤ አገናኞቹም በየጊዜው ይፈተሻሉ፤ እያንዳንዱ ገጽ አገናኙ መጨረሻ የተረጋገጠበትን ቀን ያሳያል። መሣሪያ ከተዛወረ፣ ከተዘጋ፣ ወይም እዚህ መኖር ያለበት ሆኖ ከጎደለ፣ <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">በማከማቻው ላይ ጉዳይ ይክፈቱ</a>።',
   ],
   empty: 'እስካሁን ሀብቶች የሉም።',
   groupLabels: {
@@ -64,6 +64,7 @@ const am: ResourcesStrings = {
   },
   listUi: {
     search: 'ሀብቶችን ፈልግ',
+    browseCategory: 'ምድቦች',
     all: 'ሁሉም',
     cost: 'ወጪ',
     free: 'ነፃ',
@@ -76,6 +77,8 @@ const am: ResourcesStrings = {
     openLicensed: 'ክፍት ፈቃድ',
 
     sort: 'በመደርደር',
+
+    sortAdded: 'አዲስ የተጨመሩ',
     sortName: 'ስም (A–Z)',
     sortUpdated: 'በቅርብ የተዘመኑ',
     showing: 'ከ{total} ውስጥ {shown} እየታዩ',

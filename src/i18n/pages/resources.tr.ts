@@ -10,8 +10,6 @@ const tr: ResourcesStrings = {
   h1: 'Ücretsiz Araçlar ve Kaynaklar',
   introHtml: [
     'Eğitimde YZ için ücretsiz araçlar, koleksiyonlar, enstrümanlar ve formatlardan oluşan seçilmiş bir set: önce okumak zorunda kalmadan hemen kullanabileceğiniz şeyler. Çoğunlukla eğitimciler, öğretim tasarımcıları, kütüphaneciler ve araştırmacılar tarafından yapılırlar ve birçoğu profesyonel geliştirici olmayan kişilerce YZ yardımıyla inşa edilmiştir.',
-    'Buradaki her şey etkileşimli değil. Tarayıcı araçlarının ve YZ özel derslerinin yanı sıra hazır istek metni kütüphaneleri, sınıf etkinlikleri koleksiyonları, brifing ve politika belgeleri, değerlendirme enstrümanları ve açık dosya formatları bulunuyor. Her girdi, aracı anlatan bir sayfaya bağlantı verir: kimin yaptığı, ne tür bir şey olduğu, kaynak kodunun açık olup olmadığı, maliyeti ve bağlantısının en son ne zaman kontrol edildiği.',
-    'Her girdi, bu bilgi tabanının kontrol etmediği harici bir siteye bağlantı verir ve bağlantılar periyodik olarak kontrol edilir; her sayfa bağlantısının en son onaylandığı tarihi gösterir. Bir araç taşındıysa, kapandıysa veya burada olması gerektiği halde eksikse, depoda <a href=\"https://github.com/edtechdev/aied/issues\" target=\"_blank\" rel=\"noopener\">bir issue açın</a>.',
   ],
   empty: 'Henüz kaynak yok.',
   groupLabels: {
@@ -33,6 +31,7 @@ const tr: ResourcesStrings = {
   },
   listUi: {
     search: 'Kaynakları ara',
+    browseCategory: 'Kategoriler',
     all: 'Tümü',
     cost: 'Maliyet',
     free: 'Ücretsiz',
@@ -45,6 +44,8 @@ const tr: ResourcesStrings = {
     openLicensed: 'Açık lisans',
 
     sort: 'Sıralama ölçütü',
+
+    sortAdded: 'Son eklenenler',
     sortName: 'Ad (A–Z)',
     sortUpdated: 'Son güncellenenler',
     showing: '{total} kaynaktan {shown} tanesi gösteriliyor',

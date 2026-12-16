@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const hu: ResourcesStrings = {
   h1: 'Ingyenes eszközök és források',
   introHtml: [
     'Válogatás ingyenes eszközökből, gyűjteményekből, mérési instrumentumokból és formátumokból a mesterséges intelligencia oktatási alkalmazásaihoz: olyan dolgok, amelyeket még ma felhasználhat, nem olyan kutatási eredmények, amelyeket először el kell olvasni. Ezeket többnyire oktatók, tanulmánytervezők, könyvtárosok és kutatók készítették, és sokat mesterséges intelligencia segítségével olyan emberek építettek, akik nem professzionális fejlesztők.',
-    'Nem minden itt szereplő dolog interaktív. A böngészős eszközök és az AI-oktatók mellett kész promptok könyvtárait, osztálytermi tevékenységek gyűjteményeit, tájékoztató és szabályozási dokumentumokat, értékelési instrumentumokat és nyílt fájlformátumokat is talál. Minden bejegyzés egy olyan oldalra vezet, amely az eszközről szól: ki készítette, milyen jellegű dolog, nyílt-e a forráskód, mennyibe kerül, és mikor ellenőrizték utoljára a linkjét.',
-    'Minden bejegyzés külső weboldalra vezet, amelyet ez a tudásbázis nem ellenőrizhet, és a linkeket rendszeresen ellenőrizzük; minden oldalon szerepel a dátuma, amikor a linket utoljára megerősítették. Ha egy eszköz elköltözött, bezárt, vagy hiányzik, és itt lenne a helye, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">nyisson egy issue-t</a> a repozitóriumban.',
   ],
   empty: 'Még nincs forrás.',
   groupLabels: {
@@ -64,6 +64,7 @@ const hu: ResourcesStrings = {
   },
   listUi: {
     search: 'Források keresése',
+    browseCategory: 'Kategóriák',
     all: 'Mind',
     cost: 'Költség',
     free: 'Ingyenes',
@@ -76,6 +77,8 @@ const hu: ResourcesStrings = {
     openLicensed: 'Nyílt licenc',
 
     sort: 'Rendezés',
+
+    sortAdded: 'Legújabban hozzáadva',
     sortName: 'Név (A–Z)',
     sortUpdated: 'Nemrég frissítve',
     showing: '{total} közül {shown} megjelenítve',

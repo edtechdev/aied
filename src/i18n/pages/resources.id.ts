@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const id: ResourcesStrings = {
   h1: 'Alat Gratis dan Sumber Daya',
   introHtml: [
     'Kumpulan kurasi alat gratis, koleksi, instrumen, dan format untuk AI dalam pendidikan: hal-hal yang bisa langsung Anda gunakan hari ini, bukan riset yang harus Anda baca lebih dulu. Sebagian besar dibuat oleh pendidik, perancang pembelajaran, pustakawan, dan peneliti, dan banyak di antaranya dibangun dengan bantuan AI oleh orang yang bukan pengembang profesional.',
-    'Tidak semua yang ada di sini bersifat interaktif. Di samping alat peramban dan tutor AI, ada perpustakaan prompt siap pakai, koleksi aktivitas kelas, dokumen singkat dan kebijakan, instrumen asesmen, serta format berkas terbuka. Setiap entri menautkan ke halaman tentang alat tersebut: siapa pembuatnya, jenisnya, apakah kode sumbernya terbuka, berapa biayanya, dan kapan tautannya terakhir diperiksa.',
-    'Setiap entri menautkan ke situs eksternal yang tidak dikendalikan oleh basis pengetahuan ini, dan tautannya diperiksa secara berkala; setiap halaman menampilkan tanggal terakhir konfirmasi tautannya. Bila sebuah alat telah pindah, ditutup, atau belum tercantum padahal layak ada di sini, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">buka isu</a> di repositori.',
   ],
   empty: 'Belum ada sumber daya.',
   groupLabels: {
@@ -64,6 +64,7 @@ const id: ResourcesStrings = {
   },
   listUi: {
     search: 'Cari sumber daya',
+    browseCategory: 'Kategori',
     all: 'Semua',
     cost: 'Biaya',
     free: 'Gratis',
@@ -76,6 +77,8 @@ const id: ResourcesStrings = {
     openLicensed: 'Lisensi terbuka',
 
     sort: 'Urutkan menurut',
+
+    sortAdded: 'Baru ditambahkan',
     sortName: 'Nama (A–Z)',
     sortUpdated: 'Terbaru diperbarui',
     showing: 'Menampilkan {shown} dari {total}',

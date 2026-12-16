@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ar: ResourcesStrings = {
   h1: 'أدوات وموارد مجانية',
   introHtml: [
     'مجموعة منتقاة من الأدوات والمجموعات وأدوات القياس والصيغ المجانية الخاصة بالذكاء الاصطناعي في التعليم: أشياء يمكنك استخدامها اليوم، لا بحوث عليك قراءتها أولًا. ومعظمها من إعداد معلّمين ومصمّمي تعلّم وأمناء مكتبات وباحثين، وكثير منها بُني بمساعدة الذكاء الاصطناعي من أشخاص ليسوا مطوّرين محترفين.',
-    'وليس كل ما هنا تفاعليًا. فإلى جانب أدوات المتصفح والمعلّمين الأذكياء، ستجد مكتبات من المطالبات الجاهزة، ومجموعات من أنشطة الصف، ووثائق إحاطة وسياسات، وأدوات تقييم، وصيغ ملفات مفتوحة. وكل مدخل يربط بصفحة عن الأداة تبيّن من صنعها، ونوعها، وهل الشيفرة المصدرية مفتوحة، وكلفة استخدامها، وتاريخ آخر تحقق من رابطها.',
-    'وكل مدخل يربط بموقع خارجي لا تتحكم فيه قاعدة المعارف هذه، وتُعاد مراجعة الروابط دوريًا؛ وتعرض كل صفحة تاريخ آخر تأكيد لرابطها. وإذا انتقلت أداة، أو صارت مغلقة، أو كان ينبغي أن تكون هنا وهي غائبة، فافتح <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">مسألة (issue)</a> على المستودع.',
   ],
   empty: 'لا توجد موارد بعد.',
   groupLabels: {
@@ -64,6 +64,7 @@ const ar: ResourcesStrings = {
   },
   listUi: {
     search: 'ابحث في الموارد',
+    browseCategory: 'التصنيفات',
     all: 'الكل',
     cost: 'التكلفة',
     free: 'مجاني',
@@ -76,6 +77,8 @@ const ar: ResourcesStrings = {
     openLicensed: 'مرخّص علنًا',
 
     sort: 'ترتيب حسب',
+
+    sortAdded: 'الأحدث إضافة',
     sortName: 'الاسم (A–Z)',
     sortUpdated: 'الأحدث تحديثًا',
     showing: 'عرض {shown} من {total}',
