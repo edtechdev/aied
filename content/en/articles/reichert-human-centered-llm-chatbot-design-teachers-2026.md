@@ -2,7 +2,7 @@
 title: "Human-centered design of LLM-powered educational chatbots: A study with secondary teachers"
 doi: "10.1007/978-3-032-31048-4_32"
 created: "2026-09-14T06:10:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -15,6 +15,11 @@ audience: [instructors, instructional designers]
 sources: ['raw/papers/reichert-human-centered-llm-chatbot-design-teachers-2026.md']
 confidence: high
 methods: [usability-research, qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Reichert, Briceno, Tabarsi, and Barnes (2026) report a participatory design study in which six secondary teachers enrolled in a Research Experiences for Teachers summer program created low-fidelity paper prototypes of [[generative-ai|generative AI]] [[conversational-ai|chatbots]] for their own classrooms. Through inductive [[qualitative-research|qualitative analysis]] of a structured focus group and affinity diagramming of the prototypes, the authors show that teachers consistently conceptualized AI as a "bounded expert": a system with specialized capability confined to a strictly defined domain and operating under human supervision rather than as an autonomous agent. Boundedness operates along two dimensions — authority boundaries, in which teachers retain ultimate control because professional responsibility for student learning and safety cannot be delegated, and expertise boundaries, in which teachers see AI as lacking their contextual knowledge of individual students, classroom dynamics, and institutional norms. The teachers articulated a multi-layered safety architecture with four interconnected components — content scoping, content presentation, student adaptation, and teacher oversight — that operationalizes bounded authority through three protective layers: domain boundaries that restrict scope, content filtering that enables safe [[personalized-learning|personalization]], and teacher override that preserves human judgment in ambiguous cases. Mapping the designs onto Gagné's nine events of instruction revealed selective delegation: teachers welcomed AI assistance for presenting content, supplying practice problems, and offering [[formative-assessment|formative]] [[feedback|feedback]], yet refused to delegate objective-setting or [[summative-assessment|summative]] [[assessment|assessment]].
@@ -44,7 +49,7 @@ methods: [usability-research, qualitative-research]
 - **Instructors.** Scope an educational chatbot to lesson content before optimizing its accuracy: every teacher in the study made domain restriction a first requirement, treating it as an instructional need rather than a [[hallucination-risk|hallucination]] patch.
 - **Instructors.** Keep objective-setting and summative [[assessment|assessment]] under your own authority while delegating presentation, practice and [[formative-assessment|formative feedback]], the only instructional events these teachers were willing to hand over.
 - **Designers.** Build teacher override and routed escalation rather than auto-rejection, so that ambiguous but legitimate questions reach a human instead of triggering a blanket refusal, and let teachers customize AI behavior — tone, purpose, scope, domain, modalities, presentation modes and conversational control — from a teacher-facing interface where they upload their own documents as prompting context. Expect the bounded-authority pattern to travel beyond education: the authors offer it as guidance for other high-stakes professions where AI augments rather than replaces expertise, such as diagnostic AI under physician authority or legal retrieval under lawyer judgment.
-- **Designers.** Provide complete conversation logging with real-time alerts and a way for students and teachers to rate answer relevance, since teachers wanted transcripts for both accuracy checking and supervision of [[student-ai-interaction|student–AI interactions]]. Support [[multimodal|multimodal]], accessible presentation — speech input and multilingual input and output — for [[inclusive-learning|students with disabilities]] such as dyslexia and for [[multilingual-learning|multilingual]] students, an [[accessibility|accessibility]] and [[inclusive-learning|inclusion]] requirement rather than a feature upgrade.
+- **Designers.** Provide complete conversation logging with real-time alerts and a way for students and teachers to rate answer relevance, since teachers wanted transcripts for both accuracy checking and supervision of [[student-ai-interaction|student–AI interactions]]. Support [[multimodal|multimodal]], accessible presentation — speech input and multilingual input and output — for [[special-education|students with disabilities]] such as dyslexia and for [[multilingual-learning|multilingual]] students, an [[accessibility|accessibility]] and [[inclusive-learning|inclusion]] requirement rather than a feature upgrade.
 - **Designers.** Prioritize behavioral transparency — visible limits, uncertainty cues, standardized refusals — over algorithmic explanation, which is what these teachers actually designed. Engage teachers as domain experts early and throughout design rather than as recipients of finished tools: participants valued being designers and urged tool builders to consult people "on the ground," making this [[usability-research|usability work]] rather than outreach.
 
 ## Limitations

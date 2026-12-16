@@ -2,7 +2,7 @@
 title: "Development of an AI literacy self-assessment questionnaire in upper primary school students"
 doi: "10.1016/j.ssaho.2025.102424"
 created: "2026-09-21T12:17:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [assessment, assessment-validity, educational-measurement, self-report-measures, self-assessment]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -33,7 +37,7 @@ ai_assist:
 
 ## Building the AIL-SAQ for upper primary learners
 
-The paper starts from a gap. The authors note that existing AI literacy instruments were designed for older students or professionals, that no standardized assessment framework exists for [[early-childhood-elementary-ai-education|primary education]], and that educators therefore lack agreed [[benchmark|benchmarks]] for what children know about AI. In response they draft 15 items across the three dimensions of the literature: LAI covers foundational knowledge and societal impact, HAI covers mechanisms such as [[machine-learning|machine learning]] and data, and FAI covers ethical and applied use of AI in daily life. Crucially, they adopt a perceptual definition of AI literacy, following Casal-Otero et al.: the questionnaire captures students' self-perceived understanding, attitudes, and awareness, not demonstrated skill. Competency-based definitions are contrasted, and the perceptual choice is justified by the instrument's purpose as a formative diagnostic rather than a proficiency test.
+The paper starts from a gap. The authors note that existing AI literacy instruments were designed for older students or professionals, that no standardized assessment framework exists for [[primary-education|primary education]], and that educators therefore lack agreed [[benchmark|benchmarks]] for what children know about AI. In response they draft 15 items across the three dimensions of the literature: LAI covers foundational knowledge and societal impact, HAI covers mechanisms such as [[machine-learning|machine learning]] and data, and FAI covers ethical and applied use of AI in daily life. Crucially, they adopt a perceptual definition of AI literacy, following Casal-Otero et al.: the questionnaire captures students' self-perceived understanding, attitudes, and awareness, not demonstrated skill. Competency-based definitions are contrasted, and the perceptual choice is justified by the instrument's purpose as a formative diagnostic rather than a proficiency test.
 
 ## What the validation study established
 

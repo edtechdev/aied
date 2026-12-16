@@ -1,7 +1,7 @@
 ---
 title: "Open Questions Towards Skill-Sustaining Reliance in Reflective AI Engagement"
 created: "2026-09-24T09:35:20-04:00"
-updated: "2026-09-24T09:35:20-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-09-23"
 sources: ['raw/papers/skill-sustaining-reliance-reflective-ai-engagement-2026.md']
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -45,7 +49,7 @@ Reflective mechanisms carry an implicit assumption that the user needs help thin
 
 ## Friction against throughput and market pressure
 
-AI adoption in professional work is driven by faster decisions, higher throughput, and lower [[cognitive-offloading|cognitive load]]. Reflective interaction contradicts that promise: it introduces friction, asks users to slow down, and demands effort at the moment when the AI could have answered immediately. A controlled study can absorb that trade-off; an environment measuring performance by quantity or speed cannot, and when reflection adds time to many daily decisions the cost is hard to justify. The tension is sharpest in high-stakes, risk-averse domains such as healthcare, where reflection and skill retention are tied to patient safety. If rival tools offer equivalent support prioritizing speed, skill-sustaining designs become a competitive disadvantage, raising the question of whether the remedy belongs to interaction design, organizational policy, or government.
+AI adoption in professional work is driven by faster decisions, higher throughput, and lower [[cognitive-load-theory|cognitive load]]. Reflective interaction contradicts that promise: it introduces friction, asks users to slow down, and demands effort at the moment when the AI could have answered immediately. A controlled study can absorb that trade-off; an environment measuring performance by quantity or speed cannot, and when reflection adds time to many daily decisions the cost is hard to justify. The tension is sharpest in high-stakes, risk-averse domains such as healthcare, where reflection and skill retention are tied to patient safety. If rival tools offer equivalent support prioritizing speed, skill-sustaining designs become a competitive disadvantage, raising the question of whether the remedy belongs to interaction design, organizational policy, or government.
 
 ## Habituation and the short-term evidence gap
 

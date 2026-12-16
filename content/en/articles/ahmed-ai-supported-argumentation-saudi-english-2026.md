@@ -1,7 +1,7 @@
 ---
 title: "Promoting deeper thinking through artificial intelligence supported argumentation in Saudi English classrooms"
 created: "2026-11-30T07:40:38-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Ahmed, S. N.", "Rehman, S. u.", "Hamid, S."]
 published: "2026"
@@ -29,6 +29,10 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ahmed, Rehman, and Hamid (2026) followed fifty-four male Foundation Year students at a Saudi public [[higher-ed|university]], placed at CEFR A2 to B1, through fifteen weeks of arguing in [[language-learning|English]] with two [[conversational-ai|chatbots]] and writing weekly reflections on their reasoning. No comparison condition was used: the same students were rated on a four-point spoken-argumentation [[rubrics|rubric]] at week 1, week 4 and the end of the semester. Claim clarity rose across the three ratings and rebuttal quality with it, while logical organization fell and use of evidence did not move. The study shows most clearly that chatbot scaffolding changes how students talk through an argument, and least clearly that it changes how they think.
@@ -52,7 +56,7 @@ The study is a quasi-experimental embedded mixed-methods design run in the Sprin
 
 That choice fixes what the study can claim. Nothing separates the chatbots' contribution from practice effects, maturation, or the attention any fifteen weeks of structured debate brings, and the authors say so, calling their gains "associations within the intervention context rather than effects attributable solely to AI." The middle measurement also falls at week 4 of a fifteen-week intervention, so the two growth windows are unequal and most elapsed time sits between the second and third ratings, which matters when reading the rebuttal result.
 
-Each week ran a three-phase cycle: AI-facilitated preparation, a tutor-moderated small-group debate run in three to five groups, and reflective writing. ArgueBot handled claim formulation and evidence presentation; DebateAI generated counterarguments and rebuttals. Both ran behind a password-protected local page with culturally neutral prompts and instructor oversight, the authors' [[human-in-the-loop-ai|human-in-the-loop]] design. The outcome measure is a researcher-built [[oral-assessment|rubric]] for spoken debate on a four-point scale across four domains, scored by two raters at a Cohen's kappa of 0.82, with 162 observations per domain.
+Each week ran a three-phase cycle: AI-facilitated preparation, a tutor-moderated small-group debate run in three to five groups, and reflective writing. ArgueBot handled claim formulation and evidence presentation; DebateAI generated counterarguments and rebuttals. Both ran behind a password-protected local page with culturally neutral prompts and instructor oversight, the authors' [[human-in-the-loop-ai|human-in-the-loop]] design. The outcome measure is a researcher-built [[rubrics|rubric]] for spoken debate on a four-point scale across four domains, scored by two raters at a Cohen's kappa of 0.82, with 162 observations per domain.
 
 ## Which parts of an argument the chatbots changed
 

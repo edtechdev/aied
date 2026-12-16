@@ -2,7 +2,7 @@
 title: "Large language models for teaching and learning in higher education: opportunities, challenges, and future directions"
 doi: "10.1186/s41239-026-00624-7"
 created: "2026-10-18T08:38:00-04:00"
-updated: "2026-10-18T10:37:53-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/large-language-models-teaching-learning-higher-ed.md']
 confidence: medium
@@ -21,6 +21,10 @@ ai_assist:
     role: drafting
     date: "2026-10-18"
     agent: hermes
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 contributors: [editor]
 source_depth: full text
 verified: [citation, numbers, links]
@@ -44,7 +48,7 @@ The editorial's most useful contribution is its insistence on separating what a 
 
 ## Scaffolding, cognitive load, and the fading problem
 
-ARPG+ is the collection's most theoretically developed contribution, and it is also the one whose claims are most carefully bounded. It integrates [[cognitive-offloading|cognitive load]] theory, the [[sociocultural-learning|zone of proximal development]], [[scaffolding|adaptive scaffolding]] and [[metacognition|metacognitive]] support into a real-time coaching framework for prompting — treating [[prompt-engineering|prompting]] itself as the skill to be developed rather than as a means to an end. The dual-path architecture is a design response to the cost of continuous deep analysis, and the reported no-hint rate in the final five turns is a direct operationalization of fading. Because the learners were simulated, the result speaks to whether the architecture behaves as intended, not to whether students learned to prompt better. That distinction matters for anyone tempted to read the simulated prompt-quality gains as classroom effects, and the editors' framing of the collection as a whole depends on readers keeping it.
+ARPG+ is the collection's most theoretically developed contribution, and it is also the one whose claims are most carefully bounded. It integrates [[cognitive-load-theory|cognitive load]] theory, the [[sociocultural-learning|zone of proximal development]], [[scaffolding|adaptive scaffolding]] and [[metacognition|metacognitive]] support into a real-time coaching framework for prompting — treating [[prompt-engineering|prompting]] itself as the skill to be developed rather than as a means to an end. The dual-path architecture is a design response to the cost of continuous deep analysis, and the reported no-hint rate in the final five turns is a direct operationalization of fading. Because the learners were simulated, the result speaks to whether the architecture behaves as intended, not to whether students learned to prompt better. That distinction matters for anyone tempted to read the simulated prompt-quality gains as classroom effects, and the editors' framing of the collection as a whole depends on readers keeping it.
 
 ## Institutional accountability when AI enters assessment
 

@@ -2,7 +2,7 @@
 title: "Exploring the implementation of the Pepper social robot in formal education: A scoping review"
 doi: "10.1007/s44322-026-00072-1"
 created: "2026-08-13T19:01:35-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [teacher-role]
 technology: [educational-robotics]
@@ -13,8 +13,13 @@ level: [k 12, primary education, higher ed]
 sources: ['raw/papers/10.1007_s44322-026-00072-1.md']
 confidence: high
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
-> **Synthesis:** Martinez-Roig, Aragonés-González, and Cazorla (2026) present a [[meta-analysis-systematic-review|scoping review]] of the use of the Pepper social robot in formal educational contexts, mapping documented forms of implementation, methodological designs, and reported findings. Following PRISMA-ScR guidelines and searching Scopus, Web of Science, ERIC-Proquest, and Dialnet (2014–2026), they selected 13 empirical studies. The review finds a concentration of research in [[early-childhood-elementary-ai-education|primary education]], a predominance of [[qualitative-research|qualitative]] approaches with small samples, and Pepper used mainly for tutoring, [[collaborative-learning|collaborative learning]], and mediation in inclusive settings — with benefits in motivation, [[student-engagement|engagement]], and social skills, but also technical constraints, insufficient curricular integration, and a lack of longitudinal research. The evidence indicates effects depend largely on [[learning-design|instructional design]] and teacher mediation.
+> **Synthesis:** Martinez-Roig, Aragonés-González, and Cazorla (2026) present a [[meta-analysis-systematic-review|scoping review]] of the use of the Pepper social robot in formal educational contexts, mapping documented forms of implementation, methodological designs, and reported findings. Following PRISMA-ScR guidelines and searching Scopus, Web of Science, ERIC-Proquest, and Dialnet (2014–2026), they selected 13 empirical studies. The review finds a concentration of research in [[primary-education|primary education]], a predominance of [[qualitative-research|qualitative]] approaches with small samples, and Pepper used mainly for tutoring, [[collaborative-learning|collaborative learning]], and mediation in inclusive settings — with benefits in motivation, [[student-engagement|engagement]], and social skills, but also technical constraints, insufficient curricular integration, and a lack of longitudinal research. The evidence indicates effects depend largely on [[learning-design|instructional design]] and teacher mediation.
 
 ## Key Findings
 - **13 empirical studies** were included (published 2018–2026; search covered 2014–2026), following PRISMA-ScR guidelines across Scopus, Web of Science, ERIC-Proquest, and Dialnet.

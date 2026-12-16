@@ -1,7 +1,7 @@
 ---
 title: "AILitHub: Building AI Literacy Infrastructure to Situate Frameworks into Practice"
 created: "2026-10-04T07:47:11-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ailithub-ai-literacy-case-infrastructure-2026.md']
 confidence: low
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -43,7 +47,7 @@ source_depth: full text
 
 The design starts from a two-sided gap. Frameworks such as the OECD's define competencies but are hard to apply in daily teaching decisions, while the people refining those frameworks lack timely cases spanning the range of classroom situations. AILitHub sits in between as collection infrastructure rather than a course: teachers contribute a case, and their annotation is what turns one teacher's anecdote into structured evidence about how framework concepts show up in practice.
 
-The OECD framework was chosen because it was written for primary and [[k-12|secondary education]] and its four domains — engaging with AI, creating with AI, managing with AI, designing with AI — give a concrete annotation scheme. Before submitting, participants see example cases for inspiration and answer background questions covering country or region, gender, age group, institution type, teaching setting, education level, whether they identify as an IT teacher, and whether they had prior AI-related [[educational-development|professional development]]. For each case they then classify it as AI literate or not, select from a stakeholder list (student, teacher, parent, school [[administrator|administrator]], government, curriculum developer, edtech company, researcher, community, other), and map it to one or more competencies.
+The OECD framework was chosen because it was written for primary and [[secondary-education|secondary education]] and its four domains — engaging with AI, creating with AI, managing with AI, designing with AI — give a concrete annotation scheme. Before submitting, participants see example cases for inspiration and answer background questions covering country or region, gender, age group, institution type, teaching setting, education level, whether they identify as an IT teacher, and whether they had prior AI-related [[educational-development|professional development]]. For each case they then classify it as AI literate or not, select from a stakeholder list (student, teacher, parent, school [[administrator|administrator]], government, curriculum developer, edtech company, researcher, community, other), and map it to one or more competencies.
 
 The paper also declares its own AI use: GPT-5 and Grammarly for language editing, and Cursor with Claude Sonnet 4.6 assisting the code development, with the authors stating they reviewed and edited both content and code and take responsibility for the publication. The authors are explicit about what the annotations are. Because a goal is to learn how teachers themselves interpret AI literacy frameworks, the labels are treated as teacher-perceived mappings rather than validated expert codes — evidence of recognition and perception, not ground-truth competency assignments.
 

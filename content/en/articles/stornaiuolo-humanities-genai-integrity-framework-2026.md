@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in Humanities Education: A Conceptual Framework for Academic Integrity and Critical Digital Literacy"
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-17T06:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Stornaiuolo, A.", "Elkins, K."]
 published: "2026"
@@ -23,12 +23,16 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
 *No primary data: a conceptual article built by theory synthesis, with no sample, instrument or fieldwork of its own.*
 
-> **Synthesis:** Stornaiuolo and Elkins (2026) argue that the humanities' integrity problem and its literacy problem are the same problem, and that treating them separately produces the two failure modes now visible in the field: prohibition-and-detection on one side, uncritical adoption on the other. Their framework joins [[academic-integrity|academic integrity]] and [[ai-literacy|critical digital literacy]] around evaluative judgment — the student's capacity to judge quality in a discipline where the genres being assessed are exactly what [[generative-ai|generative AI]] now produces fluently.
+> **Synthesis:** Stornaiuolo and Elkins (2026) argue that the humanities' integrity problem and its literacy problem are the same problem, and that treating them separately produces the two failure modes now visible in the field: prohibition-and-detection on one side, uncritical adoption on the other. Their framework joins [[academic-integrity|academic integrity]] and [[critical-ai-literacy|critical digital literacy]] around evaluative judgment — the student's capacity to judge quality in a discipline where the genres being assessed are exactly what [[generative-ai|generative AI]] now produces fluently.
 
 ## Key Findings
 

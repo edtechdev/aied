@@ -2,7 +2,7 @@
 title: "Learner context changes an LLM grader's marks on identical work: a within-item ablation on six models"
 doi: "10.5281/zenodo.23480844"
 created: "2026-11-01T06:33:01-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/porcaro-ai-grader-reliability-2026.md']
 confidence: medium
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -48,7 +52,7 @@ The design is a within-item ablation: every configuration grades every drawn ans
 
 Arms: a control; a previous attempt with a low or high mark, and the same attempts without the mark; the student's held-out attainment label, and the same label swapped for a paired student's; a neutral sentence of equal length (one model); and three graded examples shown correct, ungraded, shuffled, or shifted two points up or down. Attainment is the student's mean teacher grade on their other answers.
 
-All five are public and CC BY 4.0, with location, license and SHA-256 in the release file and no corpus text shipped. JorGPT: 3,041 answers (3,031 non-empty) to 50 questions from 79 [[higher-ed|undergraduates]], 0 to 10, the only corpus with a student identifier on every answer. Mohler: 2,273 answers to 80 questions, 0 to 5, 1,727 analyzed. Menagerie: 279 Java programs on four rubric dimensions, from a [[cs-education|computer science course]], supplying the 60 complete programs. ASAP 2.0: 24,728 [[writing-education|secondary-school essays]] in grades 6, 8, 9 and 10, 1 to 6. HARMOGEN-R supplied only published marks, for the ceiling.
+All five are public and CC BY 4.0, with location, license and SHA-256 in the release file and no corpus text shipped. JorGPT: 3,041 answers (3,031 non-empty) to 50 questions from 79 [[undergraduate-education|undergraduates]], 0 to 10, the only corpus with a student identifier on every answer. Mohler: 2,273 answers to 80 questions, 0 to 5, 1,727 analyzed. Menagerie: 279 Java programs on four rubric dimensions, from a [[cs-education|computer science course]], supplying the 60 complete programs. ASAP 2.0: 24,728 [[writing-education|secondary-school essays]] in grades 6, 8, 9 and 10, 1 to 6. HARMOGEN-R supplied only published marks, for the ceiling.
 
 The models are Gemini 3.5 Flash Lite, GPT-4.1-mini, GPT-5-mini, Qwen3-235B-A22B-2507, Llama 4 Maverick and Claude Opus 5.5, from five developers, two [[open-source|open weights]]. Runs used each vendor's kit with provider defaults, and reasoning varied on two models. Claude Fable 5.1 could not be reached on OpenRouter under the account's [[privacy|zero-data-retention]] setting, so 20 Claude Code subagents graded batches of ten from the 100-answer subset, never both arms of one answer, on byte-identical prompts.
 

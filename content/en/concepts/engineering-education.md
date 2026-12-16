@@ -1,7 +1,7 @@
 ---
 title: Engineering Education
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,7 +56,7 @@ Engineering education research is distinctive because it sits at the intersectio
 - **Prompt-constrained tutoring can move students from fixes to mechanisms.** In a single-arm [[design-based-research|design-based]] study, 18 final-year engineering students working with a [[socratic-method|Socratic]]-prompted assistant shifted toward root-cause explanations in renewable-energy scenarios, with no comparison condition or retention test ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer et al., 2026]]).
 
 - **AI for sustainability, integrated rather than modular.** The four-pillar AI-SEE framework (intelligence-driven, green-empowered, responsibility-leading, practice-integrated) distributes AI across engineering coursework; in a 144-student transportation-engineering case, students reported engagement across personal, academic, professional, and social levels, with sustainability reasoning carried into families and peer networks ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]).
-- **A tool-rich studio can depress efficacy without improving the product.** In a 27-student architectural [[arts-and-media-education|design studio]], teams using a generative-AI plus [[virtual-and-augmented-reality|XR]] pipeline showed larger pre–post declines in design [[self-efficacy|self-efficacy]] (β = −1.675) and outcome expectancy (β = −2.088) than controls, while one headset per student produced no coordinated collaboration ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]).
+- **A tool-rich studio can depress efficacy without improving the product.** In a 27-student architectural [[design-education|design studio]], teams using a generative-AI plus [[virtual-and-augmented-reality|XR]] pipeline showed larger pre–post declines in design [[self-efficacy|self-efficacy]] (β = −1.675) and outcome expectancy (β = −2.088) than controls, while one headset per student produced no coordinated collaboration ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]).
 
 - **Model choice, not prompting, sets feedback reliability under pushback.** [[apostolakis-trusstutor-bench-statics-2026|Apostolakis et al. (2026)]] built 200 verified two-dimensional truss problems and put thirteen models through three postures: solve, confirm a correct solution the student insists is wrong, and locate an injected error. Solving accuracy ran from 64.5% to 97.0% and every model caught at least 90.4% of injected errors, so neither separated the field; resistance to pushback did, ranging from 46.5% to 98.5%. For a statics course the tutoring risk is not a wrong final answer but a model that agrees when a student wrongly doubts correct work, and the authors note that if reliability tracks paid tiers, the [[feedback|feedback]] students receive will vary with what their institution can license.
 

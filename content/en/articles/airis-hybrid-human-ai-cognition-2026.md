@@ -1,7 +1,7 @@
 ---
 title: "AI-Augmented Inquiry and Regulation in Hybrid Systems: A Control Allocation Architecture for Preserving Epistemic Agency"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agency, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -16,9 +16,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kuhn et al. (2026) report that [[generative-ai|Generative AI]] systems are increasingly integral to epistemic processes such as hypothesis generation, explanation construction, and decision-making, yet emerging evidence reveals a [[metacognition|metacognitive]] dilemma: as external generative capacity increases, internal monitoring, calibration, and cognitive [[student-engagement|engagement]] may decline. Kuhn and colleagues propose the AIRIS (AI-Augmented Inquiry and [[regulation|regulation]] in Hybrid Systems) framework, a multi-level control allocation architecture specifying the conditions under which [[agency|epistemic agency]] can be preserved in hybrid generative systems. Drawing on [[distributed-cognition|distributed cognition]], [[cognitive-offloading|cognitive load]] theory, multimedia learning, and [[self-regulated-learning|self-regulated learning]], it identifies seven interacting mechanisms through which hybrid cognition may become destabilized, from delegation and calibration drift to [[motivation|motivational]]-[[affective-computing|affective]] drift, and five regulatory operators (Anticipate, Interrogate, Reflect, Integrate, Synthesize) to counteract them.
+> **Synthesis:** Kuhn et al. (2026) report that [[generative-ai|Generative AI]] systems are increasingly integral to epistemic processes such as hypothesis generation, explanation construction, and decision-making, yet emerging evidence reveals a [[metacognition|metacognitive]] dilemma: as external generative capacity increases, internal monitoring, calibration, and cognitive [[student-engagement|engagement]] may decline. Kuhn and colleagues propose the AIRIS (AI-Augmented Inquiry and [[regulation|regulation]] in Hybrid Systems) framework, a multi-level control allocation architecture specifying the conditions under which [[agency|epistemic agency]] can be preserved in hybrid generative systems. Drawing on [[distributed-cognition|distributed cognition]], [[cognitive-load-theory|cognitive load]] theory, multimedia learning, and [[self-regulated-learning|self-regulated learning]], it identifies seven interacting mechanisms through which hybrid cognition may become destabilized, from delegation and calibration drift to [[motivation|motivational]]-[[affective-computing|affective]] drift, and five regulatory operators (Anticipate, Interrogate, Reflect, Integrate, Synthesize) to counteract them.
 
 ## Key Findings
 

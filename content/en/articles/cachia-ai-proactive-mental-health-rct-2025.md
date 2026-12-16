@@ -1,7 +1,7 @@
 ---
 title: "AI for Proactive Mental Health: A Multi-Institutional, Longitudinal, Randomized Controlled Trial"
 created: "2026-11-11T07:43:43-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
@@ -44,7 +48,7 @@ verified: [citation, numbers, links]
 
 Flourish is organized around what the authors call a proactive behavior loop. A user begins with a brief emotion check-in and then holds a multi-turn conversation with Sunnie, an AI well-being coach that builds emotional awareness and recommends context-sensitive, evidence-based activities — [[reflection|journaling]], gratitude practice, cognitive reappraisal, social connection exercises, mindfulness — before guiding the user through the chosen activity. The user then reports an updated emotional state and receives daily and weekly insights that synthesize mood patterns and prompt reflection. The loop closes when those insights shape the next check-in, so the support is cumulative rather than a single tailored message. [[guardrails|Safety guardrails]] and human monitoring are described in the paper's supplement.
 
-The trial enrolled 486 [[higher-ed|undergraduates]] at Chapman University, the University of Washington and Foothill College during Fall 2024, a mix of a private university, a large public university and a community college. Random assignment happened through Qualtrics at the end of the baseline survey; the treatment arm received app access and the control arm continued to use existing campus resources, a care-as-usual design. Surveys ran at Weeks 0, 2, 4 and 6. Affect and loneliness were measured at every wave, while resilience, mindfulness, flourishing, belonging and institutional closeness were measured only at baseline and Week 6 to limit burden. No one was screened for mental health symptoms: the trial tests whether a general [[learners|student population]] can be moved, not whether a clinical sample can be treated.
+The trial enrolled 486 [[undergraduate-education|undergraduates]] at Chapman University, the University of Washington and Foothill College during Fall 2024, a mix of a private university, a large public university and a community college. Random assignment happened through Qualtrics at the end of the baseline survey; the treatment arm received app access and the control arm continued to use existing campus resources, a care-as-usual design. Surveys ran at Weeks 0, 2, 4 and 6. Affect and loneliness were measured at every wave, while resilience, mindfulness, flourishing, belonging and institutional closeness were measured only at baseline and Week 6 to limit burden. No one was screened for mental health symptoms: the trial tests whether a general [[learners|student population]] can be moved, not whether a clinical sample can be treated.
 
 Analysis followed intent-to-treat, including all randomized participants regardless of engagement, with linear mixed-effects models and random intercepts for participant and institution. The authors had preregistered additional exclusion criteria but adopted intent-to-treat as the better strategy for a [[rct|randomized trial]]; sensitivity analyses applying the preregistered criteria produced substantively similar results.
 

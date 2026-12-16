@@ -1,7 +1,7 @@
 ---
 title: "\"It is a temptation to get it to do the work…\" Student experiences of navigating the generative AI landscape in UK higher education: A cross-institutional survey with international comparison"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 ethics: [equity-in-ai-education, ethics]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -36,7 +40,7 @@ This paper counters the universal-usage claim with a large-scale, multi-institut
 
 ## Who uses GenAI: demographic patterns
 
-Adoption is far from uniform. The survey categorized 68% of respondents as GenAI users and 32% as non-users for educational purposes. Demographic differences were significant though modest in effect size. The strongest pattern concerned home language and enrollment type, with non-native-speaking [[multilingual-learning|international students]] more likely to be regular (weekly or daily) users, a finding the authors link to the high usefulness of translation and language support tasks. Gender showed the second strongest effect: 59% of males were regular users versus 44% of females, while 67% of those identifying as other genders were non-users. Younger (18–19) and older (40+) students were more likely to be non-users, and students without a registered [[accessibility|disability]] were more likely to be regular users (52%) than [[inclusive-learning|disabled students]] (35%).
+Adoption is far from uniform. The survey categorized 68% of respondents as GenAI users and 32% as non-users for educational purposes. Demographic differences were significant though modest in effect size. The strongest pattern concerned home language and enrollment type, with non-native-speaking [[multilingual-learning|international students]] more likely to be regular (weekly or daily) users, a finding the authors link to the high usefulness of translation and language support tasks. Gender showed the second strongest effect: 59% of males were regular users versus 44% of females, while 67% of those identifying as other genders were non-users. Younger (18–19) and older (40+) students were more likely to be non-users, and students without a registered [[accessibility|disability]] were more likely to be regular users (52%) than [[special-education|disabled students]] (35%).
 
 These patterns raise [[equity-in-ai-education|equity]] and [[digital-divide|digital divide]] concerns. The finding that disabled students use GenAI less regularly, and that accessibility was rarely cited as a motivation, cuts against the assumption that GenAI automatically serves as an [[assistive-technology|assistive technology]] for all learners. The authors flag that demographic differences in use may compound existing inequalities in access to increasingly powerful, often paid, tools.
 

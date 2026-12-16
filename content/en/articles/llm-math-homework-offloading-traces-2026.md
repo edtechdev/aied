@@ -1,7 +1,7 @@
 ---
 title: "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs"
 created: "2026-10-23T09:21:12-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [self-regulated-learning, metacognition, help-seeking, student-ai-interaction, problem-solving]
 technology: [llm, generative-ai, prompt-engineering]
@@ -24,11 +24,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Kontorovich and Wallach (2026) followed first-year [[higher-ed|undergraduates]] in a linear algebra course at an Israeli [[teacher-education|teacher education college]] through differently designed homework tasks in which an [[llm|LLM]] was a legitimate resource. They coded all prompts in the chatlogs as traces of [[self-regulated-learning|regulatory events]] and then compared each chatlog with the solution the student actually submitted. Prompts formed five structures, casting the model mainly as solver, explainer, or validator, and the mix moved with the task — many students who completed all tasks changed their dominant structure — yet the submissions did not move: most reproduced the model's product or revised it only in form. The finding that decides the argument is that this held for exchanges in which students had explained terms, conjectured, and asked the model to check their own ideas: most chatlogs led by explaining or checking still ended close to the model's output. The authors conclude that a submission is not a trustworthy marker of [[cognitive-offloading|cognitive offloading]], which has to be asked part by part, in each of two regulatory spaces, and against the goal the student set.
+> **Synthesis:** Kontorovich and Wallach (2026) followed first-year [[undergraduate-education|undergraduates]] in a linear algebra course at an Israeli [[teacher-education|teacher education college]] through differently designed homework tasks in which an [[llm|LLM]] was a legitimate resource. They coded all prompts in the chatlogs as traces of [[self-regulated-learning|regulatory events]] and then compared each chatlog with the solution the student actually submitted. Prompts formed five structures, casting the model mainly as solver, explainer, or validator, and the mix moved with the task — many students who completed all tasks changed their dominant structure — yet the submissions did not move: most reproduced the model's product or revised it only in form. The finding that decides the argument is that this held for exchanges in which students had explained terms, conjectured, and asked the model to check their own ideas: most chatlogs led by explaining or checking still ended close to the model's output. The authors conclude that a submission is not a trustworthy marker of [[cognitive-offloading|cognitive offloading]], which has to be asked part by part, in each of two regulatory spaces, and against the goal the student set.
 
 ## Key Findings
 1. **Prompts state the problem, little else.** All prompts set the mathematics and the task, but few named a toolkit or a standard, and none pointed the model to a textbook, site, or course materials.

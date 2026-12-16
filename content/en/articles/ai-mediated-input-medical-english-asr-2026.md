@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Input Transformation in Medical English: Speech Recognition and Transcript Reliability"
 created: "2026-09-23T09:22:41-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-09-17"
 sources: ['raw/papers/ai-mediated-input-medical-english-asr-2026.md']
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Stanchev (2026) asks whether a commercial transcript of [[speech-and-voice-technologies|text-to-speech]] audio can be handed to [[learners|learners]] in [[language-learning|English for Specific Purposes]] classes as it comes. A coursebook passage was rendered once by NaturalReader and submitted unchanged to four ASR services. The two free services returned near-complete transcripts, while the two paid services returned previews covering about a third and about half of the reference, pushing WER up through missing text rather than misheard words. Deletions dominated; rare meaning-altering substitutions were the [[pedagogy|pedagogical]] hazard, changing terms such as amino acids and pH. Coverage belongs beside WER, the authors argue, and [[human-in-the-loop-ai|targeted human verification]] protects terminological precision. The practical question is therefore whether a transcript is complete enough to use as a classroom text, not merely whether its word error rate looks low.
@@ -49,7 +53,7 @@ The paper's central [[educational-measurement|measurement]] argument is that a t
 Deletions were the most frequent error category on all four services and clustered around structural markers and small function words: figure references, page numbers, articles, prepositions. Those omissions remove navigational and syntactic material rather than propositional content, so the authors judge ordinary deletion tolerable for comprehension, though it degrades alignment with visual materials. Semantic substitutions behaved differently: each identified instance rewrote a biochemical fact — imino → amino, cystine → cysteine, protonated → protonatid, pH → phase. Where cystine and cysteine name different molecules, transcription error becomes conceptual distortion, so [[assessment-validity|validity]] here is a property of the transcript's knowledge structure, not its error count.
 
 ## From raw transcript to verified classroom artifact
-For [[medical-education|medical English]] teaching the paper proposes a three-stage workflow: generate text-to-speech or recorded lecture input, produce a full-export ASR transcript, then verify domain-specific terminology before materials reach learners. Transcripts already support note-taking, listening comprehension and the acquisition of domain vocabulary, so using one as [[scaffolding|scaffolding]] without that check moves unverified terminology into the lesson. In advanced ESP contexts the authors propose turning ASR error analysis into a metalinguistic activity, with learners locating discrepancies between audio and transcript. That reframes the output as a pedagogical artifact rather than a definitive textual authority, a [[trust-calibration|calibration]] exercise that builds [[critical-thinking|critical digital literacy]].
+For [[medical-education|medical English]] teaching the paper proposes a three-stage workflow: generate text-to-speech or recorded lecture input, produce a full-export ASR transcript, then verify domain-specific terminology before materials reach learners. Transcripts already support note-taking, listening comprehension and the acquisition of domain vocabulary, so using one as [[scaffolding|scaffolding]] without that check moves unverified terminology into the lesson. In advanced ESP contexts the authors propose turning ASR error analysis into a metalinguistic activity, with learners locating discrepancies between audio and transcript. That reframes the output as a pedagogical artifact rather than a definitive textual authority, a [[trust-calibration|calibration]] exercise that builds [[critical-ai-literacy|critical digital literacy]].
 
 ## What this means for practice
 - **Instructors.** Read the technical vocabulary before class: substitutions stayed under 1% of tokens, but imino → amino and cystine → cysteine each inverted a biochemical distinction, so a terminology pass is the cheapest guardrail.

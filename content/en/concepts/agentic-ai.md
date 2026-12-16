@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: Agentic AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -34,7 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Agentic [[ai-education|AI education]]** — AI systems that autonomously plan, execute, and adapt multi-step workflows to achieve learning goals, going beyond single-turn Q&A to act as persistent, goal-directed collaborators: [[intelligent-tutoring|AI tutors]] that scaffold over extended interactions, multi-agent systems that orchestrate instructional designs, and agents that co-regulate learning. This paradigm shift from a prompt-responding tool to an active collaborator carries both promise and risk: agentic AI can personalize and deepen learning, but it also threatens [[agency|agency]], [[cognitive-offloading|cognitive effort]], and control. Three sources examine this tension: the [[agentic-ai-education-scoping-review|scoping review]], the [[tool-invariant-framework-agentic-ai|tool-invariant framework]], and the [[agentic-ai-pedagogical-best-practice-2026|pedagogical best-practice]] article.
@@ -177,7 +180,7 @@ A study of how agentic AI reaches learning outcomes through *psychological* rath
 
 ## Implications for Practice
 
-For teachers, faculty, and [[learning-design|instructional designers]], agentic AI changes both what is possible and what must be guarded:
+For teachers, faculty, and [[stakeholders|instructional designers]], agentic AI changes both what is possible and what must be guarded:
 
 - **Reallocate effort to higher-value work.** Agents can take over lesson planning, question generation and validation, feedback triage, and resource retrieval. Instructors should treat these as automatable scaffolds that free time for what agents cannot do: relational teaching, contextual judgment, and the design of learning experiences. Teacher-facing [[ai-tpack-teacher-multi-agent-workflow|multi-agent workflows]] are a promising model.
 - **Keep the learner's cognitive work front and center.** The central design question is not "what can the agent do?" but "what must the *learner* do?" Instructional designers should configure agentic systems so they scaffold rather than replace learner planning, monitoring, and effort — using dynamic [[scaffolding|scaffolding]] and [[desirable-difficulties|intentional friction]] to protect [[agency|agency]] and avoid [[cognitive-offloading|over-reliance]].

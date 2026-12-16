@@ -1,7 +1,7 @@
 ---
 title: "Biology Undergraduates' Use of AI-Enabled Feedback to Revise Scientific Writing: Recipience and Barriers"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.64898/2026.10.19.760216"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Weston and Long (2026) report a two-case study of [[higher-ed|undergraduate]] biology teams revising a research proposal introduction after receiving [[feedback|feedback]] developed by their instructor with a custom [[llm|GPT]] tool. Across both teams, 10 of the 22 comments were fully or partially addressed, and both teams left the same demanding categories unused. The authors conclude that [[generative-ai|generative AI]] supported revision mainly through the content of the feedback, while barriers to implementing it persisted.
+> **Synthesis:** Weston and Long (2026) report a two-case study of [[undergraduate-education|undergraduate]] biology teams revising a research proposal introduction after receiving [[feedback|feedback]] developed by their instructor with a custom [[llm|GPT]] tool. Across both teams, 10 of the 22 comments were fully or partially addressed, and both teams left the same demanding categories unused. The authors conclude that [[generative-ai|generative AI]] supported revision mainly through the content of the feedback, while barriers to implementing it persisted.
 
 ## Key Findings
 
@@ -42,7 +46,7 @@ verified: [citation, numbers, links]
 
 ## The tool: instructor-configured feedback
 
-The instructor developed [[formative-assessment|formative feedback]] with a specialized [[llm|GPT]] (model 4o) configured with detailed instructions and a curated knowledge base, so it could query course-relevant documents and incorporate them into its responses. The setting was the laboratory component of a combined lecture and laboratory course in introductory [[biology-education|organismal biology]], at a STEM-focused residential college within a large Midwest research university. The instructor reviewed the feedback for accuracy and quality and edited it before students saw it, and opted not to use follow-up prompts to refine the output. This is the instructor-side of [[teacher-role|teacher oversight]] that [[human-in-the-loop-ai|human-in-the-loop]] feedback design requires, and the paper treats it as part of what makes the feedback [[ai-feedback-quality|AI-enabled feedback]] rather than raw [[generative-ai|generative AI]] output. The GPT was intentionally grounded in [[learning-theories|learning theory]] and course-specific supports: the [[scaffolding|rubric]] incorporated the Claim, Evidence, and Reasoning framework used throughout the course, and a [[scaffolding|scaffolding tool]] specified the content expected in each of the four required paragraphs. This is the human-centered design the authors call AI-enabled feedback, and it matters for how [[ai-feedback-quality|feedback quality]] should be judged. Student data was protected by written consent, anonymizing proposals before they reached the GPT, and ensuring the proposals were not retained or used to train or improve its models.
+The instructor developed [[formative-assessment|formative feedback]] with a specialized [[llm|GPT]] (model 4o) configured with detailed instructions and a curated knowledge base, so it could query course-relevant documents and incorporate them into its responses. The setting was the laboratory component of a combined lecture and laboratory course in introductory [[biology-education|organismal biology]], at a STEM-focused residential college within a large Midwest research university. The instructor reviewed the feedback for accuracy and quality and edited it before students saw it, and opted not to use follow-up prompts to refine the output. This is the instructor-side of [[teacher-role|teacher oversight]] that [[human-in-the-loop-ai|human-in-the-loop]] feedback design requires, and the paper treats it as part of what makes the feedback [[ai-feedback-quality|AI-enabled feedback]] rather than raw [[generative-ai|generative AI]] output. The GPT was intentionally grounded in [[learning-theories|learning theory]] and course-specific supports: the [[rubrics|rubric]] incorporated the Claim, Evidence, and Reasoning framework used throughout the course, and a [[scaffolding|scaffolding tool]] specified the content expected in each of the four required paragraphs. This is the human-centered design the authors call AI-enabled feedback, and it matters for how [[ai-feedback-quality|feedback quality]] should be judged. Student data was protected by written consent, anonymizing proposals before they reached the GPT, and ensuring the proposals were not retained or used to train or improve its models.
 
 ## What the revision analysis showed
 

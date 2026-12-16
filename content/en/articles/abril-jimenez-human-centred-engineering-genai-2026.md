@@ -2,7 +2,7 @@
 title: "Human-Centred Engineering Education for Industry 5.0 With Generative AI"
 doi: "10.1002/cae.70293"
 created: "2026-11-14T12:12:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/abril-jimenez-human-centred-engineering-genai-2026.md']
 source_depth: full text
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Abril-Jimenez et al. (2026) report that a Spanish engineering course put [[generative-ai|GenAI]] inside a challenge-based design cycle and then took it away at the decision point. 105 second-year mechanical engineering students worked a local problem through [[design-thinking|design thinking]], using an AI tool of their choice to explore the context and prototype, but selecting their solution with the tools restricted. Pre- and post-surveys, 98 open responses and instructor notes show high perceived effectiveness and [[trust|trust]], and low friction: students found the tools easy to use and useful. What they asked for was not more capability but more verification discipline, industry examples and time spent critiquing output. One course, no control group.
@@ -52,7 +56,7 @@ That sequence is the study's real object. The paper reports student experience o
 
 The quantitative strand used a [[technology-acceptance-model|TAM]] instrument analyzed with partial least squares structural equation modeling. All four hypotheses held: perceived ease of use fed perceived usefulness and intention to use, perceived usefulness fed intention, and social influence fed perceived usefulness. Descriptively, perceived usefulness averaged 4.94, ease of use 4.41, intention 4.41 and social influence 4.33, all on a five-point scale, while the four experience constructs scored 4.44 for motivation, 4.94 for effectiveness, 3.88 for engagement and 4.53 for trust. Among 105 enrolled students, 91.6% had used GenAI before, for study or personal purposes, which limits how much of the ease finding belongs to the course design and how much to prior habit.
 
-The authors' own reading is that structure did the work: a [[problem-based-learning|challenge-based]] sequence with [[collaborative-learning|group work]] and a visible end product gave students a reason to iterate. The weakest score, engagement at 3.88, is also the one that most needs a comparison group before it is read as a property of GenAI.
+The authors' own reading is that structure did the work: a [[problem-based-learning|challenge-based]] sequence with [[group-work|group work]] and a visible end product gave students a reason to iterate. The weakest score, engagement at 3.88, is also the one that most needs a comparison group before it is read as a property of GenAI.
 
 ## Trust was high, and so was the demand for verification
 

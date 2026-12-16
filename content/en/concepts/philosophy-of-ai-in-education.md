@@ -1,7 +1,7 @@
 ---
 title: Philosophy of AI in Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -32,7 +36,7 @@ ai_assist:
 
 ## Introduction
 
-This is a concept page for the philosophical and theoretical foundations of [[ai-education|AI in education]]. While [[learning-theories|learning theories]] documents the empirical and design-oriented theories ([[behaviorism|behaviorism]], [[constructivist|constructivism]], [[cognitive-offloading|cognitive load]], [[self-regulated-learning|self-regulated learning]], etc.), the philosophy strand engages the ontological, epistemological, and ethical questions those theories presuppose. The two are closely connected: philosophical positions shape which learning theories seem plausible and which educational goals are worth pursuing. The normative strand of that work, arguments about what AI in education is turning education into, is collected under [[critiques-of-ai-in-education|Critiques of AI in Education]].
+This is a concept page for the philosophical and theoretical foundations of [[ai-education|AI in education]]. While [[learning-theories|learning theories]] documents the empirical and design-oriented theories ([[behaviorism|behaviorism]], [[constructivist|constructivism]], [[cognitive-load-theory|cognitive load]], [[self-regulated-learning|self-regulated learning]], etc.), the philosophy strand engages the ontological, epistemological, and ethical questions those theories presuppose. The two are closely connected: philosophical positions shape which learning theories seem plausible and which educational goals are worth pursuing. The normative strand of that work, arguments about what AI in education is turning education into, is collected under [[critiques-of-ai-in-education|Critiques of AI in Education]].
 
 ## Key philosophical questions
 

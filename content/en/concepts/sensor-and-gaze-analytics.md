@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
@@ -105,7 +109,7 @@ Finally, collection is not integration. Kim and Han found that most multimodal s
 
 **Function creep is the normal path.** Wellbeing monitoring becomes risk flagging, and risk flagging becomes grading evidence. Corbin and colleagues show the assessment version of this drift: once physical exclusion fails, inspection moves from artifacts to bodies, and students must prove their glasses are corrective and their devices therapeutic ([[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al., 2026]]).
 
-**Fairness failures cluster on bodies that differ.** Face-based attention estimation depends on skin tone, eyewear, and lighting. Gaze-based attention penalizes learners who avoid eye contact, including some autistic and [[neurodiversity|neurodivergent students]]. Pose-based proctoring flags tics, stimming, and cultural movement norms. The proctoring study does not test whether flagged posture corresponds to misconduct, or whether the detector treats [[inclusive-learning|students with disabilities]] or cultural differences in gaze fairly ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). [[regulation|Regulation]] is not a fix here; it is a way of laundering the error into a rule.
+**Fairness failures cluster on bodies that differ.** Face-based attention estimation depends on skin tone, eyewear, and lighting. Gaze-based attention penalizes learners who avoid eye contact, including some autistic and [[neurodiversity|neurodivergent students]]. Pose-based proctoring flags tics, stimming, and cultural movement norms. The proctoring study does not test whether flagged posture corresponds to misconduct, or whether the detector treats [[special-education|students with disabilities]] or cultural differences in gaze fairly ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). [[regulation|Regulation]] is not a fix here; it is a way of laundering the error into a rule.
 
 **Fairness claims need subject-level evidence.** A gender-targeted regularizer cut the validation MAE gap from 0.02 to 0.005, then increased both the gap and worst-group error on held-out subjects ([[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]). Reporting a single split as proof of [[bias-mitigation|fairness]] is a design failure with an [[equity-in-ai-education|equity]] cost.
 

@@ -1,7 +1,7 @@
 ---
 title: "Perceived Workload Across Traditional, Gamified and Artificial Intelligence-Supported Learning Conditions: A NASA-TLX Study in Higher Education"
 created: "2026-08-25T09:52:34-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [learning-design]
 pedagogy: [game-based-learning, motivation, self-regulated-learning]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/nasa-tlx-workload-gamified-ai-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Speranza (2026) compares perceived workload across three conditions in a [[higher-ed|university]] experiment — traditional individual study, conventional gamification, and gamification with conditioned progression supported by [[generative-ai|artificial intelligence]] functions — using the NASA Task Load Index (NASA-TLX). Welch ANOVAs found no statistically significant differences between the groups on any of the six workload dimensions: mental demand was high across all conditions while physical demand remained low, as expected for a study-based digital task. An exploratory pairwise-weighting analysis revealed two significant differences (mental demand versus perceived performance, and temporal demand versus perceived performance). The author concludes that neither [[game-based-learning|gamification]] nor AI-supported progression simply increases or reduces workload; rather, cognitive [[sustainability|sustainability]] depends on how the [[recommender-systems-and-learning-paths|learning path]] is designed, paced, explained, and supervised.
+> **Synthesis:** Speranza (2026) compares perceived workload across three conditions in a [[higher-ed|university]] experiment — traditional individual study, conventional gamification, and gamification with conditioned progression supported by [[ai-technologies|artificial intelligence]] functions — using the NASA Task Load Index (NASA-TLX). Welch ANOVAs found no statistically significant differences between the groups on any of the six workload dimensions: mental demand was high across all conditions while physical demand remained low, as expected for a study-based digital task. An exploratory pairwise-weighting analysis revealed two significant differences (mental demand versus perceived performance, and temporal demand versus perceived performance). The author concludes that neither [[game-based-learning|gamification]] nor AI-supported progression simply increases or reduces workload; rather, cognitive [[sustainability|sustainability]] depends on how the [[recommender-systems-and-learning-paths|learning path]] is designed, paced, explained, and supervised.
 
 ## Key Findings
 1. No statistically significant differences in perceived workload (NASA-TLX) were found across traditional, gamified, and AI-supported learning conditions on any of the six dimensions.

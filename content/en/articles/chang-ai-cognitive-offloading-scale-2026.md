@@ -2,7 +2,7 @@
 title: "Development and validation of the AI cognitive offloading scale for Chinese college students"
 doi: "10.3389/fpsyg.2026.1884676"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/chang-ai-cognitive-offloading-scale-2026.md']
 confidence: high
@@ -26,9 +26,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chang (2026) reports that the AI Cognitive Offloading Scale (AI-COS) turns [[cognitive-offloading|cognitive offloading]] into a 20-item [[self-report-measures|self-report]] instrument for Chinese [[higher-ed|undergraduates]], organized by the cognitive function students hand to [[generative-ai|generative AI]] rather than by how often they use it. Two independent samples — 665 for exploration, 1,123 for confirmation — support a second-order model in which memory, assistive and thinking offloading are distinguishable functions of one general tendency, with fit in the good range and internal consistency high at both the total and subscale level. The contribution is an operationalization, not a new theory: the three dimensions sit alongside existing demand-level and agency-based measures, and the paper states plainly that strict discriminant validity among them was never tested.
+> **Synthesis:** Chang (2026) reports that the AI Cognitive Offloading Scale (AI-COS) turns [[cognitive-offloading|cognitive offloading]] into a 20-item [[self-report-measures|self-report]] instrument for Chinese [[undergraduate-education|undergraduates]], organized by the cognitive function students hand to [[generative-ai|generative AI]] rather than by how often they use it. Two independent samples — 665 for exploration, 1,123 for confirmation — support a second-order model in which memory, assistive and thinking offloading are distinguishable functions of one general tendency, with fit in the good range and internal consistency high at both the total and subscale level. The contribution is an operationalization, not a new theory: the three dimensions sit alongside existing demand-level and agency-based measures, and the paper states plainly that strict discriminant validity among them was never tested.
 
 ## Key Findings
 

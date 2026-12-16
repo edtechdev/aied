@@ -2,7 +2,7 @@
 title: "Conversational AI agents in education: an umbrella review of current utilization, challenges, and future directions for ethical and responsible use"
 doi: "10.1007/s43681-025-00916-0"
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, pedagogical-agent]
@@ -18,6 +18,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ganguly et al. (2025) report that this umbrella review (34 review articles, [[meta-analysis-systematic-review|PRISMA]] 2020) maps how [[conversational-ai|conversational AI (CAI) agents]] are used across education — concentrated in teaching, psychological, and [[metacognition|metacognitive]] support while administrative and [[research-methods-aied|research]] functions lag — and documents that [[human-ai-collaboration|human–AI relationship]] concerns persist across all CAI generations while [[academic-integrity|academic integrity]] and data [[privacy|privacy]] emerge as newer [[ethics|ethical]] issues. It surfaces gaps in CAI frameworks (no end-to-end design guidance, weak CAI-specific [[usability-research|usability]], unclear classroom implementation) and proposes an ethical-and-responsible-use roadmap grounded in [[ai-literacy|AI literacy]], participatory design, and continuous evaluation.
@@ -26,7 +30,7 @@ ai_assist:
 
 1. **A synthesis across a fragmented field.** The umbrella review systematically integrates 34 prior review articles on conversational [[agentic-ai|AI agents]] in education across five databases, bridging older rule-based chatbot research with the newer [[generative-ai|GenAI]]/[[llm|LLM]] literature to form a cohesive state-of-the-art.
 2. **Utilization is heavily [[pedagogy|pedagogical]].** Teaching and learning support (97.1%), psychological/[[motivation|motivational]] support (91.2%), and metacognitive and personal development (88.2%) dominate, while administrative support (50%), research and information management (52.9%), and healthcare/medical support (41.2%) remain underexplored — pointing to opportunities beyond instructional contexts.
-3. **Technical and cognitive concerns dominate.** The most-discussed challenges are technical limitations (97.1%), educational impact and cognitive concerns (91.2%), and interaction/usability challenges (85.3%). As agents shift to GenAI/LLM-based, emphasis moves toward [[hallucination-risk|hallucination]], bias, privacy, and [[ai-detection|plagiarism]] — with [[accessibility|accessibility]] and cultural inclusivity staying secondary.
+3. **Technical and cognitive concerns dominate.** The most-discussed challenges are technical limitations (97.1%), educational impact and cognitive concerns (91.2%), and interaction/usability challenges (85.3%). As agents shift to GenAI/LLM-based, emphasis moves toward [[hallucination-risk|hallucination]], bias, privacy, and [[academic-integrity|plagiarism]] — with [[accessibility|accessibility]] and cultural inclusivity staying secondary.
 4. **Human–AI relationship is the persistent ethical thread.** Human–AI relationship concerns (over-reliance, social isolation, depersonalization, transparency, accountability) are the most frequently discussed ethical concern across all CAI generations. [[academic-integrity|Academic integrity]] is discussed in only 35.3% of articles, signaling it as a comparatively newer concern.
 5. **Framework gaps and a roadmap.** Reviews lack end-to-end design guidance, CAI-specific usability methods, clear classroom implementation and [[teacher-role|teacher role]] strategies, and AI-literacy support. The proposed roadmap centers foundational [[ai-literacy|AI literacy]] assessment, participatory (HCI-grounded) design, ethical-use guidelines, and continuous evaluation of cognitive impact.
 

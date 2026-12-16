@@ -1,7 +1,7 @@
 ---
 title: "A Risk-Adaptive and Evidence-Constrained Framework for Generative AI Feedback in Programming Education"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/risk-adaptive-genai-feedback-programming-2026.md']
 confidence: high
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -46,7 +50,7 @@ The study drew on 2993 candidate states from 215 students in a de-identified [[c
 
 ## From Calibrated Risk to Capacity-Aware Intervention Timing
 
-Because instructor attention is finite, the study reframes [[adaptive-learning|adaptivity]] as a decision problem rather than a ranking problem, avoiding disruption of [[productive-failure|productive struggle]]. At a 20% alert budget the student-history policy captured 62 persistent failures (precision 0.559), logistic risk captured 66 (precision 0.595), and a plain consecutive-failure rule captured 75 (precision 0.676). The sequential policy fixed its threshold at the 80th percentile of calibrated validation risk and triggered on 17.8% of test states with precision 0.566 and capture recall 0.252; a more sensitive variant reached 22.0% coverage, precision 0.607, and capture recall 0.333. Alerting after every failure covered all states at the base rate of 0.400; a two-consecutive-failures rule covered 97.7% and captured 99.1% of failures.
+Because instructor attention is finite, the study reframes [[adaptive-learning|adaptivity]] as a decision problem rather than a ranking problem, avoiding disruption of [[desirable-difficulties|productive struggle]]. At a 20% alert budget the student-history policy captured 62 persistent failures (precision 0.559), logistic risk captured 66 (precision 0.595), and a plain consecutive-failure rule captured 75 (precision 0.676). The sequential policy fixed its threshold at the 80th percentile of calibrated validation risk and triggered on 17.8% of test states with precision 0.566 and capture recall 0.252; a more sensitive variant reached 22.0% coverage, precision 0.607, and capture recall 0.333. Alerting after every failure covered all states at the base rate of 0.400; a two-consecutive-failures rule covered 97.7% and captured 99.1% of failures.
 
 ## Evidence-Constrained Generation and Progressive Assistance
 

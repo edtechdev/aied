@@ -2,7 +2,7 @@
 title: "Reconceptualizing outdoor geoscience learning for the generative AI era: a human-centered instructional model"
 doi: "10.3389/feduc.2026.1963429"
 created: "2026-10-09T09:30:00-04:00"
-updated: "2026-10-09T09:30:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, cognitive-offloading, agency, teacher-role, theory-development-aied, misconceptions]
 pedagogy: [inquiry-based-learning, experiential-learning, situated-learning, scaffolding]
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-10-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Choi (2026) argues that [[generative-ai|generative AI]] poses a problem for outdoor geoscience learning that existing field-learning frameworks do not capture: the system does not merely add a tool but reorganizes the epistemic work of inquiry, influencing what learners notice and whether they interpret field evidence themselves. Extending Novelty Space and established accounts of technological mediation, the Hypothesis and Theory article distinguishes support, mediation, and substitution by asking who performs the observation, initial interpretation, and adjudication. Its central hypothesis is conditional — GenAI augments [[agency|epistemic agency]] when it arrives after direct observation and an initial learner interpretation, is restricted to generating questions and candidate explanations, and is adjudicated against field evidence — and it is decomposed into six testable propositions. A six-stage human-centered model and a thought experiment at a basalt outcrop show how [[inquiry-based-learning|field inquiry]] could be sequenced. Because the article is conceptual, it offers a falsifiable research agenda rather than evidence of improved learning.
@@ -34,7 +38,7 @@ ai_assist:
 4. **Support, mediation, substitution.** The model classifies a use by who performs the observation, initial interpretation, and adjudication; substitution is flagged when any one of three task-level criteria is met, and a single lesson may contain all three modes.
 5. **The six-stage model.** Preparation, evidence recording, initial interpretation, dialogic challenger, human evidence-based adjudication, and reflective synthesis with epistemic accounting — Stages 4 and 5 form a recursive challenger–adjudication loop rather than a fixed line.
 6. **Six propositions with disconfirmation conditions.** P1–P6 each specify a comparison condition, an observable indicator, and a finding that would challenge the claim; the six operational constructs include observation specificity, field-evidence use, AI anchoring, epistemic agency, adjudication quality, and epistemic accounting.
-7. **The Auraji thought experiment.** Ten [[k-12|middle school]] learners and one [[teacher-role|teacher]] at a basalt outcrop; Stages 2–5 fit within a single class period of about 50 min, with adjudication occupying about 15 min, comparable to the time the earlier teacher-explanation lesson spent at the same outcrop.
+7. **The Auraji thought experiment.** Ten [[secondary-education|middle school]] learners and one [[teacher-role|teacher]] at a basalt outcrop; Stages 2–5 fit within a single class period of about 50 min, with adjudication occupying about 15 min, comparable to the time the earlier teacher-explanation lesson spent at the same outcrop.
 
 ## From tool novelty to epistemic reorganization
 

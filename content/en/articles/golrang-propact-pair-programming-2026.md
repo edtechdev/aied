@@ -1,7 +1,7 @@
 ---
 title: "ProPACT: A Proactive AI-Driven Adaptive Collaborative Tutor for Pair Programming"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [collaborative-learning, metacognition, scaffolding, sociocultural-learning]
 technology: [adaptive-learning, intelligent-tutoring, rag, affective-tutoring, learning-analytics]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -38,7 +42,7 @@ ProPACT treats the pair, not the individual, as the unit of [[student-modeling|l
 | Signal | Description | Measurement |
 |--------|-------------|-------------|
 | **JVA** (Joint Visual Attention) | Shared attentional focus | Cosine similarity of gaze distributions over 30-second windows |
-| **ME** (Mental Effort) | Individual [[cognitive-offloading|cognitive load]] | Index of Pupillary Activity (IPA) over 10-second windows |
+| **ME** (Mental Effort) | Individual [[cognitive-load-theory|cognitive load]] | Index of Pupillary Activity (IPA) over 10-second windows |
 | **JME** (Joint Mental Effort) | Cognitive effort synchrony | Cross-recurrence of synchronized ME signals |
 
 Fusing gaze and pupillary channels lets the system estimate how well a pair coordinates attention and effort — a signal unavailable to single-learner [[adaptive-learning|adaptive systems]].

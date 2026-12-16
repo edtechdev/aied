@@ -2,7 +2,7 @@
 title: "Distinguishing performance gains from learning when using generative AI"
 doi: "10.1038/s44159-025-00467-5"
 created: "2026-05-14T04:33:04-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding, motivation, self-efficacy, transfer-of-learning]
@@ -14,6 +14,11 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2605.13731.md']
 confidence: high
 audience: [researchers, instructors, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Yan, Greiff, Lodge, and Gašević argue that the field is measuring the wrong thing. [[generative-ai|Generative AI]] reliably raises *performance* — the observable output of a task carried out with the tool's support — while the evidence that it produces *learning*, an enduring change evidenced by independent retention and transfer, is largely missing. Their worked example is the literature's own headline number: a meta-analysis of 69 experimental studies reported that ChatGPT and similar tools improve student "[[learning-gains|academic performance]]" with a large effect of *g* = 0.7, yet the outcomes pooled were immediate task success rather than delayed, unassisted measures of what [[learners|learners]] retained. They then walk through the three psychological processes that durable learning depends on — cognitive load, [[metacognition|metacognition]], and [[self-efficacy|self-efficacy]] — and show that generative AI can reduce the first, displace the second, and inflate the third while leaving learning untouched. The piece is a two-page comment in *Nature Reviews Psychology*, so it contributes framing rather than new data: a vocabulary for the conflation, and a research agenda built on [[process-oriented-assessment|process-oriented assessment]].
@@ -24,7 +29,7 @@ audience: [researchers, instructors, instructional designers]
 
 **The AIED literature mostly reports performance while calling it learning.** The paper's indictment is specific. A [[meta-analysis-systematic-review|meta-analysis]] of 69 experimental studies of ChatGPT and other generative AI tools in [[k-12]] and tertiary education set out to measure the impact on "student learning" — and reported that the tools improve student "academic performance" with a Hedge's *g* of 0.7 (Deng et al., 2025). The effect size is large, and the authors' reading is that it "probably reflects immediate task success rather than learning." The conflation is not a wording slip: it is in the outcome measures, in the labels attached to them, and in how the magnitude is then reported onward.
 
-**Where the same study measured what happens after the tool is taken away, the gains shrink.** A study of [[higher-ed|undergraduates]] giving quality [[peer-assessment|peer feedback]] with generative AI assistance found significant performance boosts; the improvements *diminished once the assistance was removed* (Darvishi et al., 2024). That is the signature the distinction exists to catch — a gain that lives in the tool, not in the learner, and that therefore cannot be attributed to learning at all.
+**Where the same study measured what happens after the tool is taken away, the gains shrink.** A study of [[undergraduate-education|undergraduates]] giving quality [[peer-assessment|peer feedback]] with generative AI assistance found significant performance boosts; the improvements *diminished once the assistance was removed* (Darvishi et al., 2024). That is the signature the distinction exists to catch — a gain that lives in the tool, not in the learner, and that therefore cannot be attributed to learning at all.
 
 ## The three processes durable learning depends on
 

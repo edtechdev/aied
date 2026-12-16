@@ -1,7 +1,7 @@
 ---
 title: An Evidence-Grounded Framework for Evaluating AI-Generated Educational Feedback
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/evidence-grounded-framework-ai-generated-educational-feedback-2026.md']
 confidence: high
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -37,7 +41,7 @@ source_depth: full text
 1. **Three dimensions recur, unevenly weighted.** Pedagogical Usefulness appeared in 58 of the 68 studies, Evidence Validity in 47, and Rubric and Task Alignment in only 19; 46 studies covered more than one dimension.
 2. **Human and learner evidence dominate.** Human-based evaluation appeared in 62 studies and learner- or outcome-based evidence in 66, against automated evaluation in 38 — combined with another source in 37 of those studies.
 3. **Perceptions, behavior, and outcomes are tracked separately.** Learner perceptions appeared in 60 studies, behavior or uptake in 55, and revision, performance, or learning outcomes in 60; the three streams do not move in step.
-4. **Favorable ratings coexist with non-use.** Chen et al. found [[language-learning|L2 learners]] rejected 45.9% of [[generative-ai|ChatGPT]]-generated feedback, often where expectations mismatched or acting on it demanded effort; Yu and Xie found higher uptake for [[teacher-role|teacher]] feedback.
+4. **Favorable ratings coexist with non-use.** Chen et al. found [[multilingual-learning|L2 learners]] rejected 45.9% of [[generative-ai|ChatGPT]]-generated feedback, often where expectations mismatched or acting on it demanded effort; Yu and Xie found higher uptake for [[teacher-role|teacher]] feedback.
 5. **Alignment is the thin dimension.** Only 19 studies treated rubric and task alignment explicitly; elsewhere similar concerns hid under broader labels such as relevance, appropriateness, or usefulness, blurring feedback that is correct but generic.
 6. **Evidence needs shift with development stage.** Early evaluation concentrates on accuracy and task match; classroom deployment moves the question to learner response and revision, tested through revision analysis and delayed outcomes.
 

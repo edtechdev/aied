@@ -2,7 +2,7 @@
 title: "Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching"
 doi: "10.1007/s10956-026-10333-5"
 created: "2026-09-25T11:42:30-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/llm-simulating-student-scientific-thinking-2026.md']
 confidence: high
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -37,7 +41,7 @@ source_depth: full text
 2. **Simulated ideas matched lesson ideas at a moderate level**, inside the band prior work accepts; every model beat Mistral-7B, and Gemini-2.5-Flash scored highest.
 3. **Language level was the weakest dimension:** about two-thirds of ideas sat at or below the target grade's reading level; Llama-4 was best and GPT-5-mini worst, overshooting grade level far more often than the others.
 4. **Most ideas stayed within expected knowledge scope**, with GPT-4o and Llama-4 strongest; GPT-5-mini exceeded grade-level boundaries far more often than either.
-5. Grade level, not subject, drove most gaps: elementary and [[k-12|middle school]] ideas matched lesson ideas more closely than high school ideas, though within-scope proportions were lower for middle school and lower still for elementary.
+5. Grade level, not subject, drove most gaps: elementary and [[secondary-education|middle school]] ideas matched lesson ideas more closely than high school ideas, though within-scope proportions were lower for middle school and lower still for elementary.
 6. **Divergence coding found most ideas reasoned broadly from lesson contexts**, over a third used more technical vocabulary, fewer carried uncertainty markers, and few used analogies.
 7. Six teachers found the ideas realistic and aligned with lesson objectives, most useful when they sparked sensemaking, but flagged advanced vocabulary and leading prompts.
 

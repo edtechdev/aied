@@ -1,7 +1,7 @@
 ---
 title: "Rigor, commitment, and generative AI: a conceptual framework for student engagement in EAP writing"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.3389/feduc.2026.1944529"
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -75,7 +79,7 @@ Al Nafjan concedes that crossing two pedagogical dimensions is not new. The clai
 - The framework is conceptual and unvalidated. Al Nafjan states that it is propositional, that its diagnostic value is heuristic, and that using it as an assessment or professional development instrument requires operational and empirical testing.
 - Both dimensions are internally complex. Rigor bundles three subdimensions and commitment three more, and the paper does not establish that they vary independently or that the subdimensions carry equal weight.
 - The engagement profiles are prototypes rather than mutually exclusive or exhaustive categories, and their empirical distinctiveness remains untested.
-- The framework is built for English-medium [[higher-ed|higher education]] EAP writing, and it foregrounds teacher-influenced conditions. Institutional assessment regimes, disciplinary conventions, AI access and policy, socioeconomic differences, and students' prior proficiency may constrain or moderate what teachers can enact, and [[k-12|secondary]], community-based ESL, and low-access EFL settings stay outside its stated scope.
+- The framework is built for English-medium [[higher-ed|higher education]] EAP writing, and it foregrounds teacher-influenced conditions. Institutional assessment regimes, disciplinary conventions, AI access and policy, socioeconomic differences, and students' prior proficiency may constrain or moderate what teachers can enact, and [[secondary-education|secondary]], community-based ESL, and low-access EFL settings stay outside its stated scope.
 - Rigor with Support is not a claim that more demand is always better. Excessively demanding tasks may remain counterproductive despite support, and the same level of rigor can be experienced differently by different students.
 - GenAI tools are changing quickly, so the specific AI practices attached to each profile may shift even if the underlying logic holds.
 

@@ -2,7 +2,7 @@
 title: "Computational thinking to enhance educational robotics in secondary school's curriculum"
 doi: "10.35542/osf.io/puakj_v1"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-10-16T14:32:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [computational-thinking, curriculum-design]
 pedagogy: [problem-solving]
@@ -14,9 +14,14 @@ sources: ['raw/papers/valls-computational-thinking-educational-robotics.md']
 confidence: medium
 audience: [curriculum designers, instructors]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Valls i Pou (2026) examines how [[computational-thinking|computational thinking]] can enhance the effective integration of [[educational-robotics|educational robotics]] into [[k-12|secondary school]] curricula. Arguing that educational robotics is a strong resource for fostering [[problem-solving|problem solving]], [[critical-thinking|critical thinking]], and STEAM subjects, the paper relates the theoretical framework of computational thinking to 21st-century skills and secondary-school [[curriculum-design|curriculum]] knowledge linked to STEAM. Through a literature analysis, it connects computational-thinking concepts and skills with curricular content, and proposes a concrete approach for linking computational-thinking concepts from the theoretical framework into official secondary curricula to guide robotics education.
+> **Synthesis:** Valls i Pou (2026) examines how [[computational-thinking|computational thinking]] can enhance the effective integration of [[educational-robotics|educational robotics]] into [[secondary-education|secondary school]] curricula. Arguing that educational robotics is a strong resource for fostering [[problem-solving|problem solving]], [[critical-thinking|critical thinking]], and STEAM subjects, the paper relates the theoretical framework of computational thinking to 21st-century skills and secondary-school [[curriculum-design|curriculum]] knowledge linked to STEAM. Through a literature analysis, it connects computational-thinking concepts and skills with curricular content, and proposes a concrete approach for linking computational-thinking concepts from the theoretical framework into official secondary curricula to guide robotics education.
 
 ## Key Findings
 

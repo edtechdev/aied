@@ -2,7 +2,7 @@
 title: "Designing for Reach: Seven Levers and the Student Alone with AI"
 doi: "10.35542/osf.io/t4cd2_v1"
 created: "2026-08-14T03:41:48-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [active-learning, help-seeking, metacognition, self-regulated-learning]
@@ -14,6 +14,11 @@ sources: ['raw/papers/halani-designing-for-reach-2026.md']
 confidence: high
 audience: [instructors, instructional designers]
 discipline: [math education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Halani (2026) proposes a [[learning-design|course-design]] framework of **seven levers** through which a teacher shapes the environment in which students decide what to do with a machine that answers. The key innovation is **Reach**: which lever settings remain in force in the unsupervised moment — the student alone at night and stuck, with AI one tab away — where nearly all free choice about AI is exercised. None of the levers are new or AI-specific; what the framework adds is asking each lever how far it reaches when the teacher is absent. Three classroom configurations (think-first, direct-instruction, Harkness) illustrate coherent lever settings, and a mapping to Schoenfeld's Teaching for Robust Understanding dimensions shows the levers describe environments for thinking with or without the machine.
@@ -63,7 +68,7 @@ The levers are domain-general and not AI-specific: mapping them to Schoenfeld's 
 
 - **Instructors.** Run a reach audit of your own course: name the outcomes it is for, then ask of each of the seven levers which setting is still in force at the unsupervised moment when the student is alone with the machine.
 - **Instructors.** Prefer structural moves to discursive ones — change what the grade certifies or build tasks that cannot be completed without the thinking, rather than announcing that process matters.
-- **Designers.** Treat norms as something to design, because the norm "take ideas you can reconstruct, not answers you can copy" propagates to a classmate's notebook and a [[generative-ai|chatbot]] alike.
+- **Designers.** Treat norms as something to design, because the norm "take ideas you can reconstruct, not answers you can copy" propagates to a classmate's notebook and a [[conversational-ai|chatbot]] alike.
 - **Instructors.** Treat relationship as a designable lever: invest in knowing students and making confusion sayable, instead of relying on rapport as a personal disposition.
 - **Administrators.** Recognize that levers are held at different levels — a department may set Material and a grading policy part of Structure — so reach-relevant redesign needs coordination beyond a single classroom.
 

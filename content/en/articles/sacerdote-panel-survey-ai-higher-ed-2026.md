@@ -1,7 +1,7 @@
 ---
 title: "Impacts of AI in Higher Education: A Panel Survey of Undergraduates"
 created: "2026-11-27T09:35:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-11"
 doi: "10.3386/w36021"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sacerdote and Parris-Bacon (2026) report, in the first wave of a new panel survey, that [[higher-ed|undergraduates]] use AI extensively for tasks that appear to help learning and for tasks that appear to undermine it. Respondents describe a large gap between their own [[ai-misuse-learning-harm|misuse of AI]] and what they believe their peers do. They broadly agree that AI harms writing and makes take-home work less fair, while also valuing it for real-time conceptual explanations, practice quizzes and study guides. Most Dartmouth respondents expect AI to change the nature of jobs rather than eliminate them, and most report having taught themselves the AI skills they use. The authors argue that rules and teaching should vary by discipline. All of these are self-reports from a working paper, not measured learning outcomes.
+> **Synthesis:** Sacerdote and Parris-Bacon (2026) report, in the first wave of a new panel survey, that [[undergraduate-education|undergraduates]] use AI extensively for tasks that appear to help learning and for tasks that appear to undermine it. Respondents describe a large gap between their own [[ai-misuse-learning-harm|misuse of AI]] and what they believe their peers do. They broadly agree that AI harms writing and makes take-home work less fair, while also valuing it for real-time conceptual explanations, practice quizzes and study guides. Most Dartmouth respondents expect AI to change the nature of jobs rather than eliminate them, and most report having taught themselves the AI skills they use. The authors argue that rules and teaching should vary by discipline. All of these are self-reports from a working paper, not measured learning outcomes.
 
 ## Key Findings
 1. **Helpful and harmful uses coexist.** Students report frequent use both for explaining concepts and generating study aids and for drafting essays, copying text with little editing and finding problem set answers without understanding them.

@@ -2,7 +2,7 @@
 title: "Exploring the design of LLM-powered question generation for deaf and hard of hearing learners"
 doi: "10.1016/j.caeai.2026.100615"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [online-teaching-and-learning]
 technology: [generative-ai, llm]
@@ -15,6 +15,11 @@ level: [special education, k 12, higher ed]
 sources: ['raw/papers/10.1016_j.caeai.2026.100615.md']
 confidence: high
 discipline: [language learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Si Chen, Shuxu Huffman, Qingxiaoyang Zhu, Haotian Su, Qi Wang, & Raja Kushalnagar (2026) designed and evaluated an [[llm|LLM]]-powered question-generation system tailored to [[inclusive-learning|Deaf and Hard of Hearing (DHH) learners]] for [[video-education|video-based learning]]. The study uses Language Deprivation Theory to uncover risks in learner–LLM interactions and derive design implications.
@@ -24,7 +29,7 @@ discipline: [language learning]
 - **Two novel question strategies:** Beyond baseline questions generated directly from a video transcript, the system introduces **Visual Questions** (identifying video timestamps where visual information is likely to be misinterpreted — rapid movements, misaligned captions, dense on-screen text) and **Emotion Questions** (identifying timestamps where prior DHH learners shared emotional reactions, such as frustration or confusion, captured via facial-expression analysis).
 - **Three-phase pipeline:** Stage 1 generates baseline questions with GPT-3.5; Stage 2 incorporates DHH learner data (emotion and visual) to target overlooked learning moments; Stage 3 iteratively refines questions with DHH students and [[teacher-role|instructors]] for linguistic [[accessibility|accessibility]] (simpler sentence structures, closed formats like multiple-choice and true/false). The final mini question bank contained 30 questions (10 per strategy).
 - **User study (N=16):** The prototype generally improved [[self-efficacy|self-efficacy]], with ratings averaging 5.70 out of 7. Base questions excelled at connecting text and image and understanding concepts; emotion questions raised awareness of shared difficulties; visual questions were valued more by Deaf than Hard-of-Hearing participants.
-- **The accessibility gap:** LLMs struggle because text-based prompts are mismatched with DHH learners' sign-based first/native languages. Unnecessary linguistic complexity (compound sentences, double negatives) increases [[cognitive-offloading|cognitive load]] and confusion.
+- **The accessibility gap:** LLMs struggle because text-based prompts are mismatched with DHH learners' sign-based first/native languages. Unnecessary linguistic complexity (compound sentences, double negatives) increases [[cognitive-load-theory|cognitive load]] and confusion.
 - **Deaf vs. HoH differences:** Deaf participants selected visual questions more than HoH learners, who reported fast caption-reading speed and less need for visual support.
 
 ## What the work contributes

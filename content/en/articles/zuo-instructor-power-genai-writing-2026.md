@@ -2,7 +2,7 @@
 title: "\"Will AI steal my glory?\": Power relations perceived by college instructors when grappling with Generative AI"
 doi: "10.37074/jalt.2026.9.1.8"
 created: "2026-08-22T17:45:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role]
 technology: [generative-ai]
@@ -13,6 +13,11 @@ audience: [instructors, faculty developers, learners]
 level: [higher ed]
 sources: ['raw/papers/zuo-instructor-power-genai-writing-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Zuo, Xu & Dunning (2026) present an instrumental case study of 33 college instructors (10 interviewed in depth) exploring how their perceptions of [[generative-ai|Generative AI]] as a tool for [[writing-education|student writing]] are shaped by four **polycentric power centers**: the global impact of AI, the university/department, colleagues, and students. Framed by Blommaert's notions of scale and polycentricity, the study shows how instructors navigate multiple, sometimes conflicting, centers of normativity — adjusting their teaching to retain authority and promote [[student-experience|student accountability]]. It offers direct evidence on how [[teacher-role|instructor perceptions and practices]] evolve in writing instruction under GenAI, with implications for [[educational-development|professional development]].
@@ -30,7 +35,7 @@ The study applies Blommaert's notions of **scale** and **polycentricity**, rarel
 
 ## Methodology
 
-An instrumental case study (exploratory approach) at "Palm Tree University," a four-year U.S. liberal-arts institution that had formed a University GenAI Task Force and a Quality Enhancement Plan on [[ai-literacy|information literacy]]. Data came from a questionnaire (33 of 265 [[teacher-role|faculty]]) and in-depth interviews with 10 focal participants across disciplines (English, Psychology, Education, Management, [[biology-education|Biology]], [[medical-education|Medicine]]) and teaching experiences (3–27 years). Analysis used inductive coding (three rounds), thematic analysis across cases, and categorization/theorization.
+An instrumental case study (exploratory approach) at "Palm Tree University," a four-year U.S. liberal-arts institution that had formed a University GenAI Task Force and a Quality Enhancement Plan on [[information-and-media-literacy|information literacy]]. Data came from a questionnaire (33 of 265 [[teacher-role|faculty]]) and in-depth interviews with 10 focal participants across disciplines (English, Psychology, Education, Management, [[biology-education|Biology]], [[medical-education|Medicine]]) and teaching experiences (3–27 years). Analysis used inductive coding (three rounds), thematic analysis across cases, and categorization/theorization.
 
 ## The four power centers in detail
 

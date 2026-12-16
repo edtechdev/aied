@@ -2,7 +2,7 @@
 title: "Junior high school student perspectives on the use of ChatGPT in music education"
 doi: "10.1016/j.caeo.2026.100387"
 created: "2026-09-20T09:24:24-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [theories-and-frameworks]
 pedagogy: [motivation, student-engagement, experiential-learning]
@@ -16,9 +16,14 @@ level: [k 12, middle school, secondary]
 sources: ['raw/papers/chatgpt-music-education-junior-high-2026.md']
 confidence: medium
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Weng and Chiang asked 508 Taiwanese [[k-12|junior high]] school students what shaped their attitude toward using [[generative-ai|ChatGPT]] for lyric learning, and answered by welding experiential marketing (XM) — Sense, Feel, Think, Act, and Relate — onto the [[technology-acceptance-model|Technology Acceptance Model]]. Structural equation modeling shows the integrated model explaining 53% of the variance in attitude toward use and 63.4% in perceived enjoyment, with the path from experiential appeal to perceived ease of use the strongest in the model. Enjoyment mediated the link from experience to attitude, and intention to use followed attitude. The paper argues that rational acceptance constructs under-explain emotion-driven coursework, so emotional involvement and [[prompt-engineering|prompt design]] are instructional variables rather than backdrop. It is cross-sectional and single-region, and never names the ChatGPT model version students used, so the emotional mechanism is well-evidenced while causal and technical claims stay modest.
+> **Synthesis:** Weng and Chiang asked 508 Taiwanese [[secondary-education|junior high]] school students what shaped their attitude toward using [[generative-ai|ChatGPT]] for lyric learning, and answered by welding experiential marketing (XM) — Sense, Feel, Think, Act, and Relate — onto the [[technology-acceptance-model|Technology Acceptance Model]]. Structural equation modeling shows the integrated model explaining 53% of the variance in attitude toward use and 63.4% in perceived enjoyment, with the path from experiential appeal to perceived ease of use the strongest in the model. Enjoyment mediated the link from experience to attitude, and intention to use followed attitude. The paper argues that rational acceptance constructs under-explain emotion-driven coursework, so emotional involvement and [[prompt-engineering|prompt design]] are instructional variables rather than backdrop. It is cross-sectional and single-region, and never names the ChatGPT model version students used, so the emotional mechanism is well-evidenced while causal and technical claims stay modest.
 
 ## Key Findings
 

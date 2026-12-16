@@ -2,7 +2,7 @@
 title: "Iranian and Ghanaian Secondary School Teachers’ Self-Reported AI-TPACK Readiness"
 doi: "10.1016/j.caeo.2026.100437"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/parviz-arthur-li-ai-tpack-readiness-iran-ghana-2026.md']
 confidence: high
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 evidence_context: educational
 source_depth: full text
 ---
@@ -48,7 +52,7 @@ The design is a comparative cross-sectional survey, not an evaluation of compete
 The near-ceiling heterotrait–monotrait values deserve more attention than they usually get. AI technological, pedagogical and content knowledge are supposed to be distinguishable, and [[tpack]] theory depends on that separability, yet several ratios sit above 0.88. The paper reports this rather than trimming the model, which makes it one of the more honest accounts of what a five-factor AI-TPACK instrument actually measures: teachers who feel competent with AI tools also feel competent teaching with them, and the survey struggles to separate the two. The practical reading is that a single readiness score is defensible for planning purposes even when the subscale labels are not.
 
 ## Where ethical readiness sits
-Ethical competence produced the smallest national gap (r = 0.38) and, along with technological knowledge, formed part of the only gender difference that survived correction. That is a modest but useful signal for [[professional-training|professional development]]: ethical readiness seems to travel less closely with the rest of the AI-TPACK bundle, so a teacher who reports high technical and pedagogical readiness is not reliably a teacher who reports confidence in the ethical dimensions of AI use. Programs that treat ethics as a closing module rather than a parallel strand may widen that gap rather than close it.
+Ethical competence produced the smallest national gap (r = 0.38) and, along with technological knowledge, formed part of the only gender difference that survived correction. That is a modest but useful signal for [[educational-development|professional development]]: ethical readiness seems to travel less closely with the rest of the AI-TPACK bundle, so a teacher who reports high technical and pedagogical readiness is not reliably a teacher who reports confidence in the ethical dimensions of AI use. Programs that treat ethics as a closing module rather than a parallel strand may widen that gap rather than close it.
 
 ## From national ranking to national design
 The authors' recommendation is nationally responsive professional development rather than a shared international curriculum, and their evidence supports only the weaker half of that claim: the two samples differ in self-reported readiness, so baseline assessment before designing PD is justified. What the study cannot show is which national condition produced the difference, and the temptation to read Ghana's higher scores as evidence that one system prepares teachers better should be resisted. A follow-up with invariance testing, a common administration language and objective competence measures is what would settle it.

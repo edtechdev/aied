@@ -2,7 +2,7 @@
 title: "AI literacy-related domains and AI-TPACK readiness among preservice mathematics teachers: A factor-informed structural equation modelling study"
 doi: "10.1016/j.caeai.2026.100650"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 research_method: [survey]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ The study is described as factor-informed: AI-literacy-related domains were trea
 - The design is cross-sectional and based entirely on [[self-report-measures|self-report]], so structural paths should not be interpreted causally.
 - The sample came from one university context and was modest for a complex latent-variable model, and the EFA-informed refinement, CFA, discriminant-validity diagnostics and SEM were all conducted on the same N = 130 dataset rather than split into development and validation samples; lavaan also produced near-singular variance-covariance warnings in some models.
 - Measurement evidence was not uniformly strong — information-source [[student-engagement|engagement]] had weak AVE and support/enablers was marginal, with mixed discriminant validity — so the broader AI-literacy domains should not be treated as fully validated dimensions.
-- The study did not measure [[cognitive-offloading|cognitive load]], classroom performance, observed AI use or longitudinal development, leaving open whether the identified predictors translate into actual [[pedagogy|pedagogical]] practice.
+- The study did not measure [[cognitive-load-theory|cognitive load]], classroom performance, observed AI use or longitudinal development, leaving open whether the identified predictors translate into actual [[pedagogy|pedagogical]] practice.
 
 ## Citation
 

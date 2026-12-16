@@ -1,7 +1,7 @@
 ---
 title: "An Educator-Guided LLM Pedagogical Agent for Scaffolded Feedback in Conceptual Database Design"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/educator-guided-llm-pedagogical-agent-2026.md']
 confidence: high
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -49,7 +53,7 @@ Returning to the editor ends the episode; a later request reprocesses the curren
 
 ## What the classroom deployment showed
 
-The system ran in an online, mixed-level [[cs-education|Database Systems course]] in Summer 2026. The course enrolled 63 students, mostly [[higher-ed|undergraduates]]; 48 completed an individual homework containing three ERD environments assigned together for one week. Use of the editor was required, but [[ai-feedback-quality|AI feedback]] was optional and ungraded, and [[teacher-role|teaching assistants]] independently graded the submitted ERDs. Each student received 15 feedback credits per environment, and no student requested additional credits. GPT-4o handled the LLM-mediated diagnosis and stage-generation steps.
+The system ran in an online, mixed-level [[cs-education|Database Systems course]] in Summer 2026. The course enrolled 63 students, mostly [[undergraduate-education|undergraduates]]; 48 completed an individual homework containing three ERD environments assigned together for one week. Use of the editor was required, but [[ai-feedback-quality|AI feedback]] was optional and ungraded, and [[teacher-role|teaching assistants]] independently graded the submitted ERDs. Each student received 15 feedback credits per environment, and no student requested additional credits. GPT-4o handled the LLM-mediated diagnosis and stage-generation steps.
 
 Students leaned on the workflow as an early-stage scaffold. Most responding episodes ended after Stage 1 or Stage 2, and a later ERD was available for just 186 of 383 episodes (48.6%), indicating that many requests were followed by no saved revision or by work that could not be linked to a later artifact state. The third environment stored fewer later ERDs and showed lower early-stage incorporation; its requirements contained several closely related relationships requiring distinctions among direction, cardinality, and participation, though the environments were not designed as comparison conditions.
 

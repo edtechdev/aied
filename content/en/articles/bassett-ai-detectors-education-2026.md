@@ -2,7 +2,7 @@
 title: "Heads we win, tails you lose: AI detectors in education"
 doi: "10.1080/1360080X.2026.2622146"
 created: "2026-08-22T19:50:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 assessment: [ai-detection, assessment-validity, authentic-assessment, academic-integrity]
@@ -14,6 +14,11 @@ sources: ['raw/papers/bassett-ai-detectors-education-2026.md']
 confidence: high
 audience: [policymakers, administrators]
 institutions: [educational-policy-ai, governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Bassett et al. (2026) argue that [[generative-ai|generative AI]] detection should not be used in education, on three grounds: [[research-methods-aied|methodological]] imperfection (unverifiable probabilistic estimates), violation of [[legal-issues-and-risks|procedural fairness]], and unverifiable outputs. Unlike [[ai-detection|AI detection]], AI detection cannot be validated in real-world conditions where text origin is unknown; categorizing text as human- or AI-generated imposes a false dichotomy that ignores work created *with*, not *by*, AI. They conclude that AI detection "does not safeguard [[academic-integrity|academic integrity]]; it undermines it" — and call for a shift from detection and enforcement toward [[assessment|assessment design]] that recognizes AI's role in learning.
@@ -51,7 +56,7 @@ AI detection raises security concerns around data storage and retention (includi
 - This is a conceptual and normative argument, not an empirical study: it reports no detector-accuracy experiments of its own, so its claims about methodological failure rest on reasoning and prior literature, including others' evaluations such as Turnitin's test on 700,000 pre-2019 papers.
 - The procedural-fairness argument is built on the balance-of-probabilities evidentiary standard used in the authors' own [[higher-ed|higher education]] misconduct procedures, so its transfer to other jurisdictions, sectors, or legal frameworks is argued rather than demonstrated.
 - The central premise — that real-world text origin is unknowable, so detector output cannot be independently verified — is framed so that no available empirical test could settle it, leaving the paper's core claim unfalsifiable within the setting it critiques.
-- The authors write from a shared institutional position across Australian universities and one [[k-12|secondary school]], and their recommendations for assessment redesign are proposals rather than tested interventions.
+- The authors write from a shared institutional position across Australian universities and one [[secondary-education|secondary school]], and their recommendations for assessment redesign are proposals rather than tested interventions.
 
 ## Citation
 

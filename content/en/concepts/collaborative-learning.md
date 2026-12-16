@@ -1,7 +1,7 @@
 ---
 title: Collaborative Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -40,6 +40,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 
 connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
@@ -93,7 +97,7 @@ Randomized evidence puts a number on that relational cost. [[nixon-social-cost-a
 
 **Persona, not presence, decides what the room feels like.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] put an encouraging or dissenting AI into 572 three-person triads not told a machine was present. Encouraging agents lifted whole-group discussion quality above all-human triads in every task (0.59 to 0.73 standard units at two humans and one AI), while dissenting agents lowered it in the creative (−0.86) and ethical (−0.72) tasks and cost [[pedagogical-safety|psychological safety]] in the creative task alone (−0.67). Individual performance moved once: two humans with a dissenting agent beat all-human groups on the analytical task (b = 0.85).
 
-**Role design is a lever on the quality, not the volume, of collaborative knowledge construction.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] assigned rotating moderator, analyst and arguer roles across 58 [[higher-ed|graduate students]] and their AI partner in 16 groups. The structure lifted the *content* of group mind maps nearly a full SOLO band (M = 3.65 to 4.59, z = 3.771, p < 0.001) while node and branch counts stayed flat — organization rather than coverage — at the cost of a moderate rise in collaborative [[cognitive-offloading|cognitive load]] (p = 0.023). [[network-analysis|Lag sequential analysis]] added an evaluation self-transition and a conflict-to-defending path the tool alone had not produced, positioning [[human-ai-collaboration|human-AI collaboration]] as a design problem rather than a tool problem.
+**Role design is a lever on the quality, not the volume, of collaborative knowledge construction.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] assigned rotating moderator, analyst and arguer roles across 58 [[higher-ed|graduate students]] and their AI partner in 16 groups. The structure lifted the *content* of group mind maps nearly a full SOLO band (M = 3.65 to 4.59, z = 3.771, p < 0.001) while node and branch counts stayed flat — organization rather than coverage — at the cost of a moderate rise in collaborative [[cognitive-load-theory|cognitive load]] (p = 0.023). [[network-analysis|Lag sequential analysis]] added an evaluation self-transition and a conflict-to-defending path the tool alone had not produced, positioning [[human-ai-collaboration|human-AI collaboration]] as a design problem rather than a tool problem.
 
 **GenAI as agent and space in small groups — mode matters.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observe that *how* a team accesses GenAI shapes collaboration: with a single shared interface in synchronous work, teams co-construct "collective prompts," run a surface–evaluate–embed cycle, and treat the chat as shared memory; in asynchronous work, private prompting and output "de-labeling" fragment [[explainable-ai|transparency]] and raise the cost of sustaining a shared cognitive model. Their GenAI-Supported Cooperative Work (GSCW) lens frames GenAI as a configurable agent (individual assistant to team member) and an interactive collaborative space — connecting access configuration directly to the [[icap-framework|ICAP]]-relevant quality of interactive engagement.
 

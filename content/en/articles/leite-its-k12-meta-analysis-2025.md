@@ -1,7 +1,7 @@
 ---
 title: "Do intelligent tutoring systems benefit K-12 students? A meta-analysis and evaluation of heterogeneity of treatment effects in the U.S."
 created: "2026-11-08T08:10:57-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-08"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [interpreting-and-applying-aied-research, limitations-in-aied-research]
@@ -47,7 +51,7 @@ The attrition finding is the quiet corrective. The authors hypothesized that stu
 
 ## Which design features carry the effect
 
-The moderator analysis is where the study earns its keep for [[learning-design|learning design]]. Just-in-time hints — fired automatically when the system detects an error — were not significant, and the authors tie that null to the interruption account: automatic hints can cut across a student's own problem-solving and remove the [[productive-failure|productive struggle]] that makes practice instructive. On-demand examples and hints put timing under the learner's control, which is why the authors read their significance as support for student choice. That reading carries a caveat they state plainly: on-demand features can be gamed. Students with weaker [[self-regulated-learning|self-regulation]] may request hints or answers rapidly without engaging, which is the well-documented [[help-seeking|help-seeking]] failure mode, so the design question becomes how to scaffold productive help-seeking rather than how to time the prompt. Neither [[adaptive-learning|adaptive learning]] nor item-level adaptivity showed up as the active ingredient; the visible design difference was what support students could summon and when.
+The moderator analysis is where the study earns its keep for [[learning-design|learning design]]. Just-in-time hints — fired automatically when the system detects an error — were not significant, and the authors tie that null to the interruption account: automatic hints can cut across a student's own problem-solving and remove the [[desirable-difficulties|productive struggle]] that makes practice instructive. On-demand examples and hints put timing under the learner's control, which is why the authors read their significance as support for student choice. That reading carries a caveat they state plainly: on-demand features can be gamed. Students with weaker [[self-regulated-learning|self-regulation]] may request hints or answers rapidly without engaging, which is the well-documented [[help-seeking|help-seeking]] failure mode, so the design question becomes how to scaffold productive help-seeking rather than how to time the prompt. Neither [[adaptive-learning|adaptive learning]] nor item-level adaptivity showed up as the active ingredient; the visible design difference was what support students could summon and when.
 
 Duration produced a shape worth planning around. Short trials can inflate effects through novelty and tight alignment between practice and the post-test, and very long implementations can deflate them through fatigue and disengagement. The significant band sat between three and six months, which is the range where students have learned to use the system but have not yet tired of it. The authors draw the obvious implication for scale: most of what is known comes from implementations short enough that the system is still novel, and almost nothing comes from a full year of ordinary use. Their recommendation is for longitudinal study of engagement, teacher orchestration and curriculum alignment, not another short efficacy trial.
 

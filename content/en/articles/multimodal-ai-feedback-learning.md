@@ -1,7 +1,7 @@
 ---
 title: "LLM-based Multimodal Feedback Produces Equivalent Learning and Better Student Perceptions than Educator Feedback"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm, multimodal, rag]
 assessment: [automated-assessment, feedback, formative-assessment]
@@ -13,6 +13,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -44,7 +48,7 @@ This multimodal approach aims to provide timely, targeted feedback at scale — 
 | Conciseness | ✓ |
 | Motivation | ✓ |
 | Satisfaction | ✓ |
-| Reduced [[cognitive-offloading|cognitive load]] | ✓ |
+| Reduced [[cognitive-load-theory|cognitive load]] | ✓ |
 | Correctness | — |
 | Trust | — |
 | Acceptance | — |
@@ -82,7 +86,7 @@ This is a strong result for AI feedback systems:
 - **Learners.** Use AI feedback as a working explanation rather than a verdict: in this experiment the AI condition matched educator feedback on learning after controlling for pre-test scores and was rated clearer, more specific, and less cognitively demanding.
 - **Learners.** Read the linked slide and play the audio narration alongside the text instead of skimming the text alone — the three channels are designed to carry context that any one of them omits.
 - **Instructors.** Keep live human feedback where it earns its cost. Educator feedback drove more total submissions on multiple-choice questions, while AI feedback lowered the barrier to revising open-ended answers.
-- **Instructors.** Do not assume AI feedback is the weaker option: it was rated equivalent on correctness, trust, and acceptance and better on all six experiential dimensions, including reduced [[cognitive-offloading|cognitive load]].
+- **Instructors.** Do not assume AI feedback is the weaker option: it was rated equivalent on correctness, trust, and acceptance and better on all six experiential dimensions, including reduced [[cognitive-load-theory|cognitive load]].
 - **Educational technology developers.** Target response latency that allows revision inside the same session — the system returned multiple-choice feedback in a median of 0.299 seconds and open-ended feedback in 6.23 seconds.
 
 ## Limitations

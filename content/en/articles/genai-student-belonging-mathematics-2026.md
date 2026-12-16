@@ -2,7 +2,7 @@
 title: "Using Generative AI to Foster Student Sense of Belonging in Mathematics"
 doi: "10.1007/978-3-031-98465-5_24"
 created: "2026-09-18T15:20:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agency]
 pedagogy: [motivation, student-engagement]
@@ -15,9 +15,14 @@ audience: [instructors, instructional designers, learners]
 page_kind: [evaluation]
 sources: ['raw/papers/genai-student-belonging-mathematics-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Norberg, Murphy, De Ley, Shafran Moltz, Almoubayyed, and Ritter (Carnegie Learning) report a single-session study of the A.I. Math Personalization Tool (AMPT), a chat interface in which students co-author their own math word problems with an [[llm|LLM]]. Students say what they want a problem to be about, choose between typing and point-and-click, name the characters, read the generated problem, request revisions in writing, and rate the result out of five; with the student's approval a problem can then be considered for MATHia, Carnegie Learning's [[intelligent-tutoring|intelligent tutoring system]]. Forty-three seventh and eighth graders from three metropolitan areas, in schools reporting 96–100% economically disadvantaged and 86–96% Black populations, completed [[self-report-measures|self-report]] instruments for belonging, interest and value, and perceived ability before and after one 30-minute session. Sense of belonging in [[math-education|mathematics]] rose modestly but significantly, with a medium effect size, driven by the Membership and Acceptance subscales; interest and value moved only marginally and not significantly, and perceived ability did not change. The authors read the result as [[personalized-learning|personalization]] plus [[agency|agency]]: letting students' own interests into the [[curriculum-design|curriculum]] is what moved [[motivation|belonging]], not the mathematics itself.
+> **Synthesis:** Norberg, Murphy, De Ley, Shafran Moltz, Almoubayyed, and Ritter (Carnegie Learning) report a single-session study of the A.I. Math Personalization Tool (AMPT), a chat interface in which students co-author their own math word problems with an [[llm|LLM]]. Students say what they want a problem to be about, choose between typing and point-and-click, name the characters, read the generated problem, request revisions in writing, and rate the result out of five; with the student's approval a problem can then be considered for MATHia, Carnegie Learning's [[intelligent-tutoring|intelligent tutoring system]]. Forty-three seventh and eighth graders from three metropolitan areas, in schools reporting 96–100% economically disadvantaged and 86–96% Black populations, completed [[self-report-measures|self-report]] instruments for belonging, interest and value, and perceived ability before and after one 30-minute session. Sense of belonging in [[math-education|mathematics]] rose modestly but significantly, with a medium effect size, driven by the Membership and Acceptance subscales; interest and value moved only marginally and not significantly, and perceived ability did not change. The authors read the result as [[personalized-learning|personalization]] plus [[agency|agency]]: letting students' own interests into the [[curriculum-design|curriculum]] is what moved [[belonging|belonging]], not the mathematics itself.
 
 ## Key Findings
 1. **Belonging rose after a single 30-minute session.** Students' mean [[belonging|sense of belonging]] in mathematics was 0.26 points higher afterwards, a moderate-sized gain; time between the pre- and post-surveys was controlled and did not predict change on any outcome.
@@ -30,7 +35,7 @@ confidence: high
 
 ## What AMPT does
 
-AMPT is a chat-based [[generative-ai|generative AI]] tool whose design goal is cultural relevance rather than tutoring accuracy: it hands the context of a word problem to the student and asks an [[llm|LLM]] to keep the mathematics faithful to a target learning domain. The pipeline is a short [[conversational-ai|conversation]] — interest elicitation, problem construction, presentation, written revision request, and a 1–5 rating — so the student acts as co-author rather than consumer. The paper's rationale is a chain of prior findings: math attitudes predict [[learning-gains|achievement]], course-taking and career pursuit; attitudes start declining as early as third grade and drop through [[k-12|middle school]]; the declines differentiate by gender and by underrepresented-minority status, with belonging the measure that separates URM from non-URM students even after controlling for socioeconomic status; and students perform better when problem contexts reflect their interests. Personalizing content therefore targets representation and achievement at once, and AMPT adds a second ingredient the authors argue is missing from most math classrooms: [[agency|agency]] over the content itself.
+AMPT is a chat-based [[generative-ai|generative AI]] tool whose design goal is cultural relevance rather than tutoring accuracy: it hands the context of a word problem to the student and asks an [[llm|LLM]] to keep the mathematics faithful to a target learning domain. The pipeline is a short [[conversational-ai|conversation]] — interest elicitation, problem construction, presentation, written revision request, and a 1–5 rating — so the student acts as co-author rather than consumer. The paper's rationale is a chain of prior findings: math attitudes predict [[learning-gains|achievement]], course-taking and career pursuit; attitudes start declining as early as third grade and drop through [[secondary-education|middle school]]; the declines differentiate by gender and by underrepresented-minority status, with belonging the measure that separates URM from non-URM students even after controlling for socioeconomic status; and students perform better when problem contexts reflect their interests. Personalizing content therefore targets representation and achievement at once, and AMPT adds a second ingredient the authors argue is missing from most math classrooms: [[agency|agency]] over the content itself.
 
 The deployment path is deliberately staged. Problems carry their author's approval before consideration, and the paper reports that MATHia, Carnegie Learning's [[intelligent-tutoring|ITS]], is used by over 600,000 students, with student–AMPT co-authored problems already delivered to more than 10,000 of them for further testing of preference and performance against standard problems. That comparison is presented as future work, not a result here.
 

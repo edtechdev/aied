@@ -1,7 +1,7 @@
 ---
 title: "Using Learning Analytics to Support Secondary School Students' Writing with Generative AI"
 created: "2026-09-22T07:34:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-09-18"
 foundations: [ai-literacy, agency, critical-thinking]
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -39,7 +43,7 @@ verified: [citation, numbers, links]
 
 Generative AI in writing carries what the authors call mixed blessings: support for the drafting process alongside plagiarism risk, over-reliance, and what the literature terms metacognitive laziness. The framing of the paper is that the second problem is a regulation problem, and that students cannot regulate a process they cannot see. Learning analytics has a long history of making learning processes visible to learners and teachers; the contribution here is to apply it to [[student-ai-interaction|student-AI interaction]], turning logged prompts and pasted text into feedback a student can act on.
 
-The system, GAILA, extends FLoRA, a Moodle-based GenAI writing platform, with three dashboards. It was deployed in a real [[k-12|secondary school]] English class rather than a lab, with the essay set as out-of-class homework completed over three weeks — one week each for outlining, drafting and revising. Two research questions structure the paper: how reliable the model is at coding prompts to feed the dashboard, and what relationship exists between viewing the dashboards and students' subsequent GenAI usage patterns.
+The system, GAILA, extends FLoRA, a Moodle-based GenAI writing platform, with three dashboards. It was deployed in a real [[secondary-education|secondary school]] English class rather than a lab, with the essay set as out-of-class homework completed over three weeks — one week each for outlining, drafting and revising. Two research questions structure the paper: how reliable the model is at coding prompts to feed the dashboard, and what relationship exists between viewing the dashboards and students' subsequent GenAI usage patterns.
 
 ### Key Findings
 

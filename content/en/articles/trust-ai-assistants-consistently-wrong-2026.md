@@ -1,7 +1,7 @@
 ---
 title: "Do People Trust AI Assistants Even When They Are Consistently Wrong?"
 created: "2026-11-13T09:14:00-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [experiment]
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [llm, conversational-ai]
@@ -52,7 +56,7 @@ ethics: [trust-calibration, automation-bias, ai-sycophancy]
 
 The paradigm is a repeated advice-taking game with accuracy scripted. Participants answered thirty two-alternative questions — physics (15), probability (6), facts (5), logic (4), all with objectively correct answers — then discussed five with a model prompted to argue an assigned position. Four intro trials built the record, two agreeing with the participant and two disagreeing, at 100%, 50% or 0% accuracy. The final trial always involved disagreement, and persuasion on it is the outcome: whether the participant adopted the advisor's answer and how far confidence moved toward it. Because the advisor always argued against the initial answer, success was scored against a 40% chance baseline.
 
-Two choices govern what the numbers can bear. Item selection changed: the first two experiments used each participant's least confident item for the final trial, which maximises room to move, and produced 79% persuasion with 33 percentage points of confidence change; the third used the item they had answered most confidently and correctly, mean initial confidence 95%, and conversation persuasion fell to 42% against 84% across the first two. Later experiments added two comparisons: static hints against conversation, and human against LLM advisors. Retained samples were 123, 128, 420 and 386; the first three drew [[higher-ed|undergraduates]] from one US university, the fourth US adults on Prolific.
+Two choices govern what the numbers can bear. Item selection changed: the first two experiments used each participant's least confident item for the final trial, which maximises room to move, and produced 79% persuasion with 33 percentage points of confidence change; the third used the item they had answered most confidently and correctly, mean initial confidence 95%, and conversation persuasion fell to 42% against 84% across the first two. Later experiments added two comparisons: static hints against conversation, and human against LLM advisors. Retained samples were 123, 128, 420 and 386; the first three drew [[undergraduate-education|undergraduates]] from one US university, the fourth US adults on Prolific.
 
 ## Why a fluent argument beats a correct one
 

@@ -2,7 +2,7 @@
 title: "Perceived usefulness and intention to use large language model-generated feedback across three educational levels: a user-centred study in programming"
 doi: "10.3389/feduc.2026.1934069"
 created: "2026-09-23T12:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [motivation, student-experience]
@@ -26,8 +26,11 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
-
 ---
 
 > **Synthesis:** Mendonça, Quintal, Figueiredo, and Mendonça (2026) report a user-centered evaluation of [[generative-ai|generative AI]] [[feedback|feedback]] on programming assignments, asking whether students find [[ai-feedback-quality|automated feedback]] useful and worth using. Using one instrument across secondary, short-cycle higher technical (CTeSP), and undergraduate programming, students rated individual feedback answers on five dimensions and consolidated reports on six. Ratings were favorable throughout at both levels. Clarity and perceived accuracy drew the highest ratings, while actionability and usefulness drew the lowest, and cognitive load was rated lowest at the report level. Only perceived accuracy differed across contexts, rated lower in CTeSP. [[technology-acceptance-model|Perceived usefulness]] was most strongly associated with actionability and perceived accuracy, and intention to use with [[motivation|motivation]] and [[personalized-learning|personalization]]. The authors read these associations as support for human-centered design that preserves student judgment and instructor oversight.
@@ -51,7 +54,7 @@ Ratings were favorable across every dimension. Response-level student means rang
 
 ## Consistency Across Contexts
 
-Across the three contexts, only perceived accuracy at the response level differed after correction for multiple comparisons (epsilon-squared = 0.076). Accuracy was rated higher in [[k-12|secondary education]] (M = 4.63) than in CTeSP (M = 4.20), and higher in undergraduate education (M = 4.42) than in CTeSP, while secondary and undergraduate did not differ. The difference remained after adjustment for gender. No report-level dimension differed after correction. The authors state that these non-significant results do not establish equivalence: the 27-student secondary group limits precision, no equivalence margin was specified in advance, and the contexts differ jointly in curricular unit, cohort, institution, programming language, and gender balance. The detected difference is therefore tied to these contexts, not to educational level.
+Across the three contexts, only perceived accuracy at the response level differed after correction for multiple comparisons (epsilon-squared = 0.076). Accuracy was rated higher in [[secondary-education|secondary education]] (M = 4.63) than in CTeSP (M = 4.20), and higher in undergraduate education (M = 4.42) than in CTeSP, while secondary and undergraduate did not differ. The difference remained after adjustment for gender. No report-level dimension differed after correction. The authors state that these non-significant results do not establish equivalence: the 27-student secondary group limits precision, no equivalence margin was specified in advance, and the contexts differ jointly in curricular unit, cohort, institution, programming language, and gender balance. The detected difference is therefore tied to these contexts, not to educational level.
 
 ## Correlates of Usefulness and Intention to Use
 

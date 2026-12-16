@@ -1,7 +1,7 @@
 ---
 title: "Comparing Teacher and AI-Generated Feedback in the Writing Classroom: Experimental Results from Secondary School Classrooms"
 created: "2026-11-11T07:53:40-05:00"
-updated: "2026-11-11T08:20:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Meyer and colleagues compared [[teacher-role|teacher]]-written [[feedback|feedback]] with [[llm|LLM]]-generated feedback in an authentic English-as-a-foreign-language writing unit with 391 German students in Grades 10 and 11, adding a delayed-AI condition so that feedback source and feedback timing could be separated. No outcome differed significantly by condition: revisions, later writing, time on task, and [[technology-acceptance-model|perceived usefulness]], motivation and affect were all statistically indistinguishable. Bayesian analyses put teacher feedback ahead on later writing (probability of direction .80) and affective response (.90), but with enough posterior mass inside the region of practical equivalence to make the gap contestable, while edit distance favored the delayed model. Immediate [[ai-feedback-quality|AI feedback]] was rated more useful and more motivating than teacher feedback. The case for [[automated-assessment|automated feedback]] therefore rests less on outperforming teachers than on redistributing instructional effort.
+> **Synthesis:** Meyer and colleagues compared [[teacher-role|teacher]]-written [[feedback|feedback]] with [[llm|LLM]]-generated feedback in an authentic English-as-a-foreign-language writing unit with 391 German students in Grades 10 and 11, adding a delayed-AI condition so that feedback source and feedback timing could be separated. No outcome differed significantly by condition: revisions, later writing, time on task, and [[technology-acceptance-model|perceived usefulness]], motivation and affect were all statistically indistinguishable. Bayesian analyses put teacher feedback ahead on later writing (probability of direction .80) and affective response (.90), but with enough posterior mass inside the region of practical equivalence to make the gap contestable, while edit distance favored the delayed model. Immediate [[ai-feedback-quality|AI feedback]] was rated more useful and more motivating than teacher feedback. The case for [[ai-feedback-quality|automated feedback]] therefore rests less on outperforming teachers than on redistributing instructional effort.
 
 ## Key Findings
 

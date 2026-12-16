@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy, creative thinking, and entrepreneurial readiness: the mediating role of learning achievement among generation Z business students in Thailand"
 created: "2026-11-27T05:45:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-07-23"
 doi: "10.3389/feduc.2026.1907121"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -39,7 +43,7 @@ verified: [citation, numbers]
 4. **Indirect paths were significant.** AI literacy related to readiness through creative thinking alone, through learning achievement alone and through both in sequence.
 5. **The model explained substantial variance in readiness.** The three predictors together accounted for a larger share of variance in readiness than in creative thinking or learning achievement.
 6. **Measurement refinement removed weak indicators.** Four items fell below the loading threshold, and the retained indicators covered technical knowledge, confidence and ethical awareness, among others.
-7. **The sample was specific.** All respondents were Thai Generation Z [[higher-ed|undergraduates]] in business programs, recruited purposively, and the sample was predominantly female.
+7. **The sample was specific.** All respondents were Thai Generation Z [[undergraduate-education|undergraduates]] in business programs, recruited purposively, and the sample was predominantly female.
 
 ## Design and measurement
 

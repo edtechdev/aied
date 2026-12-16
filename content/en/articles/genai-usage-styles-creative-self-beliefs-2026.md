@@ -1,7 +1,7 @@
 ---
 title: "The Influence of Generative AI Usage Styles on Creative Self-Beliefs: Findings from a Longitudinal Study in Design Education"
 created: "2026-09-18T14:20:00-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [design-thinking, human-ai-collaboration, learner-identity]
 pedagogy: [creativity, self-efficacy, student-engagement]
@@ -14,13 +14,18 @@ page_kind: [evaluation]
 discipline: [design education]
 sources: ['raw/papers/genai-usage-styles-creative-self-beliefs-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Okamoto and Inasaka ask whether [[generative-ai|generative AI]] use changes Creative Self-Beliefs (CSB) in [[design-education|design education]], and whether any effect depends on how AI is used rather than whether it is used at all. Sixty-four third-year students in a Display Design Theory and Practice course completed three hand-drawn design sprints under three conditions, no AI (Assignment 1), mandatory AI (Assignment 2) and optional AI (Assignment 3), with CSB measured at four time points (T0–T3) as Creative [[self-efficacy|Self-Efficacy]] (CSE) and Creative Personal Identity (CPI). Using AI was not associated with CSB gains: mean CSE and CPI both rose slightly across the four waves, but a mixed-effects model found no significant time, group or interaction effects on CSE and only a marginal effect on CPI at the final wave. Style mattered instead: students who valued asking AI for feedback or summarizing meaning gained more, while delegating idea generation to AI did not separate them at all. Students overwhelmingly read AI as a way to finish tasks faster, not as a [[creativity|creativity]] aid. The takeaway is that AI's route to creative self-belief runs through reflective, feedback-oriented use rather than through handing creative work over.
 
 ## Key Findings
 
-1. **The sample is small, one course, four waves.** One hundred and twenty third-year [[higher-ed|undergraduates]] took the course, but only the 64 who completed all four [[self-report-measures|questionnaires]] (T0 before Assignment 1, then T1–T3 after each sprint) entered the analysis, split at T3 into an optional-use group (n = 30) and a non-use group (n = 34).
+1. **The sample is small, one course, four waves.** One hundred and twenty third-year [[undergraduate-education|undergraduates]] took the course, but only the 64 who completed all four [[self-report-measures|questionnaires]] (T0 before Assignment 1, then T1–T3 after each sprint) entered the analysis, split at T3 into an optional-use group (n = 30) and a non-use group (n = 34).
 2. **AI use on its own predicted nothing.** In the mixed-effects model with participant random effects, CSE showed no significant effect of group, of time or of their interaction; CPI showed only a marginal effect at the final wave, with no group difference.
 3. **Gains were explained by baseline, not by AI.** Regressing change scores on AI use and baseline showed AI use had no significant effect, while baseline scores carried significant negative coefficients — a ceiling effect rather than a treatment effect.
 4. **Descriptively, belief rose after the phase when AI was optional.** Mean CSE was roughly flat across the two compulsory phases and rose at the final optional phase, and mean CPI followed the same shape, with the dip falling where AI use was required rather than where it was chosen.

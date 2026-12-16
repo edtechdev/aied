@@ -1,7 +1,7 @@
 ---
 title: "Evaluation of the AI-Teacher Teaching Tasks Spectrum via Practitioner Review"
 created: "2026-11-30T08:14:08-05:00"
-updated: "2026-11-30T08:14:08-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Koh, J.", "Cowling, M.", "Jha, M.", "Sim, K. N."]
 published: "2025"
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,7 +56,7 @@ The spectrum's departure is to hang the allocation on the task rather than on th
 
 The response table carries more than the single statistic. The panel was three academic staff from one vocational and tertiary institution in New Zealand, with 10, 10+, and 12 years of teaching respectively, all male, two of them already using AI in their teaching and the third using it only in research. They rated eight task classifications.
 
-Procedural tasks drew three "strongly agree" ratings; knowledge recall, knowledge explanation and pastoral care drew three "agree" each. The abstentions are the instructive part: application and evaluative tasks each drew three "neither agree nor disagree" ratings. Those are the tasks the framework describes as shared, where AI supplies data or a first-pass analysis and the teacher directs interpretation, and on exactly those tasks the panel declined to say whether the split was right. A framework can be most fragile at its hinge, and the hinge here is the move from work an [[pedagogical-agent|AI tutor]] can carry alone to work that needs a teacher steering. Creative and inspirational tasks produced the only scattered responses, and the authors are candid that one rater thought AI could foster creativity while the others did not.
+Procedural tasks drew three "strongly agree" ratings; knowledge recall, knowledge explanation and pastoral care drew three "agree" each. The abstentions are the instructive part: application and evaluative tasks each drew three "neither agree nor disagree" ratings. Those are the tasks the framework describes as shared, where AI supplies data or a first-pass analysis and the teacher directs interpretation, and on exactly those tasks the panel declined to say whether the split was right. A framework can be most fragile at its hinge, and the hinge here is the move from work an [[intelligent-tutoring|AI tutor]] can carry alone to work that needs a teacher steering. Creative and inspirational tasks produced the only scattered responses, and the authors are candid that one rater thought AI could foster creativity while the others did not.
 
 ## What a kappa of 0.73 can and cannot certify
 

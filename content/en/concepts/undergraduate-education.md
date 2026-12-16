@@ -1,7 +1,7 @@
 ---
 title: Undergraduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -19,8 +19,12 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
-connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
+connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 ---
 
 > **Undergraduate Education** — the stage of higher education leading to a bachelor's degree, typically taught in large introductory courses with continuous assessment. It concerns how AI tutoring, feedback, and study support can work at scale while preserving what students can do without help.
@@ -32,7 +36,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 - If a tutor raises homework scores by two and a half points but the exam does not move, what has the course bought?
 - Grades fell in a course where six students in seven never opened the [[conversational-ai|chatbot]]. What did availability alone change?
 - Which is more defensible in a 600-student course: detecting AI-written submissions, or changing what the submission must contain?
-- What can a first-year course assume about the AI habits students learned in [[k-12|secondary school]]?
+- What can a first-year course assume about the AI habits students learned in [[secondary-education|secondary school]]?
 - When the unit of design is a cohort of 900 rather than one [[learners|learner]], which [[personalized-learning|personalization]] claims survive?
 
 ## Introduction

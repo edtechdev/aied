@@ -1,7 +1,7 @@
 ---
 title: "Effects of generative artificial intelligence on students' learning motivation: evidence from a meta-analysis"
 created: "2026-09-30T10:34:46-04:00"
-updated: "2026-09-30T10:34:46-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1832451.md']
 confidence: high
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -54,7 +58,7 @@ Effects were computed as post-test between-group standardized mean differences (
 - **Instructors.** Language classrooms are the strongest subject-domain signal, science the weakest, where the pooled association was close to zero. The authors tie the language result to comprehensible input, immediate corrective feedback and reduced speaking [[anxiety-and-stress|anxiety]], and note that in science, dialogic support cannot replace authentic experimentation and operational experience.
 - **Administrators.** If GenAI is to be used, mobile access appears to carry more motivational benefit than desktop access. The authors attribute this to portability and on-demand [[help-seeking|help-seeking]], which may support autonomy and lower the perceived cost of using the tool.
 - **Program leaders.** Do not present the pooled number as a promise to a course team. The very high heterogeneity means the average conceals contexts where the effect is near zero or negative, so a new setting's true effect is not reliably positive. Do not build an adoption case on the non-moderators either: intervention duration, GenAI function, motivation type, publication year and gender did not moderate the effect, so longer programs, a particular GenAI role (tutoring or personalized support), or intrinsic-versus-extrinsic framing are not yet evidence-based levers.
-- **Curriculum designers.** Design for the mechanism the authors invoke. They read the pattern through [[self-determination-theory|self-determination theory]]: personalized tutoring, immediate feedback and supportive interaction may support autonomy, competence and relatedness, and GenAI may reduce [[cognitive-offloading|cognitive load]] through [[multimodal|multimodal]] content. Those are hypotheses about [[learning-design|instructional design]], not features of the tool.
+- **Curriculum designers.** Design for the mechanism the authors invoke. They read the pattern through [[self-determination-theory|self-determination theory]]: personalized tutoring, immediate feedback and supportive interaction may support autonomy, competence and relatedness, and GenAI may reduce [[cognitive-load-theory|cognitive load]] through [[multimodal|multimodal]] content. Those are hypotheses about [[learning-design|instructional design]], not features of the tool.
 
 ## Limitations
 

@@ -1,7 +1,7 @@
 ---
 title: "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [quasi-experiment, secondary analysis]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [limitations-in-aied-research]
@@ -75,7 +79,7 @@ The program is also multi-component. It pairs phoneme-level [[scaffolding|scaffo
 ## Limitations
 
 - No true control group and no random assignment: groups formed from teacher-chosen usage, which the authors name as the design's central vulnerability.
-- One public charter school in the upper Midwest, 95 students in eight classrooms, where 68.0% of [[k-12|elementary]] students were eligible for free or reduced-price lunch and 27% scored proficient on the state reading test.
+- One public charter school in the upper Midwest, 95 students in eight classrooms, where 68.0% of [[primary-education|elementary]] students were eligible for free or reduced-price lunch and 27% scored proficient on the state reading test.
 - Fluency only: August-to-January oral reading fluency, with no phonics-sensitive proximal measure, no comprehension measure, and no follow-up after winter.
 - No component analysis, so the phonics feedback, the decodable stories and the error reports cannot be separated — a standing gap in [[limitations-in-aied-research|AI education research]].
 - No data on the quality of core instruction; all teachers used the same literacy curriculum, but variation in delivery was not captured.

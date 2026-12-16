@@ -1,7 +1,7 @@
 ---
 title: "Agentic AI-driven immersive simulation: A knowledge-aware virtual training platform for high dose rate (HDR) brachytherapy"
 created: "2026-08-13T09:28:20-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [multimodal, personalized-learning, rag, simulation]
@@ -13,6 +13,11 @@ confidence: high
 discipline: [medical education]
 level: [adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Xu et al. (2026) present an agentic AI-driven immersive simulation for training in **High Dose Rate (HDR) brachytherapy**, integrating [[virtual-and-augmented-reality|virtual reality (VR)]] and mobile computing to create a high-fidelity, risk-free environment for mastering complex procedural skills. A knowledge-aware assistant uses [[rag|Retrieval-Augmented Generation (RAG)]] to ground agent interactions in authoritative clinical guidelines, providing natural-language interfaces and hands-free, real-time guidance during intricate maneuvers. A prototype on Meta Quest 3 with a local GPU-backed AI backend demonstrated a feasible architecture with suitable latency (3–5 s end-to-end) and high context precision, answer completeness, and relevance (RAGAS evaluation on 52 expert QA pairs). The work connects [[simulation|simulation]], [[professional-training|professional training]], [[medical-education|medical education]], [[pedagogical-safety|pedagogical safety]], and [[agentic-ai|agentic AI]] [[research-methods-aied|research]].
@@ -20,7 +25,7 @@ page_kind: [framework]
 ## Key Findings
 
 1. An agentic [[agentic-ai|AI-driven]] immersive [[simulation|simulation]] platform for HDR vaginal cylinder brachytherapy integrates VR and mobile computing to create a high-fidelity, [[pedagogical-safety|risk-free]] training environment, eliminating the radiation-safety and privacy hazards of physical practice with live radioactive sources — while removing the need for shielding rooms, source security, warning systems, and continuously available onsite trainers.
-2. A [[rag|Retrieval-Augmented Generation (RAG)]] knowledge-aware assistant grounds [[llm|LLM]] responses in authoritative clinical guidelines, providing hands-free, natural-language, real-time guidance and materially reducing [[hallucination-risk|hallucination]] risk; a three-tier voice interface (headset microphone capture → backend transcription/intent analysis → spatialized TTS feedback) eliminates "controller-dependency" and reduces [[cognitive-offloading|cognitive load]] during intricate maneuvers.
+2. A [[rag|Retrieval-Augmented Generation (RAG)]] knowledge-aware assistant grounds [[llm|LLM]] responses in authoritative clinical guidelines, providing hands-free, natural-language, real-time guidance and materially reducing [[hallucination-risk|hallucination]] risk; a three-tier voice interface (headset microphone capture → backend transcription/intent analysis → spatialized TTS feedback) eliminates "controller-dependency" and reduces [[cognitive-load-theory|cognitive load]] during intricate maneuvers.
 3. A prototype deployment (Meta Quest 3 frontend linked to a local GPU-accelerated backend) demonstrated feasible architecture with acceptable end-to-end latency of 3–5 seconds (network 1–2 s, inference 2–3 s across 50 Monte Carlo runs) and strong retrieval and generation metrics (context recall >0.93, answer relevance 0.87) across basic, medium, and advanced question categories.
 4. The study remains a technical feasibility demonstration: evaluation is limited to objective metrics and a single domain-expert user study, and the system currently lacks automated [[assessment|assessment]] and [[adaptive-learning|adaptive feedback]] mechanisms.
 

@@ -1,7 +1,7 @@
 ---
 title: "AgentSchool: An LLM-powered multi-agent simulation for education"
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [sociocultural-learning]
@@ -11,6 +11,11 @@ research_method: [system development]
 sources: ['raw/papers/2605.30144.md']
 confidence: high
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ye et al. (2026) introduce **AgentSchool**, an LLM-driven [[agentic-ai|multi-agent]] [[simulating-students|simulator]] that models learning as **state transition rather than prompted behavior**. It couples cognitively growable [[student-modeling|student agents]] — equipped with weighted [[knowledge-graph|subject knowledge graphs]], thinking-workflow pools, and explicit [[misconceptions|misconceptions]] — with adaptive [[intelligent-tutoring|teacher agents]] that plan, [[scaffolding|scaffold]], and reflect along the [[sociocultural-learning|Zone of Proximal Development]], embedded in a configurable scenery generator and a multi-scale [[simulation|simulator]]. Across a 2×3 controlled lesson study on five backbone [[llm|LLMs]], structured student agents produce more differentiated mastery and misconception traces than a baseline simulator, while the system generates plausible classroom social dynamics ([[sociocultural-learning|peripheral participation]], clique formation, opinion-leader emergence). AgentSchool is framed both as a computational "wind tunnel" for validating [[ai-ed-evaluation|educational AI]] before real-classroom deployment and as a socially meaningful testbed for long-horizon memory and multi-agent coordination.
@@ -58,7 +63,7 @@ Calibration is treated as a set of alignment checks between simulated observable
 ## Limitations
 
 - Validation is within-simulator and mainly phenomenological: the authors state that the results are not yet calibrated against longitudinal classroom data and explicitly avoid claiming ecological validity.
-- The lesson study is a single 2×3 configuration — structured vs. baseline student simulator crossed with adaptive, baseline, and scripted teachers — run on one lecture-based [[k-12|middle school]] geography classroom across five backbone LLMs, and teacher-agent effects proved backbone-dependent rather than uniform.
+- The lesson study is a single 2×3 configuration — structured vs. baseline student simulator crossed with adaptive, baseline, and scripted teachers — run on one lecture-based [[secondary-education|middle school]] geography classroom across five backbone LLMs, and teacher-agent effects proved backbone-dependent rather than uniform.
 - Several educational constructs are only partially represented in the current student state: motivation, identity, and belonging are incompletely modeled.
 - The metrics and the outputs are fragile: raw node-count metrics are affected by generated graph size, and simulated outcomes may inherit bias from both the backbone models and the theoretical assumptions encoded in the simulator.
 

@@ -1,7 +1,7 @@
 ---
 title: "Enhancing Human-Generative Artificial Intelligence Online Collaboration Outcomes: The Pivotal Function of Symbiotic Role Design"
 created: "2026-09-29T20:05:00-04:00"
-updated: "2026-09-29T20:05:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-05-06"
 doi: "10.19173/irrodl.v27i2.9189"
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Grounded in symbiosis theory, Cheng and colleagues tested whether assigning explicit roles to learners and a [[generative-ai|generative AI]] partner improves [[collaborative-learning|collaborative knowledge construction]] in [[online-teaching-and-learning|online collaborative learning]]. In a pretest-posttest quasi-experiment, 58 [[higher-ed|graduate students]] discussed open-ended tasks in 16 groups across two recorded 50-minute sessions, both supported by the AI assistant Yuanbao; only the second assigned the roles of moderator, analyst, and arguer with rotation rules. Role design raised mind-map content scores and the AI's [[technology-acceptance-model|perceived ease of use]], while [[cognitive-offloading|collaborative cognitive load]] rose moderately. [[network-analysis|Lag sequential analysis]] found evaluation self-transitions and conflict-to-defending paths only after the intervention: the authors argue that [[human-ai-collaboration|human-machine symbiosis]] is a design problem, not a tool problem.
+> **Synthesis:** Grounded in symbiosis theory, Cheng and colleagues tested whether assigning explicit roles to learners and a [[generative-ai|generative AI]] partner improves [[collaborative-learning|collaborative knowledge construction]] in [[online-teaching-and-learning|online collaborative learning]]. In a pretest-posttest quasi-experiment, 58 [[higher-ed|graduate students]] discussed open-ended tasks in 16 groups across two recorded 50-minute sessions, both supported by the AI assistant Yuanbao; only the second assigned the roles of moderator, analyst, and arguer with rotation rules. Role design raised mind-map content scores and the AI's [[technology-acceptance-model|perceived ease of use]], while [[cognitive-load-theory|collaborative cognitive load]] rose moderately. [[network-analysis|Lag sequential analysis]] found evaluation self-transitions and conflict-to-defending paths only after the intervention: the authors argue that [[human-ai-collaboration|human-machine symbiosis]] is a design problem, not a tool problem.
 
 ## Key Findings
 1. **Role design raised knowledge-construction quality, not coverage.** Mind-map content scores rose from 3.65 to 4.59 on a five-point SOLO scale, a reliable gain, while node and branch counts stayed statistically flat.
@@ -47,7 +51,7 @@ Two coders scored the recordings across 11 codes in four dimensions (shared, div
 
 ## The cost of structure: more effort, better experience
 
-Perception data show a trade-off. [[cognitive-offloading|Collaborative cognitive load]] rose significantly (M = 4.02 to 4.19, p = 0.023, d = 0.306): students had to switch perspectives and strategies for each role. Yet perceived ease of use improved significantly and perceived usefulness trended upward (p = 0.070), so learners judged the AI partner better aligned with their needs despite the extra effort. Interviews echoed the pattern: one participant said role assignment "helped us know exactly when to call on the AI instead of relying on its answers from the start," and another found the process "a bit more complex, but it also made us think more carefully about who should lead each step." The authors conclude the added load was acceptable given the outcome gains, and suggest [[multimodal|multimodal interaction]] to lower role-switching costs. Both perception measures were [[self-report-measures|self-report]] questionnaires, and process data came from how learners [[student-ai-interaction|interacted with the AI]].
+Perception data show a trade-off. [[cognitive-load-theory|Collaborative cognitive load]] rose significantly (M = 4.02 to 4.19, p = 0.023, d = 0.306): students had to switch perspectives and strategies for each role. Yet perceived ease of use improved significantly and perceived usefulness trended upward (p = 0.070), so learners judged the AI partner better aligned with their needs despite the extra effort. Interviews echoed the pattern: one participant said role assignment "helped us know exactly when to call on the AI instead of relying on its answers from the start," and another found the process "a bit more complex, but it also made us think more carefully about who should lead each step." The authors conclude the added load was acceptable given the outcome gains, and suggest [[multimodal|multimodal interaction]] to lower role-switching costs. Both perception measures were [[self-report-measures|self-report]] questionnaires, and process data came from how learners [[student-ai-interaction|interacted with the AI]].
 
 ## What this means for practice
 

@@ -1,7 +1,7 @@
 ---
 title: "The AI literacy continuum: a developmental framework across generative, agentic, and prospective post-agentic contexts"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Zhang, M.", "Vate-U-Lan, P.", "Sriwisathiyakun, K."]
 published: "2026"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -49,7 +53,7 @@ The theoretical lenses are used as vocabulary, not as proof. Anderson and Krathw
 
 ## What the mapping of five frameworks does and does not show
 
-The second analytical stage maps Long and Magerko (2020), Ng et al. (2021), the UNESCO student and teacher frameworks (2024) and the OECD (2025) framework onto the proposed zones. The pattern is asymmetrical. All five provide conceptual and pedagogical resources for generative literacy; several contain elements that could be extended toward agentic oversight, such as [[critical-ai-literacy|critical evaluation]] or professional judgment; none organizes its competencies around delegated action, process monitoring or institutional governance. The authors frame this as a temporally situated need for extension, not as a failure of earlier scholarship, since those frameworks were built when user-directed interaction was the dominant educational concern.
+The second analytical stage maps Long and Magerko (2020), Ng et al. (2021), the UNESCO student and teacher frameworks (2024) and the OECD (2025) framework onto the proposed zones. The pattern is asymmetrical. All five provide conceptual and pedagogical resources for generative literacy; several contain elements that could be extended toward agentic oversight, such as [[critical-thinking|critical evaluation]] or professional judgment; none organizes its competencies around delegated action, process monitoring or institutional governance. The authors frame this as a temporally situated need for extension, not as a failure of earlier scholarship, since those frameworks were built when user-directed interaction was the dominant educational concern.
 
 What the mapping cannot show is that the zones are real. The coding was interpretive, performed by the authors, and the paper concedes that source placement "may reasonably be contested" and that future work should use multiple coders and report inter-rater agreement. Table 1 carries a second warning: the entries summarize the authors' reading of cognitive and socio-ethical emphases and do not assign the cited publications to eras or imply that their authors proposed the zones. The contribution is therefore a comparison heuristic with an explicit audit trail, not a validated taxonomy.
 

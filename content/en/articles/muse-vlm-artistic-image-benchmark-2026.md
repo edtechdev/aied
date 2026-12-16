@@ -2,7 +2,7 @@
 title: "MUSE: Benchmarking Large Vision-Language Models on Multi-Modal Understanding in Situated Education"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 pedagogy: [situated-learning]
 technology: [affective-computing, llm, multimodal]
 ethics: [culturally-relevant-pedagogy, equity-in-ai-education]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -33,7 +37,7 @@ MUSE's [[research-methods-aied|methodological]] contribution is its build order.
 
 The corpus is 1,174 images at 1920×1080 resolution and 2,400 questions. Images were commissioned from freelance artists at roughly USD 36 each, and diversity was enforced along three axes: artistic styles (through diverse artists), scene themes, and question difficulty. Cultural coverage is deliberately Southeast Asian and Singaporean first (37.5% Singaporean/Malaysian, 28.5% Western/European, 8% Chinese, 5% Japanese, 5% American, with smaller South Asian, Southeast Asian, Islamic, African, Oceanian and mixed categories); scene themes run from recreational and entertainment spots (19.0%, 38 examples) through shopping and retail (7.5%) and natural and outdoor settings (7.0%) down to healthcare facilities (1.0%). This is a deliberate response to the representational problem in [[culturally-relevant-pedagogy|culturally relevant]] evaluation data, and it makes cultural identification a scored task rather than an uncontrolled covariate.
 
-Annotation quality control was procedural rather than statistical: 127 [[higher-ed|undergraduate]] and postgraduate annotators completed a 0.5-hour briefing on task definitions, guidelines and ambiguous cases, then annotated through a standardized Label Studio Enterprise interface, spending approximately 3–4 minutes per image (the paper reports this as roughly 4 hours of annotation work) and paid USD 16 per hour. Every sample was independently annotated by one annotator, reviewed by two others, and finalized only after consensus, with disagreements resolved against the written guidelines.
+Annotation quality control was procedural rather than statistical: 127 [[undergraduate-education|undergraduate]] and postgraduate annotators completed a 0.5-hour briefing on task definitions, guidelines and ambiguous cases, then annotated through a standardized Label Studio Enterprise interface, spending approximately 3–4 minutes per image (the paper reports this as roughly 4 hours of annotation work) and paid USD 16 per hour. Every sample was independently annotated by one annotator, reviewed by two others, and finalized only after consensus, with disagreements resolved against the written guidelines.
 
 ## Twelve tasks across five capability dimensions
 

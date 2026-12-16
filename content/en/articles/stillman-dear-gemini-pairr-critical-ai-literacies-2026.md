@@ -1,7 +1,7 @@
 ---
 title: "Dear Gemini: Agency, Peer Review, and Critical AI Literacies in Student Writing Ecologies"
 created: "2026-11-04T17:21:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1215/2834703X-12689873"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Stillman, Minnillo, MacArthur, Sperber, and Whithaus (2026) report a 2024 pilot of PAIRR (Peer and AI Review + Reflection), a writing-course model that places a [[conversational-ai|chatbot]] on the periphery of a student's writing ecology rather than at its center. Across 13 sections of 10 distinct writing-intensive courses reaching 654 students, students read about how [[llm|large language models]] work, gave and received [[peer-assessment|peer feedback]], then asked a chatbot for [[feedback|feedback]] on the same drafts with the instruction "Do not rewrite my paper for me," before writing a revision plan and a reflection. The paper's analytic contribution is students' own vocabulary for the tool: only about half (51.7 percent) adopted the anthropomorphic roles the reflection prompt offered. The authors argue from this that [[ai-literacy|critical AI literacies]] are best built through supervised, structured use that keeps the student, not the model, as the writer — and they read one student's "vending machine of feedback" metaphor as the most useful alternative to a marketing narrative that sells effortlessness.
+> **Synthesis:** Stillman, Minnillo, MacArthur, Sperber, and Whithaus (2026) report a 2024 pilot of PAIRR (Peer and AI Review + Reflection), a writing-course model that places a [[conversational-ai|chatbot]] on the periphery of a student's writing ecology rather than at its center. Across 13 sections of 10 distinct writing-intensive courses reaching 654 students, students read about how [[llm|large language models]] work, gave and received [[peer-assessment|peer feedback]], then asked a chatbot for [[feedback|feedback]] on the same drafts with the instruction "Do not rewrite my paper for me," before writing a revision plan and a reflection. The paper's analytic contribution is students' own vocabulary for the tool: only about half (51.7 percent) adopted the anthropomorphic roles the reflection prompt offered. The authors argue from this that [[critical-ai-literacy|critical AI literacies]] are best built through supervised, structured use that keeps the student, not the model, as the writer — and they read one student's "vending machine of feedback" metaphor as the most useful alternative to a marketing narrative that sells effortlessness.
 
 ## Key Findings
 

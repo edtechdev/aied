@@ -1,7 +1,7 @@
 ---
 title: "Who Should Grade My Work? Student Perspectives on Transparent AI-Assisted Writing Assessment in Higher Education"
 created: "2026-09-11T09:20:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 assessment: [assessment-validity, automated-assessment, evaluative-judgment, feedback-literacy]
 methods: [qualitative-research]
@@ -12,6 +12,11 @@ research_method: [thematic analysis]
 discipline: [writing education, cs education]
 audience: [instructors, assessment designers, institutions]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** AlGhamdi (2026) reports a [[qualitative-research|qualitative pedagogical inquiry]] in an undergraduate technical communication course for computing students at a Saudi public university, in which 13 male students were told explicitly that ChatGPT—not their instructor—had scored their handwritten writing and generated the [[feedback|feedback]]. All 13 judged the AI feedback clear and useful for surface-level revision, yet almost all separated "this feedback is useful" from "this system should decide my grade," a distinction the paper names as feedback utility versus evaluative authority. The study argues that [[ai-use-disclosure|transparency about AI involvement]] functions as an instructional intervention in its own right, shifting students from appraisal of [[ai-feedback-quality|feedback quality]] toward questions about [[evaluative-judgment|who holds authority to judge]] their work and the [[assessment-validity|legitimacy]] of [[automated-assessment|automated evaluation]]. Because the sample is 13 students in one course section, the findings are offered as bounded, transferable hypotheses rather than generalizable results.
@@ -43,7 +48,7 @@ At the contextual level, students identified limitations that went beyond error 
 
 ## Trust, transparency, and assessment legitimacy
 
-The central conceptual contribution is a two-judgment model of [[trust|trust]]: students do not treat [[automated-assessment|AI evaluation]] as a single object to accept or reject, but render separate verdicts on its feedback function and its grading authority. The paper situates this between the algorithm-aversion literature, where people reject algorithmic decisions especially as stakes rise, and the algorithm-appreciation literature, where algorithmic advice is weighted heavily for technical or opaque tasks. Neither blanket aversion nor blanket appreciation fits these students; they made task- and function-specific judgments about one system.
+The central conceptual contribution is a two-judgment model of [[trust|trust]]: students do not treat [[ai-ed-evaluation|AI evaluation]] as a single object to accept or reject, but render separate verdicts on its feedback function and its grading authority. The paper situates this between the algorithm-aversion literature, where people reject algorithmic decisions especially as stakes rise, and the algorithm-appreciation literature, where algorithmic advice is weighted heavily for technical or opaque tasks. Neither blanket aversion nor blanket appreciation fits these students; they made task- and function-specific judgments about one system.
 
 Transparency did not produce disengagement. Instead, students interrogated the evaluation, articulating boundaries around AI's role that the earlier blinded cohort had not. The paper's interpretation, explicitly tentative, is that disclosure "transformed feedback from a taken-for-granted instructional act into an object of reflection," activating [[metacognition|metacognitive]] and [[ethics|ethical]] awareness rather than resistance. It also reads the pattern as extending [[feedback-literacy|feedback literacy]]: Carless and Boud's capacity to judge feedback acquires, in AI-mediated settings, a further component—the capacity to reason about evaluative authority separately from feedback quality.
 

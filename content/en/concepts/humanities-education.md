@@ -1,7 +1,7 @@
 ---
 title: Humanities Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -43,7 +47,7 @@ The [[philosophy-of-ai-in-education|philosophy of AI in education]] supplies the
 - **Literary creation can be scaffolded rather than replaced.** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] is a grounded [[scaffolding|scaffolding]] system for literary creation, built on a [[knowledge-graph|knowledge graph]] and an [[llm|LLM]], and its design problem is the discipline's: keep the student's invention in the loop while the model supplies structure.
 - **The generic version of the problem is task format.** In a simulation of 148 texts, memoranda and revision defenses scored 3.16 and 3.10 on argumentative visibility against 2.63 for position essays, because the format itself required source explanation or a response to objections ([[liu-argumentative-work-visible-genai-assessment-2026|Liu & Liu (2026)]]).
 
-The clearest framework for the humanities' own problem comes from [[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo and Elkins]], who argue that [[academic-integrity|integrity]] and [[ai-literacy|critical digital literacy]] are one educational problem rather than a rule problem plus a skills problem. Their connective construct is [[evaluative-judgment|evaluative judgment]]: the student's capacity to judge the quality of an interpretation, which is what both integrity and literacy require and what [[ai-detection|detection]] cannot supply. Because essays, summaries and commentaries are both the humanities' assessment instruments and the model's strongest outputs, they conclude that the discipline meets AI at its core, and that assessment has to require demonstrated judgment rather than better policing of the old genres.
+The clearest framework for the humanities' own problem comes from [[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo and Elkins]], who argue that [[academic-integrity|integrity]] and [[critical-ai-literacy|critical digital literacy]] are one educational problem rather than a rule problem plus a skills problem. Their connective construct is [[evaluative-judgment|evaluative judgment]]: the student's capacity to judge the quality of an interpretation, which is what both integrity and literacy require and what [[ai-detection|detection]] cannot supply. Because essays, summaries and commentaries are both the humanities' assessment instruments and the model's strongest outputs, they conclude that the discipline meets AI at its core, and that assessment has to require demonstrated judgment rather than better policing of the old genres.
 
 ## What the sector evidence shows
 

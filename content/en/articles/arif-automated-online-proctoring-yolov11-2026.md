@@ -1,7 +1,7 @@
 ---
 title: "An automated online proctoring system with live suspicious activity detection using YOLOv11 pose estimation and multi-model classification"
 created: "2026-10-25T09:59:50-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1016/j.caeai.2026.100688"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Arif et al. (2026) built an automated [[remote-proctoring|online proctoring]] system that combines YOLOv11 [[machine-learning|pose estimation]] with classical classifiers to flag [[ai-detection|suspicious behavior]] in live or recorded webcam video. The pipeline extracts seventeen body landmarks per frame and derives posture deviation, head-movement trend, and upper-body motion features; mutual-information selection kept 30 of them, and single-nearest-neighbor K-Nearest Neighbors was chosen for deployment. On a labeled dataset of examination scenarios the selected model reported 99.56% accuracy, 99.20% precision, 99.60% recall, 99.40% F1, and AUC 0.9957, running from a single webcam through a browser interface with no specialist hardware. The contribution is engineering rather than evaluation: the accuracy figures describe a bespoke labeled scenario set, not live examinations, and the paper does not test whether flagged "suspicious" posture corresponds to actual misconduct or whether the detector treats [[inclusive-learning|students with disabilities]], cultural differences in [[sensor-and-gaze-analytics|gaze]], or involuntary movement fairly.
+> **Synthesis:** Arif et al. (2026) built an automated [[remote-proctoring|online proctoring]] system that combines YOLOv11 [[machine-learning|pose estimation]] with classical classifiers to flag [[ai-detection|suspicious behavior]] in live or recorded webcam video. The pipeline extracts seventeen body landmarks per frame and derives posture deviation, head-movement trend, and upper-body motion features; mutual-information selection kept 30 of them, and single-nearest-neighbor K-Nearest Neighbors was chosen for deployment. On a labeled dataset of examination scenarios the selected model reported 99.56% accuracy, 99.20% precision, 99.60% recall, 99.40% F1, and AUC 0.9957, running from a single webcam through a browser interface with no specialist hardware. The contribution is engineering rather than evaluation: the accuracy figures describe a bespoke labeled scenario set, not live examinations, and the paper does not test whether flagged "suspicious" posture corresponds to actual misconduct or whether the detector treats [[special-education|students with disabilities]], cultural differences in [[sensor-and-gaze-analytics|gaze]], or involuntary movement fairly.
 
 ## Key Findings
 

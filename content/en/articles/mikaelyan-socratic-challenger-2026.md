@@ -1,7 +1,7 @@
 ---
 title: "The Socratic Challenger: a structured GenAI-assisted workflow for undergraduate research inquiry"
 created: "2026-11-26T13:15:00-05:00"
-updated: "2026-11-26T13:15:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-08-18"
 doi: "10.3389/feduc.2026.1913451"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mikaelyan and colleagues evaluated an eight-step [[generative-ai|generative AI]]-assisted workflow for helping [[higher-ed|undergraduates]] turn a broad interest into a defensible research question in one ecology course. The sequence alternated AI-assisted exploration with AI-free literature verification, challenge questions, and human feedback. Every step drew a median rating of "Helped a lot," and perceived value was spread across the sequence rather than concentrated in one stage. Students described AI as a [[socratic-method|Socratic]] thought partner that narrowed ideas and surfaced gaps, while they credited the staged pacing, literature checks, and peer and instructor feedback with keeping their work grounded. The design offers a reproducible model for embedding AI in [[inquiry-based-learning|inquiry-based learning]], but the evidence is [[self-report-measures|self-reported]]: the study did not measure whether students' research questions actually improved.
+> **Synthesis:** Mikaelyan and colleagues evaluated an eight-step [[generative-ai|generative AI]]-assisted workflow for helping [[undergraduate-education|undergraduates]] turn a broad interest into a defensible research question in one ecology course. The sequence alternated AI-assisted exploration with AI-free literature verification, challenge questions, and human feedback. Every step drew a median rating of "Helped a lot," and perceived value was spread across the sequence rather than concentrated in one stage. Students described AI as a [[socratic-method|Socratic]] thought partner that narrowed ideas and surfaced gaps, while they credited the staged pacing, literature checks, and peer and instructor feedback with keeping their work grounded. The design offers a reproducible model for embedding AI in [[inquiry-based-learning|inquiry-based learning]], but the evidence is [[self-report-measures|self-reported]]: the study did not measure whether students' research questions actually improved.
 
 ## Key Findings
 1. **Every step was rated helpful.** The median response was "Helped a lot" at all eight stages, and no step drew a "No impact" majority.

@@ -1,7 +1,7 @@
 ---
 title: "AI in Action Learning Tour"
 created: "2026-09-26T08:26:49-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/instruction-partners-ai-in-action-learning-tour-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Instruction Partners spent the 2025–26 school year studying 20 student-facing [[ai-education|AI-powered instructional products]] already in use across at least 1,000 school systems, observing 32 classrooms across seven states and interviewing teachers, school and system leaders, and students. This is a report, not a peer-reviewed study: its judgments come from fieldwork rather than measured effect sizes. Three product categories emerged: three general-purpose [[conversational-ai|chatbots]], five education-focused multipurpose platforms and 13 targeted instructional tools. The report's sharpest claim is that the chatbots pose the clearest threat to student thinking, because they make it easy to bypass the reasoning and [[productive-failure|productive struggle]] learning requires while appearing to complete the work. Its procurement number is sobering: seven products have independent reviews that examine [[learning-gains|student achievement]] across student groups in the US. Teachers stayed central, implementation mattered as much as design, and the recommended actions are the authors' proposals rather than findings.
+> **Synthesis:** Instruction Partners spent the 2025–26 school year studying 20 student-facing [[ai-education|AI-powered instructional products]] already in use across at least 1,000 school systems, observing 32 classrooms across seven states and interviewing teachers, school and system leaders, and students. This is a report, not a peer-reviewed study: its judgments come from fieldwork rather than measured effect sizes. Three product categories emerged: three general-purpose [[conversational-ai|chatbots]], five education-focused multipurpose platforms and 13 targeted instructional tools. The report's sharpest claim is that the chatbots pose the clearest threat to student thinking, because they make it easy to bypass the reasoning and [[desirable-difficulties|productive struggle]] learning requires while appearing to complete the work. Its procurement number is sobering: seven products have independent reviews that examine [[learning-gains|student achievement]] across student groups in the US. Teachers stayed central, implementation mattered as much as design, and the recommended actions are the authors' proposals rather than findings.
 
 ## Key Findings
 

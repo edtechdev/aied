@@ -1,7 +1,7 @@
 ---
 title: "A Plan-Tracing Interface for AI-Supported Algorithm Planning"
 created: "2026-11-11T07:37:12-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Jain et al. (2026) report that Twenty students with prior programming experience but limited exposure to greedy algorithms solved the Jump Game problem in a between-subjects study: ten wrote a natural-language plan and revised it with [[feedback|AI feedback]], and ten also traced how their plan's variables changed on a concrete input before coding. Tracing changed how students wrote plans. They produced fewer steps and fewer code-like control-flow references, with no drop in word count, and their plans stated goals and rationale rather than imitation code. It did not improve the AI feedback: the model localized the first erroneous step in 74% of traced submissions against 80% of untraced ones, a difference the authors did not find significant. Students described tracing as tedious but worthwhile when they were unsure of their approach.
+> **Synthesis:** Jain et al. (2026) report that Twenty students with prior programming experience but limited exposure to greedy algorithms solved the Jump Game problem in a between-subjects study: ten wrote a natural-language plan and revised it with [[ai-feedback-quality|AI feedback]], and ten also traced how their plan's variables changed on a concrete input before coding. Tracing changed how students wrote plans. They produced fewer steps and fewer code-like control-flow references, with no drop in word count, and their plans stated goals and rationale rather than imitation code. It did not improve the model's [[feedback|feedback]]: the model localized the first erroneous step in 74% of traced submissions against 80% of untraced ones, a difference the authors did not find significant. Students described tracing as tedious but worthwhile when they were unsure of their approach.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Exploring adaptive learning challenges and AI opportunities through educational professionals practices"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey, thematic analysis]
@@ -22,13 +22,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 technology: [adaptive-learning, personalized-learning, edtech-platform, generative-ai]
 assessment: [feedback]
 methods: [mixed-methods-research]
 ---
 
-> **Synthesis:** Hilali (2026) reports that a [[mixed-methods-research|mixed-methods]] survey of education professionals — teachers, [[learning-design|instructional designers]], and trainers recruited through LinkedIn and academic networks — asked what stands between [[adaptive-learning|adaptive learning]] and everyday practice. Most respondents could name situations that required adapting to learners, but only a minority had implemented an adaptation, while respondents credited adaptation with improving [[student-engagement|engagement]] and retention. Thematic analysis of the implementers' open-ended responses sorted their practice into four categories: content, [[pedagogy|pedagogical]], technological, and evaluative and supportive adaptation. Barriers were overwhelmingly practical rather than technical — missing information about learners, the time and material resources required to build differentiated materials, competing duties — and only a small share named technology itself. Most wanted AI to structure training plans, generate resources, and track progress; many respondents raised [[privacy|confidentiality]] concerns about content shared with AI tools. Because recruitment ran through LinkedIn and academic networks and the instrument was a single self-report questionnaire, the adoption and AI-readiness figures describe an early-adopter subpopulation rather than the profession, and no student outcome was measured.
+> **Synthesis:** Hilali (2026) reports that a [[mixed-methods-research|mixed-methods]] survey of education professionals — teachers, [[stakeholders|instructional designers]], and trainers recruited through LinkedIn and academic networks — asked what stands between [[adaptive-learning|adaptive learning]] and everyday practice. Most respondents could name situations that required adapting to learners, but only a minority had implemented an adaptation, while respondents credited adaptation with improving [[student-engagement|engagement]] and retention. Thematic analysis of the implementers' open-ended responses sorted their practice into four categories: content, [[pedagogy|pedagogical]], technological, and evaluative and supportive adaptation. Barriers were overwhelmingly practical rather than technical — missing information about learners, the time and material resources required to build differentiated materials, competing duties — and only a small share named technology itself. Most wanted AI to structure training plans, generate resources, and track progress; many respondents raised [[privacy|confidentiality]] concerns about content shared with AI tools. Because recruitment ran through LinkedIn and academic networks and the instrument was a single self-report questionnaire, the adoption and AI-readiness figures describe an early-adopter subpopulation rather than the profession, and no student outcome was measured.
 
 ## Key Findings
 

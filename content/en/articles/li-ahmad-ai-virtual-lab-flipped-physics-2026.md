@@ -2,7 +2,7 @@
 title: "AI-supported virtual laboratory for flipped physics learning: effects on middle school students' achievement, motivation, and cognitive load"
 published: "2026-10-21"
 created: "2026-10-28T12:11:19-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, learning-design]
 pedagogy: [experiential-learning, inquiry-based-learning, motivation, scaffolding]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Li and Ahmad (2026) asked whether embedding a [[conversational-ai|conversational AI]] agent inside a virtual physics laboratory adds anything beyond the [[simulation|virtual laboratory]] itself, for Grade 9 students in a flipped unit. Ninety students in three intact classes at one [[k-12|middle school]] in central China spent three weeks on Ohm's law, each class assigned as a unit to the AI-supported [[virtual-labs|virtual laboratory]] (AI-VL), the same laboratory without AI (VL), or a physical laboratory (PL). Adjusted achievement was 23.45, 20.51, and 16.57 out of 30, a large and statistically reliable difference, with every pair significant. Because intact classes rather than students were assigned, and each condition had its own [[teacher-role|teacher]], the result describes three classroom arrangements, not the AI agent alone; cognitive load was measured only at posttest.
+> **Synthesis:** Li and Ahmad (2026) asked whether embedding a [[conversational-ai|conversational AI]] agent inside a virtual physics laboratory adds anything beyond the [[virtual-labs|virtual laboratory]] itself, for Grade 9 students in a flipped unit. Ninety students in three intact classes at one [[secondary-education|middle school]] in central China spent three weeks on Ohm's law, each class assigned as a unit to the AI-supported [[virtual-labs|virtual laboratory]] (AI-VL), the same laboratory without AI (VL), or a physical laboratory (PL). Adjusted achievement was 23.45, 20.51, and 16.57 out of 30, a large and statistically reliable difference, with every pair significant. Because intact classes rather than students were assigned, and each condition had its own [[teacher-role|teacher]], the result describes three classroom arrangements, not the AI agent alone; cognitive load was measured only at posttest.
 
 ## Key Findings
 
@@ -45,7 +49,7 @@ Three intact classes drawn from the school's eight Grade 9 classes by one-stage 
 
 ## What the AI layer added
 
-The three-group structure separates the virtual environment from the AI layer. Achievement rose from PL to VL, attributed to manipulating variables and reading relationships rather than handling equipment, consistent with prior work on [[virtual-and-augmented-reality|virtual laboratories]], then again from VL to AI-VL, attributed to explanations and question answering during the pre-class stretch when no teacher is present. That mechanism is uncoded: the study logged how often and how long students used the agent, not what they asked or what it said, so the active ingredient is inferred from the condition label. The split by type is sharper: intrinsic motivation moved with the AI layer, extrinsic did not, which the authors read partly as a ceiling, since one school, one topic, and identical requirements left little room on external reasons. Through [[self-determination-theory|self-determination theory]], self-pacing plus on-demand explanation supports autonomy and competence rather than external regulation, fitting an intrinsic-only effect and leaving career or parental motives untouched.
+The three-group structure separates the virtual environment from the AI layer. Achievement rose from PL to VL, attributed to manipulating variables and reading relationships rather than handling equipment, consistent with prior work on [[virtual-labs|virtual laboratories]], then again from VL to AI-VL, attributed to explanations and question answering during the pre-class stretch when no teacher is present. That mechanism is uncoded: the study logged how often and how long students used the agent, not what they asked or what it said, so the active ingredient is inferred from the condition label. The split by type is sharper: intrinsic motivation moved with the AI layer, extrinsic did not, which the authors read partly as a ceiling, since one school, one topic, and identical requirements left little room on external reasons. Through [[self-determination-theory|self-determination theory]], self-pacing plus on-demand explanation supports autonomy and competence rather than external regulation, fitting an intrinsic-only effect and leaving career or parental motives untouched.
 
 ## Load as perception, and what the design cannot separate
 

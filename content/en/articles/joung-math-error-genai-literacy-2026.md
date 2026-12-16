@@ -1,7 +1,7 @@
 ---
 title: "Building critical GenAI literacy through mathematical error analysis"
 created: "2026-11-27T01:35:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-07-31"
 doi: "10.3389/feduc.2026.1892310"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Joung tested a semester-long error-analysis activity in an [[higher-ed|undergraduate]] [[quantitative-research|quantitative]] reasoning course. Students worked in small groups on worked solutions that the instructor had generated with GPT-4o and deliberately seeded with errors across fractions, decimals and percents, order of operations and introductory algebra. They judged each solution, explained the error and corrected it, then kept a personal verification checklist. Scores on both mathematical computation and GenAI error detection rose from pretest to posttest, with the larger gain on error detection. Students described checking their own reasoning before trusting AI output and saw the skill as useful elsewhere. With no comparison group, the gains are preliminary evidence consistent with a dual-development account, not a causal effect of the activity. That makes the activity a promising routine for building critical GenAI literacy, not yet a demonstrated intervention with durable effects.
+> **Synthesis:** Joung tested a semester-long error-analysis activity in an [[undergraduate-education|undergraduate]] [[quantitative-research|quantitative]] reasoning course. Students worked in small groups on worked solutions that the instructor had generated with GPT-4o and deliberately seeded with errors across fractions, decimals and percents, order of operations and introductory algebra. They judged each solution, explained the error and corrected it, then kept a personal verification checklist. Scores on both mathematical computation and GenAI error detection rose from pretest to posttest, with the larger gain on error detection. Students described checking their own reasoning before trusting AI output and saw the skill as useful elsewhere. With no comparison group, the gains are preliminary evidence consistent with a dual-development account, not a causal effect of the activity. That makes the activity a promising routine for building critical GenAI literacy, not yet a demonstrated intervention with durable effects.
 
 ## Key Findings
 1. **Each weekly task mixed correct and incorrect solutions.** Students had to decide whether a worked solution was sound and justify the decision rather than simply correct a known error.

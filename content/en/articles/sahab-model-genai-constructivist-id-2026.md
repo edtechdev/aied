@@ -1,7 +1,7 @@
 ---
 title: "Evaluating the Effectiveness of Generative Artificial Intelligence in Empowering Teachers for Constructivist Instructional Design: A Case Study of the SAHAB Model"
 created: "2026-08-25T09:52:34-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading, learning-design, teacher-role, teacher-ai-competency]
 pedagogy: [constructivist]
@@ -13,9 +13,14 @@ sources: ['raw/papers/sahab-model-genai-constructivist-id-2026.md']
 confidence: high
 discipline: [teacher education]
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Talebzadeh (2026) evaluates the **SAHAB** (Smart Indigenous [[pedagogy|Pedagogical]] System) model, which trains teachers to design learning units that integrate [[generative-ai|generative AI]], social [[constructivist|constructivism]], and Iran's Fundamental Reform Document (FRD) educational domains. Using a quasi-experimental single-group pretest–posttest design with all 33 eligible teachers at the Noor-e-Iman Educational Complex and a 12-hour intervention, the study found teacher competencies rose substantially from 3.05 to 4.33, a large gain. [[qualitative-research|Qualitative]] thematic analysis revealed three core themes: reclamation of professional [[agency|agency]], cognitive augmentation, and the operationalization of abstract educational standards. The author argues generative AI can function as a collaborative [[scaffolding|cognitive scaffold]] rather than a replacement, substantially reducing [[cognitive-offloading|cognitive load]] and shifting teachers from passive content deliverers to active designers.
+> **Synthesis:** Talebzadeh (2026) evaluates the **SAHAB** (Smart Indigenous [[pedagogy|Pedagogical]] System) model, which trains teachers to design learning units that integrate [[generative-ai|generative AI]], social [[constructivist|constructivism]], and Iran's Fundamental Reform Document (FRD) educational domains. Using a quasi-experimental single-group pretest–posttest design with all 33 eligible teachers at the Noor-e-Iman Educational Complex and a 12-hour intervention, the study found teacher competencies rose substantially from 3.05 to 4.33, a large gain. [[qualitative-research|Qualitative]] thematic analysis revealed three core themes: reclamation of professional [[agency|agency]], cognitive augmentation, and the operationalization of abstract educational standards. The author argues generative AI can function as a collaborative [[scaffolding|cognitive scaffold]] rather than a replacement, substantially reducing [[cognitive-load-theory|cognitive load]] and shifting teachers from passive content deliverers to active designers.
 
 ## Key Findings
 1. Teacher instructional-design competencies rose from 3.05 at pretest to 4.33 at posttest on the study's five-point scale — a very large improvement by conventional benchmarks.

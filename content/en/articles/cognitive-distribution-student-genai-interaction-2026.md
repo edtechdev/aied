@@ -1,7 +1,7 @@
 ---
 title: "Cognitive Distribution in Student-GenAI Interaction: A Process Framework from Self-Directed ChatGPT Use in Research Tasks"
 created: "2026-09-30T09:09:07-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/cognitive-distribution-student-genai-interaction-2026.md']
 confidence: high
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -48,7 +52,7 @@ The framework separates interaction types, which describe how cognitive work is 
 
 ## What the Logs Showed: Extension, Outsourcing, and Alignment
 
-Students used the [[llm|large language model]] as a starting point when they felt stuck, asked it to connect ideas they could not link themselves, and relied on it to name thoughts they could not yet articulate. In longer exchanges, extension became a recursive loop of redirecting responses, supplying new sources, and requesting revisions. Outsourcing ranged from strategic delegation — offloading bounded tasks such as finding sources while keeping control of direction — to passive handoff, the ghost-like pattern the instructor's reflection emphasized. Alignment showed students managing the system itself: pasting work in progress, assigning personas, and correcting misalignment. When outputs were broad or wrong, students more often repaired the exchange with short corrective prompts than abandoned it — [[student-engagement|active engagement]] rather than a single dependence story.
+Students used the [[llm|large language model]] as a starting point when they felt stuck, asked it to connect ideas they could not link themselves, and relied on it to name thoughts they could not yet articulate. In longer exchanges, extension became a recursive loop of redirecting responses, supplying new sources, and requesting revisions. Outsourcing ranged from strategic delegation — offloading bounded tasks such as finding sources while keeping control of direction — to passive handoff, the ghost-like pattern the instructor's reflection emphasized. Alignment showed students managing the system itself: pasting work in progress, assigning personas, and correcting misalignment. When outputs were broad or wrong, students more often repaired the exchange with short corrective prompts than abandoned it — [[active-learning|active engagement]] rather than a single dependence story.
 
 ## Transformation, Decoupling, and Bidirectional Adaptation
 

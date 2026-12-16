@@ -2,7 +2,7 @@
 title: "Generative AI and Cognitive Processes in Education: A Narrative Review and Conceptual Framework"
 doi: "10.20944/preprints202611.0452.v1"
 created: "2026-11-05T08:55:00-05:00"
-updated: "2026-11-05T08:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/zapata-hernandez-genai-cognitive-infrastructure-review-2026.md']
 confidence: medium
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -49,7 +53,7 @@ On creativity the review separates the dimensions that the literature often blen
 
 ## The framework: friction, verification, and the critical–creative loop
 
-AMCIF's contribution is structural rather than empirical. It treats GenAI as an epistemic stimulus whose fluency is inseparable from hallucination, latent bias and opacity, and it sorts responses into *frictionless use* — uncritical adoption and [[cognitive-offloading|offloading]] of the operations the task was meant to build — and *regulated engagement*, where try-first protocols and pedagogical friction keep monitoring with the learner. Its mediating layer argues that [[cognitive-psychology|cognitive load]] is redistributed rather than uniformly reduced, so the question is which operations are preserved, not how much effort disappears, and the answer depends on prior knowledge, [[ai-literacy|AI literacy]] and dosage. Ten of the framework's mechanisms are instructional: strategic task design, verification routines and audit trails, reflective and metacognitive prompts, [[process-oriented-assessment|process-based assessment]] with oral defenses, and teacher mediation as epistemic orchestration. The institutional layer sorts policies into restricted and conditional regimes by disclosure requirement, traceability, assessment strategy and divided responsibility, and the authors argue that both prohibition and unrestricted permission miss the variable that matters — when the tool enters a task and what function it performs.
+AMCIF's contribution is structural rather than empirical. It treats GenAI as an epistemic stimulus whose fluency is inseparable from hallucination, latent bias and opacity, and it sorts responses into *frictionless use* — uncritical adoption and [[cognitive-offloading|offloading]] of the operations the task was meant to build — and *regulated engagement*, where try-first protocols and pedagogical friction keep monitoring with the learner. Its mediating layer argues that [[cognitive-load-theory|cognitive load]] is redistributed rather than uniformly reduced, so the question is which operations are preserved, not how much effort disappears, and the answer depends on prior knowledge, [[ai-literacy|AI literacy]] and dosage. Ten of the framework's mechanisms are instructional: strategic task design, verification routines and audit trails, reflective and metacognitive prompts, [[process-oriented-assessment|process-based assessment]] with oral defenses, and teacher mediation as epistemic orchestration. The institutional layer sorts policies into restricted and conditional regimes by disclosure requirement, traceability, assessment strategy and divided responsibility, and the authors argue that both prohibition and unrestricted permission miss the variable that matters — when the tool enters a task and what function it performs.
 
 ## What this means for practice
 

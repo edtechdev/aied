@@ -2,7 +2,7 @@
 title: "The safety gap: restoring productive struggle through pedagogically aligned generative AI"
 doi: "10.3389/feduc.2026.1757622"
 created: "2026-08-23T08:15:00-04:00"
-updated: "2026-09-26T07:13:32-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [productive-failure, scaffolding, socratic-method]
@@ -15,9 +15,14 @@ sources: ['raw/papers/wang-safety-gap-productive-struggle-2026.md']
 confidence: medium
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang and Shan (2026) introduce the **"Safety Gap"** — the divergence between a student's AI-assisted performance and their internal, unassisted capability to verify that output — as a warning that overly "helpful" [[generative-ai|generative AI]] can erode the cognitive processes essential for deep learning. Writing from a medical-education perspective, they argue that educational AI should withhold direct solutions, introduce constructive cognitive friction, and prioritize [[process-oriented-assessment|process-based assessment]], proposing **Socratic and Adversarial AI architectures** that preserve [[productive-failure|productive struggle]].
+> **Synthesis:** Wang and Shan (2026) introduce the **"Safety Gap"** — the divergence between a student's AI-assisted performance and their internal, unassisted capability to verify that output — as a warning that overly "helpful" [[generative-ai|generative AI]] can erode the cognitive processes essential for deep learning. Writing from a medical-education perspective, they argue that educational AI should withhold direct solutions, introduce constructive cognitive friction, and prioritize [[process-oriented-assessment|process-based assessment]], proposing **Socratic and Adversarial AI architectures** that preserve [[desirable-difficulties|productive struggle]].
 
 ## The paradox of the helpful machine
 
@@ -49,7 +54,7 @@ This perspective paper is a strong conceptual argument linking productive-strugg
 
 - This is a perspective paper, not an empirical study: the "safety gap" is defined and argued conceptually, so the divergence between AI-assisted and unassisted performance is never measured, quantified, or tracked over time.
 - The argument is located in [[medical-education|medical education]], where clinical competency is non-negotiable; its transfer to other [[discipline-specific-aied|disciplines]], levels, and less consequential assessment contexts is asserted rather than tested.
-- The Socratic and Adversarial AI architectures are design prescriptions: no system is implemented or evaluated here, and the paper reports no evidence that withholding solutions or adding adversarial prompts preserves [[productive-failure|productive struggle]] or improves learning.
+- The Socratic and Adversarial AI architectures are design prescriptions: no system is implemented or evaluated here, and the paper reports no evidence that withholding solutions or adding adversarial prompts preserves [[desirable-difficulties|productive struggle]] or improves learning.
 - No novel data, effect sizes, or comparative results are reported; the case rests on the recent literature the authors synthesize, leaving claims about novice learners in particular — the group the paper singles out as most at risk — untested.
 
 ## Citation

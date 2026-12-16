@@ -1,7 +1,7 @@
 ---
 title: "AI-based virtual patient interactions improve professional language proficiency in international nurses"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ullrich-ai-virtual-patient-nurses-language-2026.md']
@@ -29,11 +29,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ullrich and colleagues added an AI virtual-patient platform to an existing 600-hour German-language course for internationally trained nurses, and measured what the licensing exam cares about: first-attempt failure on the B2 for Nursing examination. In a 25-person controlled study, three of twelve intervention participants failed the examination against six of nine controls; counting early contract terminations as failures the gap held, with roughly half the control failure rate. Overall exam scores were higher for the intervention group, and nearly all of that difference sat in active speaking. The mechanism the authors describe is practice with [[simulation|simulated]] clinical conversation in a [[multilingual-learning|second language]], reinforced by classroom debriefings of recorded transcripts; dropout did not rise, which is the practical objection this design answers.
+> **Synthesis:** Ullrich and colleagues added an AI virtual-patient platform to an existing 600-hour German-language course for internationally trained nurses, and measured what the licensing exam cares about: first-attempt failure on the B2 for Nursing examination. In a 25-person controlled study, three of twelve intervention participants failed the examination against six of nine controls; counting early contract terminations as failures the gap held, with roughly half the control failure rate. Overall exam scores were higher for the intervention group, and nearly all of that difference sat in active speaking. The mechanism the authors describe is practice with [[simulation|simulated]] clinical conversation in a [[language-learning|second language]], reinforced by classroom debriefings of recorded transcripts; dropout did not rise, which is the practical objection this design answers.
 
 ## Key Findings
 

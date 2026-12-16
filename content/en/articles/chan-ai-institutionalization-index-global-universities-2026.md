@@ -2,7 +2,7 @@
 title: "How colleges and universities are adopting AI in higher education: a global comparative analysis"
 doi: "10.26300/jhxw-rg10"
 created: "2026-10-13T11:30:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 audience: [administrators, policymakers, researchers]
 level: [higher ed]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -43,7 +47,7 @@ The [[mixed-methods-research|mixed-methods]] design adds a [[qualitative-researc
 
 - **Administrators.** A task force is not institutionalization. The 100%-task-force / 12%-executive-leadership split is the study's practical warning for any institution auditing its own AI posture: the visible structures (committees, programs, policy webpages) are cheap and universal; the binding commitments (an accountable executive role, required coursework, universal literacy expectations) are rare even among the global elite. [[self-assessment|Self-assessment]] against the AIII's 20 indicators exposes which layer an institution has actually built.
 - **Curriculum designers.** Curriculum is where elite universities are furthest behind their own rhetoric. Master's programs are universal but undergraduate AI requirements sit at 5% — the graduate-facing, revenue-visible layer is built while the universal-literacy layer is not. For institutions that have publicly committed to AI literacy for all students, the measured norm is that almost no peer has operationalized it, which cuts both ways: little template to copy, and little competitive pressure excusing the gap.
-- **Administrators.** Accessibility [[educational-policy-ai|policy for AI]] is an unoccupied field. With 0% of 100 elite universities publishing AI accessibility policy while 93% run AI campus services, any institution that writes one — even a short statement that AI tools in teaching and administration must be accessible to [[inclusive-learning|disabled students]] — is ahead of the entire measured field, and the finding is a concrete accessibility gap for the [[accessibility|accessibility]] and [[equity-in-ai-education|equity]] agendas.
+- **Administrators.** Accessibility [[educational-policy-ai|policy for AI]] is an unoccupied field. With 0% of 100 elite universities publishing AI accessibility policy while 93% run AI campus services, any institution that writes one — even a short statement that AI tools in teaching and administration must be accessible to [[special-education|disabled students]] — is ahead of the entire measured field, and the finding is a concrete accessibility gap for the [[accessibility|accessibility]] and [[equity-in-ai-education|equity]] agendas.
 - **Administrators.** Prestige is no excuse in either direction. The near-zero rank correlation means a highly ranked university cannot claim AI leadership by reputation, and a lower-ranked one cannot claim the field is closed. Institutional strategy and regional policy context — not ranking — drive adoption, which puts the initiative within any institution's reach regardless of position.
 - **Researchers.** Read the numbers with their measurement caveats. The AIII is a first-generation, unvalidated instrument; binary coding cannot distinguish a one-person task force from a functioning governance structure; website-only evidence undercounts institutions that document elsewhere (the author flags the Global South especially); and the elite top-100 sample says nothing about teaching-focused or regional universities. The study is best used as a comparative map and audit template, not as a scorecard.
 

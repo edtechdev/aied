@@ -2,7 +2,7 @@
 title: "Teaching AI, Robotics, & Community: A Hubs-Based K-12 Education Framework for Reaching Rural Schools"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 pedagogy: [career-development-and-readiness, learning-by-teaching]
 technology: [educational-robotics]
 ethics: [digital-divide, equity-in-ai-education]
@@ -17,9 +17,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Jacobson et al. (2026) report that Barriers to [[k-12|K–12]] robotics and [[ai-education|AI education]] are usually framed as [[curriculum-design|curriculum]] or kit-access problems; ARC's diagnosis is narrower — the binding constraint is sustained local technical mentorship, distributed geographically. Rural FIRST LEGO League participation in Indiana fell in the 2020 remote season and never recovered; urban participation did. In ARC, colleges train [[higher-ed|undergraduates]] as mentors and host workshops for nearby teams; mature school programs become secondary hubs that mentor further schools. A one-university trial created three rural teams and raised mentoring confidence; a spatially explicit Markov [[simulation|simulation]] projects far greater reach. The evidence is feasibility-level, not causal.
+> **Synthesis:** Jacobson et al. (2026) report that Barriers to [[k-12|K–12]] robotics and [[ai-education|AI education]] are usually framed as [[curriculum-design|curriculum]] or kit-access problems; ARC's diagnosis is narrower — the binding constraint is sustained local technical mentorship, distributed geographically. Rural FIRST LEGO League participation in Indiana fell in the 2020 remote season and never recovered; urban participation did. In ARC, colleges train [[undergraduate-education|undergraduates]] as mentors and host workshops for nearby teams; mature school programs become secondary hubs that mentor further schools. A one-university trial created three rural teams and raised mentoring confidence; a spatially explicit Markov [[simulation|simulation]] projects far greater reach. The evidence is feasibility-level, not causal.
 
 ## The rural robotics access gap in Indiana
 

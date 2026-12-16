@@ -1,7 +1,7 @@
 ---
 title: "Co-constructing AI boundaries: Agency, judgment, and ethical literacy in AI-mediated meaning-making"
 created: "2026-09-22T21:26:59-04:00"
-updated: "2026-09-22T21:26:59-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1177/23813377261476996"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** O'Byrne (2026) reports a semester-long [[qualitative-research|qualitative case study]] of 23 [[higher-ed|undergraduates]], most of them [[teacher-education|pre-service teachers]], who used Google's NotebookLM as a required cognitive partner during a literacy ethnography. Reading exported JSON interaction logs as digital trace data through Nexus Analysis, the study segments the work into Trios (student prompt, AI response, student reflection) and distinguishes two profiles. Orchestrators kept [[agency|epistemic authority]] by constraining, correcting, and re-authoring system output; Outsourcers delegated organizational and interpretive work early and accepted its framing with little revision. Artifacts from both looked deceptively similar, so the difference appeared only in process-level traces. The paper reframes [[human-in-the-loop-ai|human-in-the-loop]] as an interactional literacy practice rather than a technical safeguard, and argues that [[teacher-education|teacher education]] should design "loops worth living in" that normalize [[desirable-difficulties|productive friction]] and professional refusal.
+> **Synthesis:** O'Byrne (2026) reports a semester-long [[qualitative-research|qualitative case study]] of 23 [[undergraduate-education|undergraduates]], most of them [[teacher-education|pre-service teachers]], who used Google's NotebookLM as a required cognitive partner during a literacy ethnography. Reading exported JSON interaction logs as digital trace data through Nexus Analysis, the study segments the work into Trios (student prompt, AI response, student reflection) and distinguishes two profiles. Orchestrators kept [[agency|epistemic authority]] by constraining, correcting, and re-authoring system output; Outsourcers delegated organizational and interpretive work early and accepted its framing with little revision. Artifacts from both looked deceptively similar, so the difference appeared only in process-level traces. The paper reframes [[human-in-the-loop-ai|human-in-the-loop]] as an interactional literacy practice rather than a technical safeguard, and argues that [[teacher-education|teacher education]] should design "loops worth living in" that normalize [[desirable-difficulties|productive friction]] and professional refusal.
 
 ## Key Findings
 - **Two profiles organized the same task differently.** Orchestrators sustained oversight and constraint; Outsourcers delegated authority early and intervened little once output looked sufficient.

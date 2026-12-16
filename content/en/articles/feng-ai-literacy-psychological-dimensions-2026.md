@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy at school: A systematic review with a focus on psychological foundations"
 created: "2026-11-13T07:30:00-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: 2026-01-21
 doi: "10.1016/j.caeai.2026.100551"
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 > **Synthesis:** Feng and Carolus screened 2,642 records down to 58 articles on [[ai-literacy|AI literacy]] in school education and found definitions differ by audience, with psychological elements counted far less often than knowledge elements. Their review writes separate definitions for teachers, students and other school staff and treats reasoning, self-efficacy, attitudes and emotional readiness as parts of literacy rather than preconditions. Outcomes therefore have to be written for a specific role and age, and the emotional side taught rather than assumed.
@@ -36,7 +40,7 @@ verified: [citation, numbers]
 1. **AI literacy is not one construct** — teachers, students and school staff get different definitions because each group does a different job with AI.
 2. **The [[teacher-role|teacher]] version is [[pedagogy|pedagogical]] by construction** — it joins AI knowledge to subject content and classroom constraint, so tool knowledge without a lesson does not count.
 3. **Two teacher dimensions describe a situation, not a score** — contextual knowledge and continuous professional growth make the school's constraints and the teacher's trajectory part of the construct.
-4. **The student version is developmental** — age appropriateness is structural, so [[critical-thinking|critical evaluation]] means something different in primary and [[k-12|secondary]] grades.
+4. **The student version is developmental** — age appropriateness is structural, so [[critical-thinking|critical evaluation]] means something different in primary and [[secondary-education|secondary]] grades.
 5. **Psychology sits inside literacy** — reasoning, self-efficacy, attitudes and emotional readiness count as components, not preconditions learners bring or lack.
 6. **The literature measures what is easy to see** — attitudes and reasoning are studied far more than emotional regulation, leaving the element the authors call most neglected as the thinnest evidence.
 

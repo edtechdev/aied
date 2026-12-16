@@ -1,7 +1,7 @@
 ---
 title: "CREATIVA: A Preliminary Report on a Process-Dynamic Creativity Assessment System Powered by Large Language Models"
 created: "2026-09-18T14:20:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [creativity, project-based-learning]
 technology: [llm, generative-ai, learning-analytics, conversational-ai]
@@ -13,9 +13,14 @@ audience: [researchers, assessment designers, instructors]
 page_kind: [implementation]
 sources: ['raw/papers/creativa-process-dynamic-creativity-assessment-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang, Zhang, Li, Wang, Wu, Qian, Zhou, and Guo, at the Shanghai Institute of AI for Education at East China Normal University, report CREATIVA, an [[llm|large language model]]-powered system that treats [[creativity|creativity]] as a process rather than a product. Instead of scoring a final answer, CREATIVA embeds participants in a [[multimodal|multimodal]] scenario and walks them through four Creative Problem Solving stages — Problem Discovery, Problem Identification, Solution Generation and Solution Refinement — capturing fluency, originality, flexibility, appropriateness, feasibility, effectiveness and relevance while [[scaffolding|adaptive AI scaffolding]] shifts its role between information provider, task guide, critical partner and evaluator. Grounded in Vygotsky's [[sociocultural-learning|Zone of Proximal Development]], Corazza's dynamic definition of creativity and Dumas and colleagues' Zone of Proximal Creativity, the design aims to measure responsiveness to support, not only current performance. The preliminary evidence is modest but coherent: 29 [[higher-ed|undergraduates]], twelve scored dimensions with inter-rater alpha from .80 to .94, and modest but significant correlations with the Alternative Uses Task and Realistic Presented Problems. Pilots in elementary, junior and senior high school suggest the system may surface developmental potential that static [[assessment|assessment]] leaves invisible.
+> **Synthesis:** Wang, Zhang, Li, Wang, Wu, Qian, Zhou, and Guo, at the Shanghai Institute of AI for Education at East China Normal University, report CREATIVA, an [[llm|large language model]]-powered system that treats [[creativity|creativity]] as a process rather than a product. Instead of scoring a final answer, CREATIVA embeds participants in a [[multimodal|multimodal]] scenario and walks them through four Creative Problem Solving stages — Problem Discovery, Problem Identification, Solution Generation and Solution Refinement — capturing fluency, originality, flexibility, appropriateness, feasibility, effectiveness and relevance while [[scaffolding|adaptive AI scaffolding]] shifts its role between information provider, task guide, critical partner and evaluator. Grounded in Vygotsky's [[sociocultural-learning|Zone of Proximal Development]], Corazza's dynamic definition of creativity and Dumas and colleagues' Zone of Proximal Creativity, the design aims to measure responsiveness to support, not only current performance. The preliminary evidence is modest but coherent: 29 [[undergraduate-education|undergraduates]], twelve scored dimensions with inter-rater alpha from .80 to .94, and modest but significant correlations with the Alternative Uses Task and Realistic Presented Problems. Pilots in elementary, junior and senior high school suggest the system may surface developmental potential that static [[assessment|assessment]] leaves invisible.
 
 ## Key Findings
 
@@ -24,7 +29,7 @@ confidence: high
 3. **Reliability rested on five graduate raters scoring 29 undergraduates.** Inter-rater reliability was estimated across all scored dimensions with those five raters, and all twelve dimensions cleared the conventional reliability threshold.
 4. **Indicators held together within and across stages.** Stage 1 Relevance × Complexity and Stage 3 Effectiveness × Feasibility correlated moderately to strongly, and flexibility across Stage 2 and Stage 3 correlated strongly, which the authors read as continuity across the problem-solving process.
 5. **Convergent relations with established measures were present but small.** AUT Fluency correlated modestly with Stage 1 Complexity, and Realistic Presented Problems (RPP) Originality correlated modestly with Stage 2 and Stage 3 Originality — related constructs, but far from interchangeable ones.
-6. **Scaffolding moved some students sharply.** In pilots with elementary, [[k-12|junior high]] and senior high school students, some participants who performed weakly in Stage 1 showed marked improvement in solution quality after AI-powered scaffolding in Stage 4 — a pattern the authors align with Dumas et al.'s "Prompted Shifters" profile.
+6. **Scaffolding moved some students sharply.** In pilots with elementary, [[secondary-education|junior high]] and senior high school students, some participants who performed weakly in Stage 1 showed marked improvement in solution quality after AI-powered scaffolding in Stage 4 — a pattern the authors align with Dumas et al.'s "Prompted Shifters" profile.
 7. **The claim is explicitly preliminary.** The manuscript is a preprint that has not undergone peer review, the psychometric sample is small, and the cross-stage pilots are reported qualitatively rather than with group-level statistics.
 
 ## The problem: why product-static creativity assessment loses the process

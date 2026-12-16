@@ -1,7 +1,7 @@
 ---
 title: "Consequential Linkage in Generative AI-Supported Engineering Assessment"
 created: "2026-11-27T05:33:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-11-21"
 doi: "10.3390/app162311551"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu and Wang (2026) propose consequential linkage, a task-bounded rule for deciding whether a computational feature genuinely bears on a specific engineering claim in [[generative-ai|GenAI]]-supported assessment. A warranted positive relation requires four jointly necessary, non-compensatory conditions — technical admissibility, claim relevance, consequential sensitivity and response visibility — with technical adequacy checked separately. Drawing on retained de-identified teaching material from two [[higher-ed|undergraduate]] semiconductor-engineering contexts at one university and on analytical comparisons from students' actual [[simulation|simulations]], the paper distinguishes criterion-grounded corroboration from nonmaterial variation, unresolved material conflict, visible technical error and not-assessable states. It keeps the inference inside the submitted record: nothing here establishes authorship, unaided competence or AI dependence, and the procedure has not been independently validated.
+> **Synthesis:** Liu and Wang (2026) propose consequential linkage, a task-bounded rule for deciding whether a computational feature genuinely bears on a specific engineering claim in [[generative-ai|GenAI]]-supported assessment. A warranted positive relation requires four jointly necessary, non-compensatory conditions — technical admissibility, claim relevance, consequential sensitivity and response visibility — with technical adequacy checked separately. Drawing on retained de-identified teaching material from two [[undergraduate-education|undergraduate]] semiconductor-engineering contexts at one university and on analytical comparisons from students' actual [[simulation|simulations]], the paper distinguishes criterion-grounded corroboration from nonmaterial variation, unresolved material conflict, visible technical error and not-assessable states. It keeps the inference inside the submitted record: nothing here establishes authorship, unaided competence or AI dependence, and the procedure has not been independently validated.
 
 ## Key Findings
 1. **The decision unit is a claim–feature pair.** One bounded engineering claim is examined against one identifiable feature of a computational representation, rather than scoring a whole submission or inferring an unobserved [[student-modeling|student model]].

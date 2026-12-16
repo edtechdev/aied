@@ -1,7 +1,7 @@
 ---
 title: "Natural Language Processing for Aligning Readings with Learning Objectives and Assessing Topic Balance in Dental Education"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/nlp-reading-lists-dental-education-2026.md']
 confidence: high
@@ -22,6 +22,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -39,7 +43,7 @@ source_depth: full text
 
 ## The review burden the workflow targets
 
-Alignment means that objectives, teaching activities, readings, and [[assessment|assessments]] all point at the same intended outcomes. In practice those pieces move at different speeds: reading lists and assessments are often refreshed annually while formal objectives and program documents change more slowly, so students can end up assessed on material their assigned readings do not support. Constructive alignment names the goal, and curriculum mapping has long been the tool that makes it visible in [[medical-education|health-professions education]], but mapping is labor-intensive because it depends on coordinated faculty review of course documents. Existing NLP work has automated parts of outcome-to-outcome and standard-to-item matching in general [[higher-ed|higher education]], yet that work had not been applied to dental curricula or to reading lists, and it rarely asks whether a specific reading provides direct, objective-specific support at scale. This study targets that gap by treating the public dental literature as a candidate pool from which readings could be drawn.
+Alignment means that objectives, teaching activities, readings, and [[assessment|assessments]] all point at the same intended outcomes. In practice those pieces move at different speeds: reading lists and assessments are often refreshed annually while formal objectives and program documents change more slowly, so students can end up assessed on material their assigned readings do not support. Constructive alignment names the goal, and curriculum mapping has long been the tool that makes it visible in [[professions-education|health-professions education]], but mapping is labor-intensive because it depends on coordinated faculty review of course documents. Existing NLP work has automated parts of outcome-to-outcome and standard-to-item matching in general [[higher-ed|higher education]], yet that work had not been applied to dental curricula or to reading lists, and it rarely asks whether a specific reading provides direct, objective-specific support at scale. This study targets that gap by treating the public dental literature as a candidate pool from which readings could be drawn.
 
 ## On topic is not the same as supportive
 

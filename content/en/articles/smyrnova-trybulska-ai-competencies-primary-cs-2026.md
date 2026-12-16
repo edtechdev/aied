@@ -2,7 +2,7 @@
 title: "Polish and Ukrainian Future and Early-Career Educators' Perspectives on AI Competencies and Curriculum Priorities in Primary Computer Science Education"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/smyrnova-trybulska-ai-competencies-primary-cs-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111877"
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 foundations: [ai-literacy, teacher-ai-competency, computational-thinking, critical-thinking, curriculum-design]
 technology: [educational-robotics, prompt-engineering]
@@ -39,7 +43,7 @@ methods: [mixed-methods-research]
 
 ## Why primary computer science raises new AI demands
 
-[[cs-education|Computer science education]] in [[k-12|primary school]] shapes children's earliest ideas about digital technologies, [[computational-thinking|computational thinking]], and responsible participation in digital environments, and AI is becoming an explicit component of that curriculum. The authors argue that preparing for AI-enhanced primary classrooms requires more than technical familiarity: future teachers must introduce age-appropriate AI concepts, support critical evaluation of AI-generated content, and manage concerns about misinformation, bias, and privacy. Prior work shows pre-service teachers often lack such preparation, and comparative evidence from Central and Eastern Europe is scarce. This study therefore asked how Polish and Ukrainian educators rank curriculum priorities, which AI competencies primary pupils should develop, and what [[teacher-ai-competency|professional-development needs]] follow, treating the three as related but distinct dimensions.
+[[cs-education|Computer science education]] in [[primary-education|primary school]] shapes children's earliest ideas about digital technologies, [[computational-thinking|computational thinking]], and responsible participation in digital environments, and AI is becoming an explicit component of that curriculum. The authors argue that preparing for AI-enhanced primary classrooms requires more than technical familiarity: future teachers must introduce age-appropriate AI concepts, support critical evaluation of AI-generated content, and manage concerns about misinformation, bias, and privacy. Prior work shows pre-service teachers often lack such preparation, and comparative evidence from Central and Eastern Europe is scarce. This study therefore asked how Polish and Ukrainian educators rank curriculum priorities, which AI competencies primary pupils should develop, and what [[teacher-ai-competency|professional-development needs]] follow, treating the three as related but distinct dimensions.
 
 ## Comparing two national samples
 

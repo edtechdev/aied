@@ -2,7 +2,7 @@
 title: "VETTING: A dual-LLM framework for in-loop safety verification via policy isolation in educational AI"
 doi: "10.1016/j.caeai.2026.100646"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai, llm]
 ethics: [pedagogical-safety]
@@ -17,6 +17,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Li et al. (2026) report that VETTING: A dual-[[llm|LLM]] framework for in-loop safety verification via policy isolation in educational AI
@@ -24,7 +28,7 @@ ai_assist:
 ## Key Findings
 
 - VETTING is a dual-LLM architecture that separates response generation from policy verification: a generator LLM produces responses and a separate verifier LLM checks them against safety policies at runtime.
-- In an in situ deployment with 151 [[k-12|middle school]] students in a writing activity, VETTING detected safety violations with high precision and recall: human audit confirmed 50 true positives against 3 false positives, with an estimated 4.8 violations missed.
+- In an in situ deployment with 151 [[secondary-education|middle school]] students in a writing activity, VETTING detected safety violations with high precision and recall: human audit confirmed 50 true positives against 3 false positives, with an estimated 4.8 violations missed.
 - The deployment was associated with an estimated 91.2% reduction in inappropriate content exposure, at the cost of a rise of about a fifth in token usage; median response latency on verification-triggered turns more than doubled, from 2.9 s to 6.6 s.
 - Across 1250 student–[[student-ai-interaction|AI interaction]] turns, only 51 turns triggered verification, concentrated in 25 conversations; the presence of risky keywords in prompts raised the odds of verification failure more than fourfold.
 - The work documents a taxonomy of student boundary-testing behaviors observed during authentic classroom use: eight violation categories, led by Romantic or Intimate Relationship Themes, then Inappropriate or Mature Topics, with students frequently rephrasing or escalating prompts after verification failures.

@@ -1,7 +1,7 @@
 ---
 title: "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, socratic-method]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,7 +56,7 @@ User interaction follows a cyclical four-phase model centered on the student as 
 3. **Defend.** For each question, the student writes a reflective defense — the system's primary [[reflection|reflective]] mechanism — which is not accepted uncritically.
 4. **Improve.** Once the defense clears the [[reflection|reflection gate]], the student "unlocks" a concrete revision suggestion and a writing tip that build on the student's own reasoning.
 
-The internal pipeline performs argument parsing, feature detection, epistemic state classification, trigger prioritization (ranking the top 2–3 issues to avoid cognitive overload), and question module selection as hidden reasoning steps — only the final questions are surfaced to the student. This design foregrounds [[student-ai-interaction|student agency]] over automation, positioning Prober.ai closer to an [[intelligent-tutoring|intelligent tutoring]] experience than a text-generation tool.
+The internal pipeline performs argument parsing, feature detection, epistemic state classification, trigger prioritization (ranking the top 2–3 issues to avoid cognitive overload), and question module selection as hidden reasoning steps — only the final questions are surfaced to the student. This design foregrounds [[agency|student agency]] over automation, positioning Prober.ai closer to an [[intelligent-tutoring|intelligent tutoring]] experience than a text-generation tool.
 
 ## The Reflection Gate
 
@@ -61,7 +65,7 @@ The reflection gate makes pedagogical friction enforceable rather than cosmetic.
 - **Layer 1 — Deterministic assessment:** a fast heuristic scores the defense on filler content, a minimum length floor, the presence of reasoning markers, and topical relevance, producing a 0–4 reflection score with machine-readable reason codes.
 - **Layer 2 — Model-side gate:** only a cleared defense reaches the model, which itself is constrained to return a status of either `coaching` or `unlocked`.
 
-A thin defense does not unlock a suggestion; instead the gate returns a targeted coaching nudge (e.g., "Add the *because*: explain the reasoning link"). Crucially, the gate never traps an earnest student — after two coached attempts, a genuine effort is allowed through to a more scaffolded hint. This operationalizes [[productive-failure|productive struggle]], making the reflection itself a second learning moment, and aligns the interaction with [[self-regulated-learning|self-regulated learning]] by placing the locus of cognitive effort on the writer rather than the [[generative-ai|AI]].
+A thin defense does not unlock a suggestion; instead the gate returns a targeted coaching nudge (e.g., "Add the *because*: explain the reasoning link"). Crucially, the gate never traps an earnest student — after two coached attempts, a genuine effort is allowed through to a more scaffolded hint. This operationalizes [[desirable-difficulties|productive struggle]], making the reflection itself a second learning moment, and aligns the interaction with [[self-regulated-learning|self-regulated learning]] by placing the locus of cognitive effort on the writer rather than the [[generative-ai|AI]].
 
 ## Persona System
 

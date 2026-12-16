@@ -1,7 +1,7 @@
 ---
 title: "“When AI Can Do the Task, Is Learning Still Worth It and Am I Capable?” Scales for Learning Value and Self-Efficacy in the Context of AI and Links to AI Use and Academic Outcomes"
 created: "2026-11-16T09:08:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Mirpour, M.", "Behdarvandirad, S."]
 published: "2026"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Mirpour and Behdarvandirad built and validated two three-item scales for the motivational question [[generative-ai|generative AI]] has made unavoidable: whether students still value learning material themselves when a tool can produce the work, and whether they believe they can learn without it. Across 882 US [[higher-ed|undergraduates]], the two constructs separated cleanly in factor analysis, with a model that fit the data closely, held across traditional-age and [[adult-learning|adult learners]], and predicted effort and persistence beyond conventional task value and [[self-efficacy|self-efficacy]]. Students who used AI more scored lower on both, and just over half of AI use's negative association with effort ran indirectly through them, with no direct path remaining. The authors' practical claim is that [[motivation|motivation]] in AI-rich contexts is the variable to measure, not the amount of AI use.
+> **Synthesis:** Mirpour and Behdarvandirad built and validated two three-item scales for the motivational question [[generative-ai|generative AI]] has made unavoidable: whether students still value learning material themselves when a tool can produce the work, and whether they believe they can learn without it. Across 882 US [[undergraduate-education|undergraduates]], the two constructs separated cleanly in factor analysis, with a model that fit the data closely, held across traditional-age and [[adult-learning|adult learners]], and predicted effort and persistence beyond conventional task value and [[self-efficacy|self-efficacy]]. Students who used AI more scored lower on both, and just over half of AI use's negative association with effort ran indirectly through them, with no direct path remaining. The authors' practical claim is that [[motivation|motivation]] in AI-rich contexts is the variable to measure, not the amount of AI use.
 
 ## Key Findings
 

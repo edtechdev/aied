@@ -1,7 +1,7 @@
 ---
 title: "Bias and Reliability in Learning-Style Inference from Student–AI Dialogues: An Evaluation of GPT-4o and Gemini 2.0 Flash"
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/learning-style-inference-bias-student-ai-dialogues-2026.md']
 confidence: high
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Zamanifard, Goudarzi, and Robb (2026) evaluate how fragile the promise of personalized learning is when it rests on reading learners from their conversations. Working from Index of Learning Styles questionnaire labels for 153 [[higher-ed|undergraduate]] participants, they asked GPT-4o and Gemini 2.0 Flash to infer three Felder-Silverman dimensions from short, task-focused problem-solving dialogues. Under five-fold cross-validation with deterministic prompting, accuracy and support-weighted F1 looked moderate on Sensing-Intuitive and Sequential-Global, yet neither model cleared the empirical majority-class baselines on those dimensions. Macro-F1, balanced accuracy and per-class recall showed why: the scores came from overpredicting the dominant label, with Intuitive and Global learners systematically under-identified. Few-shot prompting produced mixed effects and sometimes made the bias worse — in one condition GPT-4o identified none of the 39 Intuitive learners — while Active-Reflective classification stayed unstable and even leaned in opposite directions across the two models. The paper's contribution is a methodological warning for [[student-modeling|student modeling]]: LLM-generated learner-style labels are uncertain, bias-prone signals rather than stable learner profiles, and dialogue-based [[personalized-learning|personalized learning]] needs bias-aware evaluation and uncertainty-sensitive design.
+> **Synthesis:** Zamanifard, Goudarzi, and Robb (2026) evaluate how fragile the promise of personalized learning is when it rests on reading learners from their conversations. Working from Index of Learning Styles questionnaire labels for 153 [[undergraduate-education|undergraduate]] participants, they asked GPT-4o and Gemini 2.0 Flash to infer three Felder-Silverman dimensions from short, task-focused problem-solving dialogues. Under five-fold cross-validation with deterministic prompting, accuracy and support-weighted F1 looked moderate on Sensing-Intuitive and Sequential-Global, yet neither model cleared the empirical majority-class baselines on those dimensions. Macro-F1, balanced accuracy and per-class recall showed why: the scores came from overpredicting the dominant label, with Intuitive and Global learners systematically under-identified. Few-shot prompting produced mixed effects and sometimes made the bias worse — in one condition GPT-4o identified none of the 39 Intuitive learners — while Active-Reflective classification stayed unstable and even leaned in opposite directions across the two models. The paper's contribution is a methodological warning for [[student-modeling|student modeling]]: LLM-generated learner-style labels are uncertain, bias-prone signals rather than stable learner profiles, and dialogue-based [[personalized-learning|personalized learning]] needs bias-aware evaluation and uncertainty-sensitive design.
 
 ## Key Findings
 1. **Aggregate accuracy never meaningfully beat the majority-class baseline.** On zero-shot Sensing-Intuitive, both models landed below the 74.5% majority baseline; on Sequential-Global, GPT-4o only edged past its baseline.

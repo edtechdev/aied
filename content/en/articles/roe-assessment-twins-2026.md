@@ -2,7 +2,7 @@
 title: "Assessment twins: An approach for strengthening assessment validity in the age of generative AI"
 doi: "10.37074/jalt.2026.9.2.3"
 created: "2026-08-22T17:35:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -13,6 +13,11 @@ level: [higher ed]
 sources: ['raw/papers/roe-assessment-twins-2026.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Roe, Perkins & Giray (2026) introduce **[[assessment|assessment]] twins** as a practical approach to redesigning assessment tasks for the age of [[generative-ai|generative AI]]. An assessment twin pairs a GenAI-vulnerable task (e.g., a take-home essay) with a second, less vulnerable task assessing the same [[learning-gains|learning outcomes]], scheduled closely to allow cross-verification — enhancing [[assessment-validity|assessment validity]] without abandoning pedagogically valuable assessment formats. The paper maps GenAI threats across Messick's six strands of validity evidence and proposes a three-step [[design-thinking|design process]] (identify vulnerabilities, align outcomes/select the twin, develop interdependent marking). It directly addresses the [[academic-integrity|academic integrity]] problem of GenAI, complementing detection-focused responses with a validity-driven, [[pedagogy|pedagogy]]-first design strategy for [[ai-education|AI-mediated assessment]].
@@ -27,7 +32,7 @@ page_kind: [framework]
 
 ## The validity problem GenAI creates
 
-GenAI's advanced capability to produce extended works leads to GenAI-assisted [[ai-detection|plagiarism]] ('Aigiarism'), making it challenging to determine whether students' work is their own and compromising assessment validity — since it becomes impossible to identify whether students have met course standards. AI detection was rapidly promoted as a remedy, but detection is now "all but impossible" and surveillance-focused responses can harm the relational dimension of assessment ([[trust|trust]] between students and institutions). Structural assessment redesign is a more robust and pragmatic response, though the literature offers few clear methods — a gap this paper addresses.
+GenAI's advanced capability to produce extended works leads to GenAI-assisted [[academic-integrity|plagiarism]] ('Aigiarism'), making it challenging to determine whether students' work is their own and compromising assessment validity — since it becomes impossible to identify whether students have met course standards. AI detection was rapidly promoted as a remedy, but detection is now "all but impossible" and surveillance-focused responses can harm the relational dimension of assessment ([[trust|trust]] between students and institutions). Structural assessment redesign is a more robust and pragmatic response, though the literature offers few clear methods — a gap this paper addresses.
 
 ## The assessment twins concept
 

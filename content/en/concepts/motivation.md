@@ -1,7 +1,7 @@
 ---
 title: Motivation
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ Why a reader reaches for AI is itself a measurable variable: the AIR scale resol
 
 - **Two brief scales separate valuing learning from feeling able to learn it without the tool.** Across 882 US undergraduates, learning value and learning self-efficacy in AI contexts were distinct factors, both negatively associated with AI use, and together they carried over half of AI use's negative association with effort expenditure ([[mirpour-learning-value-self-efficacy-ai-scales-2026|Mirpour & Behdarvandirad (2026)]]).
 
-**Motivation in AI-mediated engagement** examines how motivational quality (not just quantity) changes with AI. **[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva et al.]]** combined self-determination theory with [[network-analysis|epistemic network analysis]] to study engagement with [[generative-ai|generative AI]]. **[[liang-ai-learning-motivation-sdt-2026|Liang et al. (2026)]]** traced motivation developmentally via latent transition analysis of **2,086 [[k-12|secondary]] students** in a year-long AI curriculum, finding three stable profiles (Disengaged, Developing, Self-Determined) and that reaching the Self-Determined profile predicted the largest [[ai-literacy|AI literacy]] gains. **[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]** used goal-setting theory with **758 [[higher-ed|university]] [[multilingual-learning|English learners]]**, showing that **teacher support** drives AI-assisted engagement primarily through mastery-approach and performance-approach goals (the approach, not avoidance, goal orientations). Together these studies show that motivation in AI contexts is both developmental and socially scaffolded — it shifts over time and responds to teacher support and goal framing, not just tool design.
+**Motivation in AI-mediated engagement** examines how motivational quality (not just quantity) changes with AI. **[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva et al.]]** combined self-determination theory with [[network-analysis|epistemic network analysis]] to study engagement with [[generative-ai|generative AI]]. **[[liang-ai-learning-motivation-sdt-2026|Liang et al. (2026)]]** traced motivation developmentally via latent transition analysis of **2,086 [[secondary-education|secondary]] students** in a year-long AI curriculum, finding three stable profiles (Disengaged, Developing, Self-Determined) and that reaching the Self-Determined profile predicted the largest [[ai-literacy|AI literacy]] gains. **[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]** used goal-setting theory with **758 [[higher-ed|university]] [[multilingual-learning|English learners]]**, showing that **teacher support** drives AI-assisted engagement primarily through mastery-approach and performance-approach goals (the approach, not avoidance, goal orientations). Together these studies show that motivation in AI contexts is both developmental and socially scaffolded — it shifts over time and responds to teacher support and goal framing, not just tool design.
 
 Goal orientation also routes how the tool is used: mastery and normative performance goals tend to support elaboration and refinement, whereas appearance performance goals make effort-minimization and protecting perceived competence more likely — so the same assistant scaffolds or substitutes for thinking depending on the motivational climate ([[oby-chatgpt-use-learning-framework-2026|Øby, 2026]]). Reward motivation can blunt AI feedback's reach: for [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]], the credibility–perceived-learning link weakened as grade-based reward sensitivity rose — simple slopes b = 0.733, 0.607 and 0.483 at low, mean and high sensitivity.
 

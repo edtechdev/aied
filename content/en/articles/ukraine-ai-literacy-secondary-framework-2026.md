@@ -2,7 +2,7 @@
 title: "AI literacy in secondary education: Framework, assessment, and professional development in the Ukrainian context"
 doi: "10.1016/j.caeai.2026.100605"
 created: "2026-09-01T09:45:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-ai-competency]
 technology: [generative-ai]
@@ -14,6 +14,11 @@ level: [k 12, secondary]
 sources: ["raw/papers/ukraine-ai-literacy-secondary-framework-2026.md"]
 confidence: high
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Marienko, Markova, and Semerikov (2026) investigate [[ai-literacy|AI literacy]] among Ukrainian secondary educators through a sequential explanatory [[mixed-methods-research|mixed-methods]] design spanning a national survey (n = 2018), targeted educator surveys (n = 116), professional-development evaluation (n = 1130), and systematic mapping of European Open Science Cloud (EOSC) services. They find that while 84% of surveyed educators report using AI in professional practice, only 11% can identify specialized services beyond [[generative-ai|ChatGPT]] — a pattern of high adoption coupled with limited specialized awareness. The study proposes a five-level AI literacy framework (Awareness, Application, Evaluation, Creation, [[ethics|ethics]]) integrated with three paradigms of [[ai-education|AI in education]] (AI-directed, AI-supported, AI-empowered), and shows a professional-development intervention yields a 24% improvement in AI competence.
@@ -23,7 +28,7 @@ page_kind: [framework, evaluation]
 - 84% of Ukrainian secondary educators report using AI in professional practice, but only 11% can identify specialized AI services beyond ChatGPT — high adoption with limited specialized awareness.
 - A five-level AI literacy framework (Awareness, Application, Evaluation, Creation, Ethics) is proposed, integrated with three paradigms of AI in education (AI-directed, AI-supported, AI-empowered).
 - A professional-development intervention produced a 24% improvement in AI competence, with the largest gains in practical application (+27%) and [[critical-thinking|critical evaluation]] (+26%).
-- Systematic analysis identified 22 EOSC AI services applicable to [[k-12|secondary education]], particularly in [[biology-education|biology]] and geography.
+- Systematic analysis identified 22 EOSC AI services applicable to [[secondary-education|secondary education]], particularly in [[biology-education|biology]] and geography.
 - The crisis-affected Ukrainian context accelerates digital adoption while highlighting infrastructure gaps.
 
 ## What this means for practice

@@ -1,7 +1,7 @@
 ---
 title: Ethics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [business-education, equity-in-ai-education, privacy, bias-mitigation, regulation, pedagogical-safety, academic-integrity, ai-use-disclosure, governance, ai-literacy, cognitive-offloading, teacher-role, teacher-education, chemistry-education, biology-education, civic-and-political-education]
-connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026]
+connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026]
 connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
@@ -24,7 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Ethics** — the moral principles governing the design, deployment, and use of AI in educational contexts. [[ai-education|AI education]] ethics spans [[privacy|data privacy]], algorithmic fairness, transparency, accountability, and the broader question of what AI should and should not do in learning environments. It is the normative foundation for the other AI-education concerns — [[equity-in-ai-education|equity]], [[bias-mitigation|bias mitigation]], [[academic-integrity|academic integrity]], [[governance|governance]], and [[pedagogical-safety|pedagogical safety]] — and the field is increasingly moving from abstract principle lists toward situated, context-sensitive, and institutionally-supported ethical practice.
@@ -105,7 +108,7 @@ That practical case is reinforced by empirical work on how ethics functions insi
 
 **The sign of that mechanism depends on what follows it.** Among 584 undergraduates whose AI competence came from self-study, competence raised AI ethical awareness (β = 0.644, p < .001). Ethical awareness then raised [[anxiety-and-stress|AI anxiety]] (β = 0.439, p < .001) rather than lowering it — indirect-only mediation, read by the authors as awareness awakened without a coping framework ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu et al. (2026)]]). Their conclusion for ethics teaching is that it cannot stop at the cognitive level. A transparency or privacy concern has to arrive with the governance route that answers it, which is why their proposed module sits inside [[legal-education|legal education]].
 
-Ethical awareness, reflective reasoning, and [[self-report-measures|self-reported]] responsible practice develop largely independently. Across three annual waves of 350 Nigerian computing [[higher-ed|undergraduates]], [[ayanwale-ethical-engagement-ai-growth-modeling-2026|Ayanwale et al. (2026)]] found all three rose substantially, yet their growth factors were near-uncorrelated and initial awareness did not predict later growth.
+Ethical awareness, reflective reasoning, and [[self-report-measures|self-reported]] responsible practice develop largely independently. Across three annual waves of 350 Nigerian computing [[undergraduate-education|undergraduates]], [[ayanwale-ethical-engagement-ai-growth-modeling-2026|Ayanwale et al. (2026)]] found all three rose substantially, yet their growth factors were near-uncorrelated and initial awareness did not predict later growth.
 
 Confidence in ethical procedure can rise while self-knowledge stays where it was. [[pal-ethically-aware-learning-ai-classroom-2026|Pal, Jones, and Hoover (2026)]] built GenAI into an undergraduate leadership ethics elective, sequencing the same [[case-based-learning|case]] once unaided and once with ChatGPT, and analyzed 38 matched confidence surveys from roughly 80 students. On a 0–10 scale, self-rated ability to recognize the ethical dilemma moved from 7.24 to 8.39 and to make a sound and justifiable decision from 7.24 to 8.45, both at p < .001, and using ethical theories to explain a decision rose from 5.39 to 7.08. The two introspective items — identifying one's own virtues, values and rights (p = .063) and explaining how personal values affect a decision (p = .124) — did not move, which locates the gain in procedural skill rather than moral self-knowledge.
 

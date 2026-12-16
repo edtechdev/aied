@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in special education mapping sixty years of research through bibliometric analysis and implications for practice"
 created: "2026-11-27T09:13:21-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 published: "2026-11-26"
 type: article
 authors: ["Bahati Shabani Nzeyimana", "Emad K. Hussein"]
@@ -28,11 +28,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Nzeyimana and Hussein (2026) map six decades of research on [[ai-education|artificial intelligence]] in [[special-education]] using a bibliometric analysis of 977 Scopus-indexed publications spanning the mid-1960s to the mid-2020s. They identify three phases — sparse output until the late 1990s, gradual growth from 2000 to 2010, and sharp acceleration after 2010 — and a research base concentrated in a small number of countries, led by the United States and China. Keyword co-occurrence yields seven thematic clusters, from human–computer interaction and adaptive environments to [[machine-learning|machine learning]], [[assistive-technology|assistive technology]] and [[llm|large language models]]. The analysis maps the field's structure and dependencies rather than evaluating whether any tool improves outcomes, and its central practical message is that teacher preparation, [[ethics|ethical]] [[governance|governance]] and contextual validation remain thin relative to technical production.
+> **Synthesis:** Nzeyimana and Hussein (2026) map six decades of research on [[ai-technologies|artificial intelligence]] in [[special-education]] using a bibliometric analysis of 977 Scopus-indexed publications spanning the mid-1960s to the mid-2020s. They identify three phases — sparse output until the late 1990s, gradual growth from 2000 to 2010, and sharp acceleration after 2010 — and a research base concentrated in a small number of countries, led by the United States and China. Keyword co-occurrence yields seven thematic clusters, from human–computer interaction and adaptive environments to [[machine-learning|machine learning]], [[assistive-technology|assistive technology]] and [[llm|large language models]]. The analysis maps the field's structure and dependencies rather than evaluating whether any tool improves outcomes, and its central practical message is that teacher preparation, [[ethics|ethical]] [[governance|governance]] and contextual validation remain thin relative to technical production.
 
 ## Key Findings
 1. **Output accelerated sharply after 2010.** Publication counts stayed low until the late 1990s, rose gradually through 2010, then climbed steeply, reaching their highest annual levels in the most recent years.

@@ -2,7 +2,7 @@
 title: "Generative AI as a cognitive partner: personalised GPTs and differentiated learning in undergraduate teacher education"
 doi: "10.1007/s11423-026-10746-4"
 created: "2026-10-18T21:25:57-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.1007_s11423-026-10746-4.md']
 confidence: medium
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -65,7 +69,7 @@ The artifact results are the study's strongest [[quantitative-research|quantitat
 - The study is a small single cohort (fourteen students) in one disciplinary domain at one institution, so outcomes may differ in humanities or social-science contexts, and the author presents the findings as exploratory and context-bound.
 - Much of the evidence is participants' accounts and researcher interpretation of interaction traces rather than direct causal measures of learning gain, and some improvement may reflect structured reflection and revision rather than AI scaffolding.
 - The intervention ran on OpenAI's GPT-4-class models through the ChatGPT Custom GPT platform; the author describes it at platform level precisely because model updates make a version-pinned replication impossible.
-- [[cognitive-offloading|Cognitive load]] was not measured directly, so the complexity-management findings are reported strategies rather than proof of reduced intrinsic or extraneous load.
+- [[cognitive-load-theory|Cognitive load]] was not measured directly, so the complexity-management findings are reported strategies rather than proof of reduced intrinsic or extraneous load.
 - The artifact comparison is a within-design pre/post of rubric scores with no comparison condition, so it cannot separate the effect of the agents from the effect of the reflection routine or from ordinary coursework improvement.
 
 ## Citation

@@ -1,7 +1,7 @@
 ---
 title: "Designing Scalable and Adaptive AI Feedback: Student Perceptions of AI and Hybrid Human-AI Feedback Across Performance Levels"
 created: "2026-11-26T04:40:00-05:00"
-updated: "2026-11-26T04:40:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1016/j.caeai.2026.100698"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yap and Liu (2026) compare how [[higher-ed|undergraduates]] perceive two [[feedback|feedback]] architectures in a large foundational finance unit: feedback generated entirely by an AI model, and a hybrid model in which educators first wrote rule-based feedback tied to [[assessment|assessment]] criteria, item mappings and performance bands, and the AI then extended that vetted material with personalized feedforward. Across 118 medium- and high-performing students, the two architectures did not differ significantly on perceived utility, supportiveness, [[motivation|motivation]] or support for future learning. The one interaction that held was on supportiveness: medium performers rated the AI-only feedback more supportive than the hybrid, while within the hybrid condition high performers rated it more supportive than medium performers. An exploratory pattern suggested high performers valued hybrid feedback more for future learning, but that interaction did not reach significance. The contribution is a design finding, not an effectiveness claim: in this study the difference between the two conditions was architecture rather than authorship, and the aggregate null hid a subgroup difference.
+> **Synthesis:** Yap and Liu (2026) compare how [[undergraduate-education|undergraduates]] perceive two [[feedback|feedback]] architectures in a large foundational finance unit: feedback generated entirely by an AI model, and a hybrid model in which educators first wrote rule-based feedback tied to [[assessment|assessment]] criteria, item mappings and performance bands, and the AI then extended that vetted material with personalized feedforward. Across 118 medium- and high-performing students, the two architectures did not differ significantly on perceived utility, supportiveness, [[motivation|motivation]] or support for future learning. The one interaction that held was on supportiveness: medium performers rated the AI-only feedback more supportive than the hybrid, while within the hybrid condition high performers rated it more supportive than medium performers. An exploratory pattern suggested high performers valued hybrid feedback more for future learning, but that interaction did not reach significance. The contribution is a design finding, not an effectiveness claim: in this study the difference between the two conditions was architecture rather than authorship, and the aggregate null hid a subgroup difference.
 
 ## Key Findings
 

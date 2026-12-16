@@ -1,7 +1,7 @@
 ---
 title: "Tutor CoPilot: A human-AI approach for scaling real-time expertise"
 created: "2026-09-07T10:00:00-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role]
 technology: [human-in-the-loop-ai, intelligent-tutoring]
@@ -13,6 +13,11 @@ level: [k 12]
 page_kind: [evaluation]
 sources: ['raw/papers/2410.03017.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Wang, Ribeiro, Robinson, Loeb, and Demszky (2024) introduce **Tutor CoPilot**, a human-AI system that gives novice [[k-12|K-12]] tutors real-time, expert-like guidance drawn from a model of experienced tutors' reasoning, and report the first [[rct|randomized controlled trial]] of a human-AI system in live tutoring. Across 900 tutors and roughly 1,800 students from historically under-served communities, students of tutors randomly assigned access to Tutor CoPilot were **modestly more likely to master topics** (exit-ticket pass, statistically significant), with the largest gains — **nearly ten percentage points** — among students of lower-rated tutors, whose outcomes rose to match those of higher-rated tutors in the control group. The system cost only about **\$20 per tutor annually**, and an analysis of 550,000+ tutoring messages showed treatment tutors shifted toward high-quality strategies (asking guiding questions, prompting students to explain) and away from giving away answers. The result positions AI as an augmentation of the [[teacher-role|teacher]] rather than a replacement, echoing the "teacher augmentation" strand of AI-in-education [[research-methods-aied|research]].
@@ -28,7 +33,7 @@ Out-of-the-box LLMs struggle in real K-12 settings because they are trained on w
 Tutor CoPilot sits alongside the tutor's chat interface and, when activated, pulls in the ongoing conversation context, lesson topic, and the tutor's chosen [[pedagogy|pedagogical]] strategy (e.g., "provide a hint") to generate guidance. Key design features:
 
 - **Privacy and safety.** Student and tutor names are automatically de-identified (via Edu-ConvoKit) using placeholders, and only the 10 most recent messages are shared with external LM services to limit data exposure.
-- **Expert-like guidance.** The Bridge method generates suggestions that lighten tutors' [[cognitive-offloading|cognitive load]] — they need not figure out how to prompt the model themselves.
+- **Expert-like guidance.** The Bridge method generates suggestions that lighten tutors' [[cognitive-load-theory|cognitive load]] — they need not figure out how to prompt the model themselves.
 - **Tutor autonomy.** Tutors can edit, regenerate, or switch the strategy behind a suggestion; available strategies include providing a solution, a [[worked-examples|worked example]], a minor correction, a similar problem, simplifying the question, affirming a correct answer, or encouraging the student. Rather than offering a single autocomplete, the system presents options across strategies, preserving tutor judgment.
 
 ## Study design

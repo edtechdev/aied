@@ -1,7 +1,7 @@
 ---
 title: "Human authors’ reflections on scholarly writing using AI"
 created: "2026-11-30T07:21:48-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Ling, G. C.", "Zhang, L.", "Vanniasinkam, T."]
 published: "2026"
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -62,7 +66,7 @@ None of this is visible in a clean draft, which is why the authors present an an
 
 Attribution is the question the authors leave open. Because the model was invited in as a co-author, how to describe its contribution arose during the work rather than after it. Their answer is procedural: disclosure should let readers understand the nature and extent of the involvement while keeping a clear line between assistance and authorship. Their own declaration names the platform and version, specifies literature synthesis, drafting and language refinement as the roles, and states that all content was reviewed, verified and approved by the authors, who accept full responsibility.
 
-They also note the other constraint: how far an author may go depends on the [[ai-use-disclosure|AI policy]] of the journal and publisher, so the same manuscript might be acceptable in one venue and not another. For teaching, that variability is the lesson — students use these tools for assignments, sometimes against institutional policy, and a rule that differs by venue is harder to internalize than a demonstrated standard of verification.
+They also note the other constraint: how far an author may go depends on the [[educational-policy-ai|AI policy]] of the journal and publisher, so the same manuscript might be acceptable in one venue and not another. For teaching, that variability is the lesson — students use these tools for assignments, sometimes against institutional policy, and a rule that differs by venue is harder to internalize than a demonstrated standard of verification.
 
 ## What this means for practice
 

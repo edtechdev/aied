@@ -1,7 +1,7 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T07:11:46-05:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "An instructor-controlled AI feedback platform for college essays: feedback prompts drawn from an OER library of 200+ types, structured student reflections on each AI suggestion, an instructor dashboard with an AI class summary, and LTI integration with Canvas, Blackboard and Moodle."
 url: https://myessayfeedback.ai/
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
 ---
 
-MyEssayFeedback puts the instructor between the student and the model. Rather than handing students a general [[conversational-ai|chatbot]], an instructor sets an assignment, chooses which kinds of feedback the AI may give, and then reads both the drafts and the students' written reflections on what the AI said. The design bets that the value of [[feedback|AI feedback]] lies in the revision conversation it starts, not in the volume of comments it produces.
+MyEssayFeedback puts the instructor between the student and the model. Rather than handing students a general [[conversational-ai|chatbot]], an instructor sets an assignment, chooses which kinds of feedback the AI may give, and then reads both the drafts and the students' written reflections on what the AI said. The design bets that the value of [[ai-feedback-quality|AI feedback]] lies in the revision conversation it starts, not in the volume of comments it produces.
 
 ## What you can do with it
 

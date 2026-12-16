@@ -2,7 +2,7 @@
 title: "GenAI-enabled educational game development: the effects of a scripted mystery role-playing game on students’ learning experience and learning outcomes in legal education"
 doi: "10.1186/s41239-026-00634-5"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/xie-genai-mystery-game-legal-education-2026.md']
 confidence: high
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -33,7 +37,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. Eighty-four [[higher-ed|undergraduate]] law students at a single Chinese university were assigned by drawing lots to the game condition (*N* = 42) or to lecture-based instruction (*N* = 42), with the same instructor, intended content, learning objectives and time allocation in both arms.
+1. Eighty-four [[undergraduate-education|undergraduate]] law students at a single Chinese university were assigned by drawing lots to the game condition (*N* = 42) or to lecture-based instruction (*N* = 42), with the same instructor, intended content, learning objectives and time allocation in both arms.
 2. The game was a Scripted Mystery Role-Playing Game built on *The Case of the Speluncean Explorers*, with seven characters of differing identity, personality, strengths and weaknesses, played in six stable groups of seven.
 3. Gemini 3 Pro, accessed through the [[conversational-ai|chatbot]] interface, was used only during development: the team prompted it with the case facts, objectives and character specifications to draft character profiles, role information and narrative material.
 4. After controlling for pre-test scores, the game group's post-test performance was significantly higher, *F*(1, 81) = 105.61, *p* < .001, partial *η*² = 0.566 — a large effect for a single-unit intervention.

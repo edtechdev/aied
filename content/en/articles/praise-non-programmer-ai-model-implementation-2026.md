@@ -1,7 +1,7 @@
 ---
 title: "PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/praise-non-programmer-ai-model-implementation-2026.md']
 confidence: high
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -49,7 +53,7 @@ PRAISE specifies each step's expected output and check in advance, with a privat
 
 ## The enzyme-substrate case study and its four iterations
 
-The proof of principle sits inside C-Recycle, an EU Just Transition Fund project on chemical recycling where oxidative enzymes functionalize waste streams and suitable enzyme-substrate pairs are laborious to find experimentally. The ideal workflow passed quickly into iteration: the first pass reproduced ProSmith but stalled, and four documented loops followed. The students moved from Windows to a Linux environment on SURF Research Cloud, halving training from about four days to under two; supplemented the dataset from the literature because the enzymes and substrates of interest were absent; added the VIPER dataset of experimentally determined negative outcomes to counter random negative sampling; and restructured the pipeline after a suspected data leak that was investigated and dismissed. The lower MCC was read as consistent with a smaller training set and normal run-to-run variation. Three [[chemistry-education|chemistry]] students at the [[higher-ed|undergraduate]] level performed installation, data management, training, and validation independently, leaning on GenAI assistants as a [[human-ai-collaboration|collaborative]] partner, then carried the pipeline across to their own additional datasets — a [[transfer-of-learning|transfer]] beyond the published setting.
+The proof of principle sits inside C-Recycle, an EU Just Transition Fund project on chemical recycling where oxidative enzymes functionalize waste streams and suitable enzyme-substrate pairs are laborious to find experimentally. The ideal workflow passed quickly into iteration: the first pass reproduced ProSmith but stalled, and four documented loops followed. The students moved from Windows to a Linux environment on SURF Research Cloud, halving training from about four days to under two; supplemented the dataset from the literature because the enzymes and substrates of interest were absent; added the VIPER dataset of experimentally determined negative outcomes to counter random negative sampling; and restructured the pipeline after a suspected data leak that was investigated and dismissed. The lower MCC was read as consistent with a smaller training set and normal run-to-run variation. Three [[chemistry-education|chemistry]] students at the [[undergraduate-education|undergraduate]] level performed installation, data management, training, and validation independently, leaning on GenAI assistants as a [[human-ai-collaboration|collaborative]] partner, then carried the pipeline across to their own additional datasets — a [[transfer-of-learning|transfer]] beyond the published setting.
 
 ## What remains outside the workflow
 

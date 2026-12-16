@@ -1,7 +1,7 @@
 ---
 title: "Understanding Student Use of Large Language Models Across Computer Science Subfields"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/student-llm-use-cs-subfields-2026.md']
 confidence: high
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Nizamani et al. (2026) report a cross-subfield analysis of how 211 [[higher-ed|undergraduates]] used [[llm|large language models]] across seven assignments in a single [[problem-solving|problem-solving]] course at a large R1 university in Fall 2025. Building on a demystify, use, and reflect intervention, the authors compared prompt-count intensity, [[student-ai-interaction|role conceptualization]], and verification behavior across [[cs-education|computer science]] subfields including algorithms, software engineering, networking, web development, HCI, databases, and [[machine-learning|machine learning]]. Adoption varied sharply by assignment — highest in algorithms (89.6%) and web development (80.6%), lowest in software engineering (15.2%). Students framed the LLM predominantly as an assistant rather than an expert, and almost all reported some checking, most often [[metacognition|manual reasoning]] combined with testing. The form of verification tracked the task: testing dominated structured, executable work, while web search rose in open-ended design and conceptual tasks. The authors conclude that assignment design, not the subfield label, shapes how students engage with and evaluate LLMs.
+> **Synthesis:** Nizamani et al. (2026) report a cross-subfield analysis of how 211 [[undergraduate-education|undergraduates]] used [[llm|large language models]] across seven assignments in a single [[problem-solving|problem-solving]] course at a large R1 university in Fall 2025. Building on a demystify, use, and reflect intervention, the authors compared prompt-count intensity, [[student-ai-interaction|role conceptualization]], and verification behavior across [[cs-education|computer science]] subfields including algorithms, software engineering, networking, web development, HCI, databases, and [[machine-learning|machine learning]]. Adoption varied sharply by assignment — highest in algorithms (89.6%) and web development (80.6%), lowest in software engineering (15.2%). Students framed the LLM predominantly as an assistant rather than an expert, and almost all reported some checking, most often [[metacognition|manual reasoning]] combined with testing. The form of verification tracked the task: testing dominated structured, executable work, while web search rose in open-ended design and conceptual tasks. The authors conclude that assignment design, not the subfield label, shapes how students engage with and evaluate LLMs.
 
 ## Key Findings
 

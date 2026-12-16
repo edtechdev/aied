@@ -2,7 +2,7 @@
 title: "From simulation to flight: Simulation-assisted drone learning with teacher-AI co-designed scaffolds for secondary students' STEM knowledge and competencies"
 doi: "10.1016/j.caeai.2026.100651"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 methods: [mixed-methods-research]
 sources: ["raw/papers/simulation-assisted-drone-learning-stem-2026.md"]
@@ -19,11 +19,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Yeung et al. (2026) investigate whether drone-based STEM instruction supported by [[teacher-role|teacher]]-AI co-designed [[simulation|simulations]] yields superior [[learning-gains|learning outcomes]] to the same hands-on drone [[curriculum-design|curriculum]] delivered without simulations. It responds to a persistent challenge in drone-based [[stem-education|STEM education]] ("dronagogy"): the scarcity of teacher-verified, curriculum-aligned interactive simulations, and the tendency of [[generative-ai|GenAI]]-produced resources to lack [[pedagogy|pedagogical]] validity. Using a pretest–posttest control group design with 30 secondary students (aged 13–17, Grades 8–11) in an eight-lesson after-school enrichment program, the study compared a Simulation-Assisted Group (SA-Group, n = 14) that additionally engaged with five interactive simulations against a Drone-Only Group (DO-Group, n = 16) that completed non-simulation versions of the same lessons. Both groups shared the same instructor, DJI Tello drone platform, hands-on tasks, and [[assessment|assessments]], differing only in the form of [[scaffolding|scaffolding]].
 
-The five simulations — Satellite Positioning, Virtual Flight, QuadPhysics, Dronography Angle-of-View, and Code Performance simulators — were co-developed through an iterative teacher-AI co-[[design-thinking|design process]] in which an experienced teacher (with no prior programming background) specified curricular objectives, target [[misconceptions|misconceptions]], and disciplinary constraints while a GenAI [[conversational-ai|chatbot]] (o1-mini) handled rapid prototyping. The authors frame teacher-AI co-design as the enabling means of resource production rather than the independent variable under study, which was the presence or absence of simulation-assisted scaffolding. Grounded in Kolb's [[experiential-learning|experiential learning]] cycle, the simulations served as low-stakes pre-flight and reflective scaffolds that rendered causal flight mechanisms visible, reduced [[cognitive-offloading|cognitive load]], supported hypothesis testing, and enhanced learning visibility for teachers.
+The five simulations — Satellite Positioning, Virtual Flight, QuadPhysics, Dronography Angle-of-View, and Code Performance simulators — were co-developed through an iterative teacher-AI co-[[design-thinking|design process]] in which an experienced teacher (with no prior programming background) specified curricular objectives, target [[misconceptions|misconceptions]], and disciplinary constraints while a GenAI [[conversational-ai|chatbot]] (o1-mini) handled rapid prototyping. The authors frame teacher-AI co-design as the enabling means of resource production rather than the independent variable under study, which was the presence or absence of simulation-assisted scaffolding. Grounded in Kolb's [[experiential-learning|experiential learning]] cycle, the simulations served as low-stakes pre-flight and reflective scaffolds that rendered causal flight mechanisms visible, reduced [[cognitive-load-theory|cognitive load]], supported hypothesis testing, and enhanced learning visibility for teachers.
 
 ## Key Findings
 

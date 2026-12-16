@@ -1,7 +1,7 @@
 ---
 title: "Auditable assessment redesign for teaching readiness in preservice teacher education under generative AI"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey, design and evaluation study]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [teacher-role, curriculum-design]
 pedagogy: [transfer-of-learning, professional-training, tpack]
@@ -34,7 +38,7 @@ institutions: []
 ethics: []
 ---
 
-> **Synthesis:** Liu (2026) reports a convergent [[mixed-methods-research|mixed-methods]] [[ai-ed-evaluation|evaluation]] of how one [[higher-ed|undergraduate]] EFL [[teacher-education|teacher-education]] program in China rebuilt its [[assessment|assessment]] once [[generative-ai|generative AI]] was permitted in coursework. Triangulating curriculum documents, student, graduate, employer and course-evaluation surveys produced one recurring problem: candidates were reasonably confident with tools but could not translate AI work into classroom-facing pedagogical decisions, so product-only tasks no longer supported the [[assessment-validity|validity]] inference the program wanted. The redesign answers with auditable task structures — a shared task chain, required evidence trails, a six-dimension analytic [[rubrics|rubric]], and practicum-oriented mapping — so that [[evaluative-judgment|judgment]] is graded as documented process rather than output. Two raters scoring final artifacts reached solid agreement for the total score but only weak to moderate agreement by dimension, while micro-teaching packs scored higher. This is feasibility evidence from a single program at a single time point, not a controlled comparison, and [[transfer-of-learning|transfer]] into real classrooms stays unobserved in the data reported here.
+> **Synthesis:** Liu (2026) reports a convergent [[mixed-methods-research|mixed-methods]] [[ai-ed-evaluation|evaluation]] of how one [[undergraduate-education|undergraduate]] EFL [[teacher-education|teacher-education]] program in China rebuilt its [[assessment|assessment]] once [[generative-ai|generative AI]] was permitted in coursework. Triangulating curriculum documents, student, graduate, employer and course-evaluation surveys produced one recurring problem: candidates were reasonably confident with tools but could not translate AI work into classroom-facing pedagogical decisions, so product-only tasks no longer supported the [[assessment-validity|validity]] inference the program wanted. The redesign answers with auditable task structures — a shared task chain, required evidence trails, a six-dimension analytic [[rubrics|rubric]], and practicum-oriented mapping — so that [[evaluative-judgment|judgment]] is graded as documented process rather than output. Two raters scoring final artifacts reached solid agreement for the total score but only weak to moderate agreement by dimension, while micro-teaching packs scored higher. This is feasibility evidence from a single program at a single time point, not a controlled comparison, and [[transfer-of-learning|transfer]] into real classrooms stays unobserved in the data reported here.
 
 ## Key Findings
 1. **AI coursework moved from peripheral to required across 2020–2025**, traced with a composite AI-Integration Intensity Index (AIII-lite) that peaks for the 2025 cohort, but every module runs just 2 credits and 32 hours.

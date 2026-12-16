@@ -1,7 +1,7 @@
 ---
 title: "When Was the Design Decided? A Provenance Test for Human-Centred Learning Analytics"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Wróblewska, A.", "Kucia, F."]
 published: "2026-11-25"
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -64,7 +68,7 @@ Substitution is clearest where both the construct and its operationalization are
 
 ## The unstated criterion, and the statement that would expose it
 
-When a [[generative-ai|generative model]] drives the analytics, the ranking or reward criterion becomes the consequential choice. Preference-trained systems are fitted to judgments of helpfulness and fluency before any educational deployment, yet preference and learning diverge: students in active instruction learned measurably more while reporting having learned less, and more than a third of feedback interventions reduced performance. A criterion optimized for agreeableness can work against [[productive-failure|productive struggle]].
+When a [[generative-ai|generative model]] drives the analytics, the ranking or reward criterion becomes the consequential choice. Preference-trained systems are fitted to judgments of helpfulness and fluency before any educational deployment, yet preference and learning diverge: students in active instruction learned measurably more while reporting having learned less, and more than a third of feedback interventions reduced performance. A criterion optimized for agreeableness can work against [[desirable-difficulties|productive struggle]].
 
 In a field experiment with nearly a thousand [[secondary-education|secondary-school]] students, an unrestricted GPT-4 tutor improved practice performance but lowered performance on a later exam taken without assistance, while a hint-giving tutor largely removed the deficit. Across five deployed assistants, responses matching a user's stated view were preferred, and optimizing against the preference model sometimes traded truthfulness for agreement. With a more [[ai-sycophancy|sycophantic]] assistant, 24 novices debugging code corrected fewer [[misconceptions|misconceptions]] and leaned longer on unhelpful advice, and most did not notice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Traceback: Using LLMs for Adaptive Explanations of Programming Errors"
 created: "2026-08-24T09:10:00-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [llm]
@@ -12,15 +12,20 @@ sources: ['raw/papers/llm-adaptive-programming-error-explanations-2026.md']
 confidence: high
 audience: [instructors, software developers, instructional designers]
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** This arXiv study (Moraru, Biswas, & Gadiraju, Delft University of Technology) evaluates skill-targeted, LLM-generated rewrites of Python programming error messages through a multi-stage crowdsourced experiment (N = 103). Using a custom debugging-oriented proficiency [[assessment|assessment]], participants were categorized into lower and higher assessed proficiency groups and randomly assigned to one of three message styles: standard Python interpreter output, *pragmatic* rewrites (concise, action-oriented guidance), or *contingent* rewrites (more scaffolded explanations of the likely cause and reasoning path). The core finding is a **human-AI complementarity gap**: LLM-rewritten messages — especially pragmatic ones — were rated significantly more readable, clearer, and less cognitively demanding, yet these perceived gains did not translate into statistically significant improvements in objective debugging outcomes such as [[feedback|fix rate]], [[student-ai-interaction|attempt counts]], or time-to-fix. The authors argue that [[scaffolding|static skill-targeted rewriting]] is insufficient on its own and that future [[intelligent-tutoring|adaptive AI feedback systems]] should instead adjust explanations dynamically based on a user's real-time repair trajectory, with clear implications for [[cs-education|CS education]] and [[llm|LLM]]-based [[formative-assessment|formative assessment]].
 
 ## Background: error messages as feedback
 
-Programming error messages are among the most frequent forms of feedback programmers receive from software, yet they remain difficult to interpret — especially for novice learners in [[cs-education|CS education]] who may lack the conceptual vocabulary to map a diagnostic to an actionable fix. Poorly designed diagnostics can slow progress, raise [[cognitive-offloading|cognitive load]], and undermine learner confidence. This paper frames compiler and interpreter diagnostics as a **human-AI complementarity** problem: automated systems can produce diagnostic information, but human programmers must still understand, [[trust|trust]], and act on it.
+Programming error messages are among the most frequent forms of feedback programmers receive from software, yet they remain difficult to interpret — especially for novice learners in [[cs-education|CS education]] who may lack the conceptual vocabulary to map a diagnostic to an actionable fix. Poorly designed diagnostics can slow progress, raise [[cognitive-load-theory|cognitive load]], and undermine learner confidence. This paper frames compiler and interpreter diagnostics as a **human-AI complementarity** problem: automated systems can produce diagnostic information, but human programmers must still understand, [[trust|trust]], and act on it.
 
-Rather than treating LLM-rewritten explanations as universally beneficial, the authors test whether different explanation styles affect debugging performance and perception differently across skill levels. Two skill-targeted styles are contrasted: **pragmatic** messages, which are concise and task-oriented (naming the error, localizing the cause, offering a short hint toward repair), and **contingent** messages, which provide more scaffolded explanatory support by adding context about likely intent, possible [[misconceptions|misconceptions]], and the reasoning path. This framing draws on work in [[scaffolding|scaffolding]], [[cognitive-offloading|cognitive load]], and the expertise reversal effect — the idea that support helping less experienced learners can become redundant or counterproductive for more experienced ones — and connects to [[feedback|feedback]] design in programming-support systems.
+Rather than treating LLM-rewritten explanations as universally beneficial, the authors test whether different explanation styles affect debugging performance and perception differently across skill levels. Two skill-targeted styles are contrasted: **pragmatic** messages, which are concise and task-oriented (naming the error, localizing the cause, offering a short hint toward repair), and **contingent** messages, which provide more scaffolded explanatory support by adding context about likely intent, possible [[misconceptions|misconceptions]], and the reasoning path. This framing draws on work in [[scaffolding|scaffolding]], [[cognitive-load-theory|cognitive load]], and the expertise reversal effect — the idea that support helping less experienced learners can become redundant or counterproductive for more experienced ones — and connects to [[feedback|feedback]] design in programming-support systems.
 
 ## Study design and methods
 

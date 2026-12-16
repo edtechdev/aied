@@ -2,7 +2,7 @@
 title: "Code to Learn with Generative AI: A Theoretically Grounded Framework for Artifact Construction in Upper-Secondary Education"
 doi: "10.20944/preprints202606.1139.v1"
 created: "2026-08-24T05:36:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [learning-theories, self-regulated-learning]
@@ -19,9 +19,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Gousopoulos (2026) proposes Code-to-Learn with [[generative-ai|Generative AI]] (CtL-GenAI), a conceptual framework for upper-secondary students aged roughly 15 to 18 who build software with AI to learn a domain ([[physics-education|physics]], environmental science) rather than to learn programming itself. It deliberately synthesizes [[constructivist|constructionism]], [[cognitive-offloading|cognitive load]] theory, [[self-regulated-learning|self-regulated learning]], the ICAP model of cognitive [[student-engagement|engagement]], and sociocultural [[scaffolding|scaffolding]]. Its organizing claim is that *the AI writes the code, but the student writes the model* — the student retains authorship of the specification, the conceptual structure, verification against the world, and interpretation of results, while delegating only syntax and boilerplate. This is operationalized as six design principles and a five-phase instructional cycle (Frame, Specify, Co-construct, Validate, Reflect and Share), with an ICAP-based diagnostic for classifying student–[[student-ai-interaction|AI interaction]].
+> **Synthesis:** Gousopoulos (2026) proposes Code-to-Learn with [[generative-ai|Generative AI]] (CtL-GenAI), a conceptual framework for upper-secondary students aged roughly 15 to 18 who build software with AI to learn a domain ([[physics-education|physics]], environmental science) rather than to learn programming itself. It deliberately synthesizes [[constructivist|constructionism]], [[cognitive-load-theory|cognitive load]] theory, [[self-regulated-learning|self-regulated learning]], the ICAP model of cognitive [[student-engagement|engagement]], and sociocultural [[scaffolding|scaffolding]]. Its organizing claim is that *the AI writes the code, but the student writes the model* — the student retains authorship of the specification, the conceptual structure, verification against the world, and interpretation of results, while delegating only syntax and boilerplate. This is operationalized as six design principles and a five-phase instructional cycle (Frame, Specify, Co-construct, Validate, Reflect and Share), with an ICAP-based diagnostic for classifying student–[[student-ai-interaction|AI interaction]].
 
 ## Key Findings
 
@@ -50,7 +54,7 @@ The framework has three layers: the theoretical synthesis and its central mechan
 
 **Six design principles:**
 
-1. **Problem or Concept First** — every artifact serves a prior real problem or [[curriculum-design|curricular]] concept; "build an app" is never the task. This draws on constructionism and [[project-based-learning|problem-based learning]].
+1. **Problem or Concept First** — every artifact serves a prior real problem or [[curriculum-design|curricular]] concept; "build an app" is never the task. This draws on constructionism and [[problem-based-learning|problem-based learning]].
 2. **Student as Specifier** — the student articulates the logic in natural language (equations, rules, a labeled plan) before any code is requested, externalizing the mental model so the germane work happens in the student.
 3. **Glass-Box Prompting** — prompts require explanation, not only code, drawing on the [[self-regulated-learning|self-explanation]] effect to resist the passivity ICAP warns against.
 4. **Verify Against the World** — the artifact is judged by domain criteria (does the body accelerate as Newton's second law predicts?), not by whether it runs, recruiting the monitoring phase of self-regulation.

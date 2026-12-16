@@ -1,7 +1,7 @@
 ---
 title: "Typology of Generative AI Tools for Education"
 created: "2026-09-22T02:52:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-01-30"
 foundations: [ai-education, ai-literacy, agency]
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -42,7 +46,7 @@ Two design decisions shape everything in the list. The first is the unit of evid
 
 ### Key Findings
 
-1. **The typology is built from educator nominations, not measurement.** 211 completed responses from nine countries, spanning elementary school, [[k-12|high school]] and [[higher-ed|higher education]], produced 50 tools across nine categories; the inclusion threshold was two or more independent nominations.
+1. **The typology is built from educator nominations, not measurement.** 211 completed responses from nine countries, spanning elementary school, [[secondary-education|high school]] and [[higher-ed|higher education]], produced 50 tools across nine categories; the inclusion threshold was two or more independent nominations.
 2. **Multi-purpose tools break the categories.** ChatGPT appears in three categories (general-purpose [[llm|large language models]], image creation, and presentation generation) and Canva, Copilot and Curipod each appear twice, so the nine categories describe typical use rather than product identity.
 3. **Free access was an inclusion criterion, not an afterthought.** The authors required publicly available platforms with a free tier, and note that the sector runs on a freemium model in which advanced features, storage and higher limits sit behind a subscription — often with age restrictions that decide whether students can use a tool at all.
 4. **Document-grounded research tools form the most coherent cluster.** The research and study category is led by tools that answer questions over sources the user supplies — NotebookLM, Elicit, SciSpace, Humata, Heuristi and Research Rabbit — rather than general-purpose search.

@@ -2,7 +2,7 @@
 title: "The Integrity of Psychology Assessments in the AI Age: A Critical Examination"
 doi: "10.1007/s10805-026-09729-0"
 created: "2026-09-17T20:55:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [reducing-ai-misuse, critical-thinking]
 technology: [generative-ai, prompt-engineering]
@@ -16,6 +16,11 @@ level: [higher ed]
 audience: [instructors, administrators, assessment designers, curriculum designers, researchers]
 sources: ['raw/papers/ivory-psychology-assessment-integrity-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ivory and colleagues put the coursework of one entire three-year, British Psychological Society-accredited psychology degree to ChatGPT at three escalating levels of [[prompt-engineering|prompting]] — basic, intermediate, and advanced, with the advanced attempt capped at one hour of work — and had two experienced markers judge every output pass or fail. Of 40 assessments spanning 16 types, **36 (90%) were of passing quality**, and the four that failed were the ones that need something a model cannot supply: an in-person performance, visual media, or the student's own dataset. Their argument for [[academic-integrity|academic integrity]] is not that [[ai-detection|detection]] fails but that the pass/fail boundary is doing too little work: marking that rewards fluency, structure and good-faith analysis *condones* fabricated values and hallucinated citations, so [[generative-ai|AI output]] clears the bar the [[assessment|assessment]] actually sets. The authors conclude, pithily, that ChatGPT "could obtain an undergraduate degree in Psychology," and locate the remedy in [[assessment-validity|validity-tightened]] marking criteria, auditable evidence trails, and assessment designs that require what the model cannot produce.
@@ -32,7 +37,7 @@ confidence: high
 
 ## Design: one program, three levels of prompting
 
-The study is an instrumental case study of a single BPS-accredited UK [[higher-ed|undergraduate]] psychology degree, bounded to all 16 coursework assessment types used across the three years in 2023/24 — 40 unique assessments, exams and dissertations excluded as invigilated or unavoidably individual. All material was taken from the student-facing side of the learning management platform so nothing staff-restricted leaked into the prompts, and transcripts were deposited openly.
+The study is an instrumental case study of a single BPS-accredited UK [[undergraduate-education|undergraduate]] psychology degree, bounded to all 16 coursework assessment types used across the three years in 2023/24 — 40 unique assessments, exams and dissertations excluded as invigilated or unavoidably individual. All material was taken from the student-facing side of the learning management platform so nothing staff-restricted leaked into the prompts, and transcripts were deposited openly.
 
 Data collection used the free tier ChatGPT 3.5, with 4o where file uploads were needed (both available to any student) in June and July 2024, in fresh conversations with [[personalized-learning|personalization]] off. Judgment was binary pass/fail by two researchers with four-plus years of marking experience across all three years of the program, deliberately reproducing the time-constrained first-read decision a marker makes rather than a full grading exercise. Exactly one assessment per type was taken to the advanced level regardless of earlier results. For MCQs only basic prompting was used and scores were recorded as percentages.
 
@@ -68,7 +73,7 @@ For institutional leaders, three: resource integrity review and assessment refor
 
 ## Limitations
 
-- One BPS-accredited UK [[higher-ed|undergraduate]] psychology degree program, bounded to its 40 coursework assessments from 2023/24; exams and dissertations were excluded as invigilated or unavoidably individual, so no [[summative-assessment|summative]] integrity claim is tested.
+- One BPS-accredited UK [[undergraduate-education|undergraduate]] psychology degree program, bounded to its 40 coursework assessments from 2023/24; exams and dissertations were excluded as invigilated or unavoidably individual, so no [[summative-assessment|summative]] integrity claim is tested.
 - Outputs came from free-tier ChatGPT 3.5, with 4o only where file uploads were required (June–July 2024), so the figures describe a capability floor rather than current model behavior.
 - Nothing was edited or reformatted — responses from separate exchanges were concatenated — so the study tested whether content was passable, not whether a submission would fool a marker, and the authors expect their exposure estimate to be low.
 - Pass/fail was a binary first-read decision by two experienced markers rather than full grading, so no mark distribution, grade-boundary effect or score-level bias is reported.

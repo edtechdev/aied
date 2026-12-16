@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor: Towards Agentic Personalized Tutoring"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning, rag]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -44,7 +48,7 @@ DeepTutor is a fully open-source [[agentic-ai|agentic AI]] framework that unifie
 
 ### Architecture
 
-- **Problem Tutoring Pipeline:** Investigation -> Guided Solving -> Iterative Writing. The planner runs an investigate-before-plan pass to produce learner-specific sub-goals (e.g., "review chain rule in trigonometry" rather than "review calculus"); the solver uses self-notes and hierarchical compression to manage context; the writer calibrates depth and tone to the learner's [[scaffolding|Zone of Proximal Development]].
+- **Problem Tutoring Pipeline:** Investigation -> Guided Solving -> Iterative Writing. The planner runs an investigate-before-plan pass to produce learner-specific sub-goals (e.g., "review chain rule in trigonometry" rather than "review calculus"); the solver uses self-notes and hierarchical compression to manage context; the writer calibrates depth and tone to the learner's [[sociocultural-learning|Zone of Proximal Development]].
 - **Question Generation Pipeline:** Idea Selection -> Verified QA Construction. An idea agent maps the conceptual landscape through the learner's past mistakes, then a structurally separated critic/validator applies LLM-based verification plus sandboxed code execution; failed pairs are regenerated until pedagogical and factual constraints are met.
 - **Broader Extensions:** Adaptive learning workflows, interactive books, proactive multi-channel tutoring agents — all reusing the same personalization substrate rather than instantiating separate learner models. Extensions include Deep [[research-methods-aied|Research]], Visualize/Math Animator, subagent consultation (My Agents), Mastery Path (long-horizon [[retrieval-spacing-interleaving|spaced practice]]), Co-Writer (a Markdown editing workspace with accept/reject diffs), and Partners (persistent, persona-bearing agent instances that run the same capabilities across a dozen-plus messaging channels via heartbeat scheduling).
 

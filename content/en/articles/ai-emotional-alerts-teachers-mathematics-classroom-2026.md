@@ -1,7 +1,7 @@
 ---
 title: "Responding to AI-generated emotional alerts: teachers' intervention and students' engagement in the mathematics classroom"
 created: "2026-09-27T07:35:39-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ai-emotional-alerts-teachers-mathematics-classroom-2026.md']
 confidence: high
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -33,7 +37,7 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **One classroom, twenty episodes, five patterns.** One teacher and eight high-achieving [[education-levels|high school students]] worked on a geometry task in GeoGebra, with alerts logged alongside video and recall interviews.
+1. **One classroom, twenty episodes, five patterns.** One teacher and eight high-achieving [[secondary-education|high school students]] worked on a geometry task in GeoGebra, with alerts logged alongside video and recall interviews.
 2. **Reframing reopened a stalled student.** After a red-framed alert for Mira, who twirled a pen and answered minimally, the teacher shifted her task to the geometric locus of minimal points.
 3. **Affirmation stabilized without reframing.** An alert for Dema drew supportive words rather than a new task framing: her engagement structure held, while the affective tone shifted briefly toward reassurance.
 4. **Three simultaneous alerts prompted a collective move.** With three simultaneous red-framed rectangles displayed, the teacher addressed the whole class, moving from a numerical outcome to the geometric characterization of point D.
@@ -50,7 +54,7 @@ The episodes make the teacher's interpretive work visible. For Mira, the alert a
 
 ## Why emotional alerts are cues, not instructions
 
-The paper's central argument is that the pedagogical significance of AI-generated emotional alerts lies in how they reshape what teachers observe and how they respond, not in their capacity to detect affect. The alerts act as mediating components of the classroom environment: they do not determine instructional action, but they supply informational cues that draw attention to moments that might otherwise remain unnoticed. Teachers already decide moment to moment whether to intervene, when to allow [[productive-failure|productive struggle]], and how to respond to difficulty, and a cue from a system has to be judged rather than obeyed. Hence the risk the paper names: an alert read as an instruction, rather than as one input among several, would displace the interpretation the paper identifies as decisive.
+The paper's central argument is that the pedagogical significance of AI-generated emotional alerts lies in how they reshape what teachers observe and how they respond, not in their capacity to detect affect. The alerts act as mediating components of the classroom environment: they do not determine instructional action, but they supply informational cues that draw attention to moments that might otherwise remain unnoticed. Teachers already decide moment to moment whether to intervene, when to allow [[desirable-difficulties|productive struggle]], and how to respond to difficulty, and a cue from a system has to be judged rather than obeyed. Hence the risk the paper names: an alert read as an instruction, rather than as one input among several, would displace the interpretation the paper identifies as decisive.
 
 ## What this means for practice
 

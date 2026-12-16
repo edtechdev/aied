@@ -2,7 +2,7 @@
 title: "Anchor Is the Key: Toward Accessible Automated Essay Scoring with Large Language Models Through Prompting"
 doi: "10.35542/osf.io/cbhgz_v1"
 created: "2026-08-09T08:25:18-04:00"
-updated: "2026-10-03T02:57:43-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -13,6 +13,11 @@ discipline: [writing education]
 level: [higher ed, k 12]
 sources: ['raw/papers/choi-anchor-aes-2025.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 > **Synthesis:** Choi, Tate, Ritchie, Nixon & Warschauer (2025) investigate the most practical approach to LLM-based [[automated-essay-scoring|automated essay scoring]] — prompting — and find that providing anchor papers (example essays with scores) significantly improves LLM-human agreement, bringing it close to human-human scoring reliability. GPT-4o mini achieves comparable results to GPT-4o at substantially lower cost, making accessible, teacher-friendly AES feasible.
 
@@ -29,7 +34,7 @@ Traditional [[automated-essay-scoring|Automated Essay Scoring (AES)]] systems de
 Most [[research-methods-aied|research]] on LLM-based AES, however, pursues resource-intensive optimization such as [[prompt-engineering|fine-tuning]], which demands [[computational-thinking|computational skills]] and infrastructure that most [[teacher-role|teachers]] lack. Because prompting is the most practical and widely used way for educators to interact with LLMs, the authors focus on which prompt components — grading rubrics, source materials, and anchor papers — most improve holistic scoring accuracy.
 
 ## Methods
-The study used 493 argumentative essays written by [[k-12|secondary school]] students in history classes (the Montgomery Bus Boycott and Delano Grape Strike corpora). Eighteen trained human raters scored essays on a holistic 1–6 rubric, reaching a human-human quadratic weighted kappa (QWK) of 0.79. Four prompt types were compared: Rubric Only, Rubric + Source, Rubric + Anchor, and Rubric + Source + Anchor. Anchor papers (18 pre-scored exemplar essays, three per score level) were the same ones used to calibrate human raters, making this a few-shot prompting setup. LLM-human agreement was measured with QWK, exact percentage agreement, and within-one-point agreement across three models — GPT-4o, GPT-4o mini, and GPT-4 Turbo — at two temperatures.
+The study used 493 argumentative essays written by [[secondary-education|secondary school]] students in history classes (the Montgomery Bus Boycott and Delano Grape Strike corpora). Eighteen trained human raters scored essays on a holistic 1–6 rubric, reaching a human-human quadratic weighted kappa (QWK) of 0.79. Four prompt types were compared: Rubric Only, Rubric + Source, Rubric + Anchor, and Rubric + Source + Anchor. Anchor papers (18 pre-scored exemplar essays, three per score level) were the same ones used to calibrate human raters, making this a few-shot prompting setup. LLM-human agreement was measured with QWK, exact percentage agreement, and within-one-point agreement across three models — GPT-4o, GPT-4o mini, and GPT-4 Turbo — at two temperatures.
 
 ## Results: Anchor Papers Are the Key
 Across every metric, Rubric + Source + Full Anchors performed best for GPT-4o (QWK 0.72), closely approaching human-human agreement (0.79). Adding source materials improved QWK by only 0.06, while adding full anchors boosted it by 0.29 — the improvement was driven primarily by anchors. More anchors generally helped, but a single anchor per score was nearly as effective (0.65) as the full set, and providing one anchor for every score (1–6) outperformed anchoring only a few selected scores. Notably, anchoring the two extreme scores (1 and 6, QWK 0.59) worked better than spreading anchors across intermediate scores (1, 3, 6, QWK 0.39), suggesting that anchoring both ends of the spectrum gives LLMs a clearer high-vs-low reference.

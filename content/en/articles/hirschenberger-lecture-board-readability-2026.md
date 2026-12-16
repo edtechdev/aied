@@ -1,7 +1,7 @@
 ---
 title: "Lecture Board Readability as an AI-Measurable Predictor of Perceived Teaching Clarity"
 created: "2026-11-23T10:25:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Nachshon Hirschenberger", "Roni Segal", "Yossi Ben Zion"]
 venue: "arXiv preprint"
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
@@ -71,7 +75,7 @@ The human validation substudy is the paper's most careful section. Rather than t
 
 ## Limitations
 
-- The design is correlational, so the mechanism offered — processing fluency and extraneous [[cognitive-psychology|cognitive load]] — is plausible rather than tested, and legibility cannot be separated from stable instructor habits such as preparation or pace.
+- The design is correlational, so the mechanism offered — processing fluency and extraneous [[cognitive-load-theory|cognitive load]] — is plausible rather than tested, and legibility cannot be separated from stable instructor habits such as preparation or pace.
 - The comparison operates at course level: N = 56 course instances from a single department at a single institution, with one aggregated survey score per course.
 - Student evaluations are a pragmatic reference, collected once per course from voluntary participants (median response rate 44%), and the study includes no direct measure of student learning.
 - Image-based analysis captures only the visual-spatial dimension; interaction, responsiveness to questions and classroom climate are outside it.

@@ -1,7 +1,7 @@
 ---
 title: "Impact of ChatGPT on High School Grade Point Average: A Comparative Study by Subject, School Type, and Socioeconomic Factors"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/cho-chatgpt-high-school-gpa-2025.md']
 source_url: "https://doi.org/10.35745/eiet2025v05.02.0008"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Cho (2025) reviews studies linking ChatGPT use to [[secondary-education|high school]] GPA in essay writing and mathematics, then compares it by school type, household income, parental education, and teacher and peer context. The reviewed estimates are consistently positive — gains in GPA for weekly writing use (Kim et al., 2024) and a smaller gain for mathematics homework in a randomized trial (Micabalo et al., 2024) — but the pattern is distributional. Private school users out-gained public school users (0.38 against 0.28 in writing), students above median income out-gained lower-income students (0.42 against 0.15 over three months), and children of college-educated parents out-gained children of parents who finished high school. Cho calls this a "triple divide" of institutional, socioeconomic, and pedagogical readiness: [[generative-ai|generative AI]] widens gaps unless infrastructure, training, and [[ai-literacy|AI literacy]] are funded together.
@@ -61,7 +65,7 @@ The counterweight is [[cognitive-offloading|overreliance]]. Cho distinguishes re
 ## What this means for practice
 
 - **Instructors.** Keep the human revision loop around AI drafts; a ChatGPT pass alone raised polish without raising learning. In mathematics, add a checking step before answers enter notes.
-- **Administrators.** Fund what the private-school advantage rested on — [[teacher-ai-competency|teacher training]], an AI coordinator role, bandwidth, and devices — before buying licenses.
+- **Administrators.** Fund what the private-school advantage rested on — [[teacher-education|teacher training]], an AI coordinator role, bandwidth, and devices — before buying licenses.
 - **Assessment designers.** Build prompts that ask students to explain, predict, or check rather than accept; the metacognitive pattern is the one tied to durable gains.
 - **Administrators.** Treat AI literacy as an equity measure: interpretation skill, not device distribution, drove the income gap.
 

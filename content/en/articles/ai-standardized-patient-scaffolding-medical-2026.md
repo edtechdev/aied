@@ -1,7 +1,7 @@
 ---
 title: Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training
 created: "2026-09-11T09:20:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, human-ai-collaboration]
 pedagogy: [scaffolding, socratic-method]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ The released annotated corpus comprised 207 consultation sessions (118 multi-age
 
 ## Design Implications and the Boundaries of AI Substitution
 
-The authors advance "functional complementarity" as the organizing model: AI agents suit repetitive practice, consistent role-play, checklist monitoring, Socratic prompting and preliminary [[formative-assessment|formative feedback]], while faculty and human standardized patients contribute contextual interpretation, nuanced emotional response, individualized remediation, professionalism assessment and readiness judgments. Partial substitution may be acceptable for bounded tasks — an AI standardized patient absorbing repetitive early-stage practice, an evaluator agent flagging checklist gaps — but the system should not autonomously decide clinical competence, make progression or credentialing decisions, or replace human-led remediation in complex cases. The boundary depends on the consequences of error, task uncertainty, relational sensitivity and the availability of meaningful [[human-in-the-loop-ai|human review]]. For [[ai-ed-evaluation|evaluation]], the implication is [[research-methods-aied|methodological]]: judging AI simulated patients only by diagnostic accuracy would miss the benefits this study detected, because early gains appear first in the behaviors that make reasoning possible — asking clinically useful questions, confirming information, avoiding premature closure, maintaining [[human-ai-collaboration|patient-centered communication]]. Process improvements should still be weighed against safeguards for [[cognitive-offloading|over-reliance]] and never-skilling. The authors also caution that expert-rated empathy is not patient-perceived empathy, and cite conflicting evidence in which patients rated [[generative-ai|chatbot]] cancer responses more empathic than physician responses in one study yet favored physician responses in another, with perceived authorship itself shifting ratings.
+The authors advance "functional complementarity" as the organizing model: AI agents suit repetitive practice, consistent role-play, checklist monitoring, Socratic prompting and preliminary [[formative-assessment|formative feedback]], while faculty and human standardized patients contribute contextual interpretation, nuanced emotional response, individualized remediation, professionalism assessment and readiness judgments. Partial substitution may be acceptable for bounded tasks — an AI standardized patient absorbing repetitive early-stage practice, an evaluator agent flagging checklist gaps — but the system should not autonomously decide clinical competence, make progression or credentialing decisions, or replace human-led remediation in complex cases. The boundary depends on the consequences of error, task uncertainty, relational sensitivity and the availability of meaningful [[human-in-the-loop-ai|human review]]. For [[ai-ed-evaluation|evaluation]], the implication is [[research-methods-aied|methodological]]: judging AI simulated patients only by diagnostic accuracy would miss the benefits this study detected, because early gains appear first in the behaviors that make reasoning possible — asking clinically useful questions, confirming information, avoiding premature closure, maintaining [[human-ai-collaboration|patient-centered communication]]. Process improvements should still be weighed against safeguards for [[cognitive-offloading|over-reliance]] and never-skilling. The authors also caution that expert-rated empathy is not patient-perceived empathy, and cite conflicting evidence in which patients rated [[conversational-ai|chatbot]] cancer responses more empathic than physician responses in one study yet favored physician responses in another, with perceived authorship itself shifting ratings.
 
 ## What this means for practice
 

@@ -1,7 +1,7 @@
 ---
 title: "Vibe Coding AI Agents for an Educational Robot: Teacher Agency in Inclusive Language Education"
 created: "2026-11-30T06:20:33-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Lee, S.", "Kim, S."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Lee and Kim (2026) followed four pre-service [[primary-education|elementary]] teachers in South Korea who spent eight weeks building Gemini-powered conversational agents and then moving selected ones onto a Raspberry Pi 5 robot for [[language-learning|English]] teaching with slow learners; eight interviews afterward totaled 4 hours 12 minutes. Read through [[agency|teacher agency]], [[tpack|TPACK]] and [[universal-design-for-learning|Universal Design for Learning]], their accounts locate agency in small acts of pedagogical editing: softening corrective feedback, shortening hints, cutting a response to one question, slowing the pace. The authors are explicit that these are retrospective accounts of adaptation inside a supplied design frame, not measured change. That makes the paper a careful description of what design agency looks like and a weak warrant for claiming it developed.
+> **Synthesis:** Lee and Kim (2026) followed four pre-service [[primary-education|elementary]] teachers in South Korea who spent eight weeks building Gemini-powered conversational agents and then moving selected ones onto a Raspberry Pi 5 robot for [[language-learning|English]] teaching with slow learners; eight interviews afterward totaled 4 hours 12 minutes. Read through [[teacher-role|teacher agency]], [[tpack|TPACK]] and [[universal-design-for-learning|Universal Design for Learning]], their accounts locate [[agency|agency]] in small acts of pedagogical editing: softening corrective feedback, shortening hints, cutting a response to one question, slowing the pace. The authors are explicit that these are retrospective accounts of adaptation inside a supplied design frame, not measured change. That makes the paper a careful description of what design agency looks like and a weak warrant for claiming it developed.
 
 Teacher education now asks pre-service teachers to do more than operate AI tools: they are expected to judge model output, revise it, and justify the revision against a particular learner. Prompt-based coding assistants that generate working software from natural language have arrived faster than evidence about what novices learn while using them, and the [[teacher-education|teacher education]] literature that does exist rarely centers the learners who need the most carefully tuned support. Slow learners, who need sustained repetition, simplified sequencing and closely guided participation, are exactly the population for whom hint size, pause length and feedback tone decide whether a tool helps or excludes.
 
@@ -49,7 +53,7 @@ Teacher education now asks pre-service teachers to do more than operate AI tools
 
 Four pre-service elementary teachers volunteered in September 2025 for an extracurricular project at a national [[higher-ed|university]] of education in South Korea; they were selected for interest in AI-supported teaching and [[inclusive-learning|inclusive education]], not for coding experience, and their prior AI use ranged from none to regular. One in-service teacher with five years of experience, mostly in inclusive classrooms with [[special-education|special education]] support, served as pedagogical advisor and was interviewed as context; two professors ran the program and were not interviewed.
 
-The project ran for eight weekly sessions of about three hours. Weeks 1–2 introduced [[agency|teacher agency]], [[tpack|TPACK]] and UDL as design lenses alongside prompt engineering, Gemini 2.5, AI Studio, basic Python, API calling and conversation-flow logic. Weeks 3–5 were prototyping across English, Korean language arts, social studies and mathematics with Gemini 2.5, AI Studio and Cursor. Weeks 6–7 moved selected agents onto a Raspberry Pi 5 robot in a 3D-printed bear enclosure with cameras, microphones, speakers and a seven-inch screen, where participants met latency, sequencing and usability problems. Week 8 was demonstration and peer review.
+The project ran for eight weekly sessions of about three hours. Weeks 1–2 introduced [[teacher-role|teacher agency]], [[tpack|TPACK]] and UDL as design lenses alongside prompt engineering, Gemini 2.5, AI Studio, basic Python, API calling and conversation-flow logic. Weeks 3–5 were prototyping across English, Korean language arts, social studies and mathematics with Gemini 2.5, AI Studio and Cursor. Weeks 6–7 moved selected agents onto a Raspberry Pi 5 robot in a 3D-printed bear enclosure with cameras, microphones, speakers and a seven-inch screen, where participants met latency, sequencing and usability problems. Week 8 was demonstration and peer review.
 
 The analytic corpus is eight semi-structured interviews, a first and a follow-up per participant, each about 30 minutes. Both rounds were conducted after the project ended, so the data are retrospective throughout. Analysis followed Braun and Clarke's six-step thematic analysis on English translations of Korean interviews, with the first author translating and the second reviewing theme-centered passages. The authors state plainly what was not preserved: no baseline or in-process interviews, no prompt-revision histories, no member checking, no coding unit or codebook, and no participant-level agent records. They therefore report interpretations of what teachers said rather than a reconstructed development trajectory.
 

@@ -1,7 +1,7 @@
 ---
 title: "Faster Completion, Less Learning: Generative AI Reduced Study Time on Math Problems and the Knowledge They Build"
 created: "2026-05-23T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 technology: [generative-ai, learning-analytics]
@@ -12,6 +12,11 @@ level: [k 12, middle school, secondary, higher ed]
 sources: ['raw/papers/2605.21629.md']
 confidence: high
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Rismanchian, Uzun, Matayoshi, Cosyn, and Kurd-Misto (2026) provide the first large-scale behavioral and outcome evidence that [[generative-ai|generative AI]] has fundamentally altered how students study and what they retain. Using a ten-year panel of **3.2 million ALEKS learning interactions** plus **12.2 million ALEKS PPL placement-assessment response times**, a quasi-experimental design exploits within-[[curriculum-design|curriculum]] variation in AI susceptibility: text-based word problems (transcribable into AI prompts) are treated, while interactive graph-based problems (requiring platform manipulation) serve as control. Learning time on AI-susceptible problems fell **2.8% per quarter** among college students after ChatGPT's release (26.9% cumulative over eleven quarters), the divergence **vanishes entirely under proctoring**, and proctored retention items show a **25% cumulative decline** in odds of correct response. The authors call this population-level displacement of thinking **[[cognitive-surrender|cognitive surrender]]** — a shift from [[cognitive-offloading|deliberate offloading]] to passive dependency. 
@@ -29,7 +34,7 @@ The study is notable for its scale and its quasi-experimental identification str
 Learning time on AI-susceptible problems declined at **2.8% per quarter** among college students after ChatGPT's release, cumulating to a **26.9% reduction** over eleven quarters. The effect varied sharply by age:
 
 - High school: **31.3%** cumulative decline
-- [[k-12|Middle school]]: **9.0%** cumulative decline
+- [[secondary-education|Middle school]]: **9.0%** cumulative decline
 - Grade 5: **no detectable change**
 
 The age gradient — absent for the youngest learners, strongest for high-schoolers and college students — is consistent with older students being more likely to access and use generative AI on their own.

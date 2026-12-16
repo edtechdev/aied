@@ -1,7 +1,7 @@
 ---
 title: "Making AI-generated feedback matter: From provision to student enactment"
 created: "2026-08-13T09:28:20-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [self-regulated-learning]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -46,7 +50,7 @@ The conditions isolate specific theoretical mechanisms rather than incremental i
 
 RiPPLE (Recommendation in Personalized Peer-Learning Environments) structures student activity across creation, review, and practice stages. Students author learning resources, moderate peers' work against a quality rubric, and practice with approved resources. Fine-grained interaction logs record every state transition between drafting, reviewing feedback comments, AI-supported dialogue, revision, and submission — enabling measures of workflow-specific uptake, revision counts, event-flow transitions, self-assessment confidence, and submitted-work quality. Analyses were conducted in R with mixed-effects models at the resource level and student ID as a random intercept. The [[llm|language model]] varied across implementation periods (GPT-4o mini for the 2025 conditions, GPT-5 mini for 2026), while prompt structure and output format were held constant.
 
-The design's key strength is that the Enacted Feedback workflow scaffolds three behaviors associated with [[feedback-literacy|feedback literacy]]: [[student-engagement|student agency]] through selection, [[evaluative-judgment|evaluative judgment]] through prioritization, and dialogic engagement through targeted AI assistance anchored to students' chosen suggestions.
+The design's key strength is that the Enacted Feedback workflow scaffolds three behaviors associated with [[feedback-literacy|feedback literacy]]: [[agency|student agency]] through selection, [[evaluative-judgment|evaluative judgment]] through prioritization, and dialogic engagement through targeted AI assistance anchored to students' chosen suggestions.
 
 ## What this means for practice
 

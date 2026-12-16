@@ -1,7 +1,7 @@
 ---
 title: "The Pedagogy of AI Mistakes: Fostering Higher-Order Thinking"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, metacognition, socratic-method]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -34,7 +38,7 @@ An instructional approach that deliberately leverages AI errors, hallucinations,
 
 ## Course design: an AI-integrated syllabus
 
-The design is anchored in an undergraduate database design course structured as a series of interconnected modules spanning one to two weeks each, covering DBMS architecture, entity–relationship (ER) modeling, schema normalization, relational databases and SQL, NoSQL, key-value stores, and graph databases, and culminating in a capstone integration project. The [[curriculum-design|curriculum]] moves students deliberately from foundational knowledge toward analysis, evaluation, and creation in line with [[learning-theories|Bloom's taxonomy]].
+The design is anchored in an undergraduate database design course structured as a series of interconnected modules spanning one to two weeks each, covering DBMS architecture, entity–relationship (ER) modeling, schema normalization, relational databases and SQL, NoSQL, key-value stores, and graph databases, and culminating in a capstone integration project. The [[curriculum-design|curriculum]] moves students deliberately from foundational knowledge toward analysis, evaluation, and creation in line with [[bloom-taxonomy|Bloom's taxonomy]].
 
 ### Module components
 
@@ -47,7 +51,7 @@ Four core components scaffold the progression: lesson plans, short videos, AI-fo
 
 ### AI Modules: the critique-refinement cycle
 
-Central to the design is a weekly AI Module organized as an iterative **critique-refinement cycle** that draws on [[learning-theories|Bloom's taxonomy]] and metacognitive theory:
+Central to the design is a weekly AI Module organized as an iterative **critique-refinement cycle** that draws on [[bloom-taxonomy|Bloom's taxonomy]] and metacognitive theory:
 
 1. **Prompting strategies** engage students at the *application* level — zero-shot vs. few-shot prompting, chain-of-thought prompting, and temperature tuning. For example, students learn to include schema definitions and sample rows in a prompt to elicit accurate SQL.
 2. **Failure-mode analysis** moves to *analysis and evaluation*: students are presented with "what-can-go-wrong" cases, such as an AI-generated ER diagram that violates referential integrity or produces nonsensical attribute names, and guided to diagnose and critique the outputs.
@@ -100,7 +104,7 @@ The authors acknowledge limitations that constrain causal interpretation: the ab
 ## What this means for practice
 
 - **Instructors.** Design AI exercises around the model's fallibility rather than around its answers: hand students erroneous outputs — a schema that violates referential integrity, a query that drops a join — and require them to diagnose and repair the failure before proposing a corrected design.
-- **Instructors.** Use the What/Why/How lesson framing and a weekly critique-refinement cycle so that AI use moves students up [[critical-thinking|Bloom's taxonomy]] from application to analysis, evaluation, and creation instead of stopping at generation.
+- **Instructors.** Use the What/Why/How lesson framing and a weekly critique-refinement cycle so that AI use moves students up [[bloom-taxonomy|Bloom's taxonomy]] from application to analysis, evaluation, and creation instead of stopping at generation.
 - **Instructors.** Pair any self-report AI literacy survey with objective, domain-level competency checks; here students' [[self-assessment|self-assessments]] diverged from measured competency, which is the [[trust-calibration|calibration]] gap a short knowledge quiz makes visible to them.
 - **Learners.** Treat each AI output as a draft to be interrogated: ask the model to justify a schema or normalization choice, then test that justification against the rules you were taught.
 - **Instructors.** Concentrate [[scaffolding|scaffolds]] where confidence was lowest — database system use and SQL design — and assess evaluative skill alongside conceptual recall, since the seven pre/post items tested ER modeling, normalization, schema design, and basic queries only.

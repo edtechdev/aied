@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Undergraduate Medical Education: Learning Practices, Perceived Benefits, and Concerns"
 source_url: "https://doi.org/10.3390/dermato6040045"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/almutairi-medical-students-ai-use-kuwait-2026.md']
@@ -27,13 +27,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Almutairi (2026) surveyed 475 [[undergraduate-education|undergraduate]] [[medical-education|medical students]] at Kuwait University about how they use AI in their studies, what they think it gives them and what worries them. Use was close to universal: most had used at least one tool in the previous six months, and most of those used one weekly or more. Use followed [[summative-assessment|examinations]] rather than the clinic. Students turned to AI to simplify concepts, revise for exams and generate practice questions far more than for clinical reasoning or [[case-based-learning|case discussion]], and they valued it mainly for saving time and improving understanding. Over-dependence outranked wrong answers as their leading concern, yet about half the cohort was unconcerned by each risk, and about a third did not know whether their school had a [[educational-policy-ai|policy]]. Because the questionnaire reached students through their own networks, respondents are likely to be the most digitally engaged, and the study records what students say they do rather than what they can do. One institution, one questionnaire, [[self-report-measures|self-reported]] benefits.
 
 ## Key Findings
 
-1. **Almost every student used AI to study, and most users relied on it weekly.** In a Kuwait [[higher-ed|medical school]], nearly nine in ten had used at least one tool for academic work in six months.
+1. **Almost every student used AI to study, and most users relied on it weekly.** In a Kuwait [[medical-education|medical school]], nearly nine in ten had used at least one tool for academic work in six months.
 2. **Chat-based language models were the default, and students stacked tools.** Most used a [[llm|large language model]] platform, with summarizing tools and question banks behind it, which the author reads as tools used alongside each other rather than swapped.
 3. **Use followed the exam calendar, not the clinic.** Simplifying concepts, exam preparation and generating practice questions led, while clinical reasoning and case discussion drew fewer students.
 4. **Students valued speed and understanding more than marks.** Time-saving, better understanding of difficult material and easier access to information were the benefits they named most.

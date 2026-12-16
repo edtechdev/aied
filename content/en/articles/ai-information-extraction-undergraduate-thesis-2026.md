@@ -1,7 +1,7 @@
 ---
 title: "From literature to research-based learning: An AI-powered information extraction system to enhance undergraduate thesis completion"
 created: "2026-09-01T12:00:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 methods: [mixed-methods-research]
 sources: ["raw/papers/ai-information-extraction-undergraduate-thesis-2026.md"]
@@ -13,9 +13,14 @@ discipline: [stem education]
 audience: [instructors, instructional designers]
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An and colleagues design and evaluate an AI-powered information extraction system that converts unstructured research publications into structured, traceable, and comparable datasets to support literature-driven comparison and [[stem-education|undergraduate thesis]] completion in [[higher-ed|higher education]]. Grounded in [[inquiry-based-learning|inquiry-based learning]], [[cognitive-offloading|cognitive load]] theory, and digital [[scaffolding|scaffolding]], the system is positioned as an epistemic scaffold that lets students inspect evidence–claim relationships through source traceability and structured comparison while reducing low-level data-handling demands. A [[mixed-methods-research|mixed-methods]] pilot with 20 undergraduates and four supervisors suggests the system shifts students from isolated reading toward cross-study comparison and evidence-based justification, with implications for [[self-directed-learning|self-directed learning]], [[knowledge-graph|structured knowledge organization]], and the responsible use of [[generative-ai|generative AI]] as a learning scaffold rather than a shortcut.
+> **Synthesis:** An and colleagues design and evaluate an AI-powered information extraction system that converts unstructured research publications into structured, traceable, and comparable datasets to support literature-driven comparison and [[stem-education|undergraduate thesis]] completion in [[higher-ed|higher education]]. Grounded in [[inquiry-based-learning|inquiry-based learning]], [[cognitive-load-theory|cognitive load]] theory, and digital [[scaffolding|scaffolding]], the system is positioned as an epistemic scaffold that lets students inspect evidence–claim relationships through source traceability and structured comparison while reducing low-level data-handling demands. A [[mixed-methods-research|mixed-methods]] pilot with 20 undergraduates and four supervisors suggests the system shifts students from isolated reading toward cross-study comparison and evidence-based justification, with implications for [[self-directed-learning|self-directed learning]], [[knowledge-graph|structured knowledge organization]], and the responsible use of [[generative-ai|generative AI]] as a learning scaffold rather than a shortcut.
 
 ## Key Findings
 

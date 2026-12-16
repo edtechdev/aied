@@ -2,7 +2,7 @@
 title: "Is It Ethical for Teachers to Use AI for Student Feedback?"
 doi: "10.53761/887m5346"
 created: "2026-08-20T08:20:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [teacher-role]
 technology: [generative-ai]
@@ -14,6 +14,11 @@ audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/luo-eaton-ai-student-feedback-ethics-2026.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 > **Synthesis:** Luo and Eaton (2026) examine whether it is ethical for [[teacher-role|teachers]] to use AI to provide [[feedback|feedback]] to students, an important yet time-consuming part of teachers' work now increasingly automatable through [[generative-ai|generative AI]]. Addressing a gap in empirical [[research-methods-aied|research]] on the [[ethics|ethical]] implications of this practice, the authors draw on a diverse dataset — university AI policy reviews from 50 leading institutions, Reddit social media posts, and interviews with university [[teacher-role|teachers]] and students in Southern China — to extrapolate **eight key areas of [[ethics|ethical]] consideration** for teachers' use of AI for feedback. Rather than offering a simple binary answer, they call for a nuanced understanding that weighs contextual complexities such as assessment purposes, assignment types, and the kinds of feedback being automated, and emphasize designing AI-enabled feedback activities that preserve the care, trust, and human connections central to effective feedback processes in [[higher-ed|higher education]].
 
@@ -30,7 +35,7 @@ The study addresses the research question *"What are the key ethical considerati
 
 ## What this means for practice
 
-- **Instructors.** Communicate how AI is used in producing feedback and obtain student consent before uploading their work: eight of the 50 reviewed universities advised transparency and four required consent, and students described unannounced [[feedback|AI feedback]] as "disingenuous."
+- **Instructors.** Communicate how AI is used in producing feedback and obtain student consent before uploading their work: eight of the 50 reviewed universities advised transparency and four required consent, and students described unannounced [[ai-feedback-quality|AI feedback]] as "disingenuous."
 - **Instructors.** Retain accountability and [[human-in-the-loop-ai|human oversight]] — review AI-drafted comments against the assignment's purpose and the individual student before returning them, since answerability for feedback remains the teacher's.
 - **Instructors.** Apply the same transparency standard to your own AI use that you expect of students; the study finds teachers who scrutinize [[student-ai-interaction|student AI use]] are often less reflective about the ethics of their own.
 - **Administrators.** Fill the guidance gap: only 14 of 50 top-ranked universities had specific policy on teachers' AI use for feedback, and interviewed teachers were largely unaware of the policies that did exist. Fund secure, institution-approved platforms, [[educational-development|professional development]], and a workable consent model (opt-out "passive consent" was proposed precisely because requiring informed consent adds workload).

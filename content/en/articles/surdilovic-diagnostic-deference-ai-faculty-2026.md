@@ -1,7 +1,7 @@
 ---
 title: "When advice overrides reasoning: diagnostic deference to AI- and faculty-labelled recommendations in undergraduate dental education"
 created: "2026-11-27T07:51:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10902-7"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Surdilovic and colleagues tested whether [[higher-ed|undergraduate]] dental students revise an independent diagnosis when external advice conflicts with it. Eighty students completed 16 pediatric and preventive dentistry cases, each with an initial answer, a recommendation labeled as coming from AI or faculty, and a final answer. The recommendation text was identical across label conditions; only the displayed attribution changed. Accuracy rose after advice, but nearly one-third of initially correct answers became wrong after inaccurate advice, while most initially wrong answers became right after accurate advice. Rates were similar under AI and faculty labels, with estimates too imprecise to establish equivalence. The authors tie the pattern to [[automation-bias|automation bias]] and argue that students should verify a recommendation's clinical basis before deferring to it.
+> **Synthesis:** Surdilovic and colleagues tested whether [[undergraduate-education|undergraduate]] dental students revise an independent diagnosis when external advice conflicts with it. Eighty students completed 16 pediatric and preventive dentistry cases, each with an initial answer, a recommendation labeled as coming from AI or faculty, and a final answer. The recommendation text was identical across label conditions; only the displayed attribution changed. Accuracy rose after advice, but nearly one-third of initially correct answers became wrong after inaccurate advice, while most initially wrong answers became right after accurate advice. Rates were similar under AI and faculty labels, with estimates too imprecise to establish equivalence. The authors tie the pattern to [[automation-bias|automation bias]] and argue that students should verify a recommendation's clinical basis before deferring to it.
 
 ## Key Findings
 1. **External advice cut both ways.** Correct recommendations often repaired an initial error, while incorrect recommendations sometimes displaced an initially correct decision.

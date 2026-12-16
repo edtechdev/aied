@@ -1,7 +1,7 @@
 ---
 title: "Does generative AI narrow education-based productivity gaps? Evidence from a randomized experiment"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 technology: [generative-ai, llm]
@@ -11,6 +11,11 @@ sources: ['raw/papers/2608.04198v1.md']
 confidence: high
 audience: [policymakers, researchers, institutions]
 methods: [rct]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** In a [[rct|randomized controlled trial]] with 1,174 participants, Cruces et al. find that [[generative-ai|generative AI]] substantially narrows education-based productivity gaps, closing approximately three-quarters of the initial performance difference between higher- and lower-education workers. Critically, gains are not purely from delegation — lower-education participants retain part of their improvement after AI is removed, and follow-up performance improves when intensive AI use is combined with sustained effort. This study provides causal evidence that [[ai-education|AI tools]] can serve as productivity equalizers in workplace tasks.
@@ -34,7 +39,7 @@ Access was randomized across education-defined groups (high school versus [[high
 
 ## The Equalizing Effect on Task Performance
 
-The main outcome was an overall task score standardized relative to the low-education control group. In the no-AI control condition, higher-education participants outperform lower-education participants by 0.548 SD, and access to a [[llm|GPT-based assistant]] closes about three-quarters of that gap, leaving a residual 0.139 SD difference that is large but marginally insignificant. The treatment effect is 0.408 SD larger for low-education participants, with gains operating through both the content and writing components of the score, so the result is not driven by writing improvements alone. Because only about 13% of treated low-education participants reach the top score category, the convergence is not an artifact of ceiling effects — the task remains cognitively demanding, and participants must still evaluate, select, and integrate AI-generated content, so [[human-ai-collaboration|human judgment]] continues to shape answers.
+The main outcome was an overall task score standardized relative to the low-education control group. In the no-AI control condition, higher-education participants outperform lower-education participants by 0.548 SD, and access to a [[llm|GPT-based assistant]] closes about three-quarters of that gap, leaving a residual 0.139 SD difference that is large but marginally insignificant. The treatment effect is 0.408 SD larger for low-education participants, with gains operating through both the content and writing components of the score, so the result is not driven by writing improvements alone. Because only about 13% of treated low-education participants reach the top score category, the convergence is not an artifact of ceiling effects — the task remains cognitively demanding, and participants must still evaluate, select, and integrate AI-generated content, so [[human-in-the-loop-ai|human judgment]] continues to shape answers.
 
 ## Why Gains Carry Over After AI Is Removed
 

@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy education in primary schools: a review"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/yim-ai-literacy-primary-schools-review-2025.md']
 source_url: "https://doi.org/10.1007/s10798-025-09979-w"
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -71,7 +75,7 @@ Three challenges recur. Tools are outdated relative to the AI they explain, and 
 
 - **Instructors.** Organize the unit around an artifact children can explain, and protect time for the ethics and data discussion most studies skip.
 - **Curriculum designers.** Cover all four components explicitly; a coding-only unit reaches the computational thinking strand and little else.
-- **Administrators.** Budget for tool refresh and teacher training, not just devices. Outdated interfaces and thin teacher AI knowledge are named barriers, and [[professional-training|professional development]] is the review's first recommendation.
+- **Administrators.** Budget for tool refresh and teacher training, not just devices. Outdated interfaces and thin teacher AI knowledge are named barriers, and [[educational-development|professional development]] is the review's first recommendation.
 - **Designers.** Build for the child with no coding background; gender gaps in confidence and the coding prerequisite of constructionist routes argue for lower-barrier entry points.
 - **Researchers.** Report outcomes for all participants, not the subset that completed a survey, and use or develop [[assessment-validity|validated instruments]] so findings compare across studies.
 

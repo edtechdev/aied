@@ -2,7 +2,7 @@
 title: "Reshaping higher education designs and futures: Postdigital co-design with generative artificial intelligence"
 doi: "10.1007/s42438-025-00595-4"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -48,7 +52,7 @@ They propose a three-phase approach, presented as successive but meant to be use
 - **Pluraliser.** Participants co-design artifacts capturing different framings of the same issue by culture, class or gender, working iteratively with GenAI to generate counter-narratives and notice which perspectives the system defaults to.
 - **Facilitator.** Groups reflect collectively on both the content and their own process, using the system to hold the deliberation rather than to answer it.
 
-This sequence is the article's practical contribution to [[pedagogical-patterns|instructional design]]: the AI's role is deliberately weak in every phase, and the artifact that gets designed is a shared understanding rather than a product.
+This sequence is the article's practical contribution to [[learning-design|instructional design]]: the AI's role is deliberately weak in every phase, and the artifact that gets designed is a shared understanding rather than a product.
 
 ## What the Collective Argument Amounts To
 
@@ -59,7 +63,7 @@ The article is also candid about the tensions this creates. Several contribution
 ## What this means for practice
 
 - **Instructional designers.** Use GenAI's limitations as the content. The provocateur–pluraliser–facilitator sequence works because the AI is asked for material to critique, not for a finished design, and the group's negotiation is what produces the artifact.
-- **Faculty developers.** Treat the eleven contributions as a case library rather than a model. Each is a situated account from a different institution and country, which is more useful for adapting a co-[[arts-and-media-education|design studio]] than a single transferable method would be.
+- **Faculty developers.** Treat the eleven contributions as a case library rather than a model. Each is a situated account from a different institution and country, which is more useful for adapting a co-[[design-education|design studio]] than a single transferable method would be.
 - **Administrators.** Expect co-design with GenAI to distribute authorship, and govern accordingly. The article's caution is that language fluency is not breadth of knowing, which matters when AI-mediated design documents start carrying institutional authority.
 - **Researchers.** Note the evidentiary status you are working with: a forum of practice accounts plus open review, not a study. It generates hypotheses about distributed agency and about normative homogenization; it does not test either.
 

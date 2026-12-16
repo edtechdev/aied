@@ -1,7 +1,7 @@
 ---
 title: "How Should AI in Education Research Incorporate Equity, Accessibility, Privacy, Ethics, and Pedagogical Safety?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-10-28T11:47:13-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 weight: 60
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -44,7 +48,7 @@ Two design implications follow. Target newer institutions and underserved region
 
 ## Put disabled learners in the design room
 
-Include [[inclusive-learning|learners with disabilities]] in design and evaluation, test actual interfaces against accessibility requirements, and provide equivalent routes to participate and to demonstrate learning. Technical compliance and [[inclusive-learning|inclusive teaching]] are separate tests, and [[accessibility|Accessibility]] covers both.
+Include [[special-education|learners with disabilities]] in design and evaluation, test actual interfaces against accessibility requirements, and provide equivalent routes to participate and to demonstrate learning. Technical compliance and [[inclusive-learning|inclusive teaching]] are separate tests, and [[accessibility|Accessibility]] covers both.
 
 A [[ko-hughes-vsd-student-centered-its-2026|value-sensitive design study]] with community college students, instructors, and developers shows the work in practice. It produced 16 value-aligned features across [[explainable-ai|explainability]] (E1-E5), [[human-in-the-loop-ai|human-in-the-loop]] control (H1-H9), and [[privacy|privacy]] (P1-P4), and surfaced tensions rather than tidy answers: transparency against interpretability, privacy against instructional insight, learner [[agency|agency]] against system-guided [[scaffolding|scaffolding]]. Expect to adjudicate those, and record which way you went.
 

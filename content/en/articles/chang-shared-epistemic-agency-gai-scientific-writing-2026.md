@@ -2,7 +2,7 @@
 title: "Investigating Secondary School Students' Shared Epistemic Agency with GAI in Online Scientific Explanation Writing"
 doi: "10.1016/j.compedu.2026.105769"
 created: "2026-10-16T07:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/chang-shared-epistemic-agency-gai-scientific-writing-2026.md']
 confidence: medium
@@ -27,13 +27,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Chang and colleagues report how 122 seventh graders in Taiwan enacted [[agency|epistemic agency]] while writing scientific explanations in English with a [[generative-ai|ChatGPT]]-based teaching assistant embedded in a bilingual inquiry unit on photosynthesis. Coding 6,788 conversation turns produced a 14-category scheme: seven ways of reaching student–GAI shared epistemic agency (SEA), seven falling short of it, and 59% of turns at the shared level. Over 80% of students reached SEA at least once, yet among five prior measures only English midterm performance remained correlated with agency frequency after adjustment, and a four-profile clustering of prior proficiency and [[self-efficacy|self-efficacy]] explained SEA differences in just one of four activities. The contribution is a design argument — [[prompt-engineering|prompt engineering]] can be engineered to withhold answers and preserve room for students — alongside candid evidence that enacted agency is activity-specific rather than a stable learner trait, and the authors are explicit that the study identified associations, not causal effects.
 
 ## Key Findings
-1. Participants were [[k-12|junior high]] school students in several classes at a public school in Taiwan. They worked through an adapted Web-based Inquiry Science Environment (WISE) unit across three sessions, and the analysis focused on four activities in which students wrote English scientific explanations with the GAI assistant.
+1. Participants were [[secondary-education|junior high]] school students in several classes at a public school in Taiwan. They worked through an adapted Web-based Inquiry Science Environment (WISE) unit across three sessions, and the analysis focused on four activities in which students wrote English scientific explanations with the GAI assistant.
 2. Coding thousands of student–GAI turns yielded fourteen categories: seven indicating SEA and seven indicating non-SEA (some EA and little EA). Overall, most student turns were coded as SEA and the rest as non-shared EA.
 3. More than most students demonstrated SEA at least once across the four activities; the highest proportion was Activity 11. About two-thirds of students showed SEA more frequently than non-shared EA, meaning SEA was the dominant form of agency for most of the sample.
 4. Students' EA frequency showed small positive correlations with all five prior measures. After adjustment for multiple comparisons within construct domains, only prior English midterm examination performance remained significant.

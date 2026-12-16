@@ -2,7 +2,7 @@
 title: "Customized GenAI Chatbots and Students' Ability to Write for a Specific Audience"
 source_url: "https://doi.org/10.1016/j.compcom.2026.103044)."
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/genai-chatbots-audience-awareness-writing-2027.md']
 confidence: medium
@@ -32,9 +32,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pottmeyer et al. (2027) ran the same short sequence of audience-awareness exercises before a graded [[writing-education|writing assignment]] in eight [[higher-ed|university]] courses, varying only whether students did the exercises with a customized [[generative-ai|chatbot]] or with websites, a checklist and a [[rubrics|rubric]]. Both groups wrote better than classmates who got no extra practice, and the two groups did not differ from each other. The [[learning-gains|gain]] came almost entirely from how students used evidence. Students in all conditions felt [[self-efficacy|more confident]] about writing for an audience, and the largest confidence gain came from the non-AI version. The exercises were the active ingredient; the model was a delivery mechanism, and an expensive one to build. The authors do not call the [[conversational-ai|chatbot]] inert: it made a sequence possible that an [[teacher-role|instructor]] could not easily stage three times, and it matched the non-AI version at a cost a course would have to weigh. The comparison arm was an earlier semester rather than a simultaneous control, and the site was a selective university whose courses already taught the skill.
+> **Synthesis:** Pottmeyer et al. (2027) ran the same short sequence of audience-awareness exercises before a graded [[writing-education|writing assignment]] in eight [[higher-ed|university]] courses, varying only whether students did the exercises with a customized [[conversational-ai|chatbot]] or with websites, a checklist and a [[rubrics|rubric]]. Both groups wrote better than classmates who got no extra practice, and the two groups did not differ from each other. The [[learning-gains|gain]] came almost entirely from how students used evidence. Students in all conditions felt [[self-efficacy|more confident]] about writing for an audience, and the largest confidence gain came from the non-AI version. The exercises were the active ingredient; the model was a delivery mechanism, and an expensive one to build. The authors do not call the [[conversational-ai|chatbot]] inert: it made a sequence possible that an [[teacher-role|instructor]] could not easily stage three times, and it matched the non-AI version at a cost a course would have to weigh. The comparison arm was an earlier semester rather than a simultaneous control, and the site was a selective university whose courses already taught the skill.
 
 ## Key Findings
 
@@ -62,7 +66,7 @@ The survey result ran the other way. In the three courses that collected surveys
 
 The affordances the study used — role play across audiences, rapid generation of [[worked-examples|worked examples]], instant [[feedback|feedback]] — are the usual reasons to bring a chatbot into a writing course. None beat a checklist and a set of websites. What did work was [[retrieval-spacing-interleaving|spacing]] three short exercises before the draft, aligning each to a rubric component, and requiring a [[reflection|reflection]] written without AI.
 
-The authors are careful about what this means. It does not mean chatbots are inert: the agent arm matched the other and made possible a sequence an instructor could not easily stage three times. It does mean the design, not the model, does the work, and an off-the-shelf tool bolted onto a weak activity will not rescue it. The [[generative-ai|chatbot]] here is a delivery mechanism for a designed sequence, and the sequence is the costly part. A course that wants audience practice for the first time can start with the non-AI version, which matched the agent at a fraction of the cost.
+The authors are careful about what this means. It does not mean chatbots are inert: the agent arm matched the other and made possible a sequence an instructor could not easily stage three times. It does mean the design, not the model, does the work, and an off-the-shelf tool bolted onto a weak activity will not rescue it. The [[conversational-ai|chatbot]] here is a delivery mechanism for a designed sequence, and the sequence is the costly part. A course that wants audience practice for the first time can start with the non-AI version, which matched the agent at a fraction of the cost.
 
 ## What this means for practice
 

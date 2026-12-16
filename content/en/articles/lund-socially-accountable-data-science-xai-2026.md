@@ -2,7 +2,7 @@
 title: "Toward socially accountable data science education: A conceptual framework for integrating explainable AI and accountability principles"
 doi: "10.3390/aieduc2030032"
 created: "2026-09-17T04:10:00-04:00"
-updated: "2026-09-24T16:43:35-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, curriculum-design]
 ethics: [bias-mitigation, ethics, explainable-ai]
@@ -14,6 +14,11 @@ page_kind: [framework]
 confidence: low
 sources: ['raw/papers/lund-socially-accountable-data-science-xai-2026.md']
 institutions: [governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lund and colleagues (2026) argue that programs training AI developers teach technical proficiency while leaving social accountability to elective [[ethics|ethics]] content, and propose a conceptual framework for embedding both in the core [[curriculum-design|curriculum]] of [[cs-education|CS education]]. Its structure is four pillars (answerability, responsibility, enforcement, and reflexivity), each crossed with four dimensions of [[explainable-ai|XAI]] implementation: technical, social, organizational, and political. The distinctive move is [[pedagogy|pedagogical]] concreteness: graded model cards, explanation audits with LIME and SHAP, algorithmic impact assessments, tiered peer-review panels, positionality statements, and reflective design journals, with a staged path for programs that cannot afford the full set. The authors are explicit that the framework is conceptual and untested, and that explanation alone is not accountability: an accurate description of a model's behavior says nothing about whether the right features should have been used.
@@ -42,7 +47,7 @@ Each pillar has a technical, social, organizational, and political expression, s
 
 ## Feasibility, and an illustrative scenario
 
-Model cards and positionality statements are low-cost and integrate into existing deliverables, at the risk of superficial compliance. Explanation audits and impact assessments need scaffolding: prior exposure to interpretability tools and enough domain grounding (lending, hiring, healthcare) for harms to be plausible. Tiered panels and oversight committees cost the most, though one peer-review session inside a capstone captures much of the benefit. In the illustrative scenario, a graduate team predicts which [[higher-ed|undergraduates]] risk academic probation; SHAP surfaces prior GPA and withdrawal history, a non-technical audience sees that withdrawal may reflect financial hardship or caregiving, an impact assessment finds lower-income students over-represented among those flagged, and positionality statements reveal that several had framed the problem as prediction rather than an institutional challenge.
+Model cards and positionality statements are low-cost and integrate into existing deliverables, at the risk of superficial compliance. Explanation audits and impact assessments need scaffolding: prior exposure to interpretability tools and enough domain grounding (lending, hiring, healthcare) for harms to be plausible. Tiered panels and oversight committees cost the most, though one peer-review session inside a capstone captures much of the benefit. In the illustrative scenario, a graduate team predicts which [[undergraduate-education|undergraduates]] risk academic probation; SHAP surfaces prior GPA and withdrawal history, a non-technical audience sees that withdrawal may reflect financial hardship or caregiving, an impact assessment finds lower-income students over-represented among those flagged, and positionality statements reveal that several had framed the problem as prediction rather than an institutional challenge.
 
 ## How the framework was built
 

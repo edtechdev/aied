@@ -1,7 +1,7 @@
 ---
 title: "Beyond Problem Solving: Large Language Models for Emotional and Reflective Support in Mathematics Learning"
 created: "2026-09-03T09:00:00-04:00"
-updated: "2026-09-19T10:40:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [well-being]
 technology: [affective-computing, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
@@ -12,6 +12,11 @@ research_method: [experiment]
 discipline: [math education]
 audience: [instructors, instructional designers]
 level: [secondary, k 12]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Rief et al. (2026) extend an [[intelligent-tutoring|intelligent tutoring]] system for algebra — "Math with Matt" — beyond purely cognitive [[scaffolding|scaffolding]] by adding an LLM-driven socio-emotional layer that targets [[math-education|math]] [[anxiety-and-stress|anxiety]]. The mindful version pairs a [[pedagogical-agent|pedagogical agent]] chat with context-sensitive emotional support and guided breathing with mindful feedback and hint messages (not merely evaluative). In a classroom study with 252 seventh graders (42 retained after disruptions), the [[generative-ai|tool]] reduced executive state-math anxiety and improved learning overall, but no significant differences emerged between the mindful and cognitive-only conditions. However, students in the mindful condition reached comparable learning with less time and fewer requested hints — higher learning efficiency and more balanced problem solving — and rated the agent as more supportive and caring. The study positions [[llm|LLMs]] as a scalable, adaptive socio-emotional layer inside cognitive math tutoring, without requiring specialized instructor training.
@@ -25,7 +30,7 @@ level: [secondary, k 12]
 The system, "Math with Matt," keeps the cognitive tutoring machinery ([[personalized-learning|adaptive]] algebra hints and feedback) and adds a mindful intervention arm delivered through a [[pedagogy|pedagogical]] agent named Matt:
 
 1. **Mindful chat** — an LLM-based chat offering context-sensitive emotional support, guided breathing exercises, and non-judgmental encouragement grounded in mindfulness principles.
-2. **Mindful feedback and hints** — support messages that attend to the student's emotional experience rather than only evaluating the answer, intended to reduce [[well-being|anxiety]] and improve the learning experience.
+2. **Mindful feedback and hints** — support messages that attend to the student's emotional experience rather than only evaluating the answer, intended to reduce [[anxiety-and-stress|anxiety]] and improve the learning experience.
 
 Students interacted with one of two versions: the **Mindful** condition (with the mindfulness layer) or a **Cognitive** condition (cognitive hints and feedback only). The study was run across seven classrooms at an international school in Japan with 252 seventh graders (ages 12–13), randomly assigned within class; external disruptions (illness and a subway incident) reduced the analyzed sample to 42 students, balanced across conditions.
 

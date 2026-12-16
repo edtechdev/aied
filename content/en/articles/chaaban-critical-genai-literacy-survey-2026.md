@@ -1,7 +1,7 @@
 ---
 title: "Development and initial validation of a survey examining critical GenAI literacy in higher education"
 created: "2026-11-27T05:41:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-07-20"
 doi: "10.3389/feduc.2026.1832507"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chaaban, Naccache, and Qadhi (2026) conceptualized critical [[generative-ai|GenAI]] literacy for [[writing-education|academic writing]] and developed a self-report survey to measure it. An initial pool of statements was refined through expert review, and the administered instrument was given to [[higher-ed|undergraduate]] students at one Qatari university. Responses were split into independent exploratory and confirmatory subsamples. The final 23-item instrument retains four correlated dimensions: Functional Literacy, Agency and Autonomy, Ethical and Responsible Use, and Reflective Use. Reliability was strong, descriptive scores were moderate, and the four-factor model showed acceptable incremental fit but weaker absolute fit. The authors present the instrument as an initially validated tool for gathering students' perspectives, not as a direct test of writing competence.
+> **Synthesis:** Chaaban, Naccache, and Qadhi (2026) conceptualized critical [[generative-ai|GenAI]] literacy for [[writing-education|academic writing]] and developed a self-report survey to measure it. An initial pool of statements was refined through expert review, and the administered instrument was given to [[undergraduate-education|undergraduate]] students at one Qatari university. Responses were split into independent exploratory and confirmatory subsamples. The final 23-item instrument retains four correlated dimensions: Functional Literacy, Agency and Autonomy, Ethical and Responsible Use, and Reflective Use. Reliability was strong, descriptive scores were moderate, and the four-factor model showed acceptable incremental fit but weaker absolute fit. The authors present the instrument as an initially validated tool for gathering students' perspectives, not as a direct test of writing competence.
 
 ## Key Findings
 1. **Criticality is the organizing idea.** The framework asks not only how students use GenAI for writing but when they should withhold it, and it defines critical judgment as scrutinizing output, verifying claims and monitoring one's own reliance.

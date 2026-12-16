@@ -2,7 +2,7 @@
 title: "Artificial intelligence in science and chemistry education: A systematic review"
 doi: "10.1007/s44217-025-00622-3"
 created: "2026-08-19T12:40:00-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 ethics: [ethics]
@@ -14,6 +14,11 @@ level: [k 12, higher ed, secondary]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 > **Synthesis:** Erümit and Özdemir Sarıalioğlu (2025) [[meta-analysis-systematic-review|systematically review]] empirical research (2014–2024) on AI applications in **science and [[chemistry-education|chemistry education]]**, finding rapid growth from 2021–2024 with **[[generative-ai|ChatGPT]] and [[educational-robotics|conversational robots]]** as the most-used tools. Studies predominantly target **[[science-education|science education]]** (n=11) over chemistry (n=5) and [[stem-education|STEM]] (n=2), and their effects concentrate on **learning-process outcomes** — supporting [[online-teaching-and-learning|online learning]], facilitating understanding, providing [[multimodal|multimodal]] lab environments, and encouraging [[personalized-learning|personalized learning]]. [[research-methods-aied|Researchers]] consistently flag **[[ethics|ethical risks]]** — [[equity-in-ai-education|gender/racial bias]], [[hallucination-risk|hallucination]], [[academic-integrity|plagiarism]], accuracy/reliability concerns, infrastructure and language gaps, and effects on [[writing-education|writing]] and [[critical-thinking|independent thinking]]. The review calls for increased research at secondary/middle-school levels, more [[pedagogy|pedagogical]] (vs. technical) studies in chemistry, and [[teacher-education|teacher training]] to foster conscious, ethical AI use. 
 
@@ -30,7 +35,7 @@ The review addresses a gap: most AI-in-education research examines generic effec
 
 - AI is used most in **science education** (n=11), followed by **[[chemistry-education|chemistry education]]** (n=5) and **[[stem-education|STEM education]]** (n=2).
 - **ChatGPT and conversational [[educational-robotics|robots]]** predominate; machine [[learning-gains|learning]] algorithms appear in two studies and the DALL-E image tool in one.
-- Applications include AI-supported games and [[simulation|simulations]], [[simulation|virtual laboratories]], [[automated-assessment|AI-based evaluation tools]], and AI [[conversational-ai|chatbots]] embedded as tutors or even as research participants.
+- Applications include AI-supported games and [[simulation|simulations]], [[virtual-labs|virtual laboratories]], [[automated-assessment|AI-based evaluation tools]], and AI [[conversational-ai|chatbots]] embedded as tutors or even as research participants.
 
 ## Effects on learning outcomes
 
@@ -39,7 +44,7 @@ AI applications most often affect **learning-process outcomes** (n=9): supportin
 Other outcome clusters:
 - **[[prompt-engineering|Prompt engineering]]** (n=6) — students develop prompt-[[writing-education|writing skills]], use AI as an intelligent personal assistant for writing, gain [[writing-education|writing confidence]], and get help with complex mechanical explanations.
 - **Professional skill development** (n=5) — teacher candidates build evaluation expertise and teaching skills; AI supports classroom management, lesson-plan design, and [[educational-development|professional development]].
-- **Technology** (n=3) — increased acceptance of AI among teachers/candidates/students, introduction of [[reinforcement-learning|machine learning]] in chemistry, and quality-education opportunities.
+- **Technology** (n=3) — increased acceptance of AI among teachers/candidates/students, introduction of [[machine-learning|machine learning]] in chemistry, and quality-education opportunities.
 - **Active participation** (n=2) — activates teacher–student and peer interaction and participation in interactive activities.
 
 ## Risks, limitations, and ethics
@@ -58,7 +63,7 @@ Researchers emphasize recurring **ethical challenges**: [[equity-in-ai-education
 - **Teacher educators.** Have candidates use ChatGPT and conversational robots as science tutors, then require them to verify answers against other sources — the reviewed studies show students copying AI output without checking its accuracy.
 - **Teacher educators.** Build AI-supported games, virtual laboratories, and simulations into methods courses to create the multimodal, auditory lab environments that the reviewed studies link to successful knowledge construction.
 - **Teacher educators.** Add [[ai-literacy|AI literacy]] to the Technology component of [[tpack|TPACK]], covering gender and racial bias in AI-generated images, [[hallucination-risk|hallucination]], plagiarism, and copyright, so graduates can name and manage these risks.
-- **Researchers.** Run experimental or mixed-method studies at middle- and high-school levels, where only 1 of 18 reviewed studies (5.5%) addressed [[k-12|middle school]] and 2 (11.1%) high school.
+- **Researchers.** Run experimental or mixed-method studies at middle- and high-school levels, where only 1 of 18 reviewed studies (5.5%) addressed [[secondary-education|middle school]] and 2 (11.1%) high school.
 - **Researchers.** Study pedagogical rather than technical uses in [[chemistry-education|chemistry education]], measuring effects on conceptual understanding, problem solving, and laboratory skills.
 
 ## Limitations

@@ -1,7 +1,7 @@
 ---
 title: "Design-thinking scaffolds for learner-agency-preserving AI use: effects on creative self-efficacy, cognitive flexibility, and engagement"
 created: "2026-11-15T08:14:28-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agency, cognitive-offloading, design-thinking]
 pedagogy: [scaffolding, project-based-learning, constructivist]
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -44,7 +48,7 @@ The intervention was not a prompt library or a style guide. Teams received proce
 
 ## Why the distinction matters more than access
 
-Much [[ai-education|AI in education]] research compares AI access with no access and finds mixed or null effects, because "AI use" bundles very different divisions of labor. Wang's three-condition design isolates that: ordinary GenAI already improved rated product quality over no AI (17.62 against 16.76), so access alone did something. The scaffold then added a further gain (20.14) while also lifting the psychological outcomes that access alone did not move as far. For [[learning-design|instructional designers]], the practical implication is that the design variable worth manipulating is the allocation of evaluative responsibility, not the presence of the tool. This aligns with [[productive-failure|productive failure]] and [[desirable-difficulties|desirable difficulties]]: the scaffold protects the difficulty that produces learning rather than removing it.
+Much [[ai-education|AI in education]] research compares AI access with no access and finds mixed or null effects, because "AI use" bundles very different divisions of labor. Wang's three-condition design isolates that: ordinary GenAI already improved rated product quality over no AI (17.62 against 16.76), so access alone did something. The scaffold then added a further gain (20.14) while also lifting the psychological outcomes that access alone did not move as far. For [[stakeholders|instructional designers]], the practical implication is that the design variable worth manipulating is the allocation of evaluative responsibility, not the presence of the tool. This aligns with [[productive-failure|productive failure]] and [[desirable-difficulties|desirable difficulties]]: the scaffold protects the difficulty that produces learning rather than removing it.
 
 ## Where the evidence stops
 

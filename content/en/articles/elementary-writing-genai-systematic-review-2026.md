@@ -1,7 +1,7 @@
 ---
 title: "Rethinking Elementary Education's Writing Instruction in The Age of Generative AI: A Systematic Review"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [creativity]
@@ -18,6 +18,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Amayou and Abedini (2026) report that this systematic [[meta-analysis-systematic-review|literature review]] synthesizes 8 peer-reviewed studies (2019–2025) on [[ai-literacy|AI literacy]] for elementary writing instruction, finding that AI integration efficiently supports writing practices and fosters [[creativity|creativity]] through multimodal application while creating nuanced approaches to writing [[assessment|assessment]] — alongside unresolved limitations for future research. Across four thematic categories — writing practice, creative and multimodal writing, instructional scaffolding, and assessment — the review positions AI shifting from an efficiency tool to an integrated [[pedagogy|pedagogical]] resource supporting both cognitive and creative dimensions of writing development.
@@ -30,7 +34,7 @@ ai_assist:
 
 ## Overview and Research Question
 
-Writing is a foundational component of [[writing-education|literacy development]] in [[early-childhood-elementary-ai-education|elementary education]], supporting students' organization of ideas, communication of meaning, and interaction across academic disciplines while also promoting cognitive development through the exchange of ideas and creative [[creativity|meaning-making]] with language. Because early experiences shape long-term attitudes toward writing, they play a critical role in both [[learning-gains|academic achievement]] and [[lifelong-learning|lifelong learning]]. Yet writing remains the most challenging literacy skill for young learners to develop, requiring the coordination of multiple cognitive processes — constructing ideas, structuring information, selecting vocabulary, and applying grammar — simultaneously. This gap between the recognized importance of writing instruction and limited classroom time devoted to it motivates the search for innovative, scalable approaches.
+Writing is a foundational component of [[writing-education|literacy development]] in [[primary-education|elementary education]], supporting students' organization of ideas, communication of meaning, and interaction across academic disciplines while also promoting cognitive development through the exchange of ideas and creative [[creativity|meaning-making]] with language. Because early experiences shape long-term attitudes toward writing, they play a critical role in both [[learning-gains|academic achievement]] and [[lifelong-learning|lifelong learning]]. Yet writing remains the most challenging literacy skill for young learners to develop, requiring the coordination of multiple cognitive processes — constructing ideas, structuring information, selecting vocabulary, and applying grammar — simultaneously. This gap between the recognized importance of writing instruction and limited classroom time devoted to it motivates the search for innovative, scalable approaches.
 
 The review addresses the question: *How is artificial intelligence being used to support writing instruction in elementary education?* It synthesizes [[meta-analysis-systematic-review|systematic literature review]] findings from a dataset originally drawn from a broader review of AI in [[k-12]] literacy instruction, re-screened with a narrower analytical focus on elementary writing contexts.
 

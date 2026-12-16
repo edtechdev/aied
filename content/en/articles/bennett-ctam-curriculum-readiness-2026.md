@@ -1,7 +1,7 @@
 ---
 title: "Cultural and Digital Readiness for AI-Integrated Higher Education: A C-TAM-Informed Curriculum Design Framework"
 created: "2026-11-11T07:41:39-05:00"
-updated: "2026-11-11T08:09:35-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 page_kind: [framework]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
 ethics: [equity-in-ai-education]
@@ -63,7 +67,7 @@ The matrix is a design heuristic, not a validated intervention. The paper is can
 
 ## Limitations
 
-This is a theory-building synthesis, not a [[meta-analysis-systematic-review|systematic review]] or an empirical test. Four contemporary studies illustrate convergent mechanisms but do not exhaust a fast-moving literature, and their differing samples, institutions, countries and outcome measures mean the synthesis cannot estimate an average effect or rank cultural predictors. The PISA and WVS sources remain temporally and substantively limited: PISA 2018 participants were 15-year-olds in [[k-12|secondary education]], and its digital measures predate widespread GenAI. Culture is handled as a source of hypotheses rather than a measured variable, so no claim about a national group's acceptance is supported. The reconstruction matrix has not been evaluated, and the paper reports no evidence that its adaptations close participation gaps. No new survey or focus-group data were added, and the appendix protocol describes a study that has not yet been run.
+This is a theory-building synthesis, not a [[meta-analysis-systematic-review|systematic review]] or an empirical test. Four contemporary studies illustrate convergent mechanisms but do not exhaust a fast-moving literature, and their differing samples, institutions, countries and outcome measures mean the synthesis cannot estimate an average effect or rank cultural predictors. The PISA and WVS sources remain temporally and substantively limited: PISA 2018 participants were 15-year-olds in [[secondary-education|secondary education]], and its digital measures predate widespread GenAI. Culture is handled as a source of hypotheses rather than a measured variable, so no claim about a national group's acceptance is supported. The reconstruction matrix has not been evaluated, and the paper reports no evidence that its adaptations close participation gaps. No new survey or focus-group data were added, and the appendix protocol describes a study that has not yet been run.
 
 ## Citation
 

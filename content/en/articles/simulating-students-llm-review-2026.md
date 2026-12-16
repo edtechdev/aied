@@ -1,7 +1,7 @@
 ---
 title: "Simulating Students with Large Language Models: A Review of Architecture, Mechanisms, and Role Modelling in Education with Generative AI"
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, learning-design, teacher-role]
 technology: [adaptive-learning, generative-ai, llm, simulating-students, student-modeling]
@@ -9,6 +9,11 @@ research_method: [literature review]
 audience: [instructors]
 sources: ['raw/papers/2511.06078.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Marquez-Carpintero, Lopez-Sellers & Cazorla (2025) present a thematic review of empirical and [[research-methods-aied|methodological]] studies using LLMs to [[simulating-students|simulate student behavior]] in education. They synthesize evidence on how LLM-based agents emulate learner archetypes, respond to instructional inputs, and interact in multi-agent classroom scenarios, and examine implications for curriculum development, instructional evaluation, and [[teacher-role|teacher]] training — while flagging persistent concerns around [[bias-mitigation|algorithmic bias]], evaluation reliability, and alignment with educational objectives. The review frames simulated students as a valuable methodological tool for evaluating pedagogy and modeling diverse learner profiles, and identifies it as the first literature review dedicated specifically to simulating student roles and mechanisms with [[llm|LLMs]].
@@ -29,7 +34,7 @@ The field then shifted toward probabilistic and data-driven methods. [[knowledge
 
 ## Educational psychology foundations
 
-The review grounds LLM-based simulation in [[learning-theories|learning theory]]. From the [[constructivist|constructivism]] perspective, learning is an active process of knowledge construction, and LLM models incorporate these principles by categorizing their own learning capabilities relative to varying [[prior-knowledge|prior knowledge]]. The [[sociocultural-learning|Zone of Proximal Development]] (ZPD) is used to design adaptive interventions within in-context learning and [[llm-training-and-fine-tuning|fine-tuning]], where demonstrations serve as [[scaffolding|scaffolding]] graded to the model's "cognitive state." Cognitive theories — such as information processing theory — offer tools for modeling [[metacognition|metacognitive]] processes, attention, and [[cognitive-offloading|cognitive load]], which have begun to be integrated into architectures like Agent4Edu and Classroom Simulacra.
+The review grounds LLM-based simulation in [[learning-theories|learning theory]]. From the [[constructivist|constructivism]] perspective, learning is an active process of knowledge construction, and LLM models incorporate these principles by categorizing their own learning capabilities relative to varying [[prior-knowledge|prior knowledge]]. The [[sociocultural-learning|Zone of Proximal Development]] (ZPD) is used to design adaptive interventions within in-context learning and [[llm-training-and-fine-tuning|fine-tuning]], where demonstrations serve as [[scaffolding|scaffolding]] graded to the model's "cognitive state." Cognitive theories — such as information processing theory — offer tools for modeling [[metacognition|metacognitive]] processes, attention, and [[cognitive-load-theory|cognitive load]], which have begun to be integrated into architectures like Agent4Edu and Classroom Simulacra.
 
 ## Architecture and implementation mechanisms
 

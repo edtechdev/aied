@@ -1,7 +1,7 @@
 ---
 title: "AI literacy over tool design: a mixed-methods study of scaffolded versus unrestricted generative AI in programming education"
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, self-regulated-learning]
@@ -20,13 +20,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Azimi (2026) reports that this seven-week [[mixed-methods-research|mixed-methods]] pilot in a master's-level data [[learning-analytics|analytics]] course randomly assigned 33 students to a scaffolded [[scaffolding|AI Study Coach]] embedded in Jupyter notebooks (n=16) or to unrestricted use of any [[generative-ai|generative AI]] tools they chose (n=17), testing the institutional assumption that a controlled version of the technology serves students better than open access. Assignment performance and concept-inventory gains were indistinguishable between conditions, while the Coach condition reported higher [[self-efficacy|self-efficacy]] over the seven weeks — the scaffold raised confidence without producing learning. The distinguishing factors were elsewhere: students who had formulated their own [[self-regulated-learning|rules]] for when to use AI scored higher in both conditions, and students with the deepest model understanding (in every case self-taught) prompted more deliberately and earned the highest scores. The study argues that the design of the tool matters less than the student's capacity to govern its use, and that institutional response should therefore be structural — [[assessment|assessment]] that grades the reasoning behind AI-assisted work and explicit, [[curriculum-design|curriculum]]-embedded [[ai-literacy|AI literacy]].
 
 ## Design and Setting
 
-The study set out to test a specific institutional bet: that a scaffolded, constrained version of generative AI would build confidence, reduce [[ai-misuse-learning-harm|over-reliance]], and therefore produce more learning than open access. The framing is grounded in the scale of the problem — the Digital Education Council's 2026 global survey (45,000+ responses across 35 countries) found that 88 percent of students use AI in their learning while 57 percent consider the guidance they receive on its use in assessment inadequate.
+The study set out to test a specific institutional bet: that a scaffolded, constrained version of generative AI would build confidence, reduce [[cognitive-offloading|over-reliance]], and therefore produce more learning than open access. The framing is grounded in the scale of the problem — the Digital Education Council's 2026 global survey (45,000+ responses across 35 countries) found that 88 percent of students use AI in their learning while 57 percent consider the guidance they receive on its use in assessment inadequate.
 
 Two institutional responses dominate practice, and the paper rejects the first on evidential grounds. Restriction — bans, disclosure requirements, automated detection — is undermined by detection performance: in a systematic test of fourteen tools, none reached 80 percent accuracy, and OpenAI withdrew its own classifier in the same year for low accuracy. The second response, [[edtech-platform|tool design]], is the one the pilot interrogates. Yan et al.'s [[meta-analysis-systematic-review|scoping review]] of 118 studies of [[llm|large language models]] in education classified 53 use cases across nine categories of educational task, and none of the nine concerns the student's own [[regulation|regulation]] of how the tool is used.
 

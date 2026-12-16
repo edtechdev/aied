@@ -2,7 +2,7 @@
 title: "Ethical conditions for university students' adoption of large language models in exam preparation contexts"
 doi: "10.1016/j.caeo.2026.100323"
 created: "2026-09-01T09:11:26-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai, technology-acceptance-model]
 methods: [quantitative-research]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ["raw/papers/10.1016_j.caeo.2026.100323.md"]
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pérez-Portabella, Arias-Oliva, Padilla-Castillo, and de Andrés-Sánchez (2026) use the Multidimensional Ethics Scale with 151 Spanish [[higher-ed|undergraduates]] to test whether [[ethics|ethical]] perceptions shape intention to use large language models for exam preparation and, in turn, actual use. Necessary Condition Analysis shows all three ethical dimensions (moral [[equity-in-ai-education|equity]], consequentialism, deontology) are necessary conditions for intention to use, while PLS-SEM finds only consequentialist and deontological judgments are sufficient predictors; intention is both a necessary and a strong sufficient predictor of actual use. The results position ethical reasoning as central to responsible [[llm|LLM]] adoption in assessment contexts.
+> **Synthesis:** Pérez-Portabella, Arias-Oliva, Padilla-Castillo, and de Andrés-Sánchez (2026) use the Multidimensional Ethics Scale with 151 Spanish [[undergraduate-education|undergraduates]] to test whether [[ethics|ethical]] perceptions shape intention to use large language models for exam preparation and, in turn, actual use. Necessary Condition Analysis shows all three ethical dimensions (moral [[equity-in-ai-education|equity]], consequentialism, deontology) are necessary conditions for intention to use, while PLS-SEM finds only consequentialist and deontological judgments are sufficient predictors; intention is both a necessary and a strong sufficient predictor of actual use. The results position ethical reasoning as central to responsible [[llm|LLM]] adoption in assessment contexts.
 
 ## Key Findings
 

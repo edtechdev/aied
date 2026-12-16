@@ -1,7 +1,7 @@
 ---
 title: "Can EdTech close learning gaps? Global evidence from digital interventions"
 created: "2026-08-24T11:55:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [adaptive-learning, generative-ai, intelligent-tutoring]
 assessment: [learning-gains]
@@ -17,13 +17,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Burneo et al. (2026) report that **In brief:** A World Bank [[meta-analysis-systematic-review|systematic review]] and meta-analysis pools 191 effect sizes from 14 randomized trials across ten economies to estimate that adaptive and AI-enabled educational technology raises student learning by an average of **0.125 standard deviations** relative to traditional instruction — above the median effect for education RCTs and within the range Kraft (2020) calls "large" for field experiments. Crucially, the newer generative-AI tools show **no advantage over the adaptive software that preceded them**, and gains are driven less by which technology is used than by whether it is embedded in a sound instructional strategy.
 
 The review brings two "generations" of adaptive educational technology into a common framework under common [[inclusive-learning|inclusion]] criteria and on a common effect-size scale: first-generation tools that select from content authored in advance ([[adaptive-learning|adaptive computer-assisted learning]], [[intelligent-tutoring|intelligent tutoring systems]] such as Mindspark), and second-generation [[generative-ai|generative AI]] tools that generate instructional content at the point of use (Rori in Ghana, GPT-based tutors in Türkiye). Using robust variance estimation (RVE) meta-regression, the authors retain every extracted outcome per study rather than one estimate each — a [[research-methods-aied|methodological]] choice that matters because within-study variation across outcome measures is as wide as variation across studies.
 
-The pooled learning effect of 0.125 sd holds at primary and [[k-12|secondary]] levels, in high- and middle-income countries, across tutoring systems, computer-assisted learning platforms, and teacher-facing tools, and across both technological generations. The estimated differential for generative over first-generation tools is only 0.022 sd (SE 0.075), an interval wide enough to bound rather than resolve the comparison: the experimental record to date shows **no advantage for the newer technology**. Gains on socio-emotional outcomes are positive but roughly a quarter the size (0.029 sd, from only five papers), and the review cannot reject the null for [[pedagogy|teaching practices]] (three studies). Among AI-powered tutoring interventions specifically, the average effect is 0.12 sd — below the 0.288 sd Nickow et al. (2024) report for human tutoring, but at a small fraction of its cost.
+The pooled learning effect of 0.125 sd holds at primary and [[secondary-education|secondary]] levels, in high- and middle-income countries, across tutoring systems, computer-assisted learning platforms, and teacher-facing tools, and across both technological generations. The estimated differential for generative over first-generation tools is only 0.022 sd (SE 0.075), an interval wide enough to bound rather than resolve the comparison: the experimental record to date shows **no advantage for the newer technology**. Gains on socio-emotional outcomes are positive but roughly a quarter the size (0.029 sd, from only five papers), and the review cannot reject the null for [[pedagogy|teaching practices]] (three studies). Among AI-powered tutoring interventions specifically, the average effect is 0.12 sd — below the 0.288 sd Nickow et al. (2024) report for human tutoring, but at a small fraction of its cost.
 
 Two features of the evidence base sharply limit what these estimates can justify. The sample is narrow: no included study was conducted in a low-income country, researchers were involved in implementing 16 of 19 interventions, and none was implemented by a government alone — so behavior under public delivery at scale is essentially unobserved. And only two or three studies report per-student costs on a comparable basis, so the field's motivating claim that [[personalized-learning|personalization]] can be delivered at a fraction of the cost of human tutoring has almost never been measured alongside the effects it is meant to justify.
 

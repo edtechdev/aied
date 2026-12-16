@@ -1,7 +1,7 @@
 ---
 title: "Large language model generation of plausible semantic distractors for data science Parsons problems"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Zou, L.", "Oliveira, E.", "Chee, G. V. F."]
 published: "2026"
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -65,7 +69,7 @@ The average hides a split. For logic-based distractors, compile failures fell fr
 - **Instructors.** Generate candidates, then keep the compile-and-compare check as a hard filter. Plan on roughly six in ten surviving, and treat survivors as candidates for judgment rather than a finished item bank.
 - **Instructional designers.** Add validated exemplars when the target error is a reasoning error. For method-substitution errors they can cost diagnostic value, so review that category line by line or leave it to zero-shot generation.
 - **Educational technology developers.** Build both checks into the authoring pipeline. Compilability catches most failures; comparing output against the reference solution catches the compiled-but-identical distractors a syntax check misses.
-- **Researchers.** These are proxy metrics. Whether a divergent distractor produces the [[productive-failure|productive struggle]] the design assumes needs classroom testing, not another generation round.
+- **Researchers.** These are proxy metrics. Whether a divergent distractor produces the [[desirable-difficulties|productive struggle]] the design assumes needs classroom testing, not another generation round.
 
 ## Limitations
 

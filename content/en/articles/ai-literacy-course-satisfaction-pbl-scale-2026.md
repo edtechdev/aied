@@ -1,7 +1,7 @@
 ---
 title: "Enhancing AI literacy course satisfaction through empowerment in AI problem-solving and ethical awareness: Development and validation of an AI project-based learning scale"
 created: "2026-09-01T12:00:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ["raw/papers/ai-literacy-course-satisfaction-pbl-scale-2026.md"]
 foundations: [ai-literacy]
@@ -13,9 +13,14 @@ research_method: [instrument development, structural equation modeling, survey]
 audience: [instructional designers, instructors, researchers]
 level: [secondary, higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhu and Kong develop and validate a context-grounded AI project-based learning scale (AI-PBLS) for measuring students' perceived [[project-based-learning|project-based learning]] experiences when using AI to solve real-world problems, then test how those experiences relate to satisfaction with [[ai-literacy|AI literacy]] courses. Using data from 1,027 Hong Kong [[k-12|secondary]] and [[higher-ed|university]] students enrolled in an AI literacy program — 446 with complete data for structural equation modeling (SEM) — they show that [[self-efficacy|empowerment]] in using AI for [[problem-solving|problem-solving]] and AI [[ethics|ethical awareness]] mediate the relationship between perceived PBL and AI literacy course satisfaction. The study positions AI literacy as multidimensional, spanning cognitive, [[metacognition|metacognitive]], [[affective-computing|affective]], and social dimensions, and grounds the mediation model in [[self-determination-theory|self-determination theory]] and [[motivation|social cognitive theory]].
+> **Synthesis:** Zhu and Kong develop and validate a context-grounded AI project-based learning scale (AI-PBLS) for measuring students' perceived [[project-based-learning|project-based learning]] experiences when using AI to solve real-world problems, then test how those experiences relate to satisfaction with [[ai-literacy|AI literacy]] courses. Using data from 1,027 Hong Kong [[secondary-education|secondary]] and [[higher-ed|university]] students enrolled in an AI literacy program — 446 with complete data for structural equation modeling (SEM) — they show that [[self-efficacy|empowerment]] in using AI for [[problem-solving|problem-solving]] and AI [[ethics|ethical awareness]] mediate the relationship between perceived PBL and AI literacy course satisfaction. The study positions AI literacy as multidimensional, spanning cognitive, [[metacognition|metacognitive]], [[affective-computing|affective]], and social dimensions, and grounds the mediation model in [[self-determination-theory|self-determination theory]] and [[motivation|social cognitive theory]].
 
 ## Key Findings
 

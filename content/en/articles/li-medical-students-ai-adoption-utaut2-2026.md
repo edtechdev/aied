@@ -1,7 +1,7 @@
 ---
 title: "Understanding medical students’ adoption of artificial intelligence: an extended UTAUT2 model integrating learner traits and multidimensional appropriation"
 created: "2026-11-27T07:48:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10781-y"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li and colleagues surveyed 391 [[higher-ed|undergraduate]] and [[graduate-education|postgraduate]] medical students at one university in China and extended UTAUT2 with learner traits, [[critical-thinking|critical thinking]] disposition, attitudes toward AI and technology [[anxiety-and-stress|anxiety]]. Instead of measuring use as a single frequency, they modeled five modes of appropriation, including use beyond a tool's intended purpose. In the structural model, intention to keep using AI was associated mainly with habit, performance expectancy and fear of AI. Intention showed no unique association with most appropriation modes once habit, acceptance of AI and learner traits were included, and it was negatively associated with ethical appropriation. Acceptance of AI and Master Adaptive Learner traits tracked specific modes of use. The design is cross-sectional and the model fit was mixed, so the results describe associations rather than causal effects.
+> **Synthesis:** Li and colleagues surveyed 391 [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] medical students at one university in China and extended UTAUT2 with learner traits, [[critical-thinking|critical thinking]] disposition, attitudes toward AI and technology [[anxiety-and-stress|anxiety]]. Instead of measuring use as a single frequency, they modeled five modes of appropriation, including use beyond a tool's intended purpose. In the structural model, intention to keep using AI was associated mainly with habit, performance expectancy and fear of AI. Intention showed no unique association with most appropriation modes once habit, acceptance of AI and learner traits were included, and it was negatively associated with ethical appropriation. Acceptance of AI and Master Adaptive Learner traits tracked specific modes of use. The design is cross-sectional and the model fit was mixed, so the results describe associations rather than causal effects.
 
 ## Key Findings
 1. **Use was treated as several distinct modes.** Five appropriation dimensions replaced a single frequency measure, so qualitatively different ways of using AI could be examined separately.

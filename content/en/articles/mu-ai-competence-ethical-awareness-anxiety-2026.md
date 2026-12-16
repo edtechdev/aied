@@ -2,7 +2,7 @@
 title: "Modeling the Relationships Between University Students' AI Competence, AI Ethical Awareness, and AI Anxiety: A Dual-Stage PLS-SEM and ANN Analysis"
 doi: "10.1016/j.caeai.2026.100687"
 created: "2026-10-08T10:20:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, self-efficacy, motivation]
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-10-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Mu, Wu, Xie, and Wu surveyed 584 undergraduates — 245 in [[cs-education|computer science]] and 339 in law — at a law-dominant university in western China that offers no [[ai-literacy|AI literacy]] [[curriculum-design|curriculum]], so whatever AI competence and ethical awareness these students have came from self-study. In a two-stage analysis, partial least squares structural equation modeling found no direct route from AI competence to [[anxiety-and-stress|AI anxiety]]; competence instead raised AI ethical awareness strongly, and ethical awareness in turn raised anxiety. That indirect path was the only one competence had, the pattern the authors classify as indirect-only mediation. The authors had hypothesized the opposite sign for the ethics-to-anxiety path, so the finding that ethical awareness magnifies anxiety rather than buffering it is the study's central result, and they read it as awakening without a coping framework: students recognize algorithmic transparency, privacy and misuse as problems and nobody teaches them how those problems are answered in practice. An artificial [[machine-learning|neural network]] on the same constructs put transparency first among predictors for both learning and job-replacement anxiety, and a multi-group test found no path difference between the law and computer science students.
@@ -39,7 +43,7 @@ ai_assist:
 
 ## The path runs through ethics, not around it
 
-The reversal is the point. Mainstream accounts treat ethical awareness as a component of AI literacy that protects against anxiety; here it behaved as an amplifier, and the authors trace that to the absence of a framework for interpreting what students now notice. They cite Laine et al. (2025) on ethical sensitivity heightening negative affect and Kim et al. (2026) on the need to study AI ethics education separately, and reach a conclusion that runs against the usual literacy logic: raising ethical awareness without teaching governance and coping methods can deepen the very anxiety the intervention was meant to relieve. A three-wave study of 614 [[k-12|middle school]] students (Shen et al., 2026) found [[ethics|ethical considerations]] predicting perceived AI knowledge while the reverse did not, which the authors read as consistent with their own directional claim.
+The reversal is the point. Mainstream accounts treat ethical awareness as a component of AI literacy that protects against anxiety; here it behaved as an amplifier, and the authors trace that to the absence of a framework for interpreting what students now notice. They cite Laine et al. (2025) on ethical sensitivity heightening negative affect and Kim et al. (2026) on the need to study AI ethics education separately, and reach a conclusion that runs against the usual literacy logic: raising ethical awareness without teaching governance and coping methods can deepen the very anxiety the intervention was meant to relieve. A three-wave study of 614 [[secondary-education|middle school]] students (Shen et al., 2026) found [[ethics|ethical considerations]] predicting perceived AI knowledge while the reverse did not, which the authors read as consistent with their own directional claim.
 
 ## What the neural network adds to the model
 

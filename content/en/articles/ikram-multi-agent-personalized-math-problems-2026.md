@@ -2,7 +2,7 @@
 title: "A Multi-Agent Approach to Validate and Refine LLM-Generated Personalized Math Problems"
 doi: "10.48550/arXiv.2604.05160"
 created: "2026-09-24T02:19:48-04:00"
-updated: "2026-09-24T02:19:48-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ikram-multi-agent-personalized-math-problems-2026.md']
 confidence: medium
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 foundations: [agentic-ai, human-ai-collaboration, limitations-in-aied-research]
@@ -37,7 +41,7 @@ level: [middle school]
 
 ## The task and the four validator agents
 
-The system adapts an existing problem to a target topic while holding on to its mathematical structure, its solutions, and its grade-appropriate language. A conversion agent takes the original problem, the topic, and a target grade reading level computed with the Flesch-Kincaid metric, and produces a candidate. Four validators then return a binary pass or fail plus short diagnostic feedback. The solvability agent solves the problem to check consistency with the original. The realism agent asks whether quantities, units, and contextual details are plausible within the topic. The readability agent compares vocabulary and sentence complexity against the original and the grade level. The authenticity agent asks whether the personalized context is age-appropriate and relatable to [[k-12|middle school]] learners.
+The system adapts an existing problem to a target topic while holding on to its mathematical structure, its solutions, and its grade-appropriate language. A conversion agent takes the original problem, the topic, and a target grade reading level computed with the Flesch-Kincaid metric, and produces a candidate. Four validators then return a binary pass or fail plus short diagnostic feedback. The solvability agent solves the problem to check consistency with the original. The realism agent asks whether quantities, units, and contextual details are plausible within the topic. The readability agent compares vocabulary and sentence complexity against the original and the grade level. The authenticity agent asks whether the personalized context is age-appropriate and relatable to [[secondary-education|middle school]] learners.
 
 ## Coordinating feedback: three refinement strategies
 

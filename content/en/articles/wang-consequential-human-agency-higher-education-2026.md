@@ -1,7 +1,7 @@
 ---
 title: "Consequential Human Agency in AI-Enabled Higher Education: Capability, Institutional Authority, and the Right to Contest"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Viktor Wang"]
 venue: "IJAIPIL"
@@ -25,6 +25,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
@@ -59,7 +63,7 @@ Institutional conditions determine whether capability becomes consequential acti
 
 A less benign view of the university runs through the argument. Universities are simultaneously educators, purchasers of platforms, credentialing authorities, employers, data controllers, and disciplinary institutions, and they can protect agency or constrain it through mandatory platforms, surveillance, automated suspicion, opaque [[learning-analytics|analytics]], and procurement arrangements that leave students and faculty without meaningful alternatives. Wang draws on critical educational technology — Feenberg's social shaping of technology, Winner's claim that artifacts embed politics, Tyack and Cuban's institutional caution — to argue that designs distribute power and make some forms of action easier than others. [[human-in-the-loop-ai|Human-in-the-loop]] arrangements are not sufficient on their own if the person left holding responsibility has neither information nor discretion to alter the outcome.
 
-For curriculum and pedagogy, the implication is to move beyond teaching how AI works toward helping students understand why humans remain responsible for its use: compare AI-generated responses with scholarly evidence, analyze ethical dilemmas, identify [[automation-bias|algorithmic bias]], defend independent conclusions, and reflect on societal consequences.
+For curriculum and pedagogy, the implication is to move beyond teaching how AI works toward helping students understand why humans remain responsible for its use: compare AI-generated responses with scholarly evidence, analyze ethical dilemmas, identify [[bias-mitigation|algorithmic bias]], defend independent conclusions, and reflect on societal consequences.
 
 ## Framework in action: an AI-detection dispute
 

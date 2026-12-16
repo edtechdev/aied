@@ -1,7 +1,7 @@
 ---
 title: "AI4Design: A Human-Centred, Cross-Domain Framework for Generative AI in Digital System Design Education"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [framework]
 research_method: [design and evaluation study]
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [cognitive-offloading, ai-literacy, learning-design]
@@ -48,7 +52,7 @@ Digital design is unusually exposed, Tseng argues, compared with the [[cs-educat
 
 ## Three layers, six principles, four roles
 
-The framework separates what departments conflate. Layer A is a five-stage executable substrate — specification capture, RTL authoring, functional verification, implementation awareness, hardware realization — each stage emitting a machine-readable signal that drives model iteration, feedback, and grading. Layer B gives the model one of four roles: tutor, which explains or diagnoses without producing the assessed artifact; pair, which may propose and must be justified in writing; reviewer, which critiques against a [[rubrics|rubric]] without patching; adversary, which tries to break the artifact. Each role runs through an interaction contract naming intent, constraints, the adjudicating oracle, three anticipated failure modes, and a post-generation justification. Layer C composes five evidence streams: executable acceptance, provenance telemetry, artifact evolution, oral defense, and disclosure. Six principles constrain the whole — oracle primacy, progressive autonomy, visible reasoning, preserved [[productive-failure|productive struggle]], parity with industrial tooling, governance by design — and autonomy expands only where an oracle exists. Tseng treats it as a [[learning-design|learning design]] problem, not a policy problem, with [[ai-literacy|AI literacy]] taught explicitly. The [[human-in-the-loop-ai|control cycle]] has two failure modes: over-trust, where proposals are accepted without adjudication, and under-trust, where the student re-derives everything.
+The framework separates what departments conflate. Layer A is a five-stage executable substrate — specification capture, RTL authoring, functional verification, implementation awareness, hardware realization — each stage emitting a machine-readable signal that drives model iteration, feedback, and grading. Layer B gives the model one of four roles: tutor, which explains or diagnoses without producing the assessed artifact; pair, which may propose and must be justified in writing; reviewer, which critiques against a [[rubrics|rubric]] without patching; adversary, which tries to break the artifact. Each role runs through an interaction contract naming intent, constraints, the adjudicating oracle, three anticipated failure modes, and a post-generation justification. Layer C composes five evidence streams: executable acceptance, provenance telemetry, artifact evolution, oral defense, and disclosure. Six principles constrain the whole — oracle primacy, progressive autonomy, visible reasoning, preserved [[desirable-difficulties|productive struggle]], parity with industrial tooling, governance by design — and autonomy expands only where an oracle exists. Tseng treats it as a [[learning-design|learning design]] problem, not a policy problem, with [[ai-literacy|AI literacy]] taught explicitly. The [[human-in-the-loop-ai|control cycle]] has two failure modes: over-trust, where proposals are accepted without adjudication, and under-trust, where the student re-derives everything.
 
 ## The authority ladder
 

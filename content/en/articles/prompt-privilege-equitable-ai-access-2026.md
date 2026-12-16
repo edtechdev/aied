@@ -1,7 +1,7 @@
 ---
 title: "Same Question, Different Answer? Measuring and Mitigating Prompt Privilege for Equitable AI Access"
 created: "2026-08-17T09:35:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [llm, prompt-engineering]
@@ -11,6 +11,11 @@ audience: [learners, instructors]
 sources: ['raw/papers/2608.08942.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Jin and colleagues (2026) identify a systematic [[accessibility|accessibility]] bias they call **prompt privilege**: users who can phrase requests skillfully get markedly better output from [[llm|large language models]] than users who express the same underlying intent less adroitly. To make this measurable and fixable, they propose a Prompt Equity Score (PES) that quantifies performance consistency across user populations and a Prompt Equity Transformer (PET) agent that rewrites a user's request into semantically equivalent, accessibility-oriented wording before it reaches the model. Demonstrations on the MedQA [[benchmark|benchmark]] show statistically significant performance gaps between low-literacy and expert-prompting cohorts that PET eliminates while preserving meaning — advancing a system-centered view of [[equity-in-ai-education|equitable AI access]] in which the burden of effective [[prompt-engineering|prompt engineering]] shifts from the learner to the AI itself.
@@ -25,7 +30,7 @@ page_kind: [evaluation]
 
 ## Prompt privilege as an overlooked accessibility gap
 
-The paper reframes prompt sensitivity. Existing work on [[llm|prompt]] robustness focuses on adversarial attacks, prompt injection, and prompt optimization — all concerned with whether an *attacker* or *expert* can extract more from a model. Jin et al. instead ask the inverse question: whether *equally legitimate* requests phrased differently receive different-quality responses simply because of phrasing. They call this accessibility challenge "prompt privilege" — users with greater prompting expertise systematically obtain better performance despite identical intent. This is fundamentally an [[equity-in-ai-education|equity]] problem: as [[llm|LLMs]] are woven into healthcare, education, and public services, anyone with weaker [[ai-literacy|prompt literacy]] is silently disadvantaged, compounding the [[digital-divide|digital divide]].
+The paper reframes prompt sensitivity. Existing work on [[llm|prompt]] robustness focuses on adversarial attacks, prompt injection, and prompt optimization — all concerned with whether an *attacker* or *expert* can extract more from a model. Jin et al. instead ask the inverse question: whether *equally legitimate* requests phrased differently receive different-quality responses simply because of phrasing. They call this accessibility challenge "prompt privilege" — users with greater prompting expertise systematically obtain better performance despite identical intent. This is fundamentally an [[equity-in-ai-education|equity]] problem: as [[llm|LLMs]] are woven into healthcare, education, and public services, anyone with weaker [[prompt-engineering|prompt literacy]] is silently disadvantaged, compounding the [[digital-divide|digital divide]].
 
 The authors situate the concern within [[human-ai-collaboration|human-centered]] and trustworthy interaction design: because [[conversational-ai|conversational AI]] increasingly mediates [[accessibility|access to information]], a user's ability to phrase an effective query becomes a new, largely invisible axis of access. Prior [[governance|trustworthiness]] and [[bias-mitigation|debiasing]] work treats equitable, reliable model behavior as something that must be actively engineered rather than assumed — a premise the paper extends from [[trust|security]] robustness into the non-adversarial, everyday setting where users are not trying to manipulate the model yet still receive systematically unequal outcomes.
 
@@ -48,7 +53,7 @@ Experiments on the **MedQA** benchmark confirm the problem and the fix. Before P
 ## What this means for practice
 
 - **Instructors.** Audit the AI tools you assign for prompt privilege before assuming they serve students equally: with the underlying clinical task held fixed, accuracy rose monotonically from 82.4% for low-literacy phrasing to 83.4% for expert phrasing, so a student's wording — not their question — changes the answer they get.
-- **Instructors.** Do not make better [[prompt-engineering|prompting]] a prerequisite for good AI help. Teaching students to phrase requests more skillfully further privileges the already-skilled; prefer tools that normalize input, or supply model phrasings, so that [[ai-literacy|prompt literacy]] is not the gateway to quality output.
+- **Instructors.** Do not make better [[prompt-engineering|prompting]] a prerequisite for good AI help. Teaching students to phrase requests more skillfully further privileges the already-skilled; prefer tools that normalize input, or supply model phrasings, so that [[prompt-engineering|prompt literacy]] is not the gateway to quality output.
 - **Administrators.** Measure performance consistency across your actual student populations, not just expert users. A single headline accuracy number hides phrasing-driven disparity that a metric such as the Prompt Equity Score (baseline PES = 0.9959) makes visible, and low PES should block deployment of a tool in an [[inclusive-learning|inclusive]] classroom.
 - **Designers.** Engineer accessibility normalization into the system layer. The Prompt Equity Transformer lifted the low-literacy cohort from 82.4% to 83.4% — matching the expert upper bound — and removed every statistically significant pairwise gap without adding or altering clinical content, so vendor evaluation should ask whether the tool adapts to the user's phrasing rather than only to their intent.
 - **Researchers.** Treat prompt formulation as an accessibility variable in evaluation, alongside the usual [[bias-mitigation|debiasing]] and [[assessment-validity|validity]] checks: the disparity here was invisible to accuracy averaged over a single phrasing, and only a cohort-contrast design surfaced it.

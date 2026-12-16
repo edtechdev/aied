@@ -1,7 +1,7 @@
 ---
 title: "How Do I Redesign Assessment So That a Grade Still Tells Me Something Defensible About What the Student Knows or Can Do?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-02T10:35:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_podcasts: [photo-at-the-finish-line]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -92,7 +96,7 @@ The purpose matters as much as the mechanics. [[ai-agents-joyful-assessment-thir
 
 **"Accreditation and program approval will not move that fast."** The study above names long lead times and large-cohort accreditation constraints as the central friction. A single course can change what happens inside an existing assessment without changing its name, its weight or its learning outcomes, and that is usually enough to start.
 
-**"This penalizes anxious students and [[inclusive-learning|students with disabilities]]."** It can. Live oral components need accommodations planned in advance, a choice of format where the construct allows it, and attention to linguistic difference and assessor bias. Verify the capability, not the performance conditions.
+**"This penalizes anxious students and [[special-education|students with disabilities]]."** It can. Live oral components need accommodations planned in advance, a choice of format where the construct allows it, and attention to linguistic difference and assessor bias. Verify the capability, not the performance conditions.
 
 **"We should just buy a detector."** The discrimination result argues against it as the spine of the design: if false positives rise faster than true positives, stronger monitoring makes concealment relatively more attractive. Detection may have a place in a response that also redesigns the task, and [[should-we-use-ai-detectors]] covers that argument.
 

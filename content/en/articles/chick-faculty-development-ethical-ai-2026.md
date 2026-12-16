@@ -2,7 +2,7 @@
 title: "From fear to innovation: A case study of transformative faculty development for ethical AI integration in higher education"
 doi: "10.1007/s40979-026-00225-x"
 created: "2026-09-18T10:15:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, teacher-role, teacher-ai-competency]
 pedagogy: [anxiety-and-stress, community-of-inquiry, professional-training, self-efficacy]
@@ -17,6 +17,11 @@ level: [higher ed]
 audience: [faculty developers, instructors, administrators]
 sources: ['raw/papers/chick-faculty-development-ethical-ai-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Chick, Morello, and Staffey document a six-week faculty institute at the University of Bridgeport in Summer 2025 that took ten instructors and staff from Education, Health Sciences, Business, Sport Management, Traditional Chinese Medicine and Social Sciences through [[universal-design-for-learning|Universal Design for Learning]], [[bloom-taxonomy|Bloom's Taxonomy]] and [[design-thinking|design thinking]] as lenses for [[generative-ai|generative AI]] integration. [[self-report-measures|Surveys and reflections]] and ten capstone redesigns show a cohort that entered with low [[ai-literacy|AI fluency]] and left with 60% reporting high confidence in guiding [[student-ai-interaction|student AI use]] and 90% reporting positive perceptions. The authors name four themes, fear shifting to curiosity, a desire for ethical clarity, [[inclusive-learning|inclusive design]] as an [[equity-in-ai-education|equity]] amplifier, and faculty moving from gatekeepers to guides, and propose "symbiotic pedagogy" as the framework their participants actually built. Their conclusion is that resistance was never the problem: the barriers surviving the institute are institutional, a policy vacuum, unequal tool access, unrecognized time, and [[assessment|assessment]] systems built for pre-AI work.
@@ -39,7 +44,7 @@ The vocabulary shift is the clearest marker: early descriptions of AI as a "chea
 
 ## Four themes, and the framework the authors propose
 
-[[anxiety-and-stress|Fear]] moved to curiosity across four themes: ethical clarity wanted in principled form rather than rule lists, producing [[ai-use-disclosure|AI collaboration statements]] and a decision tree weighing learning objectives, [[assessment-validity|assessment validity]] and [[agency|student agency]]; [[inclusive-learning|inclusive]] design as an equity amplifier, including an experiment whose stereotyped career advice became a teaching case about [[equity-in-ai-education|bias]]; and faculty moving from gatekeepers to guides, with assignments shifting from "AI-proof" to documented, defensible [[collaborative-learning|collaboration]]. Their theoretical contribution is "symbiotic pedagogy": complementary design, transparent process, critical integration, embedded ethical reasoning, and iterative refinement that treats [[prompt-engineering|experimentation]] and failure as the route to competence. For institutions they add a five-domain support framework and warn that piecemeal responses leaving [[educational-policy-ai|policy]] and infrastructure untouched will fail even enthusiastic cohorts.
+[[anxiety-and-stress|Fear]] moved to curiosity across four themes: ethical clarity wanted in principled form rather than rule lists, producing [[ai-use-disclosure|AI collaboration statements]] and a decision tree weighing learning objectives, [[assessment-validity|assessment validity]] and [[agency|student agency]]; [[inclusive-learning|inclusive]] design as an equity amplifier, including an experiment whose stereotyped career advice became a teaching case about [[bias-mitigation|bias]]; and faculty moving from gatekeepers to guides, with assignments shifting from "AI-proof" to documented, defensible [[collaborative-learning|collaboration]]. Their theoretical contribution is "symbiotic pedagogy": complementary design, transparent process, critical integration, embedded ethical reasoning, and iterative refinement that treats [[prompt-engineering|experimentation]] and failure as the route to competence. For institutions they add a five-domain support framework and warn that piecemeal responses leaving [[educational-policy-ai|policy]] and infrastructure untouched will fail even enthusiastic cohorts.
 
 ## What this means for practice
 

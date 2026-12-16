@@ -1,7 +1,7 @@
 ---
 title: "Perceived AI agreement and teacher support for reasoned dissent in relation to intellectual humility and counterevidence seeking"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Yan Cheng", "Haibo Liu"]
@@ -27,6 +27,10 @@ ai_assist:
     role: drafting
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
@@ -46,7 +50,7 @@ verified: [citation, numbers, quotes, links]
 
 ## Two kinds of support, one model
 
-The study brings two perceived sources of support into a single framework: support for an answer and support for questioning an answer. Perceived AI agreement records whether a student feels the AI endorsed their initial judgment and reasons during the task. Teacher support for reasoned dissent records whether the student expects the teacher to welcome objections backed by reasons or evidence. The two need not convey the same message, and the model estimates each while accounting for the other. Participants were recruited from 33 teaching classes taught by 17 English teachers, and the questionnaire contained 13 items: three each for perceived agreement, teacher support, and humility, and four for searching. The task itself mattered: students read English material on whether online learning could replace face-to-face instruction, formed an initial judgment, discussed it with a generative AI tool, and could consult further material. [[conversational-ai|Generative AI]] makes that exchange possible, but the authors treat the student's reading of the exchange, not the tool's actual correctness, as the predictor.
+The study brings two perceived sources of support into a single framework: support for an answer and support for questioning an answer. Perceived AI agreement records whether a student feels the AI endorsed their initial judgment and reasons during the task. Teacher support for reasoned dissent records whether the student expects the teacher to welcome objections backed by reasons or evidence. The two need not convey the same message, and the model estimates each while accounting for the other. Participants were recruited from 33 teaching classes taught by 17 English teachers, and the questionnaire contained 13 items: three each for perceived agreement, teacher support, and humility, and four for searching. The task itself mattered: students read English material on whether online learning could replace face-to-face instruction, formed an initial judgment, discussed it with a generative AI tool, and could consult further material. [[generative-ai|Generative AI]] makes that exchange possible, but the authors treat the student's reading of the exchange, not the tool's actual correctness, as the predictor.
 
 ## What the paths do and do not establish
 

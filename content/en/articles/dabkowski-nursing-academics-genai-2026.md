@@ -2,7 +2,7 @@
 title: "'Co-pilot won't teach you to be a nurse': Nursing academics' perspectives on GenAI use in undergraduate education"
 doi: "10.1007/s40979-026-00220-2"
 created: "2026-09-18T04:11:08-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [critical-thinking, teacher-role, teacher-ai-competency]
 pedagogy: [career-development-and-readiness, professional-training, scaffolding, student-ai-interaction, transfer-of-learning]
@@ -17,6 +17,11 @@ level: [higher ed]
 audience: [instructors, medical educators, curriculum designers]
 sources: ['raw/papers/dabkowski-nursing-academics-genai-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Dabkowski and colleagues interviewed 22 nursing academics from universities across Australia and New Zealand in February 2025 and analyzed the transcripts with reflexive thematic analysis, asking how they perceive and experience [[generative-ai|GenAI]] in undergraduate nursing education. Three themes emerged with nine minor themes beneath them: *Navigating the Unknown: Ambiguity in GenAI Use*, *GenAI Challenging Nursing's Core Values*, and *Developing [[ethics|Ethical]] Nurses in a Digital Age*. Participants reported inconsistent policy, divergent collegial attitudes, a drift back to invigilated and [[oral-assessment|oral assessment]], and fear that AI-mediated coursework lets students pass without the reasoning that [[nursing-education|nursing]] practice depends on. The authors argue GenAI troubles more than [[academic-integrity|academic integrity]] procedure: it disturbs the basis on which educators judge whether a student is safe to practice.
@@ -46,7 +51,7 @@ Under the third theme, participants argued for neither prohibition nor permissiv
 - **Instructors.** Review assessment design continually so tasks still evaluate a student's own reasoning and judgment, giving more weight to authentic and process-oriented formats; the paper follows Dawson et al. (2024) in treating [[assessment-validity|validity]] as mattering more than cheating.
 - **Instructors.** Embed GenAI literacy and ethical reasoning across the [[curriculum-design|curriculum]] (Simms, 2025), and give nursing its own guidance aligned with the profession's ethical codes and standards instead of relying on generic institutional [[educational-policy-ai|AI policy]].
 - **Medical educators.** Work through assessment redesign with a structured framework: the authors name TWO PRISMS as one way to do it (Winchester 2025).
-- **Curriculum designers.** Pair redesign with [[teacher-ai-competency|staff development]] and co-design with staff, students and [[stakeholders|stakeholders]], which the authors say is needed for any of this to hold.
+- **Curriculum designers.** Pair redesign with [[educational-development|staff development]] and co-design with staff, students and [[stakeholders|stakeholders]], which the authors say is needed for any of this to hold.
 
 ## Limitations
 

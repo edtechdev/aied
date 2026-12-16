@@ -2,7 +2,7 @@
 title: "Mathematics Teachers' Interactions with a Multi-Agent System for Personalized Problem Generation"
 doi: "10.48550/arXiv.2604.12066"
 created: "2026-09-24T02:21:10-04:00"
-updated: "2026-09-24T02:21:10-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/walkington-teachers-multi-agent-personalized-problem-generation-2026.md']
 confidence: medium
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 foundations: [teacher-role, human-ai-collaboration, agentic-ai]
@@ -24,7 +28,7 @@ level: [k 12, middle school]
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Walkington and colleagues studied the Persona Problem Builder (PPB), a [[teacher-role|teacher]]-in-the-loop [[human-in-the-loop-ai|multi-agent]] system that rewrites [[k-12|middle school]] mathematics problems around students' interests. A teacher supplies an ASSISTments problem and a topic, GPT-4o writes a personalized version, and four [[pedagogical-agent|specialized agents]] judge it for authenticity, realism, readability, and [[hallucination-risk|mathematical accuracy]]; failed checks go to a refinement agent, for up to five rounds. Eight seventh grade teachers produced 212 problems and assigned them to students. The result is uneven. [[motivation|Interest]] fit was the weak point: students' interests were so fine-grained that teachers and students alike wanted to edit the real-world details, and students rejected problem topics almost twice as often as they welcomed them. Realism fared better, with the agents catching implausibilities while the problems were being written. Readability and mathematical errors were rare. The authors argue that teacher judgment is not replaceable, and that authenticity remains the dimension personalization cannot guarantee.
+> **Synthesis:** Walkington and colleagues studied the Persona Problem Builder (PPB), a [[teacher-role|teacher]]-in-the-loop [[human-in-the-loop-ai|multi-agent]] system that rewrites [[secondary-education|middle school]] mathematics problems around students' interests. A teacher supplies an ASSISTments problem and a topic, GPT-4o writes a personalized version, and four [[pedagogical-agent|specialized agents]] judge it for authenticity, realism, readability, and [[hallucination-risk|mathematical accuracy]]; failed checks go to a refinement agent, for up to five rounds. Eight seventh grade teachers produced 212 problems and assigned them to students. The result is uneven. [[motivation|Interest]] fit was the weak point: students' interests were so fine-grained that teachers and students alike wanted to edit the real-world details, and students rejected problem topics almost twice as often as they welcomed them. Realism fared better, with the agents catching implausibilities while the problems were being written. Readability and mathematical errors were rare. The authors argue that teacher judgment is not replaceable, and that authenticity remains the dimension personalization cannot guarantee.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Transfer of Learning
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ The evidence base, synthesized in the [[stanford-evidence-base-ai-k12-2026|Stanf
 
 | Study | Context | Immediate Effect | Transfer Effect | Mechanism |
 |---|---|---|---|---|
-| Bastani et al. (2025) | [[k-12|High school]] math | Higher practice grades | **~17% worse** on closed-book finals | General-purpose chatbot did the work |
+| Bastani et al. (2025) | [[secondary-education|High school]] math | Higher practice grades | **~17% worse** on closed-book finals | General-purpose chatbot did the work |
 | Chen et al. (2025) | [[cs-education|Programming]] homework | Higher homework scores | **No improvement** on unassisted exams | [[llm|LLM]]-Tutor solved problems for students |
 | Lehmann et al. (2025) | Programming | More topics covered | **Harmed understanding**; widened gaps | General AI for low-prior learners |
 | Stadler et al. (2024) | Academic research | Faster task completion | **Lower-quality reasoning** vs. search | Reduced cognitive [[student-engagement|engagement]] |

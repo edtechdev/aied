@@ -1,7 +1,7 @@
 ---
 title: "AI-Generated Traces for Novice Programmers: Learning Effects and Learner Differences in a Multi-Institutional Study"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [mastery-learning, scaffolding]
@@ -18,6 +18,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Noviello et al. (2026) report that Multi-[[governance|institutional]] study on Generated Animated Traces (GATs) for CS1. Found that mid-engagement students may experience a performance decrement due to coordination costs (Expertise-Reversal Effect). [[cs-education|CS education]], [[scaffolding|scaffolding]], [[personalized-learning|personalized learning]], [[stem-education|STEM education]], [[adaptive-learning|adaptive learning]].
@@ -32,7 +36,7 @@ ai_assist:
 
 ## Study Design & Method
 
-The multi-institutional study compared GATs with textual explanations in introductory programming courses at two universities, one [[teacher-role|teaching]] Python and one teaching Java. Immediate learning performance and [[student-experience|learner experience]] were measured at the point of instruction, followed by end-of-course engagement and exam performance to test longer-term effects. [[student-engagement|Learner engagement]] profiles were derived from the data and used as moderators, allowing the authors to detect [[differential-effects-across-learner-groups|differential effects]] that aggregate analyses could mask. The framing draws on program-[[visualization|visualization]] [[research-methods-aied|research]] and [[cognitive-offloading|cognitive load]] theory, in which the effectiveness of visualizations depends on design and context.
+The multi-institutional study compared GATs with textual explanations in introductory programming courses at two universities, one [[teacher-role|teaching]] Python and one teaching Java. Immediate learning performance and [[student-experience|learner experience]] were measured at the point of instruction, followed by end-of-course engagement and exam performance to test longer-term effects. [[student-engagement|Learner engagement]] profiles were derived from the data and used as moderators, allowing the authors to detect [[differential-effects-across-learner-groups|differential effects]] that aggregate analyses could mask. The framing draws on program-[[visualization|visualization]] [[research-methods-aied|research]] and [[cognitive-load-theory|cognitive load]] theory, in which the effectiveness of visualizations depends on design and context.
 
 ## What this means for practice
 

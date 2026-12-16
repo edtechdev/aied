@@ -1,7 +1,7 @@
 ---
 title: "This is How We AI: A Practical Approach to Teaching with Artificial Intelligence"
 created: "2026-10-13T09:08:48-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/this-is-how-we-ai-teaching-guide-2026.md']
 confidence: medium
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -39,7 +43,7 @@ The guide's most portable contribution is a typology of the common roles AI play
 
 ## From Content Expert to Learning Architect
 
-The guide reframes AI as changing where instructional effort is invested rather than whether instructors are needed. With AI able to answer factual questions, explain concepts, and provide examples on demand, the instructor's content knowledge is most valuable when applied to [[learning-design|course design]]: sequencing learning experiences, crafting constraints that promote thinking, and engineering the [[productive-failure|cognitive friction]] that supports deep learning. This is the [[teacher-role|learning architect]] stance, and it extends to [[teacher-ai-competency|competency]]: instructors decide when AI should challenge, clarify, or extend student thinking. The guide pairs this with [[active-learning|active learning]] patterns already familiar in [[online-teaching-and-learning|online courses]], noting that AI is most effective when embedded into learning activities rather than added on top of them — guided practice, structured [[reflection|reflection]], and iterative feedback positioned as part of the learning process itself. Embedded use, it argues, minimizes extraneous cognitive load, normalizes appropriate use, and keeps instructional authority over how learning unfolds.
+The guide reframes AI as changing where instructional effort is invested rather than whether instructors are needed. With AI able to answer factual questions, explain concepts, and provide examples on demand, the instructor's content knowledge is most valuable when applied to [[learning-design|course design]]: sequencing learning experiences, crafting constraints that promote thinking, and engineering the [[desirable-difficulties|cognitive friction]] that supports deep learning. This is the [[teacher-role|learning architect]] stance, and it extends to [[teacher-ai-competency|competency]]: instructors decide when AI should challenge, clarify, or extend student thinking. The guide pairs this with [[active-learning|active learning]] patterns already familiar in [[online-teaching-and-learning|online courses]], noting that AI is most effective when embedded into learning activities rather than added on top of them — guided practice, structured [[reflection|reflection]], and iterative feedback positioned as part of the learning process itself. Embedded use, it argues, minimizes extraneous cognitive load, normalizes appropriate use, and keeps instructional authority over how learning unfolds.
 
 ## Modeling, Presence, and Visibility Without Surveillance
 

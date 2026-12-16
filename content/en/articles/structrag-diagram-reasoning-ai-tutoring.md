@@ -2,7 +2,7 @@
 title: "Advancing diagram-based reasoning in AI tutoring systems: A structural approach for STEM education"
 doi: "10.1186/s40561-026-00459-9"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring, llm, rag, visualization]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -44,7 +48,7 @@ ai_assist:
 - Question-level accuracy is always lower than edge-level F1 because Acc demands a perfect whole-diagram match, while F1 captures partial correctness — relevant for education, where identifying *most* missing connections already yields useful structural [[feedback|feedback]].
 - Grounded in **cognitive [[sociocultural-learning|apprenticeship]]**: instructors guide students through visual [[problem-solving|problem-solving]] by highlighting analogies, missing links, and logical dependencies; StructRAG's template retrieval mirrors that by making structural relationships explicit and auditable (an intermediate graph representation, rather than end-to-end visual matching). This reduces [[hallucination-risk|hallucination]] risk and strengthens [[trust|student trust]] relative to end-to-end [[multimodal|multimodal]] parsing.
 - Interviews with 12 STEM educators were positive: actionable structural feedback, adaptability across diagram types, and help explaining missing/ambiguous connections to students struggling with abstract topologies.
-- Limitations: dataset withheld (university [[teacher-role|teaching]] materials; schema/code/prompts released), and no learner-outcome study yet — future work should test effects on learning, retention, [[transfer-of-learning|transfer]], [[motivation|motivation]], and [[cognitive-offloading|cognitive load]] in live tutoring contexts.
+- Limitations: dataset withheld (university [[teacher-role|teaching]] materials; schema/code/prompts released), and no learner-outcome study yet — future work should test effects on learning, retention, [[transfer-of-learning|transfer]], [[motivation|motivation]], and [[cognitive-load-theory|cognitive load]] in live tutoring contexts.
 
 ## What this means for practice
 

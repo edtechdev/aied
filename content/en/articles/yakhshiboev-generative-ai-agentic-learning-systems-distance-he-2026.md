@@ -1,7 +1,7 @@
 ---
 title: "From Generative AI to Agentic Learning Systems: A Human-AI Collaboration Framework for the Future of Distance Higher Education"
 created: "2026-12-03T06:18:50-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026.md']
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -55,7 +59,7 @@ Development ran in four steps. Levels were defined by aligning Molenaar's (2022)
 
 The ladder's logic is that moving up changes what people do more than what the AI does. At level 1 a person formulates every request and judges every output; at level 2 the AI drafts and a person approves or rejects. At level 3 an [[pedagogical-agent|agent]] holds multi-step dialogue inside a scope that a person designs, escalates uncertain cases, and has its samples reviewed: oversight on the loop. At level 4 the system plans and carries out sequences of tasks and keeps memory while a person audits logs.
 
-Applied to nine tasks, the allocation tracks consequence rather than capability. Agents may take the dialogue-heavy and repetitive parts of teaching: explaining content, generating practice items and first-pass formative feedback, drafting writing support, producing [[curriculum-design|course design]] materials for teacher validation, raising early-warning alerts, and running schedules. They may not take judgment about the student record: [[summative-assessment|summative assessment]] stays at level 2 with the teacher signing the grade and a right of appeal, proctoring at level 2 with a person reviewing every flag, and admission and progression at level 1, where AI supplies information only.
+Applied to nine tasks, the allocation tracks consequence rather than capability. Agents may take the dialogue-heavy and repetitive parts of teaching: explaining content, generating practice items and first-pass formative feedback, drafting writing support, producing [[learning-design|course design]] materials for teacher validation, raising early-warning alerts, and running schedules. They may not take judgment about the student record: [[summative-assessment|summative assessment]] stays at level 2 with the teacher signing the grade and a right of appeal, proctoring at level 2 with a person reviewing every flag, and admission and progression at level 1, where AI supplies information only.
 
 An agent may prepare a decision, but a person takes it, which is why grading is capped even where a model scores essays well. Delegating tutoring is also conditional on measurement: level 3 requires unassisted checkpoints, so the institution can tell whether dialogue produces learning or only better artifacts. In writing support the student remains the author, and [[ai-use-disclosure|AI use disclosure]] is recorded.
 

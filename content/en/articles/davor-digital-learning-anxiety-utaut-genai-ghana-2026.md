@@ -2,7 +2,7 @@
 title: "Digital learning anxiety and UTAUT predictors of university students' intention to use generative artificial intelligence in Ghana"
 published: "2026-11-04"
 created: "2026-11-05T09:05:00-05:00"
-updated: "2026-11-05T09:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/davor-digital-learning-anxiety-utaut-genai-ghana-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1929091"
@@ -18,6 +18,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 technology: [generative-ai, technology-acceptance-model]
 pedagogy: [anxiety-and-stress]
@@ -25,7 +29,7 @@ ethics: [global-south, digital-divide]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Davor and colleagues extended the [[technology-acceptance-model|UTAUT model]] with digital learning anxiety and tested it on 350 [[higher-ed|undergraduates]] in the College of Humanities at one Ghanaian public university. Performance expectancy was the strongest predictor of students' intention to use [[generative-ai|generative AI]], effort expectancy followed, and social influence was not associated with intention at all. Anxiety reduced intention directly, about as strongly as effort expectancy raised it, and it also sat between effort expectancy and intention, so the students who found the tool harder to use were the more anxious ones and therefore the less likely to adopt it. The practical reading for a [[global-south|low-resource context]] is that access and ease of use are the adoption levers, and peer and lecturer opinion are not.
+> **Synthesis:** Davor and colleagues extended the [[technology-acceptance-model|UTAUT model]] with digital learning anxiety and tested it on 350 [[undergraduate-education|undergraduates]] in the College of Humanities at one Ghanaian public university. Performance expectancy was the strongest predictor of students' intention to use [[generative-ai|generative AI]], effort expectancy followed, and social influence was not associated with intention at all. Anxiety reduced intention directly, about as strongly as effort expectancy raised it, and it also sat between effort expectancy and intention, so the students who found the tool harder to use were the more anxious ones and therefore the less likely to adopt it. The practical reading for a [[global-south|low-resource context]] is that access and ease of use are the adoption levers, and peer and lecturer opinion are not.
 
 ## Key Findings
 

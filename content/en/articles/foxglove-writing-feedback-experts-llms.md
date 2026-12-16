@@ -1,7 +1,7 @@
 ---
 title: "FOXGLOVE: Understanding Goal-Oriented and Anchored Writing Feedback from Experts and LLMs on Argumentative Essays"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [llm]
 assessment: [feedback, formative-assessment]
@@ -17,13 +17,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Liu et al. (2026) introduce **FOXGLOVE**, a dataset of 696 [[feedback|feedback]] comments by trained writing instructors on 69 twelfth-grade argumentative essays, paired with 1,644 comments from four frontier LLMs — totaling 2,340 comments with expert quality ratings. Provides the first systematic comparison of [[llm|LLM]] and expert feedback on three pedagogically critical dimensions: **goal-orientation, anchoring to specific sentences, and prioritization**.
 
 **Key findings:** Instructors and LLMs distribute feedback similarly across revision goals and essay positions, but diverge significantly on which specific sentences receive feedback. Models write more complex feedback and use fewer questions than human instructors. LLM feedback receives higher quality ratings on most dimensions — but much of this advantage is attributable to lengthier comments inflating perceived quality.
 
-This work directly informs the design of [[formative-assessment|AI writing feedback systems]], highlighting the need to evaluate [[ai-feedback-quality|feedback quality]] beyond surface-level ratings and to consider [[pedagogy|pedagogical]] factors like [[writing-education|feedback anchoring and prioritization]]. Relevant to both [[k-12|secondary]] and [[higher-ed|higher education]] writing instruction.
+This work directly informs the design of [[formative-assessment|AI writing feedback systems]], highlighting the need to evaluate [[ai-feedback-quality|feedback quality]] beyond surface-level ratings and to consider [[pedagogy|pedagogical]] factors like [[writing-education|feedback anchoring and prioritization]]. Relevant to both [[secondary-education|secondary]] and [[higher-ed|higher education]] writing instruction.
 
 ## What this means for practice
 

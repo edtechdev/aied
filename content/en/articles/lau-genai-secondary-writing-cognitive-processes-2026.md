@@ -1,7 +1,7 @@
 ---
 title: "Using Generative Artificial Intelligence to Support Secondary Students’ Cognitive Processes in Writing"
 created: "2026-11-30T02:45:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Lau, K. L.", "Wong, Y. K.", "Chiu, T. K. F."]
 published: "2026"
@@ -34,6 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lau et al. (2026) report that a hundred Secondary One students in a Hong Kong school wrote two Chinese essays under one of three arrangements: process-based writing instruction with a purpose-built [[generative-ai|GenAI]] [[conversational-ai|chatbot]] (n = 34), the same instruction with teacher and peer support instead of the chatbot (n = 33), or the school's usual product-based lessons (n = 33). Process instruction beat product instruction by the second task. The chatbot did not beat process instruction: the GenAI group scored below the no-GenAI group on the first essay (total 13.87 against 16.61) and level with it on the second (15.93 against 16.23), while reporting benefits at all three cognitive stages. The distance between what students said the tool did and what their texts showed is the finding.
@@ -62,7 +66,7 @@ The outcome data cannot adjudicate between stages directly: performance was scor
 
 The size of those differences, in the paper's own tests: the essay-2 score separation was large (F = 18.58, partial η² = 0.29), the language-use effect the largest subscale difference (partial η² = 0.35), the essay-1 chatbot deficit moderate (F = 8.45, partial η² = 0.15), and the perceived-instruction difference substantial (F = 15.08, partial η² = 0.27).
 
-The authors attribute the first-task deficit to [[cognitive-offloading|cognitive load]]: the GenAI group had to run the writing process and operate the chatbot at the same time, while the process-only group had only the stage requirements to meet. [[secondary-education|Secondary students]], in this reading, have less spare capacity for the second task, and platform instability during the first essay — reported by several students as slow loading — added time and effort that the lessons did not budget for. By the second essay the loading problem was resolved and the routines were familiar, and performance converged with the process-only group.
+The authors attribute the first-task deficit to [[cognitive-load-theory|cognitive load]]: the GenAI group had to run the writing process and operate the chatbot at the same time, while the process-only group had only the stage requirements to meet. [[secondary-education|Secondary students]], in this reading, have less spare capacity for the second task, and platform instability during the first essay — reported by several students as slow loading — added time and effort that the lessons did not budget for. By the second essay the loading problem was resolved and the routines were familiar, and performance converged with the process-only group.
 
 That account is plausible and untested here: familiarity with the tool and ordinary test-retest gains also predict improvement from essay 1 to essay 2, and two tasks cannot separate them. What the pattern rules out is a flat verdict either way — the sign of the difference changed between tasks, and the study is too short to say where it settles.
 

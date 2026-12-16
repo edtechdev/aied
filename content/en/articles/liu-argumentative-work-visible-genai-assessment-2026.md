@@ -2,7 +2,7 @@
 title: "Making argumentative work visible in GenAI-mediated assessment: An exploratory LLM simulation and questionnaire study in university ideological and political education"
 doi: "10.3389/fpsyg.2026.1908308"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/liu-argumentative-work-visible-genai-assessment-2026.md']
 confidence: medium
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -47,7 +51,7 @@ This is a task-[[retrieval-spacing-interleaving|pretesting]] design, not a learn
 
 That is a useful thing to know before an assignment is set. If a format's output looks the same whether or not the writer did the argumentative work, the format cannot distinguish the two, and no [[ai-detection|detection]] tool repairs a design flaw. The TRASI rubric operationalises the distinction into five features so the comparison is about argumentation rather than about how convincing the prose reads.
 
-The second stage adds the evaluator's view. Respondents — 174 [[higher-ed|undergraduates]], 49 graduate students, 37 university teachers and 8 others — saw the task instructions, the text and background information, but not the condition labels, and their judgments tracked the task functions the rubric measured.
+The second stage adds the evaluator's view. Respondents — 174 [[undergraduate-education|undergraduates]], 49 graduate students, 37 university teachers and 8 others — saw the task instructions, the text and background information, but not the condition labels, and their judgments tracked the task functions the rubric measured.
 
 ## Task structure works as an externalisation constraint
 

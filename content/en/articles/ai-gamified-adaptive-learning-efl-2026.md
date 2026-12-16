@@ -2,7 +2,7 @@
 title: "Acceptance of AI-Gamified Adaptive Learning in EFL: Bifactor Evidence for Essential Unidimensionality and the Limits of Subscale Scoring"
 doi: "10.3389/feduc.2026.1929123"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [game-based-learning]
 technology: [adaptive-learning, technology-acceptance-model]
@@ -13,6 +13,11 @@ confidence: high
 discipline: [language learning]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Zhorabekova et al. (2026) tested whether the commonly assumed subdimensions of [[technology-acceptance-model|acceptance]] for AI-gamified [[adaptive-learning|adaptive learning]] in [[language-learning|EFL]] are empirically separable, using a 13-item questionnaire completed by 401 students at a Kazakhstani university. Parallel analysis, competing confirmatory models, bifactor dimensionality indices, an ordinal robustness check, and an independent held-out confirmation converge on the same answer: the scale is essentially unidimensional, dominated by a single general factor, with perceived [[game-based-learning|gamification]] the only partly distinguishable facet. The practical message is that a general total score is defensible and fine-grained subscales are not — though the general factor may be substantially method-influenced.
@@ -33,7 +38,7 @@ page_kind: [evaluation]
 
 An initial pool of 13 items was generated from the gamification, AI-in-education, and technology-acceptance literatures and organized a priori into four domains — perceived gamification, perceived AI, perceived effectiveness, and engagement/satisfaction — each rated on a five-point Likert scale and presented simultaneously in English, Kazakh, and Russian via a single Google Forms instrument. Content validation was informal (colleague review only), so the authors characterize the study as an exploratory structural validation rather than full construct validation.
 
-Using convenience sampling, 401 complete cases were analyzed — [[higher-ed|undergraduate]] [[teacher-education|prospective English teachers]] at O. Zhanibekov South Kazakhstan [[pedagogy|Pedagogical]] University (Shymkent, Kazakhstan), predominantly female and first-year, with self-reported English mostly around A2–B2. The sample was randomly split into exploratory and held-out confirmatory halves so that exploration could be separated from confirmation. Analyses proceeded through reliability and sampling-adequacy checks, [[quantitative-research|exploratory factor analysis]] with parallel analysis, competing confirmatory models (one-factor, four correlated factors, second-order, and bifactor), discriminant-validity checks using the heterotrait–monotrait ratio and the Fornell–Larcker criterion, bifactor dimensionality indices, an ordinal (WLSMV) sensitivity analysis with an S-1 diagnostic, and a preliminary regression of acceptance on learner characteristics. ML models were fitted in Python and WLSMV models in R; a [[llm|large language model]] assisted with analysis scripting, with all results verified by the authors.
+Using convenience sampling, 401 complete cases were analyzed — [[undergraduate-education|undergraduate]] [[teacher-education|prospective English teachers]] at O. Zhanibekov South Kazakhstan [[pedagogy|Pedagogical]] University (Shymkent, Kazakhstan), predominantly female and first-year, with self-reported English mostly around A2–B2. The sample was randomly split into exploratory and held-out confirmatory halves so that exploration could be separated from confirmation. Analyses proceeded through reliability and sampling-adequacy checks, [[quantitative-research|exploratory factor analysis]] with parallel analysis, competing confirmatory models (one-factor, four correlated factors, second-order, and bifactor), discriminant-validity checks using the heterotrait–monotrait ratio and the Fornell–Larcker criterion, bifactor dimensionality indices, an ordinal (WLSMV) sensitivity analysis with an S-1 diagnostic, and a preliminary regression of acceptance on learner characteristics. ML models were fitted in Python and WLSMV models in R; a [[llm|large language model]] assisted with analysis scripting, with all results verified by the authors.
 
 ## What this means for practice
 

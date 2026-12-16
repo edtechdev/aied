@@ -1,7 +1,7 @@
 ---
 title: "Integration of artificial intelligence tools into the professional training of future specialists in the field of physical education and sports"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Sobko, I.", "Kravchuk, E."]
 published: "2026"
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -54,7 +58,7 @@ The intervention is the most transferable part of the paper. Rather than a stand
 
 The [[educational-measurement|measurement]] is coarse and entirely [[self-report-measures|self-reported]]. Ten yes/no/undecided items were coded 1, 2, and 3 for yes, no, and undecided, and compared with a marginal homogeneity test — a defensible choice for paired categorical data, but one that detects only that the distribution of answers moved. With 31 respondents the test counts individual opinion changes, so a shift of a few responses is enough to reach significance, and the two items reported only as p-values give no sense of how many students moved.
 
-More fundamentally, there is one group, one semester, and no comparison condition. Every student experienced the new tasks, the [[teacher-role|instructor]]'s attention, and the novelty of working with generative tools at once, so the attitude shifts cannot be attributed to AI rather than to a changed [[curriculum-design|course design]], a motivated teacher, or simply a semester's familiarity. The authors say so themselves: the data reflect subjective assessments, and changes in responses cannot indicate an effect on [[learning-gains|achievement]] or professional competence. The design is an evaluation of a teaching arrangement, not a test of a causal claim about AI.
+More fundamentally, there is one group, one semester, and no comparison condition. Every student experienced the new tasks, the [[teacher-role|instructor]]'s attention, and the novelty of working with generative tools at once, so the attitude shifts cannot be attributed to AI rather than to a changed [[learning-design|course design]], a motivated teacher, or simply a semester's familiarity. The authors say so themselves: the data reflect subjective assessments, and changes in responses cannot indicate an effect on [[learning-gains|achievement]] or professional competence. The design is an evaluation of a teaching arrangement, not a test of a causal claim about AI.
 
 ## Where the attitude change stopped
 

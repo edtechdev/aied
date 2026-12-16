@@ -2,7 +2,7 @@
 title: "From Classroom Design to Newsroom Practice: Assessment Intervention Designing GenAI"
 doi: "10.53761/4281ht04"
 created: "2026-08-20T08:40:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [experiential-learning]
 technology: [generative-ai]
@@ -20,16 +20,20 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ngu (2026) presents a practice-based [[curriculum-design|curriculum]] intervention that embeds [[generative-ai|generative AI (GenAI)]] into an undergraduate journalism [[assessment|assessment]] item, framed by an ethical model integrating Colin Beard's [[experiential-learning|experiential learning design]] with Bloom's revised taxonomy. GenAI promises efficiencies and new creative possibilities for students yet threatens [[academic-integrity|academic integrity]], [[agency|authorship]], and the core values of the profession. The triadic **values–processes–competencies** framework [[scaffolding|scaffolds]] students from human-only reporting to AI-integrated work and critical [[reflection|reflection]], converting their intuitive concerns into explicit competencies in ethical decision-making, [[prompt-engineering|prompt engineering]] and verification. [[qualitative-research|Qualitative]] data from a second-year journalism unit at an Australian global campus in Sarawak, Malaysia show students already use GenAI strategically but hold deep concerns about accuracy, originality and disclosure.
+> **Synthesis:** Ngu (2026) presents a practice-based [[curriculum-design|curriculum]] intervention that embeds [[generative-ai|generative AI (GenAI)]] into an undergraduate journalism [[assessment|assessment]] item, framed by an ethical model integrating Colin Beard's [[experiential-learning|experiential learning design]] with Bloom's revised taxonomy. GenAI promises efficiencies and new creative possibilities for students yet threatens [[academic-integrity|academic integrity]], [[academic-integrity|authorship]], and the core values of the profession. The triadic **values–processes–competencies** framework [[scaffolding|scaffolds]] students from human-only reporting to AI-integrated work and critical [[reflection|reflection]], converting their intuitive concerns into explicit competencies in ethical decision-making, [[prompt-engineering|prompt engineering]] and verification. [[qualitative-research|Qualitative]] data from a second-year journalism unit at an Australian global campus in Sarawak, Malaysia show students already use GenAI strategically but hold deep concerns about accuracy, originality and disclosure.
 
 ## Key Findings
 
 - **Ethical framework as a scaffold for GenAI integration:** A triadic **values–processes–competencies** model — foregrounding the journalistic values of disclosure, independence, accuracy and integrity — provides an ethical grounding that moves students through Bloom's cognitive anchors (applying → analyzing/evaluating → creating) within Beard's experiential learning cycle.
 - **Purpose-built context enables meaningful use:** Students framed AI as "best support system", "reflect better", "useful for ideas and structure" and "better accuracy," positioning themselves as active participants in the journalism assessment process; all nine participants agreed AI tools were useful in completing their assessment.
 - **Confidence vs. depth of ethical understanding:** Eight of nine students (89%) reported confidence in making ethical decisions, yet survey items on authorship and ethics suggested superficial understanding — most disagreed that GenAI tools carry [[bias-mitigation|biases]] that could undermine news accuracy, reflecting an assumption that technology is unlikely to be biased.
-- **Improved prompt literacy over ethical depth:** The intervention primarily influenced the *depth* rather than the *level* of ethical understanding, but it enhanced [[student-engagement|engagement]] with [[ai-literacy|prompt literacy]] — students reported structured prompting strategies including role-playing, verb-first instructions and specifying tone, audience or length.
+- **Improved prompt literacy over ethical depth:** The intervention primarily influenced the *depth* rather than the *level* of ethical understanding, but it enhanced [[student-engagement|engagement]] with [[prompt-engineering|prompt literacy]] — students reported structured prompting strategies including role-playing, verb-first instructions and specifying tone, audience or length.
 - **Intervention drives higher-order reflection:** Experiential learning activities engaged students cognitively and affectively, moving them toward evaluative and reflective judgment; they expressed a stronger sense of responsibility for accuracy and originality and voiced possibilities of becoming curators/editors who supervise algorithmic content rather than producing it from scratch.
 - **Tension between traditional values and technological utility:** Students [[self-report-measures|self-reported]] concern about reduced professionalism among journalists who use GenAI, reflecting a transformative phase of experiential learning in which they confront previously held assumptions.
 

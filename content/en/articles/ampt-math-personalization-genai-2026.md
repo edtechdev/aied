@@ -1,7 +1,7 @@
 ---
 title: "GenAI in novel educational applications"
 created: "2026-09-18T14:20:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [motivation, problem-solving, student-engagement]
 technology: [generative-ai, llm, conversational-ai, personalized-learning]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -48,7 +52,7 @@ The work is a mixed design reported across several partially overlapping samples
 
 ## Results on learning, interest and belonging
 
-The headline attitudinal result is directional rather than global. Compared with traditional problems, students preferred their own and their peers' problems, wanted them deployed in their software, and rated the characters' names as central to the experience, all with means above four on a five-point scale. What did not move was more telling: [[self-determination-theory|interest and value]] in mathematics rose only marginally, 3.56%, p = .08, and perceived ability was flat. The one significant pre-to-post change was a 4.79% rise in sense of belonging, Cohen's d = 0.48, p = .01, concentrated in the Membership and Acceptance subscales, the parts of the construct closest to [[learner-identity|belonging]] and being valued. The authors note that belonging may precede interest and that stable perceptions of mathematics plausibly need sustained rather than single-session effort to shift.
+The headline attitudinal result is directional rather than global. Compared with traditional problems, students preferred their own and their peers' problems, wanted them deployed in their software, and rated the characters' names as central to the experience, all with means above four on a five-point scale. What did not move was more telling: [[self-determination-theory|interest and value]] in mathematics rose only marginally, 3.56%, p = .08, and perceived ability was flat. The one significant pre-to-post change was a 4.79% rise in sense of belonging, Cohen's d = 0.48, p = .01, concentrated in the Membership and Acceptance subscales, the parts of the construct closest to [[belonging|belonging]] and being valued. The authors note that belonging may precede interest and that stable perceptions of mathematics plausibly need sustained rather than single-session effort to shift.
 
 The scaled data are a more honest picture of fine-grained [[culturally-relevant-pedagogy|personalization]]. Overall 61% of rated problems earned a thumbs up, students declined to rate 61% of the time, and peer-authored problems were simultaneously among the best and the worst received: 8 of 10 of the most-liked problems in algebra and probability, but also the least-liked probability problem, which used a student's own name and their teacher's name and earned 51% approval from 5 stars of self-rating. The problems students loved most (68%, 69% thumbs up in probability; 62%, 63% in algebra) share what the authors call a coherent narrative where the student's background motivates the mathematics rather than decorating it, whereas the weakest cases either rested on a specific name the author cared about or introduced a topic that never entered the math.
 

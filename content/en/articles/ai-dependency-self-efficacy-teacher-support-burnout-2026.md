@@ -2,7 +2,7 @@
 title: "The dark side of AI in education: AI dependency as a mediator linking academic self-efficacy and teacher support to learning burnout among university students"
 doi: "10.3389/fpsyg.2026.1889053"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading, teacher-role]
 pedagogy: [self-efficacy, student-engagement, well-being]
@@ -18,9 +18,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Huang et al. (2026) report that in a cross-sectional survey of 276 Chinese [[higher-ed|undergraduates]], both [[self-efficacy|academic self-efficacy]] and [[teacher-role|teacher]] support were negatively associated with AI dependency, while AI dependency was positively associated with learning burnout. AI dependency fully mediated both relationships, meaning the effect of each resource on burnout ran almost entirely through how dependent students had become on AI. The study frames [[ai-misuse-learning-harm|excessive AI reliance]] as a resource-depletion process that links individual and contextual resources to students' [[well-being|emotional exhaustion]] and disengagement.
+> **Synthesis:** Huang et al. (2026) report that in a cross-sectional survey of 276 Chinese [[undergraduate-education|undergraduates]], both [[self-efficacy|academic self-efficacy]] and [[teacher-role|teacher]] support were negatively associated with AI dependency, while AI dependency was positively associated with learning burnout. AI dependency fully mediated both relationships, meaning the effect of each resource on burnout ran almost entirely through how dependent students had become on AI. The study frames [[ai-misuse-learning-harm|excessive AI reliance]] as a resource-depletion process that links individual and contextual resources to students' [[well-being|emotional exhaustion]] and disengagement.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Linking Artificial Intelligence Use to Teaching Performance: The Roles of Teacher Enthusiasm and Teaching Engagement"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/liu-ai-use-teaching-performance-enthusiasm-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100690"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Liu et al. (2026) ask what happens to teachers after they adopt [[generative-ai|AI]], not whether they adopt it. With survey data from 1,661 primary and [[secondary-education|secondary school]] teachers in China and a serial mediation model grounded in [[theories-and-frameworks|Job Demands-Resources theory]], they find AI use positively associated with teaching performance: a small direct path plus larger indirect paths through [[motivation|teacher enthusiasm]] and teaching engagement. The strongest route runs from use through enthusiasm, then engagement, to performance, and accounts for just over a third of the total association. [[self-efficacy|Technological self-efficacy]] and school AI support both strengthen the AI-to-engagement link; where either is low, the link is not significant. The design is cross-sectional and self-reported, so the paper documents associations, not effects.
@@ -61,7 +65,7 @@ The authors read this through the resource interaction hypothesis: a job resourc
 
 - **Instructors.** Read your own enthusiasm as a diagnostic, not a mood. AI use related to performance mainly by raising enjoyment and interest first and effort second; if AI work feels like extra administration, the pathway is not running.
 - **Administrators.** Adoption counts are a weak success metric. The AI-to-engagement link held where teachers reported high school AI support and vanished where support was low — training, technical help, and tolerance for failed experiments are the levers.
-- **Administrators.** Differentiate by confidence. Teachers low in self-efficacy showed no AI-to-engagement association, so hands-on guidance and [[professional-training|professional development]] matter more than autonomy.
+- **Administrators.** Differentiate by confidence. Teachers low in self-efficacy showed no AI-to-engagement association, so hands-on guidance and [[educational-development|professional development]] matter more than autonomy.
 - **Researchers.** Model the affective step. A two-mediator chain explained more of the association than either mediator alone, about a third of the total effect; engagement-only models will understate why AI use changes practice.
 
 ## Limitations

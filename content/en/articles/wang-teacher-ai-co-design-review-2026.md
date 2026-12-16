@@ -2,7 +2,7 @@
 title: "Reimagining teacher-AI co-design in learning task design: trends and perspectives"
 doi: "10.1057/s41599-026-06981-y"
 created: "2026-09-02T09:50:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -11,13 +11,18 @@ level: [higher ed, k 12]
 sources: ['raw/papers/wang-teacher-ai-co-design-review-2026.md']
 confidence: high
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** **[[teacher-role|Teacher]]-AI co-design in learning task design.** A [[meta-analysis-systematic-review|systematic review]] by Zongran Wang, Liu Mingzhuo & A.Y.M. Atiquil Islam (2026) synthesizing **28 empirical studies (2015–2025)** on how teachers collaborate with AI — including [[generative-ai|generative AI]] — to design learning tasks. GenAI is predominantly used to support **lesson planning, prompt generation, and creative ideation**, while traditional AI is used for **[[learning-analytics|learning analytics]] and [[feedback|feedback]] design**. The dominant collaboration mode is **AI as assistant/content generator**, with AI as a fuller co-designer or dialogic partner much rarer. Four [[pedagogy|pedagogical]] affordances recur — **efficiency, responsiveness, [[creativity|creativity]], and [[equity-in-ai-education|equity]]** — and the review argues these form a functional-affordance framework for guiding teacher design work with AI.
 
 ## Overview
 
-Teachers increasingly act as [[learning-design|instructional designers]] working *with* AI rather than merely using it for delivery. This review maps the [[theories-and-frameworks|theoretical frameworks]], AI features, teacher–AI collaboration modes, and design objectives across empirical studies of teacher–AI co-design of learning tasks, in both [[k-12]] and [[higher-ed|higher education]].
+Teachers increasingly act as [[stakeholders|instructional designers]] working *with* AI rather than merely using it for delivery. This review maps the [[theories-and-frameworks|theoretical frameworks]], AI features, teacher–AI collaboration modes, and design objectives across empirical studies of teacher–AI co-design of learning tasks, in both [[k-12]] and [[higher-ed|higher education]].
 
 ## Method
 

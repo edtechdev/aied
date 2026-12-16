@@ -2,7 +2,7 @@
 title: "Multidimensional engagement effects of generative AI adoption among minority ethnic international students in UK higher education"
 doi: "10.1111/bjet.70093"
 created: "2026-10-11T08:05:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/bjet-genai-engagement-minority-ethnic-students-2026.md']
 confidence: medium
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -69,7 +73,7 @@ Multigroup analysis found that gender, prior experience and study level altered 
 - **Cross-sectional, self-report design.** A single survey cannot establish causal direction; the authors note that reciprocal effects, in which already-engaged students seek out generative AI, remain plausible, and that self-report measures invite common-method bias despite statistical checks.
 - **One cohort, one region, one discipline.** Data came from 270 Black and Asian MEIS in Business Schools across seven Yorkshire universities, collected between October 2024 and March 2025, so findings may not transfer to other disciplines, regions or student populations.
 - **Unequal gender subgroups.** The gender multigroup comparison rested on 59 male versus 211 female respondents, so the male estimates and their negative coefficients should be treated as provisional.
-- **Limited transfer to other underrepresented groups.** The authors state that results may not apply to [[inclusive-learning|students with disabilities]] or to first-generation White working-class students, whose technology-adoption contexts differ meaningfully.
+- **Limited transfer to other underrepresented groups.** The authors state that results may not apply to [[special-education|students with disabilities]] or to first-generation White working-class students, whose technology-adoption contexts differ meaningfully.
 - **Pre-[[multimodal|multimodal]] data collection.** The survey ran before the widespread release of multimodal generative AI, so [[usability-research|usability]] beliefs and engagement affordances may shift as voice and image functions become more prevalent.
 - **Modest engagement variance and fit.** The model explained only 0.108 to 0.184 of engagement variance, and the estimated-model fit indices (SRMR = 0.116; NFI = 0.584) fell short of recommended thresholds.
 

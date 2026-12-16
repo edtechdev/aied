@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in LMS Integration: A Systematic Review of Its Impact on Learning Personalization, Academic Performance, and Motivation"
 created: "2026-12-04T14:22:00-05:00"
-updated: "2026-12-04T15:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/moreno-guaicha-ai-lms-systematic-review-2026.md']
 source_url: "https://doi.org/10.19173/irrodl.v27i4.9406"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-12-04"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Moreno-Guaicha and colleagues screened 670 records down to 43 empirical studies of AI inside [[edtech-platform|learning management systems]] and catalogued what those systems actually do: predict who is at risk, personalize content and sequence, grade and give [[feedback]], and converse. The distribution is the finding worth keeping — Moodle hosted 44.4% of the implementations, because its APIs and LTI support let an external model read and write course data, while Canvas and Blackboard entered mostly through enterprise analytics APIs. Reported effects on grades and satisfaction are large, but they are 43 separate results with no pooled estimate, and the review's own [[institutional-ai-infrastructure|governance framework]] is a proposal rather than a tested design.
+> **Synthesis:** Moreno-Guaicha and colleagues screened 670 records down to 43 empirical studies of AI inside [[edtech-platform|learning management systems]] and catalogued what those systems actually do: predict who is at risk, personalize content and sequence, grade and give [[feedback]], and converse. The distribution is the finding worth keeping — Moodle hosted 44.4% of the implementations, because its APIs and LTI support let an external model read and write course data, while Canvas and Blackboard entered mostly through enterprise analytics APIs. Reported effects on grades and satisfaction are large, but they are 43 separate results with no pooled estimate, and the review's own [[governance|governance framework]] is a proposal rather than a tested design.
 
 ## Key Findings
 

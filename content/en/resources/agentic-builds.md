@@ -1,7 +1,7 @@
 ---
 title: "Agentic Builds"
 created: "2026-11-13T09:14:20-05:00"
-updated: "2026-11-13T12:40:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "An open shelf of classroom apps built by prompting a coding agent, arranged in six teaching pathways with a fuller 35-build gallery behind it — each app starts from a teaching problem and ships with its own AI disclosure."
 url: https://marcwatkins.org/builds/
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
 ---
@@ -35,7 +39,7 @@ Six pathways organize the collection. Stand-alone learning apps are one focused 
 
 ## Who it is for
 
-Instructors and [[learning-design|instructional designers]] who want a worked example of a small app tied to one teaching problem, and faculty developers looking for models to hand to colleagues. Each build is a [[vibe-coding|vibe-coded]] static site rather than a platform: a reader can open it in a browser, and a department can see what a shelf looks like when every project is small enough to finish.
+Instructors and [[stakeholders|instructional designers]] who want a worked example of a small app tied to one teaching problem, and faculty developers looking for models to hand to colleagues. Each build is a [[vibe-coding|vibe-coded]] static site rather than a platform: a reader can open it in a browser, and a department can see what a shelf looks like when every project is small enough to finish.
 
 ## Notes and caveats
 

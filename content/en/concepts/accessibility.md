@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibility
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -48,9 +52,9 @@ A video with accurate captions and a properly tagged transcript is *accessible*;
 
 **Audio description written for film does not transfer to lecture recordings.** Slide-based lectures reference diagrams, equations, and pointing gestures, and their pauses run a median of only 0.5 s, so [[ad4edu-lecture-audio-description-2026|Psychias & Gao (2026)]] built a lecture-specific benchmark and rule-diagnosable metric; [[llm-training-and-fine-tuning|post-training]] on machine-judge-ordered pairs did not improve compliance evenly.
 
-**[[generative-ai|Generative AI]] for visually impaired learners.** **[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]]** — a [[qualitative-research|qualitative]] case study of 21 visually impaired [[higher-ed|undergraduates]] across three Palestinian universities — found GenAI tailors pace, content, and delivery to individual learning profiles and simplifies complex academic texts while converting content across modalities (text, audio, visual), making materials usable that were previously inaccessible. Learners framed immediacy as a foundational accessibility requirement rather than a convenience, and six interdependent technological attributes — interactivity, user-friendliness, affordability, multimodality, integration, and scalability — determined whether GenAI was genuinely accessible in a [[global-south|low-resource context]], with [[usability-research|usability]], affordability, and accessibility mutually reinforcing rather than separate design considerations.
+**[[generative-ai|Generative AI]] for visually impaired learners.** **[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]]** — a [[qualitative-research|qualitative]] case study of 21 visually impaired [[undergraduate-education|undergraduates]] across three Palestinian universities — found GenAI tailors pace, content, and delivery to individual learning profiles and simplifies complex academic texts while converting content across modalities (text, audio, visual), making materials usable that were previously inaccessible. Learners framed immediacy as a foundational accessibility requirement rather than a convenience, and six interdependent technological attributes — interactivity, user-friendliness, affordability, multimodality, integration, and scalability — determined whether GenAI was genuinely accessible in a [[global-south|low-resource context]], with [[usability-research|usability]], affordability, and accessibility mutually reinforcing rather than separate design considerations.
 
-**Policy and accommodations for students with disabilities.** **[[shin-ai-policies-sld-2026|Shin et al.]]** analyze U.S. AI policy documents to reveal a void in guidance for students with specific learning disabilities, proposing accommodations and [[educational-policy-ai|policy]] recommendations grounded in the [[assistive-technology|Assistive Technology]] Act and IDEA. **[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** meta-analyze 29 studies of AI-based interventions for students with disabilities, finding a medium positive effect on [[learning-gains|learning outcomes]] (g = 0.588) — and argue AI must do more than ensure accessibility: it must enable [[agency|agentic]] participation.
+**Policy and accommodation studies.** **[[shin-ai-policies-sld-2026|Shin et al.]]** analyze U.S. AI policy documents to reveal a void in guidance for students with specific learning disabilities, proposing accommodations and [[educational-policy-ai|policy]] recommendations grounded in the [[assistive-technology|Assistive Technology]] Act and IDEA. **[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** meta-analyze 29 studies of AI-based interventions for students with disabilities, finding a medium positive effect on [[learning-gains|learning outcomes]] (g = 0.588) — and argue AI must do more than ensure accessibility: it must enable [[agentic-ai|agentic]] participation.
 
 **Over-inclusive AI prohibitions and assistive transcription.** **[[wright-transcription-not-generation-2026|Wright (2026)]]** argues that blanket prohibitions on "AI use" are over-inclusive because they fail to distinguish speech-to-text transcription and OCR from generative drafting: recognition technologies convert the format of content the student has already authored rather than producing new content, yet a policy written around platform identity captures both alike. Students with conditions affecting fine motor control, handwriting legibility or typing accuracy — including autism spectrum conditions, dyspraxia, cerebral palsy and repetitive strain injuries — have relied on standalone voice-to-text and OCR, and reports suggest several standalone voice-to-text products have been discontinued or degraded, leaving AI-powered transcription to fill the functional gap. Treating that substitution as misconduct raises fairness concerns under the reasonable-adjustment duty in the UK Equality Act 2010, the anticipatory Public Sector Equality Duty, the US Americans with Disabilities Act and the Australian Disability Discrimination Act 1992, though the paper does not claim the characterization has been tested in a tribunal. It notes that the intersection of disability, assistive technology and AI misconduct policy is underexplored, that the scale of this displacement is unmeasured, and that the same imprecision produces differential false-positive risk, since detectors read the low-perplexity text of non-native English writers as machine authorship. The legal exposure this over-inclusion creates is mapped on [[legal-issues-and-risks|legal issues and risks]].
 

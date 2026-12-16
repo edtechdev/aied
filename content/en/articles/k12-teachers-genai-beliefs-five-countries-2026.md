@@ -1,7 +1,7 @@
 ---
 title: "K-12 in-service teachers' beliefs about generative AI in classrooms: insights from the United States, India, Qatar, Colombia, and the Philippines"
 created: "2026-09-30T11:43:40-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1929017.md']
 confidence: high
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -44,7 +48,7 @@ reviewed_by: [editor]
 
 ## How the study was done
 
-The authors fielded a 40-item Qualtrics survey of in-service K-12 teachers between January and May 2025, drawn from commercial panels in each country and presented in English (United States), Hindi (India), Arabic (Qatar), Spanish (Colombia) and Filipino (Philippines). Of 1,505 responses, 98 were excluded for missing country (n = 95) or residence outside the five focal countries (n = 3), and two more were removed in data-quality screening, yielding N = 1,405. The sample spanned grade bands at 5.6% [[early-childhood-elementary-ai-education|early childhood]], 27.0% elementary, 22.8% [[k-12|middle school]] and 44.6% high school, with the modal age group at 36–45 years and female representation ranging from 45.2% in Qatar to 74.6% in the United States.
+The authors fielded a 40-item Qualtrics survey of in-service K-12 teachers between January and May 2025, drawn from commercial panels in each country and presented in English (United States), Hindi (India), Arabic (Qatar), Spanish (Colombia) and Filipino (Philippines). Of 1,505 responses, 98 were excluded for missing country (n = 95) or residence outside the five focal countries (n = 3), and two more were removed in data-quality screening, yielding N = 1,405. The sample spanned grade bands at 5.6% [[early-childhood-elementary-ai-education|early childhood]], 27.0% elementary, 22.8% [[secondary-education|middle school]] and 44.6% high school, with the modal age group at 36–45 years and female representation ranging from 45.2% in Qatar to 74.6% in the United States.
 
 Four composites were built as row means of Likert-type items: Positive AI Impact Beliefs (3 items, α = .83), AI Readiness (4 items, α = .72), Behavioral Use of GenAI (3 items, α = .88) and Teacher English Proficiency (2 items, α = .93). Institutional support, plagiarism concern and creativity concern were each single items, which precludes reliability estimation. The analysis used three multiple regressions with country fixed effects (reference group: United States), unstandardized coefficients reported throughout; missing data fell below 5% and was handled by listwise deletion, and all variance inflation factors fell below 2.5. Because the survey was cross-sectional and self-reported, the authors state that causal inference is precluded.
 

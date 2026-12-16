@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in UK Higher Educational Policy and Institutional Decision Making"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 ethics: [equity-in-ai-education, ethics]
 audience: [administrators]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -41,7 +45,7 @@ The translation of national policy into institutional practice occurs at the gov
 
 ## The Layered Conceptual Framework
 
-The proposed layered, inclusive framework links national policy, institutional infrastructure, governance, ethics, and pedagogy into a single diagnostic and design tool. At its base, scenario planning and strategic foresight assess institutional readiness and build resilience against algorithmic failure or ethical breach. Above this sit digital infrastructure and capacity, [[curriculum-design|curriculum]] and assessment design (including curriculum mapping, [[formative-assessment|formative]] feedback, marking, and [[learning-analytics|learning analytics]]), and a cross-cutting ethics, equity, and [[inclusive-learning|inclusion]] layer that safeguards [[bias-mitigation|algorithmic fairness]] and protects [[neurodiversity|neurodivergent]] and [[inclusive-learning|disabled learners]]. A final stakeholder-participation mechanism uses student surveys, academic consultation, and staff input to adjust AI policy in real time. The framework functions both as a diagnostic tool for assessing readiness, gaps, and alignment and as a design guide for ethical and future-proof AI integration.
+The proposed layered, inclusive framework links national policy, institutional infrastructure, governance, ethics, and pedagogy into a single diagnostic and design tool. At its base, scenario planning and strategic foresight assess institutional readiness and build resilience against algorithmic failure or ethical breach. Above this sit digital infrastructure and capacity, [[curriculum-design|curriculum]] and assessment design (including curriculum mapping, [[formative-assessment|formative]] feedback, marking, and [[learning-analytics|learning analytics]]), and a cross-cutting ethics, equity, and [[inclusive-learning|inclusion]] layer that safeguards [[bias-mitigation|algorithmic fairness]] and protects [[neurodiversity|neurodivergent]] and [[special-education|disabled learners]]. A final stakeholder-participation mechanism uses student surveys, academic consultation, and staff input to adjust AI policy in real time. The framework functions both as a diagnostic tool for assessing readiness, gaps, and alignment and as a design guide for ethical and future-proof AI integration.
 
 ## Ethics, Equity, and Inclusion
 

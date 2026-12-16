@@ -1,7 +1,7 @@
 ---
 title: "When curators become creators: A community of practice approach to vibe coding for teacher designers"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Noh, I.", "Narayan, V."]
 published: "2026"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Noh and Narayan (2026) trace eight [[primary-education|primary school]] teachers in South Korea who met over six months to learn [[vibe-coding|vibe coding]] together, starting from little or no computer science background. The community began with five founding members and grew by peer invitation to eight across two rounds between January and June 2026. Three themes carry the findings: growth as a designer, growth as a developer, and growth through community. The authors argue that vibe coding may have worked as a threshold-like experience that reoriented [[teacher-role|teacher identity]] from curator to creator, and that the community supplied the psychological safety the shift required.
 
-The study's practical claim is not a tool recommendation: the [[situated-learning|community of practice]] was the intervention, and the coding tool only made the design intent executable.
+The study's practical claim is not a tool recommendation: the [[sociocultural-learning|community of practice]] was the intervention, and the coding tool only made the design intent executable.
 
 ## Key Findings
 
@@ -58,7 +62,7 @@ Growth as a designer appeared as a widening sense of what was designable. Sue mo
 
 Growth as a developer is the identity claim. Brad's realization that he could create something tailored to his class, even if less complete than existing programs, is the pivot the authors build the argument on. Two mechanisms supported it: incremental success and [[scaffolding|technology stewardship]], where more confident members absorbed the anxiety of colleagues deploying untested tools. The Korean competency-based curriculum constrains teacher design to learning tasks, and the authors argue vibe coding expanded that design space into curriculum-adjacent projects and data-generating tools.
 
-Growth through community explains why the other two happened. Teachers named the failure mode of conventional [[professional-training|professional development]] precisely: a one-time lecture, short practice time, low uptake. Against that, the collective offered a standing place to return to, real-time feedback on unfinished work, and [[agency|professional autonomy]] that did not depend on a service staying online. The authors describe the community as both scaffold and seed, supporting members inward while seeding new circles outward.
+Growth through community explains why the other two happened. Teachers named the failure mode of conventional [[educational-development|professional development]] precisely: a one-time lecture, short practice time, low uptake. Against that, the collective offered a standing place to return to, real-time feedback on unfinished work, and [[agency|professional autonomy]] that did not depend on a service staying online. The authors describe the community as both scaffold and seed, supporting members inward while seeding new circles outward.
 
 ## What this means for practice
 

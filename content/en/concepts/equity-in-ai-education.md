@@ -1,7 +1,7 @@
 ---
 title: Equity
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring]
@@ -25,7 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Equity** — the principle that AI should serve all [[learners|learners]] fairly, and the study of systemic disparities in access to, representation within, and benefits from AI educational tools. Equity [[research-methods-aied|research]] examines access gaps and the digital divide, bias and fairness in [[ai-technologies|AI systems]], culturally responsive and linguistically inclusive design, accessibility for learners with disabilities, and the distribution of AI's benefits and harms across groups. It connects the technical (bias mitigation, fair algorithms) with the structural (infrastructure, policy) and the [[pedagogy|pedagogical]] (culturally relevant [[teacher-role|teaching]]).
@@ -133,7 +136,7 @@ Architecture, not content, is where [[nakata-cultural-interface-ai-education-202
 ## Special populations and global equity
 
 - **Public priorities for AI in education diverge by national income.** In Handa et al.'s (2026) survey of nearly half a million people in 180 countries, education and learning was the top field respondents wanted AI to change in Africa, South Asia, Latin America, the Middle East, Central Asia and Eastern Europe. Higher-income countries more often asked for safer AI, and lower-income countries for cheaper, more accessible AI ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). That is demand-side evidence that access, not only design, frames what equitable AI means in lower-income settings.
-- **Special populations:** [[special-education|special education]], [[neurodivergent-computing-students|neurodivergent learners]], [[dyslexlens-dyslexic-learners-ai|dyslexic learners]], and [[inclusive-learning|learners with disabilities]] represent groups whose needs are often overlooked in AI system design.
+- **Special populations:** [[special-education|special education]], [[neurodivergent-computing-students|neurodivergent learners]], [[dyslexlens-dyslexic-learners-ai|dyslexic learners]], and [[special-education|learners with disabilities]] represent groups whose needs are often overlooked in AI system design.
 - **Global South perspectives:** [[suacode-african-students-motivations|African student motivations]], [[connected-ai-lesson-planning-vietnam|Vietnamese AI lesson planning]], and [[pre-service-science-teachers-ai-perceptions-2026|Ghanaian teacher acceptance]] provide Global South perspectives often absent from Western-centric AIED research. At the institutional level, [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] show AI integration across 45 Nigerian universities is driven by institution age and geography rather than governance type, with reinforcing network ties letting well-connected institutions compound advantage — evidence that equity gaps are reproduced structurally, not just through individual access.
 - **Global capacity:** Evidence documents how generative AI benefits are distributed unevenly across countries and institutions, and [[ai-lifelong-learning-policy|AI and lifelong-learning policy]] addresses structural socioeconomic gradients.
 - A PRISMA review of 72 higher-education assessment studies found the evidence base geographically concentrated: Australia and the United Kingdom supplied 31 of the 72 studies between them, and no study was identified from South America ([[higher-ed-assessments-genai-systematic-review|Crompton and Burke (2026)]]).

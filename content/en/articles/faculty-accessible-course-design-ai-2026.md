@@ -2,7 +2,7 @@
 title: "“AI is reducing options I had used”: exploring faculty perceptions of accessible course design in a ChatGPT world"
 doi: "10.35542/osf.io/e4hmv_v1"
 created: "2026-09-21T09:24:09-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/faculty-accessible-course-design-ai-2026.md']
 confidence: medium
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -37,7 +41,7 @@ ai_assist:
 The numbers describe a familiar pattern: professionals endorse the goal and mis-estimate their own performance. Nearly 90% of respondents believed they provide an accessible environment while roughly a third had never encountered a technique as basic as producing text-selectable PDFs. The study's framing is generous rather than accusatory — the barrier it identifies is capacity, since fewer than half felt the institution gave them enough resources, and 20 techniques is more than any one instructor can adopt without support. The actionable reading is that targeted lists and short workshops can close specific blind spots that general exhortation to care about accessibility does not.
 
 ## Why generative AI appears as a setback
-The title quotation comes from the study's own faculty interviews, and it captures an interaction the AI-in-education literature rarely reports: the arrival of [[generative-ai|generative AI]] restricted [[assessment|assessment]] formats that had been doing accessibility work — take-home tasks, annotated drafting, problem sets whose value came from the process of producing them. Faculty saw the same assignments that lowered barriers for [[inclusive-learning|students with disabilities]] become the ones AI could complete outright, which pushes instructors back toward in-person, invigilated, or more complex assessment. Read this way, AI is not only a technology to make accessible; it is also a force that removes [[inclusive-learning|inclusive]] options from the design space, and the paper argues that UDL support has to be funded and staffed to compensate.
+The title quotation comes from the study's own faculty interviews, and it captures an interaction the AI-in-education literature rarely reports: the arrival of [[generative-ai|generative AI]] restricted [[assessment|assessment]] formats that had been doing accessibility work — take-home tasks, annotated drafting, problem sets whose value came from the process of producing them. Faculty saw the same assignments that lowered barriers for [[special-education|students with disabilities]] become the ones AI could complete outright, which pushes instructors back toward in-person, invigilated, or more complex assessment. Read this way, AI is not only a technology to make accessible; it is also a force that removes [[inclusive-learning|inclusive]] options from the design space, and the paper argues that UDL support has to be funded and staffed to compensate.
 
 ## Faculty wellbeing as a design constraint
 The fourth theme is that accessibility work is uncompensated and invisible, and that its cumulative load sits alongside a rising accommodation caseload. The authors' recommendations stay inside that constraint: additional resources, forums where faculty can discuss common challenges, better coordination with accessibility services, and recognition for the front-loaded work of designing an accessible course. None of these is a technology fix, which is the point — the study's evidence is about what the institution is willing to spend, not about a tool that could substitute.

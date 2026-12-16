@@ -1,7 +1,7 @@
 ---
 title: Towards Synergistic Teacher-AI Interactions with Generative Artificial Intelligence
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role]
 technology: [generative-ai]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 > **Synthesis:** Cukurova et al. (2025) report that drawing on a systematic [[meta-analysis-systematic-review|literature review]], this UCL chapter proposes a five-level framework of [[human-ai-collaboration|teacher-AI teaming]]—transactional, situational, operational, praxical, and synergistic—to capture how [[generative-ai|GenAI]] interactions may replace, complement, or augment teacher competence. The framework moves beyond task division toward [[human-ai-collaboration|collaborative decision-making]] where teachers and AI engage in negotiation, constructive challenge, and co-reasoning.
@@ -34,9 +38,9 @@ The framework defines a progression from minimal to maximal teacher-AI collabora
 ## Key Insights
 
 - **Beyond task automation**: Most current GenAI use in education operates at transactional or situational levels. Moving toward operational, praxical, and synergistic teaming requires deliberate design of the interaction paradigm, not just better models.
-- **Teacher agency is central**: The framework argues that GenAI integration should enhance—not diminish—[[agency|teacher agency]]. Higher teaming levels require teachers to actively engage in decision-making rather than passively accept AI outputs.
+- **Teacher agency is central**: The framework argues that GenAI integration should enhance—not diminish—[[teacher-role|teacher agency]]. Higher teaming levels require teachers to actively engage in decision-making rather than passively accept AI outputs.
 - **Cognitive atrophy risk**: Fully offloading teaching tasks to AI at lower teaming levels risks diminishing teachers' cognitive [[student-engagement|engagement]] and professional growth ([[cognitive-offloading|deprofessionalization]]).
-- **Socio-technical factors matter**: Beyond technological design, organizational culture, [[teacher-ai-competency|professional development]], [[ethics|ethical]] guidelines, and [[governance|institutional]] support shape whether teacher-AI interactions reach synergistic levels.
+- **Socio-technical factors matter**: Beyond technological design, organizational culture, [[educational-development|professional development]], [[ethics|ethical]] guidelines, and [[governance|institutional]] support shape whether teacher-AI interactions reach synergistic levels.
 - **[[human-ai-collaboration|Hybrid intelligence]]**: The vision is teachers and AI as complementary agents—each bringing distinct capabilities—rather than AI as a replacement.
 
  replacement.
@@ -45,7 +49,7 @@ The framework defines a progression from minimal to maximal teacher-AI collabora
 
 - **Instructors.** Place your current [[generative-ai|GenAI]] use on the five levels before changing tools — most existing use sits at transactional or situational teaming — then decide deliberately what would move a task upward, since higher levels require redesign of the interaction, not just a better model.
 - **Instructors.** Keep professional judgment in the loop at the lower levels: the framework positions the teacher as the primary decision-maker in transactional and situational teaming and warns that full task offloading risks [[cognitive-offloading|cognitive atrophy]] and deprofessionalization.
-- **Faculty developers.** Align [[teacher-ai-competency|professional development]] with an [[ai-literacy|AI literacy]] framework (the chapter points to UNESCO's AI competency framework for teachers) so teachers build the [[metacognition|metacognitive]] and critical skills that praxical and synergistic teaming demand.
+- **Faculty developers.** Align [[educational-development|professional development]] with an [[ai-literacy|AI literacy]] framework (the chapter points to UNESCO's AI competency framework for teachers) so teachers build the [[metacognition|metacognitive]] and critical skills that praxical and synergistic teaming demand.
 - **Administrators.** Treat implementation as staged capacity building: audit existing teacher–AI interactions to find the baseline, then upgrade transactional tools toward situational or operational teaming by connecting classroom data streams and goal-setting interfaces.
 - **Designers.** Co-design prompts, interaction protocols, and decision-support flows with teachers, and run evaluation cycles on process [[learning-analytics|analytics]] and teacher [[reflection|reflection]] rather than deployment metrics alone.
 

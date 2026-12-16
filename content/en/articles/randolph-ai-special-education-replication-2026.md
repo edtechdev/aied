@@ -1,7 +1,7 @@
 ---
 title: "Replicating and expanding the use of artificial intelligence to support special education practice: a mixed-methods investigation"
 created: "2026-11-27T05:44:00-05:00"
-updated: "2026-11-27T05:44:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-08-17"
 doi: "10.3389/feduc.2026.1916444"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Randolph and colleagues replicated and expanded earlier work on [[generative-ai|ChatGPT]] support for writing individualized education program (IEP) goals. In a counterbalanced scenario study, 111 [[higher-ed|undergraduates]] and [[graduate-education|graduates]] from four universities wrote goals alone and with AI, and the goals were scored with the R-GORI rubric and SMART criteria. AI-assisted goals received slightly higher mean ratings in simple comparisons, but the main effect of condition was not significant in mixed-effects models that accounted for repeated measures within participants. Benefits appeared stronger for less confident writers, and completing the AI condition first was associated with later independent writing. Expert, participant and AI ratings agreed only weakly in absolute terms. Participants described AI broadly as useful but conditional on professional knowledge, verification, individualization and privacy safeguards.
+> **Synthesis:** Randolph and colleagues replicated and expanded earlier work on [[generative-ai|ChatGPT]] support for writing individualized education program (IEP) goals. In a counterbalanced scenario study, 111 [[undergraduate-education|undergraduates]] and [[graduate-education|graduates]] from four universities wrote goals alone and with AI, and the goals were scored with the R-GORI rubric and SMART criteria. AI-assisted goals received slightly higher mean ratings in simple comparisons, but the main effect of condition was not significant in mixed-effects models that accounted for repeated measures within participants. Benefits appeared stronger for less confident writers, and completing the AI condition first was associated with later independent writing. Expert, participant and AI ratings agreed only weakly in absolute terms. Participants described AI broadly as useful but conditional on professional knowledge, verification, individualization and privacy safeguards.
 
 ## Key Findings
 1. **Mean comparisons favored AI assistance.** Participants and ChatGPT rated AI-assisted goals slightly higher than independently written goals on the goal-quality rubric, and ChatGPT also favored them on SMART criteria.

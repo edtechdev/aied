@@ -1,7 +1,7 @@
 ---
 title: "How Children Design and Reason about Trustworthy AI Chatbots"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/children-design-trustworthy-ai-chatbots-2026.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -34,7 +38,7 @@ source_depth: full text
 1. Across more than a hundred learners aged 8–18 who created chatbots, the workshop raised [[self-report-measures|self-reported]] AI knowledge, hallucination awareness, confidence in building trustworthy chatbots, and ability beliefs (all *p* < .001).
 2. Rules and Guidelines absorbed the largest share of all modifications and were the only field frequently revised for a substantial share of bots, while every other field, including all four sliders, was often left untouched.
 3. Elementary and middle schoolers set significantly higher Confidence than high schoolers; no elementary chatbot was configured at the bottom of the scale.
-4. High schoolers set higher Transparency than elementary and [[k-12|middle school]] students, and no high school chatbot was configured with low transparency.
+4. High schoolers set higher Transparency than elementary and [[secondary-education|middle school]] students, and no high school chatbot was configured with low transparency.
 5. Ten of 34 middle school hobby chatbots were deliberately configured to give incorrect or nonsense answers, yet some designers still rated them "pretty trustworthy, because they both do what they're meant to do pretty well."
 6. Thematic analysis produced seven design dimensions and 18 codes; every interviewed student mentioned more than one dimension, describing trust as confidence, transparency, rules, knowledge, persona, and purpose working together.
 7. Design fidelity averaged 2.84 on a four-point scale across dozens of chatbots and over a thousand message turns; Purpose Alignment was lowest, met by fewer than half of messages, versus roughly two-thirds for Persona Alignment and somewhat less for Rules Alignment.

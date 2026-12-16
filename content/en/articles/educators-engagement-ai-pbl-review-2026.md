@@ -2,7 +2,7 @@
 title: "A systematic review of educators' engagement with AI in problem-based learning"
 doi: "10.55197/qjssh.v7i1.787"
 created: "2026-08-20T06:50:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [problem-based-learning]
@@ -19,6 +19,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Amdan et al. (2026) report that this PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] (50 peer-reviewed articles, 2015–2024) examines how educators engage with AI-driven [[problem-based-learning|Problem-Based Learning]] (PBL) tools through a [[human-ai-collaboration|Human–Computer Interaction]] (HCI) lens, aligned with SDG 4 (Quality Education). Three dominant themes emerge: AI-enhanced PBL environments strengthen educator–student collaboration via [[feedback|real-time feedback]], [[scaffolding|intelligent scaffolding]], and data-informed decisions; AI supports adaptive and [[personalized-learning|personalized learning]] that improves [[student-engagement|engagement]] and [[problem-solving|problem-solving]]; yet persistent [[ethics|ethical]] concerns ([[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], educator autonomy) and underdeveloped AI-based [[assessment|assessment]] practices limit adoption. The authors propose an AI-Enhanced Academic Interaction Model (AEAIM) integrating the [[technology-acceptance-model|Technology Acceptance Model]], [[constructivist|Constructivist]] [[learning-theories|Learning Theory]], and Krashen's Input Hypothesis, and stress that AI must empower rather than replace educator [[agency|agency]].
@@ -29,7 +33,7 @@ ai_assist:
 - Persistent ethical concerns — data privacy, algorithmic bias, and erosion of educator autonomy — accompany AI integration and require [[human-in-the-loop-ai|human oversight]].
 - AI-based assessment within PBL remains underdeveloped: only ~10% of reviewed studies examined AI-driven assessments, indicating weak empirical evidence on [[ai-feedback-quality|automated feedback]], [[formative-assessment|formative assessment]], and [[learning-analytics|learning analytics]].
 - Only 45% of educators report confidence using AI-driven PBL platforms without additional training, highlighting a gap in AI [[usability-research|usability]] support and literacy.
-- Opaque AI models raise educators' [[cognitive-offloading|cognitive load]] and reduce [[trust|trust]] and adoption, underscoring the need for Explainable AI (XAI) and user-centered interfaces.
+- Opaque AI models raise educators' [[cognitive-load-theory|cognitive load]] and reduce [[trust|trust]] and adoption, underscoring the need for Explainable AI (XAI) and user-centered interfaces.
 
 ## Study Design & Method
 - Systematic literature review following PRISMA 2020 (Identification → Screening → Eligibility → [[inclusive-learning|Inclusion]]), starting from 3,500 records and yielding 50 peer-reviewed articles (2015–2024).
@@ -40,7 +44,7 @@ ai_assist:
 ## What this means for practice
 
 - **Instructors.** Keep AI in an assistive role over [[problem-based-learning|problem-based learning]]: the review's model has AI supporting educator–student collaboration through real-time [[feedback|feedback]], intelligent [[scaffolding|scaffolding]], and data-informed decisions, with [[human-in-the-loop-ai|human oversight]] retained so [[pedagogy|pedagogical]] control stays with the educator.
-- **Instructors.** Ask for usability and [[ai-literacy|AI literacy]] training before the platform arrives, and read low confidence as a systems gap rather than a personal one: the review reports that only 45% of educators feel confident using AI-driven PBL platforms without additional training, and that opaque models raise [[cognitive-offloading|cognitive load]] while depressing [[trust|trust]] and adoption.
+- **Instructors.** Ask for usability and [[ai-literacy|AI literacy]] training before the platform arrives, and read low confidence as a systems gap rather than a personal one: the review reports that only 45% of educators feel confident using AI-driven PBL platforms without additional training, and that opaque models raise [[cognitive-load-theory|cognitive load]] while depressing [[trust|trust]] and adoption.
 - **Instructors.** Press for explainable AI and transparent rules when your institution adopts a PBL platform, because [[privacy|data privacy]], [[bias-mitigation|algorithmic bias]], and the erosion of educator autonomy recur across the 50 reviewed studies.
 - **Instructors.** Treat AI-driven assessment as unproven rather than settled: only about 10% of the reviewed studies examined AI-driven assessments, so automated feedback, [[formative-assessment|formative assessment]], and [[learning-analytics|learning analytics]] in PBL have thin empirical support behind them.
 - **Instructors.** Use the review's integrative adoption model ([[technology-acceptance-model|TAM]] plus [[constructivist|constructivism]] and Krashen's Input Hypothesis) as a lens when evaluating a PBL tool, and raise the structural blockers — funding constraints, inconsistent [[educational-policy-ai|AI policies]], and staff resistance — with institutional leadership, since the review identifies these as what stalls sustainable adoption.

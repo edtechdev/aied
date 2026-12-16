@@ -1,7 +1,7 @@
 ---
 title: "The Effects of K-12 Artificial Intelligence Education in Enhancing AI Literacy: A Meta-Analysis"
 created: "2026-09-25T21:10:33-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70308"
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -55,7 +59,7 @@ Three moderator analyses came back null, and the authors treat that nullity as i
 
 - **Administrators.** K-12 AI education can be justified empirically: the pooled large effect held across school levels, publication types, and years, giving [[educational-policy-ai|policymakers]] a defensible rationale for [[curriculum-design|curriculum]] integration.
 - **Curriculum designers.** Design AI education around explicit AI literacy goals rather than tool practice, since the synthesized interventions taught concepts, principles, ethics, and applications.
-- **Program leaders.** Pair rollout with [[teacher-ai-competency|professional development]] for pre- and in-service teachers, which the authors name as a precondition for implementation.
+- **Program leaders.** Pair rollout with [[educational-development|professional development]] for pre- and in-service teachers, which the authors name as a precondition for implementation.
 - **Researchers.** Read single-study effect sizes cautiously, because the wide range between studies partly tracks differences in what each study called AI literacy.
 
 ## Limitations

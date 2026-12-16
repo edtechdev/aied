@@ -2,7 +2,7 @@
 title: "Domain-Grounded versus General-Purpose AI Chatbots: User Experience and Perceived Heritage Learning in Heritage Interpretation"
 doi: "10.1016/j.chbah.2026.100436"
 created: "2026-11-28T03:19:26-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [situated-learning, experiential-learning, student-experience]
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
@@ -56,7 +60,7 @@ The 186 participants, all aged 18 or older and drawn from different departments 
 
 The pattern of results is the argument. If a curated knowledge base simply made a better product, users should have rated it higher across the board, including on how easy it was to ask a question. They did not. Both systems offered ordinary natural-language chat on a phone, and participants rated their usability as equivalent. What separated them was everything that depended on knowing Huwei: whether a response was consistent with local history, whether it was credible, whether the interaction felt like a local guide rather than a search result, and whether the student came away feeling they understood the sugar industry better.
 
-That is a useful correction to the way [[rag|retrieval-augmented generation]] is usually evaluated. Benchmarks measure whether retrieval improves factual accuracy; this study measures whether users notice. The authors' framing is that technical grounding and user experience are related but distinct levels of evaluation, and that a system can be more credible without being easier — which is exactly what happened here. For anyone building [[discipline-specific-aied|discipline-specific AI]], the practical reading is that domain knowledge is part of the [[student-experience|user experience]], not a backend property, and it should be measured with domain-specific items rather than with generic satisfaction scales.
+That is a useful correction to the way [[rag|retrieval-augmented generation]] is usually evaluated. Benchmarks measure whether retrieval improves factual accuracy; this study measures whether users notice. The authors' framing is that technical grounding and user experience are related but distinct levels of evaluation, and that a system can be more credible without being easier — which is exactly what happened here. For anyone building [[discipline-specific-aied|discipline-specific AI]], the practical reading is that domain knowledge is part of the [[usability-research|user experience]], not a backend property, and it should be measured with domain-specific items rather than with generic satisfaction scales.
 
 The heritage setting matters to the interpretation. [[situated-learning|Situated]] and [[experiential-learning|experiential]] accounts of learning predict that meaning in a place-based domain comes from relationships — between buildings, historical functions, local narratives and the landscape — rather than from isolated facts. A general model can produce fluent, plausible descriptions of a sugar factory that do not connect to the narrow-gauge railway two streets away. The grounded system's advantage in the Engagement and Local Interpretation dimension is consistent with that account, though the design cannot demonstrate it.
 

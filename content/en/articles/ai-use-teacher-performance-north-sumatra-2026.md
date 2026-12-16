@@ -1,7 +1,7 @@
 ---
 title: "AI Use, Work-Life Balance, and Innovative Work Behavior as Predictors of Teacher Performance: The Mediating Role of Organizational Citizenship Behavior"
 created: "2026-10-26T10:37:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.12973/eu-jer.16.1.1"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Sherly, Efendi, Romy, and Sudirman (2027) surveyed 200 teachers in North Sumatra Province, Indonesia, and found that [[ai-education|artificial intelligence]] use had no reliable direct effect on teacher performance, while work-life balance and innovative work behavior both did, with [[teacher-role|organizational citizenship behavior]] carrying the effect of AI indirectly. The result is read through [[change-management|sociotechnical systems theory]]: a tool changes what teachers do only once it is absorbed into the social and behavioral fabric of a school. The study is correlational and rests on [[self-report-measures|self-report measures]], so it explains the mechanism rather than proving that deploying AI improves instruction.
+> **Synthesis:** Sherly, Efendi, Romy, and Sudirman (2027) surveyed 200 teachers in North Sumatra Province, Indonesia, and found that [[ai-technologies|artificial intelligence]] use had no reliable direct effect on teacher performance, while work-life balance and innovative work behavior both did, with [[teacher-role|organizational citizenship behavior]] carrying the effect of AI indirectly. The result is read through [[learning-environments-as-systems|sociotechnical systems theory]]: a tool changes what teachers do only once it is absorbed into the social and behavioral fabric of a school. The study is correlational and rests on [[self-report-measures|self-report measures]], so it explains the mechanism rather than proving that deploying AI improves instruction.
 
 ## Key Findings
 
@@ -42,7 +46,7 @@ verified: [citation, numbers, links]
 
 ## What the model says about AI and performance
 
-The paper's most useful result is a null one, and it is the null that carries the mechanism. When AI use was regressed on teacher performance directly, nothing survived; when organizational citizenship behavior was placed between them, the indirect path was significant and the direct one was not, which the authors classify as indirect-only mediation. Read against [[change-management|sociotechnical systems theory]], the finding is that technology enters performance through the social system around it: teachers who use AI become more helpful, more willing to participate in school activities, and more committed to school goals, and those discretionary behaviors are what show up as performance. The same structure appears for work-life balance, which the authors connect to [[self-efficacy|conservation of resources]]: teachers with a balanced personal and professional life have spare resources to spend on extra-role work. What the model does not do is establish direction. A teacher already performing well may have the standing to adopt AI and to help colleagues, which would produce the same correlations with a different story.
+The paper's most useful result is a null one, and it is the null that carries the mechanism. When AI use was regressed on teacher performance directly, nothing survived; when organizational citizenship behavior was placed between them, the indirect path was significant and the direct one was not, which the authors classify as indirect-only mediation. Read against [[learning-environments-as-systems|sociotechnical systems theory]], the finding is that technology enters performance through the social system around it: teachers who use AI become more helpful, more willing to participate in school activities, and more committed to school goals, and those discretionary behaviors are what show up as performance. The same structure appears for work-life balance, which the authors connect to [[self-efficacy|conservation of resources]]: teachers with a balanced personal and professional life have spare resources to spend on extra-role work. What the model does not do is establish direction. A teacher already performing well may have the standing to adopt AI and to help colleagues, which would produce the same correlations with a different story.
 
 ## Context, sampling and measurement
 

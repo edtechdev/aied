@@ -1,7 +1,7 @@
 ---
 title: "Same Feedback, Different Source: How AI vs. Human Feedback Attribution and Credibility Shape Learner Behavior in Computing Education"
 created: "2026-11-11T07:37:06-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation, numbers, links]
 ---
@@ -47,7 +51,7 @@ The design crossed condition with feedback type. One group received AI-labeled f
 
 ## Two levers that act on different things
 
-The two manipulations moved different measures, which is the practical point. Believed human attribution raised how long people worked and how much of that time the tutorial held their attention — roughly 28% more time on task — while leaving what they produced unchanged. The delay did the reverse: waiting a minute before feedback produced more complex programs, and longer ones, without adding time on task or more test runs. The authors suggest the pause creates an interval for [[metacognition|reflection]], though nothing in the design records what participants did during it.
+The two manipulations moved different measures, which is the practical point. Believed human attribution raised how long people worked and how much of that time the tutorial held their attention — roughly 28% more time on task — while leaving what they produced unchanged. The delay did the reverse: waiting a minute before feedback produced more complex programs, and longer ones, without adding time on task or more test runs. The authors suggest the pause creates an interval for [[reflection|reflection]], though nothing in the design records what participants did during it.
 
 Two theories predicted different things about the human label. [[community-of-inquiry|Social presence]] theory says belief in a human reviewer should make learners feel observed, judged and accountable. [[self-determination-theory|Self-determination theory]] locates the value in relatedness — the sense that one's work is seen and valued — and predicts that a disbelieved label should deflate [[motivation|intrinsic motivation]] rather than return behavior to an AI baseline. The survey sided with the second. Items about feeling attended to, judged or wanting to show appreciation were flat across groups, as was external motivation, while intrinsic interest and self-directed effort were highest among believers and lowest among non-believers.
 
