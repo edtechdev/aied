@@ -9,7 +9,7 @@ type: resource
 summary: "மாதிரிகள், துறைகள், குறிவிலக்க அமைப்புகள் மற்றும் எதிர்ப்புத் தாக்குதல்கள் மீதான நிலைத்தன்மையைச் சோதிக்க உருவாக்கப்பட்ட RAID என்ற அளவுகோலில் மதிப்பிடப்பட்ட AI-உரை கண்டறிதல் கருவிகளின் பொதுத் தரவரிசை."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

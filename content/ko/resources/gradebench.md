@@ -6,7 +6,7 @@ type: resource
 summary: "교수가 선택한 루브릭 항목을 기준으로 실제 손글씨 대학 STEM 답안을 채점하는 프런티어 모델들을 위한 공개 리더보드입니다."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

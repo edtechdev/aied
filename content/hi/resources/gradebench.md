@@ -6,7 +6,7 @@ type: resource
 summary: "एक सार्वजनिक लीडरबोर्ड जिसमें फ्रंटियर मॉडल विश्वविद्यालय के STEM विषयों के वास्तविक हस्तलिखित उत्तरों की जाँच शिक्षक द्वारा चुने गए रूब्रिक आइटम के आधार पर करते हैं।"
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

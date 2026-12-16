@@ -6,7 +6,7 @@ type: resource
 summary: "یک تابلوی امتیاز عمومی از آشکارسازهای متن AI که با RAID امتیازدهی شده‌اند، معیاری ساخته‌شده برای آزمودن استواری در برابر مدل‌ها، حوزه‌ها، تنظیمات رمزگشایی و حملات خصمانه."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

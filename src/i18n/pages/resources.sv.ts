@@ -28,7 +28,7 @@ const sv: ResourcesStrings = {
   groupLabels: {
     application: 'Applikationer',
     'ai tutor': 'AI-handledare',
-    'custom app builder': 'Egna chattbotar och appar (med RAG)',
+    'custom app builder': 'AI-app- och lärmaterialbyggare (med RAG)',
     'agent skill': 'Agentfärdigheter',
     'developer tool': 'Utvecklar- och serververktyg',
     'prompt or gem library': 'Promptbibliotek',
@@ -37,6 +37,7 @@ const sv: ResourcesStrings = {
     'collection of activities': 'Samlingar av aktiviteter',
     'assessment instrument': 'Verktyg för bedömning och återkoppling',
     'open format or specification': 'Öppna format och specifikationer',
+    'research collection': 'Forskning och evidens',
     'ebook or guide': 'E-böcker och guider',
     'case study collection': 'Samlingar av fallstudier',
     'dataset or benchmark': 'Datamängder och riktmärken',

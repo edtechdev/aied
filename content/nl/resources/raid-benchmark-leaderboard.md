@@ -6,7 +6,7 @@ type: resource
 summary: "Een openbaar leaderboard van AI-tekstdetectoren, gescoord op RAID, een benchmark die is gebouwd om robuustheid te testen tegen modellen, domeinen, decodeerinstellingen en adversariële aanvallen."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

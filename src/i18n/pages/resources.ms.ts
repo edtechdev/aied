@@ -28,7 +28,7 @@ const ms: ResourcesStrings = {
   groupLabels: {
     application: 'Aplikasi',
     'ai tutor': 'Tutor AI',
-    'custom app builder': 'Pembina chatbot dan aplikasi tersuai (dengan RAG)',
+    'custom app builder': 'Pembina aplikasi dan bahan pembelajaran AI (dengan RAG)',
     'agent skill': 'Kemahiran ejen',
     'developer tool': 'Alat pembangun dan pelayan',
     'prompt or gem library': 'Pustaka prompt',
@@ -37,6 +37,7 @@ const ms: ResourcesStrings = {
     'collection of activities': 'Koleksi aktiviti',
     'assessment instrument': 'Alat pentaksiran dan maklum balas',
     'open format or specification': 'Format dan spesifikasi terbuka',
+    'research collection': 'Penyelidikan dan bukti',
     'ebook or guide': 'E-buku dan panduan',
     'case study collection': 'Koleksi kajian kes',
     'dataset or benchmark': 'Set data dan penanda aras',

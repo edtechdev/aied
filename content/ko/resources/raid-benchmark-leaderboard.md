@@ -6,7 +6,7 @@ type: resource
 summary: "RAID에서 점수가 매겨진 AI 텍스트 탐지기 공개 리더보드입니다. RAID는 모델, 도메인, 디코딩 설정, 적대적 공격에 대한 강건성을 검증하기 위해 구축된 벤치마크입니다."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

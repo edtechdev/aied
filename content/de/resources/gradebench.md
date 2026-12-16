@@ -6,7 +6,7 @@ type: resource
 summary: "Ein öffentliches Leaderboard für Frontier-Modelle, die echte handschriftliche MINT-Antworten auf Hochschulniveau anhand der von der Lehrkraft ausgewählten Kriterien des Bewertungsrasters bewerten."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

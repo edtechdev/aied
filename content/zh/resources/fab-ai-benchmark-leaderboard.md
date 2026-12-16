@@ -6,7 +6,7 @@ type: resource
 summary: "一份面向中低收入国家教育基准的模型排行榜，覆盖教学法、基础读写、SEND、视觉数学与多语言表现，并附价格与开放权重两列。"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

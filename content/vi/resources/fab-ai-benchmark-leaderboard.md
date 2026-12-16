@@ -6,7 +6,7 @@ type: resource
 summary: "Bảng xếp hạng mô hình cho các chuẩn đánh giá giáo dục hướng đến các quốc gia thu nhập thấp và trung bình, bao gồm sư phạm, năng lực đọc viết nền tảng, SEND, toán trực quan và hiệu năng đa ngôn ngữ, với các cột giá và trọng số mở."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

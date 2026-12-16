@@ -28,7 +28,7 @@ const ur: ResourcesStrings = {
   groupLabels: {
     application: 'ایپلیکیشنز',
     'ai tutor': 'AI اساتذہ',
-    'custom app builder': 'حسب ضرورت چیٹ بوٹس اور ایپس (RAG معاونت کے ساتھ)',
+    'custom app builder': 'AI ایپس اور تعلیمی مواد کے بنانے والے (RAG کے ساتھ)',
     'agent skill': 'ایجنٹ مہارتیں',
     'developer tool': 'ڈویلپر اور سرور ٹولز',
     'prompt or gem library': 'پرامپٹ کے کتب خانے',
@@ -37,6 +37,7 @@ const ur: ResourcesStrings = {
     'collection of activities': 'سرگرمیوں کے مجموعے',
     'assessment instrument': 'جانچ اور رائے کے اوزار',
     'open format or specification': 'کھلے فارمیٹ اور تعیناتی',
+    'research collection': 'تحقیق اور شواہد',
     'ebook or guide': 'ای کتابیں اور رہنما تحریریں',
     'case study collection': 'مطالعے کے مجموعے',
     'dataset or benchmark': 'ڈیٹا سیٹ اور بینچ مارک',

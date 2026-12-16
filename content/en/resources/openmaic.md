@@ -1,12 +1,12 @@
 ---
 title: "OpenMAIC"
 created: "2026-09-20T17:30:00-04:00"
-updated: "2026-10-24T08:37:08-04:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "The open-source release of MAIC: a multi-agent classroom that turns a topic or document into slides, quizzes, interactive simulations and project-based activities, delivered by AI teachers and classmates."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"
@@ -21,6 +21,11 @@ connected_resources: [deeptutor, lesson-md]
 reviewed_by: [editor]
 connected_videos: [openmaic-one-click-classroom]
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 **OpenMAIC** is the open-source release of the MAIC multi-agent classroom described in [[intelligent-tutoring|the MAIC study]]: describe a topic or attach your own materials and it generates a full lesson — slides, quizzes, interactive HTML simulations and project-based activities — then delivers it through AI teachers and AI classmates who speak, draw on a whiteboard and take part in discussion. It is the code behind a classroom that can be run rather than only read about.

@@ -6,7 +6,7 @@ summary: "Google’ın kaynak temelli not defteri asistanı (Temmuz 2026’ya ka
 url: https://notebook.google/
 author: "Google Labs"
 author_url: https://notebook.google/
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account, freemium]
 last_verified: "2026-09-22"
 technology: [generative-ai, rag, llm, multimodal]

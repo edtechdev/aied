@@ -7,7 +7,7 @@ summary: "Bezplatný digest výzkumu o AI ve vzdělávání v jednoduchém jazyc
 url: https://meet2learn.com/
 author: "Zafer Unal"
 author_url: https://cvfolder.com/zafer-unal
-resource_type: [ebook or guide, application]
+resource_type: [research collection, ebook or guide, application]
 access: [free]
 last_verified: "2026-12-13"
 foundations: [interpreting-and-applying-aied-research]

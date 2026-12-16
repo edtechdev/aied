@@ -28,7 +28,7 @@ const uk: ResourcesStrings = {
   groupLabels: {
     application: 'Застосунки',
     'ai tutor': 'ШІ-репетитори',
-    'custom app builder': 'Власні чат-боти та застосунки (з RAG)',
+    'custom app builder': 'Конструктори AI-застосунків і навчальних матеріалів (з RAG)',
     'agent skill': 'Навички агентів',
     'developer tool': 'Інструменти для розробників і серверів',
     'prompt or gem library': 'Бібліотеки підказок',
@@ -37,6 +37,7 @@ const uk: ResourcesStrings = {
     'collection of activities': 'Збірки занять',
     'assessment instrument': 'Інструменти оцінювання та зворотного зв’язку',
     'open format or specification': 'Відкриті формати та специфікації',
+    'research collection': 'Дослідження та докази',
     'ebook or guide': 'Електронні книги та посібники',
     'case study collection': 'Збірки кейсів',
     'dataset or benchmark': 'Набори даних і бенчмарки',

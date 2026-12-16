@@ -1,14 +1,14 @@
 ---
 title: "Claw-ED"
 created: "2026-09-23T21:05:00-04:00"
-updated: "2026-09-23T21:05:00-04:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A local-first AI teaching assistant that turns your own curriculum into editable lesson drafts, student materials, and slides using a model you choose."
 url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [developer tool, application, collection of tools]
+resource_type: [custom app builder, developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]

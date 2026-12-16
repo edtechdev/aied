@@ -463,6 +463,7 @@ const RESOURCE_TYPES = [
     'collection of activities',
     'assessment instrument',
     'open format or specification',
+    'research collection',
     'ebook or guide',
     'case study collection',
     'dataset or benchmark',

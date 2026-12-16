@@ -6,7 +6,7 @@ type: resource
 summary: "Nyilvános ranglista MI-szöveg-detektorokról, amelyeket a RAID-en pontoznak — egy benchmarkon, amelyet a modellekkel, domainekkel, dekódolási beállításokkal és adverzariális támadásokkal szembeni robusztusság tesztelésére építettek."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

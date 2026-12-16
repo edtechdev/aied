@@ -17,7 +17,7 @@ const he: ResourcesStrings = {
   groupLabels: {
     application: 'אפליקציות',
     'ai tutor': 'חונכים מבוססי בינה מלאכותית',
-    'custom app builder': 'צ׳אטבוטים ויישומים מותאמים אישית (עם RAG)',
+    'custom app builder': 'בונים אפליקציות וחומרי למידה ב-AI (עם RAG)',
     'agent skill': 'כישורי סוכן (Agent Skills)',
     'developer tool': 'כלים למפתחים ולשרתים',
     'prompt or gem library': 'ספריות הנחיות',
@@ -26,6 +26,7 @@ const he: ResourcesStrings = {
     'collection of activities': 'אוספי פעילויות',
     'assessment instrument': 'כלים להערכה ומשוב',
     'open format or specification': 'תבניות ומפרטים פתוחים',
+    'research collection': 'מחקר וראיות',
     'ebook or guide': 'ספרים אלקטרוניים ומדריכים',
     'case study collection': 'אוספי מקרי בוחן',
     'dataset or benchmark': 'מערכי נתונים ומדדי השוואה',

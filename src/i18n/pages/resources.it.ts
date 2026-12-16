@@ -18,7 +18,7 @@ const it: ResourcesStrings = {
   groupLabels: {
     application: 'Applicazioni',
     'ai tutor': 'Tutor IA',
-    'custom app builder': 'Chatbot e app personalizzati (con RAG)',
+    'custom app builder': 'Creatori di app e materiali didattici con IA (con RAG)',
     'agent skill': 'Competenze per agenti',
     'developer tool': 'Strumenti per sviluppatori e server',
     'prompt or gem library': 'Librerie di prompt',
@@ -27,6 +27,7 @@ const it: ResourcesStrings = {
     'collection of activities': 'Raccolte di attività',
     'assessment instrument': 'Strumenti di valutazione e feedback',
     'open format or specification': 'Formati aperti e specifiche',
+    'research collection': 'Ricerca ed evidenza',
     'ebook or guide': 'Ebook e guide',
     'case study collection': 'Raccolte di casi di studio',
     'dataset or benchmark': 'Dataset e benchmark',

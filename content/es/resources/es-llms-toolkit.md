@@ -8,7 +8,7 @@ url: https://github.com/nizamkadirteach/aied2026-es-llms
 source_code: https://github.com/nizamkadirteach/aied2026-es-llms
 author: "Nizam Kadir"
 author_url: https://orcid.org/0000-0002-6725-1133
-resource_type: [developer tool, dataset or benchmark]
+resource_type: [research collection, developer tool, dataset or benchmark]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-27"

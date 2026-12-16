@@ -1,12 +1,12 @@
 ---
 title: "GradeBench"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A public leaderboard for frontier models grading real handwritten university STEM answers against the rubric items the instructor selected."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]
@@ -17,6 +17,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [automated-assessment, assessment-validity, benchmark]
 ---
 

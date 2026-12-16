@@ -7,7 +7,7 @@ summary: "Một bản tóm tắt miễn phí, dễ hiểu về nghiên cứu AI 
 url: https://meet2learn.com/
 author: "Zafer Unal"
 author_url: https://cvfolder.com/zafer-unal
-resource_type: [ebook or guide, application]
+resource_type: [research collection, ebook or guide, application]
 access: [free]
 last_verified: "2026-12-13"
 foundations: [interpreting-and-applying-aied-research]

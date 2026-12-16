@@ -6,7 +6,7 @@ type: resource
 summary: "নিম্ন ও মধ্যম আয়ের দেশগুলোকে লক্ষ্য করে তৈরি শিক্ষা বেঞ্চমার্কের জন্য একটি মডেল লিডারবোর্ড, যা পেডাগজি, মৌলিক সাক্ষরতা, SEND, ভিজ্যুয়াল গণিত ও বহুভাষিক পারফরম্যান্স কভার করে, সঙ্গে মূল্য ও ওপেন-ওয়েট কলাম রয়েছে।"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

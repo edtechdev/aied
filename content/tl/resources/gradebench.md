@@ -6,7 +6,7 @@ type: resource
 summary: "Isang pampublikong leaderboard para sa mga frontier model na nagmamarka ng totoong sulat-kamay na sagot sa STEM sa unibersidad laban sa mga aytem ng rubrik na pinili ng guro."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

@@ -28,7 +28,7 @@ const am: ResourcesStrings = {
   groupLabels: {
     application: 'መተግበሪያዎች',
     'ai tutor': 'የ AI አስተማሪዎች',
-    'custom app builder': 'ብጁ ቻትቦትና መተግበሪያ ገንቢዎች (በ RAG)',
+    'custom app builder': 'የAI መተግበሪያና የመማር ቁሳቁስ ገንቢዎች (በ RAG)',
     'agent skill': 'የወኪል ክህሎቶች',
     'developer tool': 'የገንቢና የአገልጋይ መሣሪያዎች',
     'prompt or gem library': 'የ prompt ቤተ-መጽሐፍት',
@@ -37,6 +37,7 @@ const am: ResourcesStrings = {
     'collection of activities': 'የእንቅስቃሴዎች ስብስቦች',
     'assessment instrument': 'የግምገማና የግብረመልስ መሣሪያዎች',
     'open format or specification': 'ክፍት ቅርጸቶችና ዝርዝር መግለጫዎች',
+    'research collection': 'ምርምርና ማስረጃ',
     'ebook or guide': 'ኢመጽሐፍትና መመሪያዎች',
     'case study collection': 'የጉዳይ ጥናት ስብስቦች',
     'dataset or benchmark': 'የውሂብ ስብስቦችና መመዘኛዎች',

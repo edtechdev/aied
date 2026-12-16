@@ -28,7 +28,7 @@ const fi: ResourcesStrings = {
   groupLabels: {
     application: 'Sovellukset',
     'ai tutor': 'Tekoälytuutorit',
-    'custom app builder': 'Omat chatbott ja sovellukset (RAG-tuki)',
+    'custom app builder': 'AI-sovellusten ja oppimateriaalien rakentajat (RAG:lla)',
     'agent skill': 'Agentin taidot',
     'developer tool': 'Kehittäjä- ja palvelintyökalut',
     'prompt or gem library': 'Kehotekirjastot',
@@ -37,6 +37,7 @@ const fi: ResourcesStrings = {
     'collection of activities': 'Aktiviteettikokoelmat',
     'assessment instrument': 'Arvioinnin ja palautteen työkalut',
     'open format or specification': 'Avoimet formaatit ja määrittelyt',
+    'research collection': 'Tutkimus ja näyttö',
     'ebook or guide': 'E-kirjat ja oppaat',
     'case study collection': 'Tapaustutkimuskokoelmat',
     'dataset or benchmark': 'Aineisto- ja benchmarkkijoukot',

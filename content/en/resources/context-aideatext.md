@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T07:11:46-05:00"
-updated: "2026-11-13T12:50:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A free browser tutor that reads a photo of a notebook, a PDF or a text, then talks the student through it Socratically in English or Spanish while drawing a live graph of the ideas they connect as they speak."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [custom app builder, ai tutor, application]
+resource_type: [ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]

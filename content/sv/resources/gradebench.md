@@ -6,7 +6,7 @@ type: resource
 summary: "En offentlig topplista för frontiermodeller som bedömer verkliga handskrivna universitetssvar i STEM mot de matrispunkter som läraren valt."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

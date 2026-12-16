@@ -9,7 +9,7 @@ type: resource
 summary: "Papan pendahulu awam untuk model terdepan yang menggred jawapan tulisan tangan sebenar universiti dalam STEM terhadap item rubrik yang dipilih oleh pensyarah."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

@@ -6,7 +6,7 @@ type: resource
 summary: "Публічний рейтинг детекторів тексту ШІ, оцінених на RAID — бенчмарку, побудованому для перевірки стійкості до моделей, доменів, налаштувань декодування та адверсаріальних атак."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

@@ -6,7 +6,7 @@ type: resource
 summary: "Ljestvica modela za obrazovne benchmarkove usmjerene na zemlje s niskim i srednjim dohotkom, koja pokriva pedagogiju, temeljnu pismenost, SEND, vizualnu matematiku i višejezičnu izvedbu, sa stupcima cijene i otvorenih težina."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

@@ -6,7 +6,7 @@ type: resource
 summary: "AI-पाठ डिटेक्टरों का सार्वजनिक लीडरबोर्ड, जो RAID पर स्कोर किया गया है — एक बेंचमार्क जो मॉडलों, डोमेन, डिकोडिंग सेटिंग्स और प्रतिकूल हमलों के विरुद्ध मज़बूती जाँचने के लिए बनाया गया है।"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

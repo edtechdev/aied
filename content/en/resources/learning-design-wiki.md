@@ -1,14 +1,14 @@
 ---
 title: "Learning Design Wiki"
 created: "2026-10-24T10:26:00-04:00"
-updated: "2026-10-24T10:26:00-04:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "An openly licensed reference wiki of learning design principles, elements, patterns, designs, strategies and evidence-coded claims, written and cross-linked by language models rather than people, with every page currently marked unverified."
 url: http://wiki.learningdesignalliance.org/
 source_code: https://github.com/Learning-Design-Alliance/learning-wiki
 author: "Learning Design Alliance"
 author_url: https://learningdesignalliance.org/
-resource_type: [ebook or guide, collection of activities]
+resource_type: [research collection, ebook or guide, collection of activities]
 access: [free]
 license: "CC BY-SA 4.0 for the content, MIT for the code"
 last_verified: "2026-10-24"
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-10-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [learning-design, pedagogical-patterns, theories-and-frameworks, ai-assisted-educational-research, limitations-in-aied-research, interpreting-and-applying-aied-research]

@@ -6,7 +6,7 @@ type: resource
 summary: "一份 AI 文本检测器的公开排行榜，其分数来自 RAID——一个为测试模型、领域、解码设置与对抗攻击下的稳健性而构建的基准。"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

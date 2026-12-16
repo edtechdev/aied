@@ -28,7 +28,7 @@ const ta: ResourcesStrings = {
   groupLabels: {
     application: 'பயன்பாடுகள்',
     'ai tutor': 'AI பயில்விப்பாளர்கள்',
-    'custom app builder': 'தனிப்பயன் சாட்பாட் மற்றும் செயலி உருவாக்கிகள் (RAG உடன்)',
+    'custom app builder': 'AI செயலிகள் மற்றும் கற்றல் பொருட்கள் உருவாக்கிகள் (RAG உடன்)',
     'agent skill': 'முகவர் திறன்கள்',
     'developer tool': 'உருவாக்குநர் மற்றும் சேவையகக் கருவிகள்',
     'prompt or gem library': 'prompt நூலகங்கள்',
@@ -37,6 +37,7 @@ const ta: ResourcesStrings = {
     'collection of activities': 'செயல்பாட்டுத் தொகுப்புகள்',
     'assessment instrument': 'மதிப்பீடு மற்றும் பின்னூட்டக் கருவிகள்',
     'open format or specification': 'திறந்த வடிவங்கள் மற்றும் விவரக்குறிப்புகள்',
+    'research collection': 'ஆராய்ச்சி மற்றும் ஆதாரங்கள்',
     'ebook or guide': 'மின்னூல்கள் மற்றும் வழிகாட்டிகள்',
     'case study collection': 'வழக்கு ஆய்வுத் தொகுப்புகள்',
     'dataset or benchmark': 'தரவுத்தொகுப்புகள் மற்றும் அளவுகோல்கள்',

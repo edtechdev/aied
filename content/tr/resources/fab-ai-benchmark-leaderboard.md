@@ -6,7 +6,7 @@ type: resource
 summary: "Düşük ve orta gelirli ülkeleri hedefleyen eğitim benchmark'ları için bir model liderlik tablosu; pedagoji, temel okuryazarlık, SEND, görsel matematik ve çok dilli performansı kapsar ve fiyat ile açık ağırlık sütunları içerir."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

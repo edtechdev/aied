@@ -6,7 +6,7 @@ type: resource
 summary: "Una clasificación pública para modelos frontera que califican respuestas manuscritas reales de estudiantes universitarios de áreas STEM según los ítems de rúbrica que seleccionó el docente."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

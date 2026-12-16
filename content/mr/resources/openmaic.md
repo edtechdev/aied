@@ -9,7 +9,7 @@ type: resource
 summary: "MAIC चे मुक्त-स्रोत प्रकाशन: एक बहु-एजंट वर्गखोली जी एखादा विषय किंवा दस्तऐवज स्लाइड्स, क्विझ, परस्परक्रियात्मक सिम्युलेशन्स आणि प्रकल्प-आधारित उपक्रमांमध्ये रूपांतरित करते आणि ती AI शिक्षक व AI सहाध्यायी यांच्यामार्फत सादर करते."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

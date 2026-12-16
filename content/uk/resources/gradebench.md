@@ -6,7 +6,7 @@ type: resource
 summary: "Публічний рейтинг передових моделей, які оцінюють реальні рукописні університетські відповіді STEM за пунктами рубрики, обраними викладачем."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

@@ -6,7 +6,7 @@ type: resource
 summary: "کم اور متوسط آمدنی والے ممالک کے لیے بنائے گئے تعلیمی بینچ مارکس کا ایک ماڈل لیڈر بورڈ، جو پیڈاگوجی، بنیادی خواندگی، SEND، بصری ریاضی اور کثیر لسانی کارکردگی کا احاطہ کرتا ہے، ساتھ قیمت اور اوپن ویٹ کالم۔"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

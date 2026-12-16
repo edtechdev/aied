@@ -9,7 +9,7 @@ type: resource
 summary: "உண்மையான கையெழுத்துப் பல்கலைக்கழக STEM பதில்களை, ஆசிரியர் தேர்ந்தெடுத்த மதிப்பீட்டு அளவுகோல் உருப்படிகளுக்கு எதிராக மதிப்பிடும் முன்னணி மாதிரிகளுக்கான பொதுத் தரவரிசை."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

@@ -28,7 +28,7 @@ const bg: ResourcesStrings = {
   groupLabels: {
     application: 'Приложения',
     'ai tutor': 'AI тутори',
-    'custom app builder': 'Собствени чатботове и приложения (с RAG)',
+    'custom app builder': 'Създатели на AI приложения и учебни материали (с RAG)',
     'agent skill': 'Умения за агенти',
     'developer tool': 'Инструменти за разработчици и сървъри',
     'prompt or gem library': 'Библиотеки с подкани',
@@ -37,6 +37,7 @@ const bg: ResourcesStrings = {
     'collection of activities': 'Колекции от дейности',
     'assessment instrument': 'Инструменти за оценяване и обратна връзка',
     'open format or specification': 'Отворени формати и спецификации',
+    'research collection': 'Изследвания и доказателства',
     'ebook or guide': 'Електронни книги и ръководства',
     'case study collection': 'Колекции от казуси',
     'dataset or benchmark': 'Набори от данни и еталони',

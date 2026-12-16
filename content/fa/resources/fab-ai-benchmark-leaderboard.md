@@ -6,7 +6,7 @@ type: resource
 summary: "جدول رده‌بندی مدل‌ها برای معیارهای آموزشیِ کشورهای کم‌درآمد و با درآمد متوسط، شامل آموزش، سواد پایه، SEND، ریاضیات بصری و عملکرد چندزبانه، با ستون‌های قیمت و وزن باز."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

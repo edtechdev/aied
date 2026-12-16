@@ -28,7 +28,7 @@ const zh: ResourcesStrings = {
   groupLabels: {
     application: '应用',
     'ai tutor': 'AI 辅导工具',
-    'custom app builder': '自定义聊天机器人与应用（支持 RAG）',
+    'custom app builder': 'AI 应用与教学资源生成工具（支持 RAG）',
     'agent skill': '智能体技能',
     'developer tool': '开发者与服务器工具',
     'prompt or gem library': '提示词资源库',
@@ -37,6 +37,7 @@ const zh: ResourcesStrings = {
     'collection of activities': '活动合集',
     'assessment instrument': '评估与反馈工具',
     'open format or specification': '开放格式与规范',
+    'research collection': '研究与证据',
     'ebook or guide': '电子书与指南',
     'case study collection': '案例合集',
     'dataset or benchmark': '数据集与基准',

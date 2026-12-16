@@ -6,7 +6,7 @@ type: resource
 summary: "Un clasament public pentru modele de frontieră care evaluează răspunsuri universitare STEM reale, scrise de mână, în raport cu itemii de rubrică selectați de instructor."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

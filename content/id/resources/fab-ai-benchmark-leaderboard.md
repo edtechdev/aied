@@ -6,7 +6,7 @@ type: resource
 summary: "Papan peringkat model untuk tolok ukur pendidikan yang menyasar negara berpendapatan rendah dan menengah, mencakup pedagogi, literasi dasar, SEND, matematika visual, dan kinerja multibahasa, dengan kolom harga dan bobot terbuka."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

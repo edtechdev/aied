@@ -9,7 +9,7 @@ type: resource
 summary: "MAIC இன் திறந்த மூல வெளியீடு: ஒரு தலைப்பையோ ஆவணத்தையோ ஸ்லைடுகள், வினாடி வினாக்கள், ஊடாடும் உருவகப்படுத்தல்கள் மற்றும் திட்ட அடிப்படையிலான செயல்பாடுகளாக மாற்றி, AI ஆசிரியர்கள் மற்றும் வகுப்புத் தோழர்கள் வழியாக வழங்கும் பல்முகவர் வகுப்பறை."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

@@ -6,7 +6,7 @@ type: resource
 summary: "Una classifica di modelli per benchmark educativi rivolti ai paesi a basso e medio reddito, che copre pedagogia, alfabetizzazione di base, SEND, matematica visiva e prestazioni multilingui, con colonne per prezzo e pesi aperti."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

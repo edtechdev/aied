@@ -17,7 +17,7 @@ const tr: ResourcesStrings = {
   groupLabels: {
     application: 'Uygulamalar',
     'ai tutor': 'YZ Özel Dersleri',
-    'custom app builder': 'Kendi sohbet botları ve uygulamaları (RAG destekli)',
+    'custom app builder': 'Yapay zekâ uygulama ve öğrenme materyali oluşturucular (RAG destekli)',
     'agent skill': 'Aracı Yetenekleri',
     'developer tool': 'Geliştirici ve sunucu araçları',
     'prompt or gem library': 'İstek Metni Kütüphaneleri',
@@ -26,6 +26,7 @@ const tr: ResourcesStrings = {
     'collection of activities': 'Etkinlik Koleksiyonları',
     'assessment instrument': 'Değerlendirme ve geri bildirim araçları',
     'open format or specification': 'Açık Formatlar ve Spesifikasyonlar',
+    'research collection': 'Araştırma ve kanıtlar',
     'ebook or guide': 'E-kitaplar ve Kılavuzlar',
     'case study collection': 'Vaka Çalışması Koleksiyonları',
     'dataset or benchmark': 'Veri Setleri ve Kıyaslamalar',

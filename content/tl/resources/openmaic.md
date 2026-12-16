@@ -6,7 +6,7 @@ type: resource
 summary: "Ang open-source na release ng MAIC: isang multi-agent na silid-aralan na gumagawa ng paksa o dokumento tungo sa slide, quiz, interaktibong simulation at project-based na gawain, na ihinahatid ng mga AI teacher at kaklase."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

@@ -28,7 +28,7 @@ const ja: ResourcesStrings = {
   groupLabels: {
     application: 'アプリケーション',
     'ai tutor': 'AIチューター',
-    'custom app builder': 'カスタムチャットボットとアプリ（RAG対応）',
+    'custom app builder': 'AIアプリ・教材ビルダー（RAG対応）',
     'agent skill': 'エージェントスキル',
     'developer tool': '開発者・サーバー向けツール',
     'prompt or gem library': 'プロンプトライブラリ',
@@ -37,6 +37,7 @@ const ja: ResourcesStrings = {
     'collection of activities': '活動のコレクション',
     'assessment instrument': '評価とフィードバックのツール',
     'open format or specification': 'オープンな形式と仕様',
+    'research collection': '研究とエビデンス',
     'ebook or guide': '電子書籍とガイド',
     'case study collection': '事例集',
     'dataset or benchmark': 'データセットとベンチマーク',

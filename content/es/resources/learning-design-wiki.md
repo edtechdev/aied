@@ -6,7 +6,7 @@ url: http://wiki.learningdesignalliance.org/
 source_code: https://github.com/Learning-Design-Alliance/learning-wiki
 author: "Learning Design Alliance"
 author_url: https://learningdesignalliance.org/
-resource_type: [ebook or guide, collection of activities]
+resource_type: [research collection, ebook or guide, collection of activities]
 access: [free]
 license: "CC BY-SA 4.0 for the content, MIT for the code"
 last_verified: "2026-10-24"

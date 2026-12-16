@@ -28,7 +28,7 @@ const ro: ResourcesStrings = {
   groupLabels: {
     application: 'Aplicații',
     'ai tutor': 'Tutorii AI',
-    'custom app builder': 'Chatboți și aplicații proprii (cu RAG)',
+    'custom app builder': 'Creatori de aplicații și materiale de învățare AI (cu RAG)',
     'agent skill': 'Competențe pentru agenți',
     'developer tool': 'Instrumente pentru dezvoltatori și servere',
     'prompt or gem library': 'Biblioteci de prompturi',
@@ -37,6 +37,7 @@ const ro: ResourcesStrings = {
     'collection of activities': 'Colecții de activități',
     'assessment instrument': 'Instrumente de evaluare și feedback',
     'open format or specification': 'Formate deschise și specificații',
+    'research collection': 'Cercetare și dovezi',
     'ebook or guide': 'Cărți electronice și ghiduri',
     'case study collection': 'Colecții de studii de caz',
     'dataset or benchmark': 'Seturi de date și benchmark-uri',

@@ -28,7 +28,7 @@ const vi: ResourcesStrings = {
   groupLabels: {
     application: 'Ứng dụng',
     'ai tutor': 'Gia sư AI',
-    'custom app builder': 'Chatbot và ứng dụng tùy chỉnh (có RAG)',
+    'custom app builder': 'Trình tạo ứng dụng và học liệu AI (với RAG)',
     'agent skill': 'Kỹ năng cho tác nhân',
     'developer tool': 'Công cụ cho nhà phát triển và máy chủ',
     'prompt or gem library': 'Thư viện prompt',
@@ -37,6 +37,7 @@ const vi: ResourcesStrings = {
     'collection of activities': 'Bộ sưu tập hoạt động',
     'assessment instrument': 'Công cụ đánh giá và phản hồi',
     'open format or specification': 'Định dạng và đặc tả mở',
+    'research collection': 'Nghiên cứu và bằng chứng',
     'ebook or guide': 'Sách điện tử và sổ tay',
     'case study collection': 'Bộ sưu tập nghiên cứu tình huống',
     'dataset or benchmark': 'Tập dữ liệu và bộ chuẩn đánh giá',

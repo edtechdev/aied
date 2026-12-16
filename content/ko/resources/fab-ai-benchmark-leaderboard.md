@@ -6,7 +6,7 @@ type: resource
 summary: "저소득·중소득 국가를 대상으로 하는 교육 벤치마크의 모델 리더보드로, 교수법, 기초 문해력, SEND, 시각 수학, 다국어 성능을 다루며 가격과 공개 가중치 열을 제공합니다."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

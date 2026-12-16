@@ -7,7 +7,7 @@ summary: "Kétlépcsős értékelési modell és bevezetési útmutató: egy di�
 url: https://kellywebbdavies.com/vfwa/
 author: "Kelly Webb-Davies"
 author_url: https://kellywebbdavies.com/
-resource_type: [ebook or guide, open format or specification]
+resource_type: [assessment instrument, ebook or guide, open format or specification]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [scaffolding]

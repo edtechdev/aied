@@ -7,7 +7,7 @@ summary: "AI 교육 연구를 무료로 평이하게 정리한 다이제스트�
 url: https://meet2learn.com/
 author: "Zafer Unal"
 author_url: https://cvfolder.com/zafer-unal
-resource_type: [ebook or guide, application]
+resource_type: [research collection, ebook or guide, application]
 access: [free]
 last_verified: "2026-12-13"
 foundations: [interpreting-and-applying-aied-research]

@@ -28,7 +28,7 @@ const sw: ResourcesStrings = {
   groupLabels: {
     application: 'Programu',
     'ai tutor': 'Walimu wa Akili Bandia',
-    'custom app builder': 'Chatbot na programu maalum (na RAG)',
+    'custom app builder': 'Wajenzi wa programu na nyenzo za kujifunzia za AI (pamoja na RAG)',
     'agent skill': 'Ujuzi wa wakala',
     'developer tool': 'Zana za watengenezaji na seva',
     'prompt or gem library': 'Maktaba za prompts',
@@ -37,6 +37,7 @@ const sw: ResourcesStrings = {
     'collection of activities': 'Makusanyo ya shughuli',
     'assessment instrument': 'Zana za tathmini na maoni',
     'open format or specification': 'Fomati na vigezo vya wazi',
+    'research collection': 'Utafiti na ushahidi',
     'ebook or guide': 'Vitabu vya elektroniki na miongozo',
     'case study collection': 'Makusanyo ya masomo ya kesi',
     'dataset or benchmark': 'Seti za data na vipimo',

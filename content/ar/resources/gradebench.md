@@ -6,7 +6,7 @@ type: resource
 summary: "لوحة صدارة عامة للنماذج المتقدمة وهي تصحّح إجابات جامعية حقيقية مكتوبة بخط اليد في مواد STEM مقابل بنود سلّم التقدير التي اختارها المدرّس."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

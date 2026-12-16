@@ -6,7 +6,7 @@ type: resource
 summary: "Bảng xếp hạng công khai của các công cụ phát hiện văn bản AI được chấm điểm trên RAID, một chuẩn đánh giá được xây dựng để kiểm tra độ vững trước các mô hình, miền, thiết lập giải mã và tấn công đối kháng."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

@@ -9,7 +9,7 @@ type: resource
 summary: "一個公開排行榜，檢驗前沿模型能否依教師實際勾選的評分項，為真實的大學 STEM 手寫答案評分。"
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

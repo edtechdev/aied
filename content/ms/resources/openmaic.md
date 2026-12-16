@@ -9,7 +9,7 @@ type: resource
 summary: "Keluaran sumber terbuka MAIC: bilik darjah berbilang agen yang menukar sesuatu topik atau dokumen kepada slaid, kuiz, simulasi interaktif dan aktiviti berasaskan projek, disampaikan oleh guru dan rakan sekelas AI."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

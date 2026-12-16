@@ -6,7 +6,7 @@ type: resource
 summary: "Ένας πίνακας κατάταξης μοντέλων για εκπαιδευτικά σημεία αναφοράς που στοχεύουν σε χώρες χαμηλού και μεσαίου εισοδήματος, καλύπτοντας παιδαγωγική, θεμελιώδη γραμματισμό, SEND, οπτικά μαθηματικά και πολύγλωσση επίδοση, με στήλες τιμής και ανοιχτών βαρών."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

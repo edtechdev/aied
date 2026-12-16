@@ -6,7 +6,7 @@ type: resource
 summary: "ลีดเดอร์บอร์ดแบบจำลองสำหรับเกณฑ์มาตรฐานด้านการศึกษาที่มุ่งประเทศรายได้ต่ำและปานกลาง ครอบคลุมการสอน การรู้หนังสือขั้นพื้นฐาน SEND คณิตศาสตร์เชิงภาพ และสมรรถนะพหุภาษา พร้อมคอลัมน์ราคาและน้ำหนักเปิด"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

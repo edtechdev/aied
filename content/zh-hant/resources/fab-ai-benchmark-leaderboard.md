@@ -9,7 +9,7 @@ type: resource
 summary: "一份以中低收入國家教育基準為對象的模型排行榜，涵蓋教學法、基礎讀寫、SEND、視覺數學與多語言表現，並附上價格與開放權重欄位。"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

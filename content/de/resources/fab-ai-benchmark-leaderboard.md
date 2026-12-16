@@ -6,7 +6,7 @@ type: resource
 summary: "Ein Modell-Leaderboard für Bildungs-Benchmarks mit Fokus auf Länder mit niedrigem und mittlerem Einkommen, das Pädagogik, Basisliteralität (grundlegende Lese- und Schreibkompetenzen), SEND (sonderpädagogischer Förderbedarf), visuelle Mathematik und mehrsprachige Leistungsfähigkeit abdeckt und Spalten zu Preis und offenen Modellgewichten (Open Weights) enthält."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

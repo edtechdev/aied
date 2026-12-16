@@ -1,14 +1,14 @@
 ---
 title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
-updated: "2026-12-04T10:43:15-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "Open-source, self-hosted course builder that turns a topic or uploaded documents into lessons, exercises, a grounded tutor and interfaces generated on the fly with OpenUI."
 url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
 author_url: https://skillnet.es/
-resource_type: [application, ai tutor, developer tool]
+resource_type: [custom app builder, application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"
 last_verified: "2026-12-04"
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---

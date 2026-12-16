@@ -6,7 +6,7 @@ type: resource
 summary: "Rebríček modelov pre vzdelávacie benchmarky zamerané na krajiny s nízkymi a strednými príjmami, pokrývajúci pedagogiku, základnú gramotnosť, SEND, vizuálnu matematiku a viacjazyčný výkon, so stĺpcami ceny a otvorených váh."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

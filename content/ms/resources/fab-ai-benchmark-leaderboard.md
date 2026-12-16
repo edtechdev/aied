@@ -9,7 +9,7 @@ type: resource
 summary: "Papan pendahulu model bagi penanda aras pendidikan yang menyasarkan negara berpendapatan rendah dan sederhana, merangkumi pedagogi, literasi asas, SEND, matematik visual dan prestasi berbilang bahasa, dengan lajur harga dan berat terbuka."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

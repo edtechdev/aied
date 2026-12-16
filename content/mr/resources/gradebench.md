@@ -9,7 +9,7 @@ type: resource
 summary: "शिक्षकांनी निवडलेल्या मूल्यांकन निकष-बाबींच्या आधारे प्रत्यक्ष हस्तलिखित विद्यापीठीय STEM उत्तरांचे मूल्यांकन करणाऱ्या फ्रंटियर मॉडेल्ससाठीचा सार्वजनिक लीडरबोर्ड."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

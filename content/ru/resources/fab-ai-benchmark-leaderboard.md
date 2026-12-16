@@ -6,7 +6,7 @@ type: resource
 summary: "Лидерборд моделей для образовательных бенчмарков, ориентированных на страны с низким и средним уровнем дохода, охватывающий педагогику, базовую грамотность, SEND, визуальную математику и многоязычную производительность, с колонками цены и открытых весов."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

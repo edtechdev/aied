@@ -6,7 +6,7 @@ type: resource
 summary: "Ubao wa alama wa umma wa modeli za kisasa zinazotoa alama kwa majibu halisi ya STEM ya chuo yaliyoandikwa kwa mkono dhidi ya vipengele vya rubriki ambavyo mwalimu amevichagua."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

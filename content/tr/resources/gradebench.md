@@ -6,7 +6,7 @@ type: resource
 summary: "Öncü modellerin, gerçek el yazısı üniversite STEM yanıtlarını öğretim elemanının seçtiği rubrik maddelerine göre puanladığı herkese açık bir liderlik tablosu."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

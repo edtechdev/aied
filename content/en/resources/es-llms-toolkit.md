@@ -1,14 +1,14 @@
 ---
 title: "ES-LLMs Research Toolkit"
 created: "2026-11-27T15:13:47-05:00"
-updated: "2026-11-28T05:20:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "The MIT-licensed reproducibility toolkit for the ES-LLMs tutoring architecture: pedagogical rules, a 24-scenario safety benchmark, a synthetic-student simulator, evaluation rubrics, and a multi-LLM judge."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
 source_code: https://github.com/nizamkadirteach/aied2026-es-llms
 author: "Nizam Kadir"
 author_url: https://orcid.org/0000-0002-6725-1133
-resource_type: [developer tool, dataset or benchmark]
+resource_type: [research collection, developer tool, dataset or benchmark]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-27"
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]

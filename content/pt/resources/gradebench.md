@@ -6,7 +6,7 @@ type: resource
 summary: "Um leaderboard público de modelos de fronteira que avaliam respostas reais manuscritas de estudantes universitários de STEM segundo os itens da rubrica que o professor selecionou."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]
