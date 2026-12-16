@@ -2,7 +2,7 @@
 title: "Nitafanya jinsi gani ili kujumuisha Ujuzi wa AI katika Kozi Yangu?"
 created: "2026-10-13T05:26:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
-connected_resources: [ai-ready-learning-pathways, teaching-ai]
+connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [friction-is-your-friend]
 weight: 86
 audience: [instructors, instructional designers]

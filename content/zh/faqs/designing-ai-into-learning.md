@@ -8,7 +8,7 @@ audience: [instructional designers, instructors]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
-connected_resources: [ai-ready-learning-pathways, teaching-ai]
+connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 source_updated: "2026-12-03T01:45:00-05:00"

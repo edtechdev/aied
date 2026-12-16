@@ -483,3 +483,10 @@
   - writing-education
   - teacher-education
   reason: 'The collection is organized around AI literacy for citizens, AI and writers, AI and educators, and AI in disciplinary practice, with course syllabi and pedagogy documented in enough detail to adapt; it therefore belongs on the three concept pages that hold those teaching strands. Not listed on higher-ed or curriculum-design: those pages already carry broad higher-education and course-design coverage, and this collection adds course-level examples rather than a new claim about either.'
+- resource: georgia-tech-academic-ai-playbook
+  reviewed: '2026-12-16'
+  hosts:
+  - ai-literacy
+  - learning-design
+  - process-oriented-assessment
+  reason: 'The 67 course plays span using AI, teaching about AI, and responding to AI with a dedicated AI-literacy section, documented course-design choices across disciplines, and a substantial assessment and integrity redesign cluster; those three concept pages are the specific homes where readers would look for it. Not listed on educational-policy-ai or faculty-development pages directly: policy and faculty-development connections appear through FAQs and related concepts, while the concept-page list is capped at the three strongest operational matches.'

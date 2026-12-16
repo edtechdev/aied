@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 ---

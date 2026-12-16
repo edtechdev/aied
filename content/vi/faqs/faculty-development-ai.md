@@ -2,7 +2,7 @@
 title: "Làm thế nào để thiết kế phát triển giảng viên về AI thực sự thay đổi thực hành?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

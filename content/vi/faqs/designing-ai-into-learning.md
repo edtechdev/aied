@@ -2,7 +2,7 @@
 title: "Nên thiết kế AI vào trải nghiệm học tập như thế nào?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
-connected_resources: [ai-ready-learning-pathways, teaching-ai]
+connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 weight: 72

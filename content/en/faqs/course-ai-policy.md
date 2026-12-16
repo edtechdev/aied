@@ -1,7 +1,7 @@
 ---
 title: "How Do I Write a Course AI Policy and Communicate It to Students?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-16T10:58:00-05:00"
+updated: "2026-12-16T11:29:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_podcasts: [design-dont-detect]
 weight: 70
@@ -29,7 +29,7 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 ---
 
 Three weeks before term, the syllabus template has a line for "AI policy" and it currently reads: see university academic integrity rules. Or a colleague's course came back with a run of submissions nobody thinks were written in the room, and Thursday's program meeting ends with a request that every course state its position in writing. Or the policy is already written and the marking period is showing you which of its sentences you can actually apply.

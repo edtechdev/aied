@@ -4,6 +4,7 @@ created: "2026-10-12T19:40:00-04:00"
 updated: "2026-12-02T20:30:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_resources: [georgia-tech-academic-ai-playbook]
 audience: [instructors, assessment designers]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]

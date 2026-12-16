@@ -3,7 +3,7 @@ title: "Як написати політику курсу щодо ШІ та д�
 created: "2026-10-13T20:08:00-04:00"
 updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq

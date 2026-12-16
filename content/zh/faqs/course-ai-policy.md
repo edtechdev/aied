@@ -7,7 +7,7 @@ type: faq
 foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 connected_podcasts: [design-dont-detect]
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 research_method: [literature review, survey]
