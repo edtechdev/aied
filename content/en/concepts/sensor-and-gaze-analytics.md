@@ -1,7 +1,7 @@
 ---
 title: Sensor and Gaze Analytics
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-16T10:25:44-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
 ---
 
 > **Sensor and Gaze Analytics** — the use of eye tracking, electroencephalography, electrodermal activity, heart-rate variability, and camera-derived posture to infer learner states such as [[cognitive-psychology|attention]], [[student-engagement|engagement]], [[cognitive-load-theory|cognitive load]], and affect. In [[ai-education|AI in education]] these signals promise a continuous, non-verbal view of learning that quizzes and self-reports cannot supply. They also sit at the center of the field's hardest inference problem: a sensor records a body, not a mind, and every claim about what a learner thinks or feels is an interpretation layered on that recording ([[kim-ai-embodied-learning-review-2026|Kim and Han, 2026]]).
@@ -88,6 +88,8 @@ The label is often the weakest link. E3Sense predicted learners' own segment rat
 [[assessment-validity|Validation]] can inflate the model. A benchmark of fifteen models for EEG-based familiarity prediction reached 0.9853 F1 under stratified cross-validation. Trial-independent Group K-Fold, which respects temporal structure, dropped the peak to 0.6038 F1 against a 25% chance level ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). The first number describes leakage; the second describes learning.
 
 **The inflation is systematic, not one lab's mistake.** Re-running 14 datasets under a single person-independent protocol cut the field's reported accuracy toward chance. On the China EEG dataset an 87.6% AUC from the original user-dependent evaluation became 59.1% once the test learners were unseen, and no modality — EEG, facial video, eye tracking or physiological signals — cleared chance by much ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Simpler classifiers matched or beat deep and federated models, which is what a thin signal looks like. Mind wandering is the test case; the protocol is the argument, because every claim that a sensor reads a mental state is a claim about generalizing to a learner the model has never seen.
+
+**A mind-wandering detector can hit its metric without detecting anything.** Bodonhelyi et al. (2026) show that minority-class F1 has a floor when thresholds are tuned on imbalanced data: labeling every clip as mind wandering yields F1 = 2p/(1+p). A broad webcam pipeline cleared that floor on two engagement datasets, reaching 91.2 AUROC, but no configuration significantly exceeded it on three mind-wandering benchmarks, and two label-blind human raters were at chance. They conclude that video may see only the episodes of attention decoupling that surface in behavior ([[bodonhelyi-mind-wandering-observability-2026|Bodonhelyi et al., 2026]]).
 
 A neural correlate is not a score. Reconstructed images from EEG correlated with test performance at R² = 0.79 across 55 participant-video observations. Correctly answered items also showed higher semantic similarity than incorrect ones. Yet one participant produced high-quality reconstructions and answered incorrectly, so reconstruction quality cannot be read as correctness ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 
