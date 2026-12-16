@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibility
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-16T13:18:31-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -11,7 +11,7 @@ level: [special education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
-connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, baumuratova-adaptive-learning-sen-2026]
+connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -65,8 +65,6 @@ A video with accurate captions and a properly tagged transcript is *accessible*;
 **The limits of accessibility alone.** **[[genai-minoritized-knowledges-disability|Critical work]]** warns that AI trained on Anglophone, Western-centric data can marginalize disability-centered ways of knowing. Accessible formats do not guarantee inclusive or just instruction — reinforcing that accessibility is necessary but not sufficient, and must connect to [[equity-in-ai-education|equity]].
 
 **Accommodation-focused, diagnosis-gated tools dominate.** A scoping review of 40 studies of digital assistive technologies for neurodivergent students found 28 made a formal diagnosis a condition of participation and only three worked on neurotypical peers rather than the student, while reporting inversion effects — cognitive overload, fatigue, distraction and over-reliance on generative AI.([[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]])
-
-**Accessibility as a standing layer, not an outcome-contingent adaptation.** In E-Inclusion, [[baumuratova-adaptive-learning-sen-2026|Baumuratova et al. (2026)]] treated text-to-speech, speech-to-text, adjustable font size, subtitles and Braille-adapted materials as a baseline layer available to both arms of a 15-week experiment, with settings governed by student need rather than scores and not automatically limited by learning outcomes. The adaptive engine varied content and difficulty only, so the contrast isolated adaptive content; when difficulty fell, objectives held and every student sat the same final assessment. The authors did not audit WCAG compliance.
 
 ## Implications for Practice
 

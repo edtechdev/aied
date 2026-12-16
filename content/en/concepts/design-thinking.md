@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Design Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-16T13:16:43-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: low
 reviewed_by: [editor]
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
-connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey, kuo-prompt-engineering-design-thinking-2026]
+connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 ---
-> **Design Thinking** — a key concept in [[ai-education|AI in education]] research: a human-centered, iterative [[problem-solving|problem-solving]] process (typically Empathize → Define → Ideate → Prototype → Test) that moves [[learners|learners]] from understanding a problem to producing and refining a solution. Explored across 9 articles.
+> **Design Thinking** — a key concept in [[ai-education|AI in education]] research: a human-centered, iterative [[problem-solving|problem-solving]] process (typically Empathize → Define → Ideate → Prototype → Test) that moves [[learners|learners]] from understanding a problem to producing and refining a solution. Explored across 8 articles.
 
 ## Questions to Consider
 
@@ -46,8 +46,6 @@ Design thinking sits at the intersection of creativity, craft, and critique — 
 - **Design thinking as a student skill being developed.** [[genai-usage-design-students-survey|GenAI usage by design students]] at Politecnico di Milano reported very frequent use concentrated in early, ideation-heavy stages — yet high adoption did not reduce perceived project ownership or creativity, directly informing [[ai-literacy|AI literacy]] and [[academic-integrity|academic integrity]] debates about authorship and process transparency.
 
 - **AI in design pedagogy and educator frameworks.** It also shapes how teachers construct AI-supported learning experiences. [[gaide-vibe-coding-k12-teachers|GAIDE]] offers a Design-Thinking-based framework for K-12 teachers creating AI-powered tools through [[vibe-coding|vibe coding]], raising teachers' AI literacy and supporting learning-by-creating as [[educational-development|educational development]] and [[professional-training|professional training]]. [[dot-framework-survey-2026|The DOT Framework survey]] (n=72) grounds design thinking in open-systems theory and found practitioners frequently use iterative prompting and content generation but underuse needs assessment and feedback loops — a practice-versus-theory gap that operationalizes AI as a fallible co-intelligent collaborator under [[human-in-the-loop-ai|human-in-the-loop]] oversight. Even [[social-robot-study-companions|co-creating open social robots]] with students applied the Double Diamond (a design-thinking variant), redesigning the build around [[accessibility|accessibility]] so that repairability and [[open-source|open source]] principles become sites of continued learning.
-
-- **Stage-specific prompt alignment as a teachable design.** [[kuo-prompt-engineering-design-thinking-2026|Kuo (2026)]] proposes an untested stage-alignment design: exploratory, evaluative and reflective prompts matched to Double Diamond stages, evaluative prompting allowed only as a secondary strategy during divergent Develop, and off-matrix deviations declared in a log. A four-phase fading sequence (imitate, modify, create, evaluate), a prompt-quality rubric and six falsifiable propositions round out the teaching architecture, with no student data reported.
 
 **The [[mindset|mindset]] itself is measurable, and it moves across a program.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validated five design thinking mindset dimensions in 409 AIGC-using fashion film students and found third-year students higher on all five, with abductive reasoning (0.865) and creative confidence (0.760) the largest standardized differences — a [[design-education|design education]] outcome that generated alternatives alone does not evidence.
 

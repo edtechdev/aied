@@ -1,7 +1,7 @@
 ---
 title: Change Management
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-16T13:16:18-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -21,14 +21,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
 reviewed_by: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
-connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026, borger-human-ai-workforce-higher-ed-2026]
+connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
 ---
 
 > **Change management** — the deliberate set of processes, governance structures, and leadership practices through which [[higher-ed|higher education]] institutions plan, implement, and sustain the integration of AI into teaching, learning, and [[assessment|assessment]]. Because [[generative-ai|generative AI]] arrived as an "arrival technology" that entered classrooms before [[pedagogy|pedagogical]] evidence accumulated, change management in [[ai-education|AI education]] must support continuous adaptation under uncertainty rather than one-time adoption, balancing institutional stability with emergent innovation and shared governance across [[administrator|administrators]], [[teacher-role|faculty]], students, and [[educational-policy-ai|policymakers]].
@@ -68,8 +64,6 @@ Ownership is the mechanism the paragraph above names but does not measure. A cro
 An assessment-practice workshop with 73 computing educators supplies the counterpart from the classroom side. Nearly every change participants described had been made by an individual instructor in a single course without institutional coordination, with colleagues inside one department taking opposite positions and nothing reconciling them. The curricular response the report argues for will not conclude in time to help students now enrolled. Assignment difficulty was also observed to expire on roughly a semester's cycle, which makes calibration against current model capability a perishable institutional asset rather than a one-time decision ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
 **The same tool use can innovate or exhaust, and the institution decides which.** [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] surveyed 436 university design teachers and found two significant paths from generative AI use. One runs through teaching [[self-efficacy|self-efficacy]] (β = 0.322) and [[well-being|well-being]] (β = 0.300) to more innovative work and less withdrawal; the other runs through [[anxiety-and-stress|AI anxiety]] (β = 0.268) and job stress (β = 0.262) to the reverse. Perceived organizational support strengthened the enabling links (b = 0.153 and b = 0.176), while psychological contract breach strengthened the depleting ones (b = 0.171 and b = 0.194). Support is not a morale extra: it helps decide which path a deployment travels.
-
-**Workforce design is the change problem AI inherits.** [[borger-human-ai-workforce-higher-ed-2026|Borger (2026)]] argues that treating generative AI as an efficiency gain leaves the roles, pathways, and capabilities it changes unplanned, and that academic pipelines were already precarious before adoption. The conceptual proposal is upskilling, reskilling, and redeployment of existing staff into hybrid roles — governance and audit leads, impact translators, curriculum and capability leads — plus circular mobility across universities, institutes, industry, government, and clinics, embedded in workload and promotion. It is a proposed framework, not a tested result.
 
 ## Implications for Practice
 

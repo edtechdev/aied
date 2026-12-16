@@ -1,7 +1,7 @@
 ---
 title: Adaptive Learning
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-16T13:16:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 pedagogy: [scaffolding]
@@ -15,14 +15,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-16"
-    agent: hermes-agent
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [online-teaching-and-learning, knowledge-tracing, personalized-learning, intelligent-tutoring, student-modeling, scaffolding, cognitive-diagnosis, llm, learning-analytics, higher-ed, k-12, formative-assessment, behaviorism, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026, ding-adaptive-learning-engagement-career-2026, ulloa-zamora-pi-imi-adaptive-assessment-2026, baumuratova-adaptive-learning-sen-2026]
+connected_articles: [adapt-adaptive-lesson-plan-transformer, adaptive-ai-scaffold-collaborative-problem-solving-2026, adaptive-pretesting-retention, adaptive-scaffolding-cognitive-engagement-its, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-powered-personalized-learning-elementary-fractions-2026, ai-student-engagement-online-learning-review-2025, alsheikh-mapping-ai-integration-higher-education-2026, an-goel-self-directed-modeling-2026, ayasrah-adaptive-assessment-conceptual-mastery-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, bin-bakheet-adaptive-ai-stem-deep-learning-2026, burneo-can-edtech-close-learning-gaps-2026, chudziak-ai-math-tutoring-platform, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, colearn-agentic-tutor-co-learning-loop-2026, configuration-aware-diagnostic-adaptive-scaffolding-2026, context-based-ai-secondary-chemistry-2026, deceptive-overgeneralization-adaptive-learning-2026, graph-its-adaptive-algorithms-2026, khalifeh-redefining-personalized-learning-ai-2026, making-ai-tutoring-productive-mastery-math-2026, mars-momentum-aware-adaptive-rating-assessment-2026, mejeh-fromm-srl-adaptive-learning-feedback-2026, riedmann-reinforcement-learning-education-review-2026, simon-student-engagement-adaptive-learning-2026, stanford-evidence-base-ai-k12-2026, turano-ai-tutoring-not-a-monolith-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, zerkouk-comprehensive-review-its-2025, zhao-deeptutor-agentic-personalized-tutoring-2026, ma-ai-cal-rct-rural-china-2026, ding-adaptive-learning-engagement-career-2026, ulloa-zamora-pi-imi-adaptive-assessment-2026]
 ---
 
 > **Adaptive learning** — AI-driven educational systems that adjust content, pacing, and [[pedagogy|instructional strategies]] based on individual learner characteristics and performance. Adaptive learning is the operational goal of much [[ai-education|AI in education]] [[research-methods-aied|research]]: using [[student-modeling|student models]] to personalize instruction.
@@ -65,8 +61,6 @@ Take-up, not the adaptation mechanism, was the binding constraint in a two-year 
 A PRISMA-aligned review of 44 studies finds the engagement literature skewed toward [[student-engagement|behavioral engagement]] and thinnest on agentic engagement, and reports a novelty effect — engagement declining over time in [[longitudinal-research|longitudinal studies]] of ALEKS and W-Pal once the tool's novelty faded ([[simon-student-engagement-adaptive-learning-2026|Simon, Zeng & Fryer (2026)]]).
 
 - **Engagement volume tracked gains, but the design cannot say which way the arrow runs.** Ding (2026) ran an eight-week single-group pre-post study with 312 senior [[secondary-education|secondary]] students, who used an AI adaptive literacy platform in three supervised 30-minute sessions a week. Literacy rose from 68.4 to 76.9, [[self-efficacy|academic self-efficacy]] from 4.43 to 5.15, and career-choice confidence from 3.38 to 3.76. Platform-logged engagement was associated with literacy gain at β = 0.53, with self-efficacy at 0.37 and career confidence at 0.43 after covariates, but with no comparison group and unequated parallel forms those are associations rather than an effect ([[ding-adaptive-learning-engagement-career-2026|Ding, 2026]]). The composite counts active time and completed tasks rather than how deliberately a student worked, and the paper's extension is to treat [[motivation|motivational]] and career constructs as outcomes of adaptive practice, not only achievement.
-
-- **Accessibility held constant while content adapted.** In a 15-week random-assignment experiment with 50 special education students in one Computer Science course at two Astana colleges, [[baumuratova-adaptive-learning-sen-2026|Baumuratova et al. (2026)]] layered [[universal-design-for-learning|universal design for learning]], Felder–Silverman preferences and a rule-based difficulty tree under an [[llm|LLM]] with [[rag|RAG]] over course materials. Accessibility supports stayed on for both groups while difficulty moved only within the same learning objective, and adjusted post-test was 69.40 against 65.16 (difference 4.23 points, 95% CI 3.20–5.26; partial η² = .593; raw Cohen's d 0.91).
 
 ## The AI era: LLM-based adaptation and its risks
 
