@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const zh: ResourcesStrings = {
   },
   listUi: {
     search: '搜索资源',
-    all: '所有类型',
+    all: '全部',
+    cost: '费用',
+    free: '免费',
+    freeAccount: '有账户时免费',
+    freemium: '免费增值',
+    openness: '开放程度',
+    open: '开源或开放许可',
+    notOpen: '不开放',
+    openSource: '开源',
+    openLicensed: '开放许可',
+
     sort: '排序方式',
     sortName: '名称 (A–Z)',
     sortUpdated: '最近更新',

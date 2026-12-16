@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const fa: ResourcesStrings = {
   },
   listUi: {
     search: 'جستجوی منابع',
-    all: 'همه انواع',
+    all: 'همه',
+    cost: 'هزینه',
+    free: 'رایگان',
+    freeAccount: 'رایگان با حساب',
+    freemium: 'رایگان محدود',
+    openness: 'بازبودن',
+    open: 'متن‌باز یا دارای مجوز باز',
+    notOpen: 'باز نیست',
+    openSource: 'متن‌باز',
+    openLicensed: 'مجوز باز',
+
     sort: 'مرتب‌سازی بر اساس',
     sortName: 'نام (A–Z)',
     sortUpdated: 'اخیراً به‌روزرسانی‌شده',

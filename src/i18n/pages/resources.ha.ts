@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ha: ResourcesStrings = {
   },
   listUi: {
     search: 'Nemo albarkatu',
-    all: 'Duk nau’ikan',
+    all: 'Duka',
+    cost: 'Kud’i',
+    free: 'Kyauta',
+    freeAccount: 'Kyauta da asusu',
+    freemium: 'Freemium',
+    openness: 'Budaddiyar',
+    open: 'Buɗaɗɗen tushe ko lasisin buɗaɗɗe',
+    notOpen: 'Ba a buɗe ba',
+    openSource: 'Buɗaɗɗen tushe',
+    openLicensed: 'Buɗaɗɗen lasisi',
+
     sort: 'Tsara bisa ga',
     sortName: 'Suna (A–Z)',
     sortUpdated: 'Sabbin abubuwa',

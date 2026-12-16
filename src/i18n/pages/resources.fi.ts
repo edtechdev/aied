@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const fi: ResourcesStrings = {
   },
   listUi: {
     search: 'Hae resursseja',
-    all: 'Kaikki tyypit',
+    all: 'Kaikki',
+    cost: 'Hinta',
+    free: 'Ilmainen',
+    freeAccount: 'Ilmainen tilillä',
+    freemium: 'Freemium',
+    openness: 'Avoimuus',
+    open: 'Avoin lähdekoodi tai avoin lisenssi',
+    notOpen: 'Ei avoin',
+    openSource: 'Avoin lähdekoodi',
+    openLicensed: 'Avoin lisenssi',
+
     sort: 'Järjestä:',
     sortName: 'Nimi (A–Z)',
     sortUpdated: 'Viimeksi päivitetyt',

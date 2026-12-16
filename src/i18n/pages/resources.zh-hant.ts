@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const zhHant: ResourcesStrings = {
   },
   listUi: {
     search: '搜尋資源',
-    all: '所有類型',
+    all: '全部',
+    cost: '費用',
+    free: '免費',
+    freeAccount: '有帳戶時免費',
+    freemium: '免費增值',
+    openness: '開放程度',
+    open: '開源或開放授權',
+    notOpen: '不開放',
+    openSource: '開源',
+    openLicensed: '開放授權',
+
     sort: '排序方式',
     sortName: '名稱 (A–Z)',
     sortUpdated: '最近更新',

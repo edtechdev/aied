@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const mr: ResourcesStrings = {
   },
   listUi: {
     search: 'संसाधने शोधा',
-    all: 'सर्व प्रकार',
+    all: 'सर्व',
+    cost: 'खर्च',
+    free: 'मोफत',
+    freeAccount: 'खात्यासह मोफत',
+    freemium: 'फ्रीमियम',
+    openness: 'खुलीपणा',
+    open: 'ओपन सोर्स किंवा खुले परवाने',
+    notOpen: 'खुले नाही',
+    openSource: 'ओपन सोर्स',
+    openLicensed: 'खुले परवाने',
+
     sort: 'यानुसार क्रमवारी',
     sortName: 'नाव (A–Z)',
     sortUpdated: 'अलीकडे अद्ययावत',

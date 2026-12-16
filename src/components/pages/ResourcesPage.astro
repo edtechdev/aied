@@ -48,12 +48,26 @@ const anchor = (value: string) => value.replace(/[^a-z0-9]+/g, '-').replace(/^-|
 const items = resources.map((r) => {
   const slug = r.id.replace('.md', '');
   const types = r.data.resource_type || [];
+  const access = r.data.access || [];
+  const costs: string[] = [];
+  if (access.includes('free') || access.includes('free with account')) costs.push('free');
+  if (access.includes('freemium')) costs.push('freemium');
+  const openKind = r.data.source_code ? 'open-source' : r.data.license ? 'open-licensed' : 'not-open';
+  const openGroup = openKind === 'not-open' ? 'notOpen' : 'open';
   const f = fieldFor(slug, { title: r.data.title, summary: r.data.summary });
   return {
     slug,
     href: localizeHref(`/aied/resources/${slug}/`, locale),
     f,
     types,
+    access,
+    costs,
+    openKind,
+    openGroup,
+    openLabel:
+      openKind === 'open-source' ? s.listUi.openSource
+        : openKind === 'open-licensed' ? s.listUi.openLicensed
+          : s.listUi.notOpen,
     firstType: types[0] || '',
     updated: r.data.updated || r.data.created || '',
   };
@@ -99,6 +113,22 @@ const groups = GROUP_ORDER.map((type, index) => ({
         </select>
       </div>
       <div class="resource-field">
+        <label for="resource-cost">{s.listUi.cost}</label>
+        <select id="resource-cost">
+          <option value="">{s.listUi.all}</option>
+          <option value="free">{s.listUi.free}</option>
+          <option value="freemium">{s.listUi.freemium}</option>
+        </select>
+      </div>
+      <div class="resource-field">
+        <label for="resource-open">{s.listUi.openness}</label>
+        <select id="resource-open">
+          <option value="">{s.listUi.all}</option>
+          <option value="open">{s.listUi.open}</option>
+          <option value="notOpen">{s.listUi.notOpen}</option>
+        </select>
+      </div>
+      <div class="resource-field">
         <label for="resource-sort">{s.listUi.sort}</label>
         <select id="resource-sort">
           <option value="category">{ui.chrome.metadataLabels.type}</option>
@@ -130,6 +160,8 @@ const groups = GROUP_ORDER.map((type, index) => ({
               <article
                 class="resource-card"
                 data-types={item.types.join('|')}
+                data-costs={item.costs.join('|')}
+                data-open={item.openGroup}
                 data-order={String(group.index)}
                 data-updated={item.updated}
                 data-title={item.f.title}
@@ -144,9 +176,22 @@ const groups = GROUP_ORDER.map((type, index) => ({
                   {item.types.map((type, i) => (
                     <span
                       class={`resource-tag${i === 0 ? ' resource-tag-primary' : ''}`}
-                      data-type={type}
+                      data-filter-kind="type"
+                      data-filter-value={type}
                     >{s.groupLabels[type] || type}</span>
                   ))}
+                  {item.access.map((access) => (
+                    <span
+                      class="resource-tag resource-tag-meta"
+                      data-filter-kind="cost"
+                      data-filter-value={access === 'freemium' ? 'freemium' : 'free'}
+                    >{access === 'free' ? s.listUi.free : access === 'free with account' ? s.listUi.freeAccount : s.listUi.freemium}</span>
+                  ))}
+                  <span
+                    class="resource-tag resource-tag-meta"
+                    data-filter-kind="open"
+                    data-filter-value={item.openGroup}
+                  >{item.openLabel}</span>
                 </div>
               </article>
             ))}
@@ -169,10 +214,12 @@ const groups = GROUP_ORDER.map((type, index) => ({
     const toolbar = app.querySelector('#resource-toolbar');
     const searchInput = app.querySelector('#resource-search');
     const typeSelect = app.querySelector('#resource-type');
+    const costSelect = app.querySelector('#resource-cost');
+    const openSelect = app.querySelector('#resource-open');
     const sortSelect = app.querySelector('#resource-sort');
     const clearButton = app.querySelector('#resource-clear');
     const status = app.querySelector('#resource-status');
-    if (!groupsRoot || !grid || !toolbar || !searchInput || !typeSelect || !sortSelect || !clearButton || !status) return;
+    if (!groupsRoot || !grid || !toolbar || !searchInput || !typeSelect || !costSelect || !openSelect || !sortSelect || !clearButton || !status) return;
 
     const cards = Array.from(app.querySelectorAll('#resource-groups .resource-card'));
     if (cards.length === 0) return;
@@ -190,6 +237,8 @@ const groups = GROUP_ORDER.map((type, index) => ({
     const items = cards.map((card) => ({
       el: card,
       types: (card.dataset.types || '').split('|').filter(Boolean),
+      costs: (card.dataset.costs || '').split('|').filter(Boolean),
+      open: card.dataset.open || '',
       order: Number(card.dataset.order || 0),
       title: card.dataset.title || '',
       updated: card.dataset.updated || '',
@@ -229,22 +278,28 @@ const groups = GROUP_ORDER.map((type, index) => ({
     function update() {
       const query = normalize(searchInput.value.trim());
       const selectedType = typeSelect.value;
+      const selectedCost = costSelect.value;
+      const selectedOpen = openSelect.value;
       let shown = 0;
       for (const item of items) {
         const matchQuery = !query || item.search.includes(query);
         const matchType = !selectedType || item.types.includes(selectedType);
-        const visible = matchQuery && matchType;
+        const matchCost = !selectedCost || item.costs.includes(selectedCost);
+        const matchOpen = !selectedOpen || item.open === selectedOpen;
+        const visible = matchQuery && matchType && matchCost && matchOpen;
         item.el.hidden = !visible;
         if (visible) shown += 1;
       }
       status.textContent = shown
         ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
         : emptyText;
-      clearButton.hidden = !(query || selectedType);
+      clearButton.hidden = !(query || selectedType || selectedCost || selectedOpen);
     }
 
     searchInput.addEventListener('input', update);
     typeSelect.addEventListener('change', update);
+    costSelect.addEventListener('change', update);
+    openSelect.addEventListener('change', update);
     sortSelect.addEventListener('change', () => {
       sortItems();
       update();
@@ -252,17 +307,22 @@ const groups = GROUP_ORDER.map((type, index) => ({
     clearButton.addEventListener('click', () => {
       searchInput.value = '';
       typeSelect.value = '';
+      costSelect.value = '';
+      openSelect.value = '';
       update();
       searchInput.focus();
     });
 
-    // Resource-type tags are also quick filters once the list is enhanced.
+    // Every tag is a quick filter once the list is enhanced.
+    const selects = { type: typeSelect, cost: costSelect, open: openSelect };
     app.querySelectorAll('.resource-tag').forEach((tag) => {
+      const select = selects[tag.getAttribute('data-filter-kind') || ''];
+      const value = tag.getAttribute('data-filter-value') || '';
+      if (!select || !value) return;
       tag.setAttribute('role', 'button');
       tag.setAttribute('tabindex', '0');
       const activate = () => {
-        const type = tag.getAttribute('data-type') || '';
-        typeSelect.value = typeSelect.value === type ? '' : type;
+        select.value = select.value === value ? '' : value;
         update();
       };
       tag.addEventListener('click', activate);
@@ -303,7 +363,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
   }
   .resource-toolbar {
     display: grid;
-    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
     gap: 0.75rem;
     align-items: end;
     padding: 0.9rem 1rem;
@@ -417,6 +477,11 @@ const groups = GROUP_ORDER.map((type, index) => ({
   }
   .resource-tag-primary {
     border-color: color-mix(in srgb, var(--primary) 45%, var(--card-border-color));
+  }
+  .resource-tag-meta {
+    border-style: dashed;
+    background: transparent;
+    color: var(--muted-color);
   }
   .is-enhanced .resource-tag {
     cursor: pointer;

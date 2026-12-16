@@ -34,7 +34,17 @@ const it: ResourcesStrings = {
   },
   listUi: {
     search: 'Cerca risorse',
-    all: 'Tutti i tipi',
+    all: 'Tutti',
+    cost: 'Costo',
+    free: 'Gratuito',
+    freeAccount: 'Gratuito con account',
+    freemium: 'Freemium',
+    openness: 'Apertura',
+    open: 'Open source o licenza aperta',
+    notOpen: 'Non aperto',
+    openSource: 'Open source',
+    openLicensed: 'Licenza aperta',
+
     sort: 'Ordina per',
     sortName: 'Nome (A–Z)',
     sortUpdated: 'Aggiornati di recente',

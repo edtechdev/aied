@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const el: ResourcesStrings = {
   },
   listUi: {
     search: 'Αναζήτηση πόρων',
-    all: 'Όλοι οι τύποι',
+    all: 'Όλα',
+    cost: 'Κόστος',
+    free: 'Δωρεάν',
+    freeAccount: 'Δωρεάν με λογαριασμό',
+    freemium: 'Freemium',
+    openness: 'Ανοιχτότητα',
+    open: 'Ανοιχτός κώδικας ή ανοιχτή άδεια',
+    notOpen: 'Μη ανοιχτό',
+    openSource: 'Ανοιχτός κώδικας',
+    openLicensed: 'Ανοιχτή άδεια',
+
     sort: 'Ταξινόμηση κατά',
     sortName: 'Όνομα (A–Z)',
     sortUpdated: 'Πρόσφατα ενημερωμένα',

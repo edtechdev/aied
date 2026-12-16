@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const am: ResourcesStrings = {
   },
   listUi: {
     search: 'ሀብቶችን ፈልግ',
-    all: 'ሁሉም ዓይነቶች',
+    all: 'ሁሉም',
+    cost: 'ወጪ',
+    free: 'ነፃ',
+    freeAccount: 'ነፃ በመለያ',
+    freemium: 'ፍሪሚየም',
+    openness: 'ግልጽነት',
+    open: 'ክፍት ምንጭ ወይም ክፍት ፈቃድ',
+    notOpen: 'ክፍት አይደለም',
+    openSource: 'ክፍት ምንጭ',
+    openLicensed: 'ክፍት ፈቃድ',
+
     sort: 'በመደርደር',
     sortName: 'ስም (A–Z)',
     sortUpdated: 'በቅርብ የተዘመኑ',

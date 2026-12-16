@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const vi: ResourcesStrings = {
   },
   listUi: {
     search: 'Tìm kiếm tài nguyên',
-    all: 'Tất cả loại',
+    all: 'Tất cả',
+    cost: 'Chi phí',
+    free: 'Miễn phí',
+    freeAccount: 'Miễn phí có tài khoản',
+    freemium: 'Freemium',
+    openness: 'Độ mở',
+    open: 'Mã nguồn mở hoặc giấy phép mở',
+    notOpen: 'Không mở',
+    openSource: 'Mã nguồn mở',
+    openLicensed: 'Giấy phép mở',
+
     sort: 'Sắp xếp theo',
     sortName: 'Tên (A–Z)',
     sortUpdated: 'Cập nhật gần đây',

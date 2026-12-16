@@ -33,7 +33,17 @@ const tr: ResourcesStrings = {
   },
   listUi: {
     search: 'Kaynakları ara',
-    all: 'Tüm türler',
+    all: 'Tümü',
+    cost: 'Maliyet',
+    free: 'Ücretsiz',
+    freeAccount: 'Hesapla ücretsiz',
+    freemium: 'Freemium',
+    openness: 'Açıklık',
+    open: 'Açık kaynak veya açık lisans',
+    notOpen: 'Açık değil',
+    openSource: 'Açık kaynak',
+    openLicensed: 'Açık lisans',
+
     sort: 'Sıralama ölçütü',
     sortName: 'Ad (A–Z)',
     sortUpdated: 'Son güncellenenler',
