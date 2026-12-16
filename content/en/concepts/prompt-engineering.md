@@ -1,7 +1,7 @@
 ---
 title: Prompt Engineering
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T13:16:19-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -13,7 +13,7 @@ confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026, kuo-prompt-engineering-design-thinking-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -113,6 +117,7 @@ Prompt engineering connects to [[scaffolding|scaffolding]] — well-designed pro
 
 - **Students name intent alignment as the difficulty, not syntax.** Surveying 234 Chinese [[higher-ed|university]] students, [[lei-fan-genai-prompting-strategies-2026|Fan and Liu (2026)]] found refinement after a poor output was the most endorsed capability (72.2%) while setting output constraints was the least (66.2%, with 22.2% neutral). Strategy preferences barely moved between a research assignment and a creative brief: of four matched pairs only output-format specification differed after correction (0.26 points, dz = 0.233, BH-adjusted p = .002). A fixed role-task-format template drew the weakest support of any general strategy at 59.4%. Among the 12.8% who answered an open question, prompt-intent alignment appeared in 40.0% of comments, and adding more detail did not reliably fix a stuck exchange. All of it is [[self-report-measures|self-report]] from one questionnaire.
 - **The logic depends on how settled the goal is.** Ali, Muneeb, and Wong's (2026) review of 108 studies sorts 30 prompting logics into three functional families — zero-shot as building blocks, few-shot as an optional scaffold, chain-of-thought as a blueprint — and argues that flexible goals call for partner-like iteration while specified goals call for a tool-like prompt ([[ali-grip-goal-responsive-prompting-2026|GRIP]]). Teaching the methods without that match leaves [[learners|learners]] unable to choose between them.
+- **A prompt typology aligned to design stages.** [[kuo-prompt-engineering-design-thinking-2026|Kuo (2026)]] proposes the PECDT framework, sorting prompts by cognitive direction and metacognitive function into exploratory, evaluative and reflective types aligned with the divergent and convergent stages of the Double Diamond. The framework adds an alignment matrix with declared-deviation rules, an imitate–modify–create–evaluate fading sequence and a four-dimension rubric. It is untested: the paper reports no data and offers six falsifiable propositions with active controls.
 
 ## Implications for Practice
 

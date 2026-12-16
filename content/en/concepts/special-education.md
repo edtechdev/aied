@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Special Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-16T13:16:32-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -11,11 +11,15 @@ level: [special education, k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026, wang-llm-special-education-materials-2026, baumuratova-adaptive-learning-sen-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -36,6 +40,8 @@ ai_assist:
 Special education is a domain where AI's capacity for personalization and adaptation offers particular promise. Unlike one-size-fits-all instruction, [[intelligent-tutoring|AI tutors]] can theoretically adapt to individual cognitive profiles, communication needs, and learning paces. The research spans AI for specific disability profiles, neurodivergent learner experiences, and critical perspectives on AI and disability.
 
 **Disability-specific AI tutoring** tailors AI to particular learner needs. **[[special-r1-rl-special-education|Special-R1]]** extends [[reinforcement-learning|reinforcement learning]] to model cognitive and communicative diversity across five disability profiles, using persona-aware prompts and thinking rewards to shape tutor responses for each learner. **[[dyslexlens-dyslexic-learners-ai|DysLexLens]]** analyzed how dyslexic learners experience AI tools, revealing both the value of AI for literacy support and persistent accessibility barriers. **[[llm-question-generation-deaf-hard-of-hearing-2026|Chen et al.]]** designed an [[llm|LLM]]-powered question-generation system for [[accessibility|Deaf and Hard of Hearing learners]], introducing Visual and Emotion question strategies and iteratively refining questions with the target community to overcome the mismatch between text-based AI prompts and sign-based first languages. **[[embodied-string-learning-blindness-low-vision-musicians|Shi et al. (2026)]]** developed non-visual learning strategies with blind and low-vision musicians, centering disability-led [[embodied-learning|embodied]] design. These connect to [[inclusive-learning|inclusive learning]] and [[neurodiversity|neurodiversity]].
+
+**Adaptive learning for SEN students.** In a 15-week random-assignment trial with 50 special-education students in two Kazakhstan colleges, [[baumuratova-adaptive-learning-sen-2026|Baumuratova et al. (2026)]] found that an E-Inclusion model combining [[universal-design-for-learning|UDL]], learning-preference profiling and [[llm|LLM]]+[[rag|RAG]] adaptation raised adjusted post-test scores over traditional [[cs-education|Computer Science]] instruction (69.40 vs 65.16; difference 4.23, 95% CI 3.20–5.26; partial eta-squared .593). Both groups had text-to-speech, speech-to-text and visual supports, so the contrast targeted adaptive content. The trial was narrow — 25 per group, one subject, SEN categories too small to compare, students with intellectual developmental difficulties excluded and no mixed-ability classrooms — and teacher decisions went unrecorded.
 
 **Neurodivergent learner experiences** center autistic and ADHD students. **[[neurodivergent-computing-students|Zastudil et al.]]** found neurodivergent computing students need structured assignments, small consistent teams, and explicit role definitions — design requirements that [[collaborative-learning|collaborative learning]] tools must address. **[[adhd-video-segmentation-computing-education|Pimenova et al. (2026)]]** demonstrated that AI-segmented videos eliminated the ADHD performance gap. Both connect to [[learning-design|learning design]] and [[universal-design-for-learning|universal design for learning]].
 
