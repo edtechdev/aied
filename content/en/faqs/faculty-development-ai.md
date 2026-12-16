@@ -1,7 +1,7 @@
 ---
 title: "How Do I Design Faculty Development for AI That Actually Changes Practice?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T10:58:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
@@ -25,7 +25,12 @@ ai_assist:
     role: revision
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 pedagogy: [tpack]
+connected_resources: [teaching-ai]
 ---
 
 It is February. Your provost has announced an AI initiative with a line item, and you have one semester to make it show up in classrooms. Or you ran six workshops last fall, the rooms were full, and the teaching you sit in on has not changed. Or a dean asks the plain question at budget time: what did the money buy?

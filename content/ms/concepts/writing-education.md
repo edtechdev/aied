@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Pendidikan Penulisan
 created: "2026-12-14T05:58:56-05:00"
 updated: "2026-12-14T05:58:56-05:00"

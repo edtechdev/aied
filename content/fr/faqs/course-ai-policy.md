@@ -38,6 +38,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_resources: [teaching-ai]
 connected_podcasts: [design-dont-detect]
 ---
 

@@ -7,6 +7,7 @@ source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_podcasts: [friction-is-your-friend]
 connected_videos: [ai-adapted-learning-designer]
 weight: 72

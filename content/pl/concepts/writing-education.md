@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Pisanie
 translation_of: concepts/writing-education
 source_updated: "2026-12-13T21:05:00-05:00"

@@ -7,6 +7,7 @@ source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

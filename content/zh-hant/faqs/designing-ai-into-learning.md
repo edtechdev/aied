@@ -7,6 +7,7 @@ source_updated: "2026-12-03T01:45:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_podcasts: [friction-is-your-friend]
 connected_videos: [ai-adapted-learning-designer]
 weight: 72

@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: 寫作
 created: "2026-12-09T03:26:58-05:00"
 updated: "2026-12-13T23:25:28-05:00"

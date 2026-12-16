@@ -5,6 +5,7 @@ updated: "2026-12-12T17:39:34-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
+connected_resources: [teaching-ai]
 audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]

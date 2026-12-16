@@ -3,6 +3,7 @@ title: "কোর্স-স্তরের এআই নীতি লেখা"
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
+connected_resources: [teaching-ai]
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
