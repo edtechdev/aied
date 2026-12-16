@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
@@ -54,7 +54,7 @@ Houkutteleva mittari on sen laatu, mitä malli kirjoittaa. Se on myös mittari, 
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] satunnaistivat 70 opiskelijaa, jotka kirjoittivat argumentoivia esseitä persiaksi, kolmeen ryhmään. Ketjuajatteluun perustuva [[prompt-engineering|kehote]] tuotti merkitsevästi korkeammalle arvioitua palautetta (M = 12,90) kuin zero-shot-kehote (M = 11,25, p = 0,01) ja kuin kokenut inhimillinen opettaja (M = 11,20, p = 0,008). Ketjuajatteluryhmä ei muokannut esseitään merkitsevästi enempää kuin opettajapalauteryhmä, joka saavutti vertailukelpoiset hyödyt. Paremmat kommentit, samat revisiot. Jos onnistumiskriteerisi on kommenttien laatu, tuo tutkimus näyttää voitolta. Jos se on se, mikä esseessä muuttui, se ei näytä.
 
-Kaksi muuta signaalia imartelevat pilottia, joka menee huonosti, joten korjaa ne etukäteen. Opiskelijoiden tyytyväisyys on yksi. [[tubino-adachi-ai-automated-feedback-literacy|Tubino ja Adachi (2022)]] raportoivat koko yliopiston Deakin-pilotin, jossa positiiviset keskiarvot olivat samaan aikaan opiskelijoiden merkitsemien virheiden kanssa, joten hymiökysely ei ole näyttöä tarkkuudesta. Käyttö on toinen. Deakinin työkalu oli valinnainen, ja käyttö oli keskimäärin noin 13 % kandidaateista ja 12 % jatko-opiskelijoista, vaikka lähes 4 000 opiskelijalla oli pääsy siihen. Oma-aloitteiset, hyvin suoriutuvat opiskelijat käyttivät sitä enemmän. Sen verran työkalun saataville asettaminen tuo.
+Kaksi muuta signaalia imartelevat pilottia, joka menee huonosti, joten korjaa ne etukäteen. Opiskelijoiden tyytyväisyys on yksi. Tubino ja Adachi (2022) raportoivat koko yliopiston Deakin-pilotin, jossa positiiviset keskiarvot olivat samaan aikaan opiskelijoiden merkitsemien virheiden kanssa, joten hymiökysely ei ole näyttöä tarkkuudesta. Käyttö on toinen. Deakinin työkalu oli valinnainen, ja käyttö oli keskimäärin noin 13 % kandidaateista ja 12 % jatko-opiskelijoista, vaikka lähes 4 000 opiskelijalla oli pääsy siihen. Oma-aloitteiset, hyvin suoriutuvat opiskelijat käyttivät sitä enemmän. Sen verran työkalun saataville asettaminen tuo.
 
 Kestävä tulosmittari on revisioiden laatu ja viivästetty suoriutuminen ilman tekoälyä. Useat saman päivän uudelleenpalautukset ovat käyttökelpoinen jälki siitä, sitoutuiko opiskelija lainkaan. Ne eivät ole näyttöä siitä, että jotain opittiin.
 

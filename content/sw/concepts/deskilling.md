@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-12T18:30:07-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -85,7 +85,7 @@ Utafiti wao wa nne unachanganya uhakikisho huo. Walipoulizwa moja kwa moja, wash
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim na wenzake (2026)]] wanabadilisha jina la tatizo katika [[medical-education|elimu ya matibabu]] kuwa uainishaji mbaya badala ya matumizi mabaya, na wanagawanya kushindwa katika de-skilling, never-skilling na mis-skilling. Mfumo wao wa SCAN huuliza ni hali ipi ya mwingiliano ambayo kazi fulani inaweza kuvumilia, jambo linaloweka uamuzi katika kiwango cha mtu na kazi badala ya kundi.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila na wenzake (2023)]] wanafuatilia mzunguko ndani ya kampuni moja ya uhasibu. Programu ilishughulikia tofauti za kushuka kwa thamani bila sauti, wahasibu walipoteza uwezo wa kuzihesabu, na uaminifu badala ya kushindwa ulisukuma hasara: mfumo ulikuwa sahihi, hivyo hakuna aliyekagua, na ukaguzi ukadhoofika. Maelezo yao ya tiba ndiyo yenye maana kwa ubuni, kwa sababu uendeshaji wenye umakini hulipa baada ya kuchelewa wakati uegemeaji hulipa sasa, hivyo pale hakuna kinachozuia, mzunguko wa haraka huchukua mzigo.
+Rinta-Kahila na wenzake (2023) wanafuatilia mzunguko ndani ya kampuni moja ya uhasibu. Programu ilishughulikia tofauti za kushuka kwa thamani bila sauti, wahasibu walipoteza uwezo wa kuzihesabu, na uaminifu badala ya kushindwa ulisukuma hasara: mfumo ulikuwa sahihi, hivyo hakuna aliyekagua, na ukaguzi ukadhoofika. Maelezo yao ya tiba ndiyo yenye maana kwa ubuni, kwa sababu uendeshaji wenye umakini hulipa baada ya kuchelewa wakati uegemeaji hulipa sasa, hivyo pale hakuna kinachozuia, mzunguko wa haraka huchukua mzigo.
 
 ## Pengo la upimaji
 

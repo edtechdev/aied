@@ -1,7 +1,7 @@
 ---
 title: Remote Proctoring
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -48,7 +48,6 @@ Remote proctoring exists on a spectrum. **Online proctoring** typically involves
 - **Privacy and consent.** AIPS continuously access facial imagery, voice patterns, [[sensor-and-gaze-analytics|gaze]], and keystroke dynamics, often through persistent audiovisual surveillance. Data handling must comply with frameworks like GDPR and India's PDP Bill, and requires clear consent and secure biometric-data handling. Students often have little choice but to accept monitoring if they wish to take an exam, raising questions about whether consent is genuinely voluntary.([[privacy|privacy]])
 - **False positives, false accusations, and anxiety.** Systems may flag benign behavior (looking away, adjusting posture) as suspicious, eroding student trust and producing false malpractice accusations — especially where proctors or test-takers lack proficiency.
 - **Stress and test anxiety.** Taking a proctored exam is itself a source of significant stress and anxiety. Continuous surveillance, fear of being falsely flagged, and the pressure of being watched can raise test anxiety and impair performance — and, per the evidence, stressed students may be *more* likely to resort to dishonest behavior, meaning the monitoring can be counterproductive. Being monitored is stressful and can itself induce the unethical behavior it aims to prevent.
-- **The integrity rationale did not survive the largest test.** Across four waves and 1,760 students in 105 courses, proctoring raised test anxiety (β = 0.60, p < 0.001) but had no effect on the temptation to cheat, perceived difficulty, or grades, so the surveillance cost was not offset by deterrence ([[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]]).
 - **Equity and the digital divide.** Device dependency, unstable internet, lighting, and hardware variability disproportionately disadvantage rural and low-bandwidth students; model accuracy can vary across demographics and environments, risking unfair flagging ([[digital-divide|digital divide]], [[equity-in-ai-education|equity]]). A scoping review of proctoring in [[nursing-education|nursing]] assessment shows this is not an edge case: four of its six included studies reported internet connectivity problems, one reported load shedding alongside limited data bundles, and device incompatibility, browser-extension faults and failed environmental scans were routine. Infrastructural inequity, not only model bias, determines who can be assessed at all.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **Detection gaps and the arms race.** Identity spoofing (photos/video masking), browser use, and copy-paste remain hard to catch reliably; detection accuracy is bounded by dataset limitations, single-model evaluation, and reproducibility gaps. Proctoring does not fully solve integrity, and can create a false sense of security.
 - Wearable AI removes the behavioral signal proctoring depends on: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] argue that AI glasses, earbuds, and AI-enabled hearing aids deliver covert assistance with no gaze shift, attention shift, or posture cue, so invigilation and device [[cognitive-surrender|surrender]] lose the cues they rely on.

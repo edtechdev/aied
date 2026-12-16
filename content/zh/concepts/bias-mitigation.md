@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: 偏见缓解
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -90,7 +90,6 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 - **提示层面的缓解：** [[gender-bias-transfer-llm-writing|性别偏见研究]] 显示，中性提示在很大程度上避免了诱发性别分化的语言，因此提示设计是一个实用的缓解杠杆。
 - **方言不变性训练：** [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang 与 Liu（2026）]] 显示，训练方言不变性胜过事后打补丁：去掉风格迁移的对比项几乎使反事实翻转率增至三倍（4.3% 到 11.8%），非标准方言的假阴性缺口扩大十个百分点，却只花掉 0.8 的 Macro-F1，并把非洲裔美国人白话英语的假阴性削减 18.4 个百分点。
 - **经验证的、语言无关的评分：** 应对 [[ai-scoring-language-bias-physics|评分偏见]] 需要把概念理解与语言质量分开的评分，并审计分数中的语言偏见。
-- **可解释性：** [[xai-education-framework|教育中的可解释 AI]] 提供关于系统为何给出某个分数或推荐的透明性，使人能检测并纠正有偏见的行为，并支持 [[trust|信任]]。
 - **全管线审计：** [[antiskillbench-persona-skills-privacy-2026|人格—技能审计]] 以及家长式过滤器这类系统审计，显示了在部署前跨身份条件审计模型的价值。
 - **在分析可规模化之处，公平性测量大体缺失。** 一项对 421 项把自然语言处理应用于教学学生评估的研究的 PRISMA-ScR 范围综述发现，只有 8 项研究（1.9%）使用了形式化的公平性指标，18 项涉及机构使用风险，而研究局限出现在 70.5%、隐私保护出现在 42.3%；作者把这种并存读作 [[llm|大语言模型]] 采用拓宽了技术 repertoire 而验证与负责任使用报告未同比例增长（[[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva（2026）]]）。
 - **组规模不是弱势的代理：** 六种事后公平性方法中有两种把修正导向了本已占优的群体，因为它们用组规模来定义弱势；按观察到的差距重新指派弱势使一种方法改变了方向，却让另一种方法的零预测依旧翻转 —— 这是对事后缓解所能宣称之限度的限制（[[fairness-theatre-early-warning-systems-2026|McConvey 等人（2026）]]）。

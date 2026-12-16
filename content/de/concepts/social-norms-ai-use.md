@@ -1,7 +1,7 @@
 ---
 title: Soziale Normen der KI-Nutzung
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -85,7 +85,7 @@ Das Ergebnis ist eine Literatur, die Verpflichtungen für die Menschen spezifizi
 
 ## Warum Überwachung Normen nicht klärt
 
-Wenn Institutionen versuchen, informelle Normen durch formales Monitoring zu ersetzen, ist die Evidenz konsistent und wenig schmeichelhaft. [[conijn-fear-big-brother-proctored-exams-2022|Eine vierwellige Studie mit 1.760 Studierenden über 105 Kurse hinweg]] fand, dass Online-Proctoring [[anxiety-and-stress|Testangst]] signifikant erhöhte und keinen Effekt auf die Versuchung zum Schummeln hatte. Es veränderte auch nicht wahrgenommene Schwierigkeit oder Klausurleistung. Die Angstkosten waren konzentriert auf bereits verwundbare Studierende, einschließlich jener mit schwächeren häuslichen Umgebungen und weniger verlässlicher Technologie.
+Wenn Institutionen versuchen, informelle Normen durch formales Monitoring zu ersetzen, ist die Evidenz konsistent und wenig schmeichelhaft. Eine vierwellige Studie mit 1.760 Studierenden über 105 Kurse hinweg fand, dass Online-Proctoring [[anxiety-and-stress|Testangst]] signifikant erhöhte und keinen Effekt auf die Versuchung zum Schummeln hatte. Es veränderte auch nicht wahrgenommene Schwierigkeit oder Klausurleistung. Die Angstkosten waren konzentriert auf bereits verwundbare Studierende, einschließlich jener mit schwächeren häuslichen Umgebungen und weniger verlässlicher Technologie.
 
 Zwei weitere Studien erklären, warum Überwachung ein schlechtes Werkzeug für Normsetzung ist. [[harerimana-remote-proctoring-nursing-scoping-2026|Ein Scoping Review zu Fern-Proctoring]] fand, dass Monitoring weithin als Abschreckung von Fehlverhalten wahrgenommen wurde, doch südafrikanische Dozierende berichteten fortgesetzte Unehrlichkeit trotz aktiven Monitorings, eine Situation, die Khalil et al. (2022) „subterrane Ethik“ nennen, und häufige kleinere Alerts generierten False Positives und Fakultätsreview-Arbeit. Überwachung kauft Compliance durch Angst vor Detektion statt durch Verpflichtung auf einen geteilten Standard. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Ein Modell des Assessments unter unvollkommener Information]] schärft den Mechanismus: Abschreckung hängt von der Fähigkeit eines Detektors ab, zwischen versteckter Nutzung und legitimer Arbeit zu diskriminieren, statt von seiner Fangrate, und wenn False Positives schneller steigen als True Positives, distanzieren sich Studierende vom System, statt ihm zu entsprechen. Sein weiteres Ergebnis ist das, was direkt für Normen zählt: Monitoring senkt die Attraktivität versteckter Nutzung, erhöht aber nicht [[ai-use-disclosure|Offenlegung]]. Studierende bewegen sich hin zu Offenheit nur, wenn Berichten sicherer oder wertvoller ist als Verbergen, und ein Verbot kann Verbergen attraktiver machen als Compliance.
 

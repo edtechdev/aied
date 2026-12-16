@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
@@ -56,7 +56,7 @@ ai_assist:
 
 **उदाहरण उस प्रयास को दबा सकते हैं जो समझ पैदा करता है।** हल किए गए उदाहरण [[desirable-difficulties|वांछनीय कठिनाइयों]] के ही परिवार के हैं, परंतु वे उलटी दिशा में संकेत करते हैं: वे एक कठिनाई जानबूझकर हटाते हैं। [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|गणित में अवधारणात्मक स्कैफोल्डिंग का काम]] व्यवहार में यह तनाव दिखाता है, जहाँ वह सहायता जो समस्या को पठनीय बनाती है, उसे साथ में इतना आसान भी बना सकती है कि उस पर सोचा न जा सके। प्रश्न यह नहीं कि स्कैफोल्ड करना है या नहीं, बल्कि यह कि स्कैफोल्ड शिक्षार्थी के लिए कौन-सी प्रक्रिया छोड़ता है।
 
-**अनुकूली निर्धारण निश्चित आहार से बेहतर है।** [[adaptive-scaffolding-cognitive-engagement-its|अनुकूली नीतियों की तुलना करने वाला एक इंटेलिजेंट ट्यूटरिंग अध्ययन]] ने दोनों अनुकूली नीतियों को गैर-[[adaptive-learning|अनुकूली निर्देश]] से बेहतर पाया, और [[reinforcement-learning|रीनफ़ोर्समेंट लर्निंग]] नीति ने अपने अधिकांश निर्धारणों के लिए निर्देशित उदाहरण चुने, फिर भी एक निश्चित क्रम से बेहतर प्रदर्शन किया। [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|सहायता खोजना]] की ओर से वही निष्कर्ष देता है: ऐसा अनुकूली समय जो केवल अस्पष्ट प्रश्नों पर सक्रिय होता है, विशेषज्ञता-उत्क्रमण की समस्या बनने से बचता है। [[oatutor-open-source-adaptive-tutor-2023|OATutor]] वही सिद्धांत [[open-source|ओपन सोर्स]] ट्यूटर में दिखाता है, जहाँ उदाहरण-निर्देशित अभ्यास क्रमबद्ध है, हर जगह प्रस्तुत नहीं।
+**अनुकूली निर्धारण निश्चित आहार से बेहतर है।** [[adaptive-scaffolding-cognitive-engagement-its|अनुकूली नीतियों की तुलना करने वाला एक इंटेलिजेंट ट्यूटरिंग अध्ययन]] ने दोनों अनुकूली नीतियों को गैर-[[adaptive-learning|अनुकूली निर्देश]] से बेहतर पाया, और [[reinforcement-learning|रीनफ़ोर्समेंट लर्निंग]] नीति ने अपने अधिकांश निर्धारणों के लिए निर्देशित उदाहरण चुने, फिर भी एक निश्चित क्रम से बेहतर प्रदर्शन किया। [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|सहायता खोजना]] की ओर से वही निष्कर्ष देता है: ऐसा अनुकूली समय जो केवल अस्पष्ट प्रश्नों पर सक्रिय होता है, विशेषज्ञता-उत्क्रमण की समस्या बनने से बचता है। OATutor वही सिद्धांत [[open-source|ओपन सोर्स]] ट्यूटर में दिखाता है, जहाँ उदाहरण-निर्देशित अभ्यास क्रमबद्ध है, हर जगह प्रस्तुत नहीं।
 
 **हल किया गया उदाहरण शिक्षार्थी के अपने प्रयास पर प्रतिपुष्टि का विकल्प नहीं है।** उदाहरणों का साहित्य प्रारंभिक अर्जन के बारे में है। एक बार छात्र काम उत्पादित करने लगे, प्रश्न बदल जाता है कि [[feedback|प्रतिपुष्टि]] उनके प्रयास के बारे में क्या कहती है, और सही समाधान का उदाहरण एक भिन्न प्रश्न का उत्तर देता है।
 

@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
@@ -56,7 +56,7 @@ ai_assist:
 
 **예시는 이해를 낳는 노력을 밀어낼 수 있습니다.** 풀이 예시는 [[desirable-difficulties|바람직한 어려움]]과 같은 계열에 속하지만 반대 방향을 향합니다. 의도적으로 어려움을 제거합니다. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|수학에서의 지각적 비계 연구]]는 실제에서의 긴장을 보여 주는데, 문제를 읽을 수 있게 만드는 지원이 동시에 그것을 생각하기에 너무 쉽게 만들 수 있습니다. 질문은 비계를 놓을지 여부가 아니라 비계가 어떤 처리를 학생에게 남기는가입니다.
 
-**적응적 일정 배치가 고정된 배급을 앞섭니다.** [[adaptive-scaffolding-cognitive-engagement-its|적응 정책을 비교한 지능형 튜터링 연구]]는 두 적응 정책이 비[[adaptive-learning|적응적 교수]]를 앞섬을 발견했고, [[reinforcement-learning|강화 학습]] 정책은 대부분의 배정에서 안내된 예시를 선택하면서도 고정된 순서를 앞섰습니다. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]는 [[help-seeking|도움 요청]] 쪽에서 같은 결론에 도달합니다. 모호한 질문에만 발동하는 적응적 시점은 전문성 역전 문제가 되지 않습니다. [[oatutor-open-source-adaptive-tutor-2023|OATutor]]는 [[open-source|오픈 소스]] 튜터에서 같은 원리를 보여 주는데, 예시로 안내하는 연습이 어디에나 제공되는 것이 아니라 순서화되어 있습니다.
+**적응적 일정 배치가 고정된 배급을 앞섭니다.** [[adaptive-scaffolding-cognitive-engagement-its|적응 정책을 비교한 지능형 튜터링 연구]]는 두 적응 정책이 비[[adaptive-learning|적응적 교수]]를 앞섬을 발견했고, [[reinforcement-learning|강화 학습]] 정책은 대부분의 배정에서 안내된 예시를 선택하면서도 고정된 순서를 앞섰습니다. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]는 [[help-seeking|도움 요청]] 쪽에서 같은 결론에 도달합니다. 모호한 질문에만 발동하는 적응적 시점은 전문성 역전 문제가 되지 않습니다. OATutor는 [[open-source|오픈 소스]] 튜터에서 같은 원리를 보여 주는데, 예시로 안내하는 연습이 어디에나 제공되는 것이 아니라 순서화되어 있습니다.
 
 **풀이 예시는 학습자 자신의 시도에 대한 피드백을 대체하지 않습니다.** 예시 문헌은 초기 습득에 관한 것입니다. 학생이 작업을 산출하기 시작하면 질문은 [[feedback|피드백]]이 그들의 시도에 관해 무엇을 말하는지로 옮겨가고, 올바른 해법의 예시는 다른 질문에 답합니다.
 

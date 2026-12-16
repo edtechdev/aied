@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
@@ -54,7 +54,7 @@ Kuszącą metryką jest jakość tego, co pisze model. To także metryka, która
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia i wsp. (2026)]] losowo przydzielili 70 studentów piszących eseje argumentacyjne po persku do trzech grup. [[prompt-engineering|Promptowanie]] z łańcuchem myśli dało istotnie wyżej ocenianą informację zwrotną (M = 12,90) niż promptowanie zerostrzałowe (M = 11,25, p = 0,01) i niż doświadczony nauczyciel (M = 11,20, p = 0,008). Grupa z łańcuchem myśli nie poprawiła esejów istotnie bardziej niż grupa z informacją zwrotną od nauczyciela, która osiągnęła porównywalne przyrosty. Lepsze komentarze, te same poprawki. Jeśli kryterium sukcesu jest jakość komentarzy, to badanie czyta się jako sukces. Jeśli kryterium jest to, co zmieniło się w eseju, nie.
 
-Dwa inne sygnały schlebią pilotażowi, który idzie źle, więc ustal je z góry. Jednym jest satysfakcja studentów. W pilotażu na całym uniwersytecie Deakin, opisanym przez [[tubino-adachi-ai-automated-feedback-literacy|Tubino i Adachiego (2022)]], dodatnie średnie oceny współistniały z błędami zgłaszanymi przez studentów, więc ankieta z uśmiechniętymi twarzami nie jest dowodem trafności. Drugim jest użycie. Narzędzie w Deakin było opcjonalne, a użycie wynosiło średnio około 13% studentów studiów licencjackich i 12% studentów studiów magisterskich, mimo że dostęp miało prawie 4 000 osób. Korzystali z niego częściej studenci proaktywni i osiągający wysokie wyniki. Oto co daje samo udostępnienie narzędzia.
+Dwa inne sygnały schlebią pilotażowi, który idzie źle, więc ustal je z góry. Jednym jest satysfakcja studentów. W pilotażu na całym uniwersytecie Deakin, opisanym przez Tubino i Adachiego (2022), dodatnie średnie oceny współistniały z błędami zgłaszanymi przez studentów, więc ankieta z uśmiechniętymi twarzami nie jest dowodem trafności. Drugim jest użycie. Narzędzie w Deakin było opcjonalne, a użycie wynosiło średnio około 13% studentów studiów licencjackich i 12% studentów studiów magisterskich, mimo że dostęp miało prawie 4 000 osób. Korzystali z niego częściej studenci proaktywni i osiągający wysokie wyniki. Oto co daje samo udostępnienie narzędzia.
 
 Miara wyniku, która się broni, to jakość poprawek plus odroczone wykonanie bez SI. Wielokrotne oddania tego samego dnia są użytecznym śladem tego, czy student w ogóle się zaangażował. Nie są dowodem, że cokolwiek zostało poznane.
 

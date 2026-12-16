@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T20:44:23-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
@@ -85,7 +85,7 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim וחבריו (2026)]] מכנים את הבעיה ב[[medical-education|חינוך הרפואי]] סיווג שגוי ולא שימוש לרעה, ומפצלים את הכשל לאובדן מיומנות, לאי-יצירת מיומנות ולמיומנות שגויה. מסגרת SCAN שלהם שואלת איזה מצב אינטראקציה משימה נתונה יכולה לשאת, וכך מציבה את ההחלטה ברמה של האדם והמשימה ולא של הקבוצה.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila וחבריו (2023)]] עוקבים אחרי הלופ בתוך משרד ראיית חשבון אחד. התוכנה טיפלה בפערי פחת בשקט, רואי החשבון איבדו את היכולת לחשב אותם, והאמינות ולא הכשל הניעה את האובדן: המערכת צדקה, ולכן איש לא בדק, והבדיקה קהתה. תיאור התרופות שלהם הוא החשוב לעיצוב, משום שהולכה קשובה משתלמת באיחור בעוד הסתמכות משתלמת עכשיו, ולכן בכל מקום שבו דבר אינו מאזן, הלופ המהיר לוקח את העומס.
+Rinta-Kahila וחבריו (2023) עוקבים אחרי הלופ בתוך משרד ראיית חשבון אחד. התוכנה טיפלה בפערי פחת בשקט, רואי החשבון איבדו את היכולת לחשב אותם, והאמינות ולא הכשל הניעה את האובדן: המערכת צדקה, ולכן איש לא בדק, והבדיקה קהתה. תיאור התרופות שלהם הוא החשוב לעיצוב, משום שהולכה קשובה משתלמת באיחור בעוד הסתמכות משתלמת עכשיו, ולכן בכל מקום שבו דבר אינו מאזן, הלופ המהיר לוקח את העומס.
 
 ## פער המדידה
 

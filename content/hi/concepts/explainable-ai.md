@@ -1,7 +1,7 @@
 ---
 title: व्याख्यायोग्य कृत्रिम बुद्धिमत्ता
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-12T20:16:33-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## विषय-वस्तु बनाम प्रणाली के निर्णय की व्याख्या
 
-इस क्षेत्र की स्थापना करने वाला योगदान — [[xai-education-framework|XAI-ED ढाँचा]] (ख़ोसरावी एवं सहयोगी, 2022) — यह दावा करता है कि शिक्षा में सामान्य-उद्देश्यीय XAI से परे *विशिष्ट* व्याख्यात्मक आवश्यकताएँ हैं। इनमें सबसे महत्वपूर्ण दो व्याख्या-लक्ष्यों के बीच का विभाजन है:
+इस क्षेत्र की स्थापना करने वाला योगदान — XAI-ED ढाँचा (ख़ोसरावी एवं सहयोगी, 2022) — यह दावा करता है कि शिक्षा में सामान्य-उद्देश्यीय XAI से परे *विशिष्ट* व्याख्यात्मक आवश्यकताएँ हैं। इनमें सबसे महत्वपूर्ण दो व्याख्या-लक्ष्यों के बीच का विभाजन है:
 
 - **विषय-वस्तु व्याख्याएँ** *सामग्री* को स्पष्ट करती हैं: कोई संकेत [[misconceptions|भ्रम]] को क्यों संबोधित करता है, कोई उत्तर गलत क्यों है, कोई भौतिकी-परिणाम सिद्धांतों से कैसे निकलता है। ये [[pedagogy|शैक्षणिक]] व्याख्याएँ हैं जो [[scaffolding|स्कैफ़ोल्डिंग]], [[feedback|प्रतिपुष्टि]] और [[metacognition|मेटाकॉग्निशन]] का समर्थन करती हैं।
 - **प्रणाली-निर्णय व्याख्याएँ** *मॉडल* को स्पष्ट करती हैं: इस शिक्षार्थी को यह गतिविधि क्यों सौंपी गई, प्रणाली यह विद्यार्थी जोखिम में क्यों अनुमानित करती है, किसी ज्ञान-ट्रैकिंग या [[learning-analytics|लर्निंग एनालिटिक्स]] पूर्वानुमान का समर्थन कौन-सा प्रमाण करता है। ये पारदर्शिता व्याख्याएँ हैं जो [[trust-calibration|विश्वास कैलिब्रेशन]], [[bias-mitigation|पूर्वाग्रह शमन]] और जवाबदेही का समर्थन करती हैं।
@@ -104,7 +104,7 @@ Kainth (2026) तर्क देते हैं कि कोई निर्�
 
 कोई सिफ़ारिश-प्रणाली व्याख्याएँ वहन कर सकती है और फिर भी वह दावा विफल कर सकती है जिसे वे समर्थन देने के लिए थीं: एकल-पाठ्यक्रम Moodle लॉग्स पर, पथ-आधारित और प्रति-तथ्यात्मक व्याख्याओं ने रैंकिंग गुणवत्ता ऊँची रखी जबकि निष्पक्षता-प्रशिक्षण और विविधता पुनः-रैंकिंग के बाद भी कैटलॉग-स्तरीय लोकप्रियता पूर्वाग्रह बना रहा, और प्रति-तथ्यात्मक स्थिरता केवल मध्यम रही ([[fair-explainable-edu-recommendations|Evangelista और Bukhari (2026)]])। किसी सिफ़ारिश के पीछे के लक्षणों का नाम लेना इस बारे में कुछ नहीं कहता कि जिस पूल से वह चुनी गई वह निष्पक्ष था या नहीं।
 
-परीक्षा यह नहीं है कि किसी व्याख्या पर भरोसा किया जाता है या नहीं, बल्कि यह कि वह सुधार सक्षम करती है या नहीं। [[explanations-reduce-overreliance-decision-2023|Vasconcelos एट अल. (2023)]] ने एक हाइलाइट किए गए क्षेत्र की तुलना लिखित औचित्य से की और पाया कि हाइलाइट ने मध्यम कार्य पर अति-निर्भरता 1.63 अंक और कठिन कार्य पर 1.632 अंक घटाई, जिसमें प्रमुख त्रुटि ने कठिन परिस्थिति में अति-निर्भरता को 0% माध्य तक धकेल दिया; लिखित पथ-व्याख्या, जिसे प्रतिभागियों ने पसंद किया, कम हिली। यहाँ व्याख्या की गुणवत्ता मामले के विरुद्ध जाँच-योग्यता है, औचित्य की प्रवाहमयता नहीं।
+परीक्षा यह नहीं है कि किसी व्याख्या पर भरोसा किया जाता है या नहीं, बल्कि यह कि वह सुधार सक्षम करती है या नहीं। Vasconcelos एट अल. (2023) ने एक हाइलाइट किए गए क्षेत्र की तुलना लिखित औचित्य से की और पाया कि हाइलाइट ने मध्यम कार्य पर अति-निर्भरता 1.63 अंक और कठिन कार्य पर 1.632 अंक घटाई, जिसमें प्रमुख त्रुटि ने कठिन परिस्थिति में अति-निर्भरता को 0% माध्य तक धकेल दिया; लिखित पथ-व्याख्या, जिसे प्रतिभागियों ने पसंद किया, कम हिली। यहाँ व्याख्या की गुणवत्ता मामले के विरुद्ध जाँच-योग्यता है, औचित्य की प्रवाहमयता नहीं।
 
 ## जवाबदेही-अभ्यास के रूप में व्याख्यायोग्यता पढ़ाना
 
@@ -120,5 +120,4 @@ Khosravi, H., Buckingham Shum, S., Chen, G., Conati, C., Tsai, Y.-S., Kay, J., K
 
 - **"उद्धरण व्याख्या को विश्वसनीय बनाते हैं।"** उद्धरण **शुद्धता के प्रमाण के बजाय एक विश्वसनीयता-संकेत** के रूप में काम करते हैं: किसी वाद-विवाद इंटरफ़ेस में उद्धरण और प्राधिकार-संकेत जोड़ने से **सही निर्णय को एआई के पक्ष में छोड़ने की दर 15.0% से 31.8% तक बढ़ गई**। उद्गम-प्रमाण ने गलत उत्तर को अधिक प्रेरक बना दिया, जो इच्छित प्रभाव का उल्टा है।
 - **"उपयोगकर्ताओं को संतुष्ट करने वाली व्याख्या ने प्रणाली समझा दी है।"** पठनीयता की वही विफलता [[automated-assessment|स्वचालित मूल्यांकन]] के सुरक्षा पक्ष पर दिखती है: [[humble-prompt-injection-ai-grading-red-team-2026|Humble का (2026) रेड-टीम]] अध्ययन पाया कि एक सामान्य ग्रेडिंग कार्यप्रवाह को इंजेक्ट किए गए निर्देशों से हेरफेर किया जा सकता है। प्रशंसनीय आख्यान और लेखा-परीक्षण योग्य आख्यान अलग-अलग वस्तुएँ हैं।
-- **"सामान्य XAI अभ्यास शिक्षा में स्थानांतरित हो जाता है।"** [[xai-education-framework|XAI-ED ढाँचा]] (Khosravi एट अल., 2022) ज़ोर देता है कि शिक्षा की सामान्य XAI से परे **विशिष्ट व्याख्यायोग्यता आवश्यकताएँ** हैं, क्योंकि दर्शकों में वे शिक्षार्थी भी हैं जिन्हें व्याख्या पर कार्य करना है, न कि वे लेखा-परीक्षक जिन्हें उसका प्रमाणन करना है।
 - **"निष्ठा वह गुण है जिसका दावा बिना परख किया जा सकता है।"** मापी गई निष्ठा के लिए मानवीय रेटिंग के साथ-साथ **रूब्रिक-महत्वपूर्ण अंशों का प्रति-तथ्यात्मक विलोपन** आवश्यक है। रूब्रिक के प्रति ध्यान-संरेखण का **GPT-4 ज़ीरो-शॉट के 41.7% और BERT के 32.1% के विरुद्ध 78.0%** तक पहुँचना उसी प्रकार की परख का तुलनात्मक परिणाम है, व्याख्यायोग्यता के किसी दावे का नहीं।

@@ -1,7 +1,7 @@
 ---
 title: 社会情緒的学習
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -62,7 +62,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ナレッジベースの研究は、SEL をそれぞれ独自のエビデンス基盤を持ついくつかの明確な小トピックに分類しています。
 
 ### 自己効力感と自信
-学生が AI とどう関わるかを強く条件づける、中核的な SEL の能力（自己認識／自己管理）です。[[student-dependency-on-ai-literacy-self-efficacy-2026|AI に対する学生の依存]]（イスラエルの高等教育の学生 478 人）は、技能に基づく AI リテラシーの次元が AI への依存と*正に*関連していた一方、学業的および AI 特有の**自己効力感**と努力の[[regulation|調整]]は両方とも*負に*関連していたことを見出しました——つまり、AI リテラシーだけでは依存から守ってくれず、[[self-efficacy|自己効力感]]が守るのです。[[self-efficacy-tutoring-learning|Cen ら（EC-TEL 2026）]]は、基盤の自己効力感がより低い学生が、練習の形式にかかわらずより大きな学習の伸びを達成したことを見出し、家庭教師に対する好感度が家庭教師に基づく練習においてより重要であったことを示し——動機づけのプロファイルに応じて練習を調整することの価値を裏づけています。関連概念：[[self-efficacy|自己効力感]]、[[motivation|動機づけ]]、[[agency|行為主体性]]。
+学生が AI とどう関わるかを強く条件づける、中核的な SEL の能力（自己認識／自己管理）です。[[student-dependency-on-ai-literacy-self-efficacy-2026|AI に対する学生の依存]]（イスラエルの高等教育の学生 478 人）は、技能に基づく AI リテラシーの次元が AI への依存と*正に*関連していた一方、学業的および AI 特有の**自己効力感**と努力の[[regulation|調整]]は両方とも*負に*関連していたことを見出しました——つまり、AI リテラシーだけでは依存から守ってくれず、[[self-efficacy|自己効力感]]が守るのです。[[cen-self-efficacy-favorability-2026|Cen ら（EC-TEL 2026）]]は、基盤の自己効力感がより低い学生が、練習の形式にかかわらずより大きな学習の伸びを達成したことを見出し、家庭教師に対する好感度が家庭教師に基づく練習においてより重要であったことを示し——動機づけのプロファイルに応じて練習を調整することの価値を裏づけています。関連概念：[[self-efficacy|自己効力感]]、[[motivation|動機づけ]]、[[agency|行為主体性]]。
 
 ### 動機づけと「AI の利用可能性」効果
 動機づけは、SEL の責任ある意思決定と自己管理と交差します。[[ai-availability-student-motivation|AI の利用可能性と学生の動機づけ]]および[[ai-perceptions-students-teachers-motivation-2026|学生／教員の動機づけと自己効力感]]に関する研究は、AI の利用可能性そのものが、学生の動機づけの方向性と知覚された努力を作り変えうることを示しており——これは AI が内発的な動機づけを損ないうるか、あるいは支援しうるかに関連します。[[student-dependency-on-ai-literacy-self-efficacy-2026|自己効力感の研究]]は、努力の調整を AI への依存への釣り合いの重しとして位置づけています。
@@ -96,7 +96,7 @@ SEL は、学習の努力に満ちた次元と重なります。[[framing-5-perc
 
 ## 学習の成果や他の尺度とのつながり
 
-- **自己効力感は成果を調整する。** [[self-efficacy-tutoring-learning|Cen ら]]は、基盤の自己効力感がより低い学生が*最大の*学習の成果を達成したことを見出し、家庭教師への好感度が家庭教師に基づく練習における成果を予測したことを示しました——つまり、動機づけのプロファイルが、誰がどの形式から利益を得るかを形づくるのです。
+- **自己効力感は成果を調整する。** [[cen-self-efficacy-favorability-2026|Cen ら]]は、基盤の自己効力感がより低い学生が*最大の*学習の成果を達成したことを見出し、家庭教師への好感度が家庭教師に基づく練習における成果を予測したことを示しました——つまり、動機づけのプロファイルが、誰がどの形式から利益を得るかを形づくるのです。
 - **中間的な成果としてのウェルビーイングと関与。** SEL 関連の成果（動機づけ、[[well-being|ウェルビーイング]]、帰属、関与、自己効力感）は、しばしば下流の達成の媒介変数として機能し、AI の研究はそれらを——ある場合には生の試験得点の代わりに——ますます並んで測定しています。
 - **効果は条件的であって普遍的ではない。** 研究は、SEL 志向の介入がある学習者には（プロファイル／熟達度によって）助けとなり、他の学習者にはならない可能性があると注意しており、したがって SEL に基づく学習の成果に関する主張は、調整変数の効果について検討されるべきです。
 - **帳簿の害の側。** ブルッキングスの事前検死は、AI 主導の[[cognitive-offloading|過度の依存]]が、社会情緒的なウェルビーイング、関係、帰属を脅かすと注意しています——それらは、もし侵食されれば、長期的な学習と達成のまさにその基盤を損ないうる成果です。

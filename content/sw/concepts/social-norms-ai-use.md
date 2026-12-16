@@ -1,7 +1,7 @@
 ---
 title: Mila ya Matumizi ya AI
 created: "2026-10-13T05:30:00-04:00"
-updated: "2026-12-10T22:58:32-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -26,7 +26,7 @@ translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -85,7 +85,7 @@ Matokeo ni fashti inayobainisha wajibu kwa watu wanaojenga na kununua AI, na kuw
 
 ## Kwa nini ufuatiliaji hautatui mila
 
-Wakati taasisi zinajaribu kubadilisha mila zisizo rasmi kwa ufuatiliaji rasmi, ushahidi ni thabiti na usio na sifa nzuri. [[conijn-fear-big-brother-proctored-exams-2022|Utafiti wa vipindi vinne vya wanafunzi 1,760 katika kozi 105]] uligundua kuwa usimamizi wa mitihani mtandaoni uliongeza kwa kiasi kinachoweza kuthibitishwa [[anxiety-and-stress|wasiwasi wa mtihani]], na haukuwa na athari juu ya jaribio la wizi. Haikubadilisha pia ugumu unaohisiwa au utendaji wa mtihani. Gharama ya wasiwasi ilikusanyika kati ya wanafunzi ambao tayari ni wenye hatari, ikijumuisha wale wenye mazingira nyumbani yenye udhaifu na teknolojia isiyoaminika kidogo.
+Wakati taasisi zinajaribu kubadilisha mila zisizo rasmi kwa ufuatiliaji rasmi, ushahidi ni thabiti na usio na sifa nzuri. Utafiti wa vipindi vinne vya wanafunzi 1,760 katika kozi 105 uligundua kuwa usimamizi wa mitihani mtandaoni uliongeza kwa kiasi kinachoweza kuthibitishwa [[anxiety-and-stress|wasiwasi wa mtihani]], na haukuwa na athari juu ya jaribio la wizi. Haikubadilisha pia ugumu unaohisiwa au utendaji wa mtihani. Gharama ya wasiwasi ilikusanyika kati ya wanafunzi ambao tayari ni wenye hatari, ikijumuisha wale wenye mazingira nyumbani yenye udhaifu na teknolojia isiyoaminika kidogo.
 
 Masudio mawili zaidi yanaeleza kwa nini ufuatiliaji ni zana dhaifu ya kuweka mila. [[harerimana-remote-proctoring-nursing-scoping-2026|Mapitio ya upeo wa usimamizi wa mitihani wa mbali]] yaligundua kuwa ufuatiliaji ulionwa kwa upana kama unazuia uhalifu, hata hivyo waelimishaji wa Afrika Kusini waliripoti udanganyifu wa kuendelea licha ya ufuatiliaji amilifu, hali ambayo Khalil et al. (2022) wanaiita "maadili ya chini ya ardhi," na tahadhira ndogo za mara kwa mara zilizalisha matokeo chanya ya uongo na kazi ya ukaguzi wa wataalam. Ufuatiliaji hununua kuzingatia kupitia hofu ya kugunduliwa badala ya kujitolea kwa kiwango cha pamoja. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mfano wa tathmini chini ya habari isiyokamilika]] unazua mchakato: kuzuia kunategemea uwezo wa kifaa cha kugundua wa kutofautisha kati ya matumizi yaliyofichwa na kazi halali badala ya kiwango chake cha kunasa, na wakati matokeo chanya ya uongo yanapanda haraki zaidi kuliko ya kweli, wanafunzi wanajitoa mfumo badala ya kuzitekeleza. Matokeo yake ya ziada ni lile linaloathiri moja kwa moja mila: ufuatiliaji hupunguza mvuto wa matumizi yaliyofichwa, lakini haiongezi [[ai-use-disclosure|kufichua]]. Wanafunzi huelekea uwazi tu wakati kuripoti ni salama zaidi au wenye thamani zaidi kuliko kujificha, na marufuku inaweza kufanya kujificha kuwa na mvuto zaidi kuliko kuzingatia.
 

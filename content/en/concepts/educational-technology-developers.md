@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Educational Technology Developers"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -12,7 +12,7 @@ confidence: high
 methods: [design-based-research]
 reviewed_by: [editor]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -38,7 +38,7 @@ The role is also distinct from its neighbours. [[learning-design|Learning design
 
 ## Who builds educational AI
 
-**Research labs building public infrastructure.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] was built at UC Berkeley as the first fully open-source adaptive tutoring system on [[intelligent-tutoring|ITS]] principles: an MIT-licensed codebase with a Creative Commons algebra library, [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimation, A/B testing infrastructure and LTI support. Its reason for existing is a design decision — proprietary platforms had confined [[adaptive-learning|adaptive learning]] research to closed systems — and its authoring route is another: 16 creators produced a College Algebra course in six months after 2.27 hours of training.
+**Research labs building public infrastructure.** OATutor was built at UC Berkeley as the first fully open-source adaptive tutoring system on [[intelligent-tutoring|ITS]] principles: an MIT-licensed codebase with a Creative Commons algebra library, [[knowledge-tracing|Bayesian Knowledge Tracing]] mastery estimation, A/B testing infrastructure and LTI support. Its reason for existing is a design decision — proprietary platforms had confined [[adaptive-learning|adaptive learning]] research to closed systems — and its authoring route is another: 16 creators produced a College Algebra course in six months after 2.27 hours of training.
 
 **Model builders.** [[learnlm-improving-gemini-learning|LearnLM Team (2025)]] reframes improving a model for learning as [[prompt-engineering|pedagogical instruction following]]: behavior is set per application through system instructions rather than one fixed definition of [[pedagogy|pedagogy]], and expert reviewers preferred it by +31% over GPT-4o and +13% over base Gemini. The practical point is that pedagogy is too context-dependent to define globally; the useful capability is adherence to the instructions a developer writes, measured by conversation-level scenarios rather than single-turn [[benchmark|benchmarks]].
 

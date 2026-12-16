@@ -1,7 +1,7 @@
 ---
 title: Teori Penentuan Kendiri
 created: "2026-12-14T13:54:02-05:00"
-updated: "2026-12-14T13:54:02-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/self-determination-theory"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 contributors: [editor]
 ---
 
@@ -73,7 +73,7 @@ Satu kerangka agensi bersama membatasi jangkauan SDT dalam pendidikan bermediasi
 
 ## Kaitan dengan konsep berkaitan
 
-SDT berkait secara langsung dengan [[motivation|motivasi]] sebagai konstruk induknya, dengan [[affective-computing|pengkomputeran afektif]] dan [[affective-tutoring|tutoran afektif]] bagi reka bentuk AI yang sedar emosi, dan dengan [[student-experience|pengalaman pelajar]] bagi cara pelajar mengalami persekitaran bermediasi AI. Penekanan teori itu pada autonomi berkait dengan [[self-regulated-learning|pembelajaran kawal selia kendiri]], manakala dimensi kompetensinya berkait dengan [[self-efficacy-tutoring-learning|Cen et al. (2026)]] dan [[teacher-ai-competency|kompetensi AI guru]]. SDT amat relevan dengan [[professional-training|latihan profesional]] dan [[educational-development|pembangunan pendidikan]] kerana reka bentuk yang menyokong keperluan ialah prinsip boleh pindah untuk menyediakan pendidik menggunakan AI.
+SDT berkait secara langsung dengan [[motivation|motivasi]] sebagai konstruk induknya, dengan [[affective-computing|pengkomputeran afektif]] dan [[affective-tutoring|tutoran afektif]] bagi reka bentuk AI yang sedar emosi, dan dengan [[student-experience|pengalaman pelajar]] bagi cara pelajar mengalami persekitaran bermediasi AI. Penekanan teori itu pada autonomi berkait dengan [[self-regulated-learning|pembelajaran kawal selia kendiri]], manakala dimensi kompetensinya berkait dengan [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] dan [[teacher-ai-competency|kompetensi AI guru]]. SDT amat relevan dengan [[professional-training|latihan profesional]] dan [[educational-development|pembangunan pendidikan]] kerana reka bentuk yang menyokong keperluan ialah prinsip boleh pindah untuk menyediakan pendidik menggunakan AI.
 
 **Ketiga-tiga keperluan tidak dilaksanakan secara sekata oleh penyelidikan AI generatif.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna dan Jiang (2026)]] mengekod 39 kajian terhadap klasifikasi 20 aktiviti dan mendapati 14 aktiviti hadir, dengan tujuh jenis berkaitan kompetensi berbanding lima bagi autonomi dan dua bagi keterkaitan. Enam aktiviti tiada dalam setiap kajian, dan kebanyakannya meminta pelajar menilai atau mencabar alat itu: mencipta masalah yang mencabar, menjangka output alat, menggred output itu dan berdebat dengannya. Keterkaitan ialah keperluan yang paling kurang diuji oleh literatur.
 

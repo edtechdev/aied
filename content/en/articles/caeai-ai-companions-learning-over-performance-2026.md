@@ -2,20 +2,28 @@
 title: "Building AI Companions that Prioritize Learning over Performance"
 doi: "10.1016/j.caeai.2026.100680"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 foundations: [ai-education, framing-ai-use-for-students, cognitive-offloading, agentic-ai, teacher-role, teacher-ai-competency]
 pedagogy: [self-regulated-learning, metacognition, productive-failure, scaffolding, transfer-of-learning]
-technology: [llm, generative-ai, conversational-ai, pedagogical-agent, adaptive-learning, student-modeling]
+technology: [llm, generative-ai, conversational-ai, pedagogical-agent, adaptive-learning, student-modeling, personalized-learning]
 ethics: [trust-calibration, equity-in-ai-education, explainable-ai, privacy, inclusive-learning]
 institutions: [governance, change-management]
-research_method: [position paper]
+research_method: [position paper, theoretical analysis]
 audience: [researchers, instructional designers, instructors, institutions, policymakers, learners, educational technology developers]
-page_kind: [commentary]
+page_kind: [commentary, framework]
 sources: ['raw/papers/caeai2026-ai-companions-learning-over-performance.md']
 confidence: high
 reviewed_by: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"

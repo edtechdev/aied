@@ -10,7 +10,7 @@ connected_faqs: [ai-guidance-children-under-13, ai-anxiety-wellbeing]
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-12-10T23:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-emotional-learning"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -67,7 +67,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 علم کی بنیاد کی تحقیق SEL کو کئی الگ ذیلی موضوعات میں گروہ بند کرتی ہے، جن میں سے ہر ایک کا اپنا ثبوتی ذخیرہ ہے:
 
 ### خود اعتمادی اور اعتماد
-ایک بنیادی SEL قابلیت (خود آگاہی/خود انتظام) جو طلبہ کے AI کے ساتھ تعامل کو شدت سے مشروط کرتی ہے۔ [[student-dependency-on-ai-literacy-self-efficacy-2026|AI پر طالب علم کا انحصار]] (478 اسرائیلی اعلیٰ تعلیمی طلبہ) نے پایا کہ مہارت پر مبنی AI خواندگی کی جہتیں AI پر انحصار سے *مثبت* طور پر منسلک تھیں، جبکہ تعلیمی اور AI کے لیے مخصوص **خود اعتمادی** اور کوشش کا [[regulation|ضابطہ]] *منفی* طور پر منسلک تھے — یعنی محض AI خواندگی انحصار سے محفوظ نہیں کرتی؛ [[self-efficacy|خود اعتمادی]] کرتی ہے۔ [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] نے پایا کہ کم بنیادی خود اعتمادی والے طلبہ نے مشق کی شکل سے قطع نظر زیادہ سیکھنے کے فوائد حاصل کیے، اور ٹیوٹر کی طرف میلان ٹیوٹر پر مبنی مشق کے لیے زیادہ اہم رہا — جو مشق کو تحریکی پروفائل کے مطابق ڈھالنے کی قدر کو نمایاں کرتا ہے۔ منسلک تصورات: [[self-efficacy|خود اعتمادی]]، [[motivation|تحریک]]، [[agency|سیکھنے والے کی ایجنسی]]۔
+ایک بنیادی SEL قابلیت (خود آگاہی/خود انتظام) جو طلبہ کے AI کے ساتھ تعامل کو شدت سے مشروط کرتی ہے۔ [[student-dependency-on-ai-literacy-self-efficacy-2026|AI پر طالب علم کا انحصار]] (478 اسرائیلی اعلیٰ تعلیمی طلبہ) نے پایا کہ مہارت پر مبنی AI خواندگی کی جہتیں AI پر انحصار سے *مثبت* طور پر منسلک تھیں، جبکہ تعلیمی اور AI کے لیے مخصوص **خود اعتمادی** اور کوشش کا [[regulation|ضابطہ]] *منفی* طور پر منسلک تھے — یعنی محض AI خواندگی انحصار سے محفوظ نہیں کرتی؛ [[self-efficacy|خود اعتمادی]] کرتی ہے۔ [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] نے پایا کہ کم بنیادی خود اعتمادی والے طلبہ نے مشق کی شکل سے قطع نظر زیادہ سیکھنے کے فوائد حاصل کیے، اور ٹیوٹر کی طرف میلان ٹیوٹر پر مبنی مشق کے لیے زیادہ اہم رہا — جو مشق کو تحریکی پروفائل کے مطابق ڈھالنے کی قدر کو نمایاں کرتا ہے۔ منسلک تصورات: [[self-efficacy|خود اعتمادی]]، [[motivation|تحریک]]، [[agency|سیکھنے والے کی ایجنسی]]۔
 
 ### محرک اور "AI کی دستیابی" کا اثر
 محرک SEL کی ذمہ دارانہ فیصلہ سازی اور خود انتظام سے جڑتا ہے۔ [[ai-availability-student-motivation|AI کی دستیابی اور طالب علم کا محرک]] اور [[ai-perceptions-students-teachers-motivation-2026|طالب علم/استاد کا محرک اور خود اعتمادی]] پر تحقیق دکھاتی ہے کہ محض AI کی دستیابی طلبہ کی تحریکی سمت اور محسوس کوشش کو نئی شکل دے سکتی ہے — جو اِس بات سے متعلق ہے کہ AI اندرونی محرک کو کیسے کمزور یا مضبوط کر سکتا ہے۔ [[student-dependency-on-ai-literacy-self-efficacy-2026|خود اعتمادی کی تحقیق]] کوشش کے ضابطے کو AI پر انحصار کا توازن قرار دیتی ہے۔
@@ -101,7 +101,7 @@ SEL سیکھائی کی محنت والی جہت سے متداخل ہے۔ [[fram
 
 ## سیکھنے کے فوائد اور دیگر پیمانوں سے روابط
 
-- **خود اعتمادی فوائد کو مشروط کرتی ہے۔** [[self-efficacy-tutoring-learning|Cen et al.]] نے پایا کہ کم بنیادی خود اعتمادی والے طلبہ نے *سب سے بڑے* سیکھنے کے فوائد حاصل کیے، اور ٹیوٹر کی طرف میلان نے ٹیوٹر پر مبنی مشق میں فوائد کی پیش گوئی کی — جو دکھاتا ہے کہ تحریکی پروفائل یہ طے کرتے ہیں کہ کس شکل سے کسے فائدہ ہوتا ہے۔
+- **خود اعتمادی فوائد کو مشروط کرتی ہے۔** [[cen-self-efficacy-favorability-2026|Cen et al.]] نے پایا کہ کم بنیادی خود اعتمادی والے طلبہ نے *سب سے بڑے* سیکھنے کے فوائد حاصل کیے، اور ٹیوٹر کی طرف میلان نے ٹیوٹر پر مبنی مشق میں فوائد کی پیش گوئی کی — جو دکھاتا ہے کہ تحریکی پروفائل یہ طے کرتے ہیں کہ کس شکل سے کسے فائدہ ہوتا ہے۔
 - **بہبود اور شمولیت بطور درمیانی نتائج۔** SEL سے متعلق نتائج (محرک، [[well-being|بہبود]]، تعلق، شمولیت، خود اعتمادی) اکثر آگے کی کامیابی کے ثالث کا کام کرتے ہیں، اور AI تحقیق اُنہیں خام امتحانی اسکوروں کے ساتھ ساتھ — اور کچھ صورتوں میں اُن کی بجائے — ناپنے لگی ہے۔
 - **اثرات مشروط ہیں، ہمہ گیر نہیں۔** تحقیق خبردار کرتی ہے کہ SEL کی طرف مائل مداخلتیں کچھ سیکھنے والوں (پروفائل/مہارت کے لحاظ سے) کی مدد کر سکتی ہیں اور دوسروں کی نہیں، اِس لیے SEL پر مبنی سیکھنے کے فوائد کے دعووں کو مشروط اثرات کے لیے جانچنا چاہیے۔
 - **کھاتے کا نقصان والا پہلو۔** Brookings کی پیشگی ناکامی کی جانچ خبردار کرتا ہے کہ AI سے چلنے والا [[cognitive-offloading|حد سے زیادہ انحصار]] سماجی-جذباتی بہبود، رشتوں اور تعلق کو خطرے میں ڈالتا ہے — ایسے نتائج جو اگر کھل جائیں تو طویل المدتی سیکھائی اور کامیابی کی بنیادوں ہی کو کمزور کر سکتے ہیں۔

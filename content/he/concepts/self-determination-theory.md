@@ -8,7 +8,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-updated: "2026-12-10T19:43:07-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -86,7 +86,7 @@ SDT משמשת יותר ויותר במחקר ב[[research-methods-aied|בינה
 
 ## קשרים למושגים קשורים
 
-SDT מתחברת ישירות ל[[motivation|מוטיבציה]] כבניית-האם שלה, ל[[affective-computing|מחשוב אפקטיבי]] ול[[affective-tutoring|חונכות אפקטיבית]] לעיצוב AI מודע-רגש, ול[[student-experience|חוויית הסטודנט]] לכיצד לומדים חווים סביבות מבוססות-AI. הדגשת התיאוריה על אוטונומיה מתחברת ל[[self-regulated-learning|למידה ווסתית עצמית]], בעוד שממד המיומנות שלה מתחבר ל[[self-efficacy-tutoring-learning|חונכות ולמידה יעילות עצמית]] ול[[teacher-ai-competency|מיומנות AI של המורים]]. SDT רלוונטית במיוחד ל[[professional-training|הכשרה מקצועית]] ול[[educational-development|התפתחות חינוכית]] משום שעיצוב תומך-צרכים הוא עקרון בר-העברה להכנת מחנכים לשימוש בבינה מלאכותית.
+SDT מתחברת ישירות ל[[motivation|מוטיבציה]] כבניית-האם שלה, ל[[affective-computing|מחשוב אפקטיבי]] ול[[affective-tutoring|חונכות אפקטיבית]] לעיצוב AI מודע-רגש, ול[[student-experience|חוויית הסטודנט]] לכיצד לומדים חווים סביבות מבוססות-AI. הדגשת התיאוריה על אוטונומיה מתחברת ל[[self-regulated-learning|למידה ווסתית עצמית]], בעוד שממד המיומנות שלה מתחבר ל[[cen-self-efficacy-favorability-2026|חונכות ולמידה יעילות עצמית]] ול[[teacher-ai-competency|מיומנות AI של המורים]]. SDT רלוונטית במיוחד ל[[professional-training|הכשרה מקצועית]] ול[[educational-development|התפתחות חינוכית]] משום שעיצוב תומך-צרכים הוא עקרון בר-העברה להכנת מחנכים לשימוש בבינה מלאכותית.
 
 **שלושת הצרכים אינם מתורגלים באופן שווה במחקר על בינה מלאכותית יוצרת.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] קודדו 39 מחקרים מול סיווג של 20 פעילויות ומצאו 14 פעילויות נוכחות, עם שבעה סוגים הקשורים למיומנות לעומת חמישה לאוטונומיה ושניים לקרבה. שש פעילויות נעדרו מכל מחקר, ורובן מבקשות מהסטודנט לשפוט או לאתגר את הכלי: יצירת בעיות מאתגרות, ציפייה לתפוקות הכלי, ניקוד התפוקות האלה ווויכוח איתו. קרבה היא הצורך שהספרות בוחנת אותו הכי פחות.
 

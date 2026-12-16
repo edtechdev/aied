@@ -1,7 +1,7 @@
 ---
 title: Erklärbare KI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -36,7 +36,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -57,7 +57,7 @@ Erklärbare [[ai-education|KI in der Bildung]] benennt die wachsende Erwartung, 
 
 ## Fachinhalt erklären versus die Entscheidung des Systems erklären
 
-Der grundlegende Beitrag des Feldes — das [[xai-education-framework|XAI-ED-Framework]] (Khosravi et al., 2022) — besteht darauf, dass Bildung *unterscheidende* Erklärbarkeitsbedarfe über allgemeines XAI hinaus hat. Die wichtigste davon ist die Spaltung zwischen zwei Erklärungszielen:
+Der grundlegende Beitrag des Feldes — das XAI-ED-Framework (Khosravi et al., 2022) — besteht darauf, dass Bildung *unterscheidende* Erklärbarkeitsbedarfe über allgemeines XAI hinaus hat. Die wichtigste davon ist die Spaltung zwischen zwei Erklärungszielen:
 
 - **Fachinhalt-Erklärungen** verdeutlichen *Inhalt*: warum ein Hinweis eine [[misconceptions|Fehlvorstellung]] adressiert, warum eine Antwort inkorrekt ist, wie ein Physikergebnis aus Prinzipien folgt. Das sind [[pedagogy|pädagogische]] Erklärungen, die [[scaffolding]], [[feedback|Rückmeldung]] und [[metacognition|Metakognition]] unterstützen.
 - **Systementscheidungs-Erklärungen** verdeutlichen *das Modell*: warum dieser Lernenden diese Aktivität zugewiesen wurde, warum das System diese Studentin als gefährdet vorhersagt, welche Evidenz eine Knowledge-Tracing- oder [[learning-analytics|Lernanalyse]]-Vorhersage stützt. Das sind Transparenzerklärungen, die [[trust-calibration|Vertrauenskalibrierung]], [[bias-mitigation|Minderung von Bias]] und Verantwortlichkeit unterstützen.
@@ -112,7 +112,7 @@ Die Metriken, mit denen Erklärungsqualität bescheinigt wird, messen nicht die 
 
 Ein Empfehlungssystem kann Erklärungen tragen und dennoch den Anspruch verfehlen, den sie stützen sollten: Auf den Moodle-Protokollen eines einzelnen Kurses hielten pfadbasierte und kontrafaktische Erklärungen die Ranking-Qualität hoch, während Popularitätsbias auf Katalogebene auch nach Fairness-Training und Diversitäts-Reranking fortbestand, und die kontrafaktische Stabilität hielt nur mäßig ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Die Merkmale hinter einer Empfehlung zu benennen sagt nichts darüber, ob der Pool, aus dem sie stammte, fair war.
 
-Der Test ist nicht, ob einer Erklärung vertraut wird, sondern ob sie eine Korrektur ermöglicht. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] verglichen eine hervorgehobene Region mit einer schriftlichen Begründung und fanden, dass die Hervorhebung Überabhängigkeit um 1,63 Punkte bei einer mittleren Aufgabe und um 1,632 bei einer schweren senkte, wobei der saliente Fehler die Überabhängigkeit in der schweren Bedingung auf einen Mittelwert von 0 % trieb; die schriftliche Pfaderklärung, die die Teilnehmenden bevorzugten, bewegte weniger. Erklärungsqualität heißt hier Überprüfbarkeit am Fall, nicht Flüssigkeit der Begründung.
+Der Test ist nicht, ob einer Erklärung vertraut wird, sondern ob sie eine Korrektur ermöglicht. Vasconcelos et al. (2023) verglichen eine hervorgehobene Region mit einer schriftlichen Begründung und fanden, dass die Hervorhebung Überabhängigkeit um 1,63 Punkte bei einer mittleren Aufgabe und um 1,632 bei einer schweren senkte, wobei der saliente Fehler die Überabhängigkeit in der schweren Bedingung auf einen Mittelwert von 0 % trieb; die schriftliche Pfaderklärung, die die Teilnehmenden bevorzugten, bewegte weniger. Erklärungsqualität heißt hier Überprüfbarkeit am Fall, nicht Flüssigkeit der Begründung.
 
 ## Erklärbarkeit als Praxis der Verantwortlichkeit lehren
 
@@ -124,7 +124,6 @@ Für Erklärbarkeit spezifisch sind die Aufgaben, die zählen, jene, die Erklär
 
 - **„Zitate machen eine Erklärung vertrauenswürdig."** Zitate wirken als **Glaubwürdigkeitssignal statt als Beleg für Korrektheit**: das Anhängen von Zitaten und Autoritätssignalen an eine Debattenoberfläche **erhöhte die Abkehr von einem korrekten Urteil zugunsten der Position der KI von 15,0 % auf 31,8 %**. Provenienz machte die falsche Antwort überzeugender, was das Gegenteil des beabsichtigten Effekts ist.
 - **„Eine Erklärung, die Nutzende zufriedenstellt, hat das System erklärt."** Dasselbe Versagen der Lesbarkeit erscheint auf der Sicherheitsseite von [[automated-assessment|automatisiertem Assessment]]: [[humble-prompt-injection-ai-grading-red-team-2026|Humbles (2026) Red-Team]] fand, dass ein alltäglicher Benotungsworkflow durch eingeschleuste Anweisungen manipulierbar war. Eine plausible Erzählung und eine auditierbare sind verschiedene Artefakte.
-- **„Allgemeine XAI-Praxis lässt sich auf die Bildung übertragen."** Das [[xai-education-framework|XAI-ED-Framework]] (Khosravi et al., 2022) besteht darauf, dass Bildung **unterscheidende Erklärbarkeitsbedarfe** über allgemeines XAI hinaus hat, weil das Publikum Lernende einschließt, die nach der Erklärung handeln müssen, statt Auditorinnen und Auditoren, die sie zertifizieren müssen.
 - **„Treue ist eine Eigenschaft, die man ohne Prüfung behaupten kann."** Gemessene Treue verlangt **kontrafaktisches Löschen rubrik-kritischer Spannen** neben menschlichen Bewertungen. Eine Aufmerksamkeit-zu-Rubrik-Ausrichtung von **78,0 % gegenüber 41,7 % bei GPT-4 Zero-Shot und 32,1 % bei BERT** ist ein Vergleichsergebnis aus solcher Prüfung, nicht aus einer Behauptung über Interpretierbarkeit.
 
 ## Zitation

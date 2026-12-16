@@ -1,7 +1,7 @@
 ---
 title: 解題範例
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T03:18:34-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/worked-examples"
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -19,7 +19,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -55,7 +55,7 @@ connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachata
 
 **範例可能排擠產生理解所需的努力。** 解題範例與[[desirable-difficulties|合意困難]]同屬一個家族，但指向相反方向：它們刻意移除一項困難。[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|關於數學中知覺鷹架的研究]]在實務中顯示了這個張力：讓題目變得可讀懂的支持，也可能讓它太好想。問題不是要不要搭鷹架，而是鷹架把哪一種處理留給學生。
 
-**自適應排程勝過固定菜單。** [[adaptive-scaffolding-cognitive-engagement-its|一項比較自適應策略的智慧教學研究]]發現兩種自適應策略都勝過非[[adaptive-learning|自適應]]教學，而[[reinforcement-learning|強化學習]]策略在大多數指派中選擇引導式範例，仍勝過固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] 從[[help-seeking|求助]]這一側得到同樣的結論：只在問題含糊時觸發的自適應時機，可避免變成專業反轉問題。[[oatutor-open-source-adaptive-tutor-2023|OATutor]] 在一個[[open-source|開源]]教學系統中顯示同樣的原則：以範例引導的練習是被排定的，而不是到處提供。
+**自適應排程勝過固定菜單。** [[adaptive-scaffolding-cognitive-engagement-its|一項比較自適應策略的智慧教學研究]]發現兩種自適應策略都勝過非[[adaptive-learning|自適應]]教學，而[[reinforcement-learning|強化學習]]策略在大多數指派中選擇引導式範例，仍勝過固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] 從[[help-seeking|求助]]這一側得到同樣的結論：只在問題含糊時觸發的自適應時機，可避免變成專業反轉問題。OATutor 在一個[[open-source|開源]]教學系統中顯示同樣的原則：以範例引導的練習是被排定的，而不是到處提供。
 
 **解題範例不能取代對學習者自身嘗試的回饋。** 範例文獻談的是初始習得。一旦學生開始產出作品，問題就轉為[[feedback|回饋]]對其嘗試說了些什麼，而一個正確解法的範例回答的是另一個問題。
 

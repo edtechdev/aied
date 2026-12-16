@@ -12,7 +12,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
 source_updated: "2026-12-04T14:25:00-05:00"
-updated: "2026-12-10T22:14:09-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -29,12 +29,12 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-> **منصة التكنولوجيا التعليمية** — الأنظمة الرقمية وأنظمة إدارة التعلم (LMS) وأنظمة التدريس وبيئات [[online-teaching-and-learning|التعلم عبر الإنترنت]] التي يُوصَل بها الذكاء الاصطناعي إلى المتعلّمين والمربين. في [[ai-education|الذكاء الاصطناعي في التعليم]]، المنصة هي *طبقة البنية التحتية* التي تحدد ما إذا كانت قدرة ذكاء اصطناعي تبلغ الطلاب، وكيف تُنشر (مفتوحة مقابل مملوكة، متكاملة مقابل منفصلة)، ومن يستطيع الوصول إليها وتكييفها وتقييمها. يفحص البحث في قاعدة المعارف هذه المنصات من زوايا متعددة: تصميمها، وقيود تبنيها واندماجها، وحكومتها المؤسسية، وآثارها على الإنصاف.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+> **منصة التكنولوجيا التعليمية** — الأنظمة الرقمية وأنظمة إدارة التعلم (LMS) وأنظمة التدريس وبيئات [[online-teaching-and-learning|التعلم عبر الإنترنت]] التي يُوصَل بها الذكاء الاصطناعي إلى المتعلّمين والمربين. في [[ai-education|الذكاء الاصطناعي في التعليم]]، المنصة هي *طبقة البنية التحتية* التي تحدد ما إذا كانت قدرة ذكاء اصطناعي تبلغ الطلاب، وكيف تُنشر (مفتوحة مقابل مملوكة، متكاملة مقابل منفصلة)، ومن يستطيع الوصول إليها وتكييفها وتقييمها. يفحص البحث في قاعدة المعارف هذه المنصات من زوايا متعددة: تصميمها، وقيود تبنيها واندماجها، وحكومتها المؤسسية، وآثارها على الإنصاف.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) (Pardos, 2023)
 
 ## أسئلة يجب التفكر فيها
 
@@ -77,7 +77,6 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 ### نموذج المنصة يهم: مفتوحة مقابل مملوكة
 
 - **المنصات المملوكة** تُنشئ عوائق أمام البحث: الباحثون الذين يريدون تكرار أو توسيع تجارب [[adaptive-learning|التعلّم التكيفي]] محصورون غالباً في عدد قليل من المنصات المغلقة.
-- **المنصات المفتوحة** تُنزل هذه العائق. **OATutor** هو أول نظام تدريس تكيفي مفتوح المصدر مبني على مبادئ ITS — قاعدة شيفرة بترخيص MIT ومكتبة محتوى جبر بترخيص المشاع الإبداعي، وتقدير إتقان بـ[[knowledge-tracing|تتبّع المعرفة]]، واختبار A/B مدمج — تتيح للباحثين التشعيب والتجريب ونشر النظام الشامل كاملاً.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **الشفافية مُحمَّلة في المقدمة.** في التدقيق نفسه لـ48 سياسة منصة، كان جمع البيانات ومشاركتها مع أطراف ثالثة مفصحاً عنهما بشكل مقارن جيد في حين تأخر الإفصاح الخاص بالذكاء الاصطناعي والمساءلة، ولم تُقدِّم 16 من 48 منصة (33%) إفصاحاً ذا معنى عن الذكاء الاصطناعي رغم سمات ذكاء اصطناعي مرئية ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **الانفتاح يظهر في التبني، لا في التيسير البحثي وحده.** في 43 دراسة عن الذكاء الاصطناعي داخل أنظمة إدارة التعلم، استضاف Moodle نسبة 44.4% من التطبيقات، وهو ما يعزوه المؤلفون إلى واجهات REST ودعم LTI فيه؛ أما Canvas وBlackboard فدخلتا في الأغلب عبر واجهات تحليلات المؤسسات ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
@@ -103,7 +102,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 1. **صمِّم للتبني لا للقدرة فحسب.** تعتمد فعالية المنصة على ما إذا كان المتعلّمون ينخرطون فيها فعلاً؛ فبنى الدعم والتهيئة والجدولة تهم بقدر الذكاء الاصطناعي نفسه.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 2. **عامل بنية المنصة كرافعة إنصاف.** من يستفيد من منصة يعتمد على الوصول والبنية التحتية وقيود الاندماج — يجب فحص تصميم المنصة عبر عدسة [[equity-in-ai-education|الإنصاف]].([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
-3. **فضّل المنصات المفتوحة القابلة للتكرار للبحث.** تُتيح المنصات مفتوحة المصدر مثل OATutor بحثاً تعليمياً تكيفياً قابلاً للتكرار وقاعدة دليل مشتركة.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+3. **فضّل المنصات المفتوحة القابلة للتكرار للبحث.** تُتيح المنصات مفتوحة المصدر مثل OATutor بحثاً تعليمياً تكيفياً قابلاً للتكرار وقاعدة دليل مشتركة.(Pardos, 2023)
 4. **صمِّم المنصات الأصلية للذكاء الاصطناعي بحكومة وحدود.** معمارية الخصوصية أولاً، وتقليل البيانات، والسجلات القابلة للتدقيق، والوصول القائم على الأدوار كلها جوهرية مع تكامُن المنصات بالذكاء الاصطناعي — مرتبطةً بمخاوف [[privacy|الخصوصية]] و[[governance|حوكمة الذكاء الاصطناعي]].([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]])
 يمكن بناء الخصوصية في خط الأنابيب بدل السياسة: كاشف حوادث صفية مدرَّب على مسارات وضعية مجهولة الهوية يُبقي إشارات الوجه والمظهر عن القاصرين خارج النظام، مع أن كل طريقة فقدت دقةً في النقل الصفري إلى صفوف حقيقية، حيث بلغت أفضل دقة للنموذج المُقترح 63.41% ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]).
 5. **اشرح التوصيات بلغة مجال المدرِّس.** تكسب سمات المنصة المدعومة بالذكاء الاصطناعي الثقة والتبني عندما تكون تفسيراتها مفهومة وذات معنى تربوي: في تجربة داخلية على أداة توصية بالتجميع (GrouPer)، وجد [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] أن التفسيرات الموجَّهة بالمجال المُصاغة بلغة منهجية رفعت قابلية فهم المدرِّسين وثقتهم وقبولهم بشكل دال أكبر بكثير من تفسيرات أهمية السمات الخام — وأن الاستخدام الصفي الحقيقي ظل مهماً للقبول الكامل.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])

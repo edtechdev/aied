@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Edtech Platform
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -26,7 +26,7 @@ ai_assist:
 
 ---
 
-> **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to [[learners|learners]] and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
+> **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to [[learners|learners]] and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) (Pardos et al., 2023)
 
 ## Questions to Consider
 
@@ -69,7 +69,6 @@ A rare census of educator-reported platform choice comes from a 2026 typology bu
 ### The platform model matters: open vs. proprietary
 
 - **Proprietary platforms** create barriers to research: researchers who want to replicate or extend [[adaptive-learning|adaptive learning]] experiments are often confined to a small number of closed platforms.
-- **Open platforms** lower this barrier. **OATutor** is the first open-source adaptive tutoring system built on ITS principles — an MIT-licensed codebase with a Creative Commons algebra content library, [[knowledge-tracing|knowledge tracing]] mastery estimation, and built-in A/B testing — letting researchers fork, experiment, and publish the full end-to-end system.([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 - **Transparency is front-loaded.** In the same audit of 48 platform policies, data collection and third-party sharing were disclosed comparatively well while AI-specific disclosure and accountability lagged, and 16 of 48 platforms (33%) made no meaningful AI disclosure despite visible AI features ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **Openness shows up as adoption, not only as a research convenience.** Across 43 studies of AI inside learning management systems, Moodle hosted 44.4% of implementations, which the authors attribute to its REST APIs and LTI support; Canvas and Blackboard entered mostly through enterprise analytics APIs ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
@@ -96,7 +95,7 @@ The platform's contribution is often the structure a general model lacks. [[lear
 
 1. **Design for take-up, not just capability.** A platform's effectiveness depends on whether learners actually engage with it; support structures, onboarding, and scheduling matter as much as the AI itself.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 2. **Treat platform structure as an equity lever.** Who benefits from a platform depends on access, infrastructure, and engagement constraints — platform design must be examined through an [[equity-in-ai-education|equity]] lens.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
-3. **Prefer open, replicable platforms for research.** Open-source platforms like OATutor enable reproducible adaptive-learning research and a shared evidence base.([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
+3. **Prefer open, replicable platforms for research.** Open-source platforms like OATutor enable reproducible adaptive-learning research and a shared evidence base.(Pardos et al., 2023)
 4. **Design AI-native platforms with governance and bounds.** Privacy-first architecture, data minimization, auditable logs, and role-based access are critical as platforms become AI-integrated — connecting to [[privacy|privacy]] and [[governance|governance]] concerns.([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])
 Privacy can be built into the pipeline rather than the policy: a classroom incident detector trained on anonymized pose trajectories keeps facial and appearance cues for minors out of the system, though every method lost accuracy in zero-shot transfer to real classrooms, where the proposed model's best accuracy was 63.41% ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]).
 5. **Explain recommendations in the teacher's domain language.** A platform's AI features earn [[trust|trust]] and uptake when their explanations are understandable and pedagogically meaningful: in a within-subject experiment with an AI grouping-recommendation tool (GrouPer), [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] found domain-driven explanations framed in curricular language increased teachers' understandability, trust, and acceptance significantly more than raw feature-importance explanations — and that real classroom use still mattered for full acceptance.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]])

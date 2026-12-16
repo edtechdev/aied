@@ -1,7 +1,7 @@
 ---
 title: 動機
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-09T04:58:19-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/motivation"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -19,7 +19,7 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 connected_concepts: [learners, self-directed-learning, self-determination-theory, student-experience, student-engagement, affective-computing, affective-tutoring, cognitive-offloading, self-regulated-learning, teacher-role, ai-education, framing-ai-use-for-students, social-emotional-learning, reflection]
-connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, self-efficacy-tutoring-learning, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, tts-dialogue-lessons-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, cen-self-efficacy-favorability-2026, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, watanabe-dialogue-format-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -36,7 +36,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 ## 引言
 
-動機是教育研究中一個基礎性的構念，而教育中 AI 的興起讓它更具後果。讓任務變簡單的 AI，可能同時讓它更沒有動力，因為努力本身就是維繫興趣的一部分。這支研究橫跨面向學習者的 AI 工具、面向教師的 AI 系統，以及 AI 藉以形塑動機行為的心理機制——[[self-determination-theory|自我決定]]、[[self-efficacy-tutoring-learning|自我效能]]、情緒。
+動機是教育研究中一個基礎性的構念，而教育中 AI 的興起讓它更具後果。讓任務變簡單的 AI，可能同時讓它更沒有動力，因為努力本身就是維繫興趣的一部分。這支研究橫跨面向學習者的 AI 工具、面向教師的 AI 系統，以及 AI 藉以形塑動機行為的心理機制——[[self-determination-theory|自我決定]]、[[cen-self-efficacy-favorability-2026|自我效能]]、情緒。
 
 - **[[lee-wu-gender-motivation-genai-achievement-2026|Lee 與 Wu]]** 顯示性別與動機會驅動對 GenAI 的不同投入，並帶來不同的[[learning-gains|成就]]軌跡。
 
@@ -60,7 +60,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 機構的生成式[[educational-policy-ai|AI 政策]]本身就是[[learners|學習者]]會評估的一種壓力源：[[gai-advocacy-practice-art-education-2026|Chen（2026）]]發現，大學對 GAI 的倡議與其課堂實務之間的落差，同時提高了中國藝術與設計學生的挑戰評估與阻礙評估，並對[[creativity|創造]]歷程投入產生方向相反的間接效果，而路徑思考只放大了挑戰這條路徑。
 
-對話格式可以提高動機，卻不改善整體評價：在 222 位高一學生中，教師對教師的對話格式對具體經驗高的學習者，比教師對學生格式更能提高 ARCS 動機（b = 0.162, p < .001），但在整體評價上得分顯著較低（b = -0.126, p = .005）（[[tts-dialogue-lessons-learner-characteristics-2026|Watanabe 等人（2026）]]）。
+對話格式可以提高動機，卻不改善整體評價：在 222 位高一學生中，教師對教師的對話格式對具體經驗高的學習者，比教師對學生格式更能提高 ARCS 動機（b = 0.162, p < .001），但在整體評價上得分顯著較低（b = -0.126, p = .005）（[[watanabe-dialogue-format-learner-characteristics-2026|Watanabe 等人（2026）]]）。
 
 動機會形塑學生如何框定工具，而這個框定承載了[[metacognition|後設認知]]的報酬：[[cui-motivation-roles-metacognitive-genai-2026|Cui 等人（2026）]]發現，協作者角色——占紀錄的 7.5%——是唯一產生完整後設認知鏈的角色，而外在動機的學生在 64.6% 的紀錄中把 GenAI 當成替代工具使用，且未產生任何高層次連結。
 

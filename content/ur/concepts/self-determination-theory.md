@@ -7,7 +7,7 @@ pedagogy: [motivation, self-determination-theory]
 technology: [affective-computing]
 audience: [learners]
 confidence: high
-updated: "2026-12-11T00:02:06-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/self-determination-theory"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -77,7 +77,7 @@ SDT تعلیم میں AI کی [[research-methods-aied|تحقیق]] میں تیز
 
 ## متعلقہ تصورات سے روابط
 
-SDT براہِ راست [[motivation|تحریک]] سے جڑا ہے بطور اپنے بنیادی عنصر، [[affective-computing|جذباتی کمپیوٹنگ]] اور [[affective-tutoring|جذباتی ٹیوٹرنگ]] سے جذبات سے آگاہ AI ڈیزائن کے لیے، اور [[student-experience|طالب علم تجربہ]] سے اِس بارے میں کہ سیکھنے والے AI ثالثی ماحول کا تجربہ کیسے کرتے ہیں۔ نظریے کا خود مختاری پر زور [[self-regulated-learning|خود ضابطگی سے سیکھنے]] سے جڑتا ہے، جبکہ اُس کا قابلیت کا پہلو [[self-efficacy-tutoring-learning|Cen et al. (2026)]] اور [[teacher-ai-competency|استاد کی AI صلاحیت]] سے جڑتا ہے۔ SDT خاص طور پر [[professional-training|کام کی جگہ پر سیکھنا]] اور [[educational-development|تعلیمی ترقی]] سے متعلق ہے، کیونکہ ضرورت معاون ڈیزائن اساتذہ کو AI استعمال کرنے کے لیے تیار کرنے کا ایک منتقل ہو سکنے والا اصول ہے۔
+SDT براہِ راست [[motivation|تحریک]] سے جڑا ہے بطور اپنے بنیادی عنصر، [[affective-computing|جذباتی کمپیوٹنگ]] اور [[affective-tutoring|جذباتی ٹیوٹرنگ]] سے جذبات سے آگاہ AI ڈیزائن کے لیے، اور [[student-experience|طالب علم تجربہ]] سے اِس بارے میں کہ سیکھنے والے AI ثالثی ماحول کا تجربہ کیسے کرتے ہیں۔ نظریے کا خود مختاری پر زور [[self-regulated-learning|خود ضابطگی سے سیکھنے]] سے جڑتا ہے، جبکہ اُس کا قابلیت کا پہلو [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] اور [[teacher-ai-competency|استاد کی AI صلاحیت]] سے جڑتا ہے۔ SDT خاص طور پر [[professional-training|کام کی جگہ پر سیکھنا]] اور [[educational-development|تعلیمی ترقی]] سے متعلق ہے، کیونکہ ضرورت معاون ڈیزائن اساتذہ کو AI استعمال کرنے کے لیے تیار کرنے کا ایک منتقل ہو سکنے والا اصول ہے۔
 
 **تین ضرورتیں پیدا کردہ AI کی تحقیق میں یکساں طور پر بروئے کار نہیں لائی گئیں۔** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna اور Jiang (2026)]] نے 39 مطالعات کو 20 سرگرمیوں کی درجہ بندی کے مطابق کوڈ کیا اور 14 سرگرمیاں موجود پائیں، جن میں قابلیت سے متعلق سات اقسام کے مقابلے میں خود مختاری کے لیے پانچ اور تعلق کے لیے دو تھیں۔ چھ سرگرمیاں ہر مطالعے سے غائب تھیں، اور زیادہ تر طالب علم سے اوزار کو پرکھنے یا چیلنج کرنے کا مطالبہ کرتی ہیں: مشکل مسائل پیدا کرنا، اوزار کے اَخراج کی پیشگی توقع کرنا، اُن اَخراج کو درجہ دینا اور اُس سے بحث کرنا۔ تعلق وہ ضرورت ہے جسے ادب سب سے کم جانچتا ہے۔
 

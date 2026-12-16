@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-10T22:09:14-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 title: Теория самоопределения
 created: "2026-10-13T20:50:00-04:00"
 type: concept
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -77,7 +77,7 @@ connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning
 
 ## Связи с родственными концепциями
 
-ТСО напрямую связана с [[motivation|мотивация]] как с её родительским конструктом, с [[affective-computing|аффективные вычисления]] и [[affective-tutoring|аффективное обучение с репетитором]] для дизайна распознающего эмоции ИИ, а также с [[student-experience|опыт студентов]] в вопросе о том, как учащиеся переживают среды, опосредованные ИИ. Акцент теории на автономии связан с [[self-regulated-learning|саморегулируемое обучение]], тогда как её измерение компетентности связывается с [[self-efficacy-tutoring-learning|Cen et al. (2026)]] и [[teacher-ai-competency|иИ-компетентность преподавателя]]. ТСО особенно релевантна для [[professional-training|обучение на рабочем месте]] и [[educational-development|развитие педагогической практики]], потому что поддерживающее потребности проектирование — это переносимый принцип для подготовки педагогов к использованию ИИ.
+ТСО напрямую связана с [[motivation|мотивация]] как с её родительским конструктом, с [[affective-computing|аффективные вычисления]] и [[affective-tutoring|аффективное обучение с репетитором]] для дизайна распознающего эмоции ИИ, а также с [[student-experience|опыт студентов]] в вопросе о том, как учащиеся переживают среды, опосредованные ИИ. Акцент теории на автономии связан с [[self-regulated-learning|саморегулируемое обучение]], тогда как её измерение компетентности связывается с [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] и [[teacher-ai-competency|иИ-компетентность преподавателя]]. ТСО особенно релевантна для [[professional-training|обучение на рабочем месте]] и [[educational-development|развитие педагогической практики]], потому что поддерживающее потребности проектирование — это переносимый принцип для подготовки педагогов к использованию ИИ.
 
 **Три потребности не прорабатываются исследованиями генеративного ИИ равномерно.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna и Jiang (2026)]] закодировали 39 исследований по классификации из 20 активностей и обнаружили 14 присутствующих активностей: семь типов, связанных с компетентностью, против пяти для автономии и двух для связанности. Шесть активностей отсутствовали во всех исследованиях, и большинство из них просят учащегося судить инструмент или бросать ему вызов: создание сложных задач, предугадывание выходов инструмента, оценивание этих выходов и спор с ним. Связанность — потребность, которую литература проверяет меньше всего.
 

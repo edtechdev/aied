@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-13T02:10:16-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
@@ -85,7 +85,7 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsimら（2026）]]はこの問題を[[medical-education|医学教育]]において、誤用ではなく誤分類と改名し、失敗を de-skilling、never-skilling、mis-skilling に分ける。彼らの SCAN 枠組みは、ある課題がどの相互作用モードに耐えうるかを問い、決定をコホートではなく人と課題のレベルに置く。
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila ら（2023）]]は、ある会計事務所の内部でそのループを追跡する。ソフトウェアが減価償却の差額を黙って処理し、会計士はそれを計算する能力を失った。そして損失を駆動したのは失敗ではなく信頼性である。システムが正しかったので誰も確認せず、確認する力が萎縮した。彼らの対処法についての説明は設計にとって重要である。意図的な検証（mindful conduction）は遅れて報いるが、依存は今報いる。だから何かが釣り合わないところでは、速いループが負担を引き受ける。
+Rinta-Kahila ら（2023）は、ある会計事務所の内部でそのループを追跡する。ソフトウェアが減価償却の差額を黙って処理し、会計士はそれを計算する能力を失った。そして損失を駆動したのは失敗ではなく信頼性である。システムが正しかったので誰も確認せず、確認する力が萎縮した。彼らの対処法についての説明は設計にとって重要である。意図的な検証（mindful conduction）は遅れて報いるが、依存は今報いる。だから何かが釣り合わないところでは、速いループが負担を引き受ける。
 
 ## 測定の空白
 

@@ -1,7 +1,7 @@
 ---
 title: "Maipapaliwanag na AI (Explainable AI)"
 created: "2026-12-14T12:55:03-05:00"
-updated: "2026-12-14T12:55:03-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-14T09:12:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
@@ -41,7 +41,7 @@ Tinutukoy ng maipapaliwanag na [[ai-education|AI sa edukasyon]] ang lumalaking i
 
 ## Pagpapaliwanag ng nilalaman kumpara sa pagpapaliwanag ng desisyon ng sistema
 
-Ang founding contribution ng larangan — ang [[xai-education-framework|XAI-ED framework]] (Khosravi et al., 2022) — ay iginiit na may *kakaiba* ang edukasyon na pangangailangan sa explainability na lampas sa pangkalahatang XAI. Pangunahin sa mga ito ang paghahati sa dalawang target ng paliwanag:
+Ang founding contribution ng larangan — ang XAI-ED framework (Khosravi et al., 2022) — ay iginiit na may *kakaiba* ang edukasyon na pangangailangan sa explainability na lampas sa pangkalahatang XAI. Pangunahin sa mga ito ang paghahati sa dalawang target ng paliwanag:
 
 - **Mga paliwanag sa nilalaman** ang linawin ang *nilalaman*: bakit tinutugunan ng isang pahiwatig ang isang [[misconceptions|maling kuru-kuro]], bakit mali ang isang sagot, paano sumusunod ang isang resulta sa pisika mula sa mga prinsipyo. Ito ang mga [[pedagogy|pedagogikal]] na paliwanag na sumusuporta sa [[scaffolding|scaffolding]], [[feedback|feedback]], at [[metacognition|metakognisyon]].
 - **Mga paliwanag sa desisyon ng sistema** ang linawin *ang modelo*: bakit itinalaga sa mag-aaral na ito ang aktibidad na ito, bakit hinuhulaan ng sistema na nasa panganib ang mag-aaral na ito, anong ebidensya ang sumusuporta sa isang prediksiyon ng knowledge-tracing o [[learning-analytics|learning analytics]]. Ito ang mga paliwanag ng transparency na sumusuporta sa [[trust-calibration|pagkakalibrate ng tiwala]], [[bias-mitigation|pagbabawas ng bias]], at pananagutan.
@@ -98,7 +98,7 @@ Hindi sinusukat ng mga sukatan na ginagamit upang patunayan ang kalidad ng paliw
 
 Kayang magdala ng mga paliwanag ang isang recommender at mabigo pa rin sa claim na dapat nitong suportahan: sa single-course na Moodle log, pinanatili ng path-based at counterfactual na mga paliwanag na mataas ang kalidad ng ranggo habang nagpatuloy ang popularity bias sa antas ng catalog matapos ang fairness training at diversity reranking, at katamtaman lamang ang katatagan ng counterfactual ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Ang pagpangalan sa mga feature sa likod ng isang rekomendasyon ay walang sinasabi kung patas ang pool na pinagkunan nito.
 
-Ang pagsubok ay hindi kung pinagkakatiwalaan ang isang paliwanag kundi kung nagbibigay-daan ito sa isang pagwawasto. Inihambing nina [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] ang isang naka-highlight na rehiyon laban sa isang nakasulat na rasyonal at natuklasang binawasan ng highlight ang labis na pag-asa nang 1.63 puntos sa isang katamtamang gawain at 1.632 sa isang mahirap, kung saan ang salient error ay nagtulak sa labis na pag-asa tungo sa 0% na mean sa mahirap na kondisyon; ang nakasulat na paliwanag ng landas, na mas gusto ng mga kalahok, ay mas kaunti ang inilipat. Ang kalidad ng paliwanag dito ay ang pagiging masusuri laban sa kaso, hindi ang pagiging matatas ng rasyonal.
+Ang pagsubok ay hindi kung pinagkakatiwalaan ang isang paliwanag kundi kung nagbibigay-daan ito sa isang pagwawasto. Inihambing nina Vasconcelos et al. (2023) ang isang naka-highlight na rehiyon laban sa isang nakasulat na rasyonal at natuklasang binawasan ng highlight ang labis na pag-asa nang 1.63 puntos sa isang katamtamang gawain at 1.632 sa isang mahirap, kung saan ang salient error ay nagtulak sa labis na pag-asa tungo sa 0% na mean sa mahirap na kondisyon; ang nakasulat na paliwanag ng landas, na mas gusto ng mga kalahok, ay mas kaunti ang inilipat. Ang kalidad ng paliwanag dito ay ang pagiging masusuri laban sa kaso, hindi ang pagiging matatas ng rasyonal.
 
 ## Pagtuturo ng explainability bilang praktika ng pananagutan
 
@@ -110,7 +110,6 @@ Para partikular sa explainability, ang mahahalagang assignment ay yaong nagpapat
 
 - **"Ang mga citation ay nagpapagawang mapagkakatiwalaan ang isang paliwanag."** Kumikilos ang mga citation bilang **senyales ng kredibilidad kaysa ebidensya ng katumpakan**: ang paglalagay ng mga citation at senyales ng awtoridad sa isang debate interface ay **nagtaas ng pagbitiw sa isang tamang paghuhusga pabor sa posisyon ng AI mula 15.0% tungo 31.8%**. Pinagwagian ng provenance ang maling sagot, na kabaligtaran ng nilalayong epekto.
 - **"Ang isang paliwanag na nakakasiya sa mga gumagamit ay nagpaliwanag na ng sistema."** Lumilitaw ang parehong kabiguan sa pagiging nababasa sa panig ng seguridad ng [[automated-assessment|awtomatikong pagtatasa]]: natuklasan ng [[humble-prompt-injection-ai-grading-red-team-2026|red-team ni Humble (2026)]] na kayang manipulahin ng mga injected na instruksyon ang isang pang-araw-araw na grading workflow. Magkaibang artefakto ang isang kapani-paniwalang salaysay at isang maaaring i-audit.
-- **"Naililipat sa edukasyon ang pangkalahatang praktika ng XAI."** Iginiit ng [[xai-education-framework|XAI-ED framework]] (Khosravi et al., 2022) na may **kakaibang pangangailangan sa explainability** ang edukasyon na lampas sa pangkalahatang XAI, dahil kasama sa audience ang mga mag-aaral na dapat kumilos batay sa paliwanag kaysa sa mga auditor na dapat magpatunay nito.
 - **"Ang katapatan ay isang katangiang maaaring i-claim nang walang pagsisiyasat."** Ang sinukat na katapatan ay nangangailangan ng **counterfactual na pagtatanggal ng mga rubric-critical na span** kasabay ng pantao na rating. Ang pagkakahanay ng atensyon sa rubrik na umabot sa **78.0% laban sa 41.7% ng GPT-4 zero-shot at 32.1% ng BERT** ay isang komparatibong resulta mula sa ganoong pagsisiyasat, hindi mula sa isang claim tungkol sa interpretability.
 
 ## Citation

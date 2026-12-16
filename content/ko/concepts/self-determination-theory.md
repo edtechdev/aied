@@ -1,7 +1,7 @@
 ---
 title: 자기결정이론
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-10T20:01:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -78,7 +78,7 @@ SDT는 점점 더 학습자 대상 및 교수자 대상 AI 시스템 모두에 �
 
 ## 관련 개념과의 연결
 
-SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[self-efficacy-tutoring-learning|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
+SDT는 [[motivation|동기]]를 그것의 상위 구인으로 하여 직접 연결되며, 감정을 인식하는 AI 설계를 위해 [[affective-computing|정서 컴퓨팅]]과 [[affective-tutoring|감성 튜터링]]에, 그리고 학습자가 AI가 매개하는 환경을 어떻게 경험하는지에 대해 [[student-experience|학생 경험]]에 연결됩니다. 이론의 자율성에 대한 강조는 [[self-regulated-learning|자기조절 학습]]에 연결되며, 그것의 유능감 차원은 [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결됩니다. SDT는 필요 지지적 설계가 AI를 사용하도록 교육자들을 준비시키는 데 전이 가능한 원칙이기 때문에 [[professional-training|직장 학습]]과 [[educational-development|교육 개발]]에 특히 관련됩니다.
 
 **세 가지 필요는 생성형 AI 연구에서 고르게 다루어지지 않습니다.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]]는 20개 활동 분류에 비추어 39개 연구를 코딩하여 14개 활동이 존재함을 발견했으며, 유능감 관련 유형이 일곱 개인 데 비해 자율성은 다섯 개, 관계성은 두 개였습니다. 여섯 개 활동은 모든 연구에서 빠져 있었고, 그 대부분은 학생에게 도구를 판단하거나 도전하도록 요구합니다. 도전적인 문제를 만드는 것, 도구의 산출을 예상하는 것, 그 산출을 채점하고 그것과 논쟁하는 것입니다. 관계성은 문헌이 가장 적게 시험하는 필요입니다.
 

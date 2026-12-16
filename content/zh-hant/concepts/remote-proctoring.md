@@ -1,7 +1,7 @@
 ---
 title: 遠端監考
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/remote-proctoring"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -18,7 +18,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -52,7 +52,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **隱私與同意。** AIPS 持續存取臉部影像、聲音模式、[[sensor-and-gaze-analytics|視線]]與鍵擊動態，往往透過持續的影音監控。資料處理必須符合 GDPR 與印度 PDP 法案等框架，並需要明確的同意與安全的生物特徵資料處理。學生往往除了接受監控之外別無選擇，若他們想要應試，這就引出同意是否真正自願的疑問。（[[privacy|隱私]]）
 - **偽陽性、錯誤指控與焦慮。** 系統可能把無害的行為（把視線移開、調整姿勢）標記為可疑，侵蝕學生的信任並產生錯誤的不端指控——尤其是在監考員或應試者缺乏熟練度的情況下。
 - **壓力與考試焦慮。** 參加監考考試本身就是顯著壓力與焦慮的來源。持續監控、害怕被錯誤標記，以及被觀看的壓力，都可能提高考試焦慮並損害表現——而依據證據，處於壓力的學生可能*更*可能訴諸不誠實行為，這意味著監控可能適得其反。被監控是有壓力的，而這本身可能誘發它想要防止的不道德行為。
-- **誠信的理由沒有通過最大的檢驗。** 橫跨四個波次、105 門課程的 1,760 名學生，監考提高了考試焦慮（β = 0.60，p < 0.001），但對作弊的誘惑、感知難度或成績都沒有影響，因此監控的代價並未被嚇阻所抵銷（[[conijn-fear-big-brother-proctored-exams-2022|Conijn 等人（2022）]]）。
 - **公平與數位落差。** 對裝置的依賴、不穩定的網路、照明與硬體差異，會不成比例地不利於偏鄉與低頻寬的學生；模型準確度可能因人口群體與環境而異，帶來不公平標記的風險。（[[digital-divide|數位落差]]）、[[equity-in-ai-education|公平]] 一項針對[[nursing-education|護理]]評量中監考的範疇回顧顯示，這並非邊緣案例：其納入的六項研究中，有四項回報網路連線問題，一項同時回報分區停電與有限的數據方案，而裝置不相容、瀏覽器擴充功能故障與環境掃描失敗都是常態——因此決定誰能被評量的，是基礎設施的不平等，而不只是模型偏誤。（[[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana 等人，2026]]）
 - **偵測缺口與軍備競賽。** 身分偽冒（照片／影片遮蔽）、使用瀏覽器與複製貼上，仍然難以可靠地抓到；偵測準確度受制於資料集限制、單一模型評估與可再現性缺口。監考並未完全解決誠信問題，還可能製造虛假的安全感。
 - 穿戴式 AI 移除了監考所依賴的行為訊號：[[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin 等人（2026）]] 主張，AI 眼鏡、耳機與具 AI 能力的助聽器提供隱蔽的協助，卻沒有視線轉移、注意力轉移或姿勢線索，因此監考與裝置的[[cognitive-surrender|讓渡]]失去了它們所依賴的線索。

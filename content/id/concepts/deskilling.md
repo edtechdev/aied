@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T20:01:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -85,7 +85,7 @@ Studi keempat mereka memperumit rasa aman itu. Ketika ditanya secara langsung, p
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] menamai ulang masalah itu dalam [[medical-education|pendidikan kedokteran]] sebagai misklasifikasi alih-alih penyalahgunaan, dan memecah kegagalannya menjadi de-skilling, never-skilling dan mis-skilling. Kerangka SCAN mereka menanyakan mode interaksi mana yang dapat ditanggung suatu tugas, yang menempatkan keputusan pada tingkat orang dan tugas alih-alih pada tingkat kohort.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila dkk. (2023)]] melacak lingkar itu di dalam satu firma akuntansi. Perangkat lunaknya menangani selisih depresiasi secara senyap, para akuntan kehilangan kemampuan menghitungnya, dan yang mendorong kehilangan itu adalah keandalan alih-alih kegagalan: sistemnya benar, sehingga tidak ada yang memeriksa, dan kebiasaan memeriksa menyusut. Uraian mereka tentang remedinya adalah yang penting bagi desain, karena konduksi yang penuh kesadaran membayar setelah jeda sementara ketergantungan membayar sekarang, sehingga di mana pun tidak ada yang mengimbanginya, lingkar cepat yang menanggung bebannya.
+Rinta-Kahila dkk. (2023) melacak lingkar itu di dalam satu firma akuntansi. Perangkat lunaknya menangani selisih depresiasi secara senyap, para akuntan kehilangan kemampuan menghitungnya, dan yang mendorong kehilangan itu adalah keandalan alih-alih kegagalan: sistemnya benar, sehingga tidak ada yang memeriksa, dan kebiasaan memeriksa menyusut. Uraian mereka tentang remedinya adalah yang penting bagi desain, karena konduksi yang penuh kesadaran membayar setelah jeda sementara ketergantungan membayar sekarang, sehingga di mana pun tidak ada yang mengimbanginya, lingkar cepat yang menanggung bebannya.
 
 ## Kesenjangan pengukuran
 

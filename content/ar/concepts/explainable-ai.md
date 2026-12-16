@@ -1,7 +1,7 @@
 ---
 title: الذكاء الاصطناعي القابل للتفسير
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-12-12T16:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -53,7 +53,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## تفسير المادة الدراسية مقابل تفسير قرار النظام
 
-المساهمة التأسيسية للمجال — [[xai-education-framework|إطار XAI-ED]] (خسروي وزملاءه، 2022) — تُصرّ بأن للتعليم حاجات تفسير *متميزة* تتجاوز XAI ذا الأغراض العامة. وأهمها الانقسام بين هدفَي تفسير:
+المساهمة التأسيسية للمجال — إطار XAI-ED (خسروي وزملاءه، 2022) — تُصرّ بأن للتعليم حاجات تفسير *متميزة* تتجاوز XAI ذا الأغراض العامة. وأهمها الانقسام بين هدفَي تفسير:
 
 - **تفسيرات المادة الدراسية** توضّح *المحتوى*: لماذا يعالج التلميح [[misconceptions|مفهومًا خاطئًا]]، ولماذا الإجابة غير صحيحة، وكيف تتبع النتيجة الفيزيائية من المبادئ. هذه تفسيرات [[pedagogy|بيداغوجية]] تدعم [[scaffolding|السقالة]] و[[feedback|التغذية الراجعة]] و[[metacognition|ما وراء المعرفة]].
 - **تفسيرات قرار النظام** توضّح *النموذج*: لماذا أُسند هذا النشاط لهذا المتعلّم، ولماذا يتنبأ النظام بأن هذا الطالب معرّض للخطر، وما الأدلة التي تدعم تنبؤ تتبّع معرفي أو [[learning-analytics|تحليلات التعلّم]]. هذه تفسيرات شفافية تدعم [[trust-calibration|معايرة الثقة]] و[[bias-mitigation|تخفيف الانحياز]] والمساءلة.
@@ -108,7 +108,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 قد يحمل نظام التوصية تفسيراتٍ ومع ذلك يخفق في الادعاء الذي كان يُفترض أن تسنده: ففي سجلات Moodle لمقرر واحد، أبقَت التفسيرات القائمة على المسار والتفسيرات المضادة للواقع جودة الترتيب عالية، بينما ظلّ انحياز الشعبية على مستوى الفهرس قائمًا بعد تدريب الإنصاف وإعادة الترتيب بالتنويع، ولم يتحقّق استقرار التفسيرات المضادة للواقع إلا بدرجة معتدلة ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). وتسمية السمات التي تقف وراء توصية لا تقول شيئًا عن مدى إنصاف المجموعة التي استُقيت منها.
 
-والاختبار ليس ما إذا كان التفسير موثوقًا بل ما إذا كان يمكّن من تصحيح. فقد قابل [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] منطقةً مُبرَزةً بتعليل مكتوب، ووجد أن الإبراز خفّض الاعتماد المفرط 1.63 نقطة في مهمة متوسطة و1.632 في مهمة صعبة، مع دفع الخطأ البارز الاعتمادَ المفرط إلى متوسط 0% في الشرط الصعب؛ أما تفسير المسار المكتوب، الذي فضّله المشاركون، فتحرّك أقلّ. وجودة التفسير هنا هي قابلية التحقّق مقابل الحالة، لا طلاقة التعليل.
+والاختبار ليس ما إذا كان التفسير موثوقًا بل ما إذا كان يمكّن من تصحيح. فقد قابل Vasconcelos et al. (2023) منطقةً مُبرَزةً بتعليل مكتوب، ووجد أن الإبراز خفّض الاعتماد المفرط 1.63 نقطة في مهمة متوسطة و1.632 في مهمة صعبة، مع دفع الخطأ البارز الاعتمادَ المفرط إلى متوسط 0% في الشرط الصعب؛ أما تفسير المسار المكتوب، الذي فضّله المشاركون، فتحرّك أقلّ. وجودة التفسير هنا هي قابلية التحقّق مقابل الحالة، لا طلاقة التعليل.
 
 ## تعليم القابلية للتفسير كممارسة مساءلة
 
@@ -120,7 +120,6 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 - **«الاستشهادات تجعل التفسير جديرًا بالثقة.»** تتصرّف الاستشهادات ك**إشارة مصداقية لا كدليل على الصحة**: فإرفاق استشهادات وإشارات سلطة بواجهة مناظرة **رفع التخلّي عن حكم صحيح لصالح موقف الذكاء الاصطناعي من 15.0% إلى 31.8%**. فالأصل جعل الجواب الخاطئ أكثر إقناعًا، وهو عكس الأثر المقصود.
 - **«التفسير الذي يُرضي المستخدمين قد فسّر النظام.»** يظهر الإخفاق ذاته في الوضوح على الجانب الأمني من [[automated-assessment|التقويم الآلي]]: فقد وجد [[humble-prompt-injection-ai-grading-red-team-2026|اختبار Humble (2026) للاختراق]] أن سيرورة تصحيح يومية يمكن التلاعب بها بتعليمات مُضمَّنة. فالسرد المعقول والسرد القابل للتدقيق أثران مختلفان.
-- **«ممارسة XAI العامة تنتقل إلى التعليم.»** يُصرّ [[xai-education-framework|إطار XAI-ED]] (Khosravi et al., 2022) على أن للتعليم **حاجات تفسيرية مميزة** تتجاوز XAI العامة، لأن الجمهور يشمل متعلّمين عليهم أن يتصرّفوا بموجب التفسير لا مدقّقين عليهم أن يشهدوا بصحته.
 - **«الأمانة خاصية يمكن ادعاؤها دون سبر.»** تتطلّب الأمانة المقيسة **حذفًا مضادًا للتوقّع لمقاطع حاسمة في سلّم التقدير** إلى جانب تقييمات بشرية. فبلوغ محاذاة الانتباه إلى سلّم التقدير **78.0% مقابل 41.7% لـGPT-4 في حالة الصفر و32.1% لـBERT** نتيجة مقارنة من هذا النوع من السبر، لا من ادعاء عن القابلية للتفسير.
 
 ## الاستشهاد

@@ -1,7 +1,7 @@
 ---
 title: Explainable AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -45,7 +45,7 @@ Explainable [[ai-education|AI in education]] names the growing expectation that 
 
 ## Explaining subject matter vs. explaining the system's decision
 
-The field's founding contribution — the [[xai-education-framework|XAI-ED framework]] (Khosravi et al., 2022) — insists education has *distinctive* explainability needs beyond general-purpose XAI. Chief among them is the split between two explanation targets:
+The field's founding contribution — the XAI-ED framework (Khosravi et al., 2022) — insists education has *distinctive* explainability needs beyond general-purpose XAI. Chief among them is the split between two explanation targets:
 
 - **Subject-matter explanations** clarify *content*: why a hint addresses a [[misconceptions|misconception]], why an answer is incorrect, how a physics result follows from principles. These are [[pedagogy|pedagogical]] explanations that support [[scaffolding|scaffolding]], [[feedback|feedback]], and [[metacognition|metacognition]].
 - **System-decision explanations** clarify *the model*: why this learner was assigned this activity, why the system predicts this student is at risk, what evidence supports a knowledge-tracing or [[learning-analytics|learning analytics]] prediction. These are transparency explanations that support [[trust-calibration|trust calibration]], [[bias-mitigation|bias mitigation]], and accountability.
@@ -102,7 +102,7 @@ The metrics used to certify explanation quality do not measure the fit. In a pre
 
 A recommender can carry explanations and still fail the claim they were meant to support: on single-course Moodle logs, path-based and counterfactual explanations kept ranking quality high while catalog-level popularity bias persisted after fairness training and diversity reranking, and counterfactual stability held only moderately ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Naming the features behind a recommendation says nothing about whether the pool it drew from was fair.
 
-The test is not whether an explanation is trusted but whether it enables a correction. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] compared a highlighted region against a written rationale and found the highlight cut over-reliance by 1.63 points on a medium task and 1.632 on a hard one, with the salient error driving over-reliance to a 0% mean in the hard condition; the written path explanation, which participants preferred, moved less. Explanation quality here is checkability against the case, not fluency of rationale.
+The test is not whether an explanation is trusted but whether it enables a correction. Vasconcelos et al. (2023) compared a highlighted region against a written rationale and found the highlight cut over-reliance by 1.63 points on a medium task and 1.632 on a hard one, with the salient error driving over-reliance to a 0% mean in the hard condition; the written path explanation, which participants preferred, moved less. Explanation quality here is checkability against the case, not fluency of rationale.
 
 ## Implications for Practice
 
@@ -114,7 +114,6 @@ For explainability specifically, the assignments that matter are the ones that f
 
 - **"Citations make an explanation trustworthy."** Citations behave as a **credibility cue rather than evidence of correctness**: attaching citations and authority signals to a debate interface **raised abandonment of a correct judgment for the AI's position from 15.0% to 31.8%**. Provenance made the wrong answer more persuasive, which is the opposite of the intended effect.
 - **"An explanation that satisfies users has explained the system."** The same failure of legibility appears on the security side of [[automated-assessment|automated assessment]]: [[humble-prompt-injection-ai-grading-red-team-2026|Humble's (2026) red-team]] found an everyday grading workflow could be manipulated by injected instructions. A plausible narrative and an auditable one are different artifacts.
-- **"General XAI practice transfers to education."** The [[xai-education-framework|XAI-ED framework]] (Khosravi et al., 2022) insists education has **distinctive explainability needs** beyond general XAI, because the audience includes learners who must act on the explanation rather than auditors who must certify it.
 - **"Faithfulness is a property you can claim without probing."** Measured faithfulness requires **counterfactual deletion of rubric-critical spans** alongside human ratings. Attention-to-rubric alignment reaching **78.0% against 41.7% for GPT-4 zero-shot and 32.1% for BERT** is a comparative result from that kind of probing, not from a claim about interpretability.
 
 ## Citation

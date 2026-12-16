@@ -1,7 +1,7 @@
 ---
 title: "Tekstong Refutasyon (Refutation Text)"
 created: "2026-12-14T14:39:04-05:00"
-updated: "2026-12-14T14:39:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition, scaffolding]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 foundations: [misconceptions]
 connected_concepts: [pedagogical-patterns, misconceptions, scaffolding, metacognition, generative-ai, stem-education, physics-education, medical-education, collaborative-learning, intelligent-tutoring]
-connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, llms-misconception-collaborative-learning-healthcare-2026, chatgpt-inoculation-training-verification-2026, critical-genai-use-predictors, ai-learning-companions-framework]
+connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, llms-misconception-collaborative-learning-healthcare-2026, chatgpt-inoculation-training-verification-2026, critical-genai-use-predictors, caeai-ai-companions-learning-over-performance-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

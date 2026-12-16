@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
@@ -56,7 +56,7 @@ ai_assist:
 
 **قد تزاحم الأمثلة الجهد الذي يُنتج الفهم.** فالأمثلة المحلولة تنتمي إلى العائلة نفسها التي [[desirable-difficulties|الصعوبات المرغوبة]]، لكنها تشير في الاتجاه الآخر: فهي تزيل صعوبة عن قصد. و[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|عمل على السقالة الإدراكية في الرياضيات]] يُظهر التوتّر عمليًا، حيث الدعم الذي يجعل المسألة مقروءة قد يجعلها أيضًا سهلة التفكير إلى حدّ مفرط. والسؤال ليس هل نُسند بل أيّ معالجة تتركها السقالة للمتعلّم.
 
-**الجدولة التكيّفية تتفوّق على نظام ثابت.** فـ[[adaptive-scaffolding-cognitive-engagement-its|دراسة تعليم ذكي تقارن سياسات تكيّفية]] وجدت السياستين التكيّفيتين تتفوّقان على غير [[adaptive-learning|التدريس التكيّفي]]، وسياسة [[reinforcement-learning|تعلّم التعزيز]] اختارت أمثلة موجّهة في معظم تكليفاتها مع تفوّقها مع ذلك على تسلسل ثابت. و[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] يصل إلى الاستنتاج نفسه من جهة [[help-seeking|طلب المساعدة]]: فالتوقيت التكيّفي الذي لا يُطلَق إلا على الأسئلة الغامضة يتجنّب أن يصير مشكلة انعكاس الخبرة. و[[oatutor-open-source-adaptive-tutor-2023|OATutor]] يُظهر المبدأ نفسه في مدرّس [[open-source|المصدر المفتوح]]، حيث يُرتَّب التدريب الموجّه بالأمثلة بدل تقديمه في كل مكان.
+**الجدولة التكيّفية تتفوّق على نظام ثابت.** فـ[[adaptive-scaffolding-cognitive-engagement-its|دراسة تعليم ذكي تقارن سياسات تكيّفية]] وجدت السياستين التكيّفيتين تتفوّقان على غير [[adaptive-learning|التدريس التكيّفي]]، وسياسة [[reinforcement-learning|تعلّم التعزيز]] اختارت أمثلة موجّهة في معظم تكليفاتها مع تفوّقها مع ذلك على تسلسل ثابت. و[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] يصل إلى الاستنتاج نفسه من جهة [[help-seeking|طلب المساعدة]]: فالتوقيت التكيّفي الذي لا يُطلَق إلا على الأسئلة الغامضة يتجنّب أن يصير مشكلة انعكاس الخبرة. وOATutor يُظهر المبدأ نفسه في مدرّس [[open-source|المصدر المفتوح]]، حيث يُرتَّب التدريب الموجّه بالأمثلة بدل تقديمه في كل مكان.
 
 **المثال المحلول ليس بديلًا عن التغذية الراجعة على محاولة المتعلّم نفسه.** فأدبيات الأمثلة عن الاكتساب الأولي. وبمجرد أن يُنتج الطالب عملًا، ينتقل السؤال إلى ما تقوله [[feedback|التغذية الراجعة]] عن محاولته، ومثال الحلّ الصحيح يجيب عن سؤال مختلف.
 

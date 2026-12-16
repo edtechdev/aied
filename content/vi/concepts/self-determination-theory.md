@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Tự quyết (Self-Determination Theory)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-12T17:57:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -73,7 +73,7 @@ Một khung đồng quyền chủ động giới hạn tầm với của SDT tro
 
 ## Liên hệ với các khái niệm liên quan
 
-SDT kết nối trực tiếp với [[motivation|động lực]] như cấu trúc mẹ của nó, với [[affective-computing|điện toán cảm xúc]] và [[affective-tutoring|dạy kèm cảm xúc]] cho việc thiết kế AI nhận biết cảm xúc, và với [[student-experience|trải nghiệm của sinh viên]] về cách người học trải nghiệm các môi trường có AI trung gian. Sự nhấn mạnh của lý thuyết vào tự chủ kết nối với [[self-regulated-learning|học tập tự điều chỉnh]], trong khi chiều năng lực của nó kết nối với [[self-efficacy-tutoring-learning|Cen và cộng sự (2026)]] và [[teacher-ai-competency|năng lực AI của giáo viên]]. SDT đặc biệt liên quan đến [[professional-training|đào tạo nghề nghiệp]] và [[educational-development|phát triển giáo dục]] bởi thiết kế hỗ trợ nhu cầu là một nguyên tắc có thể chuyển giao để chuẩn bị cho nhà giáo dục sử dụng AI.
+SDT kết nối trực tiếp với [[motivation|động lực]] như cấu trúc mẹ của nó, với [[affective-computing|điện toán cảm xúc]] và [[affective-tutoring|dạy kèm cảm xúc]] cho việc thiết kế AI nhận biết cảm xúc, và với [[student-experience|trải nghiệm của sinh viên]] về cách người học trải nghiệm các môi trường có AI trung gian. Sự nhấn mạnh của lý thuyết vào tự chủ kết nối với [[self-regulated-learning|học tập tự điều chỉnh]], trong khi chiều năng lực của nó kết nối với [[cen-self-efficacy-favorability-2026|Cen và cộng sự (2026)]] và [[teacher-ai-competency|năng lực AI của giáo viên]]. SDT đặc biệt liên quan đến [[professional-training|đào tạo nghề nghiệp]] và [[educational-development|phát triển giáo dục]] bởi thiết kế hỗ trợ nhu cầu là một nguyên tắc có thể chuyển giao để chuẩn bị cho nhà giáo dục sử dụng AI.
 
 **Ba nhu cầu không được nghiên cứu AI sinh tạo tác động đồng đều.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna và Jiang (2026)]] mã hóa 39 nghiên cứu theo một phân loại 20 hoạt động và phát hiện 14 hoạt động có mặt, với bảy loại liên quan đến năng lực so với năm loại cho tự chủ và hai loại cho kết nối. Sáu hoạt động vắng mặt ở mọi nghiên cứu, và phần lớn yêu cầu sinh viên phán đoán hoặc chất vấn công cụ: tạo ra các bài toán thách thức, dự đoán đầu ra của công cụ, chấm điểm những đầu ra đó và tranh luận với nó. Kết nối là nhu cầu mà tài liệu kiểm nghiệm ít nhất.
 

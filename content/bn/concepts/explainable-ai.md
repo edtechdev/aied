@@ -9,7 +9,7 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
-updated: "2026-12-12T20:58:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## বিষয়বস্তু ব্যাখ্যা বনাম ব্যবস্থার সিদ্ধান্ত ব্যাখ্যা
 
-ক্ষেত্রটির প্রতিষ্ঠাকালীন অবদান — [[xai-education-framework|XAI-ED কাঠামো]] (Khosravi প্রমুখ, 2022) — জোর দেয় শিক্ষার সাধারণ-উদ্দেশ্যের XAI-এর বাইরে *স্বতন্ত্র* ব্যাখ্যাযোগ্যতার চাহিদা আছে। তাদের মধ্যে প্রধান হলো দুটি ব্যাখ্যা-লক্ষ্যের বিভাজন:
+ক্ষেত্রটির প্রতিষ্ঠাকালীন অবদান — XAI-ED কাঠামো (Khosravi প্রমুখ, 2022) — জোর দেয় শিক্ষার সাধারণ-উদ্দেশ্যের XAI-এর বাইরে *স্বতন্ত্র* ব্যাখ্যাযোগ্যতার চাহিদা আছে। তাদের মধ্যে প্রধান হলো দুটি ব্যাখ্যা-লক্ষ্যের বিভাজন:
 
 - **বিষয়বস্তু-ব্যাখ্যা** *কনটেন্ট* স্পষ্ট করে: কেন একটি ইঙ্গিত একটি [[misconceptions|ভুল ধারণাকে]] সম্বোধন করে, কেন একটি উত্তর ভুল, কীভাবে একটি পদার্থবিজ্ঞানের ফলাফল নীতি থেকে অনুসরণ করে। এগুলো [[pedagogy|শিক্ষাবিজ্ঞানিক]] ব্যাখ্যা যা [[scaffolding|স্ক্যাফোল্ডিং]], [[feedback|প্রতিক্রিয়া]] ও [[metacognition|অধিজ্ঞানকে]] সমর্থন করে।
 - **ব্যবস্থা-সিদ্ধান্ত ব্যাখ্যা** *মডেলটি* স্পষ্ট করে: কেন এই শিক্ষার্থীকে এই কার্যকলাপ দেওয়া হলো, কেন ব্যবস্থা পূর্বাভাস দেয় এই শিক্ষার্থী ঝুঁকিতে, কোন প্রমাণ একটি নলেজ-ট্রেসিং বা [[learning-analytics|শিখন বিশ্লেষণের]] পূর্বাভাসকে সমর্থন করে। এগুলো স্বচ্ছতা-ব্যাখ্যা যা [[trust-calibration|বিশ্বাস ক্রমাঙ্কন]], [[bias-mitigation|পক্ষপাত প্রশমন]] ও জবাবদিহিতা সমর্থন করে।
@@ -104,7 +104,7 @@ Kainth (2026) যুক্তি দেন যে একটি সিদ্ধ�
 
 একটি সুপারিশকারী ব্যাখ্যা বহন করেও যে দাবিকে সমর্থন করার জন্য সেগুলো তৈরি ছিল তা ব্যর্থ হতে পারে: একক-কোর্সের Moodle লগে পথ-ভিত্তিক ও পাল্টা-তথ্যগত ব্যাখ্যা র‍্যাংকিংয়ের গুণমান উচ্চ রাখলেও ক্যাটালগ-স্তরের জনপ্রিয়তা-পক্ষপাত ন্যায্যতা-প্রশিক্ষণ ও বৈচিত্র্য পুনঃর‍্যাংকিংয়ের পরেও টিকে ছিল, এবং পাল্টা-তথ্যগত স্থিতিশীলতা কেবল মাঝারিভাবে বজায় ছিল ([[fair-explainable-edu-recommendations|Evangelista ও Bukhari (2026)]])। একটি সুপারিশের পিছনের বৈশিষ্ট্যগুলোর নাম উল্লেখ করা এই বলে না যে যে পুল থেকে এটি টেনেছে তা ন্যায্য ছিল।
 
-পরীক্ষাটি এই নয় যে ব্যাখ্যায় আস্থা রাখা হয় কি না, বরং এটি একটি সংশোধন সক্ষম করে কি না। [[explanations-reduce-overreliance-decision-2023|Vasconcelos প্রমুখ (2023)]] একটি হাইলাইট করা অঞ্চলের সঙ্গে লিখিত যুক্তির তুলনা করে দেখেছেন হাইলাইট মাঝারি কাজে অতিরিক্ত নির্ভরতা ১.৬৩ পয়েন্ট এবং কঠিন কাজে ১.৬৩২ পয়েন্ট কমিয়েছে, আর কঠিন শর্তে স্পষ্ট ত্রুটিটি অতিরিক্ত নির্ভরতাকে ০% গড়ে নামিয়েছে; লিখিত পথ-ব্যাখ্যা, যা অংশগ্রহণকারীরা পছন্দ করেছেন, কম সরেছে। এখানে ব্যাখ্যার গুণ মানে কেসের বিপরীতে যাচাইযোগ্যতা, যুক্তির সাবলীলতা নয়।
+পরীক্ষাটি এই নয় যে ব্যাখ্যায় আস্থা রাখা হয় কি না, বরং এটি একটি সংশোধন সক্ষম করে কি না। Vasconcelos প্রমুখ (2023) একটি হাইলাইট করা অঞ্চলের সঙ্গে লিখিত যুক্তির তুলনা করে দেখেছেন হাইলাইট মাঝারি কাজে অতিরিক্ত নির্ভরতা ১.৬৩ পয়েন্ট এবং কঠিন কাজে ১.৬৩২ পয়েন্ট কমিয়েছে, আর কঠিন শর্তে স্পষ্ট ত্রুটিটি অতিরিক্ত নির্ভরতাকে ০% গড়ে নামিয়েছে; লিখিত পথ-ব্যাখ্যা, যা অংশগ্রহণকারীরা পছন্দ করেছেন, কম সরেছে। এখানে ব্যাখ্যার গুণ মানে কেসের বিপরীতে যাচাইযোগ্যতা, যুক্তির সাবলীলতা নয়।
 
 ## জবাবদিহিতা-চর্চা হিসেবে ব্যাখ্যাযোগ্যতা শেখানো
 
@@ -116,7 +116,6 @@ Kainth (2026) যুক্তি দেন যে একটি সিদ্ধ�
 
 - **"উদ্ধৃতি কোনো ব্যাখ্যাকে বিশ্বাসযোগ্য করে।"** উদ্ধৃতি **নির্ভুলতার প্রমাণ নয়, বিশ্বাসযোগ্যতার সংকেত** হিসেবে আচরণ করে: একটি বিতর্ক-ইন্টারফেসে উদ্ধৃতি ও কর্তৃত্ব-সংকেত যুক্ত করলে **এআইয়ের অবস্থানের পক্ষে সঠিক বিচার পরিত্যাগ 15.0% থেকে 31.8%-এ** উঠেছে। উৎস-উল্লেখ ভুল উত্তরকে আরও প্ররোচক করে তুলেছে, যা অভীষ্ট প্রভাবের বিপরীত।
 - **"ব্যবহারকারীকে সন্তুষ্ট করা ব্যাখ্যা ব্যবস্থাটি ব্যাখ্যা করেছে।"** পাঠযোগ্যতার একই ব্যর্থতা [[automated-assessment|স্বয়ংক্রিয় মূল্যায়নের]] নিরাপত্তা দিকে দেখা যায়: [[humble-prompt-injection-ai-grading-red-team-2026|Humble-এর (2026) রেড-টিম]] দেখেছে একটি দৈনন্দিন গ্রেডিং কর্মপ্রবাহ ইনজেক্ট করা নির্দেশনায় কারসাজি করা যায়। বিশ্বাসযোগ্য আখ্যান আর নিরীক্ষণযোগ্য আখ্যান ভিন্ন উপাদান।
-- **"সাধারণ XAI চর্চা শিক্ষায় স্থানান্তরযোগ্য।"** [[xai-education-framework|XAI-ED কাঠামো]] (Khosravi প্রমুখ, 2022) জোর দেয় শিক্ষার সাধারণ XAI-এর বাইরে **স্বতন্ত্র ব্যাখ্যাযোগ্যতার চাহিদা** আছে, কারণ শ্রোতার মধ্যে শিক্ষার্থীরা আছে যাদের ব্যাখ্যার ভিত্তিতে কাজ করতে হয়, এমন নিরীক্ষক নয় যাদের তা প্রত্যয়ন করতে হয়।
 - **"বিশ্বস্ততা এমন ধর্ম যা যাচাই ছাড়াই দাবি করা যায়।"** মাপা বিশ্বস্ততার জন্য প্রয়োজন **রুব্রিক-সংকটপূর্ণ অংশের প্রতিফলিত-তথ্য অপসারণ** এবং মানব রেটিংস। রুব্রিকে মনোযোগের সামঞ্জস্য **GPT-4 জিরো-শটে 41.7% ও BERT-এ 32.1%-এর বিপরীতে 78.0%**-এ পৌঁছানো সেই ধরনের যাচাই থেকে প্রাপ্ত তুলনামূলক ফল, ব্যাখ্যাযোগ্যতা সম্পর্কে কোনো দাবি থেকে নয়।
 
 ## উদ্ধৃতি

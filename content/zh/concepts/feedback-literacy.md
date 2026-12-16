@@ -1,7 +1,7 @@
 ---
 title: 反馈素养
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -78,7 +78,6 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 - **[[generative-ai|GenAI]] 使能的反馈 [[student-engagement|投入]] 框架：** [[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson 与 Yan（2025）]]（Boud 与 Dawson 是反馈素养研究的领军学者）主张 GenAI 可以*使能* 学生的反馈投入，把一个循环式的自我-[[regulation|调节]] 反馈模型映射到引出/加工/实施的阶段上。
 - **AI 反馈的到来没有 [[teacher-role|教师]] 的框架：** [[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 与 Palmqvist（2026）]] 主张，GenAI 使反馈素养*更* 有要求，因为回应是交互式生成的，没有教师的即时框架：学生必须解读、评估、投入并使用它们——包括判断一个回应何时过于抽象、何时该坚持、何时该回到常规资源。在他们跨八次交换的演示中，简化与可用的结构只在学习者干预之后才出现，使反馈投入的引出/加工/实施循环成为学生必须自己驱动的东西（[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson 与 Yan]] 为 GenAI 映射了这一循环；[[self-regulated-learning|自我调节学习]]）。
 - **AI 辅助写作与 EAP 中的反馈素养：** [[rethinking-ai-writing-feedback-literacy|反馈素养脚本]] 与 [[feedback-literacy-scripts-eap-writing|第二评定者机制]] 训练学生在写作修改中批判性地投入 AI 反馈，把修改推向论点层面的改善而非表层编辑。
-- **面向素养发展的自动化反馈工具：** [[tubino-adachi-ai-automated-feedback-literacy|Tubino 与 Adachi（2025）]] 主张，AI 自动化反馈工具应被重新框定为*发展* 学生反馈素养的工具，而不只是提供更多反馈。
 - **同伴反馈与反馈素养：** [[irwin-muller-efl-peer-feedback-literacy|Irwin 与 Muller（2025）]] 把 GenAI 置于 EFL 同伴反馈之内以训练反馈素养，并实现口语课上的采纳，而 [[scaffolding-srl-feedback-genai-human-peers|脚手架研究]] 比较 GenAI 与人类同伴在培育自我调节式反馈上的效果。
 - **反馈被存为持久、可咨询的数据。** 把 ChatGPT 与 [[eportfolio|电子档案袋]] 配对，同时提升了口语表现与反馈素养（后者 partial η² = 0.218），因为学生把来自教师、同伴与 AI 的归档反馈当作需要调和的数据，而非一次性的纠正（[[sutama-chatgpt-eportfolio-speaking-2026|Laksana 等人（2026）]]）。
 - **学习分析与 GenAI [[visualization|仪表板]] 中的反馈素养：** [[jin-genai-learning-analytics-feedback-literacy|Jin 等人（2025）]] 从反馈素养的视角审视学生如何感知 GenAI 驱动的 [[learning-analytics|学习分析]] 反馈。

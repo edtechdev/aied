@@ -1,7 +1,7 @@
 ---
 title: المراقبة عن بعد
 created: "2026-10-12T21:05:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -62,7 +62,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **الخصوصية والموافقة.** تنفذ AIPS باستمرار إلى صور الوجه وأنماط الصوت و[[sensor-and-gaze-analytics|النظر]] وديناميكات ضربات المفاتيح، في كثير من الأحيان عبر مراقبة سمعية بصرية مستمرة. ويجب أن يتوافق التعامل مع البيانات مع أطر مثل اللائحة العامة لحماية البيانات ومشروع قانون حماية البيانات الشخصية الهندي، وأن يقتضي موافقة واضحة وتعاملًا آمنًا مع البيانات الحيوية. وفي كثير من الأحيان لا يكون للطلاب خيار سوى قبول المراقبة إن أرادوا أداء امتحان، ما يثير مسائل بشأن كون الموافقة طوعية فعلًا.([[privacy|الخصوصية]])
 - **الموجبات الكاذبة والاتهامات الكاذبة والقلق.** قد تُبلّغ الأنظمة عن سلوك حميد (إبعاد النظر، وتعديل الوضعية) كمشتبه به، ما يآكل ثقة الطالب وينتج اتهامات غش كاذبة — خاصة حيث يفتقر المراقبون أو المتقدمون للاختبار إلى الكفاءة.
 - **التوتر وقلق الاختبار.** إن أداء امتحان مراقَب هو بذاته مصدر توتر وقلق كبيرين. فالمراقبة المستمرة، والخوف من الإبلاغ الكاذب، وضغط المراقبة يمكن أن ترفع قلق الاختبار وتضعف الأداء — ووفق الدليل، قد يكون الطلاب المتوترون *أكثر* عرضة للجوء إلى السلوك الخائن، ما يعني أن المراقبة يمكن أن تكون معاكسة. فالمراقَدة مرهقة ويمكنها أن تحرّك بذاتها السلوك غير الأخلاقي الذي تهدف إلى منعه.
-- **مبرر النزاهة لم يصمد أمام أكبر اختبار.** على أربع موجات و1,760 طالبًا في 105 مقررات، رفعت المراقبة قلق الاختبار (β = 0.60، p < 0.001) لكنها لم تؤثر على إغراء الغش أو الصعوبة المتصوّرة أو الدرجات، فلم تُعوَّض كلفة المراقبة بالردع ([[conijn-fear-big-brother-proctored-exams-2022|كونيجن وزملاؤه (2022)]]).
 - **الإنصاف والفجوة الرقمية.** يعمل اعتماد الأجهزة، والإنترنت غير المستقر، والإضاءة، وتفاوت العتاد على تفضيل طلاب الريف ومنخفضي النطاق الترددي بشكل غير متناسب؛ ويمكن أن تتفاوت دقة النموذج عبر الفئات السكانية والبيئات، مخاطرةً بإبلاغ غير منصف.([[digital-divide|الفجوة الرقمية]]) و[[equity-in-ai-education|الإنصاف]] وتُظهر مراجعة نطاقية للمراقبة في تقويم [[nursing-education|التمريض]] أن هذه ليست حالة حدّية: فقد أفادت أربع من دراساتها الست المضمّنة بمشكلات اتصال بالإنترنت، وأفادت واحدة بفترات انقطاع الأحمال إلى جانب حزم بيانات محدودة، وكان تعارض الأجهزة وأعطال إضافات المتصفح وفحوص البيئة الفاشلة أمرًا روتينيًا — فلا تفاوت بنيوي لا انحياز نموذج فحسب هو ما يحدد من يمكن تقويمه إطلاقًا.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **ثغرات الكشف وسباق التسلح.** يبقى انتحال الهوية (الصور/إخفاء الفيديو)، واستخدام المتصفح، والنسخ واللصق صعب الرصد بموثوقية؛ ودقة الكشف محدودة بحدود مجموعات البيانات، وتقييم نموذج واحد، وثغرات إعادة الإنتاج. ولا تحل المراقبة مشكلة النزاهة بالكامل، ويمكن أن تخلق إحساسًا كاذبًا بالأمان.
 - يزيل الذكاء الاصطناعي القابل للارتداء الإشارة السلوكية التي تعتمد عليها المراقبة: يجادل [[corbin-ai-glasses-wearable-ai-assessment-2026|كوربين وآخرون (2026)]] بأن نظارات الذكاء الاصطناعي وسدادات الأذن والمعينات السمعية الممكّنة بالذكاء الاصطناعي تقدّم مساعدة خفية بلا إزاحة للنظر أو انحراف للانتباه أو إشارة وضعية، فتفقد المراقبة و[[cognitive-surrender|تسليم الأجهزة]] الإشارات التي تعتمد عليها.

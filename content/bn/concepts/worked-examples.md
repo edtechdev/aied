@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -56,7 +56,7 @@ ai_assist:
 
 **উদাহরণ সেই শ্রম সরিয়ে দিতে পারে যা বোঝাপড়া তৈরি করে।** কাজ-উদাহরণ [[desirable-difficulties|কাঙ্ক্ষিত কঠিনতা]]-র একই পরিবারের, কিন্তু তারা উল্টো দিকে নির্দেশ করে: তারা ইচ্ছাকৃতভাবে একটি কঠিনতা সরায়। [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|গণিতে অনুভূতি-ভিত্তিক সাহায্য-কাঠামোর কাজ]] অনুশীলনে সেই টানাপোড়েন দেখায়, যেখানে যে সহায়তা একটি সমস্যাকে পাঠযোগ্য করে তা তাকে চিন্তা করার জন্য অতিসহজও করে দিতে পারে। প্রশ্ন হলো সহায়তা-কাঠামো দেবেন কি না তা নয়, বরং সহায়তাটি কোন প্রক্রিয়াকরণ শিক্ষার্থীর জন্য রেখে দেয়।
 
-**অভিযোজিত সময়সূচি স্থির খাদ্যের চেয়ে ভালো।** [[adaptive-scaffolding-cognitive-engagement-its|অভিযোজিত নীতি তুলনা করা একটি বুদ্ধিদীপ্ত শিক্ষাদান গবেষণা]] দেখেছে দুটি অভিযোজিত নীতিই অ-[[adaptive-learning|অভিযোজিত শিক্ষাদনকে]] ছাড়িয়েছে, এবং [[reinforcement-learning|শিক্ষায় এআই-এ রিইনফোর্সমেন্ট লার্নিং]] নীতিটি তার বেশিরভাগ বরাদ্দে নির্দেশিত উদাহরণ বেছে নিয়েও একটি স্থির ক্রমকে ছাড়িয়ে গেছে। [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|সহায়তা চাওয়ার]] দিক থেকে একই সিদ্ধান্তে পৌঁছায়: কেবল অস্পষ্ট প্রশ্নে কাজ করা অভিযোজিত সময় নির্ধারণ বিশেষজ্ঞতা-প্রত্যাবর্তন সমস্যা হয়ে ওঠা এড়ায়। [[oatutor-open-source-adaptive-tutor-2023|OATutor]] একটি [[open-source|ওপেন সোর্স]] টিউটরে একই নীতি দেখায়, যেখানে উদাহরণ-নির্দেশিত অনুশীলন সর্বত্র দেওয়ার বদলে ক্রমানুসারে সাজানো হয়।
+**অভিযোজিত সময়সূচি স্থির খাদ্যের চেয়ে ভালো।** [[adaptive-scaffolding-cognitive-engagement-its|অভিযোজিত নীতি তুলনা করা একটি বুদ্ধিদীপ্ত শিক্ষাদান গবেষণা]] দেখেছে দুটি অভিযোজিত নীতিই অ-[[adaptive-learning|অভিযোজিত শিক্ষাদনকে]] ছাড়িয়েছে, এবং [[reinforcement-learning|শিক্ষায় এআই-এ রিইনফোর্সমেন্ট লার্নিং]] নীতিটি তার বেশিরভাগ বরাদ্দে নির্দেশিত উদাহরণ বেছে নিয়েও একটি স্থির ক্রমকে ছাড়িয়ে গেছে। [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|সহায়তা চাওয়ার]] দিক থেকে একই সিদ্ধান্তে পৌঁছায়: কেবল অস্পষ্ট প্রশ্নে কাজ করা অভিযোজিত সময় নির্ধারণ বিশেষজ্ঞতা-প্রত্যাবর্তন সমস্যা হয়ে ওঠা এড়ায়। OATutor একটি [[open-source|ওপেন সোর্স]] টিউটরে একই নীতি দেখায়, যেখানে উদাহরণ-নির্দেশিত অনুশীলন সর্বত্র দেওয়ার বদলে ক্রমানুসারে সাজানো হয়।
 
 **একটি কাজ-উদাহরণ শিক্ষার্থীর নিজের চেষ্টার প্রতিক্রিয়ার বিকল্প নয়।** উদাহরণ-সাহিত্য প্রাথমিক অর্জন নিয়ে। শিক্ষার্থী যখন কাজ তৈরি করছে, তখন প্রশ্ন সরে যায় [[feedback|প্রতিক্রিয়া]] তাদের চেষ্টা সম্পর্কে কী বলে তার দিকে, আর সঠিক সমাধানের একটি উদাহরণ ভিন্ন প্রশ্নের উত্তর দেয়।
 

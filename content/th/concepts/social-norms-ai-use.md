@@ -12,7 +12,7 @@ confidence: medium
 contributors: [editor]
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
@@ -22,7 +22,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-10T23:27:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -81,7 +81,7 @@ updated: "2026-12-10T23:27:00-05:00"
 
 ## เหตุใดการเฝ้าติดตามจึงไม่ได้ยุติบรรทัดฐาน
 
-เมื่อสถาบันพยายามแทนที่บรรทัดฐานที่ไม่เป็นทางการด้วยการเฝ้าติดตามอย่างเป็นทางการ หลักฐานกลับสอดคล้องกันและไม่น่าชื่นชม [[conijn-fear-big-brother-proctored-exams-2022|การศึกษาแบบสี่ระลอกในนักศึกษา 1,760 คนจาก 105 รายวิชา]]พบว่าการคุมสอบออนไลน์เพิ่ม[[anxiety-and-stress|ความวิตกกังวลในการสอบ]]อย่างมีนัยสำคัญ และไม่มีผลต่อสิ่งจูงใจที่จะโกงเลย มันยังไม่เปลี่ยนความยากที่รับรู้หรือผลการสอบด้วย ต้นทุนด้านความวิตกกังวลกระจุกตัวอยู่ที่ผู้เรียนที่เปราะบางอยู่แล้ว รวมถึงผู้ที่มีสภาพแวดล้อมที่บ้านอ่อนแอกว่าและเทคโนโลยีที่เชื่อถือได้น้อยกว่า
+เมื่อสถาบันพยายามแทนที่บรรทัดฐานที่ไม่เป็นทางการด้วยการเฝ้าติดตามอย่างเป็นทางการ หลักฐานกลับสอดคล้องกันและไม่น่าชื่นชม การศึกษาแบบสี่ระลอกในนักศึกษา 1,760 คนจาก 105 รายวิชาพบว่าการคุมสอบออนไลน์เพิ่ม[[anxiety-and-stress|ความวิตกกังวลในการสอบ]]อย่างมีนัยสำคัญ และไม่มีผลต่อสิ่งจูงใจที่จะโกงเลย มันยังไม่เปลี่ยนความยากที่รับรู้หรือผลการสอบด้วย ต้นทุนด้านความวิตกกังวลกระจุกตัวอยู่ที่ผู้เรียนที่เปราะบางอยู่แล้ว รวมถึงผู้ที่มีสภาพแวดล้อมที่บ้านอ่อนแอกว่าและเทคโนโลยีที่เชื่อถือได้น้อยกว่า
 
 อีกสองการศึกษาอธิบายว่าเหตุใดการเฝ้าติดตามจึงเป็นเครื่องมือที่แย่สำหรับการตั้งบรรทัดฐาน [[harerimana-remote-proctoring-nursing-scoping-2026|การทบทวนแบบกำหนดขอบเขต (scoping review) เรื่องการคุมสอบทางไกล]]พบว่าการเฝ้าติดตามถูกรับรู้อย่างกว้างขวางว่ายับยั้งการประพฤติผิด แต่กระนั้นอาจารย์ในแอฟริกาใต้รายงานว่ายังมีการทุจริตต่อเนื่องแม้มีการเฝ้าติดตามอย่างจริงจัง สถานการณ์ที่ Khalil และคณะ (2022) เรียกว่า "จริยธรรมใต้ดิน" และการแจ้งเตือนเล็ก ๆ ที่เกิดบ่อยครั้งก็ก่อผลบวกเท็จและงานตรวจทานของคณาจารย์ การเฝ้าติดตามซื้อความร่วมมือได้ด้วยความกลัวการถูกจับ ไม่ใช่ด้วยความมุ่งมั่นต่อมาตรฐานร่วม [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|แบบจำลองการประเมินภายใต้ข้อมูลที่ไม่สมบูรณ์]]ทำให้กลไกคมชัดขึ้น: การยับยั้งขึ้นอยู่กับความสามารถของเครื่องตรวจจับในการแยกแยะระหว่างการใช้ที่ซ่อนเร้นกับงานที่ชอบธรรม มากกว่าอัตราการจับได้ และเมื่อผลบวกเท็จเพิ่มเร็วกว่าผลบวกจริง ผู้เรียนก็ถอนตัวออกจากระบบแทนที่จะปฏิบัติตาม ผลลัพธ์เพิ่มเติมของมันคือข้อที่กระทบบรรทัดฐานโดยตรง: การเฝ้าติดตามลดความน่าดึงดูดของการใช้ที่ซ่อนเร้น แต่ไม่ได้เพิ่ม[[ai-use-disclosure|การเปิดเผย]] ผู้เรียนจะเคลื่อนไปสู่ความเปิดเผยก็ต่อเมื่อการรายงานปลอดภัยกว่าหรือมีคุณค่ามากกว่าการปิดบัง และการห้ามอาจทำให้การปิดบังน่าดึงดูดกว่าการปฏิบัติตาม
 

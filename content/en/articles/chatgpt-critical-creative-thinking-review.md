@@ -1,7 +1,7 @@
 ---
 title: "The cognitive impact of ChatGPT in higher education: A systematic review of critical and creative thinking outcomes"
 created: "2026-05-16T04:33:04-04:00"
-updated: "2026-09-20T08:50:26-04:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking, learning-design]
 pedagogy: [metacognition, scaffolding]
@@ -11,6 +11,15 @@ audience: [instructors, researchers]
 level: [higher ed]
 sources: ['raw/papers/chatgpt-critical-creative-thinking-review.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Li, Cui, and Hagedorn (2026) conducted a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] of **67 empirical studies** (2022–2025) examining how [[generative-ai|ChatGPT]] influences university students' critical and creative thinking. Using a dual-lens framework — convergent ([[critical-thinking|critical thinking]]) and divergent (creative thinking) processes — the review reveals that ChatGPT's cognitive effects are fundamentally contingent on **[[pedagogy|pedagogical]] framing**, not the tool itself.
@@ -109,7 +118,7 @@ The **boundary object** function — ChatGPT's interpretive flexibility across d
 2. **Explicitly teach AI literacy for epistemic vigilance** — Integrate modules on prompt refinement, hallucination recognition, bias detection, and contextual interpretation. Addresses the [[ai-literacy-assessment-misalignment|self-report vs. performance gap]] in [[ai-ed-evaluation|AI evaluation]] skills.
 3. **Design tasks that co-activate CT and CrT through recursive inquiry** — Open-ended case studies, argumentative writing with multi-perspective AI dialogue, [[project-based-learning|project-based]] tasks requiring both generation and analytical reflection. This is the practical implementation of the dual-lens framework.
 4. **Implement reflection protocols for cognitive [[regulation|regulation]]** — Guided prompts after each interaction: "What was most useful/misleading?", "How did this shape your thinking?", "What would you change in your next prompt?" Reinforces [[metacognition|metacognitive monitoring]].
-5. **Leverage ChatGPT as a connective node for interdisciplinary thinking** — Cross-domain tasks that draw on ChatGPT's broad knowledge while critically examining disciplinary assumptions. Supports [[ai-learning-companions-framework|dialogic partner]] and connectivist learning.
+5. **Leverage ChatGPT as a connective node for interdisciplinary thinking** — Cross-domain tasks that draw on ChatGPT's broad knowledge while critically examining disciplinary assumptions. Supports [[caeai-ai-companions-learning-over-performance-2026|dialogic partner]] and connectivist learning.
 6. **Position feedback as a multi-source process** — Triangulate [[ai-feedback-quality|AI feedback]] with [[peer-assessment|peer assessment]], instructor input, and [[self-assessment|self-assessment]]. Creates [[feedback|multi-source feedback loops]] that mitigate overreliance.
 
 ## Implications for the Knowledge Base
@@ -120,7 +129,7 @@ This review is a **keystone synthesis** connecting multiple threads in the AI ed
 - **[[metacognition|metacognition]]** identifies the same suppression risk and regulatory mechanisms the review documents at scale across 67 studies
 - **[[ai-literacy-assessment-misalignment|Zhang et al., 2026]]** explains why students struggle to calibrate AI evaluation — the review confirms this as a critical moderator
 - **[[human-in-the-loop-ai|human-in-the-loop]]** provides implementation architectures for the scaffolding strategies recommended
-- **[[ai-learning-companions-framework|Khosravi et al. (2026)]]** offers design paradigms aligned with "dialogic partner" and "boundary object" concepts
+- **[[caeai-ai-companions-learning-over-performance-2026|Khosravi et al. (2026)]]** offers design paradigms aligned with "dialogic partner" and "boundary object" concepts
 - **[[feedback|Feedback Loop]]** operationalizes the multi-source feedback recommendation
 - **[[educational-development|educational development]]** is essential — educators need training to implement these scaffolds
 - **[[student-experience|student experience]]** captures the learner perspective on usage patterns

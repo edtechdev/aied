@@ -1,7 +1,7 @@
 ---
 title: AI 使用的社会规范
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -85,7 +85,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## 为什么监控不能解决规范
 
-当机构试图用正式监控取代非正式规范时，证据是一致的，而且不客气。[[conijn-fear-big-brother-proctored-exams-2022|一项跨 105 门课程、1,760 名学生的四波研究]] 发现，在线监考显著提高[[anxiety-and-stress|考试焦虑]]，却对作弊的诱惑没有影响。它也没有改变感知难度或考试表现。焦虑代价集中在已经脆弱的学生身上，包括家庭环境较差、技术不太可靠的学生。
+当机构试图用正式监控取代非正式规范时，证据是一致的，而且不客气。一项跨 105 门课程、1,760 名学生的四波研究 发现，在线监考显著提高[[anxiety-and-stress|考试焦虑]]，却对作弊的诱惑没有影响。它也没有改变感知难度或考试表现。焦虑代价集中在已经脆弱的学生身上，包括家庭环境较差、技术不太可靠的学生。
 
 另外两项研究解释了为什么监控是规范设定的糟糕工具。[[harerimana-remote-proctoring-nursing-scoping-2026|一项远程监考的范围综述]] 发现，监控被广泛感知为能威慑不当行为，但南非讲师报告尽管有主动监控仍有持续的不诚实，Khalil 等人（2022）称之为"地下伦理"，频繁的小警报产生假阳性与教师复核工作。监控通过害怕被发现来购买顺从，而非通过对共享标准的承诺。[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|一个不完美信息下的评估模型]] 把机制讲得更尖锐：威慑取决于检测器区分隐藏使用与合法工作的能力，而非其检出率，而当假阳性上升快于真阳性时，学生会脱离这个系统而不是服从它。它进一步的结果直接落在规范上：监控降低隐藏使用的吸引力，却不增加 [[ai-use-disclosure|披露]]。学生只有在报告比隐藏更安全或更有价值时才走向开放，而一项禁令可以让隐藏比服从更有吸引力。
 

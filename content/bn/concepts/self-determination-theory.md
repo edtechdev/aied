@@ -1,7 +1,7 @@
 ---
 title: "আত্ম-নির্ধারণ তত্ত্ব (SDT)"
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-10T19:57:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 translation_of: concepts/self-determination-theory
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -71,7 +71,7 @@ ai_assist:
 
 ## সংশ্লিষ্ট ধারণার সঙ্গে সংযোগ
 
-SDT সরাসরি [[motivation|প্রেরণা]]-র সঙ্গে তার মূল ধারণা হিসেবে, আবেগ-সচেতন এআই নকশার জন্য [[affective-computing|আবেগীয় কম্পিউটিং]] ও [[affective-tutoring|আবেগীয় শিক্ষকতা]]-র সঙ্গে, এবং শিক্ষার্থীরা এআই-মধ্যস্থ পরিবেশ কীভাবে অনুভব করে তা নিয়ে [[student-experience|শিক্ষার্থী অভিজ্ঞতা]]-র সঙ্গে সংযুক্ত। তত্ত্বের স্বায়ত্তশাসনের উপর গুরুত্ব [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]]-এর সঙ্গে সংযুক্ত, যখন এর দক্ষতা মাত্রা [[self-efficacy-tutoring-learning|Cen et al. (2026)]] ও [[teacher-ai-competency|শিক্ষক এআই দক্ষতা]]-র সঙ্গে সংযুক্ত। SDT [[professional-training|পেশাদার প্রশিক্ষণ]] ও [[educational-development|শিক্ষাগত উন্নয়ন]]-এর ক্ষেত্রে বিশেষভাবে প্রাসঙ্গিক, কারণ চাহিদা-সমর্থক নকশা হলো শিক্ষকদের এআই ব্যবহারের জন্য প্রস্তুত করার একটি স্থানান্তরযোগ্য নীতি।
+SDT সরাসরি [[motivation|প্রেরণা]]-র সঙ্গে তার মূল ধারণা হিসেবে, আবেগ-সচেতন এআই নকশার জন্য [[affective-computing|আবেগীয় কম্পিউটিং]] ও [[affective-tutoring|আবেগীয় শিক্ষকতা]]-র সঙ্গে, এবং শিক্ষার্থীরা এআই-মধ্যস্থ পরিবেশ কীভাবে অনুভব করে তা নিয়ে [[student-experience|শিক্ষার্থী অভিজ্ঞতা]]-র সঙ্গে সংযুক্ত। তত্ত্বের স্বায়ত্তশাসনের উপর গুরুত্ব [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]]-এর সঙ্গে সংযুক্ত, যখন এর দক্ষতা মাত্রা [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] ও [[teacher-ai-competency|শিক্ষক এআই দক্ষতা]]-র সঙ্গে সংযুক্ত। SDT [[professional-training|পেশাদার প্রশিক্ষণ]] ও [[educational-development|শিক্ষাগত উন্নয়ন]]-এর ক্ষেত্রে বিশেষভাবে প্রাসঙ্গিক, কারণ চাহিদা-সমর্থক নকশা হলো শিক্ষকদের এআই ব্যবহারের জন্য প্রস্তুত করার একটি স্থানান্তরযোগ্য নীতি।
 
 **উৎপাদমূলক-এআই গবেষণা তিনটি চাহিদা সমানভাবে অনুশীলন করে না।** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] 20-কার্যকলাপ শ্রেণীবিভাগের বিপরীতে 39টি গবেষণা কোড করেছেন এবং 14টি কার্যকলাপ উপস্থিত পেয়েছেন, যার মধ্যে দক্ষতা-সম্পর্কিত সাতটি প্রকার, স্বায়ত্তশাসনের জন্য পাঁচটি এবং সম্পর্কিততার জন্য দুটি। ছয়টি কার্যকলাপ প্রতিটি গবেষণায় অনুপস্থিত ছিল, এবং অধিকাংশ ক্ষেত্রে শিক্ষার্থীকে সরঞ্জামটির বিচার বা চ্যালেঞ্জ করতে বলা হয়: চ্যালেঞ্জিং সমস্যা তৈরি করা, সরঞ্জামের ফলাফল পূর্বানুমান করা, সেই ফলাফলের মান নির্ধারণ করা এবং এর সঙ্গে বিতর্ক করা। সম্পর্কিততা হলো সেই চাহিদা যা সাহিত্য সবচেয়ে কম পরীক্ষা করেছে।
 

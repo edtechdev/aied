@@ -7,7 +7,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 translation_of: concepts/self-determination-theory
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-10T22:03:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -73,7 +73,7 @@ Ramy współsprawczości ograniczają zasięg SDT w edukacji zapośredniczonej p
 
 ## Powiązania z pokrewnymi konceptami
 
-SDT łączy się bezpośrednio z [[motivation|motywacją]] jako konstruktem nadrzędnym, z [[affective-computing|przetwarzaniem afektywnym]] i [[affective-tutoring|korepetycją afektywną]] w projektowaniu AI świadomej emocji oraz z [[student-experience|doświadczeniem studenta]] w tym, jak uczący się przeżywają środowiska zapośredniczone przez AI. Nacisk teorii na autonomię łączy się z [[self-regulated-learning|samoregulowanym uczeniem się]], a jej wymiar kompetencji z [[self-efficacy-tutoring-learning|Cen i in. (2026)]] i [[teacher-ai-competency|kompetencją nauczycieli w zakresie AI]]. SDT jest szczególnie istotna dla [[professional-training|szkolenia zawodowego]] i [[educational-development|rozwoju edukacyjnego]], bo projektowanie wspierające potrzeby jest przenośną zasadą przygotowania edukatorów do korzystania z AI.
+SDT łączy się bezpośrednio z [[motivation|motywacją]] jako konstruktem nadrzędnym, z [[affective-computing|przetwarzaniem afektywnym]] i [[affective-tutoring|korepetycją afektywną]] w projektowaniu AI świadomej emocji oraz z [[student-experience|doświadczeniem studenta]] w tym, jak uczący się przeżywają środowiska zapośredniczone przez AI. Nacisk teorii na autonomię łączy się z [[self-regulated-learning|samoregulowanym uczeniem się]], a jej wymiar kompetencji z [[cen-self-efficacy-favorability-2026|Cen i in. (2026)]] i [[teacher-ai-competency|kompetencją nauczycieli w zakresie AI]]. SDT jest szczególnie istotna dla [[professional-training|szkolenia zawodowego]] i [[educational-development|rozwoju edukacyjnego]], bo projektowanie wspierające potrzeby jest przenośną zasadą przygotowania edukatorów do korzystania z AI.
 
 **Trzy potrzeby nie są ćwiczone równomiernie przez badania nad generatywną AI.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna i Jiang (2026)]] zakodowali 39 badań względem klasyfikacji 20 aktywności i znaleźli 14 obecnych aktywności, z siedmioma typami związanymi z kompetencją wobec pięciu dla autonomii i dwóch dla relacyjności. Sześć aktywności było nieobecnych w każdym badaniu, a większość z nich prosi studenta o ocenę lub zakwestionowanie narzędzia: tworzenie wymagających problemów, przewidywanie wyników narzędzia, ocenianie tych wyników i dyskutowanie z nim. Relacyjność to potrzeba, którą literatura testuje najrzadziej.
 

@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede ayudarme la IA a dar mejor retroalimentación a escala?"
 created: "2026-09-22T18:40:51-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -66,7 +66,7 @@ La métrica tentadora es la calidad de lo que escribe el modelo. Es también la 
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] aleatorizaron a 70 estudiantes que escribían ensayos argumentativos en persa en tres grupos. La [[prompt-engineering|indicación con cadena de pensamiento]] produjo una retroalimentación valorada significativamente mejor (M = 12,90) que una indicación zero-shot (M = 11,25, p = 0,01) y que un [[teacher-role|docente humano experimentado]] (M = 11,20, p = 0,008). El grupo de cadena de pensamiento no revisó sus ensayos significativamente más que el grupo con retroalimentación del docente, que logró ganancias comparables. Mejores comentarios, las mismas revisiones. Si su criterio de éxito es la calidad del comentario, ese estudio se lee como un éxito. Si es qué cambió en el ensayo, no.
 
-Otras dos señales favorecen artificialmente un pilotaje que va mal, así que fíjelas de antemano. La satisfacción del estudiante es una. En el pilotaje de toda la universidad de Deakin que informan [[tubino-adachi-ai-automated-feedback-literacy|Tubino y Adachi (2022)]], las valoraciones medias positivas coexistían con errores señalados por los estudiantes, así que una encuesta de caritas sonrientes no es evidencia de precisión. El uso es la otra. La herramienta de Deakin era opcional, y el uso promedió en torno al 13% del estudiantado de grado y el 12% del de posgrado, pese a que casi 4.000 estudiantes tenían acceso. Los estudiantes proactivos y de alto rendimiento la usaban más. Eso es lo que se compra al poner una herramienta a disposición.
+Otras dos señales favorecen artificialmente un pilotaje que va mal, así que fíjelas de antemano. La satisfacción del estudiante es una. En el pilotaje de toda la universidad de Deakin que informan Tubino y Adachi (2022), las valoraciones medias positivas coexistían con errores señalados por los estudiantes, así que una encuesta de caritas sonrientes no es evidencia de precisión. El uso es la otra. La herramienta de Deakin era opcional, y el uso promedió en torno al 13% del estudiantado de grado y el 12% del de posgrado, pese a que casi 4.000 estudiantes tenían acceso. Los estudiantes proactivos y de alto rendimiento la usaban más. Eso es lo que se compra al poner una herramienta a disposición.
 
 La medida de resultado que resiste es la calidad de la revisión más el rendimiento diferido sin IA. Los reenvíos múltiples del mismo día son un rastro utilizable de si un estudiante se implicó o no. No son evidencia de que se aprendiera algo.
 

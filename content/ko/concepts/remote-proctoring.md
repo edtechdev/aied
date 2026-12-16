@@ -1,7 +1,7 @@
 ---
 title: 원격 감독 시험
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -57,7 +57,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **프라이버시와 동의.** AIPS는 얼굴 영상, 음성 패턴, [[sensor-and-gaze-analytics|시선]], 키보드 입력 역학에 지속적으로 접근하며, 종종 지속적인 오디오비주얼 감시를 통해 그렇게 합니다. 데이터 처리는 GDPR과 인도의 PDP Bill 같은 틀을 준수해야 하며, 명확한 동의와 안전한 생체 데이터 처리를 요구합니다. 학생들은 시험을 보려면 감시를 받아들일 수밖에 없는 경우가 많아, 동의가 진정으로 자발적인지에 관한 질문을 제기합니다.([[privacy|프라이버시]])
 - **거짓 양성, 거짓 고발, 불안.** 시스템은 무해한 행동(시선 돌리기, 자세 고치기)을 수상한 것으로 표식화하여 학생의 신뢰를 침식하고 거짓 부정행위 고발을 낳을 수 있습니다. 특히 감독관이나 응시자의 숙련도가 부족한 경우 더 그렇습니다.
 - **스트레스와 시험 불안.** 감독된 시험을 보는 것 자체가 상당한 스트레스와 불안의 원천입니다. 지속적인 감시, 거짓으로 표식화될 것에 대한 두려움, 감시받는 압력은 시험 불안을 높이고 수행을 저해할 수 있습니다. 그리고 증거에 따르면 스트레스를 받은 학생은 부정직한 행동에 의존할 가능성이 *더 높을* 수 있어서, 감시가 역효과를 낼 수 있습니다. 감시받는 것은 스트레스가 되며, 그것이 막으려는 비윤리적 행동을 오히려 유발할 수 있습니다.
-- **진실성 논리는 가장 큰 시험을 견뎌내지 못했습니다.** 105개 강좌, 4차례 조사, 학생 1,760명을 대상으로, 감독은 시험 불안을 높였으나(β = 0.60, p < 0.001), 부정행위 유혹, 인지된 난이도, 성적에는 효과가 없어서, 감시의 대가는 억제 효과로 상쇄되지 않았습니다([[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]]).
 - **형평성과 디지털 격차.** 기기 의존, 불안정한 인터넷, 조명, 하드웨어 편차는 농촌 및 저대역폭 학생을 불균형적으로 불리하게 하며, 모델 정확도는 인구통계학적 집단과 환경에 따라 달라 불공정한 표식화의 위험이 있습니다.([[digital-divide|디지털 격차]]), [[equity-in-ai-education|형평성]] [[nursing-education|간호]] 평가에서의 감독에 관한 스코핑 리뷰는 이것이 드문 예외가 아님을 보여줍니다. 포함된 여섯 연구 중 네 연구가 인터넷 연결 문제를 보고했고, 한 연구는 제한된 데이터 묶음과 더불어 부하 차단(load shedding)을 보고했으며, 기기 비호환성, 브라우저 확장 오류, 환경 스캔 실패가 일상적이었습니다. 즉, 모델 편향뿐 아니라 인프라 불평등이 누가 평가받을 수 있는지 자체를 결정합니다.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **탐지 공백과 군비 경쟁.** 신원 스푸핑(사진/영상 위장), 브라우저 사용, 복사-붙여넣기는 여전히 신뢰성 있게 잡아내기 어렵고, 탐지 정확도는 데이터셋 한계, 단일 모델 평가, 재현성 공백에 의해 제약됩니다. 감독은 진실성을 완전히 해결하지 못하며, 거짓된 안전감을 만들 수 있습니다.
 - 웨어러블 AI는 감독이 의존하는 행동 신호를 제거합니다: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]]는 AI 안경, 이어버드, AI 지원 보청기가 시선 이동, 주의 이동, 자세 단서 없이 은밀한 도움을 제공하므로 감독과 기기 [[cognitive-surrender|회수]]가 의존하는 단서를 잃는다고 주장합니다.

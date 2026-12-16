@@ -1,7 +1,7 @@
 ---
 title: Normas sociales del uso de la IA
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
@@ -89,7 +89,7 @@ El resultado es una literatura que especifica obligaciones para quienes construy
 
 ## Por qué la vigilancia no zanja las normas
 
-Cuando las instituciones intentan sustituir las normas informales por una monitorización formal, la evidencia es consistente y poco halagüeña. [[conijn-fear-big-brother-proctored-exams-2022|Un estudio de cuatro oleadas con 1.760 estudiantes de 105 cursos]] encontró que la supervisión en línea aumentaba significativamente la [[anxiety-and-stress|ansiedad ante los exámenes]] y no tenía ningún efecto sobre la tentación de hacer trampas. Tampoco cambió la dificultad percibida ni el rendimiento en el examen. El coste en ansiedad se concentró entre estudiantes ya vulnerables, incluidos quienes tenían entornos familiares más débiles y tecnología menos fiable.
+Cuando las instituciones intentan sustituir las normas informales por una monitorización formal, la evidencia es consistente y poco halagüeña. Un estudio de cuatro oleadas con 1.760 estudiantes de 105 cursos encontró que la supervisión en línea aumentaba significativamente la [[anxiety-and-stress|ansiedad ante los exámenes]] y no tenía ningún efecto sobre la tentación de hacer trampas. Tampoco cambió la dificultad percibida ni el rendimiento en el examen. El coste en ansiedad se concentró entre estudiantes ya vulnerables, incluidos quienes tenían entornos familiares más débiles y tecnología menos fiable.
 
 Dos estudios más explican por qué la vigilancia es una mala herramienta para fijar normas. [[harerimana-remote-proctoring-nursing-scoping-2026|Una revisión de alcance sobre la supervisión remota]] encontró que la monitorización se percibía ampliamente como disuasoria de la mala conducta, pero el profesorado sudafricano informó de deshonestidad continuada pese a una monitorización activa, una situación que Khalil et al. (2022) llaman «ética subterránea», y las alertas menores frecuentes generaban falsos positivos y trabajo de revisión para el profesorado. La vigilancia compra el cumplimiento mediante el miedo a ser detectado y no mediante el compromiso con un estándar compartido. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Un modelo de la evaluación bajo información imperfecta]] afina el mecanismo: la disuasión depende de la capacidad de un detector para discriminar entre uso oculto y trabajo legítimo, y no de su tasa de aciertos, y cuando los falsos positivos crecen más rápido que los verdaderos positivos, el estudiantado se desvincula del sistema en lugar de cumplirlo. Su resultado adicional es el que afecta directamente a las normas: la monitorización reduce el atractivo del uso oculto, pero no aumenta la [[ai-use-disclosure|declaración]]. El estudiantado se mueve hacia la franqueza solo cuando declarar es más seguro o más valioso que ocultar, y una prohibición puede hacer que ocultar resulte más atractivo que cumplir.
 

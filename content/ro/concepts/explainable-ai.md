@@ -1,7 +1,7 @@
 ---
 title: IA explicabilă
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:56:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -14,7 +14,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,7 +41,7 @@ ai_assist:
 
 ## Explicarea materiei de studiu vs. explicarea deciziei sistemului
 
-Contribuția fondatoare a domeniului — [[xai-education-framework|cadrul XAI-ED]] (Khosravi et al., 2022) — insistă că educația are nevoi *distincte* de explicabilitate dincolo de XAI-ul general. Cea dintâi dintre ele este separarea între două ținte ale explicației:
+Contribuția fondatoare a domeniului — cadrul XAI-ED (Khosravi et al., 2022) — insistă că educația are nevoi *distincte* de explicabilitate dincolo de XAI-ul general. Cea dintâi dintre ele este separarea între două ținte ale explicației:
 
 - **Explicațiile despre materia de studiu** clarifică *conținutul*: de ce un indiciu abordează o [[misconceptions|idee greșită]], de ce un răspuns este incorect, cum un rezultat de fizică decurge din principii. Acestea sunt explicații [[pedagogy|pedagogice]] care sprijină [[scaffolding|sprijinul de tip schelă]], [[feedback|feedbackul]] și [[metacognition|metacogniția]].
 - **Explicațiile despre decizia sistemului** clarifică *modelul*: de ce acestui învățăcel i-a fost atribuită această activitate, de ce sistemul prezice că acest student este în risc, ce dovezi susțin o predicție de trasare a cunoștințelor sau de [[learning-analytics|analitică a învățării]]. Acestea sunt explicații de transparență care sprijină [[trust-calibration|calibrarea încrederii]], [[bias-mitigation|atenuarea părtinirii]] și responsabilizarea.
@@ -96,7 +96,7 @@ Metricile folosite pentru a certifica calitatea explicației nu măsoară potriv
 
 Un sistem de recomandare poate purta explicații și tot nu îndeplini afirmația pe care trebuiau să o susțină: pe jurnalele Moodle pentru un singur curs, explicațiile bazate pe traseu și cele contrafactuale au menținut calitatea clasamentului ridicată, în timp ce părtinirea de popularitate la nivel de catalog a persistat după antrenarea pentru echitate și reordonarea pentru diversitate, iar stabilitatea contrafactuală s-a menținut doar moderat ([[fair-explainable-edu-recommendations|Evangelista și Bukhari (2026)]]). A numi caracteristicile din spatele unei recomandări nu spune nimic despre dacă rezervorul din care a fost extrasă era corect.
 
-Testul nu este dacă o explicație este de încredere, ci dacă permite o corectare. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] au comparat o regiune evidențiată cu o justificare scrisă și au constatat că evidențierea a redus supra-dependența cu 1.63 puncte la o sarcină medie și cu 1.632 la una dificilă, eroarea saliantă ducând supra-dependența la o medie de 0% în condiția dificilă; explicația scrisă pe traseu, pe care participanții au preferat-o, s-a mișcat mai puțin. Calitatea explicației înseamnă aici verificabilitate față de caz, nu fluența justificării.
+Testul nu este dacă o explicație este de încredere, ci dacă permite o corectare. Vasconcelos et al. (2023) au comparat o regiune evidențiată cu o justificare scrisă și au constatat că evidențierea a redus supra-dependența cu 1.63 puncte la o sarcină medie și cu 1.632 la una dificilă, eroarea saliantă ducând supra-dependența la o medie de 0% în condiția dificilă; explicația scrisă pe traseu, pe care participanții au preferat-o, s-a mișcat mai puțin. Calitatea explicației înseamnă aici verificabilitate față de caz, nu fluența justificării.
 
 ## Predarea explicabilității ca practică de responsabilizare
 
@@ -108,7 +108,6 @@ Pentru explicabilitate în mod specific, temele care contează sunt cele care sc
 
 - **„Citările fac o explicație demnă de încredere.”** Citările se comportă ca **indiciu de credibilitate, nu ca dovadă de corectitudine**: atașarea de citări și semnale de autoritate la o interfață de dezbatere **a ridicat abandonarea unei judecăți corecte în favoarea poziției IA de la 15.0% la 31.8%**. Proveniența a făcut răspunsul greșit mai convingător, ceea ce este opusul efectului urmărit.
 - **„O explicație care le place utilizatorilor a explicat sistemul.”** Aceeași lipsă de inteligibilitate apare pe latura de securitate a [[automated-assessment|evaluării automate]]: [[humble-prompt-injection-ai-grading-red-team-2026|red-teamul lui Humble (2026)]] a constatat că un flux obișnuit de notare putea fi manipulat prin instrucțiuni injectate. O narațiune plauzibilă și una auditabilă sunt artefacte diferite.
-- **„Practica generală XAI se transferă în educație.”** [[xai-education-framework|Cadrul XAI-ED]] (Khosravi et al., 2022) insistă că educația are **nevoi distincte de explicabilitate** dincolo de XAI-ul general, pentru că publicul include învățăcei care trebuie să acționeze pe baza explicației, nu auditori care trebuie să o certifice.
 - **„Fidelitatea este o proprietate pe care o poți afirma fără a o sonda.”** Fidelitatea măsurată cere **ștergerea contrafactuală a intervalelor critice pentru rubrică** alături de evaluări umane. Alinierea atenție–rubrică care ajunge la **78.0% față de 41.7% pentru GPT-4 zero-shot și 32.1% pentru BERT** este un rezultat comparativ din acest tip de sondare, nu dintr-o afirmație despre interpretabilitate.
 
 ## Referințe

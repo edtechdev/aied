@@ -11,7 +11,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -56,7 +56,7 @@ updated: "2026-12-02T02:54:08-05:00"
 
 **ตัวอย่างอาจแย่งพื้นที่ความพยายามที่สร้างความเข้าใจ** ตัวอย่างที่แสดงวิธีทำอยู่ในครอบครัวเดียวกับ[[desirable-difficulties|ความยากที่พึงปรารถนา]] แต่ชี้ไปคนละทาง: มันขจัดความยากหนึ่งอย่างโดยตั้งใจ [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|งานว่าด้วยการจัดโครงช่วยเหลือเชิงการรับรู้ในคณิตศาสตร์]] แสดงความตึงเครียดนั้นในทางปฏิบัติ ซึ่งการสนับสนุนที่ทำให้โจทย์อ่านเข้าใจได้อาจทำให้คิดได้ง่ายเกินไปด้วย คำถามไม่ใช่ว่าจะจัดโครงช่วยเหลือหรือไม่ แต่คือโครงช่วยเหลือนั้นเหลือการประมวลผลใดไว้ให้ผู้เรียน
 
-**การจัดตารางแบบปรับเหมาะเอาชนะสูตรตายตัวได้** [[adaptive-scaffolding-cognitive-engagement-its|การศึกษาด้านการสอนอัจฉริยะที่เปรียบเทียบนโยบายแบบปรับเหมาะ]] พบว่านโยบายแบบปรับเหมาะทั้งสองแบบเอาชนะการสอนที่[[adaptive-learning|ไม่ปรับเหมาะ]]ได้ และนโยบายแบบ[[reinforcement-learning|การเรียนรู้แบบเสริมกำลัง]] เลือกตัวอย่างแบบมีคำแนะนำสำหรับงานส่วนใหญ่ของมัน แต่ยังทำได้ดีกว่าลำดับตายตัว [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ได้ข้อสรุปเดียวกันจากด้าน[[help-seeking|การขอความช่วยเหลือ]]: จังหวะเวลาที่ปรับเหมาะและทำงานเฉพาะกับคำถามที่คลุมเครือหลีกเลี่ยงการกลายเป็นปัญหาการพลิกกลับตามความเชี่ยวชาญ [[oatutor-open-source-adaptive-tutor-2023|OATutor]] แสดงหลักการเดียวกันในติวเตอร์[[open-source|โอเพนซอร์ส]] ที่การฝึกโดยมีตัวอย่างนำทางถูกจัดลำดับไว้ ไม่ได้เสนอให้ทุกที่
+**การจัดตารางแบบปรับเหมาะเอาชนะสูตรตายตัวได้** [[adaptive-scaffolding-cognitive-engagement-its|การศึกษาด้านการสอนอัจฉริยะที่เปรียบเทียบนโยบายแบบปรับเหมาะ]] พบว่านโยบายแบบปรับเหมาะทั้งสองแบบเอาชนะการสอนที่[[adaptive-learning|ไม่ปรับเหมาะ]]ได้ และนโยบายแบบ[[reinforcement-learning|การเรียนรู้แบบเสริมกำลัง]] เลือกตัวอย่างแบบมีคำแนะนำสำหรับงานส่วนใหญ่ของมัน แต่ยังทำได้ดีกว่าลำดับตายตัว [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ได้ข้อสรุปเดียวกันจากด้าน[[help-seeking|การขอความช่วยเหลือ]]: จังหวะเวลาที่ปรับเหมาะและทำงานเฉพาะกับคำถามที่คลุมเครือหลีกเลี่ยงการกลายเป็นปัญหาการพลิกกลับตามความเชี่ยวชาญ OATutor แสดงหลักการเดียวกันในติวเตอร์[[open-source|โอเพนซอร์ส]] ที่การฝึกโดยมีตัวอย่างนำทางถูกจัดลำดับไว้ ไม่ได้เสนอให้ทุกที่
 
 **ตัวอย่างที่แสดงวิธีทำไม่ใช่สิ่งทดแทน[[feedback|ผลป้อนกลับ]]ต่อความพยายามของผู้เรียนเอง** วรรณกรรมเรื่องตัวอย่างพูดถึงการเรียนรู้ครั้งแรก เมื่อนักศึกษาเริ่มผลิตงาน คำถามก็เปลี่ยนไปเป็นว่าผลป้อนกลับบอกอะไรเกี่ยวกับความพยายามของพวกเขา และตัวอย่างของวิธีแก้ที่ถูกต้องก็ตอบคำถามอีกข้อหนึ่ง
 

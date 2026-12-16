@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
@@ -54,7 +54,7 @@ Det frestande måttet är kvaliteten på det modellen skriver. Det är också m�
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia m.fl. (2026)]] randomiserade 70 studenter som skrev argumenterande uppsatser på persiska i tre grupper. Chain-of-thought-[[prompt-engineering|promptning]] gav signifikant högre betygsatt återkoppling (M = 12,90) än zero-shot-promptning (M = 11,25, p = 0,01) och än en erfaren mänsklig lärare (M = 11,20, p = 0,008). Chain-of-thought-gruppen reviderade inte sina uppsatser signifikant mer än gruppen med läraråterkoppling, som uppnådde jämförbara vinster. Bättre kommentarer, samma revisioner. Om ditt framgångskriterium är kommentarkvalitet läses den studien som en vinst. Om det är vad som förändrades i uppsatsen gör den inte det.
 
-Två andra signaler smickrar en pilot som går dåligt, så bestäm dem i förväg. Studentnöjdhet är en. I Deakins universitetsövergripande pilot som rapporteras av [[tubino-adachi-ai-automated-feedback-literacy|Tubino och Adachi (2022)]] samexisterade positiva genomsnittsbetyg med fel som studenterna flaggade, så en leendeskalenkät är inte evidens för träffsäkerhet. Användning är den andra. Deakinverktyget var frivilligt, och användningen låg i genomsnitt på omkring 13 % av grundstudenterna och 12 % av studenterna på avancerad nivå trots att nästan 4 000 studenter hade tillgång. Proaktiva, högpresterande studenter använde det mer. Det är vad du får för att göra ett verktyg tillgängligt.
+Två andra signaler smickrar en pilot som går dåligt, så bestäm dem i förväg. Studentnöjdhet är en. I Deakins universitetsövergripande pilot som rapporteras av Tubino och Adachi (2022) samexisterade positiva genomsnittsbetyg med fel som studenterna flaggade, så en leendeskalenkät är inte evidens för träffsäkerhet. Användning är den andra. Deakinverktyget var frivilligt, och användningen låg i genomsnitt på omkring 13 % av grundstudenterna och 12 % av studenterna på avancerad nivå trots att nästan 4 000 studenter hade tillgång. Proaktiva, högpresterande studenter använde det mer. Det är vad du får för att göra ett verktyg tillgängligt.
 
 Det utfallsmått som håller är revisionskvalitet plus fördröjd prestation utan AI. Flera omlämningar samma dag är ett användbart spår av huruvida en student engagerade sig alls. De är inte evidens för att något lärdes.
 

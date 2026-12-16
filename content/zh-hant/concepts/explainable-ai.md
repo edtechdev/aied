@@ -1,7 +1,7 @@
 ---
 title: 可解釋 AI
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-12T12:20:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -20,7 +20,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -40,7 +40,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## 解釋學科內容 vs. 解釋系統的決策
 
-這個領域奠基性的貢獻——[[xai-education-framework|XAI-ED 架構]]（Khosravi et al., 2022）——堅持教育在通用 XAI 之外，有*獨特*的可解釋性需求。其中最核心的，是兩種解釋標的之分：
+這個領域奠基性的貢獻——XAI-ED 架構（Khosravi et al., 2022）——堅持教育在通用 XAI 之外，有*獨特*的可解釋性需求。其中最核心的，是兩種解釋標的之分：
 
 - **學科內容解釋** 釐清的是*內容*：某個提示為何針對一項[[misconceptions|迷思概念]]、某個答案為何不正確、某項物理結果如何由原理推出。這些是支持[[scaffolding|鷹架]]、[[feedback|回饋]] 與[[metacognition|後設認知]] 的[[pedagogy|教學]] 解釋。
 - **系統決策解釋** 釐清的是*模型*：為何這位學習者被指派這項活動、為何系統預測這位學生有風險、有什麼證據支持某項知識追蹤或[[learning-analytics|學習分析]] 預測。這些是支持[[trust-calibration|信任校準]]、[[bias-mitigation|偏誤緩解]] 與問責的透明性解釋。
@@ -95,7 +95,7 @@ Kainth（2026）主張，一項決定能否被質疑，在任何解釋寫下之�
 
 一個推薦系統可以帶著解釋，卻仍然沒能達成這些解釋原本要支持的主張：在單一課程的 Moodle 日誌上，路徑式與反事實解釋讓排序品質維持高檔，但目錄層級的熱門度偏誤在公平性訓練與多樣性重排之後依然存在，而反事實穩定性只維持在中等程度（[[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]）。點名一項推薦背後的特徵，對它取材的池子是否公平，什麼也沒說。
 
-檢驗的重點不是一則解釋是否被信任，而是它能否促成修正。[[explanations-reduce-overreliance-decision-2023|Vasconcelos 等人（2023）]]比較了標示區域與書面理據，發現標示在中等難度任務上把過度依賴減少了 1.63 分，在困難任務上減少 1.632 分，而在困難條件下，顯著的錯誤把過度依賴降到平均值 0%；參與者更偏好的書面路徑解釋，移動的幅度反而較小。此處的解釋品質是對個案的可查核性，而不是理據的流暢度。
+檢驗的重點不是一則解釋是否被信任，而是它能否促成修正。Vasconcelos 等人（2023）比較了標示區域與書面理據，發現標示在中等難度任務上把過度依賴減少了 1.63 分，在困難任務上減少 1.632 分，而在困難條件下，顯著的錯誤把過度依賴降到平均值 0%；參與者更偏好的書面路徑解釋，移動的幅度反而較小。此處的解釋品質是對個案的可查核性，而不是理據的流暢度。
 
 ## 把可解釋性當成問責實務來教
 
@@ -107,7 +107,6 @@ Kainth（2026）主張，一項決定能否被質疑，在任何解釋寫下之�
 
 - **「引用文獻讓解釋變得可信。」** 引用文獻的行為比較像**可信度線索，而不是正確性的證據**：在一個辯論介面上附加引用與權威訊號，**使人們放棄正確判斷、轉而接受 AI 立場的比率從 15.0% 升到 31.8%**。來源資訊讓錯誤答案更有說服力，正好與原本的意圖相反。
 - **「一個讓使用者滿意的解釋，就已經解釋了系統。」** 同樣的可辨讀性失效，也出現在[[automated-assessment|自動化評量]] 的安全面：[[humble-prompt-injection-ai-grading-red-team-2026|Humble（2026）的紅隊測試]] 發現，一個日常的評分流程可以被注入的指令操弄。聽來合理的敘事與可稽核的敘事，是不同的東西。
-- **「通用 XAI 實務可以直接移植到教育。」** [[xai-education-framework|XAI-ED 架構]]（Khosravi et al., 2022）堅持教育在通用 XAI 之外有**獨特的可解釋性需求**，因為其受眾包括必須據解釋行動的學習者，而不是必須據以認證的稽核者。
 - **「忠實性是一種不必探測就能宣稱的屬性。」** 被測量的忠實性需要**反事實刪除評分規準關鍵片段**，並搭配人類評分。注意力與評分規準的對齊率達到**78.0%，相較於 GPT-4 零樣本的 41.7% 與 BERT 的 32.1%**，這是那種探測所得的比較結果，而不是關於可解釋性的宣稱。
 
 ## 參考文獻

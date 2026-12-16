@@ -1,7 +1,7 @@
 ---
 title: Teoria da autodeterminação
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-10T20:14:28-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -82,7 +82,7 @@ Um framework de co-agência delimita o alcance da TAD na educação mediada por 
 
 ## Conexões com conceitos afins
 
-A TAD se conecta diretamente à [[motivation|motivação]] como seu construto-mãe, à [[affective-computing|computação afetiva]] e à [[affective-tutoring|tutoria afetiva]] para o desenho de IA consciente das emoções, e à [[student-experience|experiência do estudante]] para como quem aprende vivencia ambientes mediados por IA. A ênfase da teoria na autonomia se conecta à [[self-regulated-learning|aprendizagem autorregulada]], enquanto sua dimensão de competência se conecta à [[self-efficacy-tutoring-learning|Cen et al. (2026)]] e à [[teacher-ai-competency|competência em IA do professor]]. A TAD é particularmente relevante para a [[professional-training|formação profissional]] e o [[educational-development|desenvolvimento educacional]] porque o desenho que apoia as necessidades é um princípio transferível para preparar educadores a usar a IA.
+A TAD se conecta diretamente à [[motivation|motivação]] como seu construto-mãe, à [[affective-computing|computação afetiva]] e à [[affective-tutoring|tutoria afetiva]] para o desenho de IA consciente das emoções, e à [[student-experience|experiência do estudante]] para como quem aprende vivencia ambientes mediados por IA. A ênfase da teoria na autonomia se conecta à [[self-regulated-learning|aprendizagem autorregulada]], enquanto sua dimensão de competência se conecta à [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] e à [[teacher-ai-competency|competência em IA do professor]]. A TAD é particularmente relevante para a [[professional-training|formação profissional]] e o [[educational-development|desenvolvimento educacional]] porque o desenho que apoia as necessidades é um princípio transferível para preparar educadores a usar a IA.
 
 **As três necessidades não são exercitadas de forma uniforme pela pesquisa em IA generativa.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna e Jiang (2026)]] codificaram 39 estudos contra uma classificação de 20 atividades e encontraram 14 atividades presentes, com sete tipos relacionados à competência contra cinco para autonomia e dois para vínculo. Seis atividades estavam ausentes de todos os estudos, e a maioria pede ao estudante que julgue ou desafie a ferramenta: criar problemas desafiadores, antecipar as saídas da ferramenta, avaliar essas saídas e debater com ela. O vínculo é a necessidade que a literatura menos testa.
 

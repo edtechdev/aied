@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -54,7 +54,7 @@ Lákavá metrika je kvalita toho, čo model napíše. Je to tiež metrika, ktor�
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomizovali 70 študentov píšucich argumentatívne eseje v perzštine do troch skupín. [[prompt-engineering|Promptovanie]] s reťazcom úvah produkovalo významne lepšie hodnotenú spätnú väzbu (M = 12,90) než promptovanie bez príkladov (M = 11,25, p = .01) a než skúsený ľudský učiteľ (M = 11,20, p = .008). Skupina s reťazcom úvah svoje eseje neupravila významne viac než skupina so spätnou väzbou učiteľa, ktorá dosiahla porovnateľné prínosy. Lepšie komentáre, tie isté revízie. Ak je vaším kritériom úspechu kvalita komentára, štúdia sa číta ako úspech. Ak je ním to, čo sa zmenilo v eseji, nie.
 
-Dva ďalšie signály lichotia pilotu, ktorý ide zle, preto ich vopred opravte. Spokojnosť študentov je jeden. V celouniverzitnom pilotnom projekte Deakin, o ktorom píšu [[tubino-adachi-ai-automated-feedback-literacy|Tubino and Adachi (2022)]], pozitívne priemerné hodnotenia koexistovali s chybami označenými študentmi, takže prieskum s usmievavými tváričkami nie je dôkazom presnosti. Používanie je druhý. Nástroj Deakin bol voliteľný a používanie dosahovalo približne 13 % bakalárov a 12 % postgraduálnych študentov, hoci prístup malo takmer 4 000 študentov. Proaktívni, výkonní študenti ho používali viac. To je to, čo vám sprístupnenie nástroja prinesie.
+Dva ďalšie signály lichotia pilotu, ktorý ide zle, preto ich vopred opravte. Spokojnosť študentov je jeden. V celouniverzitnom pilotnom projekte Deakin, o ktorom píšu Tubino and Adachi (2022), pozitívne priemerné hodnotenia koexistovali s chybami označenými študentmi, takže prieskum s usmievavými tváričkami nie je dôkazom presnosti. Používanie je druhý. Nástroj Deakin bol voliteľný a používanie dosahovalo približne 13 % bakalárov a 12 % postgraduálnych študentov, hoci prístup malo takmer 4 000 študentov. Proaktívni, výkonní študenti ho používali viac. To je to, čo vám sprístupnenie nástroja prinesie.
 
 Miera výsledku, ktorá obstojí, je kvalita revízie plus oneskorený výkon bez AI. Viacnásobné odovzdania v ten istý deň sú použiteľnou stopou toho, či sa študent vôbec zapojil. Nie sú dôkazom, že sa niečo naučil.
 

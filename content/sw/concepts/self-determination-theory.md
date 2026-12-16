@@ -1,7 +1,7 @@
 ---
 title: Nadhari ya Kujitambua (SDT)
 created: "2026-10-13T06:15:00-04:00"
-updated: "2026-12-10T23:06:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -78,7 +78,7 @@ Mfumo wa wakala-wa-pamoja unaweka mipaka ya ufikivu wa SDT katika elimu inayopat
 
 ## Mahusiano na dhana zinazohusiana
 
-SDT inahusiana moja kwa moja na [[motivation|motisha]] kama dhana yake ya mama, na [[affective-computing|kompyuta ya hisia]] na [[affective-tutoring|uelimishaji unaozingatia hisia]] kwa ubini wa AI unaotambua hisia, na [[student-experience|uzoefu wa mwanafunzi]] kwa jinsi wanafunzi wanavyouzoefu mazingira ya AI. Msisitizo wa nadhari juu ya uhuru unahusiana na [[self-regulated-learning|kujifunza kwa kujidhibiti]], huku kipengele chake cha uwezo kinahusiana na [[self-efficacy-tutoring-learning|Cen et al. (2026)]] na [[teacher-ai-competency|uwezo wa mwalimu katika AI]]. SDT ni muhimu hasa kwa [[professional-training|kujifunza kazini]] na [[educational-development|maendeleo ya kielimu]] kwa sababu ubini unaounga mkono mahitaji ni kanuni inayohamishika ya kuandaa waelimishaji kutumia AI.
+SDT inahusiana moja kwa moja na [[motivation|motisha]] kama dhana yake ya mama, na [[affective-computing|kompyuta ya hisia]] na [[affective-tutoring|uelimishaji unaozingatia hisia]] kwa ubini wa AI unaotambua hisia, na [[student-experience|uzoefu wa mwanafunzi]] kwa jinsi wanafunzi wanavyouzoefu mazingira ya AI. Msisitizo wa nadhari juu ya uhuru unahusiana na [[self-regulated-learning|kujifunza kwa kujidhibiti]], huku kipengele chake cha uwezo kinahusiana na [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] na [[teacher-ai-competency|uwezo wa mwalimu katika AI]]. SDT ni muhimu hasa kwa [[professional-training|kujifunza kazini]] na [[educational-development|maendeleo ya kielimu]] kwa sababu ubini unaounga mkono mahitaji ni kanuni inayohamishika ya kuandaa waelimishaji kutumia AI.
 
 **Mahitaji matatu hayatumiwi kwa usawa na utafiti wa AI ya kizalishaji.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna na Jiang (2026)]] waliweka masudio 39 dhidi ya uainishaji wa shughuli 20 na kugundua shughuli 14 zipo, na aina saba zinazohusiana na uwezo dhidi ya tano za uhuru na mbili za uhusiano. Shughuli sita hazikuwepo katika utafiti wowote, na nyingi zinaomba mwanafunzi kuhukumu au kupinga zana: kuunda matatizo yenye changamoto, kutabiri matokeo ya zana, kupima alama za matokeo hayo na kujadiliana nayo. Uhusiano ni hitaji ambalo fasihi hupima kidogo zaidi.
 

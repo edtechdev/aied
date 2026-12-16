@@ -1,7 +1,7 @@
 ---
 title: 설명 가능한 AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-12T14:22:20-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## 학습 주제의 설명 대 시스템 결정의 설명
 
-이 분야의 기초적 기여 — [[xai-education-framework|XAI-ED 프레임워크]](Khosravi et al., 2022) — 는 교육이 범용 XAI를 넘어서는 *특유의* 설명 가능성 수요를 가진다고 주장합니다. 그 가운데 으뜸은 두 개의 설명 대상 사이의 구분입니다.
+이 분야의 기초적 기여 — XAI-ED 프레임워크(Khosravi et al., 2022) — 는 교육이 범용 XAI를 넘어서는 *특유의* 설명 가능성 수요를 가진다고 주장합니다. 그 가운데 으뜸은 두 개의 설명 대상 사이의 구분입니다.
 
 - **학습 주제 설명**은 *콘텐츠*를 분명히 합니다. 왜 어떤 힌트가 [[misconceptions|오개념]]을 다루는가, 왜 답이 틀렸는가, 물리 결과가 원리들로부터 어떻게 따라 나오는가. 이것은 [[scaffolding|스캐폴딩]], [[feedback|피드백]], [[metacognition|메타인지]]을 지원하는 [[pedagogy|교수학적]] 설명입니다.
 - **시스템 결정 설명**은 *모델*을 분명히 합니다. 왜 이 학습자에게 이 활동이 배정되었는가, 왜 시스템이 이 학생을 위험하다고 예측하는가, 지식 추적이나 [[learning-analytics|학습 분석]] 예측을 어떤 증거가 뒷받침하는가. 이것은 [[trust-calibration|신뢰 보정]], [[bias-mitigation|편향 완화]], 책임을 지원하는 투명성 설명입니다.
@@ -102,7 +102,7 @@ Kainth(2026)는 결정이 이의 제기 가능한지가 어떤 설명이 쓰이�
 
 추천 시스템은 설명을 갖추고도 그 설명이 뒤받침하려던 주장에서 실패할 수 있습니다. 단일 강좌 Moodle 로그에서 경로 기반 설명과 반사실적 설명은 순위 품질을 높게 유지했지만, 공정성 훈련과 다양성 재순위화 이후에도 카탈로그 수준의 인기 편향이 남아 있었고, 반사실적 안정성은 중간 정도로만 유지되었습니다([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). 추천 뒤에 있는 특성을 지명하는 것은 그 추천이 끌어온 풀이 공정했는지에 관해서는 아무것도 말해 주지 않습니다.
 
-시험대는 설명이 신뢰되는지가 아니라 그것이 교정을 가능하게 하는지입니다. [[explanations-reduce-overreliance-decision-2023|Vasconcelos 등(2023)]]은 강조 표시 영역과 서면 근거를 비교하여, 강조 표시가 중간 과제에서 과의존을 1.63점, 어려운 과제에서 1.632점 줄였고, 어려운 조건에서는 두드러진 오류가 과의존을 평균 0%로 끌어내렸으며, 참가자들이 더 선호한 서면 경로 설명은 덜 움직였습니다. 여기서 설명 품질은 근거의 유창성이 아니라 사례에 대한 점검 가능성입니다.
+시험대는 설명이 신뢰되는지가 아니라 그것이 교정을 가능하게 하는지입니다. Vasconcelos 등(2023)은 강조 표시 영역과 서면 근거를 비교하여, 강조 표시가 중간 과제에서 과의존을 1.63점, 어려운 과제에서 1.632점 줄였고, 어려운 조건에서는 두드러진 오류가 과의존을 평균 0%로 끌어내렸으며, 참가자들이 더 선호한 서면 경로 설명은 덜 움직였습니다. 여기서 설명 품질은 근거의 유창성이 아니라 사례에 대한 점검 가능성입니다.
 
 인용은 정확성의 증거가 아니라 신뢰성 단서로 작동합니다. 토론 인터페이스에 인용과 권위 신호를 붙이자 올바른 판단을 버리고 AI 입장을 채택하는 비율이 15.0%에서 31.8%로 올랐고, 인용된 사례는 때때로 잘못 귀인되거나 허구였습니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
@@ -116,7 +116,6 @@ Kainth(2026)는 결정이 이의 제기 가능한지가 어떤 설명이 쓰이�
 
 - **"인용은 설명을 신뢰할 만하게 만든다."** 인용은 **정확성의 증거가 아니라 신뢰성 단서**로 작동합니다. 토론 인터페이스에 인용과 권위 신호를 붙이자 올바른 판단을 버리고 AI 입장을 채택하는 비율이 **15.0%에서 31.8%로** 올랐습니다. 출처 제시는 틀린 답을 더 설득력 있게 만들었으며, 이는 의도한 효과의 정반대입니다.
 - **"사용자를 만족시키는 설명은 시스템을 설명한 것이다."** 같은 가독성 실패가 [[automated-assessment|자동화 평가]]의 보안 측면에도 나타납니다. [[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026)]]의 레드팀 연구는 일상적인 채점 워크플로가 주입된 지시로 조작될 수 있음을 발견했습니다. 그럴듯한 서사와 감사 가능한 서사는 다른 산출물입니다.
-- **"일반 XAI 실천은 교육으로 전이된다."** [[xai-education-framework|XAI-ED 프레임워크]](Khosravi et al., 2022)는 교육이 범용 XAI를 넘어서는 **특유의 설명 가능성 수요**를 가진다고 주장합니다. 청중에 설명을 인증해야 하는 감사자가 아니라 설명에 따라 행동해야 하는 학습자가 포함되기 때문입니다.
 - **"충실성은 탐침 없이 주장할 수 있는 속성이다."** 측정된 충실성은 인간 평정과 함께 **루브릭 결정적 구간의 반사실적 삭제**를 요구합니다. 루브릭 정렬에 대한 주의가 **78.0%에 도달한 것은 GPT-4 제로샷의 41.7%, BERT의 32.1%와 비교한 결과**이며, 이는 해석 가능성에 관한 주장이 아니라 그런 탐침에서 나온 비교 결과입니다.
 
 ## 인용

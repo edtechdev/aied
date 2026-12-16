@@ -1,7 +1,7 @@
 ---
 title: "এআই ব্যবহারের সামাজিক রীতি"
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-10T19:57:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -14,7 +14,7 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -80,7 +80,7 @@ ai_assist:
 
 ## নজরদারি কেন রীতি নির্ধারণ করে না
 
-যখন প্রতিষ্ঠানগুলো অনানুষ্ঠানিক রীতিকে আনুষ্ঠানিক পর্যবেক্ষণ দিয়ে বদলানোর চেষ্টা করে, প্রমাণ ধারাবাহিক ও অপ্রীতিকর। [[conijn-fear-big-brother-proctored-exams-2022|105 কোর্সের 1,760 শিক্ষার্থীর ওপর চার-তরঙ্গ একটি গবেষণা]] দেখেছে যে অনলাইন প্রক্টরিং [[anxiety-and-stress|পরীক্ষার উদ্বেগ]] উল্লেখযোগ্যভাবে বাড়িয়েছে, কিন্তু প্রতারণার প্রলোভনের ওপর কোনো প্রভাব রাখেনি। এটি অনুভূত কঠিনতা বা পরীক্ষার ফলাফলও বদলায়নি। উদ্বেগের খরচ আগেই দুর্বল শিক্ষার্থীদের মধ্যে কেন্দ্রীভূত হয়েছে, যারা দুর্বল ঘরোয়া পরিবেশ ও কম নির্ভরযোগ্য প্রযুক্তি নিয়ে ছিলেন।
+যখন প্রতিষ্ঠানগুলো অনানুষ্ঠানিক রীতিকে আনুষ্ঠানিক পর্যবেক্ষণ দিয়ে বদলানোর চেষ্টা করে, প্রমাণ ধারাবাহিক ও অপ্রীতিকর। 105 কোর্সের 1,760 শিক্ষার্থীর ওপর চার-তরঙ্গ একটি গবেষণা দেখেছে যে অনলাইন প্রক্টরিং [[anxiety-and-stress|পরীক্ষার উদ্বেগ]] উল্লেখযোগ্যভাবে বাড়িয়েছে, কিন্তু প্রতারণার প্রলোভনের ওপর কোনো প্রভাব রাখেনি। এটি অনুভূত কঠিনতা বা পরীক্ষার ফলাফলও বদলায়নি। উদ্বেগের খরচ আগেই দুর্বল শিক্ষার্থীদের মধ্যে কেন্দ্রীভূত হয়েছে, যারা দুর্বল ঘরোয়া পরিবেশ ও কম নির্ভরযোগ্য প্রযুক্তি নিয়ে ছিলেন।
 
 আরও দুটি গবেষণা ব্যাখ্যা করে কেন নজরদারি রীতি নির্ধারণের জন্য একটি দুর্বল হাতিয়ার। [[harerimana-remote-proctoring-nursing-scoping-2026|দূরবর্তী প্রক্টরিংয়ের একটি স্কোপিং পর্যালোচনা]] দেখেছে যে পর্যবেক্ষণকে ব্যাপকভাবে অসদাচার রোধকারী হিসেবে ধরা হলেও, দক্ষিণ আফ্রিকার lecturers সক্রিয় পর্যবেক্ষণ সত্ত্বেও অব্যাহত অসাধুতার কথা জানিয়েছেন — Khalil et al. (2022) যাকে “subterranean ethics” বলে অভিহিত করেছেন — এবং ঘন ঘন ছোট সতর্কতা মিথ্যা ইতিবাচক ও শিক্ষক-পর্যালোচনার কাজ তৈরি করেছে। নজরদারি ভাগ করা মানদণ্ডের প্রতি অঙ্গীকারের বদলে শনাক্তকরণের ভয় দিয়ে অনুগত্য কিনে নেয়। [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|অপূর্ণ তথ্যের অধীনে মূল্যায়নের একটি মডেল]] প্রক্রিয়াটিকে আরও তীক্ষ্ণ করে: নিবৃত্তি নির্ভর করে শনাক্তকারীর লুকোনো ব্যবহার ও বৈধ কাজের মধ্যে পার্থক্য করতে পারার ওপর, ধরা পড়ার হারের ওপর নয়; এবং যখন মিথ্যা ইতিবাচক সত্য ইতিবাচকের চেয়ে দ্রুত বাড়ে, শিক্ষার্থীরা মেনে চলার বদলে ব্যবস্থা থেকে সরে যান। এর আরও একটি ফলাফল রীতির সঙ্গে সরাসরি সম্পর্কিত: পর্যবেক্ষণ লুকোনো ব্যবহারের আকর্ষণ কমায়, কিন্তু [[ai-use-disclosure|প্রকাশ]] বাড়ায় না। শিক্ষার্থীরা কেবল তখনই openness-এর দিকে যান যখন জানানো লুকোনোর চেয়ে নিরাপদ বা বেশি মূল্যবান হয়, আর নিষেধাজ্ঞা লুকোনোকে অনুগতির চেয়ে আরও আকর্ষণীয় করে তুলতে পারে।
 

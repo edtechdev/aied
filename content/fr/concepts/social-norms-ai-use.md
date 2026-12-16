@@ -1,7 +1,7 @@
 ---
 title: Normes sociales de l'usage de l'IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -85,7 +85,7 @@ Le résultat est une littérature qui spécifie des obligations pour les gens qu
 
 ## Pourquoi la surveillance ne tranche pas la question des normes
 
-Lorsque les institutions cherchent à remplacer les normes informelles par une surveillance formelle, les preuves sont constantes et peu flatteuses. [[conijn-fear-big-brother-proctored-exams-2022|Une étude à quatre vagues portant sur 1 760 étudiants répartis dans 105 cours]] a constaté que la surveillance en ligne augmentait significativement l'[[anxiety-and-stress|anxiété d'examen]], et n'avait aucun effet sur la tentation de tricher. Elle n'a pas non plus changé la difficulté perçue ni la performance à l'examen. Le coût en anxiété était concentré parmi les étudiants déjà vulnérables, notamment ceux dont l'environnement domestique était fragile et la technologie peu fiable.
+Lorsque les institutions cherchent à remplacer les normes informelles par une surveillance formelle, les preuves sont constantes et peu flatteuses. Une étude à quatre vagues portant sur 1 760 étudiants répartis dans 105 cours a constaté que la surveillance en ligne augmentait significativement l'[[anxiety-and-stress|anxiété d'examen]], et n'avait aucun effet sur la tentation de tricher. Elle n'a pas non plus changé la difficulté perçue ni la performance à l'examen. Le coût en anxiété était concentré parmi les étudiants déjà vulnérables, notamment ceux dont l'environnement domestique était fragile et la technologie peu fiable.
 
 Deux autres études expliquent pourquoi la surveillance est un mauvais outil pour établir des normes. [[harerimana-remote-proctoring-nursing-scoping-2026|Une revue de portée de la surveillance à distance]] a constaté que le contrôle était largement perçu comme dissuadant les manquements, mais que des chargés de cours sud-africains rendaient compte d'une malhonnêteté persistante malgré un contrôle actif, une situation que Khalil et coll. (2022) appellent « subterranean ethics », et que de fréquentes alertes mineures généraient des faux positifs et du travail de revue pour le corps professoral. La surveillance achète la conformité par la crainte de la détection plutôt que par l'engagement envers une norme partagée. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Un modèle de l'évaluation sous information imparfaite]] aiguise le mécanisme : la dissuasion dépend de la capacité d'un détecteur à discriminer entre usage caché et travail légitime, plutôt que de son taux de capture, et lorsque les faux positifs croissent plus vite que les vrais positifs, les étudiants se désengagent du système au lieu de s'y conformer. Son résultat supplémentaire est celui qui porte directement sur les normes : le contrôle abaisse l'attrait de l'usage caché, mais il n'augmente pas l'[[ai-use-disclosure|divulgation]]. Les étudiants ne se déplacent vers l'ouverture que lorsque le fait de rendre compte est plus sûr ou plus précieux que la dissimulation, et une interdiction peut rendre la dissimulation plus attrayante que la conformité.
 

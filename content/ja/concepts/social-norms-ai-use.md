@@ -1,7 +1,7 @@
 ---
 title: AI 利用の社会的規範
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-12-10T20:00:37-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -81,7 +81,7 @@ AI 倫理に関する専門的な文献と、それが届くはずの教室の�
 
 ## なぜ監視は規範を解決しないか
 
-機関が非公式の規範を正式な監視で置き換えようとするとき、エビデンスは一貫しており、快いものではありません。[[conijn-fear-big-brother-proctored-exams-2022|105 コースにわたる学生 1,760 人の四波研究]]は、オンラインの試験監督が[[anxiety-and-stress|試験不安]]を有意に増大させ、カンニングの誘惑には何の影響も及ぼさなかったことを見出しました。それは、知覚された難易度や試験の成績も変えませんでした。不安の代償は、すでに脆弱な学生、家庭環境が弱く技術の信頼性が低い学生を含む人々に集中しました。
+機関が非公式の規範を正式な監視で置き換えようとするとき、エビデンスは一貫しており、快いものではありません。105 コースにわたる学生 1,760 人の四波研究は、オンラインの試験監督が[[anxiety-and-stress|試験不安]]を有意に増大させ、カンニングの誘惑には何の影響も及ぼさなかったことを見出しました。それは、知覚された難易度や試験の成績も変えませんでした。不安の代償は、すでに脆弱な学生、家庭環境が弱く技術の信頼性が低い学生を含む人々に集中しました。
 
 さらなる二つの研究が、なぜ監視が規範設定のための貧しい道具であるかを説明します。[[harerimana-remote-proctoring-nursing-scoping-2026|遠隔試験監督のスコーピングレビュー]]は、監視が広く不正行為を抑止すると知覚されていた一方、南アフリカの講師が能動的な監視にもかかわらず不正が続くと報告した——Khalil ら（2022年）が「地下の倫理」と呼ぶ状況——こと、そして頻繁な軽微な警告が偽陽性と教員の審査作業を生み出したことを見出しました。監視は共有された標準へのコミットメントではなく、検知への恐怖を通じて服従を買います。[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|不完全な情報の下での評価のモデル]]は機構を鋭くします。抑止は捕捉率ではなく、隠された利用と正統な作業との間を検出器が見分ける能力に依存し、偽陽性が真陽性より速く増えるとき、学生はそれに服従するのではなくシステムから撤退します。そのさらなる結果こそが規範に直接関係するものです。監視は隠された利用の魅力を下げますが、[[ai-use-disclosure|開示]]は増やしません。学生は、申告が隠蔽よりも安全か、あるいは価値があるときにのみ、オープンさへと動きます。そして、禁止は服従よりも隠蔽をより魅力的にしえます。
 

@@ -1,7 +1,7 @@
 ---
 title: Contoh Kerja
 created: "2026-12-14T14:39:04-05:00"
-updated: "2026-12-14T14:39:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/worked-examples"
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,7 +56,7 @@ Mekanismenya berkaitan perhatian. Apabila pelajar tiada pengetahuan sedia ada ya
 
 **Contoh boleh menghimpit keluar usaha yang menghasilkan kefahaman.** Contoh kerja tergolong dalam keluarga yang sama dengan [[desirable-difficulties|kesukaran yang diingini]], tetapi ia menunjuk ke arah yang bertentangan: ia menghapuskan sesuatu kesukaran dengan sengaja. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Kerja tentang perancah persepsi dalam matematik]] menunjukkan ketegangan itu dalam amalan, di mana sokongan yang menjadikan sesuatu masalah boleh dibaca juga boleh menjadikannya terlalu mudah untuk difikirkan. Persoalannya bukan sama ada hendak merancah tetapi pemprosesan mana yang ditinggalkan oleh perancah itu kepada pelajar.
 
-**Penjadualan adaptif mengatasi diet tetap.** [[adaptive-scaffolding-cognitive-engagement-its|Satu kajian tutoran pintar yang membandingkan dasar adaptif]] mendapati kedua-dua dasar adaptif mengatasi pengajaran bukan [[adaptive-learning|adaptif]], dan dasar [[reinforcement-learning]] memilih contoh berpandu untuk kebanyakan penugasannya sambil masih mengatasi urutan tetap. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] mencapai kesimpulan yang sama dari sisi [[help-seeking|mencari bantuan]]: pemasaan adaptif yang hanya tercetus pada soalan kabur mengelakkan masalah pembalikan kepakaran. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] menunjukkan prinsip yang sama dalam tutor [[open-source]], di mana latihan berpandukan contoh diurutkan dan bukannya ditawarkan di mana-mana.
+**Penjadualan adaptif mengatasi diet tetap.** [[adaptive-scaffolding-cognitive-engagement-its|Satu kajian tutoran pintar yang membandingkan dasar adaptif]] mendapati kedua-dua dasar adaptif mengatasi pengajaran bukan [[adaptive-learning|adaptif]], dan dasar [[reinforcement-learning]] memilih contoh berpandu untuk kebanyakan penugasannya sambil masih mengatasi urutan tetap. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] mencapai kesimpulan yang sama dari sisi [[help-seeking|mencari bantuan]]: pemasaan adaptif yang hanya tercetus pada soalan kabur mengelakkan masalah pembalikan kepakaran. OATutor menunjukkan prinsip yang sama dalam tutor [[open-source]], di mana latihan berpandukan contoh diurutkan dan bukannya ditawarkan di mana-mana.
 
 **Contoh kerja bukan pengganti maklum balas tentang percubaan pelajar sendiri.** Literatur contoh adalah tentang pemerolehan awal. Setelah pelajar menghasilkan kerja, persoalannya beralih kepada apa yang dikatakan oleh [[feedback|maklum balas]] tentang percubaan mereka, dan contoh penyelesaian yang betul menjawab persoalan yang berbeza.
 

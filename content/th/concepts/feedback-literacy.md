@@ -13,7 +13,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -74,8 +74,6 @@ updated: "2026-12-13T09:30:00-05:00"
 
 - **ผลป้อนกลับของเอไอมาถึงโดยไม่มีการวางกรอบของ[[teacher-role|ครู]]:** [[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström และ Palmqvist (2026)]] โต้แย้งว่า GenAI ทำให้การรู้เท่าทันผลป้อนกลับ*ท้าทายขึ้น* เพราะคำตอบถูกสร้างแบบโต้ตอบและไม่มีการวางกรอบทันทีจากครู: นักเรียนต้องตีความ ประเมิน มีส่วนร่วม และใช้คำตอบเหล่านั้น — รวมถึงตัดสินว่าเมื่อใดคำตอบเป็นนามธรรมเกินไป เมื่อใดควรยืนหยัดต่อไป และเมื่อใดควรกลับไปใช้แหล่งทรัพยากรแบบเดิม ตลอดการสาธิตแปดรอบของพวกเขา การทำให้ง่ายลงและโครงสร้างที่ใช้ได้ปรากฏขึ้นเฉพาะหลังการแทรกแซงของผู้เรียน ทำให้วงจรการดึง การประมวล และการลงมือของการมีส่วนร่วมกับผลป้อนกลับกลายเป็นสิ่งที่นักเรียนต้องขับเคลื่อนเอง ([[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson & Yan]] วาดวงจรนั้นสำหรับ GenAI; [[self-regulated-learning|การเรียนรู้แบบกำกับตนเอง]])
 - **การรู้เท่าทันผลป้อนกลับในงานเขียนที่ช่วยด้วยเอไอและ EAP:** [[rethinking-ai-writing-feedback-literacy|สคริปต์การรู้เท่าทันผลป้อนกลับ]]และ[[feedback-literacy-scripts-eap-writing|กลไกผู้ให้คะแนนคนที่สอง]]ฝึกนักเรียนให้มีส่วนร่วมเชิงวิพากษ์กับผลป้อนกลับของเอไอระหว่างการแก้ไขงานเขียน ซึ่งเลื่อนการแก้ไขไปสู่การปรับปรุงระดับข้อโต้แย้งแทนการแก้ไขผิวเผิน
-
-- **เครื่องมือผลป้อนกลับอัตโนมัติเพื่อพัฒนาการรู้เท่าทัน:** [[tubino-adachi-ai-automated-feedback-literacy|Tubino & Adachi (2025)]] โต้แย้งว่าเครื่องมือผลป้อนกลับอัตโนมัติของเอไอควรถูกวางกรอบใหม่เป็นเครื่องมือสำหรับ*พัฒนา*การรู้เท่าทันผลป้อนกลับของนักเรียน ไม่ใช่เพียงการให้ผลป้อนกลับมากขึ้น
 
 - **ผลป้อนกลับโดยเพื่อนและการรู้เท่าทันผลป้อนกลับ:** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] วาง GenAI ไว้ในผลป้อนกลับโดยเพื่อนในวิชา EFL เพื่อฝึกการรู้เท่าทันผลป้อนกลับและเปิดทางการนำไปใช้ในชั้นเรียนการพูด และ[[scaffolding-srl-feedback-genai-human-peers|งานศึกษาเรื่องการเสริมต่อ]]เปรียบเทียบ GenAI กับเพื่อนที่เป็นมนุษย์ในการส่งเสริมผลป้อนกลับแบบกำกับตนเอง
 

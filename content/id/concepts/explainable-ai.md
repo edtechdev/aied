@@ -9,7 +9,7 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
-updated: "2026-12-12T19:58:15-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## Menjelaskan materi pelajaran vs. menjelaskan keputusan sistem
 
-Kontribusi pendiri bidang ini — [[xai-education-framework|kerangka XAI-ED]] (Khosravi et al., 2022) — menegaskan bahwa pendidikan memiliki kebutuhan keterjelasan yang *khas* di luar XAI tujuan umum. Yang utama di antaranya adalah pemisahan antara dua sasaran penjelasan:
+Kontribusi pendiri bidang ini — kerangka XAI-ED (Khosravi et al., 2022) — menegaskan bahwa pendidikan memiliki kebutuhan keterjelasan yang *khas* di luar XAI tujuan umum. Yang utama di antaranya adalah pemisahan antara dua sasaran penjelasan:
 
 - **Penjelasan materi pelajaran** menjernihkan *isi*: mengapa sebuah petunjuk menyasar sebuah [[misconceptions|miskonsepsi]], mengapa sebuah jawaban salah, bagaimana hasil fisika mengikuti prinsip-prinsip. Ini adalah penjelasan [[pedagogy|pedagogis]] yang mendukung [[scaffolding|perancah]], [[feedback|umpan balik]], dan [[metacognition|metakognisi]].
 - **Penjelasan keputusan sistem** menjernihkan *model*: mengapa siswa ini diberi aktivitas ini, mengapa sistem memprediksi siswa ini berisiko, bukti apa yang mendukung pelacakan pengetahuan atau prediksi [[learning-analytics|analitik pembelajaran]]. Ini adalah penjelasan transparansi yang mendukung [[trust-calibration|kalibrasi kepercayaan]], [[bias-mitigation|mitigasi bias]], dan akuntabilitas.
@@ -104,7 +104,7 @@ Metrik yang dipakai untuk mensertifikasi kualitas penjelasan tidak mengukur kese
 
 Sebuah sistem rekomendasi dapat membawa penjelasan dan tetap gagal memenuhi klaim yang hendak didukungnya: pada log Moodle satu mata kuliah, penjelasan berbasis jalur dan kontrafaktual menjaga kualitas peringkat tetap tinggi sementara bias popularitas tingkat katalog tetap bertahan setelah pelatihan keadilan dan pemeringkatan ulang keberagaman, dan stabilitas kontrafaktualnya hanya bertahan sedang ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Menyebut fitur di balik sebuah rekomendasi tidak mengatakan apa pun tentang apakah kumpulan yang menjadi asalnya adil.
 
-Ujiannya bukan apakah sebuah penjelasan dipercaya, melainkan apakah ia memungkinkan koreksi. [[explanations-reduce-overreliance-decision-2023|Vasconcelos dkk. (2023)]] membandingkan wilayah yang disorot dengan rasional tertulis dan menemukan sorotan itu memangkas ketergantungan berlebih sebesar 1.63 poin pada tugas sedang dan 1.632 pada tugas sulit, dengan kesalahan yang menonjol mendorong ketergantungan berlebih ke rata-rata 0% pada kondisi sulit; penjelasan jalur tertulis, yang lebih disukai peserta, bergerak lebih sedikit. Kualitas penjelasan di sini adalah keterperiksaan terhadap kasus, bukan kelancaran rasional.
+Ujiannya bukan apakah sebuah penjelasan dipercaya, melainkan apakah ia memungkinkan koreksi. Vasconcelos dkk. (2023) membandingkan wilayah yang disorot dengan rasional tertulis dan menemukan sorotan itu memangkas ketergantungan berlebih sebesar 1.63 poin pada tugas sedang dan 1.632 pada tugas sulit, dengan kesalahan yang menonjol mendorong ketergantungan berlebih ke rata-rata 0% pada kondisi sulit; penjelasan jalur tertulis, yang lebih disukai peserta, bergerak lebih sedikit. Kualitas penjelasan di sini adalah keterperiksaan terhadap kasus, bukan kelancaran rasional.
 
 ## Mengajarkan keterjelasan sebagai praktik akuntabilitas
 
@@ -116,7 +116,6 @@ Secara khusus untuk keterjelasan, tugas yang penting adalah yang memaksa penjela
 
 - **"Sitasi membuat penjelasan dapat dipercaya."** Sitasi berperilaku sebagai **isyarat kredibilitas alih-alih bukti kebenaran**: melampirkan sitasi dan sinyal otoritas pada antarmuka debat **menaikkan pengabaian penilaian yang benar demi posisi AI dari 15.0% menjadi 31.8%**. Provenans membuat jawaban yang salah lebih persuasif, yang merupakan kebalikan dari efek yang dimaksudkan.
 - **"Penjelasan yang memuaskan pengguna telah menjelaskan sistem."** Kegagalan keterbacaan yang sama muncul di sisi keamanan [[automated-assessment|penilaian otomatis]]: [[humble-prompt-injection-ai-grading-red-team-2026|red-team Humble (2026)]] menemukan alur kerja penilaian sehari-hari dapat dimanipulasi oleh instruksi yang disuntikkan. Narasi yang masuk akal dan narasi yang dapat diaudit adalah artefak yang berbeda.
-- **"Praktik XAI umum dapat dipindahkan ke pendidikan."** [[xai-education-framework|Kerangka XAI-ED]] (Khosravi et al., 2022) menegaskan pendidikan memiliki **kebutuhan keterjelasan yang khas** di luar XAI umum, karena audiensnya mencakup pembelajar yang harus bertindak atas penjelasan itu, bukan auditor yang harus mensertifikasinya.
 - **"Kejujuran adalah properti yang bisa diklaim tanpa pengujian."** Kejujuran terukur memerlukan **penghapusan counterfactual atas rentang kritis rubrik** bersama penilaian manusia. Keselarasan atensi-ke-rubrik yang mencapai **78.0% dibandingkan 41.7% untuk GPT-4 zero-shot dan 32.1% untuk BERT** adalah hasil komparatif dari pengujian semacam itu, bukan dari klaim tentang interpretabilitas.
 
 ## Kutipan

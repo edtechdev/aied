@@ -1,6 +1,6 @@
 ---
 title: Пояснюваний ШІ
-updated: "2026-12-12T17:35:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 created: "2026-10-14T00:55:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -53,7 +53,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## Пояснення предмета проти пояснення рішення системи
 
-Фундаментальний внесок галузі — рамка [[xai-education-framework|XAI-ED framework]] (Khosravi et al., 2022) — наполягає, що освіта має *своєрідні* потреби в пояснюваності поза загального призначення XAI. Головна з них — розділ між двома цілями пояснення:
+Фундаментальний внесок галузі — рамка XAI-ED framework (Khosravi et al., 2022) — наполягає, що освіта має *своєрідні* потреби в пояснюваності поза загального призначення XAI. Головна з них — розділ між двома цілями пояснення:
 
 - **Пояснення предмета** прояснюють *зміст*: чому підказка звертається до [[misconceptions|misconception]], чому відповідь є хибною, як фізичний результат випливає з принципів. Це [[pedagogy|pedagogical]] пояснення, що підтримують [[scaffolding|скаффолдинг]], [[feedback|зворотний зв’язок]] і [[metacognition|метакогніція]].
 - **Пояснення рішення системи** прояснюють *модель*: чому цьому здобувачеві було призначено це завдання, чому система прогнозує, що цей студент у групі ризику, які докази підтримують прогноз трасування знання чи [[learning-analytics|аналітика навчання]]. Це пояснення прозорості, що підтримують [[trust-calibration|калібрування довіри]], [[bias-mitigation|пом’якшення упередженості]] і підзвітність.
@@ -108,7 +108,7 @@ Kainth (2026) стверджує, що те, чи можна оскаржити 
 
 Рекомендаційна система може нести пояснення і все одно не виправдовувати твердження, яке вони мали підкріплювати: на журналах Moodle одного курсу пояснення на основі шляхів і контрфактичні пояснення зберігали високу якість ранжування, тоді як популярнісна упередженість на рівні каталогу зберігалася після навчання щодо справедливості та переранжування за різноманіттям, а контрфактична стабільність трималася лише помірно ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Назвати ознаки, що стоять за рекомендацією, нічого не каже про те, чи був справедливим пул, з якого її взято.
 
-Перевірка не в тому, чи поясненню довіряють, а в тому, чи вможливлює воно виправлення. [[explanations-reduce-overreliance-decision-2023|Vasconcelos та співавт. (2023)]] порівняли виділену область із письмовим обґрунтуванням і виявили, що виділення зменшило надмірну залежність на 1,63 бала на задачі середньої складності та на 1,632 на складній, причому помітна помилка зводила надмірну залежність до середнього 0 % у складній умові; письмове пояснення шляху, якому учасники віддали перевагу, зрушило менше. Якість пояснення тут — це можливість звірити з випадком, а не гладкість обґрунтування.
+Перевірка не в тому, чи поясненню довіряють, а в тому, чи вможливлює воно виправлення. Vasconcelos та співавт. (2023) порівняли виділену область із письмовим обґрунтуванням і виявили, що виділення зменшило надмірну залежність на 1,63 бала на задачі середньої складності та на 1,632 на складній, причому помітна помилка зводила надмірну залежність до середнього 0 % у складній умові; письмове пояснення шляху, якому учасники віддали перевагу, зрушило менше. Якість пояснення тут — це можливість звірити з випадком, а не гладкість обґрунтування.
 
 ## Викладання пояснюваності як практики підзвітності
 
@@ -120,7 +120,6 @@ Kainth (2026) стверджує, що те, чи можна оскаржити 
 
 - **«Цитати роблять пояснення гідним довіри.»** Цитати поводяться як **сигнал достовірності, а не свідчення правильності**: додавання цитат і сигналів авторитету до інтерфейсу дебатів **підняло відмову від правильного судження на користь позиції ШІ з 15,0% до 31,8%**. Походження робило хибну відповідь переконливішою — протилежність задуманому ефекту.
 - **«Пояснення, яке задовольняє користувачів, пояснило систему.»** Та сама відмова читабельності з’являється на боці безпеки [[automated-assessment|автоматизованого оцінювання]]: [[humble-prompt-injection-ai-grading-red-team-2026|Ред-тім Humble (2026)]] виявив, що повсякденний робочий процес оцінювання можна маніпулювати вбудованими інструкціями. Правдоподібна нарація й нарація, що піддається аудиту, — різні артефакти.
-- **«Загальна практика XAI переноситься в освіту.»** Рамка [[xai-education-framework|XAI-ED]] (Khosravi et al., 2022) наполягає, що освіта має **відмінні потреби в пояснюваності** поза загальним XAI, бо її аудиторія включає здобувачів, які мають діяти на основі пояснення, а не аудиторів, які мають його сертифікувати.
 - **«Вірність — властивість, яку можна заявити без перевірки.»** Виміряна вірність потребує **контрфактичного видалення критичних для рубрики фрагментів** поряд із людськими оцінками. Узгодженість «увага-до-рубрики» на рівні **78,0% проти 41,7% для GPT-4 zero-shot і 32,1% для BERT** — це порівняльний результат такого роду перевірки, а не твердження про інтерпретованість.
 
 ## Цитування

@@ -1,7 +1,7 @@
 ---
 title: AI Boleh Dijelaskan
 created: "2026-12-14T12:55:02-05:00"
-updated: "2026-12-14T12:55:02-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-14T09:12:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -14,7 +14,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -41,7 +41,7 @@ Dalam [[ai-education|AI dalam pendidikan]], istilah *AI boleh dijelaskan* menama
 
 ## Menjelaskan kandungan subjek berbanding keputusan sistem
 
-Sumbangan pengasas bidang ini — [[xai-education-framework|rangka kerja XAI-ED]] (Khosravi et al., 2022) — menegaskan bahawa pendidikan mempunyai keperluan kebolehjelasan yang *tersendiri* melebihi XAI tujuan umum. Yang utama antaranya ialah pemisahan antara dua sasaran penjelasan:
+Sumbangan pengasas bidang ini — rangka kerja XAI-ED (Khosravi et al., 2022) — menegaskan bahawa pendidikan mempunyai keperluan kebolehjelasan yang *tersendiri* melebihi XAI tujuan umum. Yang utama antaranya ialah pemisahan antara dua sasaran penjelasan:
 
 - **Penjelasan kandungan subjek** menjelaskan *kandungan*: mengapa sesuatu petunjuk menangani [[misconceptions|salah faham]], mengapa sesuatu jawapan tidak betul, bagaimana sesuatu hasil fizik terbit daripada prinsip. Ini ialah penjelasan [[pedagogy|pedagogi]] yang menyokong [[scaffolding|perancah]], [[feedback|maklum balas]] dan [[metacognition|metakognisi]].
 - **Penjelasan keputusan sistem** menjelaskan *model*: mengapa pelajar ini diberikan aktiviti ini, mengapa sistem meramalkan pelajar ini berisiko, bukti apa yang menyokong ramalan penjejakan pengetahuan atau [[learning-analytics|analitik pembelajaran]]. Ini ialah penjelasan ketelusan yang menyokong [[trust-calibration|kalibrasi kepercayaan]], [[bias-mitigation|mitigasi bias]] dan akauntabiliti.
@@ -98,7 +98,7 @@ Metrik yang digunakan untuk memperakui kualiti penjelasan tidak mengukur kesesua
 
 Sistem pengesyor boleh membawa penjelasan dan masih gagal menunaikan dakwaan yang sepatutnya disokongnya: pada log Moodle kursus tunggal, penjelasan berasaskan laluan dan kontrafaktual mengekalkan kualiti kedudukan yang tinggi manakala bias populariti di peringkat katalog kekal selepas latihan keadilan dan penyusunan semula kepelbagaian, dan kestabilan kontrafaktual hanya bertahan secara sederhana ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Menamakan ciri di sebalik sesuatu syor tidak mengatakan apa-apa tentang sama ada kumpulan sumber yang diambil daripadanya itu adil.
 
-Ujiannya bukanlah sama ada penjelasan itu dipercayai tetapi sama ada ia membolehkan pembetulan. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] membandingkan kawasan yang diserlahkan dengan rasional bertulis dan mendapati serlahan itu memotong kebergantungan berlebihan sebanyak 1.63 mata pada tugasan sederhana dan 1.632 pada tugasan sukar, dengan ralat menonjol memacu kebergantungan berlebihan kepada purata 0% dalam keadaan sukar; penjelasan laluan bertulis, yang lebih disukai peserta, bergerak lebih sedikit. Kualiti penjelasan di sini ialah kebolehsemakan terhadap kes itu, bukan kefasihan rasional.
+Ujiannya bukanlah sama ada penjelasan itu dipercayai tetapi sama ada ia membolehkan pembetulan. Vasconcelos et al. (2023) membandingkan kawasan yang diserlahkan dengan rasional bertulis dan mendapati serlahan itu memotong kebergantungan berlebihan sebanyak 1.63 mata pada tugasan sederhana dan 1.632 pada tugasan sukar, dengan ralat menonjol memacu kebergantungan berlebihan kepada purata 0% dalam keadaan sukar; penjelasan laluan bertulis, yang lebih disukai peserta, bergerak lebih sedikit. Kualiti penjelasan di sini ialah kebolehsemakan terhadap kes itu, bukan kefasihan rasional.
 
 ## Mengajar kebolehjelasan sebagai amalan akauntabiliti
 
@@ -110,7 +110,6 @@ Bagi kebolehjelasan khususnya, tugasan yang penting ialah yang memaksa penjelasa
 
 - **"Petikan menjadikan penjelasan boleh dipercayai."** Petikan berfungsi sebagai **isyarat kredibiliti dan bukannya bukti ketepatan**: melampirkan petikan dan isyarat autoriti pada antara muka perdebatan **menaikkan pengabaian pertimbangan yang betul demi pendirian AI daripada 15.0% kepada 31.8%**. Asal usul menjadikan jawapan yang salah lebih meyakinkan, iaitu berlawanan dengan kesan yang dimaksudkan.
 - **"Penjelasan yang memuaskan pengguna telah menjelaskan sistem."** Kegagalan kebolehbacaan yang sama muncul pada sisi keselamatan [[automated-assessment|pentaksiran automatik]]: [[humble-prompt-injection-ai-grading-red-team-2026|pasukan merah Humble (2026)]] mendapati aliran kerja penggredan harian boleh dimanipulasi oleh arahan yang disuntik. Naratif yang masuk akal dan naratif yang boleh diaudit ialah dua artifak yang berbeza.
-- **"Amalan XAI umum boleh dipindahkan ke pendidikan."** [[xai-education-framework|Rangka kerja XAI-ED]] (Khosravi et al., 2022) menegaskan bahawa pendidikan mempunyai **keperluan kebolehjelasan yang tersendiri** melebihi XAI umum, kerana audiensnya termasuk pelajar yang mesti bertindak atas penjelasan itu dan bukannya juruaudit yang mesti memperakuinya.
 - **"Kesetiaan ialah sifat yang boleh didakwa tanpa pemeriksaan."** Kesetiaan yang diukur memerlukan **pemadaman kontrafaktual rentang kritikal rubrik** berserta penilaian manusia. Penjajaran perhatian-dengan-rubrik yang mencapai **78.0% berbanding 41.7% bagi GPT-4 zero-shot dan 32.1% bagi BERT** ialah hasil perbandingan daripada pemeriksaan jenis itu, bukan daripada dakwaan tentang kebolehtafsiran.
 
 ## Citation

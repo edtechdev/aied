@@ -7,7 +7,7 @@ pedagogy: [motivation, self-determination-theory]
 technology: [affective-computing]
 audience: [learners]
 confidence: high
-updated: "2026-12-10T19:34:52-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/self-determination-theory"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -73,7 +73,7 @@ Sebuah kerangka ko-agensi membatasi jangkauan SDT dalam pendidikan bermediasi AI
 
 ## Kaitan dengan konsep terkait
 
-SDT terhubung langsung ke [[motivation|motivasi]] sebagai konstruk induknya, ke [[affective-computing|komputasi afektif]] dan [[affective-tutoring|tutoring afektif]] untuk desain AI yang sadar emosi, dan ke [[student-experience|pengalaman siswa]] untuk bagaimana siswa mengalami lingkungan bermediasi AI. Penekanan teori ini pada otonomi terhubung ke [[self-regulated-learning|regulasi diri dalam belajar]], sementara dimensi kompetensinya terhubung ke [[self-efficacy-tutoring-learning|Cen et al. (2026)]] dan [[teacher-ai-competency|kompetensi AI guru]]. SDT sangat relevan bagi [[professional-training|pembelajaran di tempat kerja]] dan [[educational-development|pengembangan pendidikan]] karena desain yang mendukung kebutuhan adalah prinsip yang dapat dipindahkan untuk menyiapkan pendidik menggunakan AI.
+SDT terhubung langsung ke [[motivation|motivasi]] sebagai konstruk induknya, ke [[affective-computing|komputasi afektif]] dan [[affective-tutoring|tutoring afektif]] untuk desain AI yang sadar emosi, dan ke [[student-experience|pengalaman siswa]] untuk bagaimana siswa mengalami lingkungan bermediasi AI. Penekanan teori ini pada otonomi terhubung ke [[self-regulated-learning|regulasi diri dalam belajar]], sementara dimensi kompetensinya terhubung ke [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] dan [[teacher-ai-competency|kompetensi AI guru]]. SDT sangat relevan bagi [[professional-training|pembelajaran di tempat kerja]] dan [[educational-development|pengembangan pendidikan]] karena desain yang mendukung kebutuhan adalah prinsip yang dapat dipindahkan untuk menyiapkan pendidik menggunakan AI.
 
 **Ketiga kebutuhan tidak diuji secara merata oleh penelitian AI generatif.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna dan Jiang (2026)]] mengodekan 39 studi terhadap klasifikasi 20 aktivitas dan menemukan 14 aktivitas hadir, dengan tujuh jenis terkait kompetensi berbanding lima untuk otonomi dan dua untuk keterhubungan. Enam aktivitas absen dari setiap studi, dan sebagian besar meminta siswa menilai atau menantang alat itu: menciptakan masalah yang menantang, mengantisipasi keluaran alat, menilai keluaran tersebut dan berdebat dengannya. Keterhubungan adalah kebutuhan yang paling sedikit diuji literatur.
 

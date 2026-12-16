@@ -2,17 +2,17 @@
 title: "Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons"
 source_url: "https://doi.org/10.3390/educsci16122119"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/watanabe-dialogue-format-learner-characteristics-2026.md']
 confidence: medium
 contributors: [editor]
 evidence_context: educational
-discipline: [learning sciences]
+discipline: [learning sciences, language learning]
 level: [secondary]
 methods: [quantitative-research]
-research_method: [quasi-experiment]
+research_method: [quasi-experiment, experiment]
 audience: [instructors, instructional designers]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -27,6 +27,18 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+foundations: [critical-thinking]
+pedagogy: [experiential-learning, motivation, student-engagement]
+technology: [generative-ai]
+doi: "10.3390/educsci16122119"
 ---
 
 > **Synthesis:** Watanabe et al. (2026) showed 222 Japanese first-year [[secondary-education|high school]] students three [[generative-ai|AI-generated]] dialogue lessons in one sitting — teacher–student, student–student, teacher–teacher — and tested whether [[learners|learners]] with different dispositions responded differently. Mostly they did not. One learning-style factor interacted with format for [[motivation|motivation]]: students who learn by [[reflection|reflecting]] reported more motivation in the two formats that included a learner role. [[self-report-measures|Self-reported]] understanding and overall rating showed no interaction, although the teacher–teacher lesson was rated slightly lower. Because each format was also a different topic, length, and position in the sequence, the authors call these differences among lesson conditions rather than effects of format. Students watched all three formats, so each learner could compare the conditions directly. The authors call this a hypothesis, not a matching rule. Students noticed unclear speaker roles in every format. The study measures reactions minutes after viewing, not learning, so it cannot say which format teaches more.

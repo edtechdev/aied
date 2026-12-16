@@ -1,7 +1,7 @@
 ---
 title: AI 활용의 사회적 규범
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-10T20:02:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -89,7 +89,7 @@ AI 윤리에 관한 전문 문헌과 그것이 도달하도록 되어 있는 교
 
 ## 감시가 규범을 해결하지 못하는 이유
 
-기관이 비공식 규범을 공식 모니터링으로 대체하려 할 때, 증거는 일관되고 불리합니다. [[conijn-fear-big-brother-proctored-exams-2022|105개 강좌에 걸친 학생 1,760명의 4시점 연구]]는 온라인 감독이 [[anxiety-and-stress|시험 불안]]을 유의미하게 높이고, 부정행위의 유혹에는 아무 효과가 없음을 발견했습니다. 그것은 지각된 난이도나 시험 수행도 바꾸지 않았습니다. 불안의 대가는 이미 취약한 학생들 — 약한 가정 환경과 덜 신뢰할 만한 기술을 지닌 학생들 포함 — 에게 집중되었습니다.
+기관이 비공식 규범을 공식 모니터링으로 대체하려 할 때, 증거는 일관되고 불리합니다. 105개 강좌에 걸친 학생 1,760명의 4시점 연구는 온라인 감독이 [[anxiety-and-stress|시험 불안]]을 유의미하게 높이고, 부정행위의 유혹에는 아무 효과가 없음을 발견했습니다. 그것은 지각된 난이도나 시험 수행도 바꾸지 않았습니다. 불안의 대가는 이미 취약한 학생들 — 약한 가정 환경과 덜 신뢰할 만한 기술을 지닌 학생들 포함 — 에게 집중되었습니다.
 
 두 추가 연구는 감시가 규범 설정에 형편없는 도구인 이유를 설명합니다. [[harerimana-remote-proctoring-nursing-scoping-2026|원격 감독에 대한 범위 검토]]는 모니터링이 부정행위를 억제하는 것으로 널리 인식되었으나, 남아프리카 강사들은 적극적 모니터링에도 부정직함이 지속된다고 보고했으며, Khalil 외(2022)가 "지하 윤리"라고 부르는 상황과 잦은 경미한 경보가 오탐과 교수진 검토 작업을 만들어 냈음을 발견했습니다. 감시는 공유된 기준에 대한 헌신보다 탐지에 대한 두려움을 통해 순응을 삽니다. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|불완전한 정보 아래의 평가에 대한 한 모형]]은 메커니즘을 날카롭게 합니다: 억제는 탐지기의 포착률이 아니라 은닉된 사용과 정당한 작업을 구별하는 능력에 의존하며, 오탐이 참양보다 빠르게 증가할 때 학생들은 순종하는 대신 체제에서 이탈합니다. 규범에 직접 영향을 미치는 추가 결과는 이것입니다: 모니터링은 은닉된 사용의 매력을 낮추지만, [[ai-use-disclosure|공개]]를 높이지는 않습니다. 학생들은 보고가 은폐보다 안전하거나 가치 있을 때만 개방 쪽으로 움직이며, 금지는 순종보다 은폐를 더 매력적으로 만들 수 있습니다.
 

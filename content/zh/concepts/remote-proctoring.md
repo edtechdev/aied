@@ -1,7 +1,7 @@
 ---
 title: 远程监考
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -58,7 +58,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **隐私与同意。** AIPS 持续访问面部影像、声音特征、[[sensor-and-gaze-analytics|注视]]与击键动态，往往通过持久的音视频监控实现。数据处理必须符合 GDPR 与印度 PDP 法案等框架，并要求清晰的同意与安全的生物特征数据处理。学生如果想参加考试，往往除了接受监控之外别无选择，这引发了同意是否真正自愿的问题。([[privacy|隐私]])
 - **误报、错误指控与焦虑。** 系统可能把良性行为（看向别处、调整姿势）标记为可疑，侵蚀学生信任并造成错误的舞弊指控——在监考员或考生熟练度不足之处尤其如此。
 - **压力与考试焦虑。** 参加有监考的考试本身就是显著压力与焦虑的来源。持续监控、对被错误标记的恐惧与被注视的压力会提升考试焦虑并损害表现——而按证据所示，焦虑的学生可能*更*可能诉诸不诚实行为，这意味着监控可能适得其反。被监控是有压力的，它本身就可能诱发它旨在防止的不道德行为。
-- **诚信理由未能通过最大规模的检验。** 在跨越四波、105 门课程、1,760 名学生的研究中，监考提升了考试焦虑（β = 0.60, p < 0.001），但对作弊诱惑、感知难度或成绩均无影响，因此监控的代价没有被威慑收益抵消（[[conijn-fear-big-brother-proctored-exams-2022|Conijn 等（2022）]]）。
 - **公平与数字鸿沟。** 对设备的依赖、网络不稳、光照与硬件差异对农村及低带宽学生造成了不成比例的劣势；模型准确率会因人群与环境而异，带来不公平标记的风险。([[digital-divide|数字鸿沟]]), [[equity-in-ai-education|公平性]] 一项对 [[nursing-education|nursing]] 评估中监考的范围综述表明，这不是边缘案例：其纳入的六项研究中有四项报告了网络连接问题，一项报告了限电与流量套餐受限并存，而设备不兼容、浏览器扩展故障与环境扫描失败是常态——因此决定谁能被评估的，不只是模型偏见，还有基础设施上的不平等。([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **检测缺口与军备竞赛。** 身份伪造（照片/视频蒙蔽）、浏览器使用与复制粘贴仍难以可靠捕捉；检测准确率受数据集局限、单模型评估与可复现性缺口的制约。监考并不能彻底解决诚信问题，反而可能制造虚假的安全感。
 - 可穿戴人工智能抹去了监考所依赖的行为信号：[[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin 等（2026）]]论证，AI 眼镜、耳塞与带 AI 的助听器提供隐蔽的协助，不产生目光移动、注意力转移或姿态线索，因此监考与设备[[cognitive-surrender|交出]]都失去了它们所依赖的线索。

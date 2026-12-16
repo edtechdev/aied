@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: エドテック・プラットフォーム
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-12-10T21:00:55-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -25,12 +25,12 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **エドテック・プラットフォーム**——AI が学習者と教育者に届けられる、デジタルシステム、学習管理システム（LMS）、個別指導システム、[[online-teaching-and-learning|オンライン学習]]環境の総称です。[[ai-education|AI 教育]]において、プラットフォームは、AI の能力が学生に届くかどうか、どう展開されるか（オープンか独自か、統合型か独立型か）、誰がアクセス・適応・評価できるかを決定する*インフラストラクチャ層*です。この知識ベースの研究は、プラットフォームを複数の角度から検討します。すなわち、その設計、受容と関与の制約、制度的ガバナンス、公平性への含意です。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+> **エドテック・プラットフォーム**——AI が学習者と教育者に届けられる、デジタルシステム、学習管理システム（LMS）、個別指導システム、[[online-teaching-and-learning|オンライン学習]]環境の総称です。[[ai-education|AI 教育]]において、プラットフォームは、AI の能力が学生に届くかどうか、どう展開されるか（オープンか独自か、統合型か独立型か）、誰がアクセス・適応・評価できるかを決定する*インフラストラクチャ層*です。この知識ベースの研究は、プラットフォームを複数の角度から検討します。すなわち、その設計、受容と関与の制約、制度的ガバナンス、公平性への含意です。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) (Pardos, 2023)
 
 ## 検討すべき問い
 
@@ -73,7 +73,6 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 ### プラットフォームのモデルが重要である:オープンと独自
 
 - **独自のプラットフォーム**は研究への障壁を生みます。[[adaptive-learning|適応学習]]実験を再現または拡張したい研究者は、しばしば少数の閉じたプラットフォームに閉じ込められます。
-- **オープンなプラットフォーム**はこの障壁を下げます。**OATutor**は、ITS の原理に基づいて構築られた最初のオープンソースの適応個別指導システムです——MIT ライセンスのコードベースとクリエイティブ・コモンズの代数内容ライブラリ、[[knowledge-tracing|知識追跡]]による習熟度推定、組み込みの A/B テストを持ち、研究者がエンドツーエンドのシステム全体をフォークし、実験し、公開できます。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **透明性は前もって組み込まれている。** 同じ48のプラットフォーム方針の監査において、データ収集と第三者共有は比較的よく開示されていた一方、AI 固有の開示と説明責任は遅れをとり、48のプラットフォームのうち16（33%）は、目に見える AI 機能がありながら意味のある AI 開示をしていませんでした（[[edtech-privacy-deferral-2026|Nair & Greenstadt（2026）]]）。
 - **開放性は研究上の便宜としてのみならず、採用としても現れる。** 学習管理システム内の AI に関する43件の研究において、Moodle は実装の44.4%を担っており、著者らはこれを REST API と LTI サポートによるものとしている。Canvas と Blackboard は主にエンタープライズ分析の API を通じて参入した（[[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha ら（2026）]]）。
 - **LMS の API は、ゲーム統合型プラットフォームが評価できるものを制限する。** Blackboard の内容から遊べる世界を生成したハイパーゲーミフィケーションの試行は、多肢選択式や自由記述の問題を描画できませんでした。なぜなら、学生スコープのトークンは問題内容を返さず、実行時の解答を投稿するためのエンドポイントが存在しなかったからです（[[hypergamification-game-engine-lms|Yusubov ら（2026）]]）。
@@ -97,7 +96,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 1. **能力だけでなく受容のために設計する。** プラットフォームの効果は、学習者が実際に関与するかどうかにかかっています。支援の構造、オンボーディング、スケジューリングは、AI 自体と同じくらい重要です。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 2. **プラットフォームの構造を公平性の梃子として扱う。** 誰がプラットフォームから利益を得るかは、アクセス、インフラストラクチャ、関与の制約にかかっています——プラットフォーム設計は[[equity-in-ai-education|公平性]]のレンズを通じて検討されなければなりません。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
-3. **研究のためにはオープンで再現可能なプラットフォームを好む。** OATutor のようなオープンソースのプラットフォームは、再現可能な適応学習研究と共有された証拠基盤を可能にします。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+3. **研究のためにはオープンで再現可能なプラットフォームを好む。** OATutor のようなオープンソースのプラットフォームは、再現可能な適応学習研究と共有された証拠基盤を可能にします。(Pardos, 2023)
 4. **ガバナンスと境界をもって AI ネイティブなプラットフォームを設計する。** プラットフォームが AI 統合的になるにつれて、プライバシー優先のアーキテクチャ、データ最小化、監査可能なログ、役割に基づくアクセス制御が決定的です——[[privacy|プライバシー]]と[[governance|aIガバナンス]]の懸念につながります。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]])
 プライバシーは方針ではなくパイプラインに組み込めます。匿名化された姿勢の軌跡で訓練された教室のインシデント検出器は、未成年者の顔と外見の手がかりをシステムの外に保ちます。ただし、どの手法も実際の教室へのゼロショット転移では精度を失い、そこで提案モデルの最良の精度は 63.41% でした（[[privacy-aware-classroom-incident-recognition-2026|Parmar ら（2026）]]）。
 5. **推薦を教師の領域の言葉で説明する。** プラットフォームの AI 機能は、その説明が理解可能で教育学的に意味があるときに信頼と受容を得ます。AI によるグループ化推薦ツール（GrouPer）を用いた被験者内実験で、[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor ら（2025）]]は、カリキュラムの言葉で組み立てられた領域駆動の説明が、生の特徴量重要度の説明よりも教師の理解しやすさ、信頼、受容を有意に高めたことを見出しました——また、完全な受容には実際の教室での利用が依然として重要でした。([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])

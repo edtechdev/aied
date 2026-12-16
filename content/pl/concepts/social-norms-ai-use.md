@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
@@ -22,7 +22,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-10T22:04:39-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -81,7 +81,7 @@ Rezultatem jest literatura, która określa obowiązki dla ludzi budujących i z
 
 ## Dlaczego nadzór nie rozstrzyga norm
 
-Kiedy instytucje próbują zastąpić nieformalne normy formalnym monitorowaniem, dowody są spójne i niepochlebne. [[conijn-fear-big-brother-proctored-exams-2022|Czterofalowe badanie 1,760 studentów z 105 kursów]] wykazało, że nadzór online istotnie zwiększał [[anxiety-and-stress|lęk egzaminacyjny]] i nie miał wpływu na pokusę oszukiwania. Nie zmienił też postrzeganej trudności ani wyników egzaminu. Koszt lęku koncentrował się wśród studentów już wcześniej wrażliwych, w tym tych ze słabszym środowiskiem domowym i mniej niezawodną technologią.
+Kiedy instytucje próbują zastąpić nieformalne normy formalnym monitorowaniem, dowody są spójne i niepochlebne. Czterofalowe badanie 1,760 studentów z 105 kursów wykazało, że nadzór online istotnie zwiększał [[anxiety-and-stress|lęk egzaminacyjny]] i nie miał wpływu na pokusę oszukiwania. Nie zmienił też postrzeganej trudności ani wyników egzaminu. Koszt lęku koncentrował się wśród studentów już wcześniej wrażliwych, w tym tych ze słabszym środowiskiem domowym i mniej niezawodną technologią.
 
 Dwa kolejne badania wyjaśniają, dlaczego nadzór jest słabym narzędziem ustalania norm. [[harerimana-remote-proctoring-nursing-scoping-2026|Przegląd zakresu zdalnego nadzoru]] wykazał, że monitorowanie było powszechnie postrzegane jako odstraszające od nieuczciwości, a jednak południowoafrykańscy wykładowcy zgłaszali dalszą nieuczciwość mimo aktywnego monitorowania — sytuację, którą Khalil i in. (2022) nazywają „etyką podziemną" — a częste drobne alerty generowały fałszywe alarmy i pracę przeglądową kadry. Nadzór kupuje zgodność przez lęk przed wykryciem, a nie przez zobowiązanie do wspólnego standardu. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Model oceniania w warunkach niedoskonałej informacji]] wyostrza mechanizm: odstraszanie zależy od zdolności detektora do rozróżnienia ukrytego użycia od legalnej pracy, a nie od jego wskaźnika wykrywalności, a gdy fałszywe alarmy rosną szybciej niż prawdziwe trafienia, studenci wycofują się z systemu, zamiast się do niego stosować. Jego dalszy wynik jest tym, który dotyczy bezpośrednio norm: monitorowanie obniża atrakcyjność ukrytego użycia, ale nie zwiększa [[ai-use-disclosure|ujawniania]]. Studenci zwracają się ku otwartości tylko wtedy, gdy raportowanie jest bezpieczniejsze lub cenniejsze niż ukrywanie, a zakaz może uczynić ukrywanie atrakcyjniejszym niż zgodność.
 

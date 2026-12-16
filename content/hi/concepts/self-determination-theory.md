@@ -1,7 +1,7 @@
 ---
 title: "स्वनिर्धारण सिद्धांत"
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-10T19:36:29-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -77,7 +77,7 @@ SDT का उपयोग शिक्षा में AI [[research-methods-ai
 
 ## अन्य अवधारणाओं से संबंध
 
-SDT सीधे [[motivation|प्रेरणा]] से, जो इसका जनक रचना (parent construct) है, [[affective-computing|अफ़ेक्टिव कंप्यूटिंग]] और [[affective-tutoring|भावनात्मक ट्यूटरिंग]] से, जो भावना-जागरूक AI डिज़ाइन के लिए हैं, और [[student-experience|छात्र अनुभव]] से, जो यह दिखाता है कि शिक्षार्थी AI-माध्यमित पर्यावरण का अनुभव कैसे करते हैं, संबद्ध होता है। सिद्धांत का स्वायत्तता पर जोर [[self-regulated-learning|स्व-नियंत्रित अधिगम]] से जुड़ता है, जबकि इसकी सक्षमता आयाम [[self-efficacy-tutoring-learning|Cen et al. (2026)]] और [[teacher-ai-competency|शिक्षकों की AI योग्यता]] से जुड़ता है। SDT [[professional-training|कार्यस्थल पर सीख]] और [[educational-development|शैक्षिक विकास]] के लिए विशेष रूप से प्रासंगिक है, क्योंकि आवश्यकता-समर्थक डिज़ाइन शिक्षकों को AI उपयोग के लिए तैयार करने का एक स्थानांतरणीय सिद्धांत है।
+SDT सीधे [[motivation|प्रेरणा]] से, जो इसका जनक रचना (parent construct) है, [[affective-computing|अफ़ेक्टिव कंप्यूटिंग]] और [[affective-tutoring|भावनात्मक ट्यूटरिंग]] से, जो भावना-जागरूक AI डिज़ाइन के लिए हैं, और [[student-experience|छात्र अनुभव]] से, जो यह दिखाता है कि शिक्षार्थी AI-माध्यमित पर्यावरण का अनुभव कैसे करते हैं, संबद्ध होता है। सिद्धांत का स्वायत्तता पर जोर [[self-regulated-learning|स्व-नियंत्रित अधिगम]] से जुड़ता है, जबकि इसकी सक्षमता आयाम [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] और [[teacher-ai-competency|शिक्षकों की AI योग्यता]] से जुड़ता है। SDT [[professional-training|कार्यस्थल पर सीख]] और [[educational-development|शैक्षिक विकास]] के लिए विशेष रूप से प्रासंगिक है, क्योंकि आवश्यकता-समर्थक डिज़ाइन शिक्षकों को AI उपयोग के लिए तैयार करने का एक स्थानांतरणीय सिद्धांत है।
 
 **तीनों आवश्यकताओं का अभ्यास जनरेटिव-AI शोध में समान रूप से नहीं होता।** [[pan-generative-ai-student-motivation-sdt-review-2026|पान, अबूहसना एंड जियांग (2026)]] ने 20-गतिविधि वर्गीकरण के विरुद्ध 39 अध्ययनों को कोड किया और 14 गतिविधियाँ मौजूद पाईं, जिनमें सक्षमता-संबंधी सात प्रकार स्वायत्तता के पाँच और संबद्धता के दो के मुकाबले थे। छह गतिविधियाँ हर अध्ययन से अनुपस्थित थीं, और उनमें से अधिकांश छात्र से उपकरण का न्याय करने या उसे चुनौती देने की माँग करती हैं: चुनौतीपूर्ण समस्याएँ बनाना, उपकरण के आउटपुट का पूर्वानुमान लगाना, उन आउटपुटों को ग्रेड करना और उसके साथ वाद-विवाद करना। संबद्धता वह आवश्यकता है जिसका साहित्य सबसे कम परीक्षण करता है।
 

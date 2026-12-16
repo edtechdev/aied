@@ -11,7 +11,7 @@ ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-le
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-11T00:02:39-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -85,7 +85,7 @@ AI اخلاقیات کا پیشہ ورانہ ادب اور وہ کلاس روم 
 
 ## نگرانی اصولوں کو کیوں طے نہیں کرتی
 
-جب ادارے غیر رسمی اصولوں کی جگہ رسمی نگرانی لانے کی کوشش کرتے ہیں، ثبوت مستقل اور بے رحمانہ ہے۔ [[conijn-fear-big-brother-proctored-exams-2022|105 کورسز میں 1,760 طلبہ کا چار موجوں والا مطالعہ]] پایا کہ آن لائن پروکٹرنگ نے [[anxiety-and-stress|امتحانی بے چینی]] میں نمایاں اضافہ کیا، اور دھوکے کی کشش پر کوئی اثر نہ ڈالا۔ اس نے محسوس کردہ مشکل یا امتحانی کارکردگی بھی نہ بدلی۔ بے چینی کی قیمت پہلے ہی کمزور طلبہ میں مرکوز تھی، بشمول اُن کے جن کے گھر کا ماحول کمزور اور ٹیکنالوجی کم قابلِ بھروسا تھی۔
+جب ادارے غیر رسمی اصولوں کی جگہ رسمی نگرانی لانے کی کوشش کرتے ہیں، ثبوت مستقل اور بے رحمانہ ہے۔ 105 کورسز میں 1,760 طلبہ کا چار موجوں والا مطالعہ پایا کہ آن لائن پروکٹرنگ نے [[anxiety-and-stress|امتحانی بے چینی]] میں نمایاں اضافہ کیا، اور دھوکے کی کشش پر کوئی اثر نہ ڈالا۔ اس نے محسوس کردہ مشکل یا امتحانی کارکردگی بھی نہ بدلی۔ بے چینی کی قیمت پہلے ہی کمزور طلبہ میں مرکوز تھی، بشمول اُن کے جن کے گھر کا ماحول کمزور اور ٹیکنالوجی کم قابلِ بھروسا تھی۔
 
 دو مزید مطالعات بتاتے ہیں کہ نگرانی اصول بنانے کا ناقص اوزار کیوں ہے۔ [[harerimana-remote-proctoring-nursing-scoping-2026|ریموٹ پروکٹرنگ کا ایک اسکوپنگ جائزہ]] پایا کہ نگرانی کو عام طور پر بدعنوانی سے باز رکھنے والا سمجھا جاتا تھا، مگر جنوبی افریقی لیکچراروں نے فعال نگرانی کے باوجود بددیانتی جاری رہنے کی اطلاع دی، ایسی صورت جسے Khalil et al. (2022) "زیرِ زمین اخلاقیات" کہتے ہیں، اور بار بار معمولی انتباہات نے جھوٹے مثبت اور اساتذہ کے جائزے کا کام پیدا کیا۔ نگرانی مشترکہ معیار کی وابستگی کے بجائے پکڑے جانے کے خوف سے تعمیل خریدتی ہے۔ [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|نامکمل معلومات کے تحت جانچ کا ایک ماڈل]] میکانزم کو تیز کرتا ہے: باز رکھنا اس بات پر منحصر ہے کہ ڈیٹیکٹر چھپے استعمال اور جائز کام میں فرق کر سکے، نہ کہ اس کی پکڑ کی شرح پر، اور جب جھوٹے مثبت سچے مثبت سے تیز بڑھیں تو طلبہ تعمیل کے بجائے نظام سے کٹ جاتے ہیں۔ اس کا اگلا نتیجہ وہی ہے جو اصولوں پر براہ راست اثر ڈالتا ہے: نگرانی چھپے استعمال کی کشش کم کرتی ہے، مگر [[ai-use-disclosure|افشا]] نہیں بڑھاتی۔ طلبہ کھلے پن کی طرف صرف تب بڑھتے ہیں جب بتانا چھپانے سے زیادہ محفوظ یا زیادہ قیمتی ہو، اور پابندی چھپانے کو تعمیل سے زیادہ پرکشش بنا سکتی ہے۔
 

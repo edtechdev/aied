@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-10T00:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -62,7 +62,7 @@ updated: "2026-12-10T00:00:00-05:00"
 งานวิจัยจัดกลุ่ม SEL ออกเป็นหัวข้อย่อยที่แตกต่างกันหลายหัวข้อ แต่ละหัวข้อมีฐานหลักฐานของตนเอง:
 
 ### การรับรู้ความสามารถของตนและความมั่นใจ
-สมรรถนะหลักของ SEL (การตระหนักรู้ในตนเอง/การจัดการตนเอง) ที่กำหนดอย่างเข้มข้นว่าผู้เรียนจะปฏิสัมพันธ์กับ AI อย่างไร [[student-dependency-on-ai-literacy-self-efficacy-2026|การศึกษาการพึ่งพา AI ของผู้เรียน]] (นักศึกษาในระดับอุดมศึกษา 478 คนในอิสราเอล) พบว่าแม้มิติการรู้เท่าทัน AI เชิงทักษะจะมีความสัมพันธ์*ทางบวก*กับการพึ่งพา AI แต่ทั้ง**การรับรู้ความสามารถของตน**เชิงวิชาการและเชิง AI รวมถึง[[regulation|การกำกับ]]ความพยายามกลับมีความสัมพันธ์*ทางลบ* — หมายความว่าการรู้เท่าทัน AI เพียงลำพังไม่ได้ปกป้องจากการพึ่งพา แต่[[self-efficacy|การรับรู้ความสามารถของตน]]ต่างหากที่ปกป้อง [[self-efficacy-tutoring-learning|Cen และคณะ (EC-TEL 2026)]]พบว่าผู้เรียนที่มีการรับรู้ความสามารถของตนเริ่มต้นต่ำกว่าบรรลุผลการเรียนรู้ที่มากกว่า ไม่ว่ารูปแบบการฝึกจะเป็นแบบใด และความชื่นชอบต่อติวเตอร์มีความสำคัญกว่าสำหรับการฝึกที่อาศัยติวเตอร์ — ซึ่งตอกย้ำคุณค่าของการปรับการฝึกให้เหมาะกับลักษณะแรงจูงใจของแต่ละคน แนวคิดที่เชื่อมโยง: [[self-efficacy|การรับรู้ความสามารถของตน]], [[motivation|แรงจูงใจ]], [[agency|ภาวะผู้กระทำ]]
+สมรรถนะหลักของ SEL (การตระหนักรู้ในตนเอง/การจัดการตนเอง) ที่กำหนดอย่างเข้มข้นว่าผู้เรียนจะปฏิสัมพันธ์กับ AI อย่างไร [[student-dependency-on-ai-literacy-self-efficacy-2026|การศึกษาการพึ่งพา AI ของผู้เรียน]] (นักศึกษาในระดับอุดมศึกษา 478 คนในอิสราเอล) พบว่าแม้มิติการรู้เท่าทัน AI เชิงทักษะจะมีความสัมพันธ์*ทางบวก*กับการพึ่งพา AI แต่ทั้ง**การรับรู้ความสามารถของตน**เชิงวิชาการและเชิง AI รวมถึง[[regulation|การกำกับ]]ความพยายามกลับมีความสัมพันธ์*ทางลบ* — หมายความว่าการรู้เท่าทัน AI เพียงลำพังไม่ได้ปกป้องจากการพึ่งพา แต่[[self-efficacy|การรับรู้ความสามารถของตน]]ต่างหากที่ปกป้อง [[cen-self-efficacy-favorability-2026|Cen และคณะ (EC-TEL 2026)]]พบว่าผู้เรียนที่มีการรับรู้ความสามารถของตนเริ่มต้นต่ำกว่าบรรลุผลการเรียนรู้ที่มากกว่า ไม่ว่ารูปแบบการฝึกจะเป็นแบบใด และความชื่นชอบต่อติวเตอร์มีความสำคัญกว่าสำหรับการฝึกที่อาศัยติวเตอร์ — ซึ่งตอกย้ำคุณค่าของการปรับการฝึกให้เหมาะกับลักษณะแรงจูงใจของแต่ละคน แนวคิดที่เชื่อมโยง: [[self-efficacy|การรับรู้ความสามารถของตน]], [[motivation|แรงจูงใจ]], [[agency|ภาวะผู้กระทำ]]
 
 ### แรงจูงใจและผลของ "ความพร้อมใช้ของ AI"
 แรงจูงใจตัดกับด้านการตัดสินใจอย่างรับผิดชอบและการจัดการตนเองของ SEL งานวิจัยเรื่อง[[ai-availability-student-motivation|ความพร้อมใช้ของ AI กับแรงจูงใจของผู้เรียน]]และ[[ai-perceptions-students-teachers-motivation-2026|แรงจูงใจและการรับรู้ความสามารถของตนของผู้เรียน/ครู]]แสดงว่าเพียงการมีความพร้อมใช้ของ AI ก็สามารถปรับทิศทางแรงจูงใจและความพยายามที่รับรู้ได้ของผู้เรียน — ซึ่งเกี่ยวข้องกับว่า AI อาจบั่นทอนหรือสนับสนุนแรงจูงใจภายในได้อย่างไร [[student-dependency-on-ai-literacy-self-efficacy-2026|งานวิจัยด้านการรับรู้ความสามารถของตน]]วางกรอบการกำกับความพยายามในฐานะตัวถ่วงดุลของการพึ่งพา AI
@@ -96,7 +96,7 @@ SEL คาบเกี่ยวกับมิติที่ต้องใช�
 
 ## ความเชื่อมโยงกับผลการเรียนรู้และการวัดด้านอื่น ๆ
 
-- **การรับรู้ความสามารถของตนเป็นตัวปรับผลการเรียนรู้** [[self-efficacy-tutoring-learning|Cen และคณะ]]พบว่าผู้เรียนที่มีการรับรู้ความสามารถของตนเริ่มต้นต่ำกว่าบรรลุผลการเรียนรู้ที่*มากที่สุด* และความชื่นชอบต่อติวเตอร์ทำนายผลการเรียนรู้ในการฝึกที่อาศัยติวเตอร์ — แสดงว่าลักษณะแรงจูงใจกำหนดว่าใครได้ประโยชน์จากรูปแบบใด
+- **การรับรู้ความสามารถของตนเป็นตัวปรับผลการเรียนรู้** [[cen-self-efficacy-favorability-2026|Cen และคณะ]]พบว่าผู้เรียนที่มีการรับรู้ความสามารถของตนเริ่มต้นต่ำกว่าบรรลุผลการเรียนรู้ที่*มากที่สุด* และความชื่นชอบต่อติวเตอร์ทำนายผลการเรียนรู้ในการฝึกที่อาศัยติวเตอร์ — แสดงว่าลักษณะแรงจูงใจกำหนดว่าใครได้ประโยชน์จากรูปแบบใด
 - **สุขภาวะและการมีส่วนร่วมเป็นผลลัพธ์ขั้นกลาง** ผลลัพธ์ที่เกี่ยวข้องกับ SEL (แรงจูงใจ [[well-being|สุขภาวะ]] ความรู้สึกเป็นส่วนหนึ่ง การมีส่วนร่วม การรับรู้ความสามารถของตน) มักทำหน้าที่เป็นตัวส่งผ่านไปสู่ผลสัมฤทธิ์ปลายทาง และงานวิจัยด้าน AI วัดสิ่งเหล่านี้ควบคู่กับ — หรือในบางกรณีแทนที่ — คะแนนสอบดิบมากขึ้นเรื่อย ๆ
 - **ผลเป็นแบบมีเงื่อนไข ไม่เป็นสากล** งานวิจัยเตือนว่าการแทรกแซงที่เน้น SEL อาจช่วยผู้เรียนบางกลุ่ม (ตามลักษณะ/ความชำนาญ) และไม่ช่วยกลุ่มอื่น ข้อกล่าวอ้างเกี่ยวกับผลการเรียนรู้จาก SEL จึงควรถูกตรวจสอบว่ามีผลของตัวปรับอยู่หรือไม่
 - **ด้านลบของบัญชี** การวิเคราะห์ล่วงหน้าแบบ premortem ของ Brookings เตือนว่า[[cognitive-offloading|การพึ่งพามากเกินไป]]ที่ขับเคลื่อนด้วย AI คุกคามสุขภาวะทางสังคมและอารมณ์ ความสัมพันธ์ และความรู้สึกเป็นส่วนหนึ่ง — ผลลัพธ์ที่หากถูกกัดกร่อนก็อาจบั่นทอนรากฐานของการเรียนรู้และผลสัมฤทธิ์ในระยะยาว

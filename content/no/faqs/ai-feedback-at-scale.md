@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
@@ -54,7 +54,7 @@ Det fristende målet er kvaliteten på det modellen skriver. Det er også målet
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia mfl. (2026)]] randomiserte 70 studenter som skrev argumenterende essays på persisk, til tre grupper. [[prompt-engineering|Tankekjedeprompting]] ga signifikant bedre vurdert tilbakemelding (M = 12,90) enn zero-shot-prompting (M = 11,25, p = 0,01) og enn en erfaren menneskelig lærer (M = 11,20, p = 0,008). Tankekjedegruppen reviderte ikke essayene sine signifikant mer enn gruppen som fikk lærertilbakemelding, som oppnådde sammenlignbare gevinster. Bedre kommentarer, de samme revisjonene. Hvis suksesskriteriet ditt er kommentarkvalitet, leses den studien som en seier. Hvis det er hva som endret seg i essayet, gjør den ikke det.
 
-To andre signaler smigrer en pilot som går dårlig, så fastsett dem på forhånd. Studenttilfredshet er ett. I den universitetsomfattende Deakin-piloten som rapporteres av [[tubino-adachi-ai-automated-feedback-literacy|Tubino og Adachi (2022)]], fantes positive gjennomsnittsvurderinger samtidig med feil som studentene flagget, så en undersøkelse med smilfjes er ikke evidens for nøyaktighet. Bruk er det andre. Deakin-verktøyet var valgfritt, og bruken lå i gjennomsnitt på omtrent 13 % av bachelorstudentene og 12 % av masterstudentene, til tross for at nesten 4 000 studenter hadde tilgang. Proaktive, høytpresterende studenter brukte det mer. Det er hva du får for å gjøre et verktøy tilgjengelig.
+To andre signaler smigrer en pilot som går dårlig, så fastsett dem på forhånd. Studenttilfredshet er ett. I den universitetsomfattende Deakin-piloten som rapporteres av Tubino og Adachi (2022), fantes positive gjennomsnittsvurderinger samtidig med feil som studentene flagget, så en undersøkelse med smilfjes er ikke evidens for nøyaktighet. Bruk er det andre. Deakin-verktøyet var valgfritt, og bruken lå i gjennomsnitt på omtrent 13 % av bachelorstudentene og 12 % av masterstudentene, til tross for at nesten 4 000 studenter hadde tilgang. Proaktive, høytpresterende studenter brukte det mer. Det er hva du får for å gjøre et verktøy tilgjengelig.
 
 Utfallsmålet som holder, er revisjonskvalitet pluss forsinket prestasjon uten AI. Flere innleveringer samme dag er et brukbart spor på om en student engasjerte seg i det hele tatt. De er ikke bevis for at noe ble lært.
 

@@ -46,4 +46,19 @@ export const ARTICLE_REDIRECTS: Record<string, string> = {
   'gao-classroom-climate-ai-literacy-english-2026': 'gao-classroom-climate-ai-literacy-engagement-2026',
   // Tukeyev, Rysbek, and Mansurova, DOI 10.3390/educsci16122107.
   'tukeyev-kazakh-programming-education-ai-2026': 'kazakh-programming-education-genai-2026',
+  // Duplicate article consolidations (2026-12-15).
+  // Duplicate of teacher-student-agency-orchestration (same CSCW 2026 paper, DOI 10.1145/3816902); merged.
+  'yang-balancing-teacher-student-agency-2026': 'teacher-student-agency-orchestration',
+  // Duplicate of lin-ai-peer-collaborative-math-learning-2026 (same arXiv paper 2610.38990); merged.
+  'lin-ai-peer-collaborative-mathematics-2026': 'lin-ai-peer-collaborative-math-learning-2026',
+  // Duplicate of genait-genai-literacy-test-high-school-2026 (same paper, DOI 10.3389/feduc.2026.2014414); merged.
+  'puppart-genait-ai-literacy-test-high-school-2026': 'genait-genai-literacy-test-high-school-2026',
+  // Duplicate of cen-self-efficacy-favorability-2026 (same arXiv paper 2606.17470); merged.
+  'self-efficacy-tutoring-learning': 'cen-self-efficacy-favorability-2026',
+  // Duplicate of caeai-ai-companions-learning-over-performance-2026 (same paper, DOI 10.1016/j.caeai.2026.100680); merged.
+  'ai-learning-companions-framework': 'caeai-ai-companions-learning-over-performance-2026',
+  // Duplicate of ai-cosmos-agentic-infrastructure-situated-learning-2026 (same arXiv paper 2610.40031); merged.
+  'ai-cosmos-agentic-infra-situated-learning-2026': 'ai-cosmos-agentic-infrastructure-situated-learning-2026',
+  // Duplicate of watanabe-dialogue-format-learner-characteristics-2026 (same Education Sciences paper 10.3390/educsci16122119); merged.
+  'tts-dialogue-lessons-learner-characteristics-2026': 'watanabe-dialogue-format-learner-characteristics-2026',
 };

@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
@@ -54,7 +54,7 @@ Den fristende metrik er kvaliteten af det, modellen skriver. Det er også den me
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomiserede 70 studerende, der skrev argumenterende essays på persisk, i tre grupper. Chain-of-thought-[[prompt-engineering|prompting]] gav signifikant højere bedømt feedback (M = 12,90) end zero-shot-prompting (M = 11,25, p = 0,01) og end en erfaren menneskelig underviser (M = 11,20, p = 0,008). Chain-of-thought-gruppen reviderede ikke sine essays signifikant mere end gruppen med underviserfeedback, som opnåede sammenlignelige gevinster. Bedre kommentarer, de samme revisioner. Hvis dit succeskriterium er kommentarkvalitet, læses den undersøgelse som en sejr. Hvis det er, hvad der ændrede sig i essayet, gør den ikke.
 
-To andre signaler smigrer for et pilotprojekt, der går dårligt, så fastlæg dem på forhånd. Studerendes tilfredshed er det ene. I det universitetsdækkende Deakin-pilotprojekt, som [[tubino-adachi-ai-automated-feedback-literacy|Tubino og Adachi (2022)]] rapporterer om, eksisterede positive gennemsnitsvurderinger side om side med fejl, som studerende gjorde opmærksom på, så en smiley-undersøgelse er ikke evidens for nøjagtighed. Brug er det andet. Deakin-værktøjet var valgfrit, og brugen lå i gennemsnit på cirka 13 % af de studerende på bacheloruddannelser og 12 % af de studerende på kandidatuddannelser, selv om næsten 4.000 studerende havde adgang. Proaktive, højtpræsterende studerende brugte det mere. Det er, hvad man får for at gøre et værktøj tilgængeligt.
+To andre signaler smigrer for et pilotprojekt, der går dårligt, så fastlæg dem på forhånd. Studerendes tilfredshed er det ene. I det universitetsdækkende Deakin-pilotprojekt, som Tubino og Adachi (2022) rapporterer om, eksisterede positive gennemsnitsvurderinger side om side med fejl, som studerende gjorde opmærksom på, så en smiley-undersøgelse er ikke evidens for nøjagtighed. Brug er det andet. Deakin-værktøjet var valgfrit, og brugen lå i gennemsnit på cirka 13 % af de studerende på bacheloruddannelser og 12 % af de studerende på kandidatuddannelser, selv om næsten 4.000 studerende havde adgang. Proaktive, højtpræsterende studerende brugte det mere. Det er, hvad man får for at gøre et værktøj tilgængeligt.
 
 Det udfaldsmål, der holder, er revisionskvalitet plus forsinket præstation uden AI. Flere genafleveringer samme dag er et brugbart spor af, om en studerende overhovedet engagerede sig. De er ikke evidens for, at noget blev lært.
 

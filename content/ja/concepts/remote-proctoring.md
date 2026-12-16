@@ -1,7 +1,7 @@
 ---
 title: リモート監督付き試験
 created: "2026-10-10T22:58:00-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -53,7 +53,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **プライバシーと同意。** AIPS は、しばしば持続的な視聴覚的監視を通じて、顔の画像、声のパターン、[[sensor-and-gaze-analytics|視線]]、キーストロークの動態に継続的にアクセスします。データの取り扱いは、GDPR やインドの PDP Bill のような枠組みに準拠し、明確な同意と生体認証データの安全な取り扱いを必要とします。学生は試験を受けたいなら監視を受け入れる以外にほとんど選択肢がなく、同意が真に自発的であるかどうかの疑問を生じさせます。([[privacy|プライバシー]])
 - **偽陽性、誤った告発、不安。** システムは無害な行動（目をそらす、姿勢を正す）を不審としてフラグ立てし、学生の信頼を侵食して不正行為の誤った告発を生み出すことがあります。特に監督者や受験者の習熟度が低い場合に顕著です。
 - **ストレスとテスト不安。** 監督付き試験を受けること自体が、重大なストレスと不安の源です。継続的な監視、誤ってフラグを立てられることへの恐怖、見られているというプレッシャーは、テスト不安を高め成績を損ないます。そして、エビデンスによれば、不安を抱えた学生は不正行為に訴える可能性が*高く*なり、監視が逆効果になりえます。監視されることはストレスであり、それ自体が防ごうとする非倫理的行動を引き起こしうるのです。
-- **誠実性の根拠は最大の試練に耐えられなかった。** 105 コース・4 期にわたる 1,760 人の学生を対象とした調査で、監督付き試験はテスト不安を高めました（β = 0.60、p < 0.001）が、不正の誘惑、知覚された難易度、評点には影響しませんでした。したがって、監視のコストは抑止効果によって相殺されませんでした（[[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]]）。
 - **公平性とデジタルデバイド。** 端末への依存、不安定なインターネット、照明、ハードウェアのばらつきは、地方や低帯域幅の学生を不釣り合いに不利にします。モデルの精度は集団や環境によって異なることがあり、不当なフラグ付けのリスクを生みます。([[digital-divide|デジタルデバイド]])、[[equity-in-ai-education|公平性]] [[nursing-education|看護]]評価における監督付き試験のスコーピングレビューは、これが例外的なケースではないことを示しています。含まれた 6 件の研究のうち 4 件がインターネット接続の問題を報告し、1 件は限られたデータ通信量に加えた停電を報告し、端末の非互換性、ブラウザ拡張機能の不具合、環境スキャンの失敗は日常的でした。したがって、モデルの偏見だけでなく、インフラの不平等こそが、誰がそもそも評価されうるかを決めているのです。([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **検知の隙間と軍拡競争。** なりすまし（写真・映像のマスキング）、ブラウザの使用、コピー・貼り付けは、確実に捉えることが依然として困難です。検知精度は、データセットの制約、単一モデルでの評価、再現性の欠如によって制限されます。監督付き試験は誠実性を完全に解決するものではなく、偽の安心感を生み出しえます。
 - ウェアラブルAIは、監督付き試験が依存する行動の信号を取り除きます。[[corbin-ai-glasses-wearable-ai-assessment-2026|Corbinら (2026)]]は、AI眼鏡、イヤホン、AI対応補聴器が、視線の移動も注意の移動も姿勢の手がかりも伴わずに隠れた支援を届けるため、監視もデバイスの[[cognitive-surrender|提出]]も依拠する手がかりを失うと論じています。

@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "शैक्षणिक प्रौद्योगिकी डेवलपर्स"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-10T18:29:55-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -43,7 +43,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## शैक्षणिक AI का निर्माण कौन करता है
 
-**सार्वजनिक अधोसंरचना बनाने वाली प्रयोगशालाएँ।** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] UC बर्कले में [[intelligent-tutoring|ITS]] सिद्धांतों पर आधारित पहली पूर्णतः खुला-स्रोत अनुकूली ट्यूटरिंग प्रणाली के रूप में बनाई गई थी: एक MIT-लाइसेंस प्राप्त कोडबेस, एक क्रिएटिव कॉमन्स बीजगणित पुस्तकालय, [[knowledge-tracing|बेज़ियन नॉलेज ट्रेसिंग]] दक्षता अनुमान, A/B परीक्षण अधोसंरचना और LTI समर्थन। उसके अस्तित्व का कारण एक डिज़ाइन निर्णय है — मालिकाना प्लेटफ़ॉर्मों ने [[adaptive-learning|अनुकूली अधिगम]] अनुसंधान को बंद प्रणालियों तक सीमित कर दिया था — और उसका लेखन मार्ग एक और: 16 निर्माताओं ने 2.27 घंटे के प्रशिक्षण के बाद छह महीनों में एक कॉलेज बीजगणित पाठ्यक्रम तैयार किया।
+**सार्वजनिक अधोसंरचना बनाने वाली प्रयोगशालाएँ।** OATutor UC बर्कले में [[intelligent-tutoring|ITS]] सिद्धांतों पर आधारित पहली पूर्णतः खुला-स्रोत अनुकूली ट्यूटरिंग प्रणाली के रूप में बनाई गई थी: एक MIT-लाइसेंस प्राप्त कोडबेस, एक क्रिएटिव कॉमन्स बीजगणित पुस्तकालय, [[knowledge-tracing|बेज़ियन नॉलेज ट्रेसिंग]] दक्षता अनुमान, A/B परीक्षण अधोसंरचना और LTI समर्थन। उसके अस्तित्व का कारण एक डिज़ाइन निर्णय है — मालिकाना प्लेटफ़ॉर्मों ने [[adaptive-learning|अनुकूली अधिगम]] अनुसंधान को बंद प्रणालियों तक सीमित कर दिया था — और उसका लेखन मार्ग एक और: 16 निर्माताओं ने 2.27 घंटे के प्रशिक्षण के बाद छह महीनों में एक कॉलेज बीजगणित पाठ्यक्रम तैयार किया।
 
 **मॉडल निर्माता।** [[learnlm-improving-gemini-learning|Team (2025)]] सीखने के लिए किसी मॉडल को सुधारना को [[prompt-engineering|शैक्षणिक निर्देश-पालन]] के रूप में फिर से परिभाषित करता है: व्यवहार एक स्थिर [[pedagogy|शिक्षाशास्त्र और शिक्षण रणनीतियाँ]] परिभाषा के बजाय प्रति अनुप्रयोग सिस्टम निर्देशों द्वारा निर्धारित होता है, और विशेषज्ञ समीक्षकों ने इसे GPT-4o पर +31% और बेस Gemini पर +13% अधिक पसंद किया। व्यावहारिक बात यह है कि pedagogy बहुत संदर्भ-निर्भर है इसे वैश्विक स्तर पर परिभाषित करने के लिए; उपयोगी क्षमता उन निर्देशों का पालन है जो कोई डेवलपर लिखता है, जिसे एकल-चरण [[benchmark|बेंचमार्क]] के बजाय वार्तालाप-स्तरीय परिदृश्यों से मापा जाता है।
 

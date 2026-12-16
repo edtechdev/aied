@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
@@ -56,7 +56,7 @@ ai_assist:
 
 **דוגמאות יכולות לדחוק את המאמץ שמפיק הבנה.** דוגמאות פתורות שייכות לאותה משפחה כמו [[desirable-difficulties|קשיים רצויים]], אך הן מצביעות לכיוון השני: הן מסירות קושי בכוונה. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|עבודה על פיגום תפיסתי במתמטיקה]] מראה את המתח בפועל, כשתמיכה שהופכת בעיה לקריאה יכולה גם להפוך אותה לקלה מדי לחשוב בה. השאלה אינה אם לספק פיגום אלא איזה עיבוד הפיגום משאיר ללומד.
 
-**תזמון אדפטיבי עולה על תפריט קבוע.** [[adaptive-scaffolding-cognitive-engagement-its|מחקר חונכות חכמה שהשווה מדיניויות אדפטיביות]] מצא ששתי המדיניויות האדפטיביות ניצחו הוראה לא [[adaptive-learning|אדפטיבית]], ומדיניות [[reinforcement-learning|למידת חיזוק]] בחרה דוגמאות מונחות ברוב המטלות שלה ובכל זאת ניצחה רצף קבוע. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] מגיע לאותה מסקנה מצד ה[[help-seeking|חיפוש עזרה]]: תזמון אדפטיבי שמופעל רק על שאלות מעורפלות נמנע מהפיכה לבעיית היפוך המומחיות. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] מראה את אותו עקרון בחונך [[open-source|קוד פתוח]], שבו תרגול מונחה-דוגמה מסודר ברצף במקום להיות מוצע בכל מקום.
+**תזמון אדפטיבי עולה על תפריט קבוע.** [[adaptive-scaffolding-cognitive-engagement-its|מחקר חונכות חכמה שהשווה מדיניויות אדפטיביות]] מצא ששתי המדיניויות האדפטיביות ניצחו הוראה לא [[adaptive-learning|אדפטיבית]], ומדיניות [[reinforcement-learning|למידת חיזוק]] בחרה דוגמאות מונחות ברוב המטלות שלה ובכל זאת ניצחה רצף קבוע. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] מגיע לאותה מסקנה מצד ה[[help-seeking|חיפוש עזרה]]: תזמון אדפטיבי שמופעל רק על שאלות מעורפלות נמנע מהפיכה לבעיית היפוך המומחיות. OATutor מראה את אותו עקרון בחונך [[open-source|קוד פתוח]], שבו תרגול מונחה-דוגמה מסודר ברצף במקום להיות מוצע בכל מקום.
 
 **דוגמה פתורה אינה תחליף למשוב על הניסיון של הלומד עצמו.** ספרות הדוגמאות עוסקת ברכישה ראשונית. מרגע שסטודנט מייצר עבודה, השאלה עוברת למה שה[[feedback|משוב]] אומר על הניסיון שלו, ודוגמה לפתרון נכון עונה על שאלה אחרת.
 

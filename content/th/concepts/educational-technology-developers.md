@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 translation_of: concepts/educational-technology-developers
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:02:20-05:00"
-updated: "2026-12-01T20:02:20-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -42,7 +42,7 @@ updated: "2026-12-01T20:02:20-05:00"
 
 ## ใครสร้าง AI ทางการศึกษา
 
-**ห้องปฏิบัติการวิจัยที่สร้างโครงสร้างพื้นฐานสาธารณะ** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] ถูกสร้างที่ UC Berkeley เป็นระบบติวเตอร์แบบปรับตัวโอเพนซอร์สเต็มรูปแบบระบบแรกบนหลักการของ[[intelligent-tutoring|ITS]]: ฐานโค้ดภายใต้สัญญาอนุญาต MIT พร้อมคลังพีชคณิตแบบ Creative Commons การประมาณระดับความชำนาญด้วย[[knowledge-tracing|Bayesian Knowledge Tracing]] โครงสร้างพื้นฐานสำหรับการทดสอบ A/B และการรองรับ LTI เหตุผลที่มันมีอยู่คือการตัดสินใจเชิงการออกแบบ — แพลตฟอร์มที่เป็นกรรมสิทธิ์ได้จำกัดงานวิจัย[[adaptive-learning|การเรียนรู้แบบปรับตัว]]ไว้ในระบบปิด — และเส้นทางการสร้างเนื้อหาของมันก็เป็นอีกเรื่องหนึ่ง: ผู้สร้าง 16 คนผลิตหลักสูตร College Algebra ได้ในหกเดือนหลังจากได้รับการฝึก 2.27 ชั่วโมง
+**ห้องปฏิบัติการวิจัยที่สร้างโครงสร้างพื้นฐานสาธารณะ** OATutor ถูกสร้างที่ UC Berkeley เป็นระบบติวเตอร์แบบปรับตัวโอเพนซอร์สเต็มรูปแบบระบบแรกบนหลักการของ[[intelligent-tutoring|ITS]]: ฐานโค้ดภายใต้สัญญาอนุญาต MIT พร้อมคลังพีชคณิตแบบ Creative Commons การประมาณระดับความชำนาญด้วย[[knowledge-tracing|Bayesian Knowledge Tracing]] โครงสร้างพื้นฐานสำหรับการทดสอบ A/B และการรองรับ LTI เหตุผลที่มันมีอยู่คือการตัดสินใจเชิงการออกแบบ — แพลตฟอร์มที่เป็นกรรมสิทธิ์ได้จำกัดงานวิจัย[[adaptive-learning|การเรียนรู้แบบปรับตัว]]ไว้ในระบบปิด — และเส้นทางการสร้างเนื้อหาของมันก็เป็นอีกเรื่องหนึ่ง: ผู้สร้าง 16 คนผลิตหลักสูตร College Algebra ได้ในหกเดือนหลังจากได้รับการฝึก 2.27 ชั่วโมง
 
 **ผู้สร้างแบบจำลอง** [[learnlm-improving-gemini-learning|ทีม LearnLM (2025)]] วางกรอบการปรับปรุงแบบจำลองเพื่อการเรียนรู้ใหม่ว่าเป็น[[prompt-engineering|การทำตามคำสั่งเชิงการสอน]]: พฤติกรรมถูกกำหนดแยกตามแอปพลิเคชันผ่านคำสั่งระบบ แทนที่จะเป็นนิยาม[[pedagogy|การสอน]]เดียวที่ตายตัว และผู้ตรวจสอบที่เป็นผู้เชี่ยวชาญชอบมันมากกว่า GPT-4o ถึง +31% และมากกว่า Gemini ฐานถึง +13% ประเด็นเชิงปฏิบัติคือการสอนขึ้นกับบริบทเกินกว่าจะนิยามได้ในระดับสากล ความสามารถที่มีประโยชน์คือการทำตามคำสั่งที่ผู้พัฒนาเขียนขึ้น ซึ่งวัดด้วยสถานการณ์ระดับบทสนทนา ไม่ใช่[[benchmark|เกณฑ์มาตรฐาน]]แบบเทิร์นเดียว
 

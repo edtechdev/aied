@@ -11,7 +11,7 @@ confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
 source_updated: "2026-11-30T06:42:37-05:00"
-updated: "2026-12-10T20:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -47,7 +47,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## Хто будує освітній ШІ
 
-**Дослідницькі лабораторії, що будують публічну інфраструктуру.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] був побудований в UC Berkeley як перша повністю відкритокодна адаптивна система тьюторства на принципах [[intelligent-tutoring|ITS]]: кодова база з ліцензією MIT, бібліотека алгебри з ліцензією Creative Commons, оцінювання опанування на основі [[knowledge-tracing|Bayesian Knowledge Tracing]], інфраструктура A/B-тестування та підтримка LTI. Причина його існування — це проєктувальне рішення: пропрієтарні платформи ув’язнили дослідження [[adaptive-learning|адаптивне навчання]] в закритих системах, — і його маршрут створення матеріалу є ще одним таким рішенням: 16 творців створили курс College Algebra за шість місяців після 2,27 години навчання.
+**Дослідницькі лабораторії, що будують публічну інфраструктуру.** OATutor був побудований в UC Berkeley як перша повністю відкритокодна адаптивна система тьюторства на принципах [[intelligent-tutoring|ITS]]: кодова база з ліцензією MIT, бібліотека алгебри з ліцензією Creative Commons, оцінювання опанування на основі [[knowledge-tracing|Bayesian Knowledge Tracing]], інфраструктура A/B-тестування та підтримка LTI. Причина його існування — це проєктувальне рішення: пропрієтарні платформи ув’язнили дослідження [[adaptive-learning|адаптивне навчання]] в закритих системах, — і його маршрут створення матеріалу є ще одним таким рішенням: 16 творців створили курс College Algebra за шість місяців після 2,27 години навчання.
 
 **Будівничі моделей.** [[learnlm-improving-gemini-learning|Team (2025)]] перекадровує покращення моделі для навчання як [[prompt-engineering|педагогічне дотримання інструкцій]]: поведінка встановлюється для кожного застосування через системні інструкції, а не через одне фіксоване визначення [[pedagogy|педагогіки]], і експертні рецензенти надавали йому перевагу на +31% над GPT-4o та +13% над базовим Gemini. Практичний зміст у тому, що педагогіка надто залежить від контексту, щоб визначатися глобально; корисною можливістю є дотримання інструкцій, які пише розробник, вимірюване сценаріями на рівні розмови, а не поодинокими [[benchmark|бенчмарки]].
 

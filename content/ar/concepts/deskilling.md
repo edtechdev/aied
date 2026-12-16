@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T16:55:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
@@ -85,7 +85,7 @@ ai_assist:
 
 و[[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] يعيد تسمية المشكلة في [[medical-education|التعليم الطبي]] سوءَ تصنيف لا سوءَ استخدام، ويقسّم الإخفاق إلى فقدان المهارة، وعدم اكتسابها قطّ، واكتسابها خاطئة. وإطار SCAN الخاص به يسأل أيّ نمط تفاعل تستطيع مهمة معيّنة أن تحمله، وهو ما يضع القرار عند مستوى الشخص والمهمة لا المجموعة.
 
-و[[vicious-circles-skill-erosion-2023|Rinta-Kahila وآخرون (2023)]] يتتبّعون الحلقة داخل مكتب محاسبة واحد. فقد تعامل البرنامج مع فروق الإهلاك بصمت، وفقد المحاسبون القدرة على حسابها، وكان الثبات لا الإخفاق هو ما قاد الخسارة: فالنظام كان صحيحًا، فلم يفحصه أحد، فضمر الفحص. وحسابهم للعلاجات هو المهم للتصميم، لأن التوصيل الواعي يدفع بعد أجل بينما الاعتماد يدفع الآن، فحيث لا يقاوم شيء شيءٌ آخر تأخذ الحلقةُ السريعة العبء.
+وRinta-Kahila وآخرون (2023) يتتبّعون الحلقة داخل مكتب محاسبة واحد. فقد تعامل البرنامج مع فروق الإهلاك بصمت، وفقد المحاسبون القدرة على حسابها، وكان الثبات لا الإخفاق هو ما قاد الخسارة: فالنظام كان صحيحًا، فلم يفحصه أحد، فضمر الفحص. وحسابهم للعلاجات هو المهم للتصميم، لأن التوصيل الواعي يدفع بعد أجل بينما الاعتماد يدفع الآن، فحيث لا يقاوم شيء شيءٌ آخر تأخذ الحلقةُ السريعة العبء.
 
 ## فجوة القياس
 

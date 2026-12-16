@@ -1,7 +1,7 @@
 ---
 title: "Mga Pamantayang Panlipunan sa Paggamit ng AI (Social Norms of AI Use)"
 created: "2026-12-14T13:17:46-05:00"
-updated: "2026-12-14T13:17:46-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
@@ -81,7 +81,7 @@ Ang resulta ay isang literaturang nagsasaad ng mga obligasyon para sa mga taong 
 
 ## Bakit hindi naisasapinal ng surveillance ang mga pamantayan
 
-Kapag sinusubukan ng mga institusyon na palitan ang mga impormal na pamantayan ng pormal na monitoring, pare-pareho at hindi nakabubuting tingnan ang ebidensya. Natuklasan ng [[conijn-fear-big-brother-proctored-exams-2022|isang apat-na-wave na pag-aaral sa 1,760 mag-aaral sa 105 kurso]] na makabuluhang pinataas ng online proctoring ang [[anxiety-and-stress|pagkabalisa sa pagsusulit]], at wala itong epekto sa tukso na mandaya. Hindi rin nito binago ang pinaghihinalaang hirap o ang pagganap sa pagsusulit. Ang halaga sa pagkabalisa ay naipon sa mga mag-aaral na mahina na sa simula, kabilang ang mga may mahinang kapaligiran sa bahay at hindi gaanong maaasahang teknolohiya.
+Kapag sinusubukan ng mga institusyon na palitan ang mga impormal na pamantayan ng pormal na monitoring, pare-pareho at hindi nakabubuting tingnan ang ebidensya. Natuklasan ng isang apat-na-wave na pag-aaral sa 1,760 mag-aaral sa 105 kurso na makabuluhang pinataas ng online proctoring ang [[anxiety-and-stress|pagkabalisa sa pagsusulit]], at wala itong epekto sa tukso na mandaya. Hindi rin nito binago ang pinaghihinalaang hirap o ang pagganap sa pagsusulit. Ang halaga sa pagkabalisa ay naipon sa mga mag-aaral na mahina na sa simula, kabilang ang mga may mahinang kapaligiran sa bahay at hindi gaanong maaasahang teknolohiya.
 
 Dalawang karagdagang pag-aaral ang nagpapaliwanag kung bakit mahinang kasangkapan sa pagtatakda ng pamantayan ang surveillance. Natuklasan ng [[harerimana-remote-proctoring-nursing-scoping-2026|isang scoping review sa remote proctoring]] na laganap na itinuturing na humahadlang sa maling gawain ang monitoring, gayon pa man iniulat ng mga lekturer sa South Africa ang patuloy na kawalan ng katapatan sa kabila ng aktibong monitoring, isang sitwasyong tinatawag nina Khalil et al. (2022) na "subterranean ethics," at ang madalas na maliliit na alerto ay nagbunga ng mga maling positibo at trabahong pagrerepaso ng fakultad. Binibili ng surveillance ang pagsunod sa pamamagitan ng takot na matukoy kaysa sa pangako sa pinagsasaluhang pamantayan. Pinatatalas ng [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|isang modelo ng pagtatasa sa ilalim ng diperpektong impormasyon]] ang mekanismo: nakasalalay ang deterrence sa kakayahan ng detector na makilala ang nakatagong paggamit sa lehitimong gawain kaysa sa catch rate nito, at kapag tumataas ang mga maling positibo nang mas mabilis kaysa sa mga tunay na positibo, humihiwalay ang mga mag-aaral sa sistema kaysa sumunod dito. Ang karagdagang resulta nito ang direktang may kinalaman sa mga pamantayan: binababa ng monitoring ang kaakit-akit ng nakatagong paggamit, ngunit hindi nito pinapataas ang [[ai-use-disclosure|pagsisiwalat]]. Lumilipat lamang ang mga mag-aaral tungo sa pagiging bukas kapag mas ligtas o mas mahalaga ang pag-uulat kaysa pagtatago, at kayang gawing mas kaakit-akit ng isang pagbabawal ang pagtatago kaysa pagsunod.
 

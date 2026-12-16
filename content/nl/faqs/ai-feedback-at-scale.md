@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -54,7 +54,7 @@ De verleidelijke maatstaf is de kwaliteit van wat het model schrijft. Het is ook
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomiseerden 70 studenten die in het Perzisch betogende essays schreven in drie groepen. Chain-of-thought-[[prompt-engineering|prompting]] produceerde significant hoger beoordeelde feedback (M = 12,90) dan zero-shot-prompting (M = 11,25, p = 0,01) en dan een ervaren menselijke docent (M = 11,20, p = 0,008). De chain-of-thought-groep herzag haar essays niet significant meer dan de groep met docentfeedback, die vergelijkbare winst behaalde. Betere opmerkingen, dezelfde herzieningen. Is uw succescriterium de kwaliteit van het commentaar, dan leest die studie als een winst. Is het wat er in het essay veranderde, dan niet.
 
-Twee andere signalen flatteren een pilot die slecht loopt, dus zet ze vooraf vast. Tevredenheid van studenten is er één. In de universiteitsbrede pilot in Deakin die wordt gerapporteerd door [[tubino-adachi-ai-automated-feedback-literacy|Tubino en Adachi (2022)]] gingen positieve gemiddelde beoordelingen samen met door studenten gemelde fouten, dus een enquête met lachende gezichten is geen bewijs van nauwkeurigheid. Gebruik is het andere. Het hulpmiddel in Deakin was optioneel, en het gebruik lag gemiddeld op ongeveer 13% van de bachelorstudenten en 12% van de masterstudenten, terwijl bijna 4.000 studenten toegang hadden. Proactieve, sterk presterende studenten gebruikten het vaker. Dat is wat het beschikbaar stellen van een hulpmiddel oplevert.
+Twee andere signalen flatteren een pilot die slecht loopt, dus zet ze vooraf vast. Tevredenheid van studenten is er één. In de universiteitsbrede pilot in Deakin die wordt gerapporteerd door Tubino en Adachi (2022) gingen positieve gemiddelde beoordelingen samen met door studenten gemelde fouten, dus een enquête met lachende gezichten is geen bewijs van nauwkeurigheid. Gebruik is het andere. Het hulpmiddel in Deakin was optioneel, en het gebruik lag gemiddeld op ongeveer 13% van de bachelorstudenten en 12% van de masterstudenten, terwijl bijna 4.000 studenten toegang hadden. Proactieve, sterk presterende studenten gebruikten het vaker. Dat is wat het beschikbaar stellen van een hulpmiddel oplevert.
 
 De uitkomstmaat die standhoudt is kwaliteit van herzieningen plus uitgestelde prestaties zonder AI. Meerdere inleveringen op dezelfde dag zijn een bruikbaar spoor van de vraag of een student überhaupt iets deed. Ze zijn geen bewijs dat er iets is geleerd.
 

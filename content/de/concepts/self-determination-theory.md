@@ -1,7 +1,7 @@
 ---
 title: Selbstbestimmungstheorie
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -82,7 +82,7 @@ Ein Ko-Handlungsfähigkeits-Rahmenwerk begrenzt die Reichweite von SDT in der KI
 
 ## Verbindungen zu verwandten Konzepten
 
-SDT verbindet sich unmittelbar mit [[motivation|Motivation]] als ihrem übergeordneten Konstrukt, mit [[affective-computing|affective computing]] und [[affective-tutoring|affektivem Tutoring]] für emotionsbewusstes KI-Design und mit [[student-experience|dem Erleben der Studierenden]] dafür, wie Lernende KI-vermittelte Umgebungen erfahren. Die Betonung der Autonomie in der Theorie verbindet sich mit [[self-regulated-learning|selbstreguliertem Lernen]], während sich ihre Kompetenzdimension mit [[self-efficacy-tutoring-learning|Selbstwirksamkeit]] und [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]] verbindet. SDT ist besonders relevant für [[professional-training|berufliche Weiterbildung]] und [[educational-development|Lehr- und Curriculumsentwicklung]], weil bedürfnisunterstützendes Design ein übertragbares Prinzip ist, um Lehrende auf die Nutzung von KI vorzubereiten.
+SDT verbindet sich unmittelbar mit [[motivation|Motivation]] als ihrem übergeordneten Konstrukt, mit [[affective-computing|affective computing]] und [[affective-tutoring|affektivem Tutoring]] für emotionsbewusstes KI-Design und mit [[student-experience|dem Erleben der Studierenden]] dafür, wie Lernende KI-vermittelte Umgebungen erfahren. Die Betonung der Autonomie in der Theorie verbindet sich mit [[self-regulated-learning|selbstreguliertem Lernen]], während sich ihre Kompetenzdimension mit [[cen-self-efficacy-favorability-2026|Selbstwirksamkeit]] und [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]] verbindet. SDT ist besonders relevant für [[professional-training|berufliche Weiterbildung]] und [[educational-development|Lehr- und Curriculumsentwicklung]], weil bedürfnisunterstützendes Design ein übertragbares Prinzip ist, um Lehrende auf die Nutzung von KI vorzubereiten.
 
 **Die drei Bedürfnisse werden von der Generativ-KI-Forschung nicht gleichmäßig bearbeitet.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna und Jiang (2026)]] kodierten 39 Studien gegen eine Klassifikation mit 20 Aktivitäten und fanden 14 Aktivitäten vor, davon sieben kompetenzbezogene Typen gegenüber fünf für Autonomie und zwei für Verbundenheit. Sechs Aktivitäten fehlten in jeder Studie, und die meisten verlangen von der lernenden Person, das Werkzeug zu beurteilen oder herauszufordern: anspruchsvolle Probleme erstellen, die Ausgaben des Werkzeugs antizipieren, diese Ausgaben bewerten und mit ihm debattieren. Verbundenheit ist das Bedürfnis, das die Literatur am wenigsten prüft.
 

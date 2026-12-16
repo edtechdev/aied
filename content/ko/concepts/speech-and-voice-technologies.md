@@ -1,7 +1,7 @@
 ---
 title: 음성 및 음향 기술
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-10T21:05:15-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -62,7 +62,7 @@ ASR은 두 번째 역할로 교실에도 기여합니다 — 구두 입력을 �
 
 생성된 내레이션은 녹음된 교강사의 실행 가능한 대체재가 되는 것으로 드러났고, 흥미로운 변이는 인간과 기계 사이가 아니라 형식 내부에 있습니다. [[llm-tts-dialogue-lesson-generation|Kumoi et al. (2026)]]은 [[llm|대규모 언어 모델]]이 슬라이드와 TTS 최적화 내레이션을 초안하고 교육자가 각 단계에서 사실 확인을 하는 3단계 [[human-in-the-loop-ai|인간 참여]] 파이프라인을 구축한 뒤, 일본 현립 고등학교 1학년 245명을 대상으로 교강사 음성 영상, 단일 화자 TTS, Expert-×-Novice 대화 TTS 조건 간 피험자 내 연구를 수행했습니다. 이해도, 집중도, 전반적 평가는 세 조건 간에 유의하게 다르지 않았고(p > .14, r < 0.11), 동등성 검정은 세 조건 모두를 ±0.5 한계 안에 유지했습니다: 합성 내레이션은 경험을 저하시키지 않았습니다. 대화 내레이션은 이해도(p = .006, r = .130), 보고된 심화된 사고(p = .019, r = .121), 친구에게 내용을 설명할 수 있음(p = .004, r = .152)에서 더 나았고, 66.9%가 가장 즐겁다고 선호했습니다. 두 가지 주의사항: 대화 오디오는 유의하게 덜 자연스럽게 평가되었고(r = −.238), 이는 여러 화자로 인한 추가 부하와 일치하며, 대화 집단은 [[prior-knowledge|사전 지식]]이 더 적은 상태로 도착했습니다("전혀 모른다"고 답한 비율 66.0% 대 34.1%) — 이것이 대화의 이점을 보수적 추정치로 만듭니다.
 
-후속 연구는 형식이 내용이 아니라 학습자에 맞춰져야 한다고 주장합니다. [[tts-dialogue-lessons-learner-characteristics-2026|Watanabe et al. (2026)]]는 고등학교 1학년 222명에게 LLM이 생성하고 TTS API로 음성화한 교사–학생(TS), 학생–학생(SS), 교사–교사(TT) 대화 수업을 제공하고, 소질-처치 상호작용 렌즈를 통해 선형 혼합효과 모델을 적합했습니다. TT는 TS보다 [[motivation|동기]]를 더 높였지만, 효과는 학습 양식에 의존했습니다: Concrete Experience 요인과의 상호작용은 양이었고(b = 0.162, p < .001) 반성-개념화 요인과의 상호작용은 음이었습니다(b = −0.238, p = .002). TT는 또한 TS보다 유의하게 *더 낮은* 전반적 평가를 받았는데(b = −0.126, p = .005), 저자들은 이를 밀도 높은 전문가-전문가 교환의 내재적 [[cognitive-offloading|인지 부하]]에 귀속시킵니다. 자유 응답은 TT의 "말의 경직성"과 SS의 "부자연스러운 말투"를 지목합니다. 두 TTS 연구 모두 형식과 내용, 고정된 시청 순서를 혼동하므로, 그 효과 크기는 예비적입니다.
+후속 연구는 형식이 내용이 아니라 학습자에 맞춰져야 한다고 주장합니다. [[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al. (2026)]]는 고등학교 1학년 222명에게 LLM이 생성하고 TTS API로 음성화한 교사–학생(TS), 학생–학생(SS), 교사–교사(TT) 대화 수업을 제공하고, 소질-처치 상호작용 렌즈를 통해 선형 혼합효과 모델을 적합했습니다. TT는 TS보다 [[motivation|동기]]를 더 높였지만, 효과는 학습 양식에 의존했습니다: Concrete Experience 요인과의 상호작용은 양이었고(b = 0.162, p < .001) 반성-개념화 요인과의 상호작용은 음이었습니다(b = −0.238, p = .002). TT는 또한 TS보다 유의하게 *더 낮은* 전반적 평가를 받았는데(b = −0.126, p = .005), 저자들은 이를 밀도 높은 전문가-전문가 교환의 내재적 [[cognitive-offloading|인지 부하]]에 귀속시킵니다. 자유 응답은 TT의 "말의 경직성"과 SS의 "부자연스러운 말투"를 지목합니다. 두 TTS 연구 모두 형식과 내용, 고정된 시청 순서를 혼동하므로, 그 효과 크기는 예비적입니다.
 
 ## 음성 우선 동반자와 구두 대화 파트너
 

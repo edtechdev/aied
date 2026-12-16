@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই-যুগের গবেষণায় সামাজিক-আবেগিক শিখন"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-10T18:19:02-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -60,7 +60,7 @@ ai_assist:
 গবেষণা SEL-কে বেশ কয়েকটি পৃথক উপবিষয়ে সংগঠিত করে, প্রতিটির নিজস্ব প্রমাণ-ভিত্তি রয়েছে:
 
 ### আত্ম-কার্যকারিতা ও আত্মবিশ্বাস
-একটি মূল SEL দক্ষতা (আত্ম-সচেতনতা/আত্ম-ব্যবস্থাপনা), যা শিক্ষার্থীরা এআই-এর সঙ্গে কীভাবে মিথস্ক্রিয়া করে তা শক্তভাবে নির্ধারণ করে। [[student-dependency-on-ai-literacy-self-efficacy-2026|এআই-এর উপর শিক্ষার্থী-নির্ভরতা]] (478জন ইসরায়েলি উচ্চশিক্ষার্থী) পেয়েছে যে দক্ষতা-ভিত্তিক এআই সাক্ষরতার মাত্রাগুলো এআই-নির্ভরতার সঙ্গে *ইতিবাচক*ভাবে যুক্ত ছিল, অথচ শিক্ষাগত ও এআই-নির্দিষ্ট উভয় **আত্ম-কার্যকারিতা** এবং প্রচেষ্টা [[regulation|নিয়ন্ত্রণ]] ছিল *নেতিবাচক*ভাবে যুক্ত — অর্থাৎ শুধু এআই সাক্ষরতা নির্ভরতা থেকে রক্ষা করে না; [[self-efficacy|আত্ম-কার্যকারিতা]] করে। [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] পেয়েছেন যে যে শিক্ষার্থীদের প্রারম্ভিক আত্ম-কার্যকারিতা কম ছিল তারা অনুশীলনের ফরম্যাট নির্বিশেষে বেশি শিখন-লাভ অর্জন করেছেন, এবং শিক্ষক-এজেন্টের প্রতি পক্ষপাত শিক্ষক-ভিত্তিক অনুশীলনের ক্ষেত্রে বেশি গুরুত্বপূর্ণ ছিল — যা প্রেরণামূলক প্রোফাইল অনুযায়ী অনুশীলন তৈরির মূল্য তুলে ধরে। সংযুক্ত ধারণা: [[self-efficacy|আত্ম-কার্যকারিতা]], [[motivation|প্রেরণা]], [[agency|সংকল্প-স্বাধীনতা]]।
+একটি মূল SEL দক্ষতা (আত্ম-সচেতনতা/আত্ম-ব্যবস্থাপনা), যা শিক্ষার্থীরা এআই-এর সঙ্গে কীভাবে মিথস্ক্রিয়া করে তা শক্তভাবে নির্ধারণ করে। [[student-dependency-on-ai-literacy-self-efficacy-2026|এআই-এর উপর শিক্ষার্থী-নির্ভরতা]] (478জন ইসরায়েলি উচ্চশিক্ষার্থী) পেয়েছে যে দক্ষতা-ভিত্তিক এআই সাক্ষরতার মাত্রাগুলো এআই-নির্ভরতার সঙ্গে *ইতিবাচক*ভাবে যুক্ত ছিল, অথচ শিক্ষাগত ও এআই-নির্দিষ্ট উভয় **আত্ম-কার্যকারিতা** এবং প্রচেষ্টা [[regulation|নিয়ন্ত্রণ]] ছিল *নেতিবাচক*ভাবে যুক্ত — অর্থাৎ শুধু এআই সাক্ষরতা নির্ভরতা থেকে রক্ষা করে না; [[self-efficacy|আত্ম-কার্যকারিতা]] করে। [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] পেয়েছেন যে যে শিক্ষার্থীদের প্রারম্ভিক আত্ম-কার্যকারিতা কম ছিল তারা অনুশীলনের ফরম্যাট নির্বিশেষে বেশি শিখন-লাভ অর্জন করেছেন, এবং শিক্ষক-এজেন্টের প্রতি পক্ষপাত শিক্ষক-ভিত্তিক অনুশীলনের ক্ষেত্রে বেশি গুরুত্বপূর্ণ ছিল — যা প্রেরণামূলক প্রোফাইল অনুযায়ী অনুশীলন তৈরির মূল্য তুলে ধরে। সংযুক্ত ধারণা: [[self-efficacy|আত্ম-কার্যকারিতা]], [[motivation|প্রেরণা]], [[agency|সংকল্প-স্বাধীনতা]]।
 
 ### প্রেরণা ও "এআই-প্রাপ্যতা" প্রভাব
 প্রেরণা SEL-এর দায়িত্বশীল-সিদ্ধান্ত-গ্রহণ ও আত্ম-ব্যবস্থাপনার সঙ্গে ছেদ করে। [[ai-availability-student-motivation|এআই-প্রাপ্যতা ও শিক্ষার্থী-প্রেরণা]] এবং [[ai-perceptions-students-teachers-motivation-2026|শিক্ষার্থী/শিক্ষক-প্রেরণা ও আত্ম-কার্যকারিতা]] নিয়ে গবেষণা দেখায় যে এআই-এর কেবল উপস্থিতিই শিক্ষার্থীদের প্রেরণামূলক অভিমুখ ও অনুভূত প্রচেষ্টাকে পুনর্গঠন করতে পারে — যা এই বিষয়ে প্রাসঙ্গিক যে এআই অন্তর্নিহিত প্রেরণাকে দুর্বল বা সমর্থন করতে পারে। [[student-dependency-on-ai-literacy-self-efficacy-2026|আত্ম-কার্যকারিতা গবেষণা]] প্রচেষ্টা-নিয়ন্ত্রণকে এআই-নির্ভরতার প্রতি-ভার হিসেবে উপস্থাপন করে।
@@ -94,7 +94,7 @@ SEL শিখনের প্রচেষ্টা-সংক্রান্ত �
 
 ## শিখন-লাভ ও অন্যান্য মাপের সঙ্গে সংযোগ
 
-- **আত্ম-কার্যকারিতা লাভগুলোকে নিয়ন্ত্রণ করে।** [[self-efficacy-tutoring-learning|Cen et al.]] পেয়েছেন যে কম-প্রারম্ভিক-আত্ম-কার্যকারিতা শিক্ষার্থীরা *সর্ববৃহৎ* শিখন-লাভ অর্জন করেছেন, এবং শিক্ষক-এজেন্টের প্রতি অনুকূলতা শিক্ষক-ভিত্তিক অনুশীলনে লাভের ভবিষ্যদ্বাণী করেছে — যা দেখায় যে প্রেরণামূলক প্রোফাইল নির্ধারণ করে কে কোন ফরম্যাট থেকে উপকৃত হয়।
+- **আত্ম-কার্যকারিতা লাভগুলোকে নিয়ন্ত্রণ করে।** [[cen-self-efficacy-favorability-2026|Cen et al.]] পেয়েছেন যে কম-প্রারম্ভিক-আত্ম-কার্যকারিতা শিক্ষার্থীরা *সর্ববৃহৎ* শিখন-লাভ অর্জন করেছেন, এবং শিক্ষক-এজেন্টের প্রতি অনুকূলতা শিক্ষক-ভিত্তিক অনুশীলনে লাভের ভবিষ্যদ্বাণী করেছে — যা দেখায় যে প্রেরণামূলক প্রোফাইল নির্ধারণ করে কে কোন ফরম্যাট থেকে উপকৃত হয়।
 - **সুস্থতা ও নিয়োজন মধ্যবর্তী ফলাফল হিসেবে।** SEL-সংক্রান্ত ফলাফল (প্রেরণা, [[well-being|সুস্থতা]], অন্তর্ভুক্তির অনুভূতি, নিয়োজন, আত্ম-কার্যকারিতা) প্রায়ই পরবর্তী সাফল্যের মধ্যস্থতাকারী হিসেবে কাজ করে, এবং এআই গবেষণা ক্রমশ এগুলোকে কাঁচা পরীক্ষা-স্কোরের পাশাপাশি — অথবা কখনো তার বদলে — পরিমাপ করে।
 - **প্রভাব শর্তসাপেক্ষ, সার্বজনীন নয়।** গবেষণা সতর্ক করে যে SEL-কেন্দ্রিক হস্তক্ষেপ কিছু শিক্ষার্থীকে (প্রোফাইল/দক্ষতা অনুযায়ী) সাহায্য করতে পারে, অন্যদের নয়, তাই SEL-ভিত্তিক শিখন-লাভ সম্পর্কে দাবিগুলো মধ্যস্থতাকারী প্রভাবের জন্য পরীক্ষা করা উচিত।
 - **হিসাবের ক্ষতির দিক।** ব্রুকিংসের premortem সতর্ক করে যে এআই-চালিত [[cognitive-offloading|অতি-নির্ভরতা]] সামাজিক-আবেগিক সুস্থতা, সম্পর্ক ও অন্তর্ভুক্তির অনুভূতিকে হুমকি দেয় — এই ফলাফলগুলো, যদি ক্ষয় হয়, দীর্ঘমেয়াদী শিখন ও সাফল্যের মূল ভিত্তিকেই দুর্বল করতে পারে।

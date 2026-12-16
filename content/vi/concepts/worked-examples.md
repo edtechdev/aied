@@ -1,7 +1,7 @@
 ---
 title: "Ví dụ đã giải (Worked Examples)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -56,7 +56,7 @@ Cơ chế liên quan đến sự chú ý. Khi người học không có kiến t
 
 **Ví dụ có thể lấn át nỗ lực tạo ra sự hiểu.** Ví dụ đã giải thuộc cùng gia đình với [[desirable-difficulties|những khó khăn có ích]], nhưng chúng chỉ về hướng ngược lại: chúng cố ý loại bỏ một khó khăn. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Công trình về giàn giáo tri giác trong toán học]] cho thấy căng thẳng đó trong thực tiễn, nơi sự hỗ trợ khiến một bài toán trở nên dễ đọc cũng có thể khiến nó quá dễ để tư duy cùng. Câu hỏi không phải là có giàn giáo hay không, mà là giàn giáo để lại việc xử lý nào cho sinh viên.
 
-**Lên lịch thích ứng vượt trội hơn một chế độ cố định.** [[adaptive-scaffolding-cognitive-engagement-its|Một nghiên cứu dạy kèm thông minh so sánh các chính sách thích ứng]] phát hiện cả hai chính sách thích ứng đều vượt trội hơn việc giảng dạy không [[adaptive-learning|thích ứng]], và chính sách [[reinforcement-learning]] chọn ví dụ có hướng dẫn cho phần lớn các bài tập của nó mà vẫn vượt trội hơn một trình tự cố định. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] đi đến cùng kết luận từ phía [[help-seeking|tìm kiếm trợ giúp]]: thời điểm thích ứng chỉ kích hoạt với những câu hỏi mơ hồ tránh được việc trở thành vấn đề đảo ngược chuyên môn. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] cho thấy cùng nguyên tắc đó trong một gia sư [[open-source|mã nguồn mở]], nơi việc luyện tập có ví dụ hướng dẫn được sắp trình tự thay vì được cung cấp ở mọi nơi.
+**Lên lịch thích ứng vượt trội hơn một chế độ cố định.** [[adaptive-scaffolding-cognitive-engagement-its|Một nghiên cứu dạy kèm thông minh so sánh các chính sách thích ứng]] phát hiện cả hai chính sách thích ứng đều vượt trội hơn việc giảng dạy không [[adaptive-learning|thích ứng]], và chính sách [[reinforcement-learning]] chọn ví dụ có hướng dẫn cho phần lớn các bài tập của nó mà vẫn vượt trội hơn một trình tự cố định. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] đi đến cùng kết luận từ phía [[help-seeking|tìm kiếm trợ giúp]]: thời điểm thích ứng chỉ kích hoạt với những câu hỏi mơ hồ tránh được việc trở thành vấn đề đảo ngược chuyên môn. OATutor cho thấy cùng nguyên tắc đó trong một gia sư [[open-source|mã nguồn mở]], nơi việc luyện tập có ví dụ hướng dẫn được sắp trình tự thay vì được cung cấp ở mọi nơi.
 
 **Một ví dụ đã giải không thay thế được phản hồi về chính nỗ lực của người học.** Tài liệu về ví dụ nói về việc tiếp thu ban đầu. Khi một sinh viên đã đang tạo ra sản phẩm, câu hỏi chuyển sang việc [[feedback|phản hồi]] nói gì về nỗ lực của họ, và một ví dụ về lời giải đúng trả lời một câu hỏi khác.
 

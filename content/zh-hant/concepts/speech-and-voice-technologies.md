@@ -1,7 +1,7 @@
 ---
 title: 語音科技
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/speech-and-voice-technologies"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -20,7 +20,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -57,7 +57,7 @@ ASR 在課堂中還有第二個角色——把口說輸入轉成學習者閱讀�
 
 生成的旁白事實上是錄製講師的可行替代品，而有趣的差異在格式之內，而非在人與機器之間。[[llm-tts-dialogue-lesson-generation|Kumoi 等人（2026）]]建構一套三階段、[[human-in-the-loop-ai|人在迴路中]]的流程：由[[llm|LLM]]起草投影片與為 TTS 最佳化的旁白，教育者在每一階段進行事實查核；接著在日本一所縣立高中對 245 位一年級學生進行受試者內研究，比較講師配音影片、單一講者 TTS 與「專家×新手」對話式 TTS。理解、專注與整體評價在三者之間沒有顯著差異（p > .14，r < 0.11），等效性檢定也讓三者都落在 ±0.5 的邊界內：合成旁白並未使體驗變差。對話式旁白在理解（p = .006，r = .130）、自陳的思考深化（p = .019，r = .121），以及「能向朋友解釋內容」（p = .004，r = .152）上都更好，且有 66.9% 的人認為它最有趣。兩點保留：對話音訊被評為顯著較不自然（r = −.238），這與多位講者帶來的額外負荷一致；而對話組進來時的[[prior-knowledge|先備知識]]較少（66.0% 表示「完全不知道」，對照組為 34.1%），這使其優勢成為保守估計。
 
-後續研究主張，格式應與學習者匹配，而非與內容匹配。[[tts-dialogue-lessons-learner-characteristics-2026|Watanabe 等人（2026）]]給 222 位高中一年級學生由 LLM 生成、經 TTS API 配音的師—生（TS）、生—生（SS）與師—師（TT）對話課程，並以性向—處理交互作用的視角擬合線性混合效果模型。TT 比 TS 更能提升[[motivation|動機]]，但效果取決於學習風格：與「具體經驗」因素的交互作用為正（b = 0.162，p < .001），與「反思與概念化」因素的交互作用則為負（b = −0.238，p = .002）。TT 的整體評價也顯著*低於* TS（b = −0.126，p = .005），作者將此歸因於專家對專家的密集交換所帶來的內在[[cognitive-offloading|認知負荷]]；自由回答中，TT 被指為「說話生硬」，SS 被指為「說話方式不自然」。兩項 TTS 研究都把格式與內容混淆，且觀看順序固定，因此其效果量都屬初步。
+後續研究主張，格式應與學習者匹配，而非與內容匹配。[[watanabe-dialogue-format-learner-characteristics-2026|Watanabe 等人（2026）]]給 222 位高中一年級學生由 LLM 生成、經 TTS API 配音的師—生（TS）、生—生（SS）與師—師（TT）對話課程，並以性向—處理交互作用的視角擬合線性混合效果模型。TT 比 TS 更能提升[[motivation|動機]]，但效果取決於學習風格：與「具體經驗」因素的交互作用為正（b = 0.162，p < .001），與「反思與概念化」因素的交互作用則為負（b = −0.238，p = .002）。TT 的整體評價也顯著*低於* TS（b = −0.126，p = .005），作者將此歸因於專家對專家的密集交換所帶來的內在[[cognitive-offloading|認知負荷]]；自由回答中，TT 被指為「說話生硬」，SS 被指為「說話方式不自然」。兩項 TTS 研究都把格式與內容混淆，且觀看順序固定，因此其效果量都屬初步。
 
 ## 語音優先夥伴與口語對話搭檔
 

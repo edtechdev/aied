@@ -7,7 +7,7 @@ assessment: [process-oriented-assessment, remote-proctoring, summative-assessmen
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/remote-proctoring"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -57,7 +57,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **رازداری اور رضامندی۔** AIPS چہرے کی تصویریں، آواز کے نمونے، [[sensor-and-gaze-analytics|نگاہ]] اور کی اسٹروک کی حرکیات مسلسل حاصل کرتے ہیں، اکثر مستقل سمعی-بصری نگرانی کے ذریعے۔ ڈیٹا کی سنبھال کو GDPR اور بھارت کے PDP بل جیسے فریم ورک کے مطابق ہونا چاہیے، اور اس کے لیے واضح رضامندی اور محفوظ بایومیٹرک ڈیٹا ہینڈلنگ ضروری ہے۔ اگر طلبہ امتحان دینا چاہیں تو اکثر ان کے پاس نگرانی قبول کرنے کے سوا کوئی چارہ نہیں ہوتا، جس سے یہ سوال اٹھتا ہے کہ کیا رضامندی واقعی رضاکارانہ ہے۔([[privacy|رازداری]])
 - **جھوٹے مثبت، جھوٹے الزامات اور اضطراب۔** نظام بے ضرر رویّے (نظر ہٹانا، وضع درست کرنا) کو مشتبہ قرار دے سکتے ہیں، جس سے طلبہ کا اعتماد کٹتا ہے اور بدعنوانی کے جھوٹے الزامات بنتے ہیں — خاص طور پر وہاں جہاں پروکٹر یا امتحان دینے والوں میں مہارت کم ہو۔
 - **تناؤ اور امتحانی اضطراب۔** زیرِ نگرانی امتحان دینا بذات خود نمایاں تناؤ اور اضطراب کا باعث ہے۔ مسلسل نگرانی، جھوٹے طور پر نشان زد ہونے کا خوف، اور دیکھے جانے کا دباؤ امتحانی اضطراب بڑھا سکتے ہیں اور کارکردگی متاثر کر سکتے ہیں — اور، ثبوت کے مطابق، پریشان طلبہ کے غیر ایماندارانہ رویّے کی طرف جانے کے امکانات *زیادہ* ہو سکتے ہیں، یعنی نگرانی اُلٹی پڑ سکتی ہے۔ زیرِ نگرانی ہونا تناؤ کا باعث ہے اور خود اُس غیر اخلاقی رویّے کو جنم دے سکتا ہے جسے روکنے کا یہ مقصد رکھتا ہے۔
-- **دیانت کی دلیل سب سے بڑے امتحان میں کامیاب نہ ہوئی۔** 105 کورسز میں چار مرحلوں اور 1,760 طلبہ پر محیط تحقیق میں پروکٹرنگ نے امتحانی اضطراب بڑھایا (β = 0.60، p < 0.001) مگر نقل کی ترغیب، سمجھی گئی دشواری یا درجات پر کوئی اثر نہ ڈالا، چنانچہ نگرانی کی قیمت کو بازداشت سے پورا نہیں کیا گیا ([[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]])۔
 - **مساوات اور ڈیجیٹل تقسیم۔** آلات پر انحصار، غیر مستحکم انٹرنیٹ، روشنی اور ہارڈویئر کے تغیرات دیہی اور کم بینڈوڈتھ والے طلبہ کو غیر متناسب طور پر نقصان پہنچاتے ہیں؛ ماڈل کی درستگی آبادی اور ماحول کے لحاظ سے مختلف ہو سکتی ہے، جس سے غیر منصفانہ نشان دہی کا خطرہ ہے۔([[digital-divide|ڈیجیٹل تقسیم]])، [[equity-in-ai-education|مساوات]] [[nursing-education|نرسنگ]] جانچ میں پروکٹرنگ کا ایک اسکوپنگ جائزہ دکھاتا ہے کہ یہ کوئی حاشیائی معاملہ نہیں: اس کے چھ شامل مطالعات میں سے چار نے انٹرنیٹ کنیکٹیویٹی کے مسائل رپورٹ کیے، ایک نے محدود ڈیٹا بنڈلز کے ساتھ لوڈ شیڈنگ بتائی، اور آلات کی عدم مطابقت، براؤزر ایکسٹینشن کی خرابیاں اور ناکام ماحولیاتی اسکین معمول تھے — یعنی یہ تعین صرف ماڈل کا تعصب نہیں بلکہ بنیادی ڈھانچے کی ناہمواری کرتی ہے کہ کس کی جانچ ہی ممکن ہے۔([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **نشان دہی کے خلا اور ہتھیاروں کی دوڑ۔** شناخت کی جعل سازی (تصاویر/ویڈیو ماسکنگ)، براؤزر کا استعمال اور کاپی-پیسٹ قابلِ اعتماد طریقے سے پکڑنا مشکل رہتا ہے؛ نشان دہی کی درستگی ڈیٹا سیٹ کی حدود، واحد ماڈل جانچ اور تولیدی خلا سے محدود ہے۔ پروکٹرنگ دیانت کا مسئلہ مکمل طور پر حل نہیں کرتی، اور محفوظ ہونے کا جھوٹا احساس پیدا کر سکتی ہے۔
 - پہننے والا AI اُس رویّے کا اشارہ ہٹا دیتا ہے جس پر پروکٹرنگ کا انحصار ہے: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] دلیل دیتے ہیں کہ AI عینک، ایئر بڈز اور AI سے لیس سماعتی آلات خفیہ معاونت فراہم کرتے ہیں بغیر نگاہ، توجہ یا وضع کے کسی اشارے کے، چنانچہ نگرانی اور آلات کی [[cognitive-surrender|حوالگی]] اُن اشاروں سے محروم ہو جاتی ہیں جن پر وہ ٹکی ہوئی ہیں۔

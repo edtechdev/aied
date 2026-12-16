@@ -1,7 +1,7 @@
 ---
 title: "Exemple rezolvate"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -56,7 +56,7 @@ Mecanismul ține de atenție. Când un învățăcel nu are cunoștințe anterio
 
 **Exemplele pot înlătura efortul care produce înțelegere.** Exemplele rezolvate aparțin aceleiași familii ca [[desirable-difficulties|dificultățile dezirabile]], dar indică în direcția opusă: înlătură deliberat o dificultate. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Lucrările despre sprijinul perceptiv în matematică]] arată tensiunea în practică, acolo unde sprijinul care face o problemă lizibilă o poate face totodată prea ușor de gândit. Întrebarea nu este dacă să oferim sprijin, ci ce procesare lasă sprijinul în sarcina studentului.
 
-**Programarea adaptivă depășește o dietă fixă.** [[adaptive-scaffolding-cognitive-engagement-its|Un studiu de tutorat inteligent care compară politici adaptive]] a constatat că ambele politici adaptive au depășit instruirea ne[[adaptive-learning|adaptivă]], iar politica de [[reinforcement-learning|învățare prin întărire]] a ales exemple ghidate pentru majoritatea sarcinilor sale, depășind totuși o secvență fixă. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ajunge la aceeași concluzie din partea [[help-seeking|căutării de ajutor]]: sincronizarea adaptivă care se declanșează doar la întrebări vagi evită să devină problema inversării expertizei. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] arată același principiu într-un tutor [[open-source|cu sursă deschisă]], unde practica ghidată de exemple este secvențiată, în loc să fie oferită pretutindeni.
+**Programarea adaptivă depășește o dietă fixă.** [[adaptive-scaffolding-cognitive-engagement-its|Un studiu de tutorat inteligent care compară politici adaptive]] a constatat că ambele politici adaptive au depășit instruirea ne[[adaptive-learning|adaptivă]], iar politica de [[reinforcement-learning|învățare prin întărire]] a ales exemple ghidate pentru majoritatea sarcinilor sale, depășind totuși o secvență fixă. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ajunge la aceeași concluzie din partea [[help-seeking|căutării de ajutor]]: sincronizarea adaptivă care se declanșează doar la întrebări vagi evită să devină problema inversării expertizei. OATutor arată același principiu într-un tutor [[open-source|cu sursă deschisă]], unde practica ghidată de exemple este secvențiată, în loc să fie oferită pretutindeni.
 
 **Un exemplu rezolvat nu înlocuiește feedbackul asupra propriei încercări a cursantului.** Literatura despre exemple privește achiziția inițială. Odată ce un student produce o lucrare, întrebarea se mută spre ce spune [[feedback|feedbackul]] despre încercarea sa, iar un exemplu de soluție corectă răspunde la o altă întrebare.
 

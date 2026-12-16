@@ -11,7 +11,7 @@ translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-12T19:15:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -85,7 +85,7 @@ Ich czwarte badanie komplikuje to uspokojenie. Zapytani wprost, uczestnicy mówi
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim i wsp. (2026)]] nazywają problem w [[medical-education|edukacji medycznej]] błędną klasyfikacją, a nie niewłaściwym użyciem, i dzielą porażkę na utratę umiejętności, jej brak i błędne nabycie. Ich ramy SCAN pytają, jaki tryb interakcji dane zadanie może znieść, co przenosi decyzję na poziom osoby i zadania, a nie kohorty.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila i wsp. (2023)]] śledzą tę pętlę wewnątrz jednej firmy księgowej. Oprogramowanie po cichu obsługiwało różnice amortyzacyjne, księgowi stracili zdolność ich liczenia, a utratę napędzała niezawodność, a nie awaria: system miał rację, więc nikt nie sprawdzał, a sprawdzanie zanikało. Ich opis środków zaradczych jest tym, który liczy się dla projektowania, bo uważne prowadzenie płaci z opóźnieniem, podczas gdy poleganie płaci teraz, więc gdziekolwiek nic nie przeciwdziała, szybka pętla bierze ciężar.
+Rinta-Kahila i wsp. (2023) śledzą tę pętlę wewnątrz jednej firmy księgowej. Oprogramowanie po cichu obsługiwało różnice amortyzacyjne, księgowi stracili zdolność ich liczenia, a utratę napędzała niezawodność, a nie awaria: system miał rację, więc nikt nie sprawdzał, a sprawdzanie zanikało. Ich opis środków zaradczych jest tym, który liczy się dla projektowania, bo uważne prowadzenie płaci z opóźnieniem, podczas gdy poleganie płaci teraz, więc gdziekolwiek nic nie przeciwdziała, szybka pętla bierze ciężar.
 
 ## Luka pomiarowa
 

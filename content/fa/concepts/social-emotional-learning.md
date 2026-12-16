@@ -1,7 +1,7 @@
 ---
 title: "یادگیری اجتماعی-هیجانی (Social-Emotional Learning)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-emotional-learning"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -62,7 +62,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 پژوهش SEL را به چند زیرموضوع متمایز خوشه می‌کند که هر یک پایگاه شواهد خود را دارد:
 
 ### خودکارآمدی و اطمینان
-شایستگی محوری SEL (خودآگاهی/خودمدیریتی) که به‌شدت تعیین می‌کند دانشجویان چگونه با AI تعامل می‌کنند. [[student-dependency-on-ai-literacy-self-efficacy-2026|وابستگی دانشجویان به AI]] (478 دانشجوی آموزش عالی اسرائیلی) یافت که ابعاد مهارت‌محور سواد AI با وابستگی به AI *مثبت* مرتبط بودند، اما **خودکارآمدی** تحصیلی و AI-ویژه و [[regulation|تنظیم]] تلاش *منفی* — یعنی سواد AI به‌تنهایی از وابستگی محافظت نمی‌کند؛ [[self-efficacy|خودکارآمدی]] محافظت می‌کند. [[self-efficacy-tutoring-learning|Cen و همکاران (EC-TEL 2026)]] یافتند دانشجویانی با خودکارآمدی پایهٔ کمتر صرف‌نظر از قالب تمرین دستاوردهای یادگیری بیشتری کسب کردند، و اینکه گرایش به مربی برای تمرین مربی‌محور بیشتر اهمیت داشت — که ارزش تناسب تمرین با پروفایل انگیزشی را برجسته می‌کند. مفاهیم مرتبط: [[self-efficacy|خودکارآمدی]]، [[motivation|انگیزه]]، [[agency|عاملیت]].
+شایستگی محوری SEL (خودآگاهی/خودمدیریتی) که به‌شدت تعیین می‌کند دانشجویان چگونه با AI تعامل می‌کنند. [[student-dependency-on-ai-literacy-self-efficacy-2026|وابستگی دانشجویان به AI]] (478 دانشجوی آموزش عالی اسرائیلی) یافت که ابعاد مهارت‌محور سواد AI با وابستگی به AI *مثبت* مرتبط بودند، اما **خودکارآمدی** تحصیلی و AI-ویژه و [[regulation|تنظیم]] تلاش *منفی* — یعنی سواد AI به‌تنهایی از وابستگی محافظت نمی‌کند؛ [[self-efficacy|خودکارآمدی]] محافظت می‌کند. [[cen-self-efficacy-favorability-2026|Cen و همکاران (EC-TEL 2026)]] یافتند دانشجویانی با خودکارآمدی پایهٔ کمتر صرف‌نظر از قالب تمرین دستاوردهای یادگیری بیشتری کسب کردند، و اینکه گرایش به مربی برای تمرین مربی‌محور بیشتر اهمیت داشت — که ارزش تناسب تمرین با پروفایل انگیزشی را برجسته می‌کند. مفاهیم مرتبط: [[self-efficacy|خودکارآمدی]]، [[motivation|انگیزه]]، [[agency|عاملیت]].
 
 ### انگیزه و اثر «دسترس‌پذیری AI»
 انگیزه با تصمیم‌گیری مسئولانه و خودمدیریتی SEL تلاقی می‌کند. پژوهش دربارهٔ [[ai-availability-student-motivation|دسترس‌پذیری AI و انگیزهٔ دانشجو]] و [[ai-perceptions-students-teachers-motivation-2026|انگیزه و خودکارآمدی دانشجو و معلم]] نشان می‌دهد صرف دسترس‌پذیری AI می‌تواند جهت‌گیری انگیزشی و تلاش ادراک‌شدهٔ دانشجویان را جابه‌جا کند — مربوط به اینکه AI چگونه می‌تواند انگیزهٔ درونی را تضعیف یا پشتیبانی کند. [[student-dependency-on-ai-literacy-self-efficacy-2026|پژوهش خودکارآمدی]] تنظیم تلاش را همچون وزنهٔ مقابل وابستگی به AI چارچوب‌بندی می‌کند.
@@ -96,7 +96,7 @@ SEL با بُعد پرتلاش یادگیری هم‌پوشانی دارد. [[fr
 
 ## پیوندها به دستاوردهای یادگیری و سایر سنجه‌ها
 
-- **خودکارآمدی دستاوردها را تعدیل می‌کند.** [[self-efficacy-tutoring-learning|Cen و همکاران]] یافتند دانشجویان با خودکارآمدی پایهٔ کمتر *بزرگ‌ترین* دستاوردهای یادگیری را کسب کردند، و گرایش به مربی دستاوردها را در تمرین مربی‌محور پیش‌بینی کرد — نشان دادن اینکه پروفایل‌های انگیزشی شکل می‌دهند چه کسی از کدام قالب سود می‌برد.
+- **خودکارآمدی دستاوردها را تعدیل می‌کند.** [[cen-self-efficacy-favorability-2026|Cen و همکاران]] یافتند دانشجویان با خودکارآمدی پایهٔ کمتر *بزرگ‌ترین* دستاوردهای یادگیری را کسب کردند، و گرایش به مربی دستاوردها را در تمرین مربی‌محور پیش‌بینی کرد — نشان دادن اینکه پروفایل‌های انگیزشی شکل می‌دهند چه کسی از کدام قالب سود می‌برد.
 - **بهزیستی و درگیری همچون پیامدهای میانی.** پیامدهای مرتبط با SEL (انگیزه، [[well-being|بهزیستی]]، تعلق، درگیری، خودکارآمدی) غالباً همچون میانجی دستاوردهای پایین‌رونده عمل می‌کنند، و پژوهش AI به‌طور فزاینده آن‌ها را در کنار — یا در برخی موارد به‌جای — نمره‌های خام آزمون می‌سنجد.
 - **اثرها شرطی‌اند، نه همگانی.** پژوهش هشدار می‌دهد مداخلات SELمحور ممکن است به برخی یادگیرندگان (بر اساس پروفایل یا مهارت) کمک کند و به برخی نه، پس ادعاها دربارهٔ دستاوردهای یادگیری مبتنی بر SEL باید از نظر اثرهای تعدیل‌گر بررسی شوند.
 - **سوی آسیب در دفتر حساب.** پیش‌مرگ بروکینگز هشدار می‌دهد [[cognitive-offloading|اتکای بیش‌ازحد]] ناشی از AI بهزیستی اجتماعی-هیجانی، روابط و تعلق را تهدید می‌کند — پیامدهایی که اگر فرسوده شوند می‌توانند بنیان‌های یادگیری بلندمدت و دستاورد را تضعیف کنند.

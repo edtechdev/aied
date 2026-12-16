@@ -9,7 +9,7 @@ audience: [instructional designers, software developers, learning analytics desi
 page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
-updated: "2026-12-10T22:59:55-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -43,7 +43,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## تعلیمی AI کون بناتا ہے
 
-**پبلک انفراسٹرکچر بنانے والی تحقیقی لیبارٹریاں۔** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] UC Berkeley میں [[intelligent-tutoring|ITS]] اصولوں پر پہلا مکمل طور پر اوپن سورس انطباقی ٹیوٹرنگ نظام بنایا گیا: MIT لائسنس والا کوڈ بیس، Creative Commons الجبرا لائبریری، [[knowledge-tracing|Bayesian Knowledge Tracing]] سے مہارت کا اندازہ، A/B ٹسٹنگ کا ڈھانچہ اور LTI کی حمایت۔ اِس کے وجود کی وجہ ایک ڈیزائن فیصلہ ہے — ملکیتی پلیٹ فارمز نے [[adaptive-learning|انطباقی سیکھنے]] کی تحقیق کو بند نظاموں تک محدود کر دیا تھا — اور اِس کا تالیفی راستہ دوسرا: 16 تخلیق کاروں نے 2.27 گھنٹے کی تربیت کے بعد چھ ماہ میں College Algebra کا کورس تیار کیا۔
+**پبلک انفراسٹرکچر بنانے والی تحقیقی لیبارٹریاں۔** OATutor UC Berkeley میں [[intelligent-tutoring|ITS]] اصولوں پر پہلا مکمل طور پر اوپن سورس انطباقی ٹیوٹرنگ نظام بنایا گیا: MIT لائسنس والا کوڈ بیس، Creative Commons الجبرا لائبریری، [[knowledge-tracing|Bayesian Knowledge Tracing]] سے مہارت کا اندازہ، A/B ٹسٹنگ کا ڈھانچہ اور LTI کی حمایت۔ اِس کے وجود کی وجہ ایک ڈیزائن فیصلہ ہے — ملکیتی پلیٹ فارمز نے [[adaptive-learning|انطباقی سیکھنے]] کی تحقیق کو بند نظاموں تک محدود کر دیا تھا — اور اِس کا تالیفی راستہ دوسرا: 16 تخلیق کاروں نے 2.27 گھنٹے کی تربیت کے بعد چھ ماہ میں College Algebra کا کورس تیار کیا۔
 
 **ماڈل بنانے والے۔** [[learnlm-improving-gemini-learning|LearnLM]] سیکھنے کے لیے ماڈل بہتر بنانے کو [[prompt-engineering|تدریسی ہدایات کی پیروی]] کے طور پر نئے سرے سے بیان کرتا ہے: رویہ ہر اطلاق کے لیے سسٹم ہدایات سے طے ہوتا ہے، [[pedagogy|تدریس]] کی کسی ایک مقررہ تعریف سے نہیں، اور ماہر جائزہ لینے والوں نے اُسے GPT-4o پر +31% اور بنیادی Gemini پر +13% ترجیح دی۔ عملی نکتہ یہ ہے کہ تدریس اِتنی سیاق و سباق پر منحصر ہے کہ اُسے عالمی طور پر متعین نہیں کیا جا سکتا؛ کارآمد صلاحیت ڈویلپر کی لکھی ہدایات کی پیروی ہے، جسے مکالمے کی سطح کے منظرناموں سے ناپا جاتا ہے، یک طرفہ [[benchmark|بینچ مارک]] سے نہیں۔
 

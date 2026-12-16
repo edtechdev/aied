@@ -1,7 +1,7 @@
 ---
 title: 开源
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-18T03:15:06-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [open-education, intelligent-tutoring, llm-training-and-fine-tuning, adaptive-learning, edtech-platform, privacy, regulation, governance, agentic-ai, automated-assessment, benchmark, knowledge-tracing, rag, pedagogical-safety, sustainability, research-methods-aied, writing-education, academic-integrity, educational-technology-developers]
-connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, oatutor-open-source-adaptive-tutor-2023, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026]
+connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -57,7 +57,7 @@ OmniEdu 发布的是整条流水线而非仅权重：在 69,999 例混合样本�
 
 ## 开放的工具、辅导系统与研究基础设施
 
-开放代码最清楚的用例是复现。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]——第一个完全开放的、基于智能导学系统原则构建的自适应辅导系统——把一个 **MIT 许可的代码库**与一个来自 OpenStax 代数教材的 **Creative Commons（CC BY）内容库**配对，外加[[knowledge-tracing|知识追踪]]、A/B 测试与 LTI 支持；其明确的设计目标是：研究者可以跑完一个实验，然后把整个端到端的框架、内容与平台作为一个仓库链接发布出来。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]在方法层做出同样的论证，用一个开放的 Python 包把期望最大化点估计替换为完整的贝叶斯推断（HMC、变分推断、Pathfinder、优化），暴露自适应干预的比较所依赖的不确定性。[[deeptutor]]发布一个完整的[[agentic-ai|智能体式]]辅导框架，配一个"轨迹森林"式学习者记忆——Apache 2.0，且到 2026 年末已是一个完整的学习工作空间而不只是其论文所基准化的那些流水线；[[mooc-to-maic|MAIC]]的课堂生成器 OpenMAIC 以 MIT 许可随评价它的研究一起发布，于是一门课程可以被生成、自托管并检视，而不只是被读到；[[vismatic-secure-sandbox-cs-education|VISMATIC]]发布其容器化沙盒用于面向过程的监控，使其他机构能采纳这套诚信模型而非供应商的版本。开放代码也承载透明的负担：[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]的情感感知辅导提示脚本被公开以供检视与进一步的[[llm-training-and-fine-tuning|教学法训练]]工作。开放基础设施为教育智能体应当做什么设定了参照点：本知识库的[[agentic-ai-education-scoping-review|对 474 项智能体式 AI 研究的范围综述]]把一个快速成长的开源智能体项目用作其"前沿智能体范式"基准，并发现教育系统仍缺乏受治理的工具编排、持久记忆、长程规划与可审计的行动。
+开放代码最清楚的用例是复现。OATutor——第一个完全开放的、基于智能导学系统原则构建的自适应辅导系统——把一个 **MIT 许可的代码库**与一个来自 OpenStax 代数教材的 **Creative Commons（CC BY）内容库**配对，外加[[knowledge-tracing|知识追踪]]、A/B 测试与 LTI 支持；其明确的设计目标是：研究者可以跑完一个实验，然后把整个端到端的框架、内容与平台作为一个仓库链接发布出来。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]在方法层做出同样的论证，用一个开放的 Python 包把期望最大化点估计替换为完整的贝叶斯推断（HMC、变分推断、Pathfinder、优化），暴露自适应干预的比较所依赖的不确定性。[[deeptutor]]发布一个完整的[[agentic-ai|智能体式]]辅导框架，配一个"轨迹森林"式学习者记忆——Apache 2.0，且到 2026 年末已是一个完整的学习工作空间而不只是其论文所基准化的那些流水线；[[mooc-to-maic|MAIC]]的课堂生成器 OpenMAIC 以 MIT 许可随评价它的研究一起发布，于是一门课程可以被生成、自托管并检视，而不只是被读到；[[vismatic-secure-sandbox-cs-education|VISMATIC]]发布其容器化沙盒用于面向过程的监控，使其他机构能采纳这套诚信模型而非供应商的版本。开放代码也承载透明的负担：[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]的情感感知辅导提示脚本被公开以供检视与进一步的[[llm-training-and-fine-tuning|教学法训练]]工作。开放基础设施为教育智能体应当做什么设定了参照点：本知识库的[[agentic-ai-education-scoping-review|对 474 项智能体式 AI 研究的范围综述]]把一个快速成长的开源智能体项目用作其"前沿智能体范式"基准，并发现教育系统仍缺乏受治理的工具编排、持久记忆、长程规划与可审计的行动。
 
 [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]是已发布基础设施的案例：Apache 2.0，到 2026 年末已越过 v1.6，通过 `deeptutor` CLI、可检视的轨迹森林与 EduHub 技能分发来提供同样的能力，而不只是一篇论文。
 
@@ -69,13 +69,12 @@ OmniEdu 发布的是整条流水线而非仅权重：在 69,999 例混合样本�
 
 开放教育资源有自己的页面 [[open-education|开放教育]]，因为那里的论证是教学法与许可导向的，而非基础设施导向的。属于本页的是两种开放性相遇的那道接缝，而它比看上去要窄。
 
-这道接缝是一个许可兼容性的约束。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]把一个 MIT 许可的代码库，与一个来自 OpenStax 代数教材的 CC BY 内容库配对，这意味着代码的条款与内容的条款必须靠设计保持兼容，而一方上的宽松许可并不提供另一方。当一份开放许可的语料正是一个本地系统得以合法运行的前提时，这道接缝也会出现：[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等（2026）]]把 82 份 OER 文档索引进一个跑在 12 GB 消费级 GPU 上的知识库助手，而整个故事是一个关于量化、[[hallucination-risk|幻觉]]与来源的开源故事，而不是一个关于教材的论证。
+这道接缝是一个许可兼容性的约束。OATutor把一个 MIT 许可的代码库，与一个来自 OpenStax 代数教材的 CC BY 内容库配对，这意味着代码的条款与内容的条款必须靠设计保持兼容，而一方上的宽松许可并不提供另一方。当一份开放许可的语料正是一个本地系统得以合法运行的前提时，这道接缝也会出现：[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen 等（2026）]]把 82 份 OER 文档索引进一个跑在 12 GB 消费级 GPU 上的知识库助手，而整个故事是一个关于量化、[[hallucination-risk|幻觉]]与来源的开源故事，而不是一个关于教材的论证。
 
 本页不做的是为这种资源辩护。一部机器写成的教材是否默认开放、一份许可能否在一次生成的改写中存活、开放教学法是否教出了任何可测量的东西，这些都是 [[open-education|开放教育]] 的问题，也正是本领域当前文献实际在问的问题。
 
 ## 收益与负担
 
-- **收益。** 数据主权与合规（[[privacy|隐私]]、[[regulation|教育中的人工智能监管]]）经由本地托管；成本控制，因为本地推理没有按查询计费、开放模型以远低的价格接近专有质量（[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]）；可复现性，因为框架、提示、内容与数据可以随论文一并交付（[[oatutor-open-source-adaptive-tutor-2023|Pardos (2023)]]、[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）；在[[governance|机构治理]]下的可审计性与安全审查；以及为特定[[pedagogy|教学法]]或特定社群的知识库做微调的能力（[[iks-instruct-dataset-indian-knowledge|Singaravelu et al. (2026)]]）。
 - **负担。** 本地托管需要许多机构并不具备的硬件与专业知识；质量与[[pedagogical-safety|安全]]并非开箱即保——开放模型可能在特定素养上落后于人类基线（[[mllm-scientific-visualization-literacy|Do et al. (2026)]]），量化会抬高幻觉率除非加以缓解（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）；发布之后必须有人维护这个系统（[[programming-its|Deriyeva (2026)]]记录了一个小型的博士生团队、进行中的安全暴露与沉重的合规负担）；而开放许可是一种许可，不是一个能用的产品——让已发布的系统保持可用的维护，落到当初构建它的[[educational-technology-developers|教育技术开发者]]身上，而他们的资金与激励决定了当资助结束时，机构继承的是一个可分叉的仓库、一个维护中的产品，还是两者皆无。
 
 ## 把开放落到实处

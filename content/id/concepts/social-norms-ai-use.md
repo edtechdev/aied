@@ -11,7 +11,7 @@ ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-le
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-10T19:35:18-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -85,7 +85,7 @@ Hasilnya adalah literatur yang menetapkan kewajiban bagi orang-orang yang memban
 
 ## Mengapa pengawasan tidak menuntaskan norma
 
-Ketika institusi mencoba menggantikan norma informal dengan pemantauan formal, buktinya konsisten dan tidak menyanjung. [[conijn-fear-big-brother-proctored-exams-2022|Sebuah studi empat gelombang atas 1,760 siswa di 105 mata kuliah]] menemukan bahwa pengawasan ujian daring secara signifikan meningkatkan [[anxiety-and-stress|kecemasan ujian]], dan tidak berpengaruh pada godaan untuk menyontek. Ia juga tidak mengubah kesulitan yang dipersepsikan atau performa ujian. Biaya kecemasan terkonsentrasi pada siswa yang sudah rentan, termasuk mereka dengan lingkungan rumah yang lebih lemah dan teknologi yang kurang andal.
+Ketika institusi mencoba menggantikan norma informal dengan pemantauan formal, buktinya konsisten dan tidak menyanjung. Sebuah studi empat gelombang atas 1,760 siswa di 105 mata kuliah menemukan bahwa pengawasan ujian daring secara signifikan meningkatkan [[anxiety-and-stress|kecemasan ujian]], dan tidak berpengaruh pada godaan untuk menyontek. Ia juga tidak mengubah kesulitan yang dipersepsikan atau performa ujian. Biaya kecemasan terkonsentrasi pada siswa yang sudah rentan, termasuk mereka dengan lingkungan rumah yang lebih lemah dan teknologi yang kurang andal.
 
 Dua studi lanjutan menjelaskan mengapa pengawasan adalah alat yang buruk untuk menetapkan norma. [[harerimana-remote-proctoring-nursing-scoping-2026|Sebuah tinjauan cakupan atas pengawasan jarak jauh]] menemukan bahwa pemantauan secara luas dipersepsikan sebagai pencegah pelanggaran, namun dosen Afrika Selatan melaporkan ketidakjujuran yang berlanjut meskipun ada pemantauan aktif, situasi yang oleh Khalil et al. (2022) disebut "etika bawah tanah," dan peringatan kecil yang sering menghasilkan positif palsu dan kerja peninjauan fakultas. Pengawasan membeli kepatuhan melalui rasa takut terdeteksi alih-alih komitmen pada standar bersama. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Sebuah model penilaian di bawah informasi yang tidak sempurna]] mempertajam mekanismenya: pencegahan bergantung pada kemampuan detektor membedakan penggunaan tersembunyi dari kerja yang sah alih-alih pada tingkat tangkapannya, dan ketika positif palsu naik lebih cepat daripada positif benar, siswa melepaskan diri dari sistem alih-alih mematuhinya. Hasil lebih lanjutnya adalah yang berkaitan langsung dengan norma: pemantauan menurunkan daya tarik penggunaan tersembunyi, tetapi tidak meningkatkan [[ai-use-disclosure|pengungkapan]]. Siswa beralih ke keterbukaan hanya ketika melaporkan lebih aman atau lebih bernilai daripada menyembunyikan, dan sebuah larangan dapat membuat penyembunyian lebih menarik daripada kepatuhan.
 

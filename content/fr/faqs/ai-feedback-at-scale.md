@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA peut-elle m'aider à donner de meilleures rétroactions à grande échelle ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
@@ -66,7 +66,7 @@ La métrique tentante est la qualité de ce que le modèle écrit. C'est aussi l
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] ont réparti au hasard 70 étudiants rédigeant des dissertations argumentatives en persan en trois groupes. Une [[prompt-engineering|invite de chaîne de raisonnement]] a produit une rétroaction significativement mieux notée (M = 12.90) qu'une invite zéro-shot (M = 11.25, p = .01) et que celle d'un enseignant humain expérimenté (M = 11.20, p = .008). Le groupe chaîne de raisonnement n'a pas révisé ses dissertations significativement plus que le groupe avec rétroaction de l'enseignant, qui obtenait des gains comparables. De meilleurs commentaires, les mêmes révisions. Si votre critère de réussite est la qualité des commentaires, cette étude se lit comme une réussite. Si c'est ce qui a changé dans la dissertation, non.
 
-Deux autres signaux flattent un pilote qui se passe mal, alors fixez-les à l'avance. La satisfaction des étudiants en est un. Dans le pilote universitaire de Deakin rapporté par [[tubino-adachi-ai-automated-feedback-literacy|Tubino et Adachi (2022)]], des notes moyennes positives coexistaient avec des erreurs signalées par les étudiants, si bien qu'une enquête à visages souriants n'est pas une preuve d'exactitude. L'usage est l'autre. L'outil de Deakin était facultatif, et l'usage atteignait en moyenne environ 13% des étudiants de licence et 12% des étudiants de master, alors que près de 4.000 étudiants y avaient accès. Les étudiants proactifs et à haut rendement l'utilisaient davantage. Voilà ce que rapporte le simple fait de rendre un outil disponible.
+Deux autres signaux flattent un pilote qui se passe mal, alors fixez-les à l'avance. La satisfaction des étudiants en est un. Dans le pilote universitaire de Deakin rapporté par Tubino et Adachi (2022), des notes moyennes positives coexistaient avec des erreurs signalées par les étudiants, si bien qu'une enquête à visages souriants n'est pas une preuve d'exactitude. L'usage est l'autre. L'outil de Deakin était facultatif, et l'usage atteignait en moyenne environ 13% des étudiants de licence et 12% des étudiants de master, alors que près de 4.000 étudiants y avaient accès. Les étudiants proactifs et à haut rendement l'utilisaient davantage. Voilà ce que rapporte le simple fait de rendre un outil disponible.
 
 La mesure de résultat qui tient est la qualité de la révision plus la performance différée sans IA. Des remises multiples le même jour sont une trace utilisable de l'engagement effectif d'un étudiant. Elles ne prouvent pas qu'il a appris quelque chose.
 

@@ -1,7 +1,7 @@
 ---
 title: "سواد بازخورد (Feedback Literacy)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
 source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -74,8 +74,6 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 - **بازخورد AI بدون چارچوب‌بندی [[teacher-role|معلم]] می‌رسد:** [[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström و Palmqvist (2026)]] استدلال می‌کنند که GenAI سواد بازخورد را *پرمطالبه‌تر* می‌کند، چون پاسخ‌ها به‌صورت تعاملی و بدون چارچوب‌بندی فوری معلم تولید می‌شوند: دانشجویان باید آن‌ها را تفسیر کنند، ارزیابی کنند، با آن‌ها درگیر شوند و به کار ببرند — از جمله تصمیم بگیرند کِی یک پاسخ بیش از حد انتزاعی است، کِی پافشاری کنند، و کِی به منابع متعارف بازگردند. در نمایش هشت‌تبادلهٔ آن‌ها، ساده‌سازی و ساختار قابل استفاده تنها پس از مداخله‌های یادگیرنده ظاهر شدند، و چرخهٔ برانگیختن/پردازش/اجرای درگیری با بازخورد را به چیزی بدل کردند که دانشجو باید خودش براند ([[zhan-boud-dawson-genai-feedback-engagement|Zhan، Boud، Dawson و Yan]] این چرخه را برای GenAI ترسیم کردند؛ [[self-regulated-learning|یادگیری خودتنظیم]]).
 - **سواد بازخورد در نوشتن با کمک AI و EAP:** [[rethinking-ai-writing-feedback-literacy|فیلم‌نامه‌های سواد بازخورد]] و [[feedback-literacy-scripts-eap-writing|سازوکارهای ارزیاب دوم]] دانشجویان را آموزش می‌دهند که در حین بازنگری نوشته با بازخورد AI به‌طور انتقادی درگیر شوند و بازنگری را به‌سوی بهبود در سطح استدلال ببرند نه ویرایش‌های سطحی.
-
-- **ابزارهای بازخورد خودکار برای پرورش سواد:** [[tubino-adachi-ai-automated-feedback-literacy|Tubino و Adachi (2025)]] استدلال می‌کنند ابزارهای بازخورد خودکار AI باید به‌عنوان ابزارهایی برای *پرورش* سواد بازخورد دانشجویان بازچارچوب‌بندی شوند، نه فقط برای عرضهٔ بازخورد بیشتر.
 
 - **بازخورد همتا و سواد بازخورد:** [[irwin-muller-efl-peer-feedback-literacy|Irwin و Muller (2025)]] GenAI را درون بازخورد همتا در EFL جای می‌دهند تا سواد بازخورد را آموزش دهند و پذیرش را در کلاس‌های گفتار ممکن کنند، و [[scaffolding-srl-feedback-genai-human-peers|مطالعات داربست‌بندی]] GenAI را با همتایان انسانی در پرورش بازخورد خودتنظیم مقایسه می‌کنند.
 

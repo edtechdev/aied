@@ -1,7 +1,7 @@
 ---
 title: "Understanding how international students in the U.S. are using conversational AI to support cross-cultural adaptation"
 created: "2026-05-15T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 technology: [generative-ai, human-in-the-loop-ai, llm, rag]
 methods: [mixed-methods-research]
@@ -15,13 +15,21 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Nourian et al. (2026) report that this [[mixed-methods-research|mixed-methods]] study (survey n=60, interviews n=14) investigates how international students in the U.S. adopt and perceive [[conversational-ai-tutors-framework|Kirk Vanacore et al., 2026]] tools like ChatGPT and Google Gemini for cross-cultural adaptation. The current support ecosystem — university systems and informal social networks — remains fragmented, echoing broader integration gaps in higher education.
 
 **Key findings:**
 
-International students currently treat AI as a **"first-aid tool"** for immediate challenges: language barriers, navigating bureaucracy, and cultural adjustment. However, there is a **clear desire to transform AI** from short-term help into a **long-term support companion** — a finding that connects to [[ai-learning-companions-framework|Khosravi et al. (2026)]] and the broader [[student-experience|student experience]] literature.
+International students currently treat AI as a **"first-aid tool"** for immediate challenges: language barriers, navigating bureaucracy, and cultural adjustment. However, there is a **clear desire to transform AI** from short-term help into a **long-term support companion** — a finding that connects to [[caeai-ai-companions-learning-over-performance-2026|Khosravi et al. (2026)]] and the broader [[student-experience|student experience]] literature.
 
 The study distinguishes between domains where AI can provide sustained support (language practice, administrative navigation, cultural information) and where it falls short (emotional connection, deep cultural understanding, replacing human community). This maps onto the [[human-in-the-loop-ai|human-in-the-loop]] paradigm, suggesting AI should augment rather than replace human support systems.
 

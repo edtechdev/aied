@@ -9,7 +9,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 translation_of: concepts/explainable-ai
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-12T20:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -41,7 +41,7 @@ Wyjaśnialna [[ai-education|SI w edukacji]] nazywa rosnące oczekiwanie, że sys
 
 ## Wyjaśnianie materiału nauczania a wyjaśnianie decyzji systemu
 
-Założycielski wkład dziedziny — [[xai-education-framework|ramy XAI-ED]] (Khosravi i in., 2022) — utrzymuje, że edukacja ma *odrębne* potrzeby wyjaśnialności wykraczające poza ogólne XAI. Najważniejszy z nich to podział między dwoma celami wyjaśnienia:
+Założycielski wkład dziedziny — ramy XAI-ED (Khosravi i in., 2022) — utrzymuje, że edukacja ma *odrębne* potrzeby wyjaśnialności wykraczające poza ogólne XAI. Najważniejszy z nich to podział między dwoma celami wyjaśnienia:
 
 - **Wyjaśnienia materiału nauczania** wyjaśniają *treść*: dlaczego podpowiedź odnosi się do [[misconceptions|błędnego przekonania]], dlaczego odpowiedź jest niepoprawna, jak wynik fizyczny wynika z zasad. Są to wyjaśnienia [[pedagogy|pedagogiczne]], które wspierają [[scaffolding|rusztowanie]], [[feedback|informację zwrotną]] i [[metacognition|metakognicję]].
 - **Wyjaśnienia decyzji systemu** wyjaśniają *model*: dlaczego temu uczącemu się przypisano tę aktywność, dlaczego system przewiduje, że ten uczeń jest zagrożony, jakie dowody wspierają predykcję śledzenia wiedzy lub [[learning-analytics|analityki uczenia się]]. Są to wyjaśnienia transparentności, które wspierają [[trust-calibration|kalibrację zaufania]], [[bias-mitigation|ograniczanie stronniczości]] i rozliczalność.
@@ -96,7 +96,7 @@ Metryki używane do poświadczania jakości wyjaśnień nie mierzą dopasowania.
 
 Rekomendator może nieść wyjaśnienia i nadal nie spełniać twierdzenia, które miały wspierać: na dziennikach Moodle z jednego kursu wyjaśnienia oparte na ścieżkach i kontrfaktyczne utrzymywały wysoką jakość rankingowania, podczas gdy obciążenie popularnością na poziomie katalogu utrzymywało się po treningu sprawiedliwości i przetasowaniu różnorodności, a stabilność kontrfaktyczna była tylko umiarkowana ([[fair-explainable-edu-recommendations|Evangelista i Bukhari (2026)]]). Wskazanie cech stojących za rekomendacją nie mówi nic o tym, czy pula, z której ją czerpano, była sprawiedliwa.
 
-Testem nie jest to, czy wyjaśnieniu się ufa, lecz to, czy umożliwia ono korektę. [[explanations-reduce-overreliance-decision-2023|Vasconcelos i wsp. (2023)]] porównali podświetlony obszar z pisanym uzasadnieniem i stwierdzili, że podświetlenie obniżyło nadmierne poleganie o 1.63 punktu w zadaniu średnim i 1.632 w trudnym, przy czym rzucający się w oczy błąd sprowadził nadmierne poleganie do średniej 0% w warunku trudnym; pisane wyjaśnienie ścieżki, które uczestnicy woleli, przesunęło je mniej. Jakość wyjaśnienia jest tu sprawdzalnością wobec przypadku, a nie płynnością uzasadnienia.
+Testem nie jest to, czy wyjaśnieniu się ufa, lecz to, czy umożliwia ono korektę. Vasconcelos i wsp. (2023) porównali podświetlony obszar z pisanym uzasadnieniem i stwierdzili, że podświetlenie obniżyło nadmierne poleganie o 1.63 punktu w zadaniu średnim i 1.632 w trudnym, przy czym rzucający się w oczy błąd sprowadził nadmierne poleganie do średniej 0% w warunku trudnym; pisane wyjaśnienie ścieżki, które uczestnicy woleli, przesunęło je mniej. Jakość wyjaśnienia jest tu sprawdzalnością wobec przypadku, a nie płynnością uzasadnienia.
 
 ## Nauczanie wyjaśnialności jako praktyki rozliczalności
 
@@ -108,7 +108,6 @@ Dla wyjaśnialności w szczególności liczą się zadania, które wymuszają wy
 
 - **„Cytowania czynią wyjaśnienie wiarygodnym."** Cytowania działają jako **wskazówka wiarygodności, a nie dowód poprawności**: dołączenie cytowań i sygnałów autorytetu do interfejsu debaty **podniosło porzucenie poprawnego osądu na rzecz stanowiska SI z 15.0% do 31.8%**. Pochodzenie uczyniło błędną odpowiedź bardziej przekonującą, co jest odwrotnością zamierzonego efektu.
 - **„Wyjaśnienie satysfakcjonujące użytkowników wyjaśniło system."** Ta sama porażka czytelności pojawia się po stronie bezpieczeństwa [[automated-assessment|automatycznego oceniania]]: [[humble-prompt-injection-ai-grading-red-team-2026|red-team Humble'a (2026)]] wykrył, że codzienny przepływ pracy oceniania można zmanipulować wstrzykniętymi instrukcjami. Przekonująca narracja i narracja poddająca się audytowi to różne artefakty.
-- **„Ogólna praktyka XAI przenosi się na edukację."** [[xai-education-framework|Ramy XAI-ED]] (Khosravi i in., 2022) utrzymują, że edukacja ma **odrębne potrzeby wyjaśnialności** wykraczające poza ogólne XAI, ponieważ odbiorcy obejmują uczących się, którzy muszą działać na podstawie wyjaśnienia, a nie audytorów, którzy muszą je poświadczyć.
 - **„Wierność to właściwość, którą można stwierdzić bez sondowania."** Zmierzona wierność wymaga **kontrfaktycznego usuwania fragmentów krytycznych dla rubryki** wraz z ocenami ludzkimi. Zgodność uwagi z rubryką sięgająca **78.0% wobec 41.7% dla GPT-4 zero-shot i 32.1% dla BERT** to wynik porównawczy z tego rodzaju sondowania, a nie z twierdzenia o interpretowalności.
 
 ## Cytowanie

@@ -1,6 +1,6 @@
 ---
 title: AI Inayoelezekana
-updated: "2026-12-12T18:22:56-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 created: "2026-10-13T12:09:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -49,7 +49,7 @@ AI Inayoelezekana [[ai-education|katika elimu]] inaita matarajio yanayoongezeka 
 
 ## Kueleza mada dhidi ya kueleza uamuzi wa mfumo
 
-Mchango wa kuanzishaji wa uwanja — [[xai-education-framework|mfumo wa XAI-ED]] (Khosravi et al., 2022) — unasisitiza kwamba elimu ina mahitaji ya *kipekee* ya kuelezekana zaidi ya XAI ya matumizi ya jumla. Miongoni mwayo ni mgawanyo kati ya malengo mawili ya maelezo:
+Mchango wa kuanzishaji wa uwanja — mfumo wa XAI-ED (Khosravi et al., 2022) — unasisitiza kwamba elimu ina mahitaji ya *kipekee* ya kuelezekana zaidi ya XAI ya matumizi ya jumla. Miongoni mwayo ni mgawanyo kati ya malengo mawili ya maelezo:
 
 - **Maelezo ya mada** yanafafanua *maudhui*: kwa nini dokezo linashughulikia [[misconceptions|dhana potofu]], kwa nini jibu si sahihi, jinsi matokeo ya fizikia yanavyotokana na kanuni. Haya ni maelezo ya [[pedagogy|kielimu]] yanayounga mkono [[scaffolding|ngazi za msaada]], [[feedback|maoni]], na [[metacognition|metaji]].
 - **Maelezo ya uamuzi wa mfumo** yanafafanua *mfano*: kwa nini mwanafunzi huyu alipewa shughuli hii, kwa nini mfumo unatabiri mwanafunzi huyu kuwa katika hatari, ni ushahidi upi unaounga mkono utabiri wa ufuatiliaji wa maarifa au wa [[learning-analytics|takwimu za kujifunza]]. Haya ni maelezo ya uwazi yanayounga mkono [[trust-calibration|urekebishaji wa uaminifu]], [[bias-mitigation|kupunguza upendeleo]], na uwajibikisho.
@@ -105,7 +105,7 @@ Vipimo vinavyotumika kuthibitisha ubora wa maelezo havipimi ufaafu. Katika utafi
 
 Kipendekezo kinaweza kuwa na maelezo na bado kishindwe dai ambalo maelezo hayo yalikusudiwa kuunga mkono: kwenye kumbukumbu za Moodle za kozi moja, maelezo yanayotegemea njia na yale ya counterfactual yalibakisha ubora wa upangaji juu wakati upendeleo wa umaarufu wa kiwango cha katalogi uliendelea baada ya mafunzo ya haki na upangaji upya wa utofauti, na uthabiti wa counterfactual ulishikilia kwa kiasi tu ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Kutaja vipengele vilivyo nyuma ya pendekezo hakuambii chochote kuhusu iwapo bwawa lililotoa pendekezo lilikuwa la haki.
 
-Kipimo si iwapo maelezo yanaaminika bali iwapo yanawezesha marekebisho. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] walilinganisha eneo lililoangaziwa dhidi ya mantiki iliyoandikwa na wakagundua kuwa uangaziaji ulipunguza kutegemea kupita kiasi kwa pointi 1.63 kwenye kazi ya wastani na 1.632 kwenye kazi ngumu, huku kosa lililo dhahiri likisukuma kutegemea kupita kiasi hadi wastani wa 0% katika hali ngumu; maelezo ya njia yaliyoandikwa, ambayo washiriki walipendelea, yalisogea kidogo. Ubora wa maelezo hapa ni uwezo wa kuukagua dhidi ya kesi, si ufasaha wa mantiki.
+Kipimo si iwapo maelezo yanaaminika bali iwapo yanawezesha marekebisho. Vasconcelos et al. (2023) walilinganisha eneo lililoangaziwa dhidi ya mantiki iliyoandikwa na wakagundua kuwa uangaziaji ulipunguza kutegemea kupita kiasi kwa pointi 1.63 kwenye kazi ya wastani na 1.632 kwenye kazi ngumu, huku kosa lililo dhahiri likisukuma kutegemea kupita kiasi hadi wastani wa 0% katika hali ngumu; maelezo ya njia yaliyoandikwa, ambayo washiriki walipendelea, yalisogea kidogo. Ubora wa maelezo hapa ni uwezo wa kuukagua dhidi ya kesi, si ufasaha wa mantiki.
 
 ## Kufundisha kuelezekana kama mazoezi ya uwajibikisho
 
@@ -117,7 +117,6 @@ Kwa kuelezekana hasa, kazi zinazomaanisha ni zile zinazolazimisha maelezo kutoka
 
 - **"Rejea hufanya maelezo yaaminike."** Rejea hufanya kazi kama **kidokezo cha uaminifu badala ya ushahidi wa usahihi**: kuambatisha rejea na ishara za mamlaka kwenye kiolesura cha majadiliano **kulipandisha kuachana na hukumu sahihi kwa ajili ya msimamo wa AI kutoka 15.0% hadi 31.8%**. Chanzo kilifanya jibu lisilo sahihi kuwa la kushawishi zaidi, ambayo ni kinyume cha athari iliyokusudiwa.
 - **"Maelezo yanayoridhisha watumiaji yameeleza mfumo."** Kushindwa kule kule kwa kusomeka kunaonekana kwenye upande wa usalama wa [[automated-assessment|tathmini ya kiotomatiki]]: [[humble-prompt-injection-ai-grading-red-team-2026|upimaji mkuu wa Humble (2026)]] uligundua kuwa mtiririko wa kawaida wa kupima alama unaweza kuendeshwa kwa maagizo yaliyoingizwa. Simulizi linalowezekana na linaloweza kukaguliwa ni bidhaa tofauti.
-- **"Mazoezi ya jumla ya XAI yanahamishwa kwenye elimu."** [[xai-education-framework|Mfumo wa XAI-ED]] (Khosravi et al., 2022) unasisitiza kuwa elimu ina **mahitaji ya kipekee ya kuelezekana** zaidi ya XAI ya jumla, kwa sababu hadhira inajumuisha wanafunzi wanaopaswa kutenda kwa maelezo badala ya wakaguzi wanaopaswa kuyathibitisha.
 - **"Uaminifu ni sifa unayoweza kudai bila kupima."** Uaminifu uliopimwa unahitaji **kufuta kwa counterfactual sehemu muhimu za rubriki** pamoja na alama za binadamu. Ulinganifu wa uangalifu-kwa-rubriki unaofikia **78.0% ikilinganishwa na 41.7% ya GPT-4 bila mafunzo na 32.1% ya BERT** ni matokeo ya kulinganisha kutoka kwa upimaji wa aina hiyo, si kutoka kwa dai kuhusu uwezekano wa kufasiriwa.
 
 ## Nukuu

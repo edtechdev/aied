@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
@@ -54,7 +54,7 @@ A csábító mutató az, mit ír a modell. Ez az a mutató is, amely félrevezet
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia és mtsai (2026)]] 70 perzsa nyelven érvelő esszét író diákot randomizáltak három csoportba. A gondolatmenetes [[prompt-engineering|promptolás]] szignifikánsan magasabbra értékelt visszajelzést termelt (M = 12,90), mint a nullalövéses promptolás (M = 11,25, p = 0,01) és mint egy tapasztalt emberi tanár (M = 11,20, p = 0,008). A gondolatmenet-csoport nem dolgozta át az esszéit szignifikánsan jobban, mint a tanári visszajelzés csoportja, amely hasonló nyereséget ért el. Jobb megjegyzések, ugyanazok az átdolgozások. Ha a siker kritériuma a megjegyzés minősége, az a vizsgálat nyereségnek olvasható. Ha az, mi változott az esszében, nem.
 
-Két másik jelzés hízelgő egy rosszul menő pilotnak, ezért rögzítse őket előre. Az egyik a diákok elégedettsége. Az egyetemi szintű Deakin-pilotban, amelyről [[tubino-adachi-ai-automated-feedback-literacy|Tubino és Adachi (2022)]] beszámolt, a pozitív átlagos értékelések együtt jártak a diákok által jelzett hibákkal, tehát egy mosolygós felmérés nem pontossági bizonyíték. A másik a használat. A Deakin-eszköz opcionális volt, és a használat átlagosan az egyetemi hallgatók mintegy 13%-át és a mesterképzéses hallgatók 12%-át érte el, annak ellenére, hogy csaknem 4 000 diák fért hozzá. A proaktív, jól teljesítő diákok többen használták. Ennyit hoz egy eszköz elérhetővé tétele.
+Két másik jelzés hízelgő egy rosszul menő pilotnak, ezért rögzítse őket előre. Az egyik a diákok elégedettsége. Az egyetemi szintű Deakin-pilotban, amelyről Tubino és Adachi (2022) beszámolt, a pozitív átlagos értékelések együtt jártak a diákok által jelzett hibákkal, tehát egy mosolygós felmérés nem pontossági bizonyíték. A másik a használat. A Deakin-eszköz opcionális volt, és a használat átlagosan az egyetemi hallgatók mintegy 13%-át és a mesterképzéses hallgatók 12%-át érte el, annak ellenére, hogy csaknem 4 000 diák fért hozzá. A proaktív, jól teljesítő diákok többen használták. Ennyit hoz egy eszköz elérhetővé tétele.
 
 Az a kimeneti mérőszám, amely megállja a helyét, az átdolgozás minősége és a késleltetett, MI nélküli teljesítmény. A többszöri, ugyanaznapi újrabeadás használható nyoma annak, hogy egy diák egyáltalán elköteleződött-e. Nem bizonyítéka annak, hogy bármit megtanult.
 

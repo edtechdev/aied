@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "توسعه‌دهندگان فناوری آموزشی (Educational Technology Developers)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -43,7 +43,7 @@ ai_assist:
 
 ## چه کسانی AI آموزشی می‌سازند
 
-**آزمایشگاه‌های پژوهشی که زیرساخت عمومی می‌سازند.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] در UC Berkeley به‌عنوان نخستین سامانهٔ آموزش تطبیقی کاملاً متن‌باز بر اصول [[intelligent-tutoring|ITS]] ساخته شد: پایگاه کدی با مجوز MIT همراه با کتابخانهٔ جبر تحت Creative Commons، برآورد تسلط با [[knowledge-tracing|ردیابی دانش بیزی]]، زیرساخت آزمون A/B و پشتیبانی LTI. دلیل وجودی آن یک تصمیم طراحی است — سکوهای انحصاری پژوهش [[adaptive-learning|یادگیری تطبیقی]] را به سامانه‌های بسته محدود کرده بودند — و مسیر تألیف آن دلیلی دیگر: ۱۶ نویسنده در شش ماه پس از 2.27 ساعت آموزش یک درس جبر دانشگاهی تولید کردند.
+**آزمایشگاه‌های پژوهشی که زیرساخت عمومی می‌سازند.** OATutor در UC Berkeley به‌عنوان نخستین سامانهٔ آموزش تطبیقی کاملاً متن‌باز بر اصول [[intelligent-tutoring|ITS]] ساخته شد: پایگاه کدی با مجوز MIT همراه با کتابخانهٔ جبر تحت Creative Commons، برآورد تسلط با [[knowledge-tracing|ردیابی دانش بیزی]]، زیرساخت آزمون A/B و پشتیبانی LTI. دلیل وجودی آن یک تصمیم طراحی است — سکوهای انحصاری پژوهش [[adaptive-learning|یادگیری تطبیقی]] را به سامانه‌های بسته محدود کرده بودند — و مسیر تألیف آن دلیلی دیگر: ۱۶ نویسنده در شش ماه پس از 2.27 ساعت آموزش یک درس جبر دانشگاهی تولید کردند.
 
 **سازندگان مدل.** [[learnlm-improving-gemini-learning|تیم LearnLM (2025)]] بهبود یک مدل برای یادگیری را به‌مثابهٔ [[prompt-engineering|پیروی از دستور پداگوژیک]] بازقالب‌بندی می‌کند: رفتار برای هر کاربرد از طریق دستورهای سامانه تعیین می‌شود نه با یک تعریف ثابت از [[pedagogy|پداگوژی]]، و داوران خبره آن را با +31% بر GPT-4o و +13% بر Gemini پایه ترجیح دادند. نکتهٔ عملی این است که پداگوژی بیش از آن بافت‌وابسته است که به‌صورت جهانی تعریف شود؛ توانایی سودمند، پایبندی به دستورهایی است که توسعه‌دهنده می‌نویسد، سنجیده‌شده با سناریوهای سطح گفت‌وگو نه [[benchmark|معیارهای سنجش]] تک‌نوبتی.
 

@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 source_updated: "2026-12-04T10:35:49-05:00"
-updated: "2026-12-10T20:48:05-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/social-emotional-learning
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -65,7 +65,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 يُجمِّع بحث قاعدة المعارف التعلّم الاجتماعي-العاطفي في عدة مواضيع فرعية متميزة، لكل منها قاعدة استدلاله الخاصة:
 
 ### الكفاءة الذاتية والثقة
-كفاءة أساسية في التعلّم الاجتماعي-العاطفي (الوعي بالذات/إدارة الذات) تُشترط بقوة كيفية تفاعل الطلاب مع الذكاء الاصطناعي. وجد [[student-dependency-on-ai-literacy-self-efficacy-2026|اعتماد الطلاب على الذكاء الاصطناعي]] (478 طالبًا في التعليم العالي الإسرائيلي) أنه بينما كانت أبعاد ثقافة الذكاء الاصطناعي القائمة على المهارات مرتبطة *إيجابيًا* باعتماد الذكاء الاصطناعي، كانت **الكفاءة الذاتية** الأكاديمية والخاصة بالذكاء الاصطناعي وضبط [[regulation|تنظيم الذكاء الاصطناعي في التعليم]] الجهد مرتبطة *سلبيًا* — ما يعني أن ثقافة الذكاء الاصطناعي وحدها لا تحمي من الاعتماد؛ بل [[self-efficacy|الكفاءة الذاتية]] يحمي. ووجد [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] أن الطلاب ذوي الكفاءة الذاتية الأساسية الأدنى حققوا مكاسب تعلّم أكبر بغض النظر عن صيغة الممارسة، وأن الميل نحو المدرّب كان أكثر أهميةً في الممارسة القائمة على المدرّب — مُبرزًا قيمة مواءمة الممارسة للأنماط الدافعية. المفاهيم المرتبطة: [[self-efficacy|الكفاءة الذاتية]] و[[motivation|التحفيز]] و[[agency|فاعلية المتعلّم]].
+كفاءة أساسية في التعلّم الاجتماعي-العاطفي (الوعي بالذات/إدارة الذات) تُشترط بقوة كيفية تفاعل الطلاب مع الذكاء الاصطناعي. وجد [[student-dependency-on-ai-literacy-self-efficacy-2026|اعتماد الطلاب على الذكاء الاصطناعي]] (478 طالبًا في التعليم العالي الإسرائيلي) أنه بينما كانت أبعاد ثقافة الذكاء الاصطناعي القائمة على المهارات مرتبطة *إيجابيًا* باعتماد الذكاء الاصطناعي، كانت **الكفاءة الذاتية** الأكاديمية والخاصة بالذكاء الاصطناعي وضبط [[regulation|تنظيم الذكاء الاصطناعي في التعليم]] الجهد مرتبطة *سلبيًا* — ما يعني أن ثقافة الذكاء الاصطناعي وحدها لا تحمي من الاعتماد؛ بل [[self-efficacy|الكفاءة الذاتية]] يحمي. ووجد [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] أن الطلاب ذوي الكفاءة الذاتية الأساسية الأدنى حققوا مكاسب تعلّم أكبر بغض النظر عن صيغة الممارسة، وأن الميل نحو المدرّب كان أكثر أهميةً في الممارسة القائمة على المدرّب — مُبرزًا قيمة مواءمة الممارسة للأنماط الدافعية. المفاهيم المرتبطة: [[self-efficacy|الكفاءة الذاتية]] و[[motivation|التحفيز]] و[[agency|فاعلية المتعلّم]].
 
 ### الدافعية وأثر "توفّر الذكاء الاصطناعي"
 تتقاطع الدافعية مع اتخاذ القرار المسؤول وإدارة الذات في التعلّم الاجتماعي-العاطفي. ويُظهر بحث حول [[ai-availability-student-motivation|توفّر الذكاء الاصطناعي ودافعية الطلاب]] و[[ai-perceptions-students-teachers-motivation-2026|دافعية الطلاب/المعلمين وكفاءتهم الذاتية]] أن مجرّد توفّر الذكاء الاصطناعي قد يُعيد تشكيل التوجه الدافعي للطلاب وجهدهم المُدرَك — مما يخصّ كيف قد يُضعف الذكاء الاصطناعي الدافعية الجوهرية أو يدعمها. ويُؤطّر [[student-dependency-on-ai-literacy-self-efficacy-2026|بحث الكفاءة الذاتية]] ضبط الجهد كوزن مقابل لاعتماد الذكاء الاصطناعي.
@@ -99,7 +99,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## الارتباطات بمكاسب التعلّم والمقاييس الأخرى
 
-- **تُعدّل الكفاءة الذاتية المكاسب.** وجد [[self-efficacy-tutoring-learning|Cen et al.]] أن الطلاب ذوي الكفاءة الذاتية الأساسية الأدنى حققوا *أكبر* مكاسب تعلّم، وأن تفضيلية المدرّب تنبأت بالمكاسب في الممارسة القائمة على المدرّب — مما يُظهر أن الأنماط الدافعية تُشكّل من يستفيد من أي صيغة.
+- **تُعدّل الكفاءة الذاتية المكاسب.** وجد [[cen-self-efficacy-favorability-2026|Cen et al.]] أن الطلاب ذوي الكفاءة الذاتية الأساسية الأدنى حققوا *أكبر* مكاسب تعلّم، وأن تفضيلية المدرّب تنبأت بالمكاسب في الممارسة القائمة على المدرّب — مما يُظهر أن الأنماط الدافعية تُشكّل من يستفيد من أي صيغة.
 - **الرفاهية والاندماج كمخرجات وسيطة.** تعمل مخرجات التعلّم الاجتماعي-العاطفي (الدافعية و[[well-being|الرفاه]] والانتماء والاندماج والكفاءة الذاتية) غالبًا كوسطاء للتحصيل التالي، وتقيسها أبحاث الذكاء الاصطناعي بشكل متزايد إلى جانب — أو في بعض الحالات بدلًا من — درجات الاختبار الخام.
 - **الآثار مشروطة لا شاملة.** يحذّر البحث من أن التدخلات الموجّهة نحو التعلّم الاجتماعي-العاطفي قد تساعد بعض المتعلّمين (بحسب الملف/الكفاءة) ولا تساعد آخرين، لذا ينبغي فحص الدعاوى حول مكاسب التعلّم القائمة على التعلّم الاجتماعي-العاطفي لآثار المُعدِّلات.
 - **الجانب الضارّ في الميزانية.** يحذّر ما قبل الوفاة لمعهد بروكينغز من أن [[cognitive-offloading|الاعتماد المفرط]] المدفوع بالذكاء الاصطناعي يُهدد الرفاهية الاجتماعية-العاطفية والعلاقات والانتماء — وهي مخرجات قد تُقوّض، إن تقاضت، الأسس ذاتها للتعلّم والتحصيل طويل الأجل.

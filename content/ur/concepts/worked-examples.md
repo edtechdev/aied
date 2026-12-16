@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -56,7 +56,7 @@ ai_assist:
 
 **مثالیں اُس کوشش کو ہٹا سکتی ہیں جو فہم پیدا کرتی ہے۔** حل شدہ مثالیں [[desirable-difficulties|پیداواری جدوجہد]] کے اسی خاندان کی ہیں، مگر اُلٹی سمت اشارہ کرتی ہیں: وہ ایک مشکل جان بوجھ کر ہٹاتی ہیں۔ [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|ریاضی میں ادراکی سہارے پر کام]] یہ کشیدگی عملی طور پر دکھاتا ہے، جہاں مسئلے کو قابلِ فہم بنانے والی معاونت اُسے سوچنے کے لیے بہت آسان بھی بنا سکتی ہے۔ سوال یہ نہیں کہ سہارا دینا ہے یا نہیں، بلکہ یہ کہ سہارا کون سی کارروائی سیکھنے والے کے لیے چھوڑتا ہے۔
 
-**انطباقی شیڈولنگ مقررہ خوراک سے بہتر ہے۔** [[adaptive-scaffolding-cognitive-engagement-its|انطباقی پالیسیوں کا موازنہ کرنے والے ذہین ٹیوٹرنگ کے مطالعے]] نے دونوں انطباقی پالیسیوں کو غیر [[adaptive-learning|انطباقی]] تدریس سے بہتر پایا، اور [[reinforcement-learning|ری انفورسمنٹ لرننگ]] پالیسی نے اپنی زیادہ تر تفویضات میں رہنمائی والی مثالیں چنیں اور پھر بھی مقررہ ترتیب سے بہتر کارکردگی کی۔ [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|مدد طلب کرنا]] کی طرف سے یہی نتیجہ نکالتا ہے: ایسا انطباقی وقت جو صرف مبہم سوالات پر چلے، مہارت کے اُلٹ پھرنے کا مسئلہ بننے سے بچ جاتا ہے۔ [[oatutor-open-source-adaptive-tutor-2023|OATutor]] یہی اصول [[open-source|اوپن سورس]] ٹیوٹر میں دکھاتا ہے، جہاں مثال کی رہنمائی والی مشق ترتیب وار ہوتی ہے، ہر جگہ پیش نہیں کی جاتی۔
+**انطباقی شیڈولنگ مقررہ خوراک سے بہتر ہے۔** [[adaptive-scaffolding-cognitive-engagement-its|انطباقی پالیسیوں کا موازنہ کرنے والے ذہین ٹیوٹرنگ کے مطالعے]] نے دونوں انطباقی پالیسیوں کو غیر [[adaptive-learning|انطباقی]] تدریس سے بہتر پایا، اور [[reinforcement-learning|ری انفورسمنٹ لرننگ]] پالیسی نے اپنی زیادہ تر تفویضات میں رہنمائی والی مثالیں چنیں اور پھر بھی مقررہ ترتیب سے بہتر کارکردگی کی۔ [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] [[help-seeking|مدد طلب کرنا]] کی طرف سے یہی نتیجہ نکالتا ہے: ایسا انطباقی وقت جو صرف مبہم سوالات پر چلے، مہارت کے اُلٹ پھرنے کا مسئلہ بننے سے بچ جاتا ہے۔ OATutor یہی اصول [[open-source|اوپن سورس]] ٹیوٹر میں دکھاتا ہے، جہاں مثال کی رہنمائی والی مشق ترتیب وار ہوتی ہے، ہر جگہ پیش نہیں کی جاتی۔
 
 **حل شدہ مثال سیکھنے والے کی اپنی کوشش پر [[feedback|فیڈبیک]] کا متبادل نہیں۔** مثالوں کا ادب ابتدائی حصول سے متعلق ہے۔ جب طالب علم کام پیدا کرنے لگے، سوال بدل جاتا ہے اور یہ بنتا ہے کہ فیڈبیک اُس کی کوشش کے بارے میں کیا کہتا ہے، اور درست حل کی مثال ایک مختلف سوال کا جواب دیتی ہے۔
 

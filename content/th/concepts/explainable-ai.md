@@ -12,7 +12,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-12T21:10:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -41,7 +41,7 @@ updated: "2026-12-12T21:10:00-05:00"
 
 ## การอธิบายเนื้อหาวิชาเทียบกับการอธิบายการตัดสินใจของระบบ
 
-ผลงานก่อตั้งของสาขา — [[xai-education-framework|กรอบ XAI-ED]] (Khosravi และคณะ, 2022) — ยืนยันว่าการศึกษามีความต้องการด้านการอธิบายที่*แตกต่าง*เกินกว่า XAI ทั่วไป หัวข้อสำคัญในนั้นคือการแยกระหว่างเป้าหมายการอธิบายสองประเภท:
+ผลงานก่อตั้งของสาขา — กรอบ XAI-ED (Khosravi และคณะ, 2022) — ยืนยันว่าการศึกษามีความต้องการด้านการอธิบายที่*แตกต่าง*เกินกว่า XAI ทั่วไป หัวข้อสำคัญในนั้นคือการแยกระหว่างเป้าหมายการอธิบายสองประเภท:
 
 - **คำอธิบายเนื้อหาวิชา** ทำให้*เนื้อหา*กระจ่าง: ทำไมคำใบ้หนึ่งจึงจัดการกับ[[misconceptions|ความเข้าใจผิด]] ทำไมคำตอบหนึ่งจึงผิด ผลฟิสิกส์หนึ่งตามมาจากหลักการอย่างไร สิ่งเหล่านี้เป็นคำอธิบายเชิง[[pedagogy|การสอน]]ที่สนับสนุน[[scaffolding|การเสริมต่อ]] [[feedback|ผลป้อนกลับ]] และ[[metacognition|อภิปัญญา]]
 - **คำอธิบายการตัดสินใจของระบบ** ทำให้*แบบจำลอง*กระจ่าง: ทำไมผู้เรียนคนนี้จึงได้รับกิจกรรมนี้ ทำไมระบบจึงพยากรณ์ว่านักเรียนคนนี้อยู่ในกลุ่มเสี่ยง หลักฐานใดสนับสนุนการพยากรณ์จากการติดตามความรู้หรือ[[learning-analytics|การวิเคราะห์การเรียนรู้]] สิ่งเหล่านี้เป็นคำอธิบายเพื่อความโปร่งใสที่สนับสนุน[[trust-calibration|การปรับเทียบความไว้วางใจ]] [[bias-mitigation|การบรรเทาอคติ]] และความรับผิดชอบ
@@ -96,7 +96,7 @@ Kainth (2026) โต้แย้งว่าการตัดสินใจจ
 
 ระบบแนะนำ (recommender) อาจมีคำอธิบายประกอบและยังล้มเหลวต่อข้อกล่าวอ้างที่คำอธิบายเหล่านั้นมีไว้เพื่อสนับสนุน: บนบันทึก Moodle ของรายวิชาเดียว คำอธิบายแบบอิงเส้นทางและแบบแย้งข้อเท็จจริงทำให้คุณภาพการจัดอันดับยังคงสูง ขณะที่อคติเชิงความนิยมในระดับแค็ตตาล็อกยังคงอยู่หลังการฝึกเพื่อความเป็นธรรมและการจัดอันดับใหม่เพื่อความหลากหลาย และความเสถียรของคำอธิบายแบบแย้งข้อเท็จจริงคงอยู่เพียงระดับปานกลาง ([[fair-explainable-edu-recommendations|Evangelista และ Bukhari (2026)]]) การระบุคุณลักษณะเบื้องหลังคำแนะนำไม่ได้บอกอะไรเลยว่ากลุ่มที่มันดึงมาใช้นั้นเป็นธรรมหรือไม่
 
-เกณฑ์ทดสอบไม่ใช่ว่าคำอธิบายได้รับความไว้วางใจหรือไม่ แต่คือว่ามันเปิดทางให้แก้ไขได้หรือไม่ [[explanations-reduce-overreliance-decision-2023|Vasconcelos และคณะ (2023)]] เปรียบเทียบการไฮไลต์พื้นที่กับเหตุผลที่เขียนเป็นข้อความ แล้วพบว่าการไฮไลต์ลดการพึ่งพาเกินควรลง 1.63 จุดในงานระดับปานกลาง และ 1.632 จุดในงานระดับยาก โดยข้อผิดพลาดที่เด่นชัดผลักดันการพึ่งพาเกินควรไปถึงค่าเฉลี่ย 0% ในเงื่อนไขยาก ขณะที่คำอธิบายเส้นทางแบบเขียน ซึ่งผู้เข้าร่วมชอบกว่า เปลี่ยนแปลงน้อยกว่า คุณภาพของคำอธิบายในที่นี้คือการตรวจสอบเทียบกับกรณีได้ ไม่ใช่ความลื่นไหลของเหตุผล
+เกณฑ์ทดสอบไม่ใช่ว่าคำอธิบายได้รับความไว้วางใจหรือไม่ แต่คือว่ามันเปิดทางให้แก้ไขได้หรือไม่ Vasconcelos และคณะ (2023) เปรียบเทียบการไฮไลต์พื้นที่กับเหตุผลที่เขียนเป็นข้อความ แล้วพบว่าการไฮไลต์ลดการพึ่งพาเกินควรลง 1.63 จุดในงานระดับปานกลาง และ 1.632 จุดในงานระดับยาก โดยข้อผิดพลาดที่เด่นชัดผลักดันการพึ่งพาเกินควรไปถึงค่าเฉลี่ย 0% ในเงื่อนไขยาก ขณะที่คำอธิบายเส้นทางแบบเขียน ซึ่งผู้เข้าร่วมชอบกว่า เปลี่ยนแปลงน้อยกว่า คุณภาพของคำอธิบายในที่นี้คือการตรวจสอบเทียบกับกรณีได้ ไม่ใช่ความลื่นไหลของเหตุผล
 
 ## การสอนความสามารถในการอธิบายในฐานะการปฏิบัติเพื่อความรับผิดชอบ
 
@@ -108,7 +108,6 @@ Kainth (2026) โต้แย้งว่าการตัดสินใจจ
 
 - **"การอ้างอิงทำให้คำอธิบายน่าเชื่อถือ"** การอ้างอิงทำหน้าที่เป็น**สัญญาณความน่าเชื่อถือมากกว่าหลักฐานของความถูกต้อง**: การแนบการอ้างอิงและสัญญาณอำนาจเข้ากับอินเทอร์เฟซการโต้แย้ง **ทำให้การละทิ้งคำตัดสินที่ถูกต้องเพื่อไปตามจุดยืนของเอไอเพิ่มจาก 15.0% เป็น 31.8%** ที่มาทำให้คำตอบที่ผิดน่าโน้มน้าวมากขึ้น ซึ่งเป็นตรงข้ามกับผลที่ตั้งใจ
 - **"คำอธิบายที่ทำให้ผู้ใช้พอใจได้อธิบายระบบแล้ว"** ความล้มเหลวของการอ่านเข้าใจแบบเดียวกันปรากฏในด้านความมั่นคงปลอดภัยของ[[automated-assessment|การประเมินแบบอัตโนมัติ]]: [[humble-prompt-injection-ai-grading-red-team-2026|การทดสอบแบบเรดทีมของ Humble (2026)]]พบว่าขั้นตอนการให้คะแนนในชีวิตประจำวันอาจถูกบงการด้วยคำสั่งที่ฉีดเข้ามา เรื่องเล่าที่ฟังขึ้นกับเรื่องเล่าที่ตรวจสอบได้เป็นสิ่งประดิษฐ์ที่ต่างกัน
-- **"การปฏิบัติ XAI ทั่วไปถ่ายทอดสู่การศึกษาได้"** [[xai-education-framework|กรอบ XAI-ED]] (Khosravi และคณะ, 2022) ยืนยันว่าการศึกษามี**ความต้องการด้านการอธิบายที่แตกต่าง**เกินกว่า XAI ทั่วไป เพราะผู้รับรวมถึงผู้เรียนที่ต้องลงมือตามคำอธิบาย ไม่ใช่ผู้ตรวจสอบที่ต้องรับรองมัน
 - **"ความซื่อตรงเป็นคุณสมบัติที่อ้างได้โดยไม่ต้องตรวจ"** ความซื่อตรงที่วัดได้ต้องมี**การลบช่วงที่สำคัญต่อเกณฑ์แบบสวนทาง**ควบคู่กับการให้คะแนนโดยมนุษย์ ความสอดคล้องระหว่างความสนใจกับเกณฑ์ที่สูงถึง **78.0% เทียบกับ 41.7% สำหรับ GPT-4 แบบ zero-shot และ 32.1% สำหรับ BERT** เป็นผลเชิงเปรียบเทียบจากการตรวจแบบนั้น ไม่ใช่จากข้อกล่าวอ้างเรื่องความสามารถในการตีความ
 
 ## การอ้างอิง
