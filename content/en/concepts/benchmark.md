@@ -1,7 +1,7 @@
 ---
 title: Benchmark
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-16T15:45:00-05:00"
+updated: "2026-12-16T16:20:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -12,11 +12,15 @@ methods: [ai-ed-evaluation, benchmark]
 connected_resources: [gradebench, raid-benchmark-leaderboard, fab-ai-benchmark-leaderboard]
 reviewed_by: [editor]
 connected_concepts: [ai-ed-evaluation, bias-mitigation, human-in-the-loop-ai, formative-assessment, knowledge-tracing, generative-ai, automated-essay-scoring]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-assessment-llm-english-proficiency-2026, omniphys-multimodal-physics-benchmark-2026, assessment-latent-structure-human-llm-2026, cdpk-pedagogy-benchmark-llms, jeon-isd-agent-bench-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, authentic-products-authenticated-processes-2026, llm-cognitive-diagnosis-handwritten-math, educlaw-bench-pedagogical-llm-agents-2026, responsible-assessment-ai-era-stanford-2026, anvil-ai-educational-animations, icle-plus-plus-essay-scoring, teaching-monster-pck-benchmark-2026, cfes-p24-multimodal-slide-auditing-2026, diagramir-educational-math-diagram-evaluation, eeg-familiarity-automated-assessment-2026, algorag-rag-theoretical-cs-education-2026, muse-vlm-artistic-image-benchmark-2026, studentbench-ai-human-tutoring-gre-2026, bloom-classifier-ai-assisted-questions-2026, llm-benchmark-secondary-science-topics-2026, llm-tutor-pedagogical-metric-degradation-2026, nkrumah-ai-skill-extraction-engineering-2026, yu-cc-eval-tcsol-benchmark-2026, chowdhury-geodial-multimodal-tutoring-dataset-2026, jia-castle-student-tailored-safety-2026, sun-rubric-spans-short-answer-scoring-2026, schorr-human-llm-disagreement-learner-intent-2026, pal-dice-intervention-necessity-tutoring-2026, edgell-l2-bench-second-language-evaluation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -85,6 +89,11 @@ Item-level run stability held at 79.0%-85.4% consistency, mean pairwise Cohen's 
 
 
 - **A safety benchmark can make the student profile part of the construct.** CASTLE holds 92,908 bilingual scenarios across 15 risk domains and 14 student attributes, and all 18 evaluated models score below 2.5 out of 5 on its average safety measure. The same answer can therefore be safe for one learner and harmful for another, so a general safety score does not establish student-tailored safety ([[jia-castle-student-tailored-safety-2026|Jia et al. (2026)]]).
+
+- **A benchmark can audit performance across resource and age contexts.** L2-Bench scores second-language learning-design tasks across a validated competency taxonomy, then cross-tabs results by combined resource level and learner age. Several models scored lower on low-resource tasks and on younger learners, and every model violated universal criteria such as cultural sensitivity, CEFR level, resource awareness, or data privacy; negative criteria are easy for an aggregate score to hide ([[edgell-l2-bench-second-language-evaluation-2026|Edgell et al. (2026)]]).
+
+- **Session-level benchmarks need matched problem variants.** DICE-Bench pairs 10,273 easy, source, and hard variants that preserve the same mathematics skill, then scores success, turns, over-intervention, and unsafe acceptance across a shared turn budget. That design makes restraint measurable: a calibrated action policy cut over-intervention from 0.420 to 0.028 while solving all three variants more often than SocraticLM ([[pal-dice-intervention-necessity-tutoring-2026|Pal et al. (2026)]]).
+
 - **Decoupled annotation and question generation as a construction paradigm.** Most benchmarks build task-specific question–answer pairs per item or image, which makes extending to new tasks expensive, makes data hard to reuse across tasks, and leaves limited control over question form and complexity. MUSE inverts the order: annotate each artwork once into a reusable structured representation of its visual and semantic content, then instantiate 12 tasks from predefined generation rules, so one image yields a multi-view evaluation instance with difficulty and format treated as explicit design variables rather than by-products ([[muse-vlm-artistic-image-benchmark-2026|Zhu et al., 2026]]). Its correlation evidence is a second argument for the design — the 12 tasks measure related but non-redundant capabilities (Jigsaw Puzzle correlates weakly with most others, ρ = 0.25 to −0.10), and on six external benchmarks general multimodal scores transfer unevenly to artistic educational imagery (BLINK Jigsaw vs. MUSE Jigsaw ρ = −0.20), which is the construct-coverage case against reading any single aggregate score as a proxy for educationally relevant capability ([[muse-vlm-artistic-image-benchmark-2026|Zhu et al., 2026]]).
 - **Multimodal output generation is the axis most benchmarks omit.** [[omniphys-multimodal-physics-benchmark-2026|Chen et al. (2026)]] score 15,246 physics questions and 19,850 images from [[secondary-education|middle school]] through [[higher-ed|university]], including a diagram-editing subset: synthesizing or editing structured physics diagrams proved harder than answering, and leading models stayed below 70% strict mastery.
 - **K-12 science coverage and the saturation problem.** An NGSS-aligned benchmark for middle and [[secondary-education|high school]] science (1,078 + 1,150 synthetic items, three-judge validated) found nine open-weight models above 90% one-shot accuracy, while classical item statistics showed high difficulty values and low discrimination: model size did not predict performance, and the authors ask whether the test is too easy ([[llm-benchmark-secondary-science-topics-2026|Schroeder et al., 2026]]). It is the domain-specific case for reading a benchmark's own item statistics alongside its leaderboard.
