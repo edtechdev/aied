@@ -469,3 +469,10 @@
   hosts:
   - interpreting-and-applying-aied-research
   reason: 'That page is about judging a claim before acting on it, and its closing section already points readers at places to check evidence; Meet2Learn is a large summary corpus whose gaps (no clickable source, abstract-only papers, older studies) make it a useful exercise in exactly that check, and the page is where a reader learns to ask for the DOI. Not listed on ai-literacy or critical-ai-literacy: those pages are about what a learner should know, and this is a resource for reading research rather than a claim about the construct.'
+- resource: ai-ready-learning-pathways
+  reviewed: '2026-12-16'
+  hosts:
+  - pedagogical-patterns
+  - secondary-education
+  - ai-literacy
+  reason: 'The pedagogical-patterns page organizes instructional sequences and argues that the order of moves determines whether AI supports learning; Digital Promise''s eight AI interaction routines give teachers classroom-ready sequences of that kind, so a reader of that page should be able to reach them. secondary-education is the program''s primary level, including its credential pathway, and ai-literacy is the construct the routines and credential toolkit are designed to develop. Not listed on curriculum-design or authentic-assessment: those pages would gain another toolkit mention rather than a changed claim about design or assessment validity.'

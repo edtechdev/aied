@@ -1,7 +1,7 @@
 ---
 title: Pedagogical Patterns
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-16T08:25:18-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
-connected_resources: [learning-design-wiki]
+connected_resources: [learning-design-wiki, ai-ready-learning-pathways]
 reviewed_by: [editor]
 contributors: [editor]
 ai_assist:
@@ -200,6 +200,8 @@ The patterns below come from a faculty guide, *AI-Ready Course Design* (Septembe
 - **Position + challenge + reconsideration** (psychology, sociology). Replace "post once, reply twice" with a case-based claim using a course concept; a peer supplies a counterexample and the author revises or defends with evidence.
 - **Project + linked check** (business, health professions). Pair an AI-permitted recommendation for a fictional organization or patient case with a short explanation of two key decisions and a response to a changed constraint; publish the grading relationship between the two components.
 - **Plan + try + adapt** (college success). Replace a generic time-management reflection with a one-week study plan, a brief record of trying it, and a revision tied to what happened; AI may suggest scheduling options after the student identifies constraints.
+
+Digital Promise's [AI-Ready Learning Pathways](/aied/resources/ai-ready-learning-pathways/) offers a classroom-ready set of routines built around the same sequencing logic. Its eight AI Interaction Routines span attempt, support, retry; explain, probe, refine; create, critique, revise; compare, verify, decide; widen, evaluate, choose; clarify, plan, monitor; listen, reflect, respond; and observe, test, explain. Each routine names the learning activity, the AI role, the student thinking record, and the AI literacy moment, so the pattern can be planned rather than improvised. These routines are design scaffolds, not tested interventions, and the evidence grades above still determine which sequence a teacher should trust.
 
 The guide's own cautions apply: recorded video, reflections and logs can themselves be AI-assisted, so in fully asynchronous courses a recording should not be treated as verification of independent mastery. Two of its framings — assessment twins and asynchronous oral assessment as a cheating deterrent — remain frameworks awaiting validation; the asynchronous oral-assessment studies cited above measured format scores and did not measure cheating at all.
 

@@ -1,7 +1,7 @@
 ---
 title: "How Should AI Be Designed Into the Learning Experience?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-16T08:25:18-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_podcasts: [friction-is-your-friend]
@@ -29,6 +29,11 @@ ai_assist:
     role: revision
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
+connected_resources: [ai-ready-learning-pathways]
 ---
 
 The module outline has a line that says "AI activity" and nobody can say what it replaces. Or an instructor has asked to add a [[conversational-ai|chatbot]] to a course that already works, and your job is to place it without breaking the part that made the course work.
