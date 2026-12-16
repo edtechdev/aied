@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Self-Directed Learning
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T17:44:59-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [agency]
@@ -12,11 +12,15 @@ level: [higher ed, adult learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026, lee-craft-scaffolding-self-directed-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -40,6 +44,7 @@ Self-directed learning is a close neighbor of [[self-regulated-learning|self-reg
 The research documents both sides of the GenAI–SDL relationship.
 
 - **AI can support SDL.** [[ai-lifelong-learning-policy|AI and lifelong learning]] and [[self-directed-growth-generative-ai-learning-analytics|self-directed growth with GenAI + learning analytics]] show that AI tools can [[scaffolding|scaffold]] independent inquiry, provide on-demand resources, and personalize learning paths in ways that strengthen learner autonomy. [[genai-educational-outcomes-meta-analysis|Meta-analytic evidence]] on generative AI educational outcomes and [[conversational-ai-informal-learning|conversational AI in informal learning]] suggest positive potential when AI is used as a resource the learner directs.
+- **A teacher-mediated scaffold can structure SDL without guaranteeing it.** Lee et al. (2026) developed CRAFT across a year-long qualitative multi-case study of six Singapore secondary teachers ([[lee-craft-scaffolding-self-directed-learning-2026|Lee et al., 2026]]). Its five stages — Content, Response, AI and peers, Fusion, and reflecT — structured goal setting, idea generation, and feedback, but metacognition and reflection stayed underdeveloped without deliberate teacher mediation.
 - **Learners want a thinking partner, not an oracle.** Interviewed adult learners wanted AI to prompt [[reflection|reflection]] and verify rather than supply answers, and to leave them in control of the [[recommender-systems-and-learning-paths|learning path]] rather than prescribe it ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **Delegating goal choice is not the same as supporting it.** Setting the goal is the learner's core act, and the benchmark evidence says models do it differently. Against 175 humans, GPT-5, Claude Sonnet 4.5 and Qwen3 32B re-selected the previous goal on 0.93, 0.93 and 0.94 of trials, against 0.54 ± 0.18 for people. Goal entropy was 0.12 to 0.20 against 1.67 ± 0.14, and chain-of-thought and persona prompts did not close the gap. A system that proposes what to learn next reproduces a narrower search than the learner it stands in for ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
