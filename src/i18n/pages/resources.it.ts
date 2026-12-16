@@ -32,6 +32,16 @@ const it: ResourcesStrings = {
     'case study collection': 'Raccolte di casi di studio',
     'dataset or benchmark': 'Dataset e benchmark',
   },
+  listUi: {
+    search: 'Cerca risorse',
+    all: 'Tutti i tipi',
+    sort: 'Ordina per',
+    sortName: 'Nome (A–Z)',
+    sortUpdated: 'Aggiornati di recente',
+    showing: 'Mostrati {shown} di {total}',
+    noResults: 'Nessuna risorsa trovata.',
+    clear: 'Cancella filtri',
+  },
 };
 
 export default it;

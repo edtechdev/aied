@@ -31,6 +31,16 @@ const he: ResourcesStrings = {
     'case study collection': 'אוספי מקרי בוחן',
     'dataset or benchmark': 'מערכי נתונים ומדדי השוואה',
   },
+  listUi: {
+    search: 'חיפוש משאבים',
+    all: 'כל הסוגים',
+    sort: 'מיון לפי',
+    sortName: 'שם (A–Z)',
+    sortUpdated: 'עודכנו לאחרונה',
+    showing: 'מציג {shown} מתוך {total}',
+    noResults: 'לא נמצאו משאבים.',
+    clear: 'ניקוי המסננים',
+  },
 };
 
 export default he;

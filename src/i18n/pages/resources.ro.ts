@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ro: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ro: ResourcesStrings = {
     'ebook or guide': 'Cărți electronice și ghiduri',
     'case study collection': 'Colecții de studii de caz',
     'dataset or benchmark': 'Seturi de date și benchmark-uri',
+  },
+  listUi: {
+    search: 'Căutați resurse',
+    all: 'Toate tipurile',
+    sort: 'Sortare după',
+    sortName: 'Nume (A–Z)',
+    sortUpdated: 'Actualizate recent',
+    showing: 'Se afișează {shown} din {total}',
+    noResults: 'Nu au fost găsite resurse.',
+    clear: 'Șterge filtrele',
   },
 };
 

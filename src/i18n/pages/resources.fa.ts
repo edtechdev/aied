@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const fa: ResourcesStrings = {
@@ -41,6 +52,16 @@ const fa: ResourcesStrings = {
     'ebook or guide': 'کتاب‌های الکترونیکی و راهنماها',
     'case study collection': 'مجموعه‌های مطالعهٔ موردی',
     'dataset or benchmark': 'مجموعه‌داده‌ها و معیارهای سنجش',
+  },
+  listUi: {
+    search: 'جستجوی منابع',
+    all: 'همه انواع',
+    sort: 'مرتب‌سازی بر اساس',
+    sortName: 'نام (A–Z)',
+    sortUpdated: 'اخیراً به‌روزرسانی‌شده',
+    showing: 'نمایش {shown} از {total}',
+    noResults: 'هیچ منبعی یافت نشد.',
+    clear: 'پاک‌کردن فیلترها',
   },
 };
 

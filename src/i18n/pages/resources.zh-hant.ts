@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const zhHant: ResourcesStrings = {
@@ -41,6 +52,16 @@ const zhHant: ResourcesStrings = {
     'ebook or guide': '電子書與指南',
     'case study collection': '案例合集',
     'dataset or benchmark': '資料集與基準',
+  },
+  listUi: {
+    search: '搜尋資源',
+    all: '所有類型',
+    sort: '排序方式',
+    sortName: '名稱 (A–Z)',
+    sortUpdated: '最近更新',
+    showing: '顯示 {shown}／{total}',
+    noResults: '找不到資源。',
+    clear: '清除篩選',
   },
 };
 

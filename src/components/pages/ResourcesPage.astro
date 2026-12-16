@@ -22,11 +22,11 @@ const loc = await localizedFields(locale);
 const fieldFor = (slug: string, fb: { title: string; summary?: string }) =>
   localizedField(loc, 'resources', slug, fb);
 
-// Grouped by the FIRST declared resource_type, so one tool that is both software and
-// a collection lands in a single place instead of being listed twice.
-// Order runs from what a teacher can hand to a student today, through the kits and
-// collections they build with, to the infrastructure and the reading. `application`
-// is the catch-all for single tools that fit nothing narrower, so it sits late.
+// Default order: the group order below, then localized title. The group headings
+// remain in the static HTML for the no-JS page and for the EPUB/PDF exporter, which
+// reads its translated resource group labels from these headings. The client-side
+// enhancement moves the cards into one sortable, filterable grid and hides the
+// grouped fallback.
 const GROUP_ORDER = [
   'ai tutor',
   'custom app builder',
@@ -44,25 +44,30 @@ const GROUP_ORDER = [
   'case study collection',
   'dataset or benchmark',
 ];
-const groups = GROUP_ORDER.map((type) => ({
+const anchor = (value: string) => value.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const items = resources.map((r) => {
+  const slug = r.id.replace('.md', '');
+  const types = r.data.resource_type || [];
+  const f = fieldFor(slug, { title: r.data.title, summary: r.data.summary });
+  return {
+    slug,
+    href: localizeHref(`/aied/resources/${slug}/`, locale),
+    f,
+    types,
+    firstType: types[0] || '',
+    updated: r.data.updated || r.data.created || '',
+  };
+});
+const groups = GROUP_ORDER.map((type, index) => ({
   type,
-  items: resources
-    .filter((r) => (r.data.resource_type || [])[0] === type)
-    .sort((a, b) => a.data.title.localeCompare(b.data.title)),
-})).filter((g) => g.items.length > 0);
-
-// One on-this-page TOC entry per tool type, so the right rail lists the kinds of
-// thing on the page. The id goes on the group's <h2>, which is what BaseLayout's
-// scroll-margin-top rule and the TOC's scrollspy expect.
-const anchor = (s: string) => s.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const toc = groups.map((g) => ({
-  text: s.groupLabels[g.type] || g.type,
-  slug: anchor(g.type),
-  depth: 2,
-}));
+  index,
+  items: items
+    .filter((item) => item.firstType === type)
+    .sort((a, b) => a.f.title.localeCompare(b.f.title, locale)),
+})).filter((group) => group.items.length > 0);
 ---
 
-<BaseLayout title={s.title} locale={locale} toc={toc}>
+<BaseLayout title={s.title} locale={locale}>
   <TranslationNotice locale={locale} html={ui.translationNoticeHtml} />
   <h1><PageTypeIcon kind="resource" size={32} />{s.h1}</h1>
 
@@ -70,27 +75,212 @@ const toc = groups.map((g) => ({
     {s.introHtml.map((p) => <p set:html={L(p)} />)}
   </div>
 
-  {resources.length === 0 && <p>{s.empty}</p>}
+  <div class="resources-app" id="resources-app" data-locale={locale}>
+    {resources.length === 0 && <p>{s.empty}</p>}
 
-  {groups.map((group) => (
-    <section>
-      <h2 id={anchor(group.type)} class="group-heading">{s.groupLabels[group.type] || group.type}</h2>
-      <ul class="connected-list">
-        {group.items.map((r) => {
-          const slug = r.id.replace('.md', '');
-          const href = localizeHref(`/aied/resources/${slug}/`, locale);
-          const f = fieldFor(slug, { title: r.data.title, summary: r.data.summary });
-          return (
-            <li>
-              <a href={href}><PageTypeIcon kind="resource" />{f.title}</a>
-              {f.summary && <div class="connected-summary">{f.summary}</div>}
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  ))}
+    <div class="resource-toolbar" id="resource-toolbar" hidden>
+      <div class="resource-field">
+        <label for="resource-search">{s.listUi.search}</label>
+        <input
+          id="resource-search"
+          type="search"
+          placeholder={s.listUi.search}
+          autocomplete="off"
+          spellcheck="false"
+        />
+      </div>
+      <div class="resource-field">
+        <label for="resource-type">{ui.chrome.metadataLabels.type}</label>
+        <select id="resource-type">
+          <option value="">{s.listUi.all}</option>
+          {groups.map((group) => (
+            <option value={group.type}>{s.groupLabels[group.type] || group.type}</option>
+          ))}
+        </select>
+      </div>
+      <div class="resource-field">
+        <label for="resource-sort">{s.listUi.sort}</label>
+        <select id="resource-sort">
+          <option value="category">{ui.chrome.metadataLabels.type}</option>
+          <option value="name">{s.listUi.sortName}</option>
+          <option value="updated">{s.listUi.sortUpdated}</option>
+        </select>
+      </div>
+      <button type="button" class="resource-clear" id="resource-clear" hidden>{s.listUi.clear}</button>
+    </div>
+
+    <p
+      class="resource-status"
+      id="resource-status"
+      role="status"
+      aria-live="polite"
+      hidden
+      data-showing={s.listUi.showing}
+      data-empty={s.listUi.noResults}
+    ></p>
+
+    <div id="resource-groups">
+      {groups.map((group) => (
+        <section class="resource-group">
+          <h2 id={anchor(group.type)} class="group-heading">
+            {s.groupLabels[group.type] || group.type}
+          </h2>
+          <div class="resource-grid resource-grid-group">
+            {group.items.map((item) => (
+              <article
+                class="resource-card"
+                data-types={item.types.join('|')}
+                data-order={String(group.index)}
+                data-updated={item.updated}
+                data-title={item.f.title}
+              >
+                <h3 class="resource-card-title">
+                  <a href={item.href}>
+                    <PageTypeIcon kind="resource" />{item.f.title}
+                  </a>
+                </h3>
+                {item.f.summary && <p class="resource-card-summary">{item.f.summary}</p>}
+                <div class="resource-tags">
+                  {item.types.map((type, i) => (
+                    <span
+                      class={`resource-tag${i === 0 ? ' resource-tag-primary' : ''}`}
+                      data-type={type}
+                    >{s.groupLabels[type] || type}</span>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <div id="resource-grid" class="resource-grid" hidden></div>
+  </div>
 </BaseLayout>
+
+<script>
+  function initResourceList() {
+    const app = document.getElementById('resources-app');
+    if (!app) return;
+
+    const groupsRoot = app.querySelector('#resource-groups');
+    const grid = app.querySelector('#resource-grid');
+    const toolbar = app.querySelector('#resource-toolbar');
+    const searchInput = app.querySelector('#resource-search');
+    const typeSelect = app.querySelector('#resource-type');
+    const sortSelect = app.querySelector('#resource-sort');
+    const clearButton = app.querySelector('#resource-clear');
+    const status = app.querySelector('#resource-status');
+    if (!groupsRoot || !grid || !toolbar || !searchInput || !typeSelect || !sortSelect || !clearButton || !status) return;
+
+    const cards = Array.from(app.querySelectorAll('#resource-groups .resource-card'));
+    if (cards.length === 0) return;
+
+    const locale = app.getAttribute('data-locale') || undefined;
+    let collator;
+    try {
+      collator = new Intl.Collator(locale, { sensitivity: 'base', numeric: true });
+    } catch {
+      collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
+    }
+
+    const normalize = (value) =>
+      (value || '').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const items = cards.map((card) => ({
+      el: card,
+      types: (card.dataset.types || '').split('|').filter(Boolean),
+      order: Number(card.dataset.order || 0),
+      title: card.dataset.title || '',
+      updated: card.dataset.updated || '',
+      search: normalize(card.textContent || ''),
+    }));
+
+    // Move the cards into the single grid only once the enhancement has all its
+    // parts; if anything above returned, the grouped static page stays intact.
+    app.classList.add('is-enhanced');
+    cards.forEach((card) => grid.appendChild(card));
+    groupsRoot.hidden = true;
+    grid.hidden = false;
+    toolbar.hidden = false;
+    status.hidden = false;
+
+    const showingTemplate = status.getAttribute('data-showing') || '{shown} of {total}';
+    const emptyText = status.getAttribute('data-empty') || '';
+
+    function compareUpdated(a, b) {
+      const da = Date.parse(a.updated);
+      const db = Date.parse(b.updated);
+      const na = Number.isNaN(da) ? 0 : da;
+      const nb = Number.isNaN(db) ? 0 : db;
+      return nb - na;
+    }
+
+    function sortItems() {
+      const mode = sortSelect.value;
+      const sorted = items.slice().sort((a, b) => {
+        if (mode === 'name') return collator.compare(a.title, b.title);
+        if (mode === 'updated') return compareUpdated(a, b) || collator.compare(a.title, b.title);
+        return a.order - b.order || collator.compare(a.title, b.title);
+      });
+      sorted.forEach((item) => grid.appendChild(item.el));
+    }
+
+    function update() {
+      const query = normalize(searchInput.value.trim());
+      const selectedType = typeSelect.value;
+      let shown = 0;
+      for (const item of items) {
+        const matchQuery = !query || item.search.includes(query);
+        const matchType = !selectedType || item.types.includes(selectedType);
+        const visible = matchQuery && matchType;
+        item.el.hidden = !visible;
+        if (visible) shown += 1;
+      }
+      status.textContent = shown
+        ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
+        : emptyText;
+      clearButton.hidden = !(query || selectedType);
+    }
+
+    searchInput.addEventListener('input', update);
+    typeSelect.addEventListener('change', update);
+    sortSelect.addEventListener('change', () => {
+      sortItems();
+      update();
+    });
+    clearButton.addEventListener('click', () => {
+      searchInput.value = '';
+      typeSelect.value = '';
+      update();
+      searchInput.focus();
+    });
+
+    // Resource-type tags are also quick filters once the list is enhanced.
+    app.querySelectorAll('.resource-tag').forEach((tag) => {
+      tag.setAttribute('role', 'button');
+      tag.setAttribute('tabindex', '0');
+      const activate = () => {
+        const type = tag.getAttribute('data-type') || '';
+        typeSelect.value = typeSelect.value === type ? '' : type;
+        update();
+      };
+      tag.addEventListener('click', activate);
+      tag.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          activate();
+        }
+      });
+    });
+
+    sortItems();
+    update();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initResourceList);
+  else initResourceList();
+</script>
 
 <style>
   .page-intro {
@@ -103,14 +293,170 @@ const toc = groups.map((g) => ({
   }
   .group-heading {
     font-size: 1.15rem;
+    margin-top: 1.75rem;
   }
-  section {
-    margin-bottom: 2rem;
+  .resource-group {
+    margin-bottom: 1.5rem;
   }
-  /* Each entry reuses the foot-of-page connected-list look (page-type icon, title,
-     summary in muted smaller text) instead of the old bordered card. The list
-     styling itself is global, in BaseLayout. */
-  .connected-list {
+  .resource-group:first-child .group-heading {
     margin-top: 0.5rem;
+  }
+  .resource-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    align-items: end;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--card-border-color);
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--primary) 3%, transparent);
+    margin-bottom: 0.75rem;
+  }
+  .resource-toolbar[hidden],
+  .resource-grid[hidden],
+  .resource-status[hidden],
+  .resource-clear[hidden] {
+    display: none;
+  }
+  .resource-field {
+    min-width: 0;
+  }
+  .resource-field label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--muted-color);
+    margin-bottom: 0.25rem;
+  }
+  .resource-field input,
+  .resource-field select {
+    width: 100%;
+    margin: 0;
+    font-size: 0.95rem;
+    min-height: 2.75rem;
+  }
+  .resource-clear {
+    width: auto;
+    display: inline-block;
+    align-self: end;
+    min-height: 2.75rem;
+    margin: 0;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.9rem;
+    color: var(--primary);
+    background: var(--card-background-color);
+    border: 1px solid var(--muted-border-color);
+    border-radius: 8px;
+  }
+  .resource-clear:hover {
+    background: color-mix(in srgb, var(--primary) 10%, transparent);
+  }
+  .resource-status {
+    font-size: 0.85rem;
+    color: var(--muted-color);
+    margin: 0 0 0.6rem;
+  }
+  .resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: 0.85rem;
+    margin-top: 0.5rem;
+  }
+  .resource-grid-group {
+    margin-top: 0.35rem;
+  }
+  .resource-card {
+    display: flex;
+    flex-direction: column;
+    padding: 0.85rem 0.95rem;
+    border: 1px solid var(--card-border-color);
+    border-radius: 10px;
+    background: var(--card-background-color);
+    break-inside: avoid;
+    min-width: 0;
+  }
+  .resource-card[hidden] {
+    display: none;
+  }
+  .resource-card-title {
+    margin: 0 0 0.4rem;
+    font-size: 1.02rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  .resource-card-title a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .resource-card-title a:hover {
+    text-decoration: underline;
+  }
+  .resource-card-summary {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0 0 0.65rem;
+    overflow-wrap: anywhere;
+  }
+  .resource-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: auto;
+  }
+  .resource-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    line-height: 1.25;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--card-border-color);
+    background: color-mix(in srgb, var(--primary) 4%, transparent);
+    color: var(--color);
+  }
+  .resource-tag-primary {
+    border-color: color-mix(in srgb, var(--primary) 45%, var(--card-border-color));
+  }
+  .is-enhanced .resource-tag {
+    cursor: pointer;
+  }
+  .is-enhanced .resource-tag:hover,
+  .is-enhanced .resource-tag:focus-visible {
+    background: color-mix(in srgb, var(--primary) 13%, transparent);
+    border-color: var(--primary);
+  }
+  @media (max-width: 760px) {
+    .resource-toolbar {
+      grid-template-columns: 1fr 1fr;
+    }
+    .resource-field:first-child {
+      grid-column: 1 / -1;
+    }
+    .resource-clear {
+      grid-column: 1 / -1;
+      justify-self: start;
+    }
+  }
+  @media print {
+    .resource-toolbar,
+    .resource-status,
+    .resource-clear {
+      display: none !important;
+    }
+    .resource-grid {
+      display: block;
+    }
+    .resource-card {
+      margin-bottom: 0.75rem;
+      border: 1px solid #999;
+      background: transparent;
+    }
+    .resource-card-title a {
+      color: inherit;
+    }
+    .resource-tags {
+      margin-top: 0.35rem;
+    }
   }
 </style>

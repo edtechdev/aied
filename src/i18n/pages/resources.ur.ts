@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ur: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ur: ResourcesStrings = {
     'ebook or guide': 'ای کتابیں اور رہنما تحریریں',
     'case study collection': 'مطالعے کے مجموعے',
     'dataset or benchmark': 'ڈیٹا سیٹ اور بینچ مارک',
+  },
+  listUi: {
+    search: 'وسائل تلاش کریں',
+    all: 'تمام اقسام',
+    sort: 'ترتیب دیں',
+    sortName: 'نام (A–Z)',
+    sortUpdated: 'حال ہی میں اپ ڈیٹ کیے گئے',
+    showing: '{total} میں سے {shown} دکھائے جا رہے ہیں',
+    noResults: 'کوئی وسیلہ نہیں ملا۔',
+    clear: 'فلٹرز صاف کریں',
   },
 };
 

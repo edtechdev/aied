@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const sv: ResourcesStrings = {
@@ -41,6 +52,16 @@ const sv: ResourcesStrings = {
     'ebook or guide': 'E-böcker och guider',
     'case study collection': 'Samlingar av fallstudier',
     'dataset or benchmark': 'Datamängder och riktmärken',
+  },
+  listUi: {
+    search: 'Sök resurser',
+    all: 'Alla typer',
+    sort: 'Sortera efter',
+    sortName: 'Namn (A–Z)',
+    sortUpdated: 'Senast uppdaterade',
+    showing: 'Visar {shown} av {total}',
+    noResults: 'Inga resurser hittades.',
+    clear: 'Rensa filter',
   },
 };
 

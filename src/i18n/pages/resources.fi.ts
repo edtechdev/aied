@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const fi: ResourcesStrings = {
@@ -41,6 +52,16 @@ const fi: ResourcesStrings = {
     'ebook or guide': 'E-kirjat ja oppaat',
     'case study collection': 'Tapaustutkimuskokoelmat',
     'dataset or benchmark': 'Aineisto- ja benchmarkkijoukot',
+  },
+  listUi: {
+    search: 'Hae resursseja',
+    all: 'Kaikki tyypit',
+    sort: 'Järjestä:',
+    sortName: 'Nimi (A–Z)',
+    sortUpdated: 'Viimeksi päivitetyt',
+    showing: 'Näytetään {shown}/{total}',
+    noResults: 'Resursseja ei löytynyt.',
+    clear: 'Tyhjennä suodattimet',
   },
 };
 

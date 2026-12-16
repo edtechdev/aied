@@ -31,6 +31,16 @@ const tr: ResourcesStrings = {
     'case study collection': 'Vaka Çalışması Koleksiyonları',
     'dataset or benchmark': 'Veri Setleri ve Kıyaslamalar',
   },
+  listUi: {
+    search: 'Kaynakları ara',
+    all: 'Tüm türler',
+    sort: 'Sıralama ölçütü',
+    sortName: 'Ad (A–Z)',
+    sortUpdated: 'Son güncellenenler',
+    showing: '{total} kaynaktan {shown} tanesi gösteriliyor',
+    noResults: 'Kaynak bulunamadı.',
+    clear: 'Filtreleri temizle',
+  },
 };
 
 export default tr;

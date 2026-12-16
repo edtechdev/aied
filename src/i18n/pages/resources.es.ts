@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const es: ResourcesStrings = {
@@ -41,6 +52,16 @@ const es: ResourcesStrings = {
     'ebook or guide': 'Libros electrónicos y guías',
     'case study collection': 'Colecciones de estudios de caso',
     'dataset or benchmark': 'Conjuntos de datos y benchmarks',
+  },
+  listUi: {
+    search: 'Buscar recursos',
+    all: 'Todos los tipos',
+    sort: 'Ordenar por',
+    sortName: 'Nombre (A–Z)',
+    sortUpdated: 'Actualizados recientemente',
+    showing: 'Mostrando {shown} de {total}',
+    noResults: 'No se encontraron recursos.',
+    clear: 'Borrar filtros',
   },
 };
 

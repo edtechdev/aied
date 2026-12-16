@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const el: ResourcesStrings = {
@@ -41,6 +52,16 @@ const el: ResourcesStrings = {
     'ebook or guide': 'Ηλεκτρονικά βιβλία και οδηγοί',
     'case study collection': 'Συλλογές μελετών περίπτωσης',
     'dataset or benchmark': 'Σύνολα δεδομένων και σημεία αναφοράς',
+  },
+  listUi: {
+    search: 'Αναζήτηση πόρων',
+    all: 'Όλοι οι τύποι',
+    sort: 'Ταξινόμηση κατά',
+    sortName: 'Όνομα (A–Z)',
+    sortUpdated: 'Πρόσφατα ενημερωμένα',
+    showing: 'Εμφάνιση {shown} από {total}',
+    noResults: 'Δεν βρέθηκαν πόροι.',
+    clear: 'Καθαρισμός φίλτρων',
   },
 };
 

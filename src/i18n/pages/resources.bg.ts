@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const bg: ResourcesStrings = {
@@ -41,6 +52,16 @@ const bg: ResourcesStrings = {
     'ebook or guide': 'Електронни книги и ръководства',
     'case study collection': 'Колекции от казуси',
     'dataset or benchmark': 'Набори от данни и еталони',
+  },
+  listUi: {
+    search: 'Търсене на ресурси',
+    all: 'Всички типове',
+    sort: 'Сортиране по',
+    sortName: 'Име (A–Z)',
+    sortUpdated: 'Наскоро обновени',
+    showing: 'Показани {shown} от {total}',
+    noResults: 'Няма намерени ресурси.',
+    clear: 'Изчистване на филтрите',
   },
 };
 

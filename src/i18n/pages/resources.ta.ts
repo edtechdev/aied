@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ta: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ta: ResourcesStrings = {
     'ebook or guide': 'மின்னூல்கள் மற்றும் வழிகாட்டிகள்',
     'case study collection': 'வழக்கு ஆய்வுத் தொகுப்புகள்',
     'dataset or benchmark': 'தரவுத்தொகுப்புகள் மற்றும் அளவுகோல்கள்',
+  },
+  listUi: {
+    search: 'ஆதாரங்களைத் தேடு',
+    all: 'அனைத்து வகைகளும்',
+    sort: 'வரிசைப்படுத்து',
+    sortName: 'பெயர் (A–Z)',
+    sortUpdated: 'சமீபத்தில் புதுப்பிக்கப்பட்டவை',
+    showing: '{total}-இல் {shown} காட்டப்படுகிறது',
+    noResults: 'ஆதாரங்கள் எதுவும் கிடைக்கவில்லை.',
+    clear: 'வடிகட்டிகளை அழி',
   },
 };
 

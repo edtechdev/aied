@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ar: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ar: ResourcesStrings = {
     'ebook or guide': 'كتب إلكترونية وأدلة',
     'case study collection': 'مجموعات دراسات حالة',
     'dataset or benchmark': 'مجموعات بيانات ومعايير قياس',
+  },
+  listUi: {
+    search: 'ابحث في الموارد',
+    all: 'كل الأنواع',
+    sort: 'ترتيب حسب',
+    sortName: 'الاسم (A–Z)',
+    sortUpdated: 'الأحدث تحديثًا',
+    showing: 'عرض {shown} من {total}',
+    noResults: 'لم يتم العثور على موارد.',
+    clear: 'مسح عوامل التصفية',
   },
 };
 

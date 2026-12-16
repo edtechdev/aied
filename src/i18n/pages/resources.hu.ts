@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const hu: ResourcesStrings = {
@@ -41,6 +52,16 @@ const hu: ResourcesStrings = {
     'ebook or guide': 'E-könyvek és útmutatók',
     'case study collection': 'Esettanulmány-gyűjtemények',
     'dataset or benchmark': 'Adathalmazok és összehasonlító tesztek',
+  },
+  listUi: {
+    search: 'Források keresése',
+    all: 'Minden típus',
+    sort: 'Rendezés',
+    sortName: 'Név (A–Z)',
+    sortUpdated: 'Nemrég frissítve',
+    showing: '{total} közül {shown} megjelenítve',
+    noResults: 'Nem található forrás.',
+    clear: 'Szűrők törlése',
   },
 };
 

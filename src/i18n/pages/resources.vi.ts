@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const vi: ResourcesStrings = {
@@ -41,6 +52,16 @@ const vi: ResourcesStrings = {
     'ebook or guide': 'Sách điện tử và sổ tay',
     'case study collection': 'Bộ sưu tập nghiên cứu tình huống',
     'dataset or benchmark': 'Tập dữ liệu và bộ chuẩn đánh giá',
+  },
+  listUi: {
+    search: 'Tìm kiếm tài nguyên',
+    all: 'Tất cả loại',
+    sort: 'Sắp xếp theo',
+    sortName: 'Tên (A–Z)',
+    sortUpdated: 'Cập nhật gần đây',
+    showing: 'Hiển thị {shown} trên {total}',
+    noResults: 'Không tìm thấy tài nguyên nào.',
+    clear: 'Xóa bộ lọc',
   },
 };
 
