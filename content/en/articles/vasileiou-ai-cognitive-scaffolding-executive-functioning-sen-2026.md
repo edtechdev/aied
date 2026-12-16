@@ -2,7 +2,7 @@
 title: "Artificial Intelligence as Cognitive Scaffolding for Executive Functioning in Students with Special Educational Needs"
 doi: "10.54536/jeteli.v2i2.8642"
 created: "2026-10-13T10:55:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, self-regulated-learning, metacognition]
@@ -19,6 +19,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: drafting
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -39,7 +43,7 @@ The evidence base is useful but incomplete. Reviews show rapid growth in intelli
 - **Learning analytics are one input to professional judgment, never inference of cognitive state.** Time-on-task, repeated errors, [[help-seeking|help-seeking]], and irregular progress can locate where a learner needs support, and [[visualization|dashboards]] can support self-monitoring. But interaction traces are not measures of internal states: slow responding may reflect careful thought, language processing, distraction, or inaccessible design. "Algorithms should not infer an executive deficit or diagnostic status from behavioral data alone."
 - **Generative AI's affordances and risks are two sides of the same coin.** Conversational and generative systems can produce outlines, explanations, contrasting representations, and alternative explanations that reduce barriers for students who struggle to organize ideas or transform intention into written action, and may support cognitive flexibility through contrasting explanations (Grassini 2023; Kasneci et al. 2023). But generated content may be inaccurate, culturally narrow, developmentally inappropriate, or inconsistent across prompts; a systematic scoping review found limited transparency, replicability, privacy protection, and stakeholder involvement across educational [[llm|LLM]] applications (Yan et al. 2024). Ready-made plans and prose may replace the very planning and monitoring processes education seeks to develop.
 - **Accessibility support must not be confused with remediation.** [[speech-and-voice-technologies|Text-to-speech]], adaptive text presentation, and structured prompts can improve access for learners with reading or writing difficulties, with effects varying across learners and implementations (Wood et al. 2018). Whether a tool is used as an accommodation, as part of explicit strategy instruction, or as temporary practice support "should be stated in the learning plan."
-- **[[cognitive-offloading|Cognitive offloading]] is not inherently harmful; the question is calibration.** Notes, calendars, and calculators are ordinary tools, and for [[inclusive-learning|learners with disabilities]] external support may be essential for [[equity-in-ai-education|equitable]] participation. The question is whether the offloaded process is necessary for the intended outcome: if the goal is to construct an argument, generating the structure removes planning practice; if the goal is to demonstrate scientific understanding, reducing transcription load may enable a more valid demonstration. Support "should be calibrated rather than categorically accepted or prohibited."
+- **[[cognitive-offloading|Cognitive offloading]] is not inherently harmful; the question is calibration.** Notes, calendars, and calculators are ordinary tools, and for [[special-education|learners with disabilities]] external support may be essential for [[equity-in-ai-education|equitable]] participation. The question is whether the offloaded process is necessary for the intended outcome: if the goal is to construct an argument, generating the structure removes planning practice; if the goal is to demonstrate scientific understanding, reducing transcription load may enable a more valid demonstration. Support "should be calibrated rather than categorically accepted or prohibited."
 
 ## What this means for practice
 

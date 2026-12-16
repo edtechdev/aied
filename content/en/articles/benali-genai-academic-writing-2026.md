@@ -2,7 +2,7 @@
 title: "Teaching with generative artificial intelligence: Enhancing critical thinking and ethical awareness in academic writing"
 doi: "10.53761/28y4hw95"
 created: "2026-08-20T08:40:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [critical-thinking]
 technology: [generative-ai]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/benali-genai-academic-writing-2026.md']
 confidence: medium
 audience: [instructors, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Benali Taouis & Díaz García (2026), *Journal of University Teaching and Learning Practice* 23(5). This study integrates [[generative-ai|generative AI]] tools — ChatGPT (GPT-4) and Writefull for Word — into the English for Professional and Academic Communication (EPAC) course at the Universidad Politécnica de Madrid (UPM), an [[writing-education|academic writing]] course. Framed by [[critical-thinking|critical digital pedagogy]] (CDP), [[self-regulated-learning|self-regulated learning]] (SRL), and [[critical-thinking|Bloom's revised taxonomy]], the intervention guided 96 final-year Spanish undergraduate students (in 24 project groups) through a sequential drafting–revision–reflection workflow while developing research-proposal (RP) sections. Analysis of 24 reflective reports (inductive thematic analysis with grounded-theory coding) showed that the process of verifying, revising, and adapting AI-generated content strengthened students' [[critical-thinking|critical thinking]] and assessment skills, deepened content awareness, and fostered ethical, responsible [[academic-integrity|academic practice]]. Rather than banning AI, the study models guided, intentional integration in which AI functions as a cognitive and linguistic scaffold — not a substitute for original thinking.
+> **Synthesis:** Benali Taouis & Díaz García (2026), *Journal of University Teaching and Learning Practice* 23(5). This study integrates [[generative-ai|generative AI]] tools — ChatGPT (GPT-4) and Writefull for Word — into the English for Professional and Academic Communication (EPAC) course at the Universidad Politécnica de Madrid (UPM), an [[writing-education|academic writing]] course. Framed by [[critical-thinking|critical digital pedagogy]] (CDP), [[self-regulated-learning|self-regulated learning]] (SRL), and [[bloom-taxonomy|Bloom's revised taxonomy]], the intervention guided 96 final-year Spanish undergraduate students (in 24 project groups) through a sequential drafting–revision–reflection workflow while developing research-proposal (RP) sections. Analysis of 24 reflective reports (inductive thematic analysis with grounded-theory coding) showed that the process of verifying, revising, and adapting AI-generated content strengthened students' [[critical-thinking|critical thinking]] and assessment skills, deepened content awareness, and fostered ethical, responsible [[academic-integrity|academic practice]]. Rather than banning AI, the study models guided, intentional integration in which AI functions as a cognitive and linguistic scaffold — not a substitute for original thinking.
 
 ## Key Findings
 
@@ -50,7 +55,7 @@ audience: [instructors, instructional designers]
 - **Instructors.** Bound AI use to a defined slice of the assignment and grade the verification around it: students used ChatGPT only for the Introduction and Innovation sections of their research proposal, with screenshots of every prompt and a written justification for each suggestion accepted or rejected.
 - **Instructors.** Require students to trace and check every AI-supplied citation. The study's gains in [[critical-thinking|critical thinking]] came from confronting ChatGPT's [[hallucination-risk|hallucinations]] directly, not from being warned about them.
 - **Instructors.** Pair a generative tool with a language-focused one — ChatGPT for idea generation, gap identification, and [[meta-analysis-systematic-review|literature review]], Writefull for grammar, vocabulary, and academic tone — and ask students to articulate why they reject suggestions that change the meaning or register of their text.
-- **Designers.** Sequence AI tasks against [[critical-thinking|Bloom's revised taxonomy]] and [[self-regulated-learning|self-regulated learning]] phases, moving from recalling structure and rules, through prompt design and draft generation, to analyzing bias and [[hallucination-risk|hallucinations]] and judging source credibility, and leave the final synthesis to the student. The authors locate the educational value in this [[pedagogy|pedagogical]] intentionality rather than in the tools themselves.
+- **Designers.** Sequence AI tasks against [[bloom-taxonomy|Bloom's revised taxonomy]] and [[self-regulated-learning|self-regulated learning]] phases, moving from recalling structure and rules, through prompt design and draft generation, to analyzing bias and [[hallucination-risk|hallucinations]] and judging source credibility, and leave the final synthesis to the student. The authors locate the educational value in this [[pedagogy|pedagogical]] intentionality rather than in the tools themselves.
 - **Designers.** Build [[ai-literacy|AI literacy]] and [[prompt-engineering|prompt engineering]] into the course rather than treating them as assumed skills, and make documentation of AI use — screenshots, justifications, reflective reports — a graded, process-visible part of [[formative-assessment|formative assessment]], the design element that displaced accountability onto students.
 
 ## Limitations

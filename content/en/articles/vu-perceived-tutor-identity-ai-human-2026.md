@@ -1,7 +1,7 @@
 ---
 title: "\"Can a Robot Really Care About Me?\" How Perceiving a Tutor as Human or AI Affects Computer Science Students' Attitudes and Experiences"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Vu, T.", "Shi, W.", "Hsu, S."]
 published: "2026"
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Vu and Shi (2026) report that Twenty-seven introductory [[cs-education|computer science]] students each worked through two text-based Python tutoring sessions and were told one tutor was human and the other [[conversational-ai|AI]], though both were the same person following one protocol. Participants rated both tutors favorably and found the [[feedback]] similarly instructive: competence need satisfaction was identical, and participants described the two sessions as nearly interchangeable. The human-labeled tutor scored higher on relatedness and enjoyment, but no survey comparison survived Bonferroni correction, and eleven of 27 participants said outright that they doubted an AI could care about them while nine described talking to the human more casually and eight addressed the AI in shorter, more explicit requests. The study's argument is that [[self-determination-theory|psychological need]] support is a separate design target from instructional quality.
@@ -43,7 +47,7 @@ ai_assist:
 
 ## One tutor behind both identities
 
-The design isolates perceived identity from instructional behavior. Participants were recruited from the two introductory programming courses at one institution in weeks 7 to 10 of a ten-week quarter: 14 from CS1 and 13 from CS2. Each completed two 30-minute sessions in Discord text chat on Explain-in-Plain-English problems, which ask for a plain-language account of a short code block. Participants were told they were helping test a new custom [[conversational-ai|AI tutor]], and the response delay in the AI condition was explained as deliberate reflection time — plausible because the exchange resembles [[intelligent-tutoring]] less than open dialogue: the tutor answers what a student writes.
+The design isolates perceived identity from instructional behavior. Participants were recruited from the two introductory programming courses at one institution in weeks 7 to 10 of a ten-week quarter: 14 from CS1 and 13 from CS2. Each completed two 30-minute sessions in Discord text chat on Explain-in-Plain-English problems, which ask for a plain-language account of a short code block. Participants were told they were helping test a new custom [[intelligent-tutoring|AI tutor]], and the response delay in the AI condition was explained as deliberate reflection time — plausible because the exchange resembles [[intelligent-tutoring]] less than open dialogue: the tutor answers what a student writes.
 
 A single researcher, an experienced instructor and grader of these problems, played both roles from a semi-structured protocol: minimal hints before explicit guidance, student choice about the next problem's difficulty, and acknowledgment of effort — the [[scaffolding]] and autonomy-support moves the literature recommends. From the eleventh participant onward both conditions ran through one account labeled "Tutor," which blinded the tutor to condition. A coded comparison of supportive and informal language before and after found no significant difference (p = .787).
 

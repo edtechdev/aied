@@ -1,7 +1,7 @@
 ---
 title: "How undergraduate physics students use generative AI for computational modeling"
 created: "2026-12-08T23:10:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-12-07"
 authors: ["Karl Henrik Fredly", "Benjamin M. Zwickl", "Tor Ole B. Odden"]
@@ -31,11 +31,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Fredly, Zwickl, and Odden interviewed 19 [[higher-ed|undergraduates]] in a third-semester electromagnetism course at the University of Oslo who had just finished an open-ended [[project-based-learning|computational essay assignment]]. Twelve of the 13 interviewed groups had used [[generative-ai|generative AI]] while doing so, all of them a university-provided version of ChatGPT-4o. The [[qualitative-research|interview study]] maps that use onto a framework of [[computational-thinking|computational modeling]] and finds it uneven: planning, implementing, optimizing and debugging code were the practices genAI changed most, while validating results and running code were largely untouched. Students who confined genAI to small, well-understood steps and checked its output reported learning the most, yet 12 of the 19 admitted taking debugging shortcuts and five used code they never understood. The authors' sharper claim concerns [[agency|learner agency]] and [[cognitive-offloading|cognitive offloading]]: because genAI let students choose which parts of the work to do, a finished artifact no longer shows what a student can do, which is why [[summative-assessment|assessment without genAI]] and the people who teach still carry weight. The study observes reported practice, not learning outcomes.
+> **Synthesis:** Fredly, Zwickl, and Odden interviewed 19 [[undergraduate-education|undergraduates]] in a third-semester electromagnetism course at the University of Oslo who had just finished an open-ended [[project-based-learning|computational essay assignment]]. Twelve of the 13 interviewed groups had used [[generative-ai|generative AI]] while doing so, all of them a university-provided version of ChatGPT-4o. The [[qualitative-research|interview study]] maps that use onto a framework of [[computational-thinking|computational modeling]] and finds it uneven: planning, implementing, optimizing and debugging code were the practices genAI changed most, while validating results and running code were largely untouched. Students who confined genAI to small, well-understood steps and checked its output reported learning the most, yet 12 of the 19 admitted taking debugging shortcuts and five used code they never understood. The authors' sharper claim concerns [[agency|learner agency]] and [[cognitive-offloading|cognitive offloading]]: because genAI let students choose which parts of the work to do, a finished artifact no longer shows what a student can do, which is why [[summative-assessment|assessment without genAI]] and the people who teach still carry weight. The study observes reported practice, not learning outcomes.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Another Essential Role? Building Practitioner Capacity for AI and Assessment Leadership Using a Community of Practice"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Foster, S.", "Strickland-Hughes, C. M.", "Bebee, C.", "Riley, S. P.", "Laugen, T."]
 published: "2026"
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Foster et al. (2026) describe a two-year AI and Assessment [[sociocultural-learning|Community of Practice]] across five Colorado [[higher-ed|institutions]], a peer group formed because [[assessment]] offices are often one-person operations and [[generative-ai|AI]] arrived before anyone defined the role it should play. The group met monthly on Zoom, rotated facilitation and followed its own questions from measurement to communication to institutional politics, and each member narrates one campus project. Those projects were uneven: a faculty [[writing-education|writing]] initiative missed its planned [[rubrics|rubric]], a [[conversational-ai|chatbot]] had to be descoped, a faculty-senate digital-literacy designation was voted down, and two analytic or coaching workflows reported gains in confidence but no student-learning outcomes. The authors conclude that AI does **not** need a sixth assessment role; it compresses and blends the existing five, making role-shifting — not role-specialization — the capacity to build. The group's gains came from comparison, shared reading and mutual accountability rather than a formal curriculum.
@@ -45,7 +49,7 @@ ai_assist:
 
 ## Capacity building as role-shifting
 
-The paper's contribution is a concrete, low-resource model of [[professional-training|professional development]] for assessment practitioners, not a tested intervention. Its unit is the peer group, and its mechanism is repeated exposure to other institutions' problems. That matters for [[assessment|assessment]] offices that cannot send staff to conferences or buy a [[edtech-platform|platform]]: the group's reported gains came from comparison, shared reading and mutual accountability, not from a formal [[curriculum-design|curriculum]].
+The paper's contribution is a concrete, low-resource model of [[educational-development|professional development]] for assessment practitioners, not a tested intervention. Its unit is the peer group, and its mechanism is repeated exposure to other institutions' problems. That matters for [[assessment|assessment]] offices that cannot send staff to conferences or buy a [[edtech-platform|platform]]: the group's reported gains came from comparison, shared reading and mutual accountability, not from a formal [[curriculum-design|curriculum]].
 
 The projects also show why AI capacity cannot be reduced to [[prompt-engineering|prompting skill]]. Foster had to move from method expert to facilitator; Bebee had to remain the measurement authority while the model handled formatting; Laugen had to become a political navigator after a senate loss. This is [[evaluative-judgment|evaluative judgment]] distributed across roles and institutional contexts. The authors connect it to [[change-management|change management]] and to the idea that AI literacy is multiple literacies — functional, critical and rhetorical — rather than tool familiarity.
 

@@ -1,7 +1,7 @@
 ---
 title: "Self-regulated learning processes in music composition supported by music-specific generative AI: a microanalytic multiple-case study"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-11-26T10:18:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.3389/fpsyg.2026.1908871"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang and Liu (2026) observed three Chinese [[higher-ed|undergraduate]] music majors composing for 45 minutes with music-specific [[generative-ai|generative AI]], using task-embedded [[self-regulated-learning|self-regulated learning]] microanalysis, video coding and next-day stimulated recall. The three students regulated in visibly different ways. One set a structural goal and criteria before generating, sequenced strategies and revised deliberately; one anchored evaluation in classroom rules and established stylistic procedure; one relied on broad thematic goals with repeated generation and selection and fewer targeted revisions. Deliberate monitoring occupied 76%, 69% and 19% of their net composing time respectively, with routine monitoring taking up most of the remainder. With three cases the study cannot estimate prevalence, and the authors say so; its value is the demonstration that [[metacognition|metacognitive]] processes are observable in real-time composition with AI, and that goal specificity is the most visible difference between the profiles.
+> **Synthesis:** Zhang and Liu (2026) observed three Chinese [[undergraduate-education|undergraduate]] music majors composing for 45 minutes with music-specific [[generative-ai|generative AI]], using task-embedded [[self-regulated-learning|self-regulated learning]] microanalysis, video coding and next-day stimulated recall. The three students regulated in visibly different ways. One set a structural goal and criteria before generating, sequenced strategies and revised deliberately; one anchored evaluation in classroom rules and established stylistic procedure; one relied on broad thematic goals with repeated generation and selection and fewer targeted revisions. Deliberate monitoring occupied 76%, 69% and 19% of their net composing time respectively, with routine monitoring taking up most of the remainder. With three cases the study cannot estimate prevalence, and the authors say so; its value is the demonstration that [[metacognition|metacognitive]] processes are observable in real-time composition with AI, and that goal specificity is the most visible difference between the profiles.
 
 ## Key Findings
 

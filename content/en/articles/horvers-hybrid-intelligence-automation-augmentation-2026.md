@@ -1,7 +1,7 @@
 ---
 title: "Different lenses on human-AI collaboration: towards a comprehensive view on hybrid intelligence in education"
 created: "2026-10-31T10:29:56-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1080/0144929X.2026.2740744"
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -49,7 +53,7 @@ The alternative is the automation-augmentation paradox, which holds that the two
 
 ## How the four cases were analyzed
 
-The design is a multiple case study of four real-world use cases, selected from co-creation projects inside a national AI and education lab that runs both a co-creation program and a scientific research program; at the time of writing, 30 co-creation projects were developing educational AI tools for primary and [[k-12|secondary education]]. Three inclusion criteria maximized diversity: educational level, intended user group (teacher-facing, student-facing, or both), and stage of development, with cases admitted only once they reached the paper-based prototype stage. Case 1 ([[curriculum-design|curriculum]] adaptivity) sits in [[early-childhood-elementary-ai-education|primary education]], cases 2 (open questions), 3 (generative AI) and 4 ([[self-regulated-learning|self-regulated learning]]) in secondary education, at technology readiness levels 7, 6, 5, and 7 respectively.
+The design is a multiple case study of four real-world use cases, selected from co-creation projects inside a national AI and education lab that runs both a co-creation program and a scientific research program; at the time of writing, 30 co-creation projects were developing educational AI tools for primary and [[secondary-education|secondary education]]. Three inclusion criteria maximized diversity: educational level, intended user group (teacher-facing, student-facing, or both), and stage of development, with cases admitted only once they reached the paper-based prototype stage. Case 1 ([[curriculum-design|curriculum]] adaptivity) sits in [[primary-education|primary education]], cases 2 (open questions), 3 (generative AI) and 4 ([[self-regulated-learning|self-regulated learning]]) in secondary education, at technology readiness levels 7, 6, 5, and 7 respectively.
 
 A theoretically informed coding framework combined deductive categories with iterative refinement. Eight researchers drafted it, a focus group of secondary teachers from the self-regulated learning project tested it against real classroom practice, and the final version was settled by consensus. The unit of analysis was the interaction between one teacher and one AI tool in a specific context, described through six contextual factors, the detect-diagnose-act model of the AI's functioning, and the type of task change. Analysis followed [[qualitative-research|qualitative research]] conventions: within-case coding, then cross-case thematic comparison in which themes were developed deductively from the predefined dimensions rather than emerging inductively.
 

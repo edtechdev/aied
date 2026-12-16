@@ -2,7 +2,7 @@
 title: "Perceptions and Acceptance of Artificial Intelligence in Science Education Programmes: Voices of Pre-Service Science Teachers"
 doi: "10.31014/aior.1993.09.03.724"
 created: "2026-08-25T09:52:34-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 ethics: [global-south]
@@ -14,9 +14,14 @@ sources: ['raw/papers/pre-service-science-teachers-ai-perceptions-2026.md']
 confidence: high
 page_kind: [evaluation]
 technology: [technology-acceptance-model]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Amponsah et al. (2026) examine pre-service science teachers' perceptions, acceptance, and use of [[generative-ai|artificial intelligence]] in [[science-education|science education]] programs in Ghana, guided by the [[technology-acceptance-model|Unified Theory of Acceptance and Use of Technology (UTAUT)]] and the [[theory-of-planned-behavior|Theory of Planned Behavior]]. Drawing on questionnaire data from 380 pre-service science teachers, they find generally positive perceptions of AI — with participants recognizing its potential to improve teaching — favorable effort expectancy, and strong behavioral intentions to use AI in future lessons, yet only moderate actual classroom use. ChatGPT emerged as the most widely used tool (69% reported frequent use). The authors conclude that effective AI integration depends on closing the gap between favorable attitudes and actual practice, and on addressing [[teacher-education|teacher preparation]].
+> **Synthesis:** Amponsah et al. (2026) examine pre-service science teachers' perceptions, acceptance, and use of [[ai-technologies|artificial intelligence]] in [[science-education|science education]] programs in Ghana, guided by the [[technology-acceptance-model|Unified Theory of Acceptance and Use of Technology (UTAUT)]] and the [[theory-of-planned-behavior|Theory of Planned Behavior]]. Drawing on questionnaire data from 380 pre-service science teachers, they find generally positive perceptions of AI — with participants recognizing its potential to improve teaching — favorable effort expectancy, and strong behavioral intentions to use AI in future lessons, yet only moderate actual classroom use. ChatGPT emerged as the most widely used tool (69% reported frequent use). The authors conclude that effective AI integration depends on closing the gap between favorable attitudes and actual practice, and on addressing [[teacher-education|teacher preparation]].
 
 ## Key Findings
 1. Pre-service science teachers demonstrated positive attitudes, favorable effort expectancy, and strong behavioral intentions toward AI adoption, but actual classroom use remained moderate — an intention–use gap.

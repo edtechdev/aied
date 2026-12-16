@@ -1,7 +1,7 @@
 ---
 title: "Teacher Readiness-By-Design for AI-Rich Interactive Learning"
 created: "2026-09-25T20:37:57-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70316"
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -48,7 +52,7 @@ Professional resources enter a process of design mediation; the institutional an
 
 ## Boundary conditions, policy and professional learning
 
-The framework is intended to travel across [[k-12]] and [[higher-ed|higher education]], but not as a context-free universal. Sector is a boundary condition to be tested, because learner age, safeguarding duties, disciplinary norms, assessment regimes and teacher autonomy alter the strength of particular pathways. The sixth proposition predicts that the measurement structure is substantially invariant across sectors while selected paths differ, with safeguarding and scaffolding stronger in K-12 and assessment redesign and learner autonomy stronger in higher education. The ecology enables professional learning and resource access and moderates the translation of resources into design mediation, which is why policy clarity is positioned as pedagogical infrastructure covering acceptable use, approved platforms, [[privacy|data protection]], disclosure, assessment and human review. In the proposed pedagogical [[arts-and-media-education|design studio]], teachers start from a learning problem, produce a design dossier, have colleagues critique it against a quality [[rubrics|rubric]], then pilot, gather evidence and revise. The article also declines to equate non-use with unreadiness, since a reasoned decision to withhold AI can demonstrate readiness.
+The framework is intended to travel across [[k-12]] and [[higher-ed|higher education]], but not as a context-free universal. Sector is a boundary condition to be tested, because learner age, safeguarding duties, disciplinary norms, assessment regimes and teacher autonomy alter the strength of particular pathways. The sixth proposition predicts that the measurement structure is substantially invariant across sectors while selected paths differ, with safeguarding and scaffolding stronger in K-12 and assessment redesign and learner autonomy stronger in higher education. The ecology enables professional learning and resource access and moderates the translation of resources into design mediation, which is why policy clarity is positioned as pedagogical infrastructure covering acceptable use, approved platforms, [[privacy|data protection]], disclosure, assessment and human review. In the proposed pedagogical [[design-education|design studio]], teachers start from a learning problem, produce a design dossier, have colleagues critique it against a quality [[rubrics|rubric]], then pilot, gather evidence and revise. The article also declines to equate non-use with unreadiness, since a reasoned decision to withhold AI can demonstrate readiness.
 
 ## What this means for practice
 

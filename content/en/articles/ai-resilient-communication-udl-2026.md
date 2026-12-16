@@ -1,7 +1,7 @@
 ---
 title: "Designing AI-Resilient Communication Instruction in Technical Disciplines: A Classroom Case Grounded in UDL and Reflective Assignment Design"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ai-resilient-communication-udl-2026.md']
@@ -27,9 +27,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cavanaugh (2026) describes one [[higher-ed|undergraduate]] [[technical-and-professional-writing|technical communication]] course in which [[generative-ai|AI]] was governed by assignment design rather than by a ban or a free hand: students wrote their own draft first, generated an unedited AI draft of the same task, then wrote a structured comparison of the two. For an external press release, most students preferred their own draft or a hybrid, and a fifth preferred the AI version; for an internal leadership memo, none preferred the AI version and most preferred their own. Across both genres students credited AI with structure and polish while keeping persuasion, voice and accountability for themselves. The study reads 78 [[reflection|reflections]] from a single course taught by the author, so it reports how students reasoned about their [[writing-education|writing]], not how much their writing improved. The design is transferable without the study's numbers: it is the sequence and the assessed justification that other courses can borrow.
+> **Synthesis:** Cavanaugh (2026) describes one [[undergraduate-education|undergraduate]] [[technical-and-professional-writing|technical communication]] course in which [[generative-ai|AI]] was governed by assignment design rather than by a ban or a free hand: students wrote their own draft first, generated an unedited AI draft of the same task, then wrote a structured comparison of the two. For an external press release, most students preferred their own draft or a hybrid, and a fifth preferred the AI version; for an internal leadership memo, none preferred the AI version and most preferred their own. Across both genres students credited AI with structure and polish while keeping persuasion, voice and accountability for themselves. The study reads 78 [[reflection|reflections]] from a single course taught by the author, so it reports how students reasoned about their [[writing-education|writing]], not how much their writing improved. The design is transferable without the study's numbers: it is the sequence and the assessed justification that other courses can borrow.
 
 ## Key Findings
 

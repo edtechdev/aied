@@ -1,7 +1,7 @@
 ---
 title: Formative Assessment
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -102,7 +106,7 @@ Formative assessment in AI education connects to the learning process itself:
 - **Feedback loops:** [[feedback|feedback loops]] are the mechanism by which formative assessment informs learning; AI tutors and adaptive systems close these loops at scale.
 - **Self-regulated learning:** formative feedback supports [[self-regulated-learning|self-regulated learning]] when students monitor progress and adjust; AI feedback should cultivate [[ai-internal-feedback-evaluative-judgments|evaluative judgment]], not displace it.
 - **Automated scoring reaches some phases of the cycle, not all:** [[chen-automated-scoring-interpreting-self-regulated-learning-2026|Chen & Liu (2026)]] ran a 14-week quasi-experiment in which 46 interpreting students submitted weekly renditions to an automated scoring system that returned an immediate score, transcript, marked errors, and a reference rendition, while a control group received whole-class teacher feedback only. The automated group improved more overall (d = 1.03), but the gain stayed where the deficit was decomposable, the signal reliable, and the scale sensitive: linguistic accuracy and logical coherence rose while information fidelity (agreement with human raters r = 0.12) and delivery fluency did not move. [[self-regulated-learning|Self-regulated learning]] was uneven in a matching way, with execution and monitoring correlating with score gains (r = 0.42) while planning and emotional motivation sat near the scale midpoint, and several students deferred engagement after low scores instead of analyzing causes. The system reached the performance phase of the cycle, not the planning that precedes it.
-- **From automated diagnosis to generated practice:** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu, Luo & Li (2026)]] wire audio-score alignment, error quantification, and a Proximal Policy Optimization layer into one closed loop for [[arts-and-media-education|music education]], turning rhythm error signals (91.2% recall, 98.4% specificity) into rewards that steer generated practice tracks. They report a significant Group x Time interaction favoring the system group (beta = 0.52) across a 12 week quasi-experiment with 120 undergraduate music majors. The authors frame this as technical feasibility, and the practical reading is triage rather than assessment. Precision of 89.7% means roughly one flagged rhythm error in ten is a false alarm, and the study's expert reviewers rated support for musical expression as the weakest area, so automated loops suit technical drills while expressive judgment stays with teachers.
+- **From automated diagnosis to generated practice:** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu, Luo & Li (2026)]] wire audio-score alignment, error quantification, and a Proximal Policy Optimization layer into one closed loop for [[music-education|music education]], turning rhythm error signals (91.2% recall, 98.4% specificity) into rewards that steer generated practice tracks. They report a significant Group x Time interaction favoring the system group (beta = 0.52) across a 12 week quasi-experiment with 120 undergraduate music majors. The authors frame this as technical feasibility, and the practical reading is triage rather than assessment. Precision of 89.7% means roughly one flagged rhythm error in ten is a false alarm, and the study's expert reviewers rated support for musical expression as the weakest area, so automated loops suit technical drills while expressive judgment stays with teachers.
 - **Scaffolding:** [[scaffolding|scaffolding]] and formative assessment work together — AI can provide just-in-time hints and prompts, though sequenced feedback research cautions against over-structuring.
 No formative system should collapse its two audiences into one verdict. In a first-semester [[physics-education|physics]] deployment, pre-class checks, in-class votes, practice rounds, and quizzes all reported against a single [[misconceptions|misconception]] catalog. The student loop (contingent hints, a personal misconception profile, an exam-readiness view) stayed separate from the teaching loop, which surfaced per-misconception prevalence for the class, the confident-but-wrong count, and clustered muddiest points before the next meeting ([[benslama-depthstem-misconception-anchored-physics-2026|Benslama, 2026]]). The pre-class check was graded on completion rather than correctness, because its job is diagnosis, and practice data stayed invisible to the instructor by design so that practicing stayed honest.
 

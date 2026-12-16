@@ -1,7 +1,7 @@
 ---
 title: "Learning Companion for students’ critical reasoning and academic writing"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Tan, C. Y.", "Fernando, O. N. N.", "Tan, J. H. M.", "Ong, C. A.", "Merritt, T. R.", "Lim, V. F."]
 published: "2026"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Tan and colleagues (2026) built [[pedagogical-agent|Learning Companion]], a web prototype that turns [[sociocultural-learning|the zone of proximal development]] and [[socratic-method|Socratic questioning]] into hard constraints inside a Dify multi-agent workflow, and piloted it with 15 [[graduate-education|postgraduate]] master's students on reading and essay revision. Every agent turn must end with an open reflective question, and a pedagogy guardrail blocks direct answers. Overall [[feedback|feedback]] drew the strongest rating (mean 4.16), the Writing Companion 4.04, and 87% agreement that the system prompted students to rethink parts of an argument. They present this as feasibility evidence for embedding [[learning-design|learning theory]] in architecture, not as proof of learning gains.
+> **Synthesis:** Tan and colleagues (2026) built [[pedagogical-agent|Learning Companion]], a web prototype that turns [[sociocultural-learning|the zone of proximal development]] and [[socratic-method|Socratic questioning]] into hard constraints inside a Dify multi-agent workflow, and piloted it with 15 [[graduate-education|postgraduate]] master's students on reading and essay revision. Every agent turn must end with an open reflective question, and a pedagogy guardrail blocks direct answers. Overall [[feedback|feedback]] drew the strongest rating (mean 4.16), the Writing Companion 4.04, and 87% agreement that the system prompted students to rethink parts of an argument. They present this as feasibility evidence for embedding [[learning-theories|learning theory]] in architecture, not as proof of learning gains.
 
 The complaint is familiar: consumer [[generative-ai|generative AI]] answers the question instead of teaching the student to answer it, so the cognitive work writing is meant to build never happens. Tan et al. trace that to design, not model capability. In a review of 71 studies of educational chatbots from 2019 to 2023, 82% were deployed without anchoring their design in any formal learning theory. Their response is to make the pedagogy executable: [[socratic-method|Socratic questioning]] and [[scaffolding|scaffolding]] are enforced as workflow constraints, not left to the model's discretion.
 

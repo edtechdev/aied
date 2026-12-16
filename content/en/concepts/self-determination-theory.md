@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -22,6 +22,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
@@ -33,7 +37,7 @@ connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning
 - The theory claims motivation isn't just how *much* you have but a *quality* shaped by the environment, built on three needs: autonomy, competence, and relatedness. Think of a learning experience that drained you. Which of those three needs was violated, and what would have restored it?
 - A year-long study found three motivational profiles — Disengaged, Developing, Self-Determined — that were stable over time, and students who reached the Self-Determined profile showed the greatest AI-literacy gains. Before you read, is motivation something students bring with them, or something a well-designed environment can grow? What does 'developmental, not fixed' imply?
 - If an AI tool makes every task effortless and 'easy to use,' which psychological need might it be satisfying — and which might it be quietly undermining? How could a tool that boosts short-term engagement still erode long-term motivation?
-- Need-supportive professional development for teachers enhanced their AI literacy and sustained engagement. Does this suggest that how we *train* educators about AI matters as much as what the AI itself does? What would 'autonomy-supportive' AI training for you personally look like?
+- When teachers' AI training meets their needs for autonomy, competence, and relatedness, their AI literacy and engagement hold up over time. Does this suggest that how we *train* educators about AI matters as much as what the AI itself does? What would 'autonomy-supportive' AI training for you personally look like?
 - A study found ChatGPT could support autonomy, relatedness, and competence in language learning. But could the same tool undermine those needs for a different learner? What would need to be true about *how* it's used for the theory to hold?
 - Before reading further, name one way you've felt your own competence, autonomy, or sense of connection affected by using an AI tool — and reflect on whether you'd have noticed that change without being prompted to look for it.
 
@@ -43,7 +47,7 @@ SDT is increasingly used in AI in education [[research-methods-aied|research]] a
 
 ### Key research themes
 
-**SDT-based teacher professional development** applies the theory's need-supportive principles to prepare educators for AI. **[[teacher-education-ai-literacy-sdt-2026|Chiu et al.]]** studied 382 [[k-12|secondary school]] teachers, finding that need-supportive professional development grounded in SDT enhances teachers' [[ai-literacy|AI literacy]] and fosters sustained behavioral engagement in online professional learning communities. [[qualitative-research|Qualitative]] analysis identified nine design strategies supporting autonomy, competence, and relatedness — bridging the gap between isolated professional development and professional learning communities.
+**SDT-based teacher professional development** applies the theory's need-supportive principles to prepare educators for AI. **[[teacher-education-ai-literacy-sdt-2026|Chiu et al.]]** studied 382 [[secondary-education|secondary school]] teachers, finding that need-supportive professional development grounded in SDT enhances teachers' [[ai-literacy|AI literacy]] and fosters sustained behavioral engagement in online professional learning communities. [[qualitative-research|Qualitative]] analysis identified nine design strategies supporting autonomy, competence, and relatedness — bridging the gap between isolated professional development and professional learning communities.
 
 **SDT in AI-mediated learning engagement** examines how [[generative-ai|generative AI]] tools shape student motivation. **[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|Isaeva et al.]]** combined SDT with [[network-analysis|epistemic network analysis]] to study students' engagement with generative AI in academic learning. **[[ai-availability-student-motivation|Tran et al., 2026]]** explores how AI availability affects student motivation and persistence, connecting to [[cognitive-offloading|Over-Reliance]] concerns about motivation erosion. **[[liang-ai-learning-motivation-sdt-2026|Liang et al. (2026)]]** extend SDT to AI learning with a latent transition analysis of **2,086 [[secondary-education|secondary]] students** in a year-long AI [[curriculum-design|curriculum]], identifying **three motivational profiles (Disengaged, Developing, Self-Determined)** that were stable across time and showing that most students maintained or advanced toward higher profiles. Crucially, those who reached or remained in the Self-Determined profile showed the **greatest [[ai-literacy|AI literacy]] gains** — direct [[longitudinal-research|longitudinal]] evidence that satisfying autonomy, competence, and relatedness predicts better AI-learning outcomes, and that motivation is a developmental (not fixed) learner property.
 

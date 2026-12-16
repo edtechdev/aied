@@ -2,7 +2,7 @@
 title: "Measuring Acceptance of Age-Tiered AI Literacy Guidebooks: A Developmentally Informed Study of K-12 Students and Teachers"
 doi: "10.1016/j.caeai.2026.100661"
 created: "2026-09-13T11:05:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design, teacher-role]
 technology: [adaptive-learning, generative-ai, technology-acceptance-model]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -39,7 +43,7 @@ ai_assist:
 
 The guidebook translates UNESCO's guidance on generative [[ai-education|AI in education]] into classroom materials for Taiwan's K-12 context, aligned with the Ministry of Education's AI Education Action Plan and Digital Learning Enhancement Program and with the structure of the national [[adaptive-learning|Adaptive Learning]] Platform. An editorial committee of in-service teachers from multiple subject areas worked with educational technology and AI education experts over an iterative cycle of expert review, classroom piloting and revision. The Elementary edition introduces human-centered mindsets, digital citizenship and AI ethics through age-appropriate texts and activities that stress safe use, fact-checking, [[bias-mitigation|fairness]] and copyright awareness; the Advanced edition adds critique of data and algorithms, ethical reasoning on real or hypothetical cases, and inquiry or design tasks linking technical understanding with social responsibility.
 
-Implementation followed the policy age threshold rather than random assignment. Elementary students (Grades 3 to 6; 274 participants, 34.5% of the student sample) read the guidebook collectively under teacher guidance, while secondary students (Grades 7 to 12; 520 participants, 65.5%) read individually in computer labs. Each session lasted about 30 minutes and was immediately followed by an online [[self-report-measures|questionnaire]], so the data capture first-exposure perceptions rather than perceptions formed through sustained use. The 37 teachers, spread across elementary, [[k-12|junior high]] and senior high levels, completed the same instrument after facilitating or preparing with the materials, providing an educator perspective and preliminary cross-role checks rather than a fully powered invariance test.
+Implementation followed the policy age threshold rather than random assignment. Elementary students (Grades 3 to 6; 274 participants, 34.5% of the student sample) read the guidebook collectively under teacher guidance, while secondary students (Grades 7 to 12; 520 participants, 65.5%) read individually in computer labs. Each session lasted about 30 minutes and was immediately followed by an online [[self-report-measures|questionnaire]], so the data capture first-exposure perceptions rather than perceptions formed through sustained use. The 37 teachers, spread across elementary, [[secondary-education|junior high]] and senior high levels, completed the same instrument after facilitating or preparing with the materials, providing an educator perspective and preliminary cross-role checks rather than a fully powered invariance test.
 
 ## Interpreting Edition-Linked Differences
 

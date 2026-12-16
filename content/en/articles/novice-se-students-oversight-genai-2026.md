@@ -1,7 +1,7 @@
 ---
 title: "Beyond Correctness: How Novice Software Engineering Students Exercise Oversight of Generative AI"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/novice-se-students-oversight-genai-2026.md']
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -44,7 +48,7 @@ verified: [citation, numbers, links]
 7. **Coding was reliable.** Independent coders agreed on intervention type in 90.6% of cases, with exact-set agreement of 94.7% for operational mechanisms.
 ## The study and its instrument
 
-The study examined ELEC1005: Introduction to Software Engineering, a first-year [[higher-ed|undergraduate]] unit at the University of Sydney in Semester 1, 2026, which follows a design-first, low-code approach using tools such as Microsoft PowerApps and Figma rather than conventional source-code programming. Students completed structured [[ai-use-disclosure|AI Journals]] throughout the semester as a hurdle requirement rather than a graded component, reducing but not eliminating the incentive to optimize reflective responses for marks. Each journal documented a student's use of a [[generative-ai|generative AI]] tool for a coursework task: for every interaction turn, students recorded their prompt, the corresponding AI-generated response, the purpose of the interaction, their assessment of the output's accuracy, the method used to verify it, and their [[self-report-measures|confidence]] in evaluating its accuracy on a five-point scale. When students assessed an output as containing minor flaws or major hallucination errors, they also described the intervention they made and how they carried it out. The dataset comprises 962 [[student-ai-interaction|student–AI interaction]] turns declared by 145 students across nine weeks.
+The study examined ELEC1005: Introduction to Software Engineering, a first-year [[undergraduate-education|undergraduate]] unit at the University of Sydney in Semester 1, 2026, which follows a design-first, low-code approach using tools such as Microsoft PowerApps and Figma rather than conventional source-code programming. Students completed structured [[ai-use-disclosure|AI Journals]] throughout the semester as a hurdle requirement rather than a graded component, reducing but not eliminating the incentive to optimize reflective responses for marks. Each journal documented a student's use of a [[generative-ai|generative AI]] tool for a coursework task: for every interaction turn, students recorded their prompt, the corresponding AI-generated response, the purpose of the interaction, their assessment of the output's accuracy, the method used to verify it, and their [[self-report-measures|confidence]] in evaluating its accuracy on a five-point scale. When students assessed an output as containing minor flaws or major hallucination errors, they also described the intervention they made and how they carried it out. The dataset comprises 962 [[student-ai-interaction|student–AI interaction]] turns declared by 145 students across nine weeks.
 
 ## What students judged and how they responded
 

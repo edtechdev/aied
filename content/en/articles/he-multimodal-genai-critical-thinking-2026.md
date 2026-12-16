@@ -1,7 +1,7 @@
 ---
 title: "Exploring the impact of multimodal generative artificial intelligence on CT dispositions in inquiry-based academic writing: a quasi-experimental analysis in higher education"
 created: "2026-11-27T01:32:00-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-08-28"
 doi: "10.3389/feduc.2026.1926173"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** He, Niu, and Ashari compared three conditions in an inquiry-based [[writing-education|academic writing]] course: [[multimodal]] [[generative-ai|GenAI]], text-based GenAI and no GenAI. The study followed 165 first-year [[higher-ed|undergraduates]] over eight weeks, with a six-week intervention, and used ANCOVA to compare posttest outcomes while controlling for pretest scores. The multimodal group showed the largest gains in critical thinking (CT) dispositions and academic writing quality, the text-based group fell in between, and the no-GenAI control group showed the smallest gains. Subdimension analyses concentrated the multimodal advantage in openness and [[critical-thinking|analytical thinking]], and in evidence use and analytical depth. Because conditions were assigned to intact classes and there was only one posttest, the design supports conditional comparisons rather than a clean individual-level causal claim.
+> **Synthesis:** He, Niu, and Ashari compared three conditions in an inquiry-based [[writing-education|academic writing]] course: [[multimodal]] [[generative-ai|GenAI]], text-based GenAI and no GenAI. The study followed 165 first-year [[undergraduate-education|undergraduates]] over eight weeks, with a six-week intervention, and used ANCOVA to compare posttest outcomes while controlling for pretest scores. The multimodal group showed the largest gains in critical thinking (CT) dispositions and academic writing quality, the text-based group fell in between, and the no-GenAI control group showed the smallest gains. Subdimension analyses concentrated the multimodal advantage in openness and [[critical-thinking|analytical thinking]], and in evidence use and analytical depth. Because conditions were assigned to intact classes and there was only one posttest, the design supports conditional comparisons rather than a clean individual-level causal claim.
 
 ## Key Findings
 1. **Three conditions received the same instruction.** Multimodal Qwen3-VL, text-only Qwen3 and no GenAI differed only in tool availability and modality, with the Qwen models sharing prompts and support functions.

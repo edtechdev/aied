@@ -2,7 +2,7 @@
 title: "It's Not the Tool, It's the Task: A Framework for Cognitively Activated AI Augmentation in Physics Instruction"
 doi: "10.48550/arXiv.2601.13812"
 created: "2026-08-17T09:55:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, learning-design]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2601.13812.md']
 confidence: high
 audience: [instructors, instructional designers, curriculum designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kuhn, Küchemann, Rakestraw, and Vogt (2026) argue that the central challenge of AI in [[physics-education|physics education]] is not cheating or tool selection but [[learning-design|instructional design]]. Responding to Kortemeyer's "boiling frog problem" — the risk that incremental accommodations to AI quietly erode students' [[student-engagement|engagement]] in epistemic practice — they propose **AIRIS** (Activate–Inquire–Reflect with Intelligent Support), a three-phase framework that structures student work before, during, and after AI use. Grounded in [[self-regulated-learning|self-regulated learning]], [[cognitive-offloading|Cognitive Load]] Theory, multiple external representations, and [[human-ai-collaboration|hybrid intelligence]], AIRIS keeps prediction, interpretation, and evaluation as non-delegable human tasks while allowing procedural computation to be delegated to AI. The authors illustrate the framework with a smartphone-acceleration elevator investigation and call for "withdrawal condition" experiments to test whether AIRIS-structured learning survives the removal of AI support.
+> **Synthesis:** Kuhn, Küchemann, Rakestraw, and Vogt (2026) argue that the central challenge of AI in [[physics-education|physics education]] is not cheating or tool selection but [[learning-design|instructional design]]. Responding to Kortemeyer's "boiling frog problem" — the risk that incremental accommodations to AI quietly erode students' [[student-engagement|engagement]] in epistemic practice — they propose **AIRIS** (Activate–Inquire–Reflect with Intelligent Support), a three-phase framework that structures student work before, during, and after AI use. Grounded in [[self-regulated-learning|self-regulated learning]], [[cognitive-load-theory|Cognitive Load]] Theory, multiple external representations, and [[human-ai-collaboration|hybrid intelligence]], AIRIS keeps prediction, interpretation, and evaluation as non-delegable human tasks while allowing procedural computation to be delegated to AI. The authors illustrate the framework with a smartphone-acceleration elevator investigation and call for "withdrawal condition" experiments to test whether AIRIS-structured learning survives the removal of AI support.
 
 ## The boiling frog problem
 

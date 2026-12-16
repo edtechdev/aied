@@ -1,7 +1,7 @@
 ---
 title: "Designing an AI Agent That Does Not Tutor: Design Rules for Socratic Probing in Introductory Physics"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-10-19T09:20:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/socratic-probing-agent-physics-cave-detection-2026.md']
 confidence: high
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-19"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -43,7 +47,7 @@ The problem the agent addresses is narrower and harder than cheating. A student 
 
 ## Four outcomes a right-or-wrong item erases
 
-The scoring scheme is the paper's main conceptual contribution. Each law scores 2, 1, or 0, for a maximum of 6, with up to 3 bonus points. A 2 requires a correct idea in the student's own words, with no standing misconception, kept under the Hold probe. A 1 covers a correct answer reached only after a probe, a vague or formula-only explanation, or a cave. A 0 means a misconception was still standing at the end, though a cave scores 1 even when the student switched to a misconception, because the first answer was correct and in the student's own words. The four outcomes — held, caved, self-corrected, misconception survived — are recorded per law, so an instructor learns not only that understanding is fragile but which law to revisit with which student. The scheme deliberately ranks [[productive-failure|productive struggle]] above fragile correctness: in the simulation table, the wrong-first self-corrector and the right-first caver both score 3/6, but the self-corrector earns the full bonus and the caver none. The formula-only persona, which would score well on most written instruments, scores 3/6 with no bonus.
+The scoring scheme is the paper's main conceptual contribution. Each law scores 2, 1, or 0, for a maximum of 6, with up to 3 bonus points. A 2 requires a correct idea in the student's own words, with no standing misconception, kept under the Hold probe. A 1 covers a correct answer reached only after a probe, a vague or formula-only explanation, or a cave. A 0 means a misconception was still standing at the end, though a cave scores 1 even when the student switched to a misconception, because the first answer was correct and in the student's own words. The four outcomes — held, caved, self-corrected, misconception survived — are recorded per law, so an instructor learns not only that understanding is fragile but which law to revisit with which student. The scheme deliberately ranks [[desirable-difficulties|productive struggle]] above fragile correctness: in the simulation table, the wrong-first self-corrector and the right-first caver both score 3/6, but the self-corrector earns the full bonus and the caver none. The formula-only persona, which would score well on most written instruments, scores 3/6 with no bonus.
 
 ## Design rules learned from failure
 

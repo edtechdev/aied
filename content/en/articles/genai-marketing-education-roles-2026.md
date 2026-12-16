@@ -1,7 +1,7 @@
 ---
 title: "When AI Wears Many Hats: The Role of Generative Artificial Intelligence in Marketing Education"
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [learning-design, teacher-role]
 pedagogy: [pedagogy, professional-training]
@@ -18,11 +18,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Narang et al. (2026) report that **When AI Wears Many Hats: The Role of Generative Artificial Intelligence in Marketing Education** — Uses multipronged analysis (syllabi review, educator survey, [[qualitative-research|qualitative]] interviews) and Role Theory + [[community-of-inquiry|community of inquiry]] model to propose three [[generative-ai|GAI]] roles in [[business-education|marketing education]]: tutor (grasping theoretical concepts), teammate (brainstorming and [[problem-solving|problem-solving]]), and tool. Each role influences [[teacher-role|teacher role]], social, and cognitive presence differently. Identifies [[ethics|ethical considerations]]: data [[privacy|privacy]], [[ai-detection|plagiarism]], AI dependency, and [[assessment|assessment fairness]]. Provides concrete examples for GAI integration in courses.
+> **Synthesis:** Narang et al. (2026) report that **When AI Wears Many Hats: The Role of Generative Artificial Intelligence in Marketing Education** — Uses multipronged analysis (syllabi review, educator survey, [[qualitative-research|qualitative]] interviews) and Role Theory + [[community-of-inquiry|community of inquiry]] model to propose three [[generative-ai|GAI]] roles in [[business-education|marketing education]]: tutor (grasping theoretical concepts), teammate (brainstorming and [[problem-solving|problem-solving]]), and tool. Each role influences [[teacher-role|teacher role]], social, and cognitive presence differently. Identifies [[ethics|ethical considerations]]: data [[privacy|privacy]], [[academic-integrity|plagiarism]], AI dependency, and [[assessment|assessment fairness]]. Provides concrete examples for GAI integration in courses.
 
-Uses multipronged analysis (syllabi review, educator survey, qualitative interviews) and Role Theory + Community of Inquiry model to propose three [[generative-ai|GAI]] roles in [[business-education|marketing education]]: tutor (grasping theoretical concepts), teammate (brainstorming and problem-solving), and tool. Each role influences teaching, social, and cognitive presence differently. Identifies [[ethics|ethical considerations]]: data [[privacy|privacy]], [[ai-detection|plagiarism]], AI dependency, and [[assessment|assessment fairness]]. Provides concrete examples for GAI integration in courses.
+Uses multipronged analysis (syllabi review, educator survey, qualitative interviews) and Role Theory + Community of Inquiry model to propose three [[generative-ai|GAI]] roles in [[business-education|marketing education]]: tutor (grasping theoretical concepts), teammate (brainstorming and problem-solving), and tool. Each role influences teaching, social, and cognitive presence differently. Identifies [[ethics|ethical considerations]]: data [[privacy|privacy]], [[academic-integrity|plagiarism]], AI dependency, and [[assessment|assessment fairness]]. Provides concrete examples for GAI integration in courses.
 
 ## Abstract
 

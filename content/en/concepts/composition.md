@@ -1,7 +1,7 @@
 ---
 title: "Composition"
 created: "2026-12-11T14:30:00-05:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -23,7 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Composition** — the general-education [[writing-education|writing course]] where students learn to invent arguments, draft, revise, and reflect on their own process, and the writing course most exposed to [[generative-ai|generative AI]] because its assignments are prose a model can produce in seconds. Its object is the writer's process rather than the finished document, which is why the evidence turns on which stage of that process an assignment asks the student to own.
@@ -75,7 +78,7 @@ The review adds the caution that the field is not yet measuring what composition
 
 ## Where the evidence is thin
 
-Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — [[assessment|portfolio assessment]], peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.
+Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — [[eportfolio|portfolio assessment]], peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.
 
 ## Common Misconceptions
 

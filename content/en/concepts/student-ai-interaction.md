@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
 audience: [learners]
@@ -59,7 +63,7 @@ A core strand of research measures the **types and quality of student inquiries*
 
 The taxonomies themselves do not yet agree: across 46 categorizations from 33 studies, similar labels name different phenomena, so the review proposes the *interaction episode* — a goal-directed, temporally bounded exchange — as a unit spanning knowledge acquisition, evaluative feedback, strategic guidance, dialogic inquiry, artifact refinement, and co-regulation ([[student-llm-interaction-taxonomy-review-2026|Borchers, Jansen & Weidlich (2026)]]).
 
-Complementing these taxonomy studies, [[yan-cognitive-outsourcing-genai-assessments-2026|Yan et al. (2026)]] characterize the *dialogue form* of student inquiries. Among 38 [[higher-ed|undergraduates]] completing unsupervised argumentative essays, 76.32% used a single-turn ask–get-answer–stop pattern — typically pasting the assessment title without specifying their needs and resubmitting identical prompts when dissatisfied — and 78.94% touched [[generative-ai|GenAI]] only at the start (ideas, background) or end (polishing, length) of a task, keeping it separate from reading and independent [[writing-education|writing]]. Only 23.68% sustained iterative back-and-forth dialogue with follow-up questions and their own reasoning. The authors place these patterns on a spectrum from **cognitive outsourcing** to **cognitive reallocation** — the GenAI-era analogue of surface versus [[metacognition|deep approaches]] to learning — noting that most students conceived the tool as an upgraded search engine, which constrained them to the outsourcing end.
+Complementing these taxonomy studies, [[yan-cognitive-outsourcing-genai-assessments-2026|Yan et al. (2026)]] characterize the *dialogue form* of student inquiries. Among 38 [[undergraduate-education|undergraduates]] completing unsupervised argumentative essays, 76.32% used a single-turn ask–get-answer–stop pattern — typically pasting the assessment title without specifying their needs and resubmitting identical prompts when dissatisfied — and 78.94% touched [[generative-ai|GenAI]] only at the start (ideas, background) or end (polishing, length) of a task, keeping it separate from reading and independent [[writing-education|writing]]. Only 23.68% sustained iterative back-and-forth dialogue with follow-up questions and their own reasoning. The authors place these patterns on a spectrum from **cognitive outsourcing** to **cognitive reallocation** — the GenAI-era analogue of surface versus [[metacognition|deep approaches]] to learning — noting that most students conceived the tool as an upgraded search engine, which constrained them to the outsourcing end.
 
 Reframing these patterns as epistemic work, an analysis of 200 co-programming chat sessions found 78.8% of student–GenAI interactions ran on non-mastery aims and strategies such as outsourcing or verification-seeking, and only 11.1% coupled mastery-oriented aims with epistemic justification ([[constructing-epistemic-ai-literacy-student-ai-co-programming|Wu (2026)]]).
 

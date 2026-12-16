@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: Self-Regulated Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -29,7 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > Self-regulated learning (SRL) describes [[learners|learners]] as active participants who can shape and develop their cognitive and behavioral actions in a successful way. AI tools can either [[scaffolding|scaffold]] SRL development or inadvertently short-circuit it by removing the regulatory demands that build expertise.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al., 2026]])([[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]]) [[longitudinal-research|Longitudinal]] evidence sharpens the distinction: reflective use around an AI tool predicted [[critical-thinking|critical thinking]] (β = 0.43) but not knowledge gain, and tool access on its own changed neither.([[melanou-genai-learning-dynamics-longitudinal-2026]])
@@ -167,7 +170,7 @@ A second 2026 meta-analysis (26 studies, 76 effect sizes) separates standalone G
 
 - **The resulting SRL decline is compositional.** Because peer repliers supply about 70% SRL-coded sentences against 20 to 27% for thread starters, aggregate regulatory language fell from 49% to 36% (p < .001). Each role's own rate held steady, so the drop reflects who was writing rather than a change in how individuals write. Self-regulation still predicted grade (β = 2.63, p = .017), and peer replies moderated that relationship (β = 1.45, p = .013). The grade penalty attached to AI-dominated threads (β ≈ −1.38, p = .038) then vanished once 17 high self-regulators were removed (β ≈ −1.29, p = .454), which the authors read as the cost running through lost co-regulation rather than through the AI directly. It is observational, so the mechanism stays unproven.
 
-- **Emotional scaffolding moves trace-measured SRL phases that cognitive scaffolding alone does not, and self-report barely sees it.** A preregistered experiment with 144 [[k-12|high school]] students compared plain ChatGPT, an SRL-scaffolding agent and an emotional version that asked about feelings at three points and adapted tone and challenge along control-value lines. Trace coding found large condition effects in all three phases (ε2 = 0.44 forethought, 0.34 performance, 0.34 self-reflection). SRL prompts alone lifted goal setting and planning to the emotional version's level, while the emotional layer added more performance-phase activity (r = 0.22) and self-reflection (r = 0.31). Self-reported SRL separated the conditions only in the performance phase; trace-self-report correlations were 0.313 there, 0.22 for forethought and 0.04 for self-reflection. The authors read the trace differences as co-regulated enactment rather than independent regulatory capacity ([[diordiev-emotional-scaffolding-genai-srl-2026|Diordiev, Stenberdt & Makransky, 2026]]).
+- **Emotional scaffolding moves trace-measured SRL phases that cognitive scaffolding alone does not, and self-report barely sees it.** A preregistered experiment with 144 [[secondary-education|high school]] students compared plain ChatGPT, an SRL-scaffolding agent and an emotional version that asked about feelings at three points and adapted tone and challenge along control-value lines. Trace coding found large condition effects in all three phases (ε2 = 0.44 forethought, 0.34 performance, 0.34 self-reflection). SRL prompts alone lifted goal setting and planning to the emotional version's level, while the emotional layer added more performance-phase activity (r = 0.22) and self-reflection (r = 0.31). Self-reported SRL separated the conditions only in the performance phase; trace-self-report correlations were 0.313 there, 0.22 for forethought and 0.04 for self-reflection. The authors read the trace differences as co-regulated enactment rather than independent regulatory capacity ([[diordiev-emotional-scaffolding-genai-srl-2026|Diordiev, Stenberdt & Makransky, 2026]]).
 
 - **In groups, regulation is triggered by the AI's own prompt, and preconception diversity changes how that prompt lands.** [[wang-genai-metacognitive-prompting-preconceptions-2026|Wang et al. (2026)]] compared 8 different-preconception and 6 similar-preconception pre-service teacher groups working with an on-demand metacognitive chatbot and a proactive voice agent. Prompt function converged across conditions at 39 prompts, 18 against 21, while sequential structure did not: diverse groups sustained positive or neutral evaluation of the output and similar groups sustained negative evaluation alongside recurrent task agreement. Raw-data inspection traced part of the negative loop to the proactive speaking agent, so the authors read it as a timing and modality mismatch rather than a rejection of support. Their design implication is that shared-regulation support in groups that have already converged should stay optional.
 

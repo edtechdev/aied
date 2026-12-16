@@ -2,7 +2,7 @@
 title: "Let's CHAT About Artificial Intelligence for Students With Disabilities: A Systematic Literature Review and Meta-Analysis"
 doi: "10.3102/00346543241293424"
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [educational-robotics]
 assessment: [learning-gains]
@@ -18,9 +18,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang et al. (2024) report that the first [[meta-analysis-systematic-review|meta-analysis]] of AI-based interventions for [[inclusive-learning|students with disabilities]] (SWDs), synthesizing 29 (quasi-)experimental studies conducted globally and analyzed through the lens of cultural-historical [[activity-theory-aied|activity theory]] (CHAT). AI-based interventions produced a statistically significant **medium overall effect on SWDs' learning outcomes** across [[educational-robotics|robots]], computer software ([[speech-and-voice-technologies|speech recognition]], intelligent tutoring systems, expert systems), and intelligent VR systems — operating as social-emotional coaches, instructional/learning tools, and [[learning-by-teaching|teachable agents]]. Notably, no participant-, AI-, interaction-, intervention-, or methodology-related moderator was statistically significant. The paper advances [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]] by documenting that AI *works* for SWDs, and calls for a shift from ensuring mere **access** toward positioning SWDs in **agentic** roles — contributing to [[agentic-ai|agentic AI]] and [[agency|agency]]. As a medium effect on SWD learning outcomes, it is a key evidence base for the [[learning-gains|learning gains]] concept.
+> **Synthesis:** Zhang et al. (2024) report that the first [[meta-analysis-systematic-review|meta-analysis]] of AI-based interventions for [[special-education|students with disabilities]] (SWDs), synthesizing 29 (quasi-)experimental studies conducted globally and analyzed through the lens of cultural-historical [[activity-theory-aied|activity theory]] (CHAT). AI-based interventions produced a statistically significant **medium overall effect on SWDs' learning outcomes** across [[educational-robotics|robots]], computer software ([[speech-and-voice-technologies|speech recognition]], intelligent tutoring systems, expert systems), and intelligent VR systems — operating as social-emotional coaches, instructional/learning tools, and [[learning-by-teaching|teachable agents]]. Notably, no participant-, AI-, interaction-, intervention-, or methodology-related moderator was statistically significant. The paper advances [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]] by documenting that AI *works* for SWDs, and calls for a shift from ensuring mere **access** toward positioning SWDs in **agentic** roles — contributing to [[agentic-ai|agentic AI]] and [[agency|agency]]. As a medium effect on SWD learning outcomes, it is a key evidence base for the [[learning-gains|learning gains]] concept.
 
 ## Core Finding
 
@@ -47,7 +51,7 @@ The meta-analysis identifies three AI types and three AI roles:
 
 ## From Access to Agency
 
-A central argument distinguishes **accessibility** (ensuring SWDs can access learning content and functional capabilities) from **agentic participation**. Most AI tools studied augmented one or more functional abilities needed to access learning. But only two studies (Brainin et al., 2022; Wilson, 1997) positioned AI as teachable agents that enabled SWDs to take a relatively agentic role. The authors call for AI that "not only ensures accessibility but also promotes opportunities for SWDs to take an agentic role in participating in and contributing to AI-mediated learning activities" — a strengths-based, [[agency|agentic]] reframing of SWD participation in learning.
+A central argument distinguishes **accessibility** (ensuring SWDs can access learning content and functional capabilities) from **agentic participation**. Most AI tools studied augmented one or more functional abilities needed to access learning. But only two studies (Brainin et al., 2022; Wilson, 1997) positioned AI as teachable agents that enabled SWDs to take a relatively agentic role. The authors call for AI that "not only ensures accessibility but also promotes opportunities for SWDs to take an agentic role in participating in and contributing to AI-mediated learning activities" — a strengths-based, [[agentic-ai|agentic]] reframing of SWD participation in learning.
 
 ## Rules, Equity, and the Distribution of Responsibilities
 
@@ -62,7 +66,7 @@ This is a **landmark contribution to [[special-education|special education]], [[
 - **Instructors.** Give students with disabilities direct, supported time with the AI tool: dyadic AI-SWD interactions showed the largest effect, well ahead of triadic arrangements involving community members, so avoid routing every session through an adult intermediary.
 - **Instructors.** Do not expect social-emotional coaching to carry the academic load: AI as a social-emotional coach produced the smallest effect, while computer software and instructional/learning tools were stronger — most robot studies targeted social-emotional outcomes for students with ASD.
 - **Program designers.** Build teachable-agent activities where students with disabilities instruct, script, or correct the AI: teachable agents showed the largest effect and only two of the 29 included studies used them, so the arrangement is both promising and rare.
-- **Researchers.** Treat [[accessibility|accessibility]] as a floor rather than the goal: only two studies (Brainin et al., 2022; Wilson, 1997) positioned SWDs in an [[agency|agentic]] role, and none examined collective learning with peers in [[inclusive-learning|inclusive]] settings, so design studies that test [[equity-in-ai-education|equitable]], strengths-based participation.
+- **Researchers.** Treat [[accessibility|accessibility]] as a floor rather than the goal: only two studies (Brainin et al., 2022; Wilson, 1997) positioned SWDs in an [[agentic-ai|agentic]] role, and none examined collective learning with peers in [[inclusive-learning|inclusive]] settings, so design studies that test [[equity-in-ai-education|equitable]], strengths-based participation.
 
 ## Limitations
 

@@ -2,7 +2,7 @@
 title: "Gen-Mentor: A human-in-the-loop instructional framework for dental radiography using generative AI"
 doi: "10.1016/j.caeai.2026.100641"
 created: "2026-09-01T09:45:00-04:00"
-updated: "2026-09-19T08:23:28-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai, human-in-the-loop-ai, llm, simulation]
 research_method: [design and evaluation study]
@@ -12,6 +12,11 @@ sources: ["raw/papers/gen-mentor-dental-radiography-2026.md"]
 confidence: high
 discipline: [medical education]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Dong, Peng, Wu, Shen, Sun, Chen, Guan, Wang, Ni, Huang, and Tao (2026) present Gen-Mentor, a [[human-in-the-loop-ai|human-in-the-loop]] instructional framework that integrates a DentDiff-VLM backbone into a dental-radiography workflow. The backbone uses Faster R-CNN to localize four target radiographic findings (Filling, Implant, Impacted Tooth, and Cavity), a conditional diffusion model supports [[curriculum-design|curriculum]] expansion by generating class-specific synthetic ROI candidates, a vision-language model (VLM) generates evidence-linked caption candidates, and a [[llm|large language model]] (LLM) reformats them into candidate case descriptions, comparisons, and quiz prompts. Selected candidate instructional assets undergo structured expert review. Evaluated across technical performance, expert review, and learner acceptance among dental students (N = 45), the framework achieved a mean System [[usability-research|Usability]] Scale score of 72.7, with improvements in case diversity and immediate-feedback support.
@@ -27,7 +32,7 @@ page_kind: [framework]
 ## What this means for practice
 
 - **Instructors.** Gate every AI-generated radiograph caption, case description, and quiz prompt through structured expert review before it reaches students: the framework's five-expert panel withheld items that failed terminology-accuracy and visual-evidence alignment checks rather than shipping them.
-- **Instructors.** Adopt the [[human-in-the-loop-ai|human-in-the-loop]] pattern this framework demonstrates for [[medical-education|health-professions education]] — AI generates candidate assets that expand case diversity and support immediate feedback, while the educator keeps the interpretive authority that diagnosis-only models lack.
+- **Instructors.** Adopt the [[human-in-the-loop-ai|human-in-the-loop]] pattern this framework demonstrates for [[professions-education|health-professions education]] — AI generates candidate assets that expand case diversity and support immediate feedback, while the educator keeps the interpretive authority that diagnosis-only models lack.
 - **Designers.** Split deployment into two stages: run Faster R-CNN localization and BLIP caption generation for learner-facing interaction, and perform class-conditioned diffusion ROI synthesis offline during case-bank construction, because diffusion training and generation costs remain high.
 - **Designers.** Position generated material as a study aid rather than a clinical reference, and make that boundary explicit in the learner-facing interface as the study did in its consent form.
 - **Researchers.** Treat a screening pass as a floor, not an audit: report the fraction of LLM outputs rejected or revised, since this study's post-revision acceptance rate was never quantified.

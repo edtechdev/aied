@@ -1,7 +1,7 @@
 ---
 title: "Compassionate Learning Design as an Approach to Critical Digital and AI Literacies"
 created: "2026-12-03T06:15:57-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.4324/9781003427001-42"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Bali, Pallitt, and Gachago (2026), educational developers working in Egypt and South Africa, set out how their [[learning-design|Compassionate Learning Design]] model shapes the teaching of [[ai-literacy|critical AI literacies]] with [[undergraduate-education|undergraduates]], academic staff, and institutional committees. The chapter is a praxis account rather than a study: the authors describe a four-dimension model — participation, justice, care, and praxis — and narrate one site each: a digital narrative games project in Cairo, a six-week online course in Cape Town, a university guidelines process at Rhodes. Their argument is that care and justice must be designed into AI literacy work from the outset rather than appended as a closing [[ethics|ethics]] week, and that a values-based lens travels across contexts in ways a skills framework cannot.
+> **Synthesis:** Bali, Pallitt, and Gachago (2026), educational developers working in Egypt and South Africa, set out how their [[learning-design|Compassionate Learning Design]] model shapes the teaching of [[critical-ai-literacy|critical AI literacies]] with [[undergraduate-education|undergraduates]], academic staff, and institutional committees. The chapter is a praxis account rather than a study: the authors describe a four-dimension model — participation, justice, care, and praxis — and narrate one site each: a digital narrative games project in Cairo, a six-week online course in Cape Town, a university guidelines process at Rhodes. Their argument is that care and justice must be designed into [[ai-literacy|AI literacy]] work from the outset rather than appended as a closing [[ethics|ethics]] week, and that a values-based lens travels across contexts in ways a skills framework cannot.
 
 ## Key Findings
 

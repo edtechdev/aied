@@ -2,7 +2,7 @@
 title: "Tools facilitate cheating, or partner supports learning? GenAI and academic integrity issues from students' perspectives"
 doi: "10.1007/s40979-026-00231-z"
 created: "2026-09-18T04:12:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [reducing-ai-misuse, learner-identity]
 pedagogy: [motivation, student-ai-interaction]
@@ -16,6 +16,11 @@ level: [higher ed]
 audience: [instructors, administrators, researchers, learners]
 sources: ['raw/papers/mulisa-students-genai-integrity-perspectives-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Mulisa and Mezgebu interviewed 27 undergraduates at Ambo University in Ethiopia, in Afan Oromo, about how they understand [[academic-integrity|academic integrity]] when they use [[generative-ai|GenAI]] for coursework. The students' accounts are divided against themselves: almost all use or watch peers use these tools, most credit them with improving their [[learning-gains|academic achievement]], yet many also describe an uneven playing field in which AI-assisted work earns better grades than honest effort, and a small but articulate minority call GenAI use outright misconduct. The authors read this as an integrity-utility trade-off and argue that students' beliefs, not only institutional rules, drive [[ethics|ethical]] use, so awareness, clear policy, and [[assessment|assessment]] redesign must arrive together.
@@ -47,7 +52,7 @@ The paper's practical argument is that a purely punitive response is less promis
 Assessment reform is the second lever. The authors urge a shift from intensive paperwork toward progressive learning processes, [[authentic-assessment|authentic assessments]], reflective debriefings, and real-life project work, and toward tasks that assess higher-order thinking rather than the reproduction of text. They also point out the limits of the detection route: AI-generated work is not reliably detectable, and detectors return false positives and false negatives, so a stronger signal for [[ai-detection|detection]]-based integrity enforcement is not available. Underneath both levers sits the paper's framing of students' relationship to the tools: the closing line asks for GenAI to become a partner that supports learning rather than an instrument of [[ai-misuse-learning-harm|academic misconduct]], and the students' own testimony shows why the distinction is not settled: the same tool is experienced as an instant, always-available mentor and as an unfair advantage that rewards the least diligent users.
 
 ## Limitations
-The authors state four limits. The study could not capture the perspectives of [[inclusive-learning|students with disabilities]], so those views are absent. The sample was mainly male because fewer female students were willing to take part, which may have limited representation of women's views. It was conducted in a single higher education institution, so transferability is confined to similar institutional and contextual settings. And the data are self-reported, leaving the findings open to social desirability bias. What the study does provide is a documented case of an integrity-utility trade-off from inside a student body, plus the authors' own claim that students' beliefs predict their behavior more strongly than institutional rules do (Ka and Chan 2025).
+The authors state four limits. The study could not capture the perspectives of [[special-education|students with disabilities]], so those views are absent. The sample was mainly male because fewer female students were willing to take part, which may have limited representation of women's views. It was conducted in a single higher education institution, so transferability is confined to similar institutional and contextual settings. And the data are self-reported, leaving the findings open to social desirability bias. What the study does provide is a documented case of an integrity-utility trade-off from inside a student body, plus the authors' own claim that students' beliefs predict their behavior more strongly than institutional rules do (Ka and Chan 2025).
 
 ## Citation
 

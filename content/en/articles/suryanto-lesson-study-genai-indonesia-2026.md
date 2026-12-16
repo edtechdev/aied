@@ -1,7 +1,7 @@
 ---
 title: "Lesson Study for Generative AI Integration Indonesia : Effects on Teachers' Artificial Intelligence Literacy, Instructional Innovation, and Professional Self-Efficacy"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T13:43:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Suryanto, H.", "Zaman, A. Q.", "Juwariah, S."]
 published: "2026"
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -62,7 +66,7 @@ The measurement story has a further wrinkle. AI literacy is said to be measured 
 
 ## Lesson Study as a mechanism the data cannot see
 
-The theoretical contribution is the claim about translation: [[professional-training|professional development]] that stops at tool training leaves [[teacher-ai-competency|AI competence]] inert, and the mechanism that converts it is [[learning-design|designing instruction]] that teachers actually try. That argument sits comfortably with what is known about [[collaborative-learning|collaborative professional learning]] and [[reflection|structured reflection]], and the paper makes it clearly.
+The theoretical contribution is the claim about translation: [[educational-development|professional development]] that stops at tool training leaves [[teacher-ai-competency|AI competence]] inert, and the mechanism that converts it is [[learning-design|designing instruction]] that teachers actually try. That argument sits comfortably with what is known about [[collaborative-learning|collaborative professional learning]] and [[reflection|structured reflection]], and the paper makes it clearly.
 
 What the paper never does is show Lesson Study operating. No item asks whether the respondent participated in a Lesson Study cycle, how many cycles, or with whom. If some of the 283 teachers did the program and others did not, the model cannot separate them; if none did, the title describes a proposal rather than a treatment. The mechanism is asserted from theory, illustrated by the path structure, and left untested — which is exactly the gap the paper's introduction says it is closing.
 

@@ -2,7 +2,7 @@
 title: "Situated AI ethics: a cultural-historical and ecological framework for education"
 doi: "10.1016/j.caeo.2026.100368"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-09-19T12:04:28-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [learning-theories]
@@ -13,13 +13,18 @@ sources: ['raw/papers/raffaghelli-situated-ai-ethics-2026.md']
 confidence: high
 audience: [policymakers, faculty developers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Raffaghelli, Vartiainen, Bower, Ronci, Shelton, MacCallum, Lee, Webb, Chtouki & Smith (2026) propose a **[[situated-learning|situated]] AI ethics** framework for education that fuses Bronfenbrenner's ecological systems theory with Cultural-Historical [[activity-theory-aied|Activity Theory]] (CHAT). Moving beyond universalist, principle-based ethics, they frame AI as a non-neutral socio-technical assemblage whose ethical implications are historically produced and locally negotiated. Applied as a critical-ecological activity model across five ecological levels (self, classroom/group, state/geopolitical, cultural norms, global), the framework is used to comparatively analyze seven national cases (Australia, Finland, England, France, Italy, New Zealand, South Korea). The analysis finds teachers are routinely positioned as moral gatekeepers of AI use while lacking structural, [[governance|institutional]], and epistemic support, and argues that [[ethics|ethical AI]] [[student-engagement|engagement]] requires context-sensitive, collective, and transformative agency that extends [[ai-literacy|AI literacy]] beyond technical skills toward critical, political, and ecological forms of action.
 
 ## Key Findings
 
-- **Situated AI ethics as a critical-ecological framework.** The paper proposes a 'situated AI ethics' framework grounding ethical decision-making in both [[learning-theories|ecological systems theory]] (Bronfenbrenner's micro, meso, exo, macro, chrono systems) and [[sociocultural-learning|Cultural-Historical Activity Theory]] (CHAT), which foregrounds contradictions, power relations, and transformative agency. AI is treated as a non-neutral socio-technical assemblage whose ethical implications are historically produced and locally negotiated, rather than captured by abstract or universal principles.
+- **Situated AI ethics as a critical-ecological framework.** The paper proposes a 'situated AI ethics' framework grounding ethical decision-making in both [[learning-environments-as-systems|ecological systems theory]] (Bronfenbrenner's micro, meso, exo, macro, chrono systems) and [[sociocultural-learning|Cultural-Historical Activity Theory]] (CHAT), which foregrounds contradictions, power relations, and transformative agency. AI is treated as a non-neutral socio-technical assemblage whose ethical implications are historically produced and locally negotiated, rather than captured by abstract or universal principles.
 
 - **Ethical decision-making across five ecological levels.** The critical-ecological activity model maps AI ethics onto self, classroom/group, state/geopolitical, cultural norms, and global levels. Ethical action emerges as a negotiated, context-dependent process shaped by intersecting systems—not an isolated individual choice, and not a matter of compliance with checklists.
 

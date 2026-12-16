@@ -2,7 +2,7 @@
 title: "Bayesian cognitive diagnosis optimizes personalized learning paths via mediation of cognitive load and Hidden Markov Model state transitions"
 doi: "10.3389/fpsyg.2026.1879982"
 created: "2026-08-23T08:07:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [adaptive-learning, cognitive-diagnosis, learning-analytics, personalized-learning]
 research_method: [system development, experiment]
@@ -10,9 +10,14 @@ page_kind: [framework]
 sources: ['raw/papers/bayesian-cognitive-diagnosis-personalized-learning-paths.md']
 confidence: high
 audience: [researchers, learning analytics designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Feng and Huang (2026) proposed and validated a [[personalized-learning|personalized learning]] path optimization framework that integrates Bayesian [[cognitive-diagnosis|cognitive diagnosis]], knowledge space theory, and [[cognitive-offloading|cognitive load]] theory to address the sparsity of large-scale educational data and the lack of empirical testing of the psychological mechanism behind personalized paths. In the first phase, a Bayesian DINA model was trained on the EdNet public dataset (N=5,000) with a shortest remediation path algorithm; in the second phase, a dataset of 120 students validated the algorithm's effectiveness, with Bootstrap mediation testing of cognitive load and a Hidden Markov Model (HMM) analyzing knowledge-state dynamics. The framework demonstrates how Bayesian cognitive diagnosis can optimize [[adaptive-learning|adaptive learning]] paths while making the underlying cognitive-load mechanism empirically testable — identifying cognitive load as the primary mediator (indirect effect 0.28) and [[critical-thinking|Analytical Thinking]] (A5) as the key learning bottleneck.
+> **Synthesis:** Feng and Huang (2026) proposed and validated a [[personalized-learning|personalized learning]] path optimization framework that integrates Bayesian [[cognitive-diagnosis|cognitive diagnosis]], knowledge space theory, and [[cognitive-load-theory|cognitive load]] theory to address the sparsity of large-scale educational data and the lack of empirical testing of the psychological mechanism behind personalized paths. In the first phase, a Bayesian DINA model was trained on the EdNet public dataset (N=5,000) with a shortest remediation path algorithm; in the second phase, a dataset of 120 students validated the algorithm's effectiveness, with Bootstrap mediation testing of cognitive load and a Hidden Markov Model (HMM) analyzing knowledge-state dynamics. The framework demonstrates how Bayesian cognitive diagnosis can optimize [[adaptive-learning|adaptive learning]] paths while making the underlying cognitive-load mechanism empirically testable — identifying cognitive load as the primary mediator (indirect effect 0.28) and [[critical-thinking|Analytical Thinking]] (A5) as the key learning bottleneck.
 
 ## Solving the sparsity problem with Bayesian DINA
 

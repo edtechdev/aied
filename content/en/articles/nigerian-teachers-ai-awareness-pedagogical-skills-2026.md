@@ -2,7 +2,7 @@
 title: "Levels of AI awareness and pedagogical skills among Nigerian teachers: The differentials of gender and teachers’ experience"
 doi: "10.1016/j.caeo.2026.100401"
 created: "2026-10-04T09:06:19-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/nigerian-teachers-ai-awareness-pedagogical-skills-2026.md']
 confidence: medium
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Olurinola and Akintola (2026) report that a stratified random survey of 2,586 [[k-12|secondary school]] teachers across Nigeria's six geopolitical zones measures [[teacher-ai-competency|AI awareness]] and AI [[pedagogy|pedagogical]] skills separately, and finds the two do not travel together. Awareness sits at a moderate level, pedagogical skill markedly lower — conceptual familiarity without the capacity to enact it in teaching. Male teachers reported small advantages on both, and teaching experience did not predict awareness but did predict skill, with early- and mid-career teachers ahead of experienced colleagues. It is one of the largest empirical samples on [[teacher-role|teacher]] [[ai-literacy|AI literacy]] readiness from Sub-Saharan Africa, and it points to structured, pedagogically grounded [[educational-development|professional development]] rather than tool exposure.
+> **Synthesis:** Olurinola and Akintola (2026) report that a stratified random survey of 2,586 [[secondary-education|secondary school]] teachers across Nigeria's six geopolitical zones measures [[teacher-ai-competency|AI awareness]] and AI [[pedagogy|pedagogical]] skills separately, and finds the two do not travel together. Awareness sits at a moderate level, pedagogical skill markedly lower — conceptual familiarity without the capacity to enact it in teaching. Male teachers reported small advantages on both, and teaching experience did not predict awareness but did predict skill, with early- and mid-career teachers ahead of experienced colleagues. It is one of the largest empirical samples on [[teacher-role|teacher]] [[ai-literacy|AI literacy]] readiness from Sub-Saharan Africa, and it points to structured, pedagogically grounded [[educational-development|professional development]] rather than tool exposure.
 
 ## Key Findings
 

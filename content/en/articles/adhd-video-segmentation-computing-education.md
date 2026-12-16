@@ -1,7 +1,7 @@
 ---
 title: "Leveling the Playing Field: Temporal Video Segmentation for Individuals with ADHD in Computing Education"
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [learning-design]
 technology: [llm]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.24612.md']
 confidence: high
 audience: [instructional designers, instructors]
 level: [special education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pimenova, Begel and colleagues evaluate a post-hoc video processing intervention that segments [[video-education|instructional videos]] into single-instruction chunks with fixed pauses, reducing extraneous [[cognitive-offloading|cognitive load]] for learners with [[neurodiversity|ADHD]]. In a within-participants study (17 ADHD, 10 non-ADHD), the intervention improved everyone but had an equalizing effect: ADHD participants' errors and hesitations fell to parity with non-ADHD peers. This is strong evidence for [[universal-design-for-learning|Universal Design for Learning]] via automated content transformation — a task well-suited to AI pipelines. It extends [[neurodivergent-computing-students|Zastudil et al. (2026)]] and [[inclusive-learning|inclusive learning]], complements [[simulation|simulation]] work like [[llm-educational-simulation-adhd|Gonnermann-Müller et al. (2026)]], informs video-based learning design in [[engagement-assessment-video|Leng et al. (2026)]] and [[learning-design|learning design]], within [[cs-education|CS education]].
+> **Synthesis:** Pimenova, Begel and colleagues evaluate a post-hoc video processing intervention that segments [[video-education|instructional videos]] into single-instruction chunks with fixed pauses, reducing extraneous [[cognitive-load-theory|cognitive load]] for learners with [[neurodiversity|ADHD]]. In a within-participants study (17 ADHD, 10 non-ADHD), the intervention improved everyone but had an equalizing effect: ADHD participants' errors and hesitations fell to parity with non-ADHD peers. This is strong evidence for [[universal-design-for-learning|Universal Design for Learning]] via automated content transformation — a task well-suited to AI pipelines. It extends [[neurodivergent-computing-students|Zastudil et al. (2026)]] and [[inclusive-learning|inclusive learning]], complements [[simulation|simulation]] work like [[llm-educational-simulation-adhd|Gonnermann-Müller et al. (2026)]], informs video-based learning design in [[engagement-assessment-video|Leng et al. (2026)]] and [[learning-design|learning design]], within [[cs-education|CS education]].
 
 ## Key Findings
 

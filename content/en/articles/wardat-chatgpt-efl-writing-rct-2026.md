@@ -1,7 +1,7 @@
 ---
 title: "Structured ChatGPT-Assisted Writing Instruction and Academic Writing Performance Among Jordanian EFL University Students"
 created: "2026-11-11T09:10:51-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-10
@@ -34,10 +34,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wardat (2026) reports that the treatment in this trial is structured use, not access. Wardat and Akour randomized Jordanian [[language-learning|EFL]] [[higher-ed|undergraduates]] across four universities into eight weeks of [[writing-education|academic writing]] instruction that either embedded [[generative-ai|ChatGPT]] in guided prompt–[[feedback|feedback]]–revision cycles or ran conventionally, with the same tasks, schedule and assessment in both conditions. The ChatGPT group gained about twelve points on a hundred-point scale; the control group gained about two. Adjusting for baseline left nearly the whole gap standing. A post-intervention model links perceived support from the tool most strongly to [[critical-thinking|critical thinking]], and less strongly to [[self-regulated-learning|self-regulation]] and [[motivation|motivation]] — associations collected after the fact, which the authors decline to read as mechanism. Twenty interviews describe how the tool entered the drafting cycle and where students set their own limits.
+> **Synthesis:** Wardat (2026) reports that the treatment in this trial is structured use, not access. Wardat and Akour randomized Jordanian [[language-learning|EFL]] [[undergraduate-education|undergraduates]] across four universities into eight weeks of [[writing-education|academic writing]] instruction that either embedded [[generative-ai|ChatGPT]] in guided prompt–[[feedback|feedback]]–revision cycles or ran conventionally, with the same tasks, schedule and assessment in both conditions. The ChatGPT group gained about twelve points on a hundred-point scale; the control group gained about two. Adjusting for baseline left nearly the whole gap standing. A post-intervention model links perceived support from the tool most strongly to [[critical-thinking|critical thinking]], and less strongly to [[self-regulated-learning|self-regulation]] and [[motivation|motivation]] — associations collected after the fact, which the authors decline to read as mechanism. Twenty interviews describe how the tool entered the drafting cycle and where students set their own limits.
 
 ## Key Findings
 

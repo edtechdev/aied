@@ -1,7 +1,7 @@
 ---
 title: "Comparing One-Layer and Two-Layer AI Feedback with Human Feedback: The Moderating Role of Feedback Literacy"
 created: "2026-12-13T07:55:24-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/cao-one-layer-two-layer-ai-feedback-2026.md']
@@ -31,6 +31,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Cao et al. (2026) ran a [[rct|randomized experiment]] with 302 US [[higher-ed|college students]] to see whether [[ai-feedback-quality|AI feedback]] could stand in for the fixed written [[feedback]] a large course already provides, and which learners it suits. Students learned a short lesson on the Multimedia Principle and received one of three responses after each try: comments written in advance by educators, AI feedback that gave the answer, an explanation and a next step immediately, or AI feedback that opened with encouragement and hints before revealing the answer on a later attempt. Both AI forms matched the human feedback on the post-test, and the immediate form beat the hint-first form. The difference came from [[feedback-literacy|feedback literacy]]: students who struggle to interpret feedback gained more from either AI form than from the human baseline, while at average literacy the three were equivalent. The comparator is pre-written commentary, not a tutor reading individual work, and the study cannot say why the pattern appeared.
@@ -58,7 +62,7 @@ Feedback literacy did change the comparison. A negative interaction in both AI a
 
 ## How far the result reaches
 
-The mechanism is inferred, not observed. The authors suggest that explicit answer-plus-next-step feedback suits a learner who needs help turning comments into action, while the two-layer design keeps [[productive-failure|productive struggle]] alive with prompts and encouragement. Nothing in the study records whether students read the hints, changed their answers or returned to the material, so the moderation is a pattern in scores between people.
+The mechanism is inferred, not observed. The authors suggest that explicit answer-plus-next-step feedback suits a learner who needs help turning comments into action, while the two-layer design keeps [[desirable-difficulties|productive struggle]] alive with prompts and encouragement. Nothing in the study records whether students read the hints, changed their answers or returned to the material, so the moderation is a pattern in scores between people.
 
 Two features limit the comparison. Feedback literacy was measured with a short scale of modest reliability, so the interaction estimates are indicative. And the perception data — students saying AI feedback helped them feel motivated and reflect — come from one open question coded by a model, with a test the authors call underpowered. The learning scores carry more weight than the survey.
 

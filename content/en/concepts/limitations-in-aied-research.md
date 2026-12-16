@@ -1,7 +1,7 @@
 ---
 title: Limitations in AIEd Research
 created: "2026-08-15T09:18:04-04:00"
-updated: "2026-12-15T16:44:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
@@ -22,6 +22,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Limitations in AIEd research** — the recurring weaknesses and constraints that affect how much confidence we can place in AI-in-education findings, and how readers should interpret them. These cut across individual studies: methodological limitations (generalizability, sample size, validity, self-report), the speed problem (AI and findings date quickly while publication lags), research-practice limitations (reproducibility, FAIR practices, proprietary tools), and weak theory use. Methodological limits are measurable rather than impressionistic: in a critical review of 80 HCI studies of [[critical-thinking|critical thinking]] with AI, 42 (52%) ran no control group and most of the rest relied on self-report, so the field's positive findings rest on designs that cannot separate AI's effect from ordinary [[reflection|reflection]] ([[critical-review-critical-thinking-hci-research-ai-2026|Inie et al., 2026]]). Outcome coding is uneven in the same way: a systematic review of 103 higher-education studies sorted those 103 studies into a four-level outcome typology and placed 56% of it in a single conditional pattern, where confidence and [[motivation|motivation]] rose without a matching gain in durable competence ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi et al., 2026]]).. Recognizing these limits is essential for reading the literature critically and for designing stronger studies.
@@ -31,7 +35,7 @@ ai_assist:
 - How much would you trust a headline like 'AI tutoring boosts learning by 30%' if you learned it came from 30 students in one course at one institution? Generalizability and small samples are recurring limits, so what would you want to know before acting on any single finding?
 - A striking limitation is the 'speed problem': AI evolves faster than findings get published, so a study of one model generation may already describe an obsolete system. How should this change the confidence you place in AI education research?
 - Many studies rely on [[self-report-measures|self-reported]] attitudes and usage, and those accounts carry known distortions. Have you ever answered a survey about your own skills or behavior in a way that didn't match reality? Why do perception-based measures so often diverge from objective performance?
-- Familiar frameworks like [[bloom-taxonomy|Bloom's taxonomy]] are often misread as strict ladders, and even widely used theories like [[cognitive-offloading|cognitive load]] theory have been challenged. When have you seen a theory invoked as settled truth in a context where its own evidence was actually contested?
+- Familiar frameworks like [[bloom-taxonomy|Bloom's taxonomy]] are often misread as strict ladders, and even widely used theories like [[cognitive-load-theory|cognitive load]] theory have been challenged. When have you seen a theory invoked as settled truth in a context where its own evidence was actually contested?
 - Most AI research depends on proprietary, opaque models whose data and updates you cannot inspect. If you cannot verify exactly what model produced a result, how much can you trust claims built on it — and what would make findings more reproducible?
 - If you are an instructor or designer without time to read primary research, how do you decide which AI claims are trustworthy enough to change your practice — given that the literature is fragmented, provisional, and written for researchers?
 

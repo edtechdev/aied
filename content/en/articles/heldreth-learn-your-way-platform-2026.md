@@ -1,7 +1,7 @@
 ---
 title: "An experimental evaluation of an AI-powered interactive learning platform"
 created: "2026-11-11T07:36:47-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -30,10 +30,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Heldreth et al. (2026) report that a structured, AI-generated reading environment produced better recall than the same textbook chapter as a PDF — immediately and again a week later — and students rated it more useful. Heldreth and colleagues randomly assigned 60 US high school students to *Learn Your Way*, which turns the chapter into several formats with embedded quizzes and feedback, or to the PDF. The catch is that the comparison bundled reformatting, practice and choice together: the PDF had no quizzes or feedback, so the trial cannot say which ingredient mattered. Within that limit, [[personalized-learning|personalized]] reading with [[feedback|feedback]] beat a static [[k-12|high school]] textbook, the arrangement many classrooms still default to.
+> **Synthesis:** Heldreth et al. (2026) report that a structured, AI-generated reading environment produced better recall than the same textbook chapter as a PDF — immediately and again a week later — and students rated it more useful. Heldreth and colleagues randomly assigned 60 US high school students to *Learn Your Way*, which turns the chapter into several formats with embedded quizzes and feedback, or to the PDF. The catch is that the comparison bundled reformatting, practice and choice together: the PDF had no quizzes or feedback, so the trial cannot say which ingredient mattered. Within that limit, [[personalized-learning|personalized]] reading with [[feedback|feedback]] beat a static [[secondary-education|high school]] textbook, the arrangement many classrooms still default to.
 
 ## Key Findings
 

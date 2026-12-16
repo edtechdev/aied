@@ -1,7 +1,7 @@
 ---
 title: "EduClaw-Bench: A Long-Horizon Benchmark for Pedagogical LLM Agents with Simulated Learners"
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, curriculum-design]
 technology: [intelligent-tutoring, knowledge-tracing, llm, simulation, student-modeling]
@@ -15,9 +15,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Lee et al. (2026) introduce EduClaw-Bench, a **30-day long-horizon [[benchmark|benchmark]]** for [[pedagogy|pedagogical]] LLM agents that places an agent tutor in a sustained relationship with a [[simulation|simulated learner]] grounded in [[knowledge-tracing|knowledge tracing]]. Evaluating 10 agent adapters over three base-model tiers yields two findings that single-session evaluation cannot reach: **tutoring quality belongs to the base model and the agent harness together rather than either alone**, and **almost no combination sustains good tutoring over the full 30-day horizon** — every agent plateaus within 5–10 days far below ideal steady learning. A calibration check (ECE = 0.049) and a live-classroom field study confirm that the simulated learner and its measurements track reality.
+> **Synthesis:** Lee et al. (2026) introduce EduClaw-Bench, a **30-day long-horizon [[benchmark|benchmark]]** for [[pedagogy|pedagogical]] LLM agents that places an agent tutor in a sustained relationship with a [[simulating-students|simulated learner]] grounded in [[knowledge-tracing|knowledge tracing]]. Evaluating 10 agent adapters over three base-model tiers yields two findings that single-session evaluation cannot reach: **tutoring quality belongs to the base model and the agent harness together rather than either alone**, and **almost no combination sustains good tutoring over the full 30-day horizon** — every agent plateaus within 5–10 days far below ideal steady learning. A calibration check (ECE = 0.049) and a live-classroom field study confirm that the simulated learner and its measurements track reality.
 
 ## Abstract
 

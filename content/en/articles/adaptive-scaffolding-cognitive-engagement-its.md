@@ -1,7 +1,7 @@
 ---
 title: "Adaptive scaffolding for cognitive engagement in an intelligent tutoring system"
 created: "2026-08-24T05:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [icap-framework, problem-solving, scaffolding, student-engagement]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, personalized-learning, reinforcement-learning]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -33,7 +37,7 @@ ai_assist:
 
 Effective [[scaffolding|scaffolding]] in [[intelligent-tutoring|intelligent tutoring systems]] depends on learners' [[student-engagement|cognitive engagement]]. The [[icap-framework|ICAP framework]] organizes engagement into four hierarchical modes — Passive, Active, Constructive, and Interactive — in order of increasing engagement and learning, providing a theoretically grounded foundation for designing scaffolding that varies the type of cognitive activity a student performs. Prior work shows consistent learning improvements with increased engagement, but higher engagement levels may demand more prior knowledge or additional scaffolding.
 
-Intelligent tutors commonly use [[problem-based-learning|problem solving (PS)]], where students construct solutions independently, or worked examples, where tutors present step-by-step solutions. While worked examples reduce [[cognitive-offloading|cognitive load]] for novices, detailed guidance becomes redundant as expertise develops — the expertise reversal effect — so more cognitively engaging activities benefit high-expertise students while explicit guidance helps low-expertise students. This motivates the central question of the paper: can learning be optimized by *adaptively* scaffolding cognitive engagement based on evolving student knowledge?
+Intelligent tutors commonly use [[problem-based-learning|problem solving (PS)]], where students construct solutions independently, or worked examples, where tutors present step-by-step solutions. While worked examples reduce [[cognitive-load-theory|cognitive load]] for novices, detailed guidance becomes redundant as expertise develops — the expertise reversal effect — so more cognitively engaging activities benefit high-expertise students while explicit guidance helps low-expertise students. This motivates the central question of the paper: can learning be optimized by *adaptively* scaffolding cognitive engagement based on evolving student knowledge?
 
 The authors draw on two data-driven approaches to [[personalized-learning|personalize]] this choice. [[knowledge-tracing|Bayesian Knowledge Tracing (BKT)]], a foundational [[student-modeling|student modeling]] approach, estimates rule-level mastery from observed performance and is widely used to guide [[learning-design|instructional decisions]]. Deep [[reinforcement-learning|Reinforcement Learning (DRL)]], by contrast, induces [[pedagogy|pedagogical]] policies by optimizing a reward signal, capturing complex temporal dependencies in [[adaptive-learning|adaptive environments]] at the cost of interpretability.
 

@@ -1,7 +1,7 @@
 ---
 title: "Why is AI-generated language so hard to understand?"
 created: "2026-11-05T01:50:00-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 published: "2026-10-21"
 type: article
 evidence_context: non_educational
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-07"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ The explanatory hypothesis is that human language is optimized for communication
 
 ## Why This May Matter for Education
 
-The study measures text, not readers. Its educational value is a design and evaluation warning: a passage can be factually correct and still impose avoidable syntactic and lexical work. For instructors, the practical implication is to test generated explanations with actual students rather than infer clarity from correctness or a readability formula. For developers, it means evaluating output on the constructions the study names and comparing it with a meaning-preserving human paraphrase. What remains untested is whether these features reduce comprehension, raise [[cognitive-psychology|cognitive load]], or widen gaps for multilingual and less fluent readers; those are classroom studies, not findings of this paper.
+The study measures text, not readers. Its educational value is a design and evaluation warning: a passage can be factually correct and still impose avoidable syntactic and lexical work. For instructors, the practical implication is to test generated explanations with actual students rather than infer clarity from correctness or a readability formula. For developers, it means evaluating output on the constructions the study names and comparing it with a meaning-preserving human paraphrase. What remains untested is whether these features reduce comprehension, raise [[cognitive-load-theory|cognitive load]], or widen gaps for multilingual and less fluent readers; those are classroom studies, not findings of this paper.
 
 ## What this means for practice
 

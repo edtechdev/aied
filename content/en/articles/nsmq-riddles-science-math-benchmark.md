@@ -1,7 +1,7 @@
 ---
 title: "NSMQ Riddles: A Benchmark of Scientific and Mathematical Riddles for Quizzing Large Language Models"
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 technology: [llm, llm-training-and-fine-tuning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2605.07051.md']
 confidence: medium
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Boateng et al. (2026) introduce **NSMQ Riddles**, a benchmark of 1.8K scientific and mathematical riddles drawn from 11 years of Ghana's **National Science and Maths Quiz** — a live TV competition for senior [[k-12|secondary school]] students. This is one of the first AI [[benchmark|benchmarks]] originating from the **[[global-south|Global South]]** for educational evaluation.
+> **Synthesis:** Boateng et al. (2026) introduce **NSMQ Riddles**, a benchmark of 1.8K scientific and mathematical riddles drawn from 11 years of Ghana's **National Science and Maths Quiz** — a live TV competition for senior [[secondary-education|secondary school]] students. This is one of the first AI [[benchmark|benchmarks]] originating from the **[[global-south|Global South]]** for educational evaluation.
 
 ## Core Contribution
 

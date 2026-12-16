@@ -2,7 +2,7 @@
 title: "Thoughtless use of generative artificial intelligence and college students' self-directed learning: a multi-group SEM analysis of gender differences"
 doi: "10.1038/s41598-026-54337-y"
 created: "2026-08-20T06:30:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [motivation, self-directed-learning, self-efficacy, self-regulated-learning]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/genai-thoughtless-use-self-directed-learning-2026.md']
 confidence: high
 audience: [instructors, institutions, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhao & Gu (2026), grounded in Social Cognitive Theory, survey 487 [[higher-ed|undergraduates]] in Henan Province, China, and use multi-group SEM to show that the **thoughtless use of [[generative-ai|generative AI]] (TUGA)** — adopting AI answers without [[critical-thinking|critically]] evaluating or understanding them — significantly undermines [[self-directed-learning|self-directed learning (SDL)]]. This negative effect operates both directly and through the partial mediation of [[self-efficacy|self-efficacy (SE)]] and [[motivation|motivation]]. Multi-group analysis reveals substantial **gender differences**: the negative impact of thoughtless use on motivation was stronger for male students, while effects on self-efficacy were stronger for female students.
+> **Synthesis:** Zhao & Gu (2026), grounded in Social Cognitive Theory, survey 487 [[undergraduate-education|undergraduates]] in Henan Province, China, and use multi-group SEM to show that the **thoughtless use of [[generative-ai|generative AI]] (TUGA)** — adopting AI answers without [[critical-thinking|critically]] evaluating or understanding them — significantly undermines [[self-directed-learning|self-directed learning (SDL)]]. This negative effect operates both directly and through the partial mediation of [[self-efficacy|self-efficacy (SE)]] and [[motivation|motivation]]. Multi-group analysis reveals substantial **gender differences**: the negative impact of thoughtless use on motivation was stronger for male students, while effects on self-efficacy were stronger for female students.
 
 ## Key Findings
 

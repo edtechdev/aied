@@ -1,7 +1,7 @@
 ---
 title: "Examining Variation in How Guided AI Tutors Resolve Student Impasses"
 created: "2026-10-01T09:06:32-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/guided-ai-tutor-impasse-resolution-2026.md']
 confidence: high
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -44,7 +48,7 @@ LLM tutors are governed largely by [[prompt-engineering|natural-language system 
 
 ## When questioning stops working
 
-Next-turn recovery fell steadily with impasse depth. Scripted questions were associated with a 20-percentage-point higher recovery rate at onset but only 3 points by the fourth impasse turn, and follow-up questions fell from +15 to +3 points, while [[feedback|addressing the student's incorrect answer]] rose from +5 to +12. A first scripted question at onset was followed by recovery in 55.5% of cases, but a scripted question repeated after another recovered only 28.1%; switching instead to the error recovered 39.8%. This qualifies work on [[scaffolding|scaffolding]] and [[productive-failure|productive struggle]]: eliciting reasoning helps when an impasse first appears, but continuing to elicit after repeated failure tracks with less recovery — consistent with contingent tutoring that becomes more specific after failure.
+Next-turn recovery fell steadily with impasse depth. Scripted questions were associated with a 20-percentage-point higher recovery rate at onset but only 3 points by the fourth impasse turn, and follow-up questions fell from +15 to +3 points, while [[feedback|addressing the student's incorrect answer]] rose from +5 to +12. A first scripted question at onset was followed by recovery in 55.5% of cases, but a scripted question repeated after another recovered only 28.1%; switching instead to the error recovered 39.8%. This qualifies work on [[scaffolding|scaffolding]] and [[desirable-difficulties|productive struggle]]: eliciting reasoning helps when an impasse first appears, but continuing to elicit after repeated failure tracks with less recovery — consistent with contingent tutoring that becomes more specific after failure.
 
 ## Where students get stuck — and who leaves
 
@@ -61,7 +65,7 @@ Impasses were concentrated at the start of planning: more than half occurred whi
 - The authentic dialogue analyses are observational, so tutor-move associations with recovery are not causal, and the controlled comparison examines response [[educational-policy-ai|policies]], not student outcomes.
 - Greater impasse depths represent the subset of episodes still unresolved at earlier turns, so depth-dependent effects may partly reflect a changing mix of persistent impasses rather than persistence itself.
 - Recovery captures only next-turn correctness, not longer-term learning, and the corpus was coded with a human-validated LLM pipeline rather than exhaustive human annotation.
-- Generalizability is limited to a single guided tutor in one [[higher-ed|undergraduate]] chemistry setting.
+- Generalizability is limited to a single guided tutor in one [[undergraduate-education|undergraduate]] chemistry setting.
 
 ## Citation
 

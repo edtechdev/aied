@@ -2,7 +2,7 @@
 title: "Reconsidering the use of oral exams and assessments: An old way to move into a new future"
 doi: "10.3102/0013189X251333638"
 created: "2026-08-19T17:10:00-04:00"
-updated: "2026-09-23T08:37:10-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [critical-thinking]
 technology: [generative-ai]
@@ -12,8 +12,13 @@ level: [higher ed, k 12]
 sources: ['raw/papers/fenton-oral-exams-ai-authentic-assessment-2025.md']
 confidence: high
 audience: [instructors, assessment designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
-> **Synthesis:** Fenton (2025) makes the case that oral exams and assessments deserve renewed attention as an **[[authentic-assessment|authentic assessment]]** strategy in the face of [[generative-ai|generative AI]]. Arguing that the real-time, interactive nature of an oral [[assessment|assessment]] prevents students from using AI to generate and memorize answers, the article reviews the history, types, benefits, challenges, and practical recommendations for [[oral-assessment|oral assessments]] across high school and [[higher-ed|higher education]]. Key benefits include [[personalized-learning|personalization]], authenticity, work-readiness, deeper knowledge, and the preservation of [[academic-integrity|academic integrity]]; key challenges include scheduling, anxiety, and potential [[equity-in-ai-education|bias]].
+> **Synthesis:** Fenton (2025) makes the case that oral exams and assessments deserve renewed attention as an **[[authentic-assessment|authentic assessment]]** strategy in the face of [[generative-ai|generative AI]]. Arguing that the real-time, interactive nature of an oral [[assessment|assessment]] prevents students from using AI to generate and memorize answers, the article reviews the history, types, benefits, challenges, and practical recommendations for [[oral-assessment|oral assessments]] across high school and [[higher-ed|higher education]]. Key benefits include [[personalized-learning|personalization]], authenticity, work-readiness, deeper knowledge, and the preservation of [[academic-integrity|academic integrity]]; key challenges include scheduling, anxiety, and potential [[bias-mitigation|bias]].
 
 ## Key Findings
 - **Oral assessments reduce AI-related academic integrity issues** because the real-time, interactive format prevents students from using AI to generate answers and memorize them ahead of time, particularly when questions are unknown in advance (drawing on Nikolic et al., 2023).

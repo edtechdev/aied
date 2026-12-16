@@ -1,7 +1,7 @@
 ---
 title: "A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential"
 created: "2026-07-15T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [active-learning, scaffolding]
 technology: [generative-ai, llm, llm-training-and-fine-tuning, personalized-learning]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -48,7 +52,7 @@ Post-lesson [[self-report-measures|questionnaires]] on 5-point scales yielded 22
 ## What this means for practice
 
 - **Instructors.** Replace instructor-voice video with TTS narration where production time is the bottleneck. In a quasi-experiment with 245 first-year high school students, the three formats were statistically equivalent on comprehension, concentration, and overall evaluation.
-- **Instructors.** Choose dialogue-format narration when comprehension is the priority: dialogue TTS beat single-speaker TTS on comprehension, cognitive engagement, and being able to explain the content to a friend, with all differences surviving correction for multiple comparisons. Select the mode to match the objective — keep single-speaker narration where clarity and low [[cognitive-offloading|cognitive load]] dominate — and do not expect the format to implement cognitive apprenticeship on its own, since fading is not realized in the generated dialogue.
+- **Instructors.** Choose dialogue-format narration when comprehension is the priority: dialogue TTS beat single-speaker TTS on comprehension, cognitive engagement, and being able to explain the content to a friend, with all differences surviving correction for multiple comparisons. Select the mode to match the objective — keep single-speaker narration where clarity and low [[cognitive-load-theory|cognitive load]] dominate — and do not expect the format to implement cognitive apprenticeship on its own, since fading is not realized in the generated dialogue.
 - **Designers.** Accept the trade-off knowingly: single TTS was rated significantly more natural, so reserve the Expert-×-Novice dialogue format for material where its framing does work that audio polish cannot, and offset the multiple-speaker load with the pauses, subtitles, and speaker-name overlays the authors recommend.
 - **Software developers.** Keep the educator review gate at every one of the three pipeline stages — slide generation, narration scripting, and TTS rendering — because the system's value rests on staged human supervision rather than one-shot automation, a [[human-in-the-loop-ai|human-in-the-loop]] pattern for [[video-education|instructional video]] rather than an argument for removing teachers. Treat listenability as an engineering requirement: optimize the script at the prompt level, because human-written narration uses written-language structures that TTS renders awkwardly, and measure the instructor effort each stage costs.
 - **Software developers.** Check prior-knowledge balance before claiming a format effect: 66.0% of the dialogue group reported knowing "nothing at all" about the content versus 34.1% of the single-TTS group, a large and significant imbalance the authors treat as making the dialogue advantage conservative. Pilot the pipeline with further populations, such as university students and vocational trainees, before generalizing beyond first-year high schoolers.

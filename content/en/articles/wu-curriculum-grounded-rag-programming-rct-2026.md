@@ -1,7 +1,7 @@
 ---
 title: "Curriculum-grounded retrieval-augmented generation in programming education: Response quality, student perceptions, and performance in a randomized controlled trial"
 created: "2026-12-02T07:33:00-05:00"
-updated: "2026-12-15T13:38:30-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Wu, T.-T.", "Lee, H.-Y."]
 published: "2026"
@@ -34,6 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Wu and Lee randomized first-year undergraduates in an introductory [[cs-education|Python course]] at a Taiwanese public [[higher-ed|university]] to a curriculum-grounded [[conversational-ai|chatbot]] or a standard [[llm|large language model]] chatbot that shared the model, messaging interface and [[pedagogy|pedagogical]] prompt. The treatment bundled retrieval over course materials, source citation, curricular constraints, a structured response format and uncertainty signaling, so the trial estimates the bundle rather than any one feature. On sampled query-response pairs, out-of-scope constructs fell from 38% to 7% and expert-rated [[curriculum-design|curriculum alignment]] rose; grounded students also submitted projects sooner and passed more tests. The study shows what grounding a course chatbot can buy when the alternative is an equally fluent general model, though the authors attribute no gain to a single feature.
@@ -50,7 +54,7 @@ Most work on [[rag|retrieval-augmented generation]] treats retrieval as a remedy
 
 ## Dispersion is a scope problem
 
-The warrant is [[cognitive-offloading|cognitive load]]. A novice handed five alternatives for slicing a string must read, evaluate and reconcile material the instructor has not taught; those demands are extraneous, arising from presentation rather than difficulty.
+The warrant is [[cognitive-load-theory|cognitive load]]. A novice handed five alternatives for slicing a string must read, evaluate and reconcile material the instructor has not taught; those demands are extraneous, arising from presentation rather than difficulty.
 
 Two patterns fit that account without testing it: the alignment advantage was largest for data structures (d = 2.68) and smallest for control structures (d = 1.85), and the submission gap widened from d = 0.52 in Week 2 to d = 1.15 in Week 7 as projects grew harder. Load itself was never measured, so what survives is a measurement consequence: scoring only factual error will call the two systems closer than they are.
 

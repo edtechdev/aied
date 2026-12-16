@@ -1,7 +1,7 @@
 ---
 title: "Vibe-Coded Classroom Examples"
 created: "2026-11-16T20:05:00-05:00"
-updated: "2026-11-16T20:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "José Antonio Bowen's gallery of just over thirty classroom simulations, games and visualizations that educators built by prompting an AI model, sorted by discipline, with the two-round prompt and pre-share checklist he uses to build one."
 url: https://weteachwithai.com/vibe-coding/
@@ -21,6 +21,10 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
 ---
@@ -35,7 +39,7 @@ The second half is a build procedure. Bowen's first prompt asks for five ideas, 
 
 ## Who it is for
 
-Instructors in any discipline who want a worked example of their own kind of tool before building one, and [[learning-design|instructional designers]] deciding what a tool should make a student do rather than what it should display. Faculty developers running workshops get a ready set of examples and prompts, and courses teaching [[ai-literacy|AI literacy]] through building get both the artifacts and the caution that comes with them.
+Instructors in any discipline who want a worked example of their own kind of tool before building one, and [[stakeholders|instructional designers]] deciding what a tool should make a student do rather than what it should display. Faculty developers running workshops get a ready set of examples and prompts, and courses teaching [[ai-literacy|AI literacy]] through building get both the artifacts and the caution that comes with them.
 
 ## Notes and caveats
 

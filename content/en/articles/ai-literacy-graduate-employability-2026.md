@@ -2,7 +2,7 @@
 title: "AI literacy and graduate employability in the age of artificial intelligence: The mediating role of career adaptability and the moderating role of growth mindset"
 doi: "10.1016/j.ssaho.2026.103551"
 created: "2026-10-04T05:35:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ai-literacy-graduate-employability-2026.md']
 confidence: medium
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Hendrawan and Lestari (2026) report that a survey of 455 final-year [[higher-ed|undergraduates]] in Jakarta finds that [[ai-literacy|AI literacy]] travels to employment prospects by a specific route: it raises [[career-development-and-readiness|career adaptability]], and adaptability in turn is what students read as employability. The direct path is strong on its own, but the mediation result is the paper's argument — technical fluency matters because it strengthens the capacity to adapt, not as a credential in itself. The expected moderator, [[mindset|growth mindset]], did nothing: it neither strengthened nor weakened any path.
+> **Synthesis:** Hendrawan and Lestari (2026) report that a survey of 455 final-year [[undergraduate-education|undergraduates]] in Jakarta finds that [[ai-literacy|AI literacy]] travels to employment prospects by a specific route: it raises [[career-development-and-readiness|career adaptability]], and adaptability in turn is what students read as employability. The direct path is strong on its own, but the mediation result is the paper's argument — technical fluency matters because it strengthens the capacity to adapt, not as a credential in itself. The expected moderator, [[mindset|growth mindset]], did nothing: it neither strengthened nor weakened any path.
 
 ## Key Findings
 

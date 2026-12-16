@@ -2,7 +2,7 @@
 title: "Teacher education for artificial intelligence literacy through a self-determination theory perspective"
 doi: "10.1080/02619768.2026.2621848"
 created: "2026-08-10T17:33:14-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-ai-competency]
 pedagogy: [motivation, professional-training, self-determination-theory]
@@ -13,9 +13,14 @@ level: [secondary, higher ed, k 12]
 sources: ['raw/papers/10.1080_02619768.2026.2621848.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chiu, Bali, Tondeur, Howard, and Chan (2026) apply [[self-determination-theory|self-determination theory]] (SDT) to investigate how need-supportive [[educational-development|professional development]] (PD) impacts teachers' [[ai-literacy|AI literacy]], attitudes, anxiety, and [[student-engagement|engagement]] in online professional learning communities (PLCs). Using a sequential [[mixed-methods-research|mixed-methods]] approach with 382 [[k-12|secondary school]] teachers, they found that need-supportive PD enhances AI literacy and fosters sustained behavioral engagement in PLCs, with AI literacy emerging as the key cognitive driver of sustained participation. [[qualitative-research|Qualitative]] analysis identified nine specific design strategies for PD that satisfy teachers' needs for autonomy, competence, and relatedness — bridging the often-overlooked connection between isolated PD and PLCs to support the scaling and [[sustainability|sustainability]] of teacher AI learning.
+> **Synthesis:** Chiu, Bali, Tondeur, Howard, and Chan (2026) apply [[self-determination-theory|self-determination theory]] (SDT) to investigate how need-supportive [[educational-development|professional development]] (PD) impacts teachers' [[ai-literacy|AI literacy]], attitudes, anxiety, and [[student-engagement|engagement]] in online professional learning communities (PLCs). Using a sequential [[mixed-methods-research|mixed-methods]] approach with 382 [[secondary-education|secondary school]] teachers, they found that need-supportive PD enhances AI literacy and fosters sustained behavioral engagement in PLCs, with AI literacy emerging as the key cognitive driver of sustained participation. [[qualitative-research|Qualitative]] analysis identified nine specific design strategies for PD that satisfy teachers' needs for autonomy, competence, and relatedness — bridging the often-overlooked connection between isolated PD and PLCs to support the scaling and [[sustainability|sustainability]] of teacher AI learning.
 
 ## Key Findings
 

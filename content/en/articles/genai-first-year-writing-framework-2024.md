@@ -2,7 +2,7 @@
 title: "Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future"
 source_url: "https://doi.org/10.1016/j.compcom.2024.102827"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/genai-first-year-writing-framework-2024.md']
@@ -26,9 +26,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cummings et al. (2024) describe a year of teaching [[writing-education|first-year writing]] at the [[higher-ed|University of Mississippi]] with [[generative-ai|generative AI]], beginning in fall 2022 before ChatGPT existed and continuing through the semester that made it unavoidable. They built narrow assignments around one tool at one stage — Elicit for research questions, Fermat for counterarguments, Wordtune for revision — and asked students to reflect on each use. Students found the tools useful for starting ideas, finding sources, anticipating objections and tightening sentences. Given the choice, though, fewer than a quarter kept using them: they found outputs unreliable, checking slow, and their own voice worth keeping. The authors turn the experience into a four-step routine — define, evaluate, explore, reflect — and treat the low take-up as judgment rather than resistance. It is one program's account of student [[reflection|reflections]], not a test of [[learning-gains|learning gains]]. It is also a snapshot of the first year, when the tools were weaker and stranger than the ones students meet now.
+> **Synthesis:** Cummings et al. (2024) describe a year of teaching [[composition|first-year writing]] at the [[higher-ed|University of Mississippi]] with [[generative-ai|generative AI]], beginning in fall 2022 before ChatGPT existed and continuing through the semester that made it unavoidable. They built narrow assignments around one tool at one stage — Elicit for research questions, Fermat for counterarguments, Wordtune for revision — and asked students to reflect on each use. Students found the tools useful for starting ideas, finding sources, anticipating objections and tightening sentences. Given the choice, though, fewer than a quarter kept using them: they found outputs unreliable, checking slow, and their own voice worth keeping. The authors turn the experience into a four-step routine — define, evaluate, explore, reflect — and treat the low take-up as judgment rather than resistance. It is one program's account of student [[reflection|reflections]], not a test of [[learning-gains|learning gains]]. It is also a snapshot of the first year, when the tools were weaker and stranger than the ones students meet now.
 
 ## Key Findings
 

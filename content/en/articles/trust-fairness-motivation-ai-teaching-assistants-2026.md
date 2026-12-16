@@ -2,7 +2,7 @@
 title: "How trust prospectively predicts perceived fairness and learning motivation toward AI teaching assistants: a three-wave within-person longitudinal study"
 doi: "10.3389/fpsyg.2026.1900061"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [motivation, self-determination-theory]
 technology: [pedagogical-agent]
@@ -17,9 +17,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Fu and Ouyang (2026) report that a three-wave prospective longitudinal study of 450 [[higher-ed|undergraduates]] in China used a random-intercept cross-lagged panel model to separate stable between-person differences from genuine within-person change in [[trust|trust]], perceived fairness and learning [[motivation|motivation]] toward AI teaching assistants. Trust change consistently came temporally before fairness change, with ability trust the strongest antecedent, while the reverse fairness-to-trust paths were absent — an asymmetric pattern rather than mutual reinforcement. Perceived fairness in turn carried part of the trust effect through to motivation, and procedural justice was the fairness dimension most closely tied to intrinsic rather than extrinsic motivation, though the authors call this a graded difference rather than a confirmed dissociation. Because the design is observational, the paper offers early ability-trust building and procedural transparency as candidate design levers, not proven interventions.
+> **Synthesis:** Fu and Ouyang (2026) report that a three-wave prospective longitudinal study of 450 [[undergraduate-education|undergraduates]] in China used a random-intercept cross-lagged panel model to separate stable between-person differences from genuine within-person change in [[trust|trust]], perceived fairness and learning [[motivation|motivation]] toward AI teaching assistants. Trust change consistently came temporally before fairness change, with ability trust the strongest antecedent, while the reverse fairness-to-trust paths were absent — an asymmetric pattern rather than mutual reinforcement. Perceived fairness in turn carried part of the trust effect through to motivation, and procedural justice was the fairness dimension most closely tied to intrinsic rather than extrinsic motivation, though the authors call this a graded difference rather than a confirmed dissociation. Because the design is observational, the paper offers early ability-trust building and procedural transparency as candidate design levers, not proven interventions.
 
 ## Key Findings
 

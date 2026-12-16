@@ -1,7 +1,7 @@
 ---
 title: A Tool-Invariant Framework for Teaching and Assessing Computational Methods in the Age of Agentic AI
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-09-23T08:37:10-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, cognitive-offloading, computational-thinking]
 technology: [generative-ai]
@@ -14,6 +14,11 @@ sources: ['raw/papers/arxiv-2026-tool-invariant-framework.md']
 confidence: high
 discipline: [physics education, language learning]
 methods: [ai-ed-evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Across the centuries-long migration of mechanical work from human to tool — fingers → pencil → calculator → Python → [[agentic-ai|agent]] — Engelhardt argues that what a learner must know is **tool-invariant**. Five pillars (inputs/outputs, method concept, terminology, sensemaking, operating the tool) stay stable while only their *content* and *weight* shift. Because AI-generated [[simulation|simulations]] are opaque **and bespoke** (validated by no community), [[critical-thinking|verification]] becomes the load-bearing skill and the artifact no longer certifies the student. The constructive response pairs **AI-free in-class coding quizzes** with **oral defenses of comment-stripped, AI-assisted work**, gated on a verification dimension — design prescriptions that largely await Fall 2026 cohort validation.
@@ -64,7 +69,7 @@ Posing the problem · choosing & owning the physical model/assumptions · the pr
 ## Teaching practices
 
 - **White-box, then black-box** (Buchberger): study a method transparently (hand-code the 15-line Euler integrator, watch it fail at large dt) *before* delegating. Dissolves the "must code vs. need not code" debate — both true at different rungs, tied to [[scaffolding|scaffolding]] theory.
-- **Error injection:** give students subtly-wrong agent output (sign error, dt too large, wrong potential); grade the *diagnosis*. Trains reading code one didn't write — a core response to [[ai-misuse-learning-harm|over-reliance]].
+- **Error injection:** give students subtly-wrong agent output (sign error, dt too large, wrong potential); grade the *diagnosis*. Trains reading code one didn't write — a core response to [[cognitive-offloading|over-reliance]].
 - **Motivation over prohibition:** a [[guardrails|guardrailed tutor]] helped engaged students but was useless to answer-seekers ("an unguardrailed model is two browser tabs away"). Framing: homework is the gym, not the job; AI is a forklift at the gym. Design for [[motivation|motivation]], not bans — echoing [[self-regulated-learning|self-regulated learning]] and [[help-seeking|help-seeking]] theory.
 - Term "**comprehension debt**" (gap between code a system contains and code its maintainers understand) imported from software engineering as a risk of AI-assisted production, connecting to [[cognitive-offloading|cognitive offloading]].
 

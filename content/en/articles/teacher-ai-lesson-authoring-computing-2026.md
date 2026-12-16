@@ -1,7 +1,7 @@
 ---
 title: "From Instructional Intent to Classroom-Ready Lessons: Investigating Teacher-AI Collaboration in Lesson Authoring for Secondary Computing Education"
 created: "2026-10-12T09:30:00-04:00"
-updated: "2026-10-12T09:30:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [teacher-role, teacher-ai-competency, human-ai-collaboration]
 pedagogy: [pedagogical-partnerships, professional-training]
@@ -20,9 +20,13 @@ ai_assist:
     role: drafting
     date: "2026-10-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Yasir and colleagues ask how [[generative-ai|generative AI]] should fit into [[k-12|secondary]] computing teachers' [[discipline-specific-aied|subject-specific]] authoring, a question the lesson-planning literature has mostly studied with general-purpose [[conversational-ai|chatbots]]. Eight secondary computing teachers took part in two complementary qualitative studies: four focus groups about their existing practice and a think-aloud study in which LessonBuilder, a structured AI-supported authoring system, served as a research probe. Teachers selectively delegated tasks and kept the judgment of classroom readiness for themselves. The think-aloud sessions showed that inspecting AI-generated materials made teachers clarify and refine their instructional intentions, so authoring became a continuing negotiation between what the [[teacher-role|teacher]] intended and what the model produced. The authors synthesize a conceptual model of that coordination and derive [[learning-design|design]] recommendations for keeping the teacher in control.
+> **Synthesis:** Yasir and colleagues ask how [[generative-ai|generative AI]] should fit into [[secondary-education|secondary]] computing teachers' [[discipline-specific-aied|subject-specific]] authoring, a question the lesson-planning literature has mostly studied with general-purpose [[conversational-ai|chatbots]]. Eight secondary computing teachers took part in two complementary qualitative studies: four focus groups about their existing practice and a think-aloud study in which LessonBuilder, a structured AI-supported authoring system, served as a research probe. Teachers selectively delegated tasks and kept the judgment of classroom readiness for themselves. The think-aloud sessions showed that inspecting AI-generated materials made teachers clarify and refine their instructional intentions, so authoring became a continuing negotiation between what the [[teacher-role|teacher]] intended and what the model produced. The authors synthesize a conceptual model of that coordination and derive [[learning-design|design]] recommendations for keeping the teacher in control.
 
 ## Key Findings
 1. **Teachers delegated selectively and kept the final judgment.** All eight described limiting what they asked AI to do, and every one treated classroom readiness as their own decision rather than something the model could certify.

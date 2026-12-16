@@ -1,7 +1,7 @@
 ---
 title: "How Should I Incorporate AI Literacy into My Course?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-20T07:39:42-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -55,7 +59,7 @@ Requiring process artifacts is the cheap fix. The dialogue history, a reflection
 
 ## Put points on the critique
 
-Students can annotate an AI response for factual errors, unsupported claims, bias, missing perspectives, inappropriate confidence or weak disciplinary reasoning. They can hold it against the readings, the empirical evidence, professional standards or the course [[assessment|rubric]].
+Students can annotate an AI response for factual errors, unsupported claims, bias, missing perspectives, inappropriate confidence or weak disciplinary reasoning. They can hold it against the readings, the empirical evidence, professional standards or the course [[rubrics|rubric]].
 
 The pattern worth building a task around is plausible but imperfect output plus a student in the critic's or editor's chair. Finding the mistakes is one of the more reliable routes to calibration and [[critical-thinking|higher-order thinking]].
 

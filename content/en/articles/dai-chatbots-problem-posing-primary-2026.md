@@ -2,7 +2,7 @@
 title: "Inquiry-based learning in STEM education: the impact of generative AI-based chatbots on primary school students' problem posing ability in science"
 doi: "10.1186/s40594-026-00631-0"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [inquiry-based-learning]
 technology: [conversational-ai, generative-ai, learning-analytics]
@@ -19,9 +19,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Dai et al. (2026) of 97 Chinese third-graders, split by class, compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] improved problem quality and overall problem posing ability, produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-offloading|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
+> **Synthesis:** Dai et al. (2026) of 97 Chinese third-graders, split by class, compared [[generative-ai|GenAI]]-based [[conversational-ai|chatbots]] against search engines for fostering science problem posing in [[inquiry-based-learning|inquiry-based learning]]. [[conversational-ai|Chatbots]] improved problem quality and overall problem posing ability, produced a more integrated epistemic [[network-analysis|network structure]] (ENA), and reduced [[cognitive-load-theory|cognitive load]] while raising [[technology-acceptance-model|technology acceptance]].
 
 ## Key Findings
 
@@ -32,7 +36,7 @@ ai_assist:
 
 ## What this means for practice
 
-- **Instructors.** Use the chatbot to scaffold the questioning phase of [[inquiry-based-learning|inquiry]], not to supply answers: the chatbot group improved the *quality* of posed problems and total problem posing ability while reporting lower [[cognitive-offloading|cognitive load]].
+- **Instructors.** Use the chatbot to scaffold the questioning phase of [[inquiry-based-learning|inquiry]], not to supply answers: the chatbot group improved the *quality* of posed problems and total problem posing ability while reporting lower [[cognitive-load-theory|cognitive load]].
 - **Instructors.** Structure inquiry in progressive rounds: both groups improved problem posing across three rounds of problem-based inquiry and the chatbot amplified the effect, so pair sustained dialogue with a repeated questioning cycle rather than a one-off task.
 - **Curriculum designers.** Choose conversational dialogue over keyword retrieval when the goal is [[metacognition|questioning]]: the chatbot's "questioning–answering–follow-up questioning" cycle is what distinguished it from the search-engine group's one-way retrieval.
 - **Curriculum designers.** Keep the search engine as a legitimate alternative for simple information lookup: this study found no significant difference between the groups in the number or category of posed questions, only in their quality.

@@ -1,7 +1,7 @@
 ---
 title: Assessing the Impact and Underlying Pathways of Sequenced AI Feedback on Student Learning
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -14,6 +14,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -59,7 +63,7 @@ This study challenges the prevailing intuition that more scaffolded, autonomy-su
 1. **Engagement ≠ learning**: User satisfaction and behavioral engagement are not reliable proxies for learning gains — designers must measure learning outcomes directly
 2. **Limit resubmission loops**: Systems should cap hint requests or require [[reflection|reflection]] between attempts to prevent trial-and-error gaming
 3. **Strategic blending**: Consider providing direct corrective feedback first, with optional encouragement and hints available on demand rather than as a mandatory sequence
-4. **[[cognitive-offloading|Cognitive load]] management**: The higher mental effort induced by sequenced feedback did not aid learning — design should channel effort toward understanding rather than navigation
+4. **[[cognitive-load-theory|Cognitive load]] management**: The higher mental effort induced by sequenced feedback did not aid learning — design should channel effort toward understanding rather than navigation
 
 ## Connection to Existing Knowledge Base
 

@@ -1,7 +1,7 @@
 ---
 title: "The temptation of the silver platter: Preventing the sidestep and normalising the productive struggle"
 created: "2026-11-30T08:08:52-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Griffin, H.", "James, T."]
 published: "2025"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Griffin and James set out to explain why [[generative-ai|generative AI]], Grammarly, Studiosity and [[assessment|assessment]] exemplars all invite the same failure: each can supply the response a student was supposed to build, so the [[productive-failure|productive struggle]] that develops judgment never happens. Working from learning theory rather than data, they name that move the sidestep and put it in one category with any other product-oriented use of a tool. Their answer is the Responsible Use of Educational Tools Thinking Framework, a four-stage sequence inside an assessment task that makes the student's own draft the precondition for tool use, taught through an educator's explicit think-aloud. The contribution is the ordering rather than a new tool: it turns "use AI responsibly" into a checkable point in the process.
+> **Synthesis:** Griffin and James set out to explain why [[generative-ai|generative AI]], Grammarly, Studiosity and [[assessment|assessment]] exemplars all invite the same failure: each can supply the response a student was supposed to build, so the [[desirable-difficulties|productive struggle]] that develops judgment never happens. Working from learning theory rather than data, they name that move the sidestep and put it in one category with any other product-oriented use of a tool. Their answer is the Responsible Use of Educational Tools Thinking Framework, a four-stage sequence inside an assessment task that makes the student's own draft the precondition for tool use, taught through an educator's explicit think-aloud. The contribution is the ordering rather than a new tool: it turns "use AI responsibly" into a checkable point in the process.
 
 Assessment in [[higher-ed|higher education]] asks for an artifact — an essay, a report, a worked solution — and that artifact can now be produced without the thinking it is meant to evidence. Purchased essays and copied sources have always made this possible; what changed is that the tools which help a student write also finish the work, and institutions recommend them rather than forbid them. Grammar checkers, exemplars, writing-feedback services and chatbots all arrive as support, and the difference between support and substitution leaves no trace in the submitted file.
 
@@ -47,7 +51,7 @@ Assessment in [[higher-ed|higher education]] asks for an artifact — an essay, 
 
 ## How the sidestep works
 
-The paper's account of [[productive-failure|productive struggle]] is a chain rather than a mood: a student meets a problem or a gap in their knowledge, explores candidate solutions, judges them for efficacy, then applies what survived to an unfamiliar situation (Lynch et al., 2022, as cited). The chain yields a solution and, alongside it, a record of where the student's mental model was wrong. The second product is the learning, and it is the one a tool can delete without anyone noticing, because the submitted answer is the only thing the course inspects.
+The paper's account of [[desirable-difficulties|productive struggle]] is a chain rather than a mood: a student meets a problem or a gap in their knowledge, explores candidate solutions, judges them for efficacy, then applies what survived to an unfamiliar situation (Lynch et al., 2022, as cited). The chain yields a solution and, alongside it, a record of where the student's mental model was wrong. The second product is the learning, and it is the one a tool can delete without anyone noticing, because the submitted answer is the only thing the course inspects.
 
 Sidestepping is therefore the removal of a step rather than laziness. If the response arrives before the student has generated a candidate of their own, there is nothing to compare it against, no discrepancy to register, and no occasion to revise a model. Ordinary [[cognitive-offloading|cognitive offloading]] — a calculator, a citation manager — leaves the learner holding the problem and outsources a procedure. The sidestep outsources the problem itself. The authors cite Kasneci et al. (2023, p. 5) for the consequence: failing to persist in the struggle in favor of product-generating tools "could negatively impact their critical thinking and problem-solving skills."
 

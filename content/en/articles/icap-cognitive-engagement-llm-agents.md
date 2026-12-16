@@ -1,7 +1,7 @@
 ---
 title: "Measuring Cognitive Engagement in Collaborative Discourse with an Extended ICAP Framework: Comparing Human Annotation, In-Context Learning, and Reflective LLM Agents"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [collaborative-learning, metacognition, student-ai-interaction]
 technology: [intelligent-tutoring, learning-analytics, llm]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -41,7 +45,7 @@ LLMs have increasingly been used as scalable tools for text-based labeling in ps
 
 ## Method
 
-Cognitive engagement was measured during a logical-inference task in which three-person groups of [[higher-ed|undergraduates]] inferred hidden numerical assignments (letters A–J mapped to digits 0–9) through iterative trials of arithmetic expressions and guesses, with immediate [[feedback|feedback]]. The final dataset comprised **42 group conversations** (averaging ~11 minutes and six trials each).
+Cognitive engagement was measured during a logical-inference task in which three-person groups of [[undergraduate-education|undergraduates]] inferred hidden numerical assignments (letters A–J mapped to digits 0–9) through iterative trials of arithmetic expressions and guesses, with immediate [[feedback|feedback]]. The final dataset comprised **42 group conversations** (averaging ~11 minutes and six trials each).
 
 **Human annotation.** Two trained annotators classified engagement on the 7-point scale at trial level across three refinement stages. Stage 1 (videos 1–10) involved the first author mediating criteria development (Criteria Version 1); Stage 2 (videos 11–31) had annotators work independently, meeting after every two videos; Stage 3 (videos 32–42) applied a more detailed Criteria Version 2 with explicit codebook justifications. Disagreements were resolved through consensus.
 

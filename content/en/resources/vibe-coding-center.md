@@ -1,7 +1,7 @@
 ---
 title: "Vibe-Coding Center"
 created: "2026-11-13T08:43:40-05:00"
-updated: "2026-11-24T09:45:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "An educator's field guide to building a static educational website with an AI coding assistant: four Markdown instruction files for design, security, student privacy and repair, plus a library of agent-ready skills and a downloadable bundle."
 url: https://mguhlin.github.io/vcc/
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
 ---
@@ -39,7 +43,7 @@ The companion [EduSynth Hub examples](https://mguhlin.github.io/funquiz/examples
 
 ## Who it is for
 
-Teachers and [[learning-design|instructional designers]] in [[k-12]] and [[higher-ed|higher education]] who can describe the tool they want and are willing to check what the assistant produced. It also suits a department that wants one shared checklist before anyone publishes a student-facing tool, and instructors teaching [[ai-literacy|AI literacy]] through building rather than through critique.
+Teachers and [[stakeholders|instructional designers]] in [[k-12]] and [[higher-ed|higher education]] who can describe the tool they want and are willing to check what the assistant produced. It also suits a department that wants one shared checklist before anyone publishes a student-facing tool, and instructors teaching [[ai-literacy|AI literacy]] through building rather than through critique.
 
 ## Notes and caveats
 

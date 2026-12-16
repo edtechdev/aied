@@ -1,7 +1,7 @@
 ---
 title: "A Systematic Literature Review on How Contextual Factors Affect English Language Teachers’ Generative Artificial Intelligence Integration From a Self-Determination Theory Perspective"
 created: "2026-11-30T02:43:06-05:00"
-updated: "2026-11-30T02:43:06-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Lin, Y. C.", "Li, Y.", "Zhang, Z.", "Chiu, T. K. F."]
 published: "2026"
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -71,7 +75,7 @@ The role shift sharpens the stakes. The review quotes the framing of the teacher
 ## What this means for practice
 
 - **Administrators and policymakers.** Resolve the [[educational-policy-ai|policy]] question before buying training: state what students may submit, what evidence counts as their own work, and what latitude teachers have, since ambiguity was the frustration channel the review found most often.
-- **Faculty developers.** Build [[professional-training|professional development]] around language-specific pedagogy and specific skills rather than tool tours, and pair it with peer mentoring and open sharing, the combination the review associates with both competence and relatedness support.
+- **Faculty developers.** Build [[educational-development|professional development]] around language-specific pedagogy and specific skills rather than tool tours, and pair it with peer mentoring and open sharing, the combination the review associates with both competence and relatedness support.
 - **Instructors.** Treat student misuse as a task-design problem: assessment conditions and explicit instruction in ethical use were the routes the included studies described, and both preserve the competence signal that keeps integration going.
 - **Researchers.** Report contextual-factor counts against the number of studies that mention them rather than raw references, and design studies that can separate satisfaction from frustration.
 

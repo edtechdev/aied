@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical Promise and Peril of AI: A Text Mining Analysis of ChatGPT Research Discussions in Programming Education"
 created: "2026-05-13T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading]
 technology: [learning-analytics]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -54,7 +58,7 @@ Where ChatGPT is integrated through structured instructional frameworks, the rep
 
 ## Risks and Limitations
 
-The risks cluster into four areas. **Academic integrity and misuse**: teachers regard ChatGPT as a major contributor to exam dishonesty; students who received assistance often copied inaccurate outputs; AI-content detectors performed poorly at distinguishing AI-generated from human code. **Negative cognitive impacts**: frequent reliance is associated with memorizing incorrect explanations, reduced motivation to solve problems independently, weaker software-testing, and limited reasoning when explaining AI-generated code—consistent with [[cognitive-offloading|cognitive dependency]]. **Technical unreliability**: students encounter incomplete or incorrect code, one study found only 30% of ChatGPT outputs fully usable, and repeated errors and hallucinated responses are documented—tying directly to [[hallucination-risk|hallucination risk]]. **Ethical and social concerns**: plagiarism, [[privacy|privacy]], unequal access, reduced [[creativity|creativity]], and uncertainty about authorship all recur, alongside equity questions (including about support for [[inclusive-learning|learners with disabilities]]).
+The risks cluster into four areas. **Academic integrity and misuse**: teachers regard ChatGPT as a major contributor to exam dishonesty; students who received assistance often copied inaccurate outputs; AI-content detectors performed poorly at distinguishing AI-generated from human code. **Negative cognitive impacts**: frequent reliance is associated with memorizing incorrect explanations, reduced motivation to solve problems independently, weaker software-testing, and limited reasoning when explaining AI-generated code—consistent with [[cognitive-offloading|cognitive dependency]]. **Technical unreliability**: students encounter incomplete or incorrect code, one study found only 30% of ChatGPT outputs fully usable, and repeated errors and hallucinated responses are documented—tying directly to [[hallucination-risk|hallucination risk]]. **Ethical and social concerns**: plagiarism, [[privacy|privacy]], unequal access, reduced [[creativity|creativity]], and uncertainty about authorship all recur, alongside equity questions (including about support for [[special-education|learners with disabilities]]).
 
 ## Solutions and Future Directions
 

@@ -1,7 +1,7 @@
 ---
 title: "A Capability–Decision Model of teacher readiness for AI integration in teaching"
 created: "2026-09-30T11:43:40-04:00"
-updated: "2026-09-30T14:20:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1897632.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Mnguni presents the Capability–Decision Model for AI Integration Readiness (CDM-AIR), a conceptual contribution with no data of its own. The paper argues that studies which bolt [[tpack|TPACK]] and belief-based adoption frameworks together as parallel predictors suffer construct overlap, ambiguous causal ordering and weak intervention guidance, then proposes an ordered alternative: AI-TPACK capability sits upstream and informs attitude and perceived behavioral control, while the [[theory-of-planned-behavior|Theory of Planned Behavior]]] supplies the proximal decision pathway to intention and behavior. Contextual facilitating conditions enter as antecedents of [[social-norms-ai-use|subjective norm]] and perceived behavioral control and as moderators of the control–behavior link. The model specifies thirteen hypotheses in five [[parents-and-families|families]], states boundary conditions on AI co-agency, and declares the empirical patterns that would disconfirm it; its most important qualification is that it has not yet been tested.
+> **Synthesis:** Mnguni presents the Capability–Decision Model for AI Integration Readiness (CDM-AIR), a conceptual contribution with no data of its own. The paper argues that studies which bolt [[tpack|TPACK]] and belief-based adoption frameworks together as parallel predictors suffer construct overlap, ambiguous causal ordering and weak intervention guidance, then proposes an ordered alternative: AI-TPACK capability sits upstream and informs attitude and perceived behavioral control, while the [[theory-of-planned-behavior|Theory of Planned Behavior]]] supplies the proximal decision pathway to intention and behavior. Contextual facilitating conditions enter as antecedents of [[theory-of-planned-behavior|subjective norm]] and perceived behavioral control and as moderators of the control–behavior link. The model specifies thirteen hypotheses in five [[parents-and-families|families]], states boundary conditions on AI co-agency, and declares the empirical patterns that would disconfirm it; its most important qualification is that it has not yet been tested.
 
 ## Key Findings
 

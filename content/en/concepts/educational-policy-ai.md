@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -34,7 +34,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Educational AI policy** — the formal and [[social-norms-ai-use|informal rules]] governing AI use in educational institutions, from national legislation to classroom guidelines. Policy research spans institutional governance, [[curriculum-design|curriculum]] mandates, and teacher preparation requirements.
@@ -117,7 +120,7 @@ Across 36 Australian, 11 Finnish and 8 Hong Kong universities, GenAI assessment 
 
 **Policy form does not predict practice.** [[villanueva-ai-vulnerability-assessment-audit-2026|Villanueva (2026)]] found mandate, framework and guidance institutions spread across the exposure range of 53,915 Australian assessment items, so a prescriptive central policy did not accompany less AI-vulnerable assessment.
 
-**Over-inclusive prohibition language and misapplied rules.** A rule's scope is a policy decision with consequences beyond compliance. [[wright-transcription-not-generation-2026|Wright (2026)]] argues that the blanket prohibitions written across [[higher-ed|higher education]] since 2023 bar "generative AI" without the technical precision to separate content generation from AI-powered format conversion — optical character recognition, handwritten text recognition and speech-to-text are recognition [[ai-technologies|technologies]] that infer what a student already wrote rather than producing new content. On this reading, sanctioning transcription-only use is best characterized as policy misapplication rather than misconduct, and the cost of imprecision falls unevenly: [[equity-in-ai-education|equity]]-exposed and [[inclusive-learning|disabled students]] who rely on those tools carry disproportionate false-positive risk, an exposure that [[legal-issues-and-risks|legal issues and risks]] treats as a reasonable-adjustment question rather than an integrity one.
+**Over-inclusive prohibition language and misapplied rules.** A rule's scope is a policy decision with consequences beyond compliance. [[wright-transcription-not-generation-2026|Wright (2026)]] argues that the blanket prohibitions written across [[higher-ed|higher education]] since 2023 bar "generative AI" without the technical precision to separate content generation from AI-powered format conversion — optical character recognition, handwritten text recognition and speech-to-text are recognition [[ai-technologies|technologies]] that infer what a student already wrote rather than producing new content. On this reading, sanctioning transcription-only use is best characterized as policy misapplication rather than misconduct, and the cost of imprecision falls unevenly: [[equity-in-ai-education|equity]]-exposed and [[special-education|disabled students]] who rely on those tools carry disproportionate false-positive risk, an exposure that [[legal-issues-and-risks|legal issues and risks]] treats as a reasonable-adjustment question rather than an integrity one.
 
 **A purpose-based boundary instead of a tool list.** [[li-genai-assessment-language-equity-2026|Li (2026)]] supplies the policy content that over-inclusive prohibition language lacks: a support-versus-substitution line defined by function and the assessment construct rather than by naming tools, on the argument that tool lists go obsolete and encourage compliance by interface. Permitted support is a surface intervention that adds no ideas, no sources and no material re-ordering of analysis; substitution is generating arguments or counterarguments, applying disciplinary rules to facts, restructuring an analytical sequence, or generating citations for inclusion. The framework is delivered as three instruments — working definitions with shared quick tests so two markers characterize the same conduct alike, calibrated [[ai-use-disclosure|disclosure]] templates ranging from nothing for embedded low-risk functions to a one-line statement for external language editing and roughly 80–120 words where limited ideation is expressly authorized. A decision [[rubrics|rubric]] that names weak proxies (polished language or sudden fluency, non-native phrasing, single detection scores) beside the evidence types that can carry weight. It also states the conditions under which scaled permissive regimes such as the AI Assessment Scale remain workable: use expressly authorized for the specific task, the construct re-specified so students and markers know what is assessed, and disclosure kept feasible.
 

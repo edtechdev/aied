@@ -1,7 +1,7 @@
 ---
 title: "AI leadership readiness profiles and competence gaps among school leaders during digital transformation"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Yang Liu", "Kozhamkulova Nazgul Seifullinqyzy"]
@@ -27,6 +27,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes, links]
@@ -55,7 +59,7 @@ The four-profile solution separated a risk-sensitive pattern from the low-unders
 
 ## The competence gaps leaders report
 
-Across seven competence domains, leaders rated future importance above current competence everywhere, and the largest gaps concerned ethics and risk governance (G = 1.75), teacher development (G = 1.58), and content quality audit (G = 1.56); the smallest concerned AI foundations (G = 0.89). The profile-specific rankings point to different emphases within that shared pattern. Low-understanding–low-readiness leaders reported the largest gaps in digital change management (2.52), teacher development (2.23), and scenario judgment (2.17). Risk-sensitive cautious leaders reported digital change management (2.19), teacher development (2.04), content quality audit (1.72), and ethics and risk governance (1.71). Even high-understanding–high-readiness leaders reported a substantial ethics and risk governance gap (1.57). The pattern suggests that [[teacher-role|teacher development]] and [[governance|risk governance]] belong at the center of leadership preparation, while scenario judgment is the entry point for leaders who are still building instructional understanding.
+Across seven competence domains, leaders rated future importance above current competence everywhere, and the largest gaps concerned ethics and risk governance (G = 1.75), teacher development (G = 1.58), and content quality audit (G = 1.56); the smallest concerned AI foundations (G = 0.89). The profile-specific rankings point to different emphases within that shared pattern. Low-understanding–low-readiness leaders reported the largest gaps in digital change management (2.52), teacher development (2.23), and scenario judgment (2.17). Risk-sensitive cautious leaders reported digital change management (2.19), teacher development (2.04), content quality audit (1.72), and ethics and risk governance (1.71). Even high-understanding–high-readiness leaders reported a substantial ethics and risk governance gap (1.57). The pattern suggests that [[educational-development|teacher development]] and [[governance|risk governance]] belong at the center of leadership preparation, while scenario judgment is the entry point for leaders who are still building instructional understanding.
 
 ## Why the cross-national comparison stays cautious
 

@@ -1,7 +1,7 @@
 ---
 title: "What a teacher cannot delegate: a pedagogy-first framework for integrating conversational AI agents across the simulation cycle"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.3389/feduc.2026.1961346"
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -71,7 +75,7 @@ The tension belongs to the combination, not to any implementation, and it bears 
 
 ## The deployment: five agents in one course
 
-The case is a third-year course, Teaching ESL and Children's Literature, in a [[early-childhood-elementary-ai-education|Primary Education]] degree at a Spanish [[higher-ed|university]]. Thirty-three students took part in the 2025–2026 second semester, from February to the end of May 2026: 30 women and three men, including one mature student and five exchange students.
+The case is a third-year course, Teaching ESL and Children's Literature, in a [[primary-education|Primary Education]] degree at a Spanish [[higher-ed|university]]. Thirty-three students took part in the 2025–2026 second semester, from February to the end of May 2026: 30 women and three men, including one mature student and five exchange students.
 
 The simulation is a think tank, a school teaching team meeting on classroom management, [[language-learning|English learning]], lesson study, and [[storytelling-in-education|storytelling]]. Four students hold differentiated roles composed so that sustaining one position requires arguing from the course theory, and a fifth participant, the School Director, is an agent. The Briefer, Interview Director, Pupil, School Director, and Debriefer cover the cycle, each holding one of the three stances set out above.
 

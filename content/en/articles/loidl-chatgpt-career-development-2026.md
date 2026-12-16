@@ -2,7 +2,7 @@
 title: "How Do Undergraduate Students Use ChatGPT for Career Development? An Explanatory Mixed-Methods Study of Employability-Related Activities"
 doi: "10.46787/ijaipil.v2i1.7284"
 created: "2026-09-29T14:39:22-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, agency]
 pedagogy: [career-development-and-readiness, student-ai-interaction]
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Loidl, Cao, and Huang report an explanatory sequential [[mixed-methods-research|mixed-methods]] study of how undergraduates in one College of Liberal Arts and Sciences at a Midwestern R1 university used [[generative-ai|ChatGPT]] for [[career-development-and-readiness|career development]], surveying 102 students between August 2024 and January 2025 and following up with 25 in focus groups. The design pairs the [[technology-acceptance-model|Technology Acceptance Model]] with a three-item measure of perceived ethical considerations, so [[trust|trust]] and responsible use sit beside usefulness and ease of use. About 81% had used it for employability-related activities in the previous year, most often for resumes (52.94%), workplace communication (38.24%), and cover letters (35.29%). Only attitude toward the tool and behavioral intention to use it predicted perceived usefulness in the final regression, with attitude the stronger of the two. Interviews show students treating it as a [[prompt-engineering|prompting]]-heavy revision and rehearsal partner, wary of accuracy and [[cognitive-offloading|overreliance]].
@@ -42,7 +46,7 @@ ai_assist:
 
 ## A Two-Phase Design in One College
 
-Phase 1 collected survey responses from August 2024 to January 2025 through flyers, course emails, and campus listservs; 119 students opened the survey and 102 complete responses from [[higher-ed|undergraduates]] were retained (87.93%). In February and March 2025, 25 students joined Zoom focus groups of up to six participants, and cancellations turned three sessions into individual interviews of 20 to 70 minutes. Two doctoral researchers coded the transcripts with [[qualitative-research|thematic analysis]], resolving differences by consensus.
+Phase 1 collected survey responses from August 2024 to January 2025 through flyers, course emails, and campus listservs; 119 students opened the survey and 102 complete responses from [[undergraduate-education|undergraduates]] were retained (87.93%). In February and March 2025, 25 students joined Zoom focus groups of up to six participants, and cancellations turned three sessions into individual interviews of 20 to 70 minutes. Two doctoral researchers coded the transcripts with [[qualitative-research|thematic analysis]], resolving differences by consensus.
 
 ## What Predicted Perceived Usefulness
 

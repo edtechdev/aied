@@ -2,7 +2,7 @@
 title: "Rapidly Prototyping a Generative AI Escape Room for K-12 Cybersecurity Training"
 doi: "10.14434/ijdl.v17i1.40912"
 created: "2026-11-14T21:44:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/na-yang-escape-room-cybersecurity-2026.md']
 source_depth: full text
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Na (2026) reports that a six-person team built a browser-based 3D [[game-based-learning|escape room]] for K-12 cybersecurity in two months, using Unity and a [[generative-ai|GPT-4o]] chat panel that appears in the game as a robot students can question. The design targets accessibility: no install, no headset, playable in a browser so a low-resource school can use it. Teachers were brought in as co-designers in the second iteration and changed the gameplay, including a fix for shortcut learning. The case documents the design tensions of a rushed build, not what students learned.
@@ -41,7 +45,7 @@ ai_assist:
 
 ## What a two-month build forces you to choose
 
-The case is useful precisely because it is not a clean design story. The learning theory, the assessment design and the accessibility analysis were all present on the team, and the schedule decided which of them made it into the build. The result is a working [[simulation|immersive simulation]] with a plausible narrative and a chat helper, but without the evidence that the escape-room structure teaches the concepts it tests. The authors are explicit that the ChatGPT integration needs interaction data before anyone can claim it improves learning, and they name chat logs, interaction frequency and play patterns as the data to collect.
+The case is useful precisely because it is not a clean design story. The learning theory, the assessment design and the accessibility analysis were all present on the team, and the schedule decided which of them made it into the build. The result is a working [[virtual-and-augmented-reality|immersive simulation]] with a plausible narrative and a chat helper, but without the evidence that the escape-room structure teaches the concepts it tests. The authors are explicit that the ChatGPT integration needs interaction data before anyone can claim it improves learning, and they name chat logs, interaction frequency and play patterns as the data to collect.
 
 ## What this means for practice
 

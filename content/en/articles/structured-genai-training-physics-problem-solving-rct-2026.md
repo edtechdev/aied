@@ -2,7 +2,7 @@
 title: "From answer machine to collaborative partner: impact of structured generative AI training on scientific problem solving in STEM education"
 doi: "10.1186/s40594-026-00652-9"
 created: "2026-10-06T18:12:00-04:00"
-updated: "2026-10-06T18:12:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, self-regulated-learning, metacognition]
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Huang and colleagues (2026) ran a [[rct|randomized controlled trial]] with 95 [[higher-ed|undergraduate]] STEM students in China to test whether a 45-minute [[scaffolding|scaffolded]] training session changes how students use [[generative-ai|generative AI]] on difficult [[physics-education|physics]] problems. Both groups solved the Conceptual Survey of Electricity and Magnetism unaided, then discussed their uncertain items with the [[conversational-ai|chatbot]] Doubao and revised. The trained group revised to correct answers far more often (69.3% of their incorrect answers became correct, against 41.3% in the control group) and reached a higher posttest score with a large effect, without reporting more total cognitive load — although the authors argue the trained group's marginally higher intrinsic load reflects [[desirable-difficulties|productive struggle]] rather than overload.
+> **Synthesis:** Huang and colleagues (2026) ran a [[rct|randomized controlled trial]] with 95 [[undergraduate-education|undergraduate]] STEM students in China to test whether a 45-minute [[scaffolding|scaffolded]] training session changes how students use [[generative-ai|generative AI]] on difficult [[physics-education|physics]] problems. Both groups solved the Conceptual Survey of Electricity and Magnetism unaided, then discussed their uncertain items with the [[conversational-ai|chatbot]] Doubao and revised. The trained group revised to correct answers far more often (69.3% of their incorrect answers became correct, against 41.3% in the control group) and reached a higher posttest score with a large effect, without reporting more total cognitive load — although the authors argue the trained group's marginally higher intrinsic load reflects [[desirable-difficulties|productive struggle]] rather than overload.
 
 ## Key Findings
 
@@ -46,7 +50,7 @@ Two design choices carry most of the study's internal validity. Students practic
 
 ## What the group differences did and did not cost
 
-The revision-pattern data are the clearest evidence that the training changed behavior rather than effort. Controls revised more and revised worse, with 40.0% of their changes moving a correct answer toward an incorrect one — the pattern the authors describe as reactive capitulation to plausible-looking output. Trained students were also not merely more confident: the marginal rise in intrinsic load alongside no rise in extraneous load is offered as [[productive-failure|productive struggle]], and the authors propose splitting intrinsic load into a task-imposed component and a productively engaged component that reflects deliberate strategy use.
+The revision-pattern data are the clearest evidence that the training changed behavior rather than effort. Controls revised more and revised worse, with 40.0% of their changes moving a correct answer toward an incorrect one — the pattern the authors describe as reactive capitulation to plausible-looking output. Trained students were also not merely more confident: the marginal rise in intrinsic load alongside no rise in extraneous load is offered as [[desirable-difficulties|productive struggle]], and the authors propose splitting intrinsic load into a task-imposed component and a productively engaged component that reflects deliberate strategy use.
 
 That reading goes beyond what a single-session design can establish, and the paper says so: perceived-limitation detection was not measured, the load instrument is [[self-report-measures|self-reported]], and the constructive proposal is offered as a refinement for future work rather than a demonstrated mechanism. The alternative explanations the authors raise for the strategy shift — that students revised only when confident, or that the training simply handed them a script to follow — are left standing, with a transfer task on novel items named as the way to separate them.
 

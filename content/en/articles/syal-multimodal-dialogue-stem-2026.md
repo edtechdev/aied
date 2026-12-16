@@ -1,7 +1,7 @@
 ---
 title: Multimodal Dialogue in STEM Education
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, socratic-method]
 technology: [intelligent-tutoring, llm, multimodal]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -42,7 +46,7 @@ The consequence is practical. Any deployment assuming vision-capable models can 
 
 The fix is deliberately minimal. A tutor asks the model to describe what it sees, corrects only *observable* misreadings ("the y-intercept is at 5, not 10"; "that vector points down and to the right"), then re-prompts for the solution. No principle, formula, or numerical hint crosses the boundary, so the model must still select governing laws, set up equations, and compute the result itself.
 
-That constraint makes the technique tutoring rather than answer-giving. It mirrors how a human tutor points at a diagram and says "look again here" without solving the problem, aligning with [[socratic-method|socratic method]] and with frameworks that position AI as a [[from-answer-generators-to-reasoning-facilitators-ai-tutors|reasoning facilitator]] rather than an oracle — see [[hashmi-socratic-physics-chatbot-2025|Hashmi et al., 2025]]. The measured payoff is striking: 82% of all errors corrected and all 17 visual processing errors fixed, for 95% post-intervention accuracy. It also preserves productive [[cognitive-offloading|cognitive load]] by making the model attend to visual structure before solving.
+That constraint makes the technique tutoring rather than answer-giving. It mirrors how a human tutor points at a diagram and says "look again here" without solving the problem, aligning with [[socratic-method|socratic method]] and with frameworks that position AI as a [[from-answer-generators-to-reasoning-facilitators-ai-tutors|reasoning facilitator]] rather than an oracle — see [[hashmi-socratic-physics-chatbot-2025|Hashmi et al., 2025]]. The measured payoff is striking: 82% of all errors corrected and all 17 visual processing errors fixed, for 95% post-intervention accuracy. It also preserves productive [[cognitive-load-theory|cognitive load]] by making the model attend to visual structure before solving.
 
 ## Implications for Deployment and Equity
 

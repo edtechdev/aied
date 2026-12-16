@@ -1,7 +1,7 @@
 ---
 title: "CogEvolution: A human-like generative educational agent to simulate student's cognitive evolution"
 created: "2026-08-24T05:31:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [icap-framework]
 technology: [cognitive-diagnosis, generative-ai, knowledge-tracing, pedagogical-agent, simulating-students, student-modeling]
@@ -14,9 +14,14 @@ confidence: medium
 discipline: [math education]
 level: [k 12]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang et al. (2026) propose **CogEvolution**, a [[generative-ai|generative]] educational [[pedagogical-agent|agent]] that simulates a student's **cognitive evolution** rather than merely cloning observable behavior. It couples three components — an ICAP-based [[icap-framework|cognitive depth perceptron]] that quantifies cognitive engagement, an [[item-response-theory|IRT]]-driven memory retrieval module that simulates the assimilation of new and [[prior-knowledge|prior knowledge]], and an evolutionary-algorithm state update mechanism constrained by the [[scaffolding|Zone of Proximal Development]] — to model the dynamic transition from "static persona" to "dynamic cognitive flow." On a new CogMath-948 dataset of 1,245 real eighth-grade students, CogEvolution outperforms static persona and [[knowledge-tracing|knowledge tracing]] baselines on behavioral fidelity and on fitting the observed learning curves, reproduces plausible cognitive evolutionary paths consistent with educational psychology, and offers a more interpretable paradigm for [[simulating-students|student simulation]].
+> **Synthesis:** Zhang et al. (2026) propose **CogEvolution**, a [[generative-ai|generative]] educational [[pedagogical-agent|agent]] that simulates a student's **cognitive evolution** rather than merely cloning observable behavior. It couples three components — an ICAP-based [[icap-framework|cognitive depth perceptron]] that quantifies cognitive engagement, an [[item-response-theory|IRT]]-driven memory retrieval module that simulates the assimilation of new and [[prior-knowledge|prior knowledge]], and an evolutionary-algorithm state update mechanism constrained by the [[sociocultural-learning|Zone of Proximal Development]] — to model the dynamic transition from "static persona" to "dynamic cognitive flow." On a new CogMath-948 dataset of 1,245 real eighth-grade students, CogEvolution outperforms static persona and [[knowledge-tracing|knowledge tracing]] baselines on behavioral fidelity and on fitting the observed learning curves, reproduces plausible cognitive evolutionary paths consistent with educational psychology, and offers a more interpretable paradigm for [[simulating-students|student simulation]].
 
 The paper argues that existing educational agents rely on static personas that parametrically fit a snapshot of student ability, neglecting the dynamic fluidity of knowledge internalization, transfer, and cognitive state transitions that characterize real learning.
 
@@ -25,7 +30,7 @@ The paper argues that existing educational agents rely on static personas that p
 1. **A paradigm shift from static persona to dynamic cognitive flow.** CogEvolution is presented as the first computational agent grounded in educational psychology that focuses on the dynamic evolution of cognitive states and cognitive paths during agent learning activity, moving beyond the [[simulating-students|behavioral cloning]] that dominates prior student [[simulation|simulation]] work.
 2. **ICAP-based cognitive depth perceptron quantifies [[student-engagement|learner engagement]].** The agent's cognitive adapter maps interaction features to a probability distribution across the four [[icap-framework|ICAP]] levels (passive/active/constructive/interactive) and computes a weighted continuous Cognitive Evolution Rate that determines the step size of subsequent cognitive state updates.
 3. **IRT-driven memory retrieval models assimilation.** A hybrid [[item-response-theory|IRT]]-based structural similarity (the integral distance between Item Characteristic Curves near the learner's latent ability) combined with semantic similarity lets the agent retrieve prior knowledge to solve structurally similar problems or generate "confusion"/"exploration" states when prior knowledge is insufficient.
-4. **Evolutionary update mechanism simulates cognitive change.** Following a Mutation-Selection-Update paradigm, the LLM acts as a mutation operator generating cognitive hypotheses, a fitness function penalizes leaps or stagnation deviating from the [[scaffolding|Zone of Proximal Development]], and Differential Evolution integrates the winning hypothesis into the knowledge structure at the ICAP rate.
+4. **Evolutionary update mechanism simulates cognitive change.** Following a Mutation-Selection-Update paradigm, the LLM acts as a mutation operator generating cognitive hypotheses, a fitness function penalizes leaps or stagnation deviating from the [[sociocultural-learning|Zone of Proximal Development]], and Differential Evolution integrates the winning hypothesis into the knowledge structure at the ICAP rate.
 5. **CogMath-948 and strong empirical results.** The new dataset (1,245 eighth-grade students over six months with cognitive state annotations) shows CogEvolution matching the knowledge-tracing-augmented baseline on discrimination while far exceeding it and static agents on mistake precision (76.8%) and on fitting the observed learning curves.
 
 ## The Cognitive Dynamics Disconnect
@@ -46,7 +51,7 @@ The retrieval module simulates the psychological mechanism of "connecting new an
 
 ### Evolutionary Cognitive State Update
 
-Treating the current knowledge structure as the parent individual, the system triggers mutation when cognitive conflict is perceived, using the [[llm|LLM]] as a mutation operator to generate candidate hypotheses (e.g., "Is the formula wrong?" or "Is this a new question type?"). A fitness function, incorporating [[sociocultural-learning|Vygotsky]]'s [[scaffolding|Zone of Proximal Development]] as an effective search radius, penalizes both excessive leaps and stagnation; tournament selection picks the best hypothesis, and a Differential Evolution step integrates it into the knowledge structure scaled by the ICAP cognitive evolution rate. A Behavior-Cognition Alignment Check then measures consistency between the generated internal state and external behavior, flagging "cognitive dissonance" (e.g., low confidence but forced answers).
+Treating the current knowledge structure as the parent individual, the system triggers mutation when cognitive conflict is perceived, using the [[llm|LLM]] as a mutation operator to generate candidate hypotheses (e.g., "Is the formula wrong?" or "Is this a new question type?"). A fitness function, incorporating [[sociocultural-learning|Vygotsky]]'s [[sociocultural-learning|Zone of Proximal Development]] as an effective search radius, penalizes both excessive leaps and stagnation; tournament selection picks the best hypothesis, and a Differential Evolution step integrates it into the knowledge structure scaled by the ICAP cognitive evolution rate. A Behavior-Cognition Alignment Check then measures consistency between the generated internal state and external behavior, flagging "cognitive dissonance" (e.g., low confidence but forced answers).
 
 ## CogMath-948 Dataset and Evaluation
 

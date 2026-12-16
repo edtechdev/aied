@@ -2,7 +2,7 @@
 title: "Learning engagement and creative self-beliefs in generative AI-supported design education: self-reported prompt literacy and dimensions of AI dependence"
 doi: "10.3389/fpsyg.2026.1957097"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-11-04T15:00:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/han-prompt-literacy-ai-dependence-design-2026.md']
 confidence: high
@@ -20,11 +20,15 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Han and Cao surveyed 829 [[higher-ed|undergraduate]] art and design students in 40 intact classes at two Chinese institutions about how well they feel they can [[prompt-engineering|prompt]] [[generative-ai|generative AI]], how engaged they are in [[design-education|design coursework]], and how creative they believe themselves to be. Students' self-reported prompt literacy was associated with [[student-engagement|learning engagement]], and engagement was associated with both [[self-efficacy|creative self-efficacy]] and creative personal identity, the efficacy link the stronger of the two. The novel move is dimensional: when four forms of AI dependence entered one model together, only cognitive dependence — letting AI think and judge in one's place — clearly weakened the literacy–engagement link, and every interaction was small.
+> **Synthesis:** Han and Cao surveyed 829 [[undergraduate-education|undergraduate]] art and design students in 40 intact classes at two Chinese institutions about how well they feel they can [[prompt-engineering|prompt]] [[generative-ai|generative AI]], how engaged they are in [[design-education|design coursework]], and how creative they believe themselves to be. Students' self-reported prompt literacy was associated with [[student-engagement|learning engagement]], and engagement was associated with both [[self-efficacy|creative self-efficacy]] and creative personal identity, the efficacy link the stronger of the two. The novel move is dimensional: when four forms of AI dependence entered one model together, only cognitive dependence — letting AI think and judge in one's place — clearly weakened the literacy–engagement link, and every interaction was small.
 
 ## Key Findings
 

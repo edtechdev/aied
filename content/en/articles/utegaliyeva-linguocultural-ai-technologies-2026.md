@@ -1,7 +1,7 @@
 ---
 title: "AI-enhanced communicative-situational technologies for developing linguocultural competence in pre-service language teachers"
 created: "2026-11-27T05:48:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-08-13"
 doi: "10.3389/feduc.2026.1910005"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Utegaliyeva and colleagues (2026) tested an AI-enhanced communicative-situational model with 280 [[higher-ed|undergraduates]] preparing to be [[language-learning|foreign language]] teachers. In a quasi-experimental pre-test/post-test design, students were assigned at class level to an intervention group (n = 140) or a control group receiving traditional instruction (n = 140). Across a 12-week intervention, [[generative-ai|ChatGPT]]-5 generated cultural scenarios, simulated interlocutors and reflective prompts inside a four-stage sequence of cognitive, informational, pragmatic and communicative activities, under instructor supervision. Linguocultural competence was scored with a calibrated rubric covering cultural interpretation, communicative adaptation and professional decision-making. Both groups improved, but the intervention group gained substantially more on every dimension. The authors credit the integrated pedagogy rather than AI alone and recommend critical comparison of generated content with authentic sources.
+> **Synthesis:** Utegaliyeva and colleagues (2026) tested an AI-enhanced communicative-situational model with 280 [[undergraduate-education|undergraduates]] preparing to be [[language-learning|foreign language]] teachers. In a quasi-experimental pre-test/post-test design, students were assigned at class level to an intervention group (n = 140) or a control group receiving traditional instruction (n = 140). Across a 12-week intervention, [[generative-ai|ChatGPT]]-5 generated cultural scenarios, simulated interlocutors and reflective prompts inside a four-stage sequence of cognitive, informational, pragmatic and communicative activities, under instructor supervision. Linguocultural competence was scored with a calibrated rubric covering cultural interpretation, communicative adaptation and professional decision-making. Both groups improved, but the intervention group gained substantially more on every dimension. The authors credit the integrated pedagogy rather than AI alone and recommend critical comparison of generated content with authentic sources.
 
 ## Key Findings
 1. **Both groups improved; the intervention group improved more.** Gains appeared across all three competence dimensions, with larger changes where students worked through AI-mediated intercultural scenarios, cases and reflection.

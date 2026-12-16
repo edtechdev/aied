@@ -2,7 +2,7 @@
 title: "Adaptivity makes feedback effective: Evidence from AI-generated feedback on children's plans"
 doi: "10.31234/osf.io/t2eac_v1"
 created: "2026-09-18T13:20:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 assessment: [feedback, formative-assessment, ai-feedback-quality, automated-assessment]
 technology: [generative-ai, llm]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ The authors' proposed mechanism is perceptual and cognitive rather than stylisti
 ## What this means for practice
 
 - **Educators.** Treat generic high-quality guidance as a genuine but limited substitute, since teachers' limited time usually leaves either generic whole-class guidance or nothing: it moved plan quality from a median of 2 to 3, while response-contingent adaptive feedback reached 5, so the remaining gap is what contingent diagnosis of the child's own attempt buys.
-- **Educators.** Deploy [[ai-feedback-quality|automated feedback]] to support strategy use rather than marking answers at the [[k-12|elementary]] and lower-secondary levels, because children aged around twelve in ordinary classrooms acted on the adaptive feedback.
+- **Educators.** Deploy [[ai-feedback-quality|automated feedback]] to support strategy use rather than marking answers at the [[primary-education|elementary]] and lower-secondary levels, because children aged around twelve in ordinary classrooms acted on the adaptive feedback.
 - **Learning designers.** Do not build a system that only automates delivery of static guidance — it will plateau at the generic median — since the value of an [[llm|LLM]] here comes precisely from contingent diagnosis of the child's own attempt.
 - **Learning designers.** Use adaptivity as a concrete operationalization of contingency, the property that distinguishes [[scaffolding|scaffolding]] from static support, on a task where the quality criteria are explicit and the response is one sentence long.
 - **Learning designers.** Design feedback that provokes [[self-assessment|self-evaluation]] rather than transferring the answer, because the adaptive condition places [[metacognition|metacognition]] in the path and serves the process-focused, self-regulatory function that [[ai-feedback-quality|feedback quality]] frameworks urge.

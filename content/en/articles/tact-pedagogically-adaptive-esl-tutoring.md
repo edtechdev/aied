@@ -1,7 +1,7 @@
 ---
 title: "TACT: Taxonomy-Aligned Post-Training for Pedagogically Adaptive English Tutoring"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -55,7 +59,7 @@ TACTutor is produced through a two-stage post-training process applied to the Qw
 
 ## Evaluation and Results
 
-**TACTBench diagnostic.** TACTBench is a strategy-balanced, optimization-aligned benchmark of 78 manually verified contexts that evaluates open-ended next-teacher-turn generation under deployment-like inputs. Each response is scored on five rubric dimensions — pedagogical move, learner agency, ESL content accuracy, tone/rapport, and [[cognitive-offloading|cognitive load]] — and judged for accept, leak-or-overhelp, and off-task failure modes. TACTutor reaches an Overall of 0.832 versus 0.629 for its backbone, beating every proprietary baseline (closest: qwen3.7-max at 0.829) despite using an open 4B backbone. The decomposed scores make failures actionable, isolating whether errors [[stem-education|stem]] from taxonomy coverage, reward design, prompting, data filtering, or model capacity.
+**TACTBench diagnostic.** TACTBench is a strategy-balanced, optimization-aligned benchmark of 78 manually verified contexts that evaluates open-ended next-teacher-turn generation under deployment-like inputs. Each response is scored on five rubric dimensions — pedagogical move, learner agency, ESL content accuracy, tone/rapport, and [[cognitive-load-theory|cognitive load]] — and judged for accept, leak-or-overhelp, and off-task failure modes. TACTutor reaches an Overall of 0.832 versus 0.629 for its backbone, beating every proprietary baseline (closest: qwen3.7-max at 0.829) despite using an open 4B backbone. The decomposed scores make failures actionable, isolating whether errors [[stem-education|stem]] from taxonomy coverage, reward design, prompting, data filtering, or model capacity.
 
 **Human evaluation.** In a blinded, within-participant interactive study via Prolific, 50 real learners each completed four short English conversations with four anonymous tutors (200 conversations total), rating tutors from 1 to 7 on guiding, scaffolding, encouragement, and support for self-correction. TACTutor achieved the highest mean (5.54/7) and was rated above its backbone across all four dimensions (+0.39 overall), with the pattern of gains — encouragement, guiding, and scaffolding improving most — indicating the post-training shifted the interactional profile toward more supportive, process-oriented responses rather than a generic quality boost.
 

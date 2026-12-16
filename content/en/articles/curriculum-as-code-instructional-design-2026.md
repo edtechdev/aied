@@ -1,7 +1,7 @@
 ---
 title: "Curriculum as Code: An AI-Assisted Architecture for Instructional Design in STEM Education"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, curriculum-design, learning-design]
 pedagogy: [project-based-learning]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -37,7 +41,7 @@ The opening phase ingests a foundational document — a syllabus or, in [[projec
 
 ## Curriculum as Code and Technical Implementation
 
-The approach operationalizes the [[curriculum-design|Curriculum as Code]] paradigm: slides are written in LaTeX with Beamer rather than edited in WYSIWYG tools, and technical figures are generated through parameterized Python scripts using libraries such as Matplotlib and Seaborn. This yields three advantages: typographically precise mathematical rendering, version-controlled and collaboratively improvable source, and a compilation process that automatically enforces institutional visual identity. The architecture restricts the human-AI interface entirely to plain text, Markdown, and source code — a protocol that avoids the formatting glitches and escape-character corruption common when models output rich text. Pedagogical constraints enforce content fragmentation and require every theoretical block to be followed by a project-anchored activity, aligned with [[cognitive-offloading|cognitive load]] theory. Because formatting is centralized in a custom institutional Beamer class, materials maintain visual consistency across disciplines and languages.
+The approach operationalizes the [[curriculum-design|Curriculum as Code]] paradigm: slides are written in LaTeX with Beamer rather than edited in WYSIWYG tools, and technical figures are generated through parameterized Python scripts using libraries such as Matplotlib and Seaborn. This yields three advantages: typographically precise mathematical rendering, version-controlled and collaboratively improvable source, and a compilation process that automatically enforces institutional visual identity. The architecture restricts the human-AI interface entirely to plain text, Markdown, and source code — a protocol that avoids the formatting glitches and escape-character corruption common when models output rich text. Pedagogical constraints enforce content fragmentation and require every theoretical block to be followed by a project-anchored activity, aligned with [[cognitive-load-theory|cognitive load]] theory. Because formatting is centralized in a custom institutional Beamer class, materials maintain visual consistency across disciplines and languages.
 
 ## Empirical Validation
 

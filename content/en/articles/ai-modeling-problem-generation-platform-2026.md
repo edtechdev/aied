@@ -2,7 +2,7 @@
 title: "Creating an AI-powered platform for generating modelling problems: A case study on direct variation in secondary school mathematics"
 doi: "10.1016/j.caeai.2026.100640"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 methods: [mixed-methods-research]
 sources: ['raw/papers/ai-modeling-problem-generation-platform-2026.md']
@@ -19,11 +19,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lo et al. (2026) report that Grounding [[generative-ai|generative AI]] in explicit modeling design principles and a small base of expert-vetted [[rubrics|exemplars]] yielded classroom-ready, [[curriculum-design|curriculum]]-aligned tasks: students made large, statistically significant short-term gains in both school mathematics and modeling competencies, and teachers rated the resources positively on all five evaluation dimensions. The same design also bounded the result. Cognitive engagement was unrelated to achievement, discourse stayed instructor-led with limited student-initiated contributions, and accuracy problems persisted: unrealistic numerical values, oversimplified assumptions, and distorted AI-generated images. The authors therefore frame the platform as a human-AI co-design partner rather than a replacement for [[teacher-role|teacher]] expertise.
 
-Lo and colleagues report the design, development, and evaluation of an AI-powered platform that generates mathematical modeling problems together with teacher-facing [[pedagogy|pedagogical]] recommendations for [[k-12|secondary school]] mathematics. The work responds to two gaps identified in the literature: teachers lack the time and suitable resources to design high-quality modeling tasks, and existing [[generative-ai|generative AI]] tools typically generate conventional word problems or routine mathematics exercises rather than tasks that build modeling competencies such as making assumptions and identifying relevant factors. The platform was built through the ADDIE (Analysis, Design, Development, Implementation, Evaluation) approach, integrating seven published design principles for mathematical modeling instruction with [[rag|retrieval-augmented generation]] over expert-crafted exemplar tasks. Direct variation was chosen as an accessible, curriculum-aligned case.
+Lo and colleagues report the design, development, and evaluation of an AI-powered platform that generates mathematical modeling problems together with teacher-facing [[pedagogy|pedagogical]] recommendations for [[secondary-education|secondary school]] mathematics. The work responds to two gaps identified in the literature: teachers lack the time and suitable resources to design high-quality modeling tasks, and existing [[generative-ai|generative AI]] tools typically generate conventional word problems or routine mathematics exercises rather than tasks that build modeling competencies such as making assumptions and identifying relevant factors. The platform was built through the ADDIE (Analysis, Design, Development, Implementation, Evaluation) approach, integrating seven published design principles for mathematical modeling instruction with [[rag|retrieval-augmented generation]] over expert-crafted exemplar tasks. Direct variation was chosen as an accessible, curriculum-aligned case.
 
 The empirical component is an in-depth [[mixed-methods-research|mixed-methods]] case study. A focal teaching intervention involved 49 secondary students from Grades 10 (n = 15), 11 (n = 28), and 12 (n = 6) in a Hong Kong seminar, and an evaluative study drew on 36 in-service teachers. Four data sources were collected: a video recording of the 30-min lecture, pre-test and post-test scores, a student engagement survey, and a teacher evaluative survey. The workspace gives teachers three regions — a central panel for specifying requests (question type, free-text theme, and output language such as English, Chinese, or [[multilingual-learning|bilingual]]), a history panel of previously generated resources, and a conversational assistant with "chat" and "generate" modes. GPT-4.1 produces curriculum-aligned problems and teacher guides, while DALL-E 3 generates illustrations.
 

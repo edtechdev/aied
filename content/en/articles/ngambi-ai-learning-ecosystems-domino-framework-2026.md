@@ -1,7 +1,7 @@
 ---
 title: "Towards AI learning ecosystems: A domino effect framework for generative AI tutoring in mathematics"
 created: "2026-10-25T00:00:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Ng'ambi, D.", "van der Merwe, J."]
 published: "2026-01-01"
@@ -28,6 +28,10 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Ng'ambi and van der Merwe (2026) report a [[qualitative-research|qualitative]] classroom study of [[generative-ai|generative AI]] tutoring in a Grade 9 mathematics class at a public high school in South Africa's Western Cape, contrasting 40 AI-learner chat transcripts produced under structured and [[problem-based-learning|problem-based learning]] designs. Analyzed through Computational Grounded Theory and framed by [[scaffolding|scaffolding]] within Vygotsky's [[sociocultural-learning|Zone of Proximal Development]], Laurillard's Conversational Framework and a critical [[ai-literacy|AI literacy]] model the authors call SMART, the data are formalized as a Domino Effect Framework in which Initial Engagement, Sustainable Dialogue, Quality Scaffolding, and Mathematical Understanding form a sequential cascade that [[problem-based-learning|problem-based]] contexts activate and structured contexts foreclose. The authors' central argument is that institutional responses defaulting to restriction and [[ai-detection|detection]] miss the point: the [[pedagogy|pedagogical]] role an [[intelligent-tutoring|AI tutor]] can play is decided upstream by [[curriculum-design|curriculum design]].
@@ -43,7 +47,7 @@ ai_assist:
 
 ### The Southern framing
 
-The paper is positioned as [[global-south|Southern scholarship]] rather than as research merely conducted in the South. The authors treat the fifteen-million-teacher shortfall in sub-Saharan Africa as an artifact of colonial education legacies, structural underinvestment and the persistent characterization of African pedagogy as deficient, not as a neutral supply problem. AI cannot substitute for the cultural, linguistic and political work teachers perform, they argue, but under pedagogical scarcity intentional [[learning-design|learning design]] and critical AI literacy can extend what teachers and learners do together. Ubuntu philosophy, with its emphasis on personhood constituted through relation, supports treating AI as a participant within a [[sociocultural-learning|social learning ecosystem]] rather than a surrogate teacher.
+The paper is positioned as [[global-south|Southern scholarship]] rather than as research merely conducted in the South. The authors treat the fifteen-million-teacher shortfall in sub-Saharan Africa as an artifact of colonial education legacies, structural underinvestment and the persistent characterization of African pedagogy as deficient, not as a neutral supply problem. AI cannot substitute for the cultural, linguistic and political work teachers perform, they argue, but under pedagogical scarcity intentional [[learning-design|learning design]] and critical AI literacy can extend what teachers and learners do together. Ubuntu philosophy, with its emphasis on personhood constituted through relation, supports treating AI as a participant within a [[learning-environments-as-systems|social learning ecosystem]] rather than a surrogate teacher.
 
 ## Study Design
 

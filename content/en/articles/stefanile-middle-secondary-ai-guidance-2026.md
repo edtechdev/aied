@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Middle and Secondary Education: Instructional Opportunities, Limitations and Ethical Considerations"
 created: "2026-11-18T10:16:12-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring, conversational-ai]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation]
 ---
@@ -47,7 +51,7 @@ That matters for how the page should be used. Nothing here is a measured effect 
 
 ## The policy architecture it proposes
 
-Three proposals carry most of the practical weight. The first is [[ai-literacy|AI literacy]] as a cross-curricular competency rather than a standalone technical subject, taught through disciplinary tasks: comparing an AI explanation against a reliable source, identifying errors or bias in generated text or images, revising a prompt and analyzing how the output changes, and using AI feedback on a draft while explaining which suggestions were accepted and why. The second is [[authentic-assessment|assessment design]] that requires visible reasoning — granular scoring of thesis quality, use of evidence, organization, analysis, citation and mechanics rather than a single holistic grade, alongside [[formative-assessment|formative]] cycles, oral presentations and performance tasks. The third is a professional development sequence that moves past tool demonstrations to foundational AI literacy, pedagogical integration, assessment literacy and classroom implementation, in that order.
+Three proposals carry most of the practical weight. The first is [[ai-literacy|AI literacy]] as a cross-curricular competency rather than a standalone technical subject, taught through disciplinary tasks: comparing an AI explanation against a reliable source, identifying errors or bias in generated text or images, revising a prompt and analyzing how the output changes, and using AI feedback on a draft while explaining which suggestions were accepted and why. The second is [[assessment|assessment design]] that requires visible reasoning — granular scoring of thesis quality, use of evidence, organization, analysis, citation and mechanics rather than a single holistic grade, alongside [[formative-assessment|formative]] cycles, oral presentations and performance tasks. The third is a professional development sequence that moves past tool demonstrations to foundational AI literacy, pedagogical integration, assessment literacy and classroom implementation, in that order.
 
 The article's framing sentence is that AI instruction should be treated as infrastructure for learning — teaching students how to think with AI rather than only how to use it. That is a claim about curriculum purpose, and it is the one place the paper rises above cataloging, because it implies AI literacy belongs in the required [[curriculum-design|curriculum]] rather than in an elective or an acceptable-use appendix.
 

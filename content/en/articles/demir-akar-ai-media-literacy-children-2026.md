@@ -2,7 +2,7 @@
 title: "Transforming clicks into critical thinking: An AI-based media literacy program for children"
 doi: "10.1016/j.ijaied.2026.100002"
 created: "2026-09-03T13:40:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, curriculum-design]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ level: [k 12, primary education, preschool]
 sources: ['raw/papers/demir-akar-ai-media-literacy-children-2026.md']
 confidence: high
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Demir & Akar (2026)** evaluate the [[pedagogy|pedagogical]] impact of an AI-enhanced critical media literacy program for fourth-grade children in a Turkish public primary school, using an explanatory sequential [[mixed-methods-research|mixed-methods]] design with 36 students. An 18-hour intervention structured on the 5E instructional model integrated [[generative-ai|generative AI]] tools such as ChatGPT and Grammarly, producing large gains in students' [[critical-thinking|critical media literacy]] alongside [[qualitative-research|qualitative]] shifts toward digital safety, source verification, online [[ethics|ethics]], and [[ai-literacy|critical media]] critique.
+> **Synthesis:** **Demir & Akar (2026)** evaluate the [[pedagogy|pedagogical]] impact of an AI-enhanced critical media literacy program for fourth-grade children in a Turkish public primary school, using an explanatory sequential [[mixed-methods-research|mixed-methods]] design with 36 students. An 18-hour intervention structured on the 5E instructional model integrated [[generative-ai|generative AI]] tools such as ChatGPT and Grammarly, producing large gains in students' [[information-and-media-literacy|critical media literacy]] alongside [[qualitative-research|qualitative]] shifts toward digital safety, source verification, online [[ethics|ethics]], and [[ai-literacy|critical media]] critique.
 
 ## Key Findings
 

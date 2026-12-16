@@ -1,7 +1,7 @@
 ---
 title: "From AI assessment to AI evaluative judgement: evidencing human judgement in AI-supported vocational learning"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-12T09:30:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [framework]
 research_method: [literature review]
@@ -20,13 +20,17 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy]
 assessment: [evaluative-judgment, assessment, feedback, ai-feedback-quality]
 technology: [generative-ai]
 ---
 
-> **Synthesis:** Zheng and Tang (2026) invert the usual question about [[generative-ai|generative AI]] and [[assessment|assessment]]. Rather than asking whether a system can grade students, they ask whether students can judge machine-produced work, and they argue that this capacity — [[evaluative-judgment|evaluative judgment]] extended to AI output — is what [[vocational-education|vocational]] and [[professional-training|professional programs]] should be certifying. The paper is a focused narrative mini review built on 41 publications and frameworks, organized around three review questions: how AI-related assessment roles differ, how learners judge AI-supported work, and how that judgment can be evidenced in authentic tasks. Its answer to the third is the AI evaluative judgment loop, a recursive cycle in which a learner evaluates the current artifact against situated criteria, provisionally accepts, revises, or rejects and re-prompts, then verifies the outcome, justifies the decision and re-evaluates. [[ai-literacy|AI literacy]] supplies the broader competency context; the loop is offered as a task-level analytic lens inside it, not as a rival construct. The evidence it cites is largely indirect — one study showing that students judging AI- and human-produced writing could more readily assess structural features than conceptual content, another cataloguing judgment events that range from learning through AI limitations to submitting content without judging it. No empirical test of the loop is reported.
+> **Synthesis:** Zheng and Tang (2026) invert the usual question about [[generative-ai|generative AI]] and [[assessment|assessment]]. Rather than asking whether a system can grade students, they ask whether students can judge machine-produced work, and they argue that this capacity — [[evaluative-judgment|evaluative judgment]] extended to AI output — is what [[vocational-education|vocational]] and [[professions-education|professional programs]] should be certifying. The paper is a focused narrative mini review built on 41 publications and frameworks, organized around three review questions: how AI-related assessment roles differ, how learners judge AI-supported work, and how that judgment can be evidenced in authentic tasks. Its answer to the third is the AI evaluative judgment loop, a recursive cycle in which a learner evaluates the current artifact against situated criteria, provisionally accepts, revises, or rejects and re-prompts, then verifies the outcome, justifies the decision and re-evaluates. [[ai-literacy|AI literacy]] supplies the broader competency context; the loop is offered as a task-level analytic lens inside it, not as a rival construct. The evidence it cites is largely indirect — one study showing that students judging AI- and human-produced writing could more readily assess structural features than conceptual content, another cataloguing judgment events that range from learning through AI limitations to submitting content without judging it. No empirical test of the loop is reported.
 
 ## Key Findings
 
@@ -40,7 +44,7 @@ technology: [generative-ai]
 
 ## Three roles, three different questions
 
-The paper's analytical contribution begins with a distinction that is easy to collapse. AI assessment puts the system in the evaluator's seat: [[feedback|automated feedback]], computer-based assessment and predictive systems improve the speed, scale or consistency of scoring, but they say nothing about the role a student assumes when generative AI hands them content to interpret. AI literacy is the broader competency context, and existing frameworks explicitly include [[critical-thinking|critical judgment]] within it, so the student appears there as a critical user of AI. AI evaluative judgment is narrower and situational: the student as decision-maker in relation to one particular artifact. The three overlap but answer different questions, and evidence for one is not evidence for another — an AI literacy score does not show that a student verified a specific output, and a well-scored artifact does not show who judged it. That separation is what makes the construct assessable.
+The paper's analytical contribution begins with a distinction that is easy to collapse. AI assessment puts the system in the evaluator's seat: [[ai-feedback-quality|automated feedback]], computer-based assessment and predictive systems improve the speed, scale or consistency of scoring, but they say nothing about the role a student assumes when generative AI hands them content to interpret. AI literacy is the broader competency context, and existing frameworks explicitly include [[critical-thinking|critical judgment]] within it, so the student appears there as a critical user of AI. AI evaluative judgment is narrower and situational: the student as decision-maker in relation to one particular artifact. The three overlap but answer different questions, and evidence for one is not evidence for another — an AI literacy score does not show that a student verified a specific output, and a well-scored artifact does not show who judged it. That separation is what makes the construct assessable.
 
 ## The loop, and why provenance matters
 

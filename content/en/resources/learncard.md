@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T09:35:00-05:00"
-updated: "2026-12-13T09:35:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "An open-source wallet, SDK and network for W3C Verifiable Credentials, with a CLI and agent skill for issuing badges and an MCP connector that lets Claude or ChatGPT read a learner's credentials and save session summaries back as verifiable records."
 url: https://learncard.com/
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
-**LearnCard** is Learning Economy Foundation's open-source attempt at a [[learner-identity|lifelong learning record]] that the learner holds rather than the institution: a wallet app on web, iOS and Android plus an SDK and network for issuing W3C Verifiable Credentials, usually Open Badges 3.0, so a badge claimed in one system can be verified in another without calling the issuer.
+**LearnCard** is Learning Economy Foundation's open-source attempt at a [[learner-identity|portable learner record]] supporting [[lifelong-learning|lifelong learning]], one the learner holds rather than the institution: a wallet app on web, iOS and Android plus an SDK and network for issuing W3C Verifiable Credentials, usually Open Badges 3.0, so a badge claimed in one system can be verified in another without calling the issuer.
 
 ## What you can do with it
 

@@ -1,7 +1,7 @@
 ---
 title: "\"Should I Tell My Teacher?\" Student AI Disclosure Practices, Stigma, and Self-Regulated Learning in Higher Education"
 created: "2026-08-27T11:15:00-04:00"
-updated: "2026-11-26T12:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [help-seeking, self-regulated-learning, social-emotional-learning]
 technology: [generative-ai]
@@ -17,9 +17,14 @@ evidence_context: educational
 page_kind: [evaluation]
 confidence: high
 audience: [instructors, administrators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Student AI disclosure is not only a matter of policy compliance — it is an [[affective-computing|affective]] process intertwined with [[self-regulated-learning|self-regulated learning]].** Chang, Lin, Huang, and Ryoo (2026), studying 78 [[higher-ed|undergraduates]], find that students' worries about judgment, stigma, dependence, and replacement are associated with greater concealment and peer-only disclosure, while teacher-directed disclosure is consistent with adaptive [[help-seeking|help-seeking]]. A key finding: **[[anxiety-and-stress|anxiety]] does not suppress disclosure wholesale — it redirects it** toward safer peer outlets, cutting students off from the instructor [[feedback|feedback]] that could calibrate their AI use. Disclosure norms vary by discipline and language, and do not develop automatically with academic progression.
+> **Synthesis:** **Student AI disclosure is not only a matter of policy compliance — it is an [[affective-computing|affective]] process intertwined with [[self-regulated-learning|self-regulated learning]].** Chang, Lin, Huang, and Ryoo (2026), studying 78 [[undergraduate-education|undergraduates]], find that students' worries about judgment, stigma, dependence, and replacement are associated with greater concealment and peer-only disclosure, while teacher-directed disclosure is consistent with adaptive [[help-seeking|help-seeking]]. A key finding: **[[anxiety-and-stress|anxiety]] does not suppress disclosure wholesale — it redirects it** toward safer peer outlets, cutting students off from the instructor [[feedback|feedback]] that could calibrate their AI use. Disclosure norms vary by discipline and language, and do not develop automatically with academic progression.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "How Can AI Support Disabled and Neurodivergent Learners in My Course?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ The same caution applies to group statistics. [[differential-effects-across-lear
 
 The strongest [[quantitative-research|quantitative]] result is also the most general, and it comes with limits you should carry into the purchase decision.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu, and Peng (2024)]] synthesized 29 (quasi-)experimental studies of AI-based interventions for [[inclusive-learning|students with disabilities]]: 239 effect sizes from 41 independent samples, a statistically significant medium overall effect on learning outcomes of Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), and high between-study heterogeneity. Academic performance was the largest outcome subgroup (k = 80, g = 0.929) and social-emotional skills the smallest (k = 144, g = 0.382). Computer software, meaning [[speech-and-voice-technologies|speech recognition]], expert systems and [[intelligent-tutoring|intelligent tutoring systems]], performed strongly (k = 74, g = 0.959) and [[educational-robotics|robots]] moderately (k = 144, g = 0.509), while intelligent VR (g = 0.528) was not significant. Publication bias was present (Egger's β = 2.837, p < .001); trim-and-fill reduced the estimate to g = 0.269, still significant.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu, and Peng (2024)]] synthesized 29 (quasi-)experimental studies of AI-based interventions for [[special-education|students with disabilities]]: 239 effect sizes from 41 independent samples, a statistically significant medium overall effect on learning outcomes of Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), and high between-study heterogeneity. Academic performance was the largest outcome subgroup (k = 80, g = 0.929) and social-emotional skills the smallest (k = 144, g = 0.382). Computer software, meaning [[speech-and-voice-technologies|speech recognition]], expert systems and [[intelligent-tutoring|intelligent tutoring systems]], performed strongly (k = 74, g = 0.959) and [[educational-robotics|robots]] moderately (k = 144, g = 0.509), while intelligent VR (g = 0.528) was not significant. Publication bias was present (Egger's β = 2.837, p < .001); trim-and-fill reduced the estimate to g = 0.269, still significant.
 
 Every study was PK-12. 96.6% used step-based instruction in special-education or clinical settings, and most used older rule-based AI rather than [[generative-ai|generative AI]]. That supports cautious adoption of structured instructional software. It does not transfer to a general-purpose chatbot, and treating it as though it does is the most expensive mistake available.
 

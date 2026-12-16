@@ -1,7 +1,7 @@
 ---
 title: "Teacher or Artificial Intelligence? The Effect of Decision-Making Agent on Junior High School Students' Decision Acceptance: A Moderated Mediation Model"
 created: "2026-09-30T13:47:09-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071227.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -44,7 +48,7 @@ The authors recruited 258 seventh-grade students and excluded 8 for failing mani
 
 ## Why explanations did not close the gap
 
-The authors read the pattern as a boundary condition rather than a failure of transparency. In their account, [[k-12|junior high]] students already hold stable trust in teachers built through daily classroom interaction, so a teacher's decision is accepted with or without an explanation, while a single scoring rationale cannot dislodge a standing perception of algorithmic evaluation as cold and rule-bound. Providing explanations is argued to make the two logics visible side by side — a teacher's contextual, person-aware reasoning against an algorithm's mechanical derivation — which sharpens the [[evaluative-judgment|evaluative judgment]] contrast and enlarges the differential fairness perception instead of narrowing it. The result qualifies the assumption behind much [[explainable-ai|explainable AI]] work, that disclosure reliably levels the field between human and automated [[automated-assessment|automated assessment]].
+The authors read the pattern as a boundary condition rather than a failure of transparency. In their account, [[secondary-education|junior high]] students already hold stable trust in teachers built through daily classroom interaction, so a teacher's decision is accepted with or without an explanation, while a single scoring rationale cannot dislodge a standing perception of algorithmic evaluation as cold and rule-bound. Providing explanations is argued to make the two logics visible side by side — a teacher's contextual, person-aware reasoning against an algorithm's mechanical derivation — which sharpens the [[evaluative-judgment|evaluative judgment]] contrast and enlarges the differential fairness perception instead of narrowing it. The result qualifies the assumption behind much [[explainable-ai|explainable AI]] work, that disclosure reliably levels the field between human and automated [[automated-assessment|automated assessment]].
 
 ## What this means for practice
 

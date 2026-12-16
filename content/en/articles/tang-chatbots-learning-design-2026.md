@@ -1,7 +1,7 @@
 ---
 title: "Investigating the role of chatbots in facilitating learning design"
 created: "2026-09-21T04:46:58-04:00"
-updated: "2026-09-21T04:46:58-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/tang-chatbots-learning-design-2026.md']
 confidence: medium
@@ -16,9 +16,14 @@ pedagogy: [scaffolding]
 technology: [generative-ai, pedagogical-agent, llm]
 methods: [qualitative-research]
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Tang and colleagues ask what novice learning designers actually do with a [[conversational-ai|chatbot]] that sits inside a design tool, and answer it with dialogue structure rather than satisfaction ratings. Five Masters students, selected from a cohort of 24 for their extended exchanges with the LDFacilitator chatbot embedded in the Learning [[arts-and-media-education|Design Studio]] platform, produced 1,378 coded designer-chatbot turns. A two-level coding scheme built on a multilevel [[learning-design|learning design]] framework was applied by two coders with high agreement, and the coded sequences were modeled as a first-order Markov process. The [[network-analysis|transition network]] shows designers parking on intended learning outcomes and [[pedagogy|pedagogical]] approach, then converting [[curriculum-design|curriculum]] components into concrete tasks, with regular detours into course context and platform navigation. A single long dialogue, tracked across three intensive working periods, shows the chatbot playing a different role in each: term clarification, then task design alongside long stretches of independent work, then a broad pre-deadline check.
+> **Synthesis:** Tang and colleagues ask what novice learning designers actually do with a [[conversational-ai|chatbot]] that sits inside a design tool, and answer it with dialogue structure rather than satisfaction ratings. Five Masters students, selected from a cohort of 24 for their extended exchanges with the LDFacilitator chatbot embedded in the Learning [[design-education|Design Studio]] platform, produced 1,378 coded designer-chatbot turns. A two-level coding scheme built on a multilevel [[learning-design|learning design]] framework was applied by two coders with high agreement, and the coded sequences were modeled as a first-order Markov process. The [[network-analysis|transition network]] shows designers parking on intended learning outcomes and [[pedagogy|pedagogical]] approach, then converting [[curriculum-design|curriculum]] components into concrete tasks, with regular detours into course context and platform navigation. A single long dialogue, tracked across three intensive working periods, shows the chatbot playing a different role in each: term clarification, then task design alongside long stretches of independent work, then a broad pre-deadline check.
 
 ## Key Findings
 

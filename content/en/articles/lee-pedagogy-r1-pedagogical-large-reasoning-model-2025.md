@@ -2,7 +2,7 @@
 title: "Pedagogy-R1: Pedagogical Large Reasoning Model and Well-balanced Educational Benchmark"
 doi: "10.1145/3746252.3761133"
 created: "2026-09-24T03:04:26-04:00"
-updated: "2026-09-24T03:04:26-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/lee-pedagogy-r1-pedagogical-large-reasoning-model-2025.md']
 confidence: medium
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 foundations: [teacher-role]
@@ -41,7 +45,7 @@ The pipeline follows DeepSeek-R1's distillation recipe with a pedagogical filter
 
 ## The Well-balanced Educational Benchmark
 
-WBEB exists because earlier educational [[benchmark|benchmarks]] mostly measured content knowledge, ignoring feedback, [[scaffolding|scaffolding]], and classroom discourse. Its five dimensions mix public and newly curated sources. Subject knowledge uses 805 multiple-choice items translated from Chinese [[k-12|junior high]] exams. Pedagogical knowledge uses 124, 104 and 64 items from three Korean certification sets, cleaned by OCR and translated, and these stay internal because the exams are copyright restricted; released models are trained without them. Knowledge tracing adds three sequence datasets of 3,146, 5,000, and 3,992 samples in zero-shot and five-shot forms. Essay scoring uses 3,462 essays from a 2024 Kaggle competition, and decision-making draws on 1,660 anonymized fourth and fifth grade math transcripts from the NCTE study, available only under data-sharing agreements.
+WBEB exists because earlier educational [[benchmark|benchmarks]] mostly measured content knowledge, ignoring feedback, [[scaffolding|scaffolding]], and classroom discourse. Its five dimensions mix public and newly curated sources. Subject knowledge uses 805 multiple-choice items translated from Chinese [[secondary-education|junior high]] exams. Pedagogical knowledge uses 124, 104 and 64 items from three Korean certification sets, cleaned by OCR and translated, and these stay internal because the exams are copyright restricted; released models are trained without them. Knowledge tracing adds three sequence datasets of 3,146, 5,000, and 3,992 samples in zero-shot and five-shot forms. Essay scoring uses 3,462 essays from a 2024 Kaggle competition, and decision-making draws on 1,660 anonymized fourth and fifth grade math transcripts from the NCTE study, available only under data-sharing agreements.
 
 ## What the evaluation and traces showed
 

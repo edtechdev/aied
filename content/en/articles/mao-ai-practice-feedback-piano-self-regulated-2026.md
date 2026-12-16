@@ -1,7 +1,7 @@
 ---
 title: "AI-enabled practice feedback and self-regulated learning among Chinese applied piano undergraduates: a three-wave cross-lagged study"
 created: "2026-11-25T09:17:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 published: "2026-11-23"
 type: article
 authors: ["Lan Mao"]
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mao (2026) follows 385 applied piano [[higher-ed|undergraduates]] across a semester to ask whether [[feedback|AI practice feedback]] strengthens [[self-regulated-learning]] or quietly moves the monitoring from the learner to the software. The design is unusually well suited to the question: three waves eight weeks apart, a decomposition that separates stable differences between students from change within a student, and an external criterion — the end-of-semester performance examination — so the claim does not rest on self-report alone. Both routes exist and they run in opposite directions. Feedback use predicted later self-regulated learning, and self-regulated learning predicted later feedback use, in a reciprocal pattern that appeared between students but not within them. At the same time, feedback use predicted [[cognitive-offloading|metacognitive offloading]], which predicted lower self-regulation, producing a small negative indirect path that competes with the positive direct one. Achievement tracked the net: self-regulation predicted exam scores while feedback use alone did not.
+> **Synthesis:** Mao (2026) follows 385 applied piano [[undergraduate-education|undergraduates]] across a semester to ask whether [[feedback|AI practice feedback]] strengthens [[self-regulated-learning]] or quietly moves the monitoring from the learner to the software. The design is unusually well suited to the question: three waves eight weeks apart, a decomposition that separates stable differences between students from change within a student, and an external criterion — the end-of-semester performance examination — so the claim does not rest on self-report alone. Both routes exist and they run in opposite directions. Feedback use predicted later self-regulated learning, and self-regulated learning predicted later feedback use, in a reciprocal pattern that appeared between students but not within them. At the same time, feedback use predicted [[cognitive-offloading|metacognitive offloading]], which predicted lower self-regulation, producing a small negative indirect path that competes with the positive direct one. Achievement tracked the net: self-regulation predicted exam scores while feedback use alone did not.
 
 ## Key Findings
 1. **Feedback use and self-regulation reinforced each other between students.** Each predicted the other across eight-week intervals, with similar standardized coefficients in both directions.

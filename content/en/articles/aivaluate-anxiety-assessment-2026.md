@@ -2,7 +2,7 @@
 title: "Exploring student anxiety and experience in performance-based assessments using AIvaluate: an LLM-augmented emotionally intelligent pedagogical AI conversational agent"
 doi: "10.1007/s11423-026-10634-x"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-12-14T08:52:05-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [well-being]
 technology: [affective-computing, conversational-ai, generative-ai, llm, pedagogical-agent]
@@ -17,9 +17,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Yusuf, Money, and Daylamani-Zad (2026) evaluated AIvaluate, an [[llm|LLM]]-augmented, emotionally intelligent [[pedagogical-agent|pedagogical conversational agent]] designed to mediate oral [[assessment|performance-based assessments]] (PBAs). Using a counterbalanced quasi-experimental within-subjects design with 35 pre-university IBDP students comparing face-to-face [[oral-assessment|viva voce]] with AIvaluate-mediated sessions, they found significantly LOWER [[self-report-measures|self-reported]] [[well-being|anxiety]] during AIvaluate sessions, with students rating themselves calmer than after the face-to-face viva, and "good" [[usability-research|usability]] on a standard instrument. [[qualitative-research|Qualitative]] analysis surfaced strengths (reduced social pressure, flexible pacing, ease of use) and limitations (technical issues, impersonal interaction, waiting times). Crucially, the authors caution that reduced anxiety should not be assumed to benefit learning: moderate anxiety can be facilitative (Yerkes–Dodson / IZOF), the study measured emotional and usability outcomes only, and they explicitly call for [[research-methods-aied|research]] into whether AI-mediated PBAs improve student attainment.
+> **Synthesis:** Yusuf, Money, and Daylamani-Zad (2026) evaluated AIvaluate, an [[llm|LLM]]-augmented, emotionally intelligent [[pedagogical-agent|pedagogical conversational agent]] designed to mediate oral [[assessment|performance-based assessments]] (PBAs). Using a counterbalanced quasi-experimental within-subjects design with 35 pre-university IBDP students comparing face-to-face [[oral-assessment|viva voce]] with AIvaluate-mediated sessions, they found significantly LOWER [[self-report-measures|self-reported]] [[anxiety-and-stress|anxiety]] during AIvaluate sessions, with students rating themselves calmer than after the face-to-face viva, and "good" [[usability-research|usability]] on a standard instrument. [[qualitative-research|Qualitative]] analysis surfaced strengths (reduced social pressure, flexible pacing, ease of use) and limitations (technical issues, impersonal interaction, waiting times). Crucially, the authors caution that reduced anxiety should not be assumed to benefit learning: moderate anxiety can be facilitative (Yerkes–Dodson / IZOF), the study measured emotional and usability outcomes only, and they explicitly call for [[research-methods-aied|research]] into whether AI-mediated PBAs improve student attainment.
 
 ## Core Finding
 

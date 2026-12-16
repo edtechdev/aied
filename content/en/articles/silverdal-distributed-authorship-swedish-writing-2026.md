@@ -2,7 +2,7 @@
 title: "AI and I—Distributed authorships in the Swedish upper secondary writing classroom"
 doi: "10.1007/s42438-026-00705-w"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [case study]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -45,7 +49,7 @@ None of the three is offered as a stable category. They are analytically constru
 
 Across the assemblages the authors read three themes: equity, authorship and [[ethics|ethics]]. The equity argument is the sharpest. Because GenAI rewards exactly the competence it threatens — knowing how to interrogate a text, judge an output, notice what is missing — students who are already strong writers extract more from it, and the student who found the output better than his own work was the one least positioned to use it well. That is a mechanism for widening rather than narrowing gaps, and the authors conclude that guidance is what decides which side of it a class lands on.
 
-Authorship, meanwhile, emerges as distributed across students, model, interface, teacher, curricular expectations and peer talk rather than residing in the person at the keyboard. Peer joking and side conversations are shown to be constitutive of the writing event, not interruptions to it. The policy implication the authors draw is that questions of [[agency|authorship]] and of what counts as writing ability have to be settled in the classroom and in [[assessment|assessment design]], not only in integrity rules.
+Authorship, meanwhile, emerges as distributed across students, model, interface, teacher, curricular expectations and peer talk rather than residing in the person at the keyboard. Peer joking and side conversations are shown to be constitutive of the writing event, not interruptions to it. The policy implication the authors draw is that questions of [[academic-integrity|authorship]] and of what counts as writing ability have to be settled in the classroom and in [[assessment|assessment design]], not only in integrity rules.
 
 ## What this means for practice
 

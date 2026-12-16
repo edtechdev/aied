@@ -2,7 +2,7 @@
 title: "From AI use to critical thinking among medical students: A moderated mediation perspective on cognitive load and self-regulated learning"
 doi: "10.3389/fpsyg.2026.1883053"
 created: "2026-08-13T05:14:23-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 pedagogy: [self-regulated-learning]
@@ -14,6 +14,11 @@ level: [higher ed]
 sources: ['raw/papers/10.3389_fpsyg.2026.1883053.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Arshad et al. (2026) examined how AI-based educational technology influences critical thinking among 480 undergraduate medical students in Pakistan, using a cross-sectional design and Hayes' PROCESS Model 14. They found that AI use was positively associated with critical thinking and [[self-regulated-learning|self-regulated learning]], while cognitive load negatively related to both. Cognitive load partially mediated the AI-use→critical-thinking link, and self-regulated learning significantly moderated that indirect effect — the negative impact of cognitive load on critical thinking weakened at higher levels of self-[[regulation|regulation]]. The study argues that AI's effectiveness for [[critical-thinking|higher-order thinking]] depends not only on the cognitive support AI provides but on learners' capacity to regulate their [[student-engagement|engagement]].
@@ -31,7 +36,7 @@ The authors used a cross-sectional survey design with 480 undergraduate medical 
 
 ## What this means for practice
 
-- **Instructors.** Design AI-supported tasks so students must verify, reflect on, and judge what the tool produces rather than accepting answers wholesale; the mediation analysis shows part of AI's effect on [[critical-thinking|critical thinking]] runs through the [[cognitive-offloading|cognitive load]] it imposes.
+- **Instructors.** Design AI-supported tasks so students must verify, reflect on, and judge what the tool produces rather than accepting answers wholesale; the mediation analysis shows part of AI's effect on [[critical-thinking|critical thinking]] runs through the [[cognitive-load-theory|cognitive load]] it imposes.
 - **Instructors.** Teach planning, monitoring, and [[ai-ed-evaluation|evaluation of AI]]-assisted work explicitly. [[self-regulated-learning|Self-regulated learning]] was the moderator that weakened the negative load→thinking pathway, so regulatory skill is the lever students can actually practice.
 - **Faculty developers.** Audit AI activities for how much mental work they remove. Summarizing and organizing can cut extraneous load, but large volumes of AI-generated content add evaluation and validation burden of their own.
 - **Administrators.** Do not adopt AI tools on efficiency, performance, or [[student-engagement|engagement]] metrics alone. This study modeled the cognitive processes underneath outcomes and connects AI use to [[academic-integrity|academic integrity]] and dependency concerns in [[medical-education|medical education]].

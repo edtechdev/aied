@@ -1,7 +1,7 @@
 ---
 title: "Teaching Intro AI When the Tools Can Do the Homework: A Course Redesign and a Student Bill of Rights"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-24T12:02:37-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, ai-literacy, learning-design]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2608.05175.md']
 confidence: high
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Yusuf Pisan's experience report describes redesigning CSS 382, an introductory [[ai-education|artificial intelligence]] course at the University of Washington Bothell, after large language models could complete most of its assignments. The [[curriculum-design|redesign]] kept the classical core (search, adversarial search, Markov decision processes, [[reinforcement-learning|reinforcement learning]]) and added a strand in which students build an [[llm|LLM]] from scratch, so that a tool they are required to use is also one they are required to understand. [[assessment|Assessment]] dropped [[summative-assessment|examinations]] entirely in favor of [[active-learning|in-class exercises]], [[reflection|reflective writing]], and a defended team project, and the [[educational-policy-ai|AI policy]] inverted from unmentioned in 2023 to required in 2026. A three-week participatory [[ethics|ethics]] sequence produced a student-endorsed "Student Bill of AI Rights" binding the [[teacher-role|instructor]]'s own AI use. The design, the student-authored artifacts, and the tensions are reported with explicit attention to the limits of a single-cohort [[limitations-in-aied-research|experience report]] design, with implications for [[academic-integrity|academic integrity]], [[ai-literacy|AI literacy]], and [[governance|governance]] in [[higher-ed|higher education]].
+> **Synthesis:** Yusuf Pisan's experience report describes redesigning CSS 382, an introductory [[ai-technologies|artificial intelligence]] course at the University of Washington Bothell, after large language models could complete most of its assignments. The [[curriculum-design|redesign]] kept the classical core (search, adversarial search, Markov decision processes, [[reinforcement-learning|reinforcement learning]]) and added a strand in which students build an [[llm|LLM]] from scratch, so that a tool they are required to use is also one they are required to understand. [[assessment|Assessment]] dropped [[summative-assessment|examinations]] entirely in favor of [[active-learning|in-class exercises]], [[reflection|reflective writing]], and a defended team project, and the [[educational-policy-ai|AI policy]] inverted from unmentioned in 2023 to required in 2026. A three-week participatory [[ethics|ethics]] sequence produced a student-endorsed "Student Bill of AI Rights" binding the [[teacher-role|instructor]]'s own AI use. The design, the student-authored artifacts, and the tensions are reported with explicit attention to the limits of a single-cohort [[limitations-in-aied-research|experience report]] design, with implications for [[academic-integrity|academic integrity]], [[ai-literacy|AI literacy]], and [[governance|governance]] in [[higher-ed|higher education]].
 
 ## Key Findings
 1. The redesign kept the classical AI core while inverting the AI policy to required use, adding a strand where students build a language model from scratch.

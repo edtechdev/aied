@@ -2,7 +2,7 @@
 title: "Beyond task completion: A theoretical integration and framework for guiding students' ChatGPT use for learning"
 doi: "10.53761/5apqd333"
 created: "2026-08-20T08:10:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, motivation, self-efficacy, student-engagement]
@@ -13,6 +13,11 @@ sources: ['raw/papers/oby-chatgpt-use-learning-framework-2026.md']
 confidence: high
 audience: [instructors, instructional designers, faculty developers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Øby (2026) develops an explanatory framework for students' ChatGPT use grounded in [[learning-theories|learning theory]], integrating [[cognitive-load-theory|cognitive load theory]] and goal orientation ([[motivation|motivation]]) with [[self-efficacy|self-efficacy]] and task relevance as mediating constructs. The core claim is that [[generative-ai|generative AI]] can either support learning or enable superficial task completion depending on how it is integrated into academic work. Four perspectives — cognitive demands, motivational orientations, perceived competence, and perceived task value — shape students' decisions about when and how to rely on [[generative-ai|genAI]], determining whether it functions as a [[scaffolding|scaffold]] supporting thinking and knowledge construction or a shortcut that bypasses essential cognitive processes.
@@ -20,7 +25,7 @@ page_kind: [framework]
 ## Key Findings
 
 - **Scaffold versus shortcut:** Whether [[generative-ai|generative AI]] supports learning or enables superficial task completion is contingent on cognitive and motivational conditions shaped within instructional contexts — not inherent to the tool.
-- **[[cognitive-offloading|Cognitive load]] as the mechanism:** ChatGPT can reduce *extraneous* load by structuring information and activating [[prior-knowledge|prior knowledge]], but when outputs replace engagement with interacting elements, *intrinsic* load is bypassed rather than managed. Task complexity is closely tied to element interactivity.
+- **[[cognitive-load-theory|Cognitive load]] as the mechanism:** ChatGPT can reduce *extraneous* load by structuring information and activating [[prior-knowledge|prior knowledge]], but when outputs replace engagement with interacting elements, *intrinsic* load is bypassed rather than managed. Task complexity is closely tied to element interactivity.
 - **Motivational orientations drive use:** Mastery and normative performance goals tend to support AI use for elaboration and refinement, whereas appearance performance goals increase the likelihood AI is used to minimize effort and protect perceived competence — a channeling of [[motivation|achievement goals]] through [[student-engagement|engagement]] with academic tasks.
 - **[[self-efficacy|self-efficacy]] mediates:** Students who believe they can succeed in demanding tasks are more likely to sustain [[student-engagement|engagement]] and adopt mastery-oriented strategies; attributing success to external tools rather than effort constrains efficacy growth and reinforces shortcut patterns.
 - **Task relevance shapes investment:** When tasks are perceived as central to academic or [[educational-development|professional development]], students tolerate intrinsic load and use AI to elaborate understanding; when peripheral, efficiency concerns dominate and AI is used to reduce effort.

@@ -1,7 +1,7 @@
 ---
 title: "A study on the synergistic effects of teacher–student interaction patterns and an AI-based emotional feedback system"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment, thematic analysis]
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 technology: [affective-computing, affective-tutoring]
 pedagogy: [inquiry-based-learning, student-ai-interaction, student-engagement]
@@ -35,7 +39,7 @@ assessment: [feedback]
 methods: [mixed-methods-research, quantitative-research]
 ---
 
-> **Synthesis:** Liu and Li (2026) report that an AI system built to detect and calm distress in the [[virtual-labs|chemistry laboratory]] coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[k-12|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
+> **Synthesis:** Liu and Li (2026) report that an AI system built to detect and calm distress in the [[virtual-labs|chemistry laboratory]] coincided with more anxiety, not less. Two Grade 9 [[chemistry-education|chemistry]] classes in one [[secondary-education|secondary school]] in eastern China worked through the same 16-week [[inquiry-based-learning|inquiry-based]] laboratory sequence; one had an AI emotional [[feedback|feedback]] system reading facial expressions and vocal features and offering calming prompts, the other had only its [[teacher-role|teacher]]. Anxiety rose in the AI-supported class and stayed flat in the teacher-only class, and sense of achievement grew only where the teacher worked alone. Interviews trace the rise to decisional conflict: students could not tell whether the system's regulation advice or the teacher's procedure governed. Accurate detection is not the same as usable support.
 
 ## Key Findings
 
@@ -43,7 +47,7 @@ methods: [mixed-methods-research, quantitative-research]
 2. **Achievement moved the other way.** Sense of achievement grew in the teacher-only class and showed no significant change in the AI-supported class. Achievement and anxiety moved in opposite directions over the same semester.
 3. **Most emotions did not move at all.** Enjoyment, interest, frustration, helplessness and burnout produced no significant difference between the groups over time, and no emotion showed a simple passage-of-time effect. A semester of either arrangement left the broader emotional tone of the course largely intact.
 4. **The gap opened during the intervention, not before.** Anxiety did not differ reliably between the classes at pretest and differed sharply at posttest, so the rise is not explained by the classes starting apart, though the pretest gap was only marginal.
-5. **Students could not resolve conflicting advice.** The system offered regulation strategies while the teacher offered procedure, and with no decision rule students reported indecision, added [[cognitive-offloading|cognitive load]] and reduced enjoyment. Being told to calm down by one authority and to follow a procedure by another is not support; it is a choice the student was never equipped to make.
+5. **Students could not resolve conflicting advice.** The system offered regulation strategies while the teacher offered procedure, and with no decision rule students reported indecision, added [[cognitive-load-theory|cognitive load]] and reduced enjoyment. Being told to calm down by one authority and to follow a procedure by another is not support; it is a choice the student was never equipped to make.
 6. **Improvement was credited outward.** Students attributed progress to system prompts rather than to their own growing regulation skill, which the authors link to the flat achievement trajectory. Credit that lands on the tool does not accumulate into perceived competence.
 7. **The teacher's advantage was procedural.** The teacher-only class outperformed on procedural compliance and the rigor of hands-on operations, which the authors read as face-to-face guidance raising perceived control.
 

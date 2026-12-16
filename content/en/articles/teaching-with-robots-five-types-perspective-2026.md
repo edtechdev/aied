@@ -2,7 +2,7 @@
 title: "Theoretical Perspectives on Teaching with Robots: From Interdisciplinary Prerequisites and Necessities in Today's Classrooms to Five Different Types of Robots"
 doi: "10.3390/aieduc2030028"
 created: "2026-09-16T08:12:20-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [design-thinking, teacher-role, theory-development-aied]
 pedagogy: [embodied-learning, pedagogy, situated-learning, social-emotional-learning, well-being]
@@ -14,13 +14,18 @@ research_method: [position paper, theoretical analysis]
 audience: [instructors, researchers, instructional designers]
 level: [k 12, special education]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Christ, Riedl, Schmid, Zürcher, and Thilo (2026) argue that [[educational-robotics|social robots]] can act as embodied [[pedagogy|pedagogical]] partners in post-pandemic European classrooms, where rising child and adolescent mental-health problems coincide with shortages of teachers, school psychologists and [[special-education|special education]] staff. The paper is conceptual and reports no new data: it synthesizes research on [[embodied-learning|embodied cognition]], touch and physical play, [[social-emotional-learning|social-emotional learning]], and child–robot interaction into a 4E cognition heuristic (embodied, embedded, enacted, extended), then uses design-thinking workshops with a seven-expert team to derive five types of classroom robots anchored in the Swiss MindMatters mental-health program. The five types run from non-interactive demonstration to one-on-one empathic dialogue, each mapped onto competence domains and paired with [[ethics|ethical safeguards]]. The contribution is a generative design space for future evaluation, not evidence of effectiveness.
 
 ## Key Findings
 
-1. The authors tie the argument to converging pressures: the German COPSY study (Ravens-Sieberer et al., 2022) reports that the prevalence of psychological problems in children rose from 17.6% before the pandemic to over 30% during subsequent lockdown phases, and UNESCO (2025) projects a shortfall of over 4.8 million teachers in Europe and North America by 2030, of which [[k-12|secondary education]] would require 3.1 million.
+1. The authors tie the argument to converging pressures: the German COPSY study (Ravens-Sieberer et al., 2022) reports that the prevalence of psychological problems in children rose from 17.6% before the pandemic to over 30% during subsequent lockdown phases, and UNESCO (2025) projects a shortfall of over 4.8 million teachers in Europe and North America by 2030, of which [[secondary-education|secondary education]] would require 3.1 million.
 2. Staff shortages reach psychological support: recommended ratios of one school psychologist per 500–1000 students are rarely met, with a German estimate as high as 1:9482 (Jimerson et al., 2009) against 1:800 to 1:1200 in Finland (OECD, 2025).
 3. Current classroom technologies give only partial relief. Learning management systems, behavior apps such as ClassDojo, digital mental-health platforms, interactive whiteboards and peer-tutoring platforms help with communication and behavior, but bring screen fatigue, data-privacy and surveillance concerns (Manolev et al., 2019), uneven participation (Topping, 2005), and cost or training burdens.
 4. 4E cognition is used as a heuristic rather than a tested model, with each dimension mapped onto robot design features: embodied cognition onto physical and sensorimotor engagement, embedded cognition onto integration into the classroom setting, enacted cognition onto real-time co-construction of meaning, and [[distributed-cognition|extended cognition]] onto robots as external cognitive and social partners.

@@ -1,7 +1,7 @@
 ---
 title: "Human tutoring, generative AI tutoring and independent internet search: A randomised between-­subjects experiment on students' responses to academic challenge"
 created: "2026-11-14T05:45:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ennion-human-tutoring-genai-tutoring-search-2026.md']
 source_url: "https://doi.org/10.1111/bjet.70100"
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [scaffolding, productive-failure, help-seeking, self-regulated-learning, intelligent-tutoring, anxiety-and-stress]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, studentbench-ai-human-tutoring-gre-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, chatgpt-hints-human-tutor-learning-gains-2024, brcic-effortless-trap-productive-struggle-2026]
@@ -62,7 +66,7 @@ Stress followed the same order: calm most under human tutoring, least under inte
 
 The authors place the conditions on a continuum of [[scaffolding|scaffolding]] and co-regulation. Human tutoring looked like both together: the best difficulty profile, the most attempts, the calmest responses, and lower effort that may mean less exertion was needed, not less engagement. The GenAI tutor sat between that and internet search, where students managed difficulty and affect alone.
 
-Higher effort alongside higher difficulty is ambiguous: it could be [[productive-failure|productive struggle]] sustained by responsive hints, or students working harder because difficulty never got resolved. With no learning measure or interaction logs, scaffolding and co-regulation remain interpretive lenses, and the preregistered prediction of greater effort, attempts and challenge-seeking under GenAI support was not supported.
+Higher effort alongside higher difficulty is ambiguous: it could be [[desirable-difficulties|productive struggle]] sustained by responsive hints, or students working harder because difficulty never got resolved. With no learning measure or interaction logs, scaffolding and co-regulation remain interpretive lenses, and the preregistered prediction of greater effort, attempts and challenge-seeking under GenAI support was not supported.
 
 ## Why challenge-seeking barely moved
 

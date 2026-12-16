@@ -1,7 +1,7 @@
 ---
 title: Affective Computing
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -20,7 +20,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Affective computing** in education uses physiological and behavioral signals to sense learner emotion and adapt instruction — see [[affective-text-wearable-student-health|Harry et al. (2026)]], [[multimodal-affective-its-presentation|Suen et al. (2026)]], and [[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]]. Emotional risks of [[student-ai-interaction|AI interaction]] also matter, including [[sycophantic-ai-social-interaction-2026|Ibrahim et al. (2026)]] and [[shame-guilt-ai-regulation-computing-education|Hamilton et al. (2026)]].
@@ -62,7 +65,7 @@ Affective computing sits at the intersection of [[affective-tutoring|affective t
 
 - **Emotionally intelligent assessment agents.** [[aivaluate-anxiety-assessment-2026|AIvaluate]], an [[llm|LLM]]-augmented emotionally intelligent [[conversational-ai|conversational agent]], reduced [[anxiety-and-stress|student anxiety]] and social pressure during performance-based [[assessment|assessments]] while preserving [[usability-research|usability]].
 - **Empathy engineered through prompt design, not sensing.** Affective support does not require affect detection: [[wang-teacher-student-centered-agents-physics-2026|Wang et al. (2026)]] obtained a large difference in *empathy perception* (21.27 vs. 18.24; r = 0.53) between two LLM [[physics-education|physics]] agents that differed only in prompt-specified role and conversational moves — perspective-taking openings ("You have this question because…"), [[misconceptions|misconception]] diagnosis, and a comprehension check at the end of each round — while model, platform, and temperature were held constant. This is a useful counterweight to sensor-driven affective computing: the perceived emotional quality of a [[pedagogical-agent|pedagogical agent]] can be designed into the interaction script, while also reminding designers that perceived [[empathy|empathy]] is a [[self-report-measures|self-report]] construct rather than evidence of genuine affective understanding ([[student-ai-interaction|student-ai interaction]]).
-- **Alerts that cue a teacher rather than adapt a tutor.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan (2026)]] deployed Dash4Emotion in a [[k-12|high school]] geometry classroom, where red-framed rectangles marked students read as experiencing negative emotion; across twenty identified episodes (five reported), what shifted engagement was the teacher's response to an alert, not the alert itself. The design point is that affect sensing can feed a human decision instead of an adaptive tutor's next move — with the study's own caution attached: it reports no validation of the facial-expression detection, so the signal is a prompt for teacher interpretation rather than evidence about a student's internal state.
+- **Alerts that cue a teacher rather than adapt a tutor.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan (2026)]] deployed Dash4Emotion in a [[secondary-education|high school]] geometry classroom, where red-framed rectangles marked students read as experiencing negative emotion; across twenty identified episodes (five reported), what shifted engagement was the teacher's response to an alert, not the alert itself. The design point is that affect sensing can feed a human decision instead of an adaptive tutor's next move — with the study's own caution attached: it reports no validation of the facial-expression detection, so the signal is a prompt for teacher interpretation rather than evidence about a student's internal state.
 
 ## Implications for Practice
 

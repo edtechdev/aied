@@ -1,7 +1,7 @@
 ---
 title: "Let's Chat: Leveraging Chatbot Outreach for Improved Course Performance"
 created: "2026-09-28T05:55:00-04:00"
-updated: "2026-10-01T20:36:14-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/chatbot-outreach-course-performance-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Meyer and colleagues report a pre-registered, multi-semester [[rct|randomized controlled trial]] of a non-generative text [[conversational-ai|chatbot]] that sent two to three customized messages a week in two large, asynchronous online [[higher-ed|undergraduate]] courses at Georgia State University (GSU). Pooled across Introduction to American Government (*N* = 1,568) and Principles of Microeconomics (*N* = 915), treated students were four percentage points more likely to earn an A or B (61% of controls) and about two percentage points more likely to attend supplemental instruction tutoring. Effects held across most demographics except one: treated women in Microeconomics earned final grades seven points higher than control women.
+> **Synthesis:** Meyer and colleagues report a pre-registered, multi-semester [[rct|randomized controlled trial]] of a non-generative text [[conversational-ai|chatbot]] that sent two to three customized messages a week in two large, asynchronous online [[undergraduate-education|undergraduate]] courses at Georgia State University (GSU). Pooled across Introduction to American Government (*N* = 1,568) and Principles of Microeconomics (*N* = 915), treated students were four percentage points more likely to earn an A or B (61% of controls) and about two percentage points more likely to attend supplemental instruction tutoring. Effects held across most demographics except one: treated women in Microeconomics earned final grades seven points higher than control women.
 
 ## Key Findings
 

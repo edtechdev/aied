@@ -2,7 +2,7 @@
 title: "The impact of artificial intelligence literacy on learning engagement among university students: the mediating role of psychological capital and the moderating role of professional identity"
 doi: "10.3389/fpsyg.2026.1892204"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, learner-identity]
 pedagogy: [career-development-and-readiness, motivation, self-determination-theory, self-efficacy, student-engagement]
@@ -12,9 +12,14 @@ research_method: [structural equation modeling, survey]
 sources: ['raw/papers/10.3389_fpsyg.2026.1892204.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang (2026) tests a moderated mediation model on 1,198 [[higher-ed|undergraduates]] from four universities in Zhengzhou, China, showing that [[ai-literacy|AI literacy]] not only directly predicts [[student-engagement|learning engagement]] but also works indirectly by building psychological capital — a resource-transformation chain in which a technological cognitive resource becomes a psychological resource and then a behavioral one. Drawing on Conservation of Resources Theory with [[self-determination-theory|Self-Determination Theory]] and Broaden-and-Build as complements, the study finds that [[learner-identity|professional commitment]] does not itself drive engagement but acts as a contextual amplifier, roughly doubling the efficiency with which psychological capital converts into engagement. The finding reframes AI literacy training as necessary but insufficient: its educational payoff depends on simultaneous psychological and identity work.
+> **Synthesis:** Wang (2026) tests a moderated mediation model on 1,198 [[undergraduate-education|undergraduates]] from four universities in Zhengzhou, China, showing that [[ai-literacy|AI literacy]] not only directly predicts [[student-engagement|learning engagement]] but also works indirectly by building psychological capital — a resource-transformation chain in which a technological cognitive resource becomes a psychological resource and then a behavioral one. Drawing on Conservation of Resources Theory with [[self-determination-theory|Self-Determination Theory]] and Broaden-and-Build as complements, the study finds that [[learner-identity|professional commitment]] does not itself drive engagement but acts as a contextual amplifier, roughly doubling the efficiency with which psychological capital converts into engagement. The finding reframes AI literacy training as necessary but insufficient: its educational payoff depends on simultaneous psychological and identity work.
 
 ## Key Findings
 

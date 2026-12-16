@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence and the marginalization of minoritized knowledges in higher education: The case of disability"
 created: "2026-05-27T07:38:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -18,13 +18,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Tali-Otmani (2026) argues that [[generative-ai|generative AI]] systems in [[higher-ed|higher education]] are not epistemically neutral — they actively marginalize non-hegemonic ways of knowing. Drawing on educational sciences, critical technology studies, and disability studies, Tali-Otmani demonstrates how predominantly Anglophone and Western-centric training data reinforces epistemic coloniality. The situation of persons with disabilities provides a particularly clear illustration, where technological architectures confine them to reductive stereotypes or exclude them from the [[design-thinking|design process]] entirely.
 
 ## Double Marginalization
 
-The paper identifies a **double marginalization** for [[inclusive-learning|disabled learners]]: first, their epistemologies are underrepresented in AI training data; second, they are excluded from the design process that shapes AI tools used in education. This compounds existing [[equity-in-ai-education|equity]] challenges documented in [[digital-literacy-illusion|Rodriguez-Alvarez et al. (2026)]] research, where surface-level AI proficiency masks deeper exclusion. The concept extends [[equity-in-ai-education|equity]] frameworks by focusing on knowledge production rather than just access.
+The paper identifies a **double marginalization** for [[special-education|disabled learners]]: first, their epistemologies are underrepresented in AI training data; second, they are excluded from the design process that shapes AI tools used in education. This compounds existing [[equity-in-ai-education|equity]] challenges documented in [[digital-literacy-illusion|Rodriguez-Alvarez et al. (2026)]] research, where surface-level AI proficiency masks deeper exclusion. The concept extends [[equity-in-ai-education|equity]] frameworks by focusing on knowledge production rather than just access.
 
 ## Epistemic Coloniality
 

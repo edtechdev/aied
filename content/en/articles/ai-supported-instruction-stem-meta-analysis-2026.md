@@ -2,7 +2,7 @@
 title: "The Impact of Artificial Intelligence-Supported Instruction on Student Learning in STEM: A Systematic Review and Meta-Analysis"
 doi: "10.3390/jintelligence14060109"
 created: "2026-09-16T09:14:31-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, intelligent-tutoring, personalized-learning]
@@ -19,6 +19,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Doğan et al. (2026) report that this [[meta-analysis-systematic-review|systematic review and meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2005 and 2025 to estimate how AI-supported instruction affects student learning in [[stem-education|STEM education]]. Under a random effects model the authors report a moderate to strong positive overall effect — roughly two-thirds of a standard deviation — largest at the high school level and for interventions lasting more than one month and up to two months. Differences between science, [[math-education|mathematics]] and technology/engineering were not statistically significant, and publication bias diagnostics suggested the overall result was robust, although heterogeneity across studies was substantial and the authors applied no formal quality appraisal tool.
@@ -27,7 +31,7 @@ ai_assist:
 
 1. Across 35 experimental and quasi-experimental studies published between 2005 and 2025, AI-supported instruction raised STEM achievement by about two-thirds of a standard deviation — a moderate to strong positive effect the authors do not treat as uniform.
 2. A fixed-effect analysis gave a slightly smaller estimate, and the authors prefer the random-effects figure because it absorbs between-study variance. Inconsistency looked severe under the fixed-effect model and modest once that variance was modeled, which is why they do not call [[quantitative-research|effect-size synthesis]] uniformly positive.
-3. Educational level was the strongest and only clearly significant moderator: high school students gained about a full standard deviation, more than twice the gain in [[k-12|middle school]] (1.099 against 0.392), with university students showing a moderate effect between them.
+3. Educational level was the strongest and only clearly significant moderator: high school students gained about a full standard deviation, more than twice the gain in [[secondary-education|middle school]] (1.099 against 0.392), with university students showing a moderate effect between them.
 4. Duration moderated effects without following a straight line: the strongest band ran from more than one month to two (0.83), short interventions of five hours or less still produced a reliable gain (0.62), and the weakest band, one to seven days, produced none.
 5. Subject area barely separated the studies: science and mathematics clustered near two-thirds of a standard deviation while technology and engineering reached only 0.50, and the gap was not statistically significant. Class size mattered no more, with medium classes largest and small classes weakest.
 6. Publication bias looked minimal: the funnel was broadly symmetric, Egger's test was non-significant and Begg's borderline, trimming imputed a single missing study and moved the pooled estimate up rather than down, and the fail-safe count ran to 2404 null studies.

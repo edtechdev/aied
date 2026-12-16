@@ -2,7 +2,7 @@
 title: "Role of generative AI literary assistants in enhancing ninth-grade students' writing motivation, flow and achievement"
 doi: "10.1016/j.caeo.2026.100339"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [motivation, student-engagement]
@@ -14,13 +14,18 @@ level: [k 12, middle school]
 sources: ['raw/papers/genai-literary-assistants-writing-motivation-2026.md']
 confidence: high
 audience: [instructors]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Wang, Wang, and Liu (2026) use a quasi-experimental, single-group pre–post [[mixed-methods-research|mixed-methods]] design to examine the multifaceted effects of integrating [[generative-ai|generative AI]] (GAI) literary assistants into ninth-grade [[writing-education|writing education]] instruction, focusing on students' [[motivation|writing motivation]], flow experiences, and overall writing performance. Across a three-day GAI writing camp, students used ChatGPT to emulate the distinctive styles of four literary figures (Su Shi, Yu Kwang-Chung, Xi Murong, and Jian Zhen) through structured [[prompt-engineering|prompt engineering]], a deliberate shift from generic AI use to literature-informed [[prompt-engineering|prompt engineering]]. While general writing motivation showed no statistically significant increase (pre-test mean 2.93 → post-test 3.00), flow improved significantly (3.15 → 3.60) and writing performance rose markedly (77.13 → 81.40). [[qualitative-research|Qualitative]] data revealed a marked surge in task-specific [[student-engagement|engagement]] and situational motivation, particularly during the revision phase. The authors also critically examine the risks of [[cognitive-offloading|Over-Reliance]] on AI, which could diminish engagement in areas requiring creative expression and [[critical-thinking|critical thinking]].
 
 ## Key Findings
 
-**Design and sample.** A quasi-experimental, single-group pre–post design with mixed-methods data collection was used with ninth-grade students from a [[k-12|junior high]] in northern Taiwan. From 44 recruited students, the final valid sample was 40 after excluding participants for failing to complete at least two-thirds of camp activities (N = 1), a questionnaire missing-response rate over 20% (N = 2), and a pre–post writing-score change exceeding two standard deviations (N = 1).
+**Design and sample.** A quasi-experimental, single-group pre–post design with mixed-methods data collection was used with ninth-grade students from a [[secondary-education|junior high]] in northern Taiwan. From 44 recruited students, the final valid sample was 40 after excluding participants for failing to complete at least two-thirds of camp activities (N = 1), a questionnaire missing-response rate over 20% (N = 2), and a pre–post writing-score change exceeding two standard deviations (N = 1).
 
 **Literature-informed prompt engineering.** The core [[pedagogy|pedagogical]] innovation moved students from undirected AI use to structured prompts that emulated four literary voices — Su Shi (bold, [[philosophy-of-ai-in-education|philosophical]]), Yu Kwang-Chung (emotional, lyrical), Xi Murong (delicate, youthful), and Jian Zhen (female perspective) — aligned with the attention and relevance components of Keller's ARCS-V [[motivation|motivation]] model. Interactions ran in traditional Chinese using GPT-4 (temperature 0.7, top-p 1.0, max 200 tokens) for style-based revision, emotional/rhetorical enhancement, structural review, and summary generation.
 

@@ -2,7 +2,7 @@
 title: "Same AI, different pathways: Unpacking mechanisms of AI-mediated learning across discipline-institution contexts"
 doi: "10.1016/j.caeai.2026.100601"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, prompt-engineering]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -37,7 +41,7 @@ The [[quantitative-research|quantitative]] strand surveyed students immediately 
 ## What this means for practice
 
 - **Instructors.** Teach prompting and verification as two separate, assessable skills: AI literacy predicted both prompting proficiency and verification behavior (p < .001), and each reached assignment quality through a different mediator.
-- **Students.** Make verification routine on high-stakes work; it acted as a [[metacognition|metacognitive]] safeguard that was negatively associated with perceived task-related [[cognitive-offloading|cognitive load]] and directly predicted task quality in the Design cohort.
+- **Students.** Make verification routine on high-stakes work; it acted as a [[metacognition|metacognitive]] safeguard that was negatively associated with perceived task-related [[cognitive-load-theory|cognitive load]] and directly predicted task quality in the Design cohort.
 - **Assessment designers.** Match the emphasis to the discipline's task ecology: AI-supported calibration accuracy predicted Business assignment quality, while verification predicted Design task quality, so assessment criteria should follow the kind of work being assessed.
 - **Instructors.** Embed short prompting practice in regular teaching time — 10–15 minutes at a stretch — paired with rubric-anchored [[prompt-engineering|prompt engineering]] instruction, and ask students where they relied on, rejected, or revised AI output.
 - **Learners.** Submit evidence traces (an appendix of links/DOIs plus a 2–3 sentence rationale) with high-stakes assignments so documented judgment, not the volume of AI use, carries the credit.

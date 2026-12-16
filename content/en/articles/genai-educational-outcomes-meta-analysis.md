@@ -2,7 +2,7 @@
 title: "Generative AI technologies and educational outcomes: a comprehensive meta-analysis comparing traditional and AI-driven approaches"
 doi: "10.1057/s41599-026-06903-y"
 created: "2026-08-16T04:26:01-04:00"
-updated: "2026-09-19T08:59:45-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 assessment: [learning-gains]
@@ -12,6 +12,11 @@ sources: ['raw/papers/genai-educational-outcomes-meta-analysis.md']
 confidence: high
 audience: [institutions, instructors]
 methods: [ai-ed-evaluation, meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** **[[generative-ai|Generative AI]] [[ai-technologies|technologies]] and educational outcomes: a comprehensive meta-analysis comparing traditional and AI-driven approaches** — Dong (2026), *[[humanities-education|Humanities]] and Social Sciences Communications*. A PRISMA-based meta-analysis of 53 studies that pools the effect of generative AI (GenAI) on educational outcomes. The central conclusion: GenAI generally outperforms traditional and non-GenAI approaches on [[learning-gains|academic achievement]], higher-order thinking, and writing skills, and GenAI feedback is particularly effective — though game-assisted GenAI shows no significant added benefit, and gains vary by country and are consistent across university and secondary levels.
@@ -32,7 +37,7 @@ methods: [ai-ed-evaluation, meta-analysis-systematic-review]
 
 ## Connection to the broader knowledge base
 
-For [[ai-ed-evaluation|AI ed evaluation]] practice, this study is a high-confidence, [[quantitative-research|quantitative]] anchor showing that GenAI's benefits are real but context-dependent. The strong feedback finding reinforces the growing [[ai-feedback-quality|AI feedback quality]] evidence base and suggests institutions should prioritize feedback-intensive GenAI uses. The null game-assisted result is a useful counterweight to [[game-based-learning|game-based learning]] hype, and the country-level divergence warns against universalist claims: efficacy hinges on pedagogical culture and resource context. The authors recommend future research on [[inclusive-learning|students with disabilities]] and on long-term effects on [[self-directed-learning|self-directed learning]] and [[critical-thinking|critical thinking]] — concerns that connect to the [[cognitive-offloading|Over-Reliance]] literature on GenAI-induced cognitive erosion. Because the paper is a [[meta-analysis-systematic-review|systematic review]], its pooled estimates help ground [[generative-ai|generative AI]] adoption decisions in aggregated evidence rather than single studies.
+For [[ai-ed-evaluation|AI ed evaluation]] practice, this study is a high-confidence, [[quantitative-research|quantitative]] anchor showing that GenAI's benefits are real but context-dependent. The strong feedback finding reinforces the growing [[ai-feedback-quality|AI feedback quality]] evidence base and suggests institutions should prioritize feedback-intensive GenAI uses. The null game-assisted result is a useful counterweight to [[game-based-learning|game-based learning]] hype, and the country-level divergence warns against universalist claims: efficacy hinges on pedagogical culture and resource context. The authors recommend future research on [[special-education|students with disabilities]] and on long-term effects on [[self-directed-learning|self-directed learning]] and [[critical-thinking|critical thinking]] — concerns that connect to the [[cognitive-offloading|Over-Reliance]] literature on GenAI-induced cognitive erosion. Because the paper is a [[meta-analysis-systematic-review|systematic review]], its pooled estimates help ground [[generative-ai|generative AI]] adoption decisions in aggregated evidence rather than single studies.
 
 ## What this means for practice
 

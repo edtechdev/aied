@@ -2,7 +2,7 @@
 title: "Standardized Assessment of LLM English Proficiency"
 doi: "10.21203/rs.3.rs-8820245/v1"
 created: "2026-10-04T05:14:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/standardized-assessment-llm-english-proficiency-2026.md']
 confidence: medium
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -32,7 +36,7 @@ source_depth: full text
 ## Key Findings
 
 1. CSEBench comprises 624 expert-annotated multiple-choice items spanning CSE Levels 2–7, each labeled with a difficulty level and subskill tags for vocabulary, syntax, phonology, and cohesion/discourse.
-2. The benchmark carries human response data as well: 2,050 [[k-12|middle school]] and sophomore college students learning English as a [[language-learning|second language]] answered the same items, which is what allows model scores to be calibrated against a proficiency scale.
+2. The benchmark carries human response data as well: 2,050 [[secondary-education|middle school]] and sophomore college students learning English as a [[language-learning|second language]] answered the same items, which is what allows model scores to be calibrated against a proficiency scale.
 3. A standard-setting study derived cut scores for CSE Levels 3–6, so a model's raw score converts into a stated proficiency level rather than an opaque percentage.
 4. Closed-source models — GPT-4o, Claude 4, DeepSeek-R1, and Gemini 2.5 Pro — consistently reach CSE Level 6 on these forms.
 5. Most open-source baselines cluster at CSE Levels 3–4, with Qwen2.5-7B-Instruct the strongest, reaching CSE Level 5.

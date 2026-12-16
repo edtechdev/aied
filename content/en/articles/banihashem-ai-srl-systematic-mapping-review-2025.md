@@ -2,7 +2,7 @@
 title: "A systematic mapping review at the intersection of artificial intelligence and self-regulated learning"
 doi: "10.1186/s41239-025-00548-8"
 created: "2026-08-24T17:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [metacognition, motivation, self-regulated-learning]
@@ -14,9 +14,14 @@ confidence: high
 audience: [researchers, instructional designers]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Banihashem, Bond, Bergdahl, Khosravi, and Noroozi systematically map the intersection of AI and [[self-regulated-learning|self-regulated learning (SRL)]], reviewing 84 studies via a systematic mapping review across Web of Science, Scopus, IEEE Xplore, ACM Digital, EBSCOHost, Google Scholar, and OpenAlex. Using the "Who–What–How–Why" framework (stakeholders, theory, methods, objectives), they find AI–SRL research predominantly targets [[higher-ed|higher education]] students with minimal attention to [[early-childhood-elementary-ai-education|primary education]] and educators. AI is implemented primarily as an intervention — through [[adaptive-learning|adaptive systems]] and [[personalized-learning|personalization]], prediction and profiling, [[intelligent-tutoring|intelligent tutoring systems]], and assessment and evaluation. The direct impact of AI on SRL focuses mainly on the [[metacognition|metacognitive]] and cognitive aspects, while the **motivational aspect of SRL remains underexplored**, and over one-third of studies did not specify an SRL theory.
+> **Synthesis:** Banihashem, Bond, Bergdahl, Khosravi, and Noroozi systematically map the intersection of AI and [[self-regulated-learning|self-regulated learning (SRL)]], reviewing 84 studies via a systematic mapping review across Web of Science, Scopus, IEEE Xplore, ACM Digital, EBSCOHost, Google Scholar, and OpenAlex. Using the "Who–What–How–Why" framework (stakeholders, theory, methods, objectives), they find AI–SRL research predominantly targets [[higher-ed|higher education]] students with minimal attention to [[primary-education|primary education]] and educators. AI is implemented primarily as an intervention — through [[adaptive-learning|adaptive systems]] and [[personalized-learning|personalization]], prediction and profiling, [[intelligent-tutoring|intelligent tutoring systems]], and assessment and evaluation. The direct impact of AI on SRL focuses mainly on the [[metacognition|metacognitive]] and cognitive aspects, while the **motivational aspect of SRL remains underexplored**, and over one-third of studies did not specify an SRL theory.
 
 ## Key Findings
 

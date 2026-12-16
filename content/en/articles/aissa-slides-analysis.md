@@ -1,7 +1,7 @@
 ---
 title: "AISSA: AI-based Student Slides Analysis Tool for Academic Presentations"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [human-in-the-loop-ai, learning-analytics, llm, visualization]
 assessment: [automated-assessment, automated-question-generation, formative-assessment]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ The [[generative-ai|AI]] module transforms a teacher-defined rubric plus extract
 AISSA was deployed at Universidad Autónoma de Madrid within the MOSAIC-F framework during the second trimester of 2026, involving 46 final-year [[engineering-education|undergraduate telecommunication engineering]] students. The [[design-based-research|real academic deployment]] tested both technical performance and the practical integration of [[generative-ai|generative AI]] for formative feedback. The asynchronous architecture held up under concentrated use before deadlines: 90 presentations were processed without service degradation, with 1–3 minute per-submission turnaround and consistent, correctly formatted JSON responses. The [[llm|LLM]] integration was economically feasible, with an estimated \$0.06–0.07 USD per evaluation driven by roughly 18,000 input tokens and 2,500–2,600 output tokens.
 
 ## Student Experience and Perceived Usability
-To assess perceived usability, the [[usability-research|System Usability Scale (SUS)]] was administered to all 46 students, with 30 responses yielding an excellent average score of 83.38. Semi-structured [[qualitative-research|interviews]] with a purposefully sampled subset of 20 students (chosen for [[equity-in-ai-education|gender parity]] and varied [[learning-gains|academic performance]]) found the platform highly intuitive: students adopted an iterative workflow of uploading drafts, refining work, and resubmitting without external technical support. Students perceived the AI-generated [[feedback|feedback]] as fair and useful, especially for technical design elements such as [[accessibility|font size]], visual consistency, and bibliography formatting. Notably, several students intentionally disregarded some recommendations that conflicted with their planned visual design or presentation strategy — evidence of selective, [[agency|agentic]] uptake of [[ai-feedback-quality|AI feedback]] rather than passive acceptance.
+To assess perceived usability, the [[usability-research|System Usability Scale (SUS)]] was administered to all 46 students, with 30 responses yielding an excellent average score of 83.38. Semi-structured [[qualitative-research|interviews]] with a purposefully sampled subset of 20 students (chosen for [[equity-in-ai-education|gender parity]] and varied [[learning-gains|academic performance]]) found the platform highly intuitive: students adopted an iterative workflow of uploading drafts, refining work, and resubmitting without external technical support. Students perceived the AI-generated [[feedback|feedback]] as fair and useful, especially for technical design elements such as [[accessibility|font size]], visual consistency, and bibliography formatting. Notably, several students intentionally disregarded some recommendations that conflicted with their planned visual design or presentation strategy — evidence of selective, [[agentic-ai|agentic]] uptake of [[ai-feedback-quality|AI feedback]] rather than passive acceptance.
 
 ## What this means for practice
 

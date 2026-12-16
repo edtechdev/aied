@@ -2,7 +2,7 @@
 title: "A metacognitive approach to learning and performance in human-AI interaction"
 published: "2026-10-30"
 created: "2026-11-03T04:09:19-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/fan-metacognitive-human-ai-interaction-2026.md']
 source_url: "https://doi.org/10.1038/s44271-026-00548-y"
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-03"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 foundations: [cognitive-offloading, human-ai-collaboration]
@@ -34,7 +38,7 @@ ethics: [ai-sycophancy, trust-calibration, explainable-ai]
 2. **Cognitive offloading is not the problem; metacognitive offloading is.** Building on Risko and Gilbert's model, cognitive offloading runs through [[metacognition|metacognition]]: activate beliefs about the tool, judge one's own capacity against it, choose a strategy, then recalibrate from the outcome. Metacognitive offloading happens when that loop is bypassed — monitoring never activates, strategy evaluation is delegated to the AI, or fluent output biases judgment and reinforces the next round of reliance.
 3. **Five routes into metacognitive offloading.** Learners skip metacognitive effort when a task looks low-value or too hard; when a novel task leaves them without the domain knowledge to monitor themselves; when they lack the judgment or [[ai-literacy|AI literacy]] to compare strategies and ask the AI to evaluate instead; when plausible AI content stops them outlining and cross-checking; and when repeated fluent success inflates confidence into a misattribution of the machine's performance to their own competence.
 4. **Onloading is a design stance, not extra help.** Metacognitive onloading creates moments where the learner must set goals, anticipate difficulties, monitor progress and judge whether a strategy needs changing. Scaffolds can act as pre-prompt checklists of criteria, mid-task prediction and [[rubrics|rubric]] checks, and post-generation reconstructions or transfer exercises done without the AI. The authors place them at three levels: micro (within a prompt), meso (across a task, with explicit human-versus-AI roles) and macro (over time, as support fades).
-5. **Four quadrants, and they are states rather than types.** Low learning with low performance is *floundering*, which the authors separate from [[productive-failure|desirable difficulty]]: struggle without feedback, knowledge or criteria is not productive failure. High learning with modest performance is *effortful learning*. High performance with weak learning is *autopilot performance*. Both high is *synergetic mastery*, where AI support keeps productivity while scaffolds keep responsibility with the learner.
+5. **Four quadrants, and they are states rather than types.** Low learning with low performance is *floundering*, which the authors separate from [[desirable-difficulties|desirable difficulty]]: struggle without feedback, knowledge or criteria is not productive failure. High learning with modest performance is *effortful learning*. High performance with weak learning is *autopilot performance*. Both high is *synergetic mastery*, where AI support keeps productivity while scaffolds keep responsibility with the learner.
 6. **The trajectory claim is directional.** The authors hypothesize that synergy is reached more reliably through an effortful-learning-first pathway than through an autopilot-first one, and that heavy reliance without effortful learning can lower motivation and leave performance below the ceiling effortful learners reach. They state plainly that the trajectories are hypothetical.
 7. **The model is deliberately narrow about when it applies.** Instrumental use — automating a routine task, drafting for a one-off project — can be efficient offloading when stakes are low and outputs are verifiable. The framework matters where durable competence, transfer, [[assessment-validity|assessment validity]], safety or professional judgment are at stake, and the authors flag early-career professionals as a population where fluent AI-supported completion can substitute for exactly the practice that builds expertise.
 

@@ -1,7 +1,7 @@
 ---
 title: "Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 page_kind: [synthesis]
@@ -28,11 +28,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** The LearnLM Team at Google and Eedi ran a preregistered [[rct]] with 1179 students in 10 UK state secondary schools to test whether [[generative-ai|AI tutoring]] improves mathematics learning beyond the platform's existing remediation, and whether it matches expert human tutors. Over 10 weeks, students were assigned to standard remediation, expert tutoring, or one of two [[intelligent-tutoring|AI tutoring]] conditions that differed only in whether Gemini received a summary of the student's learning history. Tutoring beat standard remediation on the in-platform measures and on a midtrial quiz, and both AI arms matched expert tutors there. On the externally scored Star Maths test, no arm beat standard remediation. This is a technical report from the tutor's developers, not a peer-reviewed article.
+> **Synthesis:** The LearnLM Team at Google and Eedi ran a preregistered [[rct]] with 1179 students in 10 UK state secondary schools to test whether [[intelligent-tutoring|AI tutoring]] improves mathematics learning beyond the platform's existing remediation, and whether it matches expert human tutors. Over 10 weeks, students were assigned to standard remediation, expert tutoring, or one of two [[intelligent-tutoring|AI tutoring]] conditions that differed only in whether Gemini received a summary of the student's learning history. Tutoring beat standard remediation on the in-platform measures and on a midtrial quiz, and both AI arms matched expert tutors there. On the externally scored Star Maths test, no arm beat standard remediation. This is a technical report from the tutor's developers, not a peer-reviewed article.
 
 ## Key Findings
 

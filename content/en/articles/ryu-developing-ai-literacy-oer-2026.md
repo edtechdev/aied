@@ -2,7 +2,7 @@
 title: "Developing AI literacy OER: A literature-informed rubric for design and review"
 published: "2026"
 created: "2026-10-28T18:18:15-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 research_method: [instrument development]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -31,7 +35,7 @@ verified: [citation, numbers]
 2. Seven principles were derived, mapped one to one from an a priori codebook: framework-grounded competency mapping, concept-first [[project-based-learning|project-based]] [[scaffolding|scaffolding]], tool-agnostic [[prompt-engineering|prompt engineering]], [[critical-thinking|critical evaluation]] embedded in each activity, [[ethics|ethics]] and bias and accessibility as co-equal pillars, transparent attribution and integrity norms, and remixability operationalized through the 5Rs.
 3. The rubric is deliberately asymmetric. Four principles are consensus carryovers that both literatures already support, and three are marked OER distinctive because they address structural commitments that AI literacy pedagogy alone does not: tool neutrality, disclosure modeled in the resource's own authorship, and file-level openness.
 4. Five topic domains specify what such a resource teaches: tool-agnostic prompting, output evaluation, bias awareness, accessibility, and citation and integrity, offered as a scoping structure that survives remixing better than a lesson inventory.
-5. The case for embedding evaluation everywhere rests on cited evidence that critical AI literacy instruction is thin and appears late in [[librarians|library and information science]] syllabi, which the author uses to argue against confining verification to a final module.
+5. The case for embedding evaluation everywhere rests on cited evidence that critical AI literacy instruction is thin and appears late in [[libraries|library and information science]] syllabi, which the author uses to argue against confining verification to a final module.
 6. Each principle carries operational thresholds rather than aspirations: WCAG 2.1 AA conformance and UDL 2.2 applied to the artifacts themselves, CC-BY or CC-BY-SA 4.0 licensing per artifact, editable Markdown or LibreOffice or LaTeX sources shipped alongside PDFs, and Dublin Core metadata at deposit.
 7. The paper names four design tensions it cannot resolve: tool neutrality against concrete examples, accessibility against cultural specificity, integrity modeling against scope creep, and institutional [[educational-policy-ai|AI policy]] against tool-agnostic design, which local policy may override regardless of pedagogy.
 

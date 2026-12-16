@@ -1,7 +1,7 @@
 ---
 title: "Psychometric properties of the Russian version of the artificial intelligence anxiety scale: dimensionality, measurement invariance, and person-centered profiles"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [instrument development]
@@ -23,12 +23,16 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 pedagogy: [anxiety-and-stress]
 assessment: [educational-measurement, self-report-measures, psychometrically-aware-ai]
 methods: [latent-profile-analysis]
 ---
-> **Synthesis:** Tassilova et al. (2026) report that the 23-item, eight-dimension Artificial Intelligence Anxiety Scale does not survive translation into Russian intact. Tassilova and colleagues gave the [[self-report-measures|self-report scale]] to 877 [[higher-ed|undergraduates]] at ten universities in Kazakhstan and Russia, split the sample into exploratory (n = 439) and confirmatory (n = 438) halves, and could not recover the original structure: four dimensions describing societal and existential threats collapsed into one. The eight-factor model fit the survey data best on conventional indices, but it was rejected because four of its factors overlapped so heavily that they could not be told apart, and nine of 28 discriminant-validity comparisons failed. Removing three items produced a 20-item, five-factor solution that fit acceptably, and a bifactor model showed that about 92% of the reliable variance in total scores belongs to one general factor. Score the total, not the subscales, and treat [[anxiety-and-stress|AI anxiety]] in this population as one continuous intensity.
+> **Synthesis:** Tassilova et al. (2026) report that the 23-item, eight-dimension Artificial Intelligence Anxiety Scale does not survive translation into Russian intact. Tassilova and colleagues gave the [[self-report-measures|self-report scale]] to 877 [[undergraduate-education|undergraduates]] at ten universities in Kazakhstan and Russia, split the sample into exploratory (n = 439) and confirmatory (n = 438) halves, and could not recover the original structure: four dimensions describing societal and existential threats collapsed into one. The eight-factor model fit the survey data best on conventional indices, but it was rejected because four of its factors overlapped so heavily that they could not be told apart, and nine of 28 discriminant-validity comparisons failed. Removing three items produced a 20-item, five-factor solution that fit acceptably, and a bifactor model showed that about 92% of the reliable variance in total scores belongs to one general factor. Score the total, not the subscales, and treat [[anxiety-and-stress|AI anxiety]] in this population as one continuous intensity.
 
 ## Key Findings
 

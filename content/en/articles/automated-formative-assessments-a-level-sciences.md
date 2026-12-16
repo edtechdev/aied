@@ -1,7 +1,7 @@
 ---
 title: The Effect of High-Frequency, Automatically-marked Formative Assessments on Student Outcomes in A-Level Sciences
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [llm]
 assessment: [assessment, automated-assessment, formative-assessment]
@@ -17,6 +17,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Yordanov et al. (2026) report that this quasi-experimental [[mixed-methods-research|mixed-methods]] longitudinal study (N=142) deploys a fully automated marking pipeline for handwritten mock examinations in A-Level sciences, removing the human-marking bottleneck that normally caps the frequency of formative mocks. High-frequency, automatically-marked [[formative-assessment|formative assessment]] cycles were associated with improved student outcomes, providing field evidence for the [[pedagogy|pedagogical]] payoff of [[automated-assessment|Automated Grading]] at upper-secondary level. The handwritten-work pipeline links to [[llm-handwritten-math-grading|Levine et al. (2026)]] and [[cong-confidence-asag-2026|Cong et al., 2026]], while the [[human-in-the-loop-ai|human-in-the-loop]] trade-offs echo [[hybrid-e-assessment-semi-automated-grading|Grabowski et al. (2026)]].
@@ -31,7 +35,7 @@ ai_assist:
 
 ## Limitations
 
-- Intact classes were assigned to conditions rather than individual students (control N = 70, intervention N = 72, aged 16–18) at one international [[k-12|secondary school]] in Europe, so the quasi-experimental design cannot rule out cohort or timetable effects.
+- Intact classes were assigned to conditions rather than individual students (control N = 70, intervention N = 72, aged 16–18) at one international [[secondary-education|secondary school]] in Europe, so the quasi-experimental design cannot rule out cohort or timetable effects.
 - The design cannot separate the quality of [[ai-feedback-quality|automated feedback]] from the 4.1-fold increase in practice volume; the authors state it remains unknown whether high-frequency human feedback would produce identical results.
 - Exam confidence, task-specific [[self-efficacy|self-efficacy]], and trust in automated feedback were measured by 5-point Likert [[self-report-measures|self-report]] surveys rather than behavioral measures.
 - The automated marking pipeline is a proprietary system supplied free of charge by its developer (Cortex Global) for the study period, so the marking method is not reproducible from the reported details alone.

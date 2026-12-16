@@ -2,7 +2,7 @@
 title: "Adult learners' perspectives of AI applications in supporting andragogy"
 doi: "10.1007/s11423-026-10621-2"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agency, ai-education]
 pedagogy: [self-directed-learning]
@@ -14,6 +14,11 @@ sources: ['raw/papers/kim-ai-andragogy-2026.md']
 confidence: high
 audience: [instructional designers, instructors]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Kim, Lin, Yu, and Detrick (2026) interview 20 [[adult-learning|adult learners]] to understand how AI applications can support andragogy — adult learning theory's emphasis on involvement, experience, problem-centeredness, and relevance. Through scenario storyboards and paper prototypes, they find that learners regard AI as a **collaborative learning agent** — a reflective partner they learn *from and with* — rather than an answer-giving oracle. Three design principles emerge for [[ai-technologies|AI systems]] that support andragogy: [[human-in-the-loop-ai|human-in-the-loop]] (shared mental models and human-AI co-creation), [[affective-computing|emotional design]] (calibrating AI reliance and empathetic communication), and adaptability (continuous adaptation and interoperability).
@@ -31,7 +36,7 @@ Sixty [[adult-learning|adult learners]] from three universities in the eastern U
 | Involvement | Intentionally motivated to learn | AI tutor offering immediate [[personalized-learning|personalized]] [[feedback|feedback]], progress tracking, celebration of achievement | [[intelligent-tutoring|intelligent tutoring]] |
 | Involvement | Intentionally motivated to learn | AI-powered teachable agent that the learner must teach | [[learning-by-teaching|teachable agents]] |
 | Autonomy | Autonomous learning | Monitoring tools giving [[assessment|adaptive assessment]] and data-driven insight into progress | [[learning-analytics|learning analytics]] |
-| Involvement | [[self-assessment|self-assessment]] | Systems that analyze work, generate [[assessment|rubrics]], and track ongoing performance | [[automated-assessment|automated assessment]] |
+| Involvement | [[self-assessment|self-assessment]] | Systems that analyze work, generate [[rubrics|rubrics]], and track ongoing performance | [[automated-assessment|automated assessment]] |
 | Experience | Transformative learning | Empathetic chatbot holding emotionally grounded conversations about different perspectives | [[affective-computing|affective computing]], [[conversational-ai|conversational AI]] |
 | Experience | [[experiential-learning|Experiential learning]] | [[simulation|AI simulations]] (VR/AR) for risk-free practice with complex scenarios | [[intelligent-tutoring|intelligent tutoring]] |
 | Problem-centered | Contextual learning | AI case library that generates and critiques realistic customized case studies | [[problem-based-learning|problem-based learning]] |

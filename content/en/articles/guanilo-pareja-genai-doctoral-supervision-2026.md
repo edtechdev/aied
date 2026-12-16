@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence in Doctoral Supervision: Ethical Boundaries, Feedback Practices, and Supervisory Relationships"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/guanilo-pareja-genai-doctoral-supervision-2026.md']
 source_url: "https://doi.org/10.3390/encyclopedia6100209"
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Guanilo Pareja et al. (2026) report that this critical and integrative narrative review examines how [[generative-ai|generative AI]] enters doctoral supervision, built on 61 sources and organized as a five-dimension, four-actor framework. Its four actors — doctoral researcher, supervisor or supervisory team, institution, and AI system — are connected but not equivalent: human judgment and scholarly responsibility remain the governing core. AI is read as a socio-technical influence rather than a productivity aid, because it shapes how candidates formulate claims, interpret criticism, and demonstrate competence. Its propositions are interpretive, offered for testing rather than as measured effects.
@@ -48,7 +52,7 @@ Doctoral supervision is a developmental relationship: candidates learn disciplin
 ## The ethical boundary runs through the task
 AI introduces a contribution harder to classify than an editor's: it may improve expression or shape an argument, and undisclosed substantive shaping makes the original contribution unevaluable. Under [[academic-integrity|academic integrity]], AI cannot be an author; human authors stay answerable for accuracy, originality, and source use, and proportional [[ai-use-disclosure|disclosure]] — tool, purpose, scope — is the recommended remedy.
 
-Privacy draws a harder line: a public literature review and a confidential transcript are not equivalent use cases, and ethics applications should name AI processing. Beyond data sits epistemic risk, since fluent output can be fabricated or culturally narrow. The final risk is [[cognitive-offloading|deskilling]]: the test is not frequency but whether capacity grows, so reflection on what was generated, checked, and rejected is the practical instrument.
+Privacy draws a harder line: a public literature review and a confidential transcript are not equivalent use cases, and ethics applications should name AI processing. Beyond data sits epistemic risk, since fluent output can be fabricated or culturally narrow. The final risk is [[deskilling|deskilling]]: the test is not frequency but whether capacity grows, so reflection on what was generated, checked, and rejected is the practical instrument.
 
 ## Feedback and the limits of machine comment
 Feedback is dialogic, embedded in knowledge of the project and the candidate's history. AI can speed up surface comments and help candidates prepare sharper questions, but it cannot know what has already been discussed, how much challenge a candidate can absorb, or how a comment will land, and it may recommend standard structures that flatten an original argument. [[feedback-literacy|Feedback literacy]] supplies the test — AI supports it by explaining terminology and generating clarification questions, and weakens it when it supplies a response before the candidate has diagnosed the problem. Staging a self-diagnosis first, then using machine comments to seed discussion, keeps [[evaluative-judgment|evaluative judgment]] with the candidate.

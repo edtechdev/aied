@@ -2,7 +2,7 @@
 title: "Enhancing Enthusiasm for STEM Education with AI: Domain-Specific Chatbot as Personalized Learning Assistant"
 doi: "10.1016/j.caeo.2025.100315"
 created: "2026-09-16T09:14:31-04:00"
-updated: "2026-09-19T10:40:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [motivation, socratic-method, student-engagement]
@@ -13,6 +13,11 @@ audience: [instructors, researchers, instructional designers]
 level: [secondary, k 12]
 discipline: [stem education, math education]
 methods: [rct, quantitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Rücker and Becker-Genschow (2025) report a cluster-[[rct|randomized controlled trial]] of ADA, a domain-specific [[generative-ai|generative AI]] [[conversational-ai|chatbot]] customized for secondary [[math-education|math education]], compared with conventional differentiation materials in [[stem-education|STEM education]]. 195 ninth-grade students in German schools worked through the Heron method for estimating square roots in a single lesson with a pre-post assessment. Students accepted ADA strongly on every [[technology-acceptance-model|technology acceptance model]] dimension and showed significantly higher situational interest in the chatbot condition, while learning performance, emotional responses and cognitive load moved in the expected direction without reaching significance. The authors frame the performance results as trends rather than confirmed gains and conclude that ADA enhanced [[motivation|motivational]] engagement more than immediate achievement.
@@ -22,7 +27,7 @@ methods: [rct, quantitative-research]
 1. The trial covered 195 ninth-grade students in German secondary schools, split between the ADA chatbot and conventional static help cards for a single lesson on the Heron method of estimating square roots.
 2. Students accepted ADA strongly on every [[technology-acceptance-model|TAM]] dimension: ease of use, usefulness, attitudes toward use and perceived competence all averaged above 3 on a four-point scale.
 3. [[student-engagement|Situational interest]] was higher in the chatbot condition, 2.63 against 2.43 on a four-point scale — a medium-sized difference and the clearest motivational benefit in the study.
-4. Emotional responses moved in the expected direction but not reliably: positive emotions were somewhat higher with the chatbot and negative emotions somewhat lower, while [[cognitive-offloading|cognitive load]] rose slightly rather than falling.
+4. Emotional responses moved in the expected direction but not reliably: positive emotions were somewhat higher with the chatbot and negative emotions somewhat lower, while [[cognitive-load-theory|cognitive load]] rose slightly rather than falling.
 5. [[learning-gains|Learning performance]] improved in both conditions and the chatbot group scored higher overall, but the gap between groups did not widen over time, so the paper treats the advantage as a trend rather than a demonstrated gain.
 6. The control group began with higher [[prior-knowledge|prior knowledge]], yet the chatbot group improved more from pre-test to post-test — the baseline imbalance is why the authors used repeated-measures analysis rather than a simple post-test comparison.
 7. The authors read the pattern as motivational rather than academic: ADA raised enthusiasm and acceptance, but one lesson was not enough to turn that into a clear achievement gain, and they call for longer designs.

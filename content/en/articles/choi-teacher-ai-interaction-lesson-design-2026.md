@@ -2,7 +2,7 @@
 title: "Analyzing teacher-AI interaction patterns across teacher experience and AI proficiency in student-centered lesson design"
 doi: "10.1016/j.tate.2025.105266"
 created: "2026-09-02T09:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [human-ai-collaboration, learning-design, teacher-role, teacher-ai-competency]
 pedagogy: [distributed-cognition, tpack]
@@ -14,6 +14,11 @@ level: [k 12, primary education]
 sources: ['raw/papers/choi-teacher-ai-interaction-lesson-design-2026.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Choi, Jeong, Park, Kim, and Han (2026) analyze how South Korean elementary teachers interact with ChatGPT while designing student-centered lessons, using CORDTRA diagrams of ten teachers' think-aloud planning sessions to compare interaction patterns across [[teacher-role|teaching]] experience and AI proficiency. Seven distinct interaction patterns emerge — direct adoption, elaborated adoption, initial rejection, revised adoption, follow-up guided use, complex interactions, and bypassing AI — and they distribute differently by case. Experienced teachers with high AI proficiency critically adapt AI output to classroom context through re-[[prompt-engineering|prompting]] and elaboration, whereas less experienced or less AI-proficient teachers rely more heavily on AI suggestions and engage in less contextual adaptation. The findings position [[generative-ai|generative AI]] as a [[human-ai-collaboration|collaborative co-designer]] whose value depends on the interplay of teaching experience and AI proficiency, and argue for differentiated support to foster teachers' critical and reflective use of AI.
@@ -26,7 +31,7 @@ page_kind: [framework]
 
 **AI proficiency versus [[pedagogy|pedagogical]] experience diverge.** High AI proficiency alone did not produce critical use: low-experience/high-AI-proficiency teachers accepted responses with minimal modification (Patterns 1/2/5 ≈ acceptance), while experienced teachers grounded adaptation in pedagogical expertise. AI proficiency enabled technical communication; teaching experience supplied the contextual judgment to evaluate outputs. Teacher quotes illustrate the gap — a novice called AI "a coworker or a collaborative teacher," while an experienced low-proficiency teacher struggled to phrase prompts precisely.
 
-**Distributed-cognition framing.** The authors interpret results through [[distributed-cognition|Distributed Cognition Theory]] (Hutchins), framing generative AI as a cognitive artifact that extends teachers' capacity to store, retrieve, and manipulate instructional knowledge. For novices, [[cognitive-offloading|cognitive load]] is largely delegated to the system — an AI-dominant distribution; for experienced, AI-proficient teachers, an "optimal" distribution emerges where expertise and AI complement each other. Because GenAI actively generates and co-constructs rather than merely stores, they recast this as *participatory shared cognition*, echoing [[sociocultural-learning|sociocultural]] co-construction ([[human-ai-collaboration|Vygotskian dialogue and joint activity]]) and positioning AI as a co-designer while the teacher remains the pedagogical decision-maker.
+**Distributed-cognition framing.** The authors interpret results through [[distributed-cognition|Distributed Cognition Theory]] (Hutchins), framing generative AI as a cognitive artifact that extends teachers' capacity to store, retrieve, and manipulate instructional knowledge. For novices, [[cognitive-load-theory|cognitive load]] is largely delegated to the system — an AI-dominant distribution; for experienced, AI-proficient teachers, an "optimal" distribution emerges where expertise and AI complement each other. Because GenAI actively generates and co-constructs rather than merely stores, they recast this as *participatory shared cognition*, echoing [[sociocultural-learning|sociocultural]] co-construction ([[human-ai-collaboration|Vygotskian dialogue and joint activity]]) and positioning AI as a co-designer while the teacher remains the pedagogical decision-maker.
 
 **Need for differentiated teacher support.** Implications center on matching support to the experience × proficiency profile: response-evaluation checklists and prompt templates for novices (to build critical adaptation and contextual judgment), and hands-on skill-building [[educational-development|professional development]] for experienced teachers with lower AI proficiency. Collaborative professional development and peer mentoring are suggested, alongside [[ethics|ethical]] reflection and attention to teacher [[agency|agency]], [[trust|trust]], and [[privacy|data-privacy]] concerns.
 

@@ -1,7 +1,7 @@
 ---
 title: '"Trust but Verify": A systematic literature review of responsible AI governance, ethics, and AI literacy in academic libraries'
 created: "2026-11-28T15:04:32-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 discipline: [library and information science]
@@ -31,6 +31,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 connected_concepts: [libraries, librarians, ai-literacy, governance, privacy, ethics, generative-ai]
 ---
@@ -43,7 +47,7 @@ connected_concepts: [libraries, librarians, ai-literacy, governance, privacy, et
 3. Publication is concentrated in a few outlets: *The Journal of Academic Librarianship* supplied the largest share, followed by *Journal of [[libraries|Library and Information Science]] in Agriculture*, *Journal of Library Administration*, and *The Electronic Library*.
 4. Coverage spans 20 countries and is uneven. The United States contributed the most studies, followed by China, Nigeria, India, and Spain, with the remaining countries contributing one study each; North America and Asia dominate, and the authors read the distribution as a limit on how global the evidence base can claim to be.
 5. Methodologically the field is more conceptual than empirical: conceptual and review-based studies outnumber [[qualitative-research|qualitative]], [[quantitative-research|quantitative]], and [[mixed-methods-research|mixed-methods]] ones. The authors call this a form of methodological immaturity and ask for more work that tests assumptions against practice.
-6. The ethical discourse returns to a small set of risks — data collection and [[privacy|privacy]], [[automation-bias|algorithmic bias]] and fairness, transparency, and accountability — while accessibility, language and regional disparities, cross-border data governance, and user redress receive much less attention.
+6. The ethical discourse returns to a small set of risks — data collection and [[privacy|privacy]], [[bias-mitigation|algorithmic bias]] and fairness, transparency, and accountability — while accessibility, language and regional disparities, cross-border data governance, and user redress receive much less attention.
 7. Governance clusters into conceptual foundations, governance and policies, operationalization, vendor dependence and limited control, governance gaps, and emerging areas, spread across 20 sub-themes in all. The emphasis sits at the conceptual and policy levels, not at the operational one.
 8. Structural and contextual factors outweigh technology: institutional capacity appears in 33 studies, ahead of national and institutional context, resources and sustainability, digital infrastructure, and external tools and vendor dependence in 8.
 9. Generative AI is treated mainly as an ethical challenge: 26 papers pair ethical risk with normative governance and 12 pair [[ai-literacy|AI literacy]] with normative governance; at the institutional layer, these concerns recur. Operational accountability is the least developed layer, with strategic operation-level innovation appearing in a single study.

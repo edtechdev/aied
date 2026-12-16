@@ -1,7 +1,7 @@
 ---
 title: Teacher AI Competency
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
@@ -67,7 +71,7 @@ The research converges on several interconnected dimensions:
 - **Mediation before generation.** In an adult Italian L2 literacy case, the teacher's pedagogical work appeared in the prompt itself — specifying proficiency, readability and adult-appropriate style — rather than only in editing the output ([[teacher-mediated-genai-italian-l2-adults-2026|Marzano et al., 2026]]).
 - **Technical proficiency:** crafting effective [[prompt-engineering|prompts]] for educational objectives, [[ai-ed-evaluation|evaluating AI]] tools for pedagogical fit and safety, and troubleshooting failures in real time. [[genai-pd-ai-pck-learning-gain-2026|An intensive GenAI PD program]] documented significant gains across all five AI-PCK components (overall *d* = 2.36), showing technical-pedagogical skill is trainable.
 - **Specifying agent workflows:** when teachers configure a chatbot in natural language, the dominant failure is lost intent rather than wrong facts — bots skipped required workflow steps in 53.8% of end-user conversations and omitted expectation setup in 33.4% ([[eduwild-teacher-configured-chatbots-failures-2026|Liu et al. (2026)]]), so writing ordered, explicit steps is a trainable competency dimension of its own.
-- **Pedagogical knowledge is the decisive layer.** A cross-level study of [[k-12|secondary]] [[ai-education|AI education]] ([[pedagogy-first-technology-second-teacher-knowledge-2026|46 teachers, 2,832 students]]) found technical AI knowledge alone was insufficient — and could even slightly reduce students' perceptions of AI for social good — whereas pedagogical AI knowledge drove students' perceptions and their intention to learn AI. Competency frameworks should therefore weight pedagogical AI knowledge as the pivotal dimension, not a soft add-on.
+- **Pedagogical knowledge decides whether technical knowledge helps.** A cross-level study of [[secondary-education|secondary]] [[ai-education|AI education]] ([[pedagogy-first-technology-second-teacher-knowledge-2026|46 teachers, 2,832 students]]) found technical AI knowledge alone was insufficient — and could even slightly reduce students' perceptions of AI for social good — whereas pedagogical AI knowledge drove students' perceptions and their intention to learn AI. Competency frameworks should therefore weight pedagogical AI knowledge as the pivotal dimension, not a soft add-on.
 
 - **Technical knowledge is the most developed dimension and still not enough.** Across 49 Latin American studies, Elizalde Ordoñez et al. (2026) found teacher competence organized around technological, pedagogical, disciplinary, ethical and assessment knowledge, plus the capacity to govern cognitive delegation — deciding which tasks a tool may perform and what evidence can show learning occurred. In a Colombian sample of 240 teachers, technological knowledge was the strongest [[tpack|TPACK]] dimension without guaranteeing pedagogically or ethically appropriate integration. Most included studies were non-randomized (26 quantitative non-randomized, 12 quantitative descriptive, 11 qualitative), so the review supports a competency structure and reported perceptions rather than a regional effect ([[elizalde-pedagogical-supervision-genai-review-2026|Elizalde Ordoñez et al., 2026]]). Supervision, in this account, is a competency package spanning rules, judgment and assessment design rather than a detection task.
 - **Pedagogical integration:** mapping AI use to learning objectives, designing [[scaffolding|scaffolding]] that supports student [[metacognition|metacognition]] and self-[[regulation|regulation]], and integrating AI into [[learning-design|instructional design]]. [[ai-tpack-teacher-multi-agent-workflow|AI-TPACK research]] models how teachers combine technological, pedagogical, and content knowledge through multi-[[agentic-ai|agent]] workflows, while [[teacher-ai-teaming-five-levels|a five-level teacher-AI teaming framework]] (transactional → synergistic) captures how [[generative-ai|GenAI]] may replace, complement, or augment teacher competence.

@@ -1,7 +1,7 @@
 ---
 title: "INSIDE the student's mind: Jointly modeling latent reasoning and action in LLM student simulators"
 created: "2026-08-13T09:28:20-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education]
 technology: [intelligent-tutoring, learning-analytics, llm, personalized-learning, student-modeling]
@@ -13,6 +13,11 @@ sources: ['raw/papers/2608.10492.md']
 confidence: high
 discipline: [cs education]
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Niousha, Kang, & Norouzi (2026) introduce **INTERNAL STUDENT DIALOGUE (INSIDE)**, a student modeling framework that fine-tunes LLMs to both *act* like students and *think* like them. Two students may submit identical work for entirely different reasons, so INSIDE generates internal dialogue grounded in [[bloom-taxonomy|Bloom's Taxonomy]] across cognitive, [[affective-computing|affective]], and action dimensions, [[llm-training-and-fine-tuning|fine-tuning]] on paired think-traces and actions. Evaluated against prompting baselines, INSIDE improves action fidelity (matching real students' code generation) and reasoning alignment (up to 57.9% across models). The work advances [[student-modeling|student modeling]] and [[simulating-students|simulating students]] [[research-methods-aied|research]] toward cognitively faithful student simulation.
@@ -20,7 +25,7 @@ page_kind: [framework, evaluation]
 ## Key Findings
 
 1. LLM-based student simulators reproduce observable actions but fail to model the latent reasoning behind them; two students can submit identical code for entirely different reasons, so action alone is a partial view of student cognition.
-2. INSIDE fine-tunes models to generate internal dialogue grounded in [[learning-theories|Bloom's Taxonomy]] across cognitive, affective, and action dimensions, trained on paired think traces and actions that are reconstructed via retrospective inference with a [[teacher-role|teacher]] model.
+2. INSIDE fine-tunes models to generate internal dialogue grounded in [[bloom-taxonomy|Bloom's Taxonomy]] across cognitive, affective, and action dimensions, trained on paired think traces and actions that are reconstructed via retrospective inference with a [[teacher-role|teacher]] model.
 3. On action fidelity, fine-tuned INSIDE models produce code distributions closest to real students (lowest Wasserstein distance) on familiar problems and match plain fine-tuning on unseen problems, while prompting baselines maintain artificially high pass rates.
 4. On reasoning quality, INSIDE achieves the highest alignment between generated internal dialogue and ground-truth code edits (up to 57.9%), and—unlike prompting baselines—does so without sacrificing action fidelity, bridging explanation and behavior.
 
@@ -34,7 +39,7 @@ The problem is that observable actions provide only a partial view of cognition:
 
 Prior work on [[simulating-students|simulating students]] has conditioned language models on virtual personas or fine-tuned them on real student code trajectories to capture realistic error patterns, stylistic variation, and incremental revision behavior. However, this line of work tends to treat student behavior as a black box, predicting outcomes without modeling the internal reasoning that produces them. Closest to INSIDE, related [[cognitive-diagnosis|diagnostic]] approaches model incorrect student reasoning by inferring misconceptions from erroneous answers, but do so *reconstructively*—explaining errors post-hoc rather than anticipating the intent that precedes each attempt.
 
-INSIDE instead introduces internal dialogue as an intermediate cognitive layer that precedes student actions during learning interactions. Its generated reasoning traces are a form of verbalized [[prompt-engineering|chain-of-thought]], but trained for fundamentally different goals than the standard CoT used to improve correctness: here the aim is to replicate the potentially erroneous, uncertain reasoning real students produce. Structuring this simulation data draws on [[learning-theories|Bloom's Taxonomy]], whose hierarchical classification of cognitive objectives motivates explicitly organizing simulation data around cognitive levels rather than only lower-order skills.
+INSIDE instead introduces internal dialogue as an intermediate cognitive layer that precedes student actions during learning interactions. Its generated reasoning traces are a form of verbalized [[prompt-engineering|chain-of-thought]], but trained for fundamentally different goals than the standard CoT used to improve correctness: here the aim is to replicate the potentially erroneous, uncertain reasoning real students produce. Structuring this simulation data draws on [[bloom-taxonomy|Bloom's Taxonomy]], whose hierarchical classification of cognitive objectives motivates explicitly organizing simulation data around cognitive levels rather than only lower-order skills.
 
 ## The INSIDE Framework
 

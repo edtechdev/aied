@@ -1,7 +1,7 @@
 ---
 title: "Experimental Evidence on the Learning Impact of Generative AI"
 created: "2026-10-03T12:08:19-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/2607.08849.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Contractor (2026) reports that Whether [[generative-ai|generative AI]] builds or erodes human capital has been tested mostly with customized tools — scaffolds, [[guardrails|guardrails]], hidden tutoring prompts — or in workplace settings that measure productivity rather than learning. Contractor and Reyes ran a randomized experiment at Middlebury College in which [[higher-ed|undergraduates]] studied an unfamiliar topic in proctored, in-person sessions and wrote an analytical essay with or without a standard off-the-shelf [[conversational-ai|chatbot]]. [[learning-gains|Learning]] was measured by unaided knowledge tests and essays immediately and again about a week later. AI access raised immediate test scores, the gain persisted, and how students used the tool — [[scaffolding|augmentation]] versus automation — decided whether the benefit survived its removal.
+> **Synthesis:** Contractor (2026) reports that Whether [[generative-ai|generative AI]] builds or erodes human capital has been tested mostly with customized tools — scaffolds, [[guardrails|guardrails]], hidden tutoring prompts — or in workplace settings that measure productivity rather than learning. Contractor and Reyes ran a randomized experiment at Middlebury College in which [[undergraduate-education|undergraduates]] studied an unfamiliar topic in proctored, in-person sessions and wrote an analytical essay with or without a standard off-the-shelf [[conversational-ai|chatbot]]. [[learning-gains|Learning]] was measured by unaided knowledge tests and essays immediately and again about a week later. AI access raised immediate test scores, the gain persisted, and how students used the tool — [[scaffolding|augmentation]] versus automation — decided whether the benefit survived its removal.
 
 ## Key Findings
 

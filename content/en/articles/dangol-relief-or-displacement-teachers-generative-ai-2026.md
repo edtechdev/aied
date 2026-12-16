@@ -2,7 +2,7 @@
 title: "Relief or displacement? How teachers are negotiating generative AI's role in their professional practice"
 doi: "10.1145/3772318.3791904"
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-12T14:25:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/dangol-relief-or-displacement-teachers-generative-ai-2026.md']
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -30,7 +34,7 @@ source_depth: full text
 ## Key Findings
 
 1. **Teachers negotiated rather than adopted or resisted.** Thematic analysis of 22 interviews produced 10 top-level codes and 45 subcodes across four rounds of coding, and the resulting account describes situated decisions rather than a binary uptake. Teachers moved between embracing, conditional, and critical stances depending on the task, the class, and what they believed the tool could do.
-2. **District permission was the precondition for experimentation.** Formal endorsement, [[educational-development|professional development]] offerings, and the assurance that use would not be reprimanded changed teachers' calculations. One [[k-12|middle school]] science teacher with 11+ years of experience described the district push as license to continue: she would not "get in trouble for using it." Salary-advancement courses that carried credits toward pay increases tipped others toward trying genAI when time was scarce.
+2. **District permission was the precondition for experimentation.** Formal endorsement, [[educational-development|professional development]] offerings, and the assurance that use would not be reprimanded changed teachers' calculations. One [[secondary-education|middle school]] science teacher with 11+ years of experience described the district push as license to continue: she would not "get in trouble for using it." Salary-advancement courses that carried credits toward pay increases tipped others toward trying genAI when time was scarce.
 3. **Relief from workload was the strongest pull.** Teachers described 80-hour weeks of grading, planning, and paperwork, and framed genAI as a way to protect the energy they bring to students. A high school CLDE teacher with 11+ years of experience credited it with "work-life balance" and a decrease in stress of "80 fold," describing the tool as a thought partner in an isolating job.
 4. **Supporting multilingual learners was a distinct adoption driver.** With 42% of the district's students classified as [[multilingual-learning|second-language learners]], teachers used genAI to translate documents, generate sentence stems, and produce visual supports. One STEM teacher described classes containing four languages while speaking only English, and newcomers arriving "every week."
 5. **Reluctance had four separable sources.** Lack of time to learn new routines and to iterate on prompts; the stigma of "cheating" voiced by students, [[parents-and-families|parents]], and colleagues; a preference for established, low-tech practice; and environmental concern. The last was a minority position but explicit — one teacher reported cutting back after learning about water use, another called the environmental impact "horrifying."

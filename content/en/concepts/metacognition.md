@@ -2,7 +2,7 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -28,7 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > Metacognition — thinking about one's own thinking — is both a target of [[ai-education|AI education]] [[research-methods-aied|research]] (can AI tools develop students' metacognitive skills?) and a risk factor (AI completing tasks may suppress metacognitive practice).([[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]])([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al., 2026]])
@@ -90,7 +93,7 @@ The cost appears bounded rather than global: offloading degrades the specific sk
 When AI is designed to support reflection rather than replace it, metacognition can be strengthened:
 
 - **Learning journals** are a classic metacognitive practice: by reflecting on learning processes, students increase awareness of their cognition
-- **Structured prompts** inviting students to self-explain, weigh strategies, or name missing knowledge keep the demand for metacognition active. CoMeT (Hou et al. 2026) gives that phrase a definition and an empirical warrant. It treats metacognitive demand as a quantity distinct from [[cognitive-offloading|cognitive load]]: what the learner must decide, state, or judge before help arrives, not simply what remains when help is withheld. It held that demand statistically equivalent to a tutor that withheld answers by design (p_TOST = .004) while its own support escalated and faded one rung at a time. Fading held when the learner's turn was aimed at the decision under support: turns aimed elsewhere drew a later concession 40.3% of the time against 28.8% for aimed turns, an 11.5-point difference, so what a tutor must read for is where the learner's attention sits rather than how much effort the turn displays.
+- **Structured prompts** inviting students to self-explain, weigh strategies, or name missing knowledge keep the demand for metacognition active. CoMeT (Hou et al. 2026) gives that phrase a definition and an empirical warrant. It treats metacognitive demand as a quantity distinct from [[cognitive-load-theory|cognitive load]]: what the learner must decide, state, or judge before help arrives, not simply what remains when help is withheld. It held that demand statistically equivalent to a tutor that withheld answers by design (p_TOST = .004) while its own support escalated and faded one rung at a time. Fading held when the learner's turn was aimed at the decision under support: turns aimed elsewhere drew a later concession 40.3% of the time against 28.8% for aimed turns, an 11.5-point difference, so what a tutor must read for is where the learner's attention sits rather than how much effort the turn displays.
 
 - **Assign an AI-use level per task.** HAIML pairs its three layers with Four AI Use Levels — from no AI use, through brainstorming, to AI collaboration and AI-integrated creation with output evaluation — so an instructor sets the level for a task and keeps metacognitive reflection central at every level ([[haiml-human-centered-ai-metacognitive-model-2026|Reardon, 2026]]).
 - The **example-based course** in Scheu et al.'s [[conversational-ai|chatbot]] increased **perceived competence** (a metacognitive [[self-assessment|self-assessment]]) even when the [[llm|LLM]] assistant alone did not

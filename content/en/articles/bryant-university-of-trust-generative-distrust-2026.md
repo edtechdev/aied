@@ -1,7 +1,7 @@
 ---
 title: "Rebuilding and rehumanising the University of Trust in an era of generative distrust"
 created: "2026-11-30T07:15:33-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Bryant, P."]
 published: "2026"
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,7 +82,7 @@ Applied to technology, the actions become a test. Systems should be evaluated no
 - The paper reports no data of its own. It can name a dynamic and propose a response, but it cannot show that trust has declined or that trust-by-design restores it.
 - The underlying inquiry treats literature, policy, professional practice and popular media as socially situated texts, yielding interpretive readings of how trust is discussed rather than evidence of how students and staff experience it.
 - The five actions and four tensions are normative proposals asserted by the author, not findings derived from the corpus, and the paper offers no criteria for knowing when an institution has achieved them.
-- Generative distrust and epistemic crisis overlap with established constructs, among them [[trust|trust calibration]], epistemic dependence, epistemic agency and [[philosophy-of-ai-in-education|the philosophy of AI in education]], and the paper does not specify what its terms add or establish that AI has redistributed who produces and validates knowledge.
+- Generative distrust and epistemic crisis overlap with established constructs, among them [[trust-calibration|trust calibration]], epistemic dependence, epistemic agency and [[philosophy-of-ai-in-education|the philosophy of AI in education]], and the paper does not specify what its terms add or establish that AI has redistributed who produces and validates knowledge.
 - The vantage is a single author in one business school in one national system, and its account of a sector in crisis rests on that position rather than comparative evidence.
 
 ## Citation

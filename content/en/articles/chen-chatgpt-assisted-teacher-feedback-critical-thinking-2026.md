@@ -1,7 +1,7 @@
 ---
 title: "Effects of ChatGPT-Assisted Teacher Feedback on College Students' Critical Thinking Skills and Perceptions of Argumentative Writing"
 created: "2026-09-25T20:37:37-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70315"
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -42,7 +46,7 @@ reviewed_by: [editor]
 
 ## How the intervention was built
 
-The course ran 18 weeks, and the sample comprised 64 sophomores in a compulsory educational technology course (30 female, 34 male, average age 20), randomly assigned to two groups of 32 with no prior argumentative writing or critical thinking training. Critical thinking was measured online at the end of week two with the 34-item California Critical Thinking Skills questionnaire. From weeks three to sixteen they completed two seven-week writing tasks, on narrowing the [[early-childhood-elementary-ai-education|primary education]] gap with information technology and on using AI to optimize interdisciplinary [[learning-design|instructional design]], each allowing three weeks to draft, two weeks for feedback, and two weeks to revise. Drafts and revisions were analyzed sentence by sentence with Murphy's (2004) five-phase framework and a five-type feedback scheme from Dantonio and Beisenherz (2001), and eight experimental-group students were interviewed (Cohen's kappa = 0.78).
+The course ran 18 weeks, and the sample comprised 64 sophomores in a compulsory educational technology course (30 female, 34 male, average age 20), randomly assigned to two groups of 32 with no prior argumentative writing or critical thinking training. Critical thinking was measured online at the end of week two with the 34-item California Critical Thinking Skills questionnaire. From weeks three to sixteen they completed two seven-week writing tasks, on narrowing the [[primary-education|primary education]] gap with information technology and on using AI to optimize interdisciplinary [[learning-design|instructional design]], each allowing three weeks to draft, two weeks for feedback, and two weeks to revise. Drafts and revisions were analyzed sentence by sentence with Murphy's (2004) five-phase framework and a five-type feedback scheme from Dantonio and Beisenherz (2001), and eight experimental-group students were interviewed (Cohen's kappa = 0.78).
 
 ## What the feedback looked like
 

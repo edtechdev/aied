@@ -2,7 +2,7 @@
 title: A Project-Based Hybrid Learning Model Using Artificial Intelligence to Enhance Students' Self-Regulated Learning
 doi: "10.59395/jitp.v6i2.221"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/ai-project-hybrid-learning-self-regulated-2026.md']
 confidence: medium
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-10-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -46,7 +50,7 @@ Effectiveness was tested with a quasi-experimental non-equivalent control group 
 
 ## The role and the risk of AI
 
-The study positions AI as a cognitive partner — at moments an [[intelligent-tutoring|intelligent tutor]] — woven through all three SRL phases rather than a supplementary tool, and it extends earlier work by Kwok (2025) that found ChatGPT improved effort regulation and [[help-seeking|help-seeking]] within project-based learning. Its design deliberately contains the well-documented risk of [[reducing-ai-misuse|over-reliance]]: because some experimental students leaned too heavily on AI recommendations, the model foregrounds the self-reflection phase, requiring students to compare their own work against [[ai-feedback-quality|AI feedback]] and write a critical reflection journal before they can access the system's final solution. The authors pair this with explicit [[guardrails|guardrails]] — AI must not complete assignments, provide final answers, conceal its involvement (undermining [[academic-integrity|academic integrity]]), collect personal data without consent (undermining [[privacy|privacy]]), present biased or misleading content, or become an unauditable single point of failure. This framing aligns with Yang and Yahaya's (2026) argument that [[self-regulated-learning|SRL]] strategies must be systematically embedded in blended [[online-teaching-and-learning|online learning]] design, and with evidence that unregulated [[generative-ai|generative AI]] use is associated with superficial learning.
+The study positions AI as a cognitive partner — at moments an [[intelligent-tutoring|intelligent tutor]] — woven through all three SRL phases rather than a supplementary tool, and it extends earlier work by Kwok (2025) that found ChatGPT improved effort regulation and [[help-seeking|help-seeking]] within project-based learning. Its design deliberately contains the well-documented risk of [[cognitive-offloading|over-reliance]]: because some experimental students leaned too heavily on AI recommendations, the model foregrounds the self-reflection phase, requiring students to compare their own work against [[ai-feedback-quality|AI feedback]] and write a critical reflection journal before they can access the system's final solution. The authors pair this with explicit [[guardrails|guardrails]] — AI must not complete assignments, provide final answers, conceal its involvement (undermining [[academic-integrity|academic integrity]]), collect personal data without consent (undermining [[privacy|privacy]]), present biased or misleading content, or become an unauditable single point of failure. This framing aligns with Yang and Yahaya's (2026) argument that [[self-regulated-learning|SRL]] strategies must be systematically embedded in blended [[online-teaching-and-learning|online learning]] design, and with evidence that unregulated [[generative-ai|generative AI]] use is associated with superficial learning.
 
 ## What this means for practice
 

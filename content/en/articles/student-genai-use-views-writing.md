@@ -2,7 +2,7 @@
 title: Student Use of and Views on GenAI for Writing
 doi: "10.1177/0092055X261478622"
 created: "2026-09-12T08:05:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -14,6 +14,11 @@ level: [higher ed]
 sources: ['raw/papers/student-genai-use-views-writing.md']
 confidence: high
 discipline: [writing education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Kuznetsov, Sheely, and Baker (2026) surveyed 504 sociology students and interviewed 12 more to find out how students actually use [[generative-ai|generative AI]] for coursework and writing. Two thirds use it, but selectively — asking follow-up questions about course content, summarizing readings and generating practice questions dominate, while generating assignment text is rare. The sharpest finding is a guidance gap: 81 percent of students had been given some instructions about AI use, yet only 46 percent found them very clear, and about one in four reported no guidance or unclear guidance. The authors argue the fix is not detection but explicit, course-level [[educational-policy-ai|policy]] paired with [[scaffolding|scaffolding]] that removes the pressures pushing students toward AI.
@@ -30,7 +35,7 @@ An exploratory [[mixed-methods-research|mixed-methods]] design combining a large
 
 - **Survey.** Administered as part of an annual student survey run by a research center, in two terms of the 2024–2025 year: 465 students enrolled in the winter term and 379 in the summer (844 invitees), yielding **504 respondents** who completed the GenAI questions (273 winter, 231 summer). Participation earned a course bonus point regardless of consent. The 2024–2025 topical module covered student views on and use of GenAI and the extent to which professors provided guidance on acceptable uses.
 - **Question design.** After being asked whether they had used GenAI, respondents were randomly assigned to open-ended or closed-ended items. The closed-ended version listed ten possible uses to check off. Open-ended prompts asked what they used GenAI for, what schoolwork it helped with, what concerns they had, and what they considered its proper role in coursework — 920 open-ended responses in total, from a few words to a paragraph, which the authors also coded into the closed-ended categories and used to validate the interview findings.
-- **Focus groups and interviews.** Students in two required theory courses for majors and specialists in Sociology and in Criminology, Law, and Society were invited in April 2025; of 157 contacted, **12 participated** across four focus groups of two to three students each and two one-on-one interviews, held April–May 2025 and lasting 50 minutes to two hours. Most were second-year students (75 percent), matching typical program entry. Interview topics covered [[k-12|high school]] writing ability, writing supports used, writing process and challenges, AI thoughts and use, and students' recommendations to instructors. Transcripts were produced with Otter.ai, cleaned by two undergraduate research assistants and coded by the first author in ATLAS.ti.
+- **Focus groups and interviews.** Students in two required theory courses for majors and specialists in Sociology and in Criminology, Law, and Society were invited in April 2025; of 157 contacted, **12 participated** across four focus groups of two to three students each and two one-on-one interviews, held April–May 2025 and lasting 50 minutes to two hours. Most were second-year students (75 percent), matching typical program entry. Interview topics covered [[secondary-education|high school]] writing ability, writing supports used, writing process and challenges, AI thoughts and use, and students' recommendations to instructors. Transcripts were produced with Otter.ai, cleaned by two undergraduate research assistants and coded by the first author in ATLAS.ti.
 - **Typology.** [[qualitative-research|Qualitative]] and [[quantitative-research|quantitative]] data were combined into a four-part continuum of student orientations: the hater, the guilt-ridden user, the savvy adopter and the wholesale adopter. The authors stress it is not exhaustive and is a continuum rather than a set of distinct categories, and that most students fell into the two middle categories rather than the extremes.
 
 ## Key Findings

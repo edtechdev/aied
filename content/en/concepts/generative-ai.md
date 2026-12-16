@@ -1,7 +1,7 @@
 ---
 title: Generative AI
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -58,7 +62,7 @@ A separate 42-study meta-analysis of motivation alone puts the pooled effect low
 
 Generative UI is the newest capability in this thread: models that emit a working interactive artifact — sliders, manipulable simulations — rather than prose. [[generative-ui-education-learning-interactives-2026|Kovshov et al. (2026)]], a Google Research team, report that off-the-shelf generative UI is not yet pedagogically precise enough for complex constructs, but that decomposing a learning objective into progressive leveled goals and wrapping generation in critique and self-improvement loops yields interactives expert teachers rate as acceptable. Theirs is an orchestration design: teachers state objectives, approve them and select among candidate simulations, so the binding constraint on bespoke [[simulation|interactive learning material]] shifts from production to specification, and [[guardrails|pedagogical guardrails]] are embedded in the generation pipeline rather than left to teacher vigilance afterwards.
 
-Beyond these core strands, recent work extends the evidence base across [[governance|institutional]], interactional, and domain contexts. Qin (2026) documents how Lingnan University institutionalized [[ai-literacy|GenAI literacy]] for all [[undergraduate-education|undergraduates]] as part of a digital liberal-arts transformation. Chang and Li (2026) show that student-AI conversations encode discipline-associated cognitive [[student-engagement|engagement]], with ~62% of prompts reflecting higher-order cognitive demand. Neto and colleagues (2026) [[meta-analysis-systematic-review|systematically review]] GenAI in scenario-based healthcare education, finding [[prompt-engineering|prompt design]] functions as instructional specification but is rarely aligned with instructional frameworks (34.8%) or reported in reproducible detail (34.8%). GenAI also powers role-play simulations of [[learners|learners]] for practice-based [[teacher-education|teacher training]]. [[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang and Zhang (2025)]] built *Student GPT*, a custom ChatGPT chatbot that simulated a [[k-12|middle school]] student holding common ratio-reasoning [[misconceptions|misconceptions]], giving preservice mathematics teachers affordable, content-specific practice at diagnosing student thinking — evidence that prompt design (a literature-grounded prompt reliably elicited target conceptual errors, 0.98 vs. 0.40) can steer an off-the-shelf generative model into a useful pedagogical persona.
+Beyond these core strands, recent work extends the evidence base across [[governance|institutional]], interactional, and domain contexts. Qin (2026) documents how Lingnan University institutionalized [[ai-literacy|GenAI literacy]] for all [[undergraduate-education|undergraduates]] as part of a digital liberal-arts transformation. Chang and Li (2026) show that student-AI conversations encode discipline-associated cognitive [[student-engagement|engagement]], with ~62% of prompts reflecting higher-order cognitive demand. Neto and colleagues (2026) [[meta-analysis-systematic-review|systematically review]] GenAI in scenario-based healthcare education, finding [[prompt-engineering|prompt design]] functions as instructional specification but is rarely aligned with instructional frameworks (34.8%) or reported in reproducible detail (34.8%). GenAI also powers role-play simulations of [[learners|learners]] for practice-based [[teacher-education|teacher training]]. [[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang and Zhang (2025)]] built *Student GPT*, a custom ChatGPT chatbot that simulated a [[secondary-education|middle school]] student holding common ratio-reasoning [[misconceptions|misconceptions]], giving preservice mathematics teachers affordable, content-specific practice at diagnosing student thinking — evidence that prompt design (a literature-grounded prompt reliably elicited target conceptual errors, 0.98 vs. 0.40) can steer an off-the-shelf generative model into a useful pedagogical persona.
 
 A GenAI-guided mathematics professional-development case study of eight in-service teachers in rural, under-resourced districts had [[bicer-genai-pd-math-creativity-2026|Bicer et al. (2026)]] engage mathematical [[creativity|creativity]], content knowledge and pedagogical content knowledge as interconnected reasoning across ten modules, crediting progressive scaffold fading and [[simulating-students|simulated student]] reasoning; they report engagement patterns, not measurable gains. A doctoral variant embeds GenAI in one integrated research-and-teaching sequence rather than a stand-alone workshop: among 34 Cuban doctoral candidates who were also [[higher-ed|university]] teachers, three-quarters sustained a documented course redesign for at least three weeks, though the [[self-report-measures|self-report]] design cannot attribute the competence gains to it ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez & Estrada Molina, 2026]]).
 

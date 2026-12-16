@@ -1,7 +1,7 @@
 ---
 title: Biology Education
 created: "2026-08-19T13:10:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [generative-ai]
@@ -15,6 +15,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 > **Biology Education** — the study of how students learn biology and how to teach it more effectively, spanning AI-assisted laboratory instruction, AI literacy embedded in biology curricula, critical thinking in the AI era, and the use of specialized tools (species identification, bioimaging, predictive modeling) in biological education. Biology's distinctive demands — large bodies of specialized terminology, visual-spatial and systems thinking, hands-on laboratory and fieldwork, and increasingly computational 'omics methods — make it a rich context for examining both the promise and the risks of AI in STEM learning.
@@ -37,7 +41,7 @@ The biology-education literature on AI clusters around a tension. Computational 
 
 **AI literacy embedded in biology curricula.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]** integrated machine-learning and neural-network concepts into a high-school honors biology course, finding significant gains in AI knowledge and that biology context supported AI learning — evidence for embedding AI literacy in [[stem-education|STEM education]] rather than relegating it to extracurriculars. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]** used ChatGPT within **challenge-based learning** in biology and math courses, finding students valued immediacy but worried about veracity, [[teacher-role|teacher]] replacement, and [[deskilling|skill erosion]] — calling for updated academic-integrity codes and AI-use ethics.
 
-**Critical thinking in the AI era.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** make the case that biology teaching must treat **critical thinking** — skepticism, contextual understanding, ethical reasoning — as an explicit learning objective, because [[human-in-the-loop-ai|human oversight]] remains indispensable for validating AI outputs and guarding against [[equity-in-ai-education|bias]]. This connects to the broader [[reducing-ai-misuse|reducing AI misuse]] and [[cognitive-offloading|cognitive offloading]] concerns.
+**Critical thinking in the AI era.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** make the case that biology teaching must treat **critical thinking** — skepticism, contextual understanding, ethical reasoning — as an explicit learning objective, because [[human-in-the-loop-ai|human oversight]] remains indispensable for validating AI outputs and guarding against [[bias-mitigation|bias]]. This connects to the broader [[reducing-ai-misuse|reducing AI misuse]] and [[cognitive-offloading|cognitive offloading]] concerns.
 
 **Socratic AI argumentation practice in teacher preparation.** A quasi-experiment with 124 prospective biology teachers found a ChatGPT-4 [[socratic-method|Socratic tutor]] on socio-scientific issues raised argumentation quality over offline peer discussion (adjusted 3.91 vs. 3.21, F(1,121) = 14.23, p < .001), with the largest gains in rebuttal and counter-evidence skills ([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 

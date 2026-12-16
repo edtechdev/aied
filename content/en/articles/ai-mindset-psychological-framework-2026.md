@@ -1,7 +1,7 @@
 ---
 title: "AI Mindset – An Empirically Tested Theoretical Framework on the Psychological Factors Shaping AI Competence and AI Use"
 created: "2026-09-18T14:20:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, human-ai-collaboration, theory-development-aied, teacher-ai-competency]
 pedagogy: [anxiety-and-stress, motivation, self-determination-theory, self-efficacy, tpack]
@@ -15,6 +15,11 @@ sources: ['raw/papers/ai-mindset-psychological-framework-2026.md', 'raw/papers/a
 source_url: \"https://doi.org/10.1016/j.chbah.2026.100402\"
 doi: "10.1016/j.chbah.2026.100402"
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Feng, Koch, and Carolus propose the AI [[mindset]] framework: [[teacher-role|teachers]]' engagement with AI is not a matter of attitudes or skills alone but a triadic psychological architecture of dispositional factors (personality, basic psychological needs, [[self-efficacy|self-efficacy]], [[self-regulated-learning|self-regulation]]), contextual and social facilitations (habit, social influence) and technology-related appraisals (attitudes, fear, performance and effort expectancy, hedonic [[motivation|motivation]]). From that framework they derive a mediation model in which these components predict AI use both directly and through [[pedagogy|pedagogical]] [[ai-literacy|AI competence]], operationalized as Intelligent-TPACK plus [[ethics|ethics]]. They tested it with structural equation modeling on 224 German schoolteachers surveyed between July and November 2025, with a final analyzed sample of 205. The model fitted exceptionally well and explained 62% of the variance in AI use and 46% in AI competence. Competence was the strongest proximal predictor of use, habit the strongest contextual predictor on both paths, effort expectancy worked fully through competence, and fear split into a positive direct effect on use and a negative indirect effect via competence. The takeaway is that competence is the transmission resource through which mindset becomes behavior, so support should be multilevel rather than attitudinal alone.
@@ -35,7 +40,7 @@ The framework is presented as a corrective to a research field that has treated 
 
 ## Measurement and sample
 
-All instruments were German-language and standardized. Dispositional factors used the three need items from Chen et al. (2015), the 15-item Big Five Inventory, a three-item general self-efficacy scale (α = .87) and selected FlexTen self-regulation items (α = .74–.80). Technology-related appraisals used Sindermann et al.'s short attitude scale, whose fear (α = .66) and acceptance (α = .60) subscales were relatively weak, plus UTAUT2 scales for hedonic motivation (one item) and for performance expectancy and effort expectancy (four items each; internal consistency α = .93 across the multi-item scales). Habit was a single item and social influence three items (α = .93). AI use was an author-developed frequency and purpose measure (α = .68 for tools, .88 for purposes), and AI competence was the Intelligent-TPACK [[self-report-measures|questionnaire]] with seven technological pedagogical content knowledge and four ethics items (α > .89). Participants came from all school types in Bavaria, mostly [[k-12|secondary]], mainly teaching [[math-education|mathematics]], German or English. About 24.55% did not report their school type, and the only group difference between project and non-project schools was on need for autonomy (p = .001), supporting comparability. AI Mindset was modeled as a formative, multidomain construct with subdomains as observed variables, and competence and use as latent variables with composite indicators, a choice the authors justify by model parsimony and stable estimation given the predictor-to-sample ratio.
+All instruments were German-language and standardized. Dispositional factors used the three need items from Chen et al. (2015), the 15-item Big Five Inventory, a three-item general self-efficacy scale (α = .87) and selected FlexTen self-regulation items (α = .74–.80). Technology-related appraisals used Sindermann et al.'s short attitude scale, whose fear (α = .66) and acceptance (α = .60) subscales were relatively weak, plus UTAUT2 scales for hedonic motivation (one item) and for performance expectancy and effort expectancy (four items each; internal consistency α = .93 across the multi-item scales). Habit was a single item and social influence three items (α = .93). AI use was an author-developed frequency and purpose measure (α = .68 for tools, .88 for purposes), and AI competence was the Intelligent-TPACK [[self-report-measures|questionnaire]] with seven technological pedagogical content knowledge and four ethics items (α > .89). Participants came from all school types in Bavaria, mostly [[secondary-education|secondary]], mainly teaching [[math-education|mathematics]], German or English. About 24.55% did not report their school type, and the only group difference between project and non-project schools was on need for autonomy (p = .001), supporting comparability. AI Mindset was modeled as a formative, multidomain construct with subdomains as observed variables, and competence and use as latent variables with composite indicators, a choice the authors justify by model parsimony and stable estimation given the predictor-to-sample ratio.
 
 ## Structural results
 

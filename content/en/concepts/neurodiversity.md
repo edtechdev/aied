@@ -1,7 +1,7 @@
 ---
 title: Neurodiversity
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -16,6 +16,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Neurodiversity** — the framing that neurological differences such as autism, ADHD, dyslexia, and dyspraxia are natural variations in [[cognitive-psychology|human cognition]] rather than deficits to be corrected. In education, a neurodiversity-affirming approach designs learning environments that accommodate and leverage these differences rather than forcing conformity to a single cognitive norm.
@@ -24,7 +28,7 @@ ai_assist:
 
 - Neurodiversity is the view that neurological differences are natural variations rather than deficits to fix. How does that shift in framing change what 'helping' a learner with autism, ADHD, or dyslexia should look like in your own setting?
 - Consider a generative AI tool that produces long text-heavy responses. Which neurodivergent [[learners|learners]] might it help, and which might it disadvantage—and can you think of design choices that would tip the balance either way?
-- AI that reduces [[cognitive-offloading|cognitive load]] can support learners who struggle with executive function or social expectations, yet AI that encourages dependency may undermine them. Where do you draw the line between support and over-reliance for a specific learner?
+- AI that reduces [[cognitive-load-theory|cognitive load]] can support learners who struggle with executive function or social expectations, yet AI that encourages dependency may undermine them. Where do you draw the line between support and over-reliance for a specific learner?
 - AI tools that assume a dominant communication style can recapitulate equity gaps. Can you recall a time a 'one-size-fits-all' tool or classroom assumed everyone learned the same way, and what it overlooked?
 - How might a learner's neurotype change how their behavior signals are interpreted in learning analytics? What risk arises when AI reads [[student-engagement|engagement]] or struggle without knowing how a particular brain works?
 - The strongest evidence is for a general design change that helped everyone and closed a gap, not for a tool built for one diagnosis. Why might universal changes outperform diagnosis-gated ones — and what does that imply about how you would spend a limited accessibility budget?

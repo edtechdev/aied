@@ -1,7 +1,7 @@
 ---
 title: "Playing Bias: Epistemic Games for Interpreting Text-to-Image Models"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-10-26T09:30:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/playing-bias-epistemic-games-text-to-image-2026.md']
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Foka translates a three-stage, humanities-informed framework for reading [[multimodal|text-to-image]] models into three playable [[game-based-learning|epistemic games]], Interpret, Interrogate, and Expose, piloted with 15 [[higher-ed|undergraduate]] fine-arts students over six 3-hour studio classes at the University of Ioannina. Role-driven close looking moved students from impressionistic reactions to concise, warranted hypotheses grounded in visual evidence, and 22 exit memos (mean ≈173 words) each contained at least 2 observation-to-interpretation links. The games make the cultural work of [[generative-ai|generative AI]] legible without requiring coding, and their [[bias-mitigation|bias]] findings are framed as claims to contest rather than scores to accept.
+> **Synthesis:** Foka translates a three-stage, humanities-informed framework for reading [[multimodal|text-to-image]] models into three playable [[game-based-learning|epistemic games]], Interpret, Interrogate, and Expose, piloted with 15 [[undergraduate-education|undergraduate]] fine-arts students over six 3-hour studio classes at the University of Ioannina. Role-driven close looking moved students from impressionistic reactions to concise, warranted hypotheses grounded in visual evidence, and 22 exit memos (mean ≈173 words) each contained at least 2 observation-to-interpretation links. The games make the cultural work of [[generative-ai|generative AI]] legible without requiring coding, and their [[bias-mitigation|bias]] findings are framed as claims to contest rather than scores to accept.
 
 ## Key Findings
 

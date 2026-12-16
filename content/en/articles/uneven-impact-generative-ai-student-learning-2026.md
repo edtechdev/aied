@@ -2,7 +2,7 @@
 title: "The Uneven Impact of Generative AI on Student Learning: Examining the Roles of Reliance, Evaluation Literacy, and Course Policy in AI-related Courses"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 pedagogy: [self-efficacy, student-ai-interaction]
 technology: [generative-ai]
@@ -14,13 +14,18 @@ level: [higher ed]
 audience: [researchers, instructors, administrators]
 methods: [quantitative-research]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Surveying 118 students across 12 AI- and data-intensive courses at an R1 university, Manikonda and colleagues show that [[generative-ai|GenAI]]'s effect on learning is not a function of how *much* students use it but of *how* they rely on it. Clustering returned four profiles in which near-identical usage levels produced different benefits, and regression separated two constructs the literature usually collapses: [[cognitive-offloading|cognitive reliance]] (organizing, evaluating, decomposing problems) predicted positive impact, while *early reliance* — consulting GenAI before independent thought, traditional search, or an instructor — predicted both academic benefit and negative impact. The study's sharpest result is a moderation: the association between early reliance and negative impact grew *stronger* as [[ai-literacy|evaluation literacy]] rose, so students who judge AI output most skilfully reported the most harm from asking it first. Perceived [[educational-policy-ai|instructor policy]] and access conditions (premium versus free, single versus multiple tools) sorted the sample further, leading the authors to argue that institutions need policies that clarify appropriate use and equalize access rather than rules that simply permit or forbid.
 
 ## Design and Sample
 
-The study surveyed students enrolled in AI- and data-analytics-related courses at Rensselaer Polytechnic Institute during Spring 2026 — artificial intelligence, [[machine-learning|machine learning]], data analytics, decentralized systems, [[ethics|AI ethics]], biostatistics, and economic analysis. Participation was voluntary and anonymous through course instructors and in-class announcements, with IRB approval and no compensation. Of 143 complete responses, the final sample was **118 [[higher-ed|undergraduate]] and graduate students from 12 courses across multiple disciplines**.
+The study surveyed students enrolled in AI- and data-analytics-related courses at Rensselaer Polytechnic Institute during Spring 2026 — artificial intelligence, [[machine-learning|machine learning]], data analytics, decentralized systems, [[ethics|AI ethics]], biostatistics, and economic analysis. Participation was voluntary and anonymous through course instructors and in-class announcements, with IRB approval and no compensation. Of 143 complete responses, the final sample was **118 [[undergraduate-education|undergraduate]] and graduate students from 12 courses across multiple disciplines**.
 
 The instrument contained **60 Likert-type items** on a 1–4 scale ("Not Applicable" coded as the midpoint, 2.5), organized into **eight multi-item constructs and five single-item measures**. Multi-item scores were averaged, and internal consistency was reported with Cronbach's alpha — academic task support (12 items, α = .911), positive impact (9 items, α = .892), academic benefit (6 items, α = .876), [[cognitive-offloading|cognitive reliance]] (6 items, α = .864), evaluation literacy (8 items, α = .840), negative impact (7 items, α = .768), early reliance (4 items, α = .722), and attitudinal change (3 items, α = .683). Two constructs do the conceptual work. **Cognitive reliance** is using GenAI to recall, organize, combine, evaluate, and apply information or solve problems. **Early reliance** is a different act entirely: consulting GenAI *before* independent thought, a traditional search, or instructor support — a timing and ordering variable rather than a volume variable, and the paper's central claim is that treating "reliance" as one continuum obscures exactly this difference.
 

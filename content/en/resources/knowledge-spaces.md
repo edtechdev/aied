@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-27T14:35:00-05:00"
-updated: "2026-11-27T14:35:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: resource
 summary: "A free, MIT-licensed suite of ten Claude Code Agent Skills that turns course materials into a Knowledge Space Theory knowledge graph, adaptive assessments and personalized instruction plans."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 ---
@@ -35,7 +39,7 @@ Four phases organize the skills. Domain analysis extracts items and decomposes l
 
 ## Who it is for
 
-Instructors who want to see the prerequisite structure behind a course, [[learning-design|instructional designers]] building [[adaptive-learning|adaptive]] pathways, and developers who need a principled model rather than ad hoc tagging. Researchers can use the pipeline to generate structures for study, but should treat the resulting graphs as hypotheses rather than validated domain models.
+Instructors who want to see the prerequisite structure behind a course, [[stakeholders|instructional designers]] building [[adaptive-learning|adaptive]] pathways, and developers who need a principled model rather than ad hoc tagging. Researchers can use the pipeline to generate structures for study, but should treat the resulting graphs as hypotheses rather than validated domain models.
 
 ## Notes and caveats
 

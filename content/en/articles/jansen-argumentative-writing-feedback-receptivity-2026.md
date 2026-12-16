@@ -1,7 +1,7 @@
 ---
 title: "Automated feedback on argumentative writing: The role of secondary students' feedback receptivity and feedback perception"
 created: "2026-09-27T05:25:24-04:00"
-updated: "2026-09-27T05:25:24-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/jansen-argumentative-writing-feedback-receptivity-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Jansen, Bahr, Schaller, Höft, and Meyer (2026) gave 1507 [[k-12|secondary school]] students one standardized automated [[feedback|feedback]] message after a first draft of an argumentative text and recorded how their situational interest and revision performance changed. It asks whether students' dispositional receptivity to feedback and their perception of a message's usefulness explain the spread. Receptivity was measured before writing, [[technology-acceptance-model|perceived usefulness]] immediately after feedback. [[student-engagement|Behavioral engagement]] with feedback and instrumental attitudes towards it predicted revision performance, with the 25th-to-75th percentile difference corresponding approximately to a shift from the 46th to the 54th percentile, yet perceived usefulness mediated nothing for performance. Global receptivity predicted interest change, and there perceived usefulness fully mediated the link. The authors conclude that feedback models built for humans transfer to standardized automated contexts, and that performance and [[motivation|motivational]] outcomes follow different individual pathways.
+> **Synthesis:** Jansen, Bahr, Schaller, Höft, and Meyer (2026) gave 1507 [[secondary-education|secondary school]] students one standardized automated [[feedback|feedback]] message after a first draft of an argumentative text and recorded how their situational interest and revision performance changed. It asks whether students' dispositional receptivity to feedback and their perception of a message's usefulness explain the spread. Receptivity was measured before writing, [[technology-acceptance-model|perceived usefulness]] immediately after feedback. [[student-engagement|Behavioral engagement]] with feedback and instrumental attitudes towards it predicted revision performance, with the 25th-to-75th percentile difference corresponding approximately to a shift from the 46th to the 54th percentile, yet perceived usefulness mediated nothing for performance. Global receptivity predicted interest change, and there perceived usefulness fully mediated the link. The authors conclude that feedback models built for humans transfer to standardized automated contexts, and that performance and [[motivation|motivational]] outcomes follow different individual pathways.
 
 ## Key Findings
 

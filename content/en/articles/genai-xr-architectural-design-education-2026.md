@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and Extended Reality in Collaborative Architectural Design Education: An Exploratory Studio Study"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [design-thinking]
 pedagogy: [collaborative-learning, creativity, self-efficacy]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -68,7 +72,7 @@ Future work proposed is to refine GenARch on interaction [[usability-research|us
 
 ## Limitations
 
-- Twenty-seven students in seven self-selected teams (N = 16 GenARch, N = 11 control) remained after two of nine teams declined because at least one member reported severe motion sickness; the authors state this small sample from a single [[arts-and-media-education|design studio]] limits statistical power.
+- Twenty-seven students in seven self-selected teams (N = 16 GenARch, N = 11 control) remained after two of nine teams declined because at least one member reported severe motion sickness; the authors state this small sample from a single [[design-education|design studio]] limits statistical power.
 - The intervention was short: a 15-minute tutorial plus 35 minutes of ideation and asset generation in class 1, and a 10-minute tutorial plus an 80-minute immersive activity in class 2, with both conditions using conventional modeling tools for final development.
 - Presentation ratings came from seven raters, five of them senior students, with low-to-moderate inter-rater agreement (Kendall's W between 0.234 and 0.466 across criteria) on only seven team products, and the WBLT–presentation correlation rests on four GenARch teams.
 - No systematic observation or reflective-journal data were collected, so the qualitative analysis relies on retrospective group-interview accounts, and baseline self-efficacy anxiety was already lower in the GenARch group (p = 0.005).

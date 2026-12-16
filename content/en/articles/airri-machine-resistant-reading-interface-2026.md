@@ -1,7 +1,7 @@
 ---
 title: "AIRRI: Towards a Human-Readable, Machine-Resistant Reading Interface"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/airri-machine-resistant-reading-interface-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Salaun et al. (2026) report that students can screenshot a digital assignment and feed it to a [[generative-ai|generative AI]] model through an [[educational-nlp|image-to-text]] pipeline, turning hours of work into minutes. AIRRI answers this with a preventive design: it renders instructor material as [[multimodal|images]] hardened by typographic, image-level, and adversarial perturbations. Across nine higher-education assignments and a [[reading-education|grade-school reading set]], the defenses pushed [[llm|large language model]] assignment-completion failure from 7.4% to 55.6% and drove Tesseract extraction error to 100%. The [[accessibility|readability]] cost is real but bounded, since stripe overlays — the strongest defense — were judged readable by all four design and typography experts interviewed. AIRRI reframes [[academic-integrity|academic integrity]] as a content-design problem that complements [[ai-detection|AI detection]] and [[remote-proctoring|remote proctoring]] rather than replacing them, raising the effort needed for [[ai-misuse-learning-harm|low-effort AI misuse]] without claiming to eliminate it.
+> **Synthesis:** Salaun et al. (2026) report that students can screenshot a digital assignment and feed it to a [[generative-ai|generative AI]] model through an [[educational-nlp|image-to-text]] pipeline, turning hours of work into minutes. AIRRI answers this with a preventive design: it renders instructor material as [[multimodal|images]] hardened by typographic, image-level, and adversarial perturbations. Across nine higher-education assignments and a [[reading-education|grade-school reading set]], the defenses pushed [[llm|large language model]] assignment-completion failure from 7.4% to 55.6% and drove Tesseract extraction error to 100%. The [[reading-education|readability]] cost is real but bounded, since stripe overlays — the strongest defense — were judged readable by all four design and typography experts interviewed. AIRRI reframes [[academic-integrity|academic integrity]] as a content-design problem that complements [[ai-detection|AI detection]] and [[remote-proctoring|remote proctoring]] rather than replacing them, raising the effort needed for [[ai-misuse-learning-harm|low-effort AI misuse]] without claiming to eliminate it.
 
 ## Key Findings
 

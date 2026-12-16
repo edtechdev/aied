@@ -1,7 +1,7 @@
 ---
 title: "The Offloading Ladder: How Experience Changes What Learners and Practitioners Should Hand to Artificial Intelligence"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Akcaoglu, M."]
 published: "2026-10-27"
@@ -27,6 +27,10 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Akcaoglu argues that "what may a learner hand to AI?" has no task-level answer, because a task's order — whether it demands working out what to do or merely following steps already known — belongs to the person doing it and shifts with experience. Building on [[bloom-taxonomy|Bloom's taxonomy]], he calls a task low order for someone who already has the knowledge or procedure it needs and high order for someone who must construct it, then proposes the *offloading ladder*: as [[prior-knowledge|experience]] accumulates, more of a task's steps become routine and can be offloaded, freeing time for the high-order work that education values and labor markets pay for, until the ladder stops at the **core**, the part a person must keep doing to [[evaluative-judgment|judge the tool's output]]. Offloading a step that is still high order risks never-skilling — in one cited study of roughly 1,000 high school students, GPT-4 access raised practice scores by 48% but left those students 17% lower on a [[summative-assessment|closed-book exam]] — and offloading past the core produces [[deskilling|deskilling]] and the "experienced nonexpert." The paper is a conceptual argument, and no study has yet measured a task's order for a particular person.
@@ -43,7 +47,7 @@ ai_assist:
 
 ## Why struggle is the mechanism
 
-The argument rests on a specific reading of [[desirable-difficulties|desirable difficulties]]. Storage strength is how entrenched a memory is; retrieval strength is how accessible it is right now. A difficulty slows visible performance while building storage strength, so learners can look worse during practice and still learn more. Removing the effort reverses the machinery: look up an answer, or accept one that could have been worked out from available cues, and the practice that would have built the skill never happens. Applied to [[cognitive-offloading|cognitive offloading]] — using a tool to reduce the thinking a task demands — this means help can look effective and build nothing lasting, and it costs [[metacognition|accurate self-knowledge]] along with the skill. The [[scaffolding|zone of proximal development]] sharpens the point: tasks a learner can do with help but not alone are exactly the tasks AI over-guides when it produces the answer, so the learner never reaches independent performance. Fraction arithmetic and reading comprehension can feel delegable yet remain prerequisites for algebra and [[critical-thinking|critical reasoning]].
+The argument rests on a specific reading of [[desirable-difficulties|desirable difficulties]]. Storage strength is how entrenched a memory is; retrieval strength is how accessible it is right now. A difficulty slows visible performance while building storage strength, so learners can look worse during practice and still learn more. Removing the effort reverses the machinery: look up an answer, or accept one that could have been worked out from available cues, and the practice that would have built the skill never happens. Applied to [[cognitive-offloading|cognitive offloading]] — using a tool to reduce the thinking a task demands — this means help can look effective and build nothing lasting, and it costs [[metacognition|accurate self-knowledge]] along with the skill. The [[sociocultural-learning|zone of proximal development]] sharpens the point: tasks a learner can do with help but not alone are exactly the tasks AI over-guides when it produces the answer, so the learner never reaches independent performance. Fraction arithmetic and reading comprehension can feel delegable yet remain prerequisites for algebra and [[critical-thinking|critical reasoning]].
 
 ## What the ladder's rungs represent
 
@@ -55,7 +59,7 @@ Two failure modes are distinguished. Never-skilling is the failure to develop a 
 
 ## Designing assignments and tools around the core
 
-The practical claim is that the core of an assignment — the step the learner is still learning — must be identified and stated, and that [[process-oriented-assessment|assessing process rather than product]] protects it. Akcaoglu's [[k-12|middle school]] water-quality example makes this concrete: a worksheet asking students to measure pH rewards the finished artifact, while a version asking them to sample a nearby creek, compare readings against city data, and present to the local council keeps the core (deciding where to sample and what the readings mean) with the students while handing AI the charting. [[human-ai-collaboration|Human-AI collaboration]] should follow the same logic. Study modes that walk a user through a problem are a first step, but they are switches the user must turn on; the ladder calls for responsiveness that adapts to the user's experience, with the learning-protective setting as the default for learners.
+The practical claim is that the core of an assignment — the step the learner is still learning — must be identified and stated, and that [[process-oriented-assessment|assessing process rather than product]] protects it. Akcaoglu's [[secondary-education|middle school]] water-quality example makes this concrete: a worksheet asking students to measure pH rewards the finished artifact, while a version asking them to sample a nearby creek, compare readings against city data, and present to the local council keeps the core (deciding where to sample and what the readings mean) with the students while handing AI the charting. [[human-ai-collaboration|Human-AI collaboration]] should follow the same logic. Study modes that walk a user through a problem are a first step, but they are switches the user must turn on; the ladder calls for responsiveness that adapts to the user's experience, with the learning-protective setting as the default for learners.
 
 ## What this means for practice
 

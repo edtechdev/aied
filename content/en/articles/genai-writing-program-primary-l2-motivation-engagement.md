@@ -2,7 +2,7 @@
 title: "Exploring the impact of a GenAI-supported writing program on primary students' writing motivation, engagement, and performance: A mixed methods study"
 doi: "10.1016/j.learninstruc.2026.102451"
 created: "2026-09-12T08:35:00-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [motivation, scaffolding, student-engagement]
 technology: [generative-ai]
@@ -14,6 +14,11 @@ level: [primary education, k 12]
 discipline: [language learning, writing education]
 sources: ['raw/papers/genai-writing-program-primary-l2-motivation-engagement.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lu and colleagues (2026) ran a nine-week GenAI-supported opinion-writing program with 301 Grade 5 and 6 students in Eastern China, randomly assigning eight intact classes to the program or to conventional instruction. The program raised students' ideal L2 writing self, academic buoyancy, and behavioral and emotional engagement, and improved language use — but it did not move [[mindset|growth mindset]], cognitive or [[metacognition|metacognitive]] engagement, or organization, and the effects were small. The value of the study lies in that pattern: it shows which dimensions of young learners' writing development a GenAI program can shift, and it names the risks — [[cognitive-offloading|over-reliance]], shortcut-seeking, and diminished self-monitoring — that come with it.
@@ -26,7 +31,7 @@ The study therefore asks what changes when a GenAI-supported writing program is 
 
 ## Study Design & Method
 
-- **Participants and design.** Four intact classes per grade in Grades 5 and 6 at one [[k-12|primary school]] in Eastern China. Classes were randomly assigned at the class level to GenAI-supported or conventional instruction to avoid contamination between conditions: the experimental group had 151 students (75 Grade 5, 76 Grade 6) and the control group 150 (74 Grade 5, 76 Grade 6). The final analytic sample was 301 students — 149 in Grade 5 and 152 in Grade 6, 47.5 percent male, ages 10 to 13 (M = 10.82, SD = 0.75). Consent came from students, [[parents-and-families|parents]] or guardians, and instructors.
+- **Participants and design.** Four intact classes per grade in Grades 5 and 6 at one [[primary-education|primary school]] in Eastern China. Classes were randomly assigned at the class level to GenAI-supported or conventional instruction to avoid contamination between conditions: the experimental group had 151 students (75 Grade 5, 76 Grade 6) and the control group 150 (74 Grade 5, 76 Grade 6). The final analytic sample was 301 students — 149 in Grade 5 and 152 in Grade 6, 47.5 percent male, ages 10 to 13 (M = 10.82, SD = 0.75). Consent came from students, [[parents-and-families|parents]] or guardians, and instructors.
 - **Baseline equivalence.** Because assignment was by class, the authors checked baseline writing performance using the most recent grade-level standardized English exam. The two groups were statistically indistinguishable (experimental M = 5.23, SD = 0.92; control M = 5.21, SD = 0.99; t(299) = 0.175, p = .86, d = 0.02), and gender and age were balanced (all p > .20). Grade-level baselines were also compared after standardizing across the full sample (Grade 5 M = −0.09; Grade 6 M = 0.09; t(299) = 1.55, p = .12, d = 0.18), which supported pooling the grades. Both grades wrote opinion prompts scored with the same [[rubrics|rubric]].
 - **The program.** Nine weeks, one 40-minute session per week, integrated into the school-based curriculum, delivered with standardized lesson plans under both conditions. Week 1 served as kickoff and pre-test: students received a printed handbook with exemplar opinion texts, an analytic rubric and a GenAI user guide containing operational instructions, [[ethics|ethical]]-use principles and a categorized bank of sample prompts for idea development, structure analysis, language enhancement, quality evaluation, feedback and revision. Weeks 2–3 focused on expressing and supporting opinions, Weeks 4–5 on text structure through GenAI-supported analysis, paragraph reordering and semi-guided writing with [[ai-feedback-quality|AI feedback]], Week 6 on collaborative draft revision for language, Week 7 on comparing [[teacher-role|teacher]] and AI feedback on anonymized drafts, and Week 8 on revisiting pre-test drafts for peer and AI evaluation followed by individual revision. Students worked in small groups with shared tablets in the collaborative weeks and individually with one tablet each during feedback-intensive weeks. [[prompt-engineering|Prompting]] was bilingual (Chinese and English) and pitched at Grade 5/6 language level.
 - **Measures and analysis.** Motivation, engagement and performance were assessed at pre-test (Week 1) and post-test (Week 9). One-way MANCOVA tested between-group differences controlling for pre-test scores, with partial η² for effect size, followed by paired-samples t-tests for within-group change (Cohen's d, Bonferroni-adjusted α = .017). Semi-structured interviews were conducted with 12 students from the experimental group, sampled across high, medium and low pre-test writing groups (interviewed subsample pre-test M = 5.20, SD = 0.96), and thematically analyzed with counts of how many interviewed students reported each observation.

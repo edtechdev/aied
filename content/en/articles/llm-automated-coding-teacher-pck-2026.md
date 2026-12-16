@@ -2,7 +2,7 @@
 title: "Automated coding of content and pedagogical content knowledge of mathematics using a multi-agent large language model"
 doi: "10.1007/s11858-026-01796-2"
 created: "2026-09-25T11:42:30-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/llm-automated-coding-teacher-pck-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Copur-Gencturk et al. (2026) of 268 U.S. [[k-12|middle school]] [[math-education|mathematics]] teachers' open-ended responses asks whether a purpose-built [[agentic-ai|multi-agent]] [[llm|large language model]] can code what trained humans code: teachers' content knowledge (CK) and [[pedagogy|pedagogical]] content knowledge (PCK) of ratios and proportional relationships. GradeOpt, three GPT-4o-backed agents (Grader, Reflector, Refiner) that iterate on a human coding manual by adding clarification points, reached substantial agreement overall and clearly beat two [[educational-nlp|NLP]] baselines and a single-prompt GPT-4o model on the PCK items. The lesson for [[teacher-education|teacher education]] and [[automated-assessment|automated assessment]]: [[prompt-engineering|structured prompt refinement]] against human coding, not a bigger model, carries the reliability, and [[human-in-the-loop-ai|expert review]] is the suggested next step where adjacent coding levels blur. The study therefore treats coding reliability as a design problem in the prompt-and-review loop, not merely a matter of model scale.
+> **Synthesis:** Copur-Gencturk et al. (2026) of 268 U.S. [[secondary-education|middle school]] [[math-education|mathematics]] teachers' open-ended responses asks whether a purpose-built [[agentic-ai|multi-agent]] [[llm|large language model]] can code what trained humans code: teachers' content knowledge (CK) and [[pedagogy|pedagogical]] content knowledge (PCK) of ratios and proportional relationships. GradeOpt, three GPT-4o-backed agents (Grader, Reflector, Refiner) that iterate on a human coding manual by adding clarification points, reached substantial agreement overall and clearly beat two [[educational-nlp|NLP]] baselines and a single-prompt GPT-4o model on the PCK items. The lesson for [[teacher-education|teacher education]] and [[automated-assessment|automated assessment]]: [[prompt-engineering|structured prompt refinement]] against human coding, not a bigger model, carries the reliability, and [[human-in-the-loop-ai|expert review]] is the suggested next step where adjacent coding levels blur. The study therefore treats coding reliability as a design problem in the prompt-and-review loop, not merely a matter of model scale.
 
 ## Key Findings
 1. GradeOpt matched the human pair on the two CK items, with exact agreement above 90% and high Cohen's κ and QWK.

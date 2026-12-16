@@ -1,7 +1,7 @@
 ---
 title: "Philosophical leadership in education: Rethinking pedagogy in an AI-driven world"
 created: "2026-11-13T07:21:57-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: 2026-03-20
 doi: "10.1016/j.ssaho.2026.102699"
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 verified: [citation]
 ---
 
@@ -38,7 +42,7 @@ verified: [citation]
 
 1. **Three dimensions, in order.** Ethical judgment is preparation, pedagogical guidance is execution, and policy translation is governance: the educator interrogates bias before use, directs the tool at a defined intellectual job, then enforces [[privacy|privacy]] and accountability in the room.
 2. **Policy translation is the dimension frameworks leave undone.** International documents supply vocabulary — responsibility, transparency, [[trust|trust]] — while the operational meaning stays with the teacher, who must turn it into a prompt rule, an assessment condition or a refusal.
-3. **AI enhances rather than replaces, for an ethical reason.** Ethical discernment is the part of teaching no system supplies, which makes [[agency|teacher agency]] the mechanism that converts automation into learning.
+3. **AI enhances rather than replaces, for an ethical reason.** Ethical discernment is the part of teaching no system supplies, which makes [[teacher-role|teacher agency]] the mechanism that converts automation into learning.
 4. **Coaching and mentoring are the route to the role.** Philosophical leadership is a disposition developed through sustained professional relationships, not a competency acquired in a training module.
 5. **The historical contrast turns on one variable.** Earlier automation ran on static, pre-programmed logic; generative systems are autonomous and opaque, which turns pedagogy into continuous algorithmic governance.
 6. **Ubuntu and Confucian [[ethics|ethics]] are governance content.** Relational justice, benevolence and harmony are proposed as criteria for algorithmic decisions and a corrective to individualist frameworks, not as decoration.

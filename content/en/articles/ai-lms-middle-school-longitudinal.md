@@ -1,7 +1,7 @@
 ---
 title: "AI-Integrated Learning Management System for Middle School: A Longitudinal Study of Learning Outcomes Through High School and Beyond"
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning, edtech-platform]
 assessment: [formative-assessment]
@@ -17,9 +17,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Etchie (2026) proposes an AI-integrated LMS designed specifically for [[k-12|middle school]] instruction, addressing the gap between current LMS platforms (which function as workflow tools) and the need for real-time instructional support during the critical middle-school learning window. Key features include policy-gated AI assistance (bounded AI to avoid [[cognitive-offloading|Over-Reliance]]), [[formative-assessment|formative]] feedback and hinting during practice, spaced review and adaptive practice recommendations, and [[teacher-role|teacher]] [[visualization|dashboards]] for [[misconceptions|misconception]] patterns. The system is designed with privacy-first architecture including data minimization, age-appropriate response constraints, auditable logs, and role-based access control. The proposed longitudinal study tracks students from middle school through high school into post-high school pathways, linking fine-grained learning traces to [[governance|institutional]] outcomes. This design study is complementary to [[intelligent-tutoring|intelligent tutoring]] systems [[research-methods-aied|research]] and [[personalized-learning|personalized learning]] implementations in K-12 settings.
+> **Synthesis:** Etchie (2026) proposes an AI-integrated LMS designed specifically for [[secondary-education|middle school]] instruction, addressing the gap between current LMS platforms (which function as workflow tools) and the need for real-time instructional support during the critical middle-school learning window. Key features include policy-gated AI assistance (bounded AI to avoid [[cognitive-offloading|Over-Reliance]]), [[formative-assessment|formative]] feedback and hinting during practice, spaced review and adaptive practice recommendations, and [[teacher-role|teacher]] [[visualization|dashboards]] for [[misconceptions|misconception]] patterns. The system is designed with privacy-first architecture including data minimization, age-appropriate response constraints, auditable logs, and role-based access control. The proposed longitudinal study tracks students from middle school through high school into post-high school pathways, linking fine-grained learning traces to [[governance|institutional]] outcomes. This design study is complementary to [[intelligent-tutoring|intelligent tutoring]] systems [[research-methods-aied|research]] and [[personalized-learning|personalized learning]] implementations in K-12 settings.
 > The emphasis on bounded AI support — rather than open-ended tutoring — distinguishes this approach from systems like Khan Academy's Khanmigo and reflects [[pedagogy|pedagogical]] concerns about [[scaffolding|scaffolding]] versus answer-giving in K-12 AI tools.
 
 ## What this means for practice

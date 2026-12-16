@@ -2,7 +2,7 @@
 title: "Design and preliminary validation of an AI enhanced game based learning environment for computational thinking in upper secondary education"
 published: "2026-10-30"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/hengsawat-ai-game-based-learning-computational-thinking-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02362-4"
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 foundations: [computational-thinking]
 pedagogy: [game-based-learning, constructivist, scaffolding, problem-based-learning]
@@ -30,7 +34,7 @@ technology: [generative-ai, adaptive-learning, pedagogical-agent]
 methods: [design-based-research]
 ---
 
-> **Synthesis:** Hengsawat, Junruang, and Kanjug (2026) report a Type I developmental study that builds and preliminarily validates a [[generative-ai|generative-AI-enhanced]] [[game-based-learning|game-based learning]] environment for [[computational-thinking|computational thinking]] in upper [[k-12|secondary school]]. Built on Roblox inside an authentic Smart Greenhouse (IoT) scenario, it bundles six components: [[problem-based-learning|problem-based]] scenarios, a resource room, collaborative spaces, a CT enhancement center, [[adaptive-learning|adaptive]] [[scaffolding|scaffolding]], and an AI coaching system pairing a GPT-4 non-player character with a rule-based difficulty engine. Expert appraisal met the item–objective congruence threshold on most criteria before revision, then 30 Grade 11 students in northeastern Thailand used it across eight weekly sessions in a one-group pretest–posttest design. CT scores rose 3.07 points on a 20-point test and achievement rose 5.90 points on a 15-item test, and students reported high satisfaction across six [[technology-acceptance-model|technology acceptance model]] dimensions. The authors stress that this design cannot attribute those gains to the environment or any component within it.
+> **Synthesis:** Hengsawat, Junruang, and Kanjug (2026) report a Type I developmental study that builds and preliminarily validates a [[generative-ai|generative-AI-enhanced]] [[game-based-learning|game-based learning]] environment for [[computational-thinking|computational thinking]] in upper [[secondary-education|secondary school]]. Built on Roblox inside an authentic Smart Greenhouse (IoT) scenario, it bundles six components: [[problem-based-learning|problem-based]] scenarios, a resource room, collaborative spaces, a CT enhancement center, [[adaptive-learning|adaptive]] [[scaffolding|scaffolding]], and an AI coaching system pairing a GPT-4 non-player character with a rule-based difficulty engine. Expert appraisal met the item–objective congruence threshold on most criteria before revision, then 30 Grade 11 students in northeastern Thailand used it across eight weekly sessions in a one-group pretest–posttest design. CT scores rose 3.07 points on a 20-point test and achievement rose 5.90 points on a 15-item test, and students reported high satisfaction across six [[technology-acceptance-model|technology acceptance model]] dimensions. The authors stress that this design cannot attribute those gains to the environment or any component within it.
 
 ## Key Findings
 

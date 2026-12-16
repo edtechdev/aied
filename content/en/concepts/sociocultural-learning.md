@@ -1,7 +1,7 @@
 ---
 title: Sociocultural Learning
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [agency, human-ai-collaboration]
 pedagogy: [constructivist, learning-theories, scaffolding, sociocultural-learning]
@@ -14,6 +14,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 > **Sociocultural learning** — the [[learning-theories|family of theories]], rooted in Vygotsky, that holds learning and development arise through social participation and are mediated by cultural tools, language, and interaction with more knowledgeable others. Cognition is distributed across people, artifacts, and environments rather than residing solely in individuals. In [[ai-education|AI in education]], sociocultural theory frames how [[generative-ai|generative AI]] functions as a new kind of *mediational agent* — a tool that both mediates activity and generates contingent contributions to interaction — and frames the design of [[scaffolding|scaffolding]], the Zone of Proximal Development (ZPD), apprenticeship, and communities of practice. See [[generative-ai-mediational-agent-sociocultural-2026|Warschauer et al., 2026]].
@@ -59,7 +63,7 @@ Sociocultural theory shapes AIED [[research-methods-aied|research]] in several d
 
 ## Connection to cognitive load and metacognition
 
-The sociocultural strand is tightly coupled to [[cognitive-offloading|Cognitive Load]] Theory (support should manage load without eliminating productive effort) and to [[metacognition|metacognition]] ([[learners|learners]] in the zone are actively monitoring and regulating their understanding). [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] synthesizes [[k-12|K-12]] evidence that AI tools work best when they keep learners in the ZPD rather than answering for them, and [[human-in-the-loop-ai|human-in-the-loop]] research addresses how [[human-ai-collaboration|human and AI support]] jointly define the learner's zone.
+The sociocultural strand is tightly coupled to [[cognitive-load-theory|Cognitive Load]] Theory (support should manage load without eliminating productive effort) and to [[metacognition|metacognition]] ([[learners|learners]] in the zone are actively monitoring and regulating their understanding). [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] synthesizes [[k-12|K-12]] evidence that AI tools work best when they keep learners in the ZPD rather than answering for them, and [[human-in-the-loop-ai|human-in-the-loop]] research addresses how [[human-ai-collaboration|human and AI support]] jointly define the learner's zone.
 
 - **Generative AI as a mediational agent (2026):** Drawing on Vygotskian mediation, a theory paper proposes reframing generative AI not merely as a tool/mediational means but as a *mediational agent* that actively participates in learning activity, blurring the tool-vs-social-interaction boundary central to sociocultural theory ([[generative-ai-mediational-agent-sociocultural-2026|Warschauer et al., 2026]]). This positions generative models as co-participants rather than passive instruments, with implications for how mediation, [[agency|agency]], and the learner–AI relationship are theorized in [[learning-sciences|the learning sciences]].
 

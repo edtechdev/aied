@@ -1,7 +1,7 @@
 ---
 title: "AI Assistance Reduces Persistence and Hurts Independent Performance"
 created: "2026-10-03T12:10:37-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/2604.04721.md']
 confidence: high
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -42,7 +46,7 @@ source_depth: full text
 3. The pattern replicated in a second fraction experiment designed to remove a skill confound and to give controls a sidebar holding pretest solutions: the AI group solved 0.71 against 0.77.
 4. It replicated again in a reading-comprehension task, where the AI group solved 0.76 of unassisted problems against 0.89 and declined to attempt problems far more often.
 5. Skipping is the paper's persistence measure rather than a skill measure: participants were told payment did not depend on correctness and that wrong answers carried no penalty, and a correct solution was displayed after any mistake, so declining to attempt a problem reads as a deliberate decision not to engage.
-6. The authors propose two mechanisms: repeated instant answers reset the reference point for how long work should take, making unaided effort feel disproportionately costly in a self-reinforcing loop, and removing [[productive-failure|productive struggle]] denies people the evidence about their own capability that sustains [[motivation|persistence]].
+6. The authors propose two mechanisms: repeated instant answers reset the reference point for how long work should take, making unaided effort feel disproportionately costly in a self-reinforcing loop, and removing [[desirable-difficulties|productive struggle]] denies people the evidence about their own capability that sustains [[motivation|persistence]].
 7. They caution that if brief exposure produces measurable erosion, cumulative effects of routine use over months or years may be larger and harder to reverse — an argument they frame as a [[educational-policy-ai|policy]] concern rather than a measured long-term result.
 
 ## Three experiments, one design

@@ -1,7 +1,7 @@
 ---
 title: "Motivational Ergonomics in Gamified and Artificial Intelligence-Supported Learning: An ARCS Study with Implications for Workplace Training"
 created: "2026-08-25T09:52:34-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [learning-design]
 pedagogy: [game-based-learning, motivation, self-determination-theory]
@@ -10,9 +10,14 @@ audience: [learners]
 level: [higher ed, adult learning]
 sources: ['raw/papers/arcs-motivational-ergonomics-gamified-ai-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Speranza (2026) examines learner [[motivation|motivation]] across two [[game-based-learning|gamified]] learning conditions in [[higher-ed|higher education]] — conventional gamification (GAM1) and gamification with conditioned progression supported by [[generative-ai|artificial intelligence]] functions (GAM2/PC-AI) — through the ARCS model (attention, relevance, confidence, satisfaction). Using valid ARCS responses from 47 students (GAM1) and 51 students (GAM2/PC-AI), Welch independent-samples t-tests found no statistically significant differences between conditions on any ARCS dimension or the overall score. Exploratory item-level analyses suggested a differentiated pattern: the AI-supported condition was perceived as stronger in feedback/support and adaptive repetition, while conventional gamification scored higher on interest, clarity, sustained attention, and emotional involvement. The author proposes ARCS as a cognitive-ergonomic lens for evaluating whether technology-mediated environments are motivationally sustainable and transferable to workplace training.
+> **Synthesis:** Speranza (2026) examines learner [[motivation|motivation]] across two [[game-based-learning|gamified]] learning conditions in [[higher-ed|higher education]] — conventional gamification (GAM1) and gamification with conditioned progression supported by [[ai-technologies|artificial intelligence]] functions (GAM2/PC-AI) — through the ARCS model (attention, relevance, confidence, satisfaction). Using valid ARCS responses from 47 students (GAM1) and 51 students (GAM2/PC-AI), Welch independent-samples t-tests found no statistically significant differences between conditions on any ARCS dimension or the overall score. Exploratory item-level analyses suggested a differentiated pattern: the AI-supported condition was perceived as stronger in feedback/support and adaptive repetition, while conventional gamification scored higher on interest, clarity, sustained attention, and emotional involvement. The author proposes ARCS as a cognitive-ergonomic lens for evaluating whether technology-mediated environments are motivationally sustainable and transferable to workplace training.
 
 ## Key Findings
 1. No statistically significant differences between conventional and AI-supported gamification on attention, relevance, confidence, satisfaction, or overall ARCS score.

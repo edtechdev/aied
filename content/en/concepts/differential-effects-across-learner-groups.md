@@ -1,7 +1,7 @@
 ---
 title: Differential Effects Across Learner Groups
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -24,10 +24,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Differential effects across learner groups** — what [[ai-education|AI in education]] research finds about how the *use* of AI and its *effects* differ across kinds of [[learners|learners]]: [[inclusive-learning|students with disabilities]] and [[neurodiversity|neurodivergent students]], second-language and [[multilingual-learning|multilingual learners]], girls and boys, minoritized students, students from lower-income backgrounds, rural students, first-generation students, international students, and [[adult-learning|adult learners]]. The pattern worth carrying away is uneven in two directions at once. Some strands have real evidence (disability, language) while others are close to empty (first-generation, international, refugee). Even the strong strands rarely establish that a *group* differs: they establish that a tool helped or harmed a sample of that group, which is a different claim. Across these strands, what exists, what it shows, and the methodological reasons a group average is not a prediction about a learner differ sharply.
+> **Differential effects across learner groups** — what [[ai-education|AI in education]] research finds about how the *use* of AI and its *effects* differ across kinds of [[learners|learners]]: [[special-education|students with disabilities]] and [[neurodiversity|neurodivergent students]], second-language and [[multilingual-learning|multilingual learners]], girls and boys, minoritized students, students from lower-income backgrounds, rural students, first-generation students, international students, and [[adult-learning|adult learners]]. The pattern worth carrying away is uneven in two directions at once. Some strands have real evidence (disability, language) while others are close to empty (first-generation, international, refugee). Even the strong strands rarely establish that a *group* differs: they establish that a tool helped or harmed a sample of that group, which is a different claim. Across these strands, what exists, what it shows, and the methodological reasons a group average is not a prediction about a learner differ sharply.
 
 ## Questions to Consider
 

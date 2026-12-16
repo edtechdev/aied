@@ -2,7 +2,7 @@
 title: "A mixed-methods analysis of AI scaffolding patterns and student inquiry profiles in a middle-school agriculture-STEM classroom"
 doi: "10.1016/j.caeai.2026.100683"
 created: "2026-10-04T10:38:58-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/caeai-ai-scaffolding-inquiry-profiles-middle-school-2026.md']
 confidence: medium
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -31,7 +35,7 @@ source_depth: full text
 
 ## Key Findings
 
-1. The study analyzed 42 eighth-grade students working in 12 intact groups of three to four within a 16-lesson sustainable agriculture unit at a public [[k-12|middle school]] in the rural Southeastern United States.
+1. The study analyzed 42 eighth-grade students working in 12 intact groups of three to four within a 16-lesson sustainable agriculture unit at a public [[secondary-education|middle school]] in the rural Southeastern United States.
 2. Crossing initial artifact quality with criterion-aligned revision produced four profiles: High Achievers (n = 2), Perfectionists (n = 2), Most Improved (n = 5), and Struggling (n = 3), using the [[rubrics|rubric]] midpoint of 9 on a 0-18 scale as the cut point.
 3. Coaching accounted for the largest share of prompt-level code presences in the Most Improved (24.6%) and High Achiever (24.1%) profiles, while Irrelevant code was most prominent in the Perfectionist (40.5%) and Struggling (24.3%) profiles.
 4. In the low-initial-quality contrast, prompt-level network coordinates differed reliably between profiles, though only slightly, with the Most Improved subtraction network stronger around modeling and reflection and the Struggling network strongest on the scaffolding-irrelevant edge.

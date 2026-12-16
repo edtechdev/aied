@@ -1,7 +1,7 @@
 ---
 title: "OmniPhys: A unified multimodal benchmark for physics understanding and generation from Chinese educational corpora"
 created: "2026-08-28T09:08:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai, llm, multimodal]
 assessment: [assessment, automated-assessment]
@@ -11,13 +11,18 @@ sources: ['raw/papers/2608.25398.md']
 confidence: high
 level: [secondary, higher ed]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Chen et al. (2026) introduce **OmniPhys**, a large-scale [[multimodal|multimodal]] [[benchmark|benchmark]] for [[physics-education|physics]] understanding and reasoning built from Chinese educational corpora, spanning middle-school through university-level problems. The benchmark comprises 15,246 questions and 19,850 images with fine-grained annotations supporting analysis of reasoning processes and knowledge usage, and — unusually — systematically evaluates multimodal *output* generation, including models' ability to synthesize structured physics diagrams. Extensive evaluations reveal critical gaps in current [[llm|multimodal LLMs]], especially in complex reasoning and visual generation, positioning OmniPhys as a foundational resource for advancing multimodal intelligence in physics and for informing [[automated-assessment|automated]] physics [[assessment|assessment]].
 
 ## Why physics needs a unified multimodal benchmark
 
-[[llm|Multimodal large language models (MLLMs)]] have demonstrated strong abilities across visual and textual reasoning tasks, but their development in the physics domain is hindered by the lack of a comprehensive benchmark. Physics is a prototypical multimodal arena, demanding rigorous integration of textual descriptions, visual diagrams, and symbolic logic for accurate reasoning. Existing physics datasets rarely satisfy three critical criteria simultaneously: (1) **cross-stage knowledge fusion** spanning [[k-12|middle school]] to university; (2) **multimodal input comprehension** requiring interpretation of complex textual and visual cues; and (3) **multimodal output generation** assessing the model's ability to actively synthesize diagrams rather than merely select options. OmniPhys addresses this gap by unifying all three in a single benchmark.
+[[llm|Multimodal large language models (MLLMs)]] have demonstrated strong abilities across visual and textual reasoning tasks, but their development in the physics domain is hindered by the lack of a comprehensive benchmark. Physics is a prototypical multimodal arena, demanding rigorous integration of textual descriptions, visual diagrams, and symbolic logic for accurate reasoning. Existing physics datasets rarely satisfy three critical criteria simultaneously: (1) **cross-stage knowledge fusion** spanning [[secondary-education|middle school]] to university; (2) **multimodal input comprehension** requiring interpretation of complex textual and visual cues; and (3) **multimodal output generation** assessing the model's ability to actively synthesize diagrams rather than merely select options. OmniPhys addresses this gap by unifying all three in a single benchmark.
 
 ## Benchmark design
 

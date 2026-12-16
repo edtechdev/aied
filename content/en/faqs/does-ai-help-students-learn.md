@@ -1,7 +1,7 @@
 ---
 title: "Does Using AI Actually Help My Students Learn?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-15T08:33:13-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -36,7 +36,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 A student tells you the AI tutor is the reason they finally understood the material, and you have no way to check the claim. Or a pilot lands on your desk with a satisfaction survey and a screenshot of rising assignment grades, and someone wants a decision on the license by the end of the month. Or you are standing in front of a class wondering whether the tool you just told them to open is helping them practice or helping them avoid practice.
@@ -81,7 +84,7 @@ Unguided use can also leave achievement unchanged at population scale. [[scherer
 
 Then there is the question of whether students use the help at all. A two-year randomized school experiment across 18 middle schools, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], found modest [[math-education|mathematics]] achievement gains, and students rarely engaged in substantive tutoring conversations. The authors noted that the gains resembled the gains reported for structured practice without AI, and the design combined individualized practice with [[intelligent-tutoring|AI tutoring]], so it did not isolate the AI component's contribution. A capable tutor being available is a different fact from students using it productively.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] adds a sharper lesson from more than 6,000 [[k-12|middle school]] students using NUMI. AI support improved recovery after mistakes and slowed progress through questions. A three-correct-in-a-row mastery rule raised platform-defined success without, by itself, improving learning one week later. The strongest delayed-learning signal appeared when AI was embedded in the mastery workflow, and those gains were marginally statistically significant and concentrated on particular practiced material. That is suggestive evidence for a structured approach, not a proven recipe.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] adds a sharper lesson from more than 6,000 [[secondary-education|middle school]] students using NUMI. AI support improved recovery after mistakes and slowed progress through questions. A three-correct-in-a-row mastery rule raised platform-defined success without, by itself, improving learning one week later. The strongest delayed-learning signal appeared when AI was embedded in the mastery workflow, and those gains were marginally statistically significant and concentrated on particular practiced material. That is suggestive evidence for a structured approach, not a proven recipe.
 
 ## Build the activity so the student does the thinking that matters
 

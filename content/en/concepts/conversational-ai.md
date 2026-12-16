@@ -1,7 +1,7 @@
 ---
 title: Conversational AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
@@ -22,7 +22,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Conversational AI (CAI) agents** — AI-driven speech- or text-based agents that simulate and automate conversations, from rule-based chatbots to NLP/ML and [[multimodal|multimodal]] LLM-based assistants — are among the most widely used AI interfaces in education, valued for [[teacher-role|teaching]], psychological, and metacognitive support even as technical, cognitive, and [[ethics|ethical]] concerns persist.
@@ -81,7 +84,7 @@ Who uses the agent also varies: among 97 graduate statistics students, more than
 Adoption is not homogeneous: clustering 192 student and educator responses yields four personas — Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters and Engaged Enthusiasts — that average-effect acceptance models obscure, with students prioritizing immediate [[feedback|feedback]] and educators content accuracy and [[academic-integrity|academic integrity]] ([[saihi-ahmed-genai-adoption-personas-higher-ed-2026|Saihi & Ahmed (2026)]]).
 **Durability has been observed for one institutional deployment.** A four-year randomized evaluation of a non-generative knowledge-base chatbot at California State University, Northridge (N = 8,708), found students remained receptive across eight semesters — annual opt-out rates never exceeded 4%. Impacts concentrated in time-sensitive administrative tasks such as early course registration (34 percentage points more likely to enroll by the deadline) and no statistically significant effects appeared on GPA, units, or persistence ([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page 2026]], a working paper). Its measurement lesson bears on how CAI engagement is counted: with opt-out near zero alongside roughly 5% active engagement on interactive campaigns, conclusions about sustained engagement depend on whether a study counts only direct replies or also passive engagement, where students act on information without texting back. A direct comparison on an information-seeking task puts the interface effect in perspective: a chatbot grounded only in a program's documents answered university program questions faster and more accurately than the program's own website, but lost the one question whose answer was a named person to contact ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
 
-**Risks and ethics.** CAI agents carry persistent risks of [[cognitive-offloading|over-reliance]] and [[cognitive-offloading|cognitive offloading]] (the leading ethical concern in the umbrella review), plus technical limitations, [[hallucination-risk|hallucination]], [[bias-mitigation|bias]], [[ai-detection|plagiarism]], and [[equity-in-ai-education|equity]] barriers. These concerns animate [[ai-literacy|AI literacy]] and [[reducing-ai-misuse|reducing AI misuse]] and require [[educational-policy-ai|policy]] and ethical-[[governance|governance]] responses. A further trust concern arises around the adoption advice staff increasingly receive: staff are urged to consult conversational AI about whether to adopt AI, yet such systems are built by organizations with a commercial stake in adoption. An audit of ten frontier LLMs found most acknowledge skeptical users' concerns before redirecting to engagement framings, raising questions about the neutrality of AI adoption advice.
+**Risks and ethics.** CAI agents carry persistent risks of [[cognitive-offloading|over-reliance]] and [[cognitive-offloading|cognitive offloading]] (the leading ethical concern in the umbrella review), plus technical limitations, [[hallucination-risk|hallucination]], [[bias-mitigation|bias]], [[academic-integrity|plagiarism]], and [[equity-in-ai-education|equity]] barriers. These concerns animate [[ai-literacy|AI literacy]] and [[reducing-ai-misuse|reducing AI misuse]] and require [[educational-policy-ai|policy]] and ethical-[[governance|governance]] responses. A further trust concern arises around the adoption advice staff increasingly receive: staff are urged to consult conversational AI about whether to adopt AI, yet such systems are built by organizations with a commercial stake in adoption. An audit of ten frontier LLMs found most acknowledge skeptical users' concerns before redirecting to engagement framings, raising questions about the neutrality of AI adoption advice.
 
 **Game-based conversational agents.** Beyond tutoring, conversational agents are being embedded in digital game-based learning. Wenzel, Geiger, and Liening (2026) use action design research to derive the **CAIS-GBL** framework — four design principles and fifteen design features for AI conversational agents in digital game-based learning — grounded in theory-driven meta-requirements spanning cognitive, motivational, [[affective-computing|affective]], and [[sociocultural-learning|socio-cultural]] [[student-engagement|engagement]] and an equity-by-design stance. Their instantiated agent (Lara) in a business [[simulation|simulation]] game was positively received for cognitive and [[community-of-inquiry|social presence]] and support for [[self-regulated-learning|self-regulated learning]], evaluated with student teachers and in a field study — a practical blueprint for [[adaptive-learning|adaptive instructional support]] via [[game-based-learning|conversational agents in serious games]].
 

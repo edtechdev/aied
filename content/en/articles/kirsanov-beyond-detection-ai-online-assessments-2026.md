@@ -1,7 +1,7 @@
 ---
 title: "Beyond Detection: How Students Use—and Hide—AI in Online Assessments and What Authentic Tasks Can Do About It"
 created: "2026-08-27T11:15:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 assessment: [assessment, authentic-assessment, academic-integrity]
@@ -14,9 +14,14 @@ doi: "10.1007/s10805-025-09691-3"
 confidence: high
 discipline: [business education]
 audience: [instructors, assessment designers, administrators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Students navigate [[governance|institutional]] AI ambiguity with caution and pragmatism — disclosure is rare, driven more by fear of penalties than by dishonesty.** Kirsanov, Kushwah, and Selvaretnam (2025/2026), a small case study of [[higher-ed|undergraduate]] economics students at the University of Glasgow (31/174 respondents), find that only about one-third report using AI in online assessments, and disclosure is rarer still. Non-disclosure appears to be **rational caution in the face of ambiguous policies and perceived academic risk**, not simple integrity violation. Students support guidance and structured [[regulation|regulation]], favor citation rules, and widely see real-world, data-based tasks as [[reducing-ai-misuse|reducing AI misuse]] — pointing toward [[authentic-assessment|authentic assessment]] and clear expectations over [[ai-detection|detection]] and deterrence.
+> **Synthesis:** **Students navigate [[governance|institutional]] AI ambiguity with caution and pragmatism — disclosure is rare, driven more by fear of penalties than by dishonesty.** Kirsanov, Kushwah, and Selvaretnam (2025/2026), a small case study of [[undergraduate-education|undergraduate]] economics students at the University of Glasgow (31/174 respondents), find that only about one-third report using AI in online assessments, and disclosure is rarer still. Non-disclosure appears to be **rational caution in the face of ambiguous policies and perceived academic risk**, not simple integrity violation. Students support guidance and structured [[regulation|regulation]], favor citation rules, and widely see real-world, data-based tasks as [[reducing-ai-misuse|reducing AI misuse]] — pointing toward [[authentic-assessment|authentic assessment]] and clear expectations over [[ai-detection|detection]] and deterrence.
 
 ## Key Findings
 

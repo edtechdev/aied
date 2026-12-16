@@ -1,7 +1,7 @@
 ---
 title: "The Hidden Cost of Disclosure: A Multi-institutional Study on Undergraduate Students' Generative AI Usage and Faculty Accusations"
 created: "2026-08-27T11:15:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [generative-ai]
 ethics: [ai-use-disclosure, trust]
@@ -14,9 +14,14 @@ confidence: medium
 audience: [instructors, administrators, faculty developers]
 institutions: [educational-policy-ai]
 assessment: [academic-integrity]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Transparency about [[generative-ai|GenAI]] use carries a hidden cost: students who disclose may be more likely to be accused.** Vetter et al. (2026), a multi-[[governance|institutional]] survey of 560 [[higher-ed|undergraduates]] across four Northeastern U.S. institutions, find that nearly two-thirds of students never or rarely disclose GenAI use to [[teacher-role|instructors]], and that punitive or ambiguous course policies encourage concealment. Strikingly, students who "always" disclosed their AI use had **over three times the odds of being accused by their instructors** — an ironic pattern where greater transparency correlates with greater suspicion, revealing a fragile [[trust|trust]] relationship and the hidden costs students incur for being honest.
+> **Synthesis:** **Transparency about [[generative-ai|GenAI]] use carries a hidden cost: students who disclose may be more likely to be accused.** Vetter et al. (2026), a multi-[[governance|institutional]] survey of 560 [[undergraduate-education|undergraduates]] across four Northeastern U.S. institutions, find that nearly two-thirds of students never or rarely disclose GenAI use to [[teacher-role|instructors]], and that punitive or ambiguous course policies encourage concealment. Strikingly, students who "always" disclosed their AI use had **over three times the odds of being accused by their instructors** — an ironic pattern where greater transparency correlates with greater suspicion, revealing a fragile [[trust|trust]] relationship and the hidden costs students incur for being honest.
 
 ## Key Findings
 

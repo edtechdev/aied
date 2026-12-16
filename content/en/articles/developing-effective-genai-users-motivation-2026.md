@@ -2,7 +2,7 @@
 title: "Developing Effective GenAI Users: The Missing Motivational System and Why It Matters for Equity"
 doi: "10.31234/osf.io/uxh89_v2"
 created: "2026-09-18T15:50:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, agency, cognitive-offloading, critical-thinking]
 pedagogy: [anxiety-and-stress, help-seeking, metacognition, motivation, self-efficacy, self-regulated-learning, student-ai-interaction, student-engagement, well-being]
@@ -17,6 +17,11 @@ audience: [instructors, instructional designers, researchers, learners]
 page_kind: [commentary]
 sources: ['raw/papers/developing-effective-genai-users-motivation-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Trzesniewski, Gripshover, and Master argue that research on [[generative-ai|generative AI]] in education has narrowed to measuring how much students use it and what that does to outcomes, a framing that hides the [[motivation|motivation]] driving students' choices in the first place. Their alternative is a motivational model of GenAI engagement: learning environments send cues about what and who is valued, students appraise those cues, appraisals make some goals salient, and goals make particular resource-use strategies rational. They distinguish four goals, learning, achievement (performance), completion (efficiency) and protection (avoidance), and four strategies, instrumental help, executive help, [[help-seeking|help avoidance]] and deliberately choosing another resource instead. Because GenAI fluently produces believable work products, achievement, completion and protection goals are all well served by asking it for answers, so only learning goals reliably predict use that enhances thinking. The [[equity-in-ai-education|equity]] argument follows directly: permitting practice for some students and not others builds the next [[digital-divide|digital divide]], and their 2026 national adolescent data show 42% of students whose [[parents-and-families|parents]] did not have a college degree attended [[k-12|schools]] where GenAI use was prohibited, against 17% of students with college-educated parents. The paper is a conceptual argument, and it calls for research that measures environment, appraisals, goals and strategies rather than amount of use.
@@ -30,7 +35,7 @@ confidence: high
 5. **Four resource-use strategies follow from those goals.** Instrumental [[help-seeking|help-seeking]] asks for limited assistance so the problem can still be solved independently; executive help asks for the answer, which the authors also call offloading or delegating thinking; some students avoid help entirely; and some purposefully choose not to use GenAI where a textbook, peer or their own notes serve the goal better.
 6. **Goals come from appraisals, not task features.** The same assignment can be read as a challenge worth the effort or as proof of inability. Expectations for success, task value, and concerns about safety and belonging are situation-specific and malleable, and identity-relevant cues, such as computing being seen as a field where men belong and excel, can bring out threat appraisals and protection goals. The model is developmental because each choice accumulates into trajectories of skill, confidence, [[agency|agency]] and belonging.
 7. **GenAI has three new affordances that matter for motivation.** It requires an explicit teaching of resource use and instrumental help-seeking, which schools have rarely taught and which students do not acquire on their own (Aleven et al., 2003; Karabenick & Dembo, 2011); it participates in meaning-making as a new kind of authority, demanding a trust-but-verify stance; and its "jagged edge" of reliability shifts constantly, so no fixed playbook replaces calibrated experience.
-8. **Help-seeking skill is teachable, and that matters.** Students given metacognitive [[feedback|feedback]] on their help-seeking improved those skills, and the improvements carried into new material a month after the support was withdrawn (Roll et al., 2011). A proactive resource-planning prompt also improved [[higher-ed|undergraduates]]' [[learning-gains|academic performance]] before GenAI existed (Chen et al., 2017).
+8. **Help-seeking skill is teachable, and that matters.** Students given metacognitive [[feedback|feedback]] on their help-seeking improved those skills, and the improvements carried into new material a month after the support was withdrawn (Roll et al., 2011). A proactive resource-planning prompt also improved [[undergraduate-education|undergraduates]]' [[learning-gains|academic performance]] before GenAI existed (Chen et al., 2017).
 9. **Access to practice is already unequal.** In the authors' 2026 national adolescent data, 42% of students whose parents did not have a college degree attended schools where GenAI use was prohibited, compared with 17% of students with college-educated parents. The authors read permitting practice for some students and not others as how the next digital divide gets built (Capraro et al., 2024).
 
 ## What is missing when students are taught to use GenAI

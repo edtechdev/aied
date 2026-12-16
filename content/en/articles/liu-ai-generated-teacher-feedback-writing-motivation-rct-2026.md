@@ -2,7 +2,7 @@
 title: "As effective as the teacher, but less motivating: A randomized controlled comparison of AI-generated and teacher feedback on students' writing performance and intrinsic motivation"
 doi: "10.3389/fpsyg.2026.1918748"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/liu-ai-generated-teacher-feedback-writing-motivation-rct-2026.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -52,7 +56,7 @@ What the design does not control is the *content* of the feedback. The authors d
 
 The motivational result is the paper's contribution, because the performance result is the one a vendor would predict. Instructor feedback produced higher intrinsic [[motivation|motivation]] than [[ai-feedback-quality|AI feedback]] (*d* = 0.31) even though revised essays were indistinguishable in quality, and the mediation model locates the difference in perceived relatedness: instructor feedback raised relatedness (*a* = 0.53), relatedness predicted intrinsic motivation (*b* = 0.48), and the direct effect of feedback source on motivation was negligible. Relatedness correlated 0.54 with intrinsic motivation in the zero-order matrix, the strongest association in the study.
 
-Both feedback arms still beat the control on motivation, so the finding is not that [[generative-ai|AI feedback]] demotivates. It is that a scalable source recovers the performance benefit without the relational one. The authors read that as an argument for blended arrangements where AI carries volume and the instructor carries relationship, rather than as a case for replacing either.
+Both feedback arms still beat the control on motivation, so the finding is not that [[ai-feedback-quality|AI feedback]] demotivates. It is that a scalable source recovers the performance benefit without the relational one. The authors read that as an argument for blended arrangements where AI carries volume and the instructor carries relationship, rather than as a case for replacing either.
 
 The mechanism finding on engagement points the same way. Engagement — how far students read, processed and acted on the commentary — transmitted the performance effect, and self-efficacy did not, which suggests the useful design target is the student's uptake of feedback rather than their confidence in writing. That is a [[feedback-literacy|feedback literacy]] claim as much as a technology claim, and it is the piece an instructor can act on without changing tools.
 

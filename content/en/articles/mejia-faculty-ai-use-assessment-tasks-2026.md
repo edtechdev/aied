@@ -1,7 +1,7 @@
 ---
 title: "Faculty-reported artificial intelligence use across assessment tasks: an exploratory study"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Mejía González, R.", "Castro Inostroza, A.", "Gallardo Córdova, K.", "Urcid Puga, R."]
 published: "2026"
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -61,7 +65,7 @@ The ethical accounts behaved the same way. D01 explicitly connected design to fa
 
 The four dimensions — assessment component, reported teacher decision, grounds for the decision, ethical appraisal — were applied retrospectively to the same 25 records that informed the framework. That makes the application a demonstration of interpretive use, not a test of [[assessment-validity|validity]]. The paper is explicit that the framework offers no independent evidence of generalizability, and that richer evidence, new samples and observed assessment episodes are needed to see whether the dimensions capture the decisions that matter.
 
-Used within those limits, the structure has practical value for [[professional-training|faculty development]]. It gives a facilitator a way to ask which component a tool supports, what the instructor decided to keep or delegate, what reason they give, and whether an ethical concern is actually connected to that decision. The paper also suggests questions for institutional guidance about how review responsibilities are specified differently for design, feedback and judgments about performance — a [[governance|governance]] question the study did not examine. What it cannot say is whether any of this changes practice or improves fairness, because it observed accounts rather than outputs.
+Used within those limits, the structure has practical value for [[educational-development|faculty development]]. It gives a facilitator a way to ask which component a tool supports, what the instructor decided to keep or delegate, what reason they give, and whether an ethical concern is actually connected to that decision. The paper also suggests questions for institutional guidance about how review responsibilities are specified differently for design, feedback and judgments about performance — a [[governance|governance]] question the study did not examine. What it cannot say is whether any of this changes practice or improves fairness, because it observed accounts rather than outputs.
 
 ## What this means for practice
 

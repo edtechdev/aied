@@ -1,7 +1,7 @@
 ---
 title: "The Effect of the Process–Genre Approach on AI-assisted and Multimodal Writing"
 created: "2026-10-29T09:15:13-04:00"
-updated: "2026-10-29T10:32:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Günay, G.", "Özden, M."]
 published: "2026-10-27"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Günay and Özden (2026) tested whether a process–genre approach to [[writing-education|writing instruction]] — planning, drafting, revising and genre analysis, taught over five weeks and thirteen lesson hours — improves seventh graders' informative writing, [[multimodal|multimodal]] text creation and [[generative-ai|AI-assisted writing]], using a nonequivalent pretest–posttest control group design with 16 students per group in a Turkish [[k-12|middle school]]. All three effects were large and the pre-test differences were not significant: informative text writing reached a post-test mean of 13.56 against 10.38 for the control group, multimodal text generation 12.812 against 7.1250, and AI-assisted writing 9.8750 against 3.8125. Interviews with the experimental group describe the approach as functional, motivating and supportive of multimodal thinking, and the authors note that students built multimodal texts with pen and paper as well as digital tools. The study's contribution is to treat AI-assisted writing as a writing skill to be taught rather than a temptation to be policed.
+> **Synthesis:** Günay and Özden (2026) tested whether a process–genre approach to [[writing-education|writing instruction]] — planning, drafting, revising and genre analysis, taught over five weeks and thirteen lesson hours — improves seventh graders' informative writing, [[multimodal|multimodal]] text creation and [[generative-ai|AI-assisted writing]], using a nonequivalent pretest–posttest control group design with 16 students per group in a Turkish [[secondary-education|middle school]]. All three effects were large and the pre-test differences were not significant: informative text writing reached a post-test mean of 13.56 against 10.38 for the control group, multimodal text generation 12.812 against 7.1250, and AI-assisted writing 9.8750 against 3.8125. Interviews with the experimental group describe the approach as functional, motivating and supportive of multimodal thinking, and the authors note that students built multimodal texts with pen and paper as well as digital tools. The study's contribution is to treat AI-assisted writing as a writing skill to be taught rather than a temptation to be policed.
 
 ## Key Findings
 

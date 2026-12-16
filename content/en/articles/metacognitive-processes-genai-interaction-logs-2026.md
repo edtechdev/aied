@@ -1,7 +1,7 @@
 ---
 title: "Mapping the Distribution and Depth of Metacognitive Processes in Generative AI-Assisted Learning: Evidence from Interaction Logs and Concurrent Think-Aloud Protocols"
 created: "2026-09-30T12:23:02-04:00"
-updated: "2026-09-30T15:10:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16081365.md']
 confidence: high
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -59,7 +63,7 @@ The central contribution is measurement, not a ranking of categories. A learner 
 - The design is observational and single-group, with no control condition, no learning-outcome measure, and no product-quality measure, so causal and efficacy claims are unwarranted.
 - Coded instances are nested within participants and the two sources are paired within individuals, but the archived participant-by-category matrix was unavailable; cross-source results are therefore descriptive percentage-point contrasts among retained instances, with no inferential test and no confidence intervals.
 - Concurrent verbalization may have changed processing, and participants were instructed to read AI responses aloud; the archived record does not establish whether verbatim model reading was systematically removed, so the verbal corpus cannot be treated as exclusively learner-generated cognition.
-- The evidence-depth rubric is a task-adapted coding device whose [[assessment-validity|construct validity]] as a general scale is unestablished, and the sample came from one institution, one course, and one instructional-design task, with most participants majoring in Preschool or [[early-childhood-elementary-ai-education|Primary Education]] and generally favorable GenAI attitudes, limiting transferability.
+- The evidence-depth rubric is a task-adapted coding device whose [[assessment-validity|construct validity]] as a general scale is unestablished, and the sample came from one institution, one course, and one instructional-design task, with most participants majoring in Preschool or [[primary-education|Primary Education]] and generally favorable GenAI attitudes, limiting transferability.
 
 ## Citation
 

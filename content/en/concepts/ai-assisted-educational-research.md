@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal]
@@ -52,7 +56,7 @@ The scope runs from literature search through screening, coding, analysis, and w
 
 ## How AI enters the research workflow
 
-Accounts of use are more consistent than the evidence for effect. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]] interviewed 28 [[higher-ed|postgraduate]] research students in seven focus groups at one institution and found that 27 of the 28 used [[generative-ai|generative AI]] somewhere in their research: ideation, [[meta-analysis-systematic-review|literature review]], explanation, data processing, programming, [[writing-education|academic writing]], editing, and translation.
+Accounts of use are more consistent than the evidence for effect. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]] interviewed 28 [[graduate-education|postgraduate]] research students in seven focus groups at one institution and found that 27 of the 28 used [[generative-ai|generative AI]] somewhere in their research: ideation, [[meta-analysis-systematic-review|literature review]], explanation, data processing, programming, [[writing-education|academic writing]], editing, and translation.
 
 Their participants were calibrated rather than credulous. They matched tools to tasks by perceived stakes and intellectual demands, used AI more heavily in low-stakes procedural work, and stayed cautious where the scholarly contribution was central. They also kept [[human-in-the-loop-ai|human oversight]] throughout, treating the model as an assistant that could be "misleading" or "totally wrong."
 
@@ -97,7 +101,7 @@ Quantified evidence that automation can match human coding, rather than merely a
 [[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] offer a stage-leadership typology that classifies each of three analysis stages — exploration, interpretation, and confirmation — as primarily human- or computer-led. In a worked case study of 15 [[secondary-education|high-school]] [[math-education|mathematics]] classroom videos, a pose-based detector running computer-led exploration surfaced 317 teacher–group interaction events, with the significant findings concentrated in the keypoints that the detection heuristic itself privileged.
 LLM transcript indicators agreed with humans most on objective constructs (κ = .778 for explicit questions, .722 for discussing math) and least on subjective ones (κ = .562 for need help, .531 for might be confused). The authors cite Barany et al. (2024), whose comparison of four codebook workflows found that alternating human and AI agency produced the highest-quality codebooks, framing stage leadership as a nameable analytic choice rather than an unexamined default.
 
-[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] combine grounded human coding, SentenceBERT embeddings, and Affinity Propagation clustering into a replicable, human-driven pipeline for analyzing interview transcripts. On six focus groups with 13 U.S. [[k-12|middle and high school]] teachers, the pipeline produced 78 first-level and 32 H-clusters for communication and 79 and 32 for digital literacy, of which human review kept 14 and 16 meaningful clusters.
+[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] combine grounded human coding, SentenceBERT embeddings, and Affinity Propagation clustering into a replicable, human-driven pipeline for analyzing interview transcripts. On six focus groups with 13 U.S. [[secondary-education|middle and high school]] teachers, the pipeline produced 78 first-level and 32 H-clusters for communication and 79 and 32 for digital literacy, of which human review kept 14 and 16 meaningful clusters.
 Prompting ChatGPT-4o and Copilot produced identical labels for 33.3% (7 of 21) of the communication clusters and 43.8% (7 of 16) of the digital literacy ones, with average cosine similarities between 0.835 and 0.880. The data-derived codes were then mapped into a refined Version 2 codebook, which added a "teaching" category and made social and contextual dimensions explicit, and human review of every label found no clear [[hallucination-risk|hallucinations]].
 
 [[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] demonstrate an end-to-end hybrid inductive thematic analysis in which GPT-4o generated initial codes and preliminary themes inside a secure [[rag|retrieval-augmented]] platform while researchers retained final interpretive authority. Across focus groups with nine college writing instructors, three core researchers independently re-coded the transcripts, two external validators reviewed the full data, and the team consolidated four themes — improving metric and [[feedback|feedback]] clarity, instructor customization and flexibility, integration with existing tools, and interface improvements — each mapped to a concrete WAT-C design revision. The model occasionally excluded or reworded quotations but fabricated none, and the workflow redistributed rather than removed researcher labor: verification, contextualization, and triangulation added review layers instead of saving time.

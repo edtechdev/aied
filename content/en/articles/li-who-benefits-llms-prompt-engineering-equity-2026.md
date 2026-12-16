@@ -2,7 +2,7 @@
 title: "Who benefits from LLMs? Prompt engineering competence and equity in higher education"
 doi: "10.1186/s41239-026-00633-6"
 created: "2026-11-01T08:06:18-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/li-who-benefits-llms-prompt-engineering-equity-2026.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -77,7 +81,7 @@ The cross-model robustness matters for institutions that cannot standardise on o
 - Stage 1 constructs were all self-reported at one time point, so common-method variance threatens the observed associations; Stage 2 does not rule it out for Stage 1.
 - The perceived-inequity scale had only three items and modest internal consistency (α = .66), limiting precision on the small PEC–inequity association.
 - Stage 2 rated output quality rather than student learning or equity outcomes; whether prompt scaffolds improve learning remains untested.
-- Stage 1 drew 380 Chinese [[higher-ed|undergraduates]] recruited through university online forums and student communities, so associations may differ across cultural, institutional and national contexts.
+- Stage 1 drew 380 Chinese [[undergraduate-education|undergraduates]] recruited through university online forums and student communities, so associations may differ across cultural, institutional and national contexts.
 - The four task types and four model families were selected to represent common academic situations, not sampled from the population of tasks or models students meet.
 - Ratings combined two human experts and an LLM rater into aggregated scores, so the outcome is a composite judgment rather than a purely human one.
 

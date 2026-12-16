@@ -2,7 +2,7 @@
 title: "Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment"
 source_url: "https://doi.org/10.3390/educsci14090976"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/writing-with-ai-college-students-2024.md']
@@ -27,9 +27,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang et al. (2024) asked 47 [[higher-ed|undergraduates]] in an advanced [[writing-education|science-writing course]] to draft two versions of one application letter or personal statement, one unaided and one with [[generative-ai|ChatGPT]], then say in a short survey what the tool did well, what it got wrong and what they would fix. Students credited it for quick templates, professional phrasing and connections to the posting, and faulted it for a missing personal voice, a thin case for fit and a flat, generic tone. Most said the remedy was theirs to supply: add personal stories, tie experience to the posting, put in feelings and thoughts. Nearly half had prompted more than once and revised the output, though the course gave no prompting instruction. The authors read that [[reflection|reflection]] as a sign that permitted use teaches limits rather than invites cheating; the study measured what students said, not how good either draft was. The setting was a single advanced writing course, and the survey was a required part of the assignment.
+> **Synthesis:** Wang et al. (2024) asked 47 [[undergraduate-education|undergraduates]] in an advanced [[writing-education|science-writing course]] to draft two versions of one application letter or personal statement, one unaided and one with [[generative-ai|ChatGPT]], then say in a short survey what the tool did well, what it got wrong and what they would fix. Students credited it for quick templates, professional phrasing and connections to the posting, and faulted it for a missing personal voice, a thin case for fit and a flat, generic tone. Most said the remedy was theirs to supply: add personal stories, tie experience to the posting, put in feelings and thoughts. Nearly half had prompted more than once and revised the output, though the course gave no prompting instruction. The authors read that [[reflection|reflection]] as a sign that permitted use teaches limits rather than invites cheating; the study measured what students said, not how good either draft was. The setting was a single advanced writing course, and the survey was a required part of the assignment.
 
 ## Key Findings
 

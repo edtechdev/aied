@@ -2,7 +2,7 @@
 title: "On AI glasses and wearable AI in assessment"
 doi: "10.1080/02602938.2026.2661367"
 created: "2026-10-15T21:30:00-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.1080_02602938.2026.2661367.md']
 confidence: high
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Corbin, Sharpe, and Dawson (2026) argue that AI-enabled smart glasses and the wider ecology of wearable AI erode the two conditions on which the physical exclusion of AI from assessment depends: separability, the treatment of AI use as a discrete, bounded act, and observability, the assumption that such use leaves detectable traces. They name the resulting condition *dual transparency* — AI simultaneously incorporated into the wearer's activity and producing no reliable external signal for observers. The paper follows the consequences through [[academic-integrity|assessment integrity]] practice, from the structural weakness of prohibition to a regime of bodily adjudication whose costs fall hardest on [[inclusive-learning|students with disabilities]], chronic conditions, and religious dress practices. Because [[oral-assessment|interactive orals]] and invigilated exams lose their [[assessment-validity|evidential confidence]], the paper frames wearable AI as a second wave of the AI challenge, qualitatively different from screen-based [[generative-ai|GenAI]].
+> **Synthesis:** Corbin, Sharpe, and Dawson (2026) argue that AI-enabled smart glasses and the wider ecology of wearable AI erode the two conditions on which the physical exclusion of AI from assessment depends: separability, the treatment of AI use as a discrete, bounded act, and observability, the assumption that such use leaves detectable traces. They name the resulting condition *dual transparency* — AI simultaneously incorporated into the wearer's activity and producing no reliable external signal for observers. The paper follows the consequences through [[academic-integrity|assessment integrity]] practice, from the structural weakness of prohibition to a regime of bodily adjudication whose costs fall hardest on [[special-education|students with disabilities]], chronic conditions, and religious dress practices. Because [[oral-assessment|interactive orals]] and invigilated exams lose their [[assessment-validity|evidential confidence]], the paper frames wearable AI as a second wave of the AI challenge, qualitatively different from screen-based [[generative-ai|GenAI]].
 
 ## Key Findings
 1. **Physical exclusion rests on two conditions.** Separability assumes AI use is discrete and bounded — a before, a during, and an after — while observability assumes such use leaves artifacts or behaviors that are, in principle, identifiable and therefore governable.

@@ -2,7 +2,7 @@
 title: "Access is Not Enough: Human Support Improves Engagement with AI Tutoring"
 doi: "10.26300/pz7p-p388"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [student-engagement]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ ai_assist:
 - **Instructors.** Give the AI time a person whose job is engagement, not instruction: a short check-in, platform time, and a brief reflection raised usage modestly and engagement by roughly three-quarters and four-fifths in the two districts.
 - **Instructors.** Do not expect engagement support to buy achievement: neither district showed significant reading gains, and the estimated spring ELA effects were negative and non-significant, consistent with the dosage actually achieved.
 - **Administrators.** Check take-up before renewing a platform, especially for the students who need it most: users skewed higher-achieving and less likely to receive [[special-education|special education]] services, so access alone may widen participation gaps.
-- **Administrators.** Fund and staff the human layer: the tutors here were after-school program staff in District A and [[k-12|middle school]] students in District B, and the authors note that human-intensive models require additional personnel, training, and coordination.
+- **Administrators.** Fund and staff the human layer: the tutors here were after-school program staff in District A and [[secondary-education|middle school]] students in District B, and the authors note that human-intensive models require additional personnel, training, and coordination.
 
 ## Limitations
 

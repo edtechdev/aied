@@ -82,7 +82,7 @@ The paper's main caution is about evidence. A well-written lab report or a scien
 
 - The paper is a commentary with no new data; the five-strategy package has not been evaluated, and the authors report no outcome measures.
 - The strategies come from literature and from in-service teachers' workshop contributions, but the paper does not report how those teachers were selected, how many contributed or how strategies were chosen.
-- The guidance is developed for [[k-12|middle and high school]] science classrooms; its fit for other subjects, younger learners or higher education is not tested here.
+- The guidance is developed for [[secondary-education|middle and high school]] science classrooms; its fit for other subjects, younger learners or higher education is not tested here.
 - The authors do not examine cost, time or class-size constraints in detail, and some cited evidence is described only briefly.
 - One cited study carries a 2027 publication year, later than this 2026 preprint, so its publication status should be verified before relying on it.
 

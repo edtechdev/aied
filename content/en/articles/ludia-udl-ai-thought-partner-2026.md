@@ -2,7 +2,7 @@
 title: "LUDIA: A Design and Evidence Statement"
 doi: "10.35542/osf.io/3nmgp_v1"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, learning-design]
 ethics: [accessibility, equity-in-ai-education, universal-design-for-learning]
@@ -19,6 +19,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Stark (2026) reports that LUDIA is a no-cost, private, multilingual AI thought partner that connects educators with the [[universal-design-for-learning|universal design for learning]] (UDL) framework. The August 2026 relaunch was rebuilt from the ground up for privacy (no accounts, no cookies, no data collection), [[accessibility|accessibility]] (WCAG 2.2 Level AA), and scale (13 languages, public-good architecture). Rather than a solution engine, LUDIA is deliberately positioned as a thought partner, and its authors read it against four 2026 guides — UNICEF's EdTech for Good Framework, the European Commission's [[ethics|ethical]] AI guidelines, the EdTech Quality Indicators, and the European EdTech Alliance's Needs-Based Evidence Mapping — while explicitly disclaiming any evidence that LUDIA improves learning. The document's central move is to replace a claim of impact with a culture of "proof of trust."
@@ -33,7 +37,7 @@ ai_assist:
 
 ## A thought partner, not a solution engine
 
-LUDIA exists to connect educators with the [[universal-design-for-learning|universal design for learning]] framework at the moment a design decision is still open — before a learner meets a barrier, not after. Where most [[agentic-ai|AI agents]] are engineered as solution engines that deliver an answer, LUDIA is purpose-built to help educators and [[learning-design|instructional designers]] work through the UDL principles of [[student-engagement|Engagement]], Representation, and Action and Expression, so that the reasoning connecting a particular situation to the relevant Guidelines is visible and not only the suggestion. The [[scaffolding|scaffolding]] intent is explicit: responses are "scaffolds and entry points" that leave the educator's own thinking intact, since "AI can certainly enhance but not replace our thinking as educators." The tool's use is structured around the Four T's — Tell LUDIA about the learners and challenges, Tinker with follow-up questions, Tweak the provisional outcomes, and Transfer by reflecting on how reducing a barrier deepened learning, often through Project Zero's Visible Thinking Routines. An exchange that stops before Transfer is LUDIA serving a purpose, but not yet being used fully as a thought partner.
+LUDIA exists to connect educators with the [[universal-design-for-learning|universal design for learning]] framework at the moment a design decision is still open — before a learner meets a barrier, not after. Where most [[agentic-ai|AI agents]] are engineered as solution engines that deliver an answer, LUDIA is purpose-built to help educators and [[stakeholders|instructional designers]] work through the UDL principles of [[student-engagement|Engagement]], Representation, and Action and Expression, so that the reasoning connecting a particular situation to the relevant Guidelines is visible and not only the suggestion. The [[scaffolding|scaffolding]] intent is explicit: responses are "scaffolds and entry points" that leave the educator's own thinking intact, since "AI can certainly enhance but not replace our thinking as educators." The tool's use is structured around the Four T's — Tell LUDIA about the learners and challenges, Tinker with follow-up questions, Tweak the provisional outcomes, and Transfer by reflecting on how reducing a barrier deepened learning, often through Project Zero's Visible Thinking Routines. An exchange that stops before Transfer is LUDIA serving a purpose, but not yet being used fully as a thought partner.
 
 ## A privacy-first, accessible rebuild
 

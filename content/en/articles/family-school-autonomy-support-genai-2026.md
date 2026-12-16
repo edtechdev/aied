@@ -13,11 +13,15 @@ audience: [instructors, researchers, administrators]
 level: [k 12, primary education, preschool]
 page_kind: [framework]
 created: "2026-09-13T08:04:43-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -34,7 +38,7 @@ ai_assist:
 The synthesized guidance literature pushes risk management onto families and schools while presenting their coordination as established. This review separates what is known from what is assumed. It documents evidence that reflective GenAI use is associated with lower academic impostor syndrome and stronger engagement while unreflective use shows the reverse, that student profiles range from constructive to substitution-oriented, and that academic AI overreliance is better understood as externalization of cognitive and self-[[regulation|regulatory]] processes than as technology addiction. It then states plainly that the coordinated family-school model has not been tested and that a factorial trial contrasting family-only, school-only, coordinated and usual-practice guidance would be the strongest test — requiring comparable autonomy-support measures from the same students in both settings, power for an interaction rather than main effects, and behavioral rather than self-reported indices.
 
 ## Equity and design considerations
-The research agenda also names the conditions that make blanket advice unsafe. Comparative work across [[early-childhood-elementary-ai-education|early childhood]], [[k-12|primary school]], adolescence and [[higher-ed|higher education]] is rare despite developmental theory predicting different risks. Participants in the behavioral-measurement studies are often minors, so [[privacy|privacy-preserving]] protocols are treated as a precondition rather than an afterthought. The review closes with participatory design and [[governance|governance]] as directions, arguing that [[curriculum-design|curriculum]] work should integrate AI competencies into broader [[ai-literacy|digital literacy]] while specifying developmental progression.
+The research agenda also names the conditions that make blanket advice unsafe. Comparative work across [[early-childhood-elementary-ai-education|early childhood]], [[primary-education|primary school]], adolescence and [[higher-ed|higher education]] is rare despite developmental theory predicting different risks. Participants in the behavioral-measurement studies are often minors, so [[privacy|privacy-preserving]] protocols are treated as a precondition rather than an afterthought. The review closes with participatory design and [[governance|governance]] as directions, arguing that [[curriculum-design|curriculum]] work should integrate AI competencies into broader [[ai-literacy|digital literacy]] while specifying developmental progression.
 
 ## What this means for practice
 

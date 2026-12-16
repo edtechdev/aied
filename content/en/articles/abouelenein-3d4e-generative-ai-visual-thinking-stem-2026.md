@@ -1,7 +1,7 @@
 ---
 title: "The 3D4E strategic approach: Can GAI improve visual thinking skills in STEM high schools?"
 created: "2026-12-03T21:51:41-05:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s10639-026-14093-y"
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-03"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -69,7 +73,7 @@ The design supports something narrower. The experimental group got a coherent tw
 - **Curriculum designers.** Write the visual task and its success criteria together. The five domains map onto assessable products — a Tinkercad model, an infographic, a graph critique — which is what made the rubric scorable.
 - **Assessment leads.** Do not reuse these instruments as [[benchmark|benchmarks]]. Build a parallel form, score it blind to condition, and report the possible score range and item count, none of which the study supplies.
 - **School leaders.** Budget for teacher time before tool licenses: three teachers were trained on both the model and the platforms.
-- **Teacher educators.** Teach the critical-visual-analysis phase explicitly. Judging the strengths and weaknesses of an AI-generated figure is what guards against [[student-ai-interaction|over-reliance]], and it transfers furthest beyond the classroom.
+- **Teacher educators.** Teach the critical-visual-analysis phase explicitly. Judging the strengths and weaknesses of an AI-generated figure is what guards against [[cognitive-offloading|over-reliance]], and it transfers furthest beyond the classroom.
 
 ## Limitations
 

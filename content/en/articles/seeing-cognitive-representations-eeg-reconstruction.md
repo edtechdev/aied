@@ -2,7 +2,7 @@
 title: "Seeing what students learn: assessing cognitive representations and academic outcomes via EEG image reconstruction"
 doi: "10.1186/s41239-026-00626-5"
 created: "2026-10-18T08:31:00-04:00"
-updated: "2026-10-18T10:37:53-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/seeing-cognitive-representations-eeg-reconstruction.md']
 confidence: medium
@@ -21,12 +21,16 @@ ai_assist:
     role: drafting
     date: "2026-10-18"
     agent: hermes
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 contributors: [editor]
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Su, Ouyang, Shao and colleagues (2026) test whether images reconstructed from [[multimodal|EEG signals]] can serve as a process-sensitive indicator of what a learner is actually representing while watching an educational video. Twenty-three [[higher-ed|undergraduates]] watched four science videos while EEG was recorded, and a reconstruction model generated images from the signal segments aligned to video frames; reconstruction quality was scored as semantic similarity against the original frames using a CLIP-based metric. Three results converged: reconstruction quality rose with test performance in the sample, questions answered incorrectly corresponded to lower semantic similarity than those answered correctly, and systematic temporal misalignment — reconstructions resembling earlier frames — could be quantified as a dispersion measure associated with performance. The authors frame this as exploratory evidence for a neural measure of [[cognitive-psychology|cognitive state]] during learning, explicitly not as a validated [[assessment|assessment]] instrument.
+> **Synthesis:** Su, Ouyang, Shao and colleagues (2026) test whether images reconstructed from [[multimodal|EEG signals]] can serve as a process-sensitive indicator of what a learner is actually representing while watching an educational video. Twenty-three [[undergraduate-education|undergraduates]] watched four science videos while EEG was recorded, and a reconstruction model generated images from the signal segments aligned to video frames; reconstruction quality was scored as semantic similarity against the original frames using a CLIP-based metric. Three results converged: reconstruction quality rose with test performance in the sample, questions answered incorrectly corresponded to lower semantic similarity than those answered correctly, and systematic temporal misalignment — reconstructions resembling earlier frames — could be quantified as a dispersion measure associated with performance. The authors frame this as exploratory evidence for a neural measure of [[cognitive-psychology|cognitive state]] during learning, explicitly not as a validated [[assessment|assessment]] instrument.
 
 ## Key Findings
 

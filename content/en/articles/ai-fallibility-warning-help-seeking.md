@@ -1,7 +1,7 @@
 ---
 title: Warning About AI Fallibility Increases Help-Seeking in an Intelligent Tutoring System
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [help-seeking]
 technology: [intelligent-tutoring, llm]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -34,7 +38,7 @@ Recent work in Technology-Enhanced Learning and [[human-ai-collaboration|Human-C
 
 ## Limitations
 
-- The final sample is 252 seventh-grade students (aged 12–13) in seven classes at one [[k-12|secondary school]] in Tokyo, taught by one [[teacher-role|teacher]]; 18 students were absent on data-collection days and excluded, from 270 originally recruited.
+- The final sample is 252 seventh-grade students (aged 12–13) in seven classes at one [[secondary-education|secondary school]] in Tokyo, taught by one [[teacher-role|teacher]]; 18 students were absent on data-collection days and excluded, from 270 originally recruited.
 - Exposure was two 50-minute class periods, and the authors state post-test data are not reported because unexpected class cancellations prevented many students from taking the post-test — so no learning claim is possible.
 - The tutor introduced no errors: hints and feedback were rule-based and hard-coded without [[llm|LLMs]], so the study cannot show how learners respond when the system actually makes mistakes.
 - Group sizes were unequal (12 students per class assigned to the warning condition) due to a concurrent data collection, which the authors note reduces statistical power.

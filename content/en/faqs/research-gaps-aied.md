@@ -1,7 +1,7 @@
 ---
 title: "What Are Notable Gaps in the Research Literature on AI in Education?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-15T08:12:36-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -25,7 +25,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 A grant deadline is eight days out and the background section needs one sentence about what this field does not yet know. Or a colleague has told a committee that AI tutoring raises achievement, citing a two-year experiment across 18 middle schools, and you are the person who has to say what that study can carry. Or you are choosing a dissertation question and every version of it seems to have been done.
@@ -112,7 +115,7 @@ Some of the coverage gap is about age and role, not only about which subgroup is
 
 Equity research also has to separate access, skills, and outcomes. The [[digital-divide|Digital Divide]] synthesis is clear that devices and tool access do not establish equal capacity to benefit. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] followed 752 Hong Kong junior-secondary students: psychological readiness gaps narrowed while differences on an objective AI-literacy test persisted. Every group improved, and inequality did not close. Prior-learning profiles were not randomly assigned, so their causal role stays unknown.
 
-Coverage is thin in specific places. [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] counts the literature by population: second-language and [[multilingual-learning|multilingual learners]] and [[inclusive-learning|students with disabilities]] are the deepest strands, gender and [[neurodiversity|neurodiversity]] come next, first-generation students have two studies — one usage difference and one effect estimate — and international students one, gifted and high-achieving students are effectively unstudied, and refugee, immigrant, and displaced learners appear in none. An evidence base with that shape cannot answer an equity question by aggregation.
+Coverage is thin in specific places. [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] counts the literature by population: second-language and [[multilingual-learning|multilingual learners]] and [[special-education|students with disabilities]] are the deepest strands, gender and [[neurodiversity|neurodiversity]] come next, first-generation students have two studies — one usage difference and one effect estimate — and international students one, gifted and high-achieving students are effectively unstudied, and refugee, immigrant, and displaced learners appear in none. An evidence base with that shape cannot answer an equity question by aggregation.
 
 Capacity varies inside a single national system too. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] scored AI integration at 45 Nigerian universities and found moderate overall adoption (M = 4.79, range 1.83-7.83 on a 10-point scale), with institution type failing to predict integration once age and geography were controlled (age β = 0.43; South-West location β = 0.31). Internal capabilities intercorrelated at r = 0.79-0.80 and international collaborations with industry partnerships at r = 0.74, so connected institutions accumulate compounding advantages. Which capacity-building designs change outcomes at newer, less-connected institutions is untested.
 

@@ -2,7 +2,7 @@
 title: "Artificial intelligence applications in forensic science and their implications for education and training"
 doi: "10.3389/feduc.2026.1956809"
 created: "2026-11-04T15:12:40-05:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/morales-cevallos-ai-forensic-science-education-2026.md']
 confidence: medium
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -57,7 +61,7 @@ Farber (2025) asked 10 retired forensic experts with at least five years of crim
 
 Natsheh (2025) surveyed 53 digital-forensics professionals across the MENA region and reported faster evidence review, better attribution and roughly one-third lower breach-response costs, alongside substantial skills and governance gaps. The training need is inferred from practitioners describing their work, not from a training program.
 
-Only Hwang et al. (2022) worked with students: 596 elementary, middle and [[k-12|high school]] students across 23 Korean schools in a creativity-oriented program that touched coding, AI humanities and digital-forensic concepts. Satisfaction averaged 4.18 on a five-point scale (SD 0.48) and creativity scores 4.05 (SD 0.38), with no control group and no pretest. It is a K-12 enrichment program, not [[professional-training|professional training]] in forensic science.
+Only Hwang et al. (2022) worked with students: 596 elementary, middle and [[secondary-education|high school]] students across 23 Korean schools in a creativity-oriented program that touched coding, AI humanities and digital-forensic concepts. Satisfaction averaged 4.18 on a five-point scale (SD 0.48) and creativity scores 4.05 (SD 0.38), with no control group and no pretest. It is a K-12 enrichment program, not [[professional-training|professional training]] in forensic science.
 
 Read together, the three studies support a claim about [[career-development-and-readiness|workforce readiness]] and almost nothing about [[higher-ed|university]] teaching. There is no comparison of AI-supported and conventional instruction, no pre/post measurement of forensic reasoning, and no follow-up on whether any skill persisted.
 

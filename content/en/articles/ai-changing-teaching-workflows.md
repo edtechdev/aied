@@ -1,7 +1,7 @@
 ---
 title: "How AI Is Changing Teaching Workflows."
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role]
 technology: [generative-ai]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,7 +68,7 @@ Almost no teachers used follow-up prompts to iteratively refine AI output — th
 Nearly half of educator-AI conversations involved assessment tasks, but some teachers requested student work evaluation without specifying [[rubrics|rubrics]] or criteria. AI assessments applied without human oversight risk inconsistency and bias — a [[bias-mitigation|bias mitigation]] concern directly relevant to [[automated-assessment|Automated Grading]] systems.
 
 ### 3. Equity Divides
-- **Student level:** AI materials lack targeted supports for multilingual learners and [[inclusive-learning|students with disabilities]] — a 30% time reduction is net negative if it comes at the expense of vulnerable learners
+- **Student level:** AI materials lack targeted supports for multilingual learners and [[special-education|students with disabilities]] — a 30% time reduction is net negative if it comes at the expense of vulnerable learners
 - **Teacher level:** Under-resourced teachers may simply use AI to keep pace rather than upgrade practice, widening the gap between well-supported and under-supported schools — a [[equity-in-ai-education|equity]] within the teaching profession itself
 
 ## What's Next: Agentic AI

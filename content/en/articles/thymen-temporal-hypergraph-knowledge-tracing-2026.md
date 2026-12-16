@@ -2,7 +2,7 @@
 title: "Augmenting knowledge tracing through modeling dynamic higher-order concept interactions: A temporal hypergraph memory network"
 doi: "10.1016/j.caeai.2026.100616"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 technology: [adaptive-learning, educational-nlp, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 assessment: [formative-assessment]
@@ -11,6 +11,11 @@ audience: [software developers]
 sources: ['raw/papers/10.1016_j.caeai.2026.100616.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Mehrnoush Mohammadi, Kamal Berahmand, Shazia Sadiq, & Hassan Khosravi (2026) propose **THyMeN (Temporal Hypergraph Memory Network)**, a hybrid model that augments memory-based [[knowledge-tracing|knowledge tracing]] with temporal hypergraph reasoning to capture dynamic higher-order concept interactions.
@@ -18,7 +23,7 @@ page_kind: [evaluation]
 ## Key Findings
 
 - **The limitation it addresses:** Existing memory-augmented knowledge-tracing models (e.g., DKVMN) treat concepts as independent entities, failing to capture how higher-order interactions among concepts shape learning — especially when concepts co-occur across varying question compositions. This parallels the [[cognitive-diagnosis|fine-grained skill assessment]] challenge of modeling multi-concept questions.
-- **Temporal hypergraph representation:** THyMeN represents each student's learning history as an evolving hypergraph, where each hyperedge reflects the multi-concept structure of a question, capturing authentic multi-skill task demands and [[cognitive-offloading|cognitive load]].
+- **Temporal hypergraph representation:** THyMeN represents each student's learning history as an evolving hypergraph, where each hyperedge reflects the multi-concept structure of a question, capturing authentic multi-skill task demands and [[cognitive-load-theory|cognitive load]].
 - **Bidirectional message-passing:** A mechanism enables mutual refinement between concept nodes and question hyperedges, modeling how concept dynamics shift across questions and enabling composition-sensitive mastery estimates.
 - **Attention-based fusion:** Integrates memory-tracked concept mastery, composition-aware hypergraph signals, and question-specific features into a unified prediction representation.
 - **Adaptive scaling:** Regulates mastery updates using the diversity of concept co-occurrences across questions, yielding stable trajectories consistent with learning from varied practice.

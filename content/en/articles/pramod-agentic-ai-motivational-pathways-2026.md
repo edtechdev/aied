@@ -2,7 +2,7 @@
 title: "Agentic AI in educational environments and its association with social and motivational pathways to learning performance"
 doi: "10.1007/s44217-026-02168-4"
 created: "2026-09-19T04:05:00-04:00"
-updated: "2026-09-19T04:05:00-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, human-ai-collaboration]
 pedagogy: [self-determination-theory, motivation, student-engagement]
@@ -16,6 +16,11 @@ audience: [instructors, instructional designers, software developers, administra
 sources: ['raw/papers/pramod-agentic-ai-motivational-pathways-2026.md']
 confidence: medium
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Pramod and Patil surveyed 398 students enrolled in business and management programs across India who had already used AI-supported learning platforms, and tested one structural model with PLS-SEM: do [[agentic-ai|agentic AI]] environments reach perceived learning performance through [[motivation|motivation]], through social presence, or both? Both pathways ran. Perceived autonomy was the strongest motivational driver, ahead of competence and relatedness; interactivity and information sharing built perceived social presence far more than a collaborative environment did. Motivation and social presence then predicted [[student-engagement|learner engagement]] at similar strength, and engagement predicted perceived learning performance more strongly than any other path in the model. The authors read the result as a design argument: agentic AI should be built as a [[pedagogical-agent|learning partner]] that protects autonomy and creates social presence, not as an automation layer. Every construct, performance included, was [[self-report-measures|self-reported]] in a single cross-sectional wave.
@@ -39,7 +44,7 @@ The design is a perception-based survey rather than an evaluation of a system. S
 
 ## What the authors take from it
 
-The implications section addresses four audiences in turn. Institutions should design for psychological needs rather than information delivery. Educators and [[learning-design|instructional designers]] should add agentic AI as an aid that personalizes guidance and adaptive feedback while keeping human interaction intact. Developers should treat responsiveness, contextual feedback and collaboration facilitation as the features that manufacture perceived social presence. And because engagement carried the largest coefficient on the way to perceived performance, the authors argue that [[personalized-learning|personalization]] and motivational design matter more than automation depth. They close by naming what their data cannot speak to: implementation, instructional quality, cost, [[teacher-role|teacher]] workload and the shifting division of labor between educator and system.
+The implications section addresses four audiences in turn. Institutions should design for psychological needs rather than information delivery. Educators and [[stakeholders|instructional designers]] should add agentic AI as an aid that personalizes guidance and adaptive feedback while keeping human interaction intact. Developers should treat responsiveness, contextual feedback and collaboration facilitation as the features that manufacture perceived social presence. And because engagement carried the largest coefficient on the way to perceived performance, the authors argue that [[personalized-learning|personalization]] and motivational design matter more than automation depth. They close by naming what their data cannot speak to: implementation, instructional quality, cost, [[teacher-role|teacher]] workload and the shifting division of labor between educator and system.
 
 ## What this means for practice
 

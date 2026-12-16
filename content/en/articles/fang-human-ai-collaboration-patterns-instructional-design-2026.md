@@ -2,7 +2,7 @@
 title: "Human–AI collaborative patterns in GenAI-supported instructional design among pre-service teachers: an analysis of interaction sequences and cognitive load"
 doi: "10.1186/s41239-026-00628-3"
 created: "2026-10-16T20:13:06-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/10.1186_s41239-026-00628-3.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
   - model: "deepseek/deepseek-v4.1-flash-1017"
     role: revision
     date: "2026-12-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 contributors: [editor]
 source_depth: full text
@@ -48,7 +52,7 @@ Because the two groups matched on interaction volume, the authors locate the mec
 
 ## Ineffective cycling consumes attention and emotion, not just time
 
-The paper reads the ineffective cycle through [[cognitive-offloading|cognitive load]] theory as self-inflicted extraneous load: clarification attempts that serve no learning goal while occupying working memory. Its more distinctive claim is emotional. Effort was statistically comparable across groups while frustration showed the largest difference in the study, which leads the authors to argue that load depends on the direction and effectiveness of effort, not merely its amount: effort consumed by obstacles in the interaction cannot buy quality. Drawing on goal-activation accounts of task switching, they describe the low-quality group's repeated failure to resume the main thread as a loss of the sense of control, and connect sustained unproductive loops to learned helplessness. They add a methodological point for the field: the persistence of the clarification self-loop, rather than overall dialogue length, is the behavioral indicator that load and frustration are accumulating.
+The paper reads the ineffective cycle through [[cognitive-load-theory|cognitive load]] theory as self-inflicted extraneous load: clarification attempts that serve no learning goal while occupying working memory. Its more distinctive claim is emotional. Effort was statistically comparable across groups while frustration showed the largest difference in the study, which leads the authors to argue that load depends on the direction and effectiveness of effort, not merely its amount: effort consumed by obstacles in the interaction cannot buy quality. Drawing on goal-activation accounts of task switching, they describe the low-quality group's repeated failure to resume the main thread as a loss of the sense of control, and connect sustained unproductive loops to learned helplessness. They add a methodological point for the field: the persistence of the clarification self-loop, rather than overall dialogue length, is the behavioral indicator that load and frustration are accumulating.
 
 ## A quality rubric built for this study, with limited validity evidence
 

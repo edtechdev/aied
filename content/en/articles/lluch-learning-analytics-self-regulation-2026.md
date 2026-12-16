@@ -1,7 +1,7 @@
 ---
 title: "The self-regulatory paradox of learning analytics: student expectations and the conditions for fair algorithmic assessment in higher education"
 created: "2026-11-27T01:21:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-07-16"
 doi: "10.3389/feduc.2026.1913278"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Lluch Molins and Lindín Soriano surveyed 1,020 [[higher-ed|undergraduates]] at one large Spanish research university about what they expect from institutional [[learning-analytics|learning analytics]]. On seven items, students most strongly expected professors to act when analytics flag a risk of failure, and least strongly expected analytics to inform their own academic decisions. A within-student comparison confirmed that instructor- and institution-oriented expectations ran higher than student-oriented ones. Women reported higher expectations than men on every item, but the gaps were small. The authors call this a self-regulatory paradox: students endorse the outcomes of [[self-regulated-learning|self-regulation]] while expecting the data work to be done on their behalf. They argue that this bears on the fairness of [[automated-assessment|automated assessment]], though they measured expectations of [[visualization|dashboards]], not experience of grading systems.
+> **Synthesis:** Lluch Molins and Lindín Soriano surveyed 1,020 [[undergraduate-education|undergraduates]] at one large Spanish research university about what they expect from institutional [[learning-analytics|learning analytics]]. On seven items, students most strongly expected professors to act when analytics flag a risk of failure, and least strongly expected analytics to inform their own academic decisions. A within-student comparison confirmed that instructor- and institution-oriented expectations ran higher than student-oriented ones. Women reported higher expectations than men on every item, but the gaps were small. The authors call this a self-regulatory paradox: students endorse the outcomes of [[self-regulated-learning|self-regulation]] while expecting the data work to be done on their behalf. They argue that this bears on the fairness of [[automated-assessment|automated assessment]], though they measured expectations of [[visualization|dashboards]], not experience of grading systems.
 
 ## Key Findings
 1. **Staff action is the strongest expectation.** Students most strongly expected professors to intervene when analytics show that a student is at risk of failing, and to use analytics to promote academic and professional skill development.

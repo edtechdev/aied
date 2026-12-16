@@ -1,7 +1,7 @@
 ---
 title: "PhysicsMate: A Curriculum-Grounded Bengali Benchmark for Secondary Physics QA with Small-Model Adaptation"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/physicsmate-bengali-secondary-physics-benchmark-2026.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Jahin et al. (2026) report that Bengali, spoken by hundreds of millions of people, remains underrepresented in [[educational-nlp|educational NLP]], and its [[k-12|secondary education]] lacks [[curriculum-design|curriculum-grounded]] benchmarks for [[stem-education|STEM]] question-solving; general-purpose models also struggle with the terminology, unit conventions, and derivations that [[physics-education|physics]] problems demand. Jahin and colleagues introduce PhysicsMate, a [[benchmark|benchmark]] of Bengali question–answer pairs built from the National Curriculum and Textbook Board (NCTB) physics syllabus and grounded in a multi-relational [[knowledge-graph|knowledge graph]]. Using a single LoRA recipe, they adapt [[llm|Qwen3 language models]] across several scales, gaining increasingly large improvements in closed-book accuracy. A node-type analysis shows the largest gains on structured curricular knowledge — physical quantities, laws, and definitions — and the smallest on loosely specified entity knowledge, offering [[multilingual-learning|low-resource-language]] education a diagnostic account of where [[llm-training-and-fine-tuning|parameter-efficient adaptation]] pays off.
+> **Synthesis:** Jahin et al. (2026) report that Bengali, spoken by hundreds of millions of people, remains underrepresented in [[educational-nlp|educational NLP]], and its [[secondary-education|secondary education]] lacks [[curriculum-design|curriculum-grounded]] benchmarks for [[stem-education|STEM]] question-solving; general-purpose models also struggle with the terminology, unit conventions, and derivations that [[physics-education|physics]] problems demand. Jahin and colleagues introduce PhysicsMate, a [[benchmark|benchmark]] of Bengali question–answer pairs built from the National Curriculum and Textbook Board (NCTB) physics syllabus and grounded in a multi-relational [[knowledge-graph|knowledge graph]]. Using a single LoRA recipe, they adapt [[llm|Qwen3 language models]] across several scales, gaining increasingly large improvements in closed-book accuracy. A node-type analysis shows the largest gains on structured curricular knowledge — physical quantities, laws, and definitions — and the smallest on loosely specified entity knowledge, offering [[multilingual-learning|low-resource-language]] education a diagnostic account of where [[llm-training-and-fine-tuning|parameter-efficient adaptation]] pays off.
 
 ## Key Findings
 

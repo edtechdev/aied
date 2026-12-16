@@ -1,7 +1,7 @@
 ---
 title: "HACHIMI-II: From Role-Play to Learner Behavior Modeling for Faithful Student Simulation"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/hachimi-ii-learner-behavior-modeling-student-simulation-2026.md']
 confidence: high
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -47,7 +51,7 @@ Role prompting names a student's level without modeling what this particular lea
 
 ## Predicting the learner instead of acting as one
 
-HACHIMI-II changes the framing. A request to act as a weak student asks the model to suppress knowledge it holds; a request to predict what a particular learner will do next asks it to use that knowledge, because the model must know the correct solution to judge where this learner departs from it. It runs in four steps. First, a [[student-modeling|student model]] describes the learner in the third person, combining an observed profile from the visible history with a persona retrieved from HACHIMI-1M, a corpus of one million student personas. Second, a learner state predicts how the learner will handle the current item or tutor turn across four variables — reachable knowledge, active error pattern, confidence state, and local interaction move — each following an established line of research such as evidence-centered design, the [[scaffolding|zone of proximal development]], error analysis, and [[self-regulated-learning|self-regulated learning]] with [[help-seeking|help-seeking]]. Third, a fixed compiler turns the state into a behavior harness that restricts both the content and the form of the action. Fourth, the generator writes the action, which is checked against the harness and regenerated when it violates a constraint.
+HACHIMI-II changes the framing. A request to act as a weak student asks the model to suppress knowledge it holds; a request to predict what a particular learner will do next asks it to use that knowledge, because the model must know the correct solution to judge where this learner departs from it. It runs in four steps. First, a [[student-modeling|student model]] describes the learner in the third person, combining an observed profile from the visible history with a persona retrieved from HACHIMI-1M, a corpus of one million student personas. Second, a learner state predicts how the learner will handle the current item or tutor turn across four variables — reachable knowledge, active error pattern, confidence state, and local interaction move — each following an established line of research such as evidence-centered design, the [[sociocultural-learning|zone of proximal development]], error analysis, and [[self-regulated-learning|self-regulated learning]] with [[help-seeking|help-seeking]]. Third, a fixed compiler turns the state into a behavior harness that restricts both the content and the form of the action. Fourth, the generator writes the action, which is checked against the harness and regenerated when it violates a constraint.
 
 ## What the simulations show
 

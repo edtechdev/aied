@@ -1,7 +1,7 @@
 ---
 title: "Generative AI dependency among Chinese journalism and communication students: a grounded theory study"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-11-26T09:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026"
 doi: "10.1080/2331186x.2026.2765581"
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-26"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -62,7 +66,7 @@ The study pairs interviews with a screen-recorded reporting task and a think-alo
 
 ## Limitations
 
-- The sample was recruited through snowball and network sampling, over-represents [[higher-ed|undergraduates]] (15 of 20) and is entirely Chinese national, so it cannot be generalized to journalism students broadly.
+- The sample was recruited through snowball and network sampling, over-represents [[undergraduate-education|undergraduates]] (15 of 20) and is entirely Chinese national, so it cannot be generalized to journalism students broadly.
 - Interview data rely on [[self-report-measures|self-report]] and are subject to recall and social-desirability effects, and some nuance may not have survived translation from Chinese.
 - The walkthrough used researcher-selected articles, prohibited external search, and approximated rather than reproduced authentic writing, so limited fact-checking in the task reflects the design.
 - Data were collected in January–February 2025, a window in which at least one tool changed rapidly, so findings describe a particular technological moment.

@@ -1,7 +1,7 @@
 ---
 title: "The generative AI learning penalty: Evidence from Chinese secondary education"
 created: "2026-08-19T17:12:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [cognitive-offloading, reducing-ai-misuse]
 pedagogy: [active-learning]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 > **Synthesis:** Strömberg, Lei, and Wu (2026) provide large-scale quasi-experimental evidence of a **"[[generative-ai|generative AI]] learning penalty."** Using a multi-year panel of tens of thousands of Chinese secondary students in grades 7–12, they exploit staggered generative-AI adoption in a difference-in-differences design. AI adoption raises homework scores and cuts homework completion time, but *lowers* monthly [[summative-assessment|closed-book exam]] scores within six months, and high-stakes entrance-exam scores only after about two years. The learning losses are concentrated among the large majority of AI users whose behavior indicates **homework outsourcing**; AI users who keep homework time comparable to non-users learn as efficiently.
@@ -47,7 +51,7 @@ This study is central to the knowledge base's understanding of [[reducing-ai-mis
 - **Policymakers.** Commission evaluations long enough and closed-book enough to catch the effect: the estimated penalty fell from around 25% in early 2023 to around 16% by June 2025, so short-duration studies systematically underestimate the long-run cost and should be built around entrance-exam outcomes.
 
 ## Limitations
-This is a working paper (SSRN preprint) and not yet peer-reviewed. The difference-in-differences design relies on observational AI-adoption patterns rather than randomization. The setting is Chinese [[k-12|secondary education]], which may not generalize to other contexts. The "homework outsourcing" classification is behaviorally inferred from homework time/scores rather than directly observed tool use. Standard-deviation effect sizes appear large in part because averaging across subjects compresses the outcome SD.
+This is a working paper (SSRN preprint) and not yet peer-reviewed. The difference-in-differences design relies on observational AI-adoption patterns rather than randomization. The setting is Chinese [[secondary-education|secondary education]], which may not generalize to other contexts. The "homework outsourcing" classification is behaviorally inferred from homework time/scores rather than directly observed tool use. Standard-deviation effect sizes appear large in part because averaging across subjects compresses the outcome SD.
 
 ## Citation
 

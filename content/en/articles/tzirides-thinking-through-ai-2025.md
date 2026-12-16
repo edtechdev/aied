@@ -2,7 +2,7 @@
 title: "Thinking Through AI: Advancing Cognitive and Collaborative Research for AI in Education"
 doi: "10.35542/osf.io/s8hqe_v1"
 created: "2026-08-09T08:44:33-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [collaborative-learning]
@@ -15,9 +15,14 @@ level: [k 12, middle school]
 sources: ['raw/papers/tzirides-thinking-through-ai-2025.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Tzirides, Galla, Cope & Kalantzis (2025) introduce the "Thinking Through AI" framework, a [[research-methods-aied|methodological]] approach that fuses cognitive labs, think-aloud protocols, and cyber-social research to study how learners engage with AI tools. Built on three core dimensions—students' cognitive engagement, educators' [[pedagogy|pedagogical]] strategies, and the concurrent design of AI tools and learning experiences via Learning Experience Research (LXR)—the framework positions educators, learners, and developers as co-creators in AI tool design. A one-time implementation of the CGScholar AI Helper with 30 [[k-12|middle school]] students at a rural Alaska school demonstrated how [[rubrics|rubric]]-based [[ai-feedback-quality|AI feedback]] can enhance [[writing-education|writing education]] while actively engaging students in the refinement of AI systems rather than passively [[cognitive-offloading|offloading cognition]] to them.
+> **Synthesis:** Tzirides, Galla, Cope & Kalantzis (2025) introduce the "Thinking Through AI" framework, a [[research-methods-aied|methodological]] approach that fuses cognitive labs, think-aloud protocols, and cyber-social research to study how learners engage with AI tools. Built on three core dimensions—students' cognitive engagement, educators' [[pedagogy|pedagogical]] strategies, and the concurrent design of AI tools and learning experiences via Learning Experience Research (LXR)—the framework positions educators, learners, and developers as co-creators in AI tool design. A one-time implementation of the CGScholar AI Helper with 30 [[secondary-education|middle school]] students at a rural Alaska school demonstrated how [[rubrics|rubric]]-based [[ai-feedback-quality|AI feedback]] can enhance [[writing-education|writing education]] while actively engaging students in the refinement of AI systems rather than passively [[cognitive-offloading|offloading cognition]] to them.
 
 ## Key Findings
 
@@ -28,7 +33,7 @@ page_kind: [framework]
 
 ## The Thinking Through AI Framework
 
-The framework integrates principles of cyber-social research with cognitive labs and think-aloud protocols to create continuous [[feedback|feedback loops]] in the development and implementation of [[ai-education|AI-driven educational tools]]. It is structured around three core dimensions. The first emphasizes students' [[student-engagement|cognitive engagement]] with AI, encouraging them to think critically about AI processes and provide feedback that refines the system. The second centers on educators' [[learning-design|instructional strategies]], integrating rubrics and knowledge bases so AI tools align with specific learning objectives. The third advances beyond traditional [[usability-research|user experience research (UXR)]] through Learning Experience Research (LXR), promoting the concurrent design of AI tools and learning experiences in collaboration between students, teachers, and developers.
+The framework integrates principles of cyber-social research with cognitive labs and think-aloud protocols to create continuous [[feedback|feedback loops]] in the development and implementation of [[ai-education|AI-driven educational tools]]. It is structured around three core dimensions. The first emphasizes students' [[student-engagement|cognitive engagement]] with AI, encouraging them to think critically about AI processes and provide feedback that refines the system. The second centers on educators' [[pedagogy|instructional strategies]], integrating rubrics and knowledge bases so AI tools align with specific learning objectives. The third advances beyond traditional [[usability-research|user experience research (UXR)]] through Learning Experience Research (LXR), promoting the concurrent design of AI tools and learning experiences in collaboration between students, teachers, and developers.
 
 At its heart, the framework treats AI-mediated learning as a [[human-ai-collaboration|human AI collaboration]] rather than a one-way consumption of outputs, directly addressing concerns about [[cognitive-offloading|cognitive offloading]] by designing for active engagement instead of passive reliance. The authors position [[ai-literacy|AI literacy]] as a co-[[design-thinking|design process]], where learners and educators shape the very tools they use.
 

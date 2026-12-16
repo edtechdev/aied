@@ -1,7 +1,7 @@
 ---
 title: "Argus: Academic Integrity in the Era of Generative AI"
 created: "2026-10-01T09:07:36-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ['raw/papers/argus-academic-integrity-genai-2026.md']
 confidence: high
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Racovan, Rawat, May, and Turkstra (2026) present Argus, a [[learning-analytics|learning analytics]] system that flags patterns consistent with [[llm|LLM]]-assisted code development in an [[higher-ed|undergraduate]] [[cs-education|C programming course]] at Purdue University. Argus combines behavioral signals — commit span and burst detection from automatically retained Git history — with stylistic indicators such as untaught language features and irregular comments, aggregating them into a weighted H-score. Across six Spring offerings of the same large-enrollment CS2 course, H-scores were near-zero in the pre-LLM era and rose sharply as [[generative-ai|coding assistants]] spread, with 45.7% of Spring 2026 students flagged after manual review. Flagged students scored substantially lower on in-person, proctored exams, and the gap widened with the number of flagged assignments. The authors frame Argus as a triage tool for [[academic-integrity|academic integrity]] work, not an autonomous judge: every flag undergoes [[human-in-the-loop-ai|human review]], and detection accuracy matters less than whether that review stays feasible at scale.
+> **Synthesis:** Racovan, Rawat, May, and Turkstra (2026) present Argus, a [[learning-analytics|learning analytics]] system that flags patterns consistent with [[llm|LLM]]-assisted code development in an [[undergraduate-education|undergraduate]] [[cs-education|C programming course]] at Purdue University. Argus combines behavioral signals — commit span and burst detection from automatically retained Git history — with stylistic indicators such as untaught language features and irregular comments, aggregating them into a weighted H-score. Across six Spring offerings of the same large-enrollment CS2 course, H-scores were near-zero in the pre-LLM era and rose sharply as [[generative-ai|coding assistants]] spread, with 45.7% of Spring 2026 students flagged after manual review. Flagged students scored substantially lower on in-person, proctored exams, and the gap widened with the number of flagged assignments. The authors frame Argus as a triage tool for [[academic-integrity|academic integrity]] work, not an autonomous judge: every flag undergoes [[human-in-the-loop-ai|human review]], and detection accuracy matters less than whether that review stays feasible at scale.
 
 ## Key Findings
 

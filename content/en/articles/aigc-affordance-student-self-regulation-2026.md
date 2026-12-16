@@ -14,15 +14,19 @@ audience: [instructors, researchers, instructional designers]
 level: [higher ed]
 page_kind: [framework]
 created: "2026-09-13T08:04:29-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Liang et al. (2026) report that a pragmatic [[mixed-methods-research|mixed-methods]] study of 689 [[higher-ed|undergraduates]] in industry-education integration programs at a private Chinese university, plus interviews with 8 instructors, tested how the affordances of AI-generated content (AIGC) tools translate into [[self-regulated-learning|self-regulated learning]]. Using partial least squares structural equation modeling, the authors found that perceived AIGC affordance raised AIGC [[self-efficacy|self-efficacy]] (beta = 0.583) and self-regulated learning directly (beta = 0.316), and that self-efficacy in turn lifted [[motivation|learning motivation]] (beta = 0.565) and self-[[regulation|regulation]] (beta = 0.250). [[ai-feedback-quality|Feedback quality]] strongly predicted satisfaction (beta = 0.712) but did not improve self-efficacy or self-regulation, and satisfaction had no significant effect on self-regulation. The headline claim is that AIGC works as a psychological catalyst rather than a productivity tool: benefits run through confidence and motivation, not through the tool itself.
+> **Synthesis:** Liang et al. (2026) report that a pragmatic [[mixed-methods-research|mixed-methods]] study of 689 [[undergraduate-education|undergraduates]] in industry-education integration programs at a private Chinese university, plus interviews with 8 instructors, tested how the affordances of AI-generated content (AIGC) tools translate into [[self-regulated-learning|self-regulated learning]]. Using partial least squares structural equation modeling, the authors found that perceived AIGC affordance raised AIGC [[self-efficacy|self-efficacy]] (beta = 0.583) and self-regulated learning directly (beta = 0.316), and that self-efficacy in turn lifted [[motivation|learning motivation]] (beta = 0.565) and self-[[regulation|regulation]] (beta = 0.250). [[ai-feedback-quality|Feedback quality]] strongly predicted satisfaction (beta = 0.712) but did not improve self-efficacy or self-regulation, and satisfaction had no significant effect on self-regulation. The headline claim is that AIGC works as a psychological catalyst rather than a productivity tool: benefits run through confidence and motivation, not through the tool itself.
 
 ## Key Findings
 1. Students who perceived stronger AIGC affordances reported higher AIGC self-efficacy and, to a lesser degree, stronger self-regulated learning, supporting the affordance-actualisation premise of the model.

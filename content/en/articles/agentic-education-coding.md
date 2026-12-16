@@ -1,7 +1,7 @@
 ---
 title: Agentic Education with AI Coding Assistants
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [metacognition, scaffolding]
@@ -13,6 +13,11 @@ discipline: [stem education]
 level: [higher ed]
 sources: ['raw/papers/2604.17460.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Naboulsi (2026) presents **cc-self-train**, a modular interactive curriculum that teaches the [[agentic-ai|agentic coding tool]] Claude Code *through Claude Code itself* — a reflexive design in which the tool being learned is simultaneously the [[pedagogy|pedagogical]] medium. Responding to the paradox that [[ai-literacy|AI coding tools]] have proliferated rapidly while pedagogical frameworks for mastering them remain scarce, the system operationalizes the [[scaffolding|Gradual Release of Responsibility]] framework as a four-stage persona progression (Guide → Collaborator → Peer → Launcher), adds an adaptive learning layer that observes engagement quality to tune scaffolding at two timescales, and ships an auto-updating design that keeps [[teacher-role|teaching]] materials current as the tool itself evolves. A 27-participant pilot reports statistically significant [[self-efficacy|self-efficacy]] gains across all ten assessed skill areas, with the largest effects on advanced features such as hooks and custom skills.
@@ -74,7 +79,7 @@ The design is grounded in [[student-modeling|learner-modeling]] evidence that en
 
 ## Step-Pacing and Information Load
 
-AI-as-instructor introduces a [[cognitive-offloading|cognitive load]] challenge with no direct parallel in human instruction: an agent can generate thousands of words of instruction in a single response, risking extraneous load that overwhelms working memory. The terminal environment compounds this, presenting information as a linear text stream. cc-self-train introduces **STOP blocks**, explicit pause directives embedded in module files that force the AI to wait for the learner's response, provide a [[reflection|reflection]] prompt, and create a natural checkpoint. Step progress is tracked in a per-session state file that survives context compaction and session restarts, and a pre-advancement check returns to any skipped steps before moving to the next module.
+AI-as-instructor introduces a [[cognitive-load-theory|cognitive load]] challenge with no direct parallel in human instruction: an agent can generate thousands of words of instruction in a single response, risking extraneous load that overwhelms working memory. The terminal environment compounds this, presenting information as a linear text stream. cc-self-train introduces **STOP blocks**, explicit pause directives embedded in module files that force the AI to wait for the learner's response, provide a [[reflection|reflection]] prompt, and create a natural checkpoint. Step progress is tracked in a per-session state file that survives context compaction and session restarts, and a pre-advancement check returns to any skipped steps before moving to the next module.
 
 ## Automated Quality Assurance
 

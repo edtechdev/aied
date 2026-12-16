@@ -1,7 +1,7 @@
 ---
 title: "Towards SocratiCode: Designing a Generative AI-Based Programming Tutor for K-12 Students through a 4-Week Participatory Design Study"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, human-in-the-loop-ai, intelligent-tutoring, llm]
@@ -18,12 +18,16 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Lucas et al. (2026) report that Socratic questioning, [[reflection|reflection]] prompts, misconception checks, and mandatory pauses produce better K-12 engagement than directive answer-giving [[intelligent-tutoring|AI tutors]].
 
 ## Synthesis
-> SocratiCode demonstrates a [[design-based-research|participatory design]] evolution from a directive AI tutor to a Socratic [[pedagogical-agent|learning companion]] for K-12 [[cs-education|programming]] instruction. Over four weeks with two [[k-12]] Python learners, the system shifted from flexible tutorial generation toward dialogic support: guided questioning instead of answers, reflection prompts, misconception checks, incremental hints, and mandatory pauses requiring learner input. This Socratic shift improved [[learning-gains|explanation clarity]] and [[problem-solving|problem-solving]] [[student-engagement|engagement]]. The findings directly reinforce a [[socratic-method|Socratic]] discovery-based approach over direct answer generation, but extend it to the K-12 context where [[cognitive-offloading|cognitive load]] concerns are particularly acute. The emphasis on mandatory pauses and reflection aligns with [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]] [[scaffolding|scaffolding]] strategies. The authors argue that AI tutoring is most effective as a companion within a human-guided framework, not an answer engine — a principle that resonates with the [[human-in-the-loop-ai|human-in-the-loop]] architecture and the findings from [[structured-llm-feedback-programming|Mihaylova et al. (2026)]] that less guided feedback may be more effective.
+> SocratiCode demonstrates a [[design-based-research|participatory design]] evolution from a directive AI tutor to a Socratic [[pedagogical-agent|learning companion]] for K-12 [[cs-education|programming]] instruction. Over four weeks with two [[k-12]] Python learners, the system shifted from flexible tutorial generation toward dialogic support: guided questioning instead of answers, reflection prompts, misconception checks, incremental hints, and mandatory pauses requiring learner input. This Socratic shift improved [[learning-gains|explanation clarity]] and [[problem-solving|problem-solving]] [[student-engagement|engagement]]. The findings directly reinforce a [[socratic-method|Socratic]] discovery-based approach over direct answer generation, but extend it to the K-12 context where [[cognitive-load-theory|cognitive load]] concerns are particularly acute. The emphasis on mandatory pauses and reflection aligns with [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]] [[scaffolding|scaffolding]] strategies. The authors argue that AI tutoring is most effective as a companion within a human-guided framework, not an answer engine — a principle that resonates with the [[human-in-the-loop-ai|human-in-the-loop]] architecture and the findings from [[structured-llm-feedback-programming|Mihaylova et al. (2026)]] that less guided feedback may be more effective.
 
 ## Key Findings
 1. Adaptive [[generative-ai|generative AI]] that shifts from directive tutorial generation toward [[socratic-method|Socratic questioning]]—guided questioning, reflection prompts, misconception checks, incremental hints, and mandatory pauses—improves explanation clarity and sustained engagement for K-12 beginners.

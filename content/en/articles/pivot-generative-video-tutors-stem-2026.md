@@ -1,7 +1,7 @@
 ---
 title: "From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning"
 created: "2026-09-22T09:22:13-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 published: "2026-09-21"
 sources: ['raw/papers/pivot-generative-video-tutors-stem-2026.md']
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -43,7 +47,7 @@ reviewed_by: [editor]
 The design insight worth taking from PIVOT is that generation quality and instructional quality are separate problems, and this paper addresses the second with three explicit checks. Layout consistency detects overlap, spacing problems and excessive information density; factual consistency checks formulas, symbolic transitions and algorithmic procedures; cognitive clarity checks logical progression and coherence of the explanations. Each check feeds an iterative low-temperature repair pass conditioned on execution traces, with GPT-5.2 as the primary model and Claude Sonnet 4.6 handling persistent failures. The ablation shows these components are not interchangeable: layout verification moves visual quality, while factual and cognitive verification move narration. That is a more useful design statement than a single aggregate score, because it tells [[educational-technology-developers|builders]] which failure they are buying protection against.
 
 ## Planning as an intermediate representation
-Rather than [[prompt-engineering|prompting]] a video model directly from a topic string, PIVOT first emits an instructional storyboard and uses it as the semantic backbone for executable Manim code. The storyboard is what makes [[scaffolding|scaffolding]] explicit, since each of its components maps to an established instructional function: objectives focus attention, prerequisite activation manages [[prior-knowledge|prior knowledge]] and reduces [[cognitive-offloading|cognitive load]], worked examples demonstrate procedural reasoning, and diagnostic probes create early opportunities to catch [[misconceptions|misconceptions]]. Shot-level structure also makes the pipeline auditable — each shot carries its own local goal, narration, visual description and duration constraint, so a verification failure can be localized and repaired instead of triggering regeneration of the whole lesson. The authors present this intermediate representation as the mechanism that keeps generated video aligned with instructional intent.
+Rather than [[prompt-engineering|prompting]] a video model directly from a topic string, PIVOT first emits an instructional storyboard and uses it as the semantic backbone for executable Manim code. The storyboard is what makes [[scaffolding|scaffolding]] explicit, since each of its components maps to an established instructional function: objectives focus attention, prerequisite activation manages [[prior-knowledge|prior knowledge]] and reduces [[cognitive-load-theory|cognitive load]], worked examples demonstrate procedural reasoning, and diagnostic probes create early opportunities to catch [[misconceptions|misconceptions]]. Shot-level structure also makes the pipeline auditable — each shot carries its own local goal, narration, visual description and duration constraint, so a verification failure can be localized and repaired instead of triggering regeneration of the whole lesson. The authors present this intermediate representation as the mechanism that keeps generated video aligned with instructional intent.
 
 ## Assessment and remediation close the loop
 The third stage connects the video to post-video [[formative-assessment|formative assessment]]. Quiz items are derived from the storyboard but deliberately avoid reusing the video's examples, equations or numerical values, so a correct answer indicates conceptual [[transfer-of-learning|transfer]] rather than recall of what was just shown. Every answer option receives feedback, and an incorrect response triggers a remediation video conditioned on the question, the chosen option, the learner's answer and the correct reasoning, contrasting the wrong reasoning with the right one. This contrastive framing is where the expert ratings were strongest: error explanation showed the largest improvement over the baseline, and the authors read that as evidence that misconception-aware remediation supports conceptual understanding in a way standalone instruction does not.

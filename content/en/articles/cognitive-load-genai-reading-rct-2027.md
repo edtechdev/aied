@@ -1,7 +1,7 @@
 ---
 title: "Reduction in Cognitive Load Mediates the Effect of Help From a GenAI Chatbot: Evidence From a Randomized Trial"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 sources: ["raw/papers/cognitive-load-genai-reading-rct-2027.md"]
 confidence: medium
@@ -32,6 +32,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Veng and Rutherford (2027) gave English language learners in an asynchronous introductory [[statistics-and-data-science-education|statistics course]] in Cambodia a reading space with an embedded [[generative-ai|GenAI]] [[conversational-ai|chatbot]] that students could call on by selecting a passage, and compared them with classmates reading the same texts without it. After eight weeks the students with the chatbot scored higher on a reading comprehension test than both comparison groups, and the [[learning-gains|gain]] ran through lower extraneous [[cognitive-load-theory|cognitive load]] — the effort spent decoding dense wording — not through easier vocabulary. They also reported more effort spent on understanding, and their vocabulary learning did not suffer. Chat logs show them changing how they used the tool: whole-text summaries early on gave way to definitions, simpler wording and [[worked-examples|worked examples]]. The study is one small [[rct|randomized trial]] in a single elective course; it shows what optional, [[help-seeking|learner-initiated help]] can do there, not that the gains persist, [[transfer-of-learning|transfer]] to other subjects, or would hold if the chatbot [[cognitive-offloading|did the reading for students]].
@@ -47,7 +51,7 @@ ai_assist:
 
 ## The reading space and the trial
 
-[[higher-ed|Undergraduates]] from different majors were taking an eight-week, asynchronous introductory statistics elective in Cambodia, taught in English, many of them reading academic English as a [[language-learning|second language]]. They were randomly assigned to three conditions: a reading space with an embedded chatbot; the same space with a pop-up survey asking how much mental effort they were spending; or business as usual. All three groups read the same texts and took the same pre- and post-tests with the same instructor. The treatment group's tutorial showed only how to open the chatbot and select text. Because university [[educational-policy-ai|policy]] required a short orientation for any course using GenAI, only the treatment group attended one; the effect therefore bundles access with that briefing, the authors note.
+[[undergraduate-education|Undergraduates]] from different majors were taking an eight-week, asynchronous introductory statistics elective in Cambodia, taught in English, many of them reading academic English as a [[language-learning|second language]]. They were randomly assigned to three conditions: a reading space with an embedded chatbot; the same space with a pop-up survey asking how much mental effort they were spending; or business as usual. All three groups read the same texts and took the same pre- and post-tests with the same instructor. The treatment group's tutorial showed only how to open the chatbot and select text. Because university [[educational-policy-ai|policy]] required a short orientation for any course using GenAI, only the treatment group attended one; the effect therefore bundles access with that briefing, the authors note.
 
 ## What happened
 

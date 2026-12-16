@@ -1,7 +1,7 @@
 ---
 title: "Designing teaching materials with GenAI: Perceptions of cognitive load and learner competencies in higher education"
 created: "2026-10-25T00:00:00-04:00"
-updated: "2026-12-15T17:06:00-05:00"
+updated: "2026-12-16T03:20:22-05:00"
 type: article
 authors: ["Navas-Romero, C.", "Zakharova-Garcia, G.", "Guillen-Gamez, F. D.", "Cebrian-Cifuentes, S."]
 published: "2026-10-16"
@@ -28,6 +28,10 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Navas-Romero, Zakharova-García, Guillén-Gámez, and Cebrián-Cifuentes surveyed 451 students in education programs at one public university in southern Spain about what they believe [[generative-ai|generative AI]] demands of them as designers of teaching materials. Framed by [[cognitive-load-theory|Cognitive Load Theory]] and [[tpack|TPACK]], the 31-item instrument separated [[technology-acceptance-model|perceived usefulness]] from three learner-related dimensions ([[metacognition|metacognitive skills]], [[prior-knowledge|prior knowledge]], [[problem-solving|problem-solving skills]]) and three load dimensions (intrinsic, extraneous, and germane). Participants endorsed the practices and the tool, with female students scoring significantly higher on the three learner-related dimensions, though the differences were small and women made up 82% of the sample. No gender difference reached significance on any load dimension, and the only age or admission-grade association that held was a weak negative link between age and extraneous load. The study measures beliefs about practices, not demonstrated competence, and the authors are explicit about that boundary.
@@ -48,7 +52,7 @@ The study was [[quantitative-research|quantitative]], non-experimental, ex post 
 
 ### Participants
 
-A non-probabilistic purposive sample recruited 451 students on education-related bachelor's and master's programs at one public university in southern Spain. Women made up 82% (n = 370) and men 18% (n = 81). Mean age was 20.98 years (SD = 4.51) for women and 21.58 years (SD = 5.88) for men. By program, 36.4% were in [[early-childhood-elementary-ai-education|Early Childhood Education]] (n = 164), 32.4% in Primary Education (n = 146), 16.6% in Pedagogy (n = 75), 8.4% in Social Education (n = 38) and 6.2% in a master's program in [[k-12|Secondary Education]] Teaching, Vocational Training and Language Teaching (n = 28). [[self-report-measures|Self-reported]] prior experience with AI tools was none for 8.9% (n = 40), basic for 79.8% (n = 360) and advanced for 11.3% (n = 51). Frequency of use, specific tools and formal training were not collected.
+A non-probabilistic purposive sample recruited 451 students on education-related bachelor's and master's programs at one public university in southern Spain. Women made up 82% (n = 370) and men 18% (n = 81). Mean age was 20.98 years (SD = 4.51) for women and 21.58 years (SD = 5.88) for men. By program, 36.4% were in [[early-childhood-elementary-ai-education|Early Childhood Education]] (n = 164), 32.4% in Primary Education (n = 146), 16.6% in Pedagogy (n = 75), 8.4% in Social Education (n = 38) and 6.2% in a master's program in [[secondary-education|Secondary Education]] Teaching, Vocational Training and Language Teaching (n = 28). [[self-report-measures|Self-reported]] prior experience with AI tools was none for 8.9% (n = 40), basic for 79.8% (n = 360) and advanced for 11.3% (n = 51). Frequency of use, specific tools and formal training were not collected.
 
 ### Instrument
 
