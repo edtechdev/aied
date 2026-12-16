@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const sv: ResourcesStrings = {
   h1: 'Kostnadsfria verktyg och resurser',
   introHtml: [
     'Ett utvalt set av kostnadsfria verktyg, samlingar, instrument och format för AI i utbildningen: saker du kan använda redan i dag, snarare än forskning du måste läsa först. De är tillverkade mest av lärare, utbildningsdesigners, bibliotekarier och forskare, och många byggdes med AI-stöd av personer som inte är professionella utvecklare.',
-    'Inte allt här är interaktivt. Vid sidan av webbläsarverktyg och AI-handledare finns bibliotek av färdiga prompter, samlingar av klassrumsaktiviteter, underlag och policydokument, bedömningsinstrument och öppna filformat. Varje post länkar till en sida om verktyget: vem som gjort det, vad det är för något, om källkoden är öppen, vad det kostar och när dess länk senast kontrollerades.',
-    'Varje post länkar till en extern webbplats som den här kunskapsbasen inte kontrollerar, och länkarna kontrolleras med jämna mellanrum; varje sida visar datumet då dess länk senast bekräftades. Om ett verktyg har flyttat, lagts ner eller saknas och borde finnas här, <a href=\"https://github.com/edtechdev/aied/issues\" target=\"_blank\" rel=\"noopener\">öppna ett ärende</a> i förvaret.',
   ],
   empty: 'Inga resurser ännu.',
   groupLabels: {
@@ -64,6 +64,7 @@ const sv: ResourcesStrings = {
   },
   listUi: {
     search: 'Sök resurser',
+    browseCategory: 'Kategorier',
     all: 'Alla',
     cost: 'Kostnad',
     free: 'Gratis',
@@ -76,6 +77,8 @@ const sv: ResourcesStrings = {
     openLicensed: 'Öppen licens',
 
     sort: 'Sortera efter',
+
+    sortAdded: 'Nyligen tillagda',
     sortName: 'Namn (A–Z)',
     sortUpdated: 'Senast uppdaterade',
     showing: 'Visar {shown} av {total}',

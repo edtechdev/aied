@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -40,9 +42,7 @@ const en: ResourcesStrings = {
   title: 'Resources',
   h1: 'Free Tools and Resources',
   introHtml: [
-    'A curated set of free tools, collections, instruments and formats for AI in education: practical things you can use today, alongside research collections, evidence maps and benchmarks for educational researchers. Most are made by educators, instructional designers, librarians and researchers, and many were built with AI help by people who are not professional developers.',
-    'Not everything here is interactive. Alongside browser tools and AI tutors there are libraries of ready-made prompts, collections of classroom activities, briefing and policy documents, assessment instruments, and open file formats. Each entry links to a page about the tool: who made it, what kind of thing it is, whether the source code is open, what it costs, and when its link was last checked.',
-    'Every entry links to an external site this knowledge base does not control, and the links are checked periodically; each page shows the date its link was last confirmed. If a tool has moved, closed down, or is missing and should be here, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">open an issue</a> on the repository.',
+    'A searchable directory of free tools, collections, instruments, and formats for AI in education — mostly built by educators and researchers.',
   ],
   empty: 'No resources yet.',
   groupLabels: {
@@ -64,6 +64,7 @@ const en: ResourcesStrings = {
   },
   listUi: {
     search: 'Search resources',
+    browseCategory: 'Browse by category',
     all: 'All',
     cost: 'Cost',
     free: 'Free',
@@ -76,6 +77,7 @@ const en: ResourcesStrings = {
     openLicensed: 'Openly licensed',
 
     sort: 'Sort by',
+    sortAdded: 'Date added (newest)',
     sortName: 'Name (A–Z)',
     sortUpdated: 'Recently updated',
     showing: 'Showing {shown} of {total}',

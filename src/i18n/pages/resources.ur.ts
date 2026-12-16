@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ur: ResourcesStrings = {
   h1: 'مفت اوزار اور وسائل',
   introHtml: [
     'تعلیم میں AI کے لیے مفت اوزار، مجموعے، آلات اور فارمیٹ کا ایک منتخب مجموعہ: ایسی چیزیں جو آپ آج استعمال کر سکتے ہیں، نہ کہ ایسی تحقیق جو پہلے پڑھنی پڑے۔ یہ زیادہ تر اساتذہ، تعلیمی ڈیزائنرز، لائبریرینز اور محققین نے بنائی ہیں، اور بہت سی اُن لوگوں نے AI کی مدد سے بنائی ہیں جو پیشہ ور تیار کنندگان نہیں ہیں۔',
-    'یہاں کی ہر چیز تفاعلی نہیں ہے۔ براؤزر اوزار اور AI اساتذہ کے ساتھ تیار پرامپٹس کے کتب خانے، کلاس روم سرگرمیوں کے مجموعے، مختصر اور پالیسی دستاویزات، جانچ کے آلات، اور کھلے فائل فارمیٹ موجود ہیں۔ ہر اندراج اُس اوزار کے بارے میں ایک صفحے سے جڑتا ہے: اُسے کس نے بنایا، یہ کس قسم کی چیز ہے، کیا سورس کوڈ کھلا ہے، اُس پر کتنی لاگت آتی ہے، اور اُس کے لنک کی آخری تصدیق کب ہوئی۔',
-    'ہر اندراج کسی بیرونی سائٹ سے جڑتا ہے جس پر اس علمی ذخیرے کا کنٹرول نہیں، اور لنکس معیاری وقفوں پر جانچے جاتے ہیں؛ ہر صفحہ وہ تاریخ دکھاتا ہے جب اُس کے لنک کی آخری بار تصدیق ہوئی۔ اگر کوئی اوزار منتقل ہو گیا، بند ہو گیا، یا یہاں ہونا چاہیے اور موجود نہیں، تو ذخیرے پر <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">ایک ایشو کھولیں</a>۔',
   ],
   empty: 'ابھی کوئی وسیلہ موجود نہیں۔',
   groupLabels: {
@@ -64,6 +64,7 @@ const ur: ResourcesStrings = {
   },
   listUi: {
     search: 'وسائل تلاش کریں',
+    browseCategory: 'زمرے',
     all: 'تمام',
     cost: 'لاگت',
     free: 'مفت',
@@ -76,6 +77,8 @@ const ur: ResourcesStrings = {
     openLicensed: 'کھلا لائسنس',
 
     sort: 'ترتیب دیں',
+
+    sortAdded: 'حالیہ شامل کردہ',
     sortName: 'نام (A–Z)',
     sortUpdated: 'حال ہی میں اپ ڈیٹ کیے گئے',
     showing: '{total} میں سے {shown} دکھائے جا رہے ہیں',

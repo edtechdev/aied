@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ja: ResourcesStrings = {
   h1: '無料のツールとリソース',
   introHtml: [
     '教育におけるAIのための、厳選された無料のツール、コレクション、計測手法、形式のセットです。まず研究を読むのではなく、今日そのまま使えるものを集めています。多くは教育者、インストラクショナルデザイナー、図書館員、研究者が作ったもので、その多くはプロの開発者ではない人々がAIの支援を受けて作っています。',
-    'ここにあるものがすべて対話型というわけではありません。ブラウザーツールやAIチューターに加えて、すぐに使えるプロンプトのライブラリ、授業活動のコレクション、ブリーフィング文書やポリシー文書、評価用の計測ツール、オープンなファイル形式もあります。各項目は、そのツールについてのページにリンクしています。ページには、誰が作ったか、どのような種類のものか、ソースコードが公開されているか、費用はいくらかかるか、リンクが最後に確認されたのはいつかが示されています。',
-    'どの項目も、このナレッジベースが管理していない外部サイトにリンクしており、リンクは定期的に確認されています。各ページにはリンクが最後に確認された日付が表示されています。ツールが移転した、閉鎖された、あるいはここに載るべきなのに抜けている場合は、リポジトリで<a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">issueを立ててください</a>。',
   ],
   empty: 'リソースはまだありません。',
   groupLabels: {
@@ -64,6 +64,7 @@ const ja: ResourcesStrings = {
   },
   listUi: {
     search: 'リソースを検索',
+    browseCategory: 'カテゴリー',
     all: 'すべて',
     cost: '費用',
     free: '無料',
@@ -76,6 +77,8 @@ const ja: ResourcesStrings = {
     openLicensed: 'オープンライセンス',
 
     sort: '並び替え',
+
+    sortAdded: '新着順',
     sortName: '名前 (A–Z)',
     sortUpdated: '最近更新された順',
     showing: '{total} 件中 {shown} 件を表示',

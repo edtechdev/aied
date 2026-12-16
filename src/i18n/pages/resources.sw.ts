@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const sw: ResourcesStrings = {
   h1: 'Zana na Rasilimali za Bure',
   introHtml: [
     'Mkusanyiko uliochaguliwa wa zana, makusanyo, vyombo na fomati za bure za Akili Bandia katika elimu: mambo unayoweza kutumia leo badala ya utafiti ambao lazima kwanza usome. Zimetengenezwa hasa na walimu, wabunifu wa mafunzo, wakurasa wa maktaba na watafiti, na nyingi zilijengwa kwa msaada wa Akili Bandia na watu ambao si watengenezaji wa kitaalamu.',
-    'Sio kila kitu kilicho hapa ni cha kuingiliana. Kando ya zana za kivinjari na walimu wa Akili Bandia, kuna maktaba za prompts zilizotayarishwa, makusanyo ya shughuli za darasani, hati za taarifu na sera, vyombo vya tathmini, na fomati za faili za wazi. Kila kipengele kinaunganisha na ukurasa kuhusu zana: ni nani aliyeitengeneza, ni kitu gani, kama msimbo wa chanzo uko wazi, inagharimu nini, na ni lini kiungo chake kilipokaguliwa mara ya mwisho.',
-    'Kila kipengele kinaunganisha na tovuti ya nje ambayo hifadhi hii ya maarifa haidhibiti, na viungo hukaguliwa mara kwa mara; kila ukurasa unaonyesha tarehe ambayo kiungo chake kilithibitishwa mara ya mwisho. Kama zana imesogea, imefungwa, au haipo na inastahili kuwa hapa, <a href=\"https://github.com/edtechdev/aied/issues\" target=\"_blank\" rel=\"noopener\">fungua issue</a> kwenye hazina ya msimbo.',
   ],
   empty: 'Hakuna rasilimali bado.',
   groupLabels: {
@@ -64,6 +64,7 @@ const sw: ResourcesStrings = {
   },
   listUi: {
     search: 'Tafuta rasilimali',
+    browseCategory: 'Kategoria',
     all: 'Zote',
     cost: 'Gharama',
     free: 'Bure',
@@ -76,6 +77,8 @@ const sw: ResourcesStrings = {
     openLicensed: 'Leseni huria',
 
     sort: 'Panga kwa',
+
+    sortAdded: 'Zilizoongezwa hivi karibuni',
     sortName: 'Jina (A–Z)',
     sortUpdated: 'Zilizosasishwa hivi karibuni',
     showing: 'Onyesha {shown} kati ya {total}',

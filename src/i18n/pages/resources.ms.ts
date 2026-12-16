@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const ms: ResourcesStrings = {
   h1: 'Alat dan Sumber Percuma',
   introHtml: [
     'Satu set alat, koleksi, instrumen dan format percuma yang dipilih untuk AI dalam pendidikan: perkara yang boleh anda gunakan hari ini, bukan penyelidikan yang perlu anda baca dahulu. Kebanyakannya dibuat oleh pendidik, pereka bentuk pembelajaran, pustakawan dan penyelidik, dan banyak daripadanya dibina dengan bantuan AI oleh orang yang bukan pembangun profesional.',
-    'Tidak semua yang ada di sini bersifat interaktif. Selain alat pelayar dan tutor AI, terdapat pustaka prompt sedia guna, koleksi aktiviti bilik darjah, dokumen taklimat dan dasar, instrumen pentaksiran, serta format fail terbuka. Setiap entri memautkan ke halaman tentang alat itu: siapa pembuatnya, jenisnya, sama ada kod sumbernya terbuka, berapa kosnya, dan bila pautannya terakhir disemak.',
-    'Setiap entri memautkan ke laman luar yang tidak dikawal oleh pangkalan pengetahuan ini, dan pautannya disemak secara berkala; setiap halaman memaparkan tarikh pautannya terakhir disahkan. Jika sesuatu alat telah berpindah, ditutup, atau belum tersenarai sedangkan wajar ada di sini, <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">buka isu</a> di repositori.',
   ],
   empty: 'Belum ada sumber.',
   groupLabels: {
@@ -64,6 +64,7 @@ const ms: ResourcesStrings = {
   },
   listUi: {
     search: 'Cari sumber',
+    browseCategory: 'Kategori',
     all: 'Semua',
     cost: 'Kos',
     free: 'Percuma',
@@ -76,6 +77,8 @@ const ms: ResourcesStrings = {
     openLicensed: 'Lesen terbuka',
 
     sort: 'Susun mengikut',
+
+    sortAdded: 'Baru ditambah',
     sortName: 'Nama (A–Z)',
     sortUpdated: 'Baru dikemas kini',
     showing: 'Menunjukkan {shown} daripada {total}',

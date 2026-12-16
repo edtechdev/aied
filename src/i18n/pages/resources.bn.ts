@@ -17,6 +17,7 @@ export interface ResourcesStrings {
   /** Labels for the searchable, sortable resource list. */
   listUi: {
     search: string;
+    browseCategory: string;
     all: string;
     cost: string;
     free: string;
@@ -28,6 +29,7 @@ export interface ResourcesStrings {
     openSource: string;
     openLicensed: string;
     sort: string;
+    sortAdded: string;
     sortName: string;
     sortUpdated: string;
     showing: string;
@@ -41,8 +43,6 @@ const bn: ResourcesStrings = {
   h1: 'বিনামূল্যের টুল ও রিসোর্স',
   introHtml: [
     'শিক্ষায় কৃত্রিম বুদ্ধিমত্তার জন্য বিনামূল্যের টুল, সংগ্রহ, যন্ত্র ও ফরম্যাটের একটি নির্বাচিত সেট: এমন জিনিস যা আপনি আজই ব্যবহার করতে পারেন, আগে পড়তে হবে এমন গবেষণা নয়। এগুলো বেশিরভাগ শিক্ষক, ইনস্ট্রাকশনাল ডিজাইনার, লাইব্রেরিয়ান ও গবেষকদের দ্বারা তৈরি, এবং অনেকগুলি AI সহায়তায় তৈরি যারা পেশাদার ডেভেলপার নন।',
-    'এখানকার সবকিছু ইন্টারঅ্যাক্টিভ নয়। ব্রাউজার টুল ও AI টিউটরের পাশাপাশি প্রস্তুত প্রম্পটের লাইব্রেরি, ক্লাসরুম কার্যক্রমের সংগ্রহ, ব্রিফিং ও নীতি নথি, মূল্যায়ন যন্ত্র, এবং খোলা ফাইল ফরম্যাটও পাওয়া যাবে। প্রতিটি এন্ট্রি টুলটি সম্পর্কে একটি পৃষ্ঠার সঙ্গে যুক্ত, যেখানে বলা থাকে কে তৈরি করেছে, এটি কী ধরনের জিনিস, সোর্স কোড খোলা কি না, ব্যবহারের খরচ কী, এবং লিঙ্ক সর্বশেষ কবে যাচাই করা হয়েছে।',
-    'প্রতিটি এন্ট্রি এমন একটি বাইরের সাইটে লিঙ্ক করে যা এই নলেজ বেস নিয়ন্ত্রণ করে না, আর লিঙ্কগুলো পর্যায়ক্রমে যাচাই করা হয়; প্রতিটি পৃষ্ঠায় দেখানো হয় কবে লিঙ্কটি সর্বশেষ নিশ্চিত করা হয়েছে। কোনো টুল সরানো হয়েছে, বন্ধ হয়ে গেছে, বা এখানে থাকার যোগ্য কিন্তু নেই, তাহলে রিপোজিটরিতে <a href="https://github.com/edtechdev/aied/issues" target="_blank" rel="noopener">একটি ইস্যু খুলুন</a>।',
   ],
   empty: 'এখনও কোনো রিসোর্স নেই।',
   groupLabels: {
@@ -64,6 +64,7 @@ const bn: ResourcesStrings = {
   },
   listUi: {
     search: 'রিসোর্স খুঁজুন',
+    browseCategory: 'বিভাগসমূহ',
     all: 'সব',
     cost: 'খরচ',
     free: 'বিনামূল্যে',
@@ -76,6 +77,8 @@ const bn: ResourcesStrings = {
     openLicensed: 'উন্মুক্ত লাইসেন্স',
 
     sort: 'সাজান',
+
+    sortAdded: 'নতুন যোগ করা হয়েছে',
     sortName: 'নাম (A–Z)',
     sortUpdated: 'সাম্প্রতিক হালনাগাদ',
     showing: '{total}-এর মধ্যে {shown}টি দেখানো হচ্ছে',
