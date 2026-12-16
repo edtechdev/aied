@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ko: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ko: ResourcesStrings = {
     'ebook or guide': '전자책 및 안내서',
     'case study collection': '사례 연구 모음',
     'dataset or benchmark': '데이터셋 및 벤치마크',
+  },
+  listUi: {
+    search: '리소스 검색',
+    all: '모든 유형',
+    sort: '정렬',
+    sortName: '이름 (A–Z)',
+    sortUpdated: '최근 업데이트순',
+    showing: '{total}개 중 {shown}개 표시',
+    noResults: '해당하는 리소스가 없습니다.',
+    clear: '필터 지우기',
   },
 };
 

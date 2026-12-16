@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const nl: ResourcesStrings = {
@@ -41,6 +52,16 @@ const nl: ResourcesStrings = {
     'ebook or guide': 'E-books en gidsen',
     'case study collection': 'Collecties met casestudy\'s',
     'dataset or benchmark': 'Datasets en benchmarks',
+  },
+  listUi: {
+    search: 'Bronnen zoeken',
+    all: 'Alle typen',
+    sort: 'Sorteren op',
+    sortName: 'Naam (A–Z)',
+    sortUpdated: 'Onlangs bijgewerkt',
+    showing: '{shown} van {total} weergegeven',
+    noResults: 'Geen bronnen gevonden.',
+    clear: 'Filters wissen',
   },
 };
 

@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ja: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ja: ResourcesStrings = {
     'ebook or guide': '電子書籍とガイド',
     'case study collection': '事例集',
     'dataset or benchmark': 'データセットとベンチマーク',
+  },
+  listUi: {
+    search: 'リソースを検索',
+    all: 'すべての種類',
+    sort: '並び替え',
+    sortName: '名前 (A–Z)',
+    sortUpdated: '最近更新された順',
+    showing: '{total} 件中 {shown} 件を表示',
+    noResults: '該当するリソースはありません。',
+    clear: 'フィルターをクリア',
   },
 };
 

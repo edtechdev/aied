@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const cs: ResourcesStrings = {
@@ -41,6 +52,16 @@ const cs: ResourcesStrings = {
     'ebook or guide': 'E-knihy a příručky',
     'case study collection': 'Sbírky případových studií',
     'dataset or benchmark': 'Datové sady a benchmarky',
+  },
+  listUi: {
+    search: 'Hledat zdroje',
+    all: 'Všechny typy',
+    sort: 'Seřadit podle',
+    sortName: 'Název (A–Z)',
+    sortUpdated: 'Nedávno aktualizované',
+    showing: 'Zobrazeno {shown} z {total}',
+    noResults: 'Nebyly nalezeny žádné zdroje.',
+    clear: 'Vymazat filtry',
   },
 };
 

@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ms: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ms: ResourcesStrings = {
     'ebook or guide': 'E-buku dan panduan',
     'case study collection': 'Koleksi kajian kes',
     'dataset or benchmark': 'Set data dan penanda aras',
+  },
+  listUi: {
+    search: 'Cari sumber',
+    all: 'Semua jenis',
+    sort: 'Susun mengikut',
+    sortName: 'Nama (A–Z)',
+    sortUpdated: 'Baru dikemas kini',
+    showing: 'Menunjukkan {shown} daripada {total}',
+    noResults: 'Tiada sumber ditemui.',
+    clear: 'Kosongkan penapis',
   },
 };
 

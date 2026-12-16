@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const sw: ResourcesStrings = {
@@ -41,6 +52,16 @@ const sw: ResourcesStrings = {
     'ebook or guide': 'Vitabu vya elektroniki na miongozo',
     'case study collection': 'Makusanyo ya masomo ya kesi',
     'dataset or benchmark': 'Seti za data na vipimo',
+  },
+  listUi: {
+    search: 'Tafuta rasilimali',
+    all: 'Aina zote',
+    sort: 'Panga kwa',
+    sortName: 'Jina (A–Z)',
+    sortUpdated: 'Zilizosasishwa hivi karibuni',
+    showing: 'Onyesha {shown} kati ya {total}',
+    noResults: 'Hakuna rasilimali iliyopatikana.',
+    clear: 'Futa vichujio',
   },
 };
 

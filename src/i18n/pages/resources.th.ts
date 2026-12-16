@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const th: ResourcesStrings = {
@@ -41,6 +52,16 @@ const th: ResourcesStrings = {
     'ebook or guide': 'อีบุ๊กและคู่มือ',
     'case study collection': 'คอลเลกชันกรณีศึกษา',
     'dataset or benchmark': 'ชุดข้อมูลและเกณฑ์มาตรฐาน',
+  },
+  listUi: {
+    search: 'ค้นหาแหล่งข้อมูล',
+    all: 'ทุกประเภท',
+    sort: 'เรียงตาม',
+    sortName: 'ชื่อ (A–Z)',
+    sortUpdated: 'อัปเดตล่าสุด',
+    showing: 'แสดง {shown} จาก {total}',
+    noResults: 'ไม่พบแหล่งข้อมูล',
+    clear: 'ล้างตัวกรอง',
   },
 };
 

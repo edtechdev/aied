@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const uk: ResourcesStrings = {
@@ -41,6 +52,16 @@ const uk: ResourcesStrings = {
     'ebook or guide': 'Електронні книги та посібники',
     'case study collection': 'Збірки кейсів',
     'dataset or benchmark': 'Набори даних і бенчмарки',
+  },
+  listUi: {
+    search: 'Пошук ресурсів',
+    all: 'Усі типи',
+    sort: 'Сортувати за',
+    sortName: 'Назва (A–Z)',
+    sortUpdated: 'Нещодавно оновлені',
+    showing: 'Показано {shown} з {total}',
+    noResults: 'Ресурсів не знайдено.',
+    clear: 'Очистити фільтри',
   },
 };
 

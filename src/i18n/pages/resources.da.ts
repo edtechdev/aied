@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const da: ResourcesStrings = {
@@ -41,6 +52,16 @@ const da: ResourcesStrings = {
     'ebook or guide': 'E-bøger og guider',
     'case study collection': 'Case-samlinger',
     'dataset or benchmark': 'Datasæt og benchmarks',
+  },
+  listUi: {
+    search: 'Søg i ressourcer',
+    all: 'Alle typer',
+    sort: 'Sortér efter',
+    sortName: 'Navn (A–Z)',
+    sortUpdated: 'Senest opdateret',
+    showing: 'Viser {shown} af {total}',
+    noResults: 'Ingen ressourcer fundet.',
+    clear: 'Ryd filtre',
   },
 };
 

@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const ha: ResourcesStrings = {
@@ -41,6 +52,16 @@ const ha: ResourcesStrings = {
     'ebook or guide': 'Littattafan lantarki da jagorori',
     'case study collection': 'Tarin nazarin shariʼa',
     'dataset or benchmark': 'Saitin bayanai da maʼaunin gwaji',
+  },
+  listUi: {
+    search: 'Nemo albarkatu',
+    all: 'Duk nau’ikan',
+    sort: 'Tsara bisa ga',
+    sortName: 'Suna (A–Z)',
+    sortUpdated: 'Sabbin abubuwa',
+    showing: 'Nuna {shown} cikin {total}',
+    noResults: 'Ba a sami albarkatu ba.',
+    clear: 'Share tacewa',
   },
 };
 

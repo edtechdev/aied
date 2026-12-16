@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const tl: ResourcesStrings = {
@@ -41,6 +52,16 @@ const tl: ResourcesStrings = {
     'ebook or guide': 'Mga ebook at gabay',
     'case study collection': 'Mga koleksyon ng case study',
     'dataset or benchmark': 'Mga dataset at benchmark',
+  },
+  listUi: {
+    search: 'Maghanap ng mapagkukunan',
+    all: 'Lahat ng uri',
+    sort: 'Iyakin ayon sa',
+    sortName: 'Pangalan (A–Z)',
+    sortUpdated: 'Kamakailang na-update',
+    showing: 'Ipinapakita ang {shown} sa {total}',
+    noResults: 'Walang nahanap na mapagkukunan.',
+    clear: 'I-clear ang mga filter',
   },
 };
 

@@ -14,6 +14,17 @@ export interface ResourcesStrings {
   empty: string;
   /** Group heading per `resource_type` slug. */
   groupLabels: Record<string, string>;
+  /** Labels for the searchable, sortable resource list. */
+  listUi: {
+    search: string;
+    all: string;
+    sort: string;
+    sortName: string;
+    sortUpdated: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+  };
 }
 
 const am: ResourcesStrings = {
@@ -41,6 +52,16 @@ const am: ResourcesStrings = {
     'ebook or guide': 'ኢመጽሐፍትና መመሪያዎች',
     'case study collection': 'የጉዳይ ጥናት ስብስቦች',
     'dataset or benchmark': 'የውሂብ ስብስቦችና መመዘኛዎች',
+  },
+  listUi: {
+    search: 'ሀብቶችን ፈልግ',
+    all: 'ሁሉም ዓይነቶች',
+    sort: 'በመደርደር',
+    sortName: 'ስም (A–Z)',
+    sortUpdated: 'በቅርብ የተዘመኑ',
+    showing: 'ከ{total} ውስጥ {shown} እየታዩ',
+    noResults: 'ምንም ሀብቶች አልተገኙም።',
+    clear: 'ማጣሪያዎችን አጽዳ',
   },
 };
 
