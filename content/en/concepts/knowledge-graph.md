@@ -1,7 +1,7 @@
 ---
 title: Knowledge Graph
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-16T17:44:59-05:00"
 connected_resources: [context-aideatext]
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -9,11 +9,15 @@ technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-an
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
-connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026]
+connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026, segarra-student-misalignment-chatbot-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -46,6 +50,7 @@ Knowledge graphs are a recurring structural mechanism across AIED [[research-met
 - **Prerequisite-relation learning:** [[proprl-prerequisite-relation-learning|ProPrL]] learns [[recommender-systems-and-learning-paths|prerequisite relations]] among concepts, formalizing the edges that knowledge graphs encode.
 - **Learnable prerequisite discovery replaces expert priors.** A survey synthesis by [[xu-graph-knowledge-tracing-survey-2026|Xu et al. (2026)]] finds that graph-based tracers can learn prerequisite structure from response data during training, replacing expert-crafted priors. GKT parameterizes a learnable adjacency matrix end-to-end, SKT-L learns prerequisites while training, PKT applies L1 regularization to recover sparse prerequisite graphs evaluated against ground-truth structures with F1 scores, and PSI-KT's variational Bayesian framework infers directed prerequisite graphs that align with human-annotated prerequisites better than baseline models.
 - **Knowledge-gap detection:** [[knowledge-gap-detection-ai-tas|Knowledge gap detection]] uses graph-based reasoning in AI teaching assistants to identify where learners are missing foundational concepts.
+- **Teacher-authored graphs can flag question–activity misalignment.** In a fourth-year engineering unit, Segarra Montesinos and Smits (2026) mapped 61 students' chatbot questions to knowledge components and compared them with those the current material was meant to teach ([[segarra-student-misalignment-chatbot-2026|Segarra Montesinos & Smits, 2026]]). The graph-based detector reached an F1 of 0.8583 at 0.035 seconds per query, and its signed score named missing prerequisites or premature later content for teacher follow-up.
 - **[[multimodal|multimodal]] and explainable reasoning:** [[multimodal-knowledge-graph-educational-reasoning|multimodal knowledge graphs]] extend graph structure across content modalities; [[fair-explainable-edu-recommendations|fair and explainable recommendations]] combine knowledge-graph embeddings with sequential modeling (a hybrid HKG-GRU framework).
 - **Instructionally structured graphs for resource recommendation:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun & Song (2026)]] decompose each teaching-resource entity into four instructional dimensions (teaching context, cognitive level, technological feature, cultural adaptability), compute user-dependent semantic similarity over those dimensions, and fuse it with collaborative filtering via an ability- and progress-aware coefficient — encoding [[pedagogy|pedagogical]] structure directly into the recommendation signal rather than treating resources as consumption items.
 - **Ontology-based knowledge bases:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] proposes a layered, hybrid knowledge-base architecture grounded in description logic that replaces the classic ITS single-ontology models with **systems of mapped ontologies** — adding procedural (rule-based), probabilistic/fuzzy, and ML-extracted implicit knowledge — plus a metadata framework for describing, discovering, and reusing educational ontologies.
