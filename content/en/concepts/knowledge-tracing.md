@@ -1,7 +1,7 @@
 ---
 title: Knowledge Tracing
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-15T20:38:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
@@ -9,8 +9,12 @@ audience: [learners]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [learners, student-modeling, knowledge-graph, adaptive-learning, personalized-learning, intelligent-tutoring, learning-analytics, formative-assessment, ai-education, ai-ed-evaluation, multimodal, teacher-role, cognitive-offloading, llm, simulating-students, recommender-systems-and-learning-paths, student-support-and-success]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-interpretable-knowledge-tracing-2026, thymen-temporal-hypergraph-knowledge-tracing-2026, skill-acquisition-without-temporal-info, xie-hillm-cd-2026, zerkouk-comprehensive-review-its-2025, graph-its-adaptive-algorithms-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, schuetze-knowledge-tracing-forgetting-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, crediting-assisted-work-inflates-mastery-2026, system-one-llm-knowledge-tracing-2026, knowledge-tracing-compression-math-2026, pitts-behavior-informed-student-modeling-programming-2026, zhou-knowledge-tracing-conversational-assessment-2026, mohammadi-care-kt-knowledge-tracing-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
@@ -40,6 +44,7 @@ Knowledge tracing transforms raw exercise responses into estimates of what a stu
 - **Neural and hybrid models:** [[neural-symbolic-knowledge-tracing|Hooshyar et al. (2026)]] combines symbolic reasoning with [[machine-learning|neural networks]]; [[explainable-probabilistic-kt|Wu et al. (2026)]] advances interpretable probabilistic models
 - **Deep KT with an interpretable IRT layer:** [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] compare five knowledge tracing models on NedBox, a Dutch-as-a-second-language platform, where deep models dominate on exercise data that is around 80% imbalanced: DeepIRT reached AUROC 0.76, accuracy 0.81, and F1 0.89 with the best Matthews correlation coefficient (MCC 0.34), far ahead of Bayesian KT (0.05) and explanatory IRT (0.07). The added IRT layer is what makes DeepIRT interpretable — it emits ability and difficulty estimates alongside predictions, and these correlate strongly with explanatory IRT parameters (difficulty 0.51 last and 0.66 mean; ability 0.51 last and 0.56 mean; all p < .001).
 - **Hypergraph memory networks:** [[thymen-temporal-hypergraph-knowledge-tracing-2026|THyMeN]] augments memory-based tracing (DKVMN) with temporal hypergraph reasoning, modeling dynamic higher-order interactions among concepts that co-occur within multi-skill questions
+- **Retrieval-augmented KT with relevance continuity:** [[mohammadi-care-kt-knowledge-tracing-2026|CaRe-KT (Mohammadi et al., 2026)]] keeps the relevance that selected cross-learner evidence from being discarded before prediction. Its Evidence-Graph Cache combines persistent question compatibility with time-decayed interaction validity, and its attention carries acquisition relevance alongside learned query–evidence compatibility. Across five benchmarks it led on AUC and AP and widened its margin when questions or learner histories were scarce.
 - **Graph-based tracing as a surveyed family:** [[xu-graph-knowledge-tracing-survey-2026|Xu et al. (2026)]] survey knowledge tracing built on graphs, organizing the field with a two-dimensional taxonomy — modeling [[motivation|motivation]] crossed with four graph structures — and find in their re-run benchmark that a graph-based model posts the best AUC in every column. Across ASSISTments2009, Junyi, ASSISTments2017, and Statics2011, the best AUC stands at GRKT 0.7963, HGR-KT 0.7366, DyGKT 0.7624, and DGEKT 0.9073 respectively. The taxonomy — static versus dynamic, homogeneous versus heterogeneous graphs — is the review's synthetic contribution, since the survey reports no new data collection.
 - **Dialogue-based KT:** [[huang-interpretable-knowledge-tracing-2026|Huang et al. (2026)]] adapts knowledge tracing for conversational tutoring
 - **LLM-enhanced:** [[xie-hillm-cd-2026|HiLLM-CD]] uses LLMs for automated concept tree construction and hierarchical proficiency inference
