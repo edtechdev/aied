@@ -1,7 +1,7 @@
 ---
 title: "How Should I Incorporate AI Literacy into My Course?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-16T08:25:18-05:00"
+updated: "2026-12-16T10:58:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
@@ -21,7 +21,7 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
-connected_resources: [ai-ready-learning-pathways]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 ---
 
 Your program review says graduates need AI literacy, and nobody has told you what that means for the term you actually teach. Or the course you inherited has a session labeled "AI tools" that no one can defend, and you have to decide whether to keep it. Or you have watched a student paste a prompt, accept the first answer and submit, and you want the next assignment to interrupt that.

@@ -2,6 +2,7 @@
 title: "Πώς πρέπει να σχεδιάζεται η ΤΝ μέσα στη μαθησιακή εμπειρία;"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 weight: 72

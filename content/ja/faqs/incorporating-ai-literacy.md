@@ -5,6 +5,7 @@ updated: "2026-12-13T02:10:16-05:00"
 type: faq
 source_updated: "2026-11-20T07:39:42-05:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_podcasts: [friction-is-your-friend]
 audience: [instructors, instructional designers]
 weight: 86

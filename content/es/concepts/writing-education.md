@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: "Escritura"
 created: "2026-09-28T19:10:33-04:00"
 updated: "2026-12-13T23:45:57-05:00"

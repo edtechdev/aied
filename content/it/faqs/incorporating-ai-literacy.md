@@ -2,6 +2,7 @@
 title: "Come posso integrare l'alfabetizzazione sull'IA nel mio corso?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_podcasts: [friction-is-your-friend]
 audience: [instructors, instructional designers]
 weight: 86

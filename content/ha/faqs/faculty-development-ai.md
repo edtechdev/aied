@@ -6,6 +6,7 @@ translation_of: "faqs/faculty-development-ai"
 source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

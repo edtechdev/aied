@@ -2,6 +2,7 @@
 title: "Как спроектировать развитие преподавательского состава в области ИИ, которое действительно меняет практику?"
 created: "2026-10-13T21:34:00-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Письменная речь
 created: "2026-10-13T21:55:00-04:00"
 updated: "2026-12-13T23:46:10-05:00"

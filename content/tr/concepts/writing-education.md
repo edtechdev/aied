@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Yazma
 created: "2026-10-14T21:40:00-04:00"
 updated: "2026-12-13T23:26:00-05:00"

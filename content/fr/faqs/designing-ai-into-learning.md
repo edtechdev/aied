@@ -37,6 +37,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 ---

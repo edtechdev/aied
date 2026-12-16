@@ -30,6 +30,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
+connected_resources: [ai-ready-learning-pathways, teaching-ai]
 connected_podcasts: [friction-is-your-friend]
 ---
 

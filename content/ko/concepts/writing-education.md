@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: 쓰기
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-13T23:20:00-05:00"

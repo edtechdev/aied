@@ -2,6 +2,7 @@
 title: "Nitabuni Maendeleo ya Walimu ya AI Yatakayobadilisha Mazoezi Vipi?"
 created: "2026-10-13T06:00:00-04:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

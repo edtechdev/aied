@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: "Viết (Writing)"
 created: "2026-11-30T10:04:33-05:00"
 updated: "2026-12-13T23:38:08-05:00"

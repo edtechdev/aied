@@ -3,6 +3,7 @@ title: "ฉันจะออกแบบการพัฒนาคณาจา
 created: "2026-11-30T15:47:40-05:00"
 updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

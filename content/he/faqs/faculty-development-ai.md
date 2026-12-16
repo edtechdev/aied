@@ -3,6 +3,7 @@ title: "כיצד לעצב פיתוח סגל שישנה באמת את התרגו�
 created: "2026-10-12T20:40:00-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

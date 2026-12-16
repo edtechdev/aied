@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Scriere
 created: "2026-12-05T12:00:00-05:00"
 updated: "2026-12-13T23:32:41-05:00"

@@ -3,6 +3,7 @@ title: "실제로 실천을 바꾸는 AI 교수자 개발을 어떻게 설계합
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-11-29T04:50:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
+connected_resources: [teaching-ai]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

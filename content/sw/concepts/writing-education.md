@@ -1,5 +1,5 @@
 ---
-connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
+connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: Kuandika
 created: "2026-10-13T04:41:00-04:00"
 updated: "2026-12-13T23:28:00-05:00"
