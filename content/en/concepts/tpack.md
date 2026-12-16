@@ -1,7 +1,7 @@
 ---
 title: Technological Pedagogical Content Knowledge (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T12:10:37-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -12,7 +12,7 @@ confidence: high
 reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026, ma-teacher-ai-anxiety-tpack-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -111,6 +115,8 @@ TPACK is the organizing framework for the teacher side of the evidence base. It 
 **Enactment, not revision, under resource constraint.** Lecturers at a Somaliland university described use shaped by institutional support, absent policy and a \$20 monthly subscription they paid themselves — context TPACK accommodates without changing its components ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Self-efficacy is not competence.** A [[design-based-research|design-based]] study of GenAI literacy training for 29 teacher education students found a single workshop raised AI competency self-efficacy but not pedagogy or [[assessment|assessment]] competence, with TPACK-rubric lesson plans scoring lowest on [[creativity|creative]] GenAI application (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **Anxiety erodes TPACK self-efficacy; support does not buffer that link.** Among 538 teachers in three Zhengzhou schools, [[ma-teacher-ai-anxiety-tpack-2026|Ma (2026)]] found AI teaching anxiety predicted lower TPACK self-efficacy, which in turn predicted more innovative teaching behavior (indirect ab = −0.166). School digital culture predicted efficacy directly (b = 0.421) but did not moderate the anxiety link, and the two-wave indirect effect was not significant.
 
 - **TPACK names what changes when planning becomes AI-assisted.** Thirty-four [[primary-education|elementary]] preservice teachers planned the same 5E lesson traditionally and then with generative AI in an integrated [[math-education|mathematics]] and science methods course, and Cho (2026) read their [[reflection|reflections]] through TPACK, the Technology Acceptance Model and [[activity-theory-aied|Activity Theory]] ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Participants described moving from content deliverer to learning facilitator while insisting that judging whether a cross-curricular link was authentic, or a differentiated variant appropriate, remained theirs — the pedagogical and content components deciding what the technological output was worth. The study reports experience, not plan quality.
 
