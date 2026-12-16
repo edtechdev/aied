@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Pembangun Teknologi Pendidikan"
 created: "2026-12-14T13:54:02-05:00"
-updated: "2026-12-14T13:54:02-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 contributors: [editor]
 ---
 
@@ -43,7 +43,7 @@ Peranan ini juga berbeza daripada jiran-jirannya. [[learning-design|Reka bentuk 
 
 ## Siapa yang membina AI pendidikan
 
-**Makmal penyelidikan yang membina infrastruktur awam.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] dibina di UC Berkeley sebagai sistem tutoran adaptif sumber terbuka sepenuhnya yang pertama berdasarkan prinsip [[intelligent-tutoring|ITS]]: pangkalan kod berlesen MIT dengan pustaka algebra Creative Commons, anggaran penguasaan [[knowledge-tracing|Penjejakan Pengetahuan Bayesian]], infrastruktur ujian A/B dan sokongan LTI. Sebab kewujudannya ialah satu keputusan reka bentuk — platform proprietari telah mengurung penyelidikan [[adaptive-learning|pembelajaran adaptif]] dalam sistem tertutup — dan laluan pengarangannya ialah satu lagi: 16 pencipta menghasilkan kursus College Algebra dalam tempoh enam bulan selepas 2.27 jam latihan.
+**Makmal penyelidikan yang membina infrastruktur awam.** OATutor dibina di UC Berkeley sebagai sistem tutoran adaptif sumber terbuka sepenuhnya yang pertama berdasarkan prinsip [[intelligent-tutoring|ITS]]: pangkalan kod berlesen MIT dengan pustaka algebra Creative Commons, anggaran penguasaan [[knowledge-tracing|Penjejakan Pengetahuan Bayesian]], infrastruktur ujian A/B dan sokongan LTI. Sebab kewujudannya ialah satu keputusan reka bentuk — platform proprietari telah mengurung penyelidikan [[adaptive-learning|pembelajaran adaptif]] dalam sistem tertutup — dan laluan pengarangannya ialah satu lagi: 16 pencipta menghasilkan kursus College Algebra dalam tempoh enam bulan selepas 2.27 jam latihan.
 
 **Pembina model.** [[learnlm-improving-gemini-learning|Pasukan LearnLM (2025)]] merangka semula penambahbaikan model untuk pembelajaran sebagai [[prompt-engineering|pematuhan arahan pedagogi]]: tingkah laku ditetapkan mengikut aplikasi melalui arahan sistem dan bukannya satu takrifan [[pedagogy|pedagogi]] yang tetap, dan penyemak pakar lebih menyukainya sebanyak +31% berbanding GPT-4o dan +13% berbanding Gemini asas. Titik praktikalnya ialah pedagogi terlalu bergantung pada konteks untuk ditakrifkan secara global; keupayaan yang berguna ialah kepatuhan kepada arahan yang ditulis oleh pembangun, diukur melalui senario peringkat perbualan dan bukannya [[benchmark|penanda aras]] satu pusingan.
 

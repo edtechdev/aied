@@ -14,7 +14,7 @@ confidence: medium
 contributors: [editor]
 translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
-updated: "2026-12-10T22:10:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -89,7 +89,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## لماذا لا تحسم المراقبة الأعراف
 
-عندما تحاول المؤسسات أن تحلّ محل الأعراف غير الرسمية بالمراقبة الرسمية، يكون الدليل متسقًا وغير مُشَرِّف. وجدت [[conijn-fear-big-brother-proctored-exams-2022|دراسة من أربع موجات على 1,760 طالبًا عبر 105 مقرّرات]] أن المراقبة الإلكترونية للامتحانات رفعت [[anxiety-and-stress|قلق الاختبار]] زيادةً معتبرة، ولم يكن لها أثر على إغراء الغش. ولم تُغيّر كذلك الصعوبة المُدرَكة أو الأداء في الامتحان. وكانت كلفة القلق متمركزةً بين الطلاب الهشين سلفًا، ومنهم ذوو البيوت المنزلية الأضعف والتقنية الأقل موثوقية.
+عندما تحاول المؤسسات أن تحلّ محل الأعراف غير الرسمية بالمراقبة الرسمية، يكون الدليل متسقًا وغير مُشَرِّف. وجدت دراسة من أربع موجات على 1,760 طالبًا عبر 105 مقرّرات أن المراقبة الإلكترونية للامتحانات رفعت [[anxiety-and-stress|قلق الاختبار]] زيادةً معتبرة، ولم يكن لها أثر على إغراء الغش. ولم تُغيّر كذلك الصعوبة المُدرَكة أو الأداء في الامتحان. وكانت كلفة القلق متمركزةً بين الطلاب الهشين سلفًا، ومنهم ذوو البيوت المنزلية الأضعف والتقنية الأقل موثوقية.
 
 وتشرح دراستان إضافيتان سبب كون المراقبة أداةً رديئة لبناء الأعراف. وجدت [[harerimana-remote-proctoring-nursing-scoping-2026|مراجعة نطاق للمراقبة عن بعد]] أن المراقبة أُدركت على نطاق واسع كرادعٍ للمخالفة، لكن محاضرين في جنوب أفريقيا أبلغوا عن استمرار عدم الأمانة رغم المراقبة الفعّالة، وهو ما يسميه Khalil وآخرون (2022) «أخلاقيات تحت الأرض»، والتنبيهات الطفيفة المتكررة أنتجت إيجابيات كاذبة وعمل مراجعة لأعضاء هيئة التدريس. فالمراقبة تشتري الامتثال بالخوف من الكشف لا بالالتزام بمعيار مشترك. و[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|نموذج التقويم تحت المعلومات الناقصة]] يُحدّد الآلية: فالردع يعتمد على قدرة المُكتشِف على التمييز بين الاستخدام الخفي والعمل المشروع لا على معدل ضبطه، وعندما ترتفع الإيجابيات الكاذبة أسرع من الإيجابيات الصادقة، ينفصل الطلاب عن النظام بدلًا من الامتثال له. ونتيجته الأعمق هي التي تمس الأعراف مباشرةً: فالمراقبة تُنقص جاذبية الاستخدام الخفي، لكنها لا تزيد [[ai-use-disclosure|الإفصاح]]. ولا يتحرك الطلاب نحو الانفتاح إلا عندما يكون الإبلاغ أكثر أمنًا أو أكثر قيمةً من الإخفاء، ويمكن للمنع أن يجعل الإخفاء أكثر جاذبيةً من الامتثال.
 

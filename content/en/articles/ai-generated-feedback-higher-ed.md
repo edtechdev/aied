@@ -2,7 +2,7 @@
 title: "Artificial intelligence and feedback in university education: effectiveness and student perceptions"
 doi: "10.1080/02602938.2026.2697962"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -15,6 +15,14 @@ sources: ['raw/papers/tandf-2026-ai-generated-feedback-higher-ed.md']
 confidence: high
 page_kind: [evaluation]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
@@ -66,7 +74,7 @@ The authors' core argument: **feedback works as a systemic, relational process, 
 - **Instructors.** Use AI feedback to scale timeliness and consistency while retaining teacher oversight: [[generative-ai|generative AI]] in this study is support for teachers with strong assessment literacy, not an autonomous replacement.
 - **Faculty developers.** Train assessors to make criteria explicit before introducing AI feedback — the calibration device was the rubric and exemplar, not the model, which is why the same architecture worked with two different LLMs.
 - **Instructors.** Tell students when feedback is machine-generated and prompt them to engage critically with it; students were blind to source yet rated AI and teacher feedback comparably, and the authors flag over-reliance and unequal access as risks even in a positive-result study.
-- **Researchers.** Treat this as a well-controlled data point (randomized, blind, equivalence-tested) that AI-generated feedback can match expert teacher feedback for [[project-based-learning|project-based learning]] when criteria and assessment literacy are high, complementing [[ai-feedback-quality|AI feedback quality]] and [[ai-learning-companions-framework|Khosravi et al. (2026)]] work and bracketing [[ai-education|AIED]] design-dependence alongside the PNAS [[rct]] on unguarded [[intelligent-tutoring|AI tutoring]].
+- **Researchers.** Treat this as a well-controlled data point (randomized, blind, equivalence-tested) that AI-generated feedback can match expert teacher feedback for [[project-based-learning|project-based learning]] when criteria and assessment literacy are high, complementing [[ai-feedback-quality|AI feedback quality]] and [[caeai-ai-companions-learning-over-performance-2026|Khosravi et al. (2026)]] work and bracketing [[ai-education|AIED]] design-dependence alongside the PNAS [[rct]] on unguarded [[intelligent-tutoring|AI tutoring]].
 
 ## Limitations
 - **Ceiling effect:** 91% of groups scored ≥27/30 (SD = 0.95) — limits sensitivity of post-test comparisons; equivalence rests mainly on adjusted-gain analyses.

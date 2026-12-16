@@ -1,18 +1,18 @@
 ---
-title: "GenAIT: An Objective Generative AI Literacy Test for High School Students and Its Associations with LLM Use and Perceptions"
+title: "GenAIT: an objective generative AI literacy test for high school students and its associations with LLM use and perceptions"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/genait-genai-literacy-test-high-school-2026.md']
 confidence: high
 page_kind: [evaluation]
-research_method: [instrument development]
+research_method: [instrument development, survey]
 discipline: [learning sciences]
-audience: [instructors, assessment designers, instructional designers, researchers]
+audience: [instructors, assessment designers, instructional designers, researchers, curriculum designers, administrators]
 level: [k 12, secondary]
 pedagogy: [student-ai-interaction, metacognition]
-technology: [generative-ai, llm]
+technology: [generative-ai, llm, technology-acceptance-model]
 assessment: [assessment-validity, educational-measurement, item-response-theory, self-report-measures]
 methods: [quantitative-research, research-methods-aied]
 institutions: []
@@ -27,11 +27,24 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
+foundations: [ai-literacy]
+doi: "10.3389/feduc.2026.2014414"
+venue: "Frontiers in Education"
+authors: ["Brett Puppart", "Kristjan-Julius Laak", "Jaan Aru"]
+evidence_context: educational
 ---
 
-> **Synthesis:** Puppart and Laak (2026) report that GenAIT is an 18-item multiple-choice [[educational-measurement|test]] of the conceptual knowledge component of [[ai-literacy|generative AI literacy]], developed in Estonian and validated on 7,432 [[k-12]] students from 100 Estonian high schools. Expert review gave near-perfect agreement across the retained items, and the final three-parameter logistic [[item-response-theory|item response theory]] model fit well, supporting a single total score for group-level research but not for high-stakes individual classification. Score reliability was broadly adequate while precision was markedly better above the trait mean than below it. Most strikingly, demonstrated knowledge bore almost no relation to how students feel about [[llm|large language models]]: perceived ease of use was unrelated, perceived usefulness was very slightly negative, and both general and school-related LLM use frequency were negatively associated. The study's lesson for [[ai-education|AI education]] is that [[generative-ai|generative AI]] adoption and favorable [[trust|perceptions]] cannot be read as evidence of conceptual [[trust|understanding]].
+> **Synthesis:** Puppart, Laak, and Aru (2026) report that GenAIT is an 18-item multiple-choice [[educational-measurement|test]] of the conceptual knowledge component of [[ai-literacy|generative AI literacy]], developed in Estonian and validated on 7,432 [[k-12]] students from 100 Estonian high schools. Expert review gave near-perfect agreement across the retained items, and the final three-parameter logistic [[item-response-theory|item response theory]] model fit well, supporting a single total score for group-level research but not for high-stakes individual classification. Score reliability was broadly adequate while precision was markedly better above the trait mean than below it. Most strikingly, demonstrated knowledge bore almost no relation to how students feel about [[llm|large language models]]: [[technology-acceptance-model|perceived ease of use]] was unrelated, perceived usefulness was very slightly negative, and both general and school-related LLM use frequency were negatively associated. The study's lesson for [[ai-education|AI education]] is that [[generative-ai|generative AI]] adoption and favorable [[trust|perceptions]] cannot be read as evidence of conceptual [[trust|understanding]].
 
 ## Key Findings
 
@@ -82,4 +95,4 @@ Both general and school-related LLM use frequency were negatively associated wit
 
 ## Citation
 
-Puppart, B., Laak, K.-J., & Aru, J. (2026). [GenAIT: An Objective Generative AI Literacy Test for High School Students and Its Associations with LLM Use and Perceptions](https://arxiv.org/abs/2608.25815). *arXiv preprint*.
+Puppart, B., Laak, K.-J., & Aru, J. (2026). [*GenAIT: an objective generative AI literacy test for high school students and its associations with LLM use and perceptions*](https://doi.org/10.3389/feduc.2026.2014414). *Frontiers in Education*, 11, 2014414.

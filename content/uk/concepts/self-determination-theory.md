@@ -1,7 +1,7 @@
 ---
 title: Теорія самодетермінації
 created: "2026-10-13T21:45:00-04:00"
-updated: "2026-12-10T23:45:28-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -77,7 +77,7 @@ SDT дедалі більше використовується в [[research-met
 
 ## Зв’язки з пов’язаними поняттями
 
-SDT пов’язується безпосередньо з [[motivation|мотивація]] як її батьківська конструкція, з [[affective-computing|афективні обчислення]] та [[affective-tutoring|афективне тьюторство]] для проєктування емоційно обізнаного ШІ і з [[student-experience|досвід здобувача]] для того, як здобувачі досвіджують опосередковані ШІ середовища. Акцент теорії на автономії пов’язується з [[self-regulated-learning|саморегульоване навчання]], тоді як її вимір компетентності пов’язується з [[self-efficacy-tutoring-learning|Cen et al. (2026)]] та [[teacher-ai-competency|компетентність викладача в галузі ШІ]]. SDT особливо релевантна до [[professional-training|навчання на робочому місці]] та [[educational-development|освітній розвиток]], оскільки підтримуюче потреби проєктування є переносим принципом для підготовки педагогів до використання ШІ.
+SDT пов’язується безпосередньо з [[motivation|мотивація]] як її батьківська конструкція, з [[affective-computing|афективні обчислення]] та [[affective-tutoring|афективне тьюторство]] для проєктування емоційно обізнаного ШІ і з [[student-experience|досвід здобувача]] для того, як здобувачі досвіджують опосередковані ШІ середовища. Акцент теорії на автономії пов’язується з [[self-regulated-learning|саморегульоване навчання]], тоді як її вимір компетентності пов’язується з [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] та [[teacher-ai-competency|компетентність викладача в галузі ШІ]]. SDT особливо релевантна до [[professional-training|навчання на робочому місці]] та [[educational-development|освітній розвиток]], оскільки підтримуюче потреби проєктування є переносим принципом для підготовки педагогів до використання ШІ.
 
 **Три потреби не задіюються рівномірно дослідженнями генеративного ШІ.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] закодували 39 досліджень проти класифікації з 20 активностей і виявили 14 наявних активностей, із сімома типами, пов’язаними з компетентністю, проти п’яти для автономії та двох для спорідненості. Шість активностей були відсутні в кожному дослідженні, і більшість із них просять студента судити інструмент або кидати йому виклик: створювати складні задачі, передбачати виходи інструмента, оцінювати ці виходи та сперечатися з ним. Спорідненість — потреба, яку література тестує найменше.
 

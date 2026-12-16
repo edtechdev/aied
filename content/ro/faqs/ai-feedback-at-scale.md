@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -54,7 +54,7 @@ Indicatorul tentant este calitatea a ceea ce scrie modelul. Este și indicatorul
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] au randomizat 70 de studenți care scriau eseuri argumentative în persană în trei grupuri. [[prompt-engineering|Promptarea cu lanț de gândire]] a produs feedback semnificativ mai bine cotat (M = 12,90) decât promptarea zero-shot (M = 11,25, p = 0,01) și decât un profesor uman experimentat (M = 11,20, p = 0,008). Grupul cu lanț de gândire nu și-a revizuit eseurile semnificativ mai mult decât grupul cu feedback de la profesor, care a obținut câștiguri comparabile. Comentarii mai bune, aceleași revizuiri. Dacă criteriul tău de succes este calitatea comentariilor, studiul se citește ca o reușită. Dacă este ce s-a schimbat în eseu, nu.
 
-Alte două semnale flattează un pilot care merge prost, așa că stabilește-le dinainte. Satisfacția studenților este unul. În pilotul Deakin la nivel de universitate, raportat de [[tubino-adachi-ai-automated-feedback-literacy|Tubino și Adachi (2022)]], evaluări medii pozitive au coexistat cu erori semnalate de studenți, așa că un chestionar cu fețe zâmbitoare nu este dovadă de acuratețe. Utilizarea este celălalt. Instrumentul Deakin era opțional, iar utilizarea a fost în medie de aproximativ 13% dintre studenții de licență și 12% dintre studenții de masterat, deși aproape 4.000 de studenți aveau acces. Studenții proactivi și cu performanțe înalte l-au folosit mai mult. Atât îți aduce simpla punere a instrumentului la dispoziție.
+Alte două semnale flattează un pilot care merge prost, așa că stabilește-le dinainte. Satisfacția studenților este unul. În pilotul Deakin la nivel de universitate, raportat de Tubino și Adachi (2022), evaluări medii pozitive au coexistat cu erori semnalate de studenți, așa că un chestionar cu fețe zâmbitoare nu este dovadă de acuratețe. Utilizarea este celălalt. Instrumentul Deakin era opțional, iar utilizarea a fost în medie de aproximativ 13% dintre studenții de licență și 12% dintre studenții de masterat, deși aproape 4.000 de studenți aveau acces. Studenții proactivi și cu performanțe înalte l-au folosit mai mult. Atât îți aduce simpla punere a instrumentului la dispoziție.
 
 Măsura de rezultat care rezistă este calitatea revizuirii plus performanța întârziată fără IA. Retrimiterile multiple în aceeași zi sunt o urmă utilizabilă a faptului dacă un student s-a implicat deloc. Nu sunt dovadă că s-a învățat ceva.
 

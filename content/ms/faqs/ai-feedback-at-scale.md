@@ -1,7 +1,7 @@
 ---
 title: "Bagaimanakah AI Boleh Membantu Saya Memberi Maklum Balas yang Lebih Baik pada Skala Besar?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -50,7 +50,7 @@ Metrik yang menggoda ialah kualiti apa yang ditulis oleh model. Itu juga metrik 
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] mengagihkan secara rawak 70 pelajar yang menulis esei argumentatif dalam bahasa Parsi kepada tiga kumpulan. [[prompt-engineering|Prompt]] rantai pemikiran menghasilkan maklum balas yang dinilai jauh lebih tinggi (M = 12.90) daripada prompt tanpa contoh (M = 11.25, p = .01) dan daripada seorang guru manusia berpengalaman (M = 11.20, p = .008). Kumpulan rantai pemikiran tidak meminda esei mereka dengan ketara berbanding kumpulan maklum balas guru, yang memperoleh keuntungan yang setanding. Komen lebih baik, pindaan yang sama. Jika kriteria kejayaan anda ialah kualiti komen, kajian itu kelihatan seperti kemenangan. Jika kriterianya ialah apa yang berubah dalam esei, ia bukan.
 
-Dua isyarat lain menyanjung perintis yang berjalan dengan buruk, jadi tetapkan kedua-duanya lebih awal. Kepuasan pelajar ialah salah satunya. Dalam perintis Deakin seluruh universiti yang dilaporkan oleh [[tubino-adachi-ai-automated-feedback-literacy|Tubino dan Adachi (2022)]], penilaian purata yang positif wujud bersama ralat yang ditandakan oleh pelajar, jadi tinjauan senyuman bukan bukti ketepatan. Penggunaan pula ialah isyarat yang kedua. Alat Deakin itu pilihan, dan penggunaannya purata sekitar 13% pelajar sarjana muda dan 12% pelajar pascasiswazah walaupun hampir 4,000 pelajar mempunyai akses. Pelajar yang proaktif dan berprestasi tinggi lebih banyak menggunakannya. Itulah yang anda peroleh apabila sesuatu alat hanya disediakan.
+Dua isyarat lain menyanjung perintis yang berjalan dengan buruk, jadi tetapkan kedua-duanya lebih awal. Kepuasan pelajar ialah salah satunya. Dalam perintis Deakin seluruh universiti yang dilaporkan oleh Tubino dan Adachi (2022), penilaian purata yang positif wujud bersama ralat yang ditandakan oleh pelajar, jadi tinjauan senyuman bukan bukti ketepatan. Penggunaan pula ialah isyarat yang kedua. Alat Deakin itu pilihan, dan penggunaannya purata sekitar 13% pelajar sarjana muda dan 12% pelajar pascasiswazah walaupun hampir 4,000 pelajar mempunyai akses. Pelajar yang proaktif dan berprestasi tinggi lebih banyak menggunakannya. Itulah yang anda peroleh apabila sesuatu alat hanya disediakan.
 
 Ukuran hasil yang bertahan ialah kualiti pindaan ditambah prestasi tertunda tanpa AI. Penyerahan semula berganda pada hari yang sama ialah jejak yang boleh digunakan untuk melihat sama ada pelajar terlibat langsung. Ia bukan bukti bahawa apa-apa telah dipelajari.
 

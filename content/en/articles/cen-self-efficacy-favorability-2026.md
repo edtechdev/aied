@@ -1,13 +1,13 @@
 ---
 title: Self-efficacy and favorability shape learning from tutoring systems and paper practice
 created: "2026-10-10T19:04:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 pedagogy: [learning-theories, self-regulated-learning]
-technology: [intelligent-tutoring]
+technology: [intelligent-tutoring, personalized-learning]
 assessment: [formative-assessment]
-audience: [researchers, instructional designers]
-level: [k 12]
+audience: [researchers, instructional designers, learners]
+level: [k 12, higher ed]
 sources: ['raw/papers/cen-self-efficacy-favorability-2026.md']
 confidence: high
 research_method: [experiment]
@@ -21,6 +21,16 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+discipline: [math education]
+page_kind: [evaluation]
 ---
 
 > **Synthesis:** Cen et al. (2026) report that Do [[motivation|motivational]] profiles decide whether students learn more from [[intelligent-tutoring|ITS]]-based or paper-based practice? In a counterbalanced within-subject study (97 ninth-graders; graph interpretation and graph construction units, content-matched across formats), tutor practice beat paper overall. Counterintuitively, students with **lower baseline [[self-efficacy|self-efficacy]] gained more** whatever the format, the usual pattern of more headroom for lower starters. The interesting interaction: among low-self-efficacy students, **favorability toward the tutor predicts larger gains in tutor practice specifically** — those who like the tutor benefit most from it — while paper practice differs. And a sobering null: ITS practice did **not** improve [[llm-training-and-fine-tuning|post-training]] self-efficacy relative to paper, despite the theory that step-level success feedback builds mastery experiences. The authors blame the short intervention, two 40-minute sessions, but it stands against the assumption that tutor practice is motivationally self-reinforcing.

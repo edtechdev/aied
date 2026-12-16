@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: 教育科技平台
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/edtech-platform"
 source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -16,7 +16,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -25,7 +25,7 @@ ai_assist:
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育科技平台** —— 把 AI 送到學習者與教育者手中的數位系統、學習管理系統（LMS）、個別指導系統與[[online-teaching-and-learning|線上學習]]環境。在[[ai-education|教育中的 AI]] 裡，平台是*基礎設施層*，決定一項 AI 能力能否觸及學生、如何部署（開放 vs. 專有、整合 vs. 獨立），以及誰能取用、調適與評估它。研究從多個角度檢視平台：其設計、其採用與投入的限制、其機構治理，以及其公平意涵。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）（[[oatutor-open-source-adaptive-tutor-2023|Pardos 等人，2023]]）
+> **教育科技平台** —— 把 AI 送到學習者與教育者手中的數位系統、學習管理系統（LMS）、個別指導系統與[[online-teaching-and-learning|線上學習]]環境。在[[ai-education|教育中的 AI]] 裡，平台是*基礎設施層*，決定一項 AI 能力能否觸及學生、如何部署（開放 vs. 專有、整合 vs. 獨立），以及誰能取用、調適與評估它。研究從多個角度檢視平台：其設計、其採用與投入的限制、其機構治理，以及其公平意涵。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）（Pardos 等人，2023）
 
 ## 值得思考的問題
 
@@ -68,7 +68,6 @@ ai_assist:
 ### 平台模式很重要：開放 vs. 專有
 
 - **專有平台**造成研究障礙：想要複製或延伸[[adaptive-learning|適性學習]]實驗的研究者，往往被限制在少數封閉平台上。
-- **開放平台**降低了這道障礙。**OATutor** 是第一個以 ITS 原則打造、開放原始碼的適性個別指導系統——MIT 授權的程式碼庫、Creative Commons 的代數內容庫、[[knowledge-tracing|知識追蹤]]精熟估計與內建 A/B 測試——讓研究者能分支、實驗並發表完整的端到端系統。（[[oatutor-open-source-adaptive-tutor-2023|Pardos 等人，2023]]）
 - **透明度是前置的。** 在同一項對 48 份平台政策的稽核中，資料蒐集與第三方分享的揭露相對良好，而 AI 特定的揭露與問責則落後，48 個平台中有 16 個（33%）在具備明顯 AI 功能的情況下，未做出任何有意義的 AI 揭露（[[edtech-privacy-deferral-2026|Nair 與 Greenstadt，2026]]）。
 
 - **開放性展現為採用，而不只是研究上的便利。** 在 43 項關於學習管理系統內 AI 的研究中，Moodle 承載了 44.4% 的實作，作者將其歸因於它的 REST API 與 LTI 支援；Canvas 與 Blackboard 大多透過企業分析 API 進入（[[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha 等人，2026]]）。
@@ -95,7 +94,7 @@ ai_assist:
 
 1. **為採用而設計，不只是為能力。** 平台的效能取決於學習者是否真的投入；支持結構、入門引導與排程和 AI 本身同樣重要。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
 2. **把平台結構當作公平槓桿。** 誰能從平台受益，取決於取用、基礎設施與投入限制——平台設計必須透過[[equity-in-ai-education|公平]]視角檢視。（[[access-not-enough-ai-tutoring-2026|Robinson 等人，2026]]）
-3. **研究上偏好開放、可複製的平台。** 像 OATutor 這樣的開放原始碼平台，促成可重現的適性學習研究與共享的證據基礎。（[[oatutor-open-source-adaptive-tutor-2023|Pardos 等人，2023]]）
+3. **研究上偏好開放、可複製的平台。** 像 OATutor 這樣的開放原始碼平台，促成可重現的適性學習研究與共享的證據基礎。（Pardos 等人，2023）
 4. **以治理與界線設計 AI 原生平台。** 隱私優先架構、資料最小化、可稽核日誌與角色基礎取用，在平台走向 AI 整合時至關重要——這連結到[[privacy|隱私]]與[[governance|治理]]關切。（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）
 隱私可以內建於管線，而非政策：一個以匿名化姿勢軌跡訓練的課堂事件偵測器，讓未成年人的臉部與外觀線索留在系統之外，不過所有方法在零樣本移轉到真實教室時都失去準確度，其中所提模型的最佳準確度為 63.41%（[[privacy-aware-classroom-incident-recognition-2026|Parmar 等人（2026）]]）。
 5. **用教師領域的語言解釋推薦。** 平台的 AI 功能在解釋可理解且具教學意義時，才能贏得信任與採用：在一項以 AI 分組推薦工具（GrouPer）進行的受試者內實驗中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人（2025）]]發現，以課程語言表述的領域驅動解釋，在教師的可理解性、信任與接受度上，顯著高於原始特徵重要性解釋——而真實課堂使用仍是完全接受的必要條件。（[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor 等人，2025]]）

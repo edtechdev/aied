@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,7 +56,7 @@ The mechanism is about [[cognitive-psychology|attention]]. When a learner has no
 
 **Examples can crowd out the effort that produces understanding.** Worked examples belong to the same family as [[desirable-difficulties|desirable difficulties]], but they point the other way: they remove a difficulty deliberately. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Work on perceptual scaffolding in mathematics]] shows the tension in practice, where support that makes a problem legible can also make it too easy to think with. The question is not whether to scaffold but which processing the scaffold leaves to the student.
 
-**Adaptive scheduling outperforms a fixed diet.** [[adaptive-scaffolding-cognitive-engagement-its|An intelligent tutoring study comparing adaptive policies]] found both adaptive policies beating non-[[adaptive-learning|adaptive instruction]], and the [[reinforcement-learning]] policy chose guided examples for most of its assignments while still outperforming a fixed sequence. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] reaches the same conclusion from the [[help-seeking]] side: adaptive timing that fires only on vague questions avoids becoming the expertise reversal problem. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] shows the same principle in an [[open-source]] tutor, where example-guided practice is sequenced rather than offered everywhere.
+**Adaptive scheduling outperforms a fixed diet.** [[adaptive-scaffolding-cognitive-engagement-its|An intelligent tutoring study comparing adaptive policies]] found both adaptive policies beating non-[[adaptive-learning|adaptive instruction]], and the [[reinforcement-learning]] policy chose guided examples for most of its assignments while still outperforming a fixed sequence. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] reaches the same conclusion from the [[help-seeking]] side: adaptive timing that fires only on vague questions avoids becoming the expertise reversal problem. OATutor shows the same principle in an [[open-source]] tutor, where example-guided practice is sequenced rather than offered everywhere.
 
 **A worked example is not a substitute for feedback on the learner's own attempt.** The examples literature is about initial acquisition. Once a student is producing work, the question shifts to what the [[feedback|feedback]] says about their attempt, and an example of a correct solution answers a different question.
 

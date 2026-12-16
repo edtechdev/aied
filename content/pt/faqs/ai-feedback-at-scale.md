@@ -1,7 +1,7 @@
 ---
 title: "Como a IA pode me ajudar a dar um feedback melhor em escala?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -58,7 +58,7 @@ A métrica tentadora é a qualidade do que o modelo escreve. É também a métri
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomizaram 70 estudantes que escreviam redações argumentativas em persa em três grupos. O [[prompt-engineering|prompting]] de cadeia de pensamento produziu feedback significativamente mais bem avaliado (M = 12,90) do que o prompting zero-shot (M = 11,25, p = 0,01) e do que uma professora humana experiente (M = 11,20, p = 0,008). O grupo de cadeia de pensamento não revisou suas redações significativamente mais que o grupo que recebeu feedback da professora, que obteve ganhos comparáveis. Comentários melhores, as mesmas revisões. Se seu critério de sucesso é a qualidade do comentário, esse estudo é lido como vitória. Se é o que mudou na redação, não é.
 
-Dois outros sinais embelezam um piloto que está indo mal, então fixe-os de antemão. A satisfação dos estudantes é um deles. No piloto institucional da Deakin relatado por [[tubino-adachi-ai-automated-feedback-literacy|Tubino e Adachi (2022)]], avaliações médias positivas coexistiram com erros apontados pelos próprios estudantes, então uma pesquisa de carinhas sorridentes não é evidência de precisão. O uso é o outro. A ferramenta da Deakin era opcional, e o uso ficou em cerca de 13% dos graduandos e 12% dos pós-graduandos, apesar de quase 4.000 estudantes terem acesso. Estudantes proativos e de alto desempenho a usaram mais. É isso que tornar uma ferramenta disponível compra para você.
+Dois outros sinais embelezam um piloto que está indo mal, então fixe-os de antemão. A satisfação dos estudantes é um deles. No piloto institucional da Deakin relatado por Tubino e Adachi (2022), avaliações médias positivas coexistiram com erros apontados pelos próprios estudantes, então uma pesquisa de carinhas sorridentes não é evidência de precisão. O uso é o outro. A ferramenta da Deakin era opcional, e o uso ficou em cerca de 13% dos graduandos e 12% dos pós-graduandos, apesar de quase 4.000 estudantes terem acesso. Estudantes proativos e de alto desempenho a usaram mais. É isso que tornar uma ferramenta disponível compra para você.
 
 A medida de resultado que se sustenta é a qualidade da revisão somada ao desempenho adiado sem IA. Reenvios múltiplos no mesmo dia são um rastro utilizável de se o estudante se engajou ou não. Não são evidência de que algo foi aprendido.
 

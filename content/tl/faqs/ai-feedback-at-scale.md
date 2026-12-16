@@ -1,7 +1,7 @@
 ---
 title: "Paano Makakatulong ang AI Upang Makapagbigay Ako ng Mas Mabuting Feedback sa Malaking Sukatan?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -50,7 +50,7 @@ Ang nakakaakit na metric ay ang kalidad ng isinulat ng modelo. Ito rin ang metri
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] ay nag-randomize ng 70 mag-aaral na nagsusulat ng argumentatibong sanaysay sa wikang Persiyano sa tatlong grupo. Ang [[prompt-engineering|chain-of-thought prompting]] ay nagbunga ng makabuluhang mas mataas ang rating na feedback (M = 12.90) kaysa sa zero-shot prompting (M = 11.25, p = .01) at kaysa sa isang bihasang gurong tao (M = 11.20, p = .008). Hindi makabuluhang mas marami ang nirebisang sanaysay ng grupong chain-of-thought kaysa sa grupong may feedback mula sa guro, na tumanggap ng maihahambing na pakinabang. Mas mabubuting komento, parehong rebisyon. Kung kalidad ng komento ang pamantayan mo sa tagumpay, tagumpay ang dating ng pag-aaral na iyon. Kung ang nirebisang bahagi ng sanaysay, hindi.
 
-May dalawa pang senyales na nagpapaganda ng tingin sa isang pilot na malayo na ang naging takbo, kaya itakda ang mga ito nang maaga. Isa ang kasiyahan ng mag-aaral. Sa pilot ng Deakin sa buong unibersidad na iniulat nina [[tubino-adachi-ai-automated-feedback-literacy|Tubino at Adachi (2022)]], kasabay ng positibong average na rating ang mga error na itinuro mismo ng mga mag-aaral, kaya hindi ebidensya ng katumpakan ang isang survey na nakangiti. Ang isa pa ay ang paggamit. Opsyonal ang kasangkapan sa Deakin, at ang paggamit ay may average na humigit-kumulang 13% ng mga undergraduate at 12% ng mga postgraduate kahit halos 4,000 mag-aaral ang may access. Mas ginamit ito ng mga proactive at mataas ang performance na mag-aaral. Iyon ang binibili ng paggawa ng kasangkapang magagamit.
+May dalawa pang senyales na nagpapaganda ng tingin sa isang pilot na malayo na ang naging takbo, kaya itakda ang mga ito nang maaga. Isa ang kasiyahan ng mag-aaral. Sa pilot ng Deakin sa buong unibersidad na iniulat nina Tubino at Adachi (2022), kasabay ng positibong average na rating ang mga error na itinuro mismo ng mga mag-aaral, kaya hindi ebidensya ng katumpakan ang isang survey na nakangiti. Ang isa pa ay ang paggamit. Opsyonal ang kasangkapan sa Deakin, at ang paggamit ay may average na humigit-kumulang 13% ng mga undergraduate at 12% ng mga postgraduate kahit halos 4,000 mag-aaral ang may access. Mas ginamit ito ng mga proactive at mataas ang performance na mag-aaral. Iyon ang binibili ng paggawa ng kasangkapang magagamit.
 
 Ang outcome measure na nananatili ay kalidad ng rebisyon kasama ang naantalang performance na walang AI. Ang maraming resubmission sa parehong araw ay magagamit na bakas kung nakilahok man lamang ang mag-aaral. Hindi ito ebidensyang may natutunan.
 

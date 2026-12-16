@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -54,7 +54,7 @@ Metrik yang menggoda adalah kualitas tulisan model. Itu juga metrik yang menyesa
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] mengacak 70 siswa yang menulis esai argumentatif dalam bahasa Persia ke dalam tiga kelompok. [[prompt-engineering|Prompt]] rantai-pemikiran menghasilkan umpan balik yang dinilai secara signifikan lebih tinggi (M = 12,90) daripada prompt tanpa contoh (M = 11,25, p = 0,01) dan daripada guru manusia berpengalaman (M = 11,20, p = 0,008). Kelompok rantai-pemikiran tidak merevisi esainya secara signifikan lebih banyak daripada kelompok umpan balik guru, yang memperoleh perolehan sebanding. Komentar lebih baik, revisi sama. Jika kriteria keberhasilan Anda adalah kualitas komentar, studi itu terbaca sebagai kemenangan. Jika kriterianya adalah apa yang berubah dalam esai, tidak.
 
-Dua sinyal lain membuat uji coba yang berjalan buruk tampak lebih baik, jadi tetapkan keduanya lebih dahulu. Kepuasan siswa adalah salah satunya. Dalam uji coba Deakin di seluruh universitas yang dilaporkan [[tubino-adachi-ai-automated-feedback-literacy|Tubino dan Adachi (2022)]], penilaian rata-rata yang positif berjalan bersama kesalahan yang ditandai siswa, jadi survei wajah tersenyum bukan bukti ketepatan. Penggunaan adalah yang lain. Alat Deakin bersifat opsional, dan penggunaannya rata-rata sekitar 13% mahasiswa sarjana dan 12% mahasiswa pascasarjana meskipun hampir 4.000 siswa memiliki akses. Siswa proaktif dan berprestasi tinggi lebih banyak menggunakannya. Itulah yang Anda dapatkan dari menyediakan sebuah alat.
+Dua sinyal lain membuat uji coba yang berjalan buruk tampak lebih baik, jadi tetapkan keduanya lebih dahulu. Kepuasan siswa adalah salah satunya. Dalam uji coba Deakin di seluruh universitas yang dilaporkan Tubino dan Adachi (2022), penilaian rata-rata yang positif berjalan bersama kesalahan yang ditandai siswa, jadi survei wajah tersenyum bukan bukti ketepatan. Penggunaan adalah yang lain. Alat Deakin bersifat opsional, dan penggunaannya rata-rata sekitar 13% mahasiswa sarjana dan 12% mahasiswa pascasarjana meskipun hampir 4.000 siswa memiliki akses. Siswa proaktif dan berprestasi tinggi lebih banyak menggunakannya. Itulah yang Anda dapatkan dari menyediakan sebuah alat.
 
 Ukuran hasil yang bertahan adalah kualitas revisi ditambah kinerja tertunda tanpa AI. Pengumpulan ulang berkali-kali pada hari yang sama adalah jejak yang dapat dipakai untuk melihat apakah siswa terlibat sama sekali. Itu bukan bukti bahwa ada yang dipelajari.
 

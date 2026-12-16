@@ -1,7 +1,7 @@
 ---
 title: نظرية تحديد الذات
 created: "2026-10-13T00:04:00-04:00"
-updated: "2026-12-10T22:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -86,7 +86,7 @@ connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning
 
 ## الروابط بمفاهيم ذات صلة
 
-ترتبط SDT مباشرةً بـ[[motivation|التحفيز]] كبناءها الأم، وبـ[[affective-computing|الحوسبة العاطفية]] و[[affective-tutoring|الدرس الخاص الوجداني]] لتصميم الذكاء الاصطناعي الواعي بالانفعالات، وبـ[[student-experience|تجربة الطالب]] لكيفية تجربة المتعلّمين للبيئات الوسيطة بالذكاء الاصطناعي. ويصل تركيز النظرية على الاستقلالية إلى [[self-regulated-learning|التعلّم موجّه الذات]]، بينما يصل بُعد الكفاءة فيها إلى [[self-efficacy-tutoring-learning|Cen et al. (2026)]] و[[teacher-ai-competency|كفاءة المعلم في الذكاء الاصطناعي]]. وتكون SDT ذات صلة خاصة بـ[[professional-training|تعلّم مكان العمل]] و[[educational-development|التطوير التربوي]] لأن التصميم الداعم للحاجات مبدأ قابل للنقل لإعداد المعلمين على استخدام الذكاء الاصطناعي.
+ترتبط SDT مباشرةً بـ[[motivation|التحفيز]] كبناءها الأم، وبـ[[affective-computing|الحوسبة العاطفية]] و[[affective-tutoring|الدرس الخاص الوجداني]] لتصميم الذكاء الاصطناعي الواعي بالانفعالات، وبـ[[student-experience|تجربة الطالب]] لكيفية تجربة المتعلّمين للبيئات الوسيطة بالذكاء الاصطناعي. ويصل تركيز النظرية على الاستقلالية إلى [[self-regulated-learning|التعلّم موجّه الذات]]، بينما يصل بُعد الكفاءة فيها إلى [[cen-self-efficacy-favorability-2026|Cen et al. (2026)]] و[[teacher-ai-competency|كفاءة المعلم في الذكاء الاصطناعي]]. وتكون SDT ذات صلة خاصة بـ[[professional-training|تعلّم مكان العمل]] و[[educational-development|التطوير التربوي]] لأن التصميم الداعم للحاجات مبدأ قابل للنقل لإعداد المعلمين على استخدام الذكاء الاصطناعي.
 
 **الحاجات الثلاث لا تُمارَس بالتساوي في بحوث الذكاء الاصطناعي التوليدي.** صنّف [[pan-generative-ai-student-motivation-sdt-review-2026|Pan وAbuhassna وJiang (2026)]] 39 دراسة وفق تصنيف من 20 نشاطًا فوجدوا 14 نشاطًا حاضرًا، منها سبعة أنواع متعلقة بالكفاءة مقابل خمسة للاستقلالية واثنان للترابط. وقد غاب ستة أنشطة عن كل دراسة، ومعظمها يطلب من الطالب أن يحكم على الأداة أو يتحدّاها: ابتكار مسائل صعبة، وتوقّع مخرجات الأداة، وتصحيح تلك المخرجات، والمناظرة معها. والترابط هو الحاجة التي تختبرها الأدبيات أقل من غيرها.
 

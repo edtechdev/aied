@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "مطوّرو التقنية التعليمية"
 created: "2026-10-12T16:25:00-04:00"
-updated: "2026-12-10T21:08:48-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -47,7 +47,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## من يبني الذكاء الاصطناعي التعليمي
 
-**مختبرات بحثية تبني بنية تحتية عامة.** بُني [[oatutor-open-source-adaptive-tutor-2023|OATutor]] في جامعة كاليفورنيا في بيركلي بوصفه أول نظام تلقين تكيّفي مفتوح المصدر بالكامل على مبادئ [[intelligent-tutoring|أنظمة التلقين الذكي]]: قاعدة كود مُرخَّصة بـMIT مع مكتبة جبر مُرخَّصة بـCreative Commons، وتقدير إتقان بـ[[knowledge-tracing|تتبّع المعرفة البيزي]]، وبنية تحتية لاختبار A/B، ودعم LTI. وسبب وجوده قرارٌ تصميمي — كانت المنصات المملوكة قد حبست بحث [[adaptive-learning|التعلم التكيّفي]] في أنظمة مغلقة — ومسار تأليفه قرار آخر: أنتج 16 منشئًا مقرر جبر جامعي في ستة أشهر بعد 2.27 ساعة من التدريب.
+**مختبرات بحثية تبني بنية تحتية عامة.** بُني OATutor في جامعة كاليفورنيا في بيركلي بوصفه أول نظام تلقين تكيّفي مفتوح المصدر بالكامل على مبادئ [[intelligent-tutoring|أنظمة التلقين الذكي]]: قاعدة كود مُرخَّصة بـMIT مع مكتبة جبر مُرخَّصة بـCreative Commons، وتقدير إتقان بـ[[knowledge-tracing|تتبّع المعرفة البيزي]]، وبنية تحتية لاختبار A/B، ودعم LTI. وسبب وجوده قرارٌ تصميمي — كانت المنصات المملوكة قد حبست بحث [[adaptive-learning|التعلم التكيّفي]] في أنظمة مغلقة — ومسار تأليفه قرار آخر: أنتج 16 منشئًا مقرر جبر جامعي في ستة أشهر بعد 2.27 ساعة من التدريب.
 
 **بناة النماذج.** يعيد [[learnlm-improving-gemini-learning|LearnLM]] تأطير تحسين نموذج لأجل التعلّم بوصفه [[prompt-engineering|اتباع التعليم التربوي]]: يُضبط السلوك لكل تطبيق عبر تعليمات النظام لا بتعريف واحد ثابت لـ[[pedagogy|التربية]]، وقد فضّله المراجعون الخبراء بنسبة +31% على GPT-4o و+13% على Gemini الأساس. والنقطة العملية هي أن التربية معتمدة على السياق اعتمادًا يمنع تعريفها عالميًا؛ والقدرة النافعة هي الالتزام بالتعليمات التي يكتبها المطوّر، مقيسًا بسيناريوهات على مستوى المحادثة لا بـ[[benchmark|معايير القياس]] أحادية الأدوار.
 

@@ -1,7 +1,7 @@
 ---
 title: "How Can AI Help Me Give Better Feedback at Scale?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
@@ -50,7 +50,7 @@ The tempting metric is the quality of what the model writes. It is also the metr
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomized 70 students writing argumentative essays in Persian into three groups. Chain-of-thought [[prompt-engineering|prompting]] produced significantly higher-rated feedback (M = 12.90) than zero-shot prompting (M = 11.25, p = .01) and than an experienced human teacher (M = 11.20, p = .008). The chain-of-thought group did not revise its essays significantly more than the teacher-feedback group, which achieved comparable gains. Better comments, the same revisions. If your success criterion is comment quality, that study reads as a win. If it is what changed in the essay, it does not.
 
-Two other signals flatter a pilot that is going badly, so fix them in advance. Student satisfaction is one. In the university-wide Deakin pilot reported by [[tubino-adachi-ai-automated-feedback-literacy|Tubino and Adachi (2022)]], positive average ratings coexisted with student-flagged errors, so a smiley-face survey is not accuracy evidence. Usage is the other. The Deakin tool was optional, and usage averaged roughly 13% of undergraduates and 12% of postgraduates despite almost 4,000 students having access. Proactive, high-achieving students used it more. That is what making a tool available buys you.
+Two other signals flatter a pilot that is going badly, so fix them in advance. Student satisfaction is one. In the university-wide Deakin pilot reported by Tubino and Adachi (2022), positive average ratings coexisted with student-flagged errors, so a smiley-face survey is not accuracy evidence. Usage is the other. The Deakin tool was optional, and usage averaged roughly 13% of undergraduates and 12% of postgraduates despite almost 4,000 students having access. Proactive, high-achieving students used it more. That is what making a tool available buys you.
 
 The outcome measure that holds up is revision quality plus delayed performance without AI. Multiple same-day resubmissions are a usable trace of whether a student engaged at all. They are not evidence that anything was learned.
 

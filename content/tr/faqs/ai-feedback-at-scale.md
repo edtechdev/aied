@@ -5,7 +5,7 @@ connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educati
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: faq
 technology: [human-in-the-loop-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
@@ -60,7 +60,7 @@ Cazip ölçüt, modelin yazdığının kalitesidir. Aynı zamanda yanıltan öl�
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia ve ark. (2026)]], Farsça argümantatif deneme yazan 70 öğrenciyi rastgele üç gruba atadı. Düşünce zinciri [[prompt-engineering|istemi]], sıfır atışlı istemden (M = 11,25, p = 0,01) ve deneyimli bir insan öğretmenden (M = 11,20, p = 0,008) anlamlı biçimde daha yüksek puanlanan geri bildirim üretti (M = 12,90). Düşünce zinciri grubu, denemelerini öğretmen geri bildirimi alan gruptan anlamlı biçimde daha fazla düzeltmedi; o grup da benzer kazanımlar elde etti. Daha iyi yorumlar, aynı düzeltmeler. Başarı ölçütünüz yorum kalitesiyse bu çalışma bir zafer gibi okunur. Ölçüt, denemede neyin değiştiğiyse zafer gibi okunmaz.
 
-Kötü giden bir pilot uygulamayı pohpohlayan iki sinyal daha vardır, bunları önceden sabitleyin. Bunlardan biri öğrenci memnuniyetidir. [[tubino-adachi-ai-automated-feedback-literacy|Tubino ve Adachi'nin (2022)]] bildirdiği üniversite genelindeki Deakin pilotunda olumlu ortalama puanlar, öğrencilerin işaret ettiği hatalarla birlikte var oldu; yani gülen yüzlü bir anket doğruluk kanıtı değildir. Diğeri kullanımdır. Deakin aracı isteğe bağlıydı ve neredeyse 4.000 öğrencinin erişimi olmasına karşın kullanım, lisans öğrencilerinin yaklaşık %13'ü ve lisansüstü öğrencilerin %12'si düzeyinde kaldı. Proaktif ve yüksek başarılı öğrenciler onu daha çok kullandı. Bir aracı erişime açmanın getirisi budur.
+Kötü giden bir pilot uygulamayı pohpohlayan iki sinyal daha vardır, bunları önceden sabitleyin. Bunlardan biri öğrenci memnuniyetidir. Tubino ve Adachi'nin (2022) bildirdiği üniversite genelindeki Deakin pilotunda olumlu ortalama puanlar, öğrencilerin işaret ettiği hatalarla birlikte var oldu; yani gülen yüzlü bir anket doğruluk kanıtı değildir. Diğeri kullanımdır. Deakin aracı isteğe bağlıydı ve neredeyse 4.000 öğrencinin erişimi olmasına karşın kullanım, lisans öğrencilerinin yaklaşık %13'ü ve lisansüstü öğrencilerin %12'si düzeyinde kaldı. Proaktif ve yüksek başarılı öğrenciler onu daha çok kullandı. Bir aracı erişime açmanın getirisi budur.
 
 Ayakta kalan çıktı ölçüsü, düzeltme kalitesi artı YZ olmadan gecikmeli performanstır. Aynı gün içindeki çok sayıda yeniden teslim, öğrencinin hiç ilgilenip ilgilenmediğine dair kullanılabilir bir izdir. Bir şeyin öğrenildiğinin kanıtı değildir.
 

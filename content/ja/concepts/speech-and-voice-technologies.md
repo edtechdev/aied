@@ -1,7 +1,7 @@
 ---
 title: 音声・音声合成技術
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-12-10T21:10:51-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -62,7 +62,7 @@ ASR は教室において第二の役割——学習者が読むテキストへ�
 
 生成されたナレーションは、録音された教員の実用的な代替になりうることがわかります。そして興味深い変動は、人間と機械の間ではなく、形式の内部にあります。[[llm-tts-dialogue-lesson-generation|Kumoi ら（2026年）]]は 3 段階の[[human-in-the-loop-ai|human-in-the-loop]]パイプラインを構築しました。[[llm|大規模言語モデル（LLM）]]がスライドと TTS 最適化されたナレーションを下書きし、教育担当者が各段階で事実確認を行うというものです。そして日本の県立高校の 1 年生 245 名を対象に、教員の声による動画、単一話者の TTS、達人×初学者の対話 TTS の 3 条件で被験者内計画の実験を行いました。理解、集中度、総合評価は 3 条件間で有意に差がなく（p > .14、r < 0.11）、同等性検定では 3 条件すべてが ±0.5 の範囲内に収まりました。合成ナレーションは体験を低下させなかったのです。対話ナレーションは、理解（p = .006、r = .130）、思考が深まったという報告（p = .019、r = .121）、内容を友人に説明できるという点（p = .004、r = .152）で優れ、66.9% が最も楽しいものとして選びました。2 つの注意点があります。対話音声は有意に自然さが低いと評価され（r = −.238）、これは複数話者による追加の負荷と整合的であり、また対話条件群は[[prior-knowledge|既有の知識]]が少ない状態で到着していました（「まったく知らない」と回答したのが 66.0% 対 34.1%）。これは、その優位性を控えめに見積もったものであることを意味します。
 
-追試の論文は、形式はコンテンツではなく学習者に合わせるべきだと論じます。[[tts-dialogue-lessons-learner-characteristics-2026|Watanabe ら（2026年）]]は高校 1 年生 222 名に、LLM で生成され TTS API で読み上げられた教師–生徒（TS）、生徒–生徒（SS）、教師–教師（TT）の対話形式の授業を与え、適性–処遇交互作用の視点から線形混合効果モデルを当てはめました。TT は TS よりも[[motivation|動機づけ]]をより高めましたが、その効果は学習スタイルに依存しました。具体的経験（Concrete Experience）因子との交互作用は正（b = 0.162、p < .001）である一方、内省と概念化の因子との交互作用は負（b = −0.238、p = .002）でした。TT は総合評価も TS より有意に*低く*（b = −0.126、p = .005）、著者らはそれを濃密な専門家間のやり取りに起因する内在的な[[cognitive-offloading|認知的負荷]]に帰しています。自由記述では、TT の「話し方の硬さ」、SS の「不自然な話し方」が挙げられました。2 つの TTS 研究はいずれも形式と内容を交絡させ、視聴順序を固定しているため、その効果量は暫定的です。
+追試の論文は、形式はコンテンツではなく学習者に合わせるべきだと論じます。[[watanabe-dialogue-format-learner-characteristics-2026|Watanabe ら（2026年）]]は高校 1 年生 222 名に、LLM で生成され TTS API で読み上げられた教師–生徒（TS）、生徒–生徒（SS）、教師–教師（TT）の対話形式の授業を与え、適性–処遇交互作用の視点から線形混合効果モデルを当てはめました。TT は TS よりも[[motivation|動機づけ]]をより高めましたが、その効果は学習スタイルに依存しました。具体的経験（Concrete Experience）因子との交互作用は正（b = 0.162、p < .001）である一方、内省と概念化の因子との交互作用は負（b = −0.238、p = .002）でした。TT は総合評価も TS より有意に*低く*（b = −0.126、p = .005）、著者らはそれを濃密な専門家間のやり取りに起因する内在的な[[cognitive-offloading|認知的負荷]]に帰しています。自由記述では、TT の「話し方の硬さ」、SS の「不自然な話し方」が挙げられました。2 つの TTS 研究はいずれも形式と内容を交絡させ、視聴順序を固定しているため、その効果量は暫定的です。
 
 ## 音声優先の伴走者と話し言葉による対話パートナー
 

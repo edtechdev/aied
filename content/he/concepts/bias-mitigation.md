@@ -1,7 +1,7 @@
 ---
 title: צמצום הטיה
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-12-10T20:41:58-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, automation-bias, explainable-ai, guardrails, equity-in-ai-education, ethics, ai-ed-evaluation, automated-assessment, automated-essay-scoring, educational-measurement, knowledge-tracing, llm, generative-ai, privacy, human-in-the-loop-ai, trust, cognitive-offloading, ai-literacy, student-experience, ai-education, recommender-systems-and-learning-paths]
-connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, xai-education-framework, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
+connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, nspa-neuro-symbolic-pedagogical-alignment-2026, ai-scoring-language-bias-physics, gender-bias-transfer-llm-writing, paternalistic-filter-llm-history-education, fair-explainable-edu-recommendations, temporal-smoothness-debiased-kt, ground-truth-reliability-aied, data-annotations-pedagogical-hints, antiskillbench-persona-skills-privacy-2026, genai-minoritized-knowledges-disability, marked-pedagogies-linguistic-bias-writing-feedback, lopez-pernas-llm-appropriate-student-support-2026, bias-representation-text-to-image-education-2026, agarwal-ethical-values-norms-aied-2026, nlp-student-evaluation-teaching-scoping-review-2026, genai-social-bias-software-engineering-education-2026, fairness-theatre-early-warning-systems-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, villegas-ch-algorithmic-bias-reweighting-2026]
 connected_faqs: [ai-bias-fairness-education]
 ---
 
@@ -87,7 +87,6 @@ connected_faqs: [ai-bias-fairness-education]
 - **צמצום ברמת ההנחיה:** [[gender-bias-transfer-llm-writing|מחקר הטיית המגדר]] מראה שהנחיה ניטרלית נמנעת ברובה מהטיית שפה מבדלת-מגדר, ולכן עיצוב הנחיה הוא מנוף צמצום פרקטי.
 - **אימון בלתי-תלוי-ניב:** [[nspa-neuro-symbolic-pedagogical-alignment-2026|Fang and Liu (2026)]] מראים שאימון בלתי-תלות ניב מנצח תיקון שלו מאוחר יותר: הוצאת טרם ה-contrastive של העברת סגנון כמעט שילשה את שיעור ה flipping נוגדת-עובדתי (4.3% ל-11.8%) והרחיבה את פער שליליים-כוזבים של ניב לא-סטנדרטי בעשר נקודות, בעוד עלותה רק 0.8 Macro-F1 וקיצצה שליליים-כוזבים של אנגלית ורנקולרית אפריקאית-אמריקאית ב-18.4 נקודות.
 - **ניקוד מאומת, בלתי-תלוי-שפה:** התייחסות ל[[ai-scoring-language-bias-physics|הטיית ניקוד]] דורשת ניקוד שמפריד הבנה מושגית מאיכות לשונית, וביקור ציונים להטיית שפה.
-- **הסבריות:** [[xai-education-framework|XAI בחינוך]] מספקת שקיפות לגבי מדוע מערכת הפיקה ציון או המלצה נתונה, ומאפשרת זיהוי ותיקון של התנהגות מוטה ותמיכה ב[[trust|אמון]].
 - **ביקור צינור-רחב:** [[antiskillbench-persona-skills-privacy-2026|ביקור מיומנויות-פרסונה]] וביקורים שיטתיים כמו מחקר המסנן הפטרנליסטי מראים את הערך של ביקור מודלים בתנאי זהות לפני פריסה.
 - **מדידת הוגנות חסרה ברובה היכן שהניתוח מתרחב.** סקירת היקף PRISMA-ScR של 421 מחקרים המחילים NLP על הערכת הוראה של סטודנטים מצאה מדד הוגנות רשמי ב-8 מחקרים בלבד (1.9%) וסיכון שימוש מוסדי ב-18, בעוד מגבלות מחקר הופיעו ב-70.5% והגנות פרטיות ב-42.3%; המחברים קוראים את הד-קיום הזה כ[[llm|אימוץ LLM]] שמרחיב את הרפרטואר הטכני בלי רווחים פרופורציונליים בולידציה או בדיווח שימוש-אחראי ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **גודל קבוצה אינו ייצוג חוסר-יתרון:** שתיים מתוך שש שיטות הוגנות פוסט-הוק ניהלו תיקונים לקבוצות שכבר-מעובדות מכיוון שהשתמשו בגודל קבוצה להגדרת חוסר-יתרון; הקצאה מחדש של חוסר-יתרון על ידי פער נצפה ניהלה שיטה אחת אך השאירה את השנייה הופכת אפס תחזיות — גבול על מה שצמצום פוסט-הוק יכול לטעון ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).

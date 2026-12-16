@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 translation_of: concepts/explainable-ai
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
@@ -57,7 +57,7 @@ L'[[ai-education|IA explicable en éducation]] nomme l'attente croissante que le
 
 ## Expliquer le contenu enseigné ou expliquer la décision du système
 
-La contribution fondatrice du champ — le [[xai-education-framework|cadre XAI-ED]] (Khosravi et coll., 2022) — insiste sur le fait que l'éducation a des besoins d'explicabilité *distincts* de ceux de la XAI à usage général. Le principal d'entre eux est la scission entre deux cibles d'explication :
+La contribution fondatrice du champ — le cadre XAI-ED (Khosravi et coll., 2022) — insiste sur le fait que l'éducation a des besoins d'explicabilité *distincts* de ceux de la XAI à usage général. Le principal d'entre eux est la scission entre deux cibles d'explication :
 
 - Les **explications du contenu enseigné** clarifient le *contenu* : pourquoi un indice répond à une [[misconceptions|idée fausse]], pourquoi une réponse est incorrecte, comment un résultat de physique découle de principes. Ce sont des explications [[pedagogy|pédagogiques]] qui soutiennent le [[scaffolding|étayage]], la [[feedback|rétroaction]] et la [[metacognition|métacognition]].
 - Les **explications de la décision du système** clarifient *le modèle* : pourquoi telle activité a été attribuée à tel apprenant, pourquoi le système prédit que tel étudiant est à risque, quelles preuves étayent une prédiction de traçage des connaissances ou d'[[learning-analytics|analytique de l'apprentissage]]. Ce sont des explications de transparence qui soutiennent la [[trust-calibration|calibration de la confiance]], l'[[bias-mitigation|atténuation des biais]] et la reddition de comptes.
@@ -112,7 +112,7 @@ Les métriques employées pour certifier la qualité d'une explication ne mesure
 
 Un système de recommandation peut porter des explications et échouer néanmoins à l'affirmation qu'elles étaient censées étayer : sur des journaux Moodle d'un seul cours, les explications fondées sur les parcours et les explications contrefactuelles ont maintenu une qualité de classement élevée tandis qu'un biais de popularité au niveau du catalogue persistait après un entraînement à l'équité et un reclassement par diversité, et la stabilité contrefactuelle ne se maintenait que modérément ([[fair-explainable-edu-recommendations|Evangelista et Bukhari (2026)]]). Nommer les variables derrière une recommandation ne dit rien de l'équité du vivier dans lequel elle a puisé.
 
-Le test n'est pas de savoir si une explication est crue, mais si elle permet une correction. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et coll. (2023)]] ont comparé une région mise en évidence à une justification écrite et ont constaté que la mise en évidence réduisait la dépendance excessive de 1,63 point sur une tâche moyenne et de 1,632 sur une tâche difficile, l'erreur saillante ramenant la dépendance excessive à une moyenne de 0 % dans la condition difficile ; l'explication écrite du chemin, que les participants préféraient, déplaçait moins. La qualité de l'explication est ici la vérifiabilité au regard du cas, non la fluidité de la justification.
+Le test n'est pas de savoir si une explication est crue, mais si elle permet une correction. Vasconcelos et coll. (2023) ont comparé une région mise en évidence à une justification écrite et ont constaté que la mise en évidence réduisait la dépendance excessive de 1,63 point sur une tâche moyenne et de 1,632 sur une tâche difficile, l'erreur saillante ramenant la dépendance excessive à une moyenne de 0 % dans la condition difficile ; l'explication écrite du chemin, que les participants préféraient, déplaçait moins. La qualité de l'explication est ici la vérifiabilité au regard du cas, non la fluidité de la justification.
 
 ## Enseigner l'explicabilité comme pratique de reddition de comptes
 
@@ -124,7 +124,6 @@ Pour l'explicabilité spécifiquement, les travaux qui comptent sont ceux qui fo
 
 - **« Les citations rendent une explication digne de confiance. »** Les citations se comportent comme un **indice de crédibilité plutôt que comme une preuve d'exactitude** : l'ajout de citations et de signaux d'autorité à une interface de débat **a fait passer l'abandon d'un jugement correct au profit de la position de l'IA de 15.0% à 31.8%**. La provenance a rendu la mauvaise réponse plus persuasive, soit l'effet inverse de celui recherché.
 - **« Une explication qui satisfait les utilisateurs a expliqué le système. »** La même défaillance de lisibilité apparaît du côté de la sécurité de l'[[automated-assessment|évaluation automatisée]] : [[humble-prompt-injection-ai-grading-red-team-2026|le test d'intrusion de Humble (2026)]] a montré qu'un flux de notation ordinaire pouvait être manipulé par des instructions injectées. Un récit plausible et un récit auditable sont des artefacts différents.
-- **« La pratique générale de la XAI se transpose à l'éducation. »** Le [[xai-education-framework|XAI-ED]] (Khosravi et coll., 2022) insiste sur le fait que l'éducation a des **besoins d'explicabilité distincts** au-delà de la XAI générale, parce que le public comprend des apprenants qui doivent agir sur l'explication plutôt que des auditeurs qui doivent la certifier.
 - **« La fidélité est une propriété que l'on peut revendiquer sans la sonder. »** La fidélité mesurée exige la **suppression contrefactuelle des passages critiques pour la grille** parallèlement à des évaluations humaines. Un alignement attention–grille atteignant **78.0% contre 41.7% pour GPT-4 en zero-shot et 32.1% pour BERT** est un résultat comparatif issu de ce type de sondage, non d'une affirmation sur l'interprétabilité.
 
 ## Citation

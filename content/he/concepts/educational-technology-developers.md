@@ -1,7 +1,7 @@
 ---
 title: מפתחי טכנולוגיה חינוכית
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-12-10T18:28:27-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -51,7 +51,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## מי בונה AI חינוכי
 
-**מעבדות מחקר הבונות תשתית ציבורית.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] נבנה ב-UC Berkeley כמערכת החונכות האדפטיבית הפתוחה הראשונה במלואה על עקרונות [[intelligent-tutoring|ITS]]: מאגר קוד ברישיון MIT עם ספריית אלגברה Creative Commons, הערכת מיומנות [[knowledge-tracing|מעקב ידע בייסיאני]], תשתית בדיקות A/B ותמיכת LTI. סיבת קיומו היא החלטת עיצוב — פלטפורמות קנייניות כלואו את מחקר ה[[adaptive-learning|למידה האדפטיבית]] במערכות סגורות — ונתיב היצור שלו הוא החלטה אחרת: 16 יוצרים הפיקו קורס אלגברת-מכללה בשישה חודשים לאחר 2.27 שעות הדרכה.
+**מעבדות מחקר הבונות תשתית ציבורית.** OATutor נבנה ב-UC Berkeley כמערכת החונכות האדפטיבית הפתוחה הראשונה במלואה על עקרונות [[intelligent-tutoring|ITS]]: מאגר קוד ברישיון MIT עם ספריית אלגברה Creative Commons, הערכת מיומנות [[knowledge-tracing|מעקב ידע בייסיאני]], תשתית בדיקות A/B ותמיכת LTI. סיבת קיומו היא החלטת עיצוב — פלטפורמות קנייניות כלואו את מחקר ה[[adaptive-learning|למידה האדפטיבית]] במערכות סגורות — ונתיב היצור שלו הוא החלטה אחרת: 16 יוצרים הפיקו קורס אלגברת-מכללה בשישה חודשים לאחר 2.27 שעות הדרכה.
 
 **בוני מודלים.** [[learnlm-improving-gemini-learning|Team (2025)]] ממסגר מחדש שיפור מודל ללמידה כ[[prompt-engineering|מעקב הוראה פדגוגי]]: התנהגות נקבעת לכל יישום באמצעות הוראות מערכת ולא על ידי הגדרה אחת קבועה של [[pedagogy|פדגוגיה]], וסוקרים מומחים העדיפו אותו ב-+31% על GPT-4o וב-+13% על Gemini הבסיסי. הנקודה הפרקטית היא שפדגוגיה תלוית-הקשר מדי מכדי להוגדר גלובלית; היכולת המועילה היא הדבקה להוראות שהמפתח כותב, נמדדת על ידי תרחישים ברמת-שיחה ולא על ידי [[benchmark|מבחני-תקן]] של תור-בודד.
 

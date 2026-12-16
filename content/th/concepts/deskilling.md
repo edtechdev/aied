@@ -16,10 +16,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-12T21:18:43-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -84,7 +84,7 @@ updated: "2026-12-12T21:18:43-05:00"
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] เปลี่ยนชื่อปัญหาใน[[medical-education|การศึกษาทางการแพทย์]]ว่าเป็นการจัดประเภทผิด (misclassification) มิใช่การใช้ผิด และแยกความล้มเหลวออกเป็นการสูญเสียทักษะ (de-skilling) การไม่เคยมีทักษะ (never-skilling) และการมีทักษะผิด (mis-skilling) กรอบ SCAN ของพวกเขาถามว่างานหนึ่งทนรับโหมดปฏิสัมพันธ์ใดได้ ซึ่งวางการตัดสินใจไว้ที่ระดับบุคคลและงาน มิใช่ระดับกลุ่มรุ่น
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila และคณะ (2023)]] สืบวงจรนี้ภายในสำนักงานบัญชีแห่งหนึ่ง ซอฟต์แวร์จัดการส่วนต่างค่าเสื่อมราคาโดยไม่ส่งเสียง นักบัญชีสูญเสียความสามารถในการคำนวณมัน และความน่าเชื่อถือ ไม่ใช่ความล้มเหลว เป็นตัวขับการสูญเสีย: ระบบถูก ไม่มีใครตรวจ และการตรวจก็ฝ่อไป ข้อเสนอเรื่องทางแก้ของพวกเขาคือส่วนที่สำคัญต่อการออกแบบ เพราะการนำพาอย่างมีสติให้ผลหลังจากความล่าช้า ขณะที่การพึ่งพาให้ผลทันที ที่ใดไม่มีอะไรถ่วงดุล วงจรเร็วก็รับภาระไป
+Rinta-Kahila และคณะ (2023) สืบวงจรนี้ภายในสำนักงานบัญชีแห่งหนึ่ง ซอฟต์แวร์จัดการส่วนต่างค่าเสื่อมราคาโดยไม่ส่งเสียง นักบัญชีสูญเสียความสามารถในการคำนวณมัน และความน่าเชื่อถือ ไม่ใช่ความล้มเหลว เป็นตัวขับการสูญเสีย: ระบบถูก ไม่มีใครตรวจ และการตรวจก็ฝ่อไป ข้อเสนอเรื่องทางแก้ของพวกเขาคือส่วนที่สำคัญต่อการออกแบบ เพราะการนำพาอย่างมีสติให้ผลหลังจากความล่าช้า ขณะที่การพึ่งพาให้ผลทันที ที่ใดไม่มีอะไรถ่วงดุล วงจรเร็วก็รับภาระไป
 
 ## ช่องว่างในการวัด
 

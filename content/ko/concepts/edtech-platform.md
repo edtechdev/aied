@@ -2,7 +2,7 @@
 title: 교육공학 플랫폼
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T20:57:11-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -25,12 +25,12 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **교육공학 플랫폼(Edtech Platform)** — AI가 학습자와 교육자에게 전달되는 디지털 시스템, 학습 관리 시스템(LMS), 지능형 튜터링 시스템, [[online-teaching-and-learning|온라인 학습]] 환경을 말합니다. [[ai-education|AI 교육]]에서 플랫폼은 AI 역량이 학생에게 도달하는지 여부, 어떻게 배포되는지(공개 대 독점, 통합 대 독립 실행형), 누가 접근·적용·평가할 수 있는지를 결정하는 *인프라 계층*입니다. 이 지식 베이스의 연구는 플랫폼을 다양한 관점에서 — 설계, 수용과 참여의 제약, 기관 거버넌스, 형평성 함의 — 살펴봅니다.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+> **교육공학 플랫폼(Edtech Platform)** — AI가 학습자와 교육자에게 전달되는 디지털 시스템, 학습 관리 시스템(LMS), 지능형 튜터링 시스템, [[online-teaching-and-learning|온라인 학습]] 환경을 말합니다. [[ai-education|AI 교육]]에서 플랫폼은 AI 역량이 학생에게 도달하는지 여부, 어떻게 배포되는지(공개 대 독점, 통합 대 독립 실행형), 누가 접근·적용·평가할 수 있는지를 결정하는 *인프라 계층*입니다. 이 지식 베이스의 연구는 플랫폼을 다양한 관점에서 — 설계, 수용과 참여의 제약, 기관 거버넌스, 형평성 함의 — 살펴봅니다.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) (Pardos, 2023)
 
 ## 생각해 볼 질문들
 
@@ -73,7 +73,6 @@ AI 교육에서 플랫폼은 여러 가지 뚜렷한 기능을 수행합니다:
 ### 플랫폼 모델이 중요합니다: 공개 대 독점
 
 - **독점 플랫폼**은 연구에 장벽을 만듭니다: [[adaptive-learning|적응 학습]] 실험을 재현하거나 확장하고 싶어 하는 연구자들은 종종 소수의 폐쇄된 플랫폼에 갇히게 됩니다.
-- **공개 플랫폼**은 이 장벽을 낮춥니다. **OATutor**는 ITS 원리에 기반하여 만들어진 최초의 오픈소스 적응형 튜터링 시스템입니다 — MIT 라이선스 코드베이스에 Creative Commons 대수 콘텐츠 라이브러리, [[knowledge-tracing|지식 추적]] 숙련도 추정, 내장 A/B 테스트를 갖추어 — 연구자들이 전체 엔드투엔드 시스템을 포크하고, 실험하고, 발표할 수 있게 합니다.([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 - **투명성이 앞부분에 집중되어 있습니다.** 48개 플랫폼 정책에 대한 같은 감사에서 데이터 수집과 제3자 공유는 비교적 잘 공개된 반면, AI 특정 공개와 책임성은 뒤처졌고, 48개 중 16개 플랫폼(33%)은 가시적인 AI 기능이 있음에도 의미 있는 AI 공개를 전혀 하지 않았습니다 ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **개방성은 연구 편의로만이 아니라 채택으로 드러납니다.** 학습 관리 시스템 안의 AI에 관한 43개 연구에서 Moodle이 구현의 44.4%를 차지했는데, 저자들은 이를 REST API와 LTI 지원 덕분으로 봅니다. Canvas와 Blackboard는 주로 기업 분석 API를 통해 들어왔습니다([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
@@ -100,7 +99,7 @@ AI 교육에서 플랫폼은 여러 가지 뚜렷한 기능을 수행합니다:
 
 1. **역량뿐 아니라 수용을 위해 설계하십시오.** 플랫폼의 효과성은 학습자가 실제로 그것과 참여하는지에 달려 있습니다; 지원 구조, 온보딩, 일정이 AI 자체만큼 중요합니다.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 2. **플랫폼 구조를 형평성 지렛대로 다루십시오.** 플랫폼의 혜택을 누리는 사람은 접근, 인프라, 참여 제약에 따라 달라집니다 — 플랫폼 설계는 [[equity-in-ai-education|형평성]] 렌즈를 통해 검토되어야 합니다.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
-3. **연구를 위해 공개적이고 재현 가능한 플랫폼을 선호하십시오.** OATutor 같은 오픈소스 플랫폼은 재현 가능한 적응형 학습 연구와 공유된 증거 기반을 가능하게 합니다.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+3. **연구를 위해 공개적이고 재현 가능한 플랫폼을 선호하십시오.** OATutor 같은 오픈소스 플랫폼은 재현 가능한 적응형 학습 연구와 공유된 증거 기반을 가능하게 합니다.(Pardos, 2023)
 4. **거버넌스와 경계를 갖춘 AI 네이티브 플랫폼을 설계하십시오.** 플랫폼이 AI 통합되면서 프라이버시 우선 아키텍처, 데이터 최소화, 감사 가능한 로그, 역할 기반 접근 통제가 중요해집니다 — 이것은 [[privacy|프라이버시]]와 [[governance|AI 거버넌스]] 문제에 연결됩니다.([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])
 프라이버시는 정책이 아니라 파이프라인에 내장될 수 있습니다: 익명화된 자세 궤적으로 훈련된 교실 이상 상황 감지기는 미성년자의 얼굴과 외모 단서를 시스템 밖에 두지만, 모든 방법이 실제 교실로의 영점 전이(zero-shot transfer)에서 정확도를 잃었고, 제안된 모델의 최고 정확도는 63.41%였습니다 ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]).
 5. **교사의 영역 언어로 추천을 설명하십시오.** 플랫폼의 AI 기능은 그 설명이 이해 가능하고 교육학적으로 의미 있을 때 신뢰와 수용을 얻습니다: AI 그룹화 추천 도구(GrouPer)를 사용한 피험자 내 실험에서 [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]]는 원시 특성 중요도 설명보다 교과 언어로 구성된 영역 기반 설명이 교수의 이해 가능성, 신뢰, 수용을 훨씬 더 크게 높인다는 것을 발견했습니다 — 그리고 완전한 수용에는 실제 교실 사용도 여전히 중요했습니다.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]])

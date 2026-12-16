@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: "এআই শিক্ষায় প্ল্যাটফর্ম"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T21:08:54-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 translation_of: concepts/edtech-platform
 source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -29,7 +29,7 @@ ai_assist:
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
-> **শিক্ষাপ্রযুক্তি প্ল্যাটফর্ম** — ডিজিটাল ব্যবস্থা, শিক্ষা ব্যবস্থাপনা ব্যবস্থা (LMS), টিউটরিং ব্যবস্থা, এবং [[online-teaching-and-learning|অনলাইন শিক্ষণ]] পরিবেশ, যার মাধ্যমে এআই শিক্ষার্থী ও শিক্ষকদের কাছে পৌঁছায়। [[ai-education|এআই শিক্ষায়]], প্ল্যাটফর্ম হলো *অবকাঠামো স্তর*, যা নির্ধারণ করে কোনো এআই ক্ষমতা শিক্ষার্থীদের কাছে পৌঁছায় কিনা, কীভাবে তা মোতায়েন করা হয় (খোলা বা মালিকানাধীন, সংহত বা পৃথক), এবং কে সেটিতে প্রবেশ, পরিবর্তন ও মূল্যায়ন করতে পারে। গবেষণা প্ল্যাটফর্মগুলোকে একাধিক দিক থেকে পরীক্ষা করে: তাদের নকশা, গ্রহণযোগ্যতা ও নিয়োজনের সীমাবদ্ধতা, তাদের প্রাতিষ্ঠানিক শাসন, এবং তাদের ন্যায়বিচার-সংক্রান্ত প্রভাব।([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
+> **শিক্ষাপ্রযুক্তি প্ল্যাটফর্ম** — ডিজিটাল ব্যবস্থা, শিক্ষা ব্যবস্থাপনা ব্যবস্থা (LMS), টিউটরিং ব্যবস্থা, এবং [[online-teaching-and-learning|অনলাইন শিক্ষণ]] পরিবেশ, যার মাধ্যমে এআই শিক্ষার্থী ও শিক্ষকদের কাছে পৌঁছায়। [[ai-education|এআই শিক্ষায়]], প্ল্যাটফর্ম হলো *অবকাঠামো স্তর*, যা নির্ধারণ করে কোনো এআই ক্ষমতা শিক্ষার্থীদের কাছে পৌঁছায় কিনা, কীভাবে তা মোতায়েন করা হয় (খোলা বা মালিকানাধীন, সংহত বা পৃথক), এবং কে সেটিতে প্রবেশ, পরিবর্তন ও মূল্যায়ন করতে পারে। গবেষণা প্ল্যাটফর্মগুলোকে একাধিক দিক থেকে পরীক্ষা করে: তাদের নকশা, গ্রহণযোগ্যতা ও নিয়োজনের সীমাবদ্ধতা, তাদের প্রাতিষ্ঠানিক শাসন, এবং তাদের ন্যায়বিচার-সংক্রান্ত প্রভাব।([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) (Pardos et al., 2023)
 
 ## বিবেচনার প্রশ্ন
 
@@ -72,7 +72,6 @@ ai_assist:
 ### প্ল্যাটফর্ম মডেল গুরুত্বপূর্ণ: খোলা বনাম মালিকানাধীন
 
 - **মালিকানাধীন প্ল্যাটফর্ম** গবেষণার ক্ষেত্রে বাধা তৈরি করে: যে গবেষকেরা [[adaptive-learning|অভিযোজিত শিক্ষণ]] পরীক্ষা পুনরাবৃত্তি বা সম্প্রসারণ করতে চান, তাঁরা প্রায়শই অল্প সংখ্যক বদ্ধ প্ল্যাটফর্মের মধ্যে সীমাবদ্ধ থাকেন।
-- **খোলা প্ল্যাটফর্ম** এই বাধা কমায়। **OATutor** হলো ITS নীতির ওপর নির্মিত প্রথম ওপেন-সোর্স অভিযোজিত টিউটরিং ব্যবস্থা — একটি MIT-লাইসেন্সকৃত কোডভিত্তি, Creative Commons বীজগণিত বিষয়বস্তু সংগ্রহ, [[knowledge-tracing|জ্ঞান অনুসরণ]]-ভিত্তিক দক্ষতা অনুমান, এবং অন্তর্নির্মিত A/B পরীক্ষা — যা গবেষকদের পুরো শেষ-প্রান্তের ব্যবস্থাটি কপি করে, পরীক্ষা করে ও প্রকাশ করতে দেয়।([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 - **স্বচ্ছতা আগেই নিশ্চিত করা হয়।** 48টি প্ল্যাটফর্ম নীতির একই পর্যালোচনায়, তথ্য সংগ্রহ ও তৃতীয় পক্ষের সাথে ভাগবাটোয়ারা তুলনামূলকভাবে ভালোভাবে প্রকাশিত হয়েছিল, অথচ এআই-নির্দিষ্ট প্রকাশ ও জবাবদিহি পিছিয়ে ছিল, এবং 48টির মধ্যে 16টি প্ল্যাটফর্ম (33%) দৃশ্যমান এআই বৈশিষ্ট্য থাকা সত্ত্বেও অর্থবহ কোনো এআই প্রকাশ করেনি ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])।
 
 - **উন্মুক্ততা কেবল গবেষণার সুবিধা নয়, গ্রহণযোগ্যতা হিসেবেও প্রকাশ পায়।** শিক্ষণ ব্যবস্থাপনা ব্যবস্থার ভেতরে এআই-এর 43টি গবেষণায় Moodle মোট বাস্তবায়নের 44.4% আয়োজন করেছে, যা লেখকেরা এর REST API ও LTI সমর্থনের জন্য আরোপ করেন; Canvas ও Blackboard মূলত এন্টারপ্রাইজ অ্যানালিটিক্স API-এর মাধ্যমে প্রবেশ করেছে ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]])।
@@ -99,7 +98,7 @@ ai_assist:
 
 1. **শুধু ক্ষমতা নয়, গ্রহণযোগ্যতার জন্য নকশা করুন।** কোনো প্ল্যাটফর্মের কার্যকারিতা নির্ভর করে শিক্ষার্থীরা আসলে তাতে নিয়োজিত হচ্ছে কিনা; সহায়ক কাঠামো, প্রারম্ভিক পরিচিতি ও সময়সূচি এআই-র মতোই গুরুত্বপূর্ণ।([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 2. **প্ল্যাটফর্ম কাঠামোকে ন্যায়বিচারের হাতিয়ার হিসেবে দেখুন।** কোনো প্ল্যাটফর্ম থেকে কে উপকৃত হয় তা নির্ভর করে প্রবেশাধিকার, অবকাঠামো ও নিয়োজনের সীমাবদ্ধতার ওপর — প্ল্যাটফর্ম নকশাকে [[equity-in-ai-education|ন্যায়বিচার]] দৃষ্টিকোণ থেকে পরীক্ষা করতে হবে।([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
-3. **গবেষণার জন্য খোলা ও পুনরাবৃত্তিযোগ্য প্ল্যাটফর্ম পছন্দ করুন।** OATutor-এর মতো ওপেন-সোর্স প্ল্যাটফর্ম পুনরুৎপাদনযোগ্য অভিযোজিত-শিক্ষণ গবেষণা ও ভাগ করা প্রমাণভিত্তি তৈরি করে।([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
+3. **গবেষণার জন্য খোলা ও পুনরাবৃত্তিযোগ্য প্ল্যাটফর্ম পছন্দ করুন।** OATutor-এর মতো ওপেন-সোর্স প্ল্যাটফর্ম পুনরুৎপাদনযোগ্য অভিযোজিত-শিক্ষণ গবেষণা ও ভাগ করা প্রমাণভিত্তি তৈরি করে।(Pardos et al., 2023)
 4. **এআই-নেটিভ প্ল্যাটফর্ম শাসন ও সীমার সাথে নকশা করুন।** প্ল্যাটফর্ম এআই-সংহত হওয়ায় গোপনীয়তা-প্রথম স্থাপত্য, তথ্যের ন্যূনতমকরণ, নিরীক্ষাযোগ্য লগ ও ভূমিকা-ভিত্তিক প্রবেশাধিকার অত্যন্ত গুরুত্বপূর্ণ — যা [[privacy|গোপনীয়তা]] ও [[governance|শাসন]]-সংক্রান্ত উদ্বেগের সাথে যুক্ত।([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])
 গোপনীয়তা নীতির বদলে পাইপলাইনেই তৈরি করা যায়: অজ্ঞাতনামা ভঙ্গি-পথের ওপর প্রশিক্ষিত একটি শ্রেণীকক্ষ ঘটনা শনাক্তকারী অপ্রাপ্তবয়স্কদের মুখ ও চেহারার ইঙ্গিত ব্যবস্থার বাইরে রাখে, যদিও বাস্তব শ্রেণীকক্ষে শূন্য-শট স্থানান্তরে প্রতিটি পদ্ধতির নির্ভুলতা কমে গেছে, যেখানে প্রস্তাবিত মডেলের সেরা নির্ভুলতা ছিল 63.41% ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]])।
 5. **শিক্ষকের জ্ঞানক্ষেত্রের ভাষায় সুপারিশ ব্যাখ্যা করুন।** কোনো প্ল্যাটফর্মের এআই বৈশিষ্ট্য আস্থা ও গ্রহণযোগ্যতা অর্জন করে, যখন তার ব্যাখ্যা বোধগম্য ও শিক্ষাগতভাবে অর্থবহ হয়: একটি এআই দল-গঠন সুপারিশ সরঞ্জাম (GrouPer) নিয়ে এক-বিষয়-ভিত্তিক পরীক্ষায় [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] দেখেছেন যে পাঠক্রমের ভাষায় উপস্থাপিত ক্ষেত্র-চালিত ব্যাখ্যা কাঁচা বৈশিষ্ট্য-গুরুত্ব ব্যাখ্যার চেয়ে শিক্ষকদের বোঝাপড়া, আস্থা ও গ্রহণযোগ্যতা অনেক বেশি বাড়িয়েছে — এবং পূর্ণ গ্রহণযোগ্যতার জন্য প্রকৃত শ্রেণীকক্ষ ব্যবহার এখনো গুরুত্বপূর্ণ ছিল।([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]])

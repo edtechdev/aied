@@ -1,7 +1,7 @@
 ---
 title: "Whose Competence? A Theory of Residual Competence and Transfer in AI-Mediated Learning"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 authors: ["Temiloluwa Akinlabi Awosiji"]
 venue: "Artificial Intelligence in Educational Research"
@@ -26,7 +26,7 @@ source_depth: full text
 confidence: low
 contributors: [editor]
 connected_concepts: [transfer-of-learning, scaffolding, cognitive-offloading, metacognition, learning-gains, assessment-validity, global-south]
-connected_articles: [ai-dialogue-overreliance-cognitive-review-2024, appropriate-reliance-ai-advice-2023, ai-induced-deskilling-medicine-review-2025]
+connected_articles: [ai-dialogue-overreliance-cognitive-review-2024, ai-induced-deskilling-medicine-review-2025]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
@@ -35,6 +35,14 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision

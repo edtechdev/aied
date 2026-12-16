@@ -1,7 +1,7 @@
 ---
 title: למידה חברתית-רגשית
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-12-10T18:14:49-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -70,7 +70,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 מחקר של מאגר הידע מקבץ את SEL לכמה נושאי משנה נבדלים, לכל אחד מהם בסיס ראיות משלו:
 
 ### יעילות עצמית וביטחון
-יכולת ליבתית ב-SEL (מודעות עצמית/ניהול עצמי) שמקבעת במידה רבה את האופן שבו סטודנטים מתקשרים עם בינה מלאכותית. [[student-dependency-on-ai-literacy-self-efficacy-2026|תלות של סטודנטים בבינה מלאכותית]] (478 סטודנטים ישראלים בהשכלה גבוהה) מצאה שבעוד ממדי אוריינות מבוססי-כישור בבינה מלאכותית קשורים *חיובית* לתלות בבינה המלאכותית, גם ה**יעילות העצמית** האקדמית וגם זו הייחודית-לבינה המלאכותית וגם ויסות [[regulation|המאמץ]] קשורים *שלילית* — כלומר אוריינות בבינה מלאכותית בלבד אינה מגינה מפני תלות; [[self-efficacy|יעילות עצמית]] מגינה. [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] מצאו שסטודנטים עם יעילות עצמית בסיסית נמוכה יותר השיגו רווחי למידה גדולים יותר ללא קשר לפורמט התרגול, ושהעדפת המורה הייתה חשובה יותר בתרגול מבוסס-מורה — ומדגישים את הערך בהתאמת התרגול לפרופילים מוטיבציוניים. מושגים מקושרים: [[self-efficacy|יעילות עצמית]], [[motivation|מוטיבציה]], [[agency|סוכנות]].
+יכולת ליבתית ב-SEL (מודעות עצמית/ניהול עצמי) שמקבעת במידה רבה את האופן שבו סטודנטים מתקשרים עם בינה מלאכותית. [[student-dependency-on-ai-literacy-self-efficacy-2026|תלות של סטודנטים בבינה מלאכותית]] (478 סטודנטים ישראלים בהשכלה גבוהה) מצאה שבעוד ממדי אוריינות מבוססי-כישור בבינה מלאכותית קשורים *חיובית* לתלות בבינה המלאכותית, גם ה**יעילות העצמית** האקדמית וגם זו הייחודית-לבינה המלאכותית וגם ויסות [[regulation|המאמץ]] קשורים *שלילית* — כלומר אוריינות בבינה מלאכותית בלבד אינה מגינה מפני תלות; [[self-efficacy|יעילות עצמית]] מגינה. [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] מצאו שסטודנטים עם יעילות עצמית בסיסית נמוכה יותר השיגו רווחי למידה גדולים יותר ללא קשר לפורמט התרגול, ושהעדפת המורה הייתה חשובה יותר בתרגול מבוסס-מורה — ומדגישים את הערך בהתאמת התרגול לפרופילים מוטיבציוניים. מושגים מקושרים: [[self-efficacy|יעילות עצמית]], [[motivation|מוטיבציה]], [[agency|סוכנות]].
 
 ### מוטיבציה ואפקט "זמינות ה-AI"
 מוטיבציה מצטלבת עם קבלת ההחלטות האחראית ועם הניהול העצמי של SEL. מחקר על [[ai-availability-student-motivation|זמינות של בינה מלאכותית ומוטיבציית סטודנטים]] ועל [[ai-perceptions-students-teachers-motivation-2026|מוטיבציה ויעילות עצמית של סטודנטים/מורים]] מראה שהזמינות בלבד של בינה מלאכותית יכולה לעצב מחדש את הכיוון המוטיבציוני של הסטודנטים ואת המאמץ הנתפס שלהם — רלוונטי לאופן שבו בינה מלאכותית עלולה לפגוע במוטיבציה פנימית או לתמוך בה. [[student-dependency-on-ai-literacy-self-efficacy-2026|מחקר יעילות עצמית]] מציג את ויסות המאמץ כמשקל-הנגד לתלות בבינה המלאכותית.
@@ -104,7 +104,7 @@ SEL מצטלבת עם הממד המאמץ-דורש של הלמידה. [[framing-
 
 ## קשרים לרווחי למידה ולמדדים אחרים
 
-- **יעילות עצמית מתאמת את הרווחים.** [[self-efficacy-tutoring-learning|Cen et al.]] מצאו שסטודנטים עם יעילות עצמית בסיסית נמוכה השיגו את רווחי הלמידה *הגדולים ביותר*, ושנוחות המורה נבאה רווחים בתרגול מבוסס-מורה — ומראים שפרופילים מוטיבציוניים מעצבים מי נהנה מאיזה פורמט.
+- **יעילות עצמית מתאמת את הרווחים.** [[cen-self-efficacy-favorability-2026|Cen et al.]] מצאו שסטודנטים עם יעילות עצמית בסיסית נמוכה השיגו את רווחי הלמידה *הגדולים ביותר*, ושנוחות המורה נבאה רווחים בתרגול מבוסס-מורה — ומראים שפרופילים מוטיבציוניים מעצבים מי נהנה מאיזה פורמט.
 - **רווחה ומעורבות כתוצאות ביניים.** תוצאות הקשורות ל-SEL (מוטיבציה, [[well-being|רווחה]], שייכות, מעורבות, יעילות עצמית) פועלות לעתים קרובות כמתווכות של הישגים בהמשך, ומחקר בבינה מלאכותית מודד אותן יותר ויותר לצד — או במקרים מסוימים במקום — ציוני מבחן גלמיים.
 - **האפקטים מותנים, לא אוניברסליים.** מחקר מזהיר שהתערבויות מוכוונות-SEL עלולות לסייע ללומדים מסוימים (לפי פרופיל/מיומנות) ולא לאחרים, ולכן יש לבחון טענות על רווחי למידה מבוססי-SEL לאור אפקטי מתאם.
 - **צד הנזק של המאזן.** ה"פרמורטם" של Brookings מזהיר שהסתמכות מופרזת על בינה מלאכותית המונעת על ידי [[cognitive-offloading|העמסת מטלות קוגניטיביות]] מאיימת על רווחה חברתית-רגשית, על יחסים ועל שייכות — תוצאות שאם תישחקנה, עלולות לפגוע ביסודות עצמם של למידה והישגים לטווח ארוך.

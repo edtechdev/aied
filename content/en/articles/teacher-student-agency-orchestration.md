@@ -1,13 +1,13 @@
 ---
 title: "Balancing Teacher and Student Agency: Co-Orchestration Tool Design Supporting Real-Time Dynamic Pairing"
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
-foundations: [teacher-role]
-pedagogy: [collaborative-learning, scaffolding, self-regulated-learning]
-technology: [human-in-the-loop-ai, intelligent-tutoring]
+foundations: [teacher-role, agency]
+pedagogy: [collaborative-learning, scaffolding, self-regulated-learning, student-engagement]
+technology: [human-in-the-loop-ai, intelligent-tutoring, knowledge-tracing]
 methods: [design-based-research]
-audience: [instructors, learners]
+audience: [instructors, learners, educational technology developers, software developers, researchers, instructional designers]
 level: [k 12]
 sources: ['raw/papers/2605.18761.md']
 confidence: high
@@ -17,6 +17,17 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+research_method: [user study]
+contributors: [editor]
+doi: "10.1145/3816902"
 ---
 
 > **Synthesis:** Yang et al. (2026) use participatory speed dating with 17 teachers and 13 students to map how control and [[agency|agency]] should be distributed across the three stages of *dynamic pairing* — before, during, and after pairing students between individual and [[collaborative-learning|collaborative learning]] modes. They frame findings within a hybrid-control design space and recommend **structured teacher guidance early, with progressively increasing student autonomy as activities unfold**. Neither teachers nor students wanted full control: both groups favored *shared* decision-making, converging on a "ready to collaborate" mechanism for timing and on teacher-led pairing with limited student role/partner input. The result is an actionable principle for human–AI co-orchestration tools in [[k-12]] classrooms.
@@ -67,4 +78,4 @@ The [[design-thinking|design process]] was organized around the three stages of 
 
 ## Citation
 
-Kexin Bella Yang, Menghan Liu, Liyi Xu, Nikol Rummel, Vincent Aleven (2026). [Balancing Teacher and Student Agency: Co-Orchestration Tool Design Supporting Real-Time Dynamic Pairing](https://arxiv.org/abs/2605.18761). Accepted at CSCW 2026, to appear in PACM HCI.
+Yang, K. B., Liu, M., Xu, L., Rummel, N., & Aleven, V. (2026). [*Balancing Teacher and Student Agency: Co-Orchestration Tool Design Supporting Real-Time Dynamic Pairing*](https://doi.org/10.1145/3816902). *Proceedings of the ACM on Human-Computer Interaction*, 10(6), Article CSCW054.

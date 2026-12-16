@@ -1,7 +1,7 @@
 ---
 title: "هنجارهای اجتماعی استفاده از AI (Social Norms of AI Use)"
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -81,7 +81,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## چرا نظارت هنجارها را تثبیت نمی‌کند
 
-وقتی نهادها می‌کوشند هنجارهای غیررسمی را با پایش رسمی جانشین کنند، شواهد سازگار و ناخوشایند است. [[conijn-fear-big-brother-proctored-exams-2022|مطالعه‌ای چهارموجی بر 1,760 دانشجو در ۱۰۵ درس]] یافت که نظارت برخط [[anxiety-and-stress|اضطراب آزمون]] را به‌طور معنادار افزایش داد و هیچ اثری بر وسوسهٔ تقلب نداشت. همچنین دشواری ادراک‌شده یا عملکرد امتحان را تغییر نداد. هزینهٔ اضطراب در میان دانشجویان از پیش آسیب‌پذیر متمرکز بود، از جمله کسانی با محیط خانهٔ ضعیف‌تر و فناوری کم‌اتکاتر.
+وقتی نهادها می‌کوشند هنجارهای غیررسمی را با پایش رسمی جانشین کنند، شواهد سازگار و ناخوشایند است. مطالعه‌ای چهارموجی بر 1,760 دانشجو در ۱۰۵ درس یافت که نظارت برخط [[anxiety-and-stress|اضطراب آزمون]] را به‌طور معنادار افزایش داد و هیچ اثری بر وسوسهٔ تقلب نداشت. همچنین دشواری ادراک‌شده یا عملکرد امتحان را تغییر نداد. هزینهٔ اضطراب در میان دانشجویان از پیش آسیب‌پذیر متمرکز بود، از جمله کسانی با محیط خانهٔ ضعیف‌تر و فناوری کم‌اتکاتر.
 
 دو مطالعهٔ دیگر توضیح می‌دهند چرا نظارت ابزاری ضعیف برای هنجارسازی است. [[harerimana-remote-proctoring-nursing-scoping-2026|مروری دامنه‌ای بر نظارت از راه دور]] یافت که پایش به‌طور گسترده بازدارندهٔ تخلف تلقی می‌شد، اما مدرسان آفریقای جنوبی با وجود پایش فعال از ادامهٔ بی‌صداقتی گزارش دادند، وضعیتی که Khalil و همکاران (2022) آن را «اخلاق زیرزمینی» می‌نامند، و هشدارهای جزئی مکرر مثبت‌های کاذب و کار بازبینی هیئت علمی تولید می‌کرد. نظارت پیروی را از راه ترس از کشف می‌خرد، نه از راه تعهد به معیاری مشترک. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|مدلی از ارزیابی در اطلاعات ناقص]] سازوکار را تیزتر می‌کند: بازدارندگی به توانایی یک تشخیص‌گر در تمایز میان استفادهٔ پنهان و کار مشروع بستگی دارد، نه به نرخ کشف آن، و وقتی مثبت‌های کاذب سریع‌تر از مثبت‌های درست بالا می‌روند دانشجویان از سامانه کنار می‌کشند به‌جای اینکه با آن همراه شوند. نتیجهٔ بعدی آن همان چیزی است که مستقیماً به هنجارها مربوط است: پایش جذابیت استفادهٔ پنهان را کم می‌کند، اما [[ai-use-disclosure|افشا]] را افزایش نمی‌دهد. دانشجویان فقط وقتی به سوی آشکارگی می‌روند که گزارش‌دهی امن‌تر یا ارزشمندتر از پنهان‌کاری باشد، و یک ممنوعیت می‌تواند پنهان‌کاری را جذاب‌تر از پیروی کند.
 

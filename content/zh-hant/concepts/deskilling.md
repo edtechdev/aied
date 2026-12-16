@@ -1,7 +1,7 @@
 ---
 title: 技能退化
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-13T02:08:57-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/deskilling"
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -19,7 +19,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -84,7 +84,7 @@ connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-f
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim 等人（2026）]]在[[medical-education|醫學教育]]中把這個問題重新命名為「分類錯誤」而非「誤用」，並把失敗拆成技能退化、未曾習得技能與技能錯置。他們的 SCAN 框架追問：某項任務能承受哪一種互動模式，而這把決策放在個人與任務的層次，而不是整個世代的層次。
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila 等人（2023）]]追蹤了一間會計事務所裡的這個迴圈。軟體默默處理折舊差額，會計師便失去了計算它們的能力，而驅動流失的是可靠性、不是故障：系統是對的，所以沒有人查核，而查核能力就此萎縮。他們關於補救措施的說明才是對設計要緊的部分，因為用心操作要在延遲之後才有回報，而依賴當下就有回報，因此只要沒有任何力量與之抗衡，快的迴圈就會勝出。
+Rinta-Kahila 等人（2023）追蹤了一間會計事務所裡的這個迴圈。軟體默默處理折舊差額，會計師便失去了計算它們的能力，而驅動流失的是可靠性、不是故障：系統是對的，所以沒有人查核，而查核能力就此萎縮。他們關於補救措施的說明才是對設計要緊的部分，因為用心操作要在延遲之後才有回報，而依賴當下就有回報，因此只要沒有任何力量與之抗衡，快的迴圈就會勝出。
 
 ## 測量缺口
 

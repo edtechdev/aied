@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "শিক্ষামূলক এআই তৈরি করা ডেভেলপার"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-10T19:00:06-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 translation_of: concepts/educational-technology-developers
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -41,7 +41,7 @@ ai_assist:
 
 ## শিক্ষামূলক এআই কে তৈরি করে
 
-**সর্বজনীন অবকাঠামো নির্মাণকারী গবেষণা ল্যাব।** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] UC Berkeley-তে নির্মিত হয়েছিল [[intelligent-tutoring|ITS]] নীতির ভিত্তিতে সম্পূর্ণ ওপেন-সোর্স প্রথম অ্যাডাপটিভ টিউটরিং সিস্টেম হিসেবে: MIT-লাইসেন্সকৃত কোডবেস, Creative Commons বীজগণিত লাইব্রেরি, [[knowledge-tracing|বেয়েসিয়ান জ্ঞান-অনুসন্ধান]] দক্ষতা অনুমান, A/B পরীক্ষার অবকাঠামো এবং LTI সমর্থন। এর অস্তিত্বের কারণ একটি নকশা সিদ্ধান্ত — মালিকানাধীন প্ল্যাটফর্মগুলো [[adaptive-learning|অ্যাডাপটিভ শিক্ষণ]] গবেষণাকে বদ্ধ সিস্টেমে সীমাবদ্ধ করে রেখেছিল — এবং এর লেখক-নির্মাণ পথ আরেকটি সিদ্ধান্ত: 16 জন নির্মাতা 2.27 ঘণ্টার প্রশিক্ষণের পর ছয় মাসে একটি College Algebra কোর্স তৈরি করেছেন।
+**সর্বজনীন অবকাঠামো নির্মাণকারী গবেষণা ল্যাব।** OATutor UC Berkeley-তে নির্মিত হয়েছিল [[intelligent-tutoring|ITS]] নীতির ভিত্তিতে সম্পূর্ণ ওপেন-সোর্স প্রথম অ্যাডাপটিভ টিউটরিং সিস্টেম হিসেবে: MIT-লাইসেন্সকৃত কোডবেস, Creative Commons বীজগণিত লাইব্রেরি, [[knowledge-tracing|বেয়েসিয়ান জ্ঞান-অনুসন্ধান]] দক্ষতা অনুমান, A/B পরীক্ষার অবকাঠামো এবং LTI সমর্থন। এর অস্তিত্বের কারণ একটি নকশা সিদ্ধান্ত — মালিকানাধীন প্ল্যাটফর্মগুলো [[adaptive-learning|অ্যাডাপটিভ শিক্ষণ]] গবেষণাকে বদ্ধ সিস্টেমে সীমাবদ্ধ করে রেখেছিল — এবং এর লেখক-নির্মাণ পথ আরেকটি সিদ্ধান্ত: 16 জন নির্মাতা 2.27 ঘণ্টার প্রশিক্ষণের পর ছয় মাসে একটি College Algebra কোর্স তৈরি করেছেন।
 
 **মডেল নির্মাতারা।** [[learnlm-improving-gemini-learning|LearnLM Team (2025)]] শিক্ষণের জন্য মডেল উন্নত করাকে [[prompt-engineering|শিক্ষাগত নির্দেশ-অনুসরণ]] হিসেবে পুনরায় কাঠামোবদ্ধ করেছেন: আচরণ একটি নির্দিষ্ট [[pedagogy|পেডাগজি]] সংজ্ঞার পরিবর্তে সিস্টেম নির্দেশের মাধ্যমে প্রতিটি প্রয়োগ অনুযায়ী নির্ধারিত হয়, এবং বিশেষজ্ঞ পর্যালোচকরা GPT-4o-র চেয়ে +31% এবং ভিত্তি Gemini-র চেয়ে +13% বেশি পছন্দ করেছেন। ব্যবহারিক বিষয় হলো পেডাগজি প্রসঙ্গনির্ভরতার কারণে বৈশ্বিকভাবে সংজ্ঞায়িত করা যায় না; কার্যকর সামর্থ্য হলো ডেভেলপার যে নির্দেশ লেখেন তার প্রতি অনুগত্য, যা একক-পালা [[benchmark|বেঞ্চমার্ক]]-এর পরিবর্তে কথোপকথন-স্তরের পরিস্থিতিতে পরিমাপ করা হয়।
 

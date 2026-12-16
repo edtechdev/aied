@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Mga Developer ng Teknolohiyang Pang-edukasyon (Educational Technology Developers)"
 created: "2026-12-14T14:51:55-05:00"
-updated: "2026-12-14T14:51:55-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
@@ -43,7 +43,7 @@ Naiiba rin ang papel sa mga kapitbahay nito. Ang [[learning-design|disenyo ng pa
 
 ## Sino ang bumubuo ng edukasyong AI
 
-**Mga research lab na bumubuo ng pampublikong imprastruktura.** Itinayo ang [[oatutor-open-source-adaptive-tutor-2023|OATutor]] sa UC Berkeley bilang unang ganap na open-source na adaptive tutoring system sa mga prinsipyo ng [[intelligent-tutoring|ITS]]: isang MIT-licensed na codebase na may Creative Commons na algebra library, [[knowledge-tracing|Bayesian Knowledge Tracing]] na mastery estimation, A/B testing infrastructure at suporta sa LTI. Ang dahilan ng pag-iral nito ay isang desisyon sa disenyo — kinulong ng mga proprietary platform ang pananaliksik sa [[adaptive-learning|adaptive learning]] sa mga saradong sistema — at isa pang desisyon sa disenyo ang ruta nito sa pag-authoring: gumawa ang 16 na creator ng isang College Algebra course sa loob ng anim na buwan matapos ang 2.27 oras na pagsasanay.
+**Mga research lab na bumubuo ng pampublikong imprastruktura.** Itinayo ang OATutor sa UC Berkeley bilang unang ganap na open-source na adaptive tutoring system sa mga prinsipyo ng [[intelligent-tutoring|ITS]]: isang MIT-licensed na codebase na may Creative Commons na algebra library, [[knowledge-tracing|Bayesian Knowledge Tracing]] na mastery estimation, A/B testing infrastructure at suporta sa LTI. Ang dahilan ng pag-iral nito ay isang desisyon sa disenyo — kinulong ng mga proprietary platform ang pananaliksik sa [[adaptive-learning|adaptive learning]] sa mga saradong sistema — at isa pang desisyon sa disenyo ang ruta nito sa pag-authoring: gumawa ang 16 na creator ng isang College Algebra course sa loob ng anim na buwan matapos ang 2.27 oras na pagsasanay.
 
 **Mga model builder.** Binabalangkas ng [[learnlm-improving-gemini-learning|LearnLM Team (2025)]] ang pagpapabuti ng isang modelo para sa pagkatuto bilang [[prompt-engineering|pedagogical instruction following]]: itinatakda ang pag-uugali kada aplikasyon sa pamamagitan ng system instructions kaysa isang nakapirming depinisyon ng [[pedagogy|pedagohiya]], at ginusto ito ng mga ekspertong reviewer nang +31% kaysa GPT-4o at +13% kaysa base Gemini. Ang praktikal na punto: masyadong nakadepende sa konteksto ang pedagohiya upang idepina nang pandaigdigan; ang kapaki-pakinabang na kakayahan ay ang pagsunod sa mga instruksyong isinusulat ng developer, na sinusukat sa pamamagitan ng conversation-level na mga scenario kaysa single-turn na [[benchmark|benchmark]].
 

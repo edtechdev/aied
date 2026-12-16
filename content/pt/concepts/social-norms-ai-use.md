@@ -1,7 +1,7 @@
 ---
 title: Normas sociais de uso de IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-10T20:14:28-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
@@ -89,7 +89,7 @@ O resultado é uma literatura que especifica obrigações para as pessoas que co
 
 ## Por que a vigilância não assenta as normas
 
-Quando as instituições tentam substituir normas informais por monitoramento formal, a evidência é consistente e pouco lisonjeira. O [[conijn-fear-big-brother-proctored-exams-2022|estudo de quatro ondas com 1.760 estudantes em 105 cursos]] descobriu que a supervisão online aumentou significativamente a [[anxiety-and-stress|ansiedade em prova]] e não teve efeito sobre a tentação de trapacear. Ela também não mudou a dificuldade percebida nem o desempenho em exame. O custo de ansiedade se concentrou entre estudantes já vulneráveis, incluindo aqueles com ambientes domésticos mais fracos e tecnologia menos confiável.
+Quando as instituições tentam substituir normas informais por monitoramento formal, a evidência é consistente e pouco lisonjeira. O estudo de quatro ondas com 1.760 estudantes em 105 cursos descobriu que a supervisão online aumentou significativamente a [[anxiety-and-stress|ansiedade em prova]] e não teve efeito sobre a tentação de trapacear. Ela também não mudou a dificuldade percebida nem o desempenho em exame. O custo de ansiedade se concentrou entre estudantes já vulneráveis, incluindo aqueles com ambientes domésticos mais fracos e tecnologia menos confiável.
 
 Dois estudos mais explicam por que a vigilância é uma ferramenta ruim para estabelecer normas. A [[harerimana-remote-proctoring-nursing-scoping-2026|revisão de escopo da supervisão remota]] descobriu que o monitoramento era amplamente percebido como dissuasor de má conduta, mas docentes sul-africanos reportaram desonestidade continuada apesar do monitoramento ativo, uma situação que Khalil et al. (2022) chamam de "ética subterrânea", e alertas menores frequentes geravam falsos positivos e trabalho de revisão do corpo docente. A vigilância compra conformidade pelo medo de detecção, e não pelo compromisso com um padrão compartilhado. O [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|modelo de avaliação sob informação imperfeita]] aguça o mecanismo: a dissuasão depende da capacidade de um detector de discriminar entre uso oculto e trabalho legítimo, e não de sua taxa de captura, e, quando os falsos positivos sobem mais rápido que os verdadeiros positivos, os estudantes se desengajam do sistema em vez de se conformarem a ele. Seu outro resultado é o que incide diretamente sobre as normas: o monitoramento reduz a atratividade do uso oculto, mas não aumenta a [[ai-use-disclosure|revelação]]. Os estudantes se movem em direção à abertura apenas quando reportar é mais seguro ou mais valioso que esconder, e uma proibição pode tornar o encobrimento mais atraente que a conformidade.
 

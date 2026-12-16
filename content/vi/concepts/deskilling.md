@@ -1,7 +1,7 @@
 ---
 title: "Mất kỹ năng (Deskilling)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-12-12T17:54:18-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -85,7 +85,7 @@ Nghiên cứu thứ tư của họ làm phức tạp thêm sự trấn an. Khi �
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim và cộng sự (2026)]] đổi tên vấn đề trong [[medical-education|giáo dục y khoa]] thành phân loại sai thay vì lạm dụng, và tách thất bại thành mất kỹ năng, không bao giờ có kỹ năng và có kỹ năng sai. Khuôn khổ SCAN của họ hỏi một nhiệm vụ nhất định có thể chịu được chế độ tương tác nào, điều đặt quyết định ở cấp độ con người và nhiệm vụ thay vì cấp độ nhóm thuần tập.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila và cộng sự (2023)]] lần theo vòng lặp bên trong một hãng kế toán. Phần mềm xử lý các chênh lệch khấu hao một cách âm thầm, các kế toán viên mất khả năng tự tính chúng, và chính độ tin cậy chứ không phải sự cố hỏng đã dẫn đến mất mát: hệ thống đúng, nên không ai kiểm tra, và việc kiểm tra teo dần. Cách họ lý giải các biện pháp khắc phục là phần quan trọng cho thiết kế, vì việc dẫn dắt có ý thức chỉ trả công sau một độ trễ trong khi sự phụ thuộc trả công ngay, nên ở đâu không có gì đối trọng thì vòng lặp nhanh sẽ thắng.
+Rinta-Kahila và cộng sự (2023) lần theo vòng lặp bên trong một hãng kế toán. Phần mềm xử lý các chênh lệch khấu hao một cách âm thầm, các kế toán viên mất khả năng tự tính chúng, và chính độ tin cậy chứ không phải sự cố hỏng đã dẫn đến mất mát: hệ thống đúng, nên không ai kiểm tra, và việc kiểm tra teo dần. Cách họ lý giải các biện pháp khắc phục là phần quan trọng cho thiết kế, vì việc dẫn dắt có ý thức chỉ trả công sau một độ trễ trong khi sự phụ thuộc trả công ngay, nên ở đâu không có gì đối trọng thì vòng lặp nhanh sẽ thắng.
 
 ## Khoảng trống đo lường
 

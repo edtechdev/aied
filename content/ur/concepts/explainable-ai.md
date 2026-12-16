@@ -9,7 +9,7 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## موضوع کی وضاحت بمقابلہ نظام کے فیصلے کی وضاحت
 
-شعبے کی بانی شراکت — [[xai-education-framework|XAI-ED فریم ورک]] (Khosravi et al., 2022) — اصرار کرتی ہے کہ تعلیم کی وضاحت کی ضرورتیں عام مقصد کے XAI سے *مختلف* ہیں۔ ان میں سب سے اہم دو وضاحتی ہدفوں کا فرق ہے:
+شعبے کی بانی شراکت — XAI-ED فریم ورک (Khosravi et al., 2022) — اصرار کرتی ہے کہ تعلیم کی وضاحت کی ضرورتیں عام مقصد کے XAI سے *مختلف* ہیں۔ ان میں سب سے اہم دو وضاحتی ہدفوں کا فرق ہے:
 
 - **موضوع سے متعلق وضاحتیں** *مواد* کو واضح کرتی ہیں: کوئی اشارہ کسی [[misconceptions|غلط فہمی]] کو کیوں نشانہ بناتا ہے، کوئی جواب غلط کیوں ہے، کوئی فزکس نتیجہ اصولوں سے کیسے نکلتا ہے۔ یہ [[pedagogy|تدریسی]] وضاحتیں ہیں جو [[scaffolding|سہارے]]، [[feedback|فیڈبیک]] اور [[metacognition|میٹا کوگنیشن]] کو سہارا دیتی ہیں۔
 - **نظام کے فیصلے کی وضاحتیں** *ماڈل* کو واضح کرتی ہیں: اس سیکھنے والے کو یہ سرگرمی کیوں دی گئی، نظام کیوں پیش گوئی کرتا ہے کہ یہ طالب علم خطرے میں ہے، نالج ٹریسنگ یا [[learning-analytics|لرننگ اینالیٹکس]] کی پیش گوئی کے پیچھے کون سے شواہد ہیں۔ یہ شفافیت کی وضاحتیں ہیں جو [[trust-calibration|اعتماد کی کیلیبریشن]]، [[bias-mitigation|تعصب کی تخفیف]] اور جواب دہی کو سہارا دیتی ہیں۔
@@ -104,7 +104,7 @@ Kainth (2026) دلیل دیتے ہیں کہ کوئی فیصلہ قابلِ اع�
 
 ایک سفارشی نظام وضاحتیں لیے پھر بھی وہ دعویٰ پورا نہیں کر سکتا جس کے لیے وہ وضاحتیں بنائی گئی تھیں: سنجیدہ کورس Moodle لاگز پر، راستہ پر مبنی اور ضدِ حقیقت وضاحتوں نے درجہ بندی کا معیار بلند رکھا جبکہ کیٹلاگ کی سطح کا مقبولیت کا تعصب انصاف کی تربیت اور تنوع کی دوبارہ درجہ بندی کے بعد بھی برقرار رہا، اور ضدِ حقیقت استحکام صرف درمیانے درجے تک قائم رہا ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]])۔ کسی سفارش کے پیچھے کی خصوصیات کا نام لینا اِس بارے میں کچھ نہیں بتاتا کہ جس ذخیرے سے یہ نکلی وہ منصفانہ تھا یا نہیں۔
 
-امتحان یہ نہیں کہ کسی وضاحت پر اعتماد کیا جاتا ہے یا نہیں، بلکہ یہ کہ وہ اصلاح ممکن بناتی ہے۔ [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] نے نمایاں کیے گئے علاقے کا تحریری وجہ کے ساتھ موازنہ کیا اور پایا کہ نمایاں کرنا حد سے زیادہ انحصار کو درمیانے کام پر 1.63 پوائنٹ اور مشکل کام پر 1.632 پوائنٹ کم کرتا ہے، اور مشکل حالت میں نمایاں خطا حد سے زیادہ انحصار کو 0% وسطانیہ تک لے گئی؛ تحریری راستہ وضاحت، جسے شرکا نے ترجیح دی، کم ہلی۔ یہاں وضاحت کا معیار معاملے کے سامنے جانچے جانے کے قابل ہونا ہے، وجہ کی روانی نہیں۔
+امتحان یہ نہیں کہ کسی وضاحت پر اعتماد کیا جاتا ہے یا نہیں، بلکہ یہ کہ وہ اصلاح ممکن بناتی ہے۔ Vasconcelos et al. (2023) نے نمایاں کیے گئے علاقے کا تحریری وجہ کے ساتھ موازنہ کیا اور پایا کہ نمایاں کرنا حد سے زیادہ انحصار کو درمیانے کام پر 1.63 پوائنٹ اور مشکل کام پر 1.632 پوائنٹ کم کرتا ہے، اور مشکل حالت میں نمایاں خطا حد سے زیادہ انحصار کو 0% وسطانیہ تک لے گئی؛ تحریری راستہ وضاحت، جسے شرکا نے ترجیح دی، کم ہلی۔ یہاں وضاحت کا معیار معاملے کے سامنے جانچے جانے کے قابل ہونا ہے، وجہ کی روانی نہیں۔
 
 ## وضاحت پذیری کو جواب دہی کے عمل کے طور پر سکھانا
 
@@ -116,7 +116,6 @@ Kainth (2026) دلیل دیتے ہیں کہ کوئی فیصلہ قابلِ اع�
 
 - **"حوالہ جات وضاحت کو قابلِ اعتماد بناتے ہیں۔"** حوالہ جات **درستگی کے ثبوت کے بجائے اعتبار کے اشارے** کا کام کرتے ہیں: بحث کے انٹرفیس پر حوالے اور اختیار کے اشارے جوڑنے سے **درست فیصلہ چھوڑ کر AI کے موقف کو اپنانے کی شرح 15.0% سے 31.8% ہو گئی**۔ اصل سے وابستگی نے غلط جواب کو زیادہ قائل کرنے والا بنا دیا، جو مطلوبہ اثر کا الٹ ہے۔
 - **"جو وضاحت صارفین کو مطمئن کر دے، وہ نظام کی وضاحت کر چکی۔"** قابلِ فہمی کی یہی ناکامی [[automated-assessment|خودکار جانچ]] کے سلامتی پہلو پر بھی نظر آتی ہے: [[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026) کی ریڈ ٹیم]] نے پایا کہ روزمرہ کے درجہ بندی کے عمل کو اندرونی ہدایات سے ہیر پھیر کیا جا سکتا تھا۔ قابلِ یقین روایت اور قابلِ آڈٹ روایت دو مختلف چیزیں ہیں۔
-- **"XAI کا عمومی عمل تعلیم پر منتقل ہو جاتا ہے۔"** [[xai-education-framework|XAI-ED فریم ورک]] (Khosravi et al., 2022) اصرار کرتا ہے کہ تعلیم کی **وضاحت کی ضرورتیں منفرد** ہیں، عام XAI سے آگے، کیونکہ سامعین میں ایسے سیکھنے والے شامل ہیں جنہیں وضاحت پر عمل کرنا ہے، نہ کہ ایسے آڈیٹر جنہیں اس کی تصدیق کرنی ہے۔
 - **"وفاداری ایسی خصوصیت ہے جس کا دعویٰ بغیر جانچ کے کیا جا سکتا ہے۔"** ناپی گئی وفاداری کے لیے **روبرک کے لیے نازک حصوں کی متضادِ حقیقت حذف کاری** اور انسانی درجہ بندی دونوں درکار ہیں۔ **GPT-4 زیرو شاٹ کے 41.7% اور BERT کے 32.1% کے مقابلے 78.0% تک پہنچنے والی روبرک سے توجہ کی ہم آہنگی** اسی قسم کی جانچ کا تقابلی نتیجہ ہے، تفسیر پذیری کے کسی دعوے کا نہیں۔
 
 ## حوالہ جات

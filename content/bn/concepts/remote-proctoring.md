@@ -1,7 +1,7 @@
 ---
 title: "দূরবর্তী প্রক্টরিং"
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-11-25T09:57:15-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 translation_of: concepts/remote-proctoring
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -51,7 +51,6 @@ ai_assist:
 - **গোপনীয়তা ও সম্মতি।** AIPS ক্রমাগত মুখের ছবি, কণ্ঠস্বরের বৈশিষ্ট্য, [[sensor-and-gaze-analytics|দৃষ্টি]] এবং কীস্ট্রোকের গতিবিদ্যা অ্যাক্সেস করে, প্রায়শই স্থায়ী শ্রবণ-দৃশ্য নজরদারির মাধ্যমে। GDPR এবং ভারতের PDP Bill-এর মতো কাঠামোর সঙ্গে তথ্য পরিচালনার সম্মতি থাকতে হবে, এবং স্পষ্ট সম্মতি ও নিরাপদ বায়োমেট্রিক তথ্য পরিচালনা প্রয়োজন। পরীক্ষা দিতে চাইলে শিক্ষার্থীদের প্রায়শই পর্যবেক্ষণ মেনে নেওয়া ছাড়া পথ থাকে না, যার ফলে সম্মতি সত্যিই স্বেচ্ছাকিনা তা নিয়ে প্রশ্ন ওঠে।([[privacy|গোপনীয়তা]])
 - **মিথ্যা ইতিবাচক, মিথ্যা অভিযোগ ও উদ্বেগ।** সিস্টেম নিরীহ আচরণ (দৃষ্টি সরানো, ভঙ্গি বদলানো) সন্দেহজনক হিসেবে চিহ্নিত করতে পারে, যা শিক্ষার্থীদের বিশ্বাস কমিয়ে দেয় এবং মিথ্যা অন্যায়াচরণের অভিযোগ তৈরি করে — বিশেষ করে যেখানে প্রক্টর বা পরীক্ষার্থীরা দক্ষতা কম রাখেন।
 - **চাপ ও পরীক্ষা-সংক্রান্ত উদ্বেগ।** প্রক্টরকৃত পরীক্ষা দেওয়া নিজেই উল্লেখযোগ্য চাপ ও উদ্বেগের উৎস। ক্রমাগত নজরদারি, মিথ্যাভাবে চিহ্নিত হওয়ার ভয় এবং পর্যবেক্ষণে থাকার চাপ পরীক্ষার উদ্বেগ বাড়িয়ে কর্মক্ষমতা কমিয়ে দিতে পারে — এবং প্রমাণ অনুযায়ী, চাপে থাকা শিক্ষার্থীরা অসৎ আচরণে লিপ্ত হতে *বেশি* সম্ভব, অর্থাৎ পর্যবেক্ষণ বিপরীত ফল দিতে পারে। পর্যবেক্ষণে থাকা চাপের কারণ হয় এবং নিজেই সেই অনৈতিক আচরণকে প্ররোচিত করতে পারে, যেটি রোধ করার জন্য এর লক্ষ্য।
-- **বৃহত্তম পরীক্ষায় সততার যুক্তি টিকে থাকল না।** চারটি তরঙ্গ এবং 105টি কোর্সের 1,760 শিক্ষার্থীর মধ্যে প্রক্টরিং পরীক্ষার উদ্বেগ বাড়িয়েছে (β = 0.60, p < 0.001), কিন্তু প্রতারণার প্রলোভন, অনুভূত কঠিনতা বা গ্রেডের ওপর কোনো প্রভাব ফেলেনি; ফলে নজরদারির খরচ নিবারণ দ্বারা কাটা পড়েনি ([[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]])।
 - **সমতা ও ডিজিটাল বিভাজন।** ডিভাইসের ওপর নির্ভরতা, অস্থির ইন্টারনেট, আলো এবং হার্ডওয়্যারের তারতম্য গ্রামীণ ও কম-ব্যান্ডউইথের শিক্ষার্থীদের অসমভাবে ক্ষতিগ্রস্ত করে; মডেলের নির্ভুলতা জনসংখ্যা ও পরিবেশভেদে পরিবর্তিত হতে পারে, যার ফলে অন্যায়ভাবে চিহ্নিত করার ঝুঁকি তৈরি হয়।([[digital-divide|ডিজিটাল বিভাজন]]), [[equity-in-ai-education|সমতা]] [[nursing-education|নার্সিং]] মূল্যায়নে প্রক্টরিংয়ের একটি স্কোপিং পর্যালোচনা দেখায় যে এটি কোনো প্রান্তিক ঘটনা নয়: এর ছয়টি অন্তর্ভুক্ত গবেষণার মধ্যে চারটিতে ইন্টারনেট সংযোগের সমস্যা রিপোর্ট করা হয়েছে, একটি সীমিত ডেটা বান্ডেলের পাশাপাশি লোড শেডিং রিপোর্ট করেছে, এবং ডিভাইসের অসামঞ্জস্য, ব্রাউজার-এক্সটেনশনের ত্রুটি ও ব্যর্থ পরিবেশগত স্ক্যান নিত্যনৈমিত্তিক ছিল — অর্থাৎ শুধু মডেল পক্ষপাত নয়, অবকাঠামোগত অসমতাও নির্ধারণ করে কাকে মূল্যায়ন করা যাবে।([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **শনাক্তকরণের ফাঁক ও অস্ত্র প্রতিযোগিতা।** পরিচয় জালিয়াতি (ছবি/ভিডিও মাস্কিং), ব্রাউজার ব্যবহার এবং কপি-পেস্ট এখনো নির্ভরযোগ্যভাবে ধরা কঠিন; শনাক্তকরণের নির্ভুলতা ডেটাসেটের সীমাবদ্ধতা, একক-মডেল মূল্যায়ন এবং পুনরুৎপাদনযোগ্যতার ঘাটতি দ্বারা সীমিত। প্রক্টরিং সততার সম্পূর্ণ সমাধান দেয় না এবং ভুল নিরাপত্তাবোধ তৈরি করতে পারে।
 - পরিধেয় এআই প্রক্টরিংয়ের নির্ভরশীল আচরণগত ইঙ্গিতকে দূর করে দেয়: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] যুক্তি দেন যে এআই চশমা, ইয়ারবাড এবং এআই-সক্ষম শ্রবণযন্ত্র কোনো দৃষ্টি-বিনিময়, মনোযোগ-বিনিময় বা ভঙ্গি-ইঙ্গিত ছাড়াই গোপন সহায়তা দেয়, ফলে তত্ত্বাবধান এবং ডিভাইস [[cognitive-surrender|আত্মসমর্পণ]] তাদের নির্ভরশীল ইঙ্গিত হারিয়ে ফেলে।

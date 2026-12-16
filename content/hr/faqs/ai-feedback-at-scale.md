@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
@@ -54,7 +54,7 @@ Mamljiv je pokazatelj kvaliteta onoga što model napiše. To je ujedno pokazatel
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia i sur. (2026)]] randomizirali su 70 studenata koji su pisali argumentacijske eseje na perzijskom u tri skupine. [[prompt-engineering|Poticanje lancem misli]] proizvelo je znatno bolje ocijenjenu povratnu informaciju (M = 12,90) od poticanja bez primjera (M = 11,25, p = 0,01) i od iskusnog ljudskog nastavnika (M = 11,20, p = 0,008). Skupina s lancem misli nije znatno više doradila svoje eseje od skupine s nastavnikovom povratnom informacijom, koja je postigla usporedive dobitke. Bolji komentari, iste dorade. Ako je vaš kriterij uspjeha kvaliteta komentara, ta studija čita se kao pobjeda. Ako je kriterij ono što se promijenilo u eseju, ne čita se tako.
 
-Dva druga signala uljepšavaju pilot koji ide loše, pa ih unaprijed odredite. Prvi je zadovoljstvo studenata. U sveučilišnom pilotu na Deakinu o kojem izvješćuju [[tubino-adachi-ai-automated-feedback-literacy|Tubino i Adachi (2022)]], pozitivne prosječne ocjene postojale su istodobno s pogreškama koje su studenti označili, pa anketa sa zadovoljnim licima nije dokaz točnosti. Drugi je upotreba. Deakinov alat bio je neobavezan, a upotreba je u prosjeku iznosila otprilike 13% studenata preddiplomskog i 12% postdiplomskog studija, iako je pristup imalo gotovo 4.000 studenata. Proaktivni, visokopostignući studenti rabili su ga više. To je ono što vam donosi to što je alat dostupan.
+Dva druga signala uljepšavaju pilot koji ide loše, pa ih unaprijed odredite. Prvi je zadovoljstvo studenata. U sveučilišnom pilotu na Deakinu o kojem izvješćuju Tubino i Adachi (2022), pozitivne prosječne ocjene postojale su istodobno s pogreškama koje su studenti označili, pa anketa sa zadovoljnim licima nije dokaz točnosti. Drugi je upotreba. Deakinov alat bio je neobavezan, a upotreba je u prosjeku iznosila otprilike 13% studenata preddiplomskog i 12% postdiplomskog studija, iako je pristup imalo gotovo 4.000 studenata. Proaktivni, visokopostignući studenti rabili su ga više. To je ono što vam donosi to što je alat dostupan.
 
 Mjera ishoda koja se drži jest kvaliteta dorade plus odgođena izvedba bez umjetne inteligencije. Višestruke ponovne predaje istoga dana upotrebljiv su trag o tome je li student uopće bio uključen. Nisu dokaz da je išta naučeno.
 

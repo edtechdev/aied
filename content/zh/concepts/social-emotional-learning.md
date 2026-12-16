@@ -1,7 +1,7 @@
 ---
 title: 社会情感学习
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -66,7 +66,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 研究把 SEL 聚成若干彼此不同的子主题，各有自己的证据基础：
 
 ### 自我效能与信心
-一项核心 SEL 能力（自我觉察/自我管理），它强烈地制约着学生如何与 AI 互动。[[student-dependency-on-ai-literacy-self-efficacy-2026|学生对 AI 的依赖]]（478 名以色列高等教育学生）发现，尽管基于技能的 AI 素养维度与 AI 依赖*正*相关，学业性的与 AI 特定的**自我效能**以及努力[[regulation|教育中的人工智能监管]]都与之*负*相关——这意味着单有 AI 素养并不能防止依赖；[[self-efficacy|自我效能]]才行。[[self-efficacy-tutoring-learning|Cen 等（EC-TEL 2026）]]发现，基线自我效能较低的学生不论练习形式如何都取得了更大的学习增益，且对导师的偏好在导师式练习中影响更大——凸显了按动机画像量身定制练习的价值。关联概念：[[self-efficacy|自我效能]]、[[motivation|动机]]、[[agency|学习者自主性]]。
+一项核心 SEL 能力（自我觉察/自我管理），它强烈地制约着学生如何与 AI 互动。[[student-dependency-on-ai-literacy-self-efficacy-2026|学生对 AI 的依赖]]（478 名以色列高等教育学生）发现，尽管基于技能的 AI 素养维度与 AI 依赖*正*相关，学业性的与 AI 特定的**自我效能**以及努力[[regulation|教育中的人工智能监管]]都与之*负*相关——这意味着单有 AI 素养并不能防止依赖；[[self-efficacy|自我效能]]才行。[[cen-self-efficacy-favorability-2026|Cen 等（EC-TEL 2026）]]发现，基线自我效能较低的学生不论练习形式如何都取得了更大的学习增益，且对导师的偏好在导师式练习中影响更大——凸显了按动机画像量身定制练习的价值。关联概念：[[self-efficacy|自我效能]]、[[motivation|动机]]、[[agency|学习者自主性]]。
 
 ### 动机与"AI 可得性"效应
 动机与 SEL 的负责任决策和自我管理相交叠。关于[[ai-availability-student-motivation|AI 可得性与学生动机]]和[[ai-perceptions-students-teachers-motivation-2026|学生/教师动机与自我效能]]的研究表明，仅 AI 的可得性本身就能重塑学生的动机取向与感知到的努力——这关系到 AI 可能如何削弱或支持内在动机。[[student-dependency-on-ai-literacy-self-efficacy-2026|自我效能研究]]把努力调节框定为 AI 依赖的对重。
@@ -100,7 +100,7 @@ SEL 与学习中费力的维度交叠。[[framing-5-percent-problem-teachers-per
 
 ## 与学习增益及其他测量的关联
 
-- **自我效能调节增益。** [[self-efficacy-tutoring-learning|Cen 等]]发现基线自我效能较低的学生取得了*最大*的学习增益，且对导师的偏好在导师式练习中预测增益——显示出动机画像塑造了谁从何种形式中受益。
+- **自我效能调节增益。** [[cen-self-efficacy-favorability-2026|Cen 等]]发现基线自我效能较低的学生取得了*最大*的学习增益，且对导师的偏好在导师式练习中预测增益——显示出动机画像塑造了谁从何种形式中受益。
 - **幸福感与投入度作为中间结果。** SEL 相关的结果（动机、[[well-being|幸福感（Well-Being）]]、归属、投入、自我效能）往往充当下游成就的中介，而 AI 研究日益在原始测试分数之外（有时甚至取代之）测量它们。
 - **效应是有条件的，而非普遍的。** 研究告诫，面向 SEL 的干预可能帮助某些学习者（按画像/熟练度）而不帮助另一些，因此关于 SEL 学习增益的主张应当检验调节效应。
 - **账本上损害的一面。** Brookings 的"事前检验"告诫，AI 驱动的[[cognitive-offloading|过度依赖]]威胁社会情感幸福感、人际关系与归属——这些结果一旦被侵蚀，可能破坏长期学习与成就本身的根基。

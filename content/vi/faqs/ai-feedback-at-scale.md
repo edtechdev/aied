@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -54,7 +54,7 @@ Thước đo hấp dẫn là chất lượng của thứ mô hình viết ra. Đ
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia và cộng sự (2026)]] phân ngẫu nhiên 70 sinh viên viết luận tranh luận bằng tiếng Ba Tư vào ba nhóm. [[prompt-engineering|Prompt]] theo chuỗi suy luận tạo ra phản hồi được đánh giá cao hơn đáng kể (M = 12.90) so với prompt không ví dụ (M = 11.25, p = .01) và so với một giáo viên giàu kinh nghiệm (M = 11.20, p = .008). Nhóm dùng chuỗi suy luận không sửa bài luận của mình nhiều hơn đáng kể so với nhóm nhận phản hồi từ giáo viên, nhóm này đạt mức tăng tương đương. Nhận xét tốt hơn, bản sửa như nhau. Nếu tiêu chí thành công của bạn là chất lượng nhận xét, nghiên cứu đó đọc như một thắng lợi. Nếu là điều gì đã thay đổi trong bài luận, thì không.
 
-Hai tín hiệu khác làm một dự án thí điểm đang đi tệ trông đẹp hơn, nên hãy xác định chúng trước. Sự hài lòng của sinh viên là một. Trong dự án thí điểm toàn trường Deakin được [[tubino-adachi-ai-automated-feedback-literacy|Tubino và Adachi (2022)]] báo cáo, điểm đánh giá trung bình tích cực cùng tồn tại với những lỗi do sinh viên chỉ ra, nên một bản khảo sát mặt cười không phải bằng chứng về độ chính xác. Việc sử dụng là tín hiệu kia. Công cụ Deakin là tùy chọn, và mức sử dụng trung bình khoảng 13% sinh viên đại học và 12% học viên sau đại học, dù gần 4,000 sinh viên có quyền truy cập. Những sinh viên chủ động và thành tích cao dùng nó nhiều hơn. Đó là những gì việc làm cho một công cụ sẵn có mang lại.
+Hai tín hiệu khác làm một dự án thí điểm đang đi tệ trông đẹp hơn, nên hãy xác định chúng trước. Sự hài lòng của sinh viên là một. Trong dự án thí điểm toàn trường Deakin được Tubino và Adachi (2022) báo cáo, điểm đánh giá trung bình tích cực cùng tồn tại với những lỗi do sinh viên chỉ ra, nên một bản khảo sát mặt cười không phải bằng chứng về độ chính xác. Việc sử dụng là tín hiệu kia. Công cụ Deakin là tùy chọn, và mức sử dụng trung bình khoảng 13% sinh viên đại học và 12% học viên sau đại học, dù gần 4,000 sinh viên có quyền truy cập. Những sinh viên chủ động và thành tích cao dùng nó nhiều hơn. Đó là những gì việc làm cho một công cụ sẵn có mang lại.
 
 Thước đo kết quả đứng vững là chất lượng bản sửa cộng với hiệu suất trễ khi không có AI. Nhiều lần nộp lại trong cùng một ngày là một dấu vết dùng được để biết một sinh viên có tham gia hay không. Chúng không phải bằng chứng rằng có điều gì đã được học.
 

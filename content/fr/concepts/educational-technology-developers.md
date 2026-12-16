@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Les développeurs de technologie éducative"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -47,7 +47,7 @@ Le rôle se distingue aussi de ses voisins. Le [[learning-design|conception péd
 
 ## Qui construit l'IA éducative
 
-**Des laboratoires de recherche bâtissant une infrastructure publique.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] a été construit à l'UC Berkeley comme le premier système de tutorat adaptatif entièrement à code ouvert fondé sur des principes de [[intelligent-tutoring|STI]] : une base de code sous licence MIT assortie d'une bibliothèque d'algèbre sous licence Creative Commons, d'une estimation de maîtrise par [[knowledge-tracing|traçage bayésien des connaissances]], d'une infrastructure de tests A/B et d'une prise en charge de LTI. Sa raison d'exister est une décision de conception — des plates-formes propriétaires avaient cantonné la recherche sur l'[[adaptive-learning|apprentissage adaptatif]] à des systèmes fermés — et sa voie d'élaboration en est une autre : 16 créateurs ont produit un cours d'algèbre de niveau collège en six mois, après 2.27 heures de formation.
+**Des laboratoires de recherche bâtissant une infrastructure publique.** OATutor a été construit à l'UC Berkeley comme le premier système de tutorat adaptatif entièrement à code ouvert fondé sur des principes de [[intelligent-tutoring|STI]] : une base de code sous licence MIT assortie d'une bibliothèque d'algèbre sous licence Creative Commons, d'une estimation de maîtrise par [[knowledge-tracing|traçage bayésien des connaissances]], d'une infrastructure de tests A/B et d'une prise en charge de LTI. Sa raison d'exister est une décision de conception — des plates-formes propriétaires avaient cantonné la recherche sur l'[[adaptive-learning|apprentissage adaptatif]] à des systèmes fermés — et sa voie d'élaboration en est une autre : 16 créateurs ont produit un cours d'algèbre de niveau collège en six mois, après 2.27 heures de formation.
 
 **Les bâtisseurs de modèles.** [[learnlm-improving-gemini-learning|LearnLM Team (2025)]] reformule l'amélioration d'un modèle pour l'apprentissage comme un [[prompt-engineering|suivi d'instructions pédagogiques]] : le comportement est fixé par application au moyen d'instructions système, plutôt que par une définition unique de la [[pedagogy|pédagogie]], et des experts relecteurs l'ont préféré de +31% à GPT-4o et de +13% à Gemini de base. Le point pratique est que la pédagogie est trop dépendante du contexte pour être définie globalement ; la capacité utile est l'adhésion aux instructions qu'un développeur écrit, mesurée par des scénarios au niveau de la conversation plutôt que par des [[benchmark|repères]] à tour unique.
 

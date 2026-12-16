@@ -1,7 +1,7 @@
 ---
 title: "تحلیل‌رفتگی مهارت (Deskilling)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T16:50:30-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/deskilling"
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -85,7 +85,7 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim و همکاران (2026)]] این مسئله را در [[medical-education|آموزش پزشکی]] به‌جای سوءاستفاده، طبقه‌بندی نادرست می‌نامند و شکست را به تحلیل‌رفتگی، هرگز-مهارت‌نیابی و بد-مهارت‌یابی تقسیم می‌کنند. چارچوب SCAN آن‌ها می‌پرسد یک تکلیف معین کدام حالت تعامل را می‌تواند تحمل کند، که تصمیم را در سطح شخص و تکلیف قرار می‌دهد نه در سطح کوهورت.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila و همکاران (2023)]] این حلقه را درون یک شرکت حسابداری دنبال می‌کنند. نرم‌افزار تفاوت‌های استهلاک را بی‌صدا انجام می‌داد، حسابداران توان محاسبهٔ آن را از دست دادند، و پایایی و نه شکست محرک این فقدان بود: سامانه درست بود، پس هیچ‌کس بررسی نمی‌کرد، و بررسی تحلیل رفت. روایت آن‌ها از چاره‌ها همانی است که برای طراحی اهمیت دارد، زیرا هدایت آگاهانه پس از تأخیر سود می‌دهد در حالی که اتکا اکنون سود می‌دهد، پس هر جا چیزی در برابر آن نایستد، حلقهٔ سریع بار را برمی‌دارد.
+Rinta-Kahila و همکاران (2023) این حلقه را درون یک شرکت حسابداری دنبال می‌کنند. نرم‌افزار تفاوت‌های استهلاک را بی‌صدا انجام می‌داد، حسابداران توان محاسبهٔ آن را از دست دادند، و پایایی و نه شکست محرک این فقدان بود: سامانه درست بود، پس هیچ‌کس بررسی نمی‌کرد، و بررسی تحلیل رفت. روایت آن‌ها از چاره‌ها همانی است که برای طراحی اهمیت دارد، زیرا هدایت آگاهانه پس از تأخیر سود می‌دهد در حالی که اتکا اکنون سود می‌دهد، پس هر جا چیزی در برابر آن نایستد، حلقهٔ سریع بار را برمی‌دارد.
 
 ## شکاف اندازه‌گیری
 

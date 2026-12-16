@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: "سکوی فناوری آموزشی (Edtech Platform)"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/edtech-platform"
 source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -15,7 +15,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -26,7 +26,7 @@ ai_assist:
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
-> **سکوی فناوری آموزشی** — سامانه‌های دیجیتال، سامانه‌های مدیریت یادگیری (LMS)، سامانه‌های آموزش و محیط‌های [[online-teaching-and-learning|یادگیری آنلاین]] که AI از راه آن‌ها به یادگیرندگان و مربیان می‌رسد. در [[ai-education|AI در آموزش]]، سکو همان *لایهٔ زیرساختی* است که تعیین می‌کند آیا یک توانمندی AI به دانشجویان می‌رسد، چگونه مستقر می‌شود (باز در برابر اختصاصی، یکپارچه در برابر مستقل)، و چه کسی می‌تواند به آن دسترسی داشته باشد، آن را تطبیق دهد و ارزیابی کند. پژوهش سکوها را از زوایای متعدد بررسی می‌کند: طراحی آن‌ها، قیدهای پذیرش و درگیری، حکمرانی نهادی، و پیامدهای برابری‌شان.([[access-not-enough-ai-tutoring-2026|Robinson و همکاران، 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos و همکاران، 2023]])
+> **سکوی فناوری آموزشی** — سامانه‌های دیجیتال، سامانه‌های مدیریت یادگیری (LMS)، سامانه‌های آموزش و محیط‌های [[online-teaching-and-learning|یادگیری آنلاین]] که AI از راه آن‌ها به یادگیرندگان و مربیان می‌رسد. در [[ai-education|AI در آموزش]]، سکو همان *لایهٔ زیرساختی* است که تعیین می‌کند آیا یک توانمندی AI به دانشجویان می‌رسد، چگونه مستقر می‌شود (باز در برابر اختصاصی، یکپارچه در برابر مستقل)، و چه کسی می‌تواند به آن دسترسی داشته باشد، آن را تطبیق دهد و ارزیابی کند. پژوهش سکوها را از زوایای متعدد بررسی می‌کند: طراحی آن‌ها، قیدهای پذیرش و درگیری، حکمرانی نهادی، و پیامدهای برابری‌شان.([[access-not-enough-ai-tutoring-2026|Robinson و همکاران، 2026]]) (Pardos و همکاران، 2023)
 
 ## پرسش‌هایی برای تأمل
 
@@ -69,7 +69,6 @@ ai_assist:
 ### مدل سکو مهم است: باز در برابر اختصاصی
 
 - **سکوهای اختصاصی** موانعی برای پژوهش می‌سازند: پژوهشگرانی که می‌خواهند آزمایش‌های [[adaptive-learning|یادگیری انطباقی]] را تکرار یا گسترش دهند غالباً به شمار اندکی سکوی بسته محدود می‌شوند.
-- **سکوهای باز** این مانع را پایین می‌آورند. **OATutor** نخستین سامانهٔ آموزش انطباقی منبع‌باز ساخته‌شده بر اصول ITS است — کدپایه‌ای با مجوز MIT با کتابخانهٔ محتوای جبر Creative Commons، برآورد تسلط با [[knowledge-tracing|ردیابی دانش]]، و آزمون A/B درون‌ساخت — که به پژوهشگران اجازه می‌دهد انشعاب بگیرند، آزمایش کنند و کل سامانهٔ سرتاسری را منتشر کنند.([[oatutor-open-source-adaptive-tutor-2023|Pardos و همکاران، 2023]])
 - **شفافیت پیش‌پرداخت شده است.** در همان ممیزی 48 سیاست سکو، جمع‌آوری داده و اشتراک‌گذاری با ثالث نسبتاً خوب افشا شده بود در حالی که افشای مربوط به AI و پاسخ‌گویی عقب مانده بود، و 16 سکو از 48 سکو (33%) هیچ افشای معناداری دربارهٔ AI نکردند با وجود قابلیت‌های دیدنی AI ([[edtech-privacy-deferral-2026|Nair و Greenstadt، 2026]]).
 
 - **بازبودن به‌صورت پذیرش ظاهر می‌شود، نه فقط به‌عنوان تسهیل پژوهش.** در 43 مطالعهٔ AI درون سامانه‌های مدیریت یادگیری، Moodle میزبان 44.4% پیاده‌سازی‌ها بود، که نویسندگان آن را به APIهای REST و پشتیبانی LTI آن نسبت می‌دهند؛ Canvas و Blackboard بیشتر از راه APIهای تحلیلی سازمانی وارد شدند ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha و همکاران، 2026]]).
@@ -96,7 +95,7 @@ ai_assist:
 
 1. **برای پذیرش طراحی کنید، نه فقط برای توانمندی.** اثربخشی یک سکو به این بستگی دارد که یادگیرندگان واقعاً با آن درگیر شوند؛ ساختارهای پشتیبان، آشناسازی و زمان‌بندی به‌اندازهٔ خود AI مهم‌اند.([[access-not-enough-ai-tutoring-2026|Robinson و همکاران، 2026]])
 2. **ساختار سکو را اهرم برابری بدانید.** اینکه چه کسی از یک سکو بهره می‌برد به دسترسی، زیرساخت و قیدهای درگیری بستگی دارد — طراحی سکو باید از دریچهٔ [[equity-in-ai-education|برابری]] بررسی شود.([[access-not-enough-ai-tutoring-2026|Robinson و همکاران، 2026]])
-3. **برای پژوهش سکوهای باز و تکرارپذیر را ترجیح دهید.** سکوهای منبع‌باز مانند OATutor پژوهش تکرارپذیر یادگیری انطباقی و یک پایهٔ شواهد مشترک را ممکن می‌کنند.([[oatutor-open-source-adaptive-tutor-2023|Pardos و همکاران، 2023]])
+3. **برای پژوهش سکوهای باز و تکرارپذیر را ترجیح دهید.** سکوهای منبع‌باز مانند OATutor پژوهش تکرارپذیر یادگیری انطباقی و یک پایهٔ شواهد مشترک را ممکن می‌کنند.(Pardos و همکاران، 2023)
 4. **سکوهای AIبومی را با حکمرانی و کران طراحی کنید.** معماری حریم‌اول، کمینه‌سازی داده، لاگ‌های بازبینی‌پذیر و دسترسی نقش‌محور حیاتی‌اند هنگامی که سکوها یکپارچه با AI می‌شوند — و به [[privacy|حریم خصوصی]] و [[governance|حکمرانی]] پیوند می‌خورند.([[ai-lms-middle-school-longitudinal|Etchie و همکاران، 2026]])
 حریم خصوصی می‌تواند در خط لوله ساخته شود نه در سیاست: آشکارساز حادثهٔ کلاسی که بر مسیرهای وضعیت بی‌نام آموزش دیده است نشانه‌های چهره و ظاهر کودکان را از سامانه بیرون نگه می‌دارد، هرچند هر روشی در انتقال zero-shot به کلاس‌های واقعی دقت از دست داد، جایی که بهترین دقت مدل پیشنهادی 63.41% بود ([[privacy-aware-classroom-incident-recognition-2026|Parmar و همکاران (2026)]]).
 5. **توصیه‌ها را به زبان حوزهٔ معلم توضیح دهید.** قابلیت‌های AI یک سکو هنگامی اعتماد و پذیرش می‌کسب می‌کنند که توضیحاتشان فهم‌پذیر و پداگوژیک‌طور معنادار باشند: در آزمایشی درون‌آزمودنی با ابزار توصیهٔ گروه‌بندی AI (GrouPer)، [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor و همکاران (2025)]] یافتند توضیحات حوزه‌محور بیان‌شده به زبان برنامهٔ درسی، فهم‌پذیری، اعتماد و پذیرش معلمان را به‌طور معناداری بیش از توضیحات خام اهمیت ویژگی افزایش دادند — و استفادهٔ واقعی در کلاس هنوز برای پذیرش کامل مهم بود.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor و همکاران، 2025]])

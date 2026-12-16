@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: 教育科技開發者
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -20,7 +20,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -42,7 +42,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## 誰在建構教育中的 AI
 
-**建構公共基礎設施的研究實驗室。** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] 在 UC Berkeley 開發，是第一個依[[intelligent-tutoring|ITS]]原則打造、完全開源的適性個別指導系統：MIT 授權的程式庫、Creative Commons 的代數教材庫、[[knowledge-tracing|貝氏知識追蹤]]的精熟度估計、A/B 測試基礎設施與 LTI 支援。它存在的理由本身就是一項設計決定——專有平台曾把[[adaptive-learning|適性學習]]研究侷限在封閉系統裡——它的內容編寫途徑也是：16 位編寫者在接受 2.27 小時訓練之後，於六個月內完成一門 College Algebra 課程。
+**建構公共基礎設施的研究實驗室。** OATutor 在 UC Berkeley 開發，是第一個依[[intelligent-tutoring|ITS]]原則打造、完全開源的適性個別指導系統：MIT 授權的程式庫、Creative Commons 的代數教材庫、[[knowledge-tracing|貝氏知識追蹤]]的精熟度估計、A/B 測試基礎設施與 LTI 支援。它存在的理由本身就是一項設計決定——專有平台曾把[[adaptive-learning|適性學習]]研究侷限在封閉系統裡——它的內容編寫途徑也是：16 位編寫者在接受 2.27 小時訓練之後，於六個月內完成一門 College Algebra 課程。
 
 **模型建構者。** [[learnlm-improving-gemini-learning|LearnLM 團隊（2025）]]把「為學習改良模型」重新界定為[[prompt-engineering|教學指令遵循]]：行為是透過系統指令按應用逐一套定，而不是由一個固定的[[pedagogy|教學法]]定義決定；專家審閱者對它的偏好比 GPT-4o 高 +31%，比基礎 Gemini 高 +13%。實務上的重點是：教學法太依賴脈絡，無法全域定義；真正有用的能力是遵循開發者所寫指令的程度，而這要用對話層級的情境來衡量，而不是單輪[[benchmark|基準]]。
 

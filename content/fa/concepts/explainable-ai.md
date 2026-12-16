@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی توضیح‌پذیر (Explainable AI)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T16:40:54-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -14,7 +14,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,7 +41,7 @@ ai_assist:
 
 ## توضیح موضوع درسی در برابر توضیح تصمیم سامانه
 
-سهم بنیان‌گذار این حوزه — [[xai-education-framework|چارچوب XAI-ED]] (Khosravi et al., 2022) — اصرار دارد که آموزش نیازهای توضیح‌پذیری *متمایزی* فراتر از XAI عام‌منظوره دارد. مهم‌ترین آن‌ها شکاف میان دو هدف توضیح است:
+سهم بنیان‌گذار این حوزه — چارچوب XAI-ED (Khosravi et al., 2022) — اصرار دارد که آموزش نیازهای توضیح‌پذیری *متمایزی* فراتر از XAI عام‌منظوره دارد. مهم‌ترین آن‌ها شکاف میان دو هدف توضیح است:
 
 - **توضیح‌های موضوع درسی** *محتوا* را روشن می‌کنند: چرا یک راهنما به یک [[misconceptions|تصور نادرست]] می‌پردازد، چرا پاسخی نادرست است، چگونه یک نتیجهٔ فیزیک از اصول پیروی می‌کند. این‌ها توضیح‌های [[pedagogy|پداگوژیک]] هستند که از [[scaffolding|داربست‌بندی]]، [[feedback|بازخورد]] و [[metacognition|فراشناخت]] پشتیبانی می‌کنند.
 - **توضیح‌های تصمیم سامانه** *مدل* را روشن می‌کنند: چرا این فعالیت به این یادگیرنده اختصاص یافت، چرا سامانه پیش‌بینی می‌کند این دانشجو در معرض خطر است، چه شواهدی از یک پیش‌بینی ردیابی دانش یا [[learning-analytics|تحلیل یادگیری]] پشتیبانی می‌کند. این‌ها توضیح‌های شفافیت‌بخش هستند که از [[trust-calibration|تنظیم اعتماد]]، [[bias-mitigation|کاهش سوگیری]] و پاسخ‌گویی پشتیبانی می‌کنند.
@@ -96,7 +96,7 @@ Kainth (2026) استدلال می‌کند که قابل‌چالش‌بودن �
 
 یک توصیه‌گر می‌تواند توضیح داشته باشد و همچنان در ادعایی که قرار بود از آن پشتیبانی کند شکست بخورد: روی گزارش‌های تک‌درس Moodle، توضیح‌های مسیرمحور و ضدواقعی کیفیت رتبه‌بندی را بالا نگه داشتند در حالی که سوگیری محبوبیت در سطح فهرست پس از آموزش انصاف و بازچینش تنوع پایدار ماند، و پایداری ضدواقعی فقط به‌طور متوسط برقرار بود ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). نام بردن ویژگی‌های پشت یک توصیه هیچ چیزی دربارهٔ منصفانه بودن مخزنی که از آن کشیده شده نمی‌گوید.
 
-آزمون این نیست که به یک توضیح اعتماد می‌شود یا نه، بلکه این است که آیا امکان اصلاح را فراهم می‌کند. [[explanations-reduce-overreliance-decision-2023|Vasconcelos و همکاران (2023)]] یک ناحیهٔ برجسته‌شده را با یک استدلال نوشتاری مقایسه کردند و یافتند برجسته‌سازی اتکای بیش‌ازحد را در یک تکلیف متوسط 1.63 نمره و در تکلیف سخت 1.632 نمره کاهش داد، با خطای برجسته که اتکای بیش‌ازحد را در شرایط سخت به میانگین 0% رساند؛ توضیح مسیر نوشتاری، که شرکت‌کنندگان آن را ترجیح می‌دادند، کمتر جابه‌جا شد. کیفیت توضیح در اینجا سنجش‌پذیری در برابر مورد است، نه روانی استدلال.
+آزمون این نیست که به یک توضیح اعتماد می‌شود یا نه، بلکه این است که آیا امکان اصلاح را فراهم می‌کند. Vasconcelos و همکاران (2023) یک ناحیهٔ برجسته‌شده را با یک استدلال نوشتاری مقایسه کردند و یافتند برجسته‌سازی اتکای بیش‌ازحد را در یک تکلیف متوسط 1.63 نمره و در تکلیف سخت 1.632 نمره کاهش داد، با خطای برجسته که اتکای بیش‌ازحد را در شرایط سخت به میانگین 0% رساند؛ توضیح مسیر نوشتاری، که شرکت‌کنندگان آن را ترجیح می‌دادند، کمتر جابه‌جا شد. کیفیت توضیح در اینجا سنجش‌پذیری در برابر مورد است، نه روانی استدلال.
 
 ## آموزش توضیح‌پذیری به‌عنوان عمل پاسخ‌گویی
 
@@ -108,7 +108,6 @@ Kainth (2026) استدلال می‌کند که قابل‌چالش‌بودن �
 
 - **«استنادها یک توضیح را قابل اعتماد می‌کنند.»** استنادها به‌صورت **نشانهٔ اعتبار عمل می‌کنند نه شواهد درستی**: افزودن استناد و نشانه‌های اقتدار به یک رابط مناظره **رها کردن داوری درست به‌سود موضع AI را از 15.0% به 31.8% رساند**. تبار، پاسخ نادرست را متقاعدکننده‌تر کرد، که عکس اثر موردنظر است.
 - **«توضیحی که کاربران را راضی می‌کند سامانه را توضیح داده است.»** همین شکست خوانایی در سوی امنیتی [[automated-assessment|ارزیابی خودکار]] دیده می‌شود: [[humble-prompt-injection-ai-grading-red-team-2026|تیم سرخ Humble (2026)]] دریافت که یک جریان کاری روزمرهٔ نمره‌دهی می‌تواند با دستورهای تزریق‌شده دستکاری شود. روایت باورپذیر و روایت قابل حساب‌رسی دو مصنوع متفاوت‌اند.
-- **«عمل XAI عام به آموزش منتقل می‌شود.»** [[xai-education-framework|چارچوب XAI-ED]] (Khosravi et al., 2022) اصرار دارد که آموزش **نیازهای توضیح‌پذیری متمایزی** فراتر از XAI عام دارد، چون مخاطب آن یادگیرندگانی را در بر می‌گیرد که باید بر پایهٔ توضیح اقدام کنند، نه حساب‌رسانی که باید آن را تأیید کند.
 - **«وفاداری ویژگی‌ای است که بدون کاوش می‌توان ادعا کرد.»** وفاداری سنجیده‌شده نیازمند **حذف ضدواقعی بازه‌های حیاتی روبریک** در کنار نمره‌دهی انسانی است. رسیدن هم‌ترازی توجه-به-روبریک به **78.0% در برابر 41.7% برای GPT-4 با شات صفر و 32.1% برای BERT** نتیجه‌ای مقایسه‌ای از همین نوع کاوش است، نه از ادعایی دربارهٔ تفسیرپذیری.
 
 ## مراجع

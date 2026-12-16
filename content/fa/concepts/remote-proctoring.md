@@ -1,7 +1,7 @@
 ---
 title: "نظارت از راه دور بر آزمون (Remote Proctoring)"
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/remote-proctoring"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -53,7 +53,6 @@ ai_assist:
 - **حریم خصوصی و رضایت.** AIPS پیوسته به تصاویر چهره، الگوهای صدا، [[sensor-and-gaze-analytics|ردیابی نگاه]] و پویایی فشار کلید دسترسی دارد، غالباً از راه پایش پیوستهٔ شنیداری-دیداری. مدیریت داده باید با چارچوب‌هایی مانند GDPR و لایحهٔ PDP هند هم‌خوان باشد و به رضایت روشن و مدیریت امن دادهٔ زیست‌سنجی نیاز دارد. دانشجویان غالباً گزینهٔ اندکی جز پذیرش پایش دارند اگر بخواهند در آزمون شرکت کنند، که این پرسش را پیش می‌آورد که آیا رضایت واقعاً داوطلبانه است.([[privacy|حریم خصوصی]])
 - **مثبت‌های کاذب، اتهام‌های نادرست و اضطراب.** سامانه‌ها ممکن است رفتار بی‌آزار (نگاه به جای دیگر، تغییر وضعیت بدن) را مشکوک علامت بزنند و اعتماد دانشجو را بفرسایند و اتهام‌های نادرست تخلف پدید آورند — به‌ویژه جایی که مراقبان یا آزمون‌دهندگان مهارت کافی ندارند.
 - **استرس و اضطراب آزمون.** در آزمون نظارت‌شده شرکت کردن خودش منبع استرس و اضطراب چشمگیری است. پایش پیوسته، ترس از علامت‌گذاری نادرست و فشار زیر نظر بودن می‌تواند اضطراب آزمون را بالا ببرد و عملکرد را خراب کند — و بر پایهٔ شواهد، دانشجویان مضطرب ممکن است *بیشتر* احتمال توسل به رفتار ناصادقانه داشته باشند، یعنی پایش می‌تواند ضدِ هدف عمل کند. زیر نظر بودن پرتنش است و خود می‌تواند همان رفتار غیراخلاقی را برانگیزد که هدف پیشگیری از آن است.
-- **استدلال صداقت بزرگ‌ترین آزمون را پشت سر نگذاشت.** در چهار موج و 1,760 دانشجو در 105 درس، نظارت اضطراب آزمون را بالا برد (β = 0.60، p < 0.001) اما بر وسوسهٔ تقلب، دشواری ادراک‌شده یا نمره‌ها هیچ اثری نداشت، پس هزینهٔ پایش با بازدارندگی جبران نشد ([[conijn-fear-big-brother-proctored-exams-2022|Conijn و همکاران (2022)]]).
 - **برابری و شکاف دیجیتال.** وابستگی به دستگاه، اینترنت ناپایدار، نور و تنوع سخت‌افزاری دانشجویان روستایی و کم‌پهناباند را نامتناسب زیان می‌زند؛ دقت مدل می‌تواند در میان گروه‌های جمعیتی و محیط‌ها متفاوت باشد و خطر علامت‌گذاری ناعادلانه را ایجاد کند.([[digital-divide|شکاف دیجیتال]])، [[equity-in-ai-education|برابری]] یک مرور دامنه‌ای نظارت در ارزیابی [[nursing-education|پرستاری]] نشان می‌دهد این یک مورد حاشیه‌ای نیست: چهار مطالعه از شش مطالعهٔ شامل‌شده مشکلات اتصال اینترنت را گزارش کردند، یکی قطع برق برنامه‌ریزی‌شده همراه با بسته‌های دادهٔ محدود را، و ناسازگاری دستگاه، خطای افزونهٔ مرورگر و اسکن‌های محیطی ناموفق امری روزمره بود — پس نابرابری زیرساختی، نه فقط سوگیری مدل، تعیین می‌کند چه کسی اصلاً می‌تواند ارزیابی شود.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana و همکاران، 2026]])
 - **شکاف‌های تشخیص و مسابقهٔ تسلیحات.** جعل هویت (پوشاندن با عکس/ویدئو)، استفاده از مرورگر و کپی-پیست همچنان به‌سختی قابل تشخیص‌اند؛ دقت تشخیص به محدودیت‌های مجموعه‌داده، ارزیابی تک‌مدلی و شکاف‌های بازتولیدپذیری محدود است. نظارت صداقت را کامل حل نمی‌کند و می‌تواند حس امنیت کاذب بسازد.
 - AI پوشیدنی همان نشانهٔ رفتاری‌ای را که نظارت بدان وابسته است از میان برمی‌دارد: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin و همکاران (2026)]] استدلال می‌کنند عینک‌های AI، هدفون‌ها و سمعک‌های مجهز به AI کمک پنهانی را بدون هیچ جابه‌جایی نگاه، جابه‌جایی توجه یا نشانهٔ وضعیت بدن فراهم می‌کنند، پس نظارت و [[cognitive-surrender|تسلیم]] دستگاه نشانه‌هایی را که بر آن‌ها تکیه دارند از دست می‌دهند.

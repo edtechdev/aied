@@ -1,7 +1,7 @@
 ---
 title: オープンソース
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [agentic-ai, ai-education, curriculum-design]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [open-education, intelligent-tutoring, llm-training-and-fine-tuning, adaptive-learning, edtech-platform, privacy, regulation, governance, agentic-ai, automated-assessment, benchmark, knowledge-tracing, rag, pedagogical-safety, sustainability, research-methods-aied, writing-education, academic-integrity, educational-technology-developers]
-connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, oatutor-open-source-adaptive-tutor-2023, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026]
+connected_articles: [shen-sustainable-ai-knowledge-base-cs-education-2026, singh-eduqwen-pedagogical-rl-2026, lata-ferpa-compliant-local-llm-autograder, programming-its, aiawe-automated-writing-evaluation, stanbkt-bayesian-knowledge-tracing, zhao-deeptutor-agentic-personalized-tutoring-2026, vismatic-secure-sandbox-cs-education, kar-mathbuddy-affective-math-tutoring-2025, cdpk-pedagogy-benchmark-llms, astra-multi-agent-tutoring-benchmark-2026, mllm-scientific-visualization-literacy, iks-instruct-dataset-indian-knowledge, aied-carbon-footprint-reporting, egai-power-systems-education, mooc-to-maic, agentic-ai-education-scoping-review, yu-academiclaw-student-challenges-ai-agents-2026, omniedu-open-educational-foundation-models-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -53,7 +53,7 @@ OmniEdu は重みだけでなくパイプライン全体を公開しています
 
 ## オープンなツール、家庭教師、研究インフラ
 
-オープンなコードの最も明快な事例は再現です。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]——ITS の原則に基づいて構築された最初の完全にオープンな適応的チューリングシステム——は、**MIT ライセンスのコードベース**を OpenStax の代数教科書からの**クリエイティブ・コモンズ（CC BY）のコンテンツライブラリ**と対にし、加えて[[knowledge-tracing|知識トレーシング]]、A/B テスト、LTI サポートを備えています。その明示的なデザイン目標は、研究者が実験を実行し、次にエンドツーエンドのフレームワーク、コンテンツ、プラットフォーム全体をリポジトリのリンクとして公開できるようにすることです。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]は、手法の層で同じ議論を展開し、期待値最大化による点推定を完全なベイズ推論（HMC、変分推論、Pathfinder、最適化）に置き換え、適応的な介入の A/B 比較が依存する不確実性を露出させるオープンな Python パッケージを提供します。[[deeptutor]]は、トレース・フォレスト型の学習者メモリを備えた完全な[[agentic-ai|エージェント化]]したチューリングフレームワークを公開しています——Apache 2.0 で、2026 年末までには、論文がベンチマークしたパイプラインだけでなく完全な学習ワークスペースを備えます——そして[[mooc-to-maic|MAIC]]の教室生成器 OpenMAIC は、それを評価する研究とともに MIT で提供されるので、コースは読まれるためだけでなく、生成し自己ホストし検査することができます。[[vismatic-secure-sandbox-cs-education|VISMATIC]]は、過程指向の監視のためのコンテナ化されたサンドボックスを公開しており、他の教育機関はベンダー版ではなく、インテグリティのモデルそのものを採用できます。オープンなコードは透明性の負担も負います。[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]の情動を認識するチューリングのプロンプトのスクリプトは、検査とさらなる[[llm-training-and-fine-tuning|教授法的な訓練]]の仕事のために公開されています。オープンなインフラは、教育エージェントが何をすべきかの基準点を定めます。このナレッジベースの[[agentic-ai-education-scoping-review|474 件のエージェント AI 研究のスコーピングレビュー]]は、急成長中のオープンソースのエージェントプロジェクトをその「フロンティア・エージェントのパラダイム」ベンチマークとして用い、教育システムが今なお、統治されたツールのオーケストレーション、持続的なメモリ、長期の計画、監査可能な行動を欠いていることを見出しています。
+オープンなコードの最も明快な事例は再現です。OATutor——ITS の原則に基づいて構築された最初の完全にオープンな適応的チューリングシステム——は、**MIT ライセンスのコードベース**を OpenStax の代数教科書からの**クリエイティブ・コモンズ（CC BY）のコンテンツライブラリ**と対にし、加えて[[knowledge-tracing|知識トレーシング]]、A/B テスト、LTI サポートを備えています。その明示的なデザイン目標は、研究者が実験を実行し、次にエンドツーエンドのフレームワーク、コンテンツ、プラットフォーム全体をリポジトリのリンクとして公開できるようにすることです。[[stanbkt-bayesian-knowledge-tracing|StanBKT]]は、手法の層で同じ議論を展開し、期待値最大化による点推定を完全なベイズ推論（HMC、変分推論、Pathfinder、最適化）に置き換え、適応的な介入の A/B 比較が依存する不確実性を露出させるオープンな Python パッケージを提供します。[[deeptutor]]は、トレース・フォレスト型の学習者メモリを備えた完全な[[agentic-ai|エージェント化]]したチューリングフレームワークを公開しています——Apache 2.0 で、2026 年末までには、論文がベンチマークしたパイプラインだけでなく完全な学習ワークスペースを備えます——そして[[mooc-to-maic|MAIC]]の教室生成器 OpenMAIC は、それを評価する研究とともに MIT で提供されるので、コースは読まれるためだけでなく、生成し自己ホストし検査することができます。[[vismatic-secure-sandbox-cs-education|VISMATIC]]は、過程指向の監視のためのコンテナ化されたサンドボックスを公開しており、他の教育機関はベンダー版ではなく、インテグリティのモデルそのものを採用できます。オープンなコードは透明性の負担も負います。[[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]]の情動を認識するチューリングのプロンプトのスクリプトは、検査とさらなる[[llm-training-and-fine-tuning|教授法的な訓練]]の仕事のために公開されています。オープンなインフラは、教育エージェントが何をすべきかの基準点を定めます。このナレッジベースの[[agentic-ai-education-scoping-review|474 件のエージェント AI 研究のスコーピングレビュー]]は、急成長中のオープンソースのエージェントプロジェクトをその「フロンティア・エージェントのパラダイム」ベンチマークとして用い、教育システムが今なお、統治されたツールのオーケストレーション、持続的なメモリ、長期の計画、監査可能な行動を欠いていることを見出しています。
 
 [[zhao-deeptutor-agentic-personalized-tutoring-2026|DeepTutor]]は公開済みインフラの事例です。Apache 2.0 で、2026 年末には v1.6 を超え、同じ機能を `deeptutor` CLI、検査可能なトレース・フォレスト、EduHub のスキル配布を通じて提供しており、論文だけに留まるものではありません。
 
@@ -65,13 +65,12 @@ OmniEdu は重みだけでなくパイプライン全体を公開しています
 
 オープンな教育資源にはそれ自身のページ、[[open-education|オープンな教育]]があります。そこでの論拠はインフラ的ではなく、教育学的でライセンスに導かれたものだからです。このページに属するのは、二つの開放性が出会う継ぎ目であり、それは見た目より狭いものです。
 
-その継ぎ目はライセンスの両立性という制約です。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]は、MITライセンスのコードベースをOpenStaxの代数教科書のCC BYコンテンツライブラリと対にしており、コードの条件とコンテンツの条件はデザインによって両立可能に保たれなければならず、一方の寛容なライセンスが他方を供給するわけではありません。継ぎ目はまた、公然とライセンスされたコーパスがオンプレミスのシステムを合法的に動かす条件になるときにも現れます。[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]は82点のOER文書を12 GBの民生GPU上のナレッジベースアシスタントに索引化しており、その話全体は教科書についての論拠ではなく、量子化、[[hallucination-risk|幻覚]]、来歴についてのオープンソースの話です。
+その継ぎ目はライセンスの両立性という制約です。OATutorは、MITライセンスのコードベースをOpenStaxの代数教科書のCC BYコンテンツライブラリと対にしており、コードの条件とコンテンツの条件はデザインによって両立可能に保たれなければならず、一方の寛容なライセンスが他方を供給するわけではありません。継ぎ目はまた、公然とライセンスされたコーパスがオンプレミスのシステムを合法的に動かす条件になるときにも現れます。[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]は82点のOER文書を12 GBの民生GPU上のナレッジベースアシスタントに索引化しており、その話全体は教科書についての論拠ではなく、量子化、[[hallucination-risk|幻覚]]、来歴についてのオープンソースの話です。
 
 このページがしないのは、資源そのものを論じることです。機械が書いた教科書が既定でオープンであるか、ライセンスが生成されたリミックスを生き延びるか、オープンな教育学が測定可能な何かを教えるかは、[[open-education|オープンな教育]]の問いであり、この分野の現在の文献が実際に扱っている問いでもあります。
 
 ## 便益と負担
 
-- **便益。** ローカルなホスティングによるデータ主権と規制の遵守（[[privacy|プライバシー]]、[[regulation|規制]]）。コストの管理——ローカルな推論にはクエリごとの費用がなく、オープンなモデルは価格のごく一部で独自の品質に接近します（[[singh-eduqwen-pedagogical-rl-2026|Singh (2026)]]）。再現可能性——フレームワーク、プロンプト、コンテンツ、データを論文とともに出荷できます（[[oatutor-open-source-adaptive-tutor-2023|Pardos (2023)]]、[[astra-multi-agent-tutoring-benchmark-2026|Oyelere (2026)]]）。[[governance|組織的な統治]]の下での監査可能性と安全性の審査。そして、特定の[[pedagogy|教授法]]や特定の共同体のナレッジベースに合わせてファインチューニングする能力（[[iks-instruct-dataset-indian-knowledge|Singaravelu et al. (2026)]]）。
 - **負担。** ローカルなホスティングには、多くの教育機関が持たないハードウェアと専門知識が必要です。品質と[[pedagogical-safety|安全性]]は、箱から出して保証されているわけではありません——オープンなモデルは特定のリテラシーで人間のベースラインに及ばないことがあり（[[mllm-scientific-visualization-literacy|Do et al. (2026)]]）、量子化は緩和されなければ幻覚率を高めます（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）。誰かが公開後にシステムを保守しなければなりません（[[programming-its|Deriyeva (2026)]]は、小人数の博士課程の学生チーム、進行中のセキュリティの露出、そして相当のコンプライアンス負担を記録しています）。そして、オープンなライセンスは許可であり、動作する製品ではありません——公開されたシステムを使い続けられるようにする保守は、それを構築した[[educational-technology-developers|教育技術の開発者]]に落ちかかり、その資金とインセンティブが、助成金が尽きたとき教育機関が継承するものが、フォーク可能なリポジトリ、保守された製品、あるいはそのどちらでもないものかを決めます。
 
 ## 開放性を実践に移す

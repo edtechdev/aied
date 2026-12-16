@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T20:16:11-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
@@ -85,7 +85,7 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim एट अल. (2026)]] [[medical-education|चिकित्सा शिक्षा]] में समस्या का नाम दुरुपयोग के बजाय गलत वर्गीकरण रखते हैं, और विफलता को डी-स्किलिंग, नेवर-स्किलिंग और मिस-स्किलिंग में बाँटते हैं। उनका SCAN ढाँचा पूछता है कि कोई दिया गया कार्य किस अंतःक्रिया मोड को सह सकता है, जो निर्णय को समूह के बजाय व्यक्ति और कार्य के स्तर पर रखता है।
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila एट अल. (2023)]] एक लेखा फर्म के भीतर इस लूप का पता लगाते हैं। सॉफ़्टवेयर मूल्यह्रास-अंतरों को चुपचाप संभालता रहा, लेखाकार उन्हें गणना करने की क्षमता खोते गए, और हानि को विफलता नहीं, विश्वसनीयता ने चलाया: प्रणाली सही थी, इसलिए किसी ने जाँचा नहीं, और जाँच क्षीण हो गई। उनका उपाय-विवरण डिज़ाइन के लिए सबसे महत्वपूर्ण है, क्योंकि सचेत संचालन देर से फल देता है जबकि निर्भरता अभी फल देती है, इसलिए जहाँ कोई प्रतिकूल भार न हो वहाँ तेज़ लूप बोझ उठा लेता है।
+Rinta-Kahila एट अल. (2023) एक लेखा फर्म के भीतर इस लूप का पता लगाते हैं। सॉफ़्टवेयर मूल्यह्रास-अंतरों को चुपचाप संभालता रहा, लेखाकार उन्हें गणना करने की क्षमता खोते गए, और हानि को विफलता नहीं, विश्वसनीयता ने चलाया: प्रणाली सही थी, इसलिए किसी ने जाँचा नहीं, और जाँच क्षीण हो गई। उनका उपाय-विवरण डिज़ाइन के लिए सबसे महत्वपूर्ण है, क्योंकि सचेत संचालन देर से फल देता है जबकि निर्भरता अभी फल देती है, इसलिए जहाँ कोई प्रतिकूल भार न हो वहाँ तेज़ लूप बोझ उठा लेता है।
 
 ## माप की खाई
 

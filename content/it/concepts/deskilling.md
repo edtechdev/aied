@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T19:43:48-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -85,7 +85,7 @@ Il loro quarto studio complica la rassicurazione. Quando interrogati direttament
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] rinominano il problema nell'[[medical-education|educazione medica]] come classificazione errata più che uso improprio, e dividono il fallimento in *de-skilling*, *never-skilling* e *mis-skilling*. Il loro framework SCAN chiede quale modalità di interazione un dato compito possa sopportare, il che mette la decisione al livello della persona e del compito più che della coorte.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] tracciano il circuito dentro un singolo studio contabile. Il software gestiva in silenzio i differenziali di ammortamento, i contabili persero la capacità di calcolarli, e a guidare la perdita fu l'affidabilità anziché il fallimento: il sistema aveva ragione, quindi nessuno controllava, e il controllo si atrofizzò. La loro descrizione dei rimedi è quella che conta per la progettazione, perché la conduzione consapevole paga dopo un ritardo mentre l'affidamento paga subito, quindi ovunque nulla faccia da contrappeso il circuito veloce si assume il carico.
+Rinta-Kahila et al. (2023) tracciano il circuito dentro un singolo studio contabile. Il software gestiva in silenzio i differenziali di ammortamento, i contabili persero la capacità di calcolarli, e a guidare la perdita fu l'affidabilità anziché il fallimento: il sistema aveva ragione, quindi nessuno controllava, e il controllo si atrofizzò. La loro descrizione dei rimedi è quella che conta per la progettazione, perché la conduzione consapevole paga dopo un ritardo mentre l'affidamento paga subito, quindi ovunque nulla faccia da contrappeso il circuito veloce si assume il carico.
 
 ## Il divario nella misurazione
 

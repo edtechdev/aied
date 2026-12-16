@@ -1,7 +1,7 @@
 ---
 title: 동기
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-10T21:18:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learners, self-directed-learning, self-determination-theory, student-experience, student-engagement, affective-computing, affective-tutoring, cognitive-offloading, self-regulated-learning, teacher-role, ai-education, framing-ai-use-for-students, social-emotional-learning, reflection]
-connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, self-efficacy-tutoring-learning, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, tts-dialogue-lessons-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-school-genai-acceptance-tam-physics-2026, liu-ai-assistance-reduces-persistence-2026, jansen-argumentative-writing-feedback-receptivity-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, cui-motivation-roles-metacognitive-genai-2026, lee-wu-gender-motivation-genai-achievement-2026, oby-chatgpt-use-learning-framework-2026, genai-thoughtless-use-self-directed-learning-2026, ai-student-engagement-online-learning-review-2025, chatgpt-perception-online-learning-engagement-2026, genai-student-experiences-uk-he-survey-2026, ai-availability-student-motivation, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, scheu-mobile-chatbot-journaling-motivation-2026, framing-5-percent-problem-teachers-persistence, cen-self-efficacy-favorability-2026, guillen-curriculum-genai-teacher-competence-2026, motivation-shape-future-education-ai-switzerland-china, watanabe-dialogue-format-learner-characteristics-2026, student-perceptions-ai-study-productivity-2026, liang-ai-learning-motivation-sdt-2026, wang-goal-setting-ai-engagement-2026, utility-value-intervention-teach-responsibly-genai-2026, genai-writing-program-primary-l2-motivation-engagement, air-scale-motivations-ai-reading-2026, genai-math-relevance-intervention-2026, genai-learning-motivation-meta-analysis-2026, ai-student-motivation-scoping-review-2026, gai-advocacy-practice-art-education-2026, bassner-performance-learning-dissociation-ai-programming-2026, liu-ai-generated-teacher-feedback-writing-motivation-rct-2026, pan-generative-ai-student-motivation-sdt-review-2026, mekheimer-motivation-ethics-trust-efl-2026, motivational-gain-trumping-cognitive-offloading-2026, bewersdorff-ai-interest-cs-stem-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -41,7 +41,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 ## 들어가며
 
-동기는 교육 연구의 기초적 구성 개념이며, AI in education의 부상은 그것을 더욱 중대하게 만들었습니다. AI 도구는 마찰을 없애 학습을 더 접근 가능하게 만들 수 있지만, 동시에 내재적 동기와 심층 학습을 떠받치는 인지적 노력과 분투를 줄일 수도 있습니다. 이 지식베이스의 글들은 학습자 대면 AI 도구, 교수자 대면 AI 시스템, 그리고 AI가 동기 부여된 행동을 형성하는 심리적 기제 — [[self-determination-theory|self-determination]], [[self-efficacy-tutoring-learning|self-efficacy]], 정서 — 에 걸쳐 동기를 탐구합니다.
+동기는 교육 연구의 기초적 구성 개념이며, AI in education의 부상은 그것을 더욱 중대하게 만들었습니다. AI 도구는 마찰을 없애 학습을 더 접근 가능하게 만들 수 있지만, 동시에 내재적 동기와 심층 학습을 떠받치는 인지적 노력과 분투를 줄일 수도 있습니다. 이 지식베이스의 글들은 학습자 대면 AI 도구, 교수자 대면 AI 시스템, 그리고 AI가 동기 부여된 행동을 형성하는 심리적 기제 — [[self-determination-theory|self-determination]], [[cen-self-efficacy-favorability-2026|self-efficacy]], 정서 — 에 걸쳐 동기를 탐구합니다.
 
 - **[[lee-wu-gender-motivation-genai-achievement-2026|Lee & Wu]]**는 성별과 동기가 GenAI와의 참여에 차이를 낳으며, 구별되는 [[learning-gains|achievement]] 궤적이 나타남을 보입니다.
 
@@ -66,7 +66,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 기관의 생성형 [[educational-policy-ai|AI 정책]] 자체가 [[learners|학습자]]가 평가하는 스트레스 요인입니다. [[gai-advocacy-practice-art-education-2026|Chen(2026)]]은 대학의 생성형 AI 옹호와 교실 실천 사이의 간극이 중국 예술·디자인 학생들 사이에서 도전 평가와 방해 평가를 모두 높였고, [[creativity|창작]] 과정 참여에 상반되는 간접 효과를 낳았으며, 경로 사고는 도전 경로만 증폭시켰다는 것을 발견했습니다.
 
-대화 형식은 전반적인 평가를 개선하지 않고도 동기를 높일 수 있습니다. 고등학교 1학년 학생 222명 가운데, 교사–교사 대화가 구체적 경험이 높은 학습자에게는 교사–학생 형식보다 ARCS 동기를 더 높였으나(b = 0.162, p < .001), 전반적인 평가에서는 유의미하게 더 낮은 점수를 받았습니다(b = -0.126, p = .005)([[tts-dialogue-lessons-learner-characteristics-2026|Watanabe et al. (2026)]]).
+대화 형식은 전반적인 평가를 개선하지 않고도 동기를 높일 수 있습니다. 고등학교 1학년 학생 222명 가운데, 교사–교사 대화가 구체적 경험이 높은 학습자에게는 교사–학생 형식보다 ARCS 동기를 더 높였으나(b = 0.162, p < .001), 전반적인 평가에서는 유의미하게 더 낮은 점수를 받았습니다(b = -0.126, p = .005)([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al. (2026)]]).
 
 동기는 학생들이 도구를 어떻게 틀 짓는지를 규정하며, 그 틀 짓기가 [[metacognition|메타인지적]] 수확을 지닙니다. [[cui-motivation-roles-metacognitive-genai-2026|Cui et al. (2026)]]는 협력자 역할 — 로그의 7.5% — 만이 완전한 메타인지 사슬을 산출했음을 발견했으며, 외재적으로 동기 부여된 학생들은 로그의 64.6%에서 GenAI를 대체 도구로 사용하고 고차원적 연결을 산출하지 못했습니다.
 

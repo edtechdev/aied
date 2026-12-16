@@ -1,7 +1,7 @@
 ---
 title: "Dequalifizierung"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-13T02:09:45-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
@@ -25,7 +25,6 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -90,7 +89,7 @@ Ihre vierte Studie kompliziert die Beruhigung. Direkt gefragt, gaben die Teilneh
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] benennen das Problem in der [[medical-education|medizinischen Ausbildung]] als Fehlklassifikation statt als Missbrauch und teilen das Versagen in De-skilling, Never-Skilling und Mis-Skilling. Ihr SCAN-Rahmenwerk fragt, welchen Interaktionsmodus eine gegebene Aufgabe tragen kann, was die Entscheidung auf die Ebene der Person und der Aufgabe verlagert statt auf die Kohorte.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] verfolgen die Schleife in einer Wirtschaftsprüfungsgesellschaft. Die Software behandelte Abschreibungsdifferenzen stillschweigend; die Buchhalterinnen und Buchhalter verloren die Fähigkeit, sie zu berechnen, und nicht das Versagen, sondern die Zuverlässigkeit trieb den Verlust: Das System lag richtig, also prüfte niemand nach, und das Nachprüfen verkümmerte. Ihre Darstellung der Gegenmittel ist die für das Design entscheidende, denn eine achtsame Begleitung zahlt sich erst mit Verzögerung aus, während das Vertrauen auf das System sofort zahlt — wo nichts gegensteuert, gewinnt die schnelle Schleife.
+Rinta-Kahila et al. (2023) verfolgen die Schleife in einer Wirtschaftsprüfungsgesellschaft. Die Software behandelte Abschreibungsdifferenzen stillschweigend; die Buchhalterinnen und Buchhalter verloren die Fähigkeit, sie zu berechnen, und nicht das Versagen, sondern die Zuverlässigkeit trieb den Verlust: Das System lag richtig, also prüfte niemand nach, und das Nachprüfen verkümmerte. Ihre Darstellung der Gegenmittel ist die für das Design entscheidende, denn eine achtsame Begleitung zahlt sich erst mit Verzögerung aus, während das Vertrauen auf das System sofort zahlt — wo nichts gegensteuert, gewinnt die schnelle Schleife.
 
 ## Die Messlücke
 

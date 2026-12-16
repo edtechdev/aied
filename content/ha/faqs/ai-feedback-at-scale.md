@@ -1,7 +1,7 @@
 ---
 title: "Ta Yaya AI Zai Iya Taimaka Mini in Ba da Amsa Mai Kyau Ga Ɗimbin Ɗalibai?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
@@ -49,7 +49,7 @@ Maʼaunin da yake jaraba shi ne ingancin abin da samfurin ke rubutawa. Shi kuma 
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] sun raba ɗalibai 70 da ke rubuta kasidu na muhawara cikin Farisanci zuwa rukuni uku. [[prompt-engineering|ƙirƙirar prompt]] na jerin tunani ya samar da amsa da aka fi ba da maki mafi girma (M = 12.90) fiye da prompt na zero-shot (M = 11.25, p = .01) da kuma fiye da wani malami mai gogewa (M = 11.20, p = .008). Rukunin jerin tunani bai sake duba kasidunsa da muhimmanci fiye da rukunin amsar malami ba, wanda ya sami ci gaba kwatankwacin. Raʼayi mafi kyau, gyare-gyare iri ɗaya. Idan maʼaunin nasararka shi ne ingancin raʼayi, wannan binciken yana karantawa a matsayin nasara. Idan shi ne abin da ya canza a cikin kasidar, ba haka ba.
 
-Wasu alamomi biyu suna ƙawata gwajin farko da ke tafiya cikin ɓarna, don haka gyara su tun da farko. Gamsuwar ɗalibai ɗaya ne. A cikin gwajin farko na Deakin wanda aka yi a dukan jamiʼar, wanda [[tubino-adachi-ai-automated-feedback-literacy|Tubino da Adachi (2022)]] suka bayar da rahoto, matsakaicin maki mai kyau ya kasance tare da kurakurai da ɗalibai suka nuna, don haka binciken fuskar murmushi ba shaidar daidaito ba ce. Amfani shi ne ɗayan. Kayan aikin Deakin na zaɓi ne, kuma amfani ya kai kusan kashi 13% na ɗaliban digiri na farko da kashi 12% na na gaba, duk da cewa ɗalibai kusan 4,000 suna da damar shiga. Ɗalibai masu himma da nasara sun fi amfani da shi. Abin da bayar da kayan aiki ke saya ke nan.
+Wasu alamomi biyu suna ƙawata gwajin farko da ke tafiya cikin ɓarna, don haka gyara su tun da farko. Gamsuwar ɗalibai ɗaya ne. A cikin gwajin farko na Deakin wanda aka yi a dukan jamiʼar, wanda Tubino da Adachi (2022) suka bayar da rahoto, matsakaicin maki mai kyau ya kasance tare da kurakurai da ɗalibai suka nuna, don haka binciken fuskar murmushi ba shaidar daidaito ba ce. Amfani shi ne ɗayan. Kayan aikin Deakin na zaɓi ne, kuma amfani ya kai kusan kashi 13% na ɗaliban digiri na farko da kashi 12% na na gaba, duk da cewa ɗalibai kusan 4,000 suna da damar shiga. Ɗalibai masu himma da nasara sun fi amfani da shi. Abin da bayar da kayan aiki ke saya ke nan.
 
 Maʼaunin sakamako da ke tsayawa shi ne ingancin gyare-gyare tare da aikin da aka jinkirta ba tare da AI ba. Sake aikawa da yawa a rana ɗaya alama ce da za a iya amfani da ita kan ko ɗalibi ya shiga ko aʼa. Ba su zama shaida cewa an koyi wani abu ba.
 

@@ -1,7 +1,7 @@
 ---
 title: 教育技术平台
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -29,12 +29,12 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教育技术平台** —— AI借此交付给学习者与教育者的数字系统、学习管理系统（LMS）、辅导系统与[[online-teaching-and-learning|在线学习]]环境。在[[ai-education|教育中的AI]]领域，平台是*基础设施层*，决定了一项AI能力能否抵达学生、如何被部署（开放对专有、集成对独立），以及谁能访问、改造和评估它。本知识库中的研究从多个角度考察平台：其设计、其采用与投入的约束、其机构治理，以及其公平含义。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+> **教育技术平台** —— AI借此交付给学习者与教育者的数字系统、学习管理系统（LMS）、辅导系统与[[online-teaching-and-learning|在线学习]]环境。在[[ai-education|教育中的AI]]领域，平台是*基础设施层*，决定了一项AI能力能否抵达学生、如何被部署（开放对专有、集成对独立），以及谁能访问、改造和评估它。本知识库中的研究从多个角度考察平台：其设计、其采用与投入的约束、其机构治理，以及其公平含义。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])(Pardos, 2023)
 
 ## 值得思考的问题
 
@@ -77,7 +77,6 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 ### 平台模式至关重要：开放对专有
 
 - **专有平台**为研究设障：想复制或扩展[[adaptive-learning|自适应学习]]实验的研究者，往往被限制在少数封闭平台内。
-- **开放平台**降低了这道门槛。**OATutor**是第一个基于ITS原则构建的开源适应性辅导系统 —— 一个MIT许可的代码库，配Creative Commons代数内容库、[[knowledge-tracing|知识追踪]]掌握估计与内置A/B测试 —— 让研究者分叉、实验并发表完整端到端系统。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **透明度是前置装载的。** 在同一份对48份平台政策的审计中，数据收集与第三方共享披露得相对较好，而AI专项披露与问责滞后，48家平台中有16家（33%）尽管有可见的AI功能却未作任何有意义的AI披露（[[edtech-privacy-deferral-2026|Nair与Greenstadt, 2026]]）。
 
 - **开放性体现为采用，而不只是研究的便利。** 在 43 项关于学习管理系统内 AI 的研究中，Moodle 承载了 44.4% 的实施，作者将其归因于它的 REST API 与 LTI 支持；Canvas 与 Blackboard 则主要经由企业级分析 API 接入（[[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha 等人，2026]]）。
@@ -103,7 +102,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 1. **为采用率而设计，不只是为能力。** 一个平台的有效性取决于学习者是否真的投入其中；支持结构、上手引导与排程与AI本身同样重要。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 2. **把平台结构当作公平杠杆对待。** 谁从平台受益取决于访问、基础设施与投入约束 —— 平台设计必须经[[equity-in-ai-education|公平性]]视角检视。([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
-3. **研究优先用开放、可复现的平台。** OATutor这样的开源平台使可复现的适应性学习研究和共享证据基础成为可能。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+3. **研究优先用开放、可复现的平台。** OATutor这样的开源平台使可复现的适应性学习研究和共享证据基础成为可能。(Pardos, 2023)
 4. **以治理与边界设计AI原生平台。** 隐私优先的架构、数据最小化、可审计日志与基于角色的访问，随着平台走向AI集成而至关重要 —— 连接到[[privacy|隐私]]与[[governance|AI 治理]]关切。([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]])
 隐私可以被建进流水线而非政策：一个在匿名姿态轨迹上训练的课堂事件检测器，让未成年人的面部与外貌线索不进入系统，尽管每种方法在零样本迁移到真实课堂时都损失了准确率，所提出模型的最佳准确率为63.41%（[[privacy-aware-classroom-incident-recognition-2026|Parmar等人（2026）]]）。
 5. **用教师的领域语言解释推荐。** 当一个平台的AI功能其解释可理解且有教学意义时，它赢得信任与采用：在一项使用AI分组推荐工具（GrouPer）的被试内实验中，[[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor等人（2025）]]发现，以课程语言框定的领域驱动解释，比原始特征重要性解释更显著地提升了教师的可理解性、信任与接受度 —— 且真实课堂使用对完全接受仍然重要。([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])

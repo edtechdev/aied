@@ -1,7 +1,7 @@
 ---
 title: "Come può l'IA aiutarmi a dare un feedback migliore su larga scala?"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -62,7 +62,7 @@ La metrica tentante è la qualità di ciò che scrive il modello. È anche la me
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] hanno randomizzato 70 studenti che scrivevano saggi argomentativi in persiano in tre gruppi. Il [[prompt-engineering|prompting]] con catena di pensiero ha prodotto feedback valutato significativamente più alto (M = 12,90) del prompting zero-shot (M = 11,25, p = 0,01) e di un'insegnante umana esperta (M = 11,20, p = 0,008). Il gruppo con catena di pensiero non ha revisionato i saggi in modo significativamente maggiore del gruppo con feedback dell'insegnante, che ha ottenuto guadagni paragonabili. Commenti migliori, stesse revisioni. Se il tuo criterio di successo è la qualità dei commenti, quello studio si legge come una vittoria. Se è ciò che è cambiato nel saggio, no.
 
-Altri due segnali abbelliscono un pilota che sta andando male, quindi fissali in anticipo. Uno è la soddisfazione degli studenti. Nel pilota di ateneo di Deakin riportato da [[tubino-adachi-ai-automated-feedback-literacy|Tubino e Adachi (2022)]], valutazioni medie positive convivevano con errori segnalati dagli studenti, quindi un sondaggio con le faccine non è evidenza di accuratezza. L'altro è l'uso. Lo strumento di Deakin era facoltativo, e l'uso medio si aggirava intorno al 13% degli studenti del triennio e al 12% di quelli del biennio, nonostante quasi 4.000 studenti avessero accesso. Gli studenti proattivi e ad alto rendimento lo usavano di più. Questo è ciò che ti compra rendere disponibile uno strumento.
+Altri due segnali abbelliscono un pilota che sta andando male, quindi fissali in anticipo. Uno è la soddisfazione degli studenti. Nel pilota di ateneo di Deakin riportato da Tubino e Adachi (2022), valutazioni medie positive convivevano con errori segnalati dagli studenti, quindi un sondaggio con le faccine non è evidenza di accuratezza. L'altro è l'uso. Lo strumento di Deakin era facoltativo, e l'uso medio si aggirava intorno al 13% degli studenti del triennio e al 12% di quelli del biennio, nonostante quasi 4.000 studenti avessero accesso. Gli studenti proattivi e ad alto rendimento lo usavano di più. Questo è ciò che ti compra rendere disponibile uno strumento.
 
 La misura di esito che regge è la qualità della revisione più la prestazione differita senza IA. Più riconsegne nello stesso giorno sono una traccia utilizzabile del fatto che uno studente si sia impegnato o no. Non sono prova che qualcosa sia stato appreso.
 

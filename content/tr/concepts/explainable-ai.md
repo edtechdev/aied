@@ -11,7 +11,7 @@ audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
 source_updated: "2026-12-11T13:05:00-05:00"
-updated: "2026-12-12T17:19:43-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -49,7 +49,7 @@ Açıklanabilir [[ai-education|eğitimde YZ]], sınıflardaki YZ sistemlerinin k
 
 ## Konunun açıklanması ile sistem kararının açıklanması karşılaştırması
 
-Alanın temel katkısı — [[xai-education-framework|XAI-ED çerçevesi]] (Khosravi ve ark., 2022) — eğitimin genel amaçlı XAI’nin ötesinde *kendine özgü* açıklanabilirlik ihtiyaçlarına sahip olduğunu savunur. Bunların başında iki açıklama hedefi arasındaki ayrım gelir:
+Alanın temel katkısı — XAI-ED çerçevesi (Khosravi ve ark., 2022) — eğitimin genel amaçlı XAI’nin ötesinde *kendine özgü* açıklanabilirlik ihtiyaçlarına sahip olduğunu savunur. Bunların başında iki açıklama hedefi arasındaki ayrım gelir:
 
 - **Konu açıklamaları** *içeriği* açıklar: neden bir ipucu bir [[misconceptions|yanlış kanıyı]] ele aldığını, neden bir yanıtın yanlış olduğunu, bir fizik sonucunun ilkelerden nasıl izlendiğini. Bunlar, [[scaffolding|i̇skeleleme]], [[feedback|geri bildirim]] ve [[metacognition|metabiliş]] destekleyen [[pedagogy|pedagojik]] açıklamalardır.
 - **Sistem kararı açıklamaları** *modeli* açıklar: bu öğrenene neden bu etkinliğin atandığını, sistemin neden bu öğrencinin risk altında olduğunu öngördüğünü, bir bilgi izleme veya [[learning-analytics|öğrenme analitiği]] tahminini hangi kanıtların desteklediğini. Bunlar, [[trust-calibration|güven kalibrasyonu]], [[bias-mitigation|önyargı azaltma]] ve hesap verebilirliği destekleyen şeffaflık açıklamalarıdır.
@@ -105,7 +105,7 @@ Açıklamanın niteliğini sertifikalayan kullanılan ölçütler, uyumu ölçme
 
 Bir önerici açıklamalar taşıyıp yine de açıklamaların desteklemesi amaçlanan iddiada başarısız olabilir: tek dersli Moodle günlüklerinde yol temelli ve karşıolgusal açıklamalar sıralama kalitesini yüksek tutarken katalog düzeyindeki popülerlik yanlılığı adillik eğitimi ve çeşitlilik yeniden sıralamasından sonra da sürmüş ve karşıolgusal kararlılık yalnızca orta düzeyde kalmıştır ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Bir önerinin arkasındaki öznitelikleri adlandırmak, önerinin çekildiği havuzun adil olup olmadığı hakkında hiçbir şey söylemez.
 
-Test, bir açıklamaya güvenilip güvenilmediği değil, bir düzeltmeyi olanaklı kılıp kılmadığıdır. [[explanations-reduce-overreliance-decision-2023|Vasconcelos ve ark. (2023)]], vurgulanmış bir bölgeyi yazılı bir gerekçeyle karşılaştırmış ve vurgulamanın aşırı güveni orta düzey bir görevde 1,63 puan, zor bir görevde 1,632 puan azalttığını, belirgin hatanın zor koşulda aşırı güveni %0 ortalamaya çektiğini bulmuştur; katılımcıların tercih ettiği yazılı yol açıklaması ise daha az hareket etmiştir. Burada açıklama niteliği, gerekçenin akıcılığı değil, duruma karşı denetlenebilirliktir.
+Test, bir açıklamaya güvenilip güvenilmediği değil, bir düzeltmeyi olanaklı kılıp kılmadığıdır. Vasconcelos ve ark. (2023), vurgulanmış bir bölgeyi yazılı bir gerekçeyle karşılaştırmış ve vurgulamanın aşırı güveni orta düzey bir görevde 1,63 puan, zor bir görevde 1,632 puan azalttığını, belirgin hatanın zor koşulda aşırı güveni %0 ortalamaya çektiğini bulmuştur; katılımcıların tercih ettiği yazılı yol açıklaması ise daha az hareket etmiştir. Burada açıklama niteliği, gerekçenin akıcılığı değil, duruma karşı denetlenebilirliktir.
 
 ## Açıklanabilirliği hesap verebilirlik uygulaması olarak öğretmek
 
@@ -117,7 +117,6 @@ Açıklanabilirlik için özellikle önemli olan ödevler, açıklamayı not def
 
 - **“Atıflar bir açıklamayı güvenilir kılar.”** Atıflar **doğruluk kanıtından çok bir güvenilirlik ipucu** olarak davranır: bir tartışma arayüzüne atıflar ve otorite sinyalleri eklemek, **doğru bir yargının YZ’nin konumu lehine terk edilmesini %15,0’dan %31,8’e** çıkardı. Köken bilgisi yanlış yanıtı daha ikna edici kıldı; bu da amaçlanan etkinin tam tersidir.
 - **“Kullanıcıları tatmin eden bir açıklama sistemi açıklamıştır.”** Aynı okunabilirlik başarısızlığı [[automated-assessment|otomatik değerlendirmenin]] güvenlik tarafında da görülür: [[humble-prompt-injection-ai-grading-red-team-2026|Humble’ın (2026) kırmızı takım çalışması]], gündelik bir notlandırma iş akışının enjekte edilen talimatlarla manipüle edilebildiğini buldu. İnandırıcı bir anlatı ile denetlenebilir bir anlatı farklı eserlerdir.
-- **“Genel XAI pratiği eğitime aktarılır.”** [[xai-education-framework|XAI-ED çerçevesi]] (Khosravi ve ark., 2022), eğitimin genel XAI’nin ötesinde **kendine özgü açıklanabilirlik ihtiyaçları** olduğunda ısrar eder; çünkü hedef kitle, açıklamayı sertifikalandırması gereken denetçiler değil, ona göre hareket etmesi gereken öğrenenleri de içerir.
 - **“Sadakat, sorgulamadan iddia edilebilecek bir özelliktir.”** Ölçülen sadakat, insan puanlarının yanında **rubrik açısından kritik bölümlerin karşıolgusal silinmesini** gerektirir. Rubriğe dikkat hizalamasının **GPT-4 sıfır atımlık koşulun %41,7’sine ve BERT’in %32,1’ine karşılık %78,0’e** ulaşması, bu tür bir sorgulamadan çıkan karşılaştırmalı bir sonuçtur, yorumlanabilirlik hakkında bir iddiadan değil.
 
 ## Atıf

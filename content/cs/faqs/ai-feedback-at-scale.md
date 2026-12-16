@@ -12,7 +12,7 @@ methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
 audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
 source_updated: "2026-12-02T10:36:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
@@ -54,7 +54,7 @@ Lákavá metrika je kvalita toho, co model napíše. Je to zároveň metrika, kt
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia a kol. (2026)]] randomizovali 70 studentů píšících argumentativní eseje v perštině do tří skupin. [[prompt-engineering|Promptování]] s řetězcem myšlenek přineslo výrazně lépe hodnocenou zpětnou vazbu (M = 12,90) než zero-shot promptování (M = 11,25, p = 0,01) i než zkušený lidský učitel (M = 11,20, p = 0,008). Skupina s řetězcem myšlenek však své eseje neupravila výrazně více než skupina se zpětnou vazbou od učitele, která dosáhla srovnatelných zisků. Lepší komentáře, stejné revize. Pokud je vaším kritériem úspěchu kvalita komentářů, studie se čte jako vítězství. Pokud je jím to, co se změnilo v eseji, ne.
 
-Dva další signály lichotí pilotu, který probíhá špatně, proto je zafixujte předem. Jedním je spokojenost studentů. V celouniverzitním pilotu na Deakin University, o němž referují [[tubino-adachi-ai-automated-feedback-literacy|Tubino a Adachi (2022)]], se kladná průměrná hodnocení snášela s chybami, které označili sami studenti, takže dotazník se smajlíky není dokladem přesnosti. Druhým je používání. Nástroj na Deakin byl volitelný a používalo ho zhruba 13 % bakalářských a 12 % magisterských studentů, přestože k němu mělo přístup téměř 4 000 studentů. Využívali ho spíše aktivní a vysoce výkonní studenti. To je vše, co vám dostupnost nástroje přinese.
+Dva další signály lichotí pilotu, který probíhá špatně, proto je zafixujte předem. Jedním je spokojenost studentů. V celouniverzitním pilotu na Deakin University, o němž referují Tubino a Adachi (2022), se kladná průměrná hodnocení snášela s chybami, které označili sami studenti, takže dotazník se smajlíky není dokladem přesnosti. Druhým je používání. Nástroj na Deakin byl volitelný a používalo ho zhruba 13 % bakalářských a 12 % magisterských studentů, přestože k němu mělo přístup téměř 4 000 studentů. Využívali ho spíše aktivní a vysoce výkonní studenti. To je vše, co vám dostupnost nástroje přinese.
 
 Měřítko výsledku, které obstojí, je kvalita revize plus odložený výkon bez AI. Několikanásobné odevzdání v tentýž den je použitelná stopa toho, zda se student vůbec zapojil. Není to důkaz, že se něco naučil.
 

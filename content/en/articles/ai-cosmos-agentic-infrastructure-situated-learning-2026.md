@@ -1,19 +1,19 @@
 ---
 title: "AI Cosmos: An Agentic Infra for Situated Learning"
 created: "2026-10-30T09:23:42-04:00"
-updated: "2026-10-30T09:26:00-04:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 published: "2026-10-29"
 sources: ['raw/papers/ai-cosmos-agentic-infrastructure-situated-learning-2026.md']
 confidence: medium
-page_kind: [framework]
+page_kind: [framework, evaluation]
 research_method: [experiment]
 discipline: [legal education, cs education]
 level: [higher ed, undergraduate]
-audience: [researchers, instructional designers, software developers]
+audience: [researchers, instructional designers, software developers, instructors]
 pedagogy: [situated-learning, problem-solving, scaffolding]
-technology: [pedagogical-agent, intelligent-tutoring, simulation]
-assessment: [learning-gains]
+technology: [pedagogical-agent, intelligent-tutoring, simulation, llm]
+assessment: [learning-gains, assessment-validity]
 methods: [rct]
 institutions: []
 ethics: []
@@ -23,6 +23,14 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, quotes, links]

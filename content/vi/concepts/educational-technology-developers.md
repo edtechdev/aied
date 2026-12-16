@@ -1,7 +1,7 @@
 ---
 title: "Nhà phát triển công nghệ giáo dục (Educational Technology Developers)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/educational-technology-developers"
 source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -43,7 +43,7 @@ Vai trò này cũng khác với các vai trò lân cận. [[learning-design|Thi�
 
 ## Ai xây dựng AI giáo dục
 
-**Phòng thí nghiệm nghiên cứu xây hạ tầng công.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]] được xây tại UC Berkeley như hệ thống dạy kèm thích ứng hoàn toàn mã nguồn mở đầu tiên theo các nguyên tắc [[intelligent-tutoring|ITS]]: một bộ mã giấy phép MIT với thư viện đại số Creative Commons, ước lượng mức thành thạo bằng [[knowledge-tracing|Bayesian Knowledge Tracing]], hạ tầng kiểm thử A/B và hỗ trợ LTI. Lý do tồn tại của nó là một quyết định thiết kế — các nền tảng độc quyền đã giam nghiên cứu [[adaptive-learning|học tập thích ứng]] trong các hệ thống đóng — và tuyến soạn thảo của nó là một quyết định khác: 16 người tạo nội dung đã sản xuất một khóa Đại số Đại học trong sáu tháng sau 2.27 giờ huấn luyện.
+**Phòng thí nghiệm nghiên cứu xây hạ tầng công.** OATutor được xây tại UC Berkeley như hệ thống dạy kèm thích ứng hoàn toàn mã nguồn mở đầu tiên theo các nguyên tắc [[intelligent-tutoring|ITS]]: một bộ mã giấy phép MIT với thư viện đại số Creative Commons, ước lượng mức thành thạo bằng [[knowledge-tracing|Bayesian Knowledge Tracing]], hạ tầng kiểm thử A/B và hỗ trợ LTI. Lý do tồn tại của nó là một quyết định thiết kế — các nền tảng độc quyền đã giam nghiên cứu [[adaptive-learning|học tập thích ứng]] trong các hệ thống đóng — và tuyến soạn thảo của nó là một quyết định khác: 16 người tạo nội dung đã sản xuất một khóa Đại số Đại học trong sáu tháng sau 2.27 giờ huấn luyện.
 
 **Những người xây mô hình.** [[learnlm-improving-gemini-learning|Nhóm LearnLM (2025)]] định khung lại việc cải thiện một mô hình cho học tập như [[prompt-engineering|tuân theo chỉ dẫn sư phạm]]: hành vi được đặt theo từng ứng dụng qua chỉ dẫn hệ thống thay vì một định nghĩa cố định về [[pedagogy|sư phạm]], và các chuyên gia duyệt xét ưa thích nó hơn GPT-4o +31% và hơn Gemini gốc +13%. Điểm thực tiễn là sư phạm phụ thuộc bối cảnh quá nhiều để định nghĩa toàn cầu; năng lực hữu ích là sự tuân thủ các chỉ dẫn mà nhà phát triển viết ra, được đo bằng các tình huống cấp hội thoại thay vì các [[benchmark|chuẩn đánh giá]] một lượt.
 

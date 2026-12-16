@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn mực xã hội trong sử dụng AI (Social Norms of AI Use)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-12-12T17:58:22-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -81,7 +81,7 @@ Kết quả là một tài liệu quy định nghĩa vụ cho những người x
 
 ## Vì sao giám sát không giải quyết được chuẩn mực
 
-Khi các cơ sở tìm cách thay thế chuẩn mực không chính thức bằng giám sát chính thức, bằng chứng là nhất quán và không mấy tốt đẹp. [[conijn-fear-big-brother-proctored-exams-2022|Một nghiên cứu bốn đợt trên 1,760 sinh viên trong 105 khóa học]] phát hiện giám sát thi trực tuyến làm tăng đáng kể [[anxiety-and-stress|lo âu thi cử]], và không có hiệu ứng nào lên sự cám dỗ gian lận. Nó cũng không thay đổi độ khó được cảm nhận hay kết quả thi. Chi phí lo âu tập trung ở những sinh viên vốn đã dễ bị tổn thương, bao gồm những người có môi trường gia đình yếu hơn và công nghệ kém tin cậy hơn.
+Khi các cơ sở tìm cách thay thế chuẩn mực không chính thức bằng giám sát chính thức, bằng chứng là nhất quán và không mấy tốt đẹp. Một nghiên cứu bốn đợt trên 1,760 sinh viên trong 105 khóa học phát hiện giám sát thi trực tuyến làm tăng đáng kể [[anxiety-and-stress|lo âu thi cử]], và không có hiệu ứng nào lên sự cám dỗ gian lận. Nó cũng không thay đổi độ khó được cảm nhận hay kết quả thi. Chi phí lo âu tập trung ở những sinh viên vốn đã dễ bị tổn thương, bao gồm những người có môi trường gia đình yếu hơn và công nghệ kém tin cậy hơn.
 
 Hai nghiên cứu tiếp theo giải thích vì sao giám sát là một công cụ kém để thiết lập chuẩn mực. [[harerimana-remote-proctoring-nursing-scoping-2026|Một tổng quan phạm vi về giám sát thi từ xa]] phát hiện việc giám sát được nhận thức rộng rãi là có tác dụng răn đe hành vi sai trái, song giảng viên Nam Phi báo cáo vẫn còn tình trạng không trung thực dù có giám sát tích cực, một tình huống mà Khalil và cộng sự (2022) gọi là "đạo đức ngầm", và các cảnh báo nhỏ thường xuyên tạo ra dương tính giả cùng công việc rà soát cho giảng viên. Giám sát mua sự tuân thủ bằng nỗi sợ bị phát hiện chứ không phải bằng cam kết với một chuẩn mực chung. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Một mô hình đánh giá dưới thông tin không hoàn hảo]] làm sắc nét cơ chế: hiệu lực răn đe phụ thuộc vào khả năng phân biệt giữa sử dụng bị che giấu và công việc hợp pháp của một hệ thống phát hiện, chứ không phụ thuộc vào tỷ lệ bắt được, và khi dương tính giả tăng nhanh hơn dương tính thật, sinh viên rời bỏ hệ thống thay vì tuân thủ nó. Kết quả tiếp theo của nó là kết quả liên quan trực tiếp đến chuẩn mực: giám sát làm giảm sức hấp dẫn của việc sử dụng bị che giấu, nhưng nó không làm tăng [[ai-use-disclosure|việc tiết lộ]]. Sinh viên chỉ chuyển sang công khai khi việc báo cáo an toàn hơn hoặc có giá trị hơn việc che giấu, và một lệnh cấm có thể làm cho việc che giấu trở nên hấp dẫn hơn là tuân thủ.
 

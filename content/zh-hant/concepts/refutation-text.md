@@ -1,7 +1,7 @@
 ---
 title: 駁斥文本
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/refutation-text"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -19,7 +19,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 foundations: [misconceptions]
 connected_concepts: [pedagogical-patterns, misconceptions, scaffolding, metacognition, generative-ai, stem-education, physics-education, medical-education, collaborative-learning, intelligent-tutoring]
-connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, llms-misconception-collaborative-learning-healthcare-2026, chatgpt-inoculation-training-verification-2026, critical-genai-use-predictors, ai-learning-companions-framework]
+connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, llms-misconception-collaborative-learning-healthcare-2026, chatgpt-inoculation-training-verification-2026, critical-genai-use-predictors, caeai-ai-companions-learning-over-performance-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 

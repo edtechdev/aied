@@ -1,7 +1,7 @@
 ---
 title: "Mga Worked Example (Worked Examples)"
 created: "2026-12-14T14:39:04-05:00"
-updated: "2026-12-14T14:39:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,7 +56,7 @@ Inilalagay ng [[naim-bypass-offload-scaffold-llm-learning-2026|isang pag-aaral n
 
 **Kayang sakupin ng mga halimbawa ang pagsisikap na gumagawa ng pag-unawa.** Nabibilang ang mga worked example sa parehong pamilya ng [[desirable-difficulties|kanais-nais na kahirapan]], ngunit papunta sila sa kabilang direksyon: sadyang inaalis nila ang isang kahirapan. Ipinapakita ng [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|gawain sa perceptual na iskapolda sa matematika]] ang tensyon sa praktika, kung saan ang suportang nagpapadaling basahin ang isang problema ay maaari ring gawing masyadong madali itong pag-isipan. Ang tanong ay hindi kung mag-iskapolda, kundi aling pagpoproseso ang iniiwan ng iskapolda sa mag-aaral.
 
-**Nalalamangan ng adaptibong pag-iskedyul ang fixed na diyeta.** Natuklasan ng [[adaptive-scaffolding-cognitive-engagement-its|isang pag-aaral sa intelligent tutoring na naghahambing ng adaptibong mga patakaran]] na nalampasan ng dalawang adaptibong patakaran ang hindi [[adaptive-learning|adaptibong pagtuturo]], at pinili ng patakarang [[reinforcement-learning]] ang ginagabayang halimbawa para sa karamihan ng mga assignment nito habang nalalampasan pa rin ang fixed na pagkakasunod-sunod. Naabot ng [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ang parehong konklusyon mula sa panig ng [[help-seeking]]: ang adaptibong timing na umaandar lamang sa malabong mga tanong ay umiiwas na maging problema ng expertise reversal. Ipinapakita ng [[oatutor-open-source-adaptive-tutor-2023|OATutor]] ang parehong prinsipyo sa isang [[open-source]] na tutor, kung saan ang paggabay-sa-halimbawang praktika ay naka-iskedyul kaysa iniaalok sa lahat ng dako.
+**Nalalamangan ng adaptibong pag-iskedyul ang fixed na diyeta.** Natuklasan ng [[adaptive-scaffolding-cognitive-engagement-its|isang pag-aaral sa intelligent tutoring na naghahambing ng adaptibong mga patakaran]] na nalampasan ng dalawang adaptibong patakaran ang hindi [[adaptive-learning|adaptibong pagtuturo]], at pinili ng patakarang [[reinforcement-learning]] ang ginagabayang halimbawa para sa karamihan ng mga assignment nito habang nalalampasan pa rin ang fixed na pagkakasunod-sunod. Naabot ng [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] ang parehong konklusyon mula sa panig ng [[help-seeking]]: ang adaptibong timing na umaandar lamang sa malabong mga tanong ay umiiwas na maging problema ng expertise reversal. Ipinapakita ng OATutor ang parehong prinsipyo sa isang [[open-source]] na tutor, kung saan ang paggabay-sa-halimbawang praktika ay naka-iskedyul kaysa iniaalok sa lahat ng dako.
 
 **Ang worked example ay hindi kapalit ng feedback sa sariling pagtatangka ng mag-aaral.** Tungkol sa paunang pagtatamo ang literatura sa mga halimbawa. Kapag gumagawa na ng gawa ang isang mag-aaral, lumilipat ang tanong sa kung ano ang sinasabi ng [[feedback|feedback]] tungkol sa kanyang pagtatangka, at ang halimbawa ng tamang solusyon ay sumasagot sa ibang tanong.
 

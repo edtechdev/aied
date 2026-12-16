@@ -1,7 +1,7 @@
 ---
 title: "Wie kann mir KI helfen, im Maßstab besseres Feedback zu geben?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
@@ -58,7 +58,7 @@ Die verführerische Kennzahl ist die Qualität dessen, was das Modell schreibt. 
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomisierten 70 Studierende, die argumentative Essays auf Persisch schrieben, in drei Gruppen. [[prompt-engineering|Chain-of-Thought-Prompting]] erzeugte signifikant höher bewertetes Feedback (M = 12.90) als Zero-Shot-Prompting (M = 11.25, p = 0.01) und als eine erfahrene menschliche Lehrkraft (M = 11.20, p = 0.008). Die Chain-of-Thought-Gruppe überarbeitete ihre Essays nicht signifikant stärker als die Gruppe mit Lehrkraft-Feedback, die vergleichbare Zugewinne erzielte. Bessere Kommentare, dieselben Überarbeitungen. Wenn Ihr Erfolgskriterium die Kommentarqualität ist, liest sich diese Studie als Erfolg. Wenn es das ist, was sich im Essay verändert hat, dann nicht.
 
-Zwei weitere Signale schmeicheln einer Pilotierung, die schlecht läuft, also legen Sie sie vorab fest. Die Studierendenzufriedenheit ist das eine. In der hochschulweiten Deakin-Pilotierung, über die [[tubino-adachi-ai-automated-feedback-literacy|Tubino und Adachi (2022)]] berichten, koexistierten positive Durchschnittsbewertungen mit von Studierenden gemeldeten Fehlern, ein Smiley-Fragebogen ist also kein Genauigkeitsbeleg. Die Nutzung ist das andere. Das Deakin-Werkzeug war optional, und die Nutzung lag im Durchschnitt bei etwa 13% der Bachelor- und 12% der Masterstudierenden, obwohl fast 4.000 Studierende Zugang hatten. Proaktive, leistungsstarke Studierende nutzten es häufiger. Das ist es, was es bringt, ein Werkzeug verfügbar zu machen.
+Zwei weitere Signale schmeicheln einer Pilotierung, die schlecht läuft, also legen Sie sie vorab fest. Die Studierendenzufriedenheit ist das eine. In der hochschulweiten Deakin-Pilotierung, über die Tubino und Adachi (2022) berichten, koexistierten positive Durchschnittsbewertungen mit von Studierenden gemeldeten Fehlern, ein Smiley-Fragebogen ist also kein Genauigkeitsbeleg. Die Nutzung ist das andere. Das Deakin-Werkzeug war optional, und die Nutzung lag im Durchschnitt bei etwa 13% der Bachelor- und 12% der Masterstudierenden, obwohl fast 4.000 Studierende Zugang hatten. Proaktive, leistungsstarke Studierende nutzten es häufiger. Das ist es, was es bringt, ein Werkzeug verfügbar zu machen.
 
 Das Erfolgsmaß, das standhält, ist Überarbeitungsqualität plus verzögerte Leistung ohne KI. Mehrfache Wiedereinreichungen am selben Tag sind eine brauchbare Spur dafür, ob sich eine Studierende überhaupt damit befasst hat. Sie sind kein Beleg dafür, dass etwas gelernt wurde.
 

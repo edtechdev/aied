@@ -1,7 +1,7 @@
 ---
 title: נורמות חברתיות של שימוש ב-AI
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-12-10T19:43:07-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -34,7 +34,7 @@ translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -93,7 +93,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## מדוע מעקב אינו מיישר נורמות
 
-כשמוסדות מנסים להחליף נורמות בלתי-פורמליות בניטור פורמלי, הראיה עקבית ולא-מחמיאה. [[conijn-fear-big-brother-proctored-exams-2022|מחקר בן ארבעה גלים על 1,760 סטודנטים across 105 קורסים]] מצא שפיקוח-מקוון העלה [[anxiety-and-stress|חרדת-מבחן]] באופן משמעותי, ולא היה לו השפעה על הפיתוי לרמות. הוא גם לא שינה קושי-נתפס או ביצועי-מבחן. עלות-החרדה התקבצה בין סטודנטים שנמצאים-כבר-פגיעים, כולל אלה עם סביבות-בית חלשות וטכנולוגיה פחות-אמינה.
+כשמוסדות מנסים להחליף נורמות בלתי-פורמליות בניטור פורמלי, הראיה עקבית ולא-מחמיאה. מחקר בן ארבעה גלים על 1,760 סטודנטים across 105 קורסים מצא שפיקוח-מקוון העלה [[anxiety-and-stress|חרדת-מבחן]] באופן משמעותי, ולא היה לו השפעה על הפיתוי לרמות. הוא גם לא שינה קושי-נתפס או ביצועי-מבחן. עלות-החרדה התקבצה בין סטודנטים שנמצאים-כבר-פגיעים, כולל אלה עם סביבות-בית חלשות וטכנולוגיה פחות-אמינה.
 
 שני מחקרים נוספים מסבירים מדוע מעקב הוא כלי-עני להנחת-נורמות. [[harerimana-remote-proctoring-nursing-scoping-2026|סקירת-היקף של פיקוח-מרחוק]] מצאה שניטור נתפס ברחבה כמרתיע, ובכל זאת מרצים דרום-אפריקאים דיווחו על חוסר-יושרה מתמשך למרות ניטור-פעיל, מצב ש-Khalil et al. (2022) קוראים לו "subterranean ethics," והתראות-קטנות תכופות הניבו חיובי-שווא ועבודת-סקירה-לסגל. מעבד קונה ציות דרך פחד-גילוי במקום דרך מחויבות לתקן-משותף. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|מודל של הערכה תחת מידע-בלתי-מושלם]] מחדים את המנגנון: רתעה תלויה ביכולתו של גלאי להבחין בין שימוש-מוסתר לעבודה-לגיטימית ולא בשיעור-הלכידה שלו, וכשחיובי-שווא עולים מהר יותר מחיוביים-אמיתיים, סטודנטים מתנתקים מהמערכת במקום לציית לה. התוצאה-הנוספת שלו היא זו הנוגעת ישירות לנורמות: ניטור מוריד את האטרקטיביות של שימוש-מוסתר, אך אינו מגדיל [[ai-use-disclosure|חשיפה]]. סטודנטים נעים לעבר פתיחות רק כשדיווח בטוח או בעל-ערך יותר מהסתרה, ואיסור יכול להפוך הסתרה לאטרקטיבית יותר מציות.
 

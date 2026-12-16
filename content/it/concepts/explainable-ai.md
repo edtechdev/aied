@@ -1,7 +1,7 @@
 ---
 title: IA spiegabile
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:43:46-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -53,7 +53,7 @@ L'[[ai-education|IA spiegabile nell'istruzione]] nomina l'aspettazione crescente
 
 ## Spiegare la materia vs. spiegare la decisione del sistema
 
-Il contributo fondativo del campo — il [[xai-education-framework|framework XAI-ED]] (Khosravi et al., 2022) — insiste sul fatto che l'istruzione ha esigenze di spiegabilità *distintive* che vanno oltre la XAI per scopi generali. La principale tra esse è la distinzione tra due bersagli della spiegazione:
+Il contributo fondativo del campo — il framework XAI-ED (Khosravi et al., 2022) — insiste sul fatto che l'istruzione ha esigenze di spiegabilità *distintive* che vanno oltre la XAI per scopi generali. La principale tra esse è la distinzione tra due bersagli della spiegazione:
 
 - **Spiegazioni sulla materia** chiariscono il *contenuto*: perché un suggerimento affronta un [[misconceptions|concetto errato]], perché una risposta è sbagliata, come un risultato di fisica derivi da principi. Sono spiegazioni [[pedagogy|pedagogiche]] che sostengono lo [[scaffolding|scaffolding]], il [[feedback|feedback]] e la [[metacognition|metacognizione]].
 - **Spiegazioni sulla decisione del sistema** chiariscono *il modello*: perché a questo studente è stata assegnata questa attività, perché il sistema prevede che questo studente sia a rischio, quali evidenze supportano una previsione di tracciamento della conoscenza o di [[learning-analytics|learning analytics]]. Sono spiegazioni di trasparenza che sostengono la [[trust-calibration|calibrazione della fiducia]], la [[bias-mitigation|mitigazione dei bias]] e la responsabilità.
@@ -108,7 +108,7 @@ Le metriche usate per certificare la qualità della spiegazione non misurano l'a
 
 Un sistema di raccomandazione può portare spiegazioni e fallire comunque la tesi che dovevano sostenere: su log Moodle di singoli corsi, le spiegazioni basate su percorso e controfattuali mantenevano alta la qualità del ranking mentre il bias di popolarità a livello di catalogo persisteva dopo l'addestramento all'equità e la riclassifica per diversità, e la stabilità controfattuale reggeva solo moderatamente ([[fair-explainable-edu-recommendations|Evangelista e Bukhari (2026)]]). Nominare le caratteristiche dietro una raccomandazione non dice nulla sull'equità del bacino da cui è stata tratta.
 
-Il test non è se una spiegazione venga creduta, ma se consenta una correzione. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] hanno confrontato una regione evidenziata con una motivazione scritta e hanno trovato che l'evidenziazione riduceva l'eccesso di dipendenza di 1,63 punti su un compito medio e di 1,632 su uno difficile, con l'errore saliente che portava l'eccesso di dipendenza a una media dello 0% nella condizione difficile; la spiegazione scritta del percorso, che i partecipanti preferivano, si muoveva meno. La qualità della spiegazione qui è la verificabilità rispetto al caso, non la fluidità della motivazione.
+Il test non è se una spiegazione venga creduta, ma se consenta una correzione. Vasconcelos et al. (2023) hanno confrontato una regione evidenziata con una motivazione scritta e hanno trovato che l'evidenziazione riduceva l'eccesso di dipendenza di 1,63 punti su un compito medio e di 1,632 su uno difficile, con l'errore saliente che portava l'eccesso di dipendenza a una media dello 0% nella condizione difficile; la spiegazione scritta del percorso, che i partecipanti preferivano, si muoveva meno. La qualità della spiegazione qui è la verificabilità rispetto al caso, non la fluidità della motivazione.
 
 ## Insegnare la spiegabilità come pratica di responsabilità
 
@@ -120,7 +120,6 @@ Per la spiegabilità nello specifico, i compiti che contano sono quelli che cost
 
 - **"Le citazioni rendono affidabile una spiegazione."** Le citazioni si comportano come un **segnale di credibilità anziché come evidenza di correttezza**: aggiungere citazioni e segnali di autorità a un'interfaccia di dibattito ha **fatto salire l'abbandono di un giudizio corretto a favore della posizione dell'IA dal 15,0% al 31,8%**. La provenienza ha reso più persuasiva la risposta sbagliata, che è l'opposto dell'effetto voluto.
 - **"Una spiegazione che soddisfa gli utenti ha spiegato il sistema."** Lo stesso fallimento di leggibilità compare sul versante della sicurezza della [[automated-assessment|valutazione automatizzata]]: [[humble-prompt-injection-ai-grading-red-team-2026|il red-team di Humble (2026)]] ha rilevato che un normale flusso di correzione poteva essere manipolato con istruzioni iniettate. Una narrazione plausibile e una verificabile sono artefatti diversi.
-- **"La pratica generale della XAI si trasferisce all'educazione."** Il [[xai-education-framework|framework XAI-ED]] (Khosravi et al., 2022) insiste che l'educazione ha **bisogni di spiegabilità distintivi** rispetto alla XAI generale, perché il pubblico comprende discenti che devono agire sulla spiegazione anziché revisori che devono certificarla.
 - **"La fedeltà è una proprietà che si può dichiarare senza sondarla."** La fedeltà misurata richiede la **cancellazione controfattuale di porzioni critiche della rubrica** accanto a valutazioni umane. Un allineamento attenzione-rubrica che raggiunge il **78,0% contro il 41,7% di GPT-4 zero-shot e il 32,1% di BERT** è un risultato comparativo di quel tipo di sondaggio, non un'affermazione sull'interpretabilità.
 
 ## Citazione

@@ -1,7 +1,7 @@
 ---
 title: Norme sociali nell'uso dell'IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T20:03:08-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -30,7 +30,7 @@ translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -89,7 +89,7 @@ Il risultato è una letteratura che specifica obblighi per le persone che costru
 
 ## Perché la sorveglianza non risolve le norme
 
-Quando le istituzioni cercano di sostituire le norme informali con il monitoraggio formale, l'evidenza è coerente e poco lusinghiera. [[conijn-fear-big-brother-proctored-exams-2022|Uno studio a quattro ondate su 1.760 studenti in 105 corsi]] ha rilevato che la sorveglianza online degli esami aumentava significativamente l'[[anxiety-and-stress|ansia da esame]], e non aveva alcun effetto sulla tentazione di barare. Non cambiava nemmeno la difficoltà percepita o il rendimento all'esame. Il costo in termini di ansia era concentrato fra gli studenti già vulnerabili, inclusi quelli con ambienti domestici più deboli e tecnologie meno affidabili.
+Quando le istituzioni cercano di sostituire le norme informali con il monitoraggio formale, l'evidenza è coerente e poco lusinghiera. Uno studio a quattro ondate su 1.760 studenti in 105 corsi ha rilevato che la sorveglianza online degli esami aumentava significativamente l'[[anxiety-and-stress|ansia da esame]], e non aveva alcun effetto sulla tentazione di barare. Non cambiava nemmeno la difficoltà percepita o il rendimento all'esame. Il costo in termini di ansia era concentrato fra gli studenti già vulnerabili, inclusi quelli con ambienti domestici più deboli e tecnologie meno affidabili.
 
 Due ulteriori studi spiegano perché la sorveglianza è uno strumento inadeguato per definire le norme. [[harerimana-remote-proctoring-nursing-scoping-2026|Una revisione di ambito sulla sorveglianza remota]] ha rilevato che il monitoraggio era ampiamente percepito come deterrente verso le condotte scorrette, eppure docenti sudafricani hanno riferito disonestà continuata nonostante il monitoraggio attivo, una situazione che Khalil et al. (2022) chiamano "etica sotterranea", e frequenti allarmi minori generavano falsi positivi e lavoro di revisione per il corpo docente. La sorveglianza compra conformità attraverso la paura del rilevamento anziché l'impegno verso uno standard condiviso. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Un modello della valutazione in condizioni di informazione imperfetta]] affina il meccanismo: la deterrenza dipende dalla capacità di un rilevatore di discriminare fra uso nascosto e lavoro legittimo anziché dal suo tasso di cattura, e quando i falsi positivi crescono più rapidamente dei veri positivi, gli studenti si disimpegnano dal sistema anziché conformarsi a esso. Il suo ulteriore risultato è quello che riguarda direttamente le norme: il monitoraggio riduce l'attrattività dell'uso nascosto, ma non aumenta la [[ai-use-disclosure|rivelazione]]. Gli studenti si muovono verso l'apertura solo quando la dichiarazione è più sicura o più preziosa dell'occultamento, e un divieto può rendere l'occultamento più attraente della conformità.
 

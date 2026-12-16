@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
@@ -56,7 +56,7 @@ ai_assist:
 
 **示例可能挤走产生理解的努力。** 解题示例与[[desirable-difficulties|可取的困难]]同属一族，但指向相反：它刻意移除一种困难。[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|关于数学中知觉脚手架的研究]]在实践中显示了这一张力：让题目变得可读的支持，也可能让它太容易思考。问题不在于是否搭脚手架，而在于脚手架把哪一种加工留给了学生。
 
-**自适应安排优于固定配给。** [[adaptive-scaffolding-cognitive-engagement-its|一项比较自适应策略的智能辅导研究]]发现两种自适应策略都优于非[[adaptive-learning|自适应]]教学，而[[reinforcement-learning|强化学习]]策略在其大多数分配中选择引导式示例，却仍然优于固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]从[[help-seeking|求助行为（Help-Seeking）]]一侧得出同样的结论：只在笼统问题上触发的自适应时机，避免了变成专长反转问题。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]在一个[[open-source|开源]]导师中显示了同样的原则：示例引导的练习是被排序的，而不是随处提供。
+**自适应安排优于固定配给。** [[adaptive-scaffolding-cognitive-engagement-its|一项比较自适应策略的智能辅导研究]]发现两种自适应策略都优于非[[adaptive-learning|自适应]]教学，而[[reinforcement-learning|强化学习]]策略在其大多数分配中选择引导式示例，却仍然优于固定序列。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]从[[help-seeking|求助行为（Help-Seeking）]]一侧得出同样的结论：只在笼统问题上触发的自适应时机，避免了变成专长反转问题。OATutor在一个[[open-source|开源]]导师中显示了同样的原则：示例引导的练习是被排序的，而不是随处提供。
 
 **解题示例不能替代对学习者自己尝试的反馈。** 示例文献关乎最初的获得。一旦学生在产出作品，问题就转向[[feedback|反馈]]对他们这次尝试说了什么，而一个正确解法的示例回答的是另一个问题。
 

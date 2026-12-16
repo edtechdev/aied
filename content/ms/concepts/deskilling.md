@@ -1,7 +1,7 @@
 ---
 title: Kemerosotan Kemahiran
 created: "2026-12-14T13:29:31-05:00"
-updated: "2026-12-14T13:29:31-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/deskilling"
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -85,7 +85,7 @@ Kajian keempat mereka merumitkan jaminan itu. Apabila ditanya secara langsung, p
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] menamakan semula masalah itu dalam [[medical-education|pendidikan perubatan]] sebagai salah klasifikasi dan bukan salah guna, dan memisahkan kegagalan itu kepada kemerosotan kemahiran, ketiadaan kemahiran dan kemahiran yang salah. Kerangka SCAN mereka bertanya mod interaksi mana yang boleh ditanggung oleh sesuatu tugasan, yang meletakkan keputusan itu pada aras orang dan tugasan dan bukan pada aras kohort.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] menjejaki gelung itu dalam satu firma perakaunan. Perisian itu mengendalikan perbezaan susut nilai secara senyap, akauntan kehilangan keupayaan mengiranya, dan kebolehpercayaan dan bukan kegagalan mendorong kehilangan itu: sistem itu betul, jadi tiada siapa menyemak, dan penyemakan mengecut. Akaun mereka tentang penawar ialah yang penting untuk reka bentuk, kerana pengaliran yang berwaspada membayar selepas kelewatan manakala kebergantungan membayar sekarang, jadi di mana tiada apa yang menentangnya, gelung pantas itu mengambil beban.
+Rinta-Kahila et al. (2023) menjejaki gelung itu dalam satu firma perakaunan. Perisian itu mengendalikan perbezaan susut nilai secara senyap, akauntan kehilangan keupayaan mengiranya, dan kebolehpercayaan dan bukan kegagalan mendorong kehilangan itu: sistem itu betul, jadi tiada siapa menyemak, dan penyemakan mengecut. Akaun mereka tentang penawar ialah yang penting untuk reka bentuk, kerana pengaliran yang berwaspada membayar selepas kelewatan manakala kebergantungan membayar sekarang, jadi di mana tiada apa yang menentangnya, gelung pantas itu mengambil beban.
 
 ## Jurang pengukuran
 

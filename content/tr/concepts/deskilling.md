@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-12T17:19:42-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -85,7 +85,7 @@ Dördüncü çalışmaları bu güvenceyi karmaşıklaştırır. Doğrudan sorul
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]], sorunu [[medical-education|tıp eğitiminde]] yanlış kullanım değil yanlış sınıflandırma olarak yeniden adlandırır ve başarısızlığı beceri körelmesi, hiç beceri edinmeme ve yanlış beceri edinme olarak ayırır. SCAN çerçeveleri, belirli bir görevin hangi etkileşim kipini taşıyabileceğini sorar; bu da kararı kohort yerine kişi ve görev düzeyine koyar.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila ve ark. (2023)]], döngüyü tek bir muhasebe firmasının içinde izler. Yazılım amortisman farklarını sessizce işledi, muhasebeciler bunları hesaplama yetisini yitirdi ve kaybı başarısızlık değil güvenilirlik sürdü: sistem doğruydu, kimse denetlemedi ve denetleme köreldi. Düzeltme anlatıları tasarım açısından önemli olanıdır, çünkü bilinçli yürütme gecikmeyle öderken bel bağlama hemen öder; dolayısıyla karşı ağırlık yoksa hızlı döngü yükü alır.
+Rinta-Kahila ve ark. (2023), döngüyü tek bir muhasebe firmasının içinde izler. Yazılım amortisman farklarını sessizce işledi, muhasebeciler bunları hesaplama yetisini yitirdi ve kaybı başarısızlık değil güvenilirlik sürdü: sistem doğruydu, kimse denetlemedi ve denetleme köreldi. Düzeltme anlatıları tasarım açısından önemli olanıdır, çünkü bilinçli yürütme gecikmeyle öderken bel bağlama hemen öder; dolayısıyla karşı ağırlık yoksa hızlı döngü yükü alır.
 
 ## Ölçüm boşluğu
 

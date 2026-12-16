@@ -2,7 +2,7 @@
 title: "Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education"
 doi: "10.1016/j.caeai.2026.100572"
 created: "2026-05-10T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,6 +13,15 @@ level: [higher ed]
 sources: ['raw/papers/critical-thinking-genai-scaffolding.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Vendrell & Johnston (2026) propose a design-oriented [[pedagogy|pedagogical]] framework for integrating LLMs into [[higher-ed|higher education]] in ways that strengthen rather than displace [[critical-thinking|critical thinking]]. Drawing from [[cognitive-psychology|cognitive psychology]], educational theory, and AI ethics, the framework addresses the risk that unstructured [[llm|LLM]] use leads to [[cognitive-offloading|cognitive offloading]], [[metacognition|metacognitive]] disengagement, and reduced [[agency|epistemic agency]].
@@ -61,7 +70,7 @@ The framework identifies six interconnected cognitive and metacognitive processe
 
 This model aligns with the [[finkelstein-principled-ai-education-2025|Finkelstein (2025)]] principle of augmenting rather than displacing human cognition. The emphasis on sequencing echoes findings in [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] that pedagogically-designed AI outperforms raw LLM [[conversational-ai|chatbots]] on [[learning-gains|learning outcomes]]. The metacognitive focus connects to [[self-regulated-learning|self-regulated learning]] cycles of planning, monitoring, and evaluation, while drawing on [[feedback-literacy|feedback literacy]] principles (Carless & Boud, 2018).
 
-P1's use of counterarguments as cognitive stimuli parallels the [[socratic-method|socratic method]] approach of using questions to foster expert-like reasoning. P7's assessment alignment extends [[formative-assessment|formative assessment]] principles into AI-mediated contexts, and the emphasis on preserving [[agency|learner agency]] connects to [[ai-learning-companions-framework|Khosravi et al. (2026)]] which prioritizes learning over performance. The focus on epistemic integrity and the risk of over-reliance also speaks to [[transfer-of-learning|transfer of learning]] — the central question of whether AI-assisted gains persist when tools are removed.
+P1's use of counterarguments as cognitive stimuli parallels the [[socratic-method|socratic method]] approach of using questions to foster expert-like reasoning. P7's assessment alignment extends [[formative-assessment|formative assessment]] principles into AI-mediated contexts, and the emphasis on preserving [[agency|learner agency]] connects to [[caeai-ai-companions-learning-over-performance-2026|Khosravi et al. (2026)]] which prioritizes learning over performance. The focus on epistemic integrity and the risk of over-reliance also speaks to [[transfer-of-learning|transfer of learning]] — the central question of whether AI-assisted gains persist when tools are removed.
 
 P2's scaffolded positioning of LLMs aligns with [[ai-literacy|AI literacy]] frameworks that progress from understanding to critical engagement to creative application, and the framework's overall [[design-based-research|design-based research]] methodology parallels the evidence standards discussed in [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]].
 

@@ -1,7 +1,7 @@
 ---
 title: "Học tập cảm xúc – xã hội (Social-Emotional Learning)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-12-10T23:00:43-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -56,7 +56,7 @@ Học tập cảm xúc – xã hội gắn bó chặt chẽ với trí tuệ c�
 Nghiên cứu nhóm SEL thành một số tiểu chủ đề riêng biệt, mỗi tiểu chủ đề có nền tảng bằng chứng riêng:
 
 ### Tự hiệu quả và sự tự tin
-Một năng lực SEL cốt lõi (tự nhận thức/tự quản lý) định hình mạnh mẽ cách học sinh tương tác với AI. [[student-dependency-on-ai-literacy-self-efficacy-2026|Sự phụ thuộc của sinh viên vào AI]] (478 sinh viên đại học Israel) phát hiện rằng trong khi các chiều năng lực AI dựa trên kỹ năng có liên hệ *tích cực* với sự phụ thuộc vào AI, thì cả **tự hiệu quả** học thuật lẫn tự hiệu quả đặc thù AI và việc [[regulation|điều tiết]] nỗ lực đều có liên hệ *tiêu cực* — nghĩa là năng lực AI một mình không bảo vệ khỏi sự phụ thuộc; [[self-efficacy|tự hiệu quả]] thì có. [[self-efficacy-tutoring-learning|Cen và cộng sự (EC-TEL 2026)]] phát hiện sinh viên có tự hiệu quả nền thấp đạt thu hoạch học tập lớn hơn bất kể hình thức luyện tập, và rằng thiện cảm với gia sư quan trọng hơn với hình thức luyện tập dựa trên gia sư — nhấn mạnh giá trị của việc điều chỉnh hình thức luyện tập theo hồ sơ động lực. Các khái niệm liên quan: [[self-efficacy|tự hiệu quả]], [[motivation|động lực]], [[agency|quyền chủ động]].
+Một năng lực SEL cốt lõi (tự nhận thức/tự quản lý) định hình mạnh mẽ cách học sinh tương tác với AI. [[student-dependency-on-ai-literacy-self-efficacy-2026|Sự phụ thuộc của sinh viên vào AI]] (478 sinh viên đại học Israel) phát hiện rằng trong khi các chiều năng lực AI dựa trên kỹ năng có liên hệ *tích cực* với sự phụ thuộc vào AI, thì cả **tự hiệu quả** học thuật lẫn tự hiệu quả đặc thù AI và việc [[regulation|điều tiết]] nỗ lực đều có liên hệ *tiêu cực* — nghĩa là năng lực AI một mình không bảo vệ khỏi sự phụ thuộc; [[self-efficacy|tự hiệu quả]] thì có. [[cen-self-efficacy-favorability-2026|Cen và cộng sự (EC-TEL 2026)]] phát hiện sinh viên có tự hiệu quả nền thấp đạt thu hoạch học tập lớn hơn bất kể hình thức luyện tập, và rằng thiện cảm với gia sư quan trọng hơn với hình thức luyện tập dựa trên gia sư — nhấn mạnh giá trị của việc điều chỉnh hình thức luyện tập theo hồ sơ động lực. Các khái niệm liên quan: [[self-efficacy|tự hiệu quả]], [[motivation|động lực]], [[agency|quyền chủ động]].
 
 ### Động lực và hiệu ứng "AI sẵn có"
 Động lực giao thoa với việc ra quyết định có trách nhiệm và tự quản lý của SEL. Nghiên cứu về [[ai-availability-student-motivation|sự sẵn có của AI và động lực của học sinh]] và [[ai-perceptions-students-teachers-motivation-2026|động lực và tự hiệu quả của học sinh/giáo viên]] cho thấy chỉ riêng việc AI sẵn có cũng có thể định hình lại định hướng động lực và nỗ lực được cảm nhận của học sinh — điều liên quan đến cách AI có thể làm xói mòn hoặc hỗ trợ động lực nội tại. [[student-dependency-on-ai-literacy-self-efficacy-2026|Nghiên cứu về tự hiệu quả]] định khung điều tiết nỗ lực như đối trọng với sự phụ thuộc vào AI.
@@ -90,7 +90,7 @@ SEL chồng lấn với chiều đòi hỏi nỗ lực của việc học. [[fra
 
 ## Kết nối với thu hoạch học tập và các thước đo khác
 
-- **Tự hiệu quả điều tiết thu hoạch.** [[self-efficacy-tutoring-learning|Cen và cộng sự]] phát hiện sinh viên có tự hiệu quả nền thấp đạt thu hoạch học tập *lớn nhất*, và rằng thiện cảm với gia sư dự báo thu hoạch trong hình thức luyện tập dựa trên gia sư — cho thấy hồ sơ động lực định hình ai hưởng lợi từ hình thức nào.
+- **Tự hiệu quả điều tiết thu hoạch.** [[cen-self-efficacy-favorability-2026|Cen và cộng sự]] phát hiện sinh viên có tự hiệu quả nền thấp đạt thu hoạch học tập *lớn nhất*, và rằng thiện cảm với gia sư dự báo thu hoạch trong hình thức luyện tập dựa trên gia sư — cho thấy hồ sơ động lực định hình ai hưởng lợi từ hình thức nào.
 - **Phúc lợi và sự tham gia như các kết quả trung gian.** Các kết quả liên quan đến SEL (động lực, [[well-being|phúc lợi]], cảm giác thuộc về, sự tham gia, tự hiệu quả) thường đóng vai trò trung gian cho thành tích ở hạ nguồn, và nghiên cứu AI ngày càng đo chúng song song — hoặc trong một số trường hợp thay cho — điểm kiểm tra thô.
 - **Hiệu ứng có điều kiện, không phổ quát.** Nghiên cứu cảnh báo rằng các can thiệp định hướng SEL có thể giúp một số người học (theo hồ sơ/trình độ) và không giúp những người khác, nên các khẳng định về thu hoạch học tập dựa trên SEL cần được xem xét về các hiệu ứng điều tiết.
 - **Mặt tổn hại của bảng cân đối.** Bản premortem của Brookings cảnh báo rằng [[cognitive-offloading|sự phụ thuộc quá mức]] do AI thúc đẩy đe dọa phúc lợi cảm xúc – xã hội, các mối quan hệ và cảm giác thuộc về — những kết quả mà nếu bị bào mòn có thể làm suy yếu chính nền tảng của việc học và thành tích dài hạn.

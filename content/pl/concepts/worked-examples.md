@@ -16,10 +16,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -56,7 +56,7 @@ Mechanizm dotyczy uwagi. Gdy uczący się nie ma odpowiedniej wiedzy uprzedniej,
 
 **Przykłady mogą wypierać wysiłek, który wytwarza zrozumienie.** Rozwiązane przykłady należą do tej samej rodziny co [[desirable-difficulties|pożądane trudności]], ale wskazują w przeciwną stronę: celowo usuwają trudność. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Prace nad rusztowaniem percepcyjnym w matematyce]] pokazują to napięcie w praktyce, gdzie wsparcie, które czyni zadanie czytelnym, może zarazem uczynić je zbyt łatwym do przemyślenia. Pytanie nie brzmi, czy rusztować, ale które przetwarzanie rusztowanie pozostawia studentowi.
 
-**Harmonogram adaptacyjny przewyższa stałą dietę.** [[adaptive-scaffolding-cognitive-engagement-its|Badanie tutoringu inteligentnego porównujące polityki adaptacyjne]] wykazało, że obie polityki adaptacyjne pobiły nauczanie nie[[adaptive-learning|adaptacyjne]], a polityka [[reinforcement-learning]] wybierała przykłady z prowadzeniem dla większości swoich przypisań, wciąż przewyższając stałą sekwencję. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] dochodzi do tego samego wniosku od strony [[help-seeking|poszukiwania pomocy]]: adaptacyjne wyczucie czasu, które uruchamia się tylko przy niejasnych pytaniach, pozwala uniknąć problemu odwrócenia ekspertyzy. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] pokazuje tę samą zasadę w [[open-source|otwartoźródłowym]] korepetytorze, gdzie praktyka prowadzona przykładami jest sekwencjonowana, a nie oferowana wszędzie.
+**Harmonogram adaptacyjny przewyższa stałą dietę.** [[adaptive-scaffolding-cognitive-engagement-its|Badanie tutoringu inteligentnego porównujące polityki adaptacyjne]] wykazało, że obie polityki adaptacyjne pobiły nauczanie nie[[adaptive-learning|adaptacyjne]], a polityka [[reinforcement-learning]] wybierała przykłady z prowadzeniem dla większości swoich przypisań, wciąż przewyższając stałą sekwencję. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] dochodzi do tego samego wniosku od strony [[help-seeking|poszukiwania pomocy]]: adaptacyjne wyczucie czasu, które uruchamia się tylko przy niejasnych pytaniach, pozwala uniknąć problemu odwrócenia ekspertyzy. OATutor pokazuje tę samą zasadę w [[open-source|otwartoźródłowym]] korepetytorze, gdzie praktyka prowadzona przykładami jest sekwencjonowana, a nie oferowana wszędzie.
 
 **Rozwiązany przykład nie zastępuje informacji zwrotnej o własnej próbie uczącego się.** Literatura o przykładach dotyczy wstępnego przyswajania. Gdy student już wytwarza pracę, pytanie przesuwa się na to, co [[feedback|informacja zwrotna]] mówi o jego próbie, a przykład poprawnego rozwiązania odpowiada na inne pytanie.
 

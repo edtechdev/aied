@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -58,7 +58,7 @@ Kipimo cha kuvutia ni ubora wa kile mfano unaandika. Pia ni kipimo kinachopotosh
 
 [[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia na wenzake (2026)]] walibahatisha wanafunzi 70 wanaoandika inshaa za hoja kwa Kiajemi katika vikundi vitatu. [[prompt-engineering|Utoaji wa vidokezo]] vya mnyororo wa fikra ulizalisha maoni yenye ukadiriaji wa juu kwa kiasi kikubwa (M = 12.90) kuliko utoaji wa vidokezo vya zero-shot (M = 11.25, p = .01) na kuliko mwalimu wa binadamu mwenye uzoefu (M = 11.20, p = .008). Kikundi cha mnyororo wa fikra hakikurekebisha inshaa zake kwa kiasi kikubwa zaidi ya kikundi cha maoni ya mwalimu, ambacho kilipata faida zinazolingana. Maoni bora, marekebisho yale yale. Kama kipimo chako cha mafanikio ni ubora wa maoni, utafiti huo unasomeka kama ushindi. Kama ni kile kilichobadilika katika insha, hausomeki hivyo.
 
-Ishara nyingine mbili hupamba jaribio la awali linaloenda vibaya, kwa hiyo zirekebishe mapema. Kuridhika kwa wanafunzi ni moja. Katika jaribio la awali la chuo kikuu chote la Deakin lililoripotiwa na [[tubino-adachi-ai-automated-feedback-literacy|Tubino na Adachi (2022)]], ukadiriaji chanya wa wastani uliendana na makosa yaliyoainishwa na wanafunzi, kwa hiyo dodoso la uso wenye tabasamu si ushahidi wa usahihi. Matumizi ni lingine. Zana ya Deakin ilikuwa ya hiari, na matumizi yalikuwa wastani wa takriban 13% ya wanafunzi wa shahada ya kwanza na 12% ya wanafunzi wa shahada ya uzamili licha ya wanafunzi karibu 4,000 kuwa na ufikivu. Wanafunzi wanaojitolea na wanaofanikiwa sana waliitumia zaidi. Hicho ndicho kinachopatikana kwa kufanya zana ipatikane; hakuna zaidi.
+Ishara nyingine mbili hupamba jaribio la awali linaloenda vibaya, kwa hiyo zirekebishe mapema. Kuridhika kwa wanafunzi ni moja. Katika jaribio la awali la chuo kikuu chote la Deakin lililoripotiwa na Tubino na Adachi (2022), ukadiriaji chanya wa wastani uliendana na makosa yaliyoainishwa na wanafunzi, kwa hiyo dodoso la uso wenye tabasamu si ushahidi wa usahihi. Matumizi ni lingine. Zana ya Deakin ilikuwa ya hiari, na matumizi yalikuwa wastani wa takriban 13% ya wanafunzi wa shahada ya kwanza na 12% ya wanafunzi wa shahada ya uzamili licha ya wanafunzi karibu 4,000 kuwa na ufikivu. Wanafunzi wanaojitolea na wanaofanikiwa sana waliitumia zaidi. Hicho ndicho kinachopatikana kwa kufanya zana ipatikane; hakuna zaidi.
 
 Kipimo cha matokeo kinachostahimili ni ubora wa marekebisho pamoja na utendaji ulioahirishwa bila AI. Mawasilisho mengi ya siku hiyo hiyo ni alama inayoweza kutumika ya kama mwanafunzi alishiriki kabisa. Si ushahidi kwamba kitu kilijifunzwa.
 

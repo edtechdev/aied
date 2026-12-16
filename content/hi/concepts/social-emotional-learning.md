@@ -1,7 +1,7 @@
 ---
 title: सामाजिक-भावनात्मक अधिगम
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-10T18:01:51-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -65,7 +65,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ज्ञान आधार सबरन के अनुसंधान को कई भिन्न उपविषयों में समूहित करता है, प्रत्येक का अपना साक्ष्य आधार:
 
 ### आत्म-प्रभावशीलता और आत्मविश्वास
-एक मूल सबरन क्षमता (आत्म-जागरूकता/आत्म-प्रबंधन) जो इस बात को दृढ़तापूर्वक प्रभावित करती है कि छात्र एआई के साथ कैसे बातचीत करते हैं। [[student-dependency-on-ai-literacy-self-efficacy-2026|एआई पर छात्र निर्भरता]] (478 इज़रायली उच्च शिक्षा छात्र) में पाया गया कि जबकि कौशल-आधारित एआई साक्षरता के आयाम एआई निर्भरता के साथ *सकारात्मक* रूप से संबद्ध थे, तो शैक्षणिक और एआई-विशिष्ट दोनों **आत्म-प्रभावशीलता** और प्रयास [[regulation|शिक्षा में AI विनियमन]] *नकारात्मक* रूप से संबद्ध थे — अर्थात् एआई साक्षरता अकेले निर्भरता से बचाव नहीं करती; [[self-efficacy|स्व-प्रभावशीलता]] करती है। [[self-efficacy-tutoring-learning|सेन एट अल. (ईसी-टीईएल 2026)]] ने पाया कि कम आधार-आत्म-प्रभावशीलता वाले छात्रों ने अभ्यास प्रारूप की परवाह किए बिना अधिक अधिगम लाभ अर्जित किए, और ट्यूटर-आधारित अभ्यास में ट्यूटर के प्रति झुकाव अधिक मायने रखती थी — जो प्रेरणात्मक प्रोफ़ाइल के अनुसार अभ्यास को ढालने के मूल्य को रेखांकित करती है। संबंधित अवधारणाएँ: [[self-efficacy|स्व-प्रभावशीलता]], [[motivation|प्रेरणा]], [[agency|शिक्षार्थी सक्रियता]]।
+एक मूल सबरन क्षमता (आत्म-जागरूकता/आत्म-प्रबंधन) जो इस बात को दृढ़तापूर्वक प्रभावित करती है कि छात्र एआई के साथ कैसे बातचीत करते हैं। [[student-dependency-on-ai-literacy-self-efficacy-2026|एआई पर छात्र निर्भरता]] (478 इज़रायली उच्च शिक्षा छात्र) में पाया गया कि जबकि कौशल-आधारित एआई साक्षरता के आयाम एआई निर्भरता के साथ *सकारात्मक* रूप से संबद्ध थे, तो शैक्षणिक और एआई-विशिष्ट दोनों **आत्म-प्रभावशीलता** और प्रयास [[regulation|शिक्षा में AI विनियमन]] *नकारात्मक* रूप से संबद्ध थे — अर्थात् एआई साक्षरता अकेले निर्भरता से बचाव नहीं करती; [[self-efficacy|स्व-प्रभावशीलता]] करती है। [[cen-self-efficacy-favorability-2026|सेन एट अल. (ईसी-टीईएल 2026)]] ने पाया कि कम आधार-आत्म-प्रभावशीलता वाले छात्रों ने अभ्यास प्रारूप की परवाह किए बिना अधिक अधिगम लाभ अर्जित किए, और ट्यूटर-आधारित अभ्यास में ट्यूटर के प्रति झुकाव अधिक मायने रखती थी — जो प्रेरणात्मक प्रोफ़ाइल के अनुसार अभ्यास को ढालने के मूल्य को रेखांकित करती है। संबंधित अवधारणाएँ: [[self-efficacy|स्व-प्रभावशीलता]], [[motivation|प्रेरणा]], [[agency|शिक्षार्थी सक्रियता]]।
 
 ### प्रेरणा और "एआई उपलब्धता" प्रभाव
 प्रेरणा सबरन के जिम्मेदार निर्णय-निर्माण और आत्म-प्रबंधन के साथ प्रतिच्छेद करती है। [[ai-availability-student-motivation|एआई उपलब्धता और छात्र प्रेरणा]] तथा [[ai-perceptions-students-teachers-motivation-2026|छात्र/शिक्षक प्रेरणा और आत्म-प्रभावशीलता]] पर अनुसंधान बताता है कि केवल एआई की उपलब्धता ही छात्रों की प्रेरणात्मक अभिमुखता और अनुभवित प्रयास को पुनर्गठित कर सकती है — जो इस बात से संबंधित है कि एआई आंतरिक प्रेरणा को कमज़ोर कर सकती है या सहारा। [[student-dependency-on-ai-literacy-self-efficacy-2026|आत्म-प्रभावशीलता अनुसंधान]] प्रयास नियमन को एआई निर्भरता का प्रतिभार बताती है।
@@ -106,7 +106,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## अधिगम लाभ और अन्य मापों से संबंध
 
-- **आत्म-प्रभावशीलता लाभों को मॉडरेट करती है।** [[self-efficacy-tutoring-learning|सेन एट अल.]] ने पाया कि कम-आधार-आत्म-प्रभावशीलता वाले छात्रों ने *सर्वाधिक* अधिगम लाभ अर्जित किए, और ट्यूटर-आधारित अभ्यास में ट्यूटर-अनुकूलता ने लाभों की भविष्यवाणी की — जो बताता है कि प्रेरणात्मक प्रोफ़ाइल आकार देती हैं कि किसे किस प्रारूप से लाभ होता है।
+- **आत्म-प्रभावशीलता लाभों को मॉडरेट करती है।** [[cen-self-efficacy-favorability-2026|सेन एट अल.]] ने पाया कि कम-आधार-आत्म-प्रभावशीलता वाले छात्रों ने *सर्वाधिक* अधिगम लाभ अर्जित किए, और ट्यूटर-आधारित अभ्यास में ट्यूटर-अनुकूलता ने लाभों की भविष्यवाणी की — जो बताता है कि प्रेरणात्मक प्रोफ़ाइल आकार देती हैं कि किसे किस प्रारूप से लाभ होता है।
 
 - **मध्यवर्ती परिणामों के रूप में कल्याण और सहभागिता।** सबरन-संबंधी परिणाम (प्रेरणा, [[well-being|कल्याण]], अपनत्व, सहभागिता, आत्म-प्रभावशीलता) प्रायः डाउनस्ट्रीम उपलब्धि के मध्यस्थों की तरह काम करते हैं, और एआई अनुसंधान उन्हें तेज़ी से कच्चे परीक्षण अंकों के साथ — या कुछ मामलों में उनके स्थान पर — मापता है।
 

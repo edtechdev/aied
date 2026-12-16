@@ -1,7 +1,7 @@
 ---
 title: 説明可能AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-12T14:24:22-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -49,7 +49,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## 科目の内容を説明することと、システムの決定を説明すること
 
-この分野の創始的な貢献 — [[xai-education-framework|XAI-EDフレームワーク]]（Khosravi et al.、2022）— は、教育が汎用のXAIを超えた*独特の*説明可能性のニーズを持つと主張します。その筆頭は、二つの説明の対象の間の区別です。
+この分野の創始的な貢献 — XAI-EDフレームワーク（Khosravi et al.、2022）— は、教育が汎用のXAIを超えた*独特の*説明可能性のニーズを持つと主張します。その筆頭は、二つの説明の対象の間の区別です。
 
 - **科目内容の説明** は*内容*を明らかにします。なぜヒントがある[[misconceptions|誤概念]]に向き合うのか、なぜある答えが不正解なのか、物理の結果が原理からどう導かれるのか。これらは[[scaffolding|足場かけ]]、[[feedback|フィードバック]]、[[metacognition|メタ認知]]を支える[[pedagogy|教育学的]]な説明です。
 - **システム決定の説明** は*モデル*を明らかにします。なぜこの学習者にこの活動が割り当てられたのか、なぜシステムがこの学生をリスクありと予測するのか、知識の追跡（knowledge-tracing）や[[learning-analytics|ラーニングアナリティクス]]の予測をどのような証拠が支えているのか。これらは[[trust-calibration|信頼の較正]]、[[bias-mitigation|バイアス緩和]]、説明責任を支える透明性の説明です。
@@ -104,7 +104,7 @@ Kainth（2026）は、ある決定に異議を唱えうるかどうかは、説�
 
 推薦は説明を備えていても、その説明が支えるはずだった主張に失敗しうる。単一コースの Moodle ログにおいて、経路ベースの説明と反実仮想の説明はランキングの質を高いまま保った一方、カタログ水準の人気度バイアスは公平性の訓練と多様性の再ランキングの後も残り、反実仮想の安定性も中程度にとどまった（[[fair-explainable-edu-recommendations|Evangelista & Bukhari（2026）]]）。推薦の背後にある特徴量を名指すことは、その推薦が引いてきた母集団が公平であったかどうかについては何も語らない。
 
-試されるのは、説明が信頼されるかどうかではなく、説明が修正を可能にするかどうかです。[[explanations-reduce-overreliance-decision-2023|Vasconcelos 他（2023）]]は、強調表示された領域と書き言葉の根拠づけを比較し、強調表示は中程度の課題で過度の依存を1.63ポイント、難しい課題で1.632ポイント減らし、難しい条件では顕著な誤りが過度の依存の平均を0%にまで押し下げたことを見いだしました。参加者が好んだ書き言葉の経路の説明は、それほど動きませんでした。ここでの説明の質とは、根拠の流暢さではなく、その事例に対して検証可能であることです。
+試されるのは、説明が信頼されるかどうかではなく、説明が修正を可能にするかどうかです。Vasconcelos 他（2023）は、強調表示された領域と書き言葉の根拠づけを比較し、強調表示は中程度の課題で過度の依存を1.63ポイント、難しい課題で1.632ポイント減らし、難しい条件では顕著な誤りが過度の依存の平均を0%にまで押し下げたことを見いだしました。参加者が好んだ書き言葉の経路の説明は、それほど動きませんでした。ここでの説明の質とは、根拠の流暢さではなく、その事例に対して検証可能であることです。
 
 ## 説明責任の実践として説明可能性を教える
 
@@ -116,7 +116,6 @@ Kainth（2026）は、ある決定に異議を唱えうるかどうかは、説�
 
 - **「引用は説明を信頼できるものにする。」** 引用は**正確さの証拠ではなく、信憑性の手がかり**として振る舞います。討論のインターフェースに引用と権威の信号を付けると、**正しい判断を捨ててAIの立場を採る割合が15.0%から31.8%に上がりました**。出所は、意図した効果とは逆に、誤った答えをより説得力のあるものにしたのです。
 - **「利用者を満足させる説明は、システムを説明したことになる。」** 同じ読みやすさの失敗は、[[automated-assessment|自動化された評価]]のセキュリティの側にも現れます。[[humble-prompt-injection-ai-grading-red-team-2026|Humble（2026）のレッドチーム]]は、日常的な採点のワークフローが注入された指示によって操作されうることを見出しました。もっともらしい語りと監査可能な語りは、別の成果物なのです。
-- **「一般的なXAIの実践は、教育にそのまま転移する。」** [[xai-education-framework|XAI-EDフレームワーク]]（Khosravi et al., 2022）は、教育には一般的なXAIを超えた**独自の説明可能性のニーズ**があると主張します。受け手には、説明を証明しなければならない監査者ではなく、説明に基づいて行動しなければならない学習者が含まれるからです。
 - **「誠実性は、探ることなく主張できる属性である。」** 測定された誠実性には、**ルーブリック上重要な範囲の反実仮想的な削除**と、人間の評定の併用が必要です。ルーブリックへの注意の整合が**78.0%**に達し、GPT-4のゼロショットが**41.7%**、BERTが**32.1%**であったことは、その種の探索から出た比較結果であり、解釈可能性についての主張から出たものではありません。
 
 ## 引用

@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: פלטפורמת EdTech
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-12-10T20:41:58-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -33,12 +33,12 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
-connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
+connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-> **פלטפורמת EdTech** — המערכות הדיגיטליות, מערכות ניהול הלמידה (LMS), מערכות החונכות וסביבות ה[[online-teaching-and-learning|למידה המקוונות]] שבהן בינה מלאכותית נמסרת ללומדים ולמחנכים. ב[[ai-education|בינה מלאכותית בחינוך]], הפלטפורמה היא *שכבת התשתית* שקובעת האם יכולות AI מגיעות לתלמידים, כיצד הן נפרסות (פתוחה לעומת קניינית, משולבת לעומת עצמאית), ומי יכול לגשת אליהן, להתאים אותן ולהעריך אותן. המחקר במאגר הידע הזה בודק פלטפורמות מזוויות מרובות: העיצוב שלהן, אילוצי האימוץ והמעורבות שלהן, הממשל המוסדי שלהן, והשלכות השוויון שלהן. ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+> **פלטפורמת EdTech** — המערכות הדיגיטליות, מערכות ניהול הלמידה (LMS), מערכות החונכות וסביבות ה[[online-teaching-and-learning|למידה המקוונות]] שבהן בינה מלאכותית נמסרת ללומדים ולמחנכים. ב[[ai-education|בינה מלאכותית בחינוך]], הפלטפורמה היא *שכבת התשתית* שקובעת האם יכולות AI מגיעות לתלמידים, כיצד הן נפרסות (פתוחה לעומת קניינית, משולבת לעומת עצמאית), ומי יכול לגשת אליהן, להתאים אותן ולהעריך אותן. המחקר במאגר הידע הזה בודק פלטפורמות מזוויות מרובות: העיצוב שלהן, אילוצי האימוץ והמעורבות שלהן, הממשל המוסדי שלהן, והשלכות השוויון שלהן. ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) (Pardos, 2023)
 
 ## שאלות למחשבה
 
@@ -81,7 +81,6 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 ### מודל הפלטפורמה חשוב: פתוח לעומת קנייני
 
 - **פלטפורמות קנייניות** יוצרות חסמי מחקר: חוקרים שרוצים לשחזר או להרחיב ניסויי [[adaptive-learning|למידה מסתגלת]] מוגבלים לעתים קרובות למספר מצומצם של פלטפורמות סגורות.
-- **פלטפורמות פתוחות** מורידות את החסם הזה. **OATutor** היא מערכת החונכות האדפטיבית הראשונה בקוד פתוח שנבנתה על עקרונות ITS — מאגר קוד ברישיון MIT עם ספריית תוכן אלגברה ב-Creative Commons, הערכת שליטה [[knowledge-tracing|עקיבה אחר ידע]], ובדיקת A/B מוטבעת — ומאפשרת לחוקרים לפצל, לנסות ולפרסם את המערכת המלאה מקצה-לקצה. ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **השקיפות היא טעונה-מראש.** באותה ביקורת של 48 מדיניות פלטפורמה, איסוף נתונים ושיתוף צד-שלישי נחשפו באופן סביר יחסית בעוד גילוי ואחריותיות ספציפיים-AI איחרו, ו-16 מתוך 48 פלטפורמות (33%) לא עשו גילוי AI משמעותי למרות מאפייני AI גלויים ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 - **פתיחות באה לידי ביטוי באימוץ, לא רק בנוחות מחקרית.** לאורך 43 מחקרים של AI בתוך מערכות ניהול למידה, Moodle אירחה 44.4% מהיישומים, שהמחברים מייחסים ל-REST APIs ולתמיכת LTI שלה; Canvas ו-Blackboard נכנסו בעיקר דרך ממשקי אנליטיקה ארגוניים ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
@@ -107,7 +106,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 
 1. **עצבו לאימוץ, לא רק ליכולת.** יעילותה של פלטפורמה תלויה בלומדים שמתערבים בפועל איתה; מבני תמיכה, הצטרפות ותזמון חשובים כמו ה-AI עצמו. ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
 2. **התייחסו למבנה הפלטפורמה כמנוף שוויון.** מי מרוויח מפלטפורמה תלוי בגישה, בתשתית ובאילוצי מעורבות — עיצוב פלטפורמה חייב להיבחן דרך עדשה של [[equity-in-ai-education|שוויון]]. ([[access-not-enough-ai-tutoring-2026|Robinson, 2026]])
-3. **העדיפו פלטפורמות פתוחות ואפשריות-שחזור למחקר.** פלטפורמות בקוד פתוח כמו OATutor מאפשרות מחקר למידה אדפטיבית ניתן-שחזור ובסיס ראיות משותף. ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+3. **העדיפו פלטפורמות פתוחות ואפשריות-שחזור למחקר.** פלטפורמות בקוד פתוח כמו OATutor מאפשרות מחקר למידה אדפטיבית ניתן-שחזור ובסיס ראיות משותף. (Pardos, 2023)
 4. **עצבו פלטפורמות AI-נייטיביות עם ממשל וגבולות.** ארכיטקטורה פרטיות-קודם, מינימיזציית נתונים, לוגים ניתני-ביקורת, וגישה מבוססת-תפקיד קריטיים ככל שהפלטפורמות הופכות משולבות-AI — ומתחברות לחששות [[privacy|פרטיות]] ו[[governance|ממשל בינה מלאכותית]]. ([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]])
 פרטיות נבנית לצנור ולא למדיניות: מזהה תקריות בכיתה שאומן על מסלולי תנוחה אנונימיים שומר רמזים פנים והופעה של קטינים מחוץ למערכת, אם כי כל שיטה איבדה דיוק בהעברה zero-shot לכיתות אמיתיות, שבה הדיוק הטוב ביותר של המודל המוצע היה 63.41% ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]).
 5. **הסבירו המלצות בשפת התחום של המורה.** מאפייני ה-AI של פלטפורמה מרוויחים אמון ואימוץ כשההסברים שלהם מובנים ובעלי משמעות פדגוגית: בניסוי בתוך-נושא עם כלי המלצת קיבוץ AI (GrouPer), [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] מצאו שהסברים מונחי-תחום הממוסגרים בשפה תכניתית הגבירו את הבנתיות, האמון והקבלה של המורים באופן מובהק יותר מהסברי חשיבות-מאפיין גלמיים — וששימוש כיתתי אמיתי עדיין היה חשוב לקבלה מלאה. ([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor, 2025]])

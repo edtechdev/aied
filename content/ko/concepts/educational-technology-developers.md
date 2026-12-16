@@ -2,7 +2,7 @@
 title: 교육 기술 개발자
 connected_resources: [playlab]
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [edtech-platform, learning-design, curriculum-design, design-based-research, educational-development, open-source, learning-analytics, intelligent-tutoring, human-in-the-loop-ai, human-ai-collaboration, teacher-ai-competency, technology-acceptance-model, universal-design-for-learning, assessment-validity, ai-ed-evaluation, governance, educational-policy-ai, sustainability, privacy]
-connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
+connected_articles: [moodle-ai-tutoring-deep-learning, learnlm-improving-gemini-learning, savvy-student-attention-video-learning, xai-teachers-trust-edtech-recommendations-2026, oneill-presumed-effective-meta-analysis-2026, a4l-analytics-pipeline, stanbkt-bayesian-knowledge-tracing, instructional-agents-multi-agent-course-gen, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, credential-cognitive-stewardship-ai-assessment, reclaiming-epistemic-agency-co-agency-2026, genai-mindtool-generative-learning, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, vocabulary-difficulty-prediction, shen-sustainable-ai-knowledge-base-cs-education-2026, tuo-armada-multi-agent-debate-overreliance-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -47,7 +47,7 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 
 ## 누가 교육 AI를 만드는가
 
-**공공 인프라를 만드는 연구실.** [[oatutor-open-source-adaptive-tutor-2023|OATutor]]는 UC 버클리에서 [[intelligent-tutoring|지능형 튜터링]] 원리에 기반한 최초의 완전한 오픈 소스 적응형 튜터링 시스템으로 구축되었습니다. MIT 라이선스 코드베이스에 Creative Commons 대수 라이브러리, [[knowledge-tracing|베이지안 지식 추적(Bayesian Knowledge Tracing)]] 숙달도 추정, A/B 테스트 인프라, LTI 지원을 갖추고 있습니다. 이 시스템이 존재하는 이유 자체가 하나의 설계 결정입니다. 독점 플랫폼들이 [[adaptive-learning|적응 학습]] 연구를 폐쇄된 시스템 안에 가두어 두었기 때문입니다. 저작 경로 또한 마찬가지입니다. 16명의 제작자가 2.27시간의 교육 이후 6개월 만에 대학 대수(College Algebra) 강좌를 만들었습니다.
+**공공 인프라를 만드는 연구실.** OATutor는 UC 버클리에서 [[intelligent-tutoring|지능형 튜터링]] 원리에 기반한 최초의 완전한 오픈 소스 적응형 튜터링 시스템으로 구축되었습니다. MIT 라이선스 코드베이스에 Creative Commons 대수 라이브러리, [[knowledge-tracing|베이지안 지식 추적(Bayesian Knowledge Tracing)]] 숙달도 추정, A/B 테스트 인프라, LTI 지원을 갖추고 있습니다. 이 시스템이 존재하는 이유 자체가 하나의 설계 결정입니다. 독점 플랫폼들이 [[adaptive-learning|적응 학습]] 연구를 폐쇄된 시스템 안에 가두어 두었기 때문입니다. 저작 경로 또한 마찬가지입니다. 16명의 제작자가 2.27시간의 교육 이후 6개월 만에 대학 대수(College Algebra) 강좌를 만들었습니다.
 
 **모델 개발자.** [[learnlm-improving-gemini-learning|Team (2025)]]은 학습을 위한 모델 개선을 [[prompt-engineering|교수적 지시 이행(pedagogical instruction following)]]으로 다시 규정합니다. 행동은 고정된 하나의 [[pedagogy|교수법과 교수 전략]] 정의가 아니라 애플리케이션별 시스템 지시를 통해 설정되며, 전문 평가자들은 GPT-4o보다 +31%, 기본 Gemini보다 +13% 이를 선호했습니다. 실천적 함의는, 교육학이 너무 맥락 의존적이어서 전역적으로 정의할 수 없다는 것입니다. 유용한 능력은 개발자가 작성한 지시를 따르는 것이며, 이는 단일 턴 [[benchmark|벤치마크]]가 아니라 대화 수준 시나리오로 측정됩니다.
 

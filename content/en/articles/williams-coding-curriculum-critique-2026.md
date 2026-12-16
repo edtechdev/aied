@@ -1,7 +1,7 @@
 ---
 title: "Coding the Curriculum: A Critique of \"How AI Makes Its Mark on Instructional Design\""
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Williams, F. W.", "Prishtina, N. K."]
@@ -28,9 +28,17 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Williams and Prishtina (2026) critique [[chng-ai-instructional-design-2023|Ch'ng's (2023) study]], *How AI Makes its Mark on Instructional Design*, which they describe as a mixed-methods study of 300 educators and students claiming successful AI integration across the five ADDIE phases for online course design. Their method is a [[meta-analysis-systematic-review|systematic review]] of literature published between 2019 and 2024 plus a phase-by-phase deconstruction, and their verdict is more affirming than adversarial: Ch'ng's sample size and mixed design are counted as strengths, and the assembled literature is read as converging on the same benefits. The objections concern what the study measures. Return on investment is a cost figure, and the authors argue that [[assessment-validity|validity]] needs evidence it cannot supply; resource availability varies enough across institutions to limit generalizability; and every ADDIE phase leaves out a condition of use — tool access in analysis, educator training in design, curriculum fit in development, connectivity and software compatibility in implementation, and creativity and critical thinking in evaluation. What remains is a set of cautions for [[learning-design|learning designers]] rather than a refutation, and the authors say so.
+> **Synthesis:** Williams and Prishtina (2026) critique Ch'ng's (2023) study, *How AI Makes its Mark on Instructional Design*, which they describe as a mixed-methods study of 300 educators and students claiming successful AI integration across the five ADDIE phases for online course design. Their method is a [[meta-analysis-systematic-review|systematic review]] of literature published between 2019 and 2024 plus a phase-by-phase deconstruction, and their verdict is more affirming than adversarial: Ch'ng's sample size and mixed design are counted as strengths, and the assembled literature is read as converging on the same benefits. The objections concern what the study measures. Return on investment is a cost figure, and the authors argue that [[assessment-validity|validity]] needs evidence it cannot supply; resource availability varies enough across institutions to limit generalizability; and every ADDIE phase leaves out a condition of use — tool access in analysis, educator training in design, curriculum fit in development, connectivity and software compatibility in implementation, and creativity and critical thinking in evaluation. What remains is a set of cautions for [[learning-design|learning designers]] rather than a refutation, and the authors say so.
 
 ## Key Findings
 

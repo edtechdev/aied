@@ -1,7 +1,7 @@
 ---
 title: 情境学习
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-13T23:48:47-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -53,7 +53,6 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 - **机遇与障碍。** 一项对 60 篇文章（横跨三十年）的 PRISMA[[meta-analysis-systematic-review|系统综述]]发现，AI 可以增强情境学习——通过契合学生不断演进之需求的自适应系统、置于真实情境中的智能辅导、行政任务的自动化，以及数据驱动的教师支持——而主要障碍是传统学校单向的被动学习、对预定结果的过度强调，以及教师有限的情境知识。人类指引对伦理根基仍然必不可少。（[[vargas-situated-learning-ai-review-2024|Vargas (2024)]]）
 - **AI 作为连接教育与现实的催化剂。** AI 可以充当情境学习的*催化剂*，通过把教育与现实和真实情境连接起来，使学习扎根于真实世界场景。（[[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe (2026)]]）
 - **真实探究中的中介造物。** 在[[science-education|科学学习]]中，AI 工具（[[virtual-labs|虚拟实验室]]、模拟、智能辅导）充当"中介造物"，通过促成数字实践社群以及学校、真实世界与跨学科情境之间的边界跨越来扩展情境学习——把学生从"知识学习者"转变为"科学从业者"。（[[li-ai-science-situated-learning-teachers-2025|Li (2025)]]）
-- **情境化的[[curriculum-design|课程]]装置。** [[ai-literacy|AI 素养]]可以通过*情境学习事件*来培养——一些主动的[[teacher-role|教学]]工具（预期、产出、反思），通过真实世界的[[problem-solving|问题解决]]而非抽象教学来建构 AI 能力。（[[panciroli-ai-literacy-episodes-situated-learning|Panciroli (2023)]]）
 - **[[design-based-research|设计本位]]学习中的情境化评估。** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等（2026）]]把研究置于情境学习理论与迭代设计[[pedagogy|教学法与教学策略]]之上，在教师、同侪评审与基金评审三种角色下评估了 80 份学生设计海报。角色感知的[[prompt-engineering|提示]]产出了质性上不同的评估反馈——教师式的鼓励且重过程，同侪式的支持且对话式，基金评审式的正式且重结果——这些差异是认识论上的，而不只是风格上的，凸显了设计实践的不同侧面。这表明，情境化、角色特定的评估可以在以语义精确的[[rubrics|量表]]搭起支架时由[[llm|LLM]]模拟，也表明设计本位学习中的评估从真实任务及其角色中浮现，而非与之分离。
 - **情境化的 AI 伦理。** 关于 AI 的伦理推理本身最好被当作*情境化的*——扎根于文化历史与生态情境，而非抽象原则。（[[raffaghelli-situated-ai-ethics-2026|Raffaghelli (2026)]]）
 - **专业判断表现得像一种情境化行动，而不是一种稳定特质。** Sun（2026）让 487 名 K-12 教师就四个 GenAI 教学情境判断其专业适当性，再判断其行动意向，产生 1,948 组配对观察。在该样本中，453 名教师（93.0%）至少改变过一次判断，教师之间的方差为 0.693，教师内部的方差为 0.628（[[sun-responsibility-orientations-professional-judgment-2026|Sun（2026）]]）。一般性的问责取向未能预测个案层面的判断（b = −0.033），而专业诚信则能预测（b = 0.289），这支持通过案例而非通过倾向来教授判断。

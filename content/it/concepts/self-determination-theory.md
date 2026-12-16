@@ -1,7 +1,7 @@
 ---
 title: Teoria dell'autodeterminazione
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-12-10T20:02:54-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -86,7 +86,7 @@ Una cornice di co-agency delimita la portata della SDT nell'educazione mediata d
 
 ## Connessioni con i concetti correlati
 
-La SDT si collega direttamente alla [[motivation|motivazione]] come suo costrutto genitore, al [[affective-computing|calcolo affettivo]] e alla [[affective-tutoring|tutoring affettivo]] per la progettazione di IA emotivamente consapevole, e all'[[student-experience|esperienza studentesca]] per il modo in cui gli studenti vivono gli ambienti mediati dall'IA. L'enfasi della teoria sull'autonomia si collega all'[[self-regulated-learning|apprendimento autoregolato]], mentre la sua dimensione della competenza si collega all'[[self-efficacy-tutoring-learning|autoefficacia]] e alla [[teacher-ai-competency|competenza in IA degli insegnanti]]. La SDT è particolarmente rilevante per la [[professional-training|formazione professionale]] e lo [[educational-development|sviluppo educativo]] perché la progettazione di sostegno ai bisogni è un principio trasferibile per preparare gli educatori a usare l'IA.
+La SDT si collega direttamente alla [[motivation|motivazione]] come suo costrutto genitore, al [[affective-computing|calcolo affettivo]] e alla [[affective-tutoring|tutoring affettivo]] per la progettazione di IA emotivamente consapevole, e all'[[student-experience|esperienza studentesca]] per il modo in cui gli studenti vivono gli ambienti mediati dall'IA. L'enfasi della teoria sull'autonomia si collega all'[[self-regulated-learning|apprendimento autoregolato]], mentre la sua dimensione della competenza si collega all'[[cen-self-efficacy-favorability-2026|autoefficacia]] e alla [[teacher-ai-competency|competenza in IA degli insegnanti]]. La SDT è particolarmente rilevante per la [[professional-training|formazione professionale]] e lo [[educational-development|sviluppo educativo]] perché la progettazione di sostegno ai bisogni è un principio trasferibile per preparare gli educatori a usare l'IA.
 
 **I tre bisogni non sono esercitati in modo uniforme dalla ricerca sull'IA generativa.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna e Jiang (2026)]] hanno codificato 39 studi rispetto a una classificazione di 20 attività e hanno trovato 14 attività presenti, con sette tipi legati alla competenza contro cinque per l'autonomia e due per la relazione. Sei attività erano assenti da ogni studio, e la maggior parte chiede allo studente di giudicare o sfidare lo strumento: creare problemi impegnativi, anticipare gli output dello strumento, valutarli e discuterne con esso. La relazione è il bisogno meno testato dalla letteratura.
 

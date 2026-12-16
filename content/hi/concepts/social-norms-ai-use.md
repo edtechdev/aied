@@ -1,7 +1,7 @@
 ---
 title: "एआई उपयोग के सामाजिक मानदंड"
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-10T19:36:58-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -26,7 +26,7 @@ translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -85,7 +85,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## निगरानी मानदंडों को क्यों नहीं तय करती
 
-जब संस्थाएँ अनौपचारिक मानदंडों को औपचारिक निगरानी से बदलने की कोशिश करती हैं, तो साक्ष्य सुसंगत और अनुकूल नहीं है। [[conijn-fear-big-brother-proctored-exams-2022|105 पाठ्यक्रमों में 1,760 छात्रों का एक चार-चरणीय अध्ययन]] ने पाया कि ऑनलाइन परीक्षा-निगरानी ने [[anxiety-and-stress|परीक्षा-चिंता]] में काफ़ी वृद्धि की, और धोखाधड़ी के प्रलोभन पर कोई प्रभाव नहीं डाला। इसने अनुभूत कठिनाई या परीक्षा-प्रदर्शन को भी नहीं बदला। चिंता की लागत पहले से ही कमज़ोर छात्रों पर केंद्रित थी, जिनमें कमज़ोर घरेलू परिवेश और कम भरोसेमंद प्रौद्योगिकी वाले शामिल थे।
+जब संस्थाएँ अनौपचारिक मानदंडों को औपचारिक निगरानी से बदलने की कोशिश करती हैं, तो साक्ष्य सुसंगत और अनुकूल नहीं है। 105 पाठ्यक्रमों में 1,760 छात्रों का एक चार-चरणीय अध्ययन ने पाया कि ऑनलाइन परीक्षा-निगरानी ने [[anxiety-and-stress|परीक्षा-चिंता]] में काफ़ी वृद्धि की, और धोखाधड़ी के प्रलोभन पर कोई प्रभाव नहीं डाला। इसने अनुभूत कठिनाई या परीक्षा-प्रदर्शन को भी नहीं बदला। चिंता की लागत पहले से ही कमज़ोर छात्रों पर केंद्रित थी, जिनमें कमज़ोर घरेलू परिवेश और कम भरोसेमंद प्रौद्योगिकी वाले शामिल थे।
 
 दो और अध्ययन बताते हैं कि निगरानी मानदंड-निर्धारण का खराब साधन क्यों है। [[harerimana-remote-proctoring-nursing-scoping-2026|दूरस्थ परीक्षा-निगरानी की एक स्कोपिंग समीक्षा]] ने पाया कि निगरानी को व्यापक रूप से दुराचार को रोकने वाला माना गया, फिर भी दक्षिण अफ़्रीकी व्याख्याताओं ने सक्रिय निगरानी के बावजूद निरंतर बेईमानी सूचित की, जिसे Khalil et al. (2022) "भूमिगत नीतिशास्र" कहते हैं, और बार-बार हुए छोटे अलर्ट झूठी सकारात्मक पहचान और संकाय की समीक्षा-कार्य उत्पन्न करते हैं। निगरानी साझी मानक के प्रति प्रतिबद्धता के बजाय पकड़े जाने के डर के माध्यम से अनुपालन खरीदती है। [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|अधूरी जानकारी में मूल्यांकन का एक मॉडल]] तंत्र को और तीखा करता है: निवारण एक संसूचक की क्षमता पर निर्भर है कि वह छिपे उपयोग और वैध काम के बीच भेद कर सके, न कि उसके पकड़ने की दर पर, और जब झूठी सकारात्मक पहचान सच्ची सकारात्मक से तेज़ी से बढ़ती है, तो छात्र प्रणाली का अनुपालन करने के बजाय उससे दूर हो जाते हैं। इसका आगे का परिणाम सीधे मानदंडों से जुड़ा है: निगरानी छिपे उपयोग की आकर्षकता घटाती है, लेकिन वह [[ai-use-disclosure|प्रकटीकरण]] नहीं बढ़ाती। छात्र खुलापन की ओर तभी बढ़ते हैं जब रिपोर्टिंग छिपाव से अधिक सुरक्षित या अधिक मूल्यवान हो, और एक निषेध छिपाव को अनुपालन से अधिक आकर्षक बना सकता है।
 

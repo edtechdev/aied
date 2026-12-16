@@ -8,7 +8,7 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, conijn-fear-big-brother-proctored-exams-2022, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -62,7 +62,6 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 - **פרטיות והסכמה.** AIPS ניגשות באופן מתמיד לדימוי פנים, דפוסי קול, [[sensor-and-gaze-analytics|מבט]], ודינמיקת הקשות, לעתים קרובות באמצעות מעקב אודיוקזואלי מתמשך. טיפול בנתונים צריך לעמוד במסגרות כמו GDPR וחוק PDP של הודו, ודורש הסכמה ברורה וטיפול מאובטח בנתונים ביומטריים. לסטודנטים יש לעתים קרובות מעט בחירה אלא לקבל ניטור אם הם רוצים לגשת לבחינה, מה שמעלה שאלות על אם ההסכמה באמת מרצונית.([[privacy|פרטיות]])
 - **חיוביי-שווא, האשמות שווא, וחרדה.** מערכות עשויות לסמן התנהגות תמה (הסתכלות הרחק, התאמת תנוחה) כחשודה, לשחוק אמון סטודנט ולייצר האשמות רמיית-בחינה שווא — במיוחד במקומות שמפקחים או נבחנים חסרים מיומנות.
 - **לחץ וחרדת בחינה.** גרירת בחינה מפוקחת היא עצמה מקור ללחץ וחרדה משמעותיים. מעקב מתמיד, פחד מסימון שווא, והלחץ של צפייה יכולים להעלות חרדת בחינה לפגוע בביצועים — ולפי הראיות, סטודנטים לחוצים עשויים להיות *יותר* נוטים לפנות להתנהגות בלתי-ישרה, מה שאומר שהניטור יכול להיות נגד-פרודוקטיבי. ניטור הוא מלחיץ ויכול לגרות בעצמו את ההתנהגות הבלתי-אתית שהוא שואף למנוע.
-- **הנמק היושרה לא שרד את המבחן הגדול ביותר.** על פני ארבע גלים ו-1,760 סטודנטים ב-105 קורסים, פיקוח העלה חרדת בחינה (β = 0.60, p < 0.001) אך לא היה לו השפעה על הפיתוי לרמות, על קושי נתפס, או על ציונים, כך שעלות המעבד לא שולמה על ידי הרתעה ([[conijn-fear-big-brother-proctored-exams-2022|Conijn et al. (2022)]]).
 - **שוויון והפער הדיגיטלי.** תלות במכשיר, אינטרנט לא יציב, תאורה, ושונות חומרה מחסירים ביתר קושי סטודנטים כפריים ובעלי רוחב-פס נמוך; דיוק המודל יכול להשתנות בין דמוגרפיות וסביבות, ולסכן סימון בלתי-הוגן.([[digital-divide|הפער הדיגיטלי]]), [[equity-in-ai-education|שוויון]] סקירת היקף של פיקוח ב[[nursing-education|הערכת סיעוד]] מראה שזה אינו מקרי קצה: ארבעה מתוך שישה המחקרים הכלולים דיווחו על בעיות קישוריות אינטרנט, אחד דיווח על גזירת עומס לצד חבילות נתונים מוגבלות, וחוסר תאימות מכשיר, תקלות תוספות דפדפן וסריקות סביבה שנכשלו היו שגרתיות — כך שחוסר-שוויון תשתיתי, לא רק הטיית מודל, קובע מי יכול להיות מוערך כלל.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana, 2026]])
 - **פערי זיהוי ומרוץ חימוש.** זיוף זהות (מיסוך תמונות/וידאו), שימוש דפדפן, והעתקה-הדבקה נשארים קשים לתפיסה באמינות; דיוק הזיהוי חסום על ידי מגבלות מערכי נתונים, הערכת מודל בודד, ופערי שחזור. פיקוח אינו פותר יושרה באופן מלא, ויכול ליצור תחושת ביטחון שווא.
 - בינה מלאכותית לבישה מסירה את אות ההתנהגות שפיקוח נשען עליו: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] טוענים שמשקפי AI, אוזניות ומכשירי שמיעה עם בינה מלאכותית מספקים סיוע חשאי בלי שינוי מבט, בלי שינוי קשב ובלי רמז תנוחה, ולכן פיקוח אנושי ו[[cognitive-surrender|מסירת מכשירים]] מאבדים את הרמזים שהם מסתמכים עליהם.

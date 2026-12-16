@@ -1,7 +1,7 @@
 ---
 title: AI 使用的社會規範
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -22,7 +22,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -80,7 +80,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## 為什麼監控無法確立規範
 
-當機構試圖以正式監控取代非正式規範時，證據一致且不光彩。[[conijn-fear-big-brother-proctored-exams-2022|一項橫跨 105 門課程、1,760 位學生的四波研究]]發現，線上監考顯著提高了[[anxiety-and-stress|考試焦慮]]，卻對作弊的誘惑沒有影響。它也沒有改變感知到的難度或考試表現。焦慮成本集中在原本就處於弱勢的學生身上，包括家庭環境較弱與技術較不可靠者。
+當機構試圖以正式監控取代非正式規範時，證據一致且不光彩。一項橫跨 105 門課程、1,760 位學生的四波研究發現，線上監考顯著提高了[[anxiety-and-stress|考試焦慮]]，卻對作弊的誘惑沒有影響。它也沒有改變感知到的難度或考試表現。焦慮成本集中在原本就處於弱勢的學生身上，包括家庭環境較弱與技術較不可靠者。
 
 另外兩項研究解釋了為什麼監控是設定規範的拙劣工具。[[harerimana-remote-proctoring-nursing-scoping-2026|一項關於遠距監考的範疇回顧]]發現，監控被廣泛認為能嚇阻不端行為，然而南非的講師報告在積極監控下仍持續出現不誠實，Khalil 等人（2022）稱此為「地下倫理」，而頻繁的輕微警示產生了偽陽性與教師的審查工作。監控透過對被偵測的恐懼換取順從，而不是透過對共享標準的承諾。[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|一個在資訊不完美下的評量模型]]把機制說得更清楚：嚇阻取決於偵測器區辨隱藏使用與正當作業的能力，而不是其捕獲率，而當偽陽性上升得比真陽性快時，學生會脫離這個系統，而不是順從它。其進一步的結果才直接關係到規範：監控降低了隱藏使用的吸引力，卻沒有提高[[ai-use-disclosure|揭露]]。學生只有在回報比隱匿更安全或更有價值時，才會走向開放，而一項禁令可能使隱匿比順從更具吸引力。
 

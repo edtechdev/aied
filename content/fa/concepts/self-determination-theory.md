@@ -1,7 +1,7 @@
 ---
 title: "نظریهٔ خودتعیینی (Self-Determination Theory)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/self-determination-theory"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
-connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
+connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, watanabe-dialogue-format-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -73,7 +73,7 @@ SDT به‌طور فزاینده در [[research-methods-aied|پژوهش]] AI د
 
 ## پیوند با مفاهیم مرتبط
 
-SDT مستقیماً به [[motivation|انگیزش]] به‌عنوان سازهٔ مادرش پیوند دارد، به [[affective-computing|رایانش عاطفی]] و [[affective-tutoring|آموزش عاطفی]] برای طراحی AIِ آگاه از هیجان، و به [[student-experience|تجربهٔ دانشجو]] برای اینکه یادگیرندگان محیط‌های با میانجی‌گری AI را چگونه تجربه می‌کنند. تأکید نظریه بر خودمختاری به [[self-regulated-learning|یادگیری خودتنظیم]] وصل می‌شود، و بعد شایستگی آن به [[self-efficacy-tutoring-learning|Cen و همکاران (2026)]] و [[teacher-ai-competency|شایستگی AI معلم]] پیوند دارد. SDT به‌ویژه برای [[professional-training|آموزش حرفه‌ای]] و [[educational-development|توسعهٔ آموزشی]] مرتبط است، چون طراحی حامیِ نیاز اصلی قابل انتقال برای آماده‌سازی مربیان در استفاده از AI است.
+SDT مستقیماً به [[motivation|انگیزش]] به‌عنوان سازهٔ مادرش پیوند دارد، به [[affective-computing|رایانش عاطفی]] و [[affective-tutoring|آموزش عاطفی]] برای طراحی AIِ آگاه از هیجان، و به [[student-experience|تجربهٔ دانشجو]] برای اینکه یادگیرندگان محیط‌های با میانجی‌گری AI را چگونه تجربه می‌کنند. تأکید نظریه بر خودمختاری به [[self-regulated-learning|یادگیری خودتنظیم]] وصل می‌شود، و بعد شایستگی آن به [[cen-self-efficacy-favorability-2026|Cen و همکاران (2026)]] و [[teacher-ai-competency|شایستگی AI معلم]] پیوند دارد. SDT به‌ویژه برای [[professional-training|آموزش حرفه‌ای]] و [[educational-development|توسعهٔ آموزشی]] مرتبط است، چون طراحی حامیِ نیاز اصلی قابل انتقال برای آماده‌سازی مربیان در استفاده از AI است.
 
 **سه نیاز به‌طور یکسان در پژوهش AI مولد به کار گرفته نمی‌شوند.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan، Abuhassna و Jiang (2026)]] 39 مطالعه را در برابر یک طبقه‌بندی 20فعالیتی کدگذاری کردند و 14 فعالیت را حاضر یافتند، با هفت نوع مرتبط با شایستگی در برابر پنج برای خودمختاری و دو برای ارتباط. شش فعالیت در هیچ مطالعه‌ای حاضر نبودند و بیشترشان از دانشجو می‌خواهند ابزار را داوری یا به چالش بکشد: ساختن مسئله‌های چالش‌برانگیز، پیش‌بینی خروجی‌های ابزار، نمره دادن به آن خروجی‌ها و بحث کردن با آن. ارتباط نیازی است که ادبیات کمترین آزمون را برایش دارد.
 

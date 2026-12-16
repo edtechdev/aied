@@ -1,7 +1,7 @@
 ---
 title: Соціальні норми використання ШІ
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-12-10T23:45:49-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -30,7 +30,7 @@ translation_of: concepts/social-norms-ai-use
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -89,7 +89,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## Чому спостереження не врегульовує норми
 
-Коли заклади намагаються замінити неформальні норми формальним моніторингом, докази є послідовними й непереконливими. [[conijn-fear-big-brother-proctored-exams-2022|A four-wave study of 1,760 students across 105 courses]] виявило, що онлайн-контроль істотно підвищив [[anxiety-and-stress|тривожність]] перед іспитом і не мав жодного впливу на спокусу списувати. Він також не змінював уявну складність чи результати іспиту. Витрати на тривожність зосереджувалися серед уже вразливих студентів, зокрема тих, у кого гірші домашні умови та менш надійні технології.
+Коли заклади намагаються замінити неформальні норми формальним моніторингом, докази є послідовними й непереконливими. A four-wave study of 1,760 students across 105 courses виявило, що онлайн-контроль істотно підвищив [[anxiety-and-stress|тривожність]] перед іспитом і не мав жодного впливу на спокусу списувати. Він також не змінював уявну складність чи результати іспиту. Витрати на тривожність зосереджувалися серед уже вразливих студентів, зокрема тих, у кого гірші домашні умови та менш надійні технології.
 
 Два подальші дослідження пояснюють, чому спостереження — поганий інструмент для встановлення норм. [[harerimana-remote-proctoring-nursing-scoping-2026|A scoping review of remote proctoring]] виявив, що моніторинг переважно сприймався як стримування протиправних дій, водночас викладачі в Південній Африці повідомляли про продовження нечесності попри активний моніторинг — ситуацію, яку Khalil et al. (2022) називають «підземною етикою» ("subterranean ethics"), — а часті незначні сповіщення породжували хибні спрацьовування й роботу з перевірки для викладацького складу. Спостереження купує відповідність через страх виявлення, а не через відданість спільній нормі. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|A model of assessment under imperfect information]] загострює механізм: стримування залежить від здатності виявника розрізняти приховане використання та легітимну роботу, а не від його частки виявлень, і коли хибні спрацьовування зростають швидше за вірні, студенти відключаються від системи замість того, щоб їй підкорятися. Його подальший результат — саме той, що безпосередньо стосується норм: моніторинг знижує привабливість прихованого використання, але не підвищує [[ai-use-disclosure|disclosure]]. Студенти рухаються до відкритості лише тоді, коли повідомлення про використання є безпечнішим або ціннішим за приховування, а заборона може зробити приховування привабливішим за відповідність.
 

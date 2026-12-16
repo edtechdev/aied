@@ -1,7 +1,7 @@
 ---
 title: "Normele sociale ale folosirii IA"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/social-norms-ai-use"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
-connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
+connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -81,7 +81,7 @@ Rezultatul este o literatură care specifică obligații pentru oamenii care con
 
 ## De ce supravegherea nu așază normele
 
-Când instituțiile încearcă să înlocuiască normele informale cu monitorizare formală, dovezile sunt constante și nefavorabile. [[conijn-fear-big-brother-proctored-exams-2022|Un studiu în patru valuri pe 1.760 de studenți din 105 cursuri]] a constatat că supravegherea online a crescut semnificativ [[anxiety-and-stress|anxietatea la examen]] și nu a avut niciun efect asupra tentației de a înșela. De asemenea, nu a schimbat dificultatea percepută sau performanța la examen. Costul anxietății s-a concentrat în rândul studenților deja vulnerabili, inclusiv al celor cu medii familiale mai slabe și cu tehnologie mai puțin fiabilă.
+Când instituțiile încearcă să înlocuiască normele informale cu monitorizare formală, dovezile sunt constante și nefavorabile. Un studiu în patru valuri pe 1.760 de studenți din 105 cursuri a constatat că supravegherea online a crescut semnificativ [[anxiety-and-stress|anxietatea la examen]] și nu a avut niciun efect asupra tentației de a înșela. De asemenea, nu a schimbat dificultatea percepută sau performanța la examen. Costul anxietății s-a concentrat în rândul studenților deja vulnerabili, inclusiv al celor cu medii familiale mai slabe și cu tehnologie mai puțin fiabilă.
 
 Două studii suplimentare explică de ce supravegherea este un instrument slab pentru stabilirea normelor. [[harerimana-remote-proctoring-nursing-scoping-2026|O revizuire de tip scoping a supravegherii la distanță]] a constatat că monitorizarea era percepută pe scară largă ca descurajând conduita abuzivă, însă lectorii sud-africani raportau necinste continuă în ciuda monitorizării active, o situație pe care Khalil et al. (2022) o numesc "etică subterană", iar alertele minore frecvente generau false pozitive și muncă de revizuire pentru facultate. Supravegherea cumpără conformarea prin teama de detectare, iar nu prin angajament față de un standard comun. [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Un model al evaluării în condiții de informație imperfectă]] ascuțește mecanismul: descurajarea depinde de capacitatea unui detector de a distinge între folosirea ascunsă și munca legitimă, iar nu de rata lui de prindere, iar când falsele pozitive cresc mai repede decât cele adevărate pozitive, studenții se dezangajează de la sistem în loc să se conformeze. Rezultatul lui suplimentar este cel care privește direct normele: monitorizarea scade atractivitatea folosirii ascunse, dar nu crește [[ai-use-disclosure|divulgarea]]. Studenții se îndreaptă spre deschidere doar când raportarea este mai sigură sau mai valoroasă decât ascunderea, iar o interdicție poate face ascunderea mai atractivă decât conformarea.
 

@@ -1,7 +1,7 @@
 ---
 title: טכנולוגיות דיבור וקול
 created: "2026-10-12T19:38:00-04:00"
-updated: "2026-12-10T20:48:19-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, watanabe-dialogue-format-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -70,7 +70,7 @@ ASR משרת את הכיתה גם בתפקיד שני — המרת קלט מדו
 
 מתברר שקריינות נוצרת היא תחליף בר-קיום למורה מוקלט, והשונות המעניינת נמצאת בתוך הפורמט ולא בין אדם למכונה. [[llm-tts-dialogue-lesson-generation|Kumoi et al. (2026)]] בנו צינור בת שלושה שלבים ו[[human-in-the-loop-ai|אדם-במעגל]], שבו [[llm|מודל שפה גדול]] מחבר שקופיות וקריינות ממוטבת-TTS בעוד שהמחנך בודק עובדות בכל שלב, ואז הרצו מחקר בתוך-הנבדק עם 245 תלמידי כיתה א' בתיכון מחוז יפני, על פני וידאו בקול המרצה, TTS בדובר יחיד, ו-TTS דיאלוג מומחה×מתחיל. הבנה, ריכוז והערכה כוללית לא נבדלו באופן מובהק בשלושת התנאים (p > .14, r < 0.11), ובדיקות שוויון שמרו את שלושתם בתוך מרווח של ±0.5: קריינות סינתטית לא פגמה בחוויה. קריינת הדיאלוג הייתה טובה יותר בהבנה (p = .006, r = .130), בעמקום החשיבה שדווח (p = .019, r = .121), ובייכולת להסביר את התוכן לחבר (p = .004, r = .152), ו-66.9% העדיפו אותה כהמועילה ביותר. שתי אזהרות: שמע הדיאלוג נדרג כפחות-טבעי במובהקות (r = −.238), בהתאמה לעומס נוסף מדוברים מרובים, וקבוצת הדיאלוג הגיעה עם [[prior-knowledge|ידע קודם]] פחות (66.0% דיווחו שיודעים "כלום" לעומת 34.1%), מה שהופך את היתרון שלה להערכה שמרנית.
 
-המחקר ההמשך טוען שהפורמט צריך להיות מותאם ללומד, לא לתוכן. [[tts-dialogue-lessons-learner-characteristics-2026|Watanabe et al. (2026)]] נתנו 222 תלמידי כיתה א' בתיכון שיעורי דיאלוג מורה–תלמיד (TS), תלמיד–תלמיד (SS), ומורה–מורה (TT) שנוצרו על ידי מודל שפה גדול והוקראו דרך ממשק TTS, תוך התאמת מודלים ליניאריים בעלי-אפקטים-מעורבים דרך עדשת אינטראקציה נטייה-טיפול. TT הגביר [[motivation|מוטיבציה]] יותר מ-TS, אך האפקט תלוי בסגנון הלמידה: האינטראקציה עם גורם החוויה-הקונקרטית הייתה חיובית (b = 0.162, p < .001) בעוד שהאינטראקציה עם גורם הרפלקציה-והקונספטואליזציה הייתה שלילית (b = −0.238, p = .002). TT משך גם הערכה כוללת *נמוכה* יותר באופן מובהק מ-TS (b = −0.126, p = .005), מה שהמחברים מייחסים לעומס קוגניטיבי פנימי [[cognitive-offloading|פנימי]] מחילופי מומחה-עם-מומחה צפופים; תגובות חופשות קוראות ל"קשיות הדיבור" ב-TT ול"אופן הדיבור הבלתי-טבעי" ב-SS. שני מחקרי ה-TTS מערבבים פורמט עם תוכן וסדר צפייה קבוע, ולכן גדלי האפקט שלהם הוצגו כמקדמיים.
+המחקר ההמשך טוען שהפורמט צריך להיות מותאם ללומד, לא לתוכן. [[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al. (2026)]] נתנו 222 תלמידי כיתה א' בתיכון שיעורי דיאלוג מורה–תלמיד (TS), תלמיד–תלמיד (SS), ומורה–מורה (TT) שנוצרו על ידי מודל שפה גדול והוקראו דרך ממשק TTS, תוך התאמת מודלים ליניאריים בעלי-אפקטים-מעורבים דרך עדשת אינטראקציה נטייה-טיפול. TT הגביר [[motivation|מוטיבציה]] יותר מ-TS, אך האפקט תלוי בסגנון הלמידה: האינטראקציה עם גורם החוויה-הקונקרטית הייתה חיובית (b = 0.162, p < .001) בעוד שהאינטראקציה עם גורם הרפלקציה-והקונספטואליזציה הייתה שלילית (b = −0.238, p = .002). TT משך גם הערכה כוללת *נמוכה* יותר באופן מובהק מ-TS (b = −0.126, p = .005), מה שהמחברים מייחסים לעומס קוגניטיבי פנימי [[cognitive-offloading|פנימי]] מחילופי מומחה-עם-מומחה צפופים; תגובות חופשות קוראות ל"קשיות הדיבור" ב-TT ול"אופן הדיבור הבלתי-טבעי" ב-SS. שני מחקרי ה-TTS מערבבים פורמט עם תוכן וסדר צפייה קבוע, ולכן גדלי האפקט שלהם הוצגו כמקדמיים.
 
 ## שותפים קוליים-תחילה ושותפי דיאלוג מדוברים
 

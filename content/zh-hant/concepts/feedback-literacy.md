@@ -1,7 +1,7 @@
 ---
 title: 回饋素養
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
 source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -25,7 +25,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -73,8 +73,6 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 
 - **AI 回饋抵達時沒有[[teacher-role|教師]]的框定：** [[brunnstrom-ai-interaction-literacy-srl-2026|Brunnström 與 Palmqvist（2026）]]主張，GenAI 讓回饋素養*更加*吃重，因為回應是互動式生成，而且沒有教師立即的框定：學生必須詮釋、評估、投入並使用它們——包括判斷回應何時過於抽象、何時該堅持下去、何時該回到傳統資源。在他們八輪交流的示範中，簡化與可用的結構只出現在學習者介入之後，使回饋投入的引出／處理／實作循環，成為學生必須自己驅動的事（[[zhan-boud-dawson-genai-feedback-engagement|Zhan、Boud、Dawson 與 Yan]] 為 GenAI 描繪了該循環；[[self-regulated-learning|自我調節學習]]）。
 - **AI 輔助寫作與 EAP 中的回饋素養：** [[rethinking-ai-writing-feedback-literacy|回饋素養腳本]]與[[feedback-literacy-scripts-eap-writing|第二評分者機制]]訓練學生在寫作修改期間批判性地投入 AI 回饋，把修改轉向論證層次的改善，而不是表面編輯。
-
-- **用於素養發展的自動化回饋工具：** [[tubino-adachi-ai-automated-feedback-literacy|Tubino & Adachi (2025)]] 主張，AI 自動化回饋工具應被重新框定為*發展*學生回饋素養的工具，而不只是提供更多回饋。
 
 - **同儕回饋與回饋素養：** [[irwin-muller-efl-peer-feedback-literacy|Irwin & Muller (2025)]] 把 GenAI 置於 EFL 同儕回饋之中，以訓練回饋素養並促成口說課堂中的採納；[[scaffolding-srl-feedback-genai-human-peers|鷹架研究]]則比較 GenAI 與人類同儕在培養自我調節回饋上的差異。
 

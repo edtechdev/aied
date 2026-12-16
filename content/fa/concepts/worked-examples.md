@@ -1,7 +1,7 @@
 ---
 title: "مثال‌های حل‌شده (Worked Examples)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: "concepts/worked-examples"
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,7 +56,7 @@ ai_assist:
 
 **مثال‌ها می‌توانند تلاشی را که فهم می‌آفریند کنار بزنند.** مثال‌های حل‌شده به همان خانوادهٔ [[desirable-difficulties|دشواری‌های مطلوب]] تعلق دارند، اما در جهت مخالف عمل می‌کنند: آن‌ها دشواری‌ای را عامدانه برمی‌دارند. [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|پژوهش دربارهٔ داربست‌بندی ادراکی در ریاضیات]] این تنش را در عمل نشان می‌دهد، جایی که پشتیبانی‌ای که مسئله را خوانا می‌کند می‌تواند اندیشیدن با آن را نیز بیش از حد آسان کند. پرسش این نیست که داربست ببندیم یا نه، بلکه این است که داربست کدام پردازش را برای دانشجو باقی می‌گذارد.
 
-**زمان‌بندی تطبیقی از رژیم ثابت بهتر عمل می‌کند.** [[adaptive-scaffolding-cognitive-engagement-its|پژوهشی در آموزش هوشمند که سیاست‌های تطبیقی را مقایسه می‌کرد]] یافت هر دو سیاست تطبیقی از آموزش غیر[[adaptive-learning|تطبیقی]] بهتر بودند، و سیاست [[reinforcement-learning]] برای بیشتر تکالیفش مثال‌های راهنمایی‌شده را برمی‌گزید و در همان حال از یک توالی ثابت بهتر عمل می‌کرد. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] از سمت [[help-seeking]] به همان نتیجه می‌رسد: زمان‌بندی تطبیقی‌ای که تنها بر پرسش‌های مبهم فعال می‌شود از تبدیل‌شدن به مسئلهٔ وارونگی تخصص پرهیز می‌کند. [[oatutor-open-source-adaptive-tutor-2023|OATutor]] همین اصل را در یک مربی [[open-source]] نشان می‌دهد که در آن تمرین با راهنمایی مثال توالی‌بندی می‌شود نه همه‌جا عرضه.
+**زمان‌بندی تطبیقی از رژیم ثابت بهتر عمل می‌کند.** [[adaptive-scaffolding-cognitive-engagement-its|پژوهشی در آموزش هوشمند که سیاست‌های تطبیقی را مقایسه می‌کرد]] یافت هر دو سیاست تطبیقی از آموزش غیر[[adaptive-learning|تطبیقی]] بهتر بودند، و سیاست [[reinforcement-learning]] برای بیشتر تکالیفش مثال‌های راهنمایی‌شده را برمی‌گزید و در همان حال از یک توالی ثابت بهتر عمل می‌کرد. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] از سمت [[help-seeking]] به همان نتیجه می‌رسد: زمان‌بندی تطبیقی‌ای که تنها بر پرسش‌های مبهم فعال می‌شود از تبدیل‌شدن به مسئلهٔ وارونگی تخصص پرهیز می‌کند. OATutor همین اصل را در یک مربی [[open-source]] نشان می‌دهد که در آن تمرین با راهنمایی مثال توالی‌بندی می‌شود نه همه‌جا عرضه.
 
 **یک مثال حل‌شده جانشین بازخورد بر کوشش خود یادگیرنده نیست.** ادبیات مثال‌ها دربارهٔ اکتساب اولیه است. هنگامی که دانشجو کاری تولید می‌کند، پرسش به این جابه‌جا می‌شود که [[feedback|بازخورد]] دربارهٔ کوشش او چه می‌گوید، و مثالی از یک راه‌حل درست به پرسشی دیگر پاسخ می‌دهد.
 

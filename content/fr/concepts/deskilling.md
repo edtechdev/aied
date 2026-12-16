@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-13T02:09:45-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
@@ -89,7 +89,7 @@ Leur quatrième étude complique la rassurance. Interrogés directement, les par
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et coll. (2026)]] renomment le problème en [[medical-education|études médicales]] comme une mauvaise classification plutôt qu'un mésusage, et scindent la défaillance en déqualification, en non-qualification et en qualification erronée. Leur cadre SCAN demande quel mode d'interaction une tâche donnée peut supporter, ce qui place la décision au niveau de la personne et de la tâche plutôt que de la cohorte.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila et coll. (2023)]] retracent la boucle au sein d'un cabinet comptable. Le logiciel traitait silencieusement les écarts d'amortissement, les comptables ont perdu la capacité de les calculer, et c'est la fiabilité plutôt que la défaillance qui a conduit à la perte : le système avait raison, donc personne ne vérifiait, et la vérification s'est atrophiée. Leur analyse des remèdes est celle qui compte pour la conception, car la conduction attentive paie après un délai tandis que la dépendance paie immédiatement ; partout où rien ne contrebalance, la boucle rapide l'emporte.
+Rinta-Kahila et coll. (2023) retracent la boucle au sein d'un cabinet comptable. Le logiciel traitait silencieusement les écarts d'amortissement, les comptables ont perdu la capacité de les calculer, et c'est la fiabilité plutôt que la défaillance qui a conduit à la perte : le système avait raison, donc personne ne vérifiait, et la vérification s'est atrophiée. Leur analyse des remèdes est celle qui compte pour la conception, car la conduction attentive paie après un délai tandis que la dépendance paie immédiatement ; partout où rien ne contrebalance, la boucle rapide l'emporte.
 
 ## La lacune de mesure
 

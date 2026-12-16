@@ -1,7 +1,7 @@
 ---
 title: בינה מלאכותית מוסברת
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-12-12T20:36:04-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -53,7 +53,7 @@ connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accounta
 
 ## הסברת נושא הלימודים לעומת הסברת החלטת המערכת
 
-התרומה המייסדת של השדה — מסגרת ה[[xai-education-framework|XAI-ED]] (Khosravi ואח'., 2022) — מתעקשת שלחינוך יש צרכי הסבר *ייחודיים* מעבר ל-XAI כללי. ראשית בהם היא הפיצול בין שני יעדי הסבר:
+התרומה המייסדת של השדה — מסגרת הXAI-ED (Khosravi ואח'., 2022) — מתעקשת שלחינוך יש צרכי הסבר *ייחודיים* מעבר ל-XAI כללי. ראשית בהם היא הפיצול בין שני יעדי הסבר:
 
 - **הסברות נושא-לימודים** מבהירים *תוכן*: מדוע רמז מתייחס ל[[misconceptions|תפישה מוטעית]], מדוע תשובה שגויה, כיצד תוצאת פיזיקה נובעת מעיקרונות. אלה הסברים [[pedagogy|פדגוגיים]] שתומכים ב[[scaffolding|פיגום]], ב[[feedback|משוב]] וב[[metacognition|מטאקוגניציה]].
 - **הסברות החלטת-מערכת** מבהירים *את המודל*: מדוע הלומד הזה קיבל את הפעילות הזו, מדוע המערכת חוזה שהסטודנט הזה בסיכון, איזו ראיה תומכת בחיזוי עקיבה-אחר-ידע או של [[learning-analytics|אנליטיקת למידה]]. אלה הסברות שקיפות שתומכים ב[[trust-calibration|כיול אמון]], ב[[bias-mitigation|צמצום הטיה]] ובאחריות.
@@ -108,7 +108,7 @@ Kainth (2026) טוען שהשאלה אם החלטה ניתנת לערעור נק
 
 מערכת המלצות יכולה לשאת הסברים ועדיין להיכשל בטענה שהם נועדו לתמוך בה: ביומני Moodle של קורס בודד, הסברים מבוססי-נתיב ומבוססי-נגד-עובדה שמרו על איכות דירוג גבוהה בעוד הטיית פופולריות ברמת הקטלוג שרדה לאחר אימון הוגנות ודירוג-מחדש למגוון, ויציבות ההסברים הנגד-עובדתיים החזיקה רק במידה מתונה ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). מתן שמות למאפיינים שמאחורי המלצה אינו אומר דבר על האם המאגר שממנו נשאבה היה הוגן.
 
-המבחן אינו אם ההסבר זוכה לאמון אלא אם הוא מאפשר תיקון. [[explanations-reduce-overreliance-decision-2023|Vasconcelos ושות' (2023)]] השוו אזור מודגש מול נימוק כתוב ומצאו שההדגשה הפחיתה הסתמכות-יתר ב-1.63 נקודות במשימה בינונית וב-1.632 במשימה קשה, כשהשגיאה הבולטת הובילה את ההסתמכות-יתר לממוצע של 0% בתנאי הקשה; הסבר הנתיב הכתוב, שהמשתתפים העדיפו, הזיז פחות. איכות הסבר כאן היא היכולת לבדוק מול המקרה, לא שטף הנימוק.
+המבחן אינו אם ההסבר זוכה לאמון אלא אם הוא מאפשר תיקון. Vasconcelos ושות' (2023) השוו אזור מודגש מול נימוק כתוב ומצאו שההדגשה הפחיתה הסתמכות-יתר ב-1.63 נקודות במשימה בינונית וב-1.632 במשימה קשה, כשהשגיאה הבולטת הובילה את ההסתמכות-יתר לממוצע של 0% בתנאי הקשה; הסבר הנתיב הכתוב, שהמשתתפים העדיפו, הזיז פחות. איכות הסבר כאן היא היכולת לבדוק מול המקרה, לא שטף הנימוק.
 
 ## הוראת הסבריות כפרקטיקת אחריות
 
@@ -120,7 +120,6 @@ Kainth (2026) טוען שהשאלה אם החלטה ניתנת לערעור נק
 
 - **"ציטוטים הופכים הסבר לאמין."** ציטוטים מתפקדים כ**רמז אמינות ולא כראיה לנכונות**: הצמדת ציטוטים ואותות סמכות לממשק דיבייט **העלתה את הנטישה של שיפוט נכון לטובת עמדת ה-AI מ-15.0% ל-31.8%**. המקוריות הפכה את התשובה השגויה למשכנעת יותר, ההיפך מהאפקט המבוקש.
 - **"הסבר שמספק משתמשים הסביר את המערכת."** אותה כשל קריאות מופיע בצד הביטחוני של [[automated-assessment|הערכה אוטומטית]]: [[humble-prompt-injection-ai-grading-red-team-2026|צוות-האדום של Humble (2026)]] מצא שזרימת עבודה יומיומית של ציון ניתנת למניפולציה על ידי הוראות מוזרקות. נרטיב סביר ונרטיב ניתן לביקורת הם שני ארטיפקטים שונים.
-- **"פרקטיקת XAI כללית עוברת לחינוך."** מסגרת ה[[xai-education-framework|XAI-ED]] (Khosravi ואח'., 2022) מתעקשת שלחינוך יש **צרכי הסבר ייחודיים** מעבר ל-XAI כללי, מכיוון שהקהל כולל לומדים שחייבים לפעול לפי ההסבר ולא מבקרים שצריכים לאשר אותו.
 - **"נאמנות היא תכונה שאפשר לטעון ללא בדיקה."** נאמנות מדודה דורשת **מחיקה קונטר-פקטואלית של קטעים קריטיים-לרובריקה** לצד דירוגים אנושיים. יישור תשומת-לב-לרובריקה שמגיע ל-**78.0% לעומת 41.7% ל-GPT-4 zero-shot ו-32.1% ל-BERT** הוא תוצאה השוואתית מבדיקה כזו, ולא מטענה על פרשנות.
 
 ## ציטוט

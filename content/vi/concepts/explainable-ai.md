@@ -1,7 +1,7 @@
 ---
 title: "AI có thể giải thích (Explainable AI)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-12-12T18:01:14-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023, boujmiraz-student-performance-prediction-review-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, boujmiraz-student-performance-prediction-review-2026]
 translation_of: "concepts/explainable-ai"
 source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -42,7 +42,7 @@ ai_assist:
 
 ## Giải thích nội dung học thuật so với giải thích quyết định của hệ thống
 
-Đóng góp khai sinh của lĩnh vực này — [[xai-education-framework|khung XAI-ED]] (Khosravi và cộng sự, 2022) — khẳng định giáo dục có những nhu cầu giải thích *đặc thù* vượt ra ngoài XAI đa dụng. Nổi bật nhất trong số đó là sự phân tách giữa hai đối tượng của lời giải thích:
+Đóng góp khai sinh của lĩnh vực này — khung XAI-ED (Khosravi và cộng sự, 2022) — khẳng định giáo dục có những nhu cầu giải thích *đặc thù* vượt ra ngoài XAI đa dụng. Nổi bật nhất trong số đó là sự phân tách giữa hai đối tượng của lời giải thích:
 
 - **Lời giải thích về nội dung học thuật** làm rõ *nội dung*: vì sao một gợi ý nhắm tới một [[misconceptions|hiểu lầm]], vì sao một câu trả lời là sai, một kết quả vật lý suy ra từ nguyên lý như thế nào. Đây là những lời giải thích mang tính [[pedagogy|sư phạm]], hỗ trợ [[scaffolding|giàn giáo]], [[feedback|phản hồi]] và [[metacognition|siêu nhận thức]].
 - **Lời giải thích về quyết định của hệ thống** làm rõ *mô hình*: vì sao người học này được giao hoạt động này, vì sao hệ thống dự báo học sinh này có nguy cơ, bằng chứng nào ủng hộ một dự báo theo dõi tri thức hay [[learning-analytics|phân tích học tập]]. Đây là những lời giải thích minh bạch, hỗ trợ [[trust-calibration|hiệu chuẩn niềm tin]], [[bias-mitigation|giảm thiểu thiên lệch]] và trách nhiệm giải trình.
@@ -97,7 +97,7 @@ Các số đo dùng để chứng nhận chất lượng lời giải thích kh�
 
 Một hệ gợi ý có thể mang lời giải thích mà vẫn trượt đúng khẳng định chúng định chống đỡ: trên nhật ký Moodle một khóa, lời giải thích dựa trên đường đi và phản thực tế giữ chất lượng xếp hạng cao trong khi thiên lệch phổ biến ở cấp danh mục vẫn còn sau huấn luyện công bằng và tái xếp hạng đa dạng, và tính ổn định phản thực tế chỉ đạt mức trung bình ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Gọi tên các đặc trưng đằng sau một gợi ý không nói gì về tập ứng viên nó lấy từ đó có công bằng hay không.
 
-Phép thử không phải lời giải thích có được tin hay không mà là nó có cho phép sửa sai hay không. [[explanations-reduce-overreliance-decision-2023|Vasconcelos và cộng sự (2023)]] so sánh một vùng được tô sáng với một lý lẽ bằng văn bản và thấy tô sáng cắt phụ thuộc quá mức 1.63 điểm ở nhiệm vụ trung bình và 1.632 ở nhiệm vụ khó, với lỗi nổi bật đưa phụ thuộc quá mức về trung bình 0% ở điều kiện khó; lý giải đường đi bằng văn bản, thứ người tham gia thích hơn, dịch chuyển ít hơn. Chất lượng lời giải thích ở đây là khả năng kiểm chứng với ca cụ thể, không phải độ trôi chảy của lý lẽ.
+Phép thử không phải lời giải thích có được tin hay không mà là nó có cho phép sửa sai hay không. Vasconcelos và cộng sự (2023) so sánh một vùng được tô sáng với một lý lẽ bằng văn bản và thấy tô sáng cắt phụ thuộc quá mức 1.63 điểm ở nhiệm vụ trung bình và 1.632 ở nhiệm vụ khó, với lỗi nổi bật đưa phụ thuộc quá mức về trung bình 0% ở điều kiện khó; lý giải đường đi bằng văn bản, thứ người tham gia thích hơn, dịch chuyển ít hơn. Chất lượng lời giải thích ở đây là khả năng kiểm chứng với ca cụ thể, không phải độ trôi chảy của lý lẽ.
 
 ## Dạy khả năng giải thích như một thực hành trách nhiệm giải trình
 
@@ -109,7 +109,6 @@ Riêng với khả năng giải thích, bài tập quan trọng là những bài
 
 - **"Trích dẫn khiến một lời giải thích đáng tin."** Trích dẫn hành xử như một **tín hiệu đáng tin cậy chứ không phải bằng chứng về tính đúng đắn**: gắn trích dẫn và tín hiệu thẩm quyền vào một giao diện tranh luận **làm tăng việc từ bỏ một phán đoán đúng để theo lập trường của AI từ 15.0% lên 31.8%**. Nguồn gốc làm cho câu trả lời sai trở nên thuyết phục hơn, tức là ngược với hiệu ứng dự định.
 - **"Một lời giải thích làm hài lòng người dùng là giải thích được hệ thống."** Cùng sự thất bại về khả năng đọc được cũng xuất hiện ở phía an ninh của [[automated-assessment|đánh giá tự động]]: [[humble-prompt-injection-ai-grading-red-team-2026|bài red-team của Humble (2026)]] phát hiện một quy trình chấm điểm thường ngày có thể bị thao túng bằng các chỉ dẫn được tiêm vào. Một tường thuật nghe hợp lý và một tường thuật có thể kiểm toán là hai hiện vật khác nhau.
-- **"Thực hành XAI đa dụng chuyển sang được giáo dục."** [[xai-education-framework|Khung XAI-ED]] (Khosravi và cộng sự, 2022) khẳng định giáo dục có **những nhu cầu giải thích đặc thù** vượt ra ngoài XAI đa dụng, bởi đối tượng bao gồm những người học phải hành động dựa trên lời giải thích chứ không phải những kiểm toán viên phải chứng nhận nó.
 - **"Tính trung thực là một thuộc tính bạn có thể tuyên bố mà không cần thăm dò."** Tính trung thực được đo đòi hỏi **việc xóa phản thực tế các đoạn then chốt theo rubric** song song với đánh giá của con người. Độ khớp giữa sự chú ý và rubric đạt **78.0% so với 41.7% của GPT-4 zero-shot và 32.1% của BERT** là một kết quả so sánh từ kiểu thăm dò đó, không phải từ một tuyên bố về khả năng diễn giải.
 
 ## Trích dẫn

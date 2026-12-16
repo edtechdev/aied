@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
 source_updated: "2026-12-04T10:35:49-05:00"
-updated: "2026-12-10T22:41:57-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -61,7 +61,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 Дослідження бази знань групують SEL у кілька відмінних підтем, кожна з власною базою доказів:
 
 ### Самоефективність і впевненість
-Основна компетентність SEL (самоусвідомленість/самокерування), яка сильно умовлює те, як студенти взаємодіють зі ШІ. [[student-dependency-on-ai-literacy-self-efficacy-2026|Залежність студентів від ШІ]] (478 ізраїльських студентів вищої освіти) виявила, що тоді як виміри ШІ-грамотності, засновані на навичках, були *позитивно* пов’язані із залежністю від ШІ, і академічна, і специфічна для ШІ **самоефективність** та [[regulation|регулювання ШІ в освіті]] були *негативно* пов’язані — тобто одна ШІ-грамотність не захищає від залежності; [[self-efficacy|Самоефективність]] захищає. [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] виявили, що студенти з нижчою базовою самоефективністю досягли більших навчальних здобутків незалежно від формату практики, і що вподобання тьютора мало більше значення для практики на основі тьютора — що підкреслює цінність підлаштування практики під мотиваційні профілі. Пов’язані поняття: [[self-efficacy|Самоефективність]], [[motivation|мотивація]], [[agency|суб’єктність здобувача]].
+Основна компетентність SEL (самоусвідомленість/самокерування), яка сильно умовлює те, як студенти взаємодіють зі ШІ. [[student-dependency-on-ai-literacy-self-efficacy-2026|Залежність студентів від ШІ]] (478 ізраїльських студентів вищої освіти) виявила, що тоді як виміри ШІ-грамотності, засновані на навичках, були *позитивно* пов’язані із залежністю від ШІ, і академічна, і специфічна для ШІ **самоефективність** та [[regulation|регулювання ШІ в освіті]] були *негативно* пов’язані — тобто одна ШІ-грамотність не захищає від залежності; [[self-efficacy|Самоефективність]] захищає. [[cen-self-efficacy-favorability-2026|Cen et al. (EC-TEL 2026)]] виявили, що студенти з нижчою базовою самоефективністю досягли більших навчальних здобутків незалежно від формату практики, і що вподобання тьютора мало більше значення для практики на основі тьютора — що підкреслює цінність підлаштування практики під мотиваційні профілі. Пов’язані поняття: [[self-efficacy|Самоефективність]], [[motivation|мотивація]], [[agency|суб’єктність здобувача]].
 
 ### Мотивація та ефект «наявності ШІ»
 Мотивація перетинається з відповідальним прийняттям рішень та самокеруванням SEL. Дослідження [[ai-availability-student-motivation|наявності ШІ та мотивації студентів]] та [[ai-perceptions-students-teachers-motivation-2026|мотивації та самоефективності студентів і викладачів]] показує, що сама наявність ШІ може переформувати мотиваційну орієнтацію студентів і відчутне зусилля — релевантно до того, як ШІ може підривати або підтримувати внутрішню мотивацію. [[student-dependency-on-ai-literacy-self-efficacy-2026|Дослідження самоефективності]] обрамовлює регуляцію зусиль як противагу залежності від ШІ.
@@ -95,7 +95,7 @@ SEL перекривається з зусильним виміром навча
 
 ## Зв’язки з навчальними здобутками та іншими мірами
 
-- **Самоефективність пом’якшує здобутки.** [[self-efficacy-tutoring-learning|Cen et al.]] виявили, що студенти з нижчою базовою самоефективністю досягли *найбільших* навчальних здобутків, і що вподобаність тьютора прогнозувала здобутки в практиці на основі тьютора — що показує, як мотиваційні профілі формують те, хто виграє від якого формату.
+- **Самоефективність пом’якшує здобутки.** [[cen-self-efficacy-favorability-2026|Cen et al.]] виявили, що студенти з нижчою базовою самоефективністю досягли *найбільших* навчальних здобутків, і що вподобаність тьютора прогнозувала здобутки в практиці на основі тьютора — що показує, як мотиваційні профілі формують те, хто виграє від якого формату.
 - **Благополуччя та залученість як проміжні результати.** Пов’язані з SEL результати (мотивація, [[well-being|благополуччя]], належність, залученість, самоефективність) часто функціонують як посередники наступних досягнень, і дослідження ШІ дедалі частіше вимірюють їх поряд — або в деяких випадках замість — сирих тестових балів.
 - **Ефекти умовні, а не універсальні.** Дослідження застерігає, що орієнтовані на SEL інтервенції можуть допомагати одним здобувачам (за профілем/вмілістю) і не допомагати іншим, тому твердження про навчальні здобутки на основі SEL мають перевірятися на ефекти пом’якшення.
 - **Шкідливий бік відомства.** Премортем Brookings застерігає, що зумовлена ШІ [[cognitive-offloading|надмірна залежність]] загрожує соціально-емоційному благополуччю, відносинам і належності — результатам, які, будучи зруйнованими, можуть підрити самі підвалини тривалого навчання та досягнень.

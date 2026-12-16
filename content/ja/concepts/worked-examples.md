@@ -8,9 +8,9 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
-connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026, oatutor-open-source-adaptive-tutor-2023]
+connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
@@ -56,7 +56,7 @@ ai_assist:
 
 **例は理解を生む努力を押し出しうる。** 例題は[[desirable-difficulties|望ましい困難]]と同じ家族に属するが、逆を指す。意図的に困難を取り除く。[[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|数学における知覚的足場かけの仕事]]は実践における緊張を示す。問題を読み取り可能にする支援は、それを考えるには易しすぎるものにもなりうる。問いは足場をかけるかどうかではなく、足場がどの処理を学生に残すかである。
 
-**適応的な予定は固定された献立を上回る。** [[adaptive-scaffolding-cognitive-engagement-its|適応的な方針を比較した知的個別指導の研究]]は、両方の適応方針が非[[adaptive-learning|適応的教授]]を上回ることを見出し、[[reinforcement-learning|強化学習]]方針は割り当ての大半で導かれた例を選びながら、なお固定された系列を上回った。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]は[[help-seeking|援助要請]]の側から同じ結論に達する。曖昧な問いにだけ発火する適応的なタイミングは、専門性逆転の問題になるのを避ける。[[oatutor-open-source-adaptive-tutor-2023|OATutor]]は[[open-source|オープンソース]]のチューターで同じ原理を示し、例に導かれた練習はどこにでも提供されるのではなく順序づけられる。
+**適応的な予定は固定された献立を上回る。** [[adaptive-scaffolding-cognitive-engagement-its|適応的な方針を比較した知的個別指導の研究]]は、両方の適応方針が非[[adaptive-learning|適応的教授]]を上回ることを見出し、[[reinforcement-learning|強化学習]]方針は割り当ての大半で導かれた例を選びながら、なお固定された系列を上回った。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]は[[help-seeking|援助要請]]の側から同じ結論に達する。曖昧な問いにだけ発火する適応的なタイミングは、専門性逆転の問題になるのを避ける。OATutorは[[open-source|オープンソース]]のチューターで同じ原理を示し、例に導かれた練習はどこにでも提供されるのではなく順序づけられる。
 
 **例題は学習者自身の試行への[[feedback|フィードバック]]の代替ではない。** 例題の文献は初期の獲得についてである。学生が作品を生み出す段階になると、問いはフィードバックが彼らの試行について何を言うかに移り、正しい解の例は別の問いに答える。
 

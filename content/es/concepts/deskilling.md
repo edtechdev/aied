@@ -1,7 +1,7 @@
 ---
 title: "Pérdida de habilidades"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-13T02:09:45-05:00"
+updated: "2026-12-15T20:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -93,7 +93,7 @@ Su cuarto estudio complica la tranquilidad. Cuando se les preguntó directamente
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] rebautizan el problema en la [[medical-education|educación médica]] como clasificación errónea y no como uso indebido, y dividen el fallo en pérdida de habilidades, no adquisición de habilidades y adquisición errónea de habilidades. Su marco SCAN pregunta qué modo de interacción puede soportar una tarea dada, lo que sitúa la decisión en el nivel de la persona y la tarea y no en el de la cohorte.
 
-[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] trazan el bucle dentro de una única firma de contabilidad. El software gestionaba en silencio los diferenciales de depreciación, las personas contables perdieron la capacidad de calcularlos, y fue la fiabilidad y no el fallo lo que impulsó la pérdida: el sistema acertaba, así que nadie comprobaba, y la comprobación se atrofió. Su explicación de los remedios es la que importa para el diseño, porque la conducción consciente rinde después de un retraso mientras que la confianza rinde ahora, de modo que donde nada lo contrarreste el bucle rápido se lleva la carga.
+Rinta-Kahila et al. (2023) trazan el bucle dentro de una única firma de contabilidad. El software gestionaba en silencio los diferenciales de depreciación, las personas contables perdieron la capacidad de calcularlos, y fue la fiabilidad y no el fallo lo que impulsó la pérdida: el sistema acertaba, así que nadie comprobaba, y la comprobación se atrofió. Su explicación de los remedios es la que importa para el diseño, porque la conducción consciente rinde después de un retraso mientras que la confianza rinde ahora, de modo que donde nada lo contrarreste el bucle rápido se lleva la carga.
 
 ## La laguna en la medición
 
