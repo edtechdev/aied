@@ -7,6 +7,7 @@ source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_resources: [georgia-tech-academic-ai-playbook]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 weight: 84

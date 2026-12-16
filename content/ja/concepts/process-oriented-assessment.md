@@ -9,7 +9,7 @@ assessment: [assessment, ai-detection, assessment-validity, authentic-assessment
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
-connected_resources: [process-feedback, code-viva, vfwa]
+connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 source_updated: "2026-12-02T19:45:00-05:00"
 translation_of: concepts/process-oriented-assessment
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"

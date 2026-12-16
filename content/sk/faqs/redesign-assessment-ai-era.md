@@ -2,6 +2,7 @@
 title: "Ako mám prestavať hodnotenie, aby známka stále hovorila niečo obhájiteľné o tom, čo študent vie alebo dokáže?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_resources: [georgia-tech-academic-ai-playbook]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
 weight: 84

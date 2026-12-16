@@ -4,7 +4,7 @@ created: "2026-10-10T23:04:27-04:00"
 updated: "2026-11-29T04:35:00-05:00"
 source_updated: "2026-11-20T08:06:12-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 weight: 65

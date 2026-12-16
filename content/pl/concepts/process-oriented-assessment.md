@@ -7,7 +7,7 @@ assessment: [assessment, ai-detection, assessment-validity, authentic-assessment
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
-connected_resources: [process-feedback, code-viva, vfwa]
+connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 contributors: [editor]
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, ai-detection, assessment-validity, evaluative-judgment, formative-assessment, summative-assessment, feedback, self-assessment, oral-assessment, eportfolio, ai-use-disclosure, self-regulated-learning, academic-integrity, equity-in-ai-education]
 connected_podcasts: [photo-at-the-finish-line]

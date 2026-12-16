@@ -9,7 +9,7 @@ technology: [generative-ai]
 audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
-connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
+connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library, georgia-tech-academic-ai-playbook]
 translation_of: "concepts/learning-design"
 source_updated: "2026-12-12T18:25:00-05:00"
 updated: "2026-12-15T20:30:00-05:00"

@@ -7,6 +7,7 @@ source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
+connected_resources: [georgia-tech-academic-ai-playbook]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 weight: 84

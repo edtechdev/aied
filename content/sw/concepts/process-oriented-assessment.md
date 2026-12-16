@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 updated: "2026-12-02T19:52:00-05:00"
-connected_resources: [process-feedback, code-viva, vfwa]
+connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

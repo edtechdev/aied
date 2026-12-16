@@ -2,7 +2,7 @@
 title: "Ako napísať politiku používania AI v predmete a komunikovať ju študentom?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq

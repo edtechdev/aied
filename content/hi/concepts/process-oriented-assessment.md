@@ -9,7 +9,7 @@ assessment: [assessment, ai-detection, assessment-validity, authentic-assessment
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
-connected_resources: [process-feedback, code-viva, vfwa]
+connected_resources: [process-feedback, code-viva, vfwa, georgia-tech-academic-ai-playbook]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

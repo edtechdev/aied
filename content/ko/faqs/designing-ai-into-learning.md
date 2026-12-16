@@ -4,7 +4,7 @@ created: "2026-08-25T09:20:00-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
-connected_resources: [ai-ready-learning-pathways, teaching-ai]
+connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 connected_videos: [ai-adapted-learning-designer]
 audience: [instructional designers, instructors]
 connected_podcasts: [friction-is-your-friend]

@@ -6,7 +6,7 @@ translation_of: "faqs/faculty-development-ai"
 source_updated: "2026-11-20T08:06:12-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

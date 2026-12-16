@@ -7,7 +7,7 @@ weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 connected_podcasts: [friction-is-your-friend]
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
-connected_resources: [ai-ready-learning-pathways, teaching-ai]
+connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]

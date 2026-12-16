@@ -3,7 +3,7 @@ title: "শিক্ষক উন্নয়নে এআই: কর্মশ�
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-11-25T07:23:44-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

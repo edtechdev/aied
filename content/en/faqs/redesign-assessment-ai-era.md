@@ -1,7 +1,7 @@
 ---
 title: "How Do I Redesign Assessment So That a Grade Still Tells Me Something Defensible About What the Student Knows or Can Do?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-16T11:29:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_podcasts: [photo-at-the-finish-line]
@@ -24,6 +24,7 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+connected_resources: [georgia-tech-academic-ai-playbook]
 ---
 
 You are probably holding an assignment that worked for years and now returns work you cannot defend. The grade says A; the artifact may be mostly the tool's. Or a student is contesting a low mark on grounds you cannot check, or your program is rewriting its assessment policy and asking you what should change in your course by next term.

@@ -3,7 +3,7 @@ title: "Як спроєктувати професійний розвиток в
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
 weight: 65

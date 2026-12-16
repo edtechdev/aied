@@ -3,7 +3,7 @@ title: "¿Cómo redacto una política de IA para un curso y la comunico al estud
 created: "2026-09-22T18:29:10-04:00"
 updated: "2026-12-03T01:45:00-05:00"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
-connected_resources: [teaching-ai]
+connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
