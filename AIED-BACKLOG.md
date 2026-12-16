@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-13
-**Total backlog:** 7 articles awaiting a full text · 32 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-16
+**Total backlog:** 7 articles awaiting a full text · 43 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -83,6 +83,22 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 
 - [UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games](https://arxiv.org/abs/2612.08544)
 - [Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119)
+
+## Ranked for a later run — 2026-12-16
+
+Open-access candidates from the 2026-12-13..16 scan screened in scope and ranked worth ingesting, held back by the per-run cap of six rather than by any defect. Full texts are retrievable.
+
+- [Towards a Critical Pedagogy for AI Literacy](https://arxiv.org/abs/2612.23202)
+- [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](https://arxiv.org/abs/2612.24386)
+- [Spatial learning for visually impaired students based on rapid 3D reconstruction](https://arxiv.org/abs/2612.21798)
+- [Generative AI in higher education: professional field, teachers and students](https://osf.io/preprints/edarxiv/vkg3n_v2/) — DOI: 10.35542/osf.io/vkg3n_v2
+- [AI-integrated LMS pedagogical model for developing communicative skills among pre-service foreign language teachers: a quasi-experimental study](https://doi.org/10.3389/feduc.2026.1984890) — DOI: 10.3389/feduc.2026.1984890
+- [Strategic GenAI Use and Dependency Risk: Mapping Learner–AI Configurations in Higher Education](https://doi.org/10.3390/educsci16122159) — DOI: 10.3390/educsci16122159
+- [How do the cognitive and behavioral patterns of primary school students with high and low self-efficacy differ in human-AI collaborative mathematical modeling?](https://doi.org/10.3389/fpsyg.2026.2012687) — DOI: 10.3389/fpsyg.2026.2012687
+- [Expert consensus on artificial intelligence proficiency for medical educators (2025 edition)](https://doi.org/10.1186/s12909-026-10925-0) — DOI: 10.1186/s12909-026-10925-0
+- [Ethics and equity in artificial intelligence adoption in engineering education](https://doi.org/10.1007/s44217-026-02486-7) — DOI: 10.1007/s44217-026-02486-7
+- [Generative AI dependency and subjective academic wellbeing among Chinese university students: the mediating role of academic procrastination and the moderating role of AI literacy](https://doi.org/10.3389/fpsyg.2026.1965469) — DOI: 10.3389/fpsyg.2026.1965469
+- [Exploring the interplay of intrinsic motivation, digital literacy, and academic integrity in generative AI–driven education](https://doi.org/10.3389/fpsyg.2026.1982894) — DOI: 10.3389/fpsyg.2026.1982894
 
 ## Backlog cleared — 2026-12-13
 
