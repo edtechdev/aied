@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const cs: ResourcesStrings = {
   },
   listUi: {
     search: 'Hledat zdroje',
-    all: 'Všechny typy',
+    all: 'Vše',
+    cost: 'Cena',
+    free: 'Zdarma',
+    freeAccount: 'Zdarma s účtem',
+    freemium: 'Freemium',
+    openness: 'Otevřenost',
+    open: 'Open source nebo otevřená licence',
+    notOpen: 'Neotevřeno',
+    openSource: 'Open source',
+    openLicensed: 'Otevřená licence',
+
     sort: 'Seřadit podle',
     sortName: 'Název (A–Z)',
     sortUpdated: 'Nedávno aktualizované',

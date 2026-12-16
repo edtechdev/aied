@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const sk: ResourcesStrings = {
   },
   listUi: {
     search: 'Hľadať zdroje',
-    all: 'Všetky typy',
+    all: 'Všetky',
+    cost: 'Cena',
+    free: 'Zadarmo',
+    freeAccount: 'Zadarmo s účtom',
+    freemium: 'Freemium',
+    openness: 'Otvorenosť',
+    open: 'Open source alebo otvorená licencia',
+    notOpen: 'Neotvorené',
+    openSource: 'Open source',
+    openLicensed: 'Otvorená licencia',
+
     sort: 'Zoradiť podľa',
     sortName: 'Názov (A–Z)',
     sortUpdated: 'Nedávno aktualizované',

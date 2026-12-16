@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const hu: ResourcesStrings = {
   },
   listUi: {
     search: 'Források keresése',
-    all: 'Minden típus',
+    all: 'Mind',
+    cost: 'Költség',
+    free: 'Ingyenes',
+    freeAccount: 'Ingyenes fiókkal',
+    freemium: 'Freemium',
+    openness: 'Nyitottság',
+    open: 'Nyílt forráskód vagy nyílt licenc',
+    notOpen: 'Nem nyílt',
+    openSource: 'Nyílt forráskód',
+    openLicensed: 'Nyílt licenc',
+
     sort: 'Rendezés',
     sortName: 'Név (A–Z)',
     sortUpdated: 'Nemrég frissítve',

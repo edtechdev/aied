@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const id: ResourcesStrings = {
   },
   listUi: {
     search: 'Cari sumber daya',
-    all: 'Semua jenis',
+    all: 'Semua',
+    cost: 'Biaya',
+    free: 'Gratis',
+    freeAccount: 'Gratis dengan akun',
+    freemium: 'Freemium',
+    openness: 'Keterbukaan',
+    open: 'Sumber terbuka atau lisensi terbuka',
+    notOpen: 'Tidak terbuka',
+    openSource: 'Sumber terbuka',
+    openLicensed: 'Lisensi terbuka',
+
     sort: 'Urutkan menurut',
     sortName: 'Nama (A–Z)',
     sortUpdated: 'Terbaru diperbarui',

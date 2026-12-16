@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const de: ResourcesStrings = {
   },
   listUi: {
     search: 'Ressourcen durchsuchen',
-    all: 'Alle Arten',
+    all: 'Alle',
+    cost: 'Kosten',
+    free: 'Kostenlos',
+    freeAccount: 'Kostenlos mit Konto',
+    freemium: 'Freemium',
+    openness: 'Offenheit',
+    open: 'Open Source oder offene Lizenz',
+    notOpen: 'Nicht offen',
+    openSource: 'Open Source',
+    openLicensed: 'Offene Lizenz',
+
     sort: 'Sortieren nach',
     sortName: 'Name (A–Z)',
     sortUpdated: 'Zuletzt aktualisiert',

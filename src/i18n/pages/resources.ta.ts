@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ta: ResourcesStrings = {
   },
   listUi: {
     search: 'ஆதாரங்களைத் தேடு',
-    all: 'அனைத்து வகைகளும்',
+    all: 'அனைத்தும்',
+    cost: 'செலவு',
+    free: 'இலவசம்',
+    freeAccount: 'கணக்குடன் இலவசம்',
+    freemium: 'ஃப்ரீமியம்',
+    openness: 'வெளிப்படைத்தன்மை',
+    open: 'திறந்த மூலம் அல்லது திறந்த உரிமம்',
+    notOpen: 'திறந்ததல்ல',
+    openSource: 'திறந்த மூலம்',
+    openLicensed: 'திறந்த உரிமம்',
+
     sort: 'வரிசைப்படுத்து',
     sortName: 'பெயர் (A–Z)',
     sortUpdated: 'சமீபத்தில் புதுப்பிக்கப்பட்டவை',

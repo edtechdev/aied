@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ro: ResourcesStrings = {
   },
   listUi: {
     search: 'Căutați resurse',
-    all: 'Toate tipurile',
+    all: 'Toate',
+    cost: 'Cost',
+    free: 'Gratuit',
+    freeAccount: 'Gratuit cu cont',
+    freemium: 'Freemium',
+    openness: 'Deschidere',
+    open: 'Cod deschis sau licență deschisă',
+    notOpen: 'Nedeschis',
+    openSource: 'Cod deschis',
+    openLicensed: 'Licență deschisă',
+
     sort: 'Sortare după',
     sortName: 'Nume (A–Z)',
     sortUpdated: 'Actualizate recent',

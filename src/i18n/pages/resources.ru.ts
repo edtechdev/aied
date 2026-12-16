@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ru: ResourcesStrings = {
   },
   listUi: {
     search: 'Поиск ресурсов',
-    all: 'Все типы',
+    all: 'Все',
+    cost: 'Стоимость',
+    free: 'Бесплатно',
+    freeAccount: 'Бесплатно с аккаунтом',
+    freemium: 'Freemium',
+    openness: 'Открытость',
+    open: 'Открытый код или открытая лицензия',
+    notOpen: 'Закрыто',
+    openSource: 'Открытый код',
+    openLicensed: 'Открытая лицензия',
+
     sort: 'Сортировать по',
     sortName: 'Название (A–Z)',
     sortUpdated: 'Недавно обновлённые',

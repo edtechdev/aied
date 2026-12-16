@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ko: ResourcesStrings = {
   },
   listUi: {
     search: '리소스 검색',
-    all: '모든 유형',
+    all: '전체',
+    cost: '비용',
+    free: '무료',
+    freeAccount: '계정 필요 무료',
+    freemium: '프리미엄',
+    openness: '개방성',
+    open: '오픈 소스 또는 공개 라이선스',
+    notOpen: '개방되지 않음',
+    openSource: '오픈 소스',
+    openLicensed: '공개 라이선스',
+
     sort: '정렬',
     sortName: '이름 (A–Z)',
     sortUpdated: '최근 업데이트순',

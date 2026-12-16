@@ -33,7 +33,17 @@ const he: ResourcesStrings = {
   },
   listUi: {
     search: 'חיפוש משאבים',
-    all: 'כל הסוגים',
+    all: 'הכל',
+    cost: 'עלות',
+    free: 'חינם',
+    freeAccount: 'חינם עם חשבון',
+    freemium: 'Freemium',
+    openness: 'פתיחות',
+    open: 'קוד פתוח או רישיון פתוח',
+    notOpen: 'לא פתוח',
+    openSource: 'קוד פתוח',
+    openLicensed: 'רישיון פתוח',
+
     sort: 'מיון לפי',
     sortName: 'שם (A–Z)',
     sortUpdated: 'עודכנו לאחרונה',

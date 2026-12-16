@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const th: ResourcesStrings = {
   },
   listUi: {
     search: 'ค้นหาแหล่งข้อมูล',
-    all: 'ทุกประเภท',
+    all: 'ทั้งหมด',
+    cost: 'ค่าใช้จ่าย',
+    free: 'ฟรี',
+    freeAccount: 'ฟรีเมื่อมีบัญชี',
+    freemium: 'Freemium',
+    openness: 'ความเปิดเผย',
+    open: 'โอเพนซอร์สหรือสัญญาอนุญาตแบบเปิด',
+    notOpen: 'ไม่เปิด',
+    openSource: 'โอเพนซอร์ส',
+    openLicensed: 'สัญญาอนุญาตแบบเปิด',
+
     sort: 'เรียงตาม',
     sortName: 'ชื่อ (A–Z)',
     sortUpdated: 'อัปเดตล่าสุด',

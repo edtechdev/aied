@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const ja: ResourcesStrings = {
   },
   listUi: {
     search: 'リソースを検索',
-    all: 'すべての種類',
+    all: 'すべて',
+    cost: '費用',
+    free: '無料',
+    freeAccount: 'アカウント付き無料',
+    freemium: 'フリーミアム',
+    openness: 'オープン度',
+    open: 'オープンソースまたはオープンライセンス',
+    notOpen: '非公開',
+    openSource: 'オープンソース',
+    openLicensed: 'オープンライセンス',
+
     sort: '並び替え',
     sortName: '名前 (A–Z)',
     sortUpdated: '最近更新された順',

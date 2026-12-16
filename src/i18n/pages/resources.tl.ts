@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const tl: ResourcesStrings = {
   },
   listUi: {
     search: 'Maghanap ng mapagkukunan',
-    all: 'Lahat ng uri',
+    all: 'Lahat',
+    cost: 'Gastos',
+    free: 'Libre',
+    freeAccount: 'Libre na may account',
+    freemium: 'Freemium',
+    openness: 'Pagiging bukas',
+    open: 'Open source o bukas na lisensya',
+    notOpen: 'Hindi bukas',
+    openSource: 'Open source',
+    openLicensed: 'Bukas na lisensya',
+
     sort: 'Iyakin ayon sa',
     sortName: 'Pangalan (A–Z)',
     sortUpdated: 'Kamakailang na-update',

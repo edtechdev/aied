@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const bg: ResourcesStrings = {
   },
   listUi: {
     search: 'Търсене на ресурси',
-    all: 'Всички типове',
+    all: 'Всички',
+    cost: 'Цена',
+    free: 'Безплатно',
+    freeAccount: 'Безплатно с акаунт',
+    freemium: 'Freemium',
+    openness: 'Отвореност',
+    open: 'Отворен код или отворен лиценз',
+    notOpen: 'Затворено',
+    openSource: 'Отворен код',
+    openLicensed: 'Отворен лиценз',
+
     sort: 'Сортиране по',
     sortName: 'Име (A–Z)',
     sortUpdated: 'Наскоро обновени',

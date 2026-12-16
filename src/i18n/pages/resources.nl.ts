@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const nl: ResourcesStrings = {
   },
   listUi: {
     search: 'Bronnen zoeken',
-    all: 'Alle typen',
+    all: 'Alle',
+    cost: 'Kosten',
+    free: 'Gratis',
+    freeAccount: 'Gratis met account',
+    freemium: 'Freemium',
+    openness: 'Openheid',
+    open: 'Open source of open licentie',
+    notOpen: 'Niet open',
+    openSource: 'Open source',
+    openLicensed: 'Open licentie',
+
     sort: 'Sorteren op',
     sortName: 'Naam (A–Z)',
     sortUpdated: 'Onlangs bijgewerkt',

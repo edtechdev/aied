@@ -18,6 +18,15 @@ export interface ResourcesStrings {
   listUi: {
     search: string;
     all: string;
+    cost: string;
+    free: string;
+    freeAccount: string;
+    freemium: string;
+    openness: string;
+    open: string;
+    notOpen: string;
+    openSource: string;
+    openLicensed: string;
     sort: string;
     sortName: string;
     sortUpdated: string;
@@ -55,7 +64,17 @@ const sw: ResourcesStrings = {
   },
   listUi: {
     search: 'Tafuta rasilimali',
-    all: 'Aina zote',
+    all: 'Zote',
+    cost: 'Gharama',
+    free: 'Bure',
+    freeAccount: 'Bure kwa akaunti',
+    freemium: 'Freemium',
+    openness: 'Uwazi',
+    open: 'Chanzo huria au leseni huria',
+    notOpen: 'Si huria',
+    openSource: 'Chanzo huria',
+    openLicensed: 'Leseni huria',
+
     sort: 'Panga kwa',
     sortName: 'Jina (A–Z)',
     sortUpdated: 'Zilizosasishwa hivi karibuni',
