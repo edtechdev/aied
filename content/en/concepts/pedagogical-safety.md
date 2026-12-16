@@ -1,7 +1,7 @@
 ---
 title: Pedagogical and Psychological Safety
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-16T15:45:00-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 type: concept
 foundations: [cognitive-offloading]
@@ -12,11 +12,15 @@ confidence: high
 institutions: [governance, regulation]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, guardrails, hallucination-risk, rag, k-12, ethics, regulation, governance, llm, cognitive-offloading, llm-training-and-fine-tuning, intelligent-tutoring, bias-mitigation, reinforcement-learning, privacy, equity-in-ai-education, trust, scaffolding, misconceptions, ai-sycophancy, simulating-students, self-regulated-learning, simulation, ai-misuse-learning-harm, human-in-the-loop-ai]
-connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, jin-emergent-learner-agency-implicit-hai-2026, theelen-classroom-simulations-four-layer-framework-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, tischkau-ai-simulated-patient-formats-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, ssail-safe-sound-ai-learning-2026, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, paternalistic-filter-llm-history-education, llm-unlearning-math-privacy, llm-children-reading-story-generation, llm-student-simulation-misconception-faithfulness, ai-tutor-authoring-promptdecipher, pedagogical-safety-rl, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, favero-critical-ai-tutors-empower-enslave-2025, sec-ai-literacy-narrative-review-2026]
+connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, jin-emergent-learner-agency-implicit-hai-2026, theelen-classroom-simulations-four-layer-framework-2026, empowerment-ai-assisted-deep-revision-efl-writing-2026, tischkau-ai-simulated-patient-formats-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, ssail-safe-sound-ai-learning-2026, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, paternalistic-filter-llm-history-education, llm-unlearning-math-privacy, llm-children-reading-story-generation, llm-student-simulation-misconception-faithfulness, ai-tutor-authoring-promptdecipher, pedagogical-safety-rl, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, favero-critical-ai-tutors-empower-enslave-2025, sec-ai-literacy-narrative-review-2026, jia-castle-student-tailored-safety-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -42,6 +46,8 @@ Conventional [[llm|LLM]] safety — toxicity screens, jailbreak resistance, and 
 - **A reliability layer built for adolescents, not adapted from adults.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten, and Bardyn (2026)]] argues that the fastest-growing population of [[llm|LLM]] users — adolescents, including through LLM-powered toys entering homes — is served by systems never designed for their educational, emotional or developmental needs. SCAFFOLD surrounds generated text and speech with external verification, targeted repair and safe fallback, steered by a conceptual framework drawn from [[developmental-psychology|developmental psychology]], neuroscience, [[learning-sciences|the learning sciences]] and pedagogy, and kept model-agnostic and privacy-preserving so safety does not rest on a single provider's alignment work. Its classroom pilot with 12–16-year-olds using an LLM-powered social [[educational-robotics|robot]] in a multi-user co-creation task produced more student activity, [[student-engagement|engagement]] and on-topic participation than a prompt-only baseline, with co-creation level associated with post-test knowledge after controlling for [[prior-knowledge|prior knowledge]]. That is feasibility evidence rather than a proven effect, and its more durable contribution is a concrete template for [[guardrails|guardrails]] that [[teacher-role|educators]] can configure rather than accept.
 
 - **Model-level content controls:** the [[llm-unlearning-math-privacy|math-unlearning]] work applies gradient-based unlearning to strip personally identifying information and harmful content from math tutors (PII output down to 0.1%, toxic rates to 0.0%) while preserving downstream math utility and [[privacy|privacy]]. [[llm-children-reading-story-generation|Children's reading-story generation]] shows supervised fine-tuning of compact models can enforce controllable difficulty and safety for [[k-12]] content.
+
+- **The same response can be safe for one student and harmful for another.** CASTLE pairs 92,908 bilingual scenarios across 15 risk domains with 14 student attributes and finds all 18 evaluated models below 2.5 out of 5 on its average safety score. Structured profiles and explicit personalization improve results, which makes profile-aware testing a safety requirement rather than a personalization add-on ([[jia-castle-student-tailored-safety-2026|Jia et al. (2026)]]).
 
 ## Interaction and harm taxonomies
 
