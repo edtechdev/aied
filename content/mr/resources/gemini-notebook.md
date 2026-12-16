@@ -10,7 +10,7 @@ summary: "Google चे स्रोत-आधारित नोटबुक �
 url: https://notebook.google/
 author: "Google Labs"
 author_url: https://notebook.google/
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account, freemium]
 last_verified: "2026-09-22"
 technology: [generative-ai, rag, llm, multimodal]

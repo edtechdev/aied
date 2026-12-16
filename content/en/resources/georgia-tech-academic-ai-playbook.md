@@ -1,7 +1,7 @@
 ---
-title: "The Georgia Tech Academic AI Playbook: 2026 Edition"
+title: "GT Academic AI Playbook"
 created: "2026-12-16T11:29:00-05:00"
-updated: "2026-12-16T11:29:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "An open-access collection of 67 Georgia Tech course initiatives documenting how instructors used AI, taught about AI, and redesigned teaching in response to AI, followed by 20 synthesized lessons across four themes."
 url: https://sites.gatech.edu/academic-ai-playbook/
@@ -25,13 +25,17 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_faqs: [designing-ai-into-learning, incorporating-ai-literacy, faculty-development-ai, course-ai-policy, redesign-assessment-ai-era]
 connected_resources: [teaching-ai, pedagogical-promptbook, ai-infused-assignment-playbook]
 connected_concepts: [ai-literacy, critical-ai-literacy, learning-design, curriculum-design, process-oriented-assessment, assessment, authentic-assessment, academic-integrity, ai-detection, ai-use-disclosure, framing-ai-use-for-students, educational-policy-ai, educational-development, intelligent-tutoring, generative-ai, llm, agentic-ai, student-ai-interaction, privacy, scaffolding, metacognition, feedback, higher-ed]
 ---
 
-**The Georgia Tech Academic AI Playbook: 2026 Edition** is an open-access edited collection from Georgia Institute of Technology (278 pages, ISBN 979-8-9978407-0-9, permanent link https://hdl.handle.net/1853/81982) documenting how Georgia Tech instructors used AI, taught about AI, and changed their courses in response to AI. Launched at the suggestion of Provost Raheem Beyah, it gathers 67 articles from faculty, staff, and researchers across every college, plus the Library, Center for Teaching and Learning, Georgia Tech Research Institute, Office of Information Technology, and Provost's Office. Each article is a "play" that reports one initiative in a real course: the prior context, the instructor's actions, the results, and lessons learned.
+**GT Academic AI Playbook** is an open-access edited collection from Georgia Institute of Technology (278 pages, ISBN 979-8-9978407-0-9, permanent link https://hdl.handle.net/1853/81982) documenting how Georgia Tech instructors used AI, taught about AI, and changed their courses in response to AI. Launched at the suggestion of Provost Raheem Beyah, it gathers 67 articles from faculty, staff, and researchers across every college, plus the Library, Center for Teaching and Learning, Georgia Tech Research Institute, Office of Information Technology, and Provost's Office. Each article is a "play" that reports one initiative in a real course: the prior context, the instructor's actions, the results, and lessons learned.
 
 ## What is inside
 

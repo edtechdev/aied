@@ -6,7 +6,7 @@ type: resource
 summary: "En modelltopplista för utbildningsbenchmarks riktade till låg- och medelinkomstländer, som täcker pedagogik, grundläggande litteracitet, SEND, visuell matematik och flerspråkig prestation, med kolumner för pris och öppna vikter."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

@@ -28,7 +28,7 @@ const zhHant: ResourcesStrings = {
   groupLabels: {
     application: '應用',
     'ai tutor': 'AI 輔導工具',
-    'custom app builder': '自訂聊天機器人與應用（支援 RAG）',
+    'custom app builder': 'AI 應用與教學資源產生工具（支援 RAG）',
     'agent skill': '代理技能',
     'developer tool': '開發者與伺服器工具',
     'prompt or gem library': 'prompt 資源庫',
@@ -37,6 +37,7 @@ const zhHant: ResourcesStrings = {
     'collection of activities': '活動合集',
     'assessment instrument': '評量與回饋工具',
     'open format or specification': '開放格式與規範',
+    'research collection': '研究與證據',
     'ebook or guide': '電子書與指南',
     'case study collection': '案例合集',
     'dataset or benchmark': '資料集與基準',

@@ -9,7 +9,7 @@ type: resource
 summary: "RAID वर गुणांकित केलेल्या AI-मजकूर डिटेक्टरांचा सार्वजनिक लीडरबोर्ड — RAID हा मॉडेल, क्षेत्र, डिकोडिंग सेटिंग आणि प्रतिकूल हल्ल्यांविरुद्धची टिकाऊपणा तपासण्यासाठी बनवलेला बेंचमार्क आहे."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

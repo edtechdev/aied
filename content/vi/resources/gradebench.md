@@ -6,7 +6,7 @@ type: resource
 summary: "Bảng xếp hạng công khai dành cho các mô hình tiên phong chấm điểm những câu trả lời STEM viết tay thực tế của sinh viên đại học dựa trên các mục rubric mà giảng viên đã chọn."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

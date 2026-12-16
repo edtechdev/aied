@@ -6,7 +6,7 @@ type: resource
 summary: "Ein öffentliches Leaderboard für KI-Text-Detektoren, die anhand von RAID bewertet werden – einem Benchmark, der entwickelt wurde, um die Robustheit gegenüber verschiedenen Modellen, Domänen, Dekodierungseinstellungen und adversarialen Angriffen zu prüfen."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

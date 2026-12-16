@@ -7,7 +7,7 @@ summary: "Een interactieve gids van Harvard's Compass Collaborative die negen le
 url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
-resource_type: [ebook or guide, collection of tools]
+resource_type: [research collection, ebook or guide, collection of tools]
 access: [free]
 last_verified: "2026-11-12"
 foundations: [ai-literacy]

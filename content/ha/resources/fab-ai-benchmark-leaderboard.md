@@ -9,7 +9,7 @@ type: resource
 summary: "Jerin matsayi na model ɗin maʼaunan awo na ilimi da aka yi wa ƙasashe masu ƙaramin kuɗi da matsakaicin kuɗi, wanda ya shafi hanyar koyarwa, karatun farko, SEND, lissafi na gani da aikin harsuna da yawa, tare da ginshiƙan farashi da na nauyin buɗaɗɗe."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

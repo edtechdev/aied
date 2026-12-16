@@ -7,7 +7,7 @@ summary: "Gia sư trên trình duyệt miễn phí đọc ảnh chụp vở ghi,
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [custom app builder, ai tutor, application]
+resource_type: [ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]

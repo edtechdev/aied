@@ -6,7 +6,7 @@ type: resource
 summary: "শিক্ষকের নির্বাচিত রুব্রিক আইটেমের বিপরীতে প্রকৃত হাতে-লেখা বিশ্ববিদ্যালয় STEM উত্তর গ্রেড করা ফ্রন্টিয়ার মডেলগুলোর একটি পাবলিক লিডারবোর্ড।"
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

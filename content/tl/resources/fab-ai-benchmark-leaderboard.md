@@ -6,7 +6,7 @@ type: resource
 summary: "Isang leaderboard ng modelo para sa mga benchmark pang-edukasyon na nakatuon sa mababa at katamtamang kita na mga bansa, sumasaklaw sa pedagogy, foundational literacy, SEND, visual maths at pagganap sa maraming wika, na may mga hanay para sa presyo at open weight."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

@@ -1239,7 +1239,8 @@ RESOURCE_GROUP_ORDER = [
     'ai tutor', 'custom app builder', 'app gallery', 'agent skill',
     'assessment instrument', 'prompt or gem library',
     'collection of tools', 'collection of activities', 'application',
-    'developer tool', 'open format or specification', 'ebook or guide',
+    'developer tool', 'open format or specification', 'research collection',
+    'ebook or guide',
     'case study collection', 'dataset or benchmark',
 ]
 

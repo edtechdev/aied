@@ -6,7 +6,7 @@ type: resource
 summary: "AI متن کے ڈیٹیکٹرز کا ایک عوامی لیڈر بورڈ جو RAID پر اسکور کیے گئے ہیں، ایک بینچ مارک جو ماڈلز، ڈومینز، ڈی کوڈنگ سیٹنگز اور مخالفانہ حملوں کے خلاف مضبوطی جانچنے کے لیے بنایا گیا ہے۔"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

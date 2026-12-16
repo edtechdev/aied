@@ -1,13 +1,13 @@
 ---
 title: "Voice-First Written Assessment"
 created: "2026-11-12T13:30:00-05:00"
-updated: "2026-11-13T12:50:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A two-stage assessment model and implementation guide: an observed, ungraded capture of a student's reasoning on an unseen prompt, followed by a graded written submission completed at home with AI tools unrestricted, linked to the first stage by an evidentiary judgment, with a conditional viva for cases where that link is unclear."
 url: https://kellywebbdavies.com/vfwa/
 author: "Kelly Webb-Davies"
 author_url: https://kellywebbdavies.com/
-resource_type: [ebook or guide, open format or specification]
+resource_type: [assessment instrument, ebook or guide, open format or specification]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [scaffolding]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation]
 connected_concepts: [process-oriented-assessment, assessment-validity, oral-assessment, evaluative-judgment, accessibility]

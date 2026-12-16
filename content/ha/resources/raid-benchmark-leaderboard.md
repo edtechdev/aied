@@ -9,7 +9,7 @@ type: resource
 summary: "Jerin matsayi na jamaʼa na masu gano rubutun da AI ya ƙirƙira, wanda aka auna a kan RAID, maʼaunin awo da aka gina don gwada juriya ga model ɗin, fannoni, saitunan ƙaddamarwa da hare-haren ƙeta."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

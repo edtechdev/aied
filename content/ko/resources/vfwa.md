@@ -7,7 +7,7 @@ summary: "2단계 평가 모델과 실행 안내서: 학생이 처음 보는 프
 url: https://kellywebbdavies.com/vfwa/
 author: "Kelly Webb-Davies"
 author_url: https://kellywebbdavies.com/
-resource_type: [ebook or guide, open format or specification]
+resource_type: [assessment instrument, ebook or guide, open format or specification]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [scaffolding]

@@ -28,7 +28,7 @@ const el: ResourcesStrings = {
   groupLabels: {
     application: 'Εφαρμογές',
     'ai tutor': 'Εκπαιδευτικοί βοηθοί AI',
-    'custom app builder': 'Προσαρμοσμένα chatbots και εφαρμογές (με RAG)',
+    'custom app builder': 'Δημιουργοί εφαρμογών και υλικού μάθησης AI (με RAG)',
     'agent skill': 'Δεξιότητες πράκτορα',
     'developer tool': 'Εργαλεία για προγραμματιστές και διακομιστές',
     'prompt or gem library': 'Βιβλιοθήκες prompt',
@@ -37,6 +37,7 @@ const el: ResourcesStrings = {
     'collection of activities': 'Συλλογές δραστηριοτήτων',
     'assessment instrument': 'Εργαλεία αξιολόγησης και ανατροφοδότησης',
     'open format or specification': 'Ανοιχτές μορφές και προδιαγραφές',
+    'research collection': 'Έρευνα και τεκμήρια',
     'ebook or guide': 'Ηλεκτρονικά βιβλία και οδηγοί',
     'case study collection': 'Συλλογές μελετών περίπτωσης',
     'dataset or benchmark': 'Σύνολα δεδομένων και σημεία αναφοράς',

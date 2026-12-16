@@ -6,7 +6,7 @@ type: resource
 summary: "جدولی رده‌بندی عمومی برای مدل‌های پیشرو در نمره‌دهی به پاسخ‌های دست‌نویس واقعی دانشجویان رشته‌های STEM دانشگاه، بر پایهٔ گویه‌های معیاری که مدرس انتخاب کرده است."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

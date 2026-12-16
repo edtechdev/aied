@@ -6,7 +6,7 @@ type: resource
 summary: "Ubao wa alama wa modeli kwa benchmarks za elimu zinazolenga nchi zenye kipato cha chini na cha kati, ukishughulikia ufundishaji, ujuzi wa msingi wa kusoma na kuandika, SEND, hisabati ya kuona na utendaji wa lugha nyingi, ukiwa na safu wima za bei na uzito huria."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

@@ -28,7 +28,7 @@ const tl: ResourcesStrings = {
   groupLabels: {
     application: 'Mga aplikasyon',
     'ai tutor': 'Mga AI tutor',
-    'custom app builder': 'Mga custom na chatbot at app (may RAG)',
+    'custom app builder': 'Mga gumagawa ng AI app at materyales sa pag-aaral (may RAG)',
     'agent skill': 'Mga kasanayan ng agent',
     'developer tool': 'Mga tool para sa developer at server',
     'prompt or gem library': 'Mga aklatan ng prompt',
@@ -37,6 +37,7 @@ const tl: ResourcesStrings = {
     'collection of activities': 'Mga koleksyon ng gawain',
     'assessment instrument': 'Mga tool sa pagtatasa at feedback',
     'open format or specification': 'Mga bukas na format at ispesipikasyon',
+    'research collection': 'Pananaliksik at ebidensya',
     'ebook or guide': 'Mga ebook at gabay',
     'case study collection': 'Mga koleksyon ng case study',
     'dataset or benchmark': 'Mga dataset at benchmark',

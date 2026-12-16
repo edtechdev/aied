@@ -6,7 +6,7 @@ type: resource
 summary: "לוח מובילים ציבורי שבו מודלים חזיתיים בודקים תשובות STEM אמיתיות בכתב יד מאוניברסיטאות, אל מול פריטי המחוון שהמרצה בחר."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

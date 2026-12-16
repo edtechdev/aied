@@ -6,7 +6,7 @@ type: resource
 summary: "Јавна табела детектора AI текста оцењених на RAID-у, бенчмарку направљеном да провери робусност према моделима, доменима, подешавањима декодирања и адверзаријалним нападима."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

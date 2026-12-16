@@ -28,7 +28,7 @@ const th: ResourcesStrings = {
   groupLabels: {
     application: 'แอปพลิเคชัน',
     'ai tutor': 'ติวเตอร์ AI',
-    'custom app builder': 'แชตบอตและแอปที่สร้างเอง (รองรับ RAG)',
+    'custom app builder': 'เครื่องมือสร้างแอปและสื่อการเรียนรู้ด้วย AI (รองรับ RAG)',
     'agent skill': 'ทักษะของเอเจนต์',
     'developer tool': 'เครื่องมือสำหรับนักพัฒนาและเซิร์ฟเวอร์',
     'prompt or gem library': 'คลัง prompt',
@@ -37,6 +37,7 @@ const th: ResourcesStrings = {
     'collection of activities': 'คอลเลกชันกิจกรรม',
     'assessment instrument': 'เครื่องมือประเมินและข้อเสนอแนะ',
     'open format or specification': 'รูปแบบและข้อกำหนดแบบเปิด',
+    'research collection': 'การวิจัยและหลักฐาน',
     'ebook or guide': 'อีบุ๊กและคู่มือ',
     'case study collection': 'คอลเลกชันกรณีศึกษา',
     'dataset or benchmark': 'ชุดข้อมูลและเกณฑ์มาตรฐาน',

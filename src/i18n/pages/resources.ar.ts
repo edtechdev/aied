@@ -28,7 +28,7 @@ const ar: ResourcesStrings = {
   groupLabels: {
     application: 'تطبيقات',
     'ai tutor': 'معلّمون أذكياء',
-    'custom app builder': 'روبوتات محادثة وتطبيقات مخصصة (بدعم RAG)',
+    'custom app builder': 'منشئو تطبيقات ومواد تعلم بالذكاء الاصطناعي (بدعم RAG)',
     'agent skill': 'مهارات للوكلاء الأذكياء',
     'developer tool': 'أدوات للمطورين والخوادم',
     'prompt or gem library': 'مكتبات المطالبات',
@@ -37,6 +37,7 @@ const ar: ResourcesStrings = {
     'collection of activities': 'مجموعات أنشطة',
     'assessment instrument': 'أدوات التقييم والتغذية الراجعة',
     'open format or specification': 'صيغ ومواصفات مفتوحة',
+    'research collection': 'البحث والأدلة',
     'ebook or guide': 'كتب إلكترونية وأدلة',
     'case study collection': 'مجموعات دراسات حالة',
     'dataset or benchmark': 'مجموعات بيانات ومعايير قياس',

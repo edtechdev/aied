@@ -6,7 +6,7 @@ type: resource
 summary: "RAID-এ স্কোর করা AI-টেক্সট ডিটেক্টরগুলোর একটি পাবলিক লিডারবোর্ড; RAID একটি বেঞ্চমার্ক যা মডেল, ডোমেইন, ডিকোডিং সেটিং ও প্রতিকূল আক্রমণের বিপরীতে সহনশীলতা পরীক্ষার জন্য তৈরি।"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

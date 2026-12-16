@@ -9,7 +9,7 @@ type: resource
 summary: "குறைந்த மற்றும் நடுத்தர வருமான நாடுகளை இலக்காகக் கொண்ட கல்வி அளவுகோல்களுக்கான மாதிரித் தரவரிசை; கற்பித்தல் முறை, அடிப்படை எழுத்தறிவு, SEND, காட்சிக் கணிதம் மற்றும் பல்மொழித் திறனை உள்ளடக்கி, விலை மற்றும் திறந்த-எடை நெடுவரிசைகளுடன்."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

@@ -6,7 +6,7 @@ type: resource
 summary: "Modell-ranglista az alacsony és közepes jövedelmű országokat célzó oktatási benchmarkokhoz, amely lefedi a pedagógiát, az alapozó írástudást, a SEND-et, a vizuális matematikát és a többnyelvű teljesítményt, ár és nyílt súlyok oszlopokkal."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

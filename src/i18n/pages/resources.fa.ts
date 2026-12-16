@@ -28,7 +28,7 @@ const fa: ResourcesStrings = {
   groupLabels: {
     application: 'برنامه‌ها',
     'ai tutor': 'آموزشگرهای هوش مصنوعی',
-    'custom app builder': 'چت‌بات‌ها و برنامه‌های سفارشی (با پشتیبانی RAG)',
+    'custom app builder': 'سازندگان برنامه و مواد آموزشی هوش مصنوعی (با RAG)',
     'agent skill': 'مهارت‌های عامل',
     'developer tool': 'ابزارهای توسعه و سرور',
     'prompt or gem library': 'کتابخانه‌های پرسمان',
@@ -37,6 +37,7 @@ const fa: ResourcesStrings = {
     'collection of activities': 'مجموعه‌های فعالیت',
     'assessment instrument': 'ابزارهای ارزشیابی و بازخورد',
     'open format or specification': 'قالب‌ها و مشخصات باز',
+    'research collection': 'پژوهش و شواهد',
     'ebook or guide': 'کتاب‌های الکترونیکی و راهنماها',
     'case study collection': 'مجموعه‌های مطالعهٔ موردی',
     'dataset or benchmark': 'مجموعه‌داده‌ها و معیارهای سنجش',

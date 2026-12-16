@@ -6,7 +6,7 @@ type: resource
 summary: "Издање отвореног кода за MAIC: учионица с више агената која тему или документ претвара у слајдове, квизове, интерактивне симулације и активности засноване на пројектима, а изводе је AI наставници и саученици."
 url: https://github.com/THU-MAIC/OpenMAIC
 author: "Tsinghua University MAIC team"
-resource_type: [developer tool, collection of tools]
+resource_type: [custom app builder, developer tool, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-09-20"

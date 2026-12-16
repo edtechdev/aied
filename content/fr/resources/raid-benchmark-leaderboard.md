@@ -6,7 +6,7 @@ type: resource
 summary: "Un classement public de détecteurs de texte IA évalués sur RAID, un benchmark conçu pour tester la robustesse face aux modèles, aux domaines, aux réglages de décodage et aux attaques adverses."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

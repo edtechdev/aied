@@ -9,7 +9,7 @@ type: resource
 summary: "Papan pendahulu awam bagi pengesan teks AI yang dinilai pada RAID, penanda aras yang dibina untuk menguji ketahanan terhadap model, domain, tetapan penyahkodan dan serangan adversarial."
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

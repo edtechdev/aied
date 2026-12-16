@@ -6,7 +6,7 @@ type: resource
 summary: "Veřejný žebříček frontier modelů, které hodnotí skutečné ručně psané univerzitní odpovědi ze STEM podle položek rubriky, jež vyučující vybral."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

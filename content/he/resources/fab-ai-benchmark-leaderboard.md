@@ -6,7 +6,7 @@ type: resource
 summary: "לוח מובילים של מודלים עבור בנצ'מרקים חינוכיים המיועדים למדינות בעלות הכנסה נמוכה ובינונית, המכסה פדגוגיה, אוריינות בסיסית, SEND, מתמטיקה חזותית וביצועים רב-לשוניים, עם עמודות מחיר ומשקלים פתוחים."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

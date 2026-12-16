@@ -1,13 +1,13 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T09:50:00-05:00"
-updated: "2026-12-13T14:05:00-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A free plain-language digest of AI-in-education research — 2,618 summaries across 11 topics — with a source block on every page and a concept-level synthesis view, including older and paywalled studies this knowledge base does not carry."
 url: https://meet2learn.com/
 author: "Zafer Unal"
 author_url: https://cvfolder.com/zafer-unal
-resource_type: [ebook or guide, application]
+resource_type: [research collection, ebook or guide, application]
 access: [free]
 last_verified: "2026-12-13"
 foundations: [interpreting-and-applying-aied-research]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, ai-literacy, critical-ai-literacy]
 ---

@@ -6,7 +6,7 @@ type: resource
 summary: "Nyilvános ranglista frontier modellekhez, amelyek valódi kézzel írt egyetemi STEM-válaszokat osztályoznak az oktató által kiválasztott rubrikatételek szerint."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

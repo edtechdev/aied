@@ -6,7 +6,7 @@ type: resource
 summary: "Een modelleaderboard voor onderwijsbenchmarks gericht op lage- en middeninkomenslanden, met aandacht voor pedagogiek, basisgeletterdheid, SEND, visuele wiskunde en meertalige prestaties, en met kolommen voor prijs en open gewichten."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

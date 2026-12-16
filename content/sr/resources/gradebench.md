@@ -6,7 +6,7 @@ type: resource
 summary: "Јавна ранг-листа граничних модела који оцењују стварне руком писане универзитетске STEM одговоре према ставкама рубрике које је наставник изабрао."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

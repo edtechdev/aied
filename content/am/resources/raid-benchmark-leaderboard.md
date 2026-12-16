@@ -9,7 +9,7 @@ type: resource
 summary: "የAI ጽሑፍ መለያዎች በRAID ላይ የተመዘኑበት ሕዝባዊ ሰንጠረዥ፤ RAID በሞዴሎች፣ በመስኮች፣ በመፍታት ቅንብሮችና በሆን ተብሎ በሚደረግ ጥቃት ላይ ያለውን ጽናት ለመፈተሽ የተሠራ መለኪያ ነው።"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

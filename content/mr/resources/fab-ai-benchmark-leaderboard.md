@@ -9,7 +9,7 @@ type: resource
 summary: "कमी आणि मध्यम उत्पन्न असलेल्या देशांसाठी ठेवलेल्या शिक्षण बेंचमार्कसाठीचा मॉडेल लीडरबोर्ड, ज्यात अध्यापन पद्धती, पायाभूत साक्षरता, SEND, दृश्य गणित आणि बहुभाषिक कामगिरी समाविष्ट आहे, तसेच किंमत आणि ओपन-वेट स्तंभ."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

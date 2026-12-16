@@ -6,7 +6,7 @@ type: resource
 summary: "Ένας δημόσιος πίνακας κατάταξης για μοντέλα αιχμής που βαθμολογούν πραγματικές χειρόγραφες πανεπιστημιακές απαντήσεις STEM βάσει των στοιχείων ρουμπρίκας που επέλεξε ο διδάσκων."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

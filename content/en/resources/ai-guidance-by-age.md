@@ -1,13 +1,13 @@
 ---
 title: "Compass Collaborative"
 created: "2026-11-12T13:48:40-05:00"
-updated: "2026-12-15T08:12:36-05:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "A Harvard Graduate School of Education initiative that connects research on AI and human development to practice, offering AI Guidance by Age (nine age bands from 0–2 to 26–40) and Explore the Evidence, a map of 1,965 papers on how people learn and develop with AI."
 url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
-resource_type: [ebook or guide, collection of tools]
+resource_type: [research collection, ebook or guide, collection of tools]
 access: [free]
 last_verified: "2026-12-15"
 foundations: [ai-literacy]
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [citation]
 connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]

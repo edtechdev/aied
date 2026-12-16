@@ -6,7 +6,7 @@ type: resource
 summary: "فرنٹیئر ماڈلز کا ایک عوامی لیڈر بورڈ جو حقیقی ہاتھ سے لکھے ہوئے یونیورسٹی STEM جوابات کو انسٹرکٹر کے منتخب کردہ روبرک عناصر کے سامنے گریڈ کرتا ہے۔"
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

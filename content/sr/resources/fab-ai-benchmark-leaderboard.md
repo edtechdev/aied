@@ -6,7 +6,7 @@ type: resource
 summary: "Ранг-листа модела за образовне бенчмарке намењене земљама са ниским и средњим дохотком, која покрива педагогију, основну писменост, SEND, визуелну математику и вишејезичне резултате, са колонама за цену и отворене тежине."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

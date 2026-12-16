@@ -6,7 +6,7 @@ type: resource
 summary: "Een openbaar leaderboard waarop frontiermodellen echte handgeschreven STEM-antwoorden van universiteiten beoordelen aan de hand van de rubricitems die de docent heeft geselecteerd."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

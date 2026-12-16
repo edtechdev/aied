@@ -8,7 +8,7 @@ url: https://skillnet.es/
 source_code: https://github.com/ANFAIA/SkillNet
 author: "ANFAIA"
 author_url: https://skillnet.es/
-resource_type: [application, ai tutor, developer tool]
+resource_type: [custom app builder, application, ai tutor, developer tool]
 access: [free]
 license: "Apache-2.0"
 last_verified: "2026-12-04"

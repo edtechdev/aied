@@ -6,7 +6,7 @@ type: resource
 summary: "กระดานอันดับสาธารณะของตัวตรวจจับข้อความ AI ซึ่งให้คะแนนบน RAID เกณฑ์มาตรฐานที่สร้างขึ้นเพื่อทดสอบความทนทานต่อการเปลี่ยนแบบจำลอง ขอบเขตงาน การตั้งค่าการถอดรหัส และการโจมตีแบบปรปักษ์"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]

@@ -6,7 +6,7 @@ type: resource
 summary: "Una classifica pubblica per modelli frontier che valutano risposte universitarie STEM realmente scritte a mano rispetto agli item della rubrica selezionati dal docente."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

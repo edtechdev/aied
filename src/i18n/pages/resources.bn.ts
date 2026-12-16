@@ -28,7 +28,7 @@ const bn: ResourcesStrings = {
   groupLabels: {
     application: 'অ্যাপ্লিকেশন',
     'ai tutor': 'AI টিউটর',
-    'custom app builder': 'কাস্টম চ্যাটবট ও অ্যাপ (RAG সমর্থনসহ)',
+    'custom app builder': 'AI অ্যাপ ও শেখার উপকরণ তৈরির বিল্ডার (RAG সমর্থনসহ)',
     'agent skill': 'এজেন্ট স্কিল',
     'developer tool': 'ডেভেলপার ও সার্ভার টুলস',
     'prompt or gem library': 'প্রম্পট লাইব্রেরি',
@@ -37,6 +37,7 @@ const bn: ResourcesStrings = {
     'collection of activities': 'কার্যক্রমের সংগ্রহ',
     'assessment instrument': 'মূল্যায়ন ও প্রতিক্রিয়ার সরঞ্জাম',
     'open format or specification': 'খোলা ফরম্যাট ও স্পেসিফিকেশন',
+    'research collection': 'গবেষণা ও প্রমাণ',
     'ebook or guide': 'ইবুক ও গাইড',
     'case study collection': 'কেস স্টাডির সংগ্রহ',
     'dataset or benchmark': 'ডেটাসেট ও বেঞ্চমার্ক',

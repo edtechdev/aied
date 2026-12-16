@@ -28,7 +28,7 @@ const ha: ResourcesStrings = {
   groupLabels: {
     application: 'Manhajoji',
     'ai tutor': 'Mataimakan AI',
-    'custom app builder': 'Masu gina chatbot da manhaja na musamman (da RAG)',
+    'custom app builder': 'Masu gina manhajar AI da kayan koyo (da RAG)',
     'agent skill': 'Ƙwarewar wakili',
     'developer tool': 'Kayan aikin mai haɓakawa da uwar garke',
     'prompt or gem library': 'Ɗakunan ajiya na prompt',
@@ -37,6 +37,7 @@ const ha: ResourcesStrings = {
     'collection of activities': 'Tarin ayyuka',
     'assessment instrument': 'Kayan aikin aunawa da bayar da martani',
     'open format or specification': 'Buɗaɗɗun tsare-tsare da ƙayyadaddun bayani',
+    'research collection': 'Bincike da shaida',
     'ebook or guide': 'Littattafan lantarki da jagorori',
     'case study collection': 'Tarin nazarin shariʼa',
     'dataset or benchmark': 'Saitin bayanai da maʼaunin gwaji',

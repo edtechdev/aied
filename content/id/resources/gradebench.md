@@ -6,7 +6,7 @@ type: resource
 summary: "Papan peringkat publik bagi model frontier yang menilai jawaban tulisan tangan asli mahasiswa pada mata kuliah STEM di perguruan tinggi terhadap butir rubrik yang dipilih pengajar."
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 assessment: [automated-assessment]

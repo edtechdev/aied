@@ -6,7 +6,7 @@ type: resource
 summary: "Класация на модели за образователни бенчмаркове, насочени към страни с ниски и средни доходи, обхващаща педагогика, базова грамотност, SEND, визуална математика и многоезично представяне, с колони за цена и отворени тегла."
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
-resource_type: [dataset or benchmark]
+resource_type: [research collection, dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
 technology: [generative-ai]

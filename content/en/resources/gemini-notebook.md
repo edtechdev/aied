@@ -1,13 +1,13 @@
 ---
 title: "Gemini Notebook"
 created: "2026-09-22T02:55:00-04:00"
-updated: "2026-09-22T04:10:00-04:00"
+updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "Google's source-grounded notebook assistant (NotebookLM until July 2026): upload a set of documents and ask questions, generate study aids, and produce audio, video and slide outputs grounded in those sources."
 url: https://notebook.google/
 author: "Google Labs"
 author_url: https://notebook.google/
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account, freemium]
 last_verified: "2026-09-22"
 technology: [generative-ai, rag, llm, multimodal]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-16"
     agent: hermes-agent
 verified: [links]
 connected_concepts: [rag, ai-literacy, self-directed-learning, retrieval-spacing-interleaving, generative-ai, multimodal, video-education, hallucination-risk]
