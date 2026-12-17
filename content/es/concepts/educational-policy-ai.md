@@ -1,7 +1,7 @@
 ---
 title: Política educativa sobre IA
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -54,7 +54,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -206,6 +206,8 @@ Quienes desarrollan al profesorado pueden apoyar las reglas que el profesorado y
 Quienes dirigen la evaluación pueden especificar qué evidencia sigue siendo válida bajo cada permiso. Las auditorías de las orientaciones institucionales encuentran que los límites se clasifican con más claridad que el estándar de evidencia que debería acompañarlos, lo que deja a quienes califican decidiendo qué significa un uso permitido para la nota.
 
 Quienes hacen política pueden emparejar el despliegue con una evaluación diseñada de antemano. El piloto de El Salvador se presentó como equiparable a sistemas de alto rendimiento en una evaluación que cubría 7,0 estudiantes por escuela, y la afirmación viajó más lejos que su matización. Una línea base, un muestreo y resultados desagregados declarados junto a la afirmación son la diferencia entre un piloto y un anuncio.
+
+Quienes hacen política deben esperar que una regla de diseño funcione de manera distinta según la aplicación. En un estudio de viñetas con 1.198 participantes sobre cuatro escenarios de IA, las mismas palancas de agencia, privacidad, transparencia y explicabilidad produjeron juicios de aceptación distintos para estudiantado, familias y profesorado ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Los autores concluyen que se necesitan políticas específicas por aplicación y comunicación específica por grupo de interés, no una postura única de distrito sobre la autonomía de la IA o el intercambio de datos.
 
 ## Concepciones erróneas
 

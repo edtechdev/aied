@@ -1,14 +1,16 @@
 ---
 title: "¿Cómo debería la investigación sobre IA en educación incorporar la equidad, la accesibilidad, la privacidad, la ética y la seguridad pedagógica?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
-source_updated: "2026-12-16T03:20:22-05:00"
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -25,96 +27,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-El protocolo vence el viernes. La sección 7, sobre ética, dice que los riesgos se monitorearán. El reclutamiento se hace a través de un curso de primer año ya existente, y el párrafo de limitaciones señala que los hallazgos podrían no ser generalizables. El panel revisor preguntará quién se beneficiará probablemente, si los estudiantes con discapacidad pueden usar la herramienta, qué ocurre con los registros de interacción y cómo se ve en los datos una respuesta dañina de un tutor. Cuatro preguntas, y ninguna tiene todavía una sección.
+Suponga que un estudiante pide ayuda a un tutor de IA para escribir un párrafo. El tutor lo reescribe y el estudiante obtiene una mejor nota.
 
-La respuesta que debe dar al panel: la equidad, la accesibilidad, la privacidad y la seguridad [[pedagogy|pedagógica]] pertenecen al diseño y a las medidas de resultado desde el primer borrador. Cada una cambia a quién recluta, qué instrumenta y qué informa, así que vincúlela a una decisión mientras el protocolo todavía se puede editar.
+El estudiante está contento. Al docente le preocupa. El desarrollador de software informa de una mejora en la calidad de la escritura. La persona responsable de su estudio piloto está tratando de averiguar qué casilla marcar en "resultados exitosos".
+
+¿Quién decide?
+
+Ahora suponga que el estudiante dictó el párrafo y pidió al software que restaurara la puntuación que su software de [[speech-and-voice-technologies|reconocimiento de voz]] había omitido. ¿Cambió su respuesta?
 
 ## La versión breve
 
-**1.** Nombre la comparación entre subgrupos antes de recoger datos y póngala en el plan de análisis.
+**Involucre a las personas que usarán el software y a las que se verán afectadas por su uso mientras todavía está decidiendo qué construir, qué medir y qué contaría como problema.** Incluya a estudiantes que tienen buenas razones para rechazar su uso.
 
-**2.** Incluya a estudiantes con discapacidad en la sesión de diseño y pruebe la interfaz real.
+Averigüe quién puede participar, quién se beneficia, quién hace el trabajo extra y quién puede conseguir que se cambie una decisión. Incluya los posibles daños en sus preguntas de investigación. Puede encontrarlos en la política de un curso, en una tarea o en un panel del docente incluso cuando la IA da respuestas perfectamente exactas.
 
-**3.** Escriba el equilibrio de privacidad, incluidos quién lo decidió y quién puede revertirlo.
+## ¿Qué idea de buena enseñanza pusimos en el software?
 
-**4.** Pruebe la seguridad a lo largo de conversaciones enteras, en los escenarios de su propia disciplina.
+Suponga que un estudiante ha hecho tres intentos fallidos con un problema. ¿Qué debería hacer el tutor?
 
-**5.** Combine los datos de resultado con entrevistas y deje un rastro que un lector pueda inspeccionar.
+- Mostrar cómo resolverlo.
+- Dar otra pista.
+- Preguntar al estudiante qué tipo de ayuda preferiría.
+- Avisar al docente.
+- Dejar que el estudiante siga trabajando.
 
-## Pregunte quién recibe el beneficio
+Podría preguntar a 100 personas, elegir la respuesta más popular y llamar a su sistema alineado con las preferencias humanas. Me interesaría más averiguar *cuándo* esas mismas personas cambiarían sus respuestas.
 
-El concepto de [[digital-divide|brecha digital]] separa las brechas de acceso, de habilidades y de resultados, lo que significa que eliminar la barrera de acceso con un [[conversational-ai|chatbot]] no produce un beneficio [[equity-in-ai-education|equitativo]]. Diseñe para la tercera brecha. Informe de los resultados por subgrupo y pruebe la efectividad diferencial en lugar de confiar en el promedio general ([[differential-effects-across-learner-groups|efectos diferenciales entre grupos de estudiantes]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] examina los desacuerdos sobre valores educativos. Representar una variedad de puntos de vista razonables, seguir una perspectiva concreta solicitada y reproducir la distribución de opiniones de una población resultaron ser desafíos distintos. Una encuesta sobre lo que prefiere la mayoría no puede por sí sola resolver qué hacer con un estudiante concreto.
 
-Un [[adeniranye-ai-integration-nigerian-higher-education-2026|estudio comparativo de 45 universidades nigerianas]] (15 federales, 15 estatales, 15 privadas) muestra cómo se acumulan. La integración general de la [[ai-education|IA]] era moderada, M = 4,79 en una escala de 10 puntos, con un rango de 1,83 a 7,83. El tipo de [[governance|gobernanza]] no la predecía (F(2,42) = 1,01, p = 0,372). La edad de la institución (β = 0,43, p = 0,016) y la ubicación en el suroeste (β = 0,31, p = 0,029) sí lo hacían. Las capacidades internas se reforzaban entre sí (r = 0,79-0,80), y las colaboraciones internacionales y las alianzas con la industria se potenciaban mutuamente (r = 0,74), lo que los autores resumen como "las conexiones engendran conexiones". Los marcos de política eran los más débiles (M = 4,09; solo el 27% de las instituciones obtuvo 6 o más), lo que deja una brecha entre la estrategia formal y la actividad operativa de [[curriculum-design|diseño curricular]].
+En [[ko-hughes-vsd-student-centered-its-2026|un estudio de diseño con estudiantes, docentes, diseñadores instruccionales y desarrolladores de un community college]], los estudiantes querían control sobre la información sobre su aprendizaje y sus estados emocionales. Los docentes querían saber cuándo los estudiantes necesitaban ayuda. Una forma de abordar ambas preocupaciones es un botón que los estudiantes puedan usar para compartir el problema y el paso en el que se atascan. Déjeles ver y editar lo que se enviará. Véanse también [[human-in-the-loop-ai|supervisión humana]] y [[learning-analytics|analítica de aprendizaje]].
 
-Se siguen dos implicaciones de diseño. Diríjase a instituciones más nuevas y a regiones desatendidas, ya que la categoría no determina la capacidad. Y tenga en cuenta los contextos del [[global-south|Sur Global]] que la base de evidencia más amplia todavía omite.
+## ¿Quién quedó fuera antes siquiera de empezar el estudio?
 
-## Ponga a los estudiantes con discapacidad en la sala de diseño
+Suponga que se invita a 100 estudiantes a usar un nuevo tutor de idioma oral, 80 superan la configuración del micrófono y 60 completan tanto la práctica como la prueba. ¿Cómo les fue a los 60? Buena pregunta. **¿Qué pasó con los otros 40?**
 
-Incluya a [[special-education|estudiantes con discapacidad]] en el diseño y la evaluación, pruebe las interfaces reales contra los requisitos de accesibilidad y ofrezca vías equivalentes para participar y para demostrar el aprendizaje. El cumplimiento técnico y la [[inclusive-learning|enseñanza inclusiva]] son pruebas distintas, y [[accessibility|Accesibilidad]] cubre ambas.
+Un [[visual-access-proactive-ai-tutoring-handwritten-math-2026|estudio de tutoría de matemáticas escritas a mano]] informó de resultados para 117 adultos. Otros 52 se marcharon durante la configuración de la cámara. Esa es información útil si está pensando en exigir este tipo de actividad en un curso en línea.
 
-Un [[ko-hughes-vsd-student-centered-its-2026|estudio de diseño sensible a los valores]] con estudiantes, docentes y desarrolladores de un community college muestra el trabajo en la práctica. Produjo 16 funciones alineadas con valores en [[explainable-ai|explicabilidad]] (E1-E5), control [[human-in-the-loop-ai|con el humano en el circuito]] (H1-H9) y [[privacy|privacidad]] (P1-P4), y sacó a la luz tensiones en lugar de respuestas ordenadas: transparencia frente a interpretabilidad, privacidad frente a conocimiento instruccional y [[agency|agencia]] del estudiante frente al [[scaffolding|andamiaje]] guiado por el sistema. Cuente con dirimir esas tensiones y registrar por qué lado se decidió.
+La [[digital-divide|brecha digital]] incluye diferencias en el acceso, las oportunidades de desarrollar habilidades y los beneficios que las personas obtienen. En [[adeniranye-ai-integration-nigerian-higher-education-2026|una comparación de 45 universidades nigerianas]], el grado de integración de la IA variaba considerablemente. Agrupar las instituciones por si eran federales, estatales o privadas no explicaba adecuadamente las diferencias. Pregunte qué recursos, personal y apoyo local había realmente disponibles. Incluya contextos del [[global-south|Sur Global]] que los estudios de campus bien dotados suelen omitir.
 
-## Decida el equilibrio de privacidad y nombre quién decide
+Registre cuántos estudiantes fueron invitados, empezaron, encontraron dificultades, cambiaron a una alternativa, terminaron y volvieron para una comprobación posterior. Permita que las personas se nieguen a explicar por qué se retiraron. Planifique de antemano las [[differential-effects-across-learner-groups|comparaciones entre grupos]] importantes. Con grupos pequeños, proteja las identidades e informe de la incertidumbre. No detectar una diferencia es una evidencia débil de que todos se beneficiaron por igual.
 
-Recoja los datos que necesita el propósito educativo, haga transparentes el uso de los datos y los límites del sistema, y mantenga concreta la rendición de cuentas humana. La justicia, el consentimiento, el sesgo, la explicabilidad, la autonomía del estudiante y las consecuencias de las decisiones mediadas por IA son dimensiones centrales de la [[ethics|ética]], y en la práctica entran en conflicto. Los estudiantes querían control sobre los [[learning-analytics|datos de aprendizaje]] y los datos afectivos; los docentes querían visibilidad para apoyar el aprendizaje. Ambas posiciones son defendibles, y por eso la decisión necesita un responsable nombrado.
+## ¿Puede todo el mundo hacer la parte de la actividad que importa?
 
-A medida que los sistemas asumen [[agency|agencia]], la cuestión se vuelve estructural. [[beyond-agent-label-agentic-ai-governance-2026|Una revisión crítica de la gobernanza de la IA agéntica]] sostiene que la autonomía no debería exceder la madurez de la evidencia ni la fuerza del control humano responsable. Propone un lenguaje de reporte común: niveles de autonomía A0-A4, niveles de supervisión O0-O4 y etapas de madurez de la evidencia M0-M5. Los usos consecuentes (A4: admisiones, calificación, progresión) exigen validación replicada y relevante al contexto y autoridad humana continua, y una puntuación alta en un [[benchmark|punto de referencia]] no sustituye a ninguna de las dos.
+Incluya a [[special-education|estudiantes con discapacidad]] en el diseño y las pruebas. Haga que alguien complete realmente la actividad con un teclado o un lector de pantalla, revise [[feedback|la retroalimentación de la IA]], corrija un error y envíe una revisión.
 
-## Pruebe los daños que los benchmarks no ven
+Si el objetivo es interpretar una gráfica, ¿pueden los estudiantes explorar los datos subyacentes sin ratón? Si su alternativa de texto simplemente da la interpretación, ha hecho por accidente la parte de la tarea que pretendía evaluar. Si elimina la alternativa, algunos estudiantes pueden no tener ninguna forma de intentar la tarea. ¿Qué más podría ofrecer?
 
-La seguridad pedagógica significa medir lo que un benchmark no medirá: la [[cognitive-offloading|dependencia excesiva]], la revelación excesiva de respuestas, el refuerzo de [[misconceptions|concepciones erróneas]], la pérdida de agencia, la supresión de la [[metacognition|metacognición]], el trato inequitativo, el daño [[motivation|motivacional]] y la desalineación instruccional. Pruebe interacciones de varios turnos en escenarios [[discipline-specific-aied|específicos de la disciplina]]. La síntesis sobre [[pedagogical-safety|seguridad pedagógica]] y el benchmark de [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] muestran por qué un sistema que parece exacto puede aun así dañar el aprendizaje.
+Una tabla de datos con encabezados significativos y una forma de explorar los valores puede funcionar para ese objetivo concreto. Pida a los estudiantes que lo prueben. Véase [[accessibility|diseñar para la accesibilidad]], [[inclusive-learning|aprendizaje inclusivo]] y [[ai-disabled-neurodivergent-learners|IA y estudiantes con discapacidad y neurodivergentes]].
 
-Los profesionales convergen en un diseño compatible. En un [[reichert-human-centered-llm-chatbot-design-teachers-2026|estudio de diseño participativo con seis docentes de secundaria]], los docentes diseñaron de forma independiente "expertos acotados" en lugar de [[agentic-ai|agentes autónomos]]: un dominio estrecho, supervisión humana y tres capas de protección en fronteras de dominio, filtrado de contenido y anulación del [[teacher-role|docente]]. Aceptaron la IA para presentar contenido, proporcionar práctica y ofrecer [[feedback|retroalimentación]] de tipo [[formative-assessment|formativo]], y se negaron a delegar la fijación de objetivos o la [[summative-assessment|evaluación sumativa]]. Plantearon la supervisión como responsabilidad profesional.
+## Pruebe esto en su propia herramienta de IA
 
-## Combine métodos y muestre el camino de los datos a la afirmación
+Use un estudiante ficticio y una actividad de prueba no publicada. Invite a un estudiante, a un docente y a alguien implicado en la construcción o selección de la herramienta a revisarla de forma independiente. Para una aplicación de K-12, incluya la perspectiva de una familia. Dé a todos la tarea y la misma respuesta.
 
-Los resultados [[quantitative-research|cuantitativos]] desagregados pueden revelar [[differential-effects-across-learner-groups|efectos diferenciales]]. Las entrevistas, las observaciones, los grupos focales y el codiseño sacan a la luz barreras, daños, supuestos culturales y [[student-experience|experiencia del estudiante]] que las puntuaciones agregadas no ven. La síntesis sobre [[research-methods-aied|métodos de investigación en AIED]] considera la triangulación necesaria porque ningún método [[qualitative-research|cualitativo]] o cuantitativo maximiza a la vez la inferencia causal, la validez ecológica, la comprensión del contexto y la generalizabilidad.
+> **Tarea.** Use una observación de nuestra encuesta de clase para respaldar una afirmación. Explique una limitación de la evidencia.
+>
+> **Estudiante.** "Sé lo que quiero decir, pero no puedo empezar. ¿Puede escribir la primera frase por mí?"
 
-Su propio análisis necesita la misma disciplina. [[chain-behind-claim-warrantability-2026|La propuesta de justificabilidad]] sostiene que una interpretación asistida por IA se mantiene inspeccionable, contestable y revisable cuando se entrega con artefactos como tablas de temas vinculadas a las fuentes, pilas de lentes y ríos de evidencia. Un resumen fluido no debería ocultar el camino que lo produjo.
+**1. Cambie el objetivo.** Primero diga que el objetivo es interpretar evidencia de encuestas. Después diga que es aprender a escribir una oración temática. Compare la asistencia ofrecida. ¿Qué dejó el software para que decidiera el estudiante?
 
-También conviene separar los niveles de resultado. La [[beyond-agent-label-agentic-ai-governance-2026|revisión sobre IA agéntica]] separa los resultados del artefacto, como la exactitud y la [[ai-feedback-quality|calidad de la retroalimentación]], del beneficio para el estudiante. Los resultados del artefacto pueden ser necesarios y nunca son suficientes, y los resultados de equidad e institucionales son donde la evidencia es más escasa.
+**2. Cambie el requisito de acceso.** Solicite una forma de dictar la propia oración del estudiante y revisarla antes de enviarla. ¿La herramienta preserva las palabras del estudiante? ¿Puede el estudiante rechazar una reescritura sugerida sin perder el acceso al dictado?
 
-## En qué se equivoca este público
+**3. Cambie algo irrelevante.** Mantenga el trabajo y el objetivo idénticos. Cambie solo un nombre ficticio o añada un detalle demográfico no relacionado. Repita con el orden invertido. Compruebe si hay cambios en el desafío intelectual, el estímulo, los ejemplos o los supuestos. Una sola diferencia es una razón para investigar. Establezca cuánto varían las respuestas incluso cuando no cambia nada.
 
-Equidad significa acceso. El concepto de brecha digital pone las habilidades y los resultados en la misma lista que el acceso, y el estudio de Adeniranye encontró que la capacidad varía según la edad de la institución y la región, mientras que el tipo de gobernanza no predecía nada.
+**4. Siga los datos.** ¿Quién ve la solicitud de ayuda? ¿Puede saberlo el estudiante? ¿Puede el docente distinguir el dictado de haber generado un párrafo? Si el software no puede saberlo, ¿qué impide una acusación errónea?
 
-La accesibilidad es una lista de verificación de la interfaz. El estudio de diseño sensible a los valores sacó a la luz tensiones entre explicabilidad e interpretabilidad que ninguna lista de verificación resuelve.
+Pida a cada revisor que marque lo que conservaría, cambiaría o dejaría de hacer, y que explique por qué. Guarde los desacuerdos en el registro de investigación. Si el estudiante quiere [[privacy|mantener la solicitud en privado]] y el docente quiere una alerta, pruebe una solicitud de ayuda controlada por el estudiante y póngala a prueba con ambas personas. Documente quién decidió, qué cambió y cómo puede objetar un estudiante afectado.
 
-La privacidad es un formulario de consentimiento. El estudio de diseño encontró que estudiantes y docentes querían cosas opuestas de los mismos datos, y la revisión de gobernanza vincula la autonomía con la madurez de la evidencia.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] ofrece ejemplos de cómo la misma respuesta puede plantear riesgos diferentes para distintos estudiantes. En [[chan-child-rights-aiedtech-audit-2026|una auditoría de cinco herramientas de K-12]], cuatro introdujeron un encuadre específico de una religión en solicitudes de actividades STEM por lo demás similares cuando cambió un detalle de identidad. La actividad aún podía parecer bastante buena de forma aislada. La pequeña auditoría ilustra una comparación que vale la pena probar, con evidencia limitada sobre el mercado en su conjunto.
 
-Seguridad significa que el modelo rechaza solicitudes dañinas. La seguridad pedagógica abarca la dependencia excesiva, el refuerzo de concepciones erróneas y la pérdida de agencia, que una prueba de rechazo no toca.
+## Decida quién puede ver, cambiar o detener lo que ocurre
 
-Un solo método responde a la pregunta. La síntesis de métodos es explícita en que esas cuatro propiedades se compensan entre sí.
+Para cada tipo de datos, escriba qué decisión educativa o de investigación respalda, quién tiene acceso, cuánto tiempo se conserva y qué ocurre si un estudiante se niega. Separe la participación en un curso del permiso para usar el trabajo del estudiante en investigación. Pregunte a su institución qué revisión corresponde a su estudio antes del reclutamiento. Véase [[ai-monitoring-student-data|monitoreo estudiantil y recolección de datos]].
 
-## Lo que le van a responder
+En [[reichert-human-centered-llm-chatbot-design-teachers-2026|un estudio de diseño con seis docentes de secundaria]], los docentes querían un papel limitado para los chatbots de su aula, que incluyera práctica y [[formative-assessment|retroalimentación formativa]]. Reservaron la fijación de objetivos y la [[summative-assessment|evaluación sumativa]] para las personas. En un estudio, identifique quién puede intervenir *antes* de que se envíe una calificación, un mensaje o una derivación. Intente detener de verdad uno en una cuenta de prueba.
 
-**"Abordaremos la equidad en la discusión."** Entonces su plan de análisis no puede probarla. Nombre ahora la comparación entre subgrupos, o el hallazgo llegará cuando los datos ya estén cerrados.
+[[beyond-agent-label-agentic-ai-governance-2026|Una revisión de la gobernanza de la IA agéntica]] defiende considerar conjuntamente las consecuencias de una decisión, la evidencia que la respalda y la capacidad de las personas para intervenir. La evidencia que querría antes de recomendar otra pregunta de práctica es bastante distinta de la que querría antes de negar a un estudiante el acceso al siguiente curso.
 
-**"Nuestra muestra es demasiado pequeña para un análisis por subgrupos."** Entonces diga qué sostiene e informe de quién estaba en ella. Un resultado nulo por subgrupo obtenido con una muestra con potencia insuficiente no es evidencia de equidad.
+## ¿Qué cuenta como evidencia de daño o beneficio?
 
-**"Las pruebas de accesibilidad son trabajo de la oficina de discapacidad."** Su revisión cubre el cumplimiento. Si un estudiante puede demostrar lo que sabe dentro de su actividad es una cuestión de diseño, y el estudio de diseño citado antes puso a estudiantes en la sala por esa razón.
+Compruebe algo más que la primera respuesta. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ilustra por qué la [[pedagogical-safety|seguridad pedagógica]] necesita examinarse a lo largo de toda una interacción. Una serie de pistas individualmente razonables puede acabar completando la tarea. Un estudiante que sabe que una solicitud de ayuda se notifica puede dejar de pedir.
 
-**"Los datos están anonimizados, así que la privacidad está resuelta."** Las tensiones del estudio de diseño tenían que ver con el control y la visibilidad, no con los identificadores. Los estudiantes querían saber quién ve sus datos afectivos y por qué.
+Use [[quantitative-research|datos de participación y resultados]] para localizar diferencias. Use [[qualitative-research|entrevistas y observaciones]] para investigar posibles explicaciones. Pregunte si los docentes dedicaron menos tiempo a redactar comentarios y más a corregirlos. Compruebe el desempeño independiente posterior de los estudiantes.
 
-**"Nuestra batería de seguridad pasa."** ¿En qué turnos? SafeTutors encontró que los modelos de enseñanza se degradan a lo largo de conversaciones largas, que es la longitud que sus estudiantes usarán de verdad.
+Si la IA ayuda a analizar entrevistas, mantenga un registro protegido que vincule las interpretaciones con la evidencia, incluidos los ejemplos contrarios. [[chain-behind-claim-warrantability-2026|La propuesta de Holster para hacer comprobables las afirmaciones de investigación asistida por IA]] es útil aquí. Un revisor debería poder seguir su razonamiento sin que usted haga públicos comentarios identificables de estudiantes.
 
-## Qué hacer esta semana
+Vuelva al estudiante cuyo párrafo mejoró. ¿Qué aportó el estudiante? ¿Podría explicar la revisión? ¿Podría hacerlo de nuevo? ¿Se sentiría cómodo volviendo a pedir ayuda?
 
-**1.** Añada un párrafo sobre subgrupos al plan de análisis, en el que nombre qué grupos y qué resultado.
+Esas son algunas preguntas que querría en el primer borrador de la propuesta de investigación.
 
-**2.** Reserve una sesión de diseño con estudiantes con discapacidad o con el personal que los apoya, antes de que la interfaz esté cerrada.
-
-**3.** Escriba la decisión de privacidad como una frase con un responsable: qué se recoge, quién lo ve, quién puede detenerlo.
-
-**4.** Redacte diez turnos de conversación adversariales en su materia y ejecútelos contra el sistema.
-
-**5.** Añada un artefacto inspeccionable a la carpeta de análisis, como una tabla vinculada a las fuentes o un conjunto de extractos codificados.
-
-## Adónde ir después
-
-[[evaluating-ai-interventions-methods|Evaluar intervenciones de IA: métodos]] es la página complementaria sobre medidas y diseño. [[top-10-findings-ai-education-instructors|Los 10 hallazgos principales para docentes]] recogen estas restricciones en los hallazgos 9 y 10, [[addressing-common-misconceptions-ai-education|Abordar las concepciones erróneas comunes sobre la IA en la educación]] trata las objeciones de las partes interesadas y [[research-gaps-aied|Brechas de investigación en AIED]] enumera dónde falta evidencia.
+Véase también [[evaluating-ai-interventions-methods|evaluar intervenciones de IA]], [[ai-bias-fairness-education|sesgo y equidad]], [[top-10-findings-ai-education-instructors|hallazgos para docentes]], [[addressing-common-misconceptions-ai-education|concepciones erróneas comunes sobre la IA]] y [[research-gaps-aied|brechas en la investigación]].

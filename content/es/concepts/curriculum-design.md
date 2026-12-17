@@ -1,5 +1,8 @@
 ---
 title: Diseño curricular
+created: "2026-09-25T04:31:16-04:00"
+updated: "2026-12-17T11:55:55-05:00"
+source_updated: "2026-12-17T06:06:33-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -12,8 +15,9 @@ confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026, fudge-teaching-machine-learning-electrical-engineering-2025]
-created: "2026-09-25T04:31:16-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+translation_of: concepts/curriculum-design
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
@@ -39,10 +43,6 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
-translation_of: concepts/curriculum-design
-source_updated: "2026-12-15T17:05:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -115,6 +115,8 @@ La palanca para las etapas más altas no es más carga lectiva: a lo largo de 89
 Una consecuencia a nivel de currículo de la capacidad del modelo es que el diseño resistente a la IA caduca. El profesorado de informática describió cómo calibraba las tareas frente a lo que los modelos aún no sabían hacer y veía caducar esa calibración —los problemas de un instructor de ciberseguridad exigían [[problem-solving|resolución de problemas]] genuina siete u ocho meses antes y luego simplemente se resolvían—, con un facilitador estimando una vida útil de aproximadamente un semestre. El hallazgo estructural del taller es que casi todas las adaptaciones las hizo un instructor individual dentro de un solo curso, sin la coordinación institucional que exigiría una respuesta curricular duradera ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
 **Alineación de todo el curso cuando se permite la IA generativa.** Un rediseño de 2026 de un curso introductorio de [[physics-education|física]] nuclear y de partículas ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al.]]) integró tres tipos de actividad con papeles distintos: las clases magistrales para los conceptos y la notación, los seminarios para la práctica analítica estándar y los deberes como componente exploratorio «con forma de investigación» de problemas inusualmente difíciles y multimétodo. La fricción que se documenta (un prerrequisito de programación no declarado, tiempo insuficiente para comprender en lugar de obtener simplemente respuestas y un desajuste entre las clases, los seminarios, los deberes y el [[summative-assessment|examen]]) ilustra que permitir la IA generativa obliga a un trabajo de alineación curricular en todo el curso y no a un cambio en un solo tipo de tarea; la estructura que recomiendan mantiene el trabajo exploratorio con IA permitida como tareas avanzadas que otorgan puntos extra, mientras que el examen escrito sin ayuda determina la calificación.
+
+**Cuando un prerrequisito llega tarde, el curso debe suplirlo.** Un rediseño de Computing for Electrical Engineers en East Texas A&M ([[fudge-teaching-machine-learning-electrical-engineering-2025|Fudge et al. (2025)]]) sitúa el curso antes de Álgebra Lineal y de Probabilidad e Ingeniería, así que enseña matemáticas de matrices por sí mismo en lugar de dar por supuesta la cobertura previa. Las habilidades computacionales se mapean para su introducción y reutilización en Intro to Engineering and Technology, Computing, Digital Circuits y Applied ML, en lugar de ser propiedad de un único curso. Es un caso de diseño y no una prueba controlada, pero muestra cómo es la secuenciación a nivel de programa cuando el horario y los prerrequisitos no pueden alinearse.
 
 **La integración curricular es el tratamiento, no el envase.** Un [[rct|ensayo]] flamenco preregistrado aleatorizó a 2.440 estudiantes de [[secondary-education|secundaria]] dentro de sus aulas a la instrucción tradicional, a un [[conversational-ai|chatbot]] de propósito general o a un chatbot construido para el módulo de alfabetización financiera sobre el mismo modelo base. La herramienta genérica igualó la instrucción tradicional (−0,004 desviaciones estándar), mientras que la herramienta adaptada elevó el aprendizaje inmediato en 0,126 desviaciones estándar. Lo consiguió al aumentar la finalización del módulo en 13,2 puntos porcentuales, donde la herramienta genérica no movió nada ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez y De Witte, 2025]]). Para quienes diseñan currículos, el resultado replantea la disyuntiva entre construir y comprar: el rendimiento vino de alinear los ejercicios, la [[feedback|retroalimentación]] y el alcance con la secuencia enseñada, y no del modelo base. El mismo estudio convierte la finalización en un resultado de diseño curricular que conviene vigilar, porque la mayor parte de la muestra nunca terminó el módulo y la estimación de aprendizaje depende de cómo se traten esas puntuaciones ausentes.
 

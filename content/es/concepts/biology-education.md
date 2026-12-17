@@ -1,7 +1,8 @@
 ---
 title: Educación en biología
 created: "2026-09-28T20:10:55-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
+source_updated: "2026-12-17T06:06:33-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [generative-ai]
@@ -11,7 +12,6 @@ confidence: high
 connected_concepts: [stem-education, chemistry-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity, ethics, intelligent-tutoring, simulation, feedback, assessment, reducing-ai-misuse, cognitive-offloading, higher-ed, k-12, educational-policy-ai]
 connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-degree-integrity-genai-cheating-2026, chatgpt-virtual-lab-teaching-assistant-biology-2026, beyond-chatgpt-ai-tools-biological-education-2026, critical-thinking-biological-sciences-ai-2025, chatgpt-math-biology-challenge-based-learning-2025, zha-ai-literacy-biology-case-study, genai-socratic-tutor-biology-argumentation-2026, zhang-ai-secondary-biology-review-2026]
 translation_of: concepts/biology-education
-source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,7 @@ La literatura sobre educación biológica y la IA se agrupa en torno a una tensi
 
 **Herramientas especializadas de IA y la revisión más amplia.** **[[beyond-chatgpt-ai-tools-biological-education-2026|Cotton y Cotton]]** revisan todo el panorama de herramientas de IA en la educación biológica, incluidas **iNaturalist y Google Lens** para la identificación de especies, herramientas de bioimagen y de aprendizaje automático, tecnologías de asistencia y el modelado predictivo del estudiantado en riesgo, junto con los retos de integridad, diseño de la evaluación, desinformación y pensamiento crítico que plantea la [[generative-ai|IA generativa]].
 
+**Aplicaciones en el aula de secundaria.** [[zhang-ai-secondary-biology-review-2026|Zhang (2026)]] traza la vertiente de la educación secundaria, que la literatura de educación superior aquí revisada deja fuera: clasificadores de imágenes entrenados por el estudiantado para morfología e histología, kits de identificación de campo con realidad aumentada, asistentes adaptativos para clases grandes y proyectos apoyados por IA. Un kit de campo de RA elevó las puntuaciones de 149 estudiantes tailandeses de secundaria, pero los diseños revisados seguían favoreciendo el recuerdo sobre la generación de hipótesis, así que la lección para la secundaria es orientar la evaluación hacia la indagación en lugar de añadir herramientas.
 - **Los LLM responden mejor de lo que corrigen.** A lo largo de 1.344 respuestas a 336 preguntas abiertas de estadística biológica que abarcan los niveles de Bloom, [[llm-open-ended-questions-biology-statistics-2026|Nguyen et al. (2026)]] encontraron que tres modelos puntuaron por encima de un grupo de 20 estudiantes, pero un único corrector [[llm|grandes modelos de lenguaje]] coincidió con un docente experimentado tan pobremente que ningún estudiante alcanzó una concordancia aceptable.
 
 **Cuánto de la nota está realmente expuesto.** Ponderar cada categoría calificada de los 38 programas de los cursos troncales de un departamento por la vulnerabilidad valorada por el profesorado situó el 33% de los puntos del curso en exposición alta y el 81% al menos algo expuesto -41% y 100% en línea-, y solo los exámenes presenciales vigilados se valoraron como mínimamente vulnerables ([[biology-degree-integrity-genai-cheating-2026|Chan et al., 2026]]).

@@ -1,7 +1,7 @@
 ---
 title: Enseñanza del inglés (EAP / EFL / ESL)
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -10,7 +10,7 @@ discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/english-education
-source_updated: "2026-12-15T13:38:30-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -97,6 +97,8 @@ Muchos artículos sobre enseñanza de la escritura tienen el inglés en primer l
 El dominio del inglés en la IA es un rasgo definitorio de esta línea. Como los modelos son más fuertes en inglés y en inglés académico estándar en particular, la enseñanza del inglés se beneficia de forma desproporcionada (andamiajes potentes para el EAP) y a la vez conlleva riesgos característicos (sesgo monolingüe, discriminación contra el inglés como lengua mundial y contra quienes escriben en contextos multilingües). La investigación aquí conecta con la [[equity-in-ai-education|equidad]], la [[bias-mitigation|mitigación de sesgos]], la [[automated-assessment|evaluación automatizada]], la [[ai-feedback-quality|calidad de la retroalimentación con IA]] y la [[academic-integrity|integridad académica]].
 
 Una síntesis basada en Scopus de 54 estudios de EFL sitúa las [[limitations-in-aied-research|limitaciones]] más reportadas del campo en la [[agency|autonomía]] de quien aprende: la [[cognitive-offloading|dependencia excesiva]] de la IA en 27 estudios (50%) y la reducción del [[critical-thinking|pensamiento crítico]] en 25 (46%), frente a los resultados poco fiables de la IA en 22 (41%) como principal problema técnico ([[ai-limitations-efl-higher-education-review-2026|Espinoza-Celi y Vargas-Saritama (2026)]]).
+
+La confianza y las emociones también se sitúan antes de esa autonomía. En 732 estudiantes chinos de traducción en EFL, la confianza en la retroalimentación asistida por IA predijo la autonomía de quien aprende y el control percibido con más fuerza que el disfrute o la ansiedad ([[huang-trust-emotions-agency-ai-language-2026|Huang y Pan, 2026]]). El hallazgo matiza el panorama de la dependencia excesiva: la autonomía que el campo informa como erosionada es también un resultado de la confianza del estudiantado en la retroalimentación y la evaluación que recibe.
 
 ## Implicaciones para la práctica
 
