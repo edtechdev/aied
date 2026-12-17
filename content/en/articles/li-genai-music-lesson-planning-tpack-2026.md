@@ -1,7 +1,7 @@
 ---
 title: "GenAI-supported music lesson planning in teacher education: perceived GenAI-TPACK change, group artifacts, and planning-stage professional reflection"
-created: "2026-12-17T09:22:00-05:00"
-updated: "2026-12-17T09:22:00-05:00"
+created: "2026-12-17T09:18:13-05:00"
+updated: "2026-12-17T09:41:09-05:00"
 type: article
 authors: ["Chongzheng Li"]
 venue: "Frontiers in Psychology, 17, 1941445"
@@ -25,6 +25,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2026-12-17"
     agent: hermes-agent
 source_depth: full text
