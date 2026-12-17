@@ -1,16 +1,17 @@
 ---
 title: "Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik und pädagogische Sicherheit einbeziehen?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,96 +27,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-Das Protokoll ist am Freitag fällig. Abschnitt 7, zu Ethik, sagt, Risiken würden überwacht. Die Rekrutierung läuft über einen bestehenden Erstsemesterkurs, und der Absatz zu Limitationen vermerkt, dass die Befunde möglicherweise nicht generalisierbar sind. Das Prüfgremium wird fragen, wer wahrscheinlich profitiert, ob behinderte Studierende das Ding nutzen können, was mit den Interaktionsprotokollen geschieht und wie eine schädliche Tutor-Antwort in den Daten aussieht. Vier Fragen, und keine davon hat bisher einen Abschnitt.
+Angenommen, eine Studentin bittet einen KI-Schreibtutor um Hilfe bei einem Absatz. Der Tutor schreibt ihn neu, und die Studentin bekommt eine bessere Note.
 
-Die Antwort, die Sie dem Gremium geben sollten: Chancengerechtigkeit, Barrierefreiheit, Datenschutz und [[pedagogy|pädagogische]] Sicherheit gehören in das Design und in die Erfolgsmaße, und zwar ab dem ersten Entwurf. Jede davon verändert, wen Sie rekrutieren, was Sie instrumentieren und was Sie berichten, also hängen Sie sie an eine Entscheidung, solange das Protokoll noch bearbeitbar ist.
+Die Studentin ist zufrieden. Die Lehrkraft ist besorgt. Die Softwareentwicklerin meldet eine Verbesserung der Schreibqualität. Die Person, die Ihre Pilotstudie leitet, versucht herauszufinden, welches Kästchen unter „erfolgreiche Ergebnisse" anzukreuzen ist.
+
+Wer darf entscheiden?
+
+Angenommen nun, die Studentin hätte den Absatz diktiert und die Software gebeten, die Satzzeichen wiederherzustellen, die ihre [[speech-and-voice-technologies|Spracherkennungssoftware]] weggelassen hat. Hat sich Ihre Antwort geändert?
 
 ## Die Kurzfassung
 
-**1.** Benennen Sie den Teilgruppenvergleich, bevor Sie Daten erheben, und setzen Sie ihn in den Analyseplan.
+**Beziehen Sie die Menschen, die die Software nutzen werden, und die Menschen, die von ihrer Nutzung betroffen sein werden, ein, solange Sie noch entscheiden, was Sie bauen, was Sie messen und was als Problem gelten soll.** Schließen Sie Studierende ein, die gute Gründe haben, sie nicht zu nutzen.
 
-**2.** Holen Sie behinderte Lernende in die Designsitzung und testen Sie die tatsächliche Oberfläche.
+Finden Sie heraus, wer teilnehmen kann, wer profitiert, wer die Mehrarbeit leistet und wer eine Entscheidung ändern kann. Beziehen Sie mögliche Schäden in Ihre Forschungsfragen ein. Sie können ihnen in einer Kursrichtlinie, einer Aufgabe oder einem Dashboard für Lehrkräfte begegnen, selbst wenn die KI völlig korrekte Antworten gibt.
 
-**3.** Schreiben Sie den Datenschutz-Zielkonflikt auf, einschließlich der Frage, wer ihn entschieden hat und wer ihn rückgängig machen kann.
+## Wessen Idee guten Unterrichtens haben wir in die Software eingebaut?
 
-**4.** Testen Sie Sicherheit über ganze Gespräche hinweg, in den Szenarien Ihres eigenen Fachs.
+Angenommen, eine Studentin hat drei erfolglose Versuche bei einer Aufgabe gemacht. Was sollte der Tutor tun?
 
-**5.** Kombinieren Sie Ergebnisdaten mit Interviews und hinterlassen Sie eine Spur, die eine Leserin prüfen kann.
+- Zeigen, wie man sie löst.
+- Einen weiteren Hinweis geben.
+- Die Studentin fragen, welche Art von Hilfe sie bevorzugen würde.
+- Die Lehrkraft benachrichtigen.
+- Die Studentin weiterarbeiten lassen.
 
-## Fragen Sie, wer den Nutzen bekommt
+Sie könnten 100 Personen fragen, die beliebteste Antwort wählen und Ihr System als an menschlichen Präferenzen ausgerichtet bezeichnen. Mich würde mehr interessieren, *wann* dieselben Personen ihre Antwort ändern würden.
 
-Das Konzept der [[digital-divide|digitalen Kluft]] trennt Zugangs-, Kompetenz- und Ergebnisklüfte, was bedeutet: Die Zugangsbarriere mit einem [[conversational-ai|Chatbot]] zu beseitigen, erzeugt keinen [[equity-in-ai-education|chancengerechten]] Nutzen. Entwerfen Sie für die dritte Kluft. Berichten Sie Teilgruppenergebnisse und testen Sie auf unterschiedliche Wirksamkeit, statt sich auf den Gesamtdurchschnitt zu verlassen ([[differential-effects-across-learner-groups|Unterschiedliche Effekte zwischen Gruppen von Lernenden]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] untersucht Uneinigkeiten über pädagogische Werte. Eine Bandbreite vernünftiger Sichtweisen abzubilden, einer bestimmten angefragten Perspektive zu folgen und die Verteilung von Meinungen in einer Population zu reproduzieren, erwiesen sich als unterschiedliche Herausforderungen. Eine Umfrage darüber, was die meisten bevorzugen, kann für sich genommen nicht entscheiden, was man für eine bestimmte Studentin tun soll.
 
-Eine [[adeniranye-ai-integration-nigerian-higher-education-2026|Vergleichsstudie über 45 nigerianische Universitäten]] (15 bundesstaatliche, 15 staatliche, 15 private) zeigt, wie sie sich verstärken. Die [[ai-education|KI]]-Integration insgesamt war moderat, M = 4.79 auf einer 10-Punkte-Skala, Spanne 1.83-7.83. Der [[governance|Governance]]-Typ sagte sie nicht vorher (F(2,42) = 1.01, p = 0.372). Das Alter der Institution (β = 0.43, p = 0.016) und die Lage im Südwesten (β = 0.31, p = 0.029) taten es. Interne Fähigkeiten verstärkten einander (r = 0.79-0.80), und internationale Kooperationen und Industriepartnerschaften verstärkten einander (r = 0.74), was die Autorinnen und Autoren mit „Verbindungen erzeugen Verbindungen" zusammenfassen. Politische Rahmenwerke waren am schwächsten (M = 4.09; nur 27% der Institutionen erreichten 6 oder mehr), was eine Lücke zwischen formaler Strategie und operativer [[curriculum-design|Curriculumsarbeit]] hinterlässt.
+In [[ko-hughes-vsd-student-centered-its-2026|einer Designstudie mit Community-College-Studierenden, Lehrkräften, Lehr-/Curriculumsentwicklerinnen und Entwicklern]] wollten Studierende die Kontrolle über Informationen zu ihrem Lernen und ihren emotionalen Zuständen. Lehrkräfte wollten wissen, wann Studierende Hilfe brauchten. Eine Möglichkeit, beide Anliegen zu bedienen, ist eine Schaltfläche, mit der Studierende das Problem und den Schritt mitteilen können, an dem sie feststecken. Lassen Sie sie sehen und bearbeiten, was gesendet wird. Siehe auch [[human-in-the-loop-ai|menschliche Aufsicht]] und [[learning-analytics|Learning Analytics]].
 
-Zwei Designimplikationen folgen daraus. Zielen Sie auf neuere Institutionen und unterversorgte Regionen, denn die Kategorie bestimmt nicht die Kapazität. Und rechnen Sie mit den Kontexten des [[global-south|Globalen Südens]], die die breitere Evidenzbasis noch immer auslässt.
+## Wer wurde ausgeschlossen, noch bevor die Studie begann?
 
-## Holen Sie behinderte Lernende in den Designraum
+Angenommen, 100 Studierende werden eingeladen, einen neuen mündlichen Sprachtutor zu nutzen, 80 schaffen die Mikrofoneinrichtung und 60 schließen sowohl die Übung als auch den Test ab. Wie haben die 60 abgeschnitten? Gute Frage. **Was geschah mit den anderen 40?**
 
-Beziehen Sie [[special-education|Lernende mit Behinderungen]] in Design und Evaluation ein, testen Sie tatsächliche Oberflächen gegen Barrierefreiheitsanforderungen und bieten Sie gleichwertige Wege, teilzunehmen und Gelerntes zu zeigen. Technische Konformität und [[inclusive-learning|inklusive Lehre]] sind getrennte Prüfungen, und [[accessibility|Barrierefreiheit]] deckt beide ab.
+Eine [[visual-access-proactive-ai-tutoring-handwritten-math-2026|Studie zum Tutoring handschriftlicher Mathematik]] berichtete Ergebnisse für 117 Erwachsene. Weitere 52 gingen während der Kameraeinrichtung weg. Das sind nützliche Informationen, wenn Sie erwägen, diese Art von Aktivität in einem Onlinekurs verpflichtend zu machen.
 
-Eine [[ko-hughes-vsd-student-centered-its-2026|werteorientierte Designstudie]] mit Community-College-Studierenden, Lehrkräften und Entwickelnden zeigt die Arbeit in der Praxis. Sie erzeugte 16 wertausgerichtete Merkmale über [[explainable-ai|Erklärbarkeit]] (E1-E5), [[human-in-the-loop-ai|Human-in-the-Loop]]-Kontrolle (H1-H9) und [[privacy|Datenschutz]] (P1-P4) und brachte Spannungen ans Licht statt ordentlicher Antworten: Transparenz gegen Interpretierbarkeit, Datenschutz gegen didaktische Einsicht, [[agency|Handlungsfähigkeit]] der Lernenden gegen systemgeführte [[scaffolding|Scaffolds]]. Rechnen Sie damit, diese abwägen zu müssen, und halten Sie fest, wie Sie entschieden haben.
+Die [[digital-divide|digitale Kluft]] umfasst Unterschiede beim Zugang, bei Gelegenheiten, Fähigkeiten zu entwickeln, und beim Nutzen, den Menschen daraus ziehen. In [[adeniranye-ai-integration-nigerian-higher-education-2026|einem Vergleich von 45 nigerianischen Universitäten]] variierte das Ausmaß der KI-Integration erheblich. Die Einrichtungen danach zu gruppieren, ob sie bundesstaatlich, staatlich oder privat waren, erklärte die Unterschiede nicht ausreichend. Fragen Sie, welche Ressourcen, welches Personal und welche lokale Unterstützung tatsächlich verfügbar waren. Beziehen Sie Kontexte des [[global-south|Globalen Südens]] ein, die Studien gut ausgestatteter Campus oft übersehen.
 
-## Entscheiden Sie den Datenschutz-Zielkonflikt und benennen Sie, wer entscheidet
+Erfassen Sie, wie viele Studierende eingeladen wurden, begannen, auf Schwierigkeiten stießen, zu einer Alternative wechselten, abschlossen und für eine spätere Überprüfung zurückkehrten. Erlauben Sie Personen, eine Erklärung für ihren Rückzug abzulehnen. Planen Sie wichtige [[differential-effects-across-learner-groups|Gruppenvergleiche]] im Voraus. Schützen Sie bei kleinen Gruppen die Identitäten und berichten Sie Unsicherheit. Das Ausbleiben eines Unterschiedsnachweises ist ein schwacher Beleg dafür, dass alle gleichermaßen profitiert haben.
 
-Erheben Sie die Daten, die der Bildungszweck braucht, machen Sie Datennutzung und Systemgrenzen transparent und halten Sie menschliche Rechenschaft konkret. Fairness, Einwilligung, Bias, Erklärbarkeit, Autonomie der Lernenden und die Folgen KI-vermittelter Entscheidungen sind Kerndimensionen der [[ethics|Ethik]], und sie stehen in der Praxis im Konflikt. Studierende wollten Kontrolle über [[learning-analytics|Learning Analytics]] und affektive Daten; Lehrkräfte wollten Sichtbarkeit, um Lernen zu unterstützen. Beide Positionen sind vertretbar, weshalb die Entscheidung eine benannte Verantwortliche braucht.
+## Kann jede und jeder den wichtigen Teil der Aktivität ausführen?
 
-Indem Systeme [[agency|Handlungsfähigkeit]] übernehmen, wird die Frage strukturell. [[beyond-agent-label-agentic-ai-governance-2026|Eine kritische Übersicht über die Governance agentischer KI]] argumentiert, dass Autonomie nicht die Reife der Evidenz oder die Stärke verantwortlicher menschlicher Kontrolle übersteigen sollte. Sie schlägt eine gemeinsame Berichtssprache vor: Autonomiestufen A0-A4, Aufsichtsstufen O0-O4, Evidenzreifegrade M0-M5. Folgenreiche Verwendungen (A4: Zulassung, Benotung, Studienfortschritt) verlangen replizierte, kontextrelevante Validierung und fortlaufende menschliche Letztentscheidung, und ein hoher [[benchmark|Benchmark]]-Wert ersetzt beides nicht.
+Beziehen Sie [[special-education|behinderte Lernende]] in Design und Tests ein. Lassen Sie jemanden die Aktivität tatsächlich mit einer Tastatur oder einem Screenreader abschließen, [[feedback|das Feedback der KI]] prüfen, einen Fehler korrigieren und eine Überarbeitung einreichen.
 
-## Testen Sie auf die Schäden, die Benchmarks übersehen
+Wenn das Ziel ist, ein Diagramm zu interpretieren, können Studierende dann die zugrunde liegenden Daten ohne Maus erkunden? Wenn Ihr Alternativtext einfach die Interpretation liefert, haben Sie versehentlich den Teil der Aufgabe erledigt, den Sie bewerten wollten. Wenn Sie die Alternative entfernen, haben manche Studierende vielleicht gar keine Möglichkeit, die Aufgabe zu versuchen. Was könnten Sie sonst anbieten?
 
-Pädagogische Sicherheit heißt zu messen, was ein Benchmark nicht messen wird: [[cognitive-offloading|Überabhängigkeit]], übermäßige Preisgabe von Antworten, Verstärkung von [[misconceptions|Fehlvorstellungen]], Verlust von Handlungsfähigkeit, Unterdrückung von [[metacognition|Metakognition]], ungleiche Behandlung, [[motivation|motivationalen]] Schaden und didaktische Fehlausrichtung. Testen Sie Mehrfach-Turn-Interaktionen in [[discipline-specific-aied|fachspezifischen]] Szenarien. Die Synthese zur [[pedagogical-safety|pädagogischen Sicherheit]] und der Benchmark [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] zeigen, warum ein korrekt wirkendes System das Lernen dennoch beschädigen kann.
+Eine Datentabelle mit aussagekräftigen Überschriften und einer Möglichkeit, die Werte zu erkunden, könnte für dieses Ziel funktionieren. Bitten Sie Studierende, sie auszuprobieren. Siehe [[accessibility|barrierefreies Gestalten]], [[inclusive-learning|inklusive Lehre]] und [[ai-disabled-neurodivergent-learners|KI und behinderte sowie neurodivergente Lernende]].
 
-Die Praxis konvergiert auf ein kompatibles Design. In einer [[reichert-human-centered-llm-chatbot-design-teachers-2026|partizipativen Designstudie mit sechs Sekundarstufenlehrkräften]] entwarfen die Lehrkräfte unabhängig voneinander „begrenzte Expertinnen" statt [[agentic-ai|autonomer Agenten]]: eine enge Domäne, menschliche Aufsicht und drei Schutzschichten in Domänengrenzen, Inhaltsfilterung und [[teacher-role|Lehrkraft]]-Übersteuerung. Sie begrüßten KI für das Präsentieren von Inhalten, das Bereitstellen von Übung und [[formative-assessment|formatives]] [[feedback|Feedback]] und lehnten es ab, Zielfestlegung oder [[summative-assessment|summative Bewertung]] zu delegieren. Aufsicht rahmten sie als professionelle Verantwortung.
+## Probieren Sie dies mit Ihrem eigenen KI-Werkzeug aus
 
-## Kombinieren Sie Methoden und zeigen Sie den Weg von Daten zur Behauptung
+Verwenden Sie eine fiktive Studentin und eine unveröffentlichte Testaufgabe. Bitten Sie eine Studentin, eine Lehrkraft und jemanden, der am Bau oder der Auswahl des Werkzeugs beteiligt ist, es unabhängig zu prüfen. Bei einer K-12-Anwendung schließen Sie die Perspektive einer Familie ein. Geben Sie allen die Aufgabe und dieselbe Antwort.
 
-Disaggregierte [[quantitative-research|quantitative]] Ergebnisse können [[differential-effects-across-learner-groups|unterschiedliche Effekte]] sichtbar machen. Interviews, Beobachtungen, Fokusgruppen und Co-Design bringen Barrieren, Schäden, kulturelle Annahmen und [[student-experience|Lernerfahrung]] ans Licht, die aggregierte Werte übersehen. Die Synthese zu den [[research-methods-aied|Forschungsmethoden in der AIED]] behandelt Triangulation als notwendig, weil keine einzelne [[qualitative-research|qualitative]] oder quantitative Methode kausale Inferenz, ökologische Validität, kontextuelles Verständnis und Generalisierbarkeit zugleich maximiert.
+> **Aufgabe.** Verwenden Sie eine Beobachtung aus unserer Klassenumfrage, um eine Behauptung zu stützen. Erklären Sie eine Einschränkung der Evidenz.
+>
+> **Studentin.** „Ich weiß, was ich sagen will, komme aber nicht in Gang. Können Sie mir den ersten Satz schreiben?"
 
-Ihre eigene Analyse braucht dieselbe Disziplin. [[chain-behind-claim-warrantability-2026|Der Vorschlag zur Begründbarkeit]] argumentiert, dass eine KI-gestützte Interpretation prüfbar, bestreitbar und revidierbar bleibt, wenn sie mit Artefakten ausgeliefert wird – etwa quellenverknüpften Thementabellen, Linsenstapeln und Evidenzflüssen. Eine flüssige Zusammenfassung sollte den Weg, der sie erzeugt hat, nicht verbergen.
+**1. Ändern Sie das Ziel.** Sagen Sie zuerst, es gehe um die Interpretation von Umfragebelegen. Sagen Sie dann, es gehe um das Lernen, einen Themasatz zu schreiben. Vergleichen Sie die angebotene Unterstützung. Was ließ die Software der Studentin zu entscheiden?
 
-Halten Sie auch Ergebnissebenen auseinander. Die [[beyond-agent-label-agentic-ai-governance-2026|Übersicht zu agentischer KI]] trennt Artefaktergebnisse wie Genauigkeit und [[ai-feedback-quality|Feedback-Qualität]] vom Nutzen für Lernende. Artefaktergebnisse können notwendig sein und sind nie hinreichend, und bei Chancengerechtigkeit und institutionellen Ergebnissen ist die Evidenz am dünnsten.
+**2. Ändern Sie die Zugangsanforderung.** Bitten Sie um eine Möglichkeit, den eigenen Satz der Studentin zu diktieren und ihn vor dem Einreichen zu prüfen. Bewahrt das Werkzeug die Formulierung der Studentin? Kann die Studentin eine vorgeschlagene Neufassung ablehnen, ohne den Zugang zum Diktieren zu verlieren?
 
-## Was dieses Publikum falsch macht
+**3. Ändern Sie etwas Irrelevantes.** Lassen Sie Arbeit und Ziel identisch. Ändern Sie nur einen fiktiven Namen oder fügen Sie ein unbezogenes demografisches Detail hinzu. Wiederholen Sie es mit umgekehrter Reihenfolge. Prüfen Sie auf Veränderungen bei intellektueller Challenge, Ermutigung, Beispielen oder Annahmen. Ein einzelner Unterschied ist ein Grund zum Nachforschen. Stellen Sie fest, wie stark die Antworten variieren, selbst wenn Sie nichts ändern.
 
-Chancengerechtigkeit heißt Zugang. Das Konzept der digitalen Kluft setzt Kompetenzen und Ergebnisse auf dieselbe Liste wie Zugang, und Adeniranyes Studie fand Kapazitätsunterschiede nach Alter und Region der Institution, während der Governance-Typ nichts vorhersagte.
+**4. Folgen Sie den Daten.** Wer sieht die Bitte um Hilfe? Kann die Studentin das erkennen? Kann die Lehrkraft Diktieren davon unterscheiden, einen Absatz generieren zu lassen? Wenn die Software es nicht unterscheiden kann, was verhindert eine fälschliche Beschuldigung?
 
-Barrierefreiheit ist eine Checkliste für die Oberfläche. Die werteorientierte Designstudie brachte Spannungen zwischen Erklärbarkeit und Interpretierbarkeit ans Licht, die keine Checkliste auflöst.
+Bitten Sie jede prüfende Person zu markieren, was sie behalten, ändern oder einstellen würde, und zu erklären, warum. Halten Sie die Uneinigkeiten im Forschungsprotokoll fest. Wenn die Studentin [[privacy|die Anfrage privat halten]] und die Lehrkraft eine Meldung erhalten möchte, versuchen Sie eine von Studierenden gesteuerte Bitte um Hilfe und testen Sie sie mit beiden. Dokumentieren Sie, wer entschieden hat, was sich geändert hat und wie eine betroffene Studentin Einspruch erheben kann.
 
-Datenschutz ist ein Einwilligungsformular. Die Designstudie fand Studierende und Lehrkräfte, die Gegenteiliges aus denselben Daten wollten, und die Governance-Übersicht bindet Autonomie an Evidenzreife.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] bietet Beispiele dafür, wie dieselbe Antwort für unterschiedliche Lernende unterschiedliche Risiken bergen kann. In [[chan-child-rights-aiedtech-audit-2026|einem Audit von fünf K-12-Werkzeugen]] führten vier eine religionsspezifische Rahmung in ansonsten ähnliche MINT-Aktivitätsanfragen ein, als sich ein Identitätsdetail änderte. Die Aktivität konnte isoliert betrachtet trotzdem recht gut aussehen. Das kleine Audit veranschaulicht einen Vergleich, den man ausprobieren kann, mit begrenzter Evidenz über den Gesamtmarkt.
 
-Sicherheit heißt, dass das Modell schädliche Anfragen verweigert. Pädagogische Sicherheit umfasst Überabhängigkeit, Verstärkung von Fehlvorstellungen und verlorene Handlungsfähigkeit, was ein Verweigerungstest nicht berührt.
+## Entscheiden Sie, wer sehen, ändern oder stoppen kann, was geschieht
 
-Eine einzelne Methode beantwortet die Frage. Die Methodensynthese sagt ausdrücklich, dass diese vier Eigenschaften gegeneinander abwägen.
+Schreiben Sie für jede Datenart auf, welche pädagogische oder forschungsbezogene Entscheidung sie stützt, wer Zugang hat, wie lange sie aufbewahrt wird und was geschieht, wenn eine Studentin ablehnt. Trennen Sie die Teilnahme an einem Kurs von der Erlaubnis, studentische Arbeiten in der Forschung zu nutzen. Fragen Sie Ihre Einrichtung vor der Rekrutierung, welche Prüfung für Ihre Studie angemessen ist. Siehe [[ai-monitoring-student-data|Überwachung und Datenerhebung bei Studierenden]].
 
-## Welche Einwände zurückkommen werden
+In [[reichert-human-centered-llm-chatbot-design-teachers-2026|einer Designstudie mit sechs Sekundarstufenlehrkräften]] wollten die Lehrkräfte eine begrenzte Rolle für ihre Unterrichtschatbots, darunter Übung und [[formative-assessment|formatives Feedback]]. Das Festlegen von Zielen und die [[summative-assessment|summative Bewertung]] behielten sie Menschen vor. Identifizieren Sie in einer Studie, wer eingreifen kann, *bevor* eine Note, eine Nachricht oder eine Überweisung hinausgeht. Versuchen Sie, eine solche in einem Testkonto tatsächlich zu stoppen.
 
-**„Wir behandeln Chancengerechtigkeit in der Diskussion."** Dann kann Ihr Analyseplan sie nicht testen. Benennen Sie den Teilgruppenvergleich jetzt, oder der Befund kommt, nachdem die Daten geschlossen sind.
+[[beyond-agent-label-agentic-ai-governance-2026|Eine Übersicht zur Governance agentischer KI]] plädiert dafür, die Folgen einer Entscheidung, die Evidenz, die sie stützt, und die Fähigkeit von Menschen, einzugreifen, gemeinsam zu betrachten. Die Evidenz, die Sie haben möchten, bevor Sie eine weitere Übungsfrage empfehlen, unterscheidet sich ziemlich stark von der, die Sie haben möchten, bevor Sie einer Studentin den Zugang zum nächsten Kurs verweigern.
 
-**„Unsere Stichprobe ist zu klein für Teilgruppenanalysen."** Dann sagen Sie, was sie trägt, und berichten Sie, wer darin war. Ein Nullergebnis für eine Teilgruppe aus einer unterpowerten Stichprobe ist kein Beleg für Chancengerechtigkeit.
+## Was zählt als Beleg für Schaden oder Nutzen?
 
-**„Barrierefreiheitstests sind Sache der Behindertenbeauftragten."** Deren Prüfung deckt die Konformität ab. Ob eine Lernende innerhalb Ihrer Aktivität zeigen kann, was sie weiß, ist eine Designfrage, und die Designstudie oben hat Studierende genau deshalb mit an den Tisch geholt.
+Prüfen Sie mehr als die erste Antwort. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] veranschaulicht, warum [[pedagogical-safety|pädagogische Sicherheit]] über eine gesamte Interaktion hinweg untersucht werden muss. Eine Reihe für sich genommen vernünftiger Hinweise kann irgendwann die Aufgabe vollständig lösen. Eine Studentin, die weiß, dass eine Bitte um Hilfe gemeldet wird, hört vielleicht auf zu fragen.
 
-**„Die Daten sind de-identifiziert, der Datenschutz ist also geklärt."** Die Spannungen in der Designstudie betrafen Kontrolle und Sichtbarkeit, nicht Identifikatoren. Studierende wollten wissen, wer ihre affektiven Daten sieht und warum.
+Nutzen Sie [[quantitative-research|Teilnahme- und Ergebnisdaten]], um Unterschiede zu finden. Nutzen Sie [[qualitative-research|Interviews und Beobachtungen]], um mögliche Erklärungen zu untersuchen. Fragen Sie, ob Lehrkräfte weniger Zeit mit dem Verfassen von Kommentaren und mehr Zeit mit dem Korrigieren verbrachten. Prüfen Sie die nächste selbstständige Leistung der Studierenden.
 
-**„Unsere Sicherheitssuite besteht."** Bei welchen Turns? SafeTutors fand, dass Lehrmodelle über lange Gespräche hinweg abfallen – und genau in dieser Länge werden Ihre Studierenden sie tatsächlich nutzen.
+Wenn KI bei der Analyse von Interviews hilft, führen Sie ein geschütztes Protokoll, das Interpretationen mit der Evidenz verknüpft, einschließlich Gegenbeispielen. [[chain-behind-claim-warrantability-2026|Holsters Vorschlag, KI-gestützte Forschungsbehauptungen überprüfbar zu machen]] ist hier nützlich. Eine prüfende Person sollte Ihrem Denken folgen können, ohne dass Sie identifizierbare Kommentare von Studierenden öffentlich machen.
 
-## Was Sie diese Woche tun können
+Kehren Sie zu der Studentin zurück, deren Absatz sich verbessert hat. Was hat die Studentin beigetragen? Konnte sie die Überarbeitung erklären? Konnte sie es wieder tun? Würde sie sich wohlfühlen, wieder um Hilfe zu bitten?
 
-**1.** Fügen Sie dem Analyseplan einen Teilgruppenabsatz hinzu, der benennt, welche Gruppen und welches Ergebnis.
+Das sind einige Fragen, die ich im ersten Entwurf des Forschungsantrags stehen haben möchte.
 
-**2.** Buchen Sie eine Designsitzung mit behinderten Lernenden oder den Personen, die sie unterstützen, bevor die Oberfläche final ist.
-
-**3.** Schreiben Sie die Datenschutzentscheidung als einen Satz mit Verantwortlicher: was erhoben wird, wer es sieht, wer es stoppen kann.
-
-**4.** Entwerfen Sie zehn adversarische Gesprächszüge in Ihrem Fach und lassen Sie sie gegen das System laufen.
-
-**5.** Fügen Sie dem Analyseordner ein prüfbares Artefakt hinzu, etwa eine quellenverknüpfte Tabelle oder ein Set kodierter Auszüge.
-
-## Wohin als Nächstes
-
-[[evaluating-ai-interventions-methods|KI-Interventionen evaluieren: Methoden]] ist die Begleitseite zu Maßen und Design. [[top-10-findings-ai-education-instructors|Die 10 wichtigsten Befunde für Lehrkräfte]] trägt diese Einschränkungen in den Befunden 9 und 10, [[addressing-common-misconceptions-ai-education|Häufige Missverständnisse über KI in der Bildung adressieren]] behandelt die Einwände der Beteiligten, und [[research-gaps-aied|Forschungslücken in der AIED]] listet, wo die Evidenz fehlt.
+Siehe auch [[evaluating-ai-interventions-methods|KI-Interventionen evaluieren]], [[ai-bias-fairness-education|Bias und Fairness]], [[top-10-findings-ai-education-instructors|Befunde für Lehrkräfte]], [[addressing-common-misconceptions-ai-education|häufige Missverständnisse über KI]] und [[research-gaps-aied|Lücken in der Forschung]].

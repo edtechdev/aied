@@ -1,13 +1,13 @@
 ---
 title: Erfahrensorientiertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Erfahrensorientiertes Lernen** — Lernen durch direkte Erfahrung, Reflexion und die Anwendung von Wissen in authentischen oder handlungsnahen Kontexten („learning by doing“). Auf Kolbs Zyklus des erfahrensorientierten Lernens gestützt (konkrete Erfahrung, reflektierende Beobachtung, abstrakte Konzeptualisierung, aktives Experimentieren), betonen erfahrungsorientierte Ansätze, dass Lernende am tiefsten lernen, wenn sie handeln, die Ergebnisse beobachten und reflektieren. In der [[ai-education|KI-Bildung]] umfasst erfahrensorientiertes Lernen handlungsnahe Labore, projektbasierte Arbeit, [[educational-robotics|Robotik]], [[simulation|Simulationen]] und reales [[problem-solving|Problemlösen]].
+> **Erfahrensorientiertes Lernen** — Lernen durch direkte Erfahrung, [[reflection|Reflexion]] und die Anwendung von Wissen in authentischen oder handlungsnahen Kontexten („learning by doing“). Auf Kolbs Zyklus des erfahrensorientierten Lernens gestützt (konkrete Erfahrung, reflektierende Beobachtung, abstrakte Konzeptualisierung, aktives Experimentieren), betonen erfahrungsorientierte Ansätze, dass [[learners|Lernende]] am tiefsten lernen, wenn sie handeln, die Ergebnisse beobachten und reflektieren. In der [[ai-education|KI-Bildung]] umfasst erfahrensorientiertes Lernen handlungsnahe Labore, projektbasierte Arbeit, [[educational-robotics|Robotik]], [[simulation|Simulationen]] und reales [[problem-solving|Problemlösen]].
 
 ## Fragen zum Nachdenken
 
@@ -57,9 +61,9 @@ Erfahrensorientiertes Lernen ist eng verwandt mit [[active-learning|Aktives Lern
 ## Zwei Formen handlungsnahen Lernens in einem KI-unterstützten Curriculum
 
 Ein thematischer Review von 32 begutachteten Studien zu handlungsnahem Lernen in KI-unterstützter [[design-education|Designbildung]]
-([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) argumentiert, dass KI erfahrensorientiertes Lernen eher reorganisiert als ersetzt, und zieht eine Unterscheidung, die die anderen Quellen der Wissensdatenbank tendenziell einebnen: *Verkörpert Handlungsnah* (Embodied Hands-on), das von körperlicher Handlung, Werkzeugen und Materialien abhängt, und *Kognitiv Handlungsnah* (Cognitive Hands-on), das sich durch fortgesetzte Operation, Urteil und Anpassung KI-generierter Ausgaben entwickelt. Beide durchlaufen denselben Handlung-Feedback-Reflexion-Verfeinerung-Zyklus, doch sie beziehen Feedback aus verschiedenen Quellen — realer materieller Widerstand im ersten Fall, sprachliche und visuelle Ergebnisse im zweiten —, sodass sie nicht als äquivalent oder als Substitute behandelt werden sollten. Die Warnung des Reviews ist, dass Generationseffizienz die explorative Phase komprimieren kann: Mehrere eingeschlossene Studien berichten reduziertes exploratives Skizzieren und schrittweises Versuch-und-Irrtum, sodass mehr durch KI ermöglichte Iterationen nicht größere iterative Tiefe bedeuten müssen, und Studierende die Fehlschlag- und Materialrestriktions-Begegnungen verpassen können, die handlungsnahe Arbeit lehrreich machen. Damit konsistent erhöhte [[prompt-engineering|Prompting]] allein [[creativity|Kreativität]] in der reviewten Arbeit nicht, während mehrstufige Operationen (erzeugen, verändern, auswählen) es taten —, was das Lernen erneut im Urteil der lernenden Person verortet statt in der Generation.
+([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) argumentiert, dass KI erfahrensorientiertes Lernen eher reorganisiert als ersetzt, und zieht eine Unterscheidung, die die anderen Quellen der Wissensdatenbank tendenziell einebnen: *Verkörpert Handlungsnah* (Embodied Hands-on), das von körperlicher Handlung, Werkzeugen und Materialien abhängt, und *Kognitiv Handlungsnah* (Cognitive Hands-on), das sich durch fortgesetzte Operation, Urteil und Anpassung KI-generierter Ausgaben entwickelt. Beide durchlaufen denselben Handlung-[[feedback|Feedback]]-Reflexion-Verfeinerung-Zyklus, doch sie beziehen Feedback aus verschiedenen Quellen — realer materieller Widerstand im ersten Fall, sprachliche und visuelle Ergebnisse im zweiten —, sodass sie nicht als äquivalent oder als Substitute behandelt werden sollten. Die Warnung des Reviews ist, dass Generationseffizienz die explorative Phase komprimieren kann: Mehrere eingeschlossene Studien berichten reduziertes exploratives Skizzieren und schrittweises Versuch-und-Irrtum, sodass mehr durch KI ermöglichte Iterationen nicht größere iterative Tiefe bedeuten müssen, und Studierende die Fehlschlag- und Materialrestriktions-Begegnungen verpassen können, die handlungsnahe Arbeit lehrreich machen. Damit konsistent erhöhte [[prompt-engineering|Prompting]] allein [[creativity|Kreativität]] in der reviewten Arbeit nicht, während mehrstufige Operationen (erzeugen, verändern, auswählen) es taten —, was das Lernen erneut im Urteil der lernenden Person verortet statt in der Generation.
 
-Die Reihenfolge gilt auch dort, wo das Konstrukt Empathie ist: Über drei Arten, sie Masterstudierenden zu vermitteln, erzeugte echtes Rollenspiel mit Rollstühlen und Alterssimulationsanzügen den größten Vorher-nachher-Gewinn, VR folgte, und eine rein dialogische ChatGPT-Persona-Übung kam zuletzt ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Die Expositionszeit fiel in derselben Reihenfolge, was die Autoren einräumen, sodass der Vergleich konfundiert bleibt.
+Die Reihenfolge gilt auch dort, wo das Konstrukt [[empathy|Empathie]] ist: Über drei Arten, sie Masterstudierenden zu vermitteln, erzeugte echtes Rollenspiel mit Rollstühlen und Alterssimulationsanzügen den größten Vorher-nachher-Gewinn, VR folgte, und eine rein dialogische ChatGPT-Persona-Übung kam zuletzt ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Die Expositionszeit fiel in derselben Reihenfolge, was die Autoren einräumen, sodass der Vergleich konfundiert bleibt.
 
 Erfahrensorientiertes Lernen verbindet sich mit [[active-learning|Aktives Lernen]], [[project-based-learning|Projektbasiertes Lernen]], [[embodied-learning|Verkörpertes Lernen]], [[simulation]], [[educational-robotics|Roboter in der Bildung]] und der beruflichen Vorbereitung in [[higher-ed|Hochschulbildung]].
 
@@ -72,7 +76,7 @@ Arbeitsintegrierte Erfahrung kann die bindende Bedingung für fortgeschrittene K
 **Für Lehrende**
 
 - Strukturieren Sie den Zyklus statt der Aktivität: handeln, dann reflektieren, dann konzeptualisieren, dann in einer neuen Situation erproben. Eine Lerneinheit, die nach dem Handeln endet, hat Vertrautheit erzeugt, nicht Lernen.
-- Fügen Sie die praktische Komponente dort hinzu, wo das Konzept abstrakt ist, und entfernen Sie sie dort, wo das Praktische zum gesamten Kurs geworden ist. Praxisorientierung ist ein Mittel, das Zeit kostet und Transfergewinn bringt, und das Verhältnis ist eine Gestaltungsentscheidung.
+- Fügen Sie die praktische Komponente dort hinzu, wo das Konzept abstrakt ist, und entfernen Sie sie dort, wo das Praktische zum gesamten Kurs geworden ist. Praxisorientierung ist ein Mittel, das Zeit kostet und [[transfer-of-learning|Transfergewinn]] bringt, und das Verhältnis ist eine Gestaltungsentscheidung.
 - Beschränken Sie den Einsatz von KI auf die Reflexionsphase, in der Lernende das Geschehene einordnen und verstehen.
 
 **Für Entwickler**

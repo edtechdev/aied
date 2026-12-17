@@ -1,7 +1,7 @@
 ---
 title: Lernen durch Lehren
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,15 +21,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
 connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
-
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Lernen durch Lehren (LbT)** — der im Protégé-Effekt gründende Unterrichtsrahmen, in dem Studierende ihr Verständnis vertiefen, indem sie Material einer Peer-Person, einer unterrichteten Person oder einem Agenten erklären. Jahrzehntelange Arbeit zu LbT und Peer-Tutoring zeigt, dass das Erklären von Konzepten, das Vorwegnehmen von Missverständnissen und das Antworten auf Fragen Verständnis konsolidieren und Transfer stützen. In der KI-Ära operationalisieren **lehrbare Agenten** —, und zunehmend **LLMs, die als Novizen-Unterrichtete konfiguriert sind** —, LbT in großem Maßstab und positionieren Studierende als Lehrende, die erklären, korrigieren und Lücken füllen müssen.
+> **Lernen durch Lehren (LbT)** — der im Protégé-Effekt gründende Unterrichtsrahmen, in dem Studierende ihr Verständnis vertiefen, indem sie Material einer Peer-Person, einer unterrichteten Person oder einem Agenten erklären. Jahrzehntelange Arbeit zu LbT und Peer-Tutoring zeigt, dass das Erklären von Konzepten, das Vorwegnehmen von Missverständnissen und das Antworten auf Fragen Verständnis konsolidieren und [[transfer-of-learning|Transfer]] stützen. In der KI-Ära operationalisieren **lehrbare Agenten** —, und zunehmend **LLMs, die als Novizen-Unterrichtete konfiguriert sind** —, LbT in großem Maßstab und positionieren Studierende als Lehrende, die erklären, korrigieren und Lücken füllen müssen.
 
 ## Fragen zum Nachdenken
 
@@ -76,24 +78,24 @@ Eine zentrale Designherausforderung bei LLM-basierten teachable agents besteht d
 Zwei weitere Erschwinglichkeiten (affordances) kehren über die Wissensdatenbank wieder:
 
 - **Fragen identifizieren Wissenslücken.** LbT-Systeme nutzen von Lernenden generierte Fragen, um Lücken offenzulegen und Verständnis zu verstärken, und [[teaching-ai-vocabulary-lbt-llms-2026|LLM-generierte Fragen]] ersetzen starre vorlagenbasierte Generatoren.
-- **Teach-back legt offen, was Klärung verpasst.** In einem Review-System nach der Vorlesung mit 22 Teilnehmenden legte das reflektierende Teach-back eines Peer-Agenten konsistent Lücken offen zwischen dem, was Lernende zu verstehen glaubten, und dem, was sie artikulieren konnten, die vorlesungsbegründete Klärung allein nicht offenbart hatte ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
+- **Teach-back legt offen, was Klärung verpasst.** In einem Review-System nach der Vorlesung mit 22 Teilnehmenden legte das reflektierende Teach-back eines Peer-Agenten konsistent Lücken offen zwischen dem, was [[learners|Lernende]] zu verstehen glaubten, und dem, was sie artikulieren konnten, die vorlesungsbegründete Klärung allein nicht offenbart hatte ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
 - **LbT-[[scaffolding|Gerüste]] stützen Selbst-[[regulation|KI-Regulierung in der Bildung]].** Das Lehren eines [[conversational-ai|Konversationsagenten]] fördert [[self-efficacy|Selbstwirksamkeit]] und die Umsetzung selbstregulierter Lernstrategien und verbindet LbT mit [[desirable-difficulties|Wünschenswerte Schwierigkeiten]] —, die anstrengende Tat des Erklärens und Korrigierens ist selbst produktives Ringen, das die Reibungsbeseitigung der KI sonst tilgen würde.
-- **Was Tutor-Lernen vorhersagt, ist Wissensaufbau, nicht [[prior-knowledge|Vorwissen]].** Über 23 Mittelstufen-Tutorinnen und Tutoren sagte der Anteil der Antworten, die Wissen aufbauten statt es zu wiederholen, konzeptuelle Post-Test-Werte voraus (β = .138, p < 0.05), während frühere Testwerte nicht vorhersagten, wer sie produzierte, und Tutorinnen und Tutoren mit geringem Vorwissen, die Wissen aufbauten, auf gleichem Niveau wie Peers mit hohem Vorwissen abschlossen ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **Was Tutor-Lernen vorhersagt, ist Wissensaufbau, nicht [[prior-knowledge|Vorwissen]].** Über 23 [[k-12|Mittelstufen]]-Tutorinnen und Tutoren sagte der Anteil der Antworten, die Wissen aufbauten statt es zu wiederholen, konzeptuelle Post-Test-Werte voraus (β = .138, p < 0.05), während frühere Testwerte nicht vorhersagten, wer sie produzierte, und Tutorinnen und Tutoren mit geringem Vorwissen, die Wissen aufbauten, auf gleichem Niveau wie Peers mit hohem Vorwissen abschlossen ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 
 ## Warum es in der KI-Bildung zählt
 
 Lernen durch Lehren ist das konstruktive, [[active-learning|aktive]] Gegenstück zum dominanten Muster LLM-als-Tutor. Wo ein Tutor Antworten gibt (und [[cognitive-offloading|Überabhängigkeit]] riskiert), macht eine LbT-Anordnung die oder den Studierenden zur Lehrkraft und erzwingt Erklärung, Lückenerkennung und Wissenskonstruktion. Dies positioniert LbT als Schlüsselstrategie, um [[generative-ai|generative KI]] von einer Krücke in ein Werkzeug für tieferes Lernen zu verwandeln, und verbindet sich mit [[desirable-difficulties|Wünschenswerte Schwierigkeiten]], [[active-learning|Aktives Lernen]] und [[constructivist|konstruktivistischer]] [[pedagogy|Pädagogik]].
 
-**Der Unterrichtete muss nicht auf einem Bildschirm sitzen.** Eine kleine Nutzerstudie fand, dass neurodivergente junge Erwachsene mit IDD einem LLM-gesteuerten Roboterhund etwas beibrachten, indem sie seine Fähigkeiten testeten, Befehle in Schritte zerlegten und auf Hinweise in der Umgebung zeigten; neurotypische Teilnehmende gaben überwiegend Zielbefehle ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Das Setting war ein nachgebautes Zuhause statt ein Klassenzimmer, daher ist das Ergebnis eine Designhypothese für verkörperte lehrbare Agenten und kein Beleg für Lernzuwächse.
+**Der Unterrichtete muss nicht auf einem Bildschirm sitzen.** Eine kleine Nutzerstudie fand, dass [[neurodiversity|neurodivergente]] junge Erwachsene mit IDD einem LLM-gesteuerten [[educational-robotics|Roboterhund]] etwas beibrachten, indem sie seine Fähigkeiten testeten, Befehle in Schritte zerlegten und auf Hinweise in der Umgebung zeigten; neurotypische Teilnehmende gaben überwiegend Zielbefehle ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Das Setting war ein nachgebautes Zuhause statt ein Klassenzimmer, daher ist das Ergebnis eine Designhypothese für [[embodied-learning|verkörperte]] lehrbare Agenten und kein Beleg für [[learning-gains|Lernzuwächse]].
 
-## Lernen durch Lehren in die Praxis umsetzen
+## Implikationen für die Praxis
 
 ### Gestaltungsmuster für einen KI-Unterrichteten
 
 Die obige [[research-methods-aied|Forschung]] konvergiert auf einige wiederverwendbare Muster, um ein standardmäßig-Experten-LLM in einen produktiven Unterrichteten zu verwandeln:
 
 - **Restriktionsbasierte Novizen-Prompts (am zuverlässigsten).** Statt das Modell zu bitten, „so zu tun, als sei es eine verwirrte Person“, erzwingen Sie explizit Fehlbarkeit und eine Lehrschleife, z. B.: *„Du bist ein Novizen-Studierender, der über [Konzept] lernt. Bitte mich, es dir beizubringen. Stelle klärende Fragen und liege bei 2–3 Dingen absichtlich falsch während unseres Gesprächs. Nenne nie selbst die richtige Antwort —, warte, bis ich es erkläre, und sage mir dann, ob ich Sinn ergeben habe.“*
-- **Die Rückwärts-Lehren-Wache.** Fügen Sie eine Regel hinzu, dass der Unterrichtete *ablehnen* muss, die Antwort zurückzuerklären, wenn die oder der Studierende versucht, die Rollen zu tauschen: *„Wenn ich dich bitte, das Problem zu lösen oder das Konzept zu erklären, erinnere mich daran, dass ich die Lehrperson bin, und bitte mich, es stattdessen zu erklären.“* Explique zeigt, dass dieser Widerstand es ist, was die LbT-Interaktion erhält.
+- **Die Rückwärts-Lehren-Wache.** Fügen Sie eine Regel hinzu, dass der Unterrichtete *ablehnen* muss, die Antwort zurückzuerklären, wenn die oder der Studierende versucht, die Rollen zu tauschen. *„Wenn ich dich bitte, das Problem zu lösen oder das Konzept zu erklären, erinnere mich daran, dass ich die Lehrperson bin, und bitte mich, es stattdessen zu erklären.“* Explique zeigt, dass dieser Widerstand es ist, was die LbT-Interaktion erhält.
 - **Konstruierte Wissenslücken.** Strukturieren Sie die Aufgabe so, dass das Modell *nicht* ohne Informationen antworten kann, die nur die oder der Studierende hat —, das Wissen der oder des Studierenden wird echt notwendig, nicht optional. Das verwandelt die Interaktion von optionalem Geplauder in verlangtes Lehren.
 - **Ein externes Erfolgskriterium.** Geben Sie dem Lehren eine echte Konsequenz —, ein Türwächter-Quiz, das sich nur öffnet, nachdem die oder der Studierende erfolgreich gelehrt hat (Explique), oder eine Code-bewertende Plattform, die die Ausgabe des Agenten bestehen muss (Chen). Rechenschaftspflicht ist es, was echte Mühe aufrechterhält und verhindert, dass die ganze Übung zum Abhakkasten wird.
 

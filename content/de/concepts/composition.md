@@ -1,7 +1,7 @@
 ---
 title: "Composition (Schreibkurs)"
 created: "2026-12-11T14:30:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ connected_concepts: [writing-education, technical-and-professional-writing, spea
 connected_articles: [genai-first-year-writing-framework-2024, writing-with-ai-college-students-2024, digital-dialectic-writing-pedagogy-2025, multilingual-writers-genai-writing-2026, llm-formative-feedback-writing-review-2026]
 confidence: high
 translation_of: concepts/composition
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,15 +25,19 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Composition** — der allgemeinbildende Schreibkurs, in dem Studierende lernen, Argumente zu erfinden, Entwürfe zu schreiben, zu überarbeiten und über den eigenen Prozess zu reflektieren, und der Schreibkurs, der [[generative-ai|generativer KI]] am stärksten ausgesetzt ist, weil seine Aufgaben Prosa sind, die ein Modell in Sekunden erzeugen kann. Sein Gegenstand ist der Prozess der Schreibenden und nicht das fertige Dokument, weshalb die Evidenz davon abhängt, welche Phase dieses Prozesses eine Aufgabe die studierende Person zu verantworten heißt.
+> **Composition** — der allgemeinbildende [[writing-education|Schreibkurs]], in dem Studierende lernen, Argumente zu erfinden, Entwürfe zu schreiben, zu überarbeiten und über den eigenen Prozess zu reflektieren, und der Schreibkurs, der [[generative-ai|generativer KI]] am stärksten ausgesetzt ist, weil seine Aufgaben Prosa sind, die ein Modell in Sekunden erzeugen kann. Sein Gegenstand ist der Prozess der Schreibenden und nicht das fertige Dokument, weshalb die Evidenz davon abhängt, welche Phase dieses Prozesses eine Aufgabe die studierende Person zu verantworten heißt.
 
 ## Fragen zum Nachdenken
 
-- In einem Schreibkurs des ersten Studienjahres — welche Phase des Prozesses lehrt der Kurs tatsächlich: Invention, Entwerfen, Überarbeitung oder Reflexion?
+- In einem Schreibkurs des ersten Studienjahres — welche Phase des Prozesses lehrt der Kurs tatsächlich: Invention, Entwerfen, Überarbeitung oder [[reflection|Reflexion]]?
 - Wenn Studierende in jeder Phase ein anderes Werkzeug nutzen, was lehrt der Kurs dann über die Wahl zwischen ihnen?
 - Belegt ein polierter Entwurf noch das Denken, das der Kurs bescheinigt?
 - Was geschieht mit einem Schreibkurs, wenn die Vorgabe, KI zu nutzen, aufgehoben wird und die Nutzung optional wird?
@@ -41,7 +45,7 @@ ai_assist:
 
 ## Einführung
 
-Composition ist der allgemeinbildende Schreibkurs: der Kurs, den die meisten Studierenden im ersten Studienjahr belegen und in dem sie lernen, Argumente zu erfinden, Entwürfe zu schreiben, zu überarbeiten und über den eigenen Prozess zu reflektieren. Er ist das größte Unternehmen der Schreiblehre in der Hochschulbildung und dasjenige, das [[generative-ai|generativer KI]] am stärksten ausgesetzt ist, weil seine Aufgaben Prosa sind, die ein Modell in Sekunden erzeugen kann.
+Composition ist der allgemeinbildende Schreibkurs: der Kurs, den die meisten Studierenden im ersten Studienjahr belegen und in dem sie lernen, Argumente zu erfinden, Entwürfe zu schreiben, zu überarbeiten und über den eigenen Prozess zu reflektieren. Er ist das größte Unternehmen der Schreiblehre in der [[higher-ed|Hochschulbildung]] und dasjenige, das [[generative-ai|generativer KI]] am stärksten ausgesetzt ist, weil seine Aufgaben Prosa sind, die ein Modell in Sekunden erzeugen kann.
 
 Was Composition von den benachbarten Seiten unterscheidet, ist ihr Gegenstand. [[technical-and-professional-writing|Technisches und professionelles Schreiben]] lehrt Dokumente, die an Genauigkeit und Konvention gemessen werden; [[creative-writing|kreatives Schreiben]] lehrt Handwerk in Fiktion und Lyrik; [[speaking-and-presentation|Sprechen und Präsentation]] lehrt den mündlichen Kanal. Composition lehrt den Prozess der Schreibenden und bewertet dessen Spur im Entwurf. Deshalb kehrt die Evidenz hier immer wieder zu den Phasen zurück — Invention, Entwerfen, Überarbeitung — statt zum fertigen Text.
 
@@ -51,13 +55,13 @@ Die folgenden Studien sind neueren Datums und ungewöhnlich konkret. Sie sind si
 
 **Studierende verteilen die Arbeit auf Werkzeuge, eines pro Phase.** [[genai-first-year-writing-framework-2024|Cummings, Monroe und Watkins (2024)]] beschreiben ein Lehrjahr, in dem drei Schreiblehrende in verschiedenen Phasen verschiedene Werkzeuge vorgaben: einen Rechercheassistenten zum Finden von Quellen, einen Gegenergument-Generator für die Invention, ein Bearbeitungswerkzeug für die Überarbeitung. Die Studierenden schrieben den Werkzeugen bei Invention und Recherche den größten Nutzen zu, wo das leere Blatt das Hindernis ist. Die Schnittstelle entschied über die Übernahme ebenso sehr wie die Modellqualität, und als die Vorgabe aufgehoben wurde, hörten die meisten Studierenden auf — weniger als ein Viertel nutzte die vorgegebenen Werkzeuge in späteren Kursabschnitten weiter.
 
-**Iteration, nicht Volumen, trennte die starken Nutzenden.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui und Nye (2024)]] ließen 47 Studierende im Grundstudium mit ChatGPT ein Anschreiben erstellen und anschließend die eigenen Transkripte analysieren. Die meisten gaben nur einen Prompt: 55 % schickten eine einzige Anfrage, und nur 32 % lieferten mehr als eine einfache Anweisung. Was die Studierenden schätzten, war die Transposition — das Modell verwandelte ihre Erfahrung in professionelles Register, wofür 66 % die Vorlagengenerierung und 68 % die persönlichen Akzente lobten. Was sie ablehnten, war die Stimme: 51 % sagten, dem Entwurf fehle ihre Stimme, 47 %, er passe nicht zur Stelle, und 77 %, sie würden eigene Geschichten ergänzen. Der Titel des Beitrags behauptet, die Studierenden hätten aus der Erfahrung gelernt; nichts im Design misst Lernen.
+**Iteration, nicht Volumen, trennte die starken Nutzenden.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui und Nye (2024)]] ließen 47 [[undergraduate-education|Studierende im Grundstudium]] mit ChatGPT ein Anschreiben erstellen und anschließend die eigenen Transkripte analysieren. Die meisten gaben nur einen Prompt: 55 % schickten eine einzige Anfrage, und nur 32 % lieferten mehr als eine einfache Anweisung. Was die Studierenden schätzten, war die Transposition — das Modell verwandelte ihre Erfahrung in professionelles Register, wofür 66 % die Vorlagengenerierung und 68 % die persönlichen Akzente lobten. Was sie ablehnten, war die Stimme: 51 % sagten, dem Entwurf fehle ihre Stimme, 47 %, er passe nicht zur Stelle, und 77 %, sie würden eigene Geschichten ergänzen. Der Titel des Beitrags behauptet, die Studierenden hätten aus der Erfahrung gelernt; nichts im Design misst Lernen.
 
 **Lehrkräfte gaben Invention und Zeilenbearbeitung auf und behielten die Mitte.** [[digital-dialectic-writing-pedagogy-2025|Shultz Colby (2025)]] befragte 24 Schreiblehrende zu ihrer Praxis. Nach Phasen sortiert ist das Muster konservativ: 13 nannten die Nutzung von KI für die Invention, 8 für die Bearbeitung auf Satzebene, aber nur 4 für das Entwerfen und 4 für die Überarbeitung des gesamten Entwurfs. Sieben sorgten sich um unkritische Übernahme, und 6 sprachen [[academic-integrity|Plagiate]] an. Die Lehrkräfte, die KI ethisch nutzten, taten dies, indem sie die Affordanzen des Werkzeugs prüften, bevor sie es vorgaben — die seltenste Handlung (5 Nennungen) und die am besten übertragbare.
 
 **Der professionelle Fall ist eine Aushandlung, keine Substitution.** [[multilingual-writers-genai-writing-2026|Zhang-Wu (2026)]] begleitet eine [[multilingual-learning|mehrsprachige]] Schreibende durch ein Praktikum in den USA, wo sie eine Pipeline aus vier Werkzeugen zusammenstellte — ChatGPT für das Entwerfen, QuillBot für das Paraphrasieren, Notion AI für Notizen und GPTZero, mit dem sie prüfte, wie maschinell ihre eigene Prosa wirkte. E-Mails, die zuvor 15 bis 20 Minuten brauchten, dauerten Minuten. Sie führte außerdem mehr als 20 Runden der Aushandlung mit sich selbst und ihrer Betreuerin darüber, was sie selbst versenden durfte, und am Ende sagte sie, sie würde KI nicht mehr für Berichte oder Besprechungsnotizen nutzen. Der Beitrag nennt sie durchgehend handlungsfähig; ihre eigene Schlussaussage ist die bessere Evidenz.
 
-**Über 34 Unterrichtsstudien hinweg liegt der Gewinn auf der Ebene der Fehler und der Verlust auf der Ebene des Denkens.** [[llm-formative-feedback-writing-review-2026|Jiao und Wang (2026)]] prüften 1.401 Datensätze und reduzierten sie auf 34 Studien, 29 davon auf Hochschulebene und 23 mit einem Modell aus der GPT-Familie. Vierzehn maßen die Schreibleistung, und nur drei untersuchten die Feedbackqualität direkt. Das Muster, das sie aus dem Rahmenwerk von Hattie und Timperley ableiten, ist, dass KI-[[feedback|Feedback]] dort wirkt, wo eine Korrektur lokal ist — Fehler, Struktur, Oberfläche —, während Lehrkräfte-Feedback den Vorteil beim Feed-forward und bei der [[self-regulated-learning|Selbstregulation]] behält. Tieferes Lernen zeigte sich in lehrkraftvermittelten hybriden Designs statt bei autonomer Nutzung. Feedback-Kompetenz war in keiner Studie ein ausdrückliches Ziel.
+**Über 34 Unterrichtsstudien hinweg liegt der Gewinn auf der Ebene der Fehler und der Verlust auf der Ebene des Denkens.** [[llm-formative-feedback-writing-review-2026|Jiao und Wang (2026)]] prüften 1.401 Datensätze und reduzierten sie auf 34 Studien, 29 davon auf Hochschulebene und 23 mit einem Modell aus der GPT-Familie. Vierzehn maßen die Schreibleistung, und nur drei untersuchten die [[ai-feedback-quality|Feedbackqualität]] direkt. Das Muster, das sie aus dem Rahmenwerk von Hattie und Timperley ableiten, ist, dass KI-[[feedback|Feedback]] dort wirkt, wo eine Korrektur lokal ist — Fehler, Struktur, Oberfläche —, während Lehrkräfte-Feedback den Vorteil beim Feed-forward und bei der [[self-regulated-learning|Selbstregulation]] behält. Tieferes Lernen zeigte sich in lehrkraftvermittelten hybriden Designs statt bei autonomer Nutzung. [[feedback-literacy|Feedback-Kompetenz]] war in keiner Studie ein ausdrückliches Ziel.
 
 ## Warum die Phase, nicht das Werkzeug, die Einheit des Designs ist
 
@@ -78,7 +82,7 @@ Der Review ergänzt die Warnung, dass das Feld noch nicht misst, was Composition
 
 ## Wo die Evidenz dünn ist
 
-Nur eine dieser fünf Studien misst Lernen statt Produkte oder Wahrnehmungen, und es ist ein Review fremder Designs. Drei sind Fälle eines einzelnen Kurses oder einer einzelnen schreibenden Person, und die größte Befragung umfasst 24 Lehrkräfte. Nichts hier begleitet Studierende über ein Semester, um zu sehen, ob sich das Überarbeitungsverhalten ändert, und nichts misst, ob das professionelle Schreiben, das Zhang-Wus Teilnehmerin erzeugte, von den Empfangenden als angemessen beurteilt wurde. Die eigenen Traditionen der Composition-Literatur — [[assessment|Portfolio-Assessment]], Peer-Review, Genre-Bewusstsein — fehlen in diesen KI-Studien weitgehend, und das ist die Lücke, die eine Praktikerin zuerst bemerkt.
+Nur eine dieser fünf Studien misst Lernen statt Produkte oder Wahrnehmungen, und es ist ein Review fremder Designs. Drei sind Fälle eines einzelnen Kurses oder einer einzelnen schreibenden Person, und die größte Befragung umfasst 24 Lehrkräfte. Nichts hier begleitet Studierende über ein Semester, um zu sehen, ob sich das Überarbeitungsverhalten ändert, und nichts misst, ob das professionelle Schreiben, das Zhang-Wus Teilnehmerin erzeugte, von den Empfangenden als angemessen beurteilt wurde. Die eigenen Traditionen der Composition-Literatur — [[eportfolio|Portfolio-Assessment]], Peer-Review, Genre-Bewusstsein — fehlen in diesen KI-Studien weitgehend, und das ist die Lücke, die eine Praktikerin zuerst bemerkt.
 
 ## Verbreitete Fehlvorstellungen
 

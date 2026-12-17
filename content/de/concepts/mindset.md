@@ -8,15 +8,19 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ Drei Muster erscheinen, und keines von ihnen ist ein sauberes Interventionsergeb
 
 **Es kann eine KI-spezifische Bedrohung puffern.** [[ai-employment-threat-career-anxiety-2026|Chens (2026) Befragung chinesischer Studierender im Bachelor]] fand, dass die Wahrnehmung von KI als Bedrohung für die eigene berufliche Zukunft mit geringerer wahrgenommener Beschäftigungsfähigkeit einherging und dass dieser Zusammenhang bei Studierenden mit stärkerem Wachstumsdenken im Wesentlichen verschwand. Die Studie ist querschnittlich und [[self-report-measures|selbstberichtet]], sie zeigt also ein Muster und keinen Hebel, aber sie identifiziert die Studierenden, die die meiste Unterstützung brauchen: hohe Bedrohung, geringe wahrgenommene Beschäftigungsfähigkeit, schwächere Wachstumsüberzeugung.
 
-**Es moderiert oft nicht, was Befürworter erwarten.** [[ai-literacy-graduate-employability-2026|Eine Studie zu KI-Kompetenz und Beschäftigungsfähigkeit]] nahm an, Wachstumsdenken würde den Pfad von [[ai-literacy|KI-Kompetenz]] zu [[career-development-and-readiness|Karriereanpassungsfähigkeit]] stärken, und fand überhaupt keine Moderation. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Ein randomisierter Vergleich eines KI-Tutors gegen aktives Lernen]] fand Engagement und Motivation in der KI-Bedingung höher, während sich Freude und Wachstumsdenken zwischen den Gruppen nicht unterschieden. Ein Werkzeug kann Lernen und Engagement heben, ohne die Überzeugung zu berühren.
+**Es moderiert oft nicht, was Befürworter erwarten.** [[ai-literacy-graduate-employability-2026|Eine Studie zu KI-Kompetenz und Beschäftigungsfähigkeit]] nahm an, Wachstumsdenken würde den Pfad von [[ai-literacy|KI-Kompetenz]] zu [[career-development-and-readiness|Karriereanpassungsfähigkeit]] stärken, und fand überhaupt keine Moderation. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Ein randomisierter Vergleich eines KI-Tutors gegen aktives Lernen]] fand [[student-engagement|Engagement]] und Motivation in der KI-Bedingung höher, während sich Freude und Wachstumsdenken zwischen den Gruppen nicht unterschieden. Ein Werkzeug kann Lernen und Engagement heben, ohne die Überzeugung zu berühren.
 
 **Es erscheint als Designzutat statt als gemessenes Ergebnis.** [[levonian-safe-relevant-generative-chats-math-its-2025|Ein Mathematik-Tutor der Mittelstufe]] eröffnete mit einem kurzen, systeminitiierten Gespräch zum Wachstumsdenken, bevor die Übung begann, begrenzt auf acht Züge. [[ada-female-coded-chatbot-gender-stereotypes-2026|Eine Studie zu einem weiblich kodierten Chatbot]] kodierte Sprache des Wachstumsdenkens als einen von mehreren Rollenmodell-Mechanismen in den Systemprompt, und [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|das CAFE-AI-Rahmenwerk]] paart KI-Kompetenz mit Wachstumsdenken als gemeinsames Programmziel. [[tran-preservice-genai-lesson-planning-mindset-2026|Eine Studie zu Lehramtsstudierenden]] schloss Inhalte zum Wachstumsdenken in eine zweistündige [[educational-development|Fortbildung]] neben [[pedagogy|Pädagogiken]] und [[ethics|Ethik]] ein.
 
@@ -66,7 +70,7 @@ Die Belege stützen einen bescheidenen Ansatz auf der Designebene. Da die Überz
 
 KI kann diesem Ziel dienen oder es untergraben. Sie dient ihm, wenn sie einer studierenden Person einen schnellen, folgenarmen Weg gibt zu sehen, dass ein anderer Ansatz funktioniert, und wenn sie Überarbeitung billiger macht als einen Neuanfang. Sie untergräbt es, wenn die Kompetenz des Werkzeugs die Mitte der Aufgabe entfernt und Studierende nur mit einem Annehmen-oder-Ablehnen-Urteil über ein Produkt zurücklässt, das sie nicht gebaut haben. Die Unterscheidung ist gestaltbar: die Begründung vor der Antwort verlangen, ein Überarbeitungsprotokoll fordern oder den Prozess statt das Artefakt bewerten.
 
-## Praktische Anleitung
+## Implikationen für die Praxis
 
 - **Auf die Interpretation zielen, nicht auf Ermutigung.** Wenn eine studierende Person ringt, benennen Sie, worüber das Ringen ein Beleg ist — die Strategie, das [[prior-knowledge|Vorwissen]], die Aufgabenformulierung — und nicht über ihre Eignung.
 - **Überarbeitung normal und billig machen.** Ein Kurs, in dem zweite Versuche Routine sind, lehrt Veränderbarkeit durch sein [[assessment|Prüfungsdesign]], was auch immer er über Denkweise sagt.

@@ -1,7 +1,10 @@
 ---
 title: Englischunterricht (EAP / EFL / ESL)
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
+translation_of: concepts/english-education
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -9,10 +12,10 @@ ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
-translation_of: concepts/english-education
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_faqs: [ai-support-reading-comprehension]
+connected_resources: [teacher-dev]
+connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
+connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026, huang-trust-emotions-agency-ai-language-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -22,10 +25,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_resources: [teacher-dev]
-connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
-connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026, huang-trust-emotions-agency-ai-language-2026]
-connected_faqs: [ai-support-reading-comprehension]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -34,7 +38,7 @@ connected_faqs: [ai-support-reading-comprehension]
 
 ## Fragen zum Nachdenken
 
-- Englisch ist die Sprache, die große Sprachmodelle am besten handhaben. Das gibt Lernenden des Englischen mächtige Stützen für akademisches Schreiben — könnte es aber auch stillschweigend eine Voreingenommenheit für Standard-Akademisch-Englisch verfestigen, die [[multilingual-learning|mehrsprachige]] und World-Englishes-Schreibende marginalisiert? Welches Ergebnis dominiert Ihrer Meinung nach?
+- Englisch ist die Sprache, die große Sprachmodelle am besten handhaben. Das gibt [[learners|Lernenden]] des Englischen mächtige Stützen für akademisches Schreiben — könnte es aber auch stillschweigend eine Voreingenommenheit für Standard-Akademisch-Englisch verfestigen, die [[multilingual-learning|mehrsprachige]] und World-Englishes-Schreibende marginalisiert? Welches Ergebnis dominiert Ihrer Meinung nach?
 - English for Academic Purposes (EAP) zentriert genrebasiertes akademisches Schreiben, korrigierendes Feedback und akademisches Register — unterschieden von allgemeinem Sprachenlernen oder allgemeinem Schreibunterricht. Warum könnte das spezifische Register des akademischen Englisch verändern, was KI-Werkzeuge leisten müssen, gegenüber generischer Schreibunterstützung?
 - Wenn die KI, die Ihr Englisch überarbeitet, selbst im genau jenen „Standard-Akademisch-Englisch“ am stärksten ist, das Sie zu meistern suchen: Wann hilft das, und wann plättet sie Ihre eigene Stimme oder Ihren eigenen Dialekt? Wie würden Sie den Unterschied feststellen?
 - Automatisiertes Feedback und KI-Tutoren sind im Englisch-Schreib- und -Sprechunterricht zunehmend verbreitet. Was könnte KI-Feedback an kommunikativer Kompetenz, Register und Publikum übersehen, das eine menschliche Lehrkraft oder ein Peer bemerken würde?
@@ -68,7 +72,7 @@ Die beiden überlappen stark (die meiste Englisch-Lernarbeit ist auch L2-Erwerb)
 
 ## Wie Englischunterricht sich von Schreibunterricht unterscheidet
 
-[[writing-education|Schreibunterricht]] betrifft Schreiben als allgemeine kognitive und rhetorische Fähigkeit — über alle Sprachen und Fächer, von der Komposition bis zur akademischen Integrität. Englischunterricht fokussiert spezifisch auf **Englisch** und, innerhalb von EAP, auf das **akademische Register**:
+[[writing-education|Schreibunterricht]] betrifft Schreiben als allgemeine kognitive und rhetorische Fähigkeit — über alle Sprachen und Fächer, von der [[composition|Komposition]] bis zur akademischen Integrität. Englischunterricht fokussiert spezifisch auf **Englisch** und, innerhalb von EAP, auf das **akademische Register**:
 
 | Dimension | [[writing-education|Schreiben]] | **Englischunterricht (diese Seite)** |
 |-----------|----------------------|-----------------------------------|
@@ -86,19 +90,23 @@ Viele Artikel zu Schreibunterricht sind englischfirst (z. B. [[marked-pedagogies
 - **L2-Englisch Schreiben/Assessment:** [[self-referential-l2-writing-llm-assessment|selbstreferenzielles L2-Schreibassessment]], [[ai-interlocutor-l2-spoken-dialogue|L2-Gesprächspartner für gesprochenen Dialog]].
 - **Sprachliche Gerechtigkeit / World Englishes:** [[genai-linguistic-diversity-academic-writing|GenAI und sprachliche Vielfalt im akademischen Schreiben]], [[governing-unseen-ai-literacy-language-teachers-2026|KI-Kompetenz unter Sprachlehrenden]], [[structural-silence-underrepresented-language-ai-2026|unterrepräsentierte Sprachen in der KI-Infrastruktur]].
 
+**Erwachsenen-ESL-Feedback kann hybrid statt nur KI-basiert sein.** In sechs Community-College-ESL-Kursen fand Minnillo (2026), dass ein Zyklus aus Peer-Response, KI-Schreibfeedback und strukturierter Reflexion die Wertschätzung für KI-Feedback im Vergleich zum üblichen Unterricht erhöhte, während sich das selbstberichtete KI-Wissen nicht veränderte ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo (2026)]]). Peer-Response blieb im Zyklus, und Studierende nutzten KI-Kommentare oft, um Lücken zu füllen, die sie im Peer-Feedback wahrnahmen.
+
 ## Warum es bedeutsam ist
 
 Die Englischdominanz der KI ist ein bestimmendes Merkmal dieses Strangs. Weil Modelle am stärksten im Englischen und spezifisch im Standard-Akademisch-Englisch sind, profitiert Englischunterricht sowohl überproportional (mächtige EAP-Stützen) als auch trägt er kennzeichnende Risiken (monolinguale Voreingenommenheit, Diskriminierung von World Englishes und mehrsprachigen Schreibenden). Forschung hier verbindet sich mit [[equity-in-ai-education|Gerechtigkeit]], [[bias-mitigation|Bias-Minderung]], [[automated-assessment|automatisiertem Assessment]], [[ai-feedback-quality|Qualität von KI-Feedback]] und [[academic-integrity|akademischer Integrität]].
 
 Eine auf Scopus basierende Synthese von 54 EFL-Studien verortet die am häufigsten berichteten [[limitations-in-aied-research|Grenzen]] des Felds in der [[agency|Autonomie]] der Lernenden: [[cognitive-offloading|Übernutzung]] von KI in 27 Studien (50%) und vermindertes [[critical-thinking|kritisches Denken]] in 25 (46%), gegenüber unzuverlässiger KI-generierter Ausgabe in 22 (41%) als dem führenden technischen Problem ([[ai-limitations-efl-higher-education-review-2026|Espinoza-Celi & Vargas-Saritama (2026)]]).
 
-## Implikationen für Lehrende in Englisch / EAP / EFL-ESL
+Vertrauen und Emotionen stehen ebenfalls oberhalb jener Autonomie. Bei 732 chinesischen EFL-Übersetzungslernenden sagte Vertrauen in KI-gestütztes Feedback die Lernendenautonomie und wahrgenommene Kontrolle stärker vorher als Vergnügen oder Angst ([[huang-trust-emotions-agency-ai-language-2026|Huang & Pan, 2026]]). Der Befund relativiert das Bild der Übernutzung: Die Autonomie, die das Feld als erodiert berichtet, ist auch ein Ergebnis des Vertrauens der lernenden Person in das Feedback und Assessment, das sie erhält.
+
+## Implikationen für die Praxis
 
 - **Die Stärke der KI für akademisches Englisch gezielt nutzen.** Weil Modelle im Englischen und im Standard-Akademisch-Englisch am stärksten sind, können EAP-Lehrende KI für genrebasiertes Schreiben, Differenzierung von Lesematerial ([[genai-differentiated-eap-reading-materials-2026|EAP-Material]]) und Überarbeitungsfeedback einsetzen — sollten KI aber als Partner für Entwurf und Feedback rahmen, nicht als Antwortmaschine.
 - **Akademisch-englisches Register und [[feedback-literacy|Feedback-Kompetenz]] schützen.** [[feedback-literacy-scripts-eap-writing|EAP-Textüberarbeitung]] zeigt, dass Feedback nur so produktiv ist wie die Feedback-Kompetenz der lernenden Person — bringen Sie Studierenden bei, KI-Feedback zu interpretieren, zu beurteilen und darauf zu reagieren, und nutzen Sie Zweitbewertungsmechanismen, um KI-Qualität zu prüfen.
 - **Die Gerechtigkeitsspannung der Englischdominanz im Blick behalten.** Modelle privilegieren Standard-Akademisch-Englisch und marginalisieren dabei World Englishes und mehrsprachige Schreibende ([[genai-linguistic-diversity-academic-writing|World Englishes]], [[marked-pedagogies-linguistic-bias-writing-feedback|Marked Pedagogies]]) — prüfen Sie Feedback auf monolingualen Bias und gesenkte Erwartungen.
 - **KI ethisch in EAP integrieren.** [[alharbi-ethical-genai-eap-2026|Ethisches GenAI in EAP]] fordert transparenten, verantwortungsvollen Einsatz im Englischunterricht der [[higher-ed|Hochschulbildung]], der akademische Integrität wahrt.
-- **Vorsichtige, vorbereitungsfirstige Übernahme erwarten.** Ein [[li-language-educators-genai-review-2026|systematischer Review von 23 Studien]] (Li et al. 2026) findet, dass Sprachlehrende [[generative-ai|GenAI]] am meisten für hinter-den-Kulissen-Vorbereitung schätzen — Unterrichtsplanung, Materialerstellung und Unterstützung/Feedback beim Schreiben —, während sie bei direkter Nutzung im Kursraum zögern, wobei sich die zentralen Bedenken auf [[academic-integrity|akademische Integrität]] (Plagiat und [[assessment-validity|Assessment-Validität]]) konzentrieren. Übernahme wird durch berufsidentitätsbezogene, [[pedagogy|pädagogische]], technische, [[governance|institutionelle]] und integritätsbezogene Faktoren geprägt, und Kompetenzlücken bilden sich ab auf episteme (Fähigkeiten und Grenzen der KI verstehen), techne ([[prompt-engineering]], KI-ergänztes Aufgaben-/Assessment-Design, Erkennen KI-erzeugter Texte) und phronesis ([[ethics|ethisches]] Urteilen, Umgang mit Bias/Datenschutz) — EAP/EFL-Lehrende sollten diese Kompetenzen daher absichtlich aufbauen und eine Umsetzung nach dem Muster „zuerst Backend, dann Kursraum“ planen.
+- **Vorsichtige, vorbereitungsfirstige Übernahme erwarten.** Ein [[li-language-educators-genai-review-2026|systematischer Review von 23 Studien]] (Li et al. 2026) findet, dass Sprachlehrende [[generative-ai|GenAI]] am meisten für hinter-den-Kulissen-Vorbereitung schätzen — Unterrichtsplanung, Materialerstellung und Unterstützung/Feedback beim Schreiben —, während sie bei direkter Nutzung im Kursraum zögern, wobei sich die zentralen Bedenken auf [[academic-integrity|akademische Integrität]] (Plagiat und [[assessment-validity|Assessment-Validität]]) konzentrieren. Übernahme wird durch berufsidentitätsbezogene, [[pedagogy|pädagogische]], technische, [[governance|institutionelle]] und integritätsbezogene Faktoren geprägt, und Kompetenzlücken bilden sich ab auf episteme (Fähigkeiten und Grenzen der KI verstehen), techne ([[prompt-engineering|Prompt Engineering]], KI-ergänztes Aufgaben-/Assessment-Design, Erkennen KI-erzeugter Texte) und phronesis ([[ethics|ethisches]] Urteilen, Umgang mit Bias/[[privacy|Datenschutz]]) — EAP/EFL-Lehrende sollten diese Kompetenzen daher absichtlich aufbauen und eine Umsetzung nach dem Muster „zuerst Backend, dann Kursraum“ planen.
 - **Nach Leistungsstand und Bedarf differenzieren.** [[ai-vs-human-assessment-efl-tpck-2026|EFL-Assessment]] und Forschung zu adaptivem Tutoring stützen es, KI-Unterstützung und -Bewertung an das Niveau der Lernenden anzupassen statt nach dem Gießkannenprinzip.
 - **Technologie auf Produktion hin gewichten.** Eine Metaanalyse von 33 TEFL-Studien fand einen kleinen bis moderaten Gesamteffekt (g = 0.38, auf 0.28 reduziert durch trim-and-fill), der mit der Bildungsstufe stieg und produktive Fähigkeiten — Sprechen und Schreiben — gegenüber rezeptiven bevorzugte ([[liu-emerging-tech-tefl-review-2026|Liu, Hashim & Sulaiman (2026)]]).
 
@@ -106,5 +114,5 @@ Eine auf Scopus basierende Synthese von 54 EFL-Studien verortet die am häufigst
 
 - **„Im EFL-Unterricht bedroht KI vor allem das Abschreiben.“** Die am häufigsten berichtete [[limitations-in-aied-research|Grenze]] des Feldes selbst ist die **Autonomie der Lernenden**, die als [[cognitive-offloading|Übernutzung]] in **27** von **54 Studien** einer Synthese auf Scopus-Basis erscheint. Die dokumentierten Kosten sind Abhängigkeit statt Unehrlichkeit, was eine andere Art von Intervention verlangt.
 - **„Sprachlehrende übernehmen enthusiastisch oder gar nicht.“** Ein [[li-language-educators-genai-review-2026|systematischer Review von 23 Studien]] (Li et al.) findet **vorsichtige, vorbereitungsfirstige Übernahme** als Muster. Die Lehrenden waren auf bedachte Weise zurückhaltend, nicht in Enthusiasten und Verweigerer gespalten.
-- **„Der Gesamteffekt rechtfertigt den Aufwand.“** Eine Metaanalyse von **33 TEFL-Studien** fand einen **kleinen bis moderaten Gesamteffekt (g = 0.38, durch trim-and-fill auf 0.28 reduziert)**, der **mit der Bildungsstufe stieg**. Der Effekt ist nach der Korrektur bescheiden und konzentriert sich auf höhere Stufen, sodass die gepoolte Zahl keine Aussage für Anfänger stützt.
+- **„Der Gesamteffekt rechtfertigt den Aufwand.“** Eine [[meta-analysis-systematic-review|Metaanalyse]] von **33 TEFL-Studien** fand einen **kleinen bis moderaten Gesamteffekt (g = 0.38, durch trim-and-fill auf 0.28 reduziert)**, der **mit der Bildungsstufe stieg**. Der Effekt ist nach der Korrektur bescheiden und konzentriert sich auf höhere Stufen, sodass die gepoolte Zahl keine Aussage für Anfänger stützt.
 - **„Jede KI-Nutzung ist für das Sprachenlernen gleichermaßen produktiv.“** Dieselbe Arbeit plädiert dafür, **Technologie auf Produktion hin zu gewichten** — Schreiben und Sprechen statt Konsum. Die Modalität bestimmte den Effekt stärker als die Anwesenheit von KI.

@@ -1,7 +1,7 @@
 ---
 title: Elektronisches Portfolio (E-Portfolio)
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,13 +26,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [assessment, authentic-assessment, formative-assessment, feedback, feedback-literacy, generative-ai, self-regulated-learning, metacognition, student-engagement, language-learning, higher-ed, reflection]
 connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **E-Portfolio** — eine digitale Sammlung der Arbeit, Reflexionen und Leistungsbelege einer lernenden Person, genutzt für [[assessment|Assessment]], Lernen und Evaluation. Im KI-Zeitalter sind E-Portfolios zu einer relativ **KI-robusten und KI-unterstützten** Assessmentform geworden: sie erfassen den *Prozess* des Lernens (Schlussfolgern, Entwerfen, Reflexion) statt nur des endgültigen Artefakts, was sie wertvoll macht angesichts des Zusammenbruchs des Artefakts-als-Stellvertreter, und [[generative-ai|generative KI]] kann ihre Erstellung, ihr [[feedback|Feedback]] und ihre Evaluation unterstützen.
+> **E-Portfolio** — eine digitale Sammlung der Arbeit, Reflexionen und Leistungsbelege einer [[learners|lernenden Person]], genutzt für [[assessment|Assessment]], Lernen und Evaluation. Im KI-Zeitalter sind E-Portfolios zu einer relativ **KI-robusten und KI-unterstützten** Assessmentform geworden: sie erfassen den *Prozess* des Lernens (Schlussfolgern, Entwerfen, Reflexion) statt nur des endgültigen Artefakts, was sie wertvoll macht angesichts des Zusammenbruchs des Artefakts-als-Stellvertreter, und [[generative-ai|generative KI]] kann ihre Erstellung, ihr [[feedback|Feedback]] und ihre Evaluation unterstützen.
 
 ## Fragen zum Nachdenken
 
@@ -50,7 +54,7 @@ E-Portfolios sind eine Form von [[authentic-assessment|authentischem Assessment]
 Die Forschung der Wissensbasis zeigt, dass E-Portfolios zunehmend zentral für produktive KI-Integration und Assessment-Neugestaltung sind.
 
 - **Portfolio-Assessment ist relativ robust gegenüber generativer KI.** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]] identifizieren **social contribution portfolios** und mitgeschaffene Artefakte mit prüfbaren Herkunftsketten unter den gegenüber generativer KI robustesten Formen authentischen Assessments. [[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] empfiehlt ebenfalls **annotierte Portfolios / mündliche Verteidigungen / aufgezeichnete Walkthroughs**, um Schlussfolgern in Echtzeit zu erkunden, was professionelle Praxis spiegelt.
-- **KI-unterstütztes Portfolio-Assessment.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] untersuchen die Wahrnehmungen von Studierenden zu **KI-unterstütztem Portfolio-Assessment** für die Entwicklung von Multiliteracies und zeigen, dass KI den Portfolio*prozess* unterstützen kann (Feedback, Entwerfen, Reflexion) und Engagement erhöhen kann, während Studierende [[ai-feedback-quality|KI-Feedback]] kritisch bewerten.
+- **KI-unterstütztes Portfolio-Assessment.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] untersuchen die Wahrnehmungen von Studierenden zu **KI-unterstütztem Portfolio-Assessment** für die Entwicklung von Multiliteracies und zeigen, dass KI den Portfolio*prozess* unterstützen kann (Feedback, Entwerfen, Reflexion) und [[student-engagement|Engagement]] erhöhen kann, während Studierende [[ai-feedback-quality|KI-Feedback]] kritisch bewerten.
 - **ChatGPT + E-Portfolio für das [[language-learning|Sprachenlernen]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] kombinieren ChatGPT mit E-Portfolio-Assessment (CEA-Modell) für EFL-Sprechen: MANOVA zeigte signifikante Zuwächse in der Sprechleistung (F(1)=48.554, p<.001) und der [[feedback-literacy|Feedback-Kompetenz]] (F(1)=16.135, p<.001), wobei E-Portfolios sowohl die Sprechfähigkeit als auch die [[metacognition|metakognitiven]] Fähigkeiten unterstützen, Feedback wirksam zu nutzen.
 - **Portfolios als Assessmentstrategie des KI-Zeitalters.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] argumentiert für den Übergang von einmaligem Testen zu **kontinuierlichem eingebettetem Assessment mit Portfolios** und kompetenzbasierten Ansätzen. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] benennt Portfolios (mit mündlichen Prüfungen und beobachteter Praxis) als Teilantworten auf das offene Problem von Assessment im großen Maßstab, wenn der Artefakt-als-Stellvertreter zerbrochen ist.
 - **Portfolios als bewertbare Lernspuren.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] nutzen **personal learning portfolios** als LEARN-Rahmenwerk-Mechanismus — bewertbare Lernspuren (Portfolios, Offenlegung der KI-Nutzung), die KI-Verlassenheit transparent und prüfbar machen.
@@ -60,7 +64,7 @@ Die Forschung der Wissensbasis zeigt, dass E-Portfolios zunehmend zentral für p
 
 Weil E-Portfolios **Prozess, Reflexion und demonstriertes Verständnis** gegenüber einem einzelnen endgültigen Artefakt in den Vordergrund stellen, adressieren sie direkt das zentrale KI-Problem: wenn KI ein poliertes Produkt erzeugen kann, belegt das Produkt das Engagement dahinter nicht mehr. E-Portfolios verschieben Assessment hin zur Evidenz, die überlebt — Entwürfe, Revisionen, Begründungsspuren und reflexive [[self-assessment|Selbsteinschätzung]] —, während KI selbst dabei helfen kann, Feedback zu generieren, [[scaffolding|Reflexion zu gerüsten]] und (mit angemessenem Rubrikdesign) Evaluation zu unterstützen. Das macht E-Portfolios zu einem Eckpfeiler von [[authentic-assessment|authentischem]], [[formative-assessment|formativem]] und [[process-oriented-assessment|prozessbasiertem Assessment]] im Zeitalter [[generative-ai|generativer KI]], und zu einer natürlichen Heimstatt für [[feedback-literacy|Feedback-Kompetenz]] und [[self-regulated-learning|selbstreguliertes Lernen]].
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -77,7 +81,7 @@ Weil E-Portfolios **Prozess, Reflexion und demonstriertes Verständnis** gegenü
 
 - Legen Sie das Design auf die Isolation von Komponenten aus, wenn Sie KI-plus-Portfolio-Pakete untersuchen; sonst häuft das Feld Kombinationseffekte an, die es nicht zerlegen kann.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Ein E-Portfolio ist ein digitaler Ordner mit fertigen Arbeiten."** Der Bewertungswert entsteht daraus, den *Prozess* festzuhalten — Begründung, Entwurf, Revision, Reflexion — statt des endgültigen Artefakts. Genau deshalb sind E-Portfolios vergleichsweise KI-robust: Wenn das Artefakt generiert werden kann, bewahrt eine auf den Prozess gestützte Bewertung Evidenz, die eine auf das Produkt gestützte Bewertung verloren hat.
 

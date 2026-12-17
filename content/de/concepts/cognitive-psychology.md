@@ -1,13 +1,13 @@
 ---
 title: Kognitionspsychologie
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
@@ -34,13 +38,13 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 - Wenn Sie an „Lernen“ denken, stellen Sie sich dann eine Veränderung dessen vor, was jemand tut, oder eine Veränderung dessen, was jemand weiß und abrufen kann? Wie könnte diese Unterscheidung verändern, wie Sie beurteilen, ob ein KI-Tutoring-Werkzeug tatsächlich funktioniert?
 - KI-Tutoring baut auf einer „Computermetapher“ auf — der Behandlung des Geistes als informationsverarbeitendes System mit Gedächtnisgrenzen. Wo fühlt sich diese Metapher mächtig an, und wo könnte sie etwas Wichtiges daran verfehlen, wie Menschen lernen?
 - Ein KI-Werkzeug lässt eine Aufgabe mühelos erscheinen: Es erklärt den nächsten Schritt, reduziert Reibung, und die lernende Person leistet damit blendend. Zählt das als erfolgreiches [[teacher-role|Lehren]]? Wie würden Sie wissen, ob die lernende Person es nun ohne das Werkzeug kann?
-- Die Cognitive Load Theory unterscheidet intrinsische, extrinsische und germane kognitive Last. Wenn Sie einen KI-Assistenten entwerfen müssten, welche Art von Last würden Sie bewusst zu reduzieren versuchen, und welche wären Sie vorsichtig, NICHT zu entfernen?
+- Die [[cognitive-load-theory|Cognitive Load Theory]] unterscheidet intrinsische, extrinsische und germane kognitive Last. Wenn Sie einen KI-Assistenten entwerfen müssten, welche Art von Last würden Sie bewusst zu reduzieren versuchen, und welche wären Sie vorsichtig, NICHT zu entfernen?
 - Wenn eine lernende Person weiß, dass sie Gedächtnis und Schlussfolgern an eine KI auslagern kann, wann ist das eine kluge Strategie und wann eine Abkürzung, die Lernen leise verhindert? Was bestimmt den Unterschied?
 - Kognitivismus nimmt an, dass Wissen in Komponenten zerlegt und über die Zeit verfolgt werden kann. Was könnte verloren gehen, wenn wir das Verständnis einer lernenden Person auf eine Menge verfolgbarer Wissenskomponenten reduzieren?
 
 ## Einführung
 
-Kognitionspsychologie ist die Lerntheorietradition, die Lernen als Veränderung interner mentaler Repräsentationen behandelt — Konzepte, Schemata und Prozeduren im Gedächtnis — statt als Veränderung beobachtbaren Verhaltens. Ihr Vokabular der Informationsverarbeitung (Aufmerksamkeit, Enkodierung, Abruf, begrenztes Arbeitsgedächtnis) lieferte sowohl die diagnostische Sprache für Lernschwierigkeiten als auch die Architektur hinter [[intelligent-tutoring|Intelligentes Tutoring]] und [[knowledge-tracing|Wissensstandsverfolgung]]: Systemen, die den internen Zustand einer lernenden Person erschließen und sich anpassen. Sie bleibt der Bezugsrahmen für [[metacognition|Metakognition]], [[desirable-difficulties|wünschenswerte Schwierigkeiten]] und [[self-regulated-learning|selbstreguliertes Lernen]] in dieser Wissensbasis.
+Kognitionspsychologie ist die [[learning-theories|Lerntheorietradition]], die Lernen als Veränderung interner mentaler Repräsentationen behandelt — Konzepte, Schemata und Prozeduren im Gedächtnis — statt als Veränderung beobachtbaren Verhaltens. Ihr Vokabular der Informationsverarbeitung (Aufmerksamkeit, Enkodierung, Abruf, begrenztes Arbeitsgedächtnis) lieferte sowohl die diagnostische Sprache für Lernschwierigkeiten als auch die Architektur hinter [[intelligent-tutoring|Intelligentes Tutoring]] und [[knowledge-tracing|Wissensstandsverfolgung]]: Systemen, die den internen Zustand einer lernenden Person erschließen und sich anpassen. Sie bleibt der Bezugsrahmen für [[metacognition|Metakognition]], [[desirable-difficulties|wünschenswerte Schwierigkeiten]] und [[self-regulated-learning|selbstreguliertes Lernen]] in dieser Wissensbasis.
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]] rekonstruierten Bilder aus dem EEG von Lernenden während Wissenschaftsvideos und fanden, dass die Treue der Repräsentation der Testerfolg folgte (Regressionskoeffizient 0,8481, R² = 0,79) — direkter Beleg dafür, dass ein Maß interner Repräsentation die Enkodierung indizieren kann
 
@@ -64,7 +68,7 @@ Die Cognitive Load Theory (CLT) ist das am weitesten angewandte kognitivistische
 
 Last folgte darauf, wie Anstrengung organisiert war, nicht darauf, wie viel aufgewendet wurde: Unter 67 Lehramtsstudierenden, die mit GenAI Unterrichtspläne entwarfen, unterschied sich die qualitätvollere Gruppe nicht im berichteten Aufwand (2,85 vs. 3,26), berichtete aber eine geringere mentale Anforderung (3,09 vs. 4,03) und weniger Frustration (2,12 vs. 3,82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
-Mayers Cognitive Theory of Multimedia Learning (CTML) wendet dieselben Arbeitsgedächtnisannahmen auf die Materialien selbst an, und ihre Empfehlungen sind ungewöhnlich konkret: Lernende profitieren stärker von Wörtern und Bildern zusammen als von Wörtern allein, wenn irrelevantes Material ausgeschlossen wird, wenn eine Lektion segmentiert und im Tempo der Nutzenden dargeboten wird statt als eine durchgehende Einheit, wenn korrespondierende Wörter und Bilder nahe beieinander und gleichzeitig erscheinen, und wenn Erzählung konversationell und in einer freundlichen menschlichen Stimme erfolgt statt förmlich oder maschinell erzeugt.
+Mayers Cognitive Theory of Multimedia Learning (CTML) wendet dieselben Arbeitsgedächtnisannahmen auf die Materialien selbst an, und ihre Empfehlungen sind ungewöhnlich konkret: Lernende profitieren stärker von Wörtern und Bildern zusammen als von Wörtern allein, wenn irrelevantes Material ausgeschlossen wird, wenn eine Lektion segmentiert und im Tempo der Nutzenden dargeboten wird statt als eine durchgehende Einheit, wenn korrespondierende Wörter und Bilder nahe beieinander und gleichzeitig erscheinen. Sie profitieren auch, wenn die Erzählung konversationell und in einer freundlichen menschlichen Stimme erfolgt statt förmlich oder maschinell erzeugt.
 
 ### Aufmerksamkeit: ständig gemessen, selten definiert
 
@@ -72,7 +76,7 @@ Der Kognitivismus zählte die Aufmerksamkeit zu seinen Kernprozessen und ließ d
 
 Die Erkennung von Gedankenwandern zeigt den Preis dieser Unschärfe. Bodonhelyi und Kolleginnen und Kollegen überprüften 60 Studien und ließen dann 14 Datensätze unter einem einzigen personenunabhängigen Protokoll erneut laufen: Die mittlere AUC fiel von den berichteten 87,6% auf 59,1%, sobald das Modell an ungesehenen Lernenden getestet wurde ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Jede Modalität blieb über dem Zufall, und keine übertraf ihn deutlich — das ist der ehrliche Stand der Technik für die [[sensor-and-gaze-analytics|Messung von Aufmerksamkeit]] in Klassenzimmern.
 
-Aufmerksamkeit ist zudem ein Ergebnis, dessen Verschlechterung der KI-Nutzung angelastet wird, und die Evidenz teilt sich nach Mechanismus. Unter 530 Studierenden waren die Strategien, die mit geringerer digitaler Ablenkung einhergingen, selbstregulative — Zielsetzung, Strukturierung der Umgebung, Zeitmanagement —, nicht Willenskraft ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Dreizehn sechs- bis siebenjährige Kinder und sechzehn Erwachsene führten dasselbe fünfminütige Gespräch mit ChatGPT in einem Scanner; Erwachsene zeigten stärkere Konnektivität innerhalb des frontoparietalen (F(1,27) = 8,77, P = 0,006) und des Salienznetzwerks (F(1,27) = 5,65, P = 0,025), die Kinder nicht ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Das ist ein kleiner Entwicklungsunterschied in einer Aufgabe, kein Urteil über Aufmerksamkeitsspannen.
+Aufmerksamkeit ist zudem ein Ergebnis, dessen Verschlechterung der KI-Nutzung angelastet wird, und die Evidenz teilt sich nach Mechanismus. Unter 530 [[higher-ed|Hochschulstudierenden]] waren die Strategien, die mit geringerer digitaler Ablenkung einhergingen, selbstregulative — Zielsetzung, Strukturierung der Umgebung, Zeitmanagement —, nicht Willenskraft ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Dreizehn sechs- bis siebenjährige Kinder und sechzehn Erwachsene führten dasselbe fünfminütige Gespräch mit ChatGPT in einem Scanner; Erwachsene zeigten stärkere Konnektivität innerhalb des frontoparietalen (F(1,27) = 8,77, P = 0,006) und des Salienznetzwerks (F(1,27) = 5,65, P = 0,025), die Kinder nicht ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Das ist ein kleiner Entwicklungsunterschied in einer Aufgabe, kein Urteil über Aufmerksamkeitsspannen.
 
 Für die Praxis zählt die Unterscheidung: Ein Werkzeug, das „Aufmerksamkeit“ berichtet, berichtet meist Blickverhalten oder einen Off-Task-Klassifikator, und keines von beiden rechtfertigt die Behauptung, die lernende Person sei engagiert oder lerne. Zur Ergebnisseite siehe [[student-engagement|Engagement von Studierenden]].
 
@@ -86,9 +90,9 @@ Für die Praxis zählt die Unterscheidung: Ein Werkzeug, das „Aufmerksamkeit�
 
 [[generative-ai|Generative KI]] erweitert und hinterfragt den Kognitivismus zugleich. Sie erweitert ihn, indem sie Wissensrepräsentationen mächtiger macht (LLMs als Wissensmaschinen, die über [[knowledge-tracing|Wissensstandsverfolgung]] verfolgt und über [[student-modeling|Lernendenmodellierung]] angepasst werden können). Sie hinterfragt ihn, indem sie verkompliziert, *wo* Kognition „ist“: wenn KI Schlussfolgern, Gedächtnis und sogar metakognitionähnliche Funktionen ausführt, wird die kognitivistische Annahme erschüttert, dass Lernen interne Verarbeitung im individuellen Geist ist — wie [[distributed-cognition|verteilte Kognition]], [[ai-cognitive-partner-co-regulation-learning|Ko-Regulation]] und posthumanistische Rahmungen argumentieren, dass Kognition über menschliche und künstliche Systeme verteilt sein kann. Dennoch bleibt die kognitivistische Frage die zentrale des Feldes: *internalisiert die lernende Person das Wissen, oder hält es das Werkzeug?* Das ist die Frage der kognitiven Auslagerung und der Leistungs-Lernen-Lücke in ihrer reinsten Form.
 
-Ein Experiment von 2026 gibt der Gedächtnisseite dieser Grenze einen konkreten Fehlermodus. Nur 44,8% von 328 Erwachsenen, die eine irreführende KI-Zusammenfassung gelesen hatten, identifizierten später ein Videodetail korrekt, gegenüber 83,6% mit einer konsistenten Zusammenfassung. Die Kennzeichnung als KI oder als menschlich machte keinen Unterschied, und das selbstberichtete Vertrauen in KI ebenso wenig ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger & Kohno, 2026]]). Das ist Quellengedächtnis statt Kurslernen, aber eine flüssige Zusammenfassung kann die Aufzeichnung einer lernenden Person über die Quelle überschreiben, was für Lernen und Assessment zählt.
+Ein Experiment von 2026 gibt der Gedächtnisseite dieser Grenze einen konkreten Fehlermodus. Nur 44,8% von 328 Erwachsenen, die eine irreführende KI-Zusammenfassung gelesen hatten, identifizierten später ein Videodetail korrekt, gegenüber 83,6% mit einer konsistenten Zusammenfassung. Die Kennzeichnung als KI oder als menschlich machte keinen Unterschied, und das selbstberichtete [[trust|Vertrauen]] in KI ebenso wenig ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger & Kohno, 2026]]). Das ist Quellengedächtnis statt Kurslernen, aber eine flüssige Zusammenfassung kann die Aufzeichnung einer lernenden Person über die Quelle überschreiben, was für Lernen und Assessment zählt.
 
-## Folgerungen für Design und Forschung
+## Implikationen für die Praxis
 
 1. **Auf Internalisierung ausrichten, nicht nur auf Performanz.** Kognitivistische AIED sollte danach bewertet werden, ob Lernende Wissen *ohne* das Werkzeug abrufen und anwenden können — nicht anhand der unterstützten Leistung. Das ist die [[ai-misuse-learning-harm|Performanz-Lern-Lücke]] und die Begründung dafür, [[transfer-of-learning|Transfer]] ohne Unterstützung zu messen.
 2. **Lernende repräsentieren, nicht nur reagieren.** Strukturierte [[student-modeling|Lernendenmodellierung]] und [[knowledge-tracing|Knowledge Tracing]] an den KI-Dialog koppeln, damit sich das System an das erschlossene Wissen anpasst, statt flüssig, aber blind zu antworten. ([[educlaw-bench-pedagogical-llm-agents-2026|Lee et al., 2026]])

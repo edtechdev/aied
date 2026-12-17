@@ -1,6 +1,7 @@
 ---
 title: "Reflexion"
 created: "2026-11-04T14:20:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -12,9 +13,10 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-12-09T20:35:00-05:00"
+connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 translation_of: "concepts/reflection"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,9 +28,10 @@ ai_assist:
     role: translation
     date: "2026-11-07"
     agent: hermes-agent
-connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 
@@ -39,7 +42,7 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 ## Fragen zum Nachdenken
 
 - Wenn Sie eine schwierige Aufgabe abschließen: Was ist der Unterschied zwischen dem Wissen, dass Sie sie schwierig fanden, und dem tatsächlichen Herausarbeiten, *warum* Sie sie schwierig fanden? Welches der beiden erfasst ein Tagebucheintrag am Ende der Woche?
-- Eine studierende Person reicht eine nachdenkliche Reflexion von dreihundert Wörtern ein, die ein Modell für sie geschrieben hat. Stimmt etwas nicht mit dem Dokument selbst — und was genau hat das Assessment verloren?
+- Eine studierende Person reicht eine nachdenkliche Reflexion von dreihundert Wörtern ein, die ein Modell für sie geschrieben hat. Stimmt etwas nicht mit dem Dokument selbst — und was genau hat das [[assessment|Assessment]] verloren?
 - Mehrere Studien hier finden, dass das Hinzufügen von Reflexionsprompts *reduziert*, wie viel Übung Studierende abschließen, während sie länger an jedem Stück [[feedback|Rückmeldung]] verbringen. Wenn Reflexion Volumen kostet, wann ist dieser Tausch es wert?
 - Wenn ein Programm einen reflektierenden Essay automatisch auf Tiefe bewerten kann, macht das Reflexion leichter zu lehren oder leichter zu fälschen?
 - Lehrkräfte mit weniger Erfahrung nennen Zeitmangel als ihr Haupthindernis beim Reflektieren; erfahrene Lehrkräfte nennen das Verfolgen der Leistung von Studierenden. Was bedeutet das für ein einziges Reflexionswerkzeug, das an einer ganzen Schule eingeführt wird?
@@ -55,7 +58,7 @@ Zwei weitere Unterscheidungen ordnen die Literatur. Die erste ist die *Tiefe*: R
 
 Die Grenzarbeit ist hier wichtiger als auf den meisten Konzeptseiten, weil vier benachbarte Seiten jeweils einen Teil des Terrains besitzen und Praktikerinnen und Praktiker die Wörter in [[rubrics|Rubriken]] routinemäßig austauschbar verwenden.
 
-Was sie **teilen**, ist real. Alle richten die Aufmerksamkeit der lernenden Person auf ihre eigene Arbeit zurück, alle sind mit [[agency|Handlungsfähigkeit der Lernenden]] und Selbstwahrnehmung verbunden, alle lassen sich durch Scaffolding stützen und alle können für eine Note erbracht werden. Jede von ihnen wird im selben Zeitraum auch durch generative KI umgeschrieben, weshalb dieselben Studien über diese Seiten hinweg wiederkehren. Reflexion ist diejenige in der Gruppe, deren Produkt ein *Text* ist, und dort hört die Familienähnlichkeit auf, nützlich zu sein.
+Was sie **teilen**, ist real. Alle richten die Aufmerksamkeit der [[learners|Lernenden]] auf ihre eigene Arbeit zurück, alle sind mit [[agency|Handlungsfähigkeit der Lernenden]] und Selbstwahrnehmung verbunden, alle lassen sich durch Scaffolding stützen und alle können für eine Note erbracht werden. Jede von ihnen wird im selben Zeitraum auch durch generative KI umgeschrieben, weshalb dieselben Studien über diese Seiten hinweg wiederkehren. Reflexion ist diejenige in der Gruppe, deren Produkt ein *Text* ist, und dort hört die Familienähnlichkeit auf, nützlich zu sein.
 
 Sie unterscheiden sich darin, was jede zurücklässt und welcher Beleg zählt.
 
@@ -84,7 +87,7 @@ Authentizität ist das drängende Problem. [[5p-reflection-model-genai-2026|Kade
 
 Andere verorten Reflexion innerhalb der Assessment-Maschinerie. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha und Hidayat (2026)]] machen strukturierte Reflexion zu einem lebendigen Input, der den nächsten Feedbackzyklus neu kalibriert, statt zu einem nachträglichen Zusatz. [[pedlow-genai-selfassessment-2026|Pedlow und Maldon (2026)]] betten geführte Reflexion in die [[self-assessment|Selbstbewertung]] vor und nach dem Semester ein als Weg zu [[academic-integrity|Integrität]] und ethischem Selbstvertrauen mit GenAI.
 
-Die nützlichste Warnung kommt von [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard und Prilop (2026)]], deren einjährige Studie an acht dänischen Gymnasien (59 Lehrkräfte, 48 Studierende) vier GenAI-Praktiken fand — Erklären, Erschaffen, Inspiration, Verbesserung —, die sich zu elf Prozessen ausweiteten, von denen jeder reflektierendes Denken entweder stützen oder ersetzen kann.
+Die nützlichste Warnung kommt von [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard und Prilop (2026)]], deren einjährige Studie an acht dänischen [[k-12|Gymnasien]] (59 Lehrkräfte, 48 Studierende) vier GenAI-Praktiken fand — Erklären, Erschaffen, Inspiration, Verbesserung —, die sich zu elf Prozessen ausweiteten, von denen jeder reflektierendes Denken entweder stützen oder ersetzen kann.
 
 Ein generiertes Bild kann eine Lücke sichtbar machen, statt sie zu füllen. In [[al-muhtadi-ai-reflective-visuals-assessments-2026|einer explorativen Studie mit zehn Studierenden im ersten Studienjahr]], die ihre Reflexionsaufgaben mit KI-generierten Visualisierungen illustrierten, berichteten die Studierenden, der Wert liege im Zyklus aus Prompten, Beurteilen eines schlechten oder ungenauen Bildes und Überarbeiten statt im Bild selbst, und oft war es der gescheiterte Versuch, der ein Missverständnis zutage brachte. Die Studie ist klein, auf einen Kurs beschränkt und beruht auf dem, was Studierende sagten, sodass sie eine Designhypothese stützt statt eine Aussage über Lernen: Das Artefakt ist nützlich, wenn die Korrektur die Aufgabe ist.
 
@@ -102,7 +105,7 @@ Tiefe wird gemessen und zunehmend automatisiert. [[reflection-level-classificati
 
 Der Korpus ist stark verzerrt: 68 % der Essays liegen auf Stufe 3 und nur 1,8 % auf Stufe 0, sodass ein großer Teil der Arbeit der Behandlung von Klassenungleichgewicht gilt. Flache Modelle erreichten bis zu 71 % auf einem gemittelten Wert aus Accuracy, F1 und ROC AUC; die Transformer erreichten insgesamt 68 %, behandelten aber Minderheitsstufen besser.
 
-Die Lehre für die Messung ist enger, als sie aussieht. Ein Klassifikator schätzt, wie reflektierend ein Text liest. Er kann nicht sagen, ob die Reflexion stattgefunden hat, und er liegt genau auf der Leistungsstufe, die ein flüssiges Modell nachahmen kann.
+Die Lehre für die [[educational-measurement|Messung]] ist enger, als sie aussieht. Ein Klassifikator schätzt, wie reflektierend ein Text liest. Er kann nicht sagen, ob die Reflexion stattgefunden hat, und er liegt genau auf der Leistungsstufe, die ein flüssiges Modell nachahmen kann.
 
 Dasselbe Dashboard-Gerüst steigerte die analytische und evaluative Tiefe im reflektierenden Schreiben (η² = 0,623 und 0,627), während Beschreibung und Handlungsplanung unverändert blieben, sodass ein Gerüst vertiefen kann, wie eine Lehrkraft über eine Stunde nachdenkt, ohne zu verändern, was sie als Nächstes zu tun plant ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]]).
 
@@ -110,7 +113,7 @@ Dasselbe Dashboard-Gerüst steigerte die analytische und evaluative Tiefe im ref
 
 Das Konstrukt wird üblicherweise durch drei Vehikel vermittelt, und jedes hat seinen eigenen Fehlermodus.
 
-**Routinemäßiges Tagebuchschreiben** scheitert an Motivationsverfall. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] führten ein randomisiertes 2×2-Feldexperiment mit 179 deutschen Studierenden über 22 Tage mit einer 12-wöchigen Nachbefragung durch und testeten einen beispielbasierten Siebentageskurs und einen [[llm|Große Sprachmodelle]]-Tagebuchassistenten, der Entwürfe zusammenfasst, klärende Fragen stellt und alternative Formulierungen anbietet. Die Routine aufrechtzuerhalten, nicht den Prompt zu gestalten, war das schwierige Problem.
+**Routinemäßiges Tagebuchschreiben** scheitert an [[motivation|Motivationsverfall]]. [[scheu-mobile-chatbot-journaling-motivation-2026|Scheu et al. (2026)]] führten ein randomisiertes 2×2-Feldexperiment mit 179 deutschen [[higher-ed|Universitätsstudierenden]] über 22 Tage mit einer 12-wöchigen Nachbefragung durch und testeten einen beispielbasierten Siebentageskurs und einen [[llm|Große Sprachmodelle]]-Tagebuchassistenten, der Entwürfe zusammenfasst, klärende Fragen stellt und alternative Formulierungen anbietet. Die Routine aufrechtzuerhalten, nicht den Prompt zu gestalten, war das schwierige Problem.
 
 **[[eportfolio|Portfolios]]** scheitern, wenn der Behälter die Handlung ersetzt. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni und Lam (2026)]] begleiteten 50 Studierende im ersten Studienjahr des Tourismusmanagements durch 16 Wochen WordPress-E-Portfolios mit GenAI als Feedbackgeber und als Zusammenführer von Peer- und [[teacher-role|Lehrkraft]]-Kommentaren und verfolgten die Entwicklung von Multiliteralität über drei Stufen. [[sutama-chatgpt-eportfolio-speaking-2026|Sutama (2026)]] testete ChatGPT abgestimmt auf E-Portfolio-Assessment gegen eine Kontrollgruppe bei 60 berufsbildenden EFL-Studierenden und fand einen großen simultanen Effekt (Wilks' λ = 0,476, p < .001, partielles η² = 0,524), mit Sprechen bei 82,733 gegenüber 78,833 und [[feedback-literacy|Feedback-Kompetenz]] bei 79,666 gegenüber 71,762.
 
@@ -124,7 +127,7 @@ Für Lehrkräfte fungiert das Konstrukt zugleich als [[educational-development|p
 
 Vorbereitung zählt zudem unabhängig vom Werkzeug. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang et al. (2026)]] stellten in einem 2 × 2-Design mit 60 Lehramtsstudierenden metakognitives Strategietraining gegen ein Placebo-Modul und einen als [[socratic-method|sokratischen]] Reflexionspartner konfigurierten LLM gegen traditionelle digitale Werkzeuge. Beide Haupteffekte waren für die Qualität der schriftlichen Reflexion im Posttest signifikant.
 
-Reflexion kann auch durch die Grenzen des Werkzeugs selbst ausgelöst werden. In einer dreiwöchigen Einzelfallstudie begleiteten [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo und De Marco (2026)]] eine Lehrkraft der Sekundarstufe aus den Geisteswissenschaften, die eine Unterrichtsstunde zu Sanguinetis *Laborintus* entwarf: Die GenAI-Lesart war flüssig, kollabierte das Gedicht aber in generische Kategorien, und die Lücke zwischen rhetorischer Plausibilität und hermeneutischer Präzision erzeugte, was die Autorinnen und Autoren pädagogische Dissonanz und reflektierende Neurahmung nennen. Statt die Ausgabe zu übernehmen oder zu verwerfen, baute sie das Arbeitsblatt um „Was hat die KI übersehen?“ herum und machte die generierte Interpretation so zum Gegenstand studentischer Prüfung. Die Ko-Agenz von Mensch und KI blieb durchweg asymmetrisch — das System bot Alternativen an, während die epistemische und pädagogische Verantwortung bei der Lehrkraft blieb.
+Reflexion kann auch durch die Grenzen des Werkzeugs selbst ausgelöst werden. In einer dreiwöchigen Einzelfallstudie begleiteten [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo und De Marco (2026)]] eine Lehrkraft der Sekundarstufe aus den [[humanities-education|Geisteswissenschaften]], die eine Unterrichtsstunde zu Sanguinetis *Laborintus* entwarf: Die GenAI-Lesart war flüssig, kollabierte das Gedicht aber in generische Kategorien, und die Lücke zwischen rhetorischer Plausibilität und hermeneutischer Präzision erzeugte, was die Autorinnen und Autoren pädagogische Dissonanz und reflektierende Neurahmung nennen. Statt die Ausgabe zu übernehmen oder zu verwerfen, baute sie das Arbeitsblatt um „Was hat die KI übersehen?“ herum und machte die generierte Interpretation so zum Gegenstand studentischer Prüfung. Die Ko-Agenz von Mensch und KI blieb durchweg asymmetrisch — das System bot Alternativen an, während die epistemische und pädagogische Verantwortung bei der Lehrkraft blieb.
 
 In einer Kartierung von 26 Studien zu KI im Service-Learning war Reflexion die am wenigsten bediente Phase — drei Studien erreichten sie, und eine deckte alle vier ab —, sodass die Phase, die aus Service erst Lernen macht, dort am dünnsten mit KI-Unterstützung versorgt ist ([[yusuf-service-learning-mapping-2026|Yusuf et al., 2026]]).
 
@@ -132,9 +135,9 @@ In einer Kartierung von 26 Studien zu KI im Service-Learning war Reflexion die a
 
 [[skill-sustaining-reliance-reflective-ai-engagement-2026|de Jong (2026)]] benennt die ungeprüfte Annahme des Feldes: kognitive Erzwingung, Vorabfestlegung und die Kommunikation von Unsicherheit reduzieren Überabhängigkeit innerhalb einer Sitzung, aber nichts belegt, dass sie dauerhafte Selbstüberwachung aufbauen, statt die nutzende Person an Prompts zu gewöhnen. Ein Mechanismus, der Reflexion liefert, kann die Überwachung ersetzen, die er entwickeln sollte.
 
-Zwei Designs reagieren unterschiedlich auf diese Sorge, und beide sind nützliche Signale. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ist eine Selbstprüfung mit Datenschutz als Designprinzip, die die empirische Literatur zu [[cognitive-offloading|Kognitive Auslagerung]] in beschreibende, nicht diagnostische Reflexionen über vier Domänen übersetzt, ohne zusammengesetzte Punktzahl und mit einer ausdrücklichen Weigerung, irgendeine folgenreiche Entscheidung zu rechtfertigen. [[wang-reflective-ai-use-engagement-programming-2026|Wang und Zhao (2026)]] behandeln reflexive KI-Nutzung als messbares Konstrukt und finden, dass Akzeptanz sie mit β = 0,774 vorhersagt und reflexive Nutzung [[self-efficacy|Selbstwirksamkeit]] mit β = 0,519 und [[student-engagement|Engagement]] mit β = 0,273.
+Zwei Designs reagieren unterschiedlich auf diese Sorge, und beide sind nützliche Signale. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ist eine [[privacy|Selbstprüfung]] mit Datenschutz als Designprinzip, die die empirische Literatur zu [[cognitive-offloading|Kognitive Auslagerung]] in beschreibende, nicht diagnostische Reflexionen über vier Domänen übersetzt, ohne zusammengesetzte Punktzahl und mit einer ausdrücklichen Weigerung, irgendeine folgenreiche Entscheidung zu rechtfertigen. [[wang-reflective-ai-use-engagement-programming-2026|Wang und Zhao (2026)]] behandeln reflexive KI-Nutzung als messbares Konstrukt und finden, dass Akzeptanz sie mit β = 0,774 vorhersagt und reflexive Nutzung [[self-efficacy|Selbstwirksamkeit]] mit β = 0,519 und [[student-engagement|Engagement]] mit β = 0,273.
 
-## Hinweise für die Praxis
+## Implikationen für die Praxis
 
 ### Die Reflexionsaufgabe gestalten
 

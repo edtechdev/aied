@@ -1,7 +1,7 @@
 ---
 title: Soziale Normen der KI-Nutzung
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,13 +25,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Soziale Normen der KI-Nutzung** — die informellen, lokal durchgesetzten Regeln, die entscheiden, wann Lernende und Lehrende generative KI nutzen dürfen, wie offen sie dazu stehen können, und was in der Praxis statt in der Politik als [[academic-integrity|Schummeln]] gilt. Der Korpus ist dünn zu Normen als Thema und dick zu den Mechanismen, die sie produzieren. Lernende können die KI-Nutzung der jeweils anderen nicht verlässlich inferieren: die mediane Korrelation zwischen den Schätzungen einer wahrnehmenden Person und ihrem eigenen [[self-report-measures|selbstberichteten]] Nutzungsprofil war r = .73 bei beiden Wellen, und die Ranggenauigkeit für die *Art* der KI-Nutzung war r = .34 bei der zweiten Welle. [[shame-guilt-ai-regulation-computing-education|Scham und Schuld regulieren Sichtbarkeit statt Nutzung]] und produzieren Verbergen und selektive Offenlegung statt Verhaltensänderung. Disziplinäre Normen divergieren scharf: KI-integrierte Aufgaben erschienen in 27% der Betriebswirtschafts- und 5% der Geisteswissenschafts-Syllabi über 31.000 Kurse hinweg. Und die formale [[ethics|Ethik]]literatur routet die wenigsten und am wenigsten umsetzbaren Normen zu Endnutzenden, was bedeutet, dass die Menschen, die Klassenzimmernormen unterworfen sind, in den Dokumenten, die sie diskutieren, weitgehend abwesend sind.
+> **Soziale Normen der KI-Nutzung** — die informellen, lokal durchgesetzten Regeln, die entscheiden, wann [[learners|Lernende]] und [[teacher-role|Lehrende]] generative KI nutzen dürfen, wie offen sie dazu stehen können, und was in der Praxis statt in der Politik als [[academic-integrity|Schummeln]] gilt. Der Korpus ist dünn zu Normen als Thema und dick zu den Mechanismen, die sie produzieren. Lernende können die KI-Nutzung der jeweils anderen nicht verlässlich inferieren: die mediane Korrelation zwischen den Schätzungen einer wahrnehmenden Person und ihrem eigenen [[self-report-measures|selbstberichteten]] Nutzungsprofil war r = .73 bei beiden Wellen, und die Ranggenauigkeit für die *Art* der KI-Nutzung war r = .34 bei der zweiten Welle. [[shame-guilt-ai-regulation-computing-education|Scham und Schuld regulieren Sichtbarkeit statt Nutzung]] und produzieren Verbergen und selektive Offenlegung statt Verhaltensänderung. Disziplinäre Normen divergieren scharf: KI-integrierte Aufgaben erschienen in 27% der Betriebswirtschafts- und 5% der [[humanities-education|Geisteswissenschafts]]-Syllabi über 31.000 Kurse hinweg. Und die formale [[ethics|Ethik]]literatur routet die wenigsten und am wenigsten umsetzbaren Normen zu Endnutzenden, was bedeutet, dass die Menschen, die Klassenzimmernormen unterworfen sind, in den Dokumenten, die sie diskutieren, weitgehend abwesend sind.
 
 ## Fragen zum Nachdenken
 
@@ -45,7 +49,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## Einführung
 
-Formale [[regulation|Regulierung]] von [[ai-education|KI in der Bildung]] trifft als Politik ein: Acceptable-Use-Statements, Syllabuskauseln, [[ai-detection|Detektions]]prozeduren, [[remote-proctoring|Proctoring]]systeme, Ehrenkodices. Alles, was Studierende tatsächlich erleben, sitzt jedoch unter dieser Schicht. Eine Kommilitonin, die nie erwähnt, ChatGPT zu nutzen, eine Lehrperson, die sagt „Mir ist egal, wie Sie es schreiben“ und es dann im Syllabus verbietet, eine Lerngruppe, die sich stillschweigend darauf geeinigt hat, was fair ist, ein Department, in dem alle annehmen, die Benotungskurve habe sich bereits verschoben. Das sind Normen: geteilte Erwartungen an akzeptables Verhalten, durchgesetzt durch Zustimmung, Ablehnung und das Risiko, gesehen zu werden.
+Formale [[regulation|Regulierung]] von [[ai-education|KI in der Bildung]] trifft als [[educational-policy-ai|Politik]] ein: Acceptable-Use-Statements, Syllabuskauseln, [[ai-detection|Detektions]]prozeduren, [[remote-proctoring|Proctoring]]systeme, Ehrenkodices. Alles, was Studierende tatsächlich erleben, sitzt jedoch unter dieser Schicht. Eine Kommilitonin, die nie erwähnt, ChatGPT zu nutzen, eine Lehrperson, die sagt „Mir ist egal, wie Sie es schreiben“ und es dann im Syllabus verbietet, eine Lerngruppe, die sich stillschweigend darauf geeinigt hat, was fair ist, ein Department, in dem alle annehmen, die Benotungskurve habe sich bereits verschoben. Das sind Normen: geteilte Erwartungen an akzeptables Verhalten, durchgesetzt durch Zustimmung, Ablehnung und das Risiko, gesehen zu werden.
 
 Diese Seite sammelt, was die Evidenzbasis über diese Schicht sagt. Es lohnt, sorgfältig zu trennen, weil „verstecktes [[curriculum-design|Curriculum]]“ oft locker für alles Inoffizielle genutzt wird. Hier ist das Thema enger: die operativen Regeln zur KI-Nutzung, wie sie sich bilden, wie sie durchgesetzt werden, und wie schwach die Verbindung zwischen ihnen und den geschriebenen Regeln ist. Der Korpus hat fast keine Studie, die Normen direkt misst, was selbst ein Befund ist. Was er hat, ist wiederholte Evidenz über die Mechanismen: Inferenz, Offenlegung, Emotion und die disziplinäre Variation, die prägt, was jede lokale Norm werden kann.
 
@@ -79,7 +83,7 @@ Die Klassenzimmerschicht kann die Dokumentenschicht auch im selben Kurs widerspr
 
 ## Formale Ethik, gelebte Normen
 
-Die professionelle Literatur zu KI-Ethik und die Klassenzimmernorm, die sie erreichen soll, treiben auseinander, und die Lücke ist dokumentiert. [[agarwal-ethical-values-norms-aied-2026|Ein systematischer Review ethischer Werte und Normen]] extrahierte Normen aus 15 Artikeln und kartierte sie auf vier Stakeholder-Sets aus Smuha (2022). Entwickler erhielten die meisten Normen, gefolgt von Bildungsinstitutionen und Regulierern. Endnutzende erhielten die wenigsten und am wenigsten umsetzbaren, ohne Normen, die Studierende direkt zu Nichtdiskriminierung, Datenverantwortung oder pädagogischer Angemessenheit adressieren, und Studierendenstimmen waren im Material praktisch abwesend.
+Die professionelle Literatur zu KI-Ethik und die Klassenzimmernorm, die sie erreichen soll, treiben auseinander, und die Lücke ist dokumentiert. [[agarwal-ethical-values-norms-aied-2026|Ein systematischer Review ethischer Werte und Normen]] extrahierte Normen aus 15 Artikeln und kartierte sie auf vier [[stakeholders|Stakeholder-Sets]] aus Smuha (2022). Entwickler erhielten die meisten Normen, gefolgt von Bildungsinstitutionen und Regulierern. Endnutzende erhielten die wenigsten und am wenigsten umsetzbaren, ohne Normen, die Studierende direkt zu Nichtdiskriminierung, Datenverantwortung oder pädagogischer Angemessenheit adressieren, und Studierendenstimmen waren im Material praktisch abwesend.
 
 Das Ergebnis ist eine Literatur, die Verpflichtungen für die Menschen spezifiziert, die KI bauen und beschaffen, und die Menschen, die im Klassenzimmer damit leben, ihre eigenen Regeln ausarbeiten lässt. Das ist eine plausible Erklärung dafür, warum die Normen, die Studierende beschreiben, wie in der Scham-und-Schuld-Studie, so oft über Sichtbarkeit und Reputation sind statt über die Werte, die die Ethikdokumente benennen. Die zwei Systeme regulieren verschiedene Dinge.
 
@@ -93,9 +97,9 @@ Zwei weitere Studien erklären, warum Überwachung ein schlechtes Werkzeug für 
 
 Die Kosten dieser Substitution zeigen sich darin, wo Lehrende und Studierende tatsächlich reden. Über 253.222 KI-bezogene Einträge aus 26 Bildungs-Subreddits hinweg war ein Drittel aller Fakultäts-Studierenden-Threads Detektions- oder Durchsetzungsstreit, Studierende eröffneten 68,4% davon, und Negativität sagte Engagement vorher (ρ = −0,72) —, adversarieller Konflikt, nicht Beratung, ist die höchstvolumige Form des kontaktrollenübergreifenden Kontakts über [[generative-ai|GenAI]] ([[reddit-genai-education-discourse-analysis-2026|Yüce et al. (2026)]]).
 
-## Was das für die Praxis bedeutet
+## Implikationen für die Praxis
 
-- **Nutzung sichtbar machen statt sie zu inferieren.** Studierende können einander nicht akkurat beurteilen, und wiederholte Kollaboration behebt das nicht. Leichtgewichtige geteilte Aufzeichnungen KI-gestützter Arbeit, Annotationen oder Prompt-Historien geben einer Gruppe etwas Faktisches, worüber sie schlussfolgern kann.
+- **Nutzung sichtbar machen statt sie zu inferieren.** Studierende können einander nicht akkurat beurteilen, und wiederholte [[collaborative-learning|Kollaboration]] behebt das nicht. Leichtgewichtige geteilte Aufzeichnungen KI-gestützter Arbeit, Annotationen oder Prompt-Historien geben einer Gruppe etwas Faktisches, worüber sie schlussfolgern kann.
 - **Erwarten, dass die gesprochene Norm die geschriebene schlägt.** Wenn das, was im Unterricht gesagt wird, dem Syllabus widerspricht, werden Studierende dem Klassenzimmer folgen. Abstimmung zwischen beiden ist mehr wert als eine strengere Kausel.
 - **Offenlegung als Designproblem behandeln, nicht als Tugendproblem.** Offenlegung wird wahrscheinlich, wenn Berichten sicherer oder wertvoller ist als Verbergen. Das bedeutet, offengelegte Nutzung im Assessment selbst lesbar zu machen, statt Ehrlichkeit als Charaktermerkmal zu verlangen.
 - **Disziplinäre Variation respektieren.** Eine Spanne von 27% bis 5% über Departments hinweg ist keine Inkonsistenz, die zu normalisieren ist, sondern verschiedene Urteile darüber, was der Berechtigungsschein bescheinigt. Institutionsweite Mandate tendieren dazu, für eine Disziplin geschrieben zu sein, die nicht existiert.

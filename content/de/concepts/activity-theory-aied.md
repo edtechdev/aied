@@ -1,7 +1,7 @@
 ---
 title: Aktivitätstheorie
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,7 +10,7 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [sociocultural-learning, learning-theories, distributed-cognition, situated-learning, agency, teacher-role, learning-analytics, generative-ai, technology-acceptance-model]
 connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway-object-math-higher-ed, raffaghelli-situated-ai-ethics-2026, activity-theory-teachers-adoption-ai-sem-2026, lee-anson-k12-teachers-ai-activity-theory, ai-disruption-engineering-education-chat-2026, activity-theory-teacher-pd-ai-agent-design-2026, chat-anchored-learning-analytics-ai-literacy-2026, llm-family-education-activity-theory-2026, generative-ai-mediational-agent-sociocultural-2026]
@@ -89,13 +93,13 @@ Die Aktivitätstheorie ist eine der Systemtraditionen, auf die [[learning-enviro
 - **Theorieverankerte Learning Analytics**, die Messung in Elementen des Aktivitätssystems fundieren.
 - **Das Objekt KI-vermittelter Aktivität** — ob sich das Objekt des Lernens von Mastery zu Ausgabe verschiebt, und was das für [[learning-gains|Lernleistungen]] bedeutet.
 
-## Praktische Implikationen
+## Implikationen für die Praxis
 
 Für Gestaltende und Lehrende rät Aktivitätstheorie, über das KI-Werkzeug selbst hinaus auf das gesamte Aktivitätssystem zu blicken, in das es eintritt: die Regeln, die akzeptable Nutzung bestimmen, die Gemeinschaft und ihre Normen, die Arbeitsteilung zwischen Mensch und Maschine sowie Objekt und Motiv der Aktivität. Nachhaltige KI-Integration erfordert *Neugestaltung des Systems* — Widersprüche adressieren, Normen aktualisieren, Rollen neu austarieren — statt bloß besserer Werkzeuge oder individuellen Trainings. Für Forschende bietet Aktivitätstheorie eine strenge Analyseeinheit (das Aktivitätssystem, nicht die Einzelperson) und eine Methode ([[formative-assessment|formative]] Intervention, Widerspruchsanalyse), um die Rolle der KI in der Bildung zu untersuchen und zu gestalten.
 
 ## Verbreitete Fehlvorstellungen
 
-**„Die Übernahme von KI durch eine Lehrkraft ist eine Frage individueller Einstellung."** Aktivitätstheorie rahmt sie stattdessen als Eigenschaft des gesamten Aktivitätssystems — Subjekt, Werkzeuge, Regeln, Gemeinschaft und Arbeitsteilung —, weshalb Widerstand häufig eine rationale Antwort auf ein System ist, das sich nicht verändert hat. Eine Lehrkraft, die ein Werkzeug ablehnt, das Arbeit hinzufügt, ihre Aufmerksamkeit schlecht umverteilt oder mit Fachbereichsnormen kollidiert, liest das System korrekt; Einstellungsbefragungen werden das als Disposition erfassen und die Ursache verfehlen.
+**„Die Übernahme von KI durch eine Lehrkraft ist eine Frage individueller Einstellung."** Aktivitätstheorie rahmt sie stattdessen als Eigenschaft des gesamten Aktivitätssystems — Subjekt, Werkzeuge, Regeln, Gemeinschaft und Arbeitsteilung —, weshalb Widerstand häufig eine rationale Antwort auf ein System ist, das sich nicht verändert hat. Eine Lehrkraft, die ein Werkzeug ablehnt, das Arbeit hinzufügt, ihre Aufmerksamkeit schlecht umverteilt oder mit Fachbereichsnormen kollidiert, liest das System korrekt; [[self-report-measures|Einstellungsbefragungen]] werden das als Disposition erfassen und die Ursache verfehlen.
 
 **„Wenn Sie die Überzeugungen der Lehrkraft ändern, folgt die Praxis."** Die Einheit der Veränderung ist größer als die Person. Interventionen, die Normen, Arbeitslastverteilung und gemeinsame Regeln verändern, verändern die Praxis verlässlicher als solche, die auf individuelle Überzeugung zielen, weil das Objekt der Aktivität kollektiv erzeugt wird. Das erklärt auch, warum individuelle begeisterte Übernehmer zurückfallen, wenn sich ihr Fachbereich nicht mit ihnen bewegt.
 

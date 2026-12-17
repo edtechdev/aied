@@ -1,7 +1,7 @@
 ---
 title: Kulturell relevante Pädagogik
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/culturally-relevant-pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
 connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026]
 ---
@@ -39,7 +43,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 - Kulturell relevante Pädagogik ruht auf akademischem Erfolg, kultureller Kompetenz und gesellschaftspolitischem Bewusstsein. Welche dieser Säulen ist mit KI-Werkzeugen am schwersten zu erreichen — und warum?
 - Eine Studie fand, dass 94% der KI-generierten Unterrichtspläne keinen erkennbaren multikulturellen Inhalt enthielten, und fast keine erreichten die Stufe der Transformation oder des sozialen Handelns. Wenn KI standardmäßig monokulturelle Ergebnisse liefert, wessen Aufgabe ist es, die fehlenden Perspektiven einzubringen?
 - KI-Trainingsdaten sind überwiegend westlich und anglophon. Was bedeutet es, dass ein System Weisen des Wissens „aktiv marginalisiert“ — und wie unterscheidet sich das von bloß fehlendem Zugang?
-- Community-basiertes KI-Lernen schlägt vor, dass die eigenen gelebten Erkenntnisweisen der Lernenden der Maßstab für die Bewertung von KI-Ergebnissen sein sollten, wobei Ablehnung und Nicht-Nutzung als gültige Antworten behandelt werden. Wie würden Sie Community-Wissen zum Richter über Relevanz und Schaden einer KI machen?
+- Community-basiertes KI-Lernen schlägt vor, dass die eigenen gelebten Erkenntnisweisen [[learners|der Lernenden]] der Maßstab für die Bewertung von KI-Ergebnissen sein sollten, wobei Ablehnung und Nicht-Nutzung als gültige Antworten behandelt werden. Wie würden Sie Community-Wissen zum Richter über Relevanz und Schaden einer KI machen?
 - Kulturell begründete Daten können die Relevanz einer KI drastisch verbessern — ein indisches Wissens-Datenset bewegte ein kleines Modell von nahe null zur Konkurrenzfähigkeit mit einem weit größeren allgemeinen Modell. Wenn bessere Daten die Lösung sind, wer sollte sie aufbauen und besitzen?
 - Eine kulturvergleichende Studie fand, dass identische KI-Nutzungsverhalten in einem Land als [[ethics|ethisch]] und in einem anderen als unethisch beurteilt wurden, unabhängig von schriftlichen Richtlinien. Was sagt Ihnen das über den Versuch, KI-Nutzung mit einheitlichen Regeln zu steuern?
 
@@ -50,15 +54,15 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 KI kann Lehrkräfte dabei unterstützen, Unterricht kulturell responsiv zu gestalten, doch ihre Standardergebnisse bergen das Risiko, **dominante Narrative zu verstärken**, wenn sie nicht ausdrücklich anders angeleitet werden.
 
 - **Unterstützung für Lehrkräfte:** Wang et al. (2025) entwickelten **CulturAIEd**, ein [[llm|LLM]]-gestütztes System, das [[k-12|K-12]]-Lehrkräfte hilft, kulturell responsive [[ai-literacy|KI-Kompetenz]]-Aktivitäten zu entwerfen, indem es demografische Informationen der Studierenden mit [[rubrics|rastergestützter]] Anleitung verbindet (eine CRT-Checkliste, die in die Generierung eingeschichtet ist). In einem Pilotversuch mit vier Lehrkräften **stärkte es das Vertrauen der Lehrkräfte** darin, Gelegenheiten zu kultureller Responsivität zu erkennen und bestehende Aktivitäten zu verändern, wobei 78% die KI-Vorschläge für hilfreich zur Diversifizierung von Materialien hielten. Das Werkzeug zielt direkt auf die Zeit-, Weiterbildungs- und Ressourcenbarrieren ab, die der Umsetzung von CRP entgegenstehen.
-- **Risiko monokultureller Ergebnisse:** [[civic-education-ai-lesson-plans|Trust et al. (2025)]] analysierten 310 KI-generierte Unterrichtspläne für politische Bildung (2.230 Aktivitäten): **94% enthielten keinen erkennbaren multikulturellen Inhalt**, und von den 144, die es taten, lagen 137 auf der niedrigsten „Additive“-Stufe — **nur eines erreichte „Transformation“ und keines „Social Action“.** Alle drei [[conversational-ai|Chatbots]] erzeugten strukturell identische, monokulturelle Unterrichtsvorlagen. Das ist konkreter Beleg dafür, dass KI standardmäßig zu homogenisierten Curricula tendiert, sofern [[teacher-ai-competency|Lehrkräfte]] nicht aktiv eingreifen.
 - **Ein gestufter Anpassungsprozess, kein einzelner Prompt.** Der CulturAIEd-Pilotversuch führte die Lehrkräfte durch eigenständige Anpassung, dann checklistenleitete Überarbeitung und schließlich werkzeuggestützte Verfeinerung; die Autoren warnen, dass Modelle mit breiter Datenbasis kulturelle Klischees reproduzieren können, sodass das Ergebnis stets als Entwurf zu überarbeiten ist, anhand der Kenntnis über die eigenen Studierenden ([[llm-cultural-relevance-k12|Wang et al., 2025]]).
+- **Risiko monokultureller Ergebnisse:** [[civic-education-ai-lesson-plans|Trust et al. (2025)]] analysierten 310 KI-generierte Unterrichtspläne für politische Bildung (2.230 Aktivitäten): **94% enthielten keinen erkennbaren multikulturellen Inhalt**, und von den 144, die es taten, lagen 137 auf der niedrigsten „Additive“-Stufe — **nur eines erreichte „Transformation“ und keines „Social Action“.** Alle drei [[conversational-ai|Chatbots]] erzeugten strukturell identische, monokulturelle Unterrichtsvorlagen. Das ist konkreter Beleg dafür, dass KI standardmäßig zu homogenisierten Curricula tendiert, sofern [[teacher-ai-competency|Lehrkräfte]] nicht aktiv eingreifen.
 
 ## Epistemische Marginalisierung in KI-Systemen
 
 Über die Generierung von Unterricht hinaus verbindet sich CRP mit einer tieferen Kritik: KI-Trainingsdaten und Gestaltungsprozesse kodieren westliche, anglophone epistemische Rahmenwerke, die andere Weisen des Wissens marginalisieren.
 
-- **Epistemische Kolonialität:** Tali-Otmani (2026) argumentiert, dass GenAI-Systeme nicht epistemisch neutral sind — überwiegend westlich-zentrierte Trainingsdaten **marginalisieren minorisiertes Wissen aktiv** und erzeugen eine „doppelte Marginalisierung“ für [[inclusive-learning|lernende Menschen mit Behinderungen]], deren Erkenntnisweisen sowohl in den Trainingsdaten unterrepräsentiert als auch von der Gestaltung ausgeschlossen sind. Dies erweitert die [[equity-in-ai-education|Gerechtigkeits]]debatte von *Zugang* zu *wessen Wissen validiert wird*.
-- **Verteilung epistemischer Autorität:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] schlagen **community-basiertes KI-Lernen** vor, einen Rahmen, der die gelebten und community-basierten Erkenntnisweisen der Lernenden als Bewertungsmaßstab für KI-Ergebnisse neu positioniert. Seine drei Verpflichtungen — **epistemisches [[llm-training-and-fine-tuning|Feinabstimmen]]**, **Verteilung von Autorität** und **[[situated-learning|situiertes]] Urteilsvermögen** — kalibrieren Vertrauen an lokalen Geschichten und Community-Expertise und behandeln Ablehnung und strategische Nicht-Nutzung als gültige CRP-Antworten auf KI.
+- **Epistemische Kolonialität:** Tali-Otmani (2026) argumentiert, dass GenAI-Systeme nicht epistemisch neutral sind — überwiegend westlich-zentrierte Trainingsdaten **marginalisieren minorisiertes Wissen aktiv** und erzeugen eine „doppelte Marginalisierung“ für [[special-education|lernende Menschen mit Behinderungen]], deren Erkenntnisweisen sowohl in den Trainingsdaten unterrepräsentiert als auch von der Gestaltung ausgeschlossen sind. Dies erweitert die [[equity-in-ai-education|Gerechtigkeits]]debatte von *Zugang* zu *wessen Wissen validiert wird*.
+- **Verteilung epistemischer Autorität:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] schlagen **community-basiertes KI-Lernen** vor, einen Rahmen, der die gelebten und community-basierten Erkenntnisweisen der Lernenden als Bewertungsmaßstab für KI-Ergebnisse neu positioniert. Seine drei Verpflichtungen — **epistemisches [[llm-training-and-fine-tuning|Feinabstimmen]]**, **Verteilung von Autorität** und **[[situated-learning|situiertes]] Urteilsvermögen** — kalibrieren [[trust|Vertrauen]] an lokalen Geschichten und Community-Expertise und behandeln Ablehnung und strategische Nicht-Nutzung als gültige CRP-Antworten auf KI.
 
 ## Kulturell begründete Daten und Evaluation
 
@@ -68,7 +72,7 @@ Eine Reihe von Arbeiten aus der Wissensdatenbank adressiert die *Inhalts*- und *
 - **[[global-south|Global South]]-[[benchmark|Benchmarks]]:** Der **NSMQ Riddles**-Benchmark zieht 1,8K wissenschaftliche/mathematische Rätsel aus elf Jahren von Ghanas National Science and Maths Quiz — einer der ersten Bildungsbenchmarks des Global South — und fand, dass moderne LLMs **hinter den besten studierenden Teilnehmenden zurückbleiben**, was geografischen Bias in der Art und Weise offenlegt, wie Modelle bewertet werden.
 - **Kultur vor Richtlinie:** Eine kulturvergleichende Befragung kanadischer und südkoreanischer [[cs-education|Informatik]]-Studierender fand, dass **Kultur, nicht Richtlinientext, die Wahrnehmung der Ethik von KI-Nutzung bestimmte** — identische Verhaltensweisen wurden über Kohorten hinweg unterschiedlich beurteilt, was den Bedarf an kulturell bewusster Kommunikation statt an abstrakten Regeln unterstreicht.
 - **Kulturelle Navigation ist dort, wo KI-Unterstützung am schwächsten ist:** Internationale Studierende bewerteten konversationelle KI am höchsten für Grammatik, Struktur und Zusammenfassung (Mittelwert 4.27) und am niedrigsten für kulturelle Navigation (Mittelwert 3.49) ([[international-students-conversational-ai-adaptation|Nourian et al. (2026)]]).
-- **Kulturelle Anpassung als Gestaltungszüge:** [[culturally-aware-student-stress-chatbot-2026|Bashir and Afzal (2026)]] operationalisieren kulturelle Relevanz in einem KI-System zur [[well-being|Wohlbefinden]]-Unterstützung ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) durch drei Züge: eine zweisprachige 20-Fragen-Einschätzung mit parallelen englischen und Urdu-Bezeichnungen; einen System-Prompt, der das Modell anweist, konsistent mit pakistanischen sozialen und kulturellen Normen zu antworten und, wo angemessen, Urdu- und Roman-Urdu-Ausdrücke zu verwenden; sowie ausdrückliche Sensibilität für lokal salienten Stressoren (familiäre Erwartungen, finanzieller Druck, hierarchische Lehrkraft-Studierenden-Beziehungen). Ihre Begründung ist ebenso empirisch wie ethisch — [[explainable-ai|Merkmalsbedeutung]] platzierte die Lehrkraft-Studierenden-Beziehung auf Rang zwei unter den Stressprädiktoren —, doch sie räumen ein, dass die Anpassung im Prompt statt in der NLP-Pipeline lebt und dass kulturelle Angemessenheit nur durch informelles Testen eingeschätzt wurde, nicht durch die Studierenden, die das System adressiert.
+- **Kulturelle Anpassung als Gestaltungszüge:** [[culturally-aware-student-stress-chatbot-2026|Bashir and Afzal (2026)]] operationalisieren kulturelle Relevanz in einem KI-System zur [[well-being|Wohlbefinden]]-Unterstützung ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) durch drei Züge. Erstens eine zweisprachige 20-Fragen-Einschätzung mit parallelen englischen und Urdu-Bezeichnungen; zweitens einen System-Prompt, der das Modell anweist, konsistent mit pakistanischen sozialen und kulturellen Normen zu antworten und, wo angemessen, Urdu- und Roman-Urdu-Ausdrücke zu verwenden; und drittens ausdrückliche Sensibilität für lokal salienten Stressoren (familiäre Erwartungen, finanzieller Druck, hierarchische Lehrkraft-Studierenden-Beziehungen). Ihre Begründung ist ebenso empirisch wie ethisch — [[explainable-ai|Merkmalsbedeutung]] platzierte die Lehrkraft-Studierenden-Beziehung auf Rang zwei unter den Stressprädiktoren —, doch sie räumen ein, dass die Anpassung im Prompt statt in der NLP-Pipeline lebt und dass kulturelle Angemessenheit nur durch informelles Testen eingeschätzt wurde, nicht durch die Studierenden, die das System adressiert.
 
 ## Praktische Anleitung
 
@@ -80,7 +84,7 @@ Auf der Grundlage der eigenen Artikel der Wissensdatenbank können Lehrende und 
 - **Übernehmen und evaluieren Sie kulturell begründete Datensets.** IKS-Instruct und NSMQ Riddles veranschaulichen, dass [[discipline-specific-aied|domänenspezifische]], nicht-westliche Daten sowohl die Relevanz als auch eine ehrliche Evaluation sinnvoll verbessern.
 - **Lassen Sie die KI die Lehrkraft befragen, bevor sie entwirft.** [[zhai-science-literacy-generative-ai-coherence-2026|Zhai et al. (2026)]] beschreiben einen kulturell responsiven Unterrichtsplaner, dessen interaktive, halbautomatisierte Prompt-Architektur zuerst nach Kontext und Kultur fragt und dann aus den eigenen Antworten der Lehrkraft entwirft, statt einen generischen Plan zu erzeugen.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -99,7 +103,7 @@ Auf der Grundlage der eigenen Artikel der Wissensdatenbank können Lehrende und 
 - Berichten Sie kulturelle Inhalte nach ihrem Ausprägungsgrad statt als Vorhandensein oder Fehlen, denn eine Präsenz von 94 % gegenüber 6 % sagt nichts darüber aus, welche 6 % es sind.
 - Unterscheiden Sie bei der Berichterstattung über Pilotprojekte explizit zwischen Ergebnissen aus der Wahrnehmung der Lehrkräfte und Ergebnissen aufseiten der Lernenden.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„KI-Ausgaben sind kulturell neutral, solange man nicht eigens nach Kultur promptet.“** Der Standard ist nicht neutral, er ist dominant. Von den untersuchten **310 KI-generierten Unterrichtsentwürfen für Gemeinschaftskunde** (**2.230 Aktivitäten**) boten **94 % nichts erkennbar Multikulturelles**. Von den 144 Aktivitäten, bei denen das der Fall war, lagen **137 auf der niedrigsten Stufe „Additive“, nur eine erreichte „Transformation“ und keine erreichte „Social Action“.** Ohne gezielte Prompts reproduzierten die Modelle einen nicht diversen Standard — [[prompt-engineering|Prompting]] für Kultur ist also keine [[bias-mitigation|Bias-Minderung]], sondern der einzige Grund, warum überhaupt etwas davon vorkommt.
 

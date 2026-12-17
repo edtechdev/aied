@@ -1,7 +1,7 @@
 ---
 title: Sozial-emotionales Lernen
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -11,8 +11,10 @@ connected_faqs: [ai-guidance-children-under-13, ai-anxiety-wellbeing]
 audience: [learners]
 level: [higher ed]
 confidence: high
+connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
+connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,13 +26,15 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
-connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Sozial-emotionales Lernen (SEL)** — der Prozess, die Kompetenzen zu entwickeln, die es Individuen ermöglichen, Gedanken, Emotionen und Handlungen zu synchronisieren, um positive Interaktionen mit sich selbst und anderen zu fördern: Selbstwahrnehmung, Selbststeuerung, soziale Wahrnehmung, Beziehungsfähigkeiten und verantwortungsvolle Entscheidungsfindung (das CASEL-Framework). In der KI in der Bildung wird SEL zunehmend als kritisch erkannt, weil die rasche Integration [[generative-ai|generativer KI]] in das Lernen Fragen zum [[well-being|Wohlbefinden]], zur Soziabilität, Empathie und zum Vertrauen der Studierenden aufwirft – und weil technische KI-Kompetenz allein unzureichend ist, um in KI-vermittelten Lernumgebungen zu navigieren.
+> **Sozial-emotionales Lernen (SEL)** — der Prozess, die Kompetenzen zu entwickeln, die es Individuen ermöglichen, Gedanken, Emotionen und Handlungen zu synchronisieren, um positive Interaktionen mit sich selbst und anderen zu fördern: Selbstwahrnehmung, Selbststeuerung, soziale Wahrnehmung, Beziehungsfähigkeiten und verantwortungsvolle Entscheidungsfindung (das CASEL-Framework). In der KI in der Bildung wird SEL zunehmend als kritisch erkannt, weil die rasche Integration [[generative-ai|generativer KI]] in das Lernen Fragen zum [[well-being|Wohlbefinden]], zur Soziabilität, Empathie und zum [[trust|Vertrauen]] der Studierenden aufwirft – und weil technische KI-Kompetenz allein unzureichend ist, um in KI-vermittelten Lernumgebungen zu navigieren.
 
 ## Fragen zum Nachdenken
 
@@ -42,16 +46,16 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## Einführung
 
-Sozial-emotionales Lernen ist eng verwandt mit, aber unterschieden von emotionaler Intelligenz (EI): SEL/SEC (sozial-emotionale Kompetenzen) umfasst die Fähigkeit, Gedanken, Emotionen und Handlungen für positive Interaktionen zu synchronisieren, während EI die Fähigkeit eines Individuums ist, emotionale Information zu verarbeiten (konzeptualisiert durch Fähigkeitsmodelle – Schlussfolgern und [[problem-solving|Problemlösen]] – oder durch Eigenschaftsmodelle – emotionale Dispositionen und Verhaltensweisen). In der KI-Ära zählt SEL, weil KI Lernen auf Weisen umformen kann, die die relationale und emotionale Entwicklung von Studierenden beeinflussen, und weil Lehrende sowohl technologische Fähigkeit als auch emotionale Intelligenz brauchen, um Lernende wirksam zu unterstützen.
+Sozial-emotionales Lernen ist eng verwandt mit, aber unterschieden von emotionaler Intelligenz (EI): SEL/SEC (sozial-emotionale Kompetenzen) umfasst die Fähigkeit, Gedanken, Emotionen und Handlungen für positive Interaktionen zu synchronisieren, während EI die Fähigkeit eines Individuums ist, emotionale Information zu verarbeiten (konzeptualisiert durch Fähigkeitsmodelle – Schlussfolgern und [[problem-solving|Problemlösen]] – oder durch Eigenschaftsmodelle – emotionale Dispositionen und Verhaltensweisen). In der KI-Ära zählt SEL, weil KI Lernen auf Weisen umformen kann, die die relationale und emotionale Entwicklung von Studierenden beeinflussen, und weil Lehrende sowohl technologische Fähigkeit als auch emotionale Intelligenz brauchen, um [[learners|Lernende]] wirksam zu unterstützen.
 
 ### Wie SEL in der Forschung erscheint
 
-- **Empathie ist die affektive Seite von SEL und am schwierigsten zu beurteilen.** [[empathy|Empathie]] bündelt die Evidenz zum Lehren und Messen von Empathie: Rollenspiel, VR und LLM-Dialog erhöhen allesamt die Selbstauskunftswerte, Beobachterratings bleiben konsistent, und Computer-Vision-Proxys kehren sich beim Lächeln um. Diese Evidenz sollte gelesen werden, bevor ein Empathiezuwachs als Beleg dafür gilt, dass ein Programm gewirkt hat.
+- **Empathie ist die affektive Seite von SEL und am schwierigsten zu beurteilen.** [[empathy|Empathie]] bündelt die Evidenz zum Lehren und Messen von Empathie: Rollenspiel, VR und [[llm|LLM]]-Dialog erhöhen allesamt die [[self-report-measures|Selbstauskunftswerte]], Beobachterratings bleiben konsistent, und Computer-Vision-Proxys kehren sich beim Lächeln um. Diese Evidenz sollte gelesen werden, bevor ein Empathiezuwachs als Beleg dafür gilt, dass ein Programm gewirkt hat.
 - **SEC in KI-Kompetenz integrieren:** [[sec-ai-literacy-narrative-review-2026|Der narrative Review von Palmquist et al.]] schlägt einen integrierten Rahmen vor, der KI-Kompetenz mit sozial-emotionalen Kompetenzen kombiniert, und argumentiert, dass technische Profizienz allein unzureichend ist – Lehrende und Studierende brauchen sowohl technologische als auch emotionale Intelligenz, um in KI-vermittelten Lernumgebungen zu navigieren, und fördern [[personalized-learning|personalisiertes Lernen]], Kollaboration und ethisches [[student-engagement|Engagement]].
 
 - **Lehrkräfte und relationale Praxis:** Forschung zu [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|KI-Kompetenz-Rahmen]] und [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Vertrauen zwischen Lehrkraft und Studierenden]] betont, dass SEL die relationalen Dimensionen des Lernens stützt (Beziehungen zwischen Lehrkraft und Studierenden und zwischen Studierenden), die KI ergänzen statt ersetzen muss.
 
-- **Was ein [[pedagogical-agent|pädagogischer Agent]] in SEL tragen kann und was nicht.** Über 108 verblindet bewertete Beobachtungen hinweg war ein generativer KI-pädagogischer Agent konsistenter als Lehrende darin, respektvollen Ton und routinemäßiges prozedurales Scaffolding aufrechtzuerhalten, während Lehrende ihn beim Anleiten von Reflexion und beim Fördern sozial-emotionalen Wissens übertrafen – was eine Arbeitsteilung stützt, nicht Substitution ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
+- **Was ein [[pedagogical-agent|pädagogischer Agent]] in SEL tragen kann und was nicht.** Über 108 verblindet bewertete Beobachtungen hinweg war ein generativer KI-pädagogischer Agent konsistenter als Lehrende darin, respektvollen Ton und routinemäßiges prozedurales Scaffolding aufrechtzuerhalten, während Lehrende ihn beim Anleiten von [[reflection|Reflexion]] und beim Fördern sozial-emotionalen Wissens übertrafen – was eine Arbeitsteilung stützt, nicht Substitution ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
 
 - **Wohlbefinden und affektive Wirkung von KI:** Forschung untersucht, wie der zunehmende Einsatz generativer KI die sozio-emotionalen Fähigkeiten, das Wohlbefinden, die Soziabilität und das Vertrauens- und Empathiegefühl der Studierenden beeinflusst – Besorgnisse, die den Aufruf der OECD zu KI-Kompetenz motivierten, verankert in humanistischen, sozialen und emotionalen Werten.
 
@@ -77,7 +81,7 @@ Emotionsregulation ist eine Schlüssel-SEL-Kompetenz mit direkten Lernfolgen und
 ### Scham, Schuld und emotionale Reaktionen auf KI-Nutzung
 Emotionen regulieren, *wie* Studierende KI-Nutzung sichtbar machen. [[shame-guilt-ai-regulation-computing-education|„Stuck in a Spiral"]] (19 Informatik-Studierende) fand, dass Scham und Schuld als soziale Regulatoren der KI-Nutzung wirken, Verbergensverhalten und selektive Offenlegung antreiben und Zyklen reduzierter Handlungsfähigkeit erzeugen. [[ai-anxiety-strategic-regulation-writing-2026|KI-Angst]] kann in strategische Regulation von KI als Lernressource transformiert werden. Diese verbinden SELs soziale Wahrnehmung und Selbststeuerung mit [[academic-integrity|akademischer Integrität]] und verantwortungsvoller KI-Nutzung.
 
-### Vertrauen und [[belonging|Zugehörigkeit]]
+### Vertrauen und Zugehörigkeit
 SEL stützt relationales Lernen und sozialen Zusammenhalt. [[finkelstein-principled-ai-education-2025|Principled AI education]] und [[ai-chatbot-collective-efficacy-collaborative-learning|KI-Chatbots für kollaboratives Lernen]] verbinden sich mit **Zugehörigkeit** und kollektiver Wirksamkeit – der geteilten Überzeugung in die Fähigkeit eines Teams, Aufgaben zu bewältigen. Das Premortem von Brookings betont, dass Überabhängigkeit von KI sozial-emotionales Wohlbefinden, Beziehungen zwischen Lehrkräften und Peers sowie [[privacy|Datenschutz]]/Sicherheit der Studierenden bedroht – Dimensionen von Zugehörigkeit und Verbundenheit. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Vertrauen zwischen Lehrkraft und Studierenden]] ist zentral dafür, ob KI als unterstützend wahrgenommen wird.
 
 Es gibt hier eine schärfere Kante der Zugehörigkeit: Empathie, die von KI gesucht wird, kann bestraft werden. [[shastry-gray-empathy-offloading-2026|Shastry und Gray (2026)]] ließen Teilnehmende über eine bedürftige Studierende lesen, die zu einem [[conversational-ai|Chatbot]], einer Freundin, einer Therapeutin oder zu niemandem ging. In der Chatbot-Bedingung berichteten Teilnehmende im Stillen die geringste Bereitschaft zum Empathie-Offloading, verwendeten dann aber die meisten Gleichgültigkeitswörter über diese Studierende und bewerteten sie als fremder und verzweifelter. Das Peer-Urteil über den Weg der KI-Suche verstärkt das oben dokumentierte Verbergen, weshalb Offenlegungsnormen in die SEL-Gestaltung gehören und nicht allein in die Integritätspolitik.
@@ -87,7 +91,7 @@ Es gibt hier eine schärfere Kante der Zugehörigkeit: Empathie, die von KI gesu
 ### Persistenz, Mindset und produktiver Kampf
 SEL überlappt sich mit der anstrengungsvollen Dimension des Lernens. [[framing-5-percent-problem-teachers-persistence|Framing the 5% problem]] identifiziert geringe [[student-support-and-success|studentische Persistenz]] als wiederkehrende Herausforderung in der Bildungstechnologie, geprägt von Motivation/Zustimmung, kognitiven Straßensperren, Resilienz unter Herausforderung und Verbindung. [[substitution-to-scaffolding-ai-harm-cycle-2026|Favero et al.]] warnen, dass KI, die für Anstrengung einspringt, genau die Kapazitäten erodiert, die Bildung aufbaut –, was sich an [[metacognition|Metakognition]] und dem Wert produktiven Kampfs gegenüber [[cognitive-offloading|Überabhängigkeit]] ausrichtet.
 
-## Implikationen für Lehrende und Instruktionsdesign
+## Implikationen für die Praxis
 
 - **SEL als erstklassiges Designziel behandeln, nicht als Zusatz.** Sozial-emotionale Kompetenzen in [[ai-literacy|KI-Kompetenz]]-Curricula integrieren (gemäß [[sec-ai-literacy-narrative-review-2026|Palmquist et al.]]), damit Studierende nicht nur *wie* lernen, KI zu nutzen, sondern *wann* und *warum* –, mit Aufmerksamkeit für ihre eigenen Emotionen, Anstrengung und Beziehungen.
 - **Für Selbstwirksamkeit und Handlungsfähigkeit gestalten.** Weil fähigkeitsbasierte KI-Kompetenz Abhängigkeit *erhöhen* kann, während [[self-efficacy|Selbstwirksamkeit]] und Anstrengungsregulation dagegen schützen, sollte Instruktion absichtlich Konfidenz und Selbststeuerung der Studierenden neben technischer Fähigkeit aufbauen – z. B. gescaffoldete Übung, Erfolge mit niedrigem Einsatz und Prompts, die von Studierenden verlangen, KI-Ausgabe zu verifizieren und sich zu eigen zu machen.

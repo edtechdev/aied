@@ -1,5 +1,10 @@
 ---
 title: "Theorie des geplanten Verhaltens"
+created: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_of: concepts/theory-of-planned-behavior
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -8,16 +13,15 @@ level: [higher ed, secondary]
 confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
-created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
-translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -43,11 +47,11 @@ Die Theorie des geplanten Verhaltens beantwortet diese Frage mit drei Überzeugu
 
 **Einstellung** ist die eigene Bewertung der Person, und in dieser Literatur ist sie meist der stärkste Prädiktor. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu und Kolleginnen und Kollegen (2026)]] fanden, dass Studierende, die die wahrheitsgemäße Deklaration von KI-Nutzung für etwas Gutes hielten, sie am wahrscheinlichsten beabsichtigten, vor sozialem Druck und gefühlter Kontrolle. Die praktische Lesart ist unglamourös: Wenn eine Offenlegungsregel als Falle erlebt wird, wird kein Durchsetzungsapparat Studierende dazu bringen, ihr folgen zu wollen.
 
-**Subjektive Norm** ist, was die Person glaubt, dass andere erwarten, und für schulpflichtige Studierende ist die Erwartung, die am weitesten reicht, oft die eines Erwachsenen. In [[zhang-ai-learning-tools-tpb-high-school-2026|Zhangs (2026) Befragung von Highschool-Studierenden]] sagte die Erwartung von Lehrkräften, [[parents-and-families|Eltern]] und Peers die Absicht stärker vorher als das Zutrauen der Studierenden in die eigene Fähigkeit. Ein Lehrerzimmer, das zu KI schweigt, oder ein Elternteil, der sie als Betrug behandelt, leistet also normative Arbeit, ob die Schule eine Richtlinie hat oder nicht.
+**Subjektive Norm** ist, was die Person glaubt, dass andere erwarten, und für schulpflichtige Studierende ist die Erwartung, die am weitesten reicht, oft die eines Erwachsenen. In [[zhang-ai-learning-tools-tpb-high-school-2026|Zhangs (2026) Befragung von Highschool-Studierenden]] sagte die Erwartung von Lehrkräften, [[parents-and-families|Eltern]] und Peers die Absicht stärker vorher als das Zutrauen der Studierenden in die eigene Fähigkeit. Ein Lehrerzimmer, das zu KI schweigt, oder ein Elternteil, der sie als [[academic-integrity|Betrug]] behandelt, leistet also normative Arbeit, ob die Schule eine Richtlinie hat oder nicht.
 
 **Wahrgenommene Verhaltenskontrolle** ist die Überzeugung, das Verhalten ausführen zu können — nicht die Fähigkeit selbst, sondern das Gefühl, die Fähigkeit und den Spielraum zu haben, sie zu nutzen. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves und Kolleginnen und Kollegen (2025)]] beschreiben die Nichtdeklaration als weitgehend absichtlich statt unwissend, getrieben von Angst vor Konsequenzen und von Zweifel, dass eine Deklaration fair behandelt würde. Studierende, die glauben, nicht sicher deklarieren zu können, werden nicht deklarieren, was sie auch über Ehrlichkeit im Abstrakten denken.
 
-Die Reihenfolge ist nicht fest. Eine Befragung von 560 indonesischen Universitätsstudierenden, die [[generative-ai|generative KI]] bereits nutzten, von [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana und Kolleginnen und Kollegen (2026)]], stellte die wahrgenommene Verhaltenskontrolle vor die Einstellung, ließ subjektive Normen ohne signifikante eigenständige Assoziation, sobald beide im Modell waren, und fand ethische Besorgnis die Absicht nur leicht beschneidend. Wo Studierende das Werkzeug haben und sich kompetent damit fühlen, trägt die Fähigkeit das Modell; in schulischen Settings, in denen ein Erwachsener Zugang und Erlaubnis kontrolliert, weitet sich der normative Pfad. Der Hebel, den eine Lehrkraft bewegen kann, ist daher oft der, der entscheidet, wer handeln darf.
+Die Reihenfolge ist nicht fest. Eine Befragung von 560 indonesischen [[higher-ed|Universitätsstudierenden]], die [[generative-ai|generative KI]] bereits nutzten, von [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana und Kolleginnen und Kollegen (2026)]], stellte die wahrgenommene Verhaltenskontrolle vor die Einstellung, ließ subjektive Normen ohne signifikante eigenständige Assoziation, sobald beide im Modell waren, und fand [[ethics|ethische]] Besorgnis die Absicht nur leicht beschneidend. Wo Studierende das Werkzeug haben und sich kompetent damit fühlen, trägt die Fähigkeit das Modell; in schulischen Settings, in denen ein Erwachsener Zugang und Erlaubnis kontrolliert, weitet sich der normative Pfad. Der Hebel, den eine Lehrkraft bewegen kann, ist daher oft der, der entscheidet, wer handeln darf.
 
 ## Wenn Absicht und Verhalten auseinandergehen
 
@@ -69,10 +73,10 @@ Die Theorie handelt von Verhalten, nicht von Lernen. Sie sagt nichts darüber, o
 
 Zwei Grenzen binden ihre Verwendung. Die meisten Tests sind querschnittlich und [[self-report-measures|selbstberichtet]], sie stellen also Assoziation statt Kausalität fest und können nicht zeigen, ob die Einstellung das Verhalten erzeugte oder umgekehrt. Und Absicht ist genau dort ein schlechter Stellvertreter für Handlung, wo Praktikerinnen und Praktiker am meisten darauf angewiesen sind: ängstliche Studierende, sanktionierte Studierende und Studierende, die fürchten, beurteilt zu werden, berichten alle Absichten, zu denen ihr Verhalten nicht passt.
 
-## Praktische Anleitung
+## Implikationen für die Praxis
 
 - **Diagnostizieren, bevor Sie ankündigen.** Wenn eine Richtlinie ignoriert wird, fragen Sie, ob Studierende die Handlung für sinnlos halten, erwarten, dass Peers und Personal sie missachten, oder zweifeln, dass sie ohne Strafe folgen können. Diese brauchen unterschiedliche Antworten.
-- **Die Norm sichtbar und erwachsen machen.** Da in den Highschool-Daten Erwachsenenerwartungen die Selbsteinschätzung der Fähigkeit überwogen, sollten Lehrkräfte ihre eigene Position im Unterricht nennen, statt Studierende sie voneinander ableiten zu lassen.
+- **Die Norm sichtbar und erwachsen machen.** Da in den [[secondary-education|Highschool-Daten]] Erwachsenenerwartungen die Selbsteinschätzung der Fähigkeit überwogen, sollten Lehrkräfte ihre eigene Position im Unterricht nennen, statt Studierende sie voneinander ableiten zu lassen.
 - **Offenlegung so gestalten, dass sie kein Geständnis ist.** Überzeugungen über faire Behandlung wogen schwerer als die Höhe der Strafe, und schwerere Strafen fielen mit schlechteren Einstellungen zusammen.
 - **Nutzung verfolgen, nicht Absicht.** Befragungen, die bei der Bereitschaft enden, überschätzen, was in der Aufgabe geschieht, besonders bei ängstlichen Studierenden.
 

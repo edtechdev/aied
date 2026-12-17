@@ -1,15 +1,17 @@
 ---
 title: Verteilte Kognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
+connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027]
 translation_of: concepts/distributed-cognition
-source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
+source_updated: "2026-12-15T17:05:00-05:00"
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -19,13 +21,15 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Verteilte Kognition** — die theoretische Perspektive, dass Kognition nicht auf einen einzelnen Geist beschränkt ist, sondern über Menschen, Werkzeuge, Artefakte und Umgebungen verteilt ist. In der [[research-methods-aied|Forschung]] zu KI in der Bildung ist dieser Rahmen zentral geworden, um [[human-ai-collaboration|Mensch-KI-Zusammenarbeit]] zu verstehen: Statt KI als neutrales Werkzeug zu betrachten, das eine ansonsten in sich geschlossene lernende Person unterstützt, behandelt verteilte Kognition Denken als etwas, das aus dem Zusammenspiel von Lernenden, KI-Systemen, Peers und ihrem gemeinsamen Kontext entsteht. Sie formt Fragen von [[agency|Handlungsfähigkeit der Lernenden]], Verantwortung und [[learning-gains|Lernergebnissen]] neu dahingehend, wie kognitive Arbeit über ein Mensch-KI-System verteilt wird.
+> **Verteilte Kognition** — die theoretische Perspektive, dass Kognition nicht auf einen einzelnen Geist beschränkt ist, sondern über Menschen, Werkzeuge, Artefakte und Umgebungen verteilt ist. In der [[research-methods-aied|Forschung]] zu KI in der Bildung ist dieser Rahmen zentral geworden, um [[human-ai-collaboration|Mensch-KI-Zusammenarbeit]] zu verstehen: Statt KI als neutrales Werkzeug zu betrachten, das eine ansonsten in sich geschlossene lernende Person unterstützt, behandelt verteilte Kognition Denken als etwas, das aus dem Zusammenspiel von [[learners|Lernenden]], KI-Systemen, Peers und ihrem gemeinsamen Kontext entsteht. Sie formt Fragen von [[agency|Handlungsfähigkeit der Lernenden]], Verantwortung und [[learning-gains|Lernergebnissen]] neu dahingehend, wie kognitive Arbeit über ein Mensch-KI-System verteilt wird.
 
 ## Fragen zum Nachdenken
 
@@ -49,10 +53,12 @@ Generative und interaktive KI-Systeme verteilen kognitive Arbeit auf Weisen um, 
 - **Die Spannung zwischen Effizienz und Regulation.** Empirische Arbeit zeigt einen Trade-off: Mensch-KI-Systeme, die Argumentation am effizientesten verteilen (z. B. durch delegiertes Schlussfolgern), erreichen höhere Aufgabenleistung, können aber das selbstregulatorische [[student-engagement|Engagement]] der Lernenden verringern.([[hao-human-ai-collaborative-problem-solving-cognition|Hao, 2026]]) Das ist das empirische Gesicht der Risiken [[cognitive-offloading|Kognitive Auslagerung]] und [[cognitive-offloading|Auslagerung]], die die Wissensdatenbank dokumentiert.
 - **Mediation in der Zusammenarbeit.** KI kann als *[[pedagogy|pädagogischer]] Mediator* wirken, der Interaktion, epistemische Sinnbildung und regulatorische Prozesse in [[collaborative-learning|kollaborativem Lernen]] orchestriert und Handlungsfähigkeit, Autorität und Verantwortung über menschliche und nicht-menschliche Akteure hinweg verteilt.([[niari-ai-pedagogical-mediator-collaborative-learning|Niari, 2026]])
 - **Zugangskonfiguration verteilt Kognition innerhalb der Gruppe.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] zeigen, dass *wie* ein Team GenAI teilt, die Verteilung der Kognition bestimmt: Synchrones Arbeiten an einer einzigen geteilten Schnittstelle erhält ein gemeinsames kognitives Modell (kollektive Prompts, geteiltes externes Gedächtnis), während asynchrone private Nutzung es fragmentiert, wobei Ergebnisse selektiv neu bezeichnet werden, bevor sie geteilt werden. GenAI fungiert damit sowohl als verteilter kognitiver Teilnehmer als auch als interaktiver kollaborativer Raum, dessen Durchlässigkeit gestaltet werden muss (geteilter Kontext fließt hinein, private Einsichten fließen nicht automatisch zurück).
-- **Auch Lehrkräfte erleben KI-dominante gegenüber komplementärer Verteilung.** Dieselbe Effizienz-Regulations-Logik gilt für die [[teacher-role|Lehrkraftseite]] der Unterrichtsgestaltung: [[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] fanden, dass Novizen-Lehrkräfte einen großen Anteil der kognitiven Last des Unterrichtsentwurfs an das KI-System delegieren (eine KI-dominante Verteilung, die Antworten weitgehend akzeptiert), während erfahrene, KI-kompetente Lehrkräfte eine komplementäre Verteilung erreichen, in der pädagogische Expertise und rechnerische Unterstützung der KI sich gegenseitig verstärken — und weil [[generative-ai|GenAI]] Informationen erzeugt und mitkonstruiert, statt sie bloß zu speichern, rahmen sie dies als *partizipative geteilte Kognition*, nicht als bloße Werkzeugnutzung.
+- **Auch Lehrkräfte erleben KI-dominante gegenüber komplementärer Verteilung.** Dieselbe Effizienz-Regulations-Logik gilt für die [[teacher-role|Lehrkraftseite]] der Unterrichtsgestaltung: [[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] fanden, dass Novizen-Lehrkräfte einen großen Anteil der [[cognitive-load-theory|kognitiven Last]] des Unterrichtsentwurfs an das KI-System delegieren (eine KI-dominante Verteilung, die Antworten weitgehend akzeptiert), während erfahrene, KI-kompetente Lehrkräfte eine komplementäre Verteilung erreichen, in der pädagogische Expertise und rechnerische Unterstützung der KI sich gegenseitig verstärken — und weil [[generative-ai|GenAI]] Informationen erzeugt und mitkonstruiert, statt sie bloß zu speichern, rahmen sie dies als *partizipative geteilte Kognition*, nicht als bloße Werkzeugnutzung.
 - **Interaktionstypen, nicht Ergebnisse, als Einheit.** [[cognitive-distribution-student-genai-interaction-2026|Willcox, Lane and Arikan (2026)]] bauten den **Cognitive Distribution Framework** aus 53 Protokollen [[self-directed-learning|selbstgesteuerter]] ChatGPT-Nutzung auf: fünf Interaktionstypen (extension, outsourcing, alignment, transformation, decoupling) und vier Nutzendenrollen, sodass dieselbe Person in einem Austausch auslagern und im nächsten mitdenken kann.
-- **Transaktives Gedächtnis gibt der Verteilung einen gemessenen Mechanismus.** Unter 891 College-Studierenden in den Vereinigten Staaten und der Türkei sagte weder die selbst eingeschätzte Denkfähigkeit noch das Vertrauen in die KI-Partnerschaft [[critical-thinking|kritisches Denken]] direkt vorher. Beide wirkten über angesammelte GenAI-Erfahrung, die nur über Spezialisierung und Arbeitsteilung (b = 0,636) und reflexive Transformation der Ausgabe (b = 0,367) zählte ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Jene beiden Mediatoren sagten dann kritisches Denken vorher (b = 0,230 und 0,175), ohne dass ein direkter Pfad übrig blieb, sodass das, womit ein Mensch-KI-System denkt, die Anordnung der Arbeit ist, nicht die Menge der Nutzung.
-- **Erweiterte Kognition als Designentscheidung, nicht als Werkzeugeigenschaft.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa und Duarte Arias (2026)]] argumentieren, generative KI sei standardmäßig substitutiv, weil sie die kognitive Aufgabe ausführt, doch dasselbe System werde komplementär, wenn es einen Entwurf kritisiert oder Feedback liefert, das die lernende Person bewerten muss. Ihr Extended-Mind-Rahmen macht das Artefakt plus seine Nutzung zur Analyseebene, was die normative Version der Verteilungsfrage dieser Seite ist.
+- **Transaktives Gedächtnis gibt der Verteilung einen gemessenen Mechanismus.** Unter 891 [[higher-ed|College-Studierenden]] in den Vereinigten Staaten und der Türkei sagte weder die selbst eingeschätzte Denkfähigkeit noch das Vertrauen in die KI-Partnerschaft [[critical-thinking|kritisches Denken]] direkt vorher. Beide wirkten über angesammelte GenAI-Erfahrung, die nur über Spezialisierung und Arbeitsteilung (b = 0,636) und reflexive Transformation der Ausgabe (b = 0,367) zählte ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Jene beiden Mediatoren sagten dann kritisches Denken vorher (b = 0,230 und 0,175), ohne dass ein direkter Pfad übrig blieb, sodass das, womit ein Mensch-KI-System denkt, die Anordnung der Arbeit ist, nicht die Menge der Nutzung.
+- **Erweiterte Kognition als Designentscheidung, nicht als Werkzeugeigenschaft.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa und Duarte Arias (2026)]] argumentieren, generative KI sei standardmäßig substitutiv, weil sie die kognitive Aufgabe ausführt, doch dasselbe System werde komplementär, wenn es einen Entwurf kritisiert oder [[feedback|Feedback]] liefert, das die lernende Person bewerten muss. Ihr Extended-Mind-Rahmen macht das Artefakt plus seine Nutzung zur Analyseebene, was die normative Version der Verteilungsfrage dieser Seite ist.
+
+**LLMs als Grenzfall des erweiterten Geistes.** [[grechkosei-cognitive-offloading-llms-2027|Grechkosei (2027)]] argumentiert, dass LLMs die Bedingungen der Verfügbarkeit, des Zugriffs und der Billigung einer erweiterten kognitiven Ressource erfüllen, aber von Clark und Chalmers' Notizbuch abweichen: Ihr Inhalt wird bei der Abfrage erzeugt statt vorab gebilligt, und sie können den Schlussfolgerungsschritt selbst ausführen. Ob das LLMs zu einem qualitativen Bruch oder zu einer weiteren gekoppelten Ressource macht, bleibt eine Interpretationsfrage; die Arbeit behandelt Ersetzungsnutzungen, bei denen die Aufgabe abgegeben wird, als den schärferen Test des eigenen Denkens der nutzenden Person.
 
 ## Verteilte Kognition und verwandte Perspektiven
 
@@ -65,7 +71,7 @@ Die Wissensdatenbank behandelt verteilte Kognition neben ihren benachbarten theo
 
 ## Wessen Kognition? Das Problem der Analyseebene
 
-[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] treibt diese Frage nach der Analyseebene härter voran als die meisten Arbeiten dieser Tradition. Seine Behauptung ist, dass Literalität kein individueller Besitz ist, sondern etwas, das mit Materialien und Maschinen vollzogen wird, was die einzelne lernende Person zur falschen Analyseebene macht. Ein auf die Person zentriertes Kompetenzrahmenwerk kann daher infrastrukturelle oder nichtmenschliche Beiträge nicht erfassen, sodass das Feld Verteilung immer wieder benennt und sie dann auf die lernende Person zurück auflöst. Die Gerechtigkeitskante ist sein Schwierigkeitsargument: Reflexivität hängt von gelebter Erfahrung und Machtverhältnissen ab, sodass Studierende, deren Sprach- oder Schreibpraktiken am weitesten von der kodierten Norm entfernt liegen, die höchsten Kosten tragen. Das Argument ist theoretisch und berichtet keinen Datensatz, und seine Designorientierungen bleiben ungetestete Vorschläge.
+[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] treibt diese Frage nach der Analyseebene härter voran als die meisten Arbeiten dieser Tradition. Seine Behauptung ist, dass Literalität kein individueller Besitz ist, sondern etwas, das mit Materialien und Maschinen vollzogen wird, was die einzelne lernende Person zur falschen Analyseebene macht. Ein auf die Person zentriertes Kompetenzrahmenwerk kann daher infrastrukturelle oder nichtmenschliche Beiträge nicht erfassen, sodass das Feld Verteilung immer wieder benennt und sie dann auf die lernende Person zurück auflöst. Die [[equity-in-ai-education|Gerechtigkeits]]kante ist sein Schwierigkeitsargument: Reflexivität hängt von gelebter Erfahrung und Machtverhältnissen ab, sodass Studierende, deren Sprach- oder Schreibpraktiken am weitesten von der kodierten Norm entfernt liegen, die höchsten Kosten tragen. Das Argument ist theoretisch und berichtet keinen Datensatz, und seine Designorientierungen bleiben ungetestete Vorschläge.
 
 ## Warum sie für KI-Gestaltung und Evaluation wichtig ist
 
@@ -74,6 +80,20 @@ Verteilte Kognition bietet sowohl eine Gestaltungs- als auch eine Evaluationslin
 Fowlin et al. (2026) operationalisieren diese Verteilung als zweiphasige Abfolge: Baue zuerst Kernkompetenzen ohne KI auf, führe dann KI als kognitiven Partner ein, dessen Vorschläge Studierende kritisch evaluieren, um automatisierungsbedingten [[deskilling|Kompetenzverlust]] (Deskilling) zu verhindern ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Internalisierte gegenüber verteilter Meisterschaft.** Der Cognitive-Commons-Rahmen ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) unterscheidet Internalized Mastery (tiefes Domänenwissen in individuellen Köpfen) von Distributed Mastery (das Orchestrieren von Mensch-KI-Systemen) und argumentiert, Letzteres hänge über eine „Validation Tether“ von Ersterem ab: wirksame Überwachung verteilter/KI-Systeme setzt die internalisierte Expertise voraus, die diese Systeme möglicherweise untergraben. Das verschärft die Gestaltungsfrage von DCog — die Verteilung der Kognition darf nicht auf Kosten der Expertise gehen, die sie validiert.
+
+## Implikationen für die Praxis
+
+- Instruktionsdesignende können wählen, ob KI die Aufgabe ausführt oder den Entwurf einer lernenden Person kritisiert, weil die Standardkonfiguration Kognition substituiert statt sie zu ergänzen.
+
+- Lehrende können Teams synchron an einer gemeinsamen Schnittstelle arbeiten lassen, wenn ein gemeinsames kognitives Modell zählt, und ausdrücklich klären, welche Beiträge privat bleiben.
+
+- Programmleitungen können eine Abfolge verlangen, in der Kernkompetenz zuerst ohne KI aufgebaut wird, bevor das Werkzeug als Partner eintritt, dessen Vorschläge bewertet werden.
+
+- Assessment-Designende können Interaktionsprotokolle und die Arbeitsteilung prüfen statt das Nutzungsvolumen, damit Spezialisierung und reflexive Transformation die Evidenz tragen.
+
+- Hochschuldidaktische Entwicklerinnen und Entwickler können Lehrkräften helfen, vom Delegieren des größten Teils des Instruktionsdesigns an das System zu einer komplementären Verteilung überzugehen, die ihre pädagogische Expertise und die rechnerische Unterstützung der KI gemeinsam nutzt.
+
+- Forschende können die Form verteilter Arbeit in jedem Austausch kodieren, etwa Extension, Outsourcing oder Transformation, statt Werkzeugnutzung als ein einziges Verhalten zu behandeln.
 
 ## Verbreitete Fehlvorstellungen
 

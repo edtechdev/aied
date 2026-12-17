@@ -1,7 +1,7 @@
 ---
 title: Theorien und Rahmenwerke
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,10 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026]
 ---
@@ -47,13 +51,13 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 ## Einführung
 
-Jeder KI-Tutor, jedes Feedbacksystem und jedes Dashboard bettet Annahmen darüber ein, wie Menschen lernen, ob die Gestaltenden sie aussprechen oder nicht. Diese Seite sammelt die Theorien, Rahmenwerke und Modelle, aus denen jene Annahmen stammen, lose geordnet danach, wie viel der gegenwärtigen Forschungsliteratur auf ihnen ruht, und sagt kurz, wofür jede taugt. Die Unterschiede zwischen den drei Labels sind real, aber gering, und sie werden am Ende zusammengefasst statt als Gegenstand behandelt. Was praktisch zählt, ist, auf welcher Linse eine Behauptung ruht, und ob jene Linse die Behauptung stützen kann.
+Jeder KI-Tutor, jedes [[feedback|Feedback]]-System und jedes Dashboard bettet Annahmen darüber ein, wie Menschen lernen, ob die Gestaltenden sie aussprechen oder nicht. Diese Seite sammelt die Theorien, Rahmenwerke und Modelle, aus denen jene Annahmen stammen, lose geordnet danach, wie viel der gegenwärtigen Forschungsliteratur auf ihnen ruht, und sagt kurz, wofür jede taugt. Die Unterschiede zwischen den drei Labels sind real, aber gering, und sie werden am Ende zusammengefasst statt als Gegenstand behandelt. Was praktisch zählt, ist, auf welcher Linse eine Behauptung ruht, und ob jene Linse die Behauptung stützen kann.
 
 ## Lerntheorien, die die Literatur anwendet
 
 Diese erklären Mechanismen: sie benennen die Teile, die die Arbeit tun, und sagen vorher, was folgt, wenn jene Teile sich verändern. In der KI-Literatur sind sie meist aus der Psychologie und den [[learning-sciences|Lernwissenschaften]] geborgt und als interpretative Rahmen rund um ein neues Werkzeug genutzt.
 
-- **[[learning-theories|Lerntheorien (Überblick)]]** — die Familie als Ganzes, einschließlich der klassischen Pole [[behaviorism|Behaviorismus]] und [[constructivist|Konstruktivismus]] und der Lücke „Konstruktivismus dem Namen nach, Behaviorismus in der Praxis", die in KI-Umsetzungen wiederkehrt. Konnektivismus und kognitive Lasttheorie sind hier auch abgedeckt.
+- **[[learning-theories|Lerntheorien (Überblick)]]** — die Familie als Ganzes, einschließlich der klassischen Pole [[behaviorism|Behaviorismus]] und [[constructivist|Konstruktivismus]] und der Lücke „Konstruktivismus dem Namen nach, Behaviorismus in der Praxis", die in KI-Umsetzungen wiederkehrt. Konnektivismus und [[cognitive-load-theory|kognitive Lasttheorie]] sind hier auch abgedeckt.
 - **[[constructivist|Konstruktivismus]]** — Lernen als aktive Wissenskonstruktion. Er untermauert [[project-based-learning|projektbasierte]] Arbeit, dialogbasiertes [[intelligent-tutoring|KI-Tutoring]], und die Kritik, dass Drill-and-Feedback-Systeme ihre eigene erklärte Pädagogik verletzen.
 - **[[sociocultural-learning|Soziokulturelle Theorie]]** — Lernen als durch Werkzeuge und soziale Interaktion vermittelt, weshalb KI als vermittelndes Artefakt statt als bloße Hilfe theorisiert wird.
 - **[[mindset|Denkweise]] und [[belonging|Zugehörigkeit]]** — zwei Überzeugungen über sich selbst, die Durchhaltevermögen erklären: ob Fähigkeit als entwickelbar gilt und ob die lernende Person als Mitglied der Gruppe zählt, deren Wissen angeboten wird. Keine von beiden ist eine Eigenschaft eines Werkzeugs, daher gelten beide unabhängig von der verwendeten Technologie.
@@ -70,7 +74,7 @@ Diese erklären Mechanismen: sie benennen die Teile, die die Arbeit tun, und sag
 
 - **[[self-regulated-learning|Selbstreguliertes Lernen]]** — das eigene Lernen planen, überwachen und bewerten. Das Arbeitspferd-Konstrukt für die Frage, ob KI-Unterstützung die Phasen erreicht, die zählen, oder nur Ausführung.
 - **[[metacognition|Metakognition]]** — über das eigene Denken nachdenken, und das Konstrukt, das am häufigsten benannt wird, wenn KI beschuldigt wird, das Denken für Studierende zu tun.
-- **[[motivation|Motivation]]** — warum Lernende sich engagieren, und das Konstrukt, das Engagement von Lernen in KI-Studien trennt.
+- **[[motivation|Motivation]]** — warum [[learners|Lernende]] sich engagieren, und das Konstrukt, das Engagement von Lernen in KI-Studien trennt.
 - **[[self-efficacy|Selbstwirksamkeit]]** — Glaube an die eigene Fähigkeit, verschieden von Kompetenz, und ein häufiger Mediator zwischen KI-Nutzung und Ergebnissen.
 - **[[agency|Handlungsfähigkeit]]** — wer die Arbeit steuert: das Konstrukt hinter der Kontrolle-gegen-Autonomie-Spannung des Felds, und hinter dem delegierte-Handlungsfähigkeit-Mechanismus in der neuesten Theorie.
 - **[[desirable-difficulties|Wünschenswerte Schwierigkeiten]]**, **[[retrieval-spacing-interleaving|Abruf, Spacing und Interleaving]]** und **[[refutation-text|Refutationstexte]]** — Befunde, die Reibung pädagogisch wertvoll machen, angewandt auf Entscheidungen darüber, wie viel eine KI tun sollte.
@@ -121,7 +125,7 @@ Die Wörter werden in der Literatur lose genutzt, und der Unterschied ist einen 
 
 Zwei benachbarte Seiten handeln absichtsvoll von etwas anderem. [[philosophy-of-ai-in-education|Philosophie der KI in der Bildung]] stellt normative und konzeptuelle Fragen —, wozu Bildung *da ist*, ob eine Maschine lehren kann —, und sagt keine Effektstärken vorher; eine Studie kann philosophisch naiv und theoretisch solide sein, oder umgekehrt. [[theory-development-aied|Theorieentwicklung]] ist die Meta-Aktivität des Bauens, Borgens und Revidierens von Theorie, einschließlich der stehenden Kritik, dass viel [[ai-education|AIED]]-Arbeit bestehende Theorie anwendet, statt sie zu testen. Diese Seite ist das Inventar; Theorieentwicklung handelt davon, das Inventar zu produzieren und zu revidieren. [[learning-environments-as-systems|Lernumgebungen als Systeme]] ist eine dritte Nachbarin. Es ist keine Lerntheorie und sagt keine Effektstärken vorher, sondern eine Haltung zur Analyseeinheit: Eine Lernumgebung ist ein mehrstufiges System, dessen Teile interagieren, sodass die Ebene, die eine Studie misst, eine theoretische Entscheidung ist und keine Stichprobenbequemlichkeit.
 
-## Eine Linse wählen, wenn die Frage praktisch ist
+## Implikationen für die Praxis
 
 - **Lehrende**, die von einem Problem ausgehen, können rückwärts arbeiten: wenn Lernende sich nicht engagieren, benennen [[icap-framework|ICAP]] und [[self-determination-theory|SDT]] verschiedene Ursachen und legen verschiedene Lösungen nahe; wenn die Frage ist, ob ein Werkzeug überhaupt übernommen wird, stellen [[technology-acceptance-model|Adoptionsmodelle]] und [[samr-model|SAMR]] verschiedene Fragen darüber.
 - **Lerndesignende** bekommen am meisten aus den Designrahmen — [[universal-design-for-learning|UDL]], [[learning-design|Lerndesign]] und [[scaffolding|Scaffolding]] —, gepaart mit einer Theorie, die vorhersagt, was geschieht, wenn das Gerüst entfernt wird.
@@ -131,6 +135,8 @@ Zwei benachbarte Seiten handeln absichtsvoll von etwas anderem. [[philosophy-of-
 ## Was Rahmenwerke nicht können
 
 Rahmenwerke sind keine Evidenz. Sie sind meist aus Vor-LLM-Kontexten geborgt und von demjenigen lokalisiert, der sie anwendet, sie können als Branding funktionieren, und Stadienmodelle laden zu Kontrollkästchen-Übernahme ein, die Bewegung durch Ebenen statt Lernen berichtet. Behauptungen, die auf einem Rahmenwerk ruhen, sollten neben [[limitations-in-aied-research|den übergreifenden Grenzen des Felds]], der [[assessment-validity|Validität]] dessen, was das Ergebnis maß, und den bekannten Grenzen von [[self-report-measures|Selbstauskunft]] gelesen werden.
+
+**Rahmenwerke übersetzen sich nicht von selbst in Aufgaben.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson et al. (2026)]] kodierten 33 [[higher-ed|Hochschul]]-[[assessment|Assessment]]-Designs gegen Australiens nationales KI-Assessment-Rahmenwerk und fanden, dass sich die Ausrichtung dort bündelte, wo Anforderungen mit vertrauten Aufgabenroutinen übereinstimmten, und fast verschwand, wo portable Begriffe lokale Interpretation oder Programmzuständigkeit brauchten. Sie fordern ausgearbeitete Übersetzungen, nicht engere Definitionen.
 
 Mechanismus-zu-Theorie-Ausrichtung kann dennoch entscheidend sein: eine thematische Synthese von 55 KI-unterstützten Studien zu [[game-based-learning|Spielbasiertem Lernen]] fand, dass Wirksamkeit davon abhing, ob der KI-Mechanismus die Pädagogik umsetzte, der er dienen sollte, statt von algorithmischer Ausgefeiltheit ([[ai-game-based-learning-systematic-review-2026|Kaşarcı und Yurt (2026)]]).
 

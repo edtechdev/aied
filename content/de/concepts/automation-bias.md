@@ -1,7 +1,7 @@
 ---
 title: Automatisierungsbias
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -30,11 +30,17 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
+
+> **Automatisierungsbias** — ein Muster, bei dem Menschen einer automatisierten Empfehlung mehr vertrauen als dem eigenen Urteil und es versäumen, sie an der verfügbaren Evidenz zu prüfen. Es betrifft die menschliche Seite automatisierter Entscheidungen, besonders dort, wo jemand das Ergebnis prüfen soll.
 
 > **Synthese:** Automatisierungsbias ist der menschliche Fehlermodus, der eine KI-gestützte Entscheidung falsch macht, selbst wenn das System richtig liegt. Menschen akzeptieren eine automatisierte Empfehlung, die sie hinterfragt hätten, wären sie selbst zu derselben Schlussfolgerung gelangt, und sie hören auf, nach den Belegen zu suchen, die ihr widersprochen hätten. In der Bildung sind die entscheidenden Urteile bereits an mehreren Stellen automatisiert – Scores, Bereitschaftsmarkierungen, Aufsichtsurteile, Ground-Truth-Labels, Hinweise –, sodass der Bias an dem hängt, der die Ausgabe absegnet. Der Korpus behandelt ihn weniger als Persönlichkeitsmerkmal denn als Eigenschaft eines Arbeitsablaufs: Er erscheint dort, wo Verifikation optional ist, wo die Ausgabe flüssig ist und wo die prüfende Person einen Preis dafür zahlt, zu zweifeln.
 
@@ -104,11 +110,11 @@ Das Konzept gelangt über die Annotation in die Forschungspipeline. [[ground-tru
 
 Für Lernende dreht sich der Mechanismus darum, wem das Denken zugeschrieben wird. [[polished-artifacts-fragile-engagement-2026|Die CSCL-Analyse polierter Artefakte (2026)]] verankert ihren sozial-kognitiven Strang im Automation Bias — der KI wird eine größere epistemische Kompetenz zugeschrieben, als die Situation rechtfertigt — und verbindet ihn mit einem zweiten Strang, in dem polierte externe Produkte ein Gefühl von Abgeschlossenheit erzeugen. [[page-cognitive-partnership-cycle-human-ai-2026|Der Zyklus der kognitiven Partnerschaft (2026)]] zählt Automation Bias zu vier Fehlermodi, die Iteration an die Stelle des Denkens treten lassen, neben [[cognitive-offloading|Offloading]], der Illusion des Verstehens und rekursiver Fehlerverstärkung. [[eight-mode-ai-engagement-typology-2026|Die Engagement-Typologie (2026)]] behandelt ihn als einen Modus unter acht: das Modell zu fragen, was die Literatur sagt, ist ein Oracle-Zug, dessen charakteristisches Risiko darin besteht, die Antwort zu übernehmen.
 
-Zwei Beiträge argumentieren, dass das Gegengewicht eine Haltung und keine Regel ist. [[assessing-student-drive-framework-2025|Das Drive-Framework (2025)]] schlägt aktive [[agency|menschliche Handlungsfähigkeit]] als kognitive Absicherung gegen Automation Bias und gegen die [[deskilling|Dequalifizierung]] vor, die auf das Auslagern von Aufgaben folgt. [[sun-llm-nursing-education-professional-identity-2026|Der Übersichtsartikel zur Pflegeausbildung (2026)]] liest 489 Studien aus 47 Ländern durch die Linse von Benners Modell des Fertigkeitserwerbs, der Cognitive Load Theory, dem Automation Bias und Wengers Identitätsformation und kommt zu dem Schluss, dass dasselbe Werkzeug hilft oder schadet — je nachdem, ob es Arbeit ersetzt, die für die Kompetenz nebensächlich ist, oder Arbeit, die sie überhaupt erst konstituiert.
+Zwei Beiträge argumentieren, dass das Gegengewicht eine Haltung und keine Regel ist. [[assessing-student-drive-framework-2025|Das Drive-Framework (2025)]] schlägt aktive [[agency|menschliche Handlungsfähigkeit]] als kognitive Absicherung gegen Automation Bias und gegen die [[deskilling|Dequalifizierung]] vor, die auf das Auslagern von Aufgaben folgt. [[sun-llm-nursing-education-professional-identity-2026|Der Übersichtsartikel zur Pflegeausbildung (2026)]] liest 489 Studien aus 47 Ländern durch die Linse von Benners Modell des Fertigkeitserwerbs, der [[cognitive-load-theory|Cognitive Load Theory]], dem Automation Bias und Wengers Identitätsformation und kommt zu dem Schluss, dass dasselbe Werkzeug hilft oder schadet — je nachdem, ob es Arbeit ersetzt, die für die Kompetenz nebensächlich ist, oder Arbeit, die sie überhaupt erst konstituiert.
 
 ### Wenn der Bias als Risiko benannt statt gemessen wird
 
-Ein großer Teil der Literatur führt Automation Bias in einem Bedrohungsmodell auf, ohne ihn zu testen, und der Unterschied ist entscheidend dafür, wie viel Gewicht das Konzept tragen kann. [[ahmadfard-interactive-oer-review-2026|Die interaktive OER-Review (2026)]] zählt ihn zu den wiederkehrenden Risiken, die die Handlungsfähigkeit von Lernenden und Lehrenden untergraben, und führt ihn auf, statt ihn zu messen. [[alshahrani-health-sciences-ai-use-2026|Die gesundheitswissenschaftliche Umfrage (2026)]] deutet die [[ethics|ethischen]] Bedenken von 310 Studierenden als Argument für eine [[professional-training|Berufsausbildung]], die Automation Bias ausdrücklich behandelt. [[ai-literacy-legal-translation-2026|Die Studie zur juristischen Übersetzung (2026)]] fordert, Post-Editing und Verifikation als benotete Fähigkeiten zu lehren, und nennt den Druck durch Automation Bias und Qualitätsillusion, der es leicht macht, Übersetzungsfehler zu übersehen. [[morales-cevallos-ai-forensic-science-education-2026|Die Review zur Forensik (2026)]] findet Automation Bias in ihren eingeschlossenen Studien dokumentiert und schlägt fallbasierte Übungen vor, die auf berichteten Fehlern aufbauen. [[rana-genai-design-thinking-2025|Die Design-Thinking-Studie (2025)]] macht daraus eine Designanforderung: [[scaffolding|Gerüste]], die menschliches Urteilsvermögen ins Zentrum rücken und sowohl der Auslagerung als auch dem Automation Bias entgegenwirken.
+Ein großer Teil der Literatur führt Automation Bias in einem Bedrohungsmodell auf, ohne ihn zu testen, und der Unterschied ist entscheidend dafür, wie viel Gewicht das Konzept tragen kann. [[ahmadfard-interactive-oer-review-2026|Die interaktive OER-Review (2026)]] zählt ihn zu den wiederkehrenden Risiken, die die Handlungsfähigkeit von [[learners|Lernenden]] und Lehrenden untergraben, und führt ihn auf, statt ihn zu messen. [[alshahrani-health-sciences-ai-use-2026|Die gesundheitswissenschaftliche Umfrage (2026)]] deutet die [[ethics|ethischen]] Bedenken von 310 Studierenden als Argument für eine [[professional-training|Berufsausbildung]], die Automation Bias ausdrücklich behandelt. [[ai-literacy-legal-translation-2026|Die Studie zur juristischen Übersetzung (2026)]] fordert, Post-Editing und Verifikation als benotete Fähigkeiten zu lehren, und nennt den Druck durch Automation Bias und Qualitätsillusion, der es leicht macht, Übersetzungsfehler zu übersehen. [[morales-cevallos-ai-forensic-science-education-2026|Die Review zur Forensik (2026)]] findet Automation Bias in ihren eingeschlossenen Studien dokumentiert und schlägt fallbasierte Übungen vor, die auf berichteten Fehlern aufbauen. [[rana-genai-design-thinking-2025|Die Design-Thinking-Studie (2025)]] macht daraus eine Designanforderung: [[scaffolding|Gerüste]], die menschliches Urteilsvermögen ins Zentrum rücken und sowohl der Auslagerung als auch dem Automation Bias entgegenwirken.
 
 Ein anderer Bias liegt in der Ausgabe statt beim Nutzer. In Esmeraldas, Ecuador, beschrieben 90 Bildungs- und Gemeinschaftsakteure, wie Bildwerkzeuge den Hautton, die Haarstruktur und die Gesichtszüge afro-ecuadorianischer Teilnehmender veränderten; eine Person nannte es „eine Form von Rassismus, auch wenn sie digital ist“ — repräsentationaler Schaden, den keine Genauigkeitsmetrik erfasst ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
@@ -139,5 +145,5 @@ Ein Experiment in der Zahnmedizinausbildung variierte nur das Quellenetikett ide
 - **„Er zählt nur, wenn die KI falsch liegt."** Er wirkt am saubersten, wenn die KI richtig liegt und der Mensch aufhört zu prüfen; die Mechanismen der Feldarbeit brauchen keine falsche Ausgabe.
 - **„Er ist dasselbe wie niedriges oder hohes Vertrauen."** Kalibrierung ist ein Zustand; Automatisierungsbias ist der Fehler, den ein fehlkalibrierter Arbeitsablauf erlaubt. Zu geringes Vertrauen erzeugt seinen eigenen Fehler – gute Empfehlungen abzulehnen.
 - **„Ein Mensch in der Schleife behebt das."** Die Schleife ist nur so gut wie die Gelegenheit einzugreifen, und die Scoring-Studien haben Verankerung nicht gemessen.
-- **„Es ist ein Studierendenproblem."** Lehrkräfte, Raterinnen, Annotatoren und Administratorinnen sind die Absegnenden in jedem Design, das der Korpus beschreibt.
+- **„Es ist ein Studierendenproblem."** Lehrkräfte, Raterinnen, Annotatoren und [[administrator|Administratorinnen]] sind die Absegnenden in jedem Design, das der Korpus beschreibt.
 - **„Es ist ein Charakterfehler, den bessere Schulung entfernt."** Schulung hilft, aber dieselbe Person verhält sich anders, je nachdem, ob Verifikation billig ist, ob die Ausgabe flüssig ist und ob Widerspruch etwas kostet.

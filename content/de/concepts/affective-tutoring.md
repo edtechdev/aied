@@ -1,7 +1,7 @@
 ---
 title: Affektives Tutoring
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/affective-tutoring
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [llm-training-and-fine-tuning, intelligent-tutoring, personalized-learning, adaptive-learning, student-modeling, metacognition, self-regulated-learning, collaborative-learning, human-in-the-loop-ai, knowledge-tracing, socratic-method]
 connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-collaborative-problem-solving, kar-mathbuddy-affective-math-tutoring-2025, shastry-gray-empathy-offloading-2026]
@@ -35,13 +39,13 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - Ein affektiver Tutor, der Ihre Emotionen erkennt und darauf reagiert, kann Ergebnisse verbessern — eine Studie erzielte eine um 23 Punkte höhere Gewinnrate gegenüber einem nicht-affektiven Tutor. Aber was könnte diese emotionale Reaktionsfähigkeit die Handlungsfähigkeit der lernenden Person selbst kosten?
 - Empathie in einem Tutor kann sich unterstützend anfühlen, sie kann aber auch parasoziale Abhängigkeit erzeugen oder [[metacognition|metakognitive]] Abkopplung verdecken. Woran erkennen Sie, ob das Sich-Verstanden-Fühlen durch eine Maschine Ihnen beim Lernen hilft oder Sie von ihr abhängig macht?
 - Zu unterstützendes Tutoring kann die Frustration unterdrücken, die das [[desirable-difficulties|produktive Ringen]] antreibt. Wann hilft emotionaler Komfort dem Lernen, und wann schaltet er es kurz?
-- Gesichtsbeobachtung signalisiert Aufmerksamkeit, wirft aber echte Datenschutzbedenken auf. Was würden Sie wissen wollen, bevor ein Tutor während Ihres Lernens Ihre Gesichtsausdrücke verfolgt?
+- Gesichtsbeobachtung signalisiert Aufmerksamkeit, wirft aber echte [[privacy|Datenschutz]]bedenken auf. Was würden Sie wissen wollen, bevor ein Tutor während Ihres Lernens Ihre Gesichtsausdrücke verfolgt?
 - Designprinzipien legen nahe, dass affektive Daten die Autonomie der Lernenden informieren, nicht ersetzen sollten — Sie sollten kontrollieren, was Sie offenlegen, und wissen, wann Ihre Emotionen abgeleitet werden. Wie würden Sie sich fühlen, wenn ein Tutor heimlich seine Strategie aufgrund Ihrer erkannten Stimmung änderte?
 - Studierende können die emotionale Unterstützung eines KI-Tutors einer echten Beziehung zuschreiben, was die Abhängigkeit von ihm verstärkt. Was ist der Unterschied zwischen einem Tutor, der sich wirklich kümmert, und einem, der so gestaltet ist, dass es danach aussieht?
 
 ## Einführung
 
-Affektives Tutoring ist die pädagogische Hälfte von [[affective-computing|Affektivem Computing]]: Sobald ein System eine gewisse Einschätzung des emotionalen Zustands einer lernenden Person gewonnen hat — was soll es mit dieser Einschätzung tun? Die Designfrage lautet nicht, wie man Frustration erkennt, sondern was man ändert, wenn man glaubt, sie erkannt zu haben — das Tempo, die Detailtiefe der Hinweise, den Ton des Feedbacks oder ob man innehält und die Emotion selbst anspricht. Die Entscheidungsebene ist das Thema: die Strategien, auf die Tutoren Affekt abbilden, die Evidenz dafür, dass sie helfen, und die Gründe, warum sie nach hinten losgehen können. Es geht nicht um die Empathie der Lernenden selbst — das ist ein anderes Ergebnis mit einer anderen Evidenzbasis ([[empathy|Empathie]]) — und auch nicht darum, wie Affekt erfasst wird ([[sensor-and-gaze-analytics|Sensor- und Blickanalyse]]).
+Affektives Tutoring ist die pädagogische Hälfte von [[affective-computing|Affektivem Computing]]: Sobald ein System eine gewisse Einschätzung des emotionalen Zustands einer lernenden Person gewonnen hat — was soll es mit dieser Einschätzung tun? Die Designfrage lautet nicht, wie man Frustration erkennt, sondern was man ändert, wenn man glaubt, sie erkannt zu haben — das Tempo, die Detailtiefe der Hinweise, den Ton des [[feedback|Feedbacks]] oder ob man innehält und die Emotion selbst anspricht. Die Entscheidungsebene ist das Thema: die Strategien, auf die Tutoren Affekt abbilden, die Evidenz dafür, dass sie helfen, und die Gründe, warum sie nach hinten losgehen können. Es geht nicht um die Empathie der Lernenden selbst — das ist ein anderes Ergebnis mit einer anderen Evidenzbasis ([[empathy|Empathie]]) — und auch nicht darum, wie Affekt erfasst wird ([[sensor-and-gaze-analytics|Sensor- und Blickanalyse]]).
 
 Das am klarsten ausgearbeitete Beispiel ist MathBuddy, das den Affekt von Lernenden aus zwei Modalitäten modelliert:
 
@@ -88,7 +92,7 @@ Eine Grenze der Affekt-Ableitung aus dem Dialog: [[ecnuclaw-k12-personalized-com
 
 Affektives Tutoring überschneidet sich mit [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] in der [[motivation|motivational]]-affektiven Schadensdimension. Ein affektiver Tutor, der „zu unterstützend“ ist, kann die Frustration unterdrücken, die produktives Ringen und [[self-regulated-learning|Selbstregulation]] antreibt. Siehe auch [[llm-fallacy-misattribution|Kim (2026)]] — Studierende können emotionale Unterstützung einer echten Beziehung zuschreiben, was die Abhängigkeit verstärkt.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -105,10 +109,10 @@ Affektives Tutoring überschneidet sich mit [[hazra-safetutors-pedagogical-safet
 
 **Für Forschende**
 
-- Berichten Sie die Baseline, gegen die Ihre Win-Rate gemessen wird, und stellen Sie klar heraus, dass es sich um ein vergleichendes Urteil handelt. Messen Sie anschließend, was das Feld tatsächlich braucht: Transfer auf nicht-adaptive Kontexte, Behaltensleistung nach Wegfall des Tutors und die Frage, ob die Zugewinne bestehen bleiben, wenn der emotionale Kanal abgeschaltet ist.
+- Berichten Sie die Baseline, gegen die Ihre Win-Rate gemessen wird, und stellen Sie klar heraus, dass es sich um ein vergleichendes Urteil handelt. Messen Sie anschließend, was das Feld tatsächlich braucht: [[transfer-of-learning|Transfer]] auf nicht-adaptive Kontexte, Behaltensleistung nach Wegfall des Tutors und die Frage, ob die Zugewinne bestehen bleiben, wenn der emotionale Kanal abgeschaltet ist.
 - Validieren Sie Affektprofile gegen Expertenurteile, bevor Sie sie als unabhängige Variablen verwenden.
 
-## Affektives Tutoring in die Praxis umsetzen
+## Verbreitete Fehlvorstellungen
 
 **„Die Win-Rate von +23 Punkten zeigt, dass affektive Tutoren besser lehren.“** Sie zeigt etwas Engeres. Der Vergleich ist eine Win-Rate gegen eine nicht-affektive Baseline für ein einzelnes System, MathBuddy, bewertet über acht pädagogische Dimensionen und Nutzerstudien hinweg; eine Win-Rate ist ein Präferenzergebnis, kein Maß für dauerhaftes Lernen in einem realen Kurs. Die ehrliche Aussage lautet, dass affektbewusste Strategiewahl die affektblinde Strategiewahl bei der bewerteten Antwortqualität übertraf — ein starkes Ergebnis zur Interaktion und ein schwaches zu [[learning-gains|Lernzuwächsen]].
 

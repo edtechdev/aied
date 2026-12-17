@@ -1,7 +1,7 @@
 ---
 title: Usability-Forschung
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,15 +25,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
-
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Usability-Forschung** — die empirische Untersuchung dessen, wie Nutzende mit einem Softwaresystem interagieren, sowie seiner Usability, Nützlichkeit und User Experience (UX). Der Mensch-Computer-Interaktion (HCI) entnommen, bewertet Usability-Forschung, ob ein pädagogisches KI-Werkzeug bedienbar, erlernbar, effizient und zufriedenstellend ist — die Eigenschaften, die darüber entscheiden, ob Lernende es tatsächlich annehmen und davon profitieren. Sie ist von [[qualitative-research|qualitativer Untersuchung]] von Lernphänomenen und [[quantitative-research|quantitativer Wirksamkeit]] verschieden, aber komplementär zu ihr: Usability-Forschung konzentriert sich auf die *Interaktion zwischen Person und System*, nicht auf Lernleistungen an sich.
+> **Usability-Forschung** — die empirische Untersuchung dessen, wie Nutzende mit einem Softwaresystem interagieren, sowie seiner Usability, Nützlichkeit und User Experience (UX). Der Mensch-Computer-Interaktion (HCI) entnommen, bewertet Usability-Forschung, ob ein pädagogisches KI-Werkzeug bedienbar, erlernbar, effizient und zufriedenstellend ist — die Eigenschaften, die darüber entscheiden, ob [[learners|Lernende]] es tatsächlich annehmen und davon profitieren. Sie ist von [[qualitative-research|qualitativer Untersuchung]] von Lernphänomenen und [[quantitative-research|quantitativer Wirksamkeit]] verschieden, aber komplementär zu ihr: Usability-Forschung konzentriert sich auf die *Interaktion zwischen Person und System*, nicht auf Lernleistungen an sich.
 
 ## Fragen zum Nachdenken
 
@@ -46,13 +48,13 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## Einführung
 
-Usability- und UX-Forschung beantworten Fragen wie: Finden Studierende heraus, wie dieser KI-Tutor zu benutzen ist? Ist das KI-Werkzeug verwirrend, frustrierend oder fehleranfällig? Passt es in den Arbeitsablauf von Lehrenden oder Lernenden? Diese Fragen sind eine Voraussetzung für — und manchmal die verborgene Ursache von — den [[learning-gains|Lernzuwächsen]] (oder ihrem Ausbleiben), die in Wirksamkeitsstudien gemessen werden. Ein pädagogisch sauberes, aber unbedienbares KI-Werkzeug wird in der Praxis scheitern; Usability-Belege erklären, warum.
+Usability- und UX-Forschung beantworten Fragen wie: Finden Studierende heraus, wie dieser KI-Tutor zu benutzen ist? Ist das KI-Werkzeug verwirrend, frustrierend oder fehleranfällig? Passt es in den Arbeitsablauf von [[teacher-role|Lehrenden]] oder Lernenden? Diese Fragen sind eine Voraussetzung für — und manchmal die verborgene Ursache von — den [[learning-gains|Lernzuwächsen]] (oder ihrem Ausbleiben), die in Wirksamkeitsstudien gemessen werden. Ein pädagogisch sauberes, aber unbedienbares KI-Werkzeug wird in der Praxis scheitern; Usability-Belege erklären, warum.
 
 ## Kernmethoden
 
-- **Protokolle lauten Denkens.** Nutzende verbalisieren ihre Gedanken während der Aufgabenerledigung und legen dabei Verständnis, Verwirrung und mentale Modelle in Echtzeit offen. [[code-anchor-multi-view-visualization|Eine Studie zu Multi-View-Code-Visualisierungen]] und [[learn-framework-responsible-genai-pbl-2026|das LEARN-Rahmenwerk]] nutzen lautes Denken, um zu verstehen, wie Lernende KI-gestützten Werkzeugen Sinn abgewinnen; [[feedback-futures-genai|Feedback Futures]] untersucht, wie Lernende KI-erzeugtes Feedback verarbeiten.
+- **Protokolle lauten Denkens.** Nutzende verbalisieren ihre Gedanken während der Aufgabenerledigung und legen dabei Verständnis, Verwirrung und mentale Modelle in Echtzeit offen. [[code-anchor-multi-view-visualization|Eine Studie zu Multi-View-Code-Visualisierungen]] und [[learn-framework-responsible-genai-pbl-2026|das LEARN-Rahmenwerk]] nutzen lautes Denken, um zu verstehen, wie Lernende KI-gestützten Werkzeugen Sinn abgewinnen; [[feedback-futures-genai|Feedback Futures]] untersucht, wie Lernende KI-erzeugtes [[feedback|Feedback]] verarbeiten.
 - **Nutzungsstudien.** Strukturierte, aufgabenbasierte Evaluationen messen Effizienz, Fehlerraten, Zufriedenheit und Vervollständigung. [[rhaimi-productivemath-2025|ProductiveMath]] bewertet die Usability einer [[generative-ai|generativen KI]]-App zur Unterstützung von Unterricht nach [[productive-failure|produktivem Scheitern]]; [[supplynet-visual-exploratory-learning|SupplyNet]] führt eine Nutzungsstudie zu einem visuellen explorativen Lernwerkzeug durch; [[llm-chatbots-cs-multiple-choice|LLM-Chatbots für Multiple-Choice-Fragen in der Informatik]] bewerten Interaktionsqualität.
-- **Interviews und Beobachtung.** Qualitative Usability-Interviews und Beobachtung erfassen Nutzungserlebnis, Präferenzen und Schmerzpunkte. [[icub-humanoid-storytelling-llm-hri-2025|Eine Usability-Studie zu einem erzählenden humanoiden Roboter]] nutzt strukturierte Evaluation, um zu fragen, ob [[parents-and-families|Eltern]] den Roboter mit einem Kind interagieren ließen; [[genai-architectural-design-studios|KI in Designstudios]] beobachtet und interviewt Studierende, die KI in authentischer Entwurfsarbeit einsetzen.
+- **Interviews und Beobachtung.** Qualitative Usability-Interviews und Beobachtung erfassen Nutzungserlebnis, Präferenzen und Schmerzpunkte. [[icub-humanoid-storytelling-llm-hri-2025|Eine Usability-Studie zu einem erzählenden humanoiden Roboter]] nutzt strukturierte Evaluation, um zu fragen, ob [[parents-and-families|Eltern]] den [[educational-robotics|Roboter]] mit einem Kind interagieren ließen; [[genai-architectural-design-studios|KI in Designstudios]] beobachtet und interviewt Studierende, die KI in authentischer Entwurfsarbeit einsetzen.
 - **Systematische Usability-Evaluation.** Heuristische Evaluation, Cognitive Walkthrough und fragebogenbasierte UX-Maße (z. B. SUS) bewerten Usability systematisch an etablierten Kriterien.
 
 ## Wie Usability-Forschung in der Wissensbasis auftritt
@@ -72,6 +74,18 @@ Usability-Forschung teilt Methoden der Datenerhebung mit [[qualitative-research|
 
 - **Stärken:** benennt unmittelbar Usability-Barrieren, die Annahme und Lernen blockieren; liefert umsetzbare Designanleitung; ergänzt Wirksamkeits- und qualitative Forschung, indem sie erklärt, *warum* ein Werkzeug im Einsatz funktioniert oder scheitert; vergleichsweise schnell und kostengünstig gegenüber großen Experimenten.
 - **Grenzen:** Usability-Befunde belegen keine Lernwirkungen (ein bedienbares Werkzeug kann dennoch scheitern, etwas beizubringen); kleine Stichproben und aufgabenspezifische Settings begrenzen die Generalisierbarkeit; berichtete Zufriedenheit kann von objektiver Leistung abweichen; Abhängigkeit von Forschenden und Aufgabendesign.
+
+## Implikationen für die Praxis
+
+Instruktionsdesignerinnen und -designer können eine kurze Sitzung mit lautem Denken mit echten Nutzenden durchführen, solange das Konzept noch offen ist. Ein Befund, der erst eintrifft, nachdem die Entscheidungen festgezurrt sind, endet meist in einem hastigen Patch oder im Regal.
+
+Lehrende können ein Werkzeug anhand von Lernbelegen beurteilen statt anhand von Zustimmungsraten. Ein hoher Wert in einer Usability-Umfrage und freundliche Kommentare der Studierenden beschreiben die Interaktion, und keines von beiden zeigt, dass sich das Verständnis verändert hat.
+
+Hochschuldidaktische Entwicklerinnen und Entwickler können das Aufgeben als Rückmeldung zur Oberfläche lesen statt als Motivationsproblem, denn ein Werkzeug, das niemand öffnet, kann keine gemessene Wirkung entfalten. Eine studierende Person, die nach einem vermeidbaren Aufwand abbricht, sagt dem Design etwas, das die Umfrage übersehen hat.
+
+Forschende können die Äquivalenzmarge festlegen, bevor sie einen Vergleich durchführen, denn nicht-signifikante Unterschiede zwischen Kontexten belegen nicht, dass die Kontexte äquivalent waren. Die Varianz auf Ebene der Begutachtenden neben der gepoolten Übereinstimmung zu berichten, hält die Zahl eines Expertinnen- und Expertenpanels ehrlich.
+
+Verantwortliche für Evaluation können Usability- und Lernmaße in derselben Studie halten und beide berichten, weil Usability-Belege erklären, warum ein Effekt auftrat oder nicht.
 
 ## Verbreitete Fehlvorstellungen
 

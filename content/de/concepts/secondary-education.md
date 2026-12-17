@@ -1,26 +1,33 @@
 ---
 title: "Sekundarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-12T16:21:41-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
+connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
+connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, worden-llm-hints-math-feedback-2026]
+connected_resources: [ai-ready-learning-pathways]
 translation_of: concepts/secondary-education
-source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
+source_updated: "2026-12-16T08:25:18-05:00"
 ai_assist:
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
-connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026, nagata-ai-chatbot-cognitive-outcomes-adolescents-2026, worden-llm-hints-math-feedback-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
+
+> **Sekundarstufe** — die Bildungsstufe zwischen Grundschule und Universität, die üblicherweise das Alter von elf bis achtzehn Jahren umfasst. Zu ihren Einrichtungen gehören Mittel- und weiterführende Schulen, in denen fachlich spezialisierte Lehrkräfte, externe Prüfungen und die weit verbreitete KI-Nutzung von Lernenden Unterricht und Assessment prägen.
 
 > **Synthese:** Die Sekundarstufe ist der Bereich, in dem die Nutzung [[generative-ai|generativer KI]] alltäglich ist und gemessene [[learning-gains|Lernzuwächse]] kleiner ausfallen als die Ansprüche, die für sie erhoben werden. Eine zweijährige Studie in gewöhnlichen Middle Schools ergab etwa 0,06–0,08 SD pro Jahr, die K-12-[[meta-analysis-systematic-review|Metaanalyse]] zu [[intelligent-tutoring|intelligentem Tutoring]] etwa g = 0,27, weil [[student-engagement|Engagement]] und [[help-seeking|Hilfesuchen]] die Wirkung begrenzen und nicht die Modellfähigkeit. Schülerinnen und Schüler bevorzugen das Werkzeug, das ihnen mehr von der kognitiven Arbeit abnimmt, und [[ai-detection|Detektoren]] unterscheiden ganze Aufsätze, aber nicht einzelne Sätze. Die Evidenz reicht von der Prüfungsvorbereitung über [[writing-education|Schreiben]] und Autorschaft bis zu Bewertung, Detektion und den Jahren der Mittelstufe, in denen die Nutzung der Skepsis davonläuft.
 
@@ -28,7 +35,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 - Ein Tutor ist nur einen Klick entfernt, doch die mittlere Schülerin bzw. der mittlere Schüler bat ihn in 17% der Sitzungen mit einem Fehler um Hilfe. Was macht das Fragen in Ihrer Klasse günstiger als das Überspringen?
 - Schülerinnen und Schüler zogen den [[conversational-ai|Chatbot]] dem Notizenmachen vor und lernten dabei weniger. Wie würden Sie diese Falle erkennen, bevor der Test es tut?
-- Detektoren erreichen F1 0,96 bei ganzen Aufsätzen, 0,88 bei Sätzen und verlieren nach einer einzigen Überarbeitung ein Drittel ihres Recall. Welche Integritätsrichtlinie hält dem stand?
+- Detektoren erreichen F1 0,96 bei ganzen Aufsätzen, 0,88 bei Sätzen und verlieren nach einer einzigen Überarbeitung ein Drittel ihres Recall. Welche [[academic-integrity|Integritätsrichtlinie]] hält dem stand?
 - Nahezu jede Studie in der Sekundarstufe läuft vier bis zwölf Wochen und nutzt einen Test zu einer Unterrichtseinheit. Was würde eine einjährige Einführung auf Fachbereichsebene rechtfertigen?
 - Die berichtete Nutzung steigt von 12 auf 17, während [[trust|Vertrauen]] in die Ausgaben unverändert bleibt. Wo in den Klassen 6–9 würden Sie das Überprüfen unterrichten?
 
@@ -40,7 +47,7 @@ Dieselben Schülerinnen und Schüler adaptieren am schnellsten. In der Schweiz b
 
 ## Was die Forschung misst
 
-- **Zuwächse durch intelligentes Tutoring sind bescheiden und schrumpfen mit der Distanz.** Achtzehn US-Experimente zu 11 Systemen ergaben gepoolt g = 0,271, nahezu identisch in der Primarstufe (0,266) und der Sekundarstufe I (0,256). Die Effekte sanken auf 0,146, wenn ländliche Schulen einbezogen wurden, und auf nicht signifikante 0,110 jenseits von sechs Monaten; Ergebnisse am Jahresende (0,155) betrugen ein Drittel der unmittelbaren Posttests (0,460) ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
+- **Zuwächse durch intelligentes Tutoring sind bescheiden und schrumpfen mit der Distanz.** Achtzehn US-Experimente zu 11 Systemen ergaben gepoolt g = 0,271, nahezu identisch in der Primarstufe (0,266) und der Sekundarstufe I (0,256). Die Effekte sanken auf 0,146, wenn [[rural-education|ländliche Schulen]] einbezogen wurden, und auf nicht signifikante 0,110 jenseits von sechs Monaten; Ergebnisse am Jahresende (0,155) betrugen ein Drittel der unmittelbaren Posttests (0,460) ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
 
 - **STEM-Reviews berichten größere Effekte bei schwächerer Qualitätskontrolle.** Fünfunddreißig experimentelle und quasi-experimentelle Studien ergaben gepoolt g = 0,670, mit 1,099 in der High School und 0,392 in der Sekundarstufe I. Die Autorinnen und Autoren wandten kein formales Bewertungsinstrument an, und die Heterogenität im Fixed-Effect-Modell erreichte I² = 82,98% ([[ai-supported-instruction-stem-meta-analysis-2026|Doğan et al., 2026]]).
 
@@ -51,6 +58,8 @@ Dieselben Schülerinnen und Schüler adaptieren am schnellsten. In der Schweiz b
 ## Tutoring, Prüfungsvorbereitung und das Engagement-Problem
 
 - **Zugang ist nicht Nutzung.** In 18 Middle Schools in Tennessee steigerte Khanmigo die Mathematikleistung um 0,06–0,08 SD pro Jahr bei etwa \$15 pro Schülerin oder Schüler — nahe am Zuwachs aus demselben Khan-Academy-Üben ohne KI. Sechsundneunzig Prozent der Schülerinnen und Schüler probierten es aus, doch die mittlere Schülerin bzw. der mittlere Schüler schrieb ihm in 17% der Sitzungen, in denen ein Fehler auftrat ([[one-click-away-khanmigo-two-year-school-experiment-2026|Oreopoulos and Low, 2026]]).
+
+- **Fehlerspezifische Hinweise skalieren Lehrkräfte-Feedback in der Mittelstufenmathematik.** In zwei randomisierten Studien mit mehr als 20.000 Siebtklässlerinnen und Siebtklässlern in ASSISTments hoben von LLMs geschriebene Hinweise zu häufigen falschen Antworten die Korrektur und den Erfolg bei der nächsten Aufgabe moderat gegenüber reiner Richtigkeitsrückmeldung an, mit dem größten Nutzen für Schülerinnen und Schüler, die die vorherigen fünf Aufgaben verpasst hatten; wo beides vorlag, entsprachen die Hinweise den von Lehrkräften geschriebenen Nachrichten ([[worden-llm-hints-math-feedback-2026|Worden et al. (2026)]]).
 
 - **Eine Person im Raum verändert das Erleben von Schwierigkeit.** Unter 149 Schülerinnen und Schülern der Sixth Form, die über dem Lehrplanniveau arbeiteten, berichteten 32,0% derjenigen, die im offenen Web suchten, Stress, 19,2% der Nutzerinnen und Nutzer eines GenAI-Tutors und 5,8% derjenigen mit einem menschlichen Tutor. Es wurde kein Lernergebnis gemessen ([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion and McLellan, 2026]]).
 
@@ -80,9 +89,11 @@ Die Nutzung auf dieser Stufe ist nahezu flächendeckend; die Evidenz ist überwi
 
 Was der Review belegt, ist bedingt. Feedback war die stärkste Anwendung: maßgeschneidertes Vokabelfeedback verdoppelte in einer einbezogenen Studie die Punktwerte nahezu, während vollständige Delegation das Lernen verengerte und das Vergleichen oder Verwerfen von Ausgaben es vertiefte. Die Genauigkeit folgte der Aufgabenschwierigkeit und nicht dem Fach: BingChat und Bard erreichten 92,11% bei grundlegenden Biologiefragen, jedes Werkzeug fiel bei Aufgaben höherer Ordnung unter 20%, und automatisierte Bewertung erreichte 50,8% Übereinstimmung mit menschlichen Bewerterinnen und Bewertern. Umfragearbeiten deuten auf Tiefe statt auf Dosis, denn [[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]] fanden, dass die Nutzungstiefe mit der selbsteingeschätzten Innovationsfähigkeit zusammenhing, die Häufigkeit jedoch nicht — in einem querschnittlichen Design, in dem die Pfade die Korrelationen nur wiedergeben.
 
-**Die Nutzung ist durch Offloading strukturiert, nicht durch Annahmeabsicht.** In einer Befragung von 3.415 Sekundarschülerinnen und -schülern wies kognitives Offloading die stärksten Assoziationen mit Inhaltserstellung und Problemlösen (β = 0,615), kreativer Produktion (β = 0,412) und Prompting (β = 0,407) auf, während operatives GenAI-Wissen am stärksten mit kritischer Bewertung zusammenhing (β = 0,340). Das Modell erklärte 37,9% der Varianz bei der Inhaltserstellung und 17,9% bei der kritischen Bewertung, und die Autoren behandeln die Pfade als Richtungsspezifikationen statt als kausale Effekte ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
+**Die Nutzung ist durch Offloading strukturiert, nicht durch Annahmeabsicht.** In einer Befragung von 3.415 Sekundarschülerinnen und -schülern wies kognitives Offloading die stärksten Assoziationen mit Inhaltserstellung und [[problem-solving|Problemlösen]] (β = 0,615), kreativer Produktion (β = 0,412) und Prompting (β = 0,407) auf, während operatives GenAI-Wissen am stärksten mit [[critical-thinking|kritischer Bewertung]] zusammenhing (β = 0,340). Das Modell erklärte 37,9% der Varianz bei der Inhaltserstellung und 17,9% bei der kritischen Bewertung, und die Autoren behandeln die Pfade als Richtungsspezifikationen statt als kausale Effekte ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
-Adoption folgt der Intention; Angst wirkt erst danach. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] fanden [[anxiety-and-stress|KI-Angst]] ohne Zusammenhang mit der Intention (β = 0,056, p = 0,123), aber negativ für alle drei Verhaltensweisen, am stärksten beim Anwenden von Ausgaben (β = −0,247) — in einem Modell, in dem Nützlichkeit dominierte und Erwartungen Erwachsener stärker wogen als Fähigkeit. Auch die Messung hat Pilotniveau: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] behielten drei Faktoren einer Einstellungsskala mit 19 Items bei 93 Schülerinnen und Schülern, ohne konfirmatorisches Modell.
+**Objektive Nutzungsdaten fügen eine kognitive Warnung hinzu.** Passive Android-Aufzeichnungen von 780 US-amerikanischen Jugendlichen (Durchschnittsalter 16) verbanden die Nutzung von Bildungs-KI-Chatbots — 5,1% der Stichprobe — mit niedrigeren alterskorrigierten Gesamt-, kristallinen und fluiden Werten; allgemeine und Begleiter-Nutzung zeigte keinen signifikanten Zusammenhang ([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). Das Querschnittsdesign kann nicht sagen, ob die Nutzung Übung verdrängte oder ob Jugendliche mit niedrigeren kognitiven Werten die Apps wählten, und App-Kategorien erfassen die beabsichtigte Funktion, nicht wonach die Jugendlichen fragten.
+
+Adoption folgt der Intention; Angst wirkt erst danach. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] fanden [[anxiety-and-stress|KI-Angst]] ohne Zusammenhang mit der Intention (β = 0,056, p = 0,123), aber negativ für alle drei Verhaltensweisen, am stärksten beim Anwenden von Ausgaben (β = −0,247) — in einem Modell, in dem Nützlichkeit dominierte und Erwartungen Erwachsener stärker wogen als Fähigkeit. Auch die [[educational-measurement|Messung]] hat Pilotniveau: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] behielten drei Faktoren einer Einstellungsskala mit 19 Items bei 93 Schülerinnen und Schülern, ohne konfirmatorisches Modell.
 
 Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bescheinigt. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] fanden, dass wahrgenommenes Lernen nahezu ohne Zusammenhang mit einem Engagement-Index aus Lesen, Verändern und Ergänzen von Ausgaben stand (gepoolte Korrelation 0,052), und [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] sichtete GPA-Zusammenhänge von 0,31 im Schreiben und 0,18 in Mathematik, die meist Vergleiche zwischen Nutzenden und Nichtnutzenden sind. Sammeln Sie den Prompt, die Entwurfsantwort und die Überarbeitungen und bewerten Sie den Prozess statt des fertigen Produkts.
 
@@ -100,7 +111,7 @@ Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bes
 
 ## Verbindungen
 
-Die Sekundarstufe liegt zwischen [[primary-education|Primarstufe]] und [[undergraduate-education|Grundständiges Studium]] und teilt die [[k-12]]-Fragen nach [[teacher-role|Kapazität der Lehrkräfte]] und [[equity-in-ai-education|Gerechtigkeit]]. Was sie unterscheidet, ist die Kombination aus externen Prüfungen und fachspezifischem Unterricht, die KI in Richtung Prüfungsvorbereitung, Bewertung und Unterstützung bei Kursarbeiten verschiebt. Dadurch werden [[assessment-validity|Validität]] und [[automated-assessment|automatisierte Punktevergabe]] hier zentraler als in den Primarjahren, in denen [[developmental-psychology|Entwicklungsangemessenheit]] dominiert. Der andere unterscheidende Strang ist [[self-regulated-learning|Selbstreguliertes Lernen]]: Jugendliche erhalten das Werkzeug, bevor sie das Urteilsvermögen zu seinem Einsatz haben, sodass [[metacognition|Metakognition]] und [[cognitive-offloading|Offloading]] entscheiden, ob ein Zuwachs entsteht.
+Die Sekundarstufe liegt zwischen [[primary-education|Primarstufe]] und [[undergraduate-education|Grundständiges Studium]] und teilt die [[k-12]]-Fragen nach [[teacher-role|Kapazität der Lehrkräfte]] und [[equity-in-ai-education|Gerechtigkeit]]. Was sie unterscheidet, ist die Kombination aus externen Prüfungen und fachspezifischem Unterricht, die KI in Richtung Prüfungsvorbereitung, Bewertung und Unterstützung bei Kursarbeiten verschiebt. Dadurch werden [[assessment-validity|Validität]] und [[automated-assessment|automatisierte Punktevergabe]] hier zentraler als in den Primarjahren, in denen [[developmental-psychology|Entwicklungsangemessenheit]] dominiert. Der andere unterscheidende Strang ist [[self-regulated-learning|Selbstreguliertes Lernen]]: Jugendliche erhalten das Werkzeug, bevor sie das Urteilsvermögen zu seinem Einsatz haben, sodass [[metacognition|Metakognition]] und [[cognitive-offloading|Offloading]] entscheiden, ob ein Zuwachs entsteht. Die [AI-Ready Learning Pathways](/aied/resources/ai-ready-learning-pathways/) von Digital Promise übersetzen dieses Designproblem in acht KI-Interaktionsroutinen für das Klassenzimmer und einen Qualifizierungspfad für bestehende High-School-Kurse.
 
 ## Implikationen für die Praxis
 

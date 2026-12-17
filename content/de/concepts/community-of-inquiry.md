@@ -1,7 +1,7 @@
 ---
 title: Untersuchungsgemeinschaft
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
@@ -40,7 +44,7 @@ connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-s
 
 ## Einführung
 
-Das Community-of-Inquiry-Framework beschreibt eine lohnenswerte Online-Lernerfahrung als Produkt dreier interagierender Präsenzen: kognitive Präsenz (Lernende konstruieren und bestätigen Bedeutung durch anhaltende Reflexion und Diskurs), soziale Präsenz (Teilnehmende projizieren sich selbst sozial und emotional) und Lehrpräsenz (Gestaltung, Facilitierung und Lenkung des Prozesses). Verankert in [[constructivist|Konstruktivismus]]- und Deweyschen Traditionen behandelt es Erkundung als sozial und iterativ, und es dient heute als Gestaltungs- und Evaluationslinse für KI-vermittelte Kurse — in denen ein [[pedagogical-agent|Pädagogische Agenten]] eine Präsenz unterstützen mag, während er eine andere leise erodiert.
+Das Community-of-Inquiry-Framework beschreibt eine lohnenswerte Online-Lernerfahrung als Ergebnis des Zusammenspiels von kognitiver Präsenz ([[learners|Lernende]] konstruieren und bestätigen Bedeutung durch anhaltende [[reflection|Reflexion]] und Diskurs), sozialer Präsenz (Teilnehmende projizieren sich selbst sozial und emotional) und Lehrpräsenz (Gestaltung, Facilitierung und Lenkung des Prozesses). Verankert in [[constructivist|Konstruktivismus]]- und Deweyschen Traditionen behandelt es Erkundung als sozial und iterativ, und es dient heute als Gestaltungs- und Evaluationslinse für KI-vermittelte Kurse — in denen ein [[pedagogical-agent|Pädagogische Agenten]] eine Präsenz unterstützen mag, während er eine andere leise erodiert.
 
 ## Die drei Präsenzen
 
@@ -63,18 +67,18 @@ GenAI destabilisiert die Annahme, dass Indikatoren von Präsenz primär menschli
 - **Lehrpräsenz umverteilen** — Gestaltung, Facilitierung und direkte Instruktion werden zu verteilten Errungenschaften, wobei Lehrende modellieren, wie erzeugte Ausgaben zu hinterfragen und halluzinierte Zitate zu erkennen sind.
 - **Zu eifrig eingreifen** — in einer Studie zu Online-Diskussionen waren erfahrene Moderierende durchweg vorsichtiger mit Interventionen als LLM-Richter, die übermäßig eifrig moderierten; der beste trainierte Klassifikator erreichte dennoch eine niedrige Obergrenze, die die verfügbaren Datensätze setzten ([[llm-facilitation-timing-online-discussions|Tsirmpas, Korre und Pavlopoulos, 2026]]). Umverteilte Lehrpräsenz verändert damit die Interventionsschwelle, und ein Modell wird sich einmischen, wo ein Mensch gewartet hätte — genau der Fehlermodus, den ein Diskussionsforum bemerkt.
 
-Ein Scoping-Review von 21 Studien fand die Evidenz über die drei Präsenzen ungleich verteilt: Soziale Präsenz wurde in 13 Studien untersucht, kognitive in 10 und Lehrpräsenz in nur 5, und jede Studie zur Lehrpräsenz untersuchte sie zusammen mit einer anderen Präsenz. Kognitive Präsenz konzentrierte sich auf Erkundung und Integration, Auflösung war am wenigsten sichtbar, und Diskussions- oder aufgabenbasierte Designs waren mit kognitiver Präsenz assoziiert, während pädagogische Agenten und sozial expressive Designs mit sozialer Präsenz assoziiert waren ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
+Ein [[meta-analysis-systematic-review|Scoping-Review]] von 21 Studien fand die Evidenz über die drei Präsenzen ungleich verteilt: Soziale Präsenz wurde in 13 Studien untersucht, kognitive in 10 und Lehrpräsenz in nur 5, und jede Studie zur Lehrpräsenz untersuchte sie zusammen mit einer anderen Präsenz. Kognitive Präsenz konzentrierte sich auf Erkundung und Integration, Auflösung war am wenigsten sichtbar, und Diskussions- oder aufgabenbasierte Designs waren mit kognitiver Präsenz assoziiert, während pädagogische Agenten und sozial expressive Designs mit sozialer Präsenz assoziiert waren ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-Empirische Netzwerk-Evidenz sitzt nun unter diesen Behauptungen: in einem Quasiexperiment, in dem 63 [[undergraduate-education|Studierende des Grundstudiums]] aus China (33 mit, 30 ohne einen GPT-4o-mini-Chatbot) geteilte Lesestücke auf CollaboRead über fünf wöchentliche Aufgaben hinweg annotierten, zeigte [[network-analysis|epistemische Netzwerkanalyse]], dass die unterstützte Klasse soziale Präsenz an Integration und Auflösung band, während die Kontrollklasse soziale Präsenz an Auslösung und Erkundung band (X-Achse U = 25,00, p = 0,01, r = 1,00; Y-Achse U = 13,00, p = 1,00, r = 0,04), mit höherem [[self-report-measures|selbstberichtetem]] kognitivem und emotionalem Engagement in der unterstützten Klasse. Die Präsenzen trennen sich dann innerhalb der Bedingung statt zwischen ihnen: leistungsstarke Gruppen initiierten 1407 Feedback-Anfragen über 2319 Annotationen (60,7 %) gegenüber 737 über 2167 (34,0 %) in der leistungsschwachen Gruppe, die in einer selbstreferenziellen Schleife blieb und das Gerüst schwach nutzte.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Empirische Netzwerk-Evidenz sitzt nun unter diesen Behauptungen: in einem Quasiexperiment, in dem 63 [[undergraduate-education|Studierende des Grundstudiums]] aus China (33 mit, 30 ohne einen GPT-4o-mini-Chatbot) geteilte Lesestücke auf CollaboRead über fünf wöchentliche Aufgaben hinweg annotierten, zeigte [[network-analysis|epistemische Netzwerkanalyse]], dass die unterstützte Klasse soziale Präsenz an Integration und Auflösung band, während die Kontrollklasse soziale Präsenz an Auslösung und Erkundung band (X-Achse U = 25,00, p = 0,01, r = 1,00; Y-Achse U = 13,00, p = 1,00, r = 0,04), mit höherem [[self-report-measures|selbstberichtetem]] kognitivem und emotionalem Engagement in der unterstützten Klasse. Die Präsenzen trennen sich dann innerhalb der Bedingung statt zwischen ihnen: leistungsstarke Gruppen initiierten 1407 [[feedback|Feedback]]-Anfragen über 2319 Annotationen (60,7 %) gegenüber 737 über 2167 (34,0 %) in der leistungsschwachen Gruppe, die in einer selbstreferenziellen Schleife blieb und das Gerüst schwach nutzte.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Statt als Werkzeug, dialogischer Partner oder spekulative „vierte Präsenz“ ist GenAI am besten als **epistemische Bedingung** zu verstehen — ein durchdringender Einfluss, der neu konfiguriert, wie Präsenzen durch sichtbare Ausgaben ebenso wie durch unsichtbare Trainingsdaten-, algorithmische und Plattformlogiken vollzogen, interpretiert, belegt und gesteuert werden.
 
 Die Autoren des Frameworks selbst liefern eine Rollentaxonomie für diese Bedingung: [[ai-communities-of-inquiry-2026|Stenbom und Garrison (2026)]] platzieren KI als [[learning-design|Unterstützung des Lerndesigns]], eigenständige Ressource der Lernenden, Funktion der Lehrendenunterstützung über [[learning-analytics|Analytics]], Gemeinschaftsmitglied und anhaltenden dialogischen Partner, und schlagen geteilte [[metacognition|Metakognition]] — Selbst- und Mit-[[self-regulated-learning|Regulation]] — als das vor, was Lernende dabei hält, KI-Ausgabe zu prüfen.
 
-## Praktische Implikationen
+## Implikationen für die Praxis
 
 - Das Verhältnis zwischen GenAI-Beteiligung und Erkundungsqualität ist **bedingt durch menschliche Verantwortlichkeit**, nicht linear: starke Präsenz kann bei hoher oder niedriger GenAI-Beteiligung auftreten, wenn Verantwortlichkeit stark ist, und schwache Präsenz bei beiden, wenn Verantwortlichkeit schwach ist.
-- [[assessment|Leistungsbeurteilung]] von Erkundung sollte sich von polierten Endprodukten hin zu **prozesssensitiver Evidenz** verschieben — [[prompt-engineering|Prompting]]- und Revisionsspuren, Offenlegungs- und Zuschreibungspraktiken, Verifikationsbewegungen und Interaktionslogs. Das steht im Einklang mit der breiteren Bewegung der Wissensbasis hin zu [[authentic-assessment|authentischem]], [[process-oriented-assessment|prozessoffenbarem]] Assessment und weg von erkennungsbasierten Antworten.
+- [[assessment|Leistungsbeurteilung]] von Erkundung sollte sich von polierten Endprodukten hin zu **prozesssensitiver Evidenz** verschieben — [[prompt-engineering|Prompting]]- und Revisionsspuren, Offenlegungs- und Zuschreibungspraktiken, Verifikationsbewegungen und Interaktionslogs. Das steht im Einklang mit der breiteren Bewegung der Wissensbasis hin zu [[authentic-assessment|authentischem]], [[process-oriented-assessment|prozessoffenbarem]] Assessment und weg von Antworten, die auf [[ai-detection|KI-Erkennung]] setzen.
 - Pädagogisch brauchen Lernende oft explizites Training (z. B. [[simulation|simulationsbasierte]] Praxis mit skriptierten Rollen und GenAI-Entscheidungspunkten), um authentische Erkundung unter GenAI-Bedingungen aufrechtzuerhalten — und Lehrende sollten modellieren, wie erzeugte Ausgaben zu hinterfragen sind, was vom Aufbau von [[ai-literacy|KI-Kompetenz]], [[critical-thinking|kritischer Prüfung]] und kalibriertem [[trust-calibration|Vertrauen]] abhängt.
 
 ## Verbreitete Fehlvorstellungen

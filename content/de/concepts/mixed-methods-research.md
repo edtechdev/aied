@@ -1,13 +1,15 @@
 ---
 title: Mixed-Methods-Forschung
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
+connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
+connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -19,13 +21,15 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
-connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Mixed-Methods-Forschung** — die Gestaltung und Praxis, [[quantitative-research|quantitative]] und [[qualitative-research|qualitative]] Stränge innerhalb einer einzelnen Studie absichtlich zu kombinieren, sodass ihre Stärken sich ergänzen und ihre Schwächen einander ausgleichen. In der [[ai-education|KI in der Bildung]] werden Mixed-Methods-Designs breit genutzt, weil KI-Effekte gleichzeitig messbar ([[learning-gains|Lernzuwächse]], [[student-engagement|Engagement]]) und bedeutungsgeladen (Vertrauen, [[agency|Handlungsfähigkeit]], Identität) sind – und weder eine Erhebung noch ein Interview allein beides erfasst.
+> **Mixed-Methods-Forschung** — die Gestaltung und Praxis, [[quantitative-research|quantitative]] und [[qualitative-research|qualitative]] Stränge innerhalb einer einzelnen Studie absichtlich zu kombinieren, sodass ihre Stärken sich ergänzen und ihre Schwächen einander ausgleichen. In der [[ai-education|KI in der Bildung]] werden Mixed-Methods-Designs breit genutzt, weil KI-Effekte gleichzeitig messbar ([[learning-gains|Lernzuwächse]], [[student-engagement|Engagement]]) und bedeutungsgeladen ([[trust|Vertrauen]], [[agency|Handlungsfähigkeit]], Identität) sind – und weder eine Erhebung noch ein Interview allein beides erfasst.
 
 ## Fragen zum Nachdenken
 
@@ -46,9 +50,9 @@ Mixed-Methods-Designs integrieren die Breite, Präzision und kausale Kraft quant
 - **Sequenziell erklärend (QUAN → qual).** Quantitative Daten werden zuerst erhoben, dann erklären oder kontextualisieren qualitative Daten überraschende oder signifikante quantitative Befunde. [[genai-over-reliance-learning-2026|Eine Mixed-Methods-Studie zu generativer KI und nachhaltigem Lernen]] paart dreiwellige Erhebungen mit Interviews von Lehrenden, um das quantitative Muster von Erweiterung zu Überabhängigkeit zu erklären.
 - **Sequenziell explorativ (QUAL → quan).** Qualitative Arbeit baut Theorie, erzeugt Hypothesen oder informiert Instrumentendesign, das dann quantitativ getestet wird. [[becker-chatgpt-typology-physics-2026|Eine qualitative Typologie der ChatGPT-Adoption]] ergibt Kategorien, die späteres Erhebungsdesign informieren können.
 - **Explorativ sequenziell mit Messinvarianz.** [[trust-calibration-genai-collaborative-regulation-2026|Bu und Li (2026)]] kodieren Interviews, um die vier Dimensionen des Modells zu identifizieren, bauen ein 22-Item-Instrument daraus und testen dann konfigurale, metrische und skalare Invarianz über Geschlecht und Fachbereich hinweg an einer analytischen Stichprobe von 642 – und zeigen so einen qualitativen Strang, der ein [[self-report-measures|Erhebungsinstrument]] speist, und einen Invarianztest, der bestätigt, dass die Konstrukte sich über Gruppen hinweg gleich verhalten.
-- **Konvergent/parallel.** Quantitative und qualitative Stränge laufen gleichzeitig und werden in der Analyse integriert. [[t2i-competence-paradox-2026|Die Kompetenzparadox-Studie]] nutzt Fokusgruppen von Dozierenden, eine Studierenden-Erhebung und Folge-Interviews parallel; [[fouad-bentley-trust-utility-gap-physics-2026|die Studie zur Vertrauens-Nutzen-Lücke]] kombiniert Erhebungs- und Interview-Evidenz zur KI-Adoption von Physikstudierenden.
+- **Konvergent/parallel.** Quantitative und qualitative Stränge laufen gleichzeitig und werden in der Analyse integriert. [[t2i-competence-paradox-2026|Die Kompetenzparadox-Studie]] nutzt Fokusgruppen von Dozierenden, eine Studierenden-Erhebung und Folge-Interviews parallel; [[fouad-bentley-trust-utility-gap-physics-2026|die Studie zur Vertrauens-Nutzen-Lücke]] kombiniert Erhebungs- und Interview-Evidenz zur KI-Adoption von [[physics-education|Physikstudierenden]].
 
-- **Ein maschinell erzeugter quantitativer Strang.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et al. (2026)]] erzeugten den quantitativen BREQ-Strang aus den Interviewtranskripten der Teilnehmenden unter einem Konvergenzdesign, einem Integrationsweg, der nicht allein auf menschlicher Arbeit beruht. LLM-Mensch-Korrelationen reichten von mittel bis hoch (ρ = .5 bis .73), RMSEs auf Item-, Personen- und Testebene quantifizierten den Abstand zu menschlichen Antworten, und die negativ formulierten Items 6, 7 und 11 markierten den klarsten Triangulationsgewinn, indem sie zeigten, wo Interview- und Umfrageevidenz auseinandergehen.
+- **Ein maschinell erzeugter quantitativer Strang.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et al. (2026)]] erzeugten den quantitativen BREQ-Strang aus den Interviewtranskripten der Teilnehmenden unter einem Konvergenzdesign, einem Integrationsweg, der nicht allein auf menschlicher Arbeit beruht. [[llm|LLM]]-Mensch-Korrelationen reichten von mittel bis hoch (ρ = .5 bis .73), RMSEs auf Item-, Personen- und Testebene quantifizierten den Abstand zu menschlichen Antworten, und die negativ formulierten Items 6, 7 und 11 markierten den klarsten Triangulationsgewinn, indem sie zeigten, wo Interview- und Umfrageevidenz auseinandergehen.
 
 ## Wie Mixed Methods in der Wissensbasis erscheinen
 
@@ -60,7 +64,7 @@ Mixed-Methods-Designs integrieren die Breite, Präzision und kausale Kraft quant
 
 - **Ein Strang kann den Vergleich verlieren, für den er erhoben wurde.** In einer gematchten Befragung an drei Standorten beantworteten 34 Beschäftigte und 234 oder 235 Studierende zehn parallele Items, und der Freitext von 33 Beschäftigten und 121 Studierenden wurde dann in eine gemeinsame thematische Analyse gepoolt. Die Bewertungen ließen sich nach Rolle vergleichen; die Berichte nicht. Die Divergenz zwischen ihnen — Beschäftigte bewerteten Detektoren höher als Studierende, während der offene Text keiner der beiden Rollen sie befürwortete — blieb uninterpretierbar. Integration verlangt, dass der [[qualitative-research|qualitative Strang]] die Gruppierungsvariable trägt, die der quantitative Strang vergleicht ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
-- **Ein Politikphänomen triangulieren.** Eine Studie zu Aufschieben von Studierendendatenschutz in EdTech paart zwölf semi-strukturierte Interviews mit einer Prüfung von 48 Plattform-Dokumenten, gepunktet von zwei Kodiererinnen und Kodierern auf Inter-Rater-Reliabilität (mean Cohen's κ = 0.781), und nutzt die Interviews, um zu erklären, warum Datenschutz aufgeschoben wird, und die Prüfung, um das Offenlegungsmuster zu zeigen, das Aufschieben produziert – ein konvergentes Design, in dem keiner der Stränge allein die Behauptung stützen könnte ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+- **Ein Politikphänomen triangulieren.** Eine Studie zu Aufschieben von Studierendendatenschutz in EdTech paart zwölf semi-strukturierte Interviews mit einer Prüfung von 48 Plattform-Dokumenten, gepunktet von zwei Kodiererinnen und Kodierern auf Inter-Rater-Reliabilität (mean Cohen's κ = 0.781), und nutzt die Interviews, um zu erklären, warum [[privacy|Datenschutz]] aufgeschoben wird, und die Prüfung, um das Offenlegungsmuster zu zeigen, das Aufschieben produziert – ein konvergentes Design, in dem keiner der Stränge allein die Behauptung stützen könnte ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
 ## Stärken und Grenzen
 
@@ -72,6 +76,20 @@ Mixed-Methods-Designs integrieren die Breite, Präzision und kausale Kraft quant
 ## Beziehung zur weiteren Methodenlandschaft
 
 Mixed Methods sitzt zwischen den [[quantitative-research|quantitativen]] und [[qualitative-research|qualitativen]] Traditionen, schöpft aus den Stärken jeder und fügt die Designdisziplin absichtlicher Integration hinzu. Sie ist eine methodologische Antwort auf die Erkenntnis, dass Phänomene der KI-Bildung sowohl wirkungsvoll als auch bedeutungsgeladen sind – und dass das Feld am schnellsten vorankommt, wenn Breite und Tiefe kombiniert werden (siehe [[research-methods-aied|Forschungsmethoden in der KI-Bildung]]). Sie verbindet sich mit [[educational-measurement|Bildungsmessung]] (quantitative Instrumente), [[theory-development-aied|Theorieentwicklung]] (qualitativer Theorieaufbau) und [[ai-ed-evaluation|Evaluation von KI in der Bildung]] (Integration von Ergebnis- und Erlebens-Evidenz).
+
+## Implikationen für die Praxis
+
+Forschende können den Integrationspunkt vor der Datenerhebung benennen, statt zwei Stränge nebeneinander zu berichten. Einen Strang als Beleg für den anderen zu lesen macht die Paarung zur Wiederholung.
+
+Forschende können die Gruppierungsvariable im qualitativen Strang belassen, wenn Rollen verglichen werden. Wo Freitext über Beschäftigte und Studierende hinweg gepoolt wurde, ließ sich eine Divergenz der Bewertungen nicht interpretieren.
+
+Programmleitungen können verlangen, dass jeder Strang eine eigene inferentielle Aufgabe hat, wenn sich die Stichproben unterscheiden. Eine Erhebung, kodierte Texte und Plattform-Logs lassen sich ohne Pooling koordinieren, wenn ein Strang als Grenztest dient und ein anderer einen Mechanismus erklärt.
+
+Verwaltungskräfte können Zeit für die Integration einplanen und Profizienz in beiden Traditionen erwarten. Die Integration ist der teure Teil des Designs, und flache Berichterstattung nebeneinander ist der übliche Fehler.
+
+Forschende können Clusterzahlen und den Klassifikator hinter jedem computergestützten Strang berichten. Zwei intakte Klassen machen Signifikanztests optimistisch, und zwei Stimmungsmodelle ordneten derselben Notiz entgegengesetzte Valenz zu.
+
+Entscheidungsträger können fragen, ob ein Instrument auf Invarianz über Gruppen geprüft wurde, bevor sie auf einen Gruppenvergleich handeln. Eine Skala, die aus Interviewthemen gebaut wurde, lässt sich darauf prüfen, ob sie überall dasselbe Konstrukt misst.
 
 ## Verbreitete Fehlvorstellungen
 

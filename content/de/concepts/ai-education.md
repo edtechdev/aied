@@ -1,7 +1,7 @@
 ---
 title: KI in der Bildung
 created: "2026-09-22T14:35:11-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,10 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026]
 connected_notebooks:
@@ -66,7 +70,7 @@ connected_notebooks:
 - Die Geschichte des Feldes wird als wiederkehrende Spannung zwischen Kontrolle und der Handlungsfähigkeit der Lernenden erzählt. Wenn Sie beobachten, wie KI-Werkzeuge eingeführt werden: Wo sehen Sie dieselbe Spannung heute?
 - KI in der Bildung liegt an der Schnittstelle von Technologie, Lernwissenschaft, Politik, Ethik und Gerechtigkeit. Welche dieser Perspektiven wenden Sie bei der Bewertung eines KI-Werkzeugs von sich aus an, und welche vergessen Sie eher?
 - Diese Wissensbasis ordnet das Feld in Stränge: Pädagogik, Lerntheorien, Technologien, Fächer, Assessment, Feedback, Akteure und Governance. Wenn Sie Ihre eigene KI-Nutzung kartieren würden, in welchem Strang würden Sie sich wiederfinden?
-- Zur AIED gehört es, Studierenden den kritischen Umgang mit KI als eigenes Ziel zu vermitteln. Ist KI in Ihrem Kontext eher ein Unterrichtsgegenstand oder ein Werkzeug, das man benutzt, und entspricht dieses Verhältnis dem, was Lernende wirklich brauchen?
+- Zur AIED gehört es, Studierenden den kritischen Umgang mit KI als eigenes Ziel zu vermitteln. Ist KI in Ihrem Kontext eher ein Unterrichtsgegenstand oder ein Werkzeug, das man benutzt, und entspricht dieses Verhältnis dem, was [[learners|Lernende]] wirklich brauchen?
 - Studierende können KI-Kompetenz aufbauen, indem sie KI kritisch nutzen, und nicht nur, indem sie über KI lernen. Wie könnte ein praktischer, kritischer Umgang ein Verständnis fördern, das passive Vermittlung nicht erreichen kann?
 
 ## Einführung
@@ -84,7 +88,7 @@ Die Konzeptabdeckung der Wissensbasis wird von mehreren **Überblicksseiten** ge
 - **[[pedagogy|Pädagogik und Lehrstrategien]]**: die Überblicksseite dafür, wie Lehren geschieht: die Lehrmethoden und Strategien, in denen KI wirkt ([[active-learning|aktives Lernen]], [[collaborative-learning|kollaboratives Lernen]], [[project-based-learning|projektbasiertes Lernen]], [[problem-based-learning|problembasiertes Lernen]], [[experiential-learning|erfahrungsbasiertes Lernen]], [[game-based-learning|spielbasiertes Lernen]], [[worked-examples|bearbeitete Beispiele]], [[socratic-method|sokratische Methode]], [[scaffolding|Scaffolding]] und mehr), einschließlich des eigenen Kontexts [[online-teaching-and-learning|Online-Lehre und -Lernen]].
 - **[[learning-theories|Lerntheorien]]**: die Überblicksseite dafür, wie Lernen geschieht: die theoretischen Rahmenwerke ([[behaviorism|Behaviorismus]], [[cognitive-psychology|Kognitivismus]], [[constructivist|Konstruktivismus]], [[sociocultural-learning|soziokulturell]], kognitiv, [[motivation|motivational]]), die Design und Bewertung von KI prägen.
 - **[[ai-technologies|Technologien]]**: die Überblicksseite für die technische Ebene: die KI-Systeme ([[llm|LLMs]], [[generative-ai|generative KI]], [[multimodal|multimodale Modelle]], [[educational-robotics|Robotik]]) und Verfahren ([[rag|RAG]], [[prompt-engineering|Prompt-Engineering]], [[reinforcement-learning|bestärkendes Lernen]], [[llm-training-and-fine-tuning|Modelltraining]], [[agentic-ai|agentische Orchestrierung]]), die die AIED antreiben. Die Familie der Lernendenmodellierung, also [[knowledge-tracing|Knowledge Tracing]], [[cognitive-diagnosis|kognitive Diagnose]], [[simulating-students|Simulation von Lernenden]] und die Systeme, die sie nutzen ([[intelligent-tutoring|intelligentes Tutoring]], [[adaptive-learning|adaptives Lernen]], [[personalized-learning|personalisiertes Lernen]]), ist innerhalb dieses technischen Strangs unter der Überblicksseite [[student-modeling|Modellierung und adaptive Instruktion]] gebündelt.
-- **[[discipline-specific-aied|KI in den Fächern]]**: die Überblicksseite dafür, wie KI in den einzelnen Fächern eingesetzt wird (Mathematik, Physik, Sprachenlernen, Informatik, Schreiben, [[stem-education|STEM]], Ingenieurwesen, Wirtschaft, [[teacher-education|Lehrkräftebildung]], [[medical-education|Gesundheitsberufe]], [[humanities-education|Geisteswissenschaften und Künste]], [[arts-and-media-education|Kunst- und Medienbildung]], [[music-education|Musikbildung]], [[social-sciences-education|Sozialwissenschaften]], [[professions-education|berufsbezogene Bildung]], [[legal-education|Rechtswissenschaften]], [[libraries|Bibliotheks- und Informationswissenschaft]] und mehr), darüber hinaus der berufsbezogene und angewandte Strang, der gezeigte Praxis statt Korrektheit bewertet ([[nursing-education|Pflege]], Informationstechnik, berufliche Aus- und Weiterbildung, [[design-education|Designeducation]]) und die Bildungsstufen (K-12, Hochschulbildung, Erwachsenenbildung). Daneben steht eine Gruppe zu [[writing-education|Schreiben und Kommunikation]] — [[composition|Composition]], [[creative-writing|kreatives Schreiben]], [[technical-and-professional-writing|technisches und professionelles Schreiben]] und [[speaking-and-presentation|Sprechen und Präsentation]] —, weil diese Genres in jedem Studiengang bewertet werden und nicht innerhalb eines einzelnen Fachs.
+- **[[discipline-specific-aied|KI in den Fächern]]**: die Überblicksseite dafür, wie KI über Fächer hinweg eingesetzt wird, gegliedert in vier Cluster. [[humanities-education|Geisteswissenschaften und Künste]] umfassen Geschichte, Philosophie, Literatur und Sprachen, daneben [[arts-and-media-education|Kunst und Medien]] und [[music-education|Musikbildung]]. [[social-sciences-education|Sozialwissenschaften]] umfassen Politik, Wirtschaft und Umweltstudien. [[stem-education|MINT]] umfasst Mathematik, Physik, Chemie, Biologie, Informatik und Ingenieurwesen. [[professions-education|Berufe]] umfassen die akkreditierten Programme — [[medical-education|Medizin- und Gesundheitsberufe]], [[nursing-education|Pflege]], [[legal-education|Rechtswissenschaften]], [[teacher-education|Lehrkräftebildung]], [[design-education|Designeducation]] und [[libraries|Bibliotheks- und Informationswissenschaft]] —, in denen das Assessment belegen muss, dass das zertifizierte Urteil von der geprüften Person stammte. Die Cluster gelten über Schulstufen wie über Fächer hinweg. Daneben steht eine Gruppe zu [[writing-education|Schreiben und Kommunikation]] — [[composition|Composition]], [[creative-writing|kreatives Schreiben]], [[technical-and-professional-writing|technisches und professionelles Schreiben]] und [[speaking-and-presentation|Sprechen und Präsentation]] —, weil diese Genres in jedem Studiengang bewertet werden und nicht innerhalb eines einzelnen Clusters.
 - **[[assessment|Assessment]]** (mit den Strängen [[formative-assessment|formativ]], [[summative-assessment|summativ]], [[authentic-assessment|authentisch]], [[oral-assessment|mündlich]] und [[automated-assessment|automatisiert]]): die Überblicksseite dafür, wie KI Lernende bewertet und zugleich die Validität und Integrität des Prüfens verändert.
 - **[[feedback|Feedback]]**: die Überblicksseite dafür, wie Feedback erzeugt, vermittelt und genutzt wird: die Feedbackschleife, [[ai-feedback-quality|Feedback-Qualität]], [[feedback-literacy|Feedback-Kompetenz]] und seine Prüfkontexte ([[formative-assessment|formativ]], [[peer-assessment|Peer]], [[automated-assessment|automatisiert]]).
 - **[[stakeholders|Akteure in der KI-Bildung]]**: die Überblicksseite dazu, wer die Beteiligten sind: Lernende, [[teacher-role|Lehrende]], [[learning-design|Lerndesignerinnen und -designer]], [[administrator|Administration]] und [[educational-policy-ai|Politik]].
@@ -175,7 +179,7 @@ KI in der Bildung verändert die Rollen aller Beteiligten. Die Seite [[stakehold
 
 ## Institutionen und Politik
 
-Die institutionelle Ebene ist der Ort, an dem KI-Entscheidungen tatsächlich getroffen und verteidigt werden: [[administrator|Administration]] und Leitung von Einrichtungen, [[educational-policy-ai|Bildungspolitik zur KI]], [[governance|KI-Governance]], [[change-management|Change-Management]] als die Arbeit, eine Einführung dauerhaft zu verankern, [[regulation|KI-Regulierung]] sowie die Beschaffungs- und Plattformfragen, die aus [[technology-acceptance-model|Technologieakzeptanz]], [[open-source|Open Source]] und [[edtech-platform|Edtech-Plattformen]] folgen, daneben [[lifelong-learning|berufliches und lebenslanges Lernen]] und [[professional-training|berufliche Weiterbildung]].
+Die institutionelle Ebene ist der Ort, an dem KI-Entscheidungen tatsächlich getroffen und verteidigt werden. Sie umfasst [[administrator|Administration]] und Leitung von Einrichtungen, [[educational-policy-ai|Bildungspolitik zur KI]], [[governance|KI-Governance]], [[change-management|Change-Management]] als die Arbeit, eine Einführung dauerhaft zu verankern, [[regulation|KI-Regulierung]] sowie die Beschaffungs- und Plattformfragen, die aus [[technology-acceptance-model|Technologieakzeptanz]], [[open-source|Open Source]] und [[edtech-platform|Edtech-Plattformen]] folgen, daneben [[lifelong-learning|berufliches und lebenslanges Lernen]] und [[professional-training|berufliche Weiterbildung]].
 
 ## Gerechtigkeit, Ethik und verantwortungsvoller Einsatz
 
@@ -205,6 +209,15 @@ Die Wissensbasis spiegelt ein Feld in rascher Entwicklung: von frühen intellige
 ## Verbindungen
 
 KI in der Bildung ist mit jedem Konzept der Wissensbasis verbunden: Sie ist das Feld, das alle anderen Konzeptseiten gemeinsam definieren. Nutzen Sie diese Seite als Ausgangspunkt, um sich in der gesamten Wissensbasis zurechtzufinden.
+
+## Implikationen für die Praxis
+
+- Curriculumsgestalterinnen und -gestalter können den KI-Einsatz nach Bildungsstufe sequenzieren: die Lehrkraft zwischen Lernenden der Sekundarstufe und dem Werkzeug halten, während postgraduale Lernende eine rechenschaftspflichtige menschliche Partnerin und Unterstützung durch die Betreuung erhalten.
+- Lehrende können Aufgaben gestalten, in denen Studierende KI-Ausgaben mit ihrem eigenen Denken vergleichen, denn die Zuwächse verblassen, wo stattdessen das Werkzeug die Arbeit erzeugt.
+- Administrierende können ein Werkzeug daran messen, ob es Verbleib und Abschluss bewegt statt nur die Aufgabenerledigung, und danach fragen, welches Programm und welche Stufe ein Befund beschreibt.
+- Politikgestaltende können Belege aus der relevanten Disziplin und Stufe verlangen, bevor sie ein Werkzeug ausweiten, denn Befunde aus einem Strang übertragen sich nicht über Stufen oder Fächer.
+- Fakultätsentwicklerinnen und -entwickler können die Fähigkeit von Lehrkräften ausbauen, KI-Empfehlungen in der Sprache des Curriculums zu erklären, denn fachlich begründete Erklärungen erringen mehr Vertrauen als Ausgaben zur Merkmalswichtigkeit.
+- Lehrkräftebildnerinnen und -bildner können praktischen kritischen Umgang mit Unterricht über KI verbinden, denn die beiden Dimensionen des Feldes bereichern einander.
 
 ## Verbreitete Fehlvorstellungen
 

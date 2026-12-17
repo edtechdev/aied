@@ -1,14 +1,14 @@
 ---
 title: Akteure in der KI-Bildung
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -20,13 +20,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Akteure in der KI-Bildung** – die Spanne menschlicher Akteure, die an [[ai-education|KI in der Bildung]] beteiligt, von ihr betroffen und für sie verantwortlich sind, sowie das Dachkonzept für die Abdeckung der Wissensbasis zu der Frage, wer die Handelnden sind. [[ai-education|KI in der Bildung]] ist ein multi-akteursfeld: Lernende, die KI nutzen, [[teacher-role|Lehrende]] und [[educational-development|Fakultätsangehörige]], die sie integrieren, [[administrator|Administrierende]], die sie steuern, Instruktionsdesignerinnen und -designer, die Lernerfahrungen darum herum bauen, und politisch Verantwortliche, die sie regulieren. Jede Zielgruppe hat eigene Bedürfnisse, Kompetenzen, Rollen und Perspektiven, und die Wissensbasis behandelt sie als den menschlichen Kontext, in dem KI-Werkzeuge entworfen, eingesetzt und bewertet werden.
+> **Akteure in der KI-Bildung** – die Spanne menschlicher Akteure, die an [[ai-education|KI in der Bildung]] beteiligt, von ihr betroffen und für sie verantwortlich sind, sowie das Dachkonzept für die Abdeckung der Wissensbasis zu der Frage, wer die Handelnden sind. [[ai-education|KI in der Bildung]] ist ein Multi-Akteursfeld: [[learners|Lernende]], die KI nutzen, [[teacher-role|Lehrende]] und [[educational-development|Fakultätsangehörige]], die sie integrieren, [[administrator|Administrierende]], die sie steuern, Instruktionsdesignerinnen und -designer, die Lernerfahrungen darum herum bauen, und politisch Verantwortliche, die sie regulieren. Jede Zielgruppe hat eigene Bedürfnisse, Kompetenzen, Rollen und Perspektiven, und die Wissensbasis behandelt sie als den menschlichen Kontext, in dem KI-Werkzeuge entworfen, eingesetzt und bewertet werden.
 
 ## Fragen zum Nachdenken
 
@@ -67,7 +71,7 @@ Ein gemeinsamer Faden über diese Akteure hinweg ist **Identität** – das Gef�
 
 Identität ist der menschliche Anker der Akteurslandschaft: Sie ist das, was KI für jede Zielgruppe stützen (nicht erodieren) muss, und sie ist das Konstrukt, das ansonsten getrennte Rollenseiten verbindet – insbesondere [[learner-identity|Identität der Lernenden]], [[agency|Handlungsfähigkeit der Lernenden]] und [[teacher-role|Lehre]]. Wo Handlungsfähigkeit *Kontrolle* betrifft und Identität *Selbst* betrifft, muss KI-Design beides bewahren: Kontrolle über das eigene Lernen und ein robustes, autorschaftliches Gefühl, wer man in der Domäne ist.
 
-## Folgerungen für KI in der Bildung
+## Implikationen für die Praxis
 
 - **Gestalten Sie für die volle Akteursmenge:** Wirksame [[ai-education|KI in der Bildung]] muss Lernenden dienen, Lehrende unterstützen, Administrierende informieren und sich an Politik ausrichten – nicht nur eine Zielgruppe optimieren.
 - **Bauen Sie rollenspezifische Kompetenzen auf:** Lehrende, Studierende, Gestaltende und Leitungen brauchen jeweils zugeschnittene KI-Kompetenz und Unterstützung (siehe [[ai-literacy|KI-Kompetenz]], [[teacher-ai-competency|KI-Kompetenz von Lehrkräften]], [[educational-development|Lehr-]]).

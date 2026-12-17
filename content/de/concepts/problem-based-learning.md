@@ -1,7 +1,10 @@
 ---
 title: Problembasiertes Lernen
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_of: concepts/problem-based-learning
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -9,10 +12,9 @@ technology: [generative-ai]
 discipline: [medical education, engineering education]
 level: [higher ed]
 confidence: high
-translation_of: concepts/problem-based-learning
-source_updated: "2026-11-29T09:15:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
+connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
+connected_faqs: [ai-help-hurt-collaborative-learning]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -26,9 +28,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [project-based-learning, case-based-learning, active-learning, collaborative-learning, scaffolding, critical-thinking, metacognition, cognitive-offloading, authentic-assessment, generative-ai, ai-literacy, medical-education, engineering-education, higher-ed, productive-failure]
-connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, educators-engagement-ai-pbl-review-2026, genai-simulate-patient-history-pbl-2026, learn-framework-responsible-genai-pbl-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, pbl-biomedical-engineering-genai-2026, ai-pbl-computational-thinking-2026, genai-counter-learner-groupthink-2025, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, genai-scenario-based-healthcare-education-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026]
-connected_faqs: [ai-help-hurt-collaborative-learning]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -62,7 +66,7 @@ Die Metaanalyse auf drei Ebenen, die GenAI-unterstütztes PBL mit projektbasiert
 
 - **ChatGPT als [[scaffolding|adaptives Scaffolding]].** [[ai-enhanced-pbl-chatgpt-scaffolding-2026|La Sunra et al. (2026)]] zeigen ChatGPT, integriert als adaptives Scaffolding in ein KI-ergänztes PBL-Rahmenwerk, das [[critical-thinking|kritisches Denken]] und [[personalized-learning|personalisiertes Lernen]] in K-12 verbessert (120 Achtklässlerinnen und Achtklässler). Das behandelt KI als Unterstützung innerhalb von PBL statt als Antwortmaschine.
 - **Ein kontroverse Perspektiven einbringender Agent kann Gruppendenken entgegenwirken.** Ein GenAI-Agent, der an drei festen Punkten in einer interprofessionellen PBL-Sitzung zu Wort kam, brachte kontroverse Perspektiven ein, und Lernende berichteten, das Widerlegen des Agenten habe ihnen einen sozial zulässigen Weg gegeben, sich zu Wort zu melden, wobei die Uneinigkeit Reflexion anregte, selbst wenn sie die Antworten des Agenten zurückwiesen ([[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]]).
-- **Quasi-experimentelle Belege aus der Lehrkräftebildung.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen und Osman (2026)]] verglichen ein achtwöchiges KI-gestütztes CTD-PBL-Modul mit konventionellem Unterricht für 130 [[physics-education|Physik-]]Lehramtsstudierende im dritten Jahr (65 pro Bedingung), wobei DeepSeek über aufgabenspezifische Promptvorlagen als begrenztes Scaffolding genutzt wurde — Generierung von Unterrichtsideen, Ressourcenorganisation, Vergleich von Erklärungen, Peer-Feedback-Prompts und Planung der Überarbeitung —, und jede KI-Ausgabe musste gegen inhaltliche Richtigkeit, pädagogische Angemessenheit, Machbarkeit und [[ethics|ethischen Anforderungen]] geprüft werden, bevor sie in ein Unterrichtsartefakt einging. Die Modulgruppe berichtete höhere [[tpack|TPACK]]-Werte im Nachtest (M = 4.04 gegenüber 3.40, d = 1.02) und höheres wahrgenommenes [[problem-solving|kollaboratives Problemlösen]] (M = 3.62 gegenüber 3.05, d = 0.88), und die größten Interaktionseffekte fielen auf gemeinsames Aufbauen von Wissen und soziale Regulation — genau die kollaborativen Prozessdimensionen, für die das strukturelle Argument oben vorhersagt, dass KI sie stärken statt abkürzen sollte. Die Autoren stellen ausdrücklich klar, dass KI nicht als unabhängige Variable isoliert wurde: die differentielle Veränderung haftet an der gesamten Bedingung aus problembasierten Aufgaben, strukturierter Kollaboration, Scaffolding durch die [[teacher-role|Lehrperson]], [[peer-assessment|Peer-Feedback]] und reflektierter Überarbeitung, und beide Ergebnisse waren [[self-report-measures|selbst berichtete]] Wahrnehmungen statt beobachteter Praxis.
+- **Quasi-experimentelle Belege aus der Lehrkräftebildung.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen und Osman (2026)]] verglichen ein achtwöchiges KI-gestütztes CTD-PBL-Modul mit konventionellem Unterricht für 130 [[physics-education|Physik-]]Lehramtsstudierende im dritten Jahr (65 pro Bedingung), wobei DeepSeek über aufgabenspezifische Promptvorlagen als begrenztes Scaffolding genutzt wurde — Generierung von Unterrichtsideen, Ressourcenorganisation, Vergleich von Erklärungen, Peer-[[feedback|Feedback]]-Prompts und Planung der Überarbeitung —, und jede KI-Ausgabe musste gegen inhaltliche Richtigkeit, pädagogische Angemessenheit, Machbarkeit und [[ethics|ethischen Anforderungen]] geprüft werden, bevor sie in ein Unterrichtsartefakt einging. Die Modulgruppe berichtete höhere [[tpack|TPACK]]-Werte im Nachtest (M = 4.04 gegenüber 3.40, d = 1.02) und höheres wahrgenommenes [[problem-solving|kollaboratives Problemlösen]] (M = 3.62 gegenüber 3.05, d = 0.88), und die größten Interaktionseffekte fielen auf gemeinsames Aufbauen von Wissen und soziale Regulation — genau die kollaborativen Prozessdimensionen, für die das strukturelle Argument oben vorhersagt, dass KI sie stärken statt abkürzen sollte. Die Autoren stellen ausdrücklich klar, dass KI nicht als unabhängige Variable isoliert wurde: die differentielle Veränderung haftet an der gesamten Bedingung aus problembasierten Aufgaben, strukturierter Kollaboration, Scaffolding durch die [[teacher-role|Lehrperson]], [[peer-assessment|Peer-Feedback]] und reflektierter Überarbeitung, und beide Ergebnisse waren [[self-report-measures|selbst berichtete]] Wahrnehmungen statt beobachteter Praxis.
 - **Rahmenwerke verantwortungsvoller Nutzung.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] entwickeln das neurowissenschaftlich informierte **LEARN**-Rahmenwerk ([[lifelong-learning|Lifelong Learning]], Engagement, Active Processing, Reflection, Neuro-based Design) weiter, um generative KI-Nutzung innerhalb von PBL ethisch zu fundieren und dabei [[cognitive-offloading|kognitivem Auslagern]] und der Erosion von Integrität entgegenzuwirken.
 - **Umsetzungen in Domänen.** PBL-Rahmenwerke für [[engineering-education|Biomedizintechnik]] nutzen GenAI für Zusammenfassung und Programmierunterstützung mit Replikationspaketen ([[pbl-biomedical-engineering-genai-2026|Nnamdi et al. 2026]]); KI-gestütztes PBL steigert [[computational-thinking|computational thinking]] in [[educational-robotics|Robotik]] ([[ai-pbl-computational-thinking-2026|KI-gestütztes PBL für computational thinking]]); und GenAI-ermöglichte virtuelle Patientinnen und Patienten unterstützen Anamnesen im Tutorium ([[genai-simulate-patient-history-pbl-2026|Mool et al. 2026]]).
 - **Evidenzsynthese.** [[educators-engagement-ai-pbl-review-2026|Amdan et al. (2026)]] [[meta-analysis-systematic-review|systematisch reviewen]] 50 Studien (2015–2024) zum Engagement von Lehrenden mit KI in PBL innerhalb eines [[human-ai-collaboration|Mensch-Computer-Interaktion]]-Rahmenwerks.
@@ -70,9 +74,9 @@ Die Metaanalyse auf drei Ebenen, die GenAI-unterstütztes PBL mit projektbasiert
 
 - **Stufenweiser Rückzug macht die abschließende Entscheidung zu einer Urteilsaufgabe.** In [[abril-jimenez-human-centred-engineering-genai-2026|Abril-Jimenez et al. (2026)]] nutzten 105 Studierende der Ingenieurwissenschaften im zweiten Jahr GenAI, um ein Problem zu untersuchen und Prototypen zu bauen, und wählten anschließend eine Lösung aus, wobei die Werkzeuge bewusst eingeschränkt und die Kriterien vorab festgelegt waren. Die Autoren führen die kritische Bewertung auf diese Einschränkung zurück, nicht auf das Werkzeug.
 
-Die Prüfungsergebnisse stehen nun neben diesen Designargumenten, in einem Design, das die KI nicht isolieren kann. In einer selbstkontrollierten Studie mit 121 Studierenden der Notfallmedizin im vierten Studienjahr lagen die Ergebnisse der Abschlussprüfung über zwei Lehrphasen bei 68,97 mit ChatGPT-unterstütztem PBL gegenüber 60,23 davor, eine mittlere Differenz von 8,74 (95%-Konfidenzintervall 7,16–10,31), und die Bestehensquote stieg von 55,4 % auf 78,5 % ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Die Autoren stellen ausdrücklich klar, dass PBL und ChatGPT gemeinsam, in fester Reihenfolge und zu unterschiedlichen Themen eingeführt wurden, sodass der Zugewinn an der gesamten Bedingung hängt und nicht am Modell.
-
 - **KI kann die Wissensvermittlung der Tutorin oder des Tutors tragen, aber nicht die soziale Regulation des Gruppenlernens.** In einem vierwöchigen pharmakologischen Quasi-Experiment fanden [[facilitator-vs-ai-mediated-pbl-pharmacology-2026|Shetty & Rao (2026)]], dass KI-vermitteltes PBL die akademischen Zugewinne von durch Facilitator:innen geleitetem PBL erreichte (Zwischengruppen-p = 0,474), während von Facilitator:innen geleitete Gruppen Vorteile in Gruppendynamik (26,51 gegenüber 24,74, p = 0,035) und kritischem Denken (14,75 gegenüber 13,09, p < 0,001) behielten.
+
+Notenbelege stehen nun neben diesen Designargumenten, in einem Design, das die KI nicht isolieren kann. In einer selbstkontrollierten Studie mit 121 Medizinstudierenden des vierten Studienjahres in der Notfallmedizin lagen die Ergebnisse der Abschlussprüfung über zwei Lehrabschnitte bei 68,97 mit ChatGPT-gestütztem PBL gegenüber 60,23 davor, eine mittlere Differenz von 8,74 (95%-KI 7,16–10,31), und die Bestehensquote stieg von 55,4 % auf 78,5 % ([[cheng-chatgpt-problem-based-learning-emergency-medicine-2026|Cheng et al., 2026]]). Die Autoren sind ausdrücklich darauf bedacht, dass PBL und ChatGPT gemeinsam, in fester Reihenfolge und zu unterschiedlichen Themen eingeführt wurden, sodass der Zugewinn an der gesamten Bedingung hängt und nicht am Modell.
 
 ## PBL gegenüber verwandten Pädagogiken
 
@@ -87,6 +91,20 @@ Weil PBL Prozess, Kollaboration und demonstriertes Verstehen gegenüber Artefakt
 ### Produktives Scheitern und PBL
 
 [[productive-failure|Produktives Scheitern (PF)]] teilt PBLs [[constructivist|konstruktivistischen]] Kern — [[learners|Lernende]] gehen Probleme vor dem Unterricht an —, unterscheidet sich aber in der Struktur: PF enthält Unterricht und Scaffolding absichtlich zurück bis *nachdem* Lernende gerungen haben, Lösungen zu generieren, während PBL Moderation durchgehend einbettet. Die PF-Literatur des KI-Zeitalters informiert direkt, wie sich KI in problembasierten Settings verhalten sollte: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] zeigen, dass KI [[desirable-difficulties|produktives Ringen]] mit nicht-direktiver Unterstützung über die PF-Phasen hinweg erhalten sollte; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] demonstrieren, dass [[llm|LLM]]-[[intelligent-tutoring|Tutoren]] dazu angeleitet werden können, Antworten zurückzuhalten und mehrere Lösungsversuche hervorzulocken; und [[rhaimi-productivemath-2025|ProductiveMath]] nutzt KI, um beim Design hochwertiger PF-/PBL-artiger Probleme zu helfen. Die Designfrage — wann KI ein Problem, einen Hinweis oder eine Antwort geben sollte — ist beiden [[pedagogy|Pädagogiken]] gemeinsam.
+
+## Implikationen für die Praxis
+
+Lehrende können die Bewertungskriterien festlegen, bevor Studierende die KI öffnen, und das Werkzeug für die endgültige Auswahl zurückziehen, sodass die Wahl unter Kandidatenlösungen zur bewerteten Aufgabe wird statt der Erzeugung einer Lösung.
+
+Lehrende können einer Moderation ausdrücklich Verantwortung für Gruppendynamik und kritisches Denken übertragen, wenn eine KI die Wissensvermittlung trägt, da diese Ergebnisse in der Pharmakologie-Studie in der KI-vermittelten Bedingung nicht übereinstimmten.
+
+Instruktionsdesignerinnen und -designer können den Assistenten mit aufgabenspezifischen Vorlagen und einem Verifikationsschritt begrenzen, sodass erzeugte Unterrichtsideen, Ressourcen oder Erklärungen Genauigkeits-, pädagogische Eignungs- und Machbarkeitsprüfungen bestehen müssen, bevor sie in ein Artefakt eingehen.
+
+Assessment-Designerinnen und -Designer können den Nachfragebericht, die Prompts, Überarbeitungen und aufeinanderfolgenden Versuche bewerten statt nur das eingereichte Produkt, weil ein poliertes Artefakt die dahinterliegende Anstrengung nicht mehr zeigt.
+
+Curriculum-Designerinnen und -Designer können Aufgaben zum gemeinsamen Wissensaufbau und zur sozialen Regulation in die Gruppenabfolge schreiben, da die Physik-Lehramtsstudie ihre größten Effekte auf diesen Prozessdimensionen fand.
+
+Hochschuldidaktikerinnen und -didaktiker können Moderierende schulen, zu beurteilen, wann der Assistent ein Problem, einen Hinweis oder eine Antwort anbieten sollte, gestützt auf die Befunde zum produktiven Scheitern, wonach nicht-direktive Unterstützung das produktive Ringen erhielt.
 
 ## Verbreitete Fehlvorstellungen
 

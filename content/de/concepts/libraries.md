@@ -1,6 +1,10 @@
 ---
 title: "Bibliotheken"
 created: "2026-11-05T03:45:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_of: "concepts/libraries"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -12,10 +16,6 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-12-09T20:35:00-05:00"
-translation_of: "concepts/libraries"
-source_updated: "2026-11-30T07:52:09-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
@@ -39,7 +43,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 - Eine Auskunftstheke beantwortete einst die Faktenfrage. Wenn ein [[conversational-ai|Chatbot]] sie in Sekunden beantwortet: Wofür ist der Dienst da — und was sollten die Mitarbeitenden, die ihn betrieben haben, stattdessen tun?
 - Die systematischen Übersichten finden KI-Einführung konzentriert in Auskunft und Katalogisierung, während Finanzierung die am häufigsten genannte Barriere ist. Ist die bindende Einschränkung Geld, Personalkompetenz oder das Fehlen einer Entscheidung darüber, wofür die Bibliothek da ist?
 - Bibliothekssysteme sehen die ganze Bevölkerung, die ein Werkzeug auf Kursebene nie sieht: Ausleihende, Nichtausleihende, Gemeindemitglieder. Macht das die Bibliothek zum richtigen Ort für öffentlichen KI-Zugang — oder zum falschen Ort, um Überwachung zu konzentrieren?
-- [[ai-literacy|KI-Kompetenz]] und Informationskompetenz werden beide von Bibliothekarinnen und Bibliothekaren gelehrt, und beide haben keine gesicherte Bewertung. Sollte eine Bibliothek sie zu einem Programm zusammenführen oder die Rahmenwerke getrennt halten?
+- [[ai-literacy|KI-Kompetenz]] und Informationskompetenz werden beide von Bibliothekarinnen und Bibliothekaren gelehrt, und beide haben keine gesicherte [[assessment|Bewertung]]. Sollte eine Bibliothek sie zu einem Programm zusammenführen oder die Rahmenwerke getrennt halten?
 
 ## Einführung
 
@@ -51,13 +55,13 @@ Die Seite unterscheidet sich bewusst von [[librarians|Bibliothekarinnen]], das d
 
 Eine [[meta-analysis-systematic-review|systematische Übersicht]] über 29 Studien, die zwischen 2020 und 2024 veröffentlicht wurden, gliedert die KI-Einführung in sechs Dimensionen — technische Dienste, Auskunfts- und Informationsdienste, Verwaltungsdienste und Ausleihe, Bestandsentwicklung, Informationskompetenz und Nutzerschulung sowie [[educational-development|berufliche Weiterbildung]] und Zusammenarbeit — und findet den Schwerpunkt in der Auskunft: KI zur Beantwortung von Orientierungsfragen und einfachen Auskunftsfragen erscheint in 34,48% der geprüften Studien, Katalogisierung und Auskunft auf Basis von Chat-Transkripten folgen mit je 27,58% ([[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde, Ebiefung und Oladokun, 2026]]). Dieselbe Übersicht hält fest, was die Einführungsliteratur meist abschwächt: Finanzierung wird in 48,28% der Studien als kritische Barriere genannt, Lücken bei technischen Fähigkeiten und schlechte Datenqualität in 58,62%, Angst vor Arbeitsplatzverlust in 13,79%.
 
-Die Verteilung ist wichtig, weil sie eine Bibliothek beschreibt, die die Teile ihrer Arbeit automatisiert, die ohnehin transaktional waren — die Orientierungsfrage, der Katalogdatensatz, das Chat-Transkript —, während die urteilintensive Arbeit menschlich bleibt. Das passt zur instruktionalen Evidenz an anderer Stelle der Wissensbasis: Eine eingebettete Bibliothekarin, die hinzugezogen wurde, als ein Empfehlungssystem am wenigsten zuversichtlich war, bearbeitete überwiegend Fragen der Quellenbewertung, nicht Nachschlagefragen ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+Die Verteilung ist wichtig, weil sie eine Bibliothek beschreibt, die die Teile ihrer Arbeit automatisiert, die ohnehin transaktional waren — die Orientierungsfrage, der Katalogdatensatz, das Chat-Transkript —, während die urteilintensive Arbeit menschlich bleibt. Das passt zur instruktionalen Evidenz an anderer Stelle der Wissensbasis: Eine eingebettete Bibliothekarin, die hinzugezogen wurde, als ein [[recommender-systems-and-learning-paths|Empfehlungssystem]] am wenigsten zuversichtlich war, bearbeitete überwiegend Fragen der Quellenbewertung, nicht Nachschlagefragen ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
 Eine integrative Übersicht über ein Jahrzehnt offen zugänglicher Publikationen zeichnet diese Bewegung als Verschiebung von aufgabenspezifischer Automatisierung hin zu konversationeller Unterstützung und rechenschaftsfähigen Diensten nach. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] berichtet fünf Tendenzen: ein breiter werdendes Anwendungsspektrum, steigende Erwartungen an konversationelle Hilfe, eine stärkere Nachfrage nach KI-Kompetenz bei Personal und Nutzenden, ungleichen Zugang über Regionen und Institutionen hinweg und eine wachsende Prüfung der Verlässlichkeit. Die Wirkungsevidenz hinter diesen Tendenzen ist dünn — sie ruht überwiegend auf einer Handvoll kleiner Service-Evaluationen —, und die Übersicht ist integrativ und beansprucht weder einen neuen Datenbankexport noch ein Zitationsnetzwerk.
 
 ## Die Suchebene verschiebt sich
 
-Das Discovery-System der Bibliothek ist nicht mehr der einzige Weg zum Bestand. In einer Befragung von 236 US-amerikanischen Universitätsstudierenden blieben Suchmaschinen für die akademische Recherche dominant, aber generative KI war zu einer bedeutenden Quelle geworden, wobei jüngere und internationale Studierende sie eher nutzten und intensive Nutzende mit den Antworten zufriedener waren ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Verhaltensdaten verkomplizieren die [[self-report-measures|Selbstauskunft]]: An einer chinesischen Universität zeigten neun Jahre Ausleihdaten mit 3,2 Millionen Transaktionen keine Veränderung von Niveau oder Trend am Bruchpunkt der generativen KI im Januar 2023, obwohl eine parallele Befragung von 368 Studierenden eine substitutive KI-Nutzung schwach mit geringerer Absicht verband, Print weiter zu nutzen ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). Die ehrliche Lesart ist, dass Verdrängung in der erklärten Präferenz real und im Verhalten ungleichmäßig ist — genau die Art von Lücke, die eine Bibliothek messen kann und ein Kurs nicht.
+Das Discovery-System der Bibliothek ist nicht mehr der einzige Weg zum Bestand. In einer Befragung von 236 US-amerikanischen [[higher-ed|Universitätsstudierenden]] blieben Suchmaschinen für die akademische Recherche dominant, aber generative KI war zu einer bedeutenden Quelle geworden, wobei jüngere und internationale Studierende sie eher nutzten und intensive Nutzende mit den Antworten zufriedener waren ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Verhaltensdaten verkomplizieren die [[self-report-measures|Selbstauskunft]]: An einer chinesischen Universität zeigten neun Jahre Ausleihdaten mit 3,2 Millionen Transaktionen keine Veränderung von Niveau oder Trend am Bruchpunkt der generativen KI im Januar 2023, obwohl eine parallele Befragung von 368 Studierenden eine substitutive KI-Nutzung schwach mit geringerer Absicht verband, Print weiter zu nutzen ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). Die ehrliche Lesart ist, dass Verdrängung in der erklärten Präferenz real und im Verhalten ungleichmäßig ist — genau die Art von Lücke, die eine Bibliothek messen kann und ein Kurs nicht.
 
 ## Unterweisung, Personal und Forschungsbasis
 
@@ -67,7 +71,7 @@ Personalkapazität ist die wiederkehrende Einschränkung in der Befragungsarbeit
 
 Beim Personal widersprechen die Übersichten dem Verdrängungsnarrativ. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole und Osuagwu (2026)]] führten eine PRISMA-Suche durch, die 1.684 Datensätze auf 42 Studien eingrenzte, und fanden Rollentransformation statt Ersatz: eigene Stellen für KI-Bibliothekarinnen und -Bibliothekare, in Referenz-, Unterweisungs-, Metadaten- und Managementarbeit absorbierte KI-Aufgaben und fünf wiederkehrende Kompetenzcluster, angeführt von KI- und [[statistics-and-data-science-education|Datenkompetenz]] sowie [[critical-thinking|kritischer Bewertung]] maschineller Ausgaben. Ihr Trainingsbefund ist der praktische — die Literatur erwartet [[professional-training|Reskilling]] und berichtet zugleich wenig strukturierte Unterstützung dafür.
 
-Diese Literatur zählt Reskilling als vorhanden oder fehlend; ein Kommentar aus einer einzelnen Einrichtung fragt, wer dazugehört. Murph argumentiert, dass Programme für Bibliothekspersonal Administratorinnen und Administratoren sowie [[librarians|Bibliothekarinnen und Bibliothekare]] meinen, während die Hilfskräfte und studentischen Mitarbeitenden auf Work-Study-Stellen, die einen Großteil der Arbeit erledigen, die die Werkzeuge nun erreichen, außen vor bleiben — Studierende, die nach dem geänderten Fair Labor Standards Act von 1938 Beschäftigte sind und auf deren Niedriglohnstunden die Bibliothek angewiesen ist. Vorgesetzte, die gerade jene um einen Versuch mit einem KI-Werkzeug bitten, die am wenigsten ablehnen können, machen die Einführung zu einem Probelauf an den Menschen mit dem geringsten Rückhalt, was die Schulungslücke zu einer Frage dessen macht, wer als Personal zählt, bevor sie eine Frage der Stunden ist ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
+Diese Literatur zählt Reskilling als vorhanden oder fehlend; ein Kommentar aus einer einzelnen Einrichtung fragt, wer dazugehört. Murph argumentiert, dass Programme für Bibliothekspersonal [[administrator|Administratorinnen und Administratoren]] sowie [[librarians|Bibliothekarinnen und Bibliothekare]] meinen, während die Hilfskräfte und studentischen Mitarbeitenden auf Work-Study-Stellen, die einen Großteil der Arbeit erledigen, die die Werkzeuge nun erreichen, außen vor bleiben — Studierende, die nach dem geänderten Fair Labor Standards Act von 1938 Beschäftigte sind und auf deren Niedriglohnstunden die Bibliothek angewiesen ist. Vorgesetzte, die gerade jene um einen Versuch mit einem KI-Werkzeug bitten, die am wenigsten ablehnen können, machen die Einführung zu einem Probelauf an den Menschen mit dem geringsten Rückhalt, was die Schulungslücke zu einer Frage dessen macht, wer als Personal zählt, bevor sie eine Frage der Stunden ist ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Öffentlicher Zugang als KI-Frage
 

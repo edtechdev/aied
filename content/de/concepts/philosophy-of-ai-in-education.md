@@ -1,16 +1,19 @@
 ---
 title: Philosophie von KI in der Bildung
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T19:05:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
+translation_of: concepts/philosophy-of-ai-in-education
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
-translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
+connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -24,17 +27,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
-connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
-connected_podcasts: [learnification-trap]
-connected_videos: [critiques-of-ai-in-education]
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Philosophie von KI in der Bildung** — der Zweig der Bildungsphilosophie, der die grundlegenden konzeptuellen Fragen untersucht, die künstliche Intelligenz im [[teacher-role|Unterrichten]] und Lernen aufwirft: Was ist das Wesen von Wissen und Denken, wenn Maschinen daran teilhaben? Was ist die lernende Person, wenn Kognition über menschliche und künstliche Systeme verteilt ist? Welche Formen von [[agency|Handlungsfähigkeit]], Verantwortung und Personalität treffen auf KI zu, und was schuldet die Bildung den Lernenden in einer KI-vermittelten Welt? Von der Seite [[learning-theories|Lerntheorien]] der Wissensbasis verschieden (aber mit ihr verbunden), die Theorien darüber katalogisiert, *wie Lernen geschieht*, stellt die Philosophie von KI in der Bildung die tieferen Fragen danach, *was Lernen, Geist und die lernende Person unter KI-vermittelten Bedingungen grundsätzlich sind*.
+> **Philosophie von KI in der Bildung** — der Zweig der Bildungsphilosophie, der die grundlegenden konzeptuellen Fragen untersucht, die künstliche Intelligenz im [[teacher-role|Unterrichten]] und Lernen aufwirft: Was ist das Wesen von Wissen und Denken, wenn Maschinen daran teilhaben? Was ist die lernende Person, wenn Kognition über menschliche und künstliche Systeme verteilt ist? Welche Formen von [[agency|Handlungsfähigkeit]], Verantwortung und Personalität treffen auf KI zu, und was schuldet die Bildung den [[learners|Lernenden]] in einer KI-vermittelten Welt? Von der Seite [[learning-theories|Lerntheorien]] der Wissensbasis verschieden (aber mit ihr verbunden), die Theorien darüber katalogisiert, *wie Lernen geschieht*, stellt die Philosophie von KI in der Bildung die tieferen Fragen danach, *was Lernen, Geist und die lernende Person unter KI-vermittelten Bedingungen grundsätzlich sind*.
 
 ## Fragen zum Nachdenken
 
@@ -47,7 +50,7 @@ connected_videos: [critiques-of-ai-in-education]
 
 ## Einführung
 
-Dies ist eine Konzeptseite zu den philosophischen und theoretischen Grundlagen von [[ai-education|KI in der Bildung]]. Während [[learning-theories|Lerntheorien]] die empirischen und designorientierten Theorien dokumentiert ([[behaviorism|Behaviorismus]], [[constructivist|Konstruktivismus]], [[cognitive-offloading|cognitive load]], [[self-regulated-learning|selbstreguliertes Lernen]] usw.), bearbeitet der Philosophiestrang die ontologischen, erkenntnistheoretischen und ethischen Fragen, die diese Theorien voraussetzen. Beide sind eng verbunden: Philosophische Positionen prägen, welche Lerntheorien plausibel erscheinen und welche Bildungsziele es wert sind, verfolgt zu werden. Der normative Strang dieser Arbeit, die Argumente darüber, worin KI in der Bildung die Bildung verwandelt, ist unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] gesammelt.
+Dies ist eine Konzeptseite zu den philosophischen und theoretischen Grundlagen von [[ai-education|KI in der Bildung]]. Während [[learning-theories|Lerntheorien]] die empirischen und designorientierten Theorien dokumentiert ([[behaviorism|Behaviorismus]], [[constructivist|Konstruktivismus]], [[cognitive-load-theory|kognitive Last]], [[self-regulated-learning|selbstreguliertes Lernen]] usw.), bearbeitet der Philosophiestrang die ontologischen, erkenntnistheoretischen und ethischen Fragen, die diese Theorien voraussetzen. Beide sind eng verbunden: Philosophische Positionen prägen, welche Lerntheorien plausibel erscheinen und welche Bildungsziele es wert sind, verfolgt zu werden. Der normative Strang dieser Arbeit, die Argumente darüber, worin KI in der Bildung die Bildung verwandelt, ist unter [[critiques-of-ai-in-education|Kritik an KI in der Bildung]] gesammelt.
 
 ## Zentrale philosophische Fragen
 
@@ -81,7 +84,7 @@ Die Philosophie von KI in der Bildung und [[theory-development-aied|Theorieentwi
 
 **Für Lehrende**
 
-- Legen Sie fest, bevor Sie ein Werkzeug einführen, was Sie als eigenständige Leistung der Lernenden zählen wollen. Würde eine vom System erzeugte, ausgereifte Abgabe Ihre Bewertung erfüllen, haben Sie mit „nichts" geantwortet — und keine spätere Änderung der [[rubrics|Rubrik]] holt die Frage zurück.
+- Legen Sie fest, bevor Sie ein Werkzeug einführen, was Sie als eigenständige [[learning-gains|Leistung]] der Lernenden zählen wollen. Würde eine vom System erzeugte, ausgereifte Abgabe Ihre Bewertung erfüllen, haben Sie mit „nichts" geantwortet — und keine spätere Änderung der [[rubrics|Rubrik]] holt die Frage zurück.
 - Nehmen Sie das Verunmöglichungsargument bei der Gestaltung von Aufgaben ernst: Wenn GenAI, die die Arbeit *liefert*, Denken verunmöglicht, statt es bloß auszulagern, dann ist „nutzen Sie es verantwortungsvoll" keine hinreichende Schutzmaßnahme, weil das umgebende Feld den Output belohnt. Gestalten Sie Aufgaben, deren Nachweise des Denkens entstehen, bevor das Werkzeug verfügbar ist.
 - Fragen Sie, wessen Vorstellung von Lernen Ihr Kurs einschreibt. Wer einen Rahmen unkritisch übernimmt, importiert dessen Annahmen darüber, was eine lernende Person ist, und diese Annahmen sind bestreitbar.
 

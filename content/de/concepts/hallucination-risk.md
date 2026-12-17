@@ -1,7 +1,7 @@
 ---
 title: Halluzinationsrisiko
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -10,8 +10,10 @@ connected_faqs: [verify-ai-output]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
+connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,14 +29,15 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Halluzinationsrisiko** — die Gefahr, dass KI-Systeme in Bildungskontexten plausible, aber faktisch falsche oder erfundene Inhalte erzeugen, wo solche Fehler [[learners|Lernende]] in die Irre führen, [[trust|Vertrauen]] untergraben und ungültige Assessments hervorbringen können. Halluzination ist in der Bildung besonders folgenreich, weil Studierenden das Domänenwissen fehlen kann, um KI-Fehler zu erkennen, und Lehrende sich auf KI-generierte Diagnosen oder Feedback stützen können, die autoritativ erscheinen, aber unbegründet sind.
+> **Halluzinationsrisiko** — die Gefahr, dass KI-Systeme in Bildungskontexten plausible, aber faktisch falsche oder erfundene Inhalte erzeugen, wo solche Fehler [[learners|Lernende]] in die Irre führen, [[trust|Vertrauen]] untergraben und ungültige Assessments hervorbringen können. Halluzination ist in der Bildung besonders folgenreich, weil Studierenden das Domänenwissen fehlen kann, um KI-Fehler zu erkennen, und Lehrende sich auf KI-generierte Diagnosen oder [[feedback|Feedback]] stützen können, die autoritativ erscheinen, aber unbegründet sind.
 
 ## Fragen zum Nachdenken
 
@@ -81,7 +84,21 @@ Abwehrmaßnahmen gegen solche Manipulationen sind ihrerseits mit einem Trade-off
 
 **Epistemologische Indifferenz ist ein eigener Fehlermodus.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] benennt flüssige Ausgaben, die von evidentiellen Bindungen losgelöst sind, und ihre epistemische Literalität zielt auf die Kluft zwischen einem selbstsicheren, wahr klingenden System und einer fehlenden Verankerung.
 
-Erkennung ist das eine; die Neigung, überhaupt nachzusehen, das andere. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] fanden, dass Erwachsene mit höheren Werten auf einem Maß für kritisches Denken bei der KI-Nutzung den Wahrheitsgehalt in einer Faktenprüfungsaufgabe mit GPT-4o genauer beurteilten und dass der Vorteil größer wurde, wenn der Chatbot keine funktionierende Evidenz bot — die Bedingung, in der eine halluzinierte Behauptung am schwersten zu erkennen ist. Nicht allgemeine Motivation oder Reflexion, sondern die Verifikationsfacette trieb den Effekt, was die Halluzinationsresistenz in einer Prüfgewohnheit verortet und nicht in Einstellungen gegenüber KI.
+Erkennung ist das eine; die Neigung, überhaupt nachzusehen, das andere. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] fanden, dass Erwachsene mit höheren Werten auf einem Maß für [[critical-thinking|kritisches Denken]] bei der KI-Nutzung den Wahrheitsgehalt in einer Faktenprüfungsaufgabe mit GPT-4o genauer beurteilten und dass der Vorteil größer wurde, wenn der [[conversational-ai|Chatbot]] keine funktionierende Evidenz bot — die Bedingung, in der eine halluzinierte Behauptung am schwersten zu erkennen ist. Nicht allgemeine [[motivation|Motivation]] oder [[reflection|Reflexion]], sondern die Verifikationsfacette trieb den Effekt, was die Halluzinationsresistenz in einer Prüfgewohnheit verortet und nicht in Einstellungen gegenüber KI.
+
+## Implikationen für die Praxis
+
+Lehrende können Verifikationsaufgaben einbauen, bei denen keine brauchbare Evidenz existiert, da die Prüfgewohnheit genaue Beurteilende von jenen trennt, die nachgeben, wenn eine Behauptung gestützt aussieht.
+
+Gestaltende von Assessments können Literaturverzeichnisse auf Richtigkeit ebenso wie auf Format prüfen lassen, weil erfundene Quellen und Selbstwidersprüche derzeit eine ausreichende Note erreichen.
+
+Lehrende können Studierende verpflichten, eine Quellenliste zu prüfen, bevor sie ein Werkzeug bitten, Zitate umzuformatieren, da das Erzeugen von Verweisen zur Fabrikation einlädt, während das Umformatieren einer verifizierten Liste korrekt war.
+
+Gestaltende von Lehrangeboten können lernendenseitige Ausgaben durch menschliche Prüfung oder Retrieval-Grounding leiten und ein System dazu bringen, Unsicherheit zu benennen, statt eine fehlerhafte Prämisse stillschweigend zu akzeptieren.
+
+Verwaltungskräfte können verlangen, dass blockierte Prompt-Injection-Versuche den Nutzenden gemeldet werden, weil stilles Blockieren die Lehrkraft als einzige echte Kontrolle über manipulierte Benotungsausgaben zurücklässt.
+
+Forschende können verzögerten Rückruf und Gefolgschaft nach Glaubwürdigkeitssignalen messen, nicht nur die unmittelbare Erkennungsgenauigkeit, weil eine irreführende Zusammenfassung das Gedächtnis verzerren kann, nachdem der Text verschwunden ist.
 
 ## Verbreitete Fehlvorstellungen
 
@@ -90,4 +107,4 @@ Erkennung ist das eine; die Neigung, überhaupt nachzusehen, das andere. [[lau-c
 - **„Ausgaben ohne Zitate sind ein Formatierungsproblem."** In einem Graduiertenkurs, der sein kommerzielles Lehrbuch durch KI-generierte Lektüren ersetzte, trugen nur **etwa 0,80 % von 4.487 protokollierten Seiten ein In-Text-Zitat im APA-Stil**. Das ist eine Absenz von Provenienz auf Korpusebene, keine gelegentliche Auslassung, und sie bedeutet, dass Verifikation keinen Ausgangspunkt hat.
 - **„Halluzination ist ein Problem der Modellgenerierung, das neuere Modelle lösen."** Die Raten reichen über **125 Studien hinweg von 10–40 %**, was ebenso eine Eigenschaft der Aufgabe und des Einsatzes ist wie des Modells. Die Senkung der Rate ist echter Fortschritt und ändert nichts daran, dass eine lesende Person prüfen können muss.
 
-Fehlerraten sind keine einzelne Zahl. Eine systematische Übersichtsarbeit über 53 empirische Studien zu generativer KI in der Hochschulbildung von [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva und Kolleginnen und Kollegen]] berichtet domänenspezifische Fabrikationsraten zwischen 12 und 28 Prozent, wobei nur 16 Prozent der generierten Kursinhalte die Qualitätskriterien dieser Übersichtsarbeit erfüllten, sowie nahezu perfekte Genauigkeit bei Aufgaben mit geschlossenem Antwortsatz, die zusammenbrach, sobald die Aufgaben außerhalb der Trainingsverteilung lagen. Das Muster ist für alle relevant, die eine Verifikationsregel festlegen: Ein Modell, das bei den Fragen zuverlässig ist, die Sie bereits gestellt haben, ist deshalb noch nicht bei denen zuverlässig, die Sie noch nicht gestellt haben.
+Fehlerraten sind keine einzelne Zahl. Ein [[meta-analysis-systematic-review|systematischer Review]] über 53 empirische Studien zu [[generative-ai|generativer KI]] in der Hochschulbildung von [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva und Kolleginnen und Kollegen]] berichtet domänenspezifische Fabrikationsraten zwischen 12 und 28 Prozent, wobei nur 16 Prozent der generierten Kursinhalte die Qualitätskriterien dieser Übersichtsarbeit erfüllten, sowie nahezu perfekte Genauigkeit bei Aufgaben mit geschlossenem Antwortsatz, die zusammenbrach, sobald die Aufgaben außerhalb der Trainingsverteilung lagen. Das Muster ist für alle relevant, die eine Verifikationsregel festlegen: Ein Modell, das bei den Fragen zuverlässig ist, die Sie bereits gestellt haben, ist deshalb noch nicht bei denen zuverlässig, die Sie noch nicht gestellt haben.

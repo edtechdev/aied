@@ -1,7 +1,10 @@
 ---
 title: Automatisierte Bewertung von Aufsätzen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
+connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +13,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-12-07T03:33:51-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,14 +29,13 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
-connected_resources: [moodle-qtype-aitext]
-connected_podcasts: [compressed-to-the-middle]
-connected_videos: [demystifying-ai-grading]
-
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -55,7 +57,7 @@ Automatisierte Bewertung von Aufsätzen hat eine lange Geschichte in der Bildung
 
 [[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu und Abdi (2026)]] reviewten zwölf Studien, die KI- und menschliche Bewertung von akademischem EFL-Schreiben vergleichen, und berichten insgesamt mäßige Übereinstimmung, am stärksten bei oberflächlichen sprachlichen Merkmalen und am schwächsten bei Organisation, Kohärenz und Argumententwicklung, wobei Fairness selten untersucht wurde.
 
-Beim Antwort-auf-Text-Schreiben der oberen Grundschule finden [[correnti-erevise-validity-argument-formative-assessment-2026|Correnti et al. (2026)]], dass [[ai-feedback-quality|automatisiertes Feedback]] zur Verwendung von Belegen durch die Studierenden die Merkmalspunktzahlen verbesserte und dass die Revisionsqualität davon abhing, ob Lehrkräfte das Feedback in der Diskussion aufgriffen, nicht vom System allein.
+Beim Antwort-auf-Text-Schreiben der [[primary-education|oberen Grundschule]] finden [[correnti-erevise-validity-argument-formative-assessment-2026|Correnti et al. (2026)]], dass [[ai-feedback-quality|automatisiertes Feedback]] zur Verwendung von Belegen durch die Studierenden die Merkmalspunktzahlen verbesserte und dass die Revisionsqualität davon abhing, ob Lehrkräfte das Feedback in der Diskussion aufgriffen, nicht vom System allein.
 
 ## Zentrale Forschungsthemen
 
@@ -67,11 +69,11 @@ Beim Antwort-auf-Text-Schreiben der oberen Grundschule finden [[correnti-erevise
 
 - **Auditierbarkeit als Scoring-Ziel.** [[xin-auditable-automated-essay-scoring-2026|Xin (2026)]] entwickelt eine ASAP-Pipeline, deren Feedback-Schicht jedem schwachen Merkmal Belege aus dem Essay zuordnet und ein Review-Flag für Lehrkräfte ausgibt. Der Macro QWK lag bei 0,738 gegenüber 0,739 für den besten reinen Scorer, während [[rubrics|rubrikgestütztes]] Feedback einen Trait Recall@2 von 0,829 und eine Rate gültiger Belege von 0,912 erreichte, wo rein rubrikbasiertes Feedback keinerlei Belege anführte.
 
-- **Die Bewertung auf Dimensionsebene ist durch die Daten begrenzt, die jeder Dimension zugrunde liegen.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]] trainierten einen Klassifikator pro Dimension von Ennis' FRISCO-Modell für [[critical-thinking|kritisches Denken]] anhand von 106 Physikaufsätzen indonesischer Elftklässler (83 für das Training, 23 für den Test, wobei drei Lehrkräfte als Rater in jeder Dimension mit einem Kappa von 0,78–0,84 übereinstimmten). Die Übereinstimmung konzentrierte sich auf den Ausdruck statt auf die Argumentation: Das quadratisch gewichtete Kappa erreichte 0,763 für Clarity und 0,728 für Situation, aber nur 0,374 für Focus, 0,332 für Reason und 0,227 für Inference. Das ordinale Signal war künstlich erzeugt, nicht beobachtet. Synthetische Aufsätze der Stufe 1 (aus Vorlagen erstellt, auf 20–40 % ihrer ursprünglichen Länge gekürzt, mit entfernten Schlüsselwörtern) plus LLM-Paraphrasierung hoben Focus um +0,346 Kappa von einem Ausgangswert von 0,028 — und eine Konfiguration erreichte eine Genauigkeit von 0,652 bei einem Kappa nahe null oder im negativen Bereich —, sodass Genauigkeit im ordinalen AES kein brauchbares Auswahlkriterium ist.
+- **Die Bewertung auf Dimensionsebene ist durch die Daten begrenzt, die jeder Dimension zugrunde liegen.** [[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]] trainierten einen Klassifikator pro Dimension von Ennis' FRISCO-Modell für [[critical-thinking|kritisches Denken]] anhand von 106 [[physics-education|Physik]]aufsätzen indonesischer Elftklässler (83 für das Training, 23 für den Test, wobei drei Lehrkräfte als Rater in jeder Dimension mit einem Kappa von 0,78–0,84 übereinstimmten). Die Übereinstimmung konzentrierte sich auf den Ausdruck statt auf die Argumentation: Das quadratisch gewichtete Kappa erreichte 0,763 für Clarity und 0,728 für Situation, aber nur 0,374 für Focus, 0,332 für Reason und 0,227 für Inference. Das ordinale Signal war künstlich erzeugt, nicht beobachtet. Synthetische Aufsätze der Stufe 1 (aus Vorlagen erstellt, auf 20–40 % ihrer ursprünglichen Länge gekürzt, mit entfernten Schlüsselwörtern) plus LLM-Paraphrasierung hoben Focus um +0,346 Kappa von einem Ausgangswert von 0,028 — und eine Konfiguration erreichte eine Genauigkeit von 0,652 bei einem Kappa nahe null oder im negativen Bereich —, sodass Genauigkeit im ordinalen AES kein brauchbares Auswahlkriterium ist.
 
 **Bias und Fairness** sind eine kritische Herausforderung. **[[ai-scoring-language-bias-physics|Feser & Tschisgale]]** fanden, dass KI-gestützte Bewertungen Schülerinnen und Schüler mit sprachlich diversen Hintergründen systematisch unterschätzen, was die Notwendigkeit von [[bias-mitigation|Bias-Reduktion]] und Überlegungen zur [[equity-in-ai-education|Gerechtigkeit]] beim Einsatz von AES unterstreicht.
 
-**Lehrkräfte wollen, dass der Score als überprüfbar und nicht als endgültig dargestellt wird.** Neun erfahrene brasilianische Lehrkräfte, die Schreiben in der Sekundarstufe II unterrichten, evaluierten eine [[ai-education|AIED]]-Unplugged-App zur Aufsatzbewertung und beurteilten sie sehr positiv — SUS-Median 92,5, TAM-Medianwerte von 7 für Nützlichkeit, Benutzerfreundlichkeit, Relevanz und Nutzungsabsicht, 6 für die Ergebnisqualität. Sie brachten von sich aus, ohne danach gefragt zu werden, vor, dass der Bericht einen Warnhinweis auf dem Bildschirm enthalten sollte, dass er nicht vollständig verlässlich ist und überprüft werden muss, bevor eine Schülerin oder ein Schüler ihn zu sehen bekommt; eine Lehrkraft verstand diese Verpflichtung als positives Merkmal ([[ribeiro-teachers-writing-analytics-adoption-2026|Ribeiro et al. (2026)]]). Sie wünschten sich mehr Details, nicht weniger: Diagnosen pro Kompetenz, eine Gesamtzusammenfassung, ein Feld für eigene Kommentare und konkrete Beispiele für Verbesserungsmöglichkeiten. Wo die Validitätsforschung über Übereinstimmungsraten streitet, verlangten diese Nutzerinnen und Nutzer von der Oberfläche, die Aufteilung des Urteils zwischen System und Lehrkraft abzubilden.
+**Lehrkräfte wollen, dass der Score als überprüfbar und nicht als endgültig dargestellt wird.** Neun erfahrene brasilianische Lehrkräfte der [[k-12|Sekundarstufe]], die Schreiben unterrichten, evaluierten eine [[ai-education|AIED]]-Unplugged-App zur Aufsatzbewertung und beurteilten sie sehr positiv — SUS-Median 92,5, TAM-Medianwerte von 7 für Nützlichkeit, Benutzerfreundlichkeit, Relevanz und Nutzungsabsicht, 6 für die Ergebnisqualität. Sie brachten von sich aus, ohne danach gefragt zu werden, vor, dass der Bericht einen Warnhinweis auf dem Bildschirm enthalten sollte, dass er nicht vollständig verlässlich ist und überprüft werden muss, bevor eine Schülerin oder ein Schüler ihn zu sehen bekommt; eine Lehrkraft verstand diese Verpflichtung als positives Merkmal ([[ribeiro-teachers-writing-analytics-adoption-2026|Ribeiro et al. (2026)]]). Sie wünschten sich mehr Details, nicht weniger: Diagnosen pro Kompetenz, eine Gesamtzusammenfassung, ein Feld für eigene Kommentare und konkrete Beispiele für Verbesserungsmöglichkeiten. Wo die Validitätsforschung über Übereinstimmungsraten streitet, verlangten diese Nutzerinnen und Nutzer von der Oberfläche, die Aufteilung des Urteils zwischen System und Lehrkraft abzubilden.
 
 **Die Abweichung von menschlichen Bewertern ist systematisch, nicht zufällig.** Unangepasste GPT- und Llama-Modelle stimmten mit menschlichen Bewertungen nur schwach überein (QWK ≈ 0,17–0,28 gegenüber 0,72 zwischen zwei menschlichen Bewertern) und zeigten eine qualitätsabhängige Verzerrung — zu hohe Bewertungen für kurze, wenig ausgearbeitete Aufsätze und zu niedrige für lange, starke Texte mit geringfügigen Oberflächenfehlern ([[llms-do-not-grade-essays-like-humans-2026|Mathew et al. (2026)]]).
 
@@ -82,7 +84,7 @@ Beim Antwort-auf-Text-Schreiben der oberen Grundschule finden [[correnti-erevise
 **Grenzen zwischen Aufgabentypen und die Grenzen der Essay-Bewertung.** In einer Universitätsprüfung mit gemischten Aufgabenformaten stellten [[falahat-chatgpt-grading-pharmacy-exams-2026|Falahat, Das, Bhaumik & Thambi (2026)]] fest, dass die Übereinstimmung von ChatGPT-5 mit den Lehrenden bei objektiven Aufgaben substanziell bis nahezu perfekt war (CCC 0,935–1,000), bei offenen Antworten jedoch stark abfiel — nahe null bis negativ bei Kurzantwortaufgaben und nur 0,341–0,854 bei Essayfragen —, und ein strukturiertes Bewertungsraster verbesserte die Übereinstimmung bei Essays nicht durchgängig. Dies begrenzt die Validität von AES: Die sprachliche Gewandtheit des Modells hilft bei klar spezifizierten Aufgaben, überträgt sich aber nicht auf die holistische Essay-Bewertung, bei der die kontextuelle Interpretation von Antworten mit Teilpunkten weiterhin das [[human-in-the-loop-ai|menschliche Urteilsvermögen]] begünstigt.
 
 **Grenzen der diagnostischen Übereinstimmung nach Fehlertyp.** [[automated-scoring-learning-diagnosis-mechanism-2026|Yao und Fan (2026)]] setzten DeepSeek-R1 ein, um vor der Überarbeitung spezifische Schreibprobleme zu kennzeichnen, und verglichen dessen Labels über drei Zyklen hinweg mit der Lehrkraftdiagnose (mittleres F1 = 0,768, SD = 0,037). Die Übereinstimmung war am höchsten bei lokal signalisierten Problemen wie der Wortwahl im Vokabular (F1 = 0,824) und am niedrigsten dort, wo das Problem an einer Beziehung zwischen Behauptung und Beleg hängt (Quellennutzung und Evidenz, 0,579), die Übereinstimmung in einer diagnostischen Rolle hängt also vom Fehlertyp ab, nicht nur vom Modell oder vom Prompt.
-**Eine schiefe Rubric-Verteilung kann aggregierte Bewertungsmetriken irreführend machen.** Die automatische Bewertung einer Rubric-Dimension kann eine Klassifikationsaufgabe mit unausgewogener Labelverteilung sein und nicht eine kontinuierliche Punktzahl: Bei der Kodierung der Reflexionsstufe 0–3 in 1.954 ungarischen Schüleraufsätzen lagen 68 % der Aufsätze auf Stufe 3 und 1,8 % auf Stufe 0, und die beste Shallow-Learning-Konfiguration (SMOTEBoost mit Qwen3-Embeddings) erreichte einen Gesamtwert von 0,7176, gemittelt über Accuracy, F1 und ROC-AUC, gegenüber 0,6872 für den besten feinabgestimmten Transformer — doch eine RidgeClassifier-Konfiguration erzielte 0,7131 ROC-AUC bei nur 0,5162 Accuracy, und der Klassenausgleich senkte jede Metrik (die Accuracy fiel von 0,6672 ohne ihn auf 0,6408 mit ihm), sodass die Autoren die Modellwahl als Frage danach lesen, welche Metrik zählt, wobei Transformer ihren Platz durch Sensitivität gegenüber der Minderheitsklasse verdienen und nicht durch aggregierte Übereinstimmung ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]).
+**Eine schiefe Rubric-Verteilung kann aggregierte Bewertungsmetriken irreführend machen.** Die automatische Bewertung einer Rubric-Dimension kann eine Klassifikationsaufgabe mit unausgewogener Labelverteilung sein und nicht eine kontinuierliche Punktzahl: Bei der Kodierung der [[reflection|Reflexionsstufe]] 0–3 in 1.954 ungarischen Schüleraufsätzen lagen 68 % der Aufsätze auf Stufe 3 und 1,8 % auf Stufe 0, und die beste Shallow-Learning-Konfiguration (SMOTEBoost mit Qwen3-Embeddings) erreichte einen Gesamtwert von 0,7176, gemittelt über Accuracy, F1 und ROC-AUC, gegenüber 0,6872 für den besten feinabgestimmten Transformer — doch eine RidgeClassifier-Konfiguration erzielte 0,7131 ROC-AUC bei nur 0,5162 Accuracy, und der Klassenausgleich senkte jede Metrik (die Accuracy fiel von 0,6672 ohne ihn auf 0,6408 mit ihm), sodass die Autoren die Modellwahl als Frage danach lesen, welche Metrik zählt, wobei Transformer ihren Platz durch Sensitivität gegenüber der Minderheitsklasse verdienen und nicht durch aggregierte Übereinstimmung ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]).
 
 **Evidenz aus High-Stakes-Einsätzen.** Feldbefunde aus einem realen High-Stakes-Einsatz ([[human-in-the-loop-ai-scoring-national-assessment-2026|Uruguays *Acredita EB*, 2024–2025; Curi et al.]]) zeigen, dass ein per Prompt-Engineering optimiertes GPT-5 über ein analytisches Spanisch-Bewertungsraster mit 15 Items hinweg eine Übereinstimmung von 60–80% mit geschulten menschlichen Bewerterinnen und Bewertern erreicht — bei den meisten Items etwa fünf Prozentpunkte unter der menschlichen Inter-Rater-Übereinstimmung und nie mehr als 15 Punkte darunter, bei einer Konsistenz zwischen den Durchläufen von über 90% für nahezu alle Items. Wortschatz, Syntax und Rechtschreibung waren die schwächsten Dimensionen, und das Rechtschreib-Item musste an eine deterministische Grammatikprüfung übergeben werden (LanguageTool, 68% Genauigkeit, 100% Konsistenz), weil das Modell bei der Orthografie auf Token-Ebene am wenigsten stabil ist. Prompts, die für einen Prüfungsdurchgang entwickelt wurden, ließen sich mit nur themenspezifischen Anpassungen auf den nächsten übertragen, und die KI bewertete systematisch strenger als die Menschen — sie vergab zu niedrige statt zu hohe Bewertungen. Für das Design von AES lautet die Lehre, dass prompting-basierte Bewertung selbst in einer nationalen Prüfung nahe an die menschliche Übereinstimmung heranreichen kann, während ihre verbleibende Schwäche auf der Ebene basaler sprachlicher Konventionen liegt und nicht bei der ganzheitlichen [[writing-education|Schreibqualität]].
 
@@ -106,6 +108,20 @@ Offene Systeme gehören ebenfalls zu diesem Bild: AiAWE bewertet argumentative A
 ## Neuere Evidenz
 
 Eine Messstudie aus dem Jahr 2026 setzte Microsoft Copilot als Bewerter neben zehn Menschen bei 100 Aufsätzen zum ethischen Schlussfolgern ein. Copilots Strenge (+0,73 Logits) lag innerhalb der menschlichen Spanne und seine Bewertungsskala war geordnet, doch die exakte Übereinstimmung mit menschlichen Paaren brach bei analytischen Kriterien zusammen (B = .15, C = .19, D = .28), während der Koeffizient Alpha bei diesen Kriterien stieg (z. B. .85 auf .90). Die Aufteilung auf Kriterienebene stützt den ergänzenden Einsatz für strukturierte Rubrikdimensionen und menschliches Urteil für interpretative. Siehe [[liu-copilot-essay-rater-ethical-reasoning-2026]].
+
+## Implikationen für die Praxis
+
+- Lehrende können einige bewertete Beispielaufsätze in den Prompt aufnehmen, bevor sie zu einem größeren Modell wechseln, denn ein günstigeres Modell erreichte die Leistung eines stärkeren, sobald dem Prompt Ankerbeispiele beigegeben waren.
+
+- Programmleitende können Scoring und Feedback als getrennte Werkzeuge betreiben, denn das Fine-Tuning, das die Aufsatznoten anhob, erzeugte unbrauchbare Kommentare für Studierende.
+
+- Assessment-Designerinnen und -Designer können einen Merkmals-Score zusammen mit den Belegen im Aufsatz dahinter und einem Review-Flag präsentieren, sodass eine Lehrkraft sieht, worauf das Modell reagiert hat.
+
+- Fortbildungsentwicklerinnen und -entwickler können prüfen, wie stark Grammatik- und Wortschatzmerkmale die Note treiben, denn Modelle gewichten Sprachmerkmale anders als menschliche Lesende.
+
+- Forschende können einen Scorer an den Aufsätzen der eigenen Institution validieren, denn die Übereinstimmung variierte nach Universität und komprimierte an Notengrenzen.
+
+- Lehrende können Studierenden einen Warnhinweis zeigen, dass eine Note vorläufig ist und überprüft werden muss, wie es die Lehrkräfte forderten, die die App evaluierten.
 
 ## Verbreitete Fehlvorstellungen
 

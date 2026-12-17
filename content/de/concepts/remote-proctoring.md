@@ -1,15 +1,17 @@
 ---
 title: Fernaufsicht bei Prüfungen
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
+connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
+connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
 translation_of: concepts/remote-proctoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,19 +23,21 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
-connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Fernaufsicht bei Prüfungen** — die Überwachung von Prüfungen, wenn Studierende sie außerhalb eines beaufsichtigten physischen Ortes ablegen, von einer menschlichen Aufsicht per Webcam oder Leitstelle bis zu vollständig automatisierten KI-basierten Aufsichtssystemen (AIPS), die maschinelles oder tiefes Lernen nutzen, um Identität zu verifizieren und verdächtiges Verhalten zu markieren. Sie ist das primäre Mittel, die Validität von [[summative-assessment|summativem Prüfen]] und [[academic-integrity|akademische Integrität]] in [[online-teaching-and-learning|Online- und Fernlehre]] zu bewahren, wo persönliche Aufsicht oft undurchführbar ist — aber sie wirft ernste Bedenken zu [[privacy|Datenschutz]], akademischer Überwachung, Gerechtigkeit, Fairness und der Erosion von [[trust|Vertrauen]] auf, Kosten, die der Lernumgebung, die sie schützen soll, selbst schaden können.
+> **Fernaufsicht bei Prüfungen** — die Überwachung von Prüfungen, wenn Studierende sie außerhalb eines beaufsichtigten physischen Ortes ablegen, von einer menschlichen Aufsicht per Webcam oder Leitstelle bis zu vollständig automatisierten KI-basierten Aufsichtssystemen (AIPS), die maschinelles oder tiefes Lernen nutzen, um Identität zu verifizieren und verdächtiges Verhalten zu markieren. Sie ist das primäre Mittel, die [[assessment-validity|Validität]] von [[summative-assessment|summativem Prüfen]] und [[academic-integrity|akademische Integrität]] in [[online-teaching-and-learning|Online- und Fernlehre]] zu bewahren, wo persönliche Aufsicht oft undurchführbar ist — aber sie wirft ernste Bedenken zu [[privacy|Datenschutz]], akademischer Überwachung, Gerechtigkeit, Fairness und der Erosion von [[trust|Vertrauen]] auf, Kosten, die der Lernumgebung, die sie schützen soll, selbst schaden können.
 
 ## Fragen zum Nachdenken
 
 - Bevor Sie weiterlesen: Wenn Sie sich „akademische Integrität bei Online-Prüfungen" vorstellen, was ist Ihr erster Instinkt, wie sie zu bewahren ist — und ist dieser Instinkt eher darauf gerichtet, Fälschende zu entdecken, oder Vertrauen aufzubauen? Die Seite argumentiert, dass diese zwei sehr verschiedene Philosophien spiegeln.
 - Fernaufsicht reicht von einer menschlichen Beobachtung per Webcam bis zu KI-Systemen, die Augenbewegungen, Kopfhaltung und Gesichtsausdrücke analysieren. Was beobachtet ein KI-System *tatsächlich*, wenn es „verdächtiges Verhalten" markiert, und wie sicher sind Sie, dass Wegblicken vom Bildschirm gleich Fälschen ist?
-- Die Seite warnt, dass Überwachung kontraproduktiv sein kann: Beobachtet werden erhöht Prüfungsangst, und gestresste Studierende können *eher* fälschen. Können Sie an einen Moment denken, in dem Druck oder Überwachung Ihre eigene Leistung beeinflusst hat? Untergräbt diese Erfahrung das Argument für Aufsicht?
+- Die Seite warnt, dass Überwachung kontraproduktiv sein kann: Beobachtet werden erhöht [[anxiety-and-stress|Prüfungsangst]], und gestresste Studierende können *eher* fälschen. Können Sie an einen Moment denken, in dem Druck oder Überwachung Ihre eigene Leistung beeinflusst hat? Untergräbt diese Erfahrung das Argument für Aufsicht?
 - Automatisierte Aufsicht erfasst den Wohnraum, das Gesicht und die Stimme der Studierenden, oft mit wenig echter Wahl als der, zuzustimmen. Wo liegt die Grenze zwischen angemessener Prüfaufsicht und Überwachung, die Studierende für schuldig hält, bis sie Ehrlichkeit bewiesen haben — und wer sollte sie ziehen?
 - Forschung zeigt, dass Aufsicht harmloses Verhalten als verdächtig markieren kann und damit falsche Anschuldigungen erzeugt, und dass die Modellgenauigkeit über demografische Gruppen und Umgebungen hinweg variiert. Wenn Sie [[administrator|Administration]] sind: Wie wiegen Sie die Integrität, die sie zurückgewinnt, gegen die Gerechtigkeit und das Vertrauen, die sie erodieren kann?
 - Die Seite rahmt Aufsicht als ein Werkzeug, nicht als Lösung — Alternativen wie mündliches und [[process-oriented-assessment|prozessbasiertes Prüfen]] existieren. Welchen Ansatz würden Sie vor dem Lesen für hochstrapaziertes Assessment in einem Fernkontext verteidigen, und welche Belege würden Sie umstimmen?
@@ -77,6 +81,20 @@ Fernaufsicht existiert auf einem Spektrum. **Online-Aufsicht** umfasst typischer
 - **Datenschutzbewahrende Architektur.** Edge-Verarbeitung, Anonymisierung und On-Device-Handhabung reduzieren die Invasivität kontinuierlicher Datenerfassung.
 - **Gerechtigkeitsbewusster Einsatz.** Vielfältige, geografisch inklusive Datensätze und leichtgewichtige Modelle für ressourcenarme Umgebungen; barrierefreie Alternativen für Studierende ohne verlässliche Geräte/Konnektivität.
 - **Bilden Sie, bevor Sie überwachen.** Bevorzugen Sie, [[ai-literacy|KI-Kompetenz]] und [[reducing-ai-misuse|verantwortungsvollen Umgang]] durch Kultur und Vertrauensaufbau zu fördern, und reservieren Sie Aufsicht für die hochstrapazierten Fälle, die sie tatsächlich erfordern.
+
+## Implikationen für die Praxis
+
+Administrationen können eine ausgewiesene Begründung verlangen, bevor sie eine Aufsichtsplattform einführen, denn die größte Studie fand, dass die Angst stieg, während Versuchungsdruck zum Fälschen und Noten sich nicht bewegten.
+
+Gestalterinnen und Gestalter von Assessment können den hochriskanten Anteil zu mündlichen, prozessbasierten oder Portfolio-Arbeiten verschieben und Überwachung für die Fälle reservieren, die tatsächlich beaufsichtigte Bedingungen brauchen.
+
+Administrationen können prüfen, ob Studierende über die Geräte, Konnektivität und den Raum verfügen, die ein Aufsichtssystem voraussetzt, bevor sie es verpflichtend machen, denn Infrastrukturversagen kann entscheiden, wer überhaupt bewertet wird.
+
+Lehrkräfte können markierte Sitzungen an eine menschliche Prüfung weiterleiten, statt aufgrund eines Scores oder Ereignisprotokolls zu handeln, weil harmloses Verhalten falsche Anschuldigungen erzeugt und eine markierte Haltung kein Beleg für Fehlverhalten ist.
+
+Administrationen können Aufbewahrungs- und Einspruchsbedingungen für erfasstes Video-, Sprach- und Tastaturdaten festlegen, bevor ein Anbieter eingesetzt wird.
+
+Hochschuldidaktische Einrichtungen können Studierende darüber informieren, was das System tatsächlich beobachtet, denn Blick- und Haltungsklassifikatoren messen einen Stellvertreter und keinen Verstoß.
 
 ## Verbreitete Fehlvorstellungen
 

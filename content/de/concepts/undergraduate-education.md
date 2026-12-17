@@ -1,15 +1,17 @@
 ---
 title: "Grundständiges Studium"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
 technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
+connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
+connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 translation_of: concepts/undergraduate-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -17,21 +19,25 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
-connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Synthese:** Das grundständige Studium ist der Bereich, in dem KI auf die größten Kurse und die am stärksten standardisierte [[assessment|Leistungsbeurteilung]] trifft: Einführungskurse im ersten und zweiten Jahr, in denen eine Lehrperson mehrere Hundert Studierende anhand eines gemeinsamen [[rubrics|Bewertungsrasters]] unterrichtet. Die Studien auf dieser Stufe scheiden sich am Design, nicht am Modell. Ein Tutor, der aus der Didaktik des eigenen Kurses entwickelt wurde, übertraf das [[active-learning|aktive Lernen]] im Präsenzunterricht, während ein gut im Kursstoff verankerter Kursassistent ohne didaktische Einbindung Noten und Beteiligung senkte. Die stärkste Evidenz betrifft [[feedback|Rückmeldung]] im großen Maßstab, [[help-seeking|Hilfesuche]]-[[scaffolding|Scaffolds]], verifiziertes Lernmaterial und aktive Ansprache, die administrative Fristen verschiebt; die schwächste betrifft die Behauptung, ein allgemeiner Assistent erhöhe das, was Studierende ohne Hilfe leisten können.
+> **Grundständige Bildung** — die Phase der Hochschulbildung, die zu einem Bachelor-Abschluss führt, typischerweise in großen Einführungskursen mit kontinuierlicher Prüfung gelehrt. Sie betrifft die Frage, wie KI-Tutoring, Feedback und Lernunterstützung im großen Maßstab funktionieren können, während erhalten bleibt, was Studierende ohne Hilfe können.
+
+> **Synthese:** Das grundständige Studium ist der Bereich, in dem KI auf die größten Kurse und die am stärksten standardisierte [[assessment|Leistungsbeurteilung]] trifft: Einführungskurse im ersten und zweiten Jahr, in denen eine Lehrperson mehrere Hundert Studierende anhand eines gemeinsamen [[rubrics|Bewertungsrasters]] unterrichtet. Die Studien auf dieser Stufe scheiden sich am Design, nicht am Modell. Ein [[intelligent-tutoring|Tutor]], der aus der Didaktik des eigenen Kurses entwickelt wurde, übertraf das [[active-learning|aktive Lernen]] im Präsenzunterricht, während ein gut im Kursstoff verankerter Kursassistent ohne didaktische Einbindung Noten und Beteiligung senkte. Die stärkste Evidenz betrifft [[feedback|Rückmeldung]] im großen Maßstab, [[help-seeking|Hilfesuche]]-[[scaffolding|Scaffolds]], verifiziertes Lernmaterial und aktive Ansprache, die administrative Fristen verschiebt; die schwächste betrifft die Behauptung, ein allgemeiner Assistent erhöhe das, was Studierende ohne Hilfe leisten können.
 
 ## Fragen zum Nachdenken
 
 - Wenn ein Tutor die Hausaufgabenpunkte um zweieinhalb Punkte erhöht, sich die Klausur aber nicht bewegt — was hat der Kurs dann gewonnen?
 - In einem Kurs, in dem sechs von sieben Studierenden den [[conversational-ai|Chatbot]] nie öffneten, fielen die Noten. Was hat die bloße Verfügbarkeit verändert?
 - Was ist in einem Kurs mit 600 Studierenden besser zu rechtfertigen: KI-geschriebene Abgaben zu erkennen oder zu verändern, was die Abgabe enthalten muss?
-- Was kann ein Kurs im ersten Jahr über die KI-Gewohnheiten voraussetzen, die Studierende in der Sekundarschule erworben haben?
-- Wenn die Designeinheit eine Kohorte von 900 statt einer einzelnen lernenden Person ist — welche Ansprüche an [[personalized-learning|Personalisierung]] bleiben dann bestehen?
+- Was kann ein Kurs im ersten Jahr über die KI-Gewohnheiten voraussetzen, die Studierende in der [[secondary-education|Sekundarschule]] erworben haben?
+- Wenn die Designeinheit eine Kohorte von 900 statt eines einzelnen [[learners|Lernenden]] ist — welche Ansprüche an [[personalized-learning|Personalisierung]] bleiben dann bestehen?
 
 ## Einführung
 
@@ -73,20 +79,20 @@ Der meist angebotene Mechanismus ist [[cognitive-offloading|Kognitive Auslagerun
 
 Die Befragungen auf dieser Stufe fragen Studierende, was sie gewonnen haben, und ihre Antworten stehen nur lose neben dem, was sie nach eigener Angabe getan haben. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] befragten 1.477 Personen in Sonora, Mexiko, darunter 765 Hochschulstudierende. Ihr Engagement-Index beruht auf drei berichteten Verhaltensweisen — Lesen, Verändern und Hinzufügen eigener Ideen — und bewegte sich mit einer einzelnen Selbsteinschätzung des Lernens auf einer Skala von 0–10 kaum mit, bei einer gepoolten Korrelation von 0,052. Hochschulstudierende nutzten ChatGPT häufiger als Schülerinnen und Schüler der Highschool und bewerteten ihr Lernen nur wenig höher. Die Autorinnen und Autoren lesen das Ergebnis als Warnung zur [[assessment-validity|Validität der Leistungsbeurteilung]] und nicht als Urteil über das Lernen, da kein Ergebnis gemessen wurde.
 
-Wo auch die Prädiktoren selbstberichtet sind, beschreibt ein Modell eher eine Geisteshaltung als einen Mechanismus. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modellierten Pfade zur selbstberichteten Leistung bei Aufgaben für 304 Studierende an zwei Universitäten in Karnataka. Digitale Kompetenz erreichte β = 0,393 und wahrgenommene Nützlichkeit β = 0,259, während ethisches Bewusstsein die Leistung nicht vorhersagte (β = −0,006, p = 0,924). Leistung, Kompetenz und Ethik waren alle selbst eingeschätzt, der stärkste Pfad besagt also, dass Studierende, die sich selbst als digital kompetent einstufen, auch ihre Arbeit höher bewerten. Das Null-Ergebnis zur Ethik bleibt das nützliche Resultat: Die Autorinnen und Autoren lesen es so, dass Ethik das Handeln prägt und nicht die Noten, und empfehlen, Offenlegung und Zitation direkt zu bewerten.
+Wo auch die Prädiktoren selbstberichtet sind, beschreibt ein Modell eher eine Geisteshaltung als einen Mechanismus. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modellierten Pfade zur selbstberichteten Leistung bei Aufgaben für 304 Studierende an zwei Universitäten in Karnataka. Digitale Kompetenz erreichte β = 0,393 und [[technology-acceptance-model|wahrgenommene Nützlichkeit]] β = 0,259, während [[ethics|ethisches Bewusstsein]] die Leistung nicht vorhersagte (β = −0,006, p = 0,924). Leistung, Kompetenz und Ethik waren alle selbst eingeschätzt, der stärkste Pfad besagt also, dass Studierende, die sich selbst als digital kompetent einstufen, auch ihre Arbeit höher bewerten. Das Null-Ergebnis zur Ethik bleibt das nützliche Resultat: Die Autorinnen und Autoren lesen es so, dass Ethik das Handeln prägt und nicht die Noten, und empfehlen, Offenlegung und Zitation direkt zu bewerten.
 
-Der Stufenvergleich lässt die grundständige Seite ungleichmäßig statt durchgehend niedrig erscheinen. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] verglichen 381 Studierende an einer technischen Universität in Usbekistan anhand einer ausbalancierten Teilstichprobe von 302. Grundständig Studierende erreichten auf der Ethikskala im Mittel 3,527 gegenüber 4,627 bei Graduierten, mit d = 1,47 für Ethik und akademische Autonomie. Die wahrgenommene kognitive Belastung unterschied sich nicht nach Stufe (p = 0,296). Die Verteilungen tragen den Designpunkt: Die Standardabweichungen der Graduierten bei Ethik und Selbstregulation betrugen etwa ein Drittel der grundständigen Werte, während grundständig Studierende das Skalenminimum erreichten. Eine Kohorte im ersten Jahr enthält daher Studierende, die Ausgaben kritisch beurteilen, neben Studierenden, die fast nichts von dieser Disposition berichten.
+Der Stufenvergleich lässt die grundständige Seite ungleichmäßig statt durchgehend niedrig erscheinen. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] verglichen 381 Studierende an einer technischen Universität in Usbekistan anhand einer ausbalancierten Teilstichprobe von 302. Grundständig Studierende erreichten auf der Ethikskala im Mittel 3,527 gegenüber 4,627 bei Graduierten, mit d = 1,47 für Ethik und akademische Autonomie. Die wahrgenommene [[cognitive-load-theory|kognitive Belastung]] unterschied sich nicht nach Stufe (p = 0,296). Die Verteilungen tragen den Designpunkt: Die Standardabweichungen der Graduierten bei Ethik und [[self-regulated-learning|Selbstregulation]] betrugen etwa ein Drittel der grundständigen Werte, während grundständig Studierende das Skalenminimum erreichten. Eine Kohorte im ersten Jahr enthält daher Studierende, die Ausgaben kritisch beurteilen, neben Studierenden, die fast nichts von dieser Disposition berichten.
 
 Zusammen gelesen zeigen die Befragungen, was [[self-report-measures|Selbstbericht]] belegen kann und was nicht. Sie belegen Verteilung und Selbstkonzept — wie gestreut eine Kohorte ist, wie Studierende sich selbst einschätzen — und nicht das Lernen. Die Leistungsevidenz oben ist das, was beides trennt, vom Behaltenstest mit 57,5% gegenüber 68,5% bis zum Gewinn von 0,54 SD, der verschwand, als der Chatbot entfernt wurde. Selbstberichtete Gewinne und selbstberichtete Prädiktoren brauchen daher dieselbe Vorsicht in entgegengesetzten Richtungen. Ein per Selbsteinschätzung gemessener Gewinn kann Kompetenz oder Zuversicht sein, und ein auf dieselbe Weise gemessener Prädiktor kann das Ergebnis deshalb abbilden, weil ein einziges Instrument beides erzeugt hat. Der Test ist, ob ein Design etwas verändert, das eine Studierende tut: ein überarbeiteter Entwurf, eine geprüfte Quelle, eine offengelegte Nutzung.
 
 ## Schreiben, Feedback und Integrität
 
-Beim Schreiben ist die KI-Nutzung am sichtbarsten und der Beurteilungsvertrag am schwächsten, denn eine flüssige Abgabe trägt keine Spur des Prozesses, der hinter ihr steht.
+Beim [[writing-education|Schreiben]] ist die KI-Nutzung am sichtbarsten und der Beurteilungsvertrag am schwächsten, denn eine flüssige Abgabe trägt keine Spur des Prozesses, der hinter ihr steht.
 
 - **[[ai-feedback-quality|KI-Feedback]] entsprach den Lehrpersonen beim Essay und verlor bei der Beziehung.** Bei 312 Schreibenden im ersten Jahr stieg die Qualität der überarbeiteten Essays mit KI-Feedback um d = 0,60 und mit Lehrpersonen-Feedback um d = 0,59, äquivalent innerhalb einer vorab festgelegten Marge. Die [[motivation|intrinsische Motivation]] lag bei 4,90 gegenüber 5,16, eine Lücke von d = 0,31, die durch wahrgenommene soziale Eingebundenheit mediiert wurde ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu and Shi, 2026]]).
 - **Prozessanforderungen erhöhten die Nutzung und ließen die Qualität unangetastet.** In einem Informatikkurs im ersten Jahr mit rund 570 Studierenden blieb die freiwillige Nutzung nahe zwei Dritteln, bis ein Entwurf-vor-KI-Arbeitsablauf mit einer bewerteten [[reflection|Reflexion]] und einem Offenlegungsformular sie auf 93% hob. KI-Nutzung sagte die Essayqualität nicht vorher, sobald frühere Schreibleistung kontrolliert wurde ([[shakil-scaffolding-genai-ethical-essay-2026|Shakil, 2026]]).
 - **Detektionsergebnisse funktionieren als Triage, nicht als Urteil.** Argus bewertete sechs Durchläufe eines CS2-Kurses an der Purdue: mittlerer H-Score 1,1 im Jahr 2020 gegenüber 11,9 im Jahr 2026, und 45,7% von 584 Studierenden wurden nach manueller Prüfung markiert. Markierte Studierende erreichten in beaufsichtigten Klausuren im Mittel 61,9% gegenüber 73,5%, bei einem Median von 1,5 Minuten personeller Prüfzeit pro Studierendem ([[argus-academic-integrity-genai-2026|Racovan, 2026]]).
-- **Detektorfehler disqualifizieren für die Urteilsfindung.** Sieben Detektoren, angewandt auf 91 TOEFL-Essays von Personen, die Englisch nicht als Muttersprache schreiben, ergaben im Mittel eine Falsch-Positiv-Rate von 61,22%, und 97% wurden von mindestens einem markiert ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Daraus folgt beaufsichtigte Kompetenzprüfung an Übergangspunkten, die die Last auf Richtlinien zur [[academic-integrity|Akademische Integrität]] statt auf Software verlagert.
+- **Detektorfehler disqualifizieren für die Urteilsfindung.** Sieben [[ai-detection|Detektoren]], angewandt auf 91 TOEFL-Essays von Personen, die Englisch nicht als Muttersprache schreiben, ergaben im Mittel eine Falsch-Positiv-Rate von 61,22%, und 97% wurden von mindestens einem markiert ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Daraus folgt beaufsichtigte Kompetenzprüfung an Übergangspunkten, die die Last auf Richtlinien zur [[academic-integrity|Akademische Integrität]] statt auf Software verlagert.
 
 ## Das erste Jahr: Übergang, Beratung und Unterstützung
 

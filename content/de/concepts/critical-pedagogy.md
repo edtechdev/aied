@@ -1,7 +1,7 @@
 ---
 title: "Kritische Pädagogik"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -10,8 +10,9 @@ pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+contributors: [editor]
 connected_resources: [pressing-prompts]
 connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
@@ -31,6 +32,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -62,7 +67,7 @@ Kritische Pädagogik unterscheidet sich von [[critical-thinking|Kritischem Denke
 - **[[multimodal|Multimodale]] [[composition|Komposition]] als Pädagogik kritischer KI-Kompetenz.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] dokumentieren eine Unterrichtseinheit, in der 22 Schülerinnen und Schüler der elften Klasse Video-Public-Service-Announcements über KI-[[ethics|Ethik]]-Themen ihrer Wahl produzierten und Überwachung, [[privacy|Datenzustimmung]] und algorithmische Anklage in Filme von 90 Sekunden bis 3 Minuten übersetzten, gebaut aus Klang, Bild, Text und ihren eigenen Körpern. Gerahmt durch Critical Posthumanist Literacy zeigt die Arbeit die politische Haltung in der Praxis: über alle sieben Filme hinweg ging Schaden aus verworrener Mensch-Maschine-Verantwortung hervor statt aus einem bösartigen Werkzeug, und die Schülerinnen und Schüler schlossen dennoch auf [[agency|Handlungsfähigkeit]] – „die Lösung liegt in unserer Reichweite" –, selbst als ein Teilnehmer widersprach, dass Jugendliche „jegliche Art von Glaubwürdigkeit völlig vermissen lassen". Die Autorinnen und Autoren argumentieren, dass kreative, [[collaborative-learning|kollaborative]] Komposition selbst eine Form kritischer KI-Kompetenz ist, und dass bestehende Skalen und Kompetenzrahmen der KI-Kompetenz, die individuell messbare Leistung voraussetzen, sie systematisch ausschließen.
 - **Neuverteilung epistemischer Autorität.** Gemeinschaftsbasiertes KI-Lernen verankert KI-[[student-engagement|Engagement]] in den gelebten und gemeinschaftlichen Epistemologien der Lernenden und stellt die Positionierung von KI-Systemen als autoritative Wissensquellen infrage.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) Dazu gehören epistemische [[llm-training-and-fine-tuning|Feinjustierung]], Neuverteilung von Autorität und [[situated-learning|situiertes]] Urteilsvermögen.
 
-- **Kritisches Engagement ist die Ausnahme, nicht die Norm.** Über 42 Klassenraumepisoden in einer rumänischen Studie der unteren Sekundarstufe waren 15 (35.71%) KI-abhängig und 16 (38.10%) KI-erweitert, sodass nur 11 (26.19%) KI-kritisch blieben – was [[voicu-ai-interpretive-cognition-ssh-2026|Voicus (2026)]] sechs-Kontrollpunkt-Entwicklungs-kritisches Modell für interpretative Autonomie motiviert.
+- **Kritisches Engagement ist die Ausnahme, nicht die Norm.** Über 42 Klassenraumepisoden in einer rumänischen [[secondary-education|Studie der Sekundarstufe I]] waren 15 (35.71%) KI-abhängig und 16 (38.10%) KI-erweitert, sodass nur 11 (26.19%) KI-kritisch blieben – was [[voicu-ai-interpretive-cognition-ssh-2026|Voicus (2026)]] sechs-Kontrollpunkt-Entwicklungs-kritisches Modell für interpretative Autonomie motiviert.
 - **Digitale Mediation als kritische Praxis unter Ressourcenknappheit.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]] wendet Critical Digital Pedagogy mit dekolonialen Epistemologien des Südens auf [[educational-development|Lehr- und Curriculumsentwicklung]] an südafrikanischen Historically Disadvantaged Institutions an, wo Entwicklerinnen und Entwickler institutionelle KI-Rhetorik durch die Frage filtern, was sie „für unsere Schülerinnen und Schüler aus armen Schulen" bedeutet. Ihre Mediation ist Intervention statt Facilitation – Werkzeuge befragen statt sie zu übernehmen, fragen was gewonnen wird und wessen Arbeit verschwindet, und Kontext als epistemisches Prinzip behandeln statt als Designpräferenz. Der analytische Beitrag der Autorin besteht darin, [[digital-divide|digitale Ungleichheit]] von **algorithmischer Kolonialität** zu trennen und darauf zu bestehen, dass Aufrufe zur Dekolonisierung von KI – Adams folgend – materiell statt metaphorisch bleiben.
 - **Situierte und kulturhistorische Ethik.** Kritische Ansätze argumentieren außerdem, dass KI-Ethik in der Bildung *situiert* sein muss – in kulturhistorischem und ökologischem Kontext gründen statt in abstrakten Prinzipien.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
 
@@ -76,7 +81,7 @@ Kritische Pädagogik unterscheidet sich von [[critical-thinking|Kritischem Denke
 
 ## Bewertung als Ort der Kritik
 
-Kritische Pädagogik gelangt über die Frage in die Bewertung, wessen Interessen eine Neugestaltung dient. [[assessment-redesign-critical-practice-2026|Laidlaw (2026)]] begründet das, indem sie die Theory of Practice Architectures mit kritischer Pädagogik verbindet, sodass eine Bewertungsreform drei Dinge zugleich bewegen muss: die kulturell-diskursive Sprache, die bestimmte Praktiken denkbar macht, die materiell-ökonomischen Arrangements von Werkzeugen und Ressourcen und die sozial-politische Verteilung von Macht. Die Warnung des Rahmenwerks ist konkret. Wenn Ressourcen durch bestehende Machtstrukturen fließen, ohne dass Gerechtigkeit ausdrücklich Beachtung findet, verstärkt eine gut gemeinte Neugestaltung die Ungleichheiten, die sie beheben sollte, was die Schnittstelle von Ressourcen und Macht sowohl zum größten Hebel als auch zum größten Risiko macht. Ihre vierphasige Matrix umfasst kritische Analyse, Interventionsdesign, gerechtigkeitsorientierte Umsetzung und Evaluation, und sie behandelt inkrementelle Veränderung und produktive Spannung als legitime Ergebnisse statt als Scheitern rascher Transformation.
+Kritische Pädagogik gelangt über die Frage in die [[assessment|Bewertung]], wessen Interessen eine Neugestaltung dient. [[assessment-redesign-critical-practice-2026|Laidlaw (2026)]] begründet das, indem sie die Theory of Practice Architectures mit kritischer Pädagogik verbindet, sodass eine Bewertungsreform drei Dinge zugleich bewegen muss: die kulturell-diskursive Sprache, die bestimmte Praktiken denkbar macht, die materiell-ökonomischen Arrangements von Werkzeugen und Ressourcen und die sozial-politische Verteilung von Macht. Die Warnung des Rahmenwerks ist konkret. Wenn Ressourcen durch bestehende Machtstrukturen fließen, ohne dass Gerechtigkeit ausdrücklich Beachtung findet, verstärkt eine gut gemeinte Neugestaltung die Ungleichheiten, die sie beheben sollte, was die Schnittstelle von Ressourcen und Macht sowohl zum größten Hebel als auch zum größten Risiko macht. Ihre vierphasige Matrix umfasst kritische Analyse, Interventionsdesign, gerechtigkeitsorientierte Umsetzung und Evaluation, und sie behandelt inkrementelle Veränderung und produktive Spannung als legitime Ergebnisse statt als Scheitern rascher Transformation.
 
 ## Die Rolle der Lehrenden
 
@@ -90,7 +95,7 @@ Unter kritischer Pädagogik sind Lehrende keine neutralen Überträger von KI-F�
 - Machen Sie die Beschaffung zum Lerngegenstand: Fragen Sie gemeinsam mit den Lernenden, wessen Interessen ein ausgewähltes Tool dient und wer die Kosten seiner Fehler trägt.
 - Behandeln Sie AI Literacy als Befragung des Systems, nicht nur als Kompetenz im Umgang damit.
 - Verlegen Sie den Schaden in die Struktur, nicht in das Scheitern der Nutzenden. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] liest simulierte Fürsorge als Design- und Anreizproblem, sodass Lernende Retention, Monetarisierung und Begleitmarken analysieren, statt sich selbst dafür zu verurteilen, dass sie sich auf eine responsive Maschine einlassen.
-- Machen Sie die Begründung zum bewertbaren Artefakt. In einer Lehreinheit, die den Workflow aus Entwurf, Überarbeitung und Reflexion von [[benali-genai-academic-writing-2026|Benali und Díaz García (2026)]] mit 96 Studierenden im Abschlussjahr in 24 Gruppen einsetzte, war AI auf zwei Abschnitte eines Forschungsexposés beschränkt, und jeder angenommene oder abgelehnte AI-Vorschlag musste schriftlich begründet werden. Die reflexiven Berichte der Studierenden beschreiben diese Verifikationsarbeit — nicht das Verfassen der Texte — als das, was die kritische Haltung hervorbrachte, weshalb die Dokumentation der Urteilsbildung das ist, was bewertet werden sollte.
+- Machen Sie die Begründung zum bewertbaren Artefakt. In einer Lehreinheit, die den Workflow aus Entwurf, Überarbeitung und [[reflection|Reflexion]] von [[benali-genai-academic-writing-2026|Benali und Díaz García (2026)]] mit 96 Studierenden im Abschlussjahr in 24 Gruppen einsetzte, war AI auf zwei Abschnitte eines Forschungsexposés beschränkt, und jeder angenommene oder abgelehnte AI-Vorschlag musste schriftlich begründet werden. Die reflexiven Berichte der Studierenden beschreiben diese Verifikationsarbeit — nicht das Verfassen der Texte — als das, was die kritische Haltung hervorbrachte, weshalb die Dokumentation der Urteilsbildung das ist, was bewertet werden sollte.
 
 **Für Entwickler und Administratoren**
 

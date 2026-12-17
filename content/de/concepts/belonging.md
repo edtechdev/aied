@@ -9,15 +9,19 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -71,9 +75,9 @@ Das zweite ist, ob Gruppengespräche noch wechselseitig sind. [[nixon-social-cos
 
 Das dritte ist das Timing. [[studente-chatbot-design-international-students-2026|Studentes Interviews]] verorten die Gemeinschaftsbildung in den ersten Wochen, bevor der akademische Druck seinen Höhepunkt erreicht. Eine Zugehörigkeitsintervention, die für die Semestermitte angesetzt wird, zielt auf den falschen Monat.
 
-## Praktische Anleitung
+## Implikationen für die Praxis
 
-- **Menschlichen Kontakt budgetieren.** Behandeln Sie relationale Arbeit — Feedbackgespräche, Check-ins in Kleingruppen, Studierende beim Namen nennen — als den Teil des Kurses, den KI nicht absorbieren darf, und sagen Sie es, wenn Sie entscheiden, was automatisiert wird.
+- **Menschlichen Kontakt budgetieren.** Behandeln Sie relationale Arbeit — [[feedback|Feedback]]gespräche, Check-ins in Kleingruppen, Studierende beim Namen nennen — als den Teil des Kurses, den KI nicht absorbieren darf, und sagen Sie es, wenn Sie entscheiden, was automatisiert wird.
 - **Studierende im Material repräsentieren.** Personalisierte Aufgabenkontexte und Beispiele aus dem eigenen Leben der Studierenden leisten Zugehörigkeitsarbeit, die generisches Lob nicht leistet.
 - **Wechselseitigkeit in der Gruppenarbeit schützen.** Wenn ein Modell einer Gruppe beitritt, geben Sie ihm eine begrenzte Rolle und prüfen Sie, ob Studierende noch aufeinander aufbauen und nicht nur produzieren.
 - **Den ersten Monat beobachten.** Richten Sie Aufwand auf frühe Gemeinschaftsbildung, besonders für internationale Studierende und Pendelstudierende, statt auf Anzeichen von Isolation zu warten.

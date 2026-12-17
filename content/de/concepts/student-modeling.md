@@ -1,13 +1,13 @@
 ---
 title: "Modellierung der Lernenden und adaptive Instruktion"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-13T21:28:15-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners, ai-diagnosing-student-misconceptions, ai-tutor-memory, developing-ai-tutor]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026, sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026]
@@ -31,15 +35,15 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 ## Fragen zum Nachdenken
 
-- Die Dachfrage, die diese Seite stellt, ist: wie weiß ein System, was eine lernende Person weiß, und was sollte es als Nächstes lehren? Bevor Sie weiterlesen: Wie würden Sie überhaupt beginnen, „was eine lernende Person weiß“ in einer Maschine zu repräsentieren?
+- Was braucht es, damit ein System weiß, was eine lernende Person weiß, und entscheidet, was als Nächstes zu lehren ist? Bevor Sie weiterlesen: Wie würden Sie überhaupt beginnen, „was eine lernende Person weiß“ in einer Maschine zu repräsentieren?
 - Modellierung der Lernenden erstreckt sich über Knowledge Tracing (Wissen über Zeit verfolgen), kognitive Diagnose (beherrschte Fertigkeiten kartieren) und Simulation von Studierenden (synthetische Lernende). Was, glauben Sie, kann jeder Ansatz gut — und was riskiert er, falsch zu machen?
-- Jede adaptive KI hängt von einem Modell der lernenden Person ab. Wenn ein Modell nur so gut ist wie die Evidenz, die es speist, welche Evidenz haben KI-Systeme Ihrer Meinung nach tatsächlich über eine studierende Person, und welche wichtigen Dinge über sie bleiben unsichtbar?
+- Die Entscheidungen eines adaptiven Systems sind nur so gut wie das, was es über die lernende Person annimmt. Wenn ein Modell nur so gut ist wie die Evidenz, die es speist, welche Evidenz haben KI-Systeme Ihrer Meinung nach tatsächlich über eine studierende Person, und welche wichtigen Dinge über sie bleiben unsichtbar?
 - Ein Modell mag erfassen, was eine studierende Person richtig und falsch macht, aber nicht warum, oder nicht wie sie sich fühlt. Wie könnte ein Lernendenmodell ein adaptives System in Weisen in die Irre führen, die der studierenden Person eher schaden als nutzen?
 - Wenn Sie einen adaptiven Tutor entwerfen würden, was sollten Sie in seinem Modell von Ihnen enthalten — und was sollten Sie ihm ausdrücklich verbieten anzunehmen?
 
 ## Einführung
 
-Modellierung der Lernenden ist die rechnerische Repräsentation von Lernenden; adaptive Instruktion ist, was Systeme mit dieser Repräsentation tun. Jede adaptive KI in der Bildung hängt von einem Modell der lernenden Person ab — selbst einem leichten —, und jedes Lernendenmodell existiert, um irgendeine Unterrichtsentscheidung zu informieren. Diese Seite ist der Dachbegriff für diese Pipeline: die Modellierungsmethoden, die Systeme, die auf Modellen handeln, und wie sie sich verhalten.
+Modellierung der Lernenden ist die rechnerische Repräsentation von [[learners|Lernenden]]; adaptive Instruktion ist, was Systeme mit dieser Repräsentation tun. Jede adaptive KI in der Bildung hängt von einem Modell der lernenden Person ab — selbst einem leichten —, und jedes Lernendenmodell existiert, um irgendeine Unterrichtsentscheidung zu informieren. Diese Seite ist der Dachbegriff für diese Pipeline: die Modellierungsmethoden, die Systeme, die auf Modellen handeln, und wie sie sich verhalten.
 
 ## Die Modellierungsschicht
 
@@ -61,7 +65,7 @@ Modelle der Studierenden können auch rein aus Verhaltensspuren gebaut werden un
 
 Affektive Modellierung der Studierenden ist eine weitere Dimension: ein Mathe-Tutor schloss Emotion aus konversationellem Text und Gesichtsausdruck und bildete den aggregierten Zustand auf Tutoringstrategien ab, aber die [[multimodal|multimodale]] Fusion erreichte nur 60% Genauigkeit gegenüber den eigenen Annotationen der Teilnehmenden, was die Affektlesart zum schwächsten Glied der Pipeline macht ([[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]]).
 
-[[cross-subject-validity-delayed-start|Gutterman et al. (2026)]] fanden, dass ein während Mathematikübungen aufgezeichnetes Verzögerungsstartsignal Englischergebnisse vorhersagte, wobei chronisch Verzögernde (über 13 Minuten) geringere Zugewinne zeigten (ELA β = -.11 SD), sogar nach Kontrolle für [[prior-knowledge|Vorwissen]] und Zeit-auf-Aufgabe — weshalb verhaltensbezogene Studierendenmodelle über Fächer hinweg ohne Neu-Training pro Kurs übertragen können, obwohl ihre Schnittpunkte neu abgeleitet werden müssen.
+[[cross-subject-validity-delayed-start|Gutterman et al. (2026)]] fanden, dass ein während Mathematikübungen aufgezeichnetes Verzögerungsstartsignal Englischergebnisse vorhersagte, wobei chronisch Verzögernde (über 13 Minuten) geringere Zugewinne zeigten (ELA β = -.11 SD), sogar nach Kontrolle für [[prior-knowledge|Vorwissen]] und Zeit-auf-Aufgabe — weshalb verhaltensbezogene Studierendenmodelle über Fächer hinweg ohne Neu-Training pro Kurs [[transfer-of-learning|übertragen]] können, obwohl ihre Schnittpunkte neu abgeleitet werden müssen.
 
 Wahrgenommene Schwierigkeit ist eine weitere Dimension der Lernendenmodellierung, und sie lässt sich aus personenbezogenen Merkmalen statt allein aus Textstatistiken vorhersagen. [[thome-perceived-text-complexity-student-profiles-2025|Thome et al. (2025)]] bauten profilbasierte Lesermodelle aus Bewertungen von 3.954 Sätzen durch 193 deutsche Oberstufenschülerinnen und -schüler, und ihr KNN-plus-XGBoost-Ensemble erreichte einen RMSE von 0,822 gegenüber einer Mittelwert-Baseline von 1,070, mit R² = 0,396. Jede Regression, die Lesermerkmale einschloss, schlug sowohl die Mittelwert- als auch die Durchschnittskomplexitäts-Baseline, sodass ein Lernendenmodell, das erfasst, wer die lesende Person ist, vorhersagt, wie schwer sich ein Text anfühlt — eine Wahrnehmungsdimension, die die anderen Modelle dieser Seite nicht tragen.
 
@@ -93,7 +97,7 @@ Modelle, die den Zustand der Lernenden aus Gameplay erschließen, erreichten AUC
 
 Manche beabsichtigte Signale sind aus dem Dialog vielleicht überhaupt nicht zurückholbar: der Pilot des Learning-Context-Rahmenwerks holte Fehlvorstellungen zu 91.4% und [[anxiety-and-stress|Angst]] zu 100% zurück, aber Gewissenhaftigkeit nur zu 68.6% und Sprachkompetenz zu 60%, weshalb ein kontextbewusstes Modell langsam auftauchende Merkmale erfassen sollte, statt zu warten, dass der Dialog sie offenlegt ([[learning-context-framework-context-aware-ai-education-2026|Liu et al. (2026)]]).
 
-Physiologische und Blick-Signale erweitern die Modellierungsbasis: Eye-Tracking, EEG, elektrodermale Aktivität und Herzrate werden heute genutzt, um Engagement, Aufmerksamkeit und kognitive Last zu erschließen ([[sensor-and-gaze-analytics|Sensoren]]). Die Inferenz vom Signal zum mentalen Zustand ist das schwache Glied, denn ein Körper lässt sich aufzeichnen, ohne dass sein Zustand identifiziert wird.
+Physiologische und Blick-Signale erweitern die Modellierungsbasis: Eye-Tracking, EEG, elektrodermale Aktivität und Herzrate werden heute genutzt, um Engagement, Aufmerksamkeit und [[cognitive-load-theory|kognitive Last]] zu erschließen ([[sensor-and-gaze-analytics|Sensoren]]). Die Inferenz vom Signal zum mentalen Zustand ist das schwache Glied, denn ein Körper lässt sich aufzeichnen, ohne dass sein Zustand identifiziert wird.
 
 [[edumirror-educational-social-dynamics|Lin et al. (2026)]] legen eine Zirkularität offen darin, wie solche synthetischen Lernenden validiert werden: ihre EduMirror-Agenten verabreichen psychometrische [[self-report-measures|Fragebögen]] nachträglich und lesen Übereinstimmung mit der internen Werterepräsentation des Agenten als psychologische Validität, aber weil der Surveyor Dimensionen misst, die bereits in diesem Wertsystem kodiert sind, ist die Prüfung eine Konsistenzprüfung statt unabhängige Validierung.
 
@@ -104,7 +108,7 @@ Verborgene Fehlvorstellungen zeigen dasselbe Versagen von der anderen Seite: [[c
 **Wie ein Modell validiert wird, ist selbst eine Validitätsfrage.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan und Carvalho (2025)]] zeigen, dass populäre Lernendenmodelle (BKT, BKT-with-Forgetting, AFM) menschliches Lernen nur zu erfassen scheinen, wenn sie rückwirkend auf einen vollständigen mehrsitzungsbasierten Datensatz angepasst werden; unter zeitbasierter (walk-forward) Kreuzvalidierung — eine künftige Sitzung aus früheren vorherzusagen, wie solche Modelle tatsächlich eingesetzt werden — überschätzen sie Leistung, verfehlen den [[retrieval-spacing-interleaving|Spacing-Effekt]] und ordnen Übungsbedingungen falsch. Weil vergessenserweiterte und vergessensfreie Modelle über Sitzungen hinweg etwa gleich abschnitten, schließen die Autoren, dass Vergessen oft in Lernendenparameter absorbiert wird statt echt repräsentiert zu sein. Die Lektion für die Familie ist, dass eine treue Repräsentation der lernenden Person so validiert werden muss, wie sie genutzt wird — und dass das Vermengen von Leistung im Moment mit langfristigem Behalten Modelle erzeugt, die genau aussehen, Lernende aber falsch darstellen.
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]] zeigen dasselbe Versagen aus der Seite des Klassifikators: das Ableiten von Lernstildimensionen aus den Dialogen zum [[problem-solving|Problemlösen]] von 153 [[undergraduate-education|Studierenden im Grundstudium]] wirkte bei der Genauigkeit moderat, bis der Recall pro Klasse Mehrheitsklassen-Prädiktion offenlegte, wobei intuitive und globale Lernende systematisch unteridentifiziert wurden und Few-Shot-Beispiele den Bias der Mehrheitsklasse manchmal verstärkten.
 
-**Ein Update kann eine lernende Person revidieren, über die nichts Neues gelernt wurde.** Wenn Studierende, Aufgaben und Konzepte sich einen Message-Passing-Graphen teilen, stört die Einschreibung einer lernenden Person beim nächsten Refresh die Einbettungen von Nachbarn mehrere Hops entfernt, sodass sich das Profil einer zurückkehrenden lernenden Person ohne neue Belege über sie verschiebt. Ein Continual-Learning-Wrapper um drei Graph-Backbones der [[cognitive-diagnosis|kognitiven Diagnose]] schlägt naives Fine-Tuning in den meisten Einstellungen, doch das Vergessen bleibt für jedes Paar negativ, und auf ASSIST-17 mit SeGCD vergaß der Wrapper mehr als das Fine-Tuning (AF-ACC −0,2093 gegenüber −0,1654), weshalb nur die Berichterstattung pro Kohorte zeigt, welche Lernenden sich verschoben haben ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+**Ein Update kann eine lernende Person revidieren, über die nichts Neues gelernt wurde.** Wenn Studierende, Aufgaben und Konzepte sich einen Message-Passing-Graphen teilen, stört die Einschreibung einer lernenden Person beim nächsten Refresh die Einbettungen von Nachbarn mehrere Hops entfernt, sodass sich das Profil einer zurückkehrenden lernenden Person ohne neue Belege über sie verschiebt. Ein Continual-Learning-Wrapper um drei Graph-Backbones der [[cognitive-diagnosis|kognitiven Diagnose]] schlägt naives [[llm-training-and-fine-tuning|Fine-Tuning]] in den meisten Einstellungen, doch das Vergessen bleibt für jedes Paar negativ, und auf ASSIST-17 mit SeGCD vergaß der Wrapper mehr als das Fine-Tuning (AF-ACC −0,2093 gegenüber −0,1654), weshalb nur die Berichterstattung pro Kohorte zeigt, welche Lernenden sich verschoben haben ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 **Eine Kandidatenvariable für das Lernendenmodell muss Handlungsfähigkeit zweimal verdienen.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk und Tammets (2026)]] schlagen ein doppeltes Audit vor: Die Variable muss Lernendenprofile trennen, und sie muss zudem mit der Leistung zusammenhängen, sobald die Unterstützung reduziert wird. Trennung allein ist zirkulär, wenn die Profile aus denselben Variablen gebaut wurden, weil das Modell dann nachweislich seine eigenen Eingaben wiederfindet. Die zweite Bedingung fügt ein Ergebnis hinzu, das das Modell nicht erzeugt hat, und genau das braucht ein System, bevor es Hilfe auswählen oder zurückziehen darf. Das Audit verlagert zudem die Last stromaufwärts, da es davon abhängt, was die Aufgabe beobachtbar macht; Klick- und Abschlussprotokolle bestätigen Teilnahme und nicht Schlussfolgern.
 
@@ -131,6 +135,18 @@ Modellierung der Lernenden und adaptive Instruktion speisen [[learning-analytics
 Ein Studierendenmodell als **digitalen Zwilling** zu bezeichnen ist üblich geworden, und die Metapher trägt eine nützliche und eine falsche Idee. Nützlich: Ein Modell kann aus laufenden Daten aktuell gehalten und vorwärts gerechnet werden, und genau das brauchen [[simulating-students|simulierte Studierende]], um sich wie eine bestimmte lernende Person zu verhalten statt wie eine durchschnittliche. Falsch: Der Zwilling eines Laboraufbaus spiegelt den Zustand eines physikalischen Systems exakt, und kein Studierendenmodell tut das — es schließt mit Fehler aus spärlichen Belegen.
 
 Der Begriff lohnt sich also für Geräte und für [[virtual-labs|virtuelle und entfernte Labore]], und er sollte durch „Modell" ersetzt werden, wenn es um einen Menschen geht. Der Zwilling einer lernenden Person lässt sich nicht wie der einer Maschine gegen eine Grundwahrheit kalibrieren.
+
+## Implikationen für die Praxis
+
+Lehrende können aufhören, eine Reihe korrekter Antworten als Beleg für Meisterschaft zu behandeln. Eine lernende Person, die das Verfahren reproduziert, aber nicht sagen kann, wann eine Handlung zu unterlassen ist, ist der Fall, den ein korrektheitsbasiertes Modell falsch liest, sodass eine kurze bedingte Prüfung vor dem Ende der Übung die Entscheidung der Lehrkraft ist.
+
+Assessment-Designerinnen und -Designer können Walk-Forward-Validierung verlangen, bei der eine spätere Sitzung aus früheren vorhergesagt wird, bevor die Genauigkeit eines Modells eine Platzierungsentscheidung rechtfertigt. Rückwirkendes Anpassen schmeichelt demselben Modell und widerspricht ihm bei Spacing und Reihenfolge.
+
+Administrationen können verlangen, dass eine Kandidatenvariable für das Profil einen Trennungstest und einen Ergebnistest besteht, bevor sie bestimmt, wer Unterstützung erhält: Sie muss Lernendengruppen trennen, und sie muss Leistung noch vorhersagen, wenn die Hilfe reduziert wird.
+
+Weiterbildende für Lehrende können den Unterschied zwischen der Repräsentation einer echten lernenden Person und der Fabrikation einer synthetischen modellieren. Mitarbeitende, die eine simulierte lernende Person als Beleg über ihre eigene Klasse behandeln, werden missdeuten, was Simulation validieren kann.
+
+Administrationen können ein Bias-Audit budgetieren, bevor ein Modell Unterstützung lenkt, denn die meisten Reviews spielbasierter Modelle führten keines durch, und ein Klassifikator kann auf eine dominante Klasse kollabieren, während seine Schlagzeilengenauigkeit gesund aussieht.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,7 +1,10 @@
 ---
 title: "Psychologieausbildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
+translation_of: concepts/psychology-education
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -10,9 +13,7 @@ assessment: [assessment-validity]
 level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
-translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,10 +24,12 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026]
-connected_resources: [integrating-generative-ai-in-psychology-courses]
-
 ---
 
 
@@ -36,7 +39,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## Fragen zum Nachdenken
 
-- Psychologiestudierende sind die am leichtesten zu rekrutierende Stichprobe in der Hochschulbildung, daher sind die meisten Studien zu „Studierenden und KI“ eigentlich Studien zu Psychologiestudierenden. Was könnte ein Befund aus einem Probandenpool Ihnen über Ihre eigene Lehrveranstaltung sagen — und was könnte er nicht sagen?
+- Psychologiestudierende sind die am leichtesten zu rekrutierende Stichprobe in der Hochschulbildung, daher sind die meisten Studien zu „[[student-ai-interaction|Studierenden und KI]]“ eigentlich Studien zu Psychologiestudierenden. Was könnte ein Befund aus einem Probandenpool Ihnen über Ihre eigene Lehrveranstaltung sagen — und was könnte er nicht sagen?
 - Eine generierte Itembank kann nach akzeptablen Standards reliabel sein und dabei fast nichts oberhalb des Erinnerns prüfen. Was zählt mehr für die Note, die Ihre Studierenden erhalten: dass die Bewertungen konsistent sind, oder dass die Items messen, was der Studiengang verspricht?
 - Die R-Tutor-Studie weist ein Modell per Prompt an, innerhalb eines Statistikkurses anzuleiten statt zu antworten. Wenn der Tutor die Antwort zurückhält, was lehrt er dann, was ein [[conversational-ai|Chatbot]], der antwortet, nicht lehrt?
 - Angehende Beraterinnen und Berater übten mit einem simulierten Klienten, der zustimmend, emotional flach und kulturell neutral war. Welches dieser drei Merkmale würde Sie in der ersten echten Sitzung eines Auszubildenden am meisten beunruhigen, und warum?
@@ -50,7 +53,7 @@ Beides zu trennen, ist das gesamte KI-Problem der Disziplin. Was über das Lehre
 
 ## Warum die Psychologie die Literatur dominiert
 
-Drei Bedingungen erklären die Menge. Psychologische Institute betreiben Probandenpools, sodass es fast nichts kostet, einige Hundert [[undergraduate-education|Studierende im Bachelorstudium]] für die Teilnahme an einer Befragung zu rekrutieren. Die Scholarship of Teaching and Learning ist in der Disziplin gut etabliert, was Lehrenden einen Weg eröffnet, Arbeiten auf Lehrveranstaltungsebene zu publizieren, die Medizin und Rechtswissenschaft überwiegend über Akkreditierung kanalisieren. Und die Konstrukte, die das Feld untersucht — Motivation, Selbstwirksamkeit, Feedback, [[critical-thinking|kritisches Denken]] —, sind dieselben Konstrukte, die die KI-Literatur messen will, was die Psychologie zum natürlichen Ort macht, um Instrumente zu entwickeln und zu validieren.
+Drei Bedingungen erklären die Menge. Psychologische Institute betreiben Probandenpools, sodass es fast nichts kostet, einige Hundert [[undergraduate-education|Studierende im Bachelorstudium]] für die Teilnahme an einer Befragung zu rekrutieren. Die Scholarship of Teaching and Learning ist in der Disziplin gut etabliert, was [[teacher-role|Lehrenden]] einen Weg eröffnet, Arbeiten auf Lehrveranstaltungsebene zu publizieren, die Medizin und Rechtswissenschaft überwiegend über Akkreditierung kanalisieren. Und die Konstrukte, die das Feld untersucht — Motivation, Selbstwirksamkeit, Feedback, [[critical-thinking|kritisches Denken]] —, sind dieselben Konstrukte, die die KI-Literatur messen will, was die Psychologie zum natürlichen Ort macht, um Instrumente zu entwickeln und zu validieren.
 
 Das Ergebnis ist eine Literatur, in der die Disziplin den Rahmen und nicht den Gegenstand bildet. Eine Befragung von 991 Studierenden an fünf Universitäten, davon 300 mit Psychologie als Hauptfach, sagt Ihnen, wie Studierende im Allgemeinen KI nutzen; sie sagt Ihnen nicht, ob ein Psychologiestudium einen Statistikkurs vorschreiben sollte, in dem das Werkzeug verboten ist. Beide Fragen sind es wert, gestellt zu werden, und für die zweite ist die Unterscheidung da.
 
@@ -62,6 +65,8 @@ Prüfungsgenerierung ist der zweite Strang. [[baudin-ai-generated-mcq-psychology
 
 Statistik ist die dritte und die am besten belegte Intervention. [[ai-tutor-statistical-programming-adoption-2026|Préau und Kollegen]] setzten einen eigens entwickelten „R-Tutor“ in einem semesterlangen R-Programmierkurs für Psychologiestudierende in Tübingen ein, in einem präregistrierten [[longitudinal-research|Längsschnittdesign]], wobei der Tutor per Prompt angewiesen wurde, anzuleiten statt zu antworten.
 
+**Eine auf Verifikation ausgerichtete Neugestaltung in einem Bachelor-Kurs.** Toffolo, Vaassens und Hargis (2026) gestalteten zwei Aufgaben in einem Psychologiekurs des dritten Studienjahres neu, sodass Studierende einen wissenschaftlichen Text erzeugten, seine Quellen gegen die Kurslektüre prüften und über ihre Nutzung reflektierten. Von 51 Studierenden stieg die selbstberichtete GenAI-Kompetenz von 79,88 auf 93,76 und die kritische Bewertung von 19,27 auf 23,45, mit größeren Gesamtzuwächsen bei weniger erfahrenen Nutzenden; das unkontrollierte Prä-Post-Design kann keine kausalen oder dauerhaften Effekte zeigen ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
+
 Ein Sammelband behandelt dieselbe Frage Kurs für Kurs statt Studie für Studie. [[integrating-generative-ai-in-psychology-courses|Integrating Generative AI in Psychology Courses]] versammelt einundzwanzig Berichte der Society for the Teaching of Psychology, geordnet nach dem Kurs, den eine Lehrende als Nächstes unterrichten wird: Grundlagen und Querschnitt, Klinik und Beratung sowie [[research-methods-aied|Forschungsmethoden]] mit Statistik. Die Kapitel sind Praxisberichte und keine Studien, und ihre Evidenz ist ungleich. Doch sie liefern, was die experimentelle Literatur hier nicht kann, nämlich Designs, die in bestimmten Lehrveranstaltungen gelaufen sind. Drei Verpflichtungen kehren in ihnen wieder. Der Zugang wird so gestaffelt, dass Studierende etwas haben, woran sie das Tool messen können. Verifizierung wird verlangt und sichtbar gemacht. Und die Einschätzung der Lehrenden, wann das Tool nicht eingesetzt werden sollte, wird als angestrebtes Ergebnis behandelt.
 
 ## Klinische und beratungsbezogene Ausbildung
@@ -72,13 +77,15 @@ In der Klinischen Psychologie tritt KI als berufliche Frage auf, nicht als Lernh
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modellierte 286 Psychologiestudierende und Psychotherapie-Auszubildende über sechs Domänen hinweg und fand in jeder drei bis vier latente Klassen. Es gibt keine durchschnittlichen Auszubildenden: Skepsis, Lernangst, Arbeitsplatzangst und Risikobedenken bilden eigene Profile, und die Profile unterscheiden sich danach, ob das Werkzeug eine Feedbackhilfe oder ein Behandlungsempfehler ist.
 
-Eine zweite Studie mit simulierten Klienten wechselt von der Angst zur Einschätzung. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez und González-Martín (2026)]] ließen 21 Studierende im Abschlussjahr ein Gespräch mit einem LLM-Patienten führen und das Columbia-Screening bewerten: Das Selbstvertrauen stieg, doch 38,1 % ordneten die Patientin unterhalb der Hochrisikokategorie ein, und die Transkriptkodierung verteilte die Fehler auf nie gestellte Fragen und später zurückgezogene Angaben.
+Eine zweite Studie mit simulierten Klienten wechselt von der Angst zur Einschätzung. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez und González-Martín (2026)]] ließen 21 Studierende im Abschlussjahr ein Gespräch mit einem [[llm|LLM]]-Patienten führen und das Columbia-Screening bewerten: Das Selbstvertrauen stieg, doch 38,1 % ordneten die Patientin unterhalb der Hochrisikokategorie ein, und die Transkriptkodierung verteilte die Fehler auf nie gestellte Fragen und später zurückgezogene Angaben.
+
+**Supervisionsfeedback lässt sich mit einem feinabgestimmten offenen Modell skalieren.** Li, Xie und Lan (2026) trainierten einen widerstandssensiblen Feedback-Supervisor auf expertenannotierten Beratungsantworten und testeten ihn in einer randomisierten Dreigruppenstudie mit praktizierenden Beratenden; vollständiges strukturiertes Feedback verbesserte alle vier von der Supervision bewerteten Praxisdimensionen, eine Punktzahl allein dagegen nicht ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). Die Studie prüft die berufliche Weiterbildung und nicht die Ausbildung vor dem Berufseinstieg, und ihre Ergebnisse sind Supervisionsbewertungen schriftlicher Antworten und keine Klientenergebnisse.
 
 ## Was Psychologiestudierende wissen, glauben und tun
 
 Die Evidenz auf Studierendenseite ist der größte Teil der Literatur und der am wenigsten disziplinspezifische.
 
-Wissen und Urteil: [[mental-health-literacy-students-llms-2026|Richter und Kollegen]] ließen 150 Psychologiestudierende 30 Aussagen zur psychischen Gesundheit klassifizieren und verglichen sie mit vier LLMs über jeweils 80 Durchläufe; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed und Kollegen]] prüften, ob [[ai-literacy|KI-Kompetenz]] angewandtes ethisches Urteilen bei 531 Studierenden anhand von sechs Vignetten vorhersagt.
+Wissen und Urteil: [[mental-health-literacy-students-llms-2026|Richter und Kollegen]] ließen 150 Psychologiestudierende 30 Aussagen zur psychischen Gesundheit klassifizieren und verglichen sie mit vier LLMs über jeweils 80 Durchläufe; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed und Kollegen]] prüften, ob [[ai-literacy|KI-Kompetenz]] angewandtes [[ethics|ethisches]] Urteilen bei 531 Studierenden anhand von sechs Vignetten vorhersagt.
 
 Dispositionen: [[critical-genai-use-predictors|Hefter, Paaßen und Berthold]] fanden, dass kritische GenAI-Nutzung durch Wissen vorhergesagt wird, das sowohl per [[self-report-measures|Selbstauskunft]] als auch per objektivem Test gemessen wurde. Epistemische Orientierung und intellektuelle Werte trugen den Rest; [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]] fand, dass die weitere Nutzung durch [[trust|Vertrauen]] und akademische [[self-efficacy|Selbstwirksamkeit]] mediiert wird, wobei [[anxiety-and-stress|KI-Angst]] das erste Glied schwächt; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins und Kollegen]] fanden Feedback-Literacy als einzigen signifikanten Prädiktor der Aufsatznote (β = 0,46) in einer simulierten KI-gestützten Schreibaufgabe.
 
@@ -100,7 +107,7 @@ Zwei Grenzen sind es wert, benannt zu werden. Theorie wird meist als Rahmen impo
 
 Wenn ein Beitrag „Scaffolding“ oder „kritisches Denken“ sagt, fragen Sie, welche Theorieversion gemeint ist: Das Wort leistet in jeder etwas anderes.
 
-## Implikationen für Lehrende in der Psychologie
+## Implikationen für die Praxis
 
 - **Entscheiden Sie, wozu der Studiengang da ist, bevor Sie entscheiden, was KI darf.** Absolventinnen und Absolventen der Psychologie müssen Evidenz bewerten, eine Studie entwerfen und eine Statistik interpretieren können. Wenn das die Lernergebnisse sind, lautet die Prüfungsfrage, welche Aufgaben noch Evidenz dafür liefern können.
 - **Nutzen Sie den Statistikkurs als Testfall.** Er hat die stärkste Interventionsevidenz der Disziplin (R-Tutor) und die deutlichste Versuchung, KI als Rechner statt als Tutor zu nutzen.

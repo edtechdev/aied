@@ -1,15 +1,13 @@
 ---
 title: Qualitative Forschung
 created: "2026-08-24T02:00:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
-translation_of: concepts/qualitative-research
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
+connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -19,8 +17,14 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
-connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/qualitative-research
+source_updated: "2026-12-15T17:05:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -47,16 +51,16 @@ Thematische Analyse identifiziert, kodiert und interpretiert Muster („Themen")
 
 Kodierungsverlässlichkeit kann zu einem laufenden Verfahren statt einer einmaligen Prüfung gemacht werden. [[preservice-teachers-noticing-ai-simulations-2026|Galiç et al. (2026)]] kodieren 304 Noticing-Aussagen bei Krippendorffs α = .803, überwachen die Übereinstimmung an fünf überlappenden Fällen (gepoolt κ = 0,937) und kodieren bestrittene Aussagen neu, wann immer die Übereinstimmung unter eine Rekalibrierungsschwelle von 0,85 fiel, bevor sie fortfuhren; die kodierten Aussagen gehen dann in eine epistemische [[network-analysis|Netzwerkanalyse]] ein, die modelliert, welche Dimensionen gemeinsam auftreten, statt einer flachen Liste von Themen.
 
-[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] demonstrieren eine hybride Variante, in der Themenmodellierung die thematische Analyse stützt und LLM-generierte Labels die Verfeinerung des Codebuchs speisen. Über sechs Fokusgruppen mit 13 Lehrkräften bewegte sich die menschlich geführte Pipeline von einem Codebuch Version 1 mit sechs vorläufigen Grounded-Theory-Themen zu einer verfeinerten Version 2, die eine neue Kategorie „Lehren“ hinzufügte, die Priorisierung von Gesamtfähigkeit und Teilfähigkeit trennte und soziale und kontextuelle Dimensionen explizit machte. Zwei GPT-4-Implementierungen, ChatGPT-4o und Copilot, labelten die datenabgeleiteten Themen mit nur geringen Unterschieden — identische Labels bei 33,3% (7 von 21) der Kommunikations-H-Cluster und 43,8% (7 von 16) der Digital-Literacy-Cluster —, und die menschliche Prüfung fand keine Halluzinationen.
+[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] demonstrieren eine hybride Variante, in der Themenmodellierung die thematische Analyse stützt und LLM-generierte Labels die Verfeinerung des Codebuchs speisen. Über sechs Fokusgruppen mit 13 Lehrkräften bewegte sich die menschlich geführte Pipeline von einem Codebuch Version 1 mit sechs vorläufigen Grounded-Theory-Themen zu einer verfeinerten Version 2, die eine neue Kategorie „Lehren“ hinzufügte, die Priorisierung von Gesamtfähigkeit und Teilfähigkeit trennte und soziale und kontextuelle Dimensionen explizit machte. Zwei GPT-4-Implementierungen, ChatGPT-4o und Copilot, labelten die datenabgeleiteten Themen mit nur geringen Unterschieden — identische Labels bei 33,3% (7 von 21) der Kommunikations-H-Cluster und 43,8% (7 von 16) der Digital-Literacy-Cluster —, und die menschliche Prüfung fand keine [[hallucination-risk|Halluzinationen]].
 
 ### Grounded Theory
-Grounded Theory bildet eine Theorie *aus den Daten*, statt ein vorab gesetztes Rahmenwerk zu testen, und nutzt dabei iteratives Kodieren (offen → axial → selektiv) bis zur theoretischen Sättigung. Sie ist ideal, um neue Theorie über aufkommende Phänomene in KI in der Bildung zu konstruieren. [[liu-tool-tutor-crutch-programming-2026|Liu et al.]] entwickeln eine Grounded Theory von *Werkzeug, Tutor oder Krücke* — eine Typologie von drei Modi, wie Studierende in der [[cs-education|Programmierausbildung]] kognitiv auf KI [[scaffolding|stützen]] oder auslagern — und theoretisieren damit direkt [[cognitive-offloading|kognitive Entlastung]]. [[favero-critical-ai-tutors-empower-enslave-2025|Eine Grounded-Theory-Studie zu kritischen KI-Tutoren]] untersucht, ob solche Tutoren Lernende empowern oder versklaven. [[genai-feedback-design-multisite-experiment|Humanzentriertes GenAI-Feedback-Design]] nutzt Grounded-Analyse über eine Multi-Standort-Studie hinweg. Siehe auch [[theory-development-aied|Theorieentwicklung in der AIED]] dafür, wie solche Grounded Theories die Theoriebildung des Felds speisen.
+Grounded Theory bildet eine Theorie *aus den Daten*, statt ein vorab gesetztes Rahmenwerk zu testen, und nutzt dabei iteratives Kodieren (offen → axial → selektiv) bis zur theoretischen Sättigung. Sie ist ideal, um neue Theorie über aufkommende Phänomene in KI in der Bildung zu konstruieren. [[liu-tool-tutor-crutch-programming-2026|Liu et al.]] entwickeln eine Grounded Theory von *Werkzeug, Tutor oder Krücke* — eine Typologie von drei Modi, wie Studierende in der [[cs-education|Programmierausbildung]] kognitiv auf KI [[scaffolding|stützen]] oder auslagern — und theoretisieren damit direkt [[cognitive-offloading|kognitive Entlastung]]. [[favero-critical-ai-tutors-empower-enslave-2025|Eine Grounded-Theory-Studie zu kritischen KI-Tutoren]] untersucht, ob solche Tutoren [[learners|Lernende]] empowern oder versklaven. [[genai-feedback-design-multisite-experiment|Humanzentriertes GenAI-Feedback-Design]] nutzt Grounded-Analyse über eine Multi-Standort-Studie hinweg. Siehe auch [[theory-development-aied|Theorieentwicklung in der AIED]] dafür, wie solche Grounded Theories die Theoriebildung des Felds speisen.
 
 ### Phänomenologie und Phänomenographie
 Phänomenologische Ansätze untersuchen die *gelebte Erfahrung* eines Phänomens — wie es ist, mit KI zu lernen —, während Phänomenographie die *qualitativ unterschiedlichen Weisen* untersucht, wie Menschen ein Phänomen erleben und verstehen (und dabei „Beschreibungskategorien" erzeugt). [[absent-cognitive-baseline-2026|The Absent Cognitive Baseline]] schöpft aus den gelebten Erfahrungen von Studierenden mit [[self-assessment|Selbstbewertung]] unter KI, um eine strukturelle Lücke zu theoretisieren; [[metacognitively-discordant-completion-genai-2026|eine phänomenologische Studie]] hält die Erfahrung fest, Arbeit mit KI abzuschließen, während man wissentlich nicht versteht; und [[genai-runaway-object-math-higher-ed|eine soziokulturelle, interpretative Studie]] analysiert, wie GenAI in der akademischen Praxis der [[math-education|Mathematik]] zu einem „runaway object" wird.
 
 ### Diskursanalyse
-Diskursanalyse untersucht, wie Sprache im Gebrauch Bedeutung, Identitäten und Macht konstruiert. In dieser Literatur läuft sie auf zwei verschiedenen Materialien. Das erste ist institutioneller Text. [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] liest Assessment-Richtlinien von fünf britischen Universitäten durch Faircloughs drei Dimensionen und findet Effizienz, Überwachung, Standardisierung und pastorale Macht als rahmende Kräfte; [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] lesen 14 Dokumente von Leitlinien zur konstruktiven Ausrichtung auf dieselbe Weise.
+Diskursanalyse untersucht, wie Sprache im Gebrauch Bedeutung, Identitäten und Macht konstruiert. In dieser Literatur läuft sie auf zwei verschiedenen Materialien. Das erste ist institutioneller Text. [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] liest [[assessment|Assessment-Richtlinien]] von fünf britischen [[higher-ed|Universitäten]] durch Faircloughs drei Dimensionen und findet Effizienz, Überwachung, Standardisierung und pastorale Macht als rahmende Kräfte; [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] lesen 14 Dokumente von Leitlinien zur konstruktiven Ausrichtung auf dieselbe Weise.
 
 Das zweite ist das Sprechen. [[dewitt-conflicted-student-generative-ai-2026|Dewitt et al. (2026)]] dokumentieren, wie Lernende rhetorisch daran arbeiten, ein Gefühl von Urheberschaft zu behalten, während sie die Werkzeuge nutzen, und [[mills-genai-misconceptions-middle-school-2026|Mills und Morrison (2026)]] paaren reflexive thematische Analyse mit einer Faircloughschen Lesart davon, wie Lernende darüber sprechen, was generative KI leisten kann.
 
@@ -98,7 +102,21 @@ Eine unverwechselbare neuere Entwicklung ist, [[llm|LLMs]] zu nutzen, um qualita
 
 Ein feinabgestimmter BERT-Klassifikator wurde der erste automatisierte Kodierer, der menschliche Inter-Kodierer-Reliabilität erreichte: [[ye-fine-tuned-bert-coding-comparison-gpt4-2026|Ye et al. (2026)]] berichten Cohen's Kappa von 0.85 gegenüber menschlichen Kodierenden auf dem out-of-sample doppelkodierten Datensatz (N = 134), gegenüber 0.83 zwischen den beiden menschlichen Kodierenden. BERT erreichte außerdem Genauigkeit 0.93, Präzision 0.92, Recall 0.98 und F1 0.95 und generalisierte auf Aufsätze eines anderen Forschungsteams mit Kappa 0.86 (n = 150). Die Autor:innen verbinden das Ergebnis mit einem Workflow aus Trainieren–Validieren–Anwenden–Neutrainieren, der eine doppelkodierte menschliche Stichprobe als stehende Reliabilitätsprüfung behält.
 
-[[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] zeigen, dass GPT-4o allein aus seiner Wissensbasis theoriegestützte Codebücher erzeugen kann, die alle drei zyklischen Phasen Zimmermans und drei von vier Winne-und-Hadwin-Stufen abdecken. Menschliche Verfeinerung entschied weiterhin über die Nutzbarkeit: Zwei menschliche Kodierende führten überlappende Vorschläge wie Planung gegenüber Zielsetzung und Überwachung gegenüber Bewertung zusammen, und das endgültige Codebuch zum selbstregulierten Lernen umfasste 11 Konstrukte ohne erfundene Beispiele. Der Workflow ist Zusammenarbeit statt Delegation, wobei das Modell vorschlägt und Menschen zusammenführen und umbenennen.
+[[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] zeigen, dass GPT-4o allein aus seiner Wissensbasis theoriegestützte Codebücher erzeugen kann, die alle drei zyklischen Phasen Zimmermans und drei von vier Winne-und-Hadwin-Stufen abdecken. Menschliche Verfeinerung entschied weiterhin über die Nutzbarkeit: Zwei menschliche Kodierende führten überlappende Vorschläge wie Planung gegenüber Zielsetzung und Überwachung gegenüber Bewertung zusammen, und das endgültige [[self-regulated-learning|Codebuch zum selbstregulierten Lernen]] umfasste 11 Konstrukte ohne erfundene Beispiele. Der Workflow ist Zusammenarbeit statt Delegation, wobei das Modell vorschlägt und Menschen zusammenführen und umbenennen.
+
+## Implikationen für die Praxis
+
+Forschende können vor Beginn der Kodierung eine Rekalibrierungsschwelle setzen und umstrittene Items neu kodieren, wenn die Übereinstimmung darunter fällt, was Verlässlichkeit zu einem laufenden Verfahren statt zu einer abschließenden Zahl macht.
+
+Forschende können KI-Kodierung gegen eine von Menschen kodierte Referenz beurteilen, statt Übereinstimmung zwischen Modellen zu akzeptieren, denn zwei KI-Kodierende können über konventionellen Schwellen übereinstimmen, während beide falsch liegen.
+
+Forschende können eine von Menschen doppelkodierte Teilmenge als Referenzprüfung reservieren, gegen die der Klassifikator nach dem Einsatz erneut validiert wird.
+
+Forschende können quellenverlinkte Thementabellen und einen Linsenstapel zusammen mit der Behauptung veröffentlichen, denn flüssige KI-Ausgaben verbergen den analytischen Pfad, und Lesende können nicht bestreiten, was sich nicht zurückverfolgen lässt.
+
+Forschende können ein LLM nutzen, um Kandidaten für Codebuch-Labels vorzuschlagen, und menschliche Kodierende behalten, um sie zusammenzuführen und umzubenennen, denn die Nutzbarkeit des endgültigen Codebuchs entschied diese Verfeinerung und nicht das Modell allein.
+
+Forschende können berichten, wo neue Daten keine neuen Codes mehr erzeugten, statt Teilnehmendenzahlen als Beleg für Adäquatheit anzuführen, denn Sättigung ist eine Eigenschaft der Analyse.
 
 ## Stärken und Grenzen
 

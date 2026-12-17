@@ -1,7 +1,7 @@
 ---
 title: "Sprechen und Präsentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ connected_concepts: [oral-assessment, speech-and-voice-technologies, language-le
 connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026]
 confidence: medium
 translation_of: concepts/speaking-and-presentation
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -35,7 +39,7 @@ ai_assist:
 
 - Wenn eine studierende Person einen Vortrag mit einer KI-Zuhörerin probt, was genau überträgt sich in den Raum?
 - Sollte ein Kurs die Folien, die Darbietung oder das Argument benoten — und welches davon kann ein Modell beurteilen?
-- Wenn eine KI-Moderation eine Klassendebatte kompetent leitet, was wird dann aus der Rolle der Lehrkraft?
+- Wenn eine KI-Moderation eine Klassendebatte kompetent leitet, was wird dann aus der Rolle der [[teacher-role|Lehrkraft]]?
 - Bedeutet geringere Angst vor dem Sprechen mehr Sprechen oder nur bequemere Vermeidung?
 - Welche Sprechfähigkeiten in Ihrem Kurs würde eine studierende Person verlieren, wenn die Probenpartnerin das Bemerken übernähme?
 
@@ -53,15 +57,15 @@ Drei benachbarte Seiten enthalten angrenzendes Material. [[oral-assessment|Münd
 
 **Übungssysteme halten die Studierenden, die sie am meisten brauchen.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou und Kolleginnen und Kollegen (2026)]] befragten 245 chinesische internationale Studierende in Großbritannien und interviewten 16 von ihnen. Zufriedenheit und [[technology-acceptance-model|wahrgenommene Nützlichkeit]] sagten die weitere Nutzung voraus, wie erwartet. Ebenso taten dies drei akkulturative Stressoren — akademischer Stress, sprachliche Unzulänglichkeit und soziale Isolation —, und das ist der Befund, der für die Lehre zählt: Die Bindung folgt dem ungedeckten Bedarf, eine beliebte Sprech-App ist also keine Evidenz dafür, dass sie wirkt.
 
-**KI-Coaches können die Darbietung bewerten, und die Bewertung ist der starke Teil.** Ein [[automated-presentation-coaching|Überblick über automatisiertes Präsentationscoaching]] ordnet das Feld entlang von fünf Dimensionen: segmentale Aussprache, lexikalischer Akzent, suprasegmentale Prosodie, Tempo und Inhaltstreue. Er findet die ersten vier gut bedient und die letzten zwei dünn, wobei Tempo und Inhaltsfeedback die bleibenden Lücken sind. [[multimodal-affective-its-presentation|Suen und Hung (2026)]] gehen bei der Darbietung am weitesten und bewerten Kamera-Präsentationen auf einer verhaltensverankerten Skala mit sieben Dimensionen aus fazialen, vokalen, textuellen und okulomotorischen Signalen. Mit 204 erwachsenen Lernenden über 30 Tage berichten sie Effekte von 0,39 bis 0,90 SD auf allen sieben Dimensionen, was zu den stärkeren Ergebnissen in dieser Literatur gehört.
+**KI-Coaches können die Darbietung bewerten, und die Bewertung ist der starke Teil.** Ein [[automated-presentation-coaching|Überblick über automatisiertes Präsentationscoaching]] ordnet das Feld entlang von fünf Dimensionen: segmentale Aussprache, lexikalischer Akzent, suprasegmentale Prosodie, Tempo und Inhaltstreue. Er findet die ersten vier gut bedient und die letzten zwei dünn, wobei Tempo und [[feedback|Feedback zum Inhalt]] die bleibenden Lücken sind. [[multimodal-affective-its-presentation|Suen und Hung (2026)]] gehen bei der Darbietung am weitesten und bewerten Kamera-Präsentationen auf einer verhaltensverankerten Skala mit sieben Dimensionen aus fazialen, vokalen, textuellen und okulomotorischen Signalen. Mit 204 [[adult-learning|erwachsenen Lernenden]] über 30 Tage berichten sie Effekte von 0,39 bis 0,90 SD auf allen sieben Dimensionen, was zu den stärkeren Ergebnissen in dieser Literatur gehört.
 
-**Sprachklassenzimmer tragen den größten Teil der Übungsevidenz.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama und Kolleginnen und Kollegen (2026)]] paarten ChatGPT mit E-[[eportfolio|Portfolio-Assessment]] für 60 Berufsschulstudierende im ersten Semester im Fach Englisch und maßen die Sprechleistung neben [[feedback-literacy|Feedback-Kompetenz]], also die Kombination, die der Coaching-Literatur zufolge fehlt: eine Bewertung plus die Fähigkeit, danach zu handeln. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] nimmt an einem technischen College die entgegengesetzte Designposition ein und hält das Modell in der Rolle dessen, der Evidenz sichtbar macht, statt zu richten — über vier Kfz-Klassen und eine Ingenieurklasse hinweg.
+**Sprachklassenzimmer tragen den größten Teil der Übungsevidenz.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama und Kolleginnen und Kollegen (2026)]] paarten [[generative-ai|ChatGPT]] mit E-[[eportfolio|Portfolio-Assessment]] für 60 Berufsschulstudierende im ersten Semester im Fach Englisch und maßen die Sprechleistung neben [[feedback-literacy|Feedback-Kompetenz]], also die Kombination, die der Coaching-Literatur zufolge fehlt: eine Bewertung plus die Fähigkeit, danach zu handeln. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] nimmt an einem technischen [[higher-ed|College]] die entgegengesetzte Designposition ein und hält das Modell in der Rolle dessen, der Evidenz sichtbar macht, statt zu richten — über vier Kfz-Klassen und eine Ingenieurklasse hinweg.
 
 **Folien sind der Teil einer Präsentation, den ein Modell bereits gut liest.** [[aissa-slides-analysis|AISSA]] wendet ein Modell auf Foliendeck-Struktur und Rubrikausrichtung an und liefert Dashboard-Feedback in einem Umfang, den keine Lehrkraft erreicht. Das Ziel ist real: Foliendesign ist der Ort, an dem Präsentationsfeedback am häufigsten übersprungen wird, und zugleich der Teil eines Vortrags, den ein Modell beurteilen kann, ohne etwas zu hören.
 
 **KI-Moderationen werden akzeptiert, und Akzeptanz ist nicht das Kriterium.** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail und Kolleginnen und Kollegen (2026)]] führten 32 Debattensitzungen mit 32 MINT-Studierenden unter vier Moderationsbedingungen durch, Mensch und Bot in beiden Reihenfolgen. Die Studierenden bewerteten die KI-Moderation nicht anders als [[human-in-the-loop-ai|menschliche Moderation]] hinsichtlich Wirksamkeit, Freude, Zufriedenheit, wahrgenommener Nützlichkeit oder Nutzungsabsicht. Was sich unterschied, war der Weg zur Wiedernutzung: Unter KI-Moderation trieb die wahrgenommene Nützlichkeit die Absicht, unter menschlicher Moderation zählte die Zufriedenheit stärker. Ein Nullbefund bei der Präferenz ist ein Befund über Toleranz, nicht über Lernen.
 
-**Ein Sprechkurs kann KI-Kompetenz lehren, ohne das Sprechen zu verdrängen.** [[petricini-ai-literacy-communication-equity-2026|Petricini und Cruz (2026)]] betteten zehn niedrigschwellige Aktivitäten über die Wochen 2 bis 11 eines asynchronen Abschnitts von CAS 100A Effective Speech ein, mit 133 auswertbaren Antworten von 200 Studierenden aus vier Abschnitten. Das Interesse am Kurs stieg, der Wert, der dem Lernen über KI beigemessen wurde, blieb auf hohem Niveau stabil, und die [[anxiety-and-stress|Angst vor der Nutzung von KI]] fiel. Die wahrgenommene Kompetenz fiel ebenfalls, was die Autoren als produktive Neukalibrierung und nicht als Verlust lesen.
+**Ein Sprechkurs kann KI-Kompetenz lehren, ohne das Sprechen zu verdrängen.** [[petricini-ai-literacy-communication-equity-2026|Petricini und Cruz (2026)]] betteten zehn niedrigschwellige Aktivitäten über die Wochen 2 bis 11 eines asynchronen Abschnitts von CAS 100A Effective Speech ein, mit 133 auswertbaren Antworten von 200 Studierenden aus vier Abschnitten. Das Interesse am Kurs stieg, der Wert, der dem [[ai-literacy|Lernen über KI]] beigemessen wurde, blieb auf hohem Niveau stabil, und die [[anxiety-and-stress|Angst vor der Nutzung von KI]] fiel. Die wahrgenommene Kompetenz fiel ebenfalls, was die Autoren als produktive Neukalibrierung und nicht als Verlust lesen.
 
 ## Warum der mündliche Kanal eine andere Art von Feedback belohnt
 
@@ -75,7 +79,7 @@ Die Angst ist der dritte Faden, und sie ist kein Stellvertreter für Kompetenz. 
 
 ## Wo die Evidenz dünn ist
 
-Fast nichts hier beobachtet ein echtes Publikum. Die Probenstudien messen Absichten und Selbstauskunft; die Coaching-Studien messen bewertete Aufnahmen, nicht die spätere Darbietung im Raum; die Moderationsstudie misst Bewertungen einer Sitzung. Sprechen ist die eine kommunikative Fähigkeit, deren eigentliches Ergebnis — wie ein Mensch vor anderen abschneidet — teuer zu erfassen ist, und das Feld hat diese Kosten weitgehend nicht getragen.
+Fast nichts hier beobachtet ein echtes Publikum. Die Probenstudien messen Absichten und [[self-report-measures|Selbstauskunft]]; die Coaching-Studien messen bewertete Aufnahmen, nicht die spätere Darbietung im Raum; die Moderationsstudie misst Bewertungen einer Sitzung. Sprechen ist die eine kommunikative Fähigkeit, deren eigentliches Ergebnis — wie ein Mensch vor anderen abschneidet — teuer zu erfassen ist, und das Feld hat diese Kosten weitgehend nicht getragen.
 
 Die Unterrichtsevidenz ist auch dünn beim Transfer. Ein Sprechkurs, eine Lehrkraft, vier Abschnitte. Der Überblick zum Präsentationscoaching findet Inhaltsfeedback im ganzen Feld selten. Und keine Studie hier begleitet eine studierende Person von einer gecoachten Probe in eine benotete Präsentation und dann in ein berufliches Umfeld.
 
@@ -83,7 +87,7 @@ Die Unterrichtsevidenz ist auch dünn beim Transfer. Ein Sprechkurs, eine Lehrkr
 
 - **Sprechlehrende.** Lehren Sie die Rubrik vor der Aufnahme. Studierende, die verstehen, welche Dimension eine Bewertung benennt, können auf Feedback reagieren; die übrigen lesen eine Zahl als Urteil.
 - **Fachlehrende.** Setzen Sie Inhaltstreue ausdrücklich in Ihre Präsentationsrubrik. Es ist die Dimension, die kein aktuelles Werkzeug gut bewertet, und die, um die es in Ihrem Kurs eigentlich geht.
-- **Kursgestaltung.** Nutzen Sie eine KI-Zuhörerin für Frequenz, nicht für Urteil. Das Probenvolumen ist es, was die Evidenz stützt; die Beurteilung, ob ein Vortrag funktioniert hat, bleibt bei einer Person.
+- **Kursgestaltung.** Nutzen Sie eine KI-Zuhörerin für Frequenz, nicht für Urteil. Das Probenvolumen ist es, was die Evidenz stützt; die [[assessment|Beurteilung]], ob ein Vortrag funktioniert hat, bleibt bei einer Person.
 - **Programmleitungen.** Prüfen Sie, ob Ihre Sprechanforderung einmal am Ende bewertet wird. Die Coaching-Evidenz legt nahe, dass der Wert aus wiederholter Übung mit benanntem Feedback kommt, was eine einzelne benotete Präsentation nicht liefern kann.
 
 ## Verbreitete Fehlvorstellungen
