@@ -31,6 +31,7 @@ const listUi = s.listUi ?? {
   sortImportance: 'Importance',
   sortAudience: ui.chrome.metadataLabels.audience,
   sortTitle: resUi.sortName,
+  sortRecent: 'Recently added',
   showing: resUi.showing,
   noResults: 'No questions found.',
   clear: resUi.clear,
@@ -166,6 +167,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
         <label for="faq-sort">{listUi.sort}</label>
         <select id="faq-sort">
           <option value="importance" selected>{listUi.sortImportance}</option>
+          <option value="recent">{listUi.sortRecent}</option>
           <option value="audience">{listUi.sortAudience}</option>
           <option value="title">{listUi.sortTitle}</option>
         </select>
@@ -304,6 +306,9 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
       const mode = sortSelect.value;
       const sorted = restItems.slice().sort((a, b) => {
         if (mode === 'title') return collator.compare(a.title, b.title);
+        if (mode === 'recent') {
+          return (b.created || '').localeCompare(a.created || '') || b.weight - a.weight || collator.compare(a.title, b.title);
+        }
         if (mode === 'audience') {
           return audienceRank(a) - audienceRank(b) || b.weight - a.weight || collator.compare(a.title, b.title);
         }
