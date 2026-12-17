@@ -1,13 +1,15 @@
 ---
 title: Designbasierte Forschung
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
+connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
+connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 translation_of: concepts/design-based-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,8 +25,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
-connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -47,7 +51,7 @@ DBR ist eine *Design*-Tradition, keine Datentradition: sie passt nicht sauber in
 
 DBR ist kein einzelnes Design, sondern eine iterative Schleife, die typischerweise umfasst:
 
-1. **Bedarfsanalyse** — das Problem, den Kontext und die Lernenden in authentischen Settings verstehen.
+1. **Bedarfsanalyse** — das Problem, den Kontext und die [[learners|Lernenden]] in authentischen Settings verstehen.
 2. **Design** — eine Intervention und ihre zugrunde liegende theoretische Begründung artikulieren.
 3. **Umsetzung** — die Intervention in einem echten Klassenzimmer oder Programm einsetzen.
 4. **Verfeinerung** — Daten analysieren, das Design überarbeiten und iterieren (oft über mehrere Zyklen).
@@ -62,10 +66,10 @@ Das kanonische Beispiel in der AIED ist die [[ai-assisted-collaborative-learning
 - **[[governance|Institutionelle]] Standards entwerfen.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al.]] nutzen DBR über zwei iterative Makrozyklen und 114 Teilnehmende, um sechs Standards zur Technologieintegration in der Lehre zu entwickeln.
 - **Iterative Systemimplementierung.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] beschreiben sechs iterative DBR-Studien (18 Monate, 498 Teilnehmende), die den KI-Assistenten AIDA der Open University mithilfe eines Embedded-Systems-Ansatzes umsetzen.
 - **[[scaffolding|Scaffolding]] und Interventionsdesign.** [[critical-thinking-genai-scaffolding|GenAI-Scaffolding für kritisches Denken]] und andere Interventionsentwicklungsstudien nutzen DBR, um KI-basierte Scaffolds zu entwerfen und zu verfeinern.
-- **Von Jugend und Expert:innen geleitetes [[curriculum-design|Curriculum-Design]].** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] nutzen einen zweijährigen DBR-Prozess mit einem Beratungsgremium aus Jugendlichen und KI-Expert:innen, um ein wissenschaftsintegriertes Curriculum zu [[ai-literacy|KI-Kompetenz]]/ML für die Oberstufe zu entwerfen, das Design über Kohorten hinweg zu verfeinern und Zugewinne im ML-Wissen zu messen — ein Beispiel für DBR als partizipatives Ko-Design, das die Stimme Jugendlicher in den Designzyklus integriert.
-- **Iterative [[rubrics|Rubrik]]-Ko-Verfeinerung als DBR.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] exemplifizieren den iterativ-verfeinernden Charakter von DBR, angewendet auf das Assessmentinstrument selbst: sie behandelten die Rubrik als überarbeitbares Designartefakt und durchliefen eine Ko-Verfeinerung mit einem [[llm|LLM]] — wobei sie Leistungsdeskriptoren klärten und implizite Indikatoren des Lernens ausdrücklich akzeptierten —, was die LLM-Mensch-Übereinstimmung bei 80 gestalteten Postern Studierender von 54.75% auf 81.25% erhöhte (Cronbach's Alpha 0.393 → 0.798). Die Studie positioniert die Rubrik als vermittelnde Schnittstelle zwischen menschlicher pädagogischer Absicht und maschineller Inferenz, und ihr rollenbewusstes [[prompt-engineering|Prompting]] (Lehrende, Peer-Reviewer:in, Gutachter:in) zeigt, wie Designentscheidungen evaluative Ausgaben formen — eine DBR-artige Demonstration, dass das Assessmentinstrument, nicht nur die Intervention, ein Designgegenstand ist.
-- **KI-Kompetenz in der frühen Kindheit mitentwerfen.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] nutzt DBR, um das Curriculum Play With AI (PL-AI) über iterative Zyklen mit zwei Vorschul- und zwei [[early-childhood-elementary-ai-education|Kindergarten]]-Lehrkräften mitzuentwerfen, zu pilotieren und zu verfeinern, und stützt sich dabei auf Lehrkräftebefragungen, 32 Stunden Klassenzimmervideo, Feldnotizen und Transkripte von Designtreffen. Die Studie dokumentiert, wie DBR die iterative Verfeinerung entwicklungsangemessener Aktivitäten zur KI-Kompetenz unterstützt und übertragbare Designprinzipien hervorbringt ([[embodied-learning|verkörpertes]] Spiel, anfassbares Programmieren, geleiteter Dialog, Mitgestaltung durch Lehrkräfte).
-- **Expert:innenreview als die Verfeinerungsevidenz — und eine ehrliche Geltungsaussage.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] legen ihr anfängliches Robotikcurriculum mit vier Strängen fünf Expert:innen vor, die es an acht Dimensionen bewerten, und überarbeiten es daraufhin: eine eigenständige PPO-Implementierung wandert in eine Erweiterung, und eine Python-Voraussetzung wird hinzugefügt, nachdem vier von fünf Expert:innen kognitive Last monieren. Die Streuung treibt die Überarbeitungen so sehr wie die Mittelwerte — der motivierende Kontext erreichte im Mittel 4.00 mit SD = 1.73 und einer einzelnen 1/5-Bewertung —, und die Autoren sagen offen, dass das überarbeitete Rahmenwerk bis zum Vorliegen von Daten Studierender unbewertet bleibt.
+- **Von Jugend und Expert:innen geleitetes [[curriculum-design|Curriculum-Design]].** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] nutzen einen zweijährigen DBR-Prozess mit einem Beratungsgremium aus Jugendlichen und KI-Expert:innen, um ein wissenschaftsintegriertes Curriculum zu [[ai-literacy|KI-Kompetenz]]/ML für die [[secondary-education|Oberstufe]] zu entwerfen, das Design über Kohorten hinweg zu verfeinern und Zugewinne im ML-Wissen zu messen — ein Beispiel für DBR als partizipatives Ko-Design, das die Stimme Jugendlicher in den Designzyklus integriert.
+- **Iterative [[rubrics|Rubrik]]-Ko-Verfeinerung als DBR.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] exemplifizieren den iterativ-verfeinernden Charakter von DBR, angewendet auf das [[assessment|Assessmentinstrument]] selbst: sie behandelten die Rubrik als überarbeitbares Designartefakt und durchliefen eine Ko-Verfeinerung mit einem [[llm|LLM]] — wobei sie Leistungsdeskriptoren klärten und implizite Indikatoren des Lernens ausdrücklich akzeptierten —, was die LLM-Mensch-Übereinstimmung bei 80 gestalteten Postern Studierender von 54.75% auf 81.25% erhöhte (Cronbach's Alpha 0.393 → 0.798). Die Studie positioniert die Rubrik als vermittelnde Schnittstelle zwischen menschlicher pädagogischer Absicht und maschineller Inferenz, und ihr rollenbewusstes [[prompt-engineering|Prompting]] (Lehrende, Peer-Reviewer:in, Gutachter:in) zeigt, wie Designentscheidungen evaluative Ausgaben formen — eine DBR-artige Demonstration, dass das Assessmentinstrument, nicht nur die Intervention, ein Designgegenstand ist.
+- **KI-Kompetenz in der frühen Kindheit mitentwerfen.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] nutzt DBR, um das Curriculum Play With AI (PL-AI) über iterative Zyklen mit zwei Vorschul- und zwei [[early-childhood-elementary-ai-education|Kindergarten]]-Lehrkräften mitzuentwerfen, zu pilotieren und zu verfeinern, und stützt sich dabei auf [[self-report-measures|Lehrkräftebefragungen]], 32 Stunden Klassenzimmervideo, Feldnotizen und Transkripte von Designtreffen. Die Studie dokumentiert, wie DBR die iterative Verfeinerung entwicklungsangemessener Aktivitäten zur KI-Kompetenz unterstützt und übertragbare Designprinzipien hervorbringt ([[embodied-learning|verkörpertes]] Spiel, anfassbares Programmieren, geleiteter Dialog, Mitgestaltung durch Lehrkräfte).
+- **Expert:innenreview als die Verfeinerungsevidenz — und eine ehrliche Geltungsaussage.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] legen ihr anfängliches [[educational-robotics|Robotikcurriculum]] mit vier Strängen fünf Expert:innen vor, die es an acht Dimensionen bewerten, und überarbeiten es daraufhin: eine eigenständige PPO-Implementierung wandert in eine Erweiterung, und eine Python-Voraussetzung wird hinzugefügt, nachdem vier von fünf Expert:innen [[cognitive-load-theory|kognitive Last]] monieren. Die Streuung treibt die Überarbeitungen so sehr wie die Mittelwerte — der motivierende Kontext erreichte im Mittel 4.00 mit SD = 1.73 und einer einzelnen 1/5-Bewertung —, und die Autoren sagen offen, dass das überarbeitete Rahmenwerk bis zum Vorliegen von Daten Studierender unbewertet bleibt.
 - **Triangulation — und die Grenze, die sie nicht überschreiten kann.** [[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva et al. (2026)]] führen ein Rollenrotationsmodell über fünf DBR-Phasen — Problemanalyse, pädagogisches Design, Umsetzung, Evaluation, Verfeinerung — über acht Wochen mit 62 Teilnehmenden und triangulieren [[reflection|reflexive Journale]], Interviews, Beobachtungsnotizen und von Studierenden erzeugte Produkte mit Member Checking. Die Designlektion liegt in dem, was die Autoren dafür beanspruchen: ohne Prä-Post-Kompetenzmaß und ohne Vergleichsgruppe präsentieren sie die Evidenz als Engagement während der Intervention statt als demonstrierte Kompetenzzugewinne, was genau die Grenze ist, die ein mehrquelliges DBR-Design überschreiten kann und nicht kann.
 
 ## Stärken und Grenzen
@@ -78,6 +82,20 @@ DBR tauscht die kausale Kontrolle von [[rct|Experimenten]] gegen ökologische Au
 ## Beziehung zu anderen Methoden
 
 DBR ist die Leitmethode der [[learning-sciences|Lernwissenschaften]] — des interdisziplinären Felds, das Lernen und das Design von Lernumgebungen untersucht und das den Aufbau einer Intervention und ihr Studium als eine einzige Tätigkeit behandelt statt als zwei. Sie ist komplementär zu anderen Forschungsmethoden, nicht ihre Rivalin (siehe [[research-methods-aied|Forschungsmethoden in der AIED]] für die gesamte Landschaft). Wo [[rct|Experimente]] Kausalität und [[quantitative-research|Befragungen]] Breite etablieren, etabliert DBR *Machbarkeit und Designwissen* — ob eine Intervention so gebaut werden kann, dass sie in authentischer Praxis funktioniert, und welche Designprinzipien sie stützen. Sie paart sich häufig mit [[usability-research|Usability-Evaluation]] (um die Schnittstelle zu verfeinern) und [[qualitative-research|qualitativen Methoden]] (um zu verstehen, wie Lernende die Intervention erleben). Ein reifes DBR-Programm gipfelt typischerweise in einer [[rct|Wirksamkeitsstudie]] oder [[educational-measurement|Mess]]-Studie, die die kausalen Effekte der entwickelten Intervention im Maßstab prüft. Ihre Zyklen sind zudem das natürliche Instrument von [[learning-environments-as-systems|Lernumgebungen als Systemen]], wo eine auf einer Ebene eingeführte Intervention auf den anderen erneut untersucht werden muss.
+
+## Implikationen für die Praxis
+
+- Forschende können berichten, welche Überarbeitung eines Designs welches Ergebnis erzeugt hat, denn eine mehrzyklische Studie macht sonst Aussagen über mehrere verschiedene Interventionen.
+
+- Forschende können ein Ergebnis-Maß ohne Werkzeug oder mit Verzögerung in den letzten Zyklus einbauen, bevor sie Lernzugewinne beanspruchen, da assistierte Leistung steigen kann, während ungestützte Fähigkeit unverändert bleibt.
+
+- Programmleitungen können designbasierte Arbeit beauftragen, um Machbarkeit und Designprinzipien in einem Setting zu etablieren, und dann eine gesonderte Studie finanzieren, wenn kausale Aussagen nötig sind.
+
+- Lehrende können die Lehrkräfte und Studierenden, die eine Innovation tragen werden, an ihren Designzyklen beteiligen und die für ihr Setting vorgenommenen Anpassungen dokumentieren.
+
+- Lehrkräftefortbildung kann Assessmentinstrumente wie Rubriken als überarbeitbare Artefakte behandeln und Deskriptoren anhand von Evidenz durchlaufen, bis menschliche und Modell-Urteile konvergieren.
+
+- Verwaltungskräfte können vor der Übernahme an anderem Ort die Revisionsgeschichte und Kontextbedingungen hinter einem Design erfragen, denn lokale Tragfähigkeit ist keine übertragbare Garantie.
 
 ## Verbreitete Fehlvorstellungen
 

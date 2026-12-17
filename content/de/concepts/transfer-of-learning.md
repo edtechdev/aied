@@ -1,17 +1,15 @@
 ---
 title: Lerntransfer
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-13T21:24:30-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-13T11:40:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
+connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -25,8 +23,14 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
-connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/transfer-of-learning
+source_updated: "2026-12-16T03:20:22-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -60,8 +64,8 @@ Die Evidenzbasis, synthetisiert im [[stanford-evidence-base-ai-k12-2026|Stanford
 
 | Studie | Kontext | Unmittelbarer Effekt | Transfereffekt | Mechanismus |
 |---|---|---|---|---|
-| Bastani et al. (2025) | Mathematik in der Oberstufe | Höhere Übungsnoten | **Etwa 17% schlechter** bei geschlossenen Abschlussprüfungen | Allgemeiner Chatbot erledigte die Arbeit |
-| Chen et al. (2025) | Programmierhausaufgaben | Höhere Hausaufgabenscores | **Keine Verbesserung** bei unassistierten Prüfungen | [[llm|Große Sprachmodelle]]-Tutor löste Aufgaben für Studierende |
+| Bastani et al. (2025) | [[secondary-education|Mathematik in der Oberstufe]] | Höhere Übungsnoten | **Etwa 17% schlechter** bei geschlossenen Abschlussprüfungen | Allgemeiner Chatbot erledigte die Arbeit |
+| Chen et al. (2025) | [[cs-education|Programmierhausaufgaben]] | Höhere Hausaufgabenscores | **Keine Verbesserung** bei unassistierten Prüfungen | [[llm|Große Sprachmodelle]]-Tutor löste Aufgaben für Studierende |
 | Lehmann et al. (2025) | Programmierung | Mehr abgedeckte Themen | **Verständnis geschädigt**; Lücken vergrößert | Allgemeine KI bei Lernenden mit geringem Vorwissen |
 | Stadler et al. (2024) | Akademische Forschung | Schnellere Aufgabenbewältigung | **Schlechtere Schlussfolgerqualität** gegenüber Suche | Reduziertes kognitives [[student-engagement|Engagement]] |
 | Kosmyna et al. (2025) | Essayschreiben | Höhere Essayqualität | **83% konnten sich nicht erinnern** an ihre eigenen Zitate | Ausgelagerte Autorschaft |
@@ -72,7 +76,7 @@ Alle fünf Studien zeigen ein Muster **negativen oder ausbleibenden Transfers**,
 
 **Metakognitive Verdrängung.** KI, die Schlussfolgern vollzieht, reduziert Gelegenheiten für Studierende, ihr eigenes Verständnis zu überwachen und Strategien zu wählen. Studierende, die KI nutzten, waren weniger fähig, ihre Antworten zu erklären, wenn sie befragt wurden. Das verbindet sich mit der [[metacognition|Metakognition]]sforschung zum Selbstmonitoring und der [[vibe-compiler-metacognition-genai-agency-2026|Evidenz, dass strukturierte Kurse metakognitive Kompetenz erhöhen, während rohe LLM-Assistenten es nicht tun]].
 
-**Unterdrückung germane Last.** Allgemeine KI reduziert nicht nur fremde (ablenkende) kognitive Last, sondern auch *germane* Last –, die produktive mentale Anstrengung, die dauerhaftes Wissen enkodiert. Leichteres Üben fühlt sich besser an, speichert aber schwächere Spuren. Siehe Theorie der kognitiven Last und die Unterscheidung zwischen [[stanford-evidence-base-ai-k12-2026|Tutoring-spezifischer und allgemeiner KI]].
+**Unterdrückung germane Last.** Allgemeine KI reduziert nicht nur fremde (ablenkende) kognitive Last, sondern auch *germane* Last –, die produktive mentale Anstrengung, die dauerhaftes Wissen enkodiert. Leichteres Üben fühlt sich besser an, speichert aber schwächere Spuren. Siehe [[cognitive-load-theory|Theorie der kognitiven Last]] und die Unterscheidung zwischen [[stanford-evidence-base-ai-k12-2026|Tutoring-spezifischer und allgemeiner KI]].
 
 **Übermäßige Abhängigkeit / Expertise-Umkehr.** Novizen, denen Antworten gegeben werden, bauen keine Schemata auf. Allgemeine KI liefert Antworten; wirksames Tutoring liefert strukturierte Anleitung. Wenn Novizen Abkürzungen auf Expertenniveau gegeben werden, wird Lernen gestört –, das Prinzip [[desirable-difficulties|wünschenswerter Schwierigkeiten]] in Umkehrung.
 
@@ -81,7 +85,7 @@ Alle fünf Studien zeigen ein Muster **negativen oder ausbleibenden Transfers**,
 Ein geschütztes Klassenzimmer kann auch die falsche Gewohnheit lehren: [[shi-genai-experiential-learning-management-education-2026|Shi, Dai & Zhang (2026)]] warnen, [[simulation|Simulationen]] mit vorab festgelegten Regeln filterten Unsicherheit heraus und verstärkten Regeltreue, daher könnten in ihnen gebildete Entscheidungsgewohnheiten zu einer kognitiven Haftung werden, sobald Studierende in realen Settings auf konkurrierende Interessen und unvollständige Information treffen.
 **Schichtempfindliche Entlastung und Transfer.** [[layer-sensitive-cognitive-offloading-writing-2026|Chen (2026)]] testet Salomon, Perkins & Globersons Unterscheidung „Effekte mit gegenüber Effekten von Technologie“ direkt im [[generative-ai|GenAI]]-assistierten Schreiben: Ein achtwöchiges Quasiexperiment fand, dass offene KI-Kollaboration die gestützte Schreibleistung maximierte, aber die *niedrigsten* unabhängigen No-KI-Nahtransfer-Ergebnisse erzeugte, während begrenzte Unterstützung mit Reflexion unabhängige Kompetenz bewahrte. Tiefere Entlastungsschichten (Schlussfolgern, Struktur) sagten schlechteren Transfer vorher als Oberflächenschichten (Grammatik). Das ist direkte Klassenzimmerevidenz, dass die Leistungsgewinne der KI bei *mit*-Unterstützung sich nicht auf unabhängige Leistung bei *von*-Unterstützung übertragen –, und dass die Tiefe der Delegation, nicht nur ob KI genutzt wird, Transfer prägt.
 
-Ein komplementäres, wenn auch konfundiertes Beispiel kommt aus der [[physics-education|Physik]]: Das Redesign eines Einführungskurses zu Kern- und Teilchenphysik an der Ruhr-Universität Bochum ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) ließ Studierende kollaborative, ressourcenreiche Forschungsprobleme mit KI-Assistenz erfolgreich bewältigen, doch dieselben Studierenden erreichten im Mittel 20,6/80 in einer konventionellen schriftlichen Prüfung ohne Hilfsmittel, wobei mehrere ernsthafte Versuche Standardberechnungen nicht vollenden konnten. Die Autoren lesen das als Evidenz, dass assistierte Leistung sich nicht automatisch auf unaufgeforderte Leistung überträgt, und ihr Mittel ist absichtsvolles Design: die schriftliche Prüfung zum alleinigen Notenmaßstab zu machen, Übungsaufgaben vorab freizugeben, damit die Unterrichtszeit zu vorbereiteter Diskussion wird, und Vorkenntnisvorbereitung, durchgearbeitete Beispiele und Festigung rund um die erkundende KI-erlaubte Arbeit zu ergänzen.
+Ein komplementäres, wenn auch konfundiertes Beispiel kommt aus der [[physics-education|Physik]]: Das Redesign eines Einführungskurses zu Kern- und Teilchenphysik an der Ruhr-Universität Bochum ([[ai-particle-physics-education-redesign-2026|Mikhasenko et al., 2026]]) ließ Studierende kollaborative, ressourcenreiche Forschungsprobleme mit KI-Assistenz erfolgreich bewältigen. Doch dieselben Studierenden erreichten im Mittel 20,6/80 in einer konventionellen schriftlichen Prüfung ohne Hilfsmittel, wobei mehrere ernsthafte Versuche Standardberechnungen nicht vollenden konnten. Die Autoren lesen das als Evidenz, dass assistierte Leistung sich nicht automatisch auf unaufgeforderte Leistung überträgt, und ihr Mittel ist absichtsvolles Design: die schriftliche Prüfung zum alleinigen Notenmaßstab zu machen, Übungsaufgaben vorab freizugeben, damit die Unterrichtszeit zu vorbereiteter Diskussion wird, und Vorkenntnisvorbereitung, [[worked-examples|durchgearbeitete Beispiele]] und Festigung rund um die erkundende KI-erlaubte Arbeit zu ergänzen.
 
 Das Spiegelbild davon ist die [[deskilling|Dequalifizierung]], bei der eine Fähigkeit sich nie herausbildet oder aus Mangel an Gebrauch verfällt.
 
@@ -96,7 +100,7 @@ Die begrenzte Evidenz legt nahe, dass Transfer möglich ist, wenn:
 - **Die Expertise des Lernenden kalibriert ist** –, das Werkzeug passt Unterstützung an die Bereitschaft an, statt standardmäßig volle Assistenz zu leisten
 
 - **Transfer das Kriterium ist, das Lernen von Assistenz trennt.** [[yan-agentivism-learning-theory-ai-2026|Yan und Gašević (2026)]] bauen ihre Theorie menschlichen KI-Lernens rund um Transfer unter reduzierter Unterstützung: Assistierte Leistung zählt als Lernen nur, wenn die Fähigkeit anhält, sobald die Unterstützung zurückgezogen wird, was Transfer zum Test macht statt zu einem Ergebnis unter mehreren. Ihre Proposition ist direktional, dass das Verlangen von Quellenprüfung oder Begründung während KI-gestützter Arbeit die verzögerte Leistung verbessern sollte, während wiederholte reibungsarme Delegation ohne Rekonstruktion die Kalibrierung der eigenen Kompetenz durch Lernende schwächen sollte.
-- **Anleitung mit der Arbeit ko-lokalisiert ist.** Gegen das Negativtransfermuster in der Tabelle oben fand ein Vergleich mit 36 Teilnehmenden, dass Lernende, die von einem Schreibtischroboter assistiert wurden, ihren Score bei 7,0/10 hielten, sobald Hilfe zurückgezogen wurde, während ChatGPT-assistierte Lernende auf 4,4/10 fielen, ein 60% höherer kurzfristiger Transfer-Score ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Das Ergebnis ist kurzfristiger Transfer, gemessen etwa 35 Minuten nach der Aufgabe, ohne verzögerten Behaltensstest, bei 36 Teilnehmenden an einem Campus.
+- **Anleitung mit der Arbeit ko-lokalisiert ist.** Gegen das Negativtransfermuster in der Tabelle oben fand ein Vergleich mit 36 Teilnehmenden, dass [[learners|Lernende]], die von einem [[educational-robotics|Schreibtischroboter]] assistiert wurden, ihren Score bei 7,0/10 hielten, sobald Hilfe zurückgezogen wurde, während ChatGPT-assistierte Lernende auf 4,4/10 fielen, ein 60% höherer kurzfristiger Transfer-Score ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Das Ergebnis ist kurzfristiger Transfer, gemessen etwa 35 Minuten nach der Aufgabe, ohne verzögerten Behaltensstest, bei 36 Teilnehmenden an einem Campus.
 
 Das richtet sich an der Forschung zu [[intelligent-tutoring|KI-Tutoring]] aus, die zeigt, dass tutoringspezifische Werkzeuge mit pädagogischen Leitplanken allgemeine [[conversational-ai|Chatbots]] übertreffen, und an den [[scaffolding|Scaffolding]]prinzipien über ausblendende Unterstützung, wenn Kompetenz wächst.
 
@@ -109,11 +113,11 @@ Das richtet sich an der Forschung zu [[intelligent-tutoring|KI-Tutoring]] aus, d
 
 Die Frage der Zeitskala hat inzwischen eine Formalisierung. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nennt das Intervall nach dem Rückzug kognitives Auswaschen (cognitive washout) und gibt ihm vier mögliche Verläufe: elastischer Rückprall, teilweises Plateau, latentes Gerüst und Übererholung. Die Umkehrbarkeit, argumentiert die Arbeit, entscheidet über die Schwere, und sie schlägt ein vorregistrierbares drearmiges Protokoll über zweiundzwanzig Wochen vor, um sie zu messen. Die oben genannten Studien prüften Transfer Stunden nach Ende der Unterstützung, sodass die Wochen danach der Teil der ersten offenen Frage dieser Seite sind, der wirklich ungemessen bleibt.
 
-Die Lücke ist auch nicht auf die obigen Studien beschränkt. Ein Review von 41 ESL/EFL-Studien zu GenAI-assistiertem akademischem Schreiben fand genau eine Studie, Tekir, die verzögerte Nachtests nutzte, um zu prüfen, ob reflexive Gewinne anhielten, und keine, die belegt, dass Gewinne den Rückzug des Werkzeugs überdauern. Keine andere eingeschlossene Studie kehrt zu denselben Schreibenden zurück, sobald das Modell weg ist, sodass das Intervall nach dem Rückzug in dieser Domäne nicht dünn gemessen, sondern ungemessen ist ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo und Ithindi, 2026]]).
+Die Lücke ist auch nicht auf die obigen Studien beschränkt. Ein Review von 41 ESL/EFL-Studien zu GenAI-assistiertem [[writing-education|akademischem Schreiben]] fand genau eine Studie, Tekir, die verzögerte Nachtests nutzte, um zu prüfen, ob reflexive Gewinne anhielten, und keine, die belegt, dass Gewinne den Rückzug des Werkzeugs überdauern. Keine andere eingeschlossene Studie kehrt zu denselben Schreibenden zurück, sobald das Modell weg ist, sodass das Intervall nach dem Rückzug in dieser Domäne nicht dünn gemessen, sondern ungemessen ist ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo und Ithindi, 2026]]).
 
 **Das Werkzeug zu entziehen verändert die Bedingungen, nicht die Aufgabe, sodass ein Wiederholungstest derselben Aufgabe Unabhängigkeit und nicht Transfer misst.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] schlägt vor, KI-vermitteltes Lernen über Restkompetenz zu bewerten: unabhängige Leistung nach Entfernen der KI, bezogen auf eine Baseline und auf einer von vier Stufen berichtet. Nur die beiden äußeren, naher und ferner Transfer, sind Transfer im strengen Sinn, während die ersten beiden Entzug und Verzögerung testen. Dieselbe Buchführung macht Abhängigkeit messbar, da zwei Lernende denselben Rückgang von assistiert zu unabhängig zeigen können, während eine auf dem unassistierten Maß weit mehr gewann. Es ist eine theoretische Arbeit ohne Daten, und ihr Beitrag ist die Buchführung, nicht der Beleg, dass irgendein Programm Restkompetenz erzeugt.
 
-Transfer über Sprachen hinweg ist die dünnste Form im Datensatz. In einer fünfzehnwöchigen [[english-education|EAP]]-Studie in Saudi-Arabien stützte sich die Behauptung, Argumentationsstrategien würden ins Arabische übertragen, auf 18 selbstberichtete Segmente unter 330 kodierten Reflexionen, und es wurde keine Argumentationsaufgabe in der Erstsprache durchgeführt, um dies zu prüfen; dieselben Protokolle, die die Evidenz lieferten, lieferten auch die Anweisung, zu reflektieren. Selbstberichteter Transfer ist eine Aussage darüber, was Lernende glauben getan zu haben, und er kann Generalisierung nicht davon unterscheiden, dass eine lernende Person gerade lernt, was eine Reflexion enthalten sollte ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+Transfer über Sprachen hinweg ist die dünnste Form im Datensatz. In einer fünfzehnwöchigen [[english-education|EAP]]-Studie in Saudi-Arabien stützte sich die Behauptung, Argumentationsstrategien würden ins Arabische übertragen, auf 18 [[self-report-measures|selbstberichtete]] Segmente unter 330 kodierten [[reflection|Reflexionen]], und es wurde keine Argumentationsaufgabe in der Erstsprache durchgeführt, um dies zu prüfen; dieselben Protokolle, die die Evidenz lieferten, lieferten auch die Anweisung, zu reflektieren. Selbstberichteter Transfer ist eine Aussage darüber, was Lernende glauben getan zu haben, und er kann Generalisierung nicht davon unterscheiden, dass eine lernende Person gerade lernt, was eine Reflexion enthalten sollte ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 **Unterstützung, die den Wert hebt, überlebt ihre eigene Entfernung möglicherweise nicht.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] poolten 23 randomisierte Studien zu KI-gestützter Radiologieausbildung und fanden einen großen Zugewinn bei kurzfristiger Testleistung (g = 0,96, 95 % CI 0,75–1,16), doch nur vier Studien mit 252 Lernenden bewerteten die Interpretation ohne das Werkzeug, und diese waren zu heterogen, um sie zu poolen (I² = 89,5 %; Vorhersageintervall −0,60 bis 3,07). Die Autoren nennen Retention und unassistierten Transfer als das Ergebnis, das das Feld nicht gemessen hat.
 
@@ -123,9 +127,21 @@ Lerntransfer verbindet sich mit [[metacognition|Metakognition]] (Selbstüberwach
 
 **Der zweite KI-freie Test stammt aus einer Klassenraumstudie, nicht aus einem Review.** [[error-based-instruction-challenge-ai-stem-2026|Agastine und Badhri Narayanaa (2026)]] maßen verzögerten Transfer mit entfernter KI über 12 vorab zugewiesene Physik-Klassen: 459 von 480 Studierenden absolvierten den KI-freien Test, und die Bedingung der Fehlerkritik behielt einen Vorteil auf Klassenebene, der hielt, wenn eine einzelne Klasse ausgeschlossen wurde. Das Design ist nicht randomisiert, sodass die Schätzung auf Baseline-Anpassung und Modellierung auf Klassenebene angewiesen ist, aber es ist einer der wenigen Versuche zu prüfen, ob Fehlerkritik über das Werkzeug hinaus trägt.
 
+## Implikationen für die Praxis
+
+Lehrende können eine Aufgabe ohne Hilfsmittel als benoteten Bestandteil des Kurses gestalten statt als Nebensache. Der Physikkurs, der die schriftliche Prüfung zum alleinigen Notenmaßstab machte, ist der Designschritt, denn assistierte Arbeit hatte sich nicht in unaufgefordertes Rechnen übertragen.
+
+Assessment-Designer können von jeder zentralen Aufgabe eine Version ohne Werkzeug behalten und sie getrennt bewerten, denn ein Wiederholungstest nach dem Entzug misst Unabhängigkeit und nicht Transfer. Naher und ferner Transfer, Verzögerung und bloßer Entzug sind verschiedene Aussagen darüber, was eine lernende Person behalten hat.
+
+Instruktionsdesigner können begrenzen, was das Werkzeug innerhalb einer Übungssequenz tun darf. Lassen Sie Lernende Grammatikprüfungen und Hinweise anfordern, während das Werkzeug aus dem Schlussfolgern und der Struktur herausst bleibt, denn die Tiefe der Delegation ging in der Schreibstudie mit schlechterer Unabhängigkeit einher.
+
+Lehrkräfteausbilder können die Selbstüberwachung von Studierenden zu einem ausdrücklichen Lehrgegenstand machen, denn verdrängte Metakognition ist ein benannter Mechanismus hinter dem Verblassen. Studierende aufzufordern, eine Antwort zu rekonstruieren, bevor sie ein Werkzeug konsultieren, übt die Überwachung, die assistierte Arbeit entfernt.
+
+Forschende können einen verzögerten Posttest und ein Entzugsintervall entwerfen, statt bei einem Score zu stoppen, der erhoben wurde, während das Werkzeug präsent war. Im Schreibreview kehrte keine eingeschlossene Studie zu denselben Schreibenden zurück, nachdem das Modell weg war.
+
 ## Verbreitete Fehlvorstellungen
 
-**„Gewinne bei KI-gestützten Aufgaben belegen transferierbares Lernen."** Das Gegenteil ist das Muster, das der Korpus findet: **alle fünf Studien** in der hier berichteten Synthese zeigen **negativen oder ausbleibenden Transfer**, wenn allgemeine KI die Intervention ist — Oberstufenschülerinnen und -schüler in Mathematik mit höheren Übungsnoten schnitten in geschlossenen Abschlussprüfungen **etwa 17 % schlechter** ab, und in einer Essay-Schreibstudie **konnten sich 83 % nicht an ihre eigenen Zitate erinnern**. Unmittelbare assistierte Leistung ist das am wenigsten transferierbare Maß, das verfügbar ist.
+**„Gewinne bei KI-gestützten Aufgaben belegen transferierbares Lernen."** Das Gegenteil ist das Muster, das der Korpus findet: **alle fünf Studien** in der hier berichteten Synthese zeigen **negativen oder ausbleibenden Transfer**, wenn allgemeine KI die Intervention ist — Oberstufenschülerinnen und -schüler in der [[math-education|Mathematik]] mit höheren Übungsnoten schnitten in geschlossenen Abschlussprüfungen **etwa 17 % schlechter** ab, und in einer Essay-Schreibstudie **konnten sich 83 % nicht an ihre eigenen Zitate erinnern**. Unmittelbare assistierte Leistung ist das am wenigsten transferierbare Maß, das verfügbar ist.
 
 **„Wenn eine lernende Person es mit der KI kann, kann sie es."** Das ist die Definition des Scheiterns statt seiner Abwesenheit. Transfer verlangt, dass die Fähigkeit das Entfernen der Unterstützung überlebt, und die Studien, die das Entfernen testen, finden, dass die Fähigkeit im Werkzeug lag. Eine lernende Person, die ein Artefakt produzieren kann, während das Schlussfolgern anderswo vollzogen wird, wurde in einer anderen Fähigkeit trainiert: dem Bedienen des Werkzeugs.
 

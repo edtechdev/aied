@@ -1,7 +1,7 @@
 ---
 title: "Kreatives Schreiben"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ connected_concepts: [writing-education, composition, technical-and-professional-
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
 confidence: medium
 translation_of: concepts/creative-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -41,11 +45,11 @@ ai_assist:
 
 ## Einführung
 
-Kreatives Schreiben ist die Lehre des Handwerks: Fiktion, Lyrik und die Werkstatt, die auf beides antwortet, und ein Zweig der [[writing-education|Schreibbildung]], dessen Assessment auf anderen Evidenzen beruht als der Rest. Sein Assessment unterscheidet sich von dem der [[composition|Composition]] in einer Weise, die hier zählt. Ein argumentativer Essay wird danach beurteilt, ob die Argumentation trägt; ein Gedicht wird danach beurteilt, ob die Entscheidungen von der schreibenden Person stammen und ob sie funktionieren. Beide Urteile trifft eine Leserin, doch nur das zweite bricht zusammen, wenn die Leserin nicht erkennen kann, wessen Entscheidungen sie liest.
+Kreatives Schreiben ist die Lehre des Handwerks: Fiktion, Lyrik und die Werkstatt, die auf beides antwortet, und ein Zweig der [[writing-education|Schreibbildung]], dessen [[assessment|Assessment]] auf anderen Evidenzen beruht als der Rest. Sein Assessment unterscheidet sich von dem der [[composition|Composition]] in einer Weise, die hier zählt. Ein argumentativer Essay wird danach beurteilt, ob die Argumentation trägt; ein Gedicht wird danach beurteilt, ob die Entscheidungen von der schreibenden Person stammen und ob sie funktionieren. Beide Urteile trifft eine Leserin, doch nur das zweite bricht zusammen, wenn die Leserin nicht erkennen kann, wessen Entscheidungen sie liest.
 
 Handwerk ist außerdem der Teil von [[creativity|Kreativität]], den ein Kurs lehren kann, weshalb ein Werkzeug, das es liefert, dieses Genre stärker verunsichert als die anderen. Das ist die Bruchlinie, die die folgende Evidenz immer wieder findet. [[generative-ai|Generative KI]] ist sehr gut in der konventionellen Oberfläche eines Genres — dem Register einer Kurzgeschichte, der Gestalt eines Gedichts —, genau der Schicht, mit der die unerfahrensten Schreibenden einer Werkstatt ringen, und genau der Schicht, die eine schreibende Person am wenigsten von einer anderen unterscheidet. Das Ergebnis ist ein Genre, in dem KI die beurteilte Qualität hebt und dabei die Variation einebnet, die das Schreiben lesenswert machte.
 
-Drei der vier Studien hier betreffen schreibende Personen im Schulalter und nicht universitäre Werkstätten. Das ist eine Grenze der Evidenz und keine Entscheidung der Rahmung, und sie wird am Ende offen benannt.
+Drei der vier Studien hier betreffen schreibende Personen im Schulalter und nicht [[higher-ed|universitäre]] Werkstätten. Das ist eine Grenze der Evidenz und keine Entscheidung der Rahmung, und sie wird am Ende offen benannt.
 
 ## Was die Evidenz zeigt
 

@@ -1,7 +1,7 @@
 ---
 title: "Shadow AI"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -42,7 +46,7 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 Die Adoptionsliteratur kehrt immer wieder zur selben Lücke zurück. In [[robert-educause-impact-ai-work-higher-education-2026|der EDUCAUSE-Befragung von 1.960 Mitarbeitenden und Lehrenden aus dem Jahr 2026]] hatten 94 % in den vergangenen sechs Monaten KI-Werkzeuge für ihre Arbeit genutzt, während nur 54 % die Richtlinien kannten, die diese Nutzung leiten sollten. Nahezu alle Institutionen der Befragten, 92 %, berichteten von einer arbeitsbezogenen KI-Strategie, und nur 13 % maßen deren Return on Investment. Mehr als die Hälfte, 56 %, gab an, Werkzeuge zu nutzen, die ihre Institution nicht bereitstellt.
 
-Diese Kombination beschreibt eine Governance-Struktur, die auf dem Papier existiert, und eine Praxis, die anderswo stattfindet. Die Menschen warten nicht auf eine Erlaubnis, und in vielen Institutionen wird das auch nicht von ihnen verlangt. Shadow AI ist der Name für das, was den Raum zwischen einem Strategiedokument und einem Klassenzimmer füllt.
+Diese Kombination beschreibt eine [[governance|Governance]]-Struktur, die auf dem Papier existiert, und eine Praxis, die anderswo stattfindet. Die Menschen warten nicht auf eine Erlaubnis, und in vielen Institutionen wird das auch nicht von ihnen verlangt. Shadow AI ist der Name für das, was den Raum zwischen einem Strategiedokument und einem Klassenzimmer füllt.
 
 Die Literatur verkompliziert die moralische Rahmung. [[rameskumar-shadow-ai-legitimized-higher-education-2027|Rameskumar und Kollegen]] befragten 20 akademische Lehrende in Deutschland und fanden, dass informelle Nutzung kein verdeckter Zynismus war, sondern eine Praxis, die Lehrende sich selbst gegenüber in professionellen Begriffen rechtfertigten. [[kelso-unsanctioned-technology-use-educational-institutes-2025|Kelso und Kollegen]] befragten 375 Lehrpersonen, die 1.373 Apps und Dienste nannten, davon 494 unterschiedliche. [[dangol-relief-or-displacement-teachers-generative-ai-2026|Dangol und Kollegen]] begleiteten 22 Lehrkräfte in einem US-Schulbezirk, der KI befürwortet hatte, bevor er Regeln formulierte, und fanden, dass sie ihre eigenen Grenzen zogen. Nach diesen Befunden ist Shadow AI das, was man sieht, wenn man eine Bereitstellungslücke von innen betrachtet.
 
@@ -52,7 +56,7 @@ Die unmittelbare Ursache sind meist fehlende Leitlinien. Lehrpersonen in der deu
 
 Die strukturelle Ursache ist Geschwindigkeit. Beschaffungszyklen und Richtlinienausschüsse bewegen sich im Tempo von Institutionen; Modellveröffentlichungen im Tempo der Anbieter. Ein Werkzeug, das eine Kollegin oder ein Kollege am Montag vorführt, kann am Freitag schon im Einsatz sein — und das Genehmigungsverfahren, das es erfasst hätte, hat noch nicht begonnen.
 
-Die [[motivation|motivationale]] Ursache ist der Nutzen, und der Abstand ist groß. In der ASU-Befragung entfielen von den Nennungen der Lehrpersonen für die Wahl eines Werkzeugs 213 auf [[pedagogy|pädagogischen]] Nutzen, 155 auf funktionale Bequemlichkeit, 187 auf Zugänglichkeit und 164 auf Kosten. Sicherheit wurde von 24 der 375 genannt. Das Entdecken lief über Menschen statt über die Beschaffung: 290 erfuhren von Werkzeugen durch Fachkolleginnen und -kollegen, 141 durch Administratoren, 100 über Suchmaschinen und 100 über Werbung.
+Die [[motivation|motivationale]] Ursache ist der Nutzen, und der Abstand ist groß. In der ASU-Befragung entfielen von den Nennungen der Lehrpersonen für die Wahl eines Werkzeugs 213 auf [[pedagogy|pädagogischen]] Nutzen, 155 auf funktionale Bequemlichkeit, 187 auf Zugänglichkeit und 164 auf Kosten. Sicherheit wurde von 24 der 375 genannt. Das Entdecken lief über Menschen statt über die Beschaffung: 290 erfuhren von Werkzeugen durch Fachkolleginnen und -kollegen, 141 durch [[administrator|Administratoren]], 100 über Suchmaschinen und 100 über Werbung.
 
 Kosten und Zugang verdienen eine eigene Zeile. Kostenlose Stufen sind der Grund, warum viele Lehrpersonen ein Werkzeug überhaupt ausprobieren können — und der Grund, warum die Institution diesen Versuch nicht sieht. Wenn die genehmigte Alternative ein lizenzierter Platz mit Warteliste ist, gewinnt das kostenlose Werkzeug nach dem einzigen Kriterium, das die Lehrkraft an jenem Nachmittag bewertet.
 
@@ -100,14 +104,6 @@ IT- und Richtlinienverantwortliche können Genehmigung in eine Routing-Entscheid
 
 Fachbereichsleitungen können die kollegiale Unterstützung aufbauen, die manche Lehrkräfte Grenzen entwickeln ließ und andere ohne sie zurückließ. Die Lücke, die als Personalausstattung beginnt, wird zu einem Unterschied in dem, was Lernenden abverlangt wird.
 
-## Verbundene Ressourcen
-Drei Quellen befassen sich direkt mit Shadow AI und können hier nicht aufgenommen werden: zwei Studien ohne offenen Zugang und ein Fachartikel. Sie sind verlinkt statt eingearbeitet, sodass keine Aussage hier auf ihren Befunden ruht.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett und Yang, *Computers in Human Behavior*, Artikel 109243, November 2026. Befragungsbefunde von Personen, die kürzlich KI am Arbeitsplatz genutzt haben, wobei Gewohnheit das größte Gewicht der relativen Bedeutung trägt und die private Bezahlung von Werkzeugen mit erhöhter Shadow AI einhergeht.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Februar 2026. Ein Argument aus der Praxis, dass nicht autorisierte Nutzung einen ungedeckten Bedarf meldet: Lehrende, die Unterrichtspläne entwerfen, Forschende, die Cloud-GPUs über Departementskarten hochfahren, und Mitarbeitende, die sensible Daten in Consumer-Werkzeuge einfügen, weil der genehmigte Weg langsamer war.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan und Kollegen, Springer, 2026. PLS-SEM mit 214 Beschäftigten des öffentlichen Sektors, das Shadow AI als den Mechanismus behandelt, der Governance-Bedingungen mit verantwortungsvoller Nutzung verknüpft.
-
 ## Verbreitete Fehlvorstellungen
 
 **„Shadow AI ist nur Schatten-IT mit einem neuen Namen."** Die deutsche Studie zieht die Unterscheidung: Risiken der Schatten-IT hängen an der Infrastruktur, Risiken von Shadow AI hängen an Inhalten, Urteilen und dem Datensatz dessen, was erzeugt wurde.
@@ -119,3 +115,11 @@ Drei Quellen befassen sich direkt mit Shadow AI und können hier nicht aufgenomm
 **Studierende kommen auf anderem Weg dorthin.** Grammarly wurde in den Liverpooler Interviews von Studierenden als Grammatik- und Glättungswerkzeug benannt, nicht als [[generative-ai|KI-Werkzeug]], und der Bericht merkt an, dass viele Studierende möglicherweise gar nicht wissen, dass solche Software KI enthält, sodass eine Nutzung, die eine [[ai-use-disclosure|Offenlegungs]]pflicht auslöst, geschehen kann, ohne dass sie jemand als KI-Nutzung erkennt. Sieben Interviews und 331 Freitextkommentare können das Problem nicht quantifizieren; sie verorten den Mechanismus, und der ist eine Definitionslücke statt Verbergen. Das Werkzeug war nie genehmigt, und niemand entschied sich, es zu verstecken ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **„Sensibilisierungsschulungen lösen es."** 94 % nutzten die Werkzeuge und 54 % kannten die Richtlinie, und die Lücke von 40 Punkten schloss sich nicht, als man es den Leuten sagte. Was sie schließt, ist eine brauchbare Alternative mit einem kurzen Weg zur Genehmigung.
+
+## Verbundene Ressourcen
+Drei Quellen befassen sich direkt mit Shadow AI und können hier nicht aufgenommen werden: zwei Studien ohne offenen Zugang und ein Fachartikel. Sie sind verlinkt statt eingearbeitet, sodass keine Aussage hier auf ihren Befunden ruht.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett und Yang, *Computers in Human Behavior*, Artikel 109243, November 2026. Befragungsbefunde von Personen, die kürzlich KI am Arbeitsplatz genutzt haben, wobei Gewohnheit das größte Gewicht der relativen Bedeutung trägt und die private Bezahlung von Werkzeugen mit erhöhter Shadow AI einhergeht.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Februar 2026. Ein Argument aus der Praxis, dass nicht autorisierte Nutzung einen ungedeckten Bedarf meldet: Lehrende, die Unterrichtspläne entwerfen, Forschende, die Cloud-GPUs über Departementskarten hochfahren, und Mitarbeitende, die sensible Daten in Consumer-Werkzeuge einfügen, weil der genehmigte Weg langsamer war.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan und Kollegen, Springer, 2026. PLS-SEM mit 214 Beschäftigten des öffentlichen Sektors, das Shadow AI als den Mechanismus behandelt, der Governance-Bedingungen mit verantwortungsvoller Nutzung verknüpft.

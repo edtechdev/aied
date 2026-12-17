@@ -1,7 +1,7 @@
 ---
 title: "Technisches und professionelles Schreiben"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ connected_concepts: [writing-education, engineering-education, assessment, feedb
 connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026, chatgpt-software-documentation-audience-2025]
 confidence: high
 translation_of: concepts/technical-and-professional-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -80,13 +84,13 @@ Die Unsicherheit liegt im Design der Evidenz. Sechs dieser neun Studien sind Ein
 ## Implikationen für die Praxis
 
 - **Laborlehrende.** Gewichten Sie Referenzen, Unsicherheit und Dateninterpretation in der Berichtsrubrik stärker als das Format. Das sind die Abschnitte, die KI nicht füllen kann, und ihre Gewichtung zu erhöhen ist es, was die Note als Evidenz wiederherstellt.
-- **Kurskoordination.** Verlangen Sie einen menschlichen Entwurf vor der KI-Exposition, wie Cavanaugh es tut, und sammeln Sie den Vergleich ein. In der Reflexion zeigen Studierende, ob sie erkennen können, welche Entscheidungen ihre waren.
+- **Kurskoordination.** Verlangen Sie einen menschlichen Entwurf vor der KI-Exposition, wie Cavanaugh es tut, und sammeln Sie den Vergleich ein. In der [[reflection|Reflexion]] zeigen Studierende, ob sie erkennen können, welche Entscheidungen ihre waren.
 - **Programmleitungen.** Prüfen Sie, welche Genres Ihr Curriculum in die Industrie schickt. Memos, Anleitungen und Spezifikationen sind die, die Arbeitgeber lesen, und die, bei denen KI-Entwürfe am wenigsten taugen.
 - **Schreibzentren und [[feedback|Feedback]]-Personal.** Verlangen Sie den Prompt vor dem Entwurf. Die Prompt-Spezifität trennte in Das' Kurs die starken von den schwachen Nutzenden stärker als die Modellwahl.
 
 ## Wo die Evidenz dünn ist
 
-Keine Studie hier bewertete die Berichtsqualität verblindet, und keine begleitete Studierende in die berufliche Praxis. Die Adoptionsbefragungen messen, was Studierende angeben zu tun, nicht was ihre Dokumente zeigen. Die Literatur zur professionellen Kommunikation, die die rhetorische Seite tragen würde — Publikumstheorie, technische Redaktion, Anleitungsdesign —, wird in den Fachzeitschriften zitiert, ist hier aber nicht aufgenommen.
+Keine Studie hier bewertete die Berichtsqualität verblindet, und keine begleitete Studierende in die berufliche Praxis. Die [[self-report-measures|Adoptionsbefragungen]] messen, was Studierende angeben zu tun, nicht was ihre Dokumente zeigen. Die Literatur zur professionellen Kommunikation, die die rhetorische Seite tragen würde — Publikumstheorie, technische Redaktion, Anleitungsdesign —, wird in den Fachzeitschriften zitiert, ist hier aber nicht aufgenommen.
 
 ## Verbreitete Fehlvorstellungen
 

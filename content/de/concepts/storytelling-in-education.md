@@ -1,17 +1,18 @@
 ---
 title: Storytelling in der Bildung
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+translation_of: concepts/storytelling-in-education
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
 discipline: [language learning]
 level: [k 12]
 confidence: high
-translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
+connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -21,13 +22,16 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
-connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Storytelling in der Bildung** — der Einsatz von Erzählung als [[pedagogy|pädagogischem]] Werkzeug, um Lernende zu erreichen, Bedeutung zu vermitteln und Wissenskonstruktion, Kreativität und emotionale Verbundenheit zu stützen. Storytelling ist für Lernende ein natürlicher und motivierender Weg, sich die Welt zu erschließen, und es wird zunehmend mit Technologie kombiniert — auch mit KI und [[educational-robotics|sozialen Robotern]] —, um interaktive, adaptive Erzählerlebnisse zu schaffen. Digitales und robotervermitteltes Storytelling kann Interaktivität, [[personalized-learning|Personalisierung]] und Verkörperung hinzufügen, an denen es konventionellem Storytelling (auf Papier oder Folien) mangelt.
+> **Storytelling in der Bildung** — der Einsatz von Erzählung als [[pedagogy|pädagogischem]] Werkzeug, um [[learners|Lernende]] zu erreichen, Bedeutung zu vermitteln und Wissenskonstruktion, Kreativität und emotionale Verbundenheit zu stützen. Storytelling ist für Lernende ein natürlicher und motivierender Weg, sich die Welt zu erschließen, und es wird zunehmend mit Technologie kombiniert — auch mit KI und [[educational-robotics|sozialen Robotern]] —, um interaktive, adaptive Erzählerlebnisse zu schaffen. Digitales und robotervermitteltes Storytelling kann Interaktivität, [[personalized-learning|Personalisierung]] und Verkörperung hinzufügen, an denen es konventionellem Storytelling (auf Papier oder Folien) mangelt.
 
 ## Fragen zum Nachdenken
 
@@ -43,7 +47,7 @@ Storytelling gründet in [[motivation|Lernmotivation]], [[student-engagement|Stu
 
 ## Wie Storytelling in der Forschung der Wissensbasis auftritt
 
-- **Robotervermitteltes Storytelling:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] nutzt einen menschenähnlichen interaktiven Roboter für digitales Storytelling und findet signifikante Zuwächse beim behavioralen und kognitiven Engagement gegenüber Methoden auf Papier und in PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] lässt Lehrkräfte aus [[curriculum-design|Curriculum]]-Inhalten LLM-gestützte, szenariobasierte Storytelling-Aktivitäten erzeugen.
+- **Robotervermitteltes Storytelling:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] nutzt einen menschenähnlichen interaktiven Roboter für digitales Storytelling und findet signifikante Zuwächse beim behavioralen und kognitiven Engagement gegenüber Methoden auf Papier und in PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] lässt [[teacher-role|Lehrkräfte]] aus [[curriculum-design|Curriculum]]-Inhalten LLM-gestützte, szenariobasierte Storytelling-Aktivitäten erzeugen.
 - **Engagement-Zuwächse haben eine Größe, und die Motivation folgte nicht.** MotiBo lag beim behavioralen und kognitiven Engagement 27,06 % bzw. 30,00 % vor Papier und PowerPoint (beide p < 0,05), während die intrinsische Motivation um 20,21 % stieg, ohne Signifikanz zu erreichen (p = 0,07). Das Engagement bewegte sich, die Motivation verfehlte ihre Schwelle, und das fünftägige Quasi-Experiment maß kein Lernergebnis ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 - **Mitgestaltende Erzählung in der Mensch-Roboter-Interaktion:** [[icub-humanoid-storytelling-llm-hri-2025|Die iCub-Erzählstudie]] untersucht die Mitgestaltung von Geschichten zwischen Mensch und Roboter und bindet generative Modelle für kontextangemessene Interaktion ein.
 - **Erzählung und Kreativität:** Storytelling stützt [[creativity|Kreativität]] und [[language-learning|Sprachentwicklung]] und wird eingesetzt, um Motivation und Engagement im [[k-12]]-Kontext zu steigern.
@@ -54,6 +58,15 @@ Storytelling gründet in [[motivation|Lernmotivation]], [[student-engagement|Stu
 - **Die Geschichte ist der Bewertungsrahmen, nicht nur der Bestimmungsort für die Ausgabe.** In einer türkischen Vorschule erstellten 22 Kinder Bilderbücher mit einer Lehrkraft, die jeden Bild-Prompt schrieb. Ihre Urteile über die generierten Bilder betrafen die Passung zur Geschichte — welche von vier Kandidaten die Klasse behalten würde, ob ein zusätzliches Objekt „wie ein Pilot" dazugehörte, ob ein Bild hässlich war, weil eine gewünschte Blume fehlte — und standen neben Plausibilitätsurteilen wie „ein Schmetterling mit Brille kann nicht sein" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling gab der Klasse einen Grund, Ausgaben Merkmal für Merkmal zu prüfen, und genau das machte ihr Nachdenken über das Werkzeug überhaupt erst sichtbar.
 
 Storytelling verbindet sich mit [[student-engagement|Engagement der Lernenden]], [[motivation|Motivation]], [[creativity|Kreativität]], [[educational-robotics|Bildungsrobotik]], [[language-learning|Sprachlernen]], [[social-emotional-learning|sozial-emotionalem Lernen]] und [[educational-robotics|Bildungsrobotik]].
+
+## Implikationen für die Praxis
+
+- Lehrkräfte können ein Vorschlagswerkzeug Details liefern lassen und zugleich die Wahl von Abfolge und Betonung bei den Studierenden belassen, denn die Urheberschaft auf Satzebene hat die Mitgestaltung überlebt, die narrative Struktur nicht.
+- Instruktionsdesignerinnen und -designer können Struktur und Kohärenz generierter Geschichten prüfen statt ihren Schliff oder ihre Länge; dort schnitt generierte Fiktion am schwächsten ab.
+- Curriculumgestaltende können die Geschichte selbst zur Prüfung machen und Lernende beurteilen lassen, ob ein Bild oder eine Handlungswendung zur Erzählung passt, was ihnen einen Grund gibt, eine Ausgabe genau zu prüfen.
+- Personalentwicklerinnen und -entwickler können Lehrkräften die urheberschaftserhaltenden Wege des mündlichen Erzählens, Zeichnens und Diktierens zeigen, bevor sie für schreibschwache Studierende standardmäßig auf generierten Text zurückgreifen.
+- Verwaltungen können vor dem Kauf eines Roboter-Erzählers ein Lernmaß über das Engagement hinaus verlangen, denn die bislang berichteten Engagement-Zuwächse kamen ohne ein solches.
+- Forschende können Narrativität und Verstehen neben Engagement berichten und ein nicht signifikantes Motivationsergebnis als Teil des Befunds behandeln.
 
 ## Verbreitete Fehlvorstellungen
 

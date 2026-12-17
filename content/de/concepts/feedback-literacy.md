@@ -1,7 +1,10 @@
 ---
 title: Feedback-Kompetenz
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-17T09:30:00-05:00"
+translation_of: concepts/feedback-literacy
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -11,10 +14,8 @@ pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]
 discipline: [writing education]
 confidence: high
-translation_of: concepts/feedback-literacy
-source_updated: "2026-12-13T08:05:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
+connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -32,8 +33,11 @@ ai_assist:
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -68,7 +72,7 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 
 - **Feedback-Kompetenz als Moderator des Werts von KI-Feedback:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] zeigen, dass Feedback-Kompetenz die Verbindung zwischen ChatGPT-Akzeptanz und [[self-regulated-learning|selbstreguliertem Lernen]] moderiert: Studierende mit stärkerer Kompetenz nehmen größeren SRL-Nutzen von KI-Feedback wahr, während Studierende mit schwächerer Kompetenz minimale oder sogar negative ([[cognitive-offloading|Überabhängigkeits]]) Wirkungen zeigen. Feedback-Kompetenz ist eine Randbedingung dafür, ob Studierende KI-Feedback „verstehen“ können.
 
-- **Der Vergleich zwischen KI und Mensch kann sich mit der Feedback-Kompetenz umkehren.** Gegenüber einer festen menschlichen Vergleichsbasis erzielten Lernende mit schwächerer Kompetenz mehr Gewinn aus KI-Feedback als aus von Lehrenden verfassten Kommentaren, während die Bedingungen bei durchschnittlicher Kompetenz gleichwertig waren ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Beide Interaktionen mit der Kompetenz waren negativ: B = -2.72, SE = 1.09, p = .013 für sofortige Antwort plus Erklärung und B = -2.10, SE = 0.96, p = .029 für die Hinweis-zuerst-Schichtung. Das steht im Gegensatz zu [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], die bei stärkerer Kompetenz größeren Nutzen von KI finden. Beide Befunde sind vereinbar, sobald der Vergleich benannt wird: Mendoza misst den Nutzen von KI allein, Cao misst KI gegen eine menschliche Alternative. Die Reliabilität war bescheiden (11 Items, α = .62), die Interaktionen sind daher nur hinweisend.
+- **Der Vergleich zwischen KI und Mensch kann sich mit der Feedback-Kompetenz umkehren.** Gegenüber einer festen menschlichen Vergleichsbasis erzielten [[learners|Lernende]] mit schwächerer Kompetenz mehr Gewinn aus KI-Feedback als aus von Lehrenden verfassten Kommentaren, während die Bedingungen bei durchschnittlicher Kompetenz gleichwertig waren ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Beide Interaktionen mit der Kompetenz waren negativ: B = -2.72, SE = 1.09, p = .013 für sofortige Antwort plus Erklärung und B = -2.10, SE = 0.96, p = .029 für die Hinweis-zuerst-Schichtung. Das steht im Gegensatz zu [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], die bei stärkerer Kompetenz größeren Nutzen von KI finden. Beide Befunde sind vereinbar, sobald der Vergleich benannt wird: Mendoza misst den Nutzen von KI allein, Cao misst KI gegen eine menschliche Alternative. Die Reliabilität war bescheiden (11 Items, α = .62), die Interaktionen sind daher nur hinweisend.
 
 - **Feedback-Kompetenz als Pfad von GenAI-Nutzung zu kritischem Denken:** bei 421 chinesischen [[undergraduate-education|Undergraduates]] lief der Zusammenhang von GenAI-Nutzung mit [[self-report-measures|selbstberichtetem]] kritischen Denken fast vollständig über GenAI-Feedback-Kompetenz (β=0,185, 71,98% des Gesamteffekts), und dieser Pfad verstärkte sich mit steigendem reflexiven Denken (Index der moderierten Vermittlung = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
@@ -92,6 +96,8 @@ Feedback-Kompetenz wird weithin als eine Menge zusammenhängender Fähigkeiten g
 
 - **Nachfragen ist eine eigene Fähigkeit, nicht nur mehr Suche.** Eine Skala zum Verhalten von KI-Feedback-Kompetenz mit 26 Items, validiert an 489 chinesischen Undergraduates, trennt die Informationssuche vom *Nachfragen und Interagieren*: nach Gründen fragen, eine Empfehlung infrage stellen und Evidenz dagegen vorbringen ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). Ihr Itemnetzwerk rückte die Beurteilung von Glaubwürdigkeit und kritische Interaktion in einen dichten Cluster, wobei die Prüfung, ob ein Ratschlag zum eigenen Bedarf passt, und seine Anwendung auf die aktuelle Aufgabe die stärksten Brücken zu den anderen Dimensionen bildeten.
 
+- **Sich vor dem Rat auf ein Urteil festzulegen verändert die Übernahme.** In einem randomisierten Experiment mit 520 Undergraduates überarbeiteten Studierende, die eine Revision vor dem Sehen einer GPT-4o-Empfehlung wählten, besser, wenn diese ihnen widersprach (8,22 gegenüber 4,98 Punkten auf einer 100-Punkte-Aufsatzrubrik), und übernahmen weniger Vorschläge, integrierten aber mehr von ihnen ([[yu-ai-recommendation-disagreement-revision-2026|Yu (2026)]]).
+
 ## Warum Feedback-Kompetenz für KI in der Bildung zählt
 
 KI verändert Feedback in zwei Richtungen, die beide die Einsätze der Feedback-Kompetenz erhöhen. Erstens erhöht KI dramatisch das *Volumen und die Unmittelbarkeit* von Feedback ([[ai-feedback-quality|Qualität von KI-Feedback]], [[feedback|Feedbackschleife]]), sodass Studierende weit mehr Feedback gegenüberstehen, das sie triagieren und bewerten müssen. Zweitens trägt KI-generiertes Feedback eigene Risiken — Ungenauigkeit, [[hallucination-risk|Halluzination]] und die „Meisterschaftsillusion“ —, die [[critical-thinking|kritische Evaluationsfähigkeiten]] und Wachsamkeit gegen Überabhängigkeit und [[llm-fallacy-misattribution|Fehlattribuierung]] verlangen. Feedback-Kompetenz wird daher zu einer Kernkomponente von [[ai-literacy|KI-Kompetenz]]: zu wissen, wie man KI nicht nur für Feedback prompted, sondern wie man beurteilt, ob das Feedback es wert ist, danach gehandelt zu werden, und wie man es in echtes Lernen statt Aufgabenerledigung verwandelt.
@@ -100,13 +106,27 @@ KI verändert Feedback in zwei Richtungen, die beide die Einsätze der Feedback-
 
 ## Verbindungen zu verwandten Konzepten
 
-Feedback-Kompetenz verbindet sich mit [[ai-feedback-quality|Qualität von KI-Feedback]] und [[feedback|Feedbackschleife]] (die Gebeseite, die sie ergänzt), [[formative-assessment|Formatives Assessment]] (der Assessmentzyklus, den sie speist) und [[self-regulated-learning|Selbstreguliertes Lernen]] (die [[self-assessment|Selbstbewertung]] und Anpassung, die sie stützt). Sie ist eine Teilmenge von [[ai-literacy|KI-Kompetenz]], wenn sie auf KI-generiertes Feedback angewandt wird, überschneidet sich mit [[peer-assessment|Peer-Bewertung]] in kollaborativen Kontexten und ist besonders folgenreich für [[writing-education|Schreibbildung]]. Sie verbindet sich auch mit [[metacognition|Metakognition]] und [[trust-calibration|Vertrauenskalibrierung]] — der Fähigkeit zu beurteilen, ob Feedback vertrauenswürdig ist.
+Feedback-Kompetenz verbindet sich mit [[ai-feedback-quality|Qualität von KI-Feedback]] und [[feedback|Feedbackschleife]] (die Gebeseite, die sie ergänzt), [[formative-assessment|Formatives Assessment]] (der Assessmentzyklus, den sie speist) und [[self-regulated-learning|Selbstreguliertes Lernen]] (die [[self-assessment|Selbstbewertung]] und Anpassung, die sie stützt). Sie ist eine Teilmenge von [[ai-literacy|KI-Kompetenz]], wenn sie auf KI-generiertes Feedback angewandt wird, überschneidet sich mit [[peer-assessment|Peer-Bewertung]] in [[collaborative-learning|kollaborativen]] Kontexten und ist besonders folgenreich für [[writing-education|Schreibbildung]]. Sie verbindet sich auch mit [[metacognition|Metakognition]] und [[trust-calibration|Vertrauenskalibrierung]] — der Fähigkeit zu beurteilen, ob Feedback vertrauenswürdig ist.
 
-Danach zu handeln ist nicht dasselbe wie das Artefakt zu verbessern. Unter 22 Mathematik-Lehramtsstudierenden war selektive Annahme von KI- und Peer-Feedback die Norm (32 von 44 Episoden), dennoch verbesserten nur fünf ihre gestaltete-Aufgabe-Qualität — eine Übersetzungslücke, die die Autoren evaluativem [[evaluative-judgment|Urteilsvermögen]] statt Übernahme zuschreiben ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+Danach zu handeln ist nicht dasselbe wie das Artefakt zu verbessern. Unter 22 [[math-education|Mathematik]]-Lehramtsstudierenden war selektive Annahme von KI- und Peer-Feedback die Norm (32 von 44 Episoden), dennoch verbesserten nur fünf ihre gestaltete-Aufgabe-Qualität — eine Übersetzungslücke, die die Autoren evaluativem [[evaluative-judgment|Urteilsvermögen]] statt Übernahme zuschreiben ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang und Guo (2026)]] behandeln Feedback-Kompetenz als durch Praxis entwickelbar: EFL-Peer-Reviewende, die dialogisch mit generativer KI zusammenarbeiteten, um Kommentare zu erzeugen, verbesserten ihre eigene Fähigkeit, Feedback zu beurteilen und zu nutzen, nicht nur die Kommentare, die sie lieferten.
 
-**Feedback-Kompetenz muss eine maschinelle Quelle ebenso abdecken wie eine menschliche.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] lassen Studierende Peer-Feedback und Chatbot-Feedback zum selben Entwurf in derselben Reflexion beurteilen, was den Vergleich selbst zur Lernaufgabe macht. Ihre Studierenden stuften die Autorität des Chatbots gegenüber der einer Lehrkraft herab, und die Autorinnen und Autoren lesen diese Herabstufung als Kompetenz statt als Widerwillen.
+**Feedback-Kompetenz muss eine maschinelle Quelle ebenso abdecken wie eine menschliche.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] lassen Studierende Peer-Feedback und [[conversational-ai|Chatbot]]-Feedback zum selben Entwurf in derselben [[reflection|Reflexion]] beurteilen, was den Vergleich selbst zur Lernaufgabe macht. Ihre Studierenden stuften die Autorität des Chatbots gegenüber der einer Lehrkraft herab, und die Autorinnen und Autoren lesen diese Herabstufung als Kompetenz statt als Widerwillen.
+
+## Implikationen für die Praxis
+
+Lehrende können vor der selbstständigen Überarbeitung durch Studierende ein kurzes Deutungsblatt austeilen, damit die Studierenden die Kommentare erst parsen, bevor sie versuchen, danach zu handeln.
+
+Assessment-Designerinnen und -Designer können eine Aufgabe entwerfen, in der Studierende KI-generierte Arbeitsproben entlang eines Qualitätsspektrums gegen eine Rubrik kritisieren, sodass die Bewertung von KI-Kommentaren Teil der bewerteten Aufgabe wird statt einer separaten Lektion.
+
+Curriculumsentwicklerinnen und -entwickler können das Nachfragen als eigene Fähigkeit lehren: Studierende bitten, Gründe zu verlangen, eine Empfehlung infrage zu stellen und Gegenevidenz vorzubringen.
+
+Hochschuldidaktikerinnen und -didaktiker können eine Bearbeitungsfrist für Kommentare des Lehrpersonals festlegen, da schweigsame oder vage Bemerkungen Studierende zu unverifizierten Quellen als Orientierung schicken.
+
+Forschende können Feedback-Kompetenz als sich entwickelndes Ergebnis statt als feste Eingangseigenschaft behandeln, da sie späteres Engagement vorhersagt und der umgekehrte Pfad ähnlich stark ist.
+
+Lehrende können Peer-Reviewende Chatbot- und Peer-Kommentare zum selben Entwurf vergleichen lassen, sodass der Vergleich selbst zum Gegenstand der Reflexion wird.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,7 +1,7 @@
 ---
 title: "Lernende"
 created: "2026-09-18T03:20:00-04:00"
-updated: "2026-12-09T19:05:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [agency, learner-identity, ai-literacy]
 pedagogy: [self-regulated-learning, motivation, metacognition, student-engagement, help-seeking, prior-knowledge, desirable-difficulties]
@@ -12,7 +12,7 @@ audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/learners
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,11 +24,17 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, student-experience, learner-identity, agency, student-ai-interaction, cognitive-offloading, self-regulated-learning, help-seeking, metacognition, motivation, self-efficacy, student-engagement, prior-knowledge, student-modeling, knowledge-tracing, simulating-students, ai-literacy, equity-in-ai-education, well-being, misconceptions, stakeholders, assessment]
 connected_articles: [uneven-impact-generative-ai-student-learning-2026, student-perceptions-ai-study-productivity-2026, student-llm-interaction-taxonomy-review-2026, student-ai-conversations-cognitive-engagement-2026, layer-sensitive-cognitive-offloading-writing-2026, genai-performance-vs-learning, shaw-nave-cognitive-surrender-2026, metacognitively-discordant-completion-genai-2026, verification-quality-reliance-calibration-genai-2026, simulating-students-llm-review-2026, stanbkt-bayesian-knowledge-tracing, demographic-signals-llm-student-assessment-2026, ai-literacy-learning-engagement-psych-capital-2026, genai-student-experiences-uk-he-survey-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
+
+> **Lernende** — Menschen, deren Wissen, Fähigkeiten und Verständnis sich durch Lernen, Übung oder Unterricht verändern, sei es in formalen Kursen, an Arbeitsplätzen, im selbstgesteuerten Lernen oder in Alltagssituationen.
 
 > **Synthese:** Lernende sind das primäre Publikum von [[ai-education|KI in der Bildung]] — die Lernenden in [[k-12]], [[higher-ed|Hochschulbildung]] und [[adult-learning|Erwachsenenbildung]], deren Arbeit, Verständnis und Selbstverständnis KI inzwischen prägt. Diese Seite ist der Schirm für die lernendenseitige Abdeckung der Wissensbasis: was Lernende erleben ([[student-experience|das Erleben der Studierenden]]), wer sie werden ([[learner-identity|Identität der Lernenden]]), was sie noch wählen ([[agency|Handlungsfähigkeit]]), wie sie tatsächlich mit dem Werkzeug interagieren ([[student-ai-interaction|Interaktion zwischen Studierenden und KI]]), ob ihre Anstrengung und [[self-regulated-learning|Selbstregulation]] darunter standhalten ([[cognitive-offloading|kognitive Entlastung]]), und wie KI-Systeme sie modellieren ([[student-modeling|Modellierung der Lernenden]]). Der wiederkehrende Befund über diese Forschung hinweg ist, dass dasselbe Werkzeug verschiedenen Lernenden unterschiedlich hilft und schadet — Zuwächse konzentrieren sich dort, wo [[prior-knowledge|Vorwissen]], [[ai-literacy|KI-Kompetenz]] und Verifikationsgewohnheiten bereits vorhanden sind, und Umkehrung konzentriert sich dort, wo KI an die Stelle jenes Denkens tritt, das die Aufgabe aufbauen sollte.
 
@@ -61,11 +67,11 @@ Berichte der Lernenden verkomplizieren auch die Integritätsgeschichte, die so v
 
 ## Identität, Handlungsfähigkeit und Autorschaft
 
-Lernendenseitige Forschung handelt nicht nur von Ergebnissen. [[learner-identity|Identität der Lernenden]] fragt, wer eine lernende Person im Verhältnis zu einem Fach und zu KI wird, und die Evidenz läuft in beide Richtungen: gut gestaltete Nutzung kann fachliche Zugehörigkeit stützen, während Auslagern das Gefühl erodieren kann, dass die Arbeit die eigene ist. [[agency|Handlungsfähigkeit]] fragt, was die lernende Person noch kontrolliert. Die Wissensbasis behandelt beides als echt auf dem Spiel stehend, nicht als weiche Anhängsel an Leistung: eine lernende Person, die mit einer KI korrekte Ausgaben produziert und die Schlussfolgerung dahinter nicht mehr wiedererkennt, hat etwas verloren, das die Note nicht festhält. Die Autorschaftsfrage ist die, an der Lernende selbst am meisten ringen: [[mulisa-students-genai-integrity-perspectives-2026|zu GenAI und Integrität befragte Studierende]] reklamierten Originalität, weil kein anderer Urheber existierte — „If it is not my original idea, then whose?“ —, während andere schlossen, die Arbeit stelle sie nicht dar, und eine schloss auf das Erkennen des Werkzeugs als Koautorin, die es nicht sein konnte, da KI keine Person ist.
+Lernendenseitige Forschung handelt nicht nur von Ergebnissen. [[learner-identity|Identität der Lernenden]] fragt, wer eine lernende Person im Verhältnis zu einem Fach und zu KI wird, und die Evidenz läuft in beide Richtungen: gut gestaltete Nutzung kann fachliche [[belonging|Zugehörigkeit]] stützen, während Auslagern das Gefühl erodieren kann, dass die Arbeit die eigene ist. [[agency|Handlungsfähigkeit]] fragt, was die lernende Person noch kontrolliert. Die Wissensbasis behandelt beides als echt auf dem Spiel stehend, nicht als weiche Anhängsel an Leistung: eine lernende Person, die mit einer KI korrekte Ausgaben produziert und die Schlussfolgerung dahinter nicht mehr wiedererkennt, hat etwas verloren, das die Note nicht festhält. Die Autorschaftsfrage ist die, an der Lernende selbst am meisten ringen: [[mulisa-students-genai-integrity-perspectives-2026|zu GenAI und Integrität befragte Studierende]] reklamierten Originalität, weil kein anderer Urheber existierte — „If it is not my original idea, then whose?“ —, während andere schlossen, die Arbeit stelle sie nicht dar, und eine schloss auf das Erkennen des Werkzeugs als Koautorin, die es nicht sein konnte, da KI keine Person ist.
 
 ## Interaktion mit KI: was Lernende tatsächlich tun
 
-Die Seite [[student-ai-interaction|Interaktion zwischen Studierenden und KI]] versammelt, was Lernende von KI verlangen, wie sich ihre Prompts und Dialoge entwickeln, und warum Interaktionsqualität [[learning-gains|Lernleistungen]] besser vorhersagt als Zugang. [[student-llm-interaction-taxonomy-review-2026|Ein schneller Scoping-Review von 46 Kategorisierungen aus 33 Studien]] findet diese Evidenzbasis konzeptuell fragmentiert — Studien unterscheiden sich in Datenquelle, Kategorienschema und Analyseeinheit, sodass „qualitätsvolle Interaktion“ quer über sie noch kein vergleichbares Konstrukt ist, und der Ruf des Reviews ist nach einer konvergenten Taxonomie lernorientierter [[llm|LLM]]-Nutzung statt einer Behauptung, eine existiere bereits. [[student-ai-conversations-cognitive-engagement-2026|Studien zu Chat-Inhalten]] finden, dass Lernende sich auf kennzeichnende Weisen disziplinieren, wobei das Engagement von Sondieren und Prüfen von Behauptungen bis zum Akzeptieren der ersten plausiblen Antwort reicht. [[help-seeking|Hilfesuche]] liefert den älteren Rahmen: um Hilfe zu bitten ist eine Fähigkeit, und den falschen Helfer auf die falsche Weise zu fragen ist ein bekanntes Fehlschlagmuster, das KI nicht beseitigt.
+Die Seite [[student-ai-interaction|Interaktion zwischen Studierenden und KI]] versammelt, was Lernende von KI verlangen, wie sich ihre Prompts und Dialoge entwickeln, und warum Interaktionsqualität [[learning-gains|Lernleistungen]] besser vorhersagt als Zugang. [[student-llm-interaction-taxonomy-review-2026|Ein schneller Scoping-Review von 46 Kategorisierungen aus 33 Studien]] findet diese Evidenzbasis konzeptuell fragmentiert — Studien unterscheiden sich in Datenquelle, Kategorienschema und Analyseeinheit, sodass „qualitätsvolle Interaktion“ quer über sie noch kein vergleichbares Konstrukt ist, und der Ruf des Reviews ist nach einer konvergenten Taxonomie lernorientierter [[llm|LLM]]-Nutzung statt einer Behauptung, eine existiere bereits. [[student-ai-conversations-cognitive-engagement-2026|Studien zu Chat-Inhalten]] finden, dass Lernende sich auf kennzeichnende Weisen disziplinieren, wobei die [[student-engagement|Beteiligung]] von Sondieren und Prüfen von Behauptungen bis zum Akzeptieren der ersten plausiblen Antwort reicht. [[help-seeking|Hilfesuche]] liefert den älteren Rahmen: um Hilfe zu bitten ist eine Fähigkeit, und den falschen Helfer auf die falsche Weise zu fragen ist ein bekanntes Fehlschlagmuster, das KI nicht beseitigt.
 
 ## Anstrengung, Selbstregulation und die Leistungs-Lern-Lücke
 
@@ -75,7 +81,7 @@ Hier ist die lernendenseitige Evidenz am folgenreichsten, weil sie trennt, was L
 
 ## Lernende als Modelle
 
-Die lernendenseitigen Konzepte mit der längsten technischen Linie sind jene, die die lernende Person für das System repräsentieren. [[student-modeling|Modellierung der Lernenden]] deckt die Familie ab: [[knowledge-tracing|Knowledge Tracing]] schätzt Fähigkeitserwerb über die Zeit, [[cognitive-diagnosis|kognitive Diagnose]] lokalisiert spezifische Missverständnisse, und die adaptiven und [[personalized-learning|personalisierten]] Systeme konsumieren jene Schätzungen. [[simulating-students|Simulation von Lernenden]] und [[simulating-students-llm-review-2026|ihr Review]] behandeln [[simulation|Simulation]] als Weg, [[intelligent-tutoring|Tutoren]] zu testen und Daten zu erzeugen, wenn echte Lernende nicht verfügbar sind — als ausdrücklich vorläufigen Einspringer, nicht als Ersatz. Zwei Vorsichtsmaßnahmen laufen durch diese Literatur: Modellschätzungen sind Inferenzen aus Verhalten, die empfindlich darauf reagieren, wie Items und Schnittstellen gebaut sind, und [[demographic-signals-llm-student-assessment-2026|Studien zu demografischen Signalen]] zeigen, dass Assessment-Systeme Stellvertreter für die Identität der lernenden Person aufgreifen können (Sprache, Hintergrund), die nie Teil des Konstrukts sein sollten. [[self-report-measures|Selbstauskunftsmaße]] deckt das Spiegelbildproblems auf der Forschungsseite ab: was Lernende über ihr eigenes Lernen sagen, weicht oft von dem ab, was sie können.
+Die lernendenseitigen Konzepte mit der längsten technischen Linie sind jene, die die lernende Person für das System repräsentieren. [[student-modeling|Modellierung der Lernenden]] deckt die Familie ab: [[knowledge-tracing|Knowledge Tracing]] schätzt Fähigkeitserwerb über die Zeit, [[cognitive-diagnosis|kognitive Diagnose]] lokalisiert spezifische Missverständnisse, und die [[adaptive-learning|adaptiven]] und [[personalized-learning|personalisierten]] Systeme konsumieren jene Schätzungen. [[simulating-students|Simulation von Lernenden]] und [[simulating-students-llm-review-2026|ihr Review]] behandeln [[simulation|Simulation]] als Weg, [[intelligent-tutoring|Tutoren]] zu testen und Daten zu erzeugen, wenn echte Lernende nicht verfügbar sind — als ausdrücklich vorläufigen Einspringer, nicht als Ersatz. Zwei Vorsichtsmaßnahmen laufen durch diese Literatur: Modellschätzungen sind Inferenzen aus Verhalten, die empfindlich darauf reagieren, wie Items und Schnittstellen gebaut sind, und [[demographic-signals-llm-student-assessment-2026|Studien zu demografischen Signalen]] zeigen, dass Assessment-Systeme Stellvertreter für die Identität der lernenden Person aufgreifen können (Sprache, Hintergrund), die nie Teil des Konstrukts sein sollten. [[self-report-measures|Selbstauskunftsmaße]] deckt das Spiegelbildproblems auf der Forschungsseite ab: was Lernende über ihr eigenes Lernen sagen, weicht oft von dem ab, was sie können.
 
 ## Gerechtigkeit zwischen Lernenden
 
@@ -85,7 +91,7 @@ Weil Vorteile vorherigem Vorteil folgen, ist lernendenseitige Arbeit von [[equit
 
 Lesen Sie sie mit [[stakeholders|Akteure]] für die Menschen um die lernende Person herum, und mit [[pedagogy|Pädagogik]] und [[learning-design|Lerndesign]] für das, was Lehrende mit diesen Befunden tun. [[assessment|Assessment]] bestimmt, welche Fähigkeiten der lernenden Person überhaupt sichtbar gemacht werden; [[limitations-in-aied-research|Grenzen in der AIED-Forschung]] erklärt, warum so viel der lernendenseitigen Evidenz kurzfristig, selbst berichtet und an Gelegenheitsstichproben erhoben ist; und [[misconceptions|Missverständnisse]] ist der übliche Einstiegspunkt für Lernende selbst.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende**
 
@@ -103,7 +109,7 @@ Lesen Sie sie mit [[stakeholders|Akteure]] für die Menschen um die lernende Per
 - Halten Sie die Unterscheidung zwischen Lernenden und Studierenden bei der Stichprobenziehung explizit und berichten Sie, wer dadurch ausgeschlossen wird.
 - Untersuchen Sie die Angeschuldigten ebenso wie die Nutzenden; die Verfahrensseite ist die dünne Hälfte dieser Literatur.
 
-## Implikationen für die Praxis
+## Verbreitete Fehlvorstellungen
 
 **„Lernende und Studierende sind dieselbe Population.“** Sie sind nicht auf nützliche Weise austauschbar: *Studierende* bezeichnet eine institutionelle Rolle, *Lernende* eine Tätigkeit, und eine Person kann das eine ohne das andere sein — jemand in [[professional-training|betrieblicher Weiterbildung]] vollzieht die Tätigkeit, ohne die Rolle innezuhaben. Wer beide gleichsetzt, verengt die Evidenzbasis auf Personen mit Einschreibedaten und lässt stillschweigend genau die Erwachsenen, Berufstätigen und [[self-directed-learning|selbstgesteuert]] Lernenden weg, um die es der Forschung zum [[lifelong-learning|lebenslangen Lernen]] geht.
 

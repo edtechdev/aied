@@ -1,6 +1,10 @@
 ---
 title: "Fallbasiertes Lernen"
 created: "2026-11-07T13:10:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+translation_of: "concepts/case-based-learning"
+source_updated: "2026-12-15T17:05:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -8,10 +12,6 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-12-09T20:35:00-05:00"
-translation_of: "concepts/case-based-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,11 +22,17 @@ ai_assist:
     role: translation
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
+
+> **Fallbasiertes Lernen** — ein Unterrichtsansatz, bei dem Studierende eine konkrete Situation untersuchen, etwa einen klinischen Fall oder einen Rechtsstreit, und Verständnis aufbauen, indem sie deren Fakten, Randbedingungen und mögliche Entscheidungen analysieren. Die Lehrperson gestaltet die Diskussion um den Fall herum.
 
 > **Synthese**: Fallbasiertes Lernen lehrt über konkrete Fälle: eine Patientenvorstellung, einen Rechtsstreit, eine unternehmerische Entscheidung, eine Unterrichtsepisode oder ein Paar kontrastierender Beispiele. Der Fall liefert den Kontext, die Fakten und die Ambiguität; die Lehrperson gestaltet die Fragen und die Diskussion, die daraus Lernen machen. Der Ansatz ist eine charakteristische [[pedagogy|Pädagogik]] in der juristischen und der [[business-education|betriebswirtschaftlichen Ausbildung]], wo die Fallmethode und [[socratic-method|sokratisches Fragen]] den Unterricht seit Langem strukturieren, sowie in der [[medical-education|Ausbildung in Gesundheitsberufen]], wo klinische Fälle und simulierte Patienten kontrolliertes Üben ermöglichen. Sein Lernmechanismus überlappt sich mit [[problem-based-learning|problembasiertem Lernen]] und [[productive-failure|Productive Failure]], ist aber nicht dasselbe: Fälle sind typischerweise abgegrenzte Erzählungen mit einem gestalteten Problemraum, während problembasiertes Lernen von einem schlecht strukturierten Problem ausgeht, das Studierende untersuchen. Die neue KI-Evidenz ist vielversprechend, aber schmal. Eine perioperative Machbarkeitsstudie mit fünf Fällen fand, dass ein quellengestütztes [[llm|LLM]] 99,3 % (543/547) der Fragen von Weiterbildungsassistenten angemessen beantwortete und keine erfundenen Inhalte produzierte. Eine Machbarkeitsstudie in der Pflegeausbildung fand, dass [[generative-ai|ChatGPT]] die Zeit für die Fallerstellung von 106 auf 71 Minuten senkte, ohne messbare Veränderung der Diskussionsqualität. Eine [[meta-analysis-systematic-review|Metaanalyse]] von sechs randomisierten Studien fand, dass KI-gestütztes problem- und fallbasiertes Lernen Wissen und Zufriedenheit verbesserte, doch nur zwei Studien prüften fallbasiertes Lernen, und der Review analysierte die Formate nie getrennt. Der Literatur fehlt weiterhin eine Studie, die Fallqualität, Diskussionsmoderation und Lernergebnisse im selben Design isoliert.
 
@@ -41,7 +47,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 ## Einleitung
 
-Ein Fall ist ein abgegrenztes Konkretum. Er gibt Lernenden eine Situation mit Akteuren, Fakten, Rahmenbedingungen und meist einer zu treffenden Entscheidung oder zu stellenden Diagnose. Der Fall trägt seine Lektion nicht in sich. Die Lektion entsteht aus den Fragen, die eine Lehrperson stellt, den Vergleichen, die Studierende ziehen, und dem Denken, das sie in der Diskussion externalisieren. Deshalb ist fallbasierter Unterricht eine Designpraxis und nicht nur ein Genre von Lesematerial.
+Ein Fall ist ein abgegrenztes Konkretum. Er gibt [[learners|Lernenden]] eine Situation mit Akteuren, Fakten, Rahmenbedingungen und meist einer zu treffenden Entscheidung oder zu stellenden Diagnose. Der Fall trägt seine Lektion nicht in sich. Die Lektion entsteht aus den Fragen, die eine Lehrperson stellt, den Vergleichen, die Studierende ziehen, und dem Denken, das sie in der Diskussion externalisieren. Deshalb ist fallbasierter Unterricht eine Designpraxis und nicht nur ein Genre von Lesematerial.
 
 Der Begriff umfasst eine Familie von Techniken. **Fallbasiertes Lernen** bezeichnet meist strukturierte Fälle, die dazu dienen, Wissen anzuwenden und klinisches oder professionelles Denken zu entwickeln. Die **Fallmethode** ist die juristische und betriebswirtschaftliche Tradition, über Berufungsentscheidungen oder Managementsituationen zu lehren, oft mit sokratischem Fragen. **Fallstudien** können Lehrfälle meinen, doch dieselbe Wendung bezeichnet auch ein [[research-methods-aied|Forschungsdesign]]; eine Fallstudie über eine Schule ist keine fallbasierte Unterrichtseinheit. **Kontrastierende Fälle** schärfen die Wahrnehmung, indem sie Lernende auffordern, zwei oder mehr Beispiele zu vergleichen, die sich in einem Merkmal unterscheiden, das die Lehrperson ihnen bewusst machen will. **Falldiskussion** ist die Moderationsebene, die einen geschriebenen Fall in kollektives Denken verwandelt.
 
@@ -53,7 +59,7 @@ Die erste Unterscheidung betrifft das problembasierte Lernen. PBL beginnt mit ei
 
 Die zweite Unterscheidung betrifft die Forschungsfallstudie. Eine [[qualitative-research|qualitative]] Fallstudie ist eine Methode zur Untersuchung eines abgegrenzten Systems. Ein Lehrfall ist ein gestaltetes Artefakt. Dasselbe Wort erscheint in beiden, und viele Studien nutzen Fallstudien als Forschungsmethode, ohne über Fälle zu lehren. Eine Konzeptseite muss die auf das Lehren bezogene Bedeutung separat halten, sonst bläht sich die Evidenzzählung auf.
 
-Die dritte Unterscheidung betrifft die Fallformate. Ein vollständiger narrativer Fall kann sich über Seiten erstrecken und erhebliche Vorbereitung erfordern. Eine kurze Vignette passt in eine einzelne Sitzung oder eine Prüfung. Ein Set kontrastierender Fälle paart gezielt Beispiele, die sich in einem Zielmerkmal unterscheiden. Ein simulierter Fall kann interaktiv sein, wobei ein standardisierter Patient, ein [[conversational-ai|Chatbot]] oder eine [[virtual-and-augmented-reality|virtuelle Umgebung]] auf die Lernenden reagiert. Das Format verändert die kognitive Arbeit: Lange Fälle verlangen Synthese und Priorisierung, Vignetten prüfen Wiedererkennen, kontrastierende Fälle unterstützen Unterscheidung, und Simulationen fügen Entscheidungen in Echtzeit hinzu.
+Die dritte Unterscheidung betrifft die Fallformate. Ein vollständiger narrativer Fall kann sich über Seiten erstrecken und erhebliche Vorbereitung erfordern. Eine kurze Vignette passt in eine einzelne Sitzung oder eine [[assessment|Prüfung]]. Ein Set kontrastierender Fälle paart gezielt Beispiele, die sich in einem Zielmerkmal unterscheiden. Ein simulierter Fall kann interaktiv sein, wobei ein standardisierter Patient, ein [[conversational-ai|Chatbot]] oder eine [[virtual-and-augmented-reality|virtuelle Umgebung]] auf die Lernenden reagiert. Das Format verändert die kognitive Arbeit: Lange Fälle verlangen Synthese und Priorisierung, Vignetten prüfen Wiedererkennen, kontrastierende Fälle unterstützen Unterscheidung, und Simulationen fügen Entscheidungen in Echtzeit hinzu.
 
 ## Warum Fälle wirken
 
@@ -85,11 +91,25 @@ Die umgebenden Reviews liefern Kontext, ohne einen sauberen CBL-Schätzwert beiz
 - **Beurteilen Sie das Denken, nicht die Erinnerung an den Fall.** Verlangen Sie eine Begründung, eine Differenzialdiagnose, einen Vergleich oder ein Entscheidungsmemo. Ein Quiz über Fallfakten kann bestanden werden, während das zugrunde liegende Denken ausbleibt.
 - **Behandeln Sie die Moderation durch die Lehrperson als Teil des Designs.** Die Abfolge der Fragen, der Moment der Erklärung und der Umgang mit einem falschen Abzweig sind kein Beiwerk. Sie bestimmen, ob der Fall zu einem produktiven oder einem verwirrenden Scheitern wird.
 
+## Implikationen für die Praxis
+
+- Lehrende können von dem Denken ausgehen, das Studierende verteidigen sollen, und dieses Ziel bestimmen lassen, welche Fakten ein Fall liefert, welche er zurückhält und wo die Ambiguität im Fall liegt.
+
+- Wer Assessments gestaltet, kann statt des Wiedererkennens von Falldetails eine Verteidigung des Urteils gegen konkurrierende Alternativen verlangen, sodass ein Quiz nicht allein aufgrund von Erinnerung bestanden werden kann.
+
+- Programmleitende können Fallmoderation und Fragengestaltung als Lehrarbeitszeit anrechnen, denn der Umgang mit einem falschen Abzweig entscheidet, ob der Fall lehrt oder verwirrt.
+
+- Instruktionsdesignerinnen und -designer können einen Assistenten im Fall so konfigurieren, dass er Anregungen und Hinweise gibt, aber niemals die Diagnose oder die juristische Schlussfolgerung.
+
+- Personalentwicklerinnen und -entwickler können Lehrpersonen darin coachen, die Spannung eines Falls unaufgelöst zu lassen, sodass Studierende zwischen Lesarten wählen müssen, statt eine zu bestätigen.
+
+- Forschende können Fallqualität und Moderation in derselben Studie unabhängig voneinander variieren, sodass ein Effekt einem Faktor statt beiden zugeschrieben werden kann.
+
 ## Grenzen und Evidenzlücken
 
 Die Evidenz ist auf eine spezifische Weise dünn. Die perioperative Studie prüft, ob ein quellengestütztes Modell Fragen zu fünf Fällen beantworten kann, nicht ob fallbasierter Unterricht das Lernen verbessert. Die Pflegestudie prüft Fallerstellungszeit und Diskussionsqualität mit neun Studierenden. Die Metaanalyse poolt sechs Studien, von denen nur zwei CBL prüften, und ihr Wissensergebnis vermischt PBL und CBL. Die juristischen und betriebswirtschaftlichen Reviews beschreiben Nutzungen und institutionelle Kontexte; sie isolieren die Effekte der Fallmethode nicht. Die Studie zu kontrastierenden Fällen ist eine Kursevaluation, kein kontrollierter Vergleich von Fallformaten.
 
-Es gibt auch ein konzeptionelles Risiko. Ein Fall kann einprägsam sein, weil er lebendig ist, nicht weil er Verständnis erzeugt hat. Eine Diskussion kann sich produktiv anfühlen, weil Studierende geredet haben, nicht weil sie gedacht haben. Das Feld braucht Designs, die den Fall von der Moderation, das Format vom Fachinhalt und das unmittelbare Engagement vom verzögerten Transfer trennen. Bis dahin ist die ehrliche Aussage, dass Fälle eine etablierte Berufspädagogik mit plausibler KI-Unterstützung sind — nicht, dass KI-gestützte Fälle einen nachgewiesenen Lernvorteil haben.
+Es gibt auch ein konzeptionelles Risiko. Ein Fall kann einprägsam sein, weil er lebendig ist, nicht weil er Verständnis erzeugt hat. Eine Diskussion kann sich produktiv anfühlen, weil Studierende geredet haben, nicht weil sie gedacht haben. Das Feld braucht Designs, die den Fall von der Moderation, das Format vom Fachinhalt und das unmittelbare Engagement vom verzögerten [[transfer-of-learning|Transfer]] trennen. Bis dahin ist die ehrliche Aussage, dass Fälle eine etablierte Berufspädagogik mit plausibler KI-Unterstützung sind — nicht, dass KI-gestützte Fälle einen nachgewiesenen Lernvorteil haben.
 
 ## Verbreitete Fehlvorstellungen
 

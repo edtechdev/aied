@@ -1,7 +1,10 @@
 ---
 title: SAMR-Modell
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-18T18:50:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+translation_of: concepts/samr-model
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -9,10 +12,9 @@ page_kind: [framework]
 audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
-translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+pedagogy: [tpack]
+connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -22,9 +24,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-pedagogy: [tpack]
-connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -57,7 +61,7 @@ SAMR wird häufig mit dem [[icap-framework|ICAP-Rahmen]] gepaart, weil die beide
 - **SAMR und TPACK verankern Standards der Lehrkraft-Technologie-Integration.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] verorten ihre sechs Standards für Fakultätstechnologie gegenüber bestehenden Rahmen —, [[tpack|Technologisches pädagogisches Inhaltswissen]], RAT, SAMR, SETI —, und Standards (ISTE, UNESCO, DigCompEdu), von denen die meisten [[k-12|K-12]]-Bildende oder nur den [[teacher-role|Lehr]]anteil von Fakultätsrollen adressieren, was eine Lücke in der Fakultätsentwicklung der Hochschulbildung lässt.
 - **SAMR ist ein Ziel der posthumanistischen Kritik.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] kritisiert TPACK-, SAMR- und [[ai-literacy|KI-Kompetenz]]-Modelle dafür, eine humanistische Ontologie zu teilen, die eine begrenzte lernende Person voraussetzt, deren Kognition durch technologische Vermittlung fundamental unverändert ist, und argumentiert, diese instrumentalistischen Rahmen könnten die konstitutive Rolle der KI in Kognition nicht adressieren.
 - **Ein Rahmen für Integration, kein Rahmen für Macht.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]] evaluiert SAMR neben TPACK und anderen Integrationsrahmen und findet, dass keiner gerechte Macht, Dateneigentum oder Rechenschaftspflicht adressiert, was einen alternativen ökologischen Ko-Handlungsfähigkeits-Rahmen motiviert.
-- **Auch Studierendennutzung bildet sich auf SAMR ab, und Feedback umspannt jede Stufe.** Das Kodieren der GenAI-Deklarationen von 31–36 Studierenden in einer [[physics-education|Physik]]einheit verortete Lernen auf Substitution–Augmentation, Formatierung auf Substitution und Aufgabentun auf Modifikation–Redefinition, während Feedback —, Prüfen, Klären, Verifizieren —, auf allen vier Stufen erschien ([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]).
+- **Auch Studierendennutzung bildet sich auf SAMR ab, und Feedback umspannt jede Stufe.** Das Kodieren der GenAI-Deklarationen von 31–36 Studierenden in einer [[physics-education|Physik]]einheit verortete Lernen auf Substitution–Augmentation, Formatierung auf Substitution und Aufgabentun auf Modifikation–Redefinition, während [[feedback|Feedback]] —, Prüfen, Klären, Verifizieren —, auf allen vier Stufen erschien ([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]).
 
 - **Tiefe und Inklusion sind getrennte Achsen.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita & Omoniyi (2026)]] verbinden SAMR mit [[universal-design-for-learning|UDL]] über 38 Quellen hinweg und argumentieren, dass Aufgaben auf Redefinition-Niveau Studierende dennoch ausschließen können, deren Sprache, Geräteausstattung oder Konnektivität nicht zum Design passt.
 
@@ -69,7 +73,7 @@ Drei Rahmen werden häufig konfundiert, beantworten aber eigene Fragen:
 - **[[tpack|TPACK]]** beschreibt das *Wissen*, das eine Lehrkraft braucht, um Technologie wirksam zu integrieren —, das Zusammenspiel technologischen, pädagogischen und Inhaltswissens, in der KI-Ära erweitert zu AI-TPACK/GenAI-TPACK.
 - **SAMR** klassifiziert, *wie tief* eine Technologie eine Lernaufgabe transformiert, von Verbesserung zu Redefinition.
 
-SAMR ist am besten als Integrationsstufen-Linse zu verstehen, genutzt in Planung und Evaluation, die Adoptionsstheorie (die Übernahme erklärt) und TPACK (das Lehrkraftfähigkeit erklärt) ergänzt. In der KI-Ära wird sie am produktivsten genutzt, um zu fragen, ob generative KI angewandt wird, um bestehende Aufgaben zu verbessern oder echt neue zu ermöglichen —, eine Unterscheidung, die durch die Prüfungs- und Curriculumforschung der Wissensdatenbank läuft.
+SAMR ist am besten als Integrationsstufen-Linse zu verstehen, genutzt in Planung und Evaluation, die Adoptionsstheorie (die Übernahme erklärt) und TPACK (das Lehrkraftfähigkeit erklärt) ergänzt. In der KI-Ära wird sie am produktivsten genutzt, um zu fragen, ob generative KI angewandt wird, um bestehende Aufgaben zu verbessern oder echt neue zu ermöglichen —, eine Unterscheidung, die durch die [[assessment|Prüfungs]]- und Curriculumforschung der Wissensdatenbank läuft.
 
 ## Implikationen für die Praxis
 

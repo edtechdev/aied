@@ -1,14 +1,14 @@
 ---
 title: Verkörpertes Lernen
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [educational-robotics, active-learning, experiential-learning, situated-learning, distributed-cognition, computational-thinking, social-emotional-learning, learning-theories, multimodal, assessment-validity, virtual-and-augmented-reality]
 connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-2026, multimodal-embodied-cognition-oral-explanations-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, roboblockly-conversational-block-robotics-ct-2026, motibo-digital-storytelling-robots-motivation-2026, remind-robot-mediated-roleplay-antibullying-2026, pepper-robot-sign-language-lis-2025, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, robot-assisted-language-learning-meta-analysis-2026, vargas-situated-learning-ai-review-2024, li-ai-science-situated-learning-teachers-2025, vargas-ai-catalyst-situated-learning-2026, videla-embodied-ai-education-choreography, embodied-inquiry-ai-facilitator-physics-2026, kim-ai-embodied-learning-review-2026, videla-why-education-cannot-be-automated-2026]
 ---
@@ -35,7 +39,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 ## Fragen zum Nachdenken
 
 - Wir denken oft, Lernen geschehe „im Kopf“, wobei der Körper das Gehirn nur herumträgt. Was, wenn Lernen tatsächlich in körperlicher Erfahrung und Interaktion mit der Umgebung gründet? Welches Fach haben Sie gelernt, das Ihren Körper zu erfordern schien — und hätte es rein abstrakt gelernt werden können?
-- Verkörperte Ansätze behaupten, ein physischer, manipulierbarer Agent helfe Lernenden, abstrakte Ideen mit konkreten Ergebnissen zu verbinden — etwa zu sehen, wie ein Programm einen Roboter bewegt. Wann haben Sie bemerkt, dass etwas Physisches zu tun ein abstraktes Konzept endlich „klicken“ ließ?
+- Verkörperte Ansätze behaupten, ein physischer, manipulierbarer Agent helfe [[learners|Lernenden]], abstrakte Ideen mit konkreten Ergebnissen zu verbinden — etwa zu sehen, wie ein Programm einen Roboter bewegt. Wann haben Sie bemerkt, dass etwas Physisches zu tun ein abstraktes Konzept endlich „klicken“ ließ?
 - Manche [[research-methods-aied|Forschende]] behandeln Gestik als Beleg für Verstehen — sie verfolgen die Handbewegungen der Studierenden neben ihrer Sprache, um konzeptuelles Begreifen zu bewerten. Wenn die Hände einer Person das Konzept „wissen“, bevor ihre Worte es tun, was könnte das dafür bedeuten, wie wir Lernen bewerten sollten?
 - Eine aufkommende Kritik stellt „entkörperlichte“ KI infrage, die mit abstrakten Symbolen arbeitet, und argumentiert, KI solle um verkörperte Intelligenz herum gestaltet werden, um das Denken der Lernenden zu erhalten statt es auszulagern. Glauben Sie, dass eine KI, die nie einen Körper hatte, verkörpertes Lernen vollständig stützen kann?
 
@@ -69,6 +73,20 @@ Verkörpertes Lernen verbindet sich mit [[educational-robotics|Bildungsrobotik]]
 - **KI beobachtet den Körper meist, statt an ihm teilzunehmen.** In einem PRISMA-Review von 23 Studien zu KI für verkörpertes Lernen wurden die 40 kodierten KI-Rollen von Wahrnehmung dominiert: Analyse und Evaluation 40,0 % und Erkennung und Detektion 22,5 % gegenüber 35,0 % für Rollen, die innerhalb der Aktivität handeln (Feedback und Coaching 15,0 %, Interaktion 12,5 %, Inhaltserzeugung 7,5 %). Ohne die drei mit „Low“ bewerteten und vier nicht bewertbaren Arbeiten sinkt die Interaktion auf 6,7 % und die Inhaltserzeugung auf 3,3 %, sodass die Evidenz dafür, dass KI an die verkörperte Schleife anschließt, auf den schwächsten Arbeiten beruht ([[kim-ai-embodied-learning-review-2026|Kim und Han (2026)]]).
 
 - **Die körperlichste Literatur misst den Körper am wenigsten.** Von 32 Ergebnis-Tags entfielen 43,8 % auf kognitive Ergebnisse, 34,4 % auf affektive und 21,9 % auf psychomotorische, eine Reihenfolge, die auch unter den 16 höher bewerteten Arbeiten hielt (24,0 % von 25 Tags). Die Autorinnen und Autoren führen das auf die Schwierigkeit zurück, psychomotorische Maße zu wählen, und auf eine Gewohnheit, kognitive Zuwächse zu priorisieren, nicht auf einen schwachen Effekt auf körperliche Fertigkeiten. Keines der begutachteten Systeme war für gemeinsam handelnde Lernende gestaltet; die Zusammenarbeit, die erscheint, ist Kooperation zwischen [[teacher-role|Lehrkraft]] und KI ([[kim-ai-embodied-learning-review-2026|Kim und Han (2026)]]).
+
+## Implikationen für die Praxis
+
+Lehrende können Studierende ein physisches Modell bauen lassen, bevor ein rein sprachlicher KI-Lernbegleiter hinzukommt, und den Lernbegleiter dann nutzen, um dieses Modell auf ein neues Phänomen anzuwenden.
+
+Curriculumsgestaltende können eine verkörperte Lerneinheit um die Aktivität und ihre Gruppierung herum organisieren, da Robotermerkmale das Lernen nicht moderierten und Gruppenformate Eins-zu-eins-Anordnungen übertrafen.
+
+Assessment-Gestalter können Gestik- oder Bewegungsbelege neben der Sprache erheben, wenn sie konzeptuelles Verstehen beurteilen, und das Kodierschema validieren, bevor sie es für folgenreiche Entscheidungen nutzen.
+
+Instruktionsdesigner können eine KI-Rolle spezifizieren, die an der Aktivität teilnimmt, statt Lernende nur zu erfassen oder zu bewerten, weil Beobachterrollen die begutachteten Systeme dominieren.
+
+Forschende können psychomotorische Ergebnismaße und Designs ergänzen, in denen Lernende gemeinsam handeln, da kognitive Ergebnisse die meisten Tags füllen und Peer-Zusammenarbeit nahezu fehlt.
+
+Lehrkräftebildner können Lehrkräfte darauf vorbereiten zu bemerken, wenn ein flüssiger Lernbegleiter ungemessene Werte erfindet oder einen physischen Zyklus ohne den Körper abschließt, und handlungsorientierte Untersuchung an die erste Stelle zu setzen.
 
 ## Verbreitete Fehlvorstellungen
 

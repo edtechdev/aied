@@ -1,5 +1,7 @@
 ---
 title: "Ausgearbeitete Beispiele"
+created: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -7,13 +9,11 @@ technology: [generative-ai, intelligent-tutoring]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: high
-connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
 connected_faqs: [when-should-an-ai-tutor-help]
+connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
-created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
 translation_of: concepts/worked-examples
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,11 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Ausgearbeitete Beispiele** — vollständig oder teilweise gelöste Aufgaben, die eine lernende Person studiert, bevor sie ähnliche ohne Hilfe versucht. Die instruktionale Behauptung ist, dass Novizinnen und Novizen Arbeitsgedächtnis darauf verwenden, eine Aufgabenstellung in einen Lösungsweg zu übersetzen, und ein Beispiel diesen Weg zeigt, sodass der Aufwand ins Verstehen statt ins Suchen geht. Die Behauptung gilt vor allem für Lernende ohne das relevante [[prior-knowledge|Vorwissen]] und vor allem für Fähigkeiten statt für Fakten, weshalb ausgearbeitete Beispiele besser als geplantes Scaffolding funktionieren denn als Standardinventar des Unterrichts.
+> **Ausgearbeitete Beispiele** — vollständig oder teilweise gelöste Aufgaben, die eine [[learners|lernende Person]] studiert, bevor sie ähnliche ohne Hilfe versucht. Die instruktionale Behauptung ist, dass Novizinnen und Novizen Arbeitsgedächtnis darauf verwenden, eine Aufgabenstellung in einen Lösungsweg zu übersetzen, und ein Beispiel diesen Weg zeigt, sodass der Aufwand ins Verstehen statt ins Suchen geht. Die Behauptung gilt vor allem für Lernende ohne das relevante [[prior-knowledge|Vorwissen]] und vor allem für Fähigkeiten statt für Fakten, weshalb ausgearbeitete Beispiele besser als geplantes Scaffolding funktionieren denn als Standardinventar des Unterrichts.
 
 ## Fragen zum Nachdenken
 
@@ -43,7 +47,7 @@ Die Unterscheidung zählt im KI-unterstützten Unterricht mehr als in Lehrbüche
 
 ## Warum sie wirken, und für wen
 
-Der Mechanismus betrifft Aufmerksamkeit. Wenn eine lernende Person kein relevantes Vorwissen hat, verbraucht eine Aufgabenstellung plus leere Seite Aufmerksamkeit für die Auswahl des Verfahrens, und wenig bleibt für das Verstehen der Struktur. Ein Beispiel liefert die Struktur, sodass dieselbe Aufmerksamkeit darauf gehen kann, warum jeder Schritt folgt.
+Der Mechanismus betrifft [[cognitive-psychology|Aufmerksamkeit]]. Wenn eine lernende Person kein relevantes Vorwissen hat, verbraucht eine Aufgabenstellung plus leere Seite Aufmerksamkeit für die Auswahl des Verfahrens, und wenig bleibt für das Verstehen der Struktur. Ein Beispiel liefert die Struktur, sodass dieselbe Aufmerksamkeit darauf gehen kann, warum jeder Schritt folgt.
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusufs Experimente mit GenAI-Unterstützung]] zeigen die Grenze deutlich. Unterstützung reduzierte extraneous Load und hob die ungestützte Leistung am stärksten bei Lernenden mit geringerer Expertise, und detaillierte Anleitung half ihnen. Bei Lernenden mit höherer Expertise hob dieselbe starke Anleitung den extraneous Load und senkte die Werte, weil die Anleitung zu verarbeitendes Material geworden war statt leihbare Struktur. Das ist der Expertise-Reversal-Effekt, und er ist der wichtigste einzelne Vorbehalt für alle, die versucht sind, Beispiele über eine Kohorte hinweg zu standardisieren.
 
@@ -67,11 +71,11 @@ Das praktische Risiko in einem KI-unterstützten Kurs ist, dass das Beispiel zur
 
 Zwei Designregeln folgen aus den Studien oben. Erstens: Binden Sie das Beispiel an das Wissen, das gelernt wird — Beispiele für Fähigkeiten, Übung und Abruf für Fakten. Zweitens: Machen Sie den Rückzug zu einer sichtbaren Regel statt zu einer Ermessensfrage, damit eine studierende Person, die das Beispiel nicht mehr braucht, es nicht weiter erhält.
 
-Die schwierigere Regel betrifft das Timing. Eine studierende Person, die es noch nicht versucht hat, weiß nicht, wonach sie in einem Beispiel suchen soll, und eine, die produktiv gerungen hat, ist bereit, die Struktur zu sehen. Das Beispiel nach einem Versuch zu platzieren — auch einem erfolglosen — bewahrt das [[productive-failure|produktive Ringen]], das das Beispiel informieren soll.
+Die schwierigere Regel betrifft das Timing. Eine studierende Person, die es noch nicht versucht hat, weiß nicht, wonach sie in einem Beispiel suchen soll, und eine, die produktiv gerungen hat, ist bereit, die Struktur zu sehen. Das Beispiel nach einem Versuch zu platzieren — auch einem erfolglosen — bewahrt das [[desirable-difficulties|produktive Ringen]], das das Beispiel informieren soll.
 
-Der Zugang zu einem generativen Löser ist ein anderes Designproblem als das Präsentieren eines statischen Beispiels. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González und Dans Álvarez de Sotomayor (2026)]] schlagen *produktive kognitive Latenz* vor: das regulierte Intervall, in dem eine formativ wertvolle Operation noch von der lernenden Person ausgeführt werden muss, bevor das System sie auflöst. Das Paradox, das sie benennen, ist dieselbe Asymmetrie, die den Beispielgebrauch bestimmt: Lernende mit mehr Wissen können Unterstützung besser bewerten, sodass ungeregelter Zugang die Lücke weitet, die er schließen soll. Ihre Regel ist, dass das Intervall gestaltet und nicht einer festen Verzögerung überlassen wird.
+Der Zugang zu einem [[generative-ai|generativen Löser]] ist ein anderes Designproblem als das Präsentieren eines statischen Beispiels. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González und Dans Álvarez de Sotomayor (2026)]] schlagen *produktive kognitive Latenz* vor: das regulierte Intervall, in dem eine formativ wertvolle Operation noch von der lernenden Person ausgeführt werden muss, bevor das System sie auflöst. Das Paradox, das sie benennen, ist dieselbe Asymmetrie, die den Beispielgebrauch bestimmt: Lernende mit mehr Wissen können Unterstützung besser bewerten, sodass ungeregelter Zugang die Lücke weitet, die er schließen soll. Ihre Regel ist, dass das Intervall gestaltet und nicht einer festen Verzögerung überlassen wird.
 
-## Praktische Anleitung
+## Implikationen für die Praxis
 
 - **Platzieren Sie Beispiele vor der Übung, nicht an ihrer Stelle.** Studieren Sie einen gelösten Fall, versuchen Sie dann einen ähnlichen ohne Hilfe, vergleichen Sie dann. Der Vergleich ist der Ort, an dem das Lernen konsolidiert wird.
 - **Passen Sie das Beispiel an das Vorwissen an.** Studierende mit dem relevanten Hintergrund gewinnen weniger und können verlieren; lassen Sie sie zuerst versuchen und das Beispiel als Referenz konsultieren.

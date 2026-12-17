@@ -1,7 +1,7 @@
 ---
 title: "Institutionelle KI-Infrastruktur"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-12-09T18:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -38,7 +42,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 - Wenn neunzig Prozent der Nutzung von zehn Prozent der Nutzenden ausgingen, würde eine Pro-Platz-Lizenz oder ein verbrauchsgemessenes Gateway Ihrem Budget besser dienen — und wissen Sie, welche Form Ihre Nutzung hat?
 - Ein Richtliniendokument besagt, dass Anfragen die Jurisdiktion nicht verlassen dürfen. Was in Ihrem Stack erzwingt das, statt Menschen zu bitten, sich daran zu erinnern?
 - Wer ist verantwortlich, wenn eine Empfehlung zur Kursanrechnung falsch ist, und zeichnet Ihre Infrastruktur genug auf, um das später beantworten zu können?
-- Was ändert sich für eine Grundschule, wenn das Modell klein ist und im Gebäude läuft, statt Frontier-Größe zu haben und remote betrieben zu werden?
+- Was ändert sich für eine [[primary-education|Grundschule]], wenn das Modell klein ist und im Gebäude läuft, statt Frontier-Größe zu haben und remote betrieben zu werden?
 
 ## Einführung
 
@@ -46,7 +50,7 @@ Institutionen verbrachten die ersten Jahre der [[generative-ai|generativen KI]] 
 
 KI als Infrastruktur zu behandeln ist die Antwort. Das bedeutet eine gemeinsame Serving-Schicht, ein Gateway, das die Regeln der Institution auf jede Anfrage anwendet, und genügend Telemetrie, um Kosten, Last und Ausfälle zu sehen. Die Behauptung in der Literatur lautet nicht, dass dies billiger ist. Sie lautet, dass es die Institution zu der Partei macht, die entscheidet — das ist eine andere Art von Behauptung und eine, die schwerer zu prüfen ist.
 
-Auf der Lehrseite erscheint die institutionelle Schicht vor allem als Hindernis. Über 31 Studien zu Englischlehrkräften an Universitäten hinweg erzeugten institutionelle Mängel 68 kodierte Verweise auf Kompetenzfrustration gegenüber 51 bei Studierenden. Institutionelle Unterstützung steht für 23 Verweise auf Kompetenzzufriedenheit und 5 auf soziale Eingebundenheit; unklare oder fehlende [[educational-policy-ai|Richtlinien]] sind eine der vier Einschränkungen, die die Übersichtsarbeit benennt, neben Fortbildungen, die bei Werkzeugfunktionen endeten, und dünner Peer-Unterstützung. Eine Institution, die nicht entschieden hat, wird als Bedrohung der Kompetenz erlebt und nicht als vorenthaltene Erlaubnis — das ist die Kostenseite der Behauptung, dass Infrastruktur die Institution zu der Partei macht, die entscheidet. Die Zahlen gewichten die Aufmerksamkeit in der Literatur, nicht die Lehrkräfte ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
+Auf der Lehrseite erscheint die institutionelle Schicht vor allem als Hindernis. Über 31 Studien zu [[language-learning|Englischlehrkräften]] an Universitäten hinweg erzeugten institutionelle Mängel 68 kodierte Verweise auf Kompetenzfrustration gegenüber 51 bei Studierenden. Institutionelle Unterstützung steht für 23 Verweise auf Kompetenzzufriedenheit und 5 auf soziale Eingebundenheit; unklare oder fehlende [[educational-policy-ai|Richtlinien]] sind eine der vier Einschränkungen, die die Übersichtsarbeit benennt, neben Fortbildungen, die bei Werkzeugfunktionen endeten, und dünner Peer-Unterstützung. Eine Institution, die nicht entschieden hat, wird als Bedrohung der Kompetenz erlebt und nicht als vorenthaltene Erlaubnis — das ist die Kostenseite der Behauptung, dass Infrastruktur die Institution zu der Partei macht, die entscheidet. Die Zahlen gewichten die Aufmerksamkeit in der Literatur, nicht die Lehrkräfte ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Die hier versammelten Beiträge erweitern auch, was als Infrastruktur zählt. Zwei betreffen Inferenz für Chat und Lehre, einer betrifft das Studierendensekretariat, und einer betrifft Assessment-Aufzeichnungen. Sobald Kursanrechnung, Workload-[[learning-analytics|Analytics]] und Evidenzakkumulation von Embeddings und Modellaufrufen abhängen, ist das Backoffice ebenso Teil des Stacks wie das GPU-Rack. Die These lautet: Infrastruktur ist überall dort, wo eine Institution stillschweigend eine Entscheidung an ein Modell delegiert hat.
 
@@ -54,7 +58,7 @@ Die hier versammelten Beiträge erweitern auch, was als Infrastruktur zählt. Zw
 
 Das Feld beschreibt sechs Formen, nicht zwei. Sie unterscheiden sich darin, wer die Daten hält, wer das Modell ändern kann und wer die Folgen eines Fehlers trägt.
 
-**Kostenlose ausgelagerte Werkzeuge.** Mitarbeitende oder Studierende nutzen den Dienst eines Anbieters kostenlos. [[intelligent-tutoring|AI Tutor]] Pro von Contact North in Kanada ist der klarste Fall: kostenlos, anonym, kein Konto erforderlich, mit Modi für Diskussion, [[self-assessment|Selbstüberprüfung]] und das Erstellen von Lernleitfäden. Playlab liegt im gleichen Bereich und lässt Lehrende Apps bauen, die auf ihrem eigenen [[curriculum-design|Curriculum]] gründen, während der Anbieter die Modelle hostet. Die Kosten sind nicht null, sondern verschoben: kein institutioneller Audit-Trail, keine Quota-Steuerung und Bedingungen, die sich ohne Ankündigung ändern können. Das ist ein vertretbarer Ort zum Pilotieren und ein schlechter Ort zum Bleiben.
+**Kostenlose ausgelagerte Werkzeuge.** Mitarbeitende oder Studierende nutzen den Dienst eines Anbieters kostenlos. [[intelligent-tutoring|AI Tutor]] Pro von Contact North in Kanada ist der klarste Fall: kostenlos, anonym, kein Konto erforderlich, mit Modi für Diskussion, [[self-assessment|Selbstüberprüfung]] und das Erstellen von Lernleitfäden. Playlab liegt im gleichen Bereich und lässt [[teacher-role|Lehrende]] Apps bauen, die auf ihrem eigenen [[curriculum-design|Curriculum]] gründen, während der Anbieter die Modelle hostet. Die Kosten sind nicht null, sondern verschoben: kein institutioneller Audit-Trail, keine Quota-Steuerung und Bedingungen, die sich ohne Ankündigung ändern können. Das ist ein vertretbarer Ort zum Pilotieren und ein schlechter Ort zum Bleiben.
 
 **Plätze auf einem kommerziellen Bildungs-Tenant.** Ein Schulbezirk oder eine Universität kauft ChatGPT Edu, Microsoft 365 Copilot, Google Gemini for Education oder einen vergleichbaren Tenant. Die Beschaffung ist schnell, SSO und eine Admin-Konsole sind enthalten, und der Anbieter kontrolliert Modellwahl und Aufbewahrung. Die Institution gewinnt Identitätsintegration und verliert die Fähigkeit, einen Anbieter zu umgehen.
 
@@ -64,7 +68,7 @@ Das Feld beschreibt sechs Formen, nicht zwei. Sie unterscheiden sich darin, wer 
 
 **Ihre eigene Inferenz.** GPUs, Scheduler, Modellserver und die Menschen, die sie betreiben. MindRouter an der University of Idaho ist der Referenzfall; SPIN am Georgia Tech ist dieselbe Wette innerhalb eines HPC-Zentrums. Dies ist die einzige Form, in der die Institution auf eine Vorladung, eine Aufsichtsbehörde oder eine Preisänderung des Anbieters reagieren kann, ohne um Erlaubnis zu bitten.
 
-**KI in Werkzeugen, die Sie bereits betreiben.** Ein Moodle-Fragetyp, der KI-Partner einer Diskussionsplattform, ein Tool für Essay-Feedback. Der organisatorische Aufwand ist gering, und der Wandel kommt Kurs für Kurs — was auch seine Grenze ist: Nichts im Zentrum lernt daraus.
+**KI in Werkzeugen, die Sie bereits betreiben.** Ein Moodle-Fragetyp, der KI-Partner einer Diskussionsplattform, ein Essay-[[feedback|Feedback]]-Tool. Der organisatorische Aufwand ist gering, und der Wandel kommt Kurs für Kurs — was auch seine Grenze ist: Nichts im Zentrum lernt daraus.
 
 Diese Formen sind verschachtelt. Ein Gateway kann einer gehosteten Plattform vorgeschaltet sein; eine gehostete Plattform kann ein lokales Modell aufrufen; ein kostenloses Werkzeug kann der Pilot sein, der keine der obigen Formen rechtfertigt. Die nützliche Frage ist nicht, welche Form die beste ist, sondern welche Entscheidung jede Form stillschweigend für Sie trifft.
 
@@ -92,7 +96,7 @@ Keines der Ergebnisse lässt sich zu einer Regel verallgemeinern. Sie belegen, d
 
 ## Die Edge verändert das Argument
 
-[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar und Iqbal]] beschreiben eine Alternative im Schulmaßstab: einen refurbished Desktop oder Mini-PC mit einer Einstiegs-GPU, der ein Modell zwischen 1B und 13B Parametern hostet, zu Richtwerten von mehreren hundert bis mehreren tausend australischen Dollar pro Server. Ihr wirtschaftliches Argument ist eine Schule mit 400 Schülerinnen und Schülern, die die kumulierten Cloud-API-Kosten über Klassenzimmer hinweg nicht tragen kann. Ihre Ehrlichkeit liegt im Eingeständnis, dass kein umfassender Lebenszyklus-Kostenvergleich existiert, die Ersparnis also eine Hypothese und kein Befund ist.
+[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar und Iqbal]] beschreiben eine Alternative im Schulmaßstab: einen refurbished Desktop oder Mini-PC mit einer Einstiegs-GPU, der ein Modell zwischen 1B und 13B Parametern hostet, zu Richtwerten von mehreren hundert bis mehreren tausend australischen Dollar pro Server. Ihr wirtschaftliches Argument ist eine [[k-12|Schule]] mit 400 Schülerinnen und Schülern, die die kumulierten Cloud-API-Kosten über Klassenzimmer hinweg nicht tragen kann. Ihre Ehrlichkeit liegt im Eingeständnis, dass kein umfassender Lebenszyklus-Kostenvergleich existiert, die Ersparnis also eine Hypothese und kein Befund ist.
 
 Im Kursmaßstab zeigt [[on-premises-rag-tutoring-business-education-2026|CourseChat]] dieselbe Logik unter einer anderen Bedingung: ein 8B-Produktionsmodell, das gegenüber größeren Kandidaten beibehalten wurde, die eine Latenzschwelle für den Klasseneinsatz verfehlten. [[guadalupe-academic-chatbot-local-llm-2026|Guadalupe, Topón und Iza]] erreichten ein Median-Ziel von 5 Sekunden mit 3,57 s, verfehlten es aber beim p95 mit 6,47 s und führten rund 96 % der End-to-End-Zeit auf die Generierung zurück.
 

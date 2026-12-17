@@ -1,7 +1,10 @@
 ---
 title: "Offene Bildung"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+translation_of: concepts/open-education
+source_updated: "2026-12-15T17:05:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -12,9 +15,6 @@ audience: [instructors, administrators, policymakers, curriculum designers]
 level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
-translation_of: concepts/open-education
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [open-source, legal-issues-and-risks, regulation, generative-ai, educational-policy-ai, governance, equity-in-ai-education, curriculum-design, active-learning, collaborative-learning, authentic-assessment, sustainability, global-south, ai-literacy, digital-divide, accessibility, change-management]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026]
@@ -51,9 +55,9 @@ Die Literatur der KI-Ära in dieser Wissensbasis handelt daher von drei Dingen z
 
 ## Was Offenheit tatsächlich umfasst
 
-Eine offene Bildungsressource ist Inhalt, der unter einer Lizenz veröffentlicht wird, die Weiternutzung, Bearbeitung, Neumischung und Weitergabe erlaubt. Alles Übrige im Feld ist nachgelagert zu dieser Erlaubnis und zur Pflicht, sie zuzuschreiben. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] zeigt, wie diese Pflicht in einem kleinen Projekt aussieht: elf Teilnehmende, die zwei Wochen online arbeiteten, erstellten eine sechsseitige Website, einen [[conversational-ai|Chatbot]], ein Handbuch und fünf Video-Tutorials, veröffentlicht unter CC BY-NC-SA, und das entstandene Paket erreichte hohe Werte bei der Transparenz, aber nur mittlere bei Lizenzierung, Reproduzierbarkeit, Anpassbarkeit und Barrierefreiheit. Dem Namen nach offen, in der Nutzung teilweise offen.
+Eine offene Bildungsressource ist Inhalt, der unter einer Lizenz veröffentlicht wird, die Weiternutzung, Bearbeitung, Neumischung und Weitergabe erlaubt. Alles Übrige im Feld ist nachgelagert zu dieser Erlaubnis und zur Pflicht, sie zuzuschreiben. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] zeigt, wie diese Pflicht in einem kleinen Projekt aussieht: elf Teilnehmende, die zwei Wochen online arbeiteten, erstellten eine sechsseitige Website, einen [[conversational-ai|Chatbot]], ein Handbuch und fünf Video-Tutorials, veröffentlicht unter CC BY-NC-SA, und das entstandene Paket erreichte hohe Werte bei der Transparenz, aber nur mittlere bei Lizenzierung, Reproduzierbarkeit, Anpassbarkeit und [[accessibility|Barrierefreiheit]]. Dem Namen nach offen, in der Nutzung teilweise offen.
 
-Die Lizenzierungsliteratur ist granular, weil die Fehler granular sind. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] entwickelt eine [[rubrics|Rubrik]] mit sieben Prinzipien zur Prüfung offen lizenzierter KI-Kompetenzmaterialien aus einem gezielten Korpus von 16 Kernaufsätzen, einer Erweiterung um 17 Aufsätze und 36 gezielte Referenzen. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello und Havemann (2026)]] argumentieren, die Einheit der Governance müsse von der Ressource auf die Infrastruktur übergehen, die sie hostet, denn ein Gemeingut aus einzelnen Dateien ohne gepflegte Plattform sei ein Fragmentierungsproblem und kein Gemeingut.
+Die Lizenzierungsliteratur ist granular, weil die Fehler granular sind. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] entwickelt eine [[rubrics|Rubrik]] mit sieben Prinzipien zur Prüfung offen lizenzierter KI-Kompetenzmaterialien aus einem gezielten Korpus von 16 Kernaufsätzen, einer Erweiterung um 17 Aufsätze und 36 gezielte Referenzen. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello und Havemann (2026)]] argumentieren, die Einheit der [[governance|Governance]] müsse von der Ressource auf die Infrastruktur übergehen, die sie hostet, denn ein Gemeingut aus einzelnen Dateien ohne gepflegte Plattform sei ein Fragmentierungsproblem und kein Gemeingut.
 
 ## Der Kollaps der Generierungskosten und die Wende zu digitalen öffentlichen Gütern
 
@@ -61,7 +65,7 @@ Die Kursproduktion ist der Ort, an dem die Verschiebung bereits messbar ist: [[m
 
 [[tlili-double-edged-sword-oer-generative-ai-2026|Tlili, Farrow, Bozkurt, Amiel, Wiley und Downes (2026)]] ordnen diese Verschiebung um fünf Leitfragen und gelangen zu einer beunruhigenden rechtlichen Lesart. Weil das U.S. Copyright Office bloße Prompts als für die Urheberschaft unzureichend behandelt, kann eine rein KI-generierte Ressource in die Public Domain fallen und nach strenger Lesart als von Haus aus offen gelten. Ihr Begriff für das gegenteilige Versagen lautet Openwashing: Ein Artefakt wird als offen präsentiert, während seine Trainingsdaten, seine Pipeline oder seine Lizenz es nicht sind. Die Urheberschaftsfrage ist auch eine Rechtsfrage, bevor sie eine Lizenzfrage ist, und [[legal-issues-and-risks|die rechtliche und urheberrechtliche Seite]] reicht ebenso durch Fehlverhalten wie durch Eigentum.
 
-Die politische Antwort in dieser Literatur ist eine Umklassifizierung. Atenas und Kolleginnen und Kollegen schlagen vor, OER als digitale öffentliche Güter zu behandeln, was das Heilmittel von der Produktion weiterer Inhalte auf den Aufbau öffentlich regierter, nichtkommerzieller Infrastruktur verschiebt. Sie messen diese Infrastruktur an den ROAM-X-Prinzipien und den FAIR-Datenstandards und beschreiben eine Landschaft, die bereits über zwei Milliarden offen lizenzierte Werke und 303 Internet Universality Indicators umfasst. Das ist eine verteidigungsfähige Neuausrichtung einer Bewegung, die zwei Jahrzehnte mit Inhaltsproduktion verbracht hat.
+Die [[educational-policy-ai|politische]] Antwort in dieser Literatur ist eine Umklassifizierung. Atenas und Kolleginnen und Kollegen schlagen vor, OER als digitale öffentliche Güter zu behandeln, was das Heilmittel von der Produktion weiterer Inhalte auf den Aufbau öffentlich regierter, nichtkommerzieller Infrastruktur verschiebt. Sie messen diese Infrastruktur an den ROAM-X-Prinzipien und den FAIR-Datenstandards und beschreiben eine Landschaft, die bereits über zwei Milliarden offen lizenzierte Werke und 303 Internet Universality Indicators umfasst. Das ist eine verteidigungsfähige Neuausrichtung einer Bewegung, die zwei Jahrzehnte mit Inhaltsproduktion verbracht hat.
 
 Die institutionelle Begründung für Offenheit wird auch über Autonomie geführt. [[panda-editorial-digital-transformation-open-education-2026|Panda (2026)]] argumentiert in einem Editorial, digitale Transformation in offenem und flexiblem Lernen sei pädagogische Transformation und nicht Technologieeinführung, und eine Technologie gewinne nur dann Glaubwürdigkeit, wenn sie mit einer angemessenen Pädagogik in einem lokalen Kontext übereinstimme. [[rodes-paragarino-oer-generative-ai-framework-2026|Rodés-Paragarino und Atenas (2026)]] übersetzen das in ein Rahmenwerk mit sieben Säulen für die verantwortungsvolle Integration von OER und generativer KI, gebaut aus einer Dokumentenanalyse plus Expertenvalidierung und einem partizipativen Workshop mit 81 Teilnehmenden in Bilbao im Dezember 2025.
 
@@ -88,6 +92,10 @@ Die Dimension des [[global-south|Globalen Südens]] ist der Ort, an dem die Evid
 Zwei Aufsätze in diesem Bündel betreffen Produktionssysteme und nicht Politik. [[peng-personalized-recommendation-oer-2026|Peng (2026)]] entwickelt einen hybriden Deep-Learning-Recommender für OER und berichtet 93.6 Prozent Genauigkeit, 92.5 Prozent Präzision, 91.0 Prozent Recall und einen F1-Wert von 90.2 auf 2.400 Interaktionsdatenpunkten. Die eigene Vergleichstabelle zeigt eine BERT4Rec-Baseline mit 90.8 F1 bei gleichem Recall, und der Abschnitt zum Datensatz lässt Nutzerzahl, Itemanzahl und Sparsity als Platzhalter. Die Modellierungsbehauptung ist bescheiden; das Muster ist vertraut, insofern der Fortschritt gegenüber einer starken Baseline kleiner ist als die Schlagzeile.
 
 Der zweite erinnert daran, dass ein generatives System offen und sein Inhalt geschlossen sein kann. OATutor verbindet eine MIT-Codebasis mit CC BY-Algebratexten von OpenStax, was bedeutet, dass die Lizenzen von Code und Inhalt konstruktiv kompatibel gehalten werden müssen. Diese eine technische Pflicht ist die klarste praktische Form des Verhältnisses von Open Source und offener Bildung: verschiedene Objekte, dieselbe Rechtsmechanik und eine Kompatibilitätsbedingung, die demjenigen zufällt, der beides zusammenbaut.
+
+## Implikationen für die Praxis
+
+Lehrende können die lizenzierte Ebene von der modellgenerierten trennen, wenn sie eine Ressource mit KI erstellen, da generierter Text möglicherweise nicht die Urheberschaft trägt, an die eine Lizenz anknüpfen muss. Programmleitende können einen trainierten Assistenten im Kurs halten, verankert in einem offenen Lehrbuch und dessen Dokumenten, sodass das Werkzeug die Ressource erweitert, statt sie zu ersetzen. Politikverantwortliche können gepflegte öffentliche Infrastruktur statt mehr Inhalte finanzieren und offene Ressourcen als digitale öffentliche Güter behandeln, die eine Lenkung brauchen statt einer weiteren drittmittelfinanzierten Datei. Verwaltungen können Anpassung und Weiternutzung neben Abschluss und Zufriedenheit berichten, wenn sie einen Nutzen von Offenheit beanspruchen, da Anpassung das ist, was die Lizenz hinzufügt, und das, was die Evidenz selten prüft. Forschende können testen, ob eine zweite Institution eine Ressource überarbeiten, übersetzen oder lokalisieren kann, denn Behauptungen, Offenheit verteile Kapazitäten um, werden häufiger behauptet als gezeigt. Instruktionsdesignerinnen und -designer können vor Beginn der Aufgabe festlegen, wem die veröffentlichte Arbeit einer lernenden Person gehört und wer in ihre Veröffentlichung einwilligt, und beides dokumentieren.
 
 ## Verbreitete Fehlvorstellungen
 

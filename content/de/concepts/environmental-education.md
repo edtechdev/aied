@@ -1,7 +1,7 @@
 ---
 title: "Umweltbildung"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
@@ -38,13 +42,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## Fragen zum Nachdenken
 
 - „KI und Umweltbildung“ kann zwei sehr verschiedene Dinge meinen: KI nutzen, um *über* Klima und Nachhaltigkeit zu lehren, und die Umweltkosten der *Nutzung von KI* in Klassenzimmern senken. Welches hören Sie in Ihrer Institution — und welches hat eine Budgetzeile?
-- Wenn eine Universität Klimawissenschaft mit einem energieintensiven [[llm|großen Sprachmodell]] auf jedem Studierendenlaptop lehrt, hat sie die Umweltbildung dann vorangebracht oder untergraben? Was müsste der Fall sein, damit die Antwort „beides“ lautet?
+- Wenn eine [[higher-ed|Universität]] Klimawissenschaft mit einem energieintensiven [[llm|großen Sprachmodell]] auf jedem Studierendenlaptop lehrt, hat sie die Umweltbildung dann vorangebracht oder untergraben? Was müsste der Fall sein, damit die Antwort „beides“ lautet?
 - [[ai-assisted-inquiry-ssi-climate|Ein Experiment]] fand, dass KI-gestützte Inquiry die Klimaentscheidungsfindung gegenüber Inquiry allein verbesserte, mit Zuwächsen, die auf den schwächsten Schritten konzentriert waren. Würden Sie einer KI-gestützten Klimaeinheit in Ihrem Klassenzimmer vertrauen, und was müssten Sie zuerst sehen?
 - Fast keine [[ai-education|AIED]]-Papers berichten ihren Rechenaufwand oder ihren Kohlenstofffußabdruck. Ist nicht berichtete [[sustainability|Nachhaltigkeits]]wirkung ein Forschungsproblem, ein Beschaffungsproblem, ein Unterrichtsproblem, oder keines davon?
 
 ## Einführung
 
-**Umweltbildung** entwickelt das Verständnis der Lernenden für ökologische Systeme, Klima und Mensch-Umwelt-Interdependenz, zusammen mit den Dispositionen und Kompetenzen, danach zu handeln — institutionell oft als Bildung für nachhaltige Entwicklung (ESD) oder „grüne Bildung“ gerahmt. Im Kontext von KI in der Bildung trägt der Begriff eine Spannung, die der Korpus ohne immer Namen erreicht: **KI als Werkzeug für Umweltbildung** (Klima- und Nachhaltigkeitsinhalte mit generativen Werkzeugen lehren) und **der Umweltfußabdruck der KI selbst** (die Kohlenstoff-, Wasser- und Energiekosten der Modelle, die Institutionen einsetzen). Das sind verschiedene Fragen mit verschiedener Evidenz, verschiedenen Akteuren und verschiedenen Gegenmitteln; sie zu vermischen — wie mehrere Papers und die meisten Strategiedokumente es tun — macht es unmöglich zu sagen, wer wofür verantwortlich ist.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
+**Umweltbildung** entwickelt das Verständnis von [[learners|Lernenden]] für ökologische Systeme, Klima und Mensch-Umwelt-Interdependenz, zusammen mit den Dispositionen und Kompetenzen, danach zu handeln — institutionell oft als Bildung für nachhaltige Entwicklung (ESD) oder „grüne Bildung“ gerahmt. Im Kontext von KI in der Bildung trägt der Begriff eine Spannung, die der Korpus ohne immer Namen erreicht: **KI als Werkzeug für Umweltbildung** (Klima- und Nachhaltigkeitsinhalte mit [[generative-ai|generativen]] Werkzeugen lehren) und **der Umweltfußabdruck der KI selbst** (die Kohlenstoff-, Wasser- und Energiekosten der Modelle, die Institutionen einsetzen). Das sind verschiedene Fragen mit verschiedener Evidenz, verschiedenen Akteuren und verschiedenen Gegenmitteln; sie zu vermischen — wie mehrere Papers und die meisten Strategiedokumente es tun — macht es unmöglich zu sagen, wer wofür verantwortlich ist.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
 ## Zwei Dinge, die „Umweltbildung mit KI“ genannt werden
 
@@ -80,12 +84,12 @@ Der [[meta-analysis-systematic-review|Scoping Review]], der diese Literatur orga
 ## Was die Evidenz noch nicht etabliert
 
 - **Kein Fußabdruckbeleg spezifisch für Umweltbildung.** Kohlenstoff- und Energiezahlen kommen von allgemeinen LLM-Studien und einem CS-Kontext-Benchmark; nichts misst die Umweltkosten eines KI-gestützten Klima- oder ESD-Curriculums.
-- **Kein Lernzuwachsbeleg für Fußabdruckinterventionen.** Öko-Feedback veränderte Entscheidungen in einer labornahen Studie; nichts zeigt, dass es Gewohnheiten, Assessmentergebnisse oder Beschaffung verändert.
+- **Kein Lernzuwachsbeleg für Fußabdruckinterventionen.** Öko-Feedback veränderte Entscheidungen in einer labornahen Studie; nichts zeigt, dass es Gewohnheiten, [[assessment|Assessment]]ergebnisse oder Beschaffung verändert.
 - **Kein kausaler Beleg für die Curriculumrahmenwerke.** AI-SEE ist ein einortiger Selbstberichtsfall und E3-HOT eine Designvorlage ohne implementierte Studie; das SDP-Unterrichtsdesign-Ergebnis hat keine Kontrollgruppe.
 - **Kein großangelegter oder kontextübergreifender Beleg.** Jedes empirische Ergebnis hier ist einortig, und die Lehrkräftestudien ruhen auf kleinen zweckbestimmten Stichproben mit schwachen Instrumenten.
 - **Die zwei Hälften werden selten zusammen studiert**, obwohl beide dasselbe Klassenzimmer betreffen.
 
-## Folgerungen für KI in der Bildung
+## Implikationen für die Praxis
 
 1. **Benennen, welche Frage Sie beantworten.** Strategien, die „Nachhaltigkeit“ sowohl für KI-für-Klimalehre als auch für den eigenen Fußabdruck von KI nutzen, verbergen die Rechenschaftslücke, die [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] identifizieren; die Agenden getrennt halten, mit getrennten Eigentümern.
 2. **Fußabdruckoffenlegung als Feldinfrastruktur behandeln.** Rechenaufwand und Kohlenstoff neben Genauigkeit zu berichten — mit einer Nachhaltigkeitserklärung selbst wenn Messung unvollkommen ist — ist der einzige Weg aus dem Problem inkompatibler Metriken.

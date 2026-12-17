@@ -1,7 +1,7 @@
 ---
 title: Sensoren und Blickanalyse
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -11,10 +11,12 @@ methods: [ai-ed-evaluation]
 ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
-contributors: [editor]
+connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-16T10:25:44-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -24,32 +26,32 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
-connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Sensoren und Blickanalyse** — die Nutzung von Eye-Tracking, Elektroenzephalografie, elektrodermaler Aktivität, Herzfrequenzvariabilität und kamerabasierter Körperhaltung, um Lernendenzustände wie Aufmerksamkeit, Engagement, kognitive Belastung und Affekt zu erschließen. In der [[ai-education|KI in der Bildung]] versprechen diese Signale einen kontinuierlichen, nonverbalen Blick auf Lernen, den Quizze und Selbstauskünfte nicht liefern können. Sie stehen zugleich im Zentrum des härtesten Inferenzproblems des Feldes: Ein Sensor zeichnet einen Körper auf, keinen Geist, und jede Aussage darüber, was eine lernende Person denkt oder fühlt, ist eine Interpretation, die auf dieser Aufzeichnung aufsetzt ([[kim-ai-embodied-learning-review-2026|Kim und Han, 2026]]).
+> **Sensoren und Blickanalyse** — die Nutzung von Eye-Tracking, Elektroenzephalografie, elektrodermaler Aktivität, Herzfrequenzvariabilität und kamerabasierter Körperhaltung, um Lernendenzustände wie [[cognitive-psychology|Aufmerksamkeit]], [[student-engagement|Engagement]], [[cognitive-load-theory|kognitive Belastung]] und Affekt zu erschließen. In der [[ai-education|KI in der Bildung]] versprechen diese Signale einen kontinuierlichen, nonverbalen Blick auf Lernen, den Quizze und Selbstauskünfte nicht liefern können. Sie stehen zugleich im Zentrum des härtesten Inferenzproblems des Feldes: Ein Sensor zeichnet einen Körper auf, keinen Geist, und jede Aussage darüber, was eine lernende Person denkt oder fühlt, ist eine Interpretation, die auf dieser Aufzeichnung aufsetzt ([[kim-ai-embodied-learning-review-2026|Kim und Han, 2026]]).
 
 ## Fragen zum Nachdenken
 
 - Eine Webcam kann zeigen, dass Ihre Augen während einer ganzen Vorlesung innerhalb eines Videoplayers blieben. Heißt das, Sie waren aufmerksam?
 - Wenn ein Tutor Ihre kognitive Belastung in Echtzeit schätzen könnte, sollte er aufgrund dieser Schätzung handeln, ohne Sie vorher zu fragen?
 - Der Blick einer lernenden Person kann den Bildschirm wegen eines Tics, einer Sehbeeinträchtigung oder einer kulturellen Norm verlassen. Was bedeutet eine Markierung „geringe Aufmerksamkeit" für diese Person?
-- Sollte eine Universität Hirn- und Herz-Daten zur Kursverbesserung erheben dürfen, und was würde echte Einwilligung erfordern?
+- Sollte eine [[higher-ed|Universität]] Hirn- und Herz-Daten zur Kursverbesserung erheben dürfen, und was würde echte Einwilligung erfordern?
 - Eine Angabe von „75% Genauigkeit bei Engagement" klingt präzise. Welche Ebene des Engagements hat der Sensor tatsächlich erreicht, und welche hat er verfehlt?
 - Die Fernaufsicht liest inzwischen Körperhaltung und Kopfbewegung. Wo verläuft die Grenze zwischen dem Erkennen von Fehlverhalten und dem Beurteilen eines Körpers?
 
 ## Einführung
 
-Sensoren und Blickanalyse bezeichnen eine Familie von Verfahren, die physikalische Messungen einer lernenden Person in pädagogische Inferenzen verwandeln. Zu den Messungen gehören, wo die Augen ruhen und wie lange, die elektrische Aktivität der Kopfhaut, Schweißdrüsenreaktionen, die Schlag-zu-Schlag-Variation der Herzfrequenz sowie Position und Bewegung von Kopf und Oberkörper. Zu den Inferenzen gehören Aufmerksamkeit, Engagement, kognitive Belastung, Verwirrung, Stress und – in Assessment-Kontexten – Verdacht. Im Fokus steht diese Messschicht: Zum umfassenderen Programm und seinen Behauptungen siehe [[affective-computing|Affective Computing]]; dazu, wie ein Tutor auf eine Inferenz reagieren sollte, sobald er sie hat, siehe [[affective-tutoring|Affective Tutoring]].
+Sensoren und Blickanalyse bezeichnen eine Familie von Verfahren, die physikalische Messungen einer lernenden Person in pädagogische Inferenzen verwandeln. Zu den Messungen gehören, wo die Augen ruhen und wie lange, die elektrische Aktivität der Kopfhaut, Schweißdrüsenreaktionen, die Schlag-zu-Schlag-Variation der Herzfrequenz sowie Position und Bewegung von Kopf und Oberkörper. Zu den Inferenzen gehören Aufmerksamkeit, Engagement, kognitive Belastung, Verwirrung, Stress und – in [[assessment|Assessment]]-Kontexten – Verdacht. Im Fokus steht diese Messschicht: Zum umfassenderen Programm und seinen Behauptungen siehe [[affective-computing|Affective Computing]]; dazu, wie ein Tutor auf eine Inferenz reagieren sollte, sobald er sie hat, siehe [[affective-tutoring|Affective Tutoring]].
 
 Der Reiz ist unkompliziert. [[self-report-measures|Selbstauskünfte]] sind retrospektiv und grob, und Quizze beproben Lernen an wenigen Momenten. Sensoren laufen kontinuierlich und kosten die lernende Person kaum bewussten Aufwand. Diese Kombination hat Sensorik zentral für [[learning-analytics|Learning Analytics]] und [[student-modeling|Student Modeling]] gemacht, und sie hat eine umfangreiche Literatur hervorgebracht, in der die Sensorik technisch beeindruckend und die Interpretation dünn ist.
 
-Ein [[meta-analysis-systematic-review|systematisches Review]] von 23 Studien, die KI mit [[embodied-learning|Embodied Learning]] verbinden, macht die Schieflage konkret. Analyse und Evaluation machten 40,0% der kodierten KI-Rollen aus, Erkennung und Detektion 22,5%, während Feedback und Coaching 15,0% einnahmen. Sensorische Rollen machten 62,5% der Rollen-Tags aus gegenüber 35,0% für partizipative ([[kim-ai-embodied-learning-review-2026|Kim und Han, 2026]]). Das Feld ist besser darin, Lernende zu beobachten, als darin, zu ändern, was als Nächstes geschieht.
+Ein [[meta-analysis-systematic-review|systematisches Review]] von 23 Studien, die KI mit [[embodied-learning|Embodied Learning]] verbinden, macht die Schieflage konkret. Analyse und Evaluation machten 40,0% der kodierten KI-Rollen aus, Erkennung und Detektion 22,5%, während Feedback und Coaching 15,0% einnahmen. Sensorische Rollen machten 62,5% der Rollen-Tags aus gegenüber 35,0% für partizipative ([[kim-ai-embodied-learning-review-2026|Kim und Han, 2026]]). Das Feld ist besser darin, [[learners|Lernende]] zu beobachten, als darin, zu ändern, was als Nächstes geschieht.
 
 ## Was jedes Signal tatsächlich misst
 
@@ -89,6 +91,8 @@ Das Label ist oft das schwächste Glied. E3Sense sagte die eigenen Segmentbewert
 
 [[assessment-validity|Validierung]] kann das Modell aufblähen. Ein Benchmark von fünfzehn Modellen zur EEG-basierten Vertrautheitsvorhersage erreichte 0,9853 F1 unter geschichteter Kreuzvalidierung. Trial-unabhängiges Group K-Fold, das die zeitliche Struktur respektiert, senkte den Spitzenwert auf 0,6038 F1 gegen ein Zufallsniveau von 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara und Halloluwa, 2026]]). Die erste Zahl beschreibt Leckage; die zweite beschreibt Lernen.
 
+**Ein Gedankenwanderungsdetektor kann seine Metrik treffen, ohne irgendetwas zu erkennen.** Bodonhelyi et al. (2026) zeigen, dass der F1-Wert der Minderheitsklasse eine Untergrenze hat, wenn Schwellenwerte auf unbalancierten Daten abgestimmt werden: Jeden Clip als Gedankenwandern zu markieren ergibt F1 = 2p/(1+p). Eine breite Webcam-Pipeline überschritt diese Untergrenze auf zwei Engagement-Datensätzen und erreichte 91,2 AUROC, aber keine Konfiguration übertraf sie signifikant auf drei Gedankenwanderungs-Benchmarks, und zwei labelblinde menschliche Bewerterinnen und Bewerter lagen auf Zufallsniveau. Sie schließen, dass Video möglicherweise nur die Episoden der Aufmerksamkeitsentkopplung sieht, die im Verhalten sichtbar werden ([[bodonhelyi-mind-wandering-observability-2026|Bodonhelyi et al., 2026]]).
+
 **Die Aufblähung ist systematisch, nicht der Fehler eines einzelnen Labors.** Vierzehn Datensätze unter einem einzigen personenunabhängigen Protokoll erneut auszuführen, senkte die berichtete Genauigkeit des Feldes in Richtung Zufall. Auf dem China-EEG-Datensatz wurden aus einer AUC von 87,6% in der ursprünglichen nutzerabhängigen Evaluation 59,1%, sobald die Testlernenden ungesehen waren, und keine Modalität — EEG, Gesichtsvideo, Eye-Tracking oder physiologische Signale — übertraf den Zufall deutlich ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Einfachere Klassifikatoren erreichten oder übertrafen tiefe und föderierte Modelle, was dem entspricht, wie ein dünnes Signal aussieht. Gedankenwandern ist der Testfall; das Protokoll ist das Argument, denn jede Behauptung, ein Sensor lese einen mentalen Zustand, ist eine Behauptung über die Generalisierung auf eine lernende Person, die das Modell nie gesehen hat.
 
 Ein neuronales Korrelat ist kein Score. Aus EEG rekonstruierte Bilder korrelierten mit der Testleistung bei R² = 0,79 über 55 Teilnehmenden-Video-Beobachtungen. Richtig beantwortete Items zeigten zudem höhere semantische Ähnlichkeit als falsche. Dennoch produzierte ein Teilnehmender hochwertige Rekonstruktionen und antwortete falsch, sodass Rekonstruktionsqualität nicht als Korrektheit gelesen werden kann ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
@@ -111,11 +115,20 @@ Schließlich ist Erhebung nicht Integration. Kim und Han fanden, dass die meiste
 
 **Funktionsausweitung ist der normale Weg.** Wohlbefindensüberwachung wird Risikomarkierung, und Risikomarkierung wird Bewertungsbeleg. Corbin und Kolleginnen zeigen die Assessment-Version dieser Verschiebung: Sobald physischer Ausschluss scheitert, wandert die Inspektion von Artefakten zu Körpern, und Studierende müssen beweisen, dass ihre Brillen korrigierend und ihre Geräte therapeutisch sind ([[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al., 2026]]).
 
-**[[equity-in-ai-education|Gerechtigkeitsfehler]] bündeln sich an Körpern, die abweichen.** Gesichtsbasierte Aufmerksamkeitsschätzung hängt von Hautton, Sehhilfen und Beleuchtung ab. Blickbasierte Aufmerksamkeit benachteiligt Lernende, die Blickkontakt vermeiden, darunter einige autistische und [[neurodiversity|neurodivergente Studierende]]. Haltungsbasierte Fernaufsicht markiert Tics, Stimming und kulturelle Bewegungsnormen. Die Fernaufsichtsstudie testet nicht, ob markierte Haltung mit Fehlverhalten korrespondiert oder ob der Detektor [[inclusive-learning|Studierende mit Behinderungen]] oder kulturelle Unterschiede im Blick fair behandelt ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). Regulierung ist hier keine Lösung; sie ist eine Weise, den Fehler in eine Regel zu waschen.
+**[[equity-in-ai-education|Gerechtigkeitsfehler]] bündeln sich an Körpern, die abweichen.** Gesichtsbasierte Aufmerksamkeitsschätzung hängt von Hautton, Sehhilfen und Beleuchtung ab. Blickbasierte Aufmerksamkeit benachteiligt Lernende, die Blickkontakt vermeiden, darunter einige autistische und [[neurodiversity|neurodivergente Studierende]]. Haltungsbasierte Fernaufsicht markiert Tics, Stimming und kulturelle Bewegungsnormen. Die Fernaufsichtsstudie testet nicht, ob markierte Haltung mit Fehlverhalten korrespondiert oder ob der Detektor [[special-education|Studierende mit Behinderungen]] oder kulturelle Unterschiede im Blick fair behandelt ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). [[regulation|Regulierung]] ist hier keine Lösung; sie ist eine Weise, den Fehler in eine Regel zu waschen.
 
-**Gerechtigkeitsansprüche brauchen Evidenz auf Subjektebene.** Ein geschlechtsgerichteter Regularisierer senkte die MAE-Lücke in der Validierung von 0,02 auf 0,005 und vergrößerte dann sowohl die Lücke als auch den Fehler der schlechtesten Gruppe bei zurückgehaltenen Subjekten ([[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]). Einen einzelnen Split als Fairnessbeleg zu berichten, ist ein Designfehler mit Gerechtigkeitskosten.
+**Gerechtigkeitsansprüche brauchen Evidenz auf Subjektebene.** Ein geschlechtsgerichteter Regularisierer senkte die MAE-Lücke in der Validierung von 0,02 auf 0,005 und vergrößerte dann sowohl die Lücke als auch den Fehler der schlechtesten Gruppe bei zurückgehaltenen Subjekten ([[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]). Einen einzelnen Split als [[bias-mitigation|Fairness]]beleg zu berichten, ist ein Designfehler mit Gerechtigkeitskosten.
 
 **Datenschutz lässt sich einbauen.** TutorLoop betrieb WebGazer clientseitig, sodass roher Blick den Browser nie verließ ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Diese Wahl zeigt, dass ein Teil der Kosten architektonisch und nicht inhärent ist. Die härtere Frage ist, ob die Inferenz überhaupt existieren sollte.
+
+## Implikationen für die Praxis
+
+- Lehrkräfte können aufhören, eine Blick-, Haltungs- oder Gesichtsmarkierung als Beleg für Aufmerksamkeit oder Fehlverhalten zu behandeln, weil das Signal einen Körper statt einen mentalen Zustand aufzeichnet.
+- Gestalterinnen und Gestalter von Prüfungen können eine Validierung an Lernenden verlangen, die das Modell nie gesehen hat, bevor ein sensorbasierter Detektor eine Note beeinflusst.
+- Verwaltungen können es ablehnen, biometrische Sensorik zur Kursanforderung zu machen, wenn Studierende sie nicht ohne akademischen Nachteil ablehnen können, und können verhindern, dass Wohlbefindensüberwachung zu einem Weg zu Bewertungsbelegen wird.
+- Forschende können die Labelquelle, den zurückgehaltenen Split und eine Zufalls- oder einfachere-Modell-Baseline neben jede Genauigkeitsangabe berichten, die sie veröffentlichen.
+- Hochschuldidaktische Einrichtungen können Lehrteams dazu briefen, welche Signale autistische, behinderte und kulturell unterschiedliche Lernende falsch klassifizieren, damit eine Markierung nie als Urteil gelesen wird.
+- Instruktionsdesignerinnen und -designer können rohe Sensordaten auf dem Gerät belassen, wo die Inferenz es zulässt, und zuerst fragen, ob die Inferenz überhaupt existieren sollte.
 
 ## Verbreitete Fehlvorstellungen
 

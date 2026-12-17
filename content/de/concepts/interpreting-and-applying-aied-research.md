@@ -1,8 +1,13 @@
 ---
 title: AIED-Forschung interpretieren und anwenden
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_of: concepts/interpreting-and-applying-aied-research
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
+connected_podcasts: [performance-illusion]
+connected_videos: [applying-aied-research]
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied, meta-analysis-systematic-review, quantitative-research]
@@ -13,10 +18,8 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-30T07:52:09-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
+connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -30,21 +33,22 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
-connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
-connected_videos: [applying-aied-research]
-connected_podcasts: [performance-illusion]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **AIED-Forschung interpretieren und anwenden** — wie Sie entscheiden, ob ein Befund der KI-Bildung es wert ist, danach zu handeln, egal ob Sie unterrichten, ein Programm leiten, einen Kurs gestalten oder Software bauen. Sie brauchen keine Statistik, um diese Seite zu nutzen. Sie beginnt mit der Frage, die Praktikerinnen und Praktiker tatsächlich haben – *soll ich das tun?* –, arbeitet die wenigen Dinge durch, die sie beantworten, und hält das technische Detail in einem späteren Abschnitt für alle, die es wollen oder brauchen. Die kurze Version: ein Befund ist es wert, danach zu handeln, wenn Sie wissen, womit verglichen wurde, was gemessen wurde, wer untersucht wurde, und ob das Werkzeug noch in der untersuchten Form existiert. Die meisten Behauptungen, die Lehrende, Administration und Entwickelnde erreichen, scheitern an einem dieser vier.
+> **AIED-Forschung interpretieren und anwenden** — wie Sie entscheiden, ob ein Befund der KI-Bildung es wert ist, danach zu handeln, egal ob Sie unterrichten, ein Programm leiten, einen Kurs gestalten oder Software bauen. Sie brauchen keine Statistik, um diese Seite zu nutzen. Sie beginnt mit der Frage, die Praktikerinnen und Praktiker tatsächlich haben – *soll ich das tun?* –, arbeitet die wenigen Dinge durch, die sie beantworten, und hält das technische Detail in einem späteren Abschnitt für alle, die es wollen oder brauchen. Die kurze Version: ein Befund ist es wert, danach zu handeln, wenn Sie wissen, womit verglichen wurde, was gemessen wurde, wer untersucht wurde, und ob das Werkzeug noch in der untersuchten Form existiert. Die meisten Behauptungen, die [[teacher-role|Lehrende]], Administration und Entwickelnde erreichen, scheitern an einem dieser vier.
 
 ## Fragen zum Nachdenken
 
 - Ein Anbieter, eine Nachrichtenmeldung oder eine Kollegin sagt, ein KI-Werkzeug habe das Lernen verbessert. Was möchten Sie als einziges sehen, bevor Sie es in Ihrem eigenen Kurs ausprobieren – und wüssten Sie, wo Sie danach suchen müssten?
 - Jede Artikelseite in dieser Wissensbasis hat jetzt einen Abschnitt **What this means for practice**, und die meisten haben einen Abschnitt **Limitations**. Wenn Sie beide zusammen lesen, was sagt Ihnen jeder, was der andere nicht sagt?
-- Studierende üben mit einem KI-Werkzeug und schneiden bei der Übungsarbeit besser ab, dann schneiden sie bei der [[summative-assessment|Prüfung mit geschlossenem Buch]] schlechter ab. Welche Zahl ist das Lernenergebnis, das Ihrem Kurs wichtig ist – und würden Ihre gegenwärtigen Assessments den Unterschied bemerken?
+- Studierende üben mit einem KI-Werkzeug und schneiden bei der Übungsarbeit besser ab, dann schneiden sie bei der [[summative-assessment|Prüfung mit geschlossenem Buch]] schlechter ab. Welche Zahl ist das Lernenergebnis, das Ihrem Kurs wichtig ist – und würden Ihre gegenwärtigen [[assessment|Assessments]] den Unterschied bemerken?
 - Eine Studie verspricht eine große Verbesserung, aber sie verfolgte 30 Studierende in einem Kurs an einer Einrichtung, und die untersuchte Version des Werkzeugs ist nicht mehr die Version, die irgendjemand nutzt. Welche dieser beiden Tatsachen beunruhigt Sie mehr, und warum?
 - Viele KI-Werkzeuge erhöhen, wie viel Studierende sie nutzen, ohne zu erhöhen, wie viel sie lernen. Wenn Sie zwischen einem Werkzeug wählen müssten, das Engagement erhöht, und einem, das Leistung ohne Hilfe erhöht, welche Evidenz würde es entscheiden?
 - Sie werden gebeten, ein Werkzeug auf der Basis der eigenen Wirksamkeitszahlen des Anbieters zu genehmigen oder zu kaufen. Was möchten Sie darüber offengelegt haben, wie diese Zahlen produziert wurden?
@@ -129,7 +133,7 @@ Dieselben Prüfungen kehren sich in Designanforderungen um, und die Evaluationss
 - **Messen Sie die Bedingung ohne Unterstützung.** Wenn Ihr Ergebnis Lernen ist, schließen Sie eine Aufgabe ohne das Werkzeug ein; assistierte Leistung allein wird Sie ebenso sehr in die Irre führen wie Ihre Käufer.
 - **Berichten Sie, wie Ihre automatisierten Urteile validiert wurden** — der Goldstandard, das Kalibrierungsziel, wer Meinungsverschiedenheiten entschied –, und berichten Sie es als Reliabilität statt als Qualität.
 - **Benennen Sie die Version und das Datum** in jeder Wirksamkeitsbehauptung, denn Ihr nächstes Release macht sie ungültig.
-- **Zeigen Sie die Gegengewichte:** Kosten pro Studierendem, [[accessibility|Barrierefreiheit]], Datenhandhabung, und was mit Lernenden auf der kostenlosen Stufe geschieht. Siehe [[ai-use-disclosure|Offenlegung der KI-Nutzung]], [[privacy|Datenschutz]] und [[governance|Governance]].
+- **Zeigen Sie die Gegengewichte:** Kosten pro Studierendem, [[accessibility|Barrierefreiheit]], Datenhandhabung, und was mit [[learners|Lernenden]] auf der kostenlosen Stufe geschieht. Siehe [[ai-use-disclosure|Offenlegung der KI-Nutzung]], [[privacy|Datenschutz]] und [[governance|Governance]].
 
 ## Für Lesende, die die Evidenz wollen
 
@@ -160,6 +164,15 @@ Die Prüfungen oben sind kein Volkswissen; sie kommen von dokumentierten Fehlsch
 7. Kalkulieren Sie es: Lizenzen, Stufen, Personalzeit, Datenregeln.
 8. Pilotieren Sie klein mit einem Maß ohne Hilfe, dann entscheiden Sie.
 9. Notieren Sie ein Review-Datum ein Jahr hinaus, und seien Sie bereit, die Behauptung zu pensionieren.
+
+## Implikationen für die Praxis
+
+- Administration kann vor der Genehmigung eines Pilotprojekts eine benannte Vergleichsbedingung verlangen, da schwach spezifizierte Behandlungen die größten scheinbaren Effekte in den geprüften Metaanalysen erzeugten.
+- Lehrende können das Ergebnis benennen, das Studierende ohne das Werkzeug erreichen müssen, bevor sie es einführen, weil Übungsnoten mit einem Chatbot stiegen, während die Ergebnisse geschlossener Prüfungen fielen.
+- Hochschuldidaktikerinnen und -didaktiker können eine vorgeschlagene Änderung anhand einer einzelnen ungestützten studentischen Arbeit beurteilen statt anhand einer Zuversichtsbefragung, weil Menschen ihre eigene KI-Kompetenz weit über das einschätzen, was Leistungsmaße zeigen.
+- Forschende können fragen, ob eine Synthese ihre eingeschlossenen Studien bewertet hat, bevor sie eine gepoolte Zahl zitieren, weil ein Review ein Quasi-Experiment gleich wie eine randomisierte Studie zählte.
+- Entscheidungsträgerinnen und -träger können eine unabhängige Kausalstudie, die prioritäre Studierendengruppen abdeckt, zur Bedingung der Einführung machen, weil den meisten studierendenbezogenen Produkten in einer Prüfung jede unabhängige Überprüfung des Lernerfolgs fehlte.
+- Verantwortliche in der Lehrkräftebildung können Praktikerinnen und Praktiker ein Konfidenzintervall neben einer Effektstärke lesen lassen, weil ein Intervall, das null überspannt, den Befund dem Zufall offen lässt.
 
 ## Verbreitete Fehlvorstellungen
 

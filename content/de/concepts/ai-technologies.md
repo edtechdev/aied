@@ -1,17 +1,16 @@
 ---
 title: Technologien
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+translation_of: concepts/ai-technologies
+source_updated: "2026-12-15T17:05:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
-translation_of: concepts/ai-technologies
-source_updated: "2026-12-11T21:48:23-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -25,6 +24,11 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -33,16 +37,16 @@ ai_assist:
 
 ## Fragen zum Nachdenken
 
-- Sie können hervorragend unterrichten, ohne ein LLM bauen zu können — diese Seite argumentiert jedoch, dass Ihre technischen Entscheidungen weiterhin prägen, was KI in Ihrem Klassenzimmer kann und nicht kann. Auf welche Weise könnte die zugrunde liegende Technologie eines KI-Werkzeugs unmerklich verändern, wie Ihre Studierenden lernen, auch wenn Sie den Code nie sehen?
+- Hervorragender Unterricht erfordert kein eigenes LLM, doch die Modell- und Retrieval-Entscheidungen unter einem KI-Werkzeug entscheiden dennoch darüber, was es in Ihrem Klassenzimmer leisten kann. Auf welche Weise könnte die zugrunde liegende Technologie eines KI-Werkzeugs unmerklich verändern, wie Ihre Studierenden lernen, auch wenn Sie den Code nie sehen?
 - Eine verbreitete Annahme ist, dass das Modell die ganze Geschichte sei — doch Verfahren wie Retrieval-Augmented Generation (RAG) und Prompt Engineering existieren genau dafür, die Ausgaben von LLMs zu steuern und zu verankern. Was, denken Sie, geschieht tatsächlich im Hintergrund, wenn Sie eine KI bitten, „genauer zu sein“ oder „diese Quelle zu nutzen“?
 - RAG wird als Kernverfahren zur Reduktion von Halluzination und zur Verbesserung von Sicherheit beschrieben. Warum, glauben Sie, wäre es für die Bildung wichtiger, relevantes Wissen abzurufen, um eine Antwort der KI zu „verankern“, als etwa für lockere Unterhaltung — und was könnte schiefgehen, wenn diese Verankerung scheitert?
-- Die Seite behauptet, technische Entscheidungen verkörperten pädagogische Annahmen: Ein auf sokratischem Prompting aufbauender Tutor argumentiert mit Lernenden, während ein antwortgenerierendes Modell einfach Lösungen überreichen kann. Können Sie sich an ein KI-Werkzeug erinnern, das eine bestimmte Lehrphilosophie zu „unterstellen“ schien — und passte das zu der Art, wie Sie tatsächlich unterrichten oder lernen wollten?
+- Die Seite behauptet, technische Entscheidungen verkörperten pädagogische Annahmen: Ein auf sokratischem Prompting aufbauender Tutor argumentiert mit [[learners|Lernenden]], während ein antwortgenerierendes Modell einfach Lösungen überreichen kann. Können Sie sich an ein KI-Werkzeug erinnern, das eine bestimmte Lehrphilosophie zu „unterstellen“ schien — und passte das zu der Art, wie Sie tatsächlich unterrichten oder lernen wollten?
 - Jenseits bloßer Genauigkeit sollten KI-Systeme dieser Seite nach an Verlässlichkeit, Pädagogik und Gerechtigkeit bewertet werden. Welche Kennzahl vermuten Sie als Standard der meisten Menschen (auch vieler Lehrenden), wenn sie beurteilen, ob ein KI-Werkzeug „funktioniert“, und warum könnte diese Kennzahl mehr verbergen als offenbaren?
 - Agentische KI wird beschrieben als Verschiebung der KI „von einem prompt-antwortenden Werkzeug zu einem proaktiven Mitarbeitenden“. Wie könnte ein System, das von sich aus mehrstufige Arbeitsabläufe anstößt und orchestriert, verändern, wofür Sie als Lehrende oder Lernende verantwortlich sind — und wer macht es dafür rechenschaftspflichtig?
 
 ## Einführung
 
-[[ai-education|KI in der Bildung]] läuft auf einem bestimmten technischen Stack, und ihn zu verstehen ist für [[teacher-role|Lehrende]] und Forschende bedeutsam, auch wenn sie selbst keine Systeme bauen — weil technische Entscheidungen prägen, was KI im Klassenzimmer kann und nicht kann, welche Risiken sie birgt und wie man sie bewertet. Diese Seite ordnet die Abdeckung technischer Konzepte der Wissensbasis: die KI-Systeme, die Verfahren, die sie anpassen und steuern, und wie die technische Ebene mit Pädagogik, Assessment und Evaluation verbunden ist.
+[[ai-education|KI in der Bildung]] läuft auf einem bestimmten technischen Stack, und ihn zu verstehen ist für [[teacher-role|Lehrende]] und Forschende bedeutsam, auch wenn sie selbst keine Systeme bauen — weil technische Entscheidungen prägen, was KI im Klassenzimmer kann und nicht kann, welche Risiken sie birgt und wie man sie bewertet. Die technische Ebene umfasst die KI-Systeme, die Verfahren, die sie anpassen und steuern, und wie sie mit Pädagogik, Assessment und Evaluation verbunden ist.
 
 **Was der Begriff umfasst.** Künstliche Intelligenz bezeichnet zugleich ein Feld und eine Klasse von Systemen: Software, die Aufgaben menschlicher Kognition — klassifizieren, vorhersagen, erzeugen, entscheiden — erfüllt, indem sie statistische Muster aus Daten lernt, statt Regeln zu befolgen, die für jeden Fall geschrieben wurden. Die Begriffe liegen ineinander, und diese Schachtelung ist es, was Praktikerinnen und Praktiker brauchen. Künstliche Intelligenz ist der Oberbegriff; [[machine-learning|maschinelles Lernen]] ist die Teilmenge, die sich aus Daten verbessert; Deep Learning ist maschinelles Lernen auf vielen Schichten neuronaler Netze; [[generative-ai|generative KI]] ist die Teilmenge, die Text, Bilder, Audio oder Code erzeugt; und [[llm|große Sprachmodelle (LLMs)]] sind die textproduzierenden Mitglieder dieser Teilmenge. Eine Aussage über „KI“ im Klassenzimmer meint fast immer ein LLM-gestütztes Werkzeug, während künstliche Allgemeinintelligenz (AGI) — Systeme, die menschliche Leistung bereichsübergreifend erreichen oder übertreffen würden — ein hypothetisches Konstrukt beschreibt, das die gegenwärtige Bildungsforschung nicht prüft.
 
@@ -54,7 +58,7 @@ ai_assist:
 - **Simulierte Umgebungen und Remote-Labore.** [[simulation|Simulationen]] und [[virtual-and-augmented-reality|immersive Umgebungen]] liefern Übung, die sonst teuer, unsicher oder nicht verfügbar wäre; [[virtual-labs|virtuelle und Remote-Labore]] sind der Laborfall, in dem die Software sowohl den Aufbau als auch das Schlussfolgern reproduzieren muss, das der Aufbau lehren soll.
 - **Wissensbasierte Systeme.** [[knowledge-graph|Wissensgraphen]] und [[educational-nlp|bildungsbezogenes NLP]] repräsentieren und verarbeiten Fachwissen, zunehmend in Kombination mit LLMs für fundiertes, erklärbares Tutoring.
 
-Eine funktionsbasierte Taxonomie trägt weiter in die [[educational-development|Lehrkräftefortbildung]] als eine Liste von Modellarchitekturen. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf und Massey (2025)]] organisierten einen eintägigen Workshop für neun Lehrkräfte weiterführender Schulen entlang von sechs Familien der KI-Anwendung — Klassifikation, Erkennung, Speicher, Entscheidungsfindung, Optimierung und Vorhersage —, die jeweils mit einer Anwendung verknüpft wurden, die die Lehrkräfte bereits nutzten, von der Spam-Filterung bis zum Kredit-Scoring. Die Lehrkräfte kamen in der Frage gespalten, ob KI eine Bedrohung sei: 40% bejahten dies, 40% waren unentschieden, und jede teilnehmende Person berichtete, etwas Neues gelernt zu haben. Die ordnende Einheit ist das, was das System tut — etwas, das eine Lehrkraft in einem Unterrichtswerkzeug wiedererkennen kann, ohne zu wissen, wie es trainiert wurde.
+Eine funktionsbasierte Taxonomie trägt weiter in die [[educational-development|Lehrkräftefortbildung]] als eine Liste von Modellarchitekturen. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf und Massey (2025)]] organisierten einen eintägigen Workshop für neun [[secondary-education|Lehrkräfte weiterführender Schulen]] entlang von sechs Familien der KI-Anwendung — Klassifikation, Erkennung, Speicher, Entscheidungsfindung, Optimierung und Vorhersage —, die jeweils mit einer Anwendung verknüpft wurden, die die Lehrkräfte bereits nutzten, von der Spam-Filterung bis zum Kredit-Scoring. Die Lehrkräfte kamen in der Frage gespalten, ob KI eine Bedrohung sei: 40% bejahten dies, 40% waren unentschieden, und jede teilnehmende Person berichtete, etwas Neues gelernt zu haben. Die ordnende Einheit ist das, was das System tut — etwas, das eine Lehrkraft in einem Unterrichtswerkzeug wiedererkennen kann, ohne zu wissen, wie es trainiert wurde.
 
 ## Verfahren und Methoden
 
@@ -75,7 +79,7 @@ Der technische Strang ist untrennbar mit den anderen Themen der Wissensbasis ver
 
 **Die Forschungsaufmerksamkeit konzentriert sich auf einen schmalen Ausschnitt des Werkzeug-Ökosystems.** Bei der Zuordnung von 85 KI-Werkzeugen zur MINT- und Ingenieurliteratur fanden [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky et al. (2026)]] nur 36 überhaupt forschungssichtbar und [[conversational-ai|konversationelle KI]]/LLMs für 73,7 % von 927 Paper-Werkzeug-Verbindungen verantwortlich, mit 23 Publikationen in einem etablierten Laborkontext.
 
-## Folgerungen für KI in der Bildung
+## Implikationen für die Praxis
 
 - **Technische Kompetenz stützt kritische Nutzung:** die zugrunde liegenden Modelle und Verfahren zu verstehen hilft Lehrenden und Lernenden, KI gut zu nutzen und kritisch zu bewerten (siehe [[ai-literacy|KI-Kompetenz]]).
 - **Technologie nach pädagogischer Absicht wählen:** das KI-System und das Verfahren sollten der [[pedagogy|Lehrstrategie]] folgen, nicht umgekehrt.

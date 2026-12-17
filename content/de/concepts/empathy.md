@@ -1,7 +1,10 @@
 ---
 title: Empathie
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-17T15:49:21-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_of: concepts/empathy
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,9 +13,6 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-translation_of: concepts/empathy
-source_updated: "2026-11-28T17:05:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,18 +23,24 @@ ai_assist:
     role: translation
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [affective-tutoring, affective-computing, social-emotional-learning, professional-training, simulation, medical-education, nursing-education, sensor-and-gaze-analytics, assessment-validity, self-report-measures, human-ai-collaboration, ai-sycophancy, pedagogical-safety, well-being, arts-and-media-education]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nursing-empathy-computer-vision-2026, muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, lim-ai-wearables-environmental-empathy-2024, shastry-gray-empathy-offloading-2026, ai-empathy-scale-psychometric-evaluation-2026, empathy-coaching-chatbot, wang-teacher-student-centered-agents-physics-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Synthese:** Empathie gelangt aus drei Richtungen zugleich in die Bildung: als Ergebnis, das Lehrende zu vermitteln versuchen, als Konstrukt, das sie zu messen versuchen, und als etwas, das KI-Systeme zunehmend zu zeigen beanspruchen. Die Evidenz ist in allen drei Richtungen ungleichmäßig. Empathie zu lehren funktioniert – Rollenspiel, VR und LLM-Dialog erzeugen alle messbare Vorher-Nachher-Zuwächse –, doch der Effekt schrumpft, je weniger verkörpert die Erfahrung wird, und die Vergleichsstudien vermengen Modalität mit Bearbeitungszeit. Empathie zu messen ist schwerer als sie zu lehren: Beobachterurteile halten zusammen, während [[sensor-and-gaze-analytics|Computervisions-Proxywerte]] bei körperlichem Kontakt übereinstimmen, bei Blickkontakt auseinandergehen und beim Lächeln ins Gegenteil kippen. KI kann einfühlsame Gespräche in großem Maßstab üben, doch die am besten kontrollierte Studie zeigt steigende Selbsteinschätzung ohne Prüfung der beobachteten Performanz. Und die neueste Sorge läuft in die andere Richtung: Wer glaubt, KI könne Empathie liefern, ist weniger bereit, sie selbst zu liefern ([[shastry-gray-empathy-offloading-2026|Shastry & Gray, 2026]]).
+> **Empathie** — die Fähigkeit, die Perspektive einer anderen Person zu verstehen und ihr Gefühl mitzuteilen, zusammen mit dem Impuls, hilfreich zu antworten, und der Fähigkeit, mit diesem Verständnis sorgsam zu handeln.
+
+> **Synthese:** Empathie gelangt aus drei Richtungen zugleich in die Bildung: als Ergebnis, das [[teacher-role|Lehrende]] zu vermitteln versuchen, als Konstrukt, das sie zu messen versuchen, und als etwas, das KI-Systeme zunehmend zu zeigen beanspruchen. Die Evidenz ist in allen drei Richtungen ungleichmäßig. Empathie zu lehren funktioniert – Rollenspiel, VR und LLM-Dialog erzeugen alle messbare Vorher-Nachher-Zuwächse –, doch der Effekt schrumpft, je weniger [[embodied-learning|verkörpert]] die Erfahrung wird, und die Vergleichsstudien vermengen Modalität mit Bearbeitungszeit. Empathie zu messen ist schwerer als sie zu lehren: Beobachterurteile halten zusammen, während [[sensor-and-gaze-analytics|Computervisions-Proxywerte]] bei körperlichem Kontakt übereinstimmen, bei Blickkontakt auseinandergehen und beim Lächeln ins Gegenteil kippen. KI kann einfühlsame Gespräche in großem Maßstab üben, doch die am besten kontrollierte Studie zeigt steigende Selbsteinschätzung ohne Prüfung der beobachteten Performanz. Und die neueste Sorge läuft in die andere Richtung: Wer glaubt, KI könne Empathie liefern, ist weniger bereit, sie selbst zu liefern ([[shastry-gray-empathy-offloading-2026|Shastry & Gray, 2026]]).
 
 ## Fragen zum Nachdenken
 
 - Wenn Rollenspiel, VR und ein Chatbot alle die Empathiewerte erhöhen, ist der Unterschied dann Lernen oder die aufgewendete Zeit?
-- Eine Pflegestudierende lächelt einen Patienten an, der Schmerzen hat: Beobachter lesen darin Inkongruenz, ein Lächeldetektor liest Wärme. Wem sollte eine Bewertung vertrauen?
+- Eine Pflegestudierende lächelt einen Patienten an, der Schmerzen hat: Beobachter lesen darin Inkongruenz, ein Lächeldetektor liest Wärme. Welchem sollte ein [[assessment|Assessment]] vertrauen?
 - Die meisten Studien zu AI-gestütztem Empathietraining messen Selbstsicherheit statt beobachteten Verhaltens. Wenn die Selbstsicherheit steigt, das Verhalten aber nicht, ist das Training dann gescheitert oder lediglich nicht geprüft worden?
 - Wenn ein Chatbot warmherzig antwortet, berichten Studierende, sich verstanden zu fühlen. Ist das Empathie, eine Inszenierung von Empathie oder etwas, das unabhängig davon zählt?
 - Wenn Menschen empathische Verantwortung abgeben, sobald sie glauben, AI könne sie übernehmen, was bedeutet das für ein Curriculum, das Empathie teilweise durch AI-Praxis vermittelt?
@@ -46,11 +52,11 @@ Empathie wird üblicherweise in mindestens zwei Komponenten zerlegt: eine kognit
 
 KI kommt an drei unterschiedlichen Punkten ins Spiel, und ihre Vermischung ist die Hauptquelle der Verwirrung in der Literatur.
 
-1. **KI als Lehrmethode für menschliche Empathie.** [[simulation|Simulationen]], VR-Verkörperung, Rollenspiel mit von LLM erzeugten Personas und generative Bildwelten, die die Erfahrung eines anderen lebendig machen.
-2. **KI als Messinstrument.** Computervision, die Körpersprache in aufgezeichneten Simulationen bewertet, oder Skalen, die Empathie als eine Disposition behandeln, die sich in der KI-Interaktion ausdrückt.
+1. **KI als Lehrmethode für menschliche Empathie.** [[simulation|Simulationen]], VR-Verkörperung, Rollenspiel mit von LLM erzeugten Personas und [[generative-ai|generative]] Bildwelten, die die Erfahrung eines anderen lebendig machen.
+2. **KI als Messinstrument.** Computervision, die Körpersprache in aufgezeichneten Simulationen bewertet, oder Skalen, die Empathie als eine Disposition behandeln, die sich in der [[student-ai-interaction|KI-Interaktion]] ausdrückt.
 3. **KI als empathischer Akteur.** [[conversational-ai|Chatbots]], die Patienten, Coaches oder Begleiter spielen und so gestaltet sind, dass sie verständnisvoll wirken, was die Frage aufwirft, ob die Empathie echt, aufgeführt oder ein Ersatz für menschlichen Kontakt ist.
 
-Die ersten beiden betreffen Lernende, die dritte betrifft Systeme. Eine Seite, die sie vermischt, erzeugt Aussagen wie „KI verbessert Empathie“, die drei verschiedene Dinge bedeuten.
+Die ersten beiden betreffen [[learners|Lernende]], die dritte betrifft Systeme. Eine Seite, die sie vermischt, erzeugt Aussagen wie „KI verbessert Empathie“, die drei verschiedene Dinge bedeuten.
 
 [[deskilling|Dequalifizierung]] erreicht auch die affektive Domäne, wenn Empathie selbst an eine Maschine delegiert wird.
 
@@ -60,7 +66,7 @@ Der direkte Vergleich ist im Design ungewöhnlich sauber und in der Durchführun
 
 Die Reihenfolge ist intuitiv, die Interpretation nicht. Die drei Bedingungen dauerten etwa 125, 87 und 42 Minuten, die Studie vergleicht also Modalität und Dosierung gemeinsam. Man kann zu Recht sagen, dass ein 42-minütiger [[llm|LLM]]-Dialog einen geringeren Lernzuwachs erbrachte als eine zweistündige verkörperte Übung; man kann nicht zu Recht sagen, dass Verkörperung pro Minute dreimal so viel wert ist. Die Autoren benennen die Konfundierung ausdrücklich, und die Empfehlung ihrer Studierenden selbst — die Wiederholbarkeit von VR, den sensorischen Reichtum der realen Welt und die Adaptivität des LLM zu kombinieren — ist eine plausible Lesart der Evidenz.
 
-Die Literatur zu den [[medical-education|Gesundheitsberufen]] vergrößert die Evidenzbasis, liefert aber kaum kausale Klarheit. [[ismail-affective-domain-ai-healthcare-review-2026|Ismail und Zafira (2026)]] sichteten 17 Studien zum Einsatz von KI für die Entwicklung im affektiven Bereich und stellten fest, dass sich die Interventionen auf Kommunikationstraining, virtuelle Patienten, reflexives Feedback, Simulationen zur Übermittlung schlechter Nachrichten und Prüfungen im OSCE-Stil konzentrierten. Die meisten berichteten Zuwächse an Zuversicht, Selbstwirksamkeit, reflexivem Engagement oder wahrgenommener Kommunikationskompetenz. Die Evidenz für Empathie selbst, emotionale Responsivität, relationale Authentizität und nonverbale Kommunikation blieb begrenzt. Das ist der zentrale Befund: Ein Feld, das Empathie lehren will, misst überwiegend, wie sicher man sich fühlt.
+Die Literatur zu den [[medical-education|Gesundheitsberufen]] vergrößert die Evidenzbasis, liefert aber kaum kausale Klarheit. [[ismail-affective-domain-ai-healthcare-review-2026|Ismail und Zafira (2026)]] sichteten 17 Studien zum Einsatz von KI für die Entwicklung im affektiven Bereich und stellten fest, dass sich die Interventionen auf Kommunikationstraining, virtuelle Patienten, reflexives [[feedback|Feedback]], Simulationen zur Übermittlung schlechter Nachrichten und Prüfungen im OSCE-Stil konzentrierten. Die meisten berichteten Zuwächse an Zuversicht, Selbstwirksamkeit, reflexivem Engagement oder wahrgenommener Kommunikationskompetenz. Die Evidenz für Empathie selbst, emotionale Responsivität, relationale Authentizität und nonverbale Kommunikation blieb begrenzt. Das ist der zentrale Befund: Ein Feld, das Empathie lehren will, misst überwiegend, wie sicher man sich fühlt.
 
 Ein vierter Strang macht die Mehrdeutigkeit ausdrücklich: tragbare Erregungssensoren und KI-generierte Bildwelten können die Umstände eines anderen lebendig machen, aber ein Anstieg der Hautleitfähigkeit ist ein Beleg für Erregung, nicht für Empathie, und Studien dieser Linie hören oft dort auf ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 

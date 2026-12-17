@@ -1,13 +1,15 @@
 ---
 title: Netzwerkanalyse
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
+connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
+connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -23,13 +25,15 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
-connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **Netzwerkanalyse** — die Familie der [[research-methods-aied|Forschungsmethoden]], die Entitäten (Personen, Konzepte, Handlungen oder Codes) als **Knoten** modellieren, verbunden durch **Kanten**, die Beziehungen oder Übergänge repräsentieren, und dann die Struktur und Dynamik des resultierenden Netzwerks analysieren, um Muster zu offenbaren, die für Häufigkeitszählungen oder paarweise Vergleiche unsichtbar sind. In der KI-in-der-Bildung-Forschung wird Netzwerkanalyse genutzt, um Interaktionsmuster zwischen Lernenden und KI-Werkzeugen zu kartieren, zu modellieren, wie Wissens- oder Diskurselemente ko-okkurrieren, und zeitliche Sequenzen von Verhalten nachzuzeichnen. Sie umfasst distincte Varianten — **Epistemic Network Analysis** (ENA, Modellierung der Ko-Okkurrenz von Codes/Konstrukten), **Social Network Analysis** (SNA, Modellierung von Beziehungen zwischen Personen) und **Transition Network Analysis** (TNA, Modellierung zeitlicher Zustandssequenzen) —, von denen jede „Lernen als Verbindung" auf verschiedene Weise operationalisiert. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
+> **Netzwerkanalyse** — die Familie der [[research-methods-aied|Forschungsmethoden]], die Entitäten (Personen, Konzepte, Handlungen oder Codes) als **Knoten** modellieren, verbunden durch **Kanten**, die Beziehungen oder Übergänge repräsentieren, und dann die Struktur und Dynamik des resultierenden Netzwerks analysieren, um Muster zu offenbaren, die für Häufigkeitszählungen oder paarweise Vergleiche unsichtbar sind. In der KI-in-der-Bildung-Forschung wird Netzwerkanalyse genutzt, um Interaktionsmuster zwischen [[learners|Lernenden]] und KI-Werkzeugen zu kartieren, zu modellieren, wie Wissens- oder Diskurselemente ko-okkurrieren, und zeitliche Sequenzen von Verhalten nachzuzeichnen. Sie umfasst distincte Varianten — **Epistemic Network Analysis** (ENA, Modellierung der Ko-Okkurrenz von Codes/Konstrukten), **Social Network Analysis** (SNA, Modellierung von Beziehungen zwischen Personen) und **Transition Network Analysis** (TNA, Modellierung zeitlicher Zustandssequenzen) —, von denen jede „Lernen als Verbindung" auf verschiedene Weise operationalisiert. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
 
 ## Fragen zum Nachdenken
 
@@ -75,7 +79,7 @@ Netzwerkmethoden werden über die Evidenzbasis der Wissensbasis hinweg genutzt, 
 - **Netzwerke, die offenlegen, was ein Aggregat verbirgt.** [[genai-social-annotation-epistemic-network-analysis-2026|Pan et al. (2026)]] fanden, dass die GenAI-annotierende Klasse ihre Kontrolle übertraf und stärker engagierte, teilten dann die experimentelle Klasse am Median der Leistung und zeigten, dass der Zuwachs nicht geteilt wurde: leistungsstarke Gruppen initiierten 60.7 Prozent der Feedbackanfragen über ihre Annotationen hinweg gegenüber 34.0 Prozent bei leistungsschwachen Gruppen, die in einer selbstbezüglichen Schleife blieben (Gruppentrennung signifikant auf der ENA-X-Achse, U = 25.00, p = 0.01). Die Designlehre ist, dass ein Effekt auf Gruppenebene zwei verschiedene Interaktionsstrukturen zusammenfassen kann — und die beiden Gruppen waren intakte Klassen, sodass der Vergleich das Muster identifiziert, ohne es kausal zuzuschreiben.
 - **Co-Wort- und Co-Autorenschafts-Cluster halten Veröffentlichungspraxis ebenso fest wie intellektuelle Nähe.** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] warnt, dass bibliometrische Zentralität und Clusterbildung widerspiegeln, welche Organe, Sprachen und Regionen indexiert sind, sodass eine Karte eines Felds keine neutrale Messung desselben ist.
 
-## Implikationen für die KI-in-der-Bildung-Forschung
+## Implikationen für die Praxis
 
 1. **Prozessmethoden gegenüber produktbezogenen Metriken bevorzugen.** Um zu evaluieren, ob KI-Werkzeuge Lernen unterstützen, modellieren Sie, wie Lernende tatsächlich engagieren (Aufnahme, Dialog, Überarbeitung), mit Sequenz-/Netzwerkmethoden, statt sich auf abschließende Punktewerte allein zu verlassen.
 2. **ENA nutzen, um kognitive Strukturierung zu vergleichen.** Wenn Sie fragen, wie verschiedene Lernende oder Modi (menschlich gegenüber KI) ihr Schlussfolgern strukturieren, bietet ENA einen direkten, visuellen Vergleich von Ko-Okkurrenz-Netzwerken — eine Technik, die gut zur [[student-modeling|Modellierung von Lernenden]] dafür geeignet ist, wie Lernende Ideen verbinden.
@@ -85,7 +89,7 @@ Netzwerkmethoden werden über die Evidenzbasis der Wissensbasis hinweg genutzt, 
 
 ## ENA-Validierung simulierten kollaborativen Dialogs
 
-- **ENA als Validierung für simulierten Dialog.** Fang (2026) wendet Epistemic Network Analysis an, um zu evaluieren, ob feinjustierte LLM-Agenten die Struktur echten kollaborativen [[problem-solving|Problemlöse]]dialogs reproduzieren. Simulierte Adjazenzvektoren mit dem empirischen Netzwerk vergleichend berichtet er eine ENA-Distanz von 0.17 — innerhalb der 95-Perzentil-Schwelle der Nullverteilung, mit einem Permutations-p-Wert von 0.65 —, was ENAs Kraft als [[quantitative-research|quantitative]] Prüfung der Fidelity generativer [[simulation|Simulationen]] von Diskurs demonstriert, neben anderen Anwendungen von ENA/SNA/TNA in der Bildungsforschung.
+- **ENA als Validierung für simulierten Dialog.** Fang (2026) wendet Epistemic Network Analysis an, um zu evaluieren, ob feinjustierte [[agentic-ai|LLM-Agenten]] die Struktur echten kollaborativen [[problem-solving|Problemlöse]]dialogs reproduzieren. Simulierte Adjazenzvektoren mit dem empirischen Netzwerk vergleichend berichtet er eine ENA-Distanz von 0.17 — innerhalb der 95-Perzentil-Schwelle der Nullverteilung, mit einem Permutations-p-Wert von 0.65 —, was ENAs Kraft als [[quantitative-research|quantitative]] Prüfung der Fidelity generativer [[simulation|Simulationen]] von Diskurs demonstriert, neben anderen Anwendungen von ENA/SNA/TNA in der Bildungsforschung.
 
 ## Verbreitete Fehlvorstellungen
 

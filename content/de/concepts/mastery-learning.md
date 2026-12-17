@@ -6,11 +6,12 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T08:15:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
+connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -24,8 +25,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
-connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -58,7 +62,7 @@ Mit einem laufenden Mastery-Modell wird die Aufgabe des Systems, zu entscheiden,
 
 **Ein kritischer Vorbehalt zur Mastery-Inferenz: Richtigkeit ist nicht Mastery.** [[deceptive-overgeneralization-adaptive-learning-2026|An, McLaren und Stamper (2026)]] zeigen, dass Lernende, die eine Fähigkeit überverallgemeinern — richtige Handlungen ausführen und dabei eine zentrale Anwendungsrandbedingung weglassen —, gemeistert erscheinen können, sodass auf [[knowledge-tracing|Knowledge Tracing]] beruhende Mastery-Stoppregeln die Übung beenden, bevor sie auf einen Fall treffen, in dem die Handlung *unterlassen* werden sollte. Die Abhilfe besteht darin, zu bewerten, *wann die Handlung zu unterlassen ist*, nicht nur wie sie auszuführen ist: nehmen Sie „Nicht-handeln“-Detektoraufgaben vor dem Auslösen der Mastery-Schwelle auf, gepaart mit [[feedback|Feedback]], das die fehlende Randbedingung benennt. Mastery ist besser als Unterscheidung von Anwendungsrandbedingungen plus Handlungsausführung zu verstehen, nicht als Richtigkeit allein.
 
-**Ein zweiter Vorbehalt betrifft die Evidenzregel hinter der Schwelle.** [[crediting-assisted-work-inflates-mastery-2026|Srivastava (2026)]] ließ vier Aktualisierungsregeln über identische Ereignissequenzen aus den ASSISTments-2012/13-Mathematik-Logs laufen — eine konfirmatorische Hälfte von 12,716 Studierenden und 985,813 bewerteten Ereignissen — und fand, dass die erklärte Mastery-Zahl mit der Regel bewegte statt mit den Lernenden: Jede Vervollständigung anzurechnen setzte 93.9% von 113,428 Studierenden-Fähigkeits-Paaren über die 0.95-Posteriorwahrscheinlichkeit, gegenüber 72.8%, wenn Zeilen mit Hinweis oder Wiederholung als gescheiterte Erstversuche gelesen wurden. Die Paare, die die nachsichtige Regel vor der strengen Regel erklärte, erreichten danach 70.9% ungestützte Genauigkeit gegenüber 85.7%, wo die Regeln übereinstimmten — unter der Basisrate von 0.744. Ein Fortschrittsgate, das assistierte Vervollständigungen zählt, zertifiziert damit Lernende, deren spätere unabhängige Arbeit unter dem Durchschnitt liegt, was die Behandlung von [[help-seeking|Hilfesuche]] innerhalb der Aktualisierungsregel — nicht die numerische Schwelle selbst — zur Entscheidung macht, die festlegt, was ein Mastery-Abzeichen zertifiziert.
+**Ein zweiter Vorbehalt betrifft die Evidenzregel hinter der Schwelle.** [[crediting-assisted-work-inflates-mastery-2026|Srivastava (2026)]] ließ vier Aktualisierungsregeln über identische Ereignissequenzen aus den ASSISTments-2012/13-[[math-education|Mathematik]]-Logs laufen — eine konfirmatorische Hälfte von 12,716 Studierenden und 985,813 bewerteten Ereignissen — und fand, dass die erklärte Mastery-Zahl mit der Regel bewegte statt mit den Lernenden: Jede Vervollständigung anzurechnen setzte 93.9% von 113,428 Studierenden-Fähigkeits-Paaren über die 0.95-Posteriorwahrscheinlichkeit, gegenüber 72.8%, wenn Zeilen mit Hinweis oder Wiederholung als gescheiterte Erstversuche gelesen wurden. Die Paare, die die nachsichtige Regel vor der strengen Regel erklärte, erreichten danach 70.9% ungestützte Genauigkeit gegenüber 85.7%, wo die Regeln übereinstimmten — unter der Basisrate von 0.744. Ein Fortschrittsgate, das assistierte Vervollständigungen zählt, zertifiziert damit Lernende, deren spätere unabhängige Arbeit unter dem Durchschnitt liegt, was die Behandlung von [[help-seeking|Hilfesuche]] innerhalb der Aktualisierungsregel — nicht die numerische Schwelle selbst — zur Entscheidung macht, die festlegt, was ein Mastery-Abzeichen zertifiziert.
 
 ## Übung, Behaltensleistung und die Grenzen der KI-Unterstützung
 
@@ -70,6 +74,10 @@ Schließlich warnt die Evidenz davor anzunehmen, KI-erzeugte Unterstützung sei 
 - **Mastery Learning mit geteilter Kontrolle ist nur so effizient wie die Aufgabenauswahlstrategie der lernenden Person.** Eine Simulationsstudie (1.000 [[simulating-students|simulierte Lernende]] pro Lauf, AFM- und BKT-Parameter gefittet an echte MathTutor- und DataShop-Logs) verglich neun Aufgabenauswahlstrategien. Die Effizienz variiert um eine Größenordnung: Die risikoaverse Strategie „Minimize Worst Case Loss" — die Fähigkeit zu wählen, deren Verlust im schlechtesten Fall am kleinsten ist — produziert 30.28x Überübung beim Gleichungslösen (28.93x bei der Graphinterpretation), gegenüber 1.73 +/- 0.38 im Schnitt bei den anderen Strategien. Gezielte Systemrandbedingungen retten sie chirurgisch: Aufgabenauswahl-Randbedingungen senken die Überübung auf 12.88/14.46x, und ein Problemauswahl-Bias „Prefer Harder" senkt sie auf 1.98x (Cohens d = 1.86) —, während bereits effiziente Strategien unberührt bleiben. Die Designimplikation: Randbedingungen sollten strategiebewusst sein und pathologische Selbstregulierende schützen, ohne gute zu belasten, und simulations-zuerst-Umgestaltung vermeidet es, Studierende 30x Überübung auszusetzen, um die Lösung zu entdecken. ([[simulating-learner-task-selection|Noh, 2026]])
 
 Standards-based grading ist das Assessment-Gegenstück zu Mastery Learning, und [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] zählen es zu fünf innovativen Praktiken, die an „assessment for learning“ ausgerichtet sind und die Lehrende in der Hochschulbildung übernehmen könnten — doch sie finden es im Diskurs zur Managementbildung praktisch abwesend. Sie führen das auf normative Barrieren zurück: normbezogenes „grading on a curve“, externe Signalisierung (Rankings, Praktika, Akkreditierung) und die instrumentelle [[mindset|Haltung]] der Studierenden widerstehen alle mastery-orientierten, notenfreien Ansätzen. Ihre Empfehlung ist inkrementelles Experimentieren — etwa die Einführung standardsbasierter [[rubrics|Rubriken]] für eine einzelne Aufgabe vor der Skalierung —, gestützt auf Koordination auf Programmebene und dokumentierte Belege aus Scholarship of [[teacher-role|Teaching]] und Learning.
+
+## Implikationen für die Praxis
+
+Instruktionsdesignerinnen und -designer können Aufgaben, die ein Unterlassen prüfen, vor dem Auslösen einer Mastery-Schwelle platzieren, damit Lernende, die korrekte Handlungen ausführen, aber eine zentrale Randbedingung verfehlen, nicht als gemeistert zertifiziert werden. Gestaltende von Assessments können die Aktualisierungsregel als ausdrückliche Politik niederschreiben und aufhören, Hinweis- oder Wiederholungsvervollständigungen anzurechnen, da das Anrechnen von Hilfe Lernende zertifiziert, deren spätere ungestützte Arbeit unter dem Durchschnitt liegt. Lehrende können nach Erreichen der Schwelle verteilte Wiederholung einplanen, weil Mastery-Modelle die Leistung in einer späteren Sitzung überschätzen und den Spacing-Effekt nicht reproduzieren. Programmleitende können standardsbasierte Rubriken für eine einzelne Aufgabe einführen, bevor sie skaliert werden, angesichts der normativen Barrieren und externen Signalisierung, die notenfreien Ansätzen widerstehen. Personalentwicklerinnen und -entwickler können Aufgabenauswahl mit geteilter Kontrolle mit strategiebewussten Randbedingungen paaren, die pathologische Selbstauswahl zügeln und effiziente Lernende unberührt lassen. Forschende können Behaltensbehauptungen mit einsatzrealistischer Kreuzvalidierung und Splits auf Subjektebene validieren statt mit retrospektiven Anpassungen an den vollständigen Datensatz, die schwache Modelle akzeptabel erscheinen lassen.
 
 ## Verbreitete Fehlvorstellungen
 

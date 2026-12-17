@@ -1,7 +1,7 @@
 ---
 title: Administration
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-17T15:49:21-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [educational-policy-ai, governance, regulation, higher-ed, edtech-platform, learning-analytics, privacy, llm, generative-ai, student-experience, stakeholders, educational-development, teacher-role, ai-literacy, student-support-and-success]
 connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-anticipatory-governance-ai-higher-ed-2026, alrahmi-org-drivers-ai-adoption-he-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, genai-policies-higher-ed-computing, institutional-change-framework-ai, edtech-privacy-deferral-2026, students-at-stake-ai-deployment-risks-2026]
@@ -39,7 +43,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - Die Forschung findet wiederholt eine Lücke zwischen hochrangigem politischen Anspruch und der alltäglichen Umsetzung. Wo haben Sie erlebt, dass eine wohlmeinende KI-Politik das Klassenzimmer nicht erreicht hat, und warum ist sie Ihrer Ansicht nach gescheitert?
 - Administration muss [[pedagogy|pädagogische]] Chancen gegen Risiko, Gerechtigkeit und Ressourcen abwägen. Wenn Sie zwischen der Finanzierung einer neuen KI-Initiative und der Absicherung von Daten-Governance und Qualifizierung des Personals wählen müssten, wofür würden Sie sich entscheiden und warum?
 - Beschaffungsentscheidungen auf institutioneller Ebene können ermöglichen oder einschränken, was Lehrende und Studierende tatsächlich tun können. Welche Fragen möchten Sie beantwortet wissen, bevor Ihre Einrichtung einen Vertrag für eine KI-Edtech-Plattform unterzeichnet?
-- Einrichtungen übersetzen KI-Fähigkeiten in Rahmenwerke für akzeptable Nutzung und in Datenstandards. Wie gewichten Sie das Versprechen der Innovation gegen die Datenschutz- und Gerechtigkeitsfolgen der Daten, die diese Werkzeuge erheben?
+- Einrichtungen übersetzen KI-Fähigkeiten in Rahmenwerke für akzeptable Nutzung und in Datenstandards. Wie gewichten Sie das Versprechen der Innovation gegen die [[privacy|Datenschutz]]- und Gerechtigkeitsfolgen der Daten, die diese Werkzeuge erheben?
 - Entscheidungen der Administration über KI-Werkzeuge für das [[well-being|Wohlbefinden]] prägen unmittelbar das Erleben der Studierenden. Welche Belege möchten Sie sehen, bevor ein KI-Werkzeug eingeführt wird, das Studierende unterstützen — und nicht überwachen — soll?
 
 ## Einführung
@@ -54,13 +58,13 @@ Die Übernahme von KI in der Bildung ist nicht allein eine Entscheidung des Klas
 - **Eine Taxonomie aus zehn Domänen zur Ordnung des Stacks.** [[sposato-ai-educational-leadership-taxonomy-2025|Sposato (2025)]] verdichtete 314 Publikationen zu zehn Domänen — von administrativer Effizienz bis zu Governance und DEI — und gibt Leitenden damit ein gemeinsames Vokabular, um ein benanntes institutionelles Problem den Domänen zuzuordnen, die es adressieren.
 - **Leitungsstrukturen hinken der strategischen Absicht hinterher.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] fand, dass nur 7% der Einrichtungen höhere KI-Leitungsrollen geschaffen hatten, obwohl 49% KI als strategische Priorität behandelten; empowering und distributive Leitungsstile gingen mit höherem Engagement des Personals einher, und die Lücke zwischen Theorie und Umsetzung war dort am weitesten, wo Politik und Infrastruktur schwach sind.
 - **Wohlbefinden und Erleben der Studierenden:** [[ai-campus-wellbeing-tools|KI-Werkzeuge für das Wohlbefinden auf dem Campus]] untersuchen, wie Einrichtungen KI für die [[student-support-and-success|Unterstützung Studierender]] einsetzen, und verknüpfen Entscheidungen der Administration mit Ergebnissen zum [[student-experience|Erleben der Studierenden]].
-- **Governance und Regulierung:** Entscheidungen der Administration wirken mit [[educational-policy-ai|Bildungspolitik zur KI]], [[governance|KI-Governance]] und [[regulation|Regulierung]] zusammen — Einrichtungen übersetzen KI-Fähigkeiten in Rahmenwerke für akzeptable Nutzung, Prüfregeln und Standards der Daten-Governance (siehe [[genai-policies-higher-ed-computing|Analyse institutioneller GenAI-Politik]]).
+- **Governance und Regulierung:** Entscheidungen der Administration wirken mit [[educational-policy-ai|Bildungspolitik zur KI]], [[governance|KI-Governance]] und [[regulation|Regulierung]] zusammen — Einrichtungen übersetzen KI-Fähigkeiten in Rahmenwerke für akzeptable Nutzung, [[assessment|Assessment]]-Regeln und Standards der Daten-Governance (siehe [[genai-policies-higher-ed-computing|Analyse institutioneller GenAI-Politik]]).
 
 ## Verbindungen
 
 Die Perspektive der Administration verbindet sich mit [[educational-policy-ai|Bildungspolitik zur KI]] (Politikgestaltung), [[governance|KI-Governance]] und [[regulation|Regulierung]] (Governance), [[edtech-platform|Edtech-Plattformen]] (Beschaffung und Infrastruktur), [[learning-analytics|Learning Analytics]] (institutionelle Daten) und [[higher-ed|Hochschulbildung]]. Entscheidungen der Administration ermöglichen oder begrenzen die Arbeit zu [[educational-development|Lehr- und Curriculumsentwicklung]], [[teacher-role|Lehre]] und [[ai-literacy|KI-Kompetenz]], die an anderer Stelle der Wissensbasis behandelt wird.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Verwaltungsleitungen**
 
@@ -70,7 +74,7 @@ Die Perspektive der Administration verbindet sich mit [[educational-policy-ai|Bi
 - Erheben Sie die tatsächliche Nutzung statt der genehmigten Nutzung, denn beide weichen voneinander ab, und die nicht genehmigte Zahl ist diejenige, die das Risiko trägt, dem Sie bereits ausgesetzt sind.
 - Verabschieden Sie Richtlinien vor dem Rollout, solange noch Gestaltungsspielraum besteht. Ist die Nutzung erst weit verbreitet, wird aus Richtlinienpolitik ein Verhandeln mit einer Praxis, die sich bereits verfestigt hat.
 
-## Was das für die Praxis bedeutet
+## Verbreitete Fehlvorstellungen
 
 - **„Strategische Priorität impliziert strategische Kapazität.“** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] fand, dass nur **7 % der Hochschulen KI-Führungspositionen auf Leitungsebene geschaffen hatten**, obwohl **49 % KI als strategische Priorität behandelten**. Die Lücke ist nicht Gleichgültigkeit — sie besteht darin, dass die Absicht erklärt wurde, während die Struktur, die sie tragen würde, nicht finanziert wurde. Eine veröffentlichte KI-Strategie als Beleg für institutionelle Bereitschaft zu lesen, überzeichnet das, was tatsächlich vorhanden ist.
 - **„Adoptionszahlen messen Bereitschaft.“** Deklarierte Nutzung und governance-gesteuerte Nutzung sind unterschiedliche Größen, und die Evidenz trennt sie: Hochschulen berichten strategische Absicht bei etwa der Hälfte der Population und Führungskapazität bei weniger als einem Zehntel. Eine Umfrage, die zeigt, dass Mitarbeitende KI nutzen, sagt Ihnen, was Einzelne bereits ohne Erlaubnis getan haben, nicht, was die Institution unterstützen oder beaufsichtigen kann.
