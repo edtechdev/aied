@@ -15,7 +15,7 @@ import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
 import siteConfig from '../../config/siteConfig';
 import { conceptIndex } from '../../data/conceptIndex';
-import { faqIndex } from '../../data/faqIndex';
+import { faqCategories, faqIndex } from '../../data/faqIndex';
 import { strings } from '../../i18n';
 import { hasTranslation, localeHref, taxonomyHeading, translationMapFrom } from '../../i18n/config';
 import { unionRoutes, wholeTranslationMap } from '../../i18n/buildMaps';
@@ -82,22 +82,23 @@ export async function GET({ params }: APIContext) {
     };
   });
 
-  // FAQ groups use the same authored sections as /faq, with localized headings.
-  // Any FAQ the registry has not filed yet goes into a trailing section instead
-  // of disappearing from the sidebar.
+  // FAQ sidebar groups use the category registry. An entry belongs to its first
+  // category here so the sidebar keeps one link per FAQ, while the FAQ index's
+  // pills can filter on every tag the entry carries.
   const faqCopy = strings(locale).faq;
   const faqBySlug = new Map(faqItems.map((item) => [item.slug, item]));
-  const listed = new Set(faqIndex.flatMap((section) => section.items));
-  const faqSections = faqIndex
-    .map((section) => ({
-      anchor: sectionAnchor(section.heading),
-      label: faqCopy.sectionHeadings?.[section.heading] ?? section.heading,
-      items: section.items
-        .map((slug) => faqBySlug.get(slug))
+  const faqEntryBySlug = new Map(faqIndex.map((entry) => [entry.slug, entry]));
+  const faqSections = faqCategories
+    .map((category) => ({
+      anchor: sectionAnchor(category.heading ?? category.label),
+      label: faqCopy.sectionHeadings?.[category.legacyHeading] ?? category.label,
+      items: faqIndex
+        .filter((entry) => entry.categories[0] === category.key)
+        .map((entry) => faqBySlug.get(entry.slug))
         .filter((item): item is (typeof faqItems)[number] => !!item),
     }))
     .filter((section) => section.items.length > 0);
-  const unlistedFaqs = faqItems.filter((item) => !listed.has(item.slug));
+  const unlistedFaqs = faqItems.filter((item) => !faqEntryBySlug.has(item.slug));
   if (unlistedFaqs.length > 0) {
     const heading = 'More questions';
     faqSections.push({

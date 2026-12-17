@@ -132,7 +132,7 @@ def tokens(value):
 # values than English. Counting them here failed every locale that translated them, so the
 # maps are removed before the required-copy comparison and their keys are checked instead
 # against the registry that defines them.
-OPTIONAL_MAPS = ('sectionHeadings', 'sectionBlurbs')
+OPTIONAL_MAPS = ('sectionHeadings', 'sectionBlurbs', 'listUi')
 
 
 def strip_optional_maps(text):
@@ -187,12 +187,12 @@ def map_keys(text, name):
 
 
 def faq_index_headings():
-    """The English section headings from src/data/faqIndex.ts, the registry for these maps."""
+    """The legacy heading keys from src/data/faqIndex.ts, the registry for these maps."""
     path = f'{ROOT}/src/data/faqIndex.ts'
     if not os.path.exists(path):
         return None
-    return re.findall(r"^\s*heading: '([^']+)',",
-                      open(path, encoding='utf-8').read(), re.M)
+    return re.findall(r"legacyHeading:\s*'([^']+)'",
+                      open(path, encoding='utf-8').read())
 
 
 def main():

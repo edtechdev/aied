@@ -34,15 +34,13 @@ def pages() -> set[str]:
 
 
 def registered() -> list[str]:
-    """Every slug in the items arrays, in file order, duplicates kept."""
+    """Every FAQ slug in the `faqIndex` entries, in file order, duplicates kept."""
     if not os.path.exists(INDEX):
         return []
     text = open(INDEX, encoding='utf-8').read()
-    # Only the items arrays; headings and blurbs are prose and must not be scanned.
-    out: list[str] = []
-    for block in re.findall(r'items:\s*\[(.*?)\]', text, re.S):
-        out.extend(re.findall(r"'([a-z0-9-]+)'", block))
-    return out
+    match = re.search(r'export const faqIndex\b[^=]*=\s*\[(.*?)\n\];', text, re.S)
+    block = match.group(1) if match else ''
+    return re.findall(r"slug:\s*'([^']+)'", block)
 
 
 def main(argv: list[str]) -> int:
@@ -77,6 +75,7 @@ def main(argv: list[str]) -> int:
         for slug in slugs:
             print(f'    - {slug}')
     return 1
+
 
 
 if __name__ == '__main__':
