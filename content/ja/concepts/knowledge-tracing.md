@@ -3,7 +3,7 @@ title: 知識追跡
 created: "2026-10-10T22:38:04-04:00"
 updated: "2026-12-10T19:13:59-05:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium

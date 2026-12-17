@@ -2,7 +2,7 @@
 title: מידול הלומד והוראה אדפטיבית
 created: "2026-10-12T19:30:00-04:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-diagnosing-student-misconceptions, ai-tutor-memory, developing-ai-tutor]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling

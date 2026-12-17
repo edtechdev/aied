@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষাতাত্ত্বিক ও মনস্তাত্ত্বিক নিরাপত্তা"
 created: "2026-08-09T10:44:35-04:00"
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 type: concept
 foundations: [cognitive-offloading]
 technology: [llm, rag]

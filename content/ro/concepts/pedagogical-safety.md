@@ -5,7 +5,7 @@ updated: "2026-12-05T12:00:00-05:00"
 translation_of: "concepts/pedagogical-safety"
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 type: concept
 foundations: [cognitive-offloading]
 technology: [llm, rag]

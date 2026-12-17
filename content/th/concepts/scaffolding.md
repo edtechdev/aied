@@ -1,7 +1,7 @@
 ---
 connected_resources: [onmicro-ai]
 title: การเสริมต่อการเรียนรู้ (Scaffolding)
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

@@ -1,6 +1,6 @@
 ---
 title: ความเที่ยงตรงของการประเมิน (Assessment Validity)
-connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
+connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept

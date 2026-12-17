@@ -8,7 +8,7 @@ pedagogy: [metacognition, sociocultural-learning, socratic-method]
 technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 translation_of: concepts/scaffolding
 source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."

@@ -6,7 +6,7 @@ foundations: [ai-education]
 pedagogy: [scaffolding]
 technology: [adaptive-learning, generative-ai, human-in-the-loop-ai, learning-analytics, llm, personalized-learning]
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, formative-assessment]
-connected_faqs: [ai-feedback-at-scale]
+connected_faqs: [ai-feedback-at-scale, ai-diagnosing-student-misconceptions, developing-ai-tutor]
 connected_resources: [snorkl, ai-infused-assignment-playbook, embed-my-lesson]
 confidence: high
 translation_of: concepts/formative-assessment

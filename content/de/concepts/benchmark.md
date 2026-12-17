@@ -5,7 +5,7 @@ updated: "2026-11-29T12:54:10-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
-connected_faqs: [reporting-interpreting-aied-research, checking-whether-educational-ai-works]
+connected_faqs: [reporting-interpreting-aied-research, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models, making-simulated-students-behave-like-learners]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]

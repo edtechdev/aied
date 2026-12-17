@@ -2,7 +2,7 @@
 title: "Seguridad pedagógica y psicológica"
 created: "2026-09-28T20:10:35-04:00"
 updated: "2026-12-17T04:24:11-05:00"
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 type: concept
 foundations: [cognitive-offloading]
 technology: [llm, rag]

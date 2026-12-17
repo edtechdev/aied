@@ -3,7 +3,7 @@ title: "Theo dõi tri thức (Knowledge Tracing)"
 created: "2026-11-30T10:16:17-05:00"
 updated: "2026-12-10T22:57:49-05:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium

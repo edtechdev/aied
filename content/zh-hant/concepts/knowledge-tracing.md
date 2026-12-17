@@ -7,7 +7,7 @@ source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium

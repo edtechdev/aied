@@ -9,7 +9,7 @@ foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm]
 assessment: [formative-assessment]
-connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai]
+connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 audience: [learners]
 level: [k 12, higher ed]
 confidence: high

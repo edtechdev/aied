@@ -2,13 +2,13 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T11:19:28-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm]
 assessment: [formative-assessment]
-connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai]
+connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 audience: [learners]
 level: [k 12, higher ed]
 confidence: high
@@ -31,6 +31,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 

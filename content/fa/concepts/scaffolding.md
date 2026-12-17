@@ -6,7 +6,7 @@ translation_of: "concepts/scaffolding"
 source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 connected_resources: [onmicro-ai]
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

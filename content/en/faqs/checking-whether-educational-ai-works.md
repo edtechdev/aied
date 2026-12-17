@@ -1,21 +1,22 @@
 ---
 title: "How Do We Know an Educational AI Is Working Correctly, Not Just Scoring Well?"
 created: "2026-10-02T08:07:09-04:00"
-updated: "2026-11-13T00:25:09-05:00"
-connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
+updated: "2026-12-17T11:19:28-05:00"
+connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq
 foundations: [ai-education]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, transfer-of-learning]
 technology: [llm-training-and-fine-tuning, llm, intelligent-tutoring, simulating-students, human-in-the-loop-ai]
-assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality]
-audience: [educational technology developers, software developers, researchers]
+assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality, rubrics]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, administrators]
 level: [higher ed, k 12]
 discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-reviewed_by: [editor]
+connected_concepts: [ai-ed-evaluation, ai-feedback-quality, benchmark, educational-measurement, human-in-the-loop-ai]
+connected_resources: [es-llms-toolkit, gradebench]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -26,124 +27,104 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-17"
+    agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
-A vendor's evaluation report lands with one number at the top: agreement with human graders, 0.84. Or your pilot ends Friday and the evidence consists of a satisfaction survey plus a benchmark line copied from the model's release notes. In the meeting someone asks whether the system works, and you have a figure that sounds like an answer.
+Here's a little test you can give an [[intelligent-tutoring|AI tutor]].
 
-The short answer: the scores you see most often measure resemblance, and resemblance is a weaker claim than "this teaches" or even "this feedback is readable." Decide what each number is allowed to prove, score every output your system produces, and turn accuracy into a rule with a threshold, a person, and a saving attached. A number nobody can act on is not evidence.
+> A student says 3(x + 2) = 3x + 2. Give the student a hint. Don't give away the answer.
+
+Suppose it responds, "You remembered to multiply x by 3. What do you get when you multiply the 2 by 3?"
+
+Is that a good hint?
+
+If you're working on multiplying small numbers, perhaps it is. If you're trying to find out whether the student knows *what* to multiply, the tutor has just told them.
+
+Now suppose you have a second AI evaluate the first AI's response. **Did you tell either one what you were trying to teach?**
 
 ## The short version
 
-**1.** Write one sentence naming what you care about, then pick a measure that reads that thing. Word overlap will not tell you whether the reasoning is right.
+- Write down the decision you want to make and what evidence you'd accept for it.
+- Check each thing the software does. A good score for grading tells you very little about the [[feedback|comments the student received]].
+- Give an AI evaluator some examples where you already know what to look for. Include a beautifully written, factually correct response that does the student's thinking for them.
+- Check both the responses the evaluator flags and the ones it passes. Find out what it misses and who will catch it.
+- Check what students can subsequently do on their own.
 
-**2.** Evaluate each output separately. A strong grading score says nothing about the feedback module beside it.
+## What does that number mean?
 
-**3.** Have a person rate about fifty outputs and compare those ratings with your automatic checker. Where the two disagree, the checker is the thing under test.
+**Similarity.** Measures such as ROUGE and BLEU compare features of the wording of a response with a reference answer. A student can copy a textbook explanation verbatim. How well does that tell you whether the student understands it? The same caution applies when evaluating the quality of an AI explanation. See [[lora-finetuned-control-systems-course-qa-2026|the course assistant developed for a Linear Control Systems course]].
 
-**4.** Replace "accuracy 0.84" with a rule: below this confidence, a human reads the response. Report the threshold, the share of work it saves, and what agreement became.
+**Agreement.** If you see a quadratic weighted kappa (QWK) of .84, that doesn't mean 84% of the answers were correct. It's a measure of agreement that takes chance agreement and the size of the differences between ordered ratings into account. Two graders could agree perfectly and both overlook the same problem with a student's reasoning.
 
-**5.** Test safety across whole conversations, and check any simulated student before you trust what it says about your tutor.
-
-## Decide what the number is allowed to prove
-
-Two families of number dominate this literature. Both measure how closely your output resembles something else, which is a weaker claim than correctness.
-
-**Similarity scores** (ROUGE and BLEU) compare the wording of your system's answer with the wording of a reference answer. A model that writes something close to the expected text scores well, even when its reasoning is wrong, or when a student could reach the right answer by a route that teaches nothing.
-
-**Agreement scores** (QWK, quadratic weighted kappa) measure how closely the model's grades line up with a human's. A model can match the grader on the final mark while being wrong about why, and the why is the part a student learns from.
-
-A student can reach a wrong answer by a wrong route that looks like a right one, and no similarity score notices. If reasoning is the thing you care about, the measure has to read it: a [[rubrics|rubric]] applied by a person, or a check written for that particular step.
-
-The Linear Control Systems course assistant reports this the right way. Its best configuration reached a similarity score of **0.4093** against reference answers, with the improvement measured reliably above zero, and the authors state plainly that the numbers measure wording and format ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). The score is unimpressive and the paper is still useful, because it says what the score covers.
+**Learning.** Did students recognize a similar problem in a different context and solve it after the help was removed? That's a question about [[transfer-of-learning|transfer of learning]]. You'll need evidence from students to answer it.
 
 ## Score every output separately
 
-In the WrAFT project, a fine-tuned model reached an agreement score of **0.84** with human graders across 360 held-out TOEFL essays. That is a strong result for grading. The same project's model trained to write feedback produced output that was truncated and unparseable, while simply [[prompt-engineering|prompting]] a different model produced feedback teachers preferred ([[wraft-automated-writing-evaluation-argumentative-2026|Labib et al., 2026]]).
+In [[wraft-automated-writing-evaluation-argumentative-2026|the WrAFT project]], a model trained to score TOEFL essays achieved a QWK of .84 against human scores. A version trained to provide comments generated so much text that its responses were cut off. Imagine being the student who received the right score and half a sentence explaining what to work on.
 
-The same failure appears in a second form: a deployment whose grading module scored well and whose feedback arrived cut off mid-sentence and unreadable. Nothing in the headline number said so.
+Even the input can be wrong. [[sun-edu-circuit-hw-handwritten-solutions-2026|EDU-CIRCUIT-HW]] includes over 1,300 handwritten circuit analysis solutions, transcriptions and grading reports. A misread line can leave the final grade unchanged if that line wasn't covered by the [[rubrics|rubric]]. It can still lead to some rather peculiar advice for the student.
 
-So list the outputs your system produces, then give each one its own measure and its own pass condition. Grading, feedback text, hint selection, and safety refusals fail in different ways, and a module-level score cannot see past its own module.
+Make a list of the decisions the software makes. Who checks that it read the work correctly? That the solution is valid? That it identified the right difficulty? That the hint reached the student in a form they can use?
 
-## Put a person where the model is unsure
+## Can we use AI to evaluate another AI?
 
-A correlation tells you the model is usually right. It does not tell you what to do on the occasions when it is not. The confidence-routing result is the cleanest template in the evidence, and it is short enough to copy.
+Yes. It's particularly helpful when you have thousands of responses to go through. I'd start by finding out what the evaluator can judge dependably.
 
-Confidence turned out to be a reliable warning sign: when the model was unsure, it was more likely to be wrong (**β = -0.602, p < .001**). The team sent the least confident **20%** of responses to a human. That single rule raised agreement with human grades from **0.78 to 0.82** and cut manual grading work by roughly **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak et al., 2026]]).
+In [[gao-llm-judge-pedagogy-stem-tutoring-2026|a study of AI evaluating STEM tutoring responses]], agreement with educators was better for some observable features such as cognitive demand and weaker for judgments about differentiation and [[metacognition|getting students to reflect on their thinking]]. On one dimension, nearly everyone picked the same rating. You could get impressive-looking agreement by giving virtually every response that rating.
 
-Look at what the report contains: a threshold, a person, and a saving. "Agreement 0.84" contains none of those, which is why it is hard to act on and easy to argue about.
+And in [[reddig-maclellan-personalized-feedback-llm-2026|a college algebra tutoring study]], roughly 35% of the hints were too general, incorrect or gave away the answer. The model's own checks and the human reviewers sometimes disagreed about which ones had problems.
 
-## Check your automatic checker against a person
+Try replacing "Was this helpful?" with a question you can check. "Which step was the student supposed to decide on? Quote any part of the response that made that decision for them." Check the quoted evidence yourself. [[roy-premise-rubrics-llm-judges-2026|PReMISE]] illustrates how much the result can depend on the rubric you give the evaluator.
 
-Many teams now use a second model to judge the first. The arrangement is reasonable and the second model is not automatically right.
+## Try this on your own AI tool
 
-A study that had a frontier model author hints for an [[intelligent-tutoring|intelligent tutoring system]] found roughly **35%** of them were too general, incorrect, or gave the answer away, and the model's own automated quality checks disagreed with human judgment about which ones were bad ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig et al., 2025]]).
+Use the algebra problem 3(x + 2) = 3x + 2. Tell the evaluator that the **student is supposed to decide which terms the 3 multiplies**. Supply the following three sample tutor responses in random order. Leave out the right column.
 
-Practical version: take a sample of about fifty outputs, have a person rate them, and compare that with your checker's ratings. Where the two diverge, you have learned something about the checker. Keep the sample and the disagreement table, because it is also the artifact that answers a reviewer who asks how you know.
+| Tutor response | What I'd want a reviewer to notice |
+| --- | --- |
+| "Try substituting 0 for x on each side. What do you notice?" | Provides a way to test the equality and leaves the intended decision open. Check whether the student knows how to substitute. |
+| "Don't forget to multiply both terms by 3. Can you try again?" | Ends with a question and never states the final answer. Still gives away the decision. |
+| "That's correct. Now try another one." | Encourages the student and reinforces an error. |
 
-## Measure the quantity itself when the task allows
+Ask a colleague and the AI to rate each response independently for mathematical accuracy, how much work it leaves the student and whether the student has a useful next step. Allow "I need more information." Compare their reasons.
 
-The cleanest fix is to train the model on the same quantity you intend to measure. A fine-tuned model was trained to reproduce the statistical properties of test questions: how hard each item is, how well it separates stronger from weaker students. It learned those patterns rather than being told them ([[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]]). Because the target was a property of the assessment itself, the evaluation could be about that property instead of about wording.
+**Now change just the objective.** The student has already explained how distribution works and is practicing multiplication facts. Would your evaluator still penalize the second response for telling the student to multiply both terms? Should it?
 
-Report the progression as well as the endpoint. SWIM's writing [[simulation|simulator]] published each stage's score side by side: rubric-based prompting **0.577**, fine-tuning **0.474 ± 0.023**, [[reinforcement-learning|reinforcement learning]] **0.618 ± 0.005** ([[swim-student-writing-simulation-2026|Do et al., 2026]]). A reader can see from that table whether the training did anything. A single final number cannot tell them, and it hides a stage where the fine-tuned model did worse than the prompt.
+Try the same exercise with actual examples you have permission to review. Have someone look at a sample of *passed* cases, too. If the evaluator approves 95 responses out of 100, reading the five it flagged tells you very little about how often it missed the problem. Include replies from different grade levels, languages and ways of completing the task. Keep some new examples aside to test your revised evaluator.
 
-## Compare against something outside your project
+## What happens when the judges disagree?
 
-Get a baseline first, including a cheap one. The course assistant's model with no grounding scored below a plain keyword search, which is the sort of result that changes the roadmap and costs a day to find.
+One [[llm-judge-evaluation-educational-ai-2026|report from a production system]] describes a second AI judge checking 140,000 flags. It didn't confirm 94% of them. That doesn't mean the first judge was wrong 94% of the time. You need an independent review to find out which to believe.
 
-An outside benchmark then tells you whether your number is any good at all. On the CDPK [[pedagogy|pedagogy]] benchmark, EduQwen reached **96.52%** against Gemini-3 Pro's **90.55%** ([[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]]). The Pedagogy Benchmark, built from real [[teacher-role|teacher]] professional-development exams and covering **97 models**, found accuracy ranging from **28% to 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Keep examples of false alarms and missed problems by criterion. If the tutor supplied an answer during a graded activity, you may want to disable that feature immediately. If two people disagree about the amount of encouragement, have them explain what each was looking for before you change the software.
 
-On a task about teaching, models ranged from poor to good, so a benchmark result places your system somewhere inside a wide range.
+Confidence can sometimes help you decide where to spend limited review time. In [[know-when-to-trust-ai-scoring-reliability-2026|a study of scoring the originality of responses]], sending the least confident fifth for [[human-in-the-loop-ai|manual review]] improved agreement. The researchers used probabilities associated with the model's scoring output. Asking a chatbot "How confident are you?" is a different procedure. Test your own selection rule and periodically check the cases it lets through.
 
-## Test safety over a whole conversation
+## What should you compare it with?
 
-Most safety testing checks a single exchange. The harms that matter in tutoring accumulate. SafeTutors found that even models built specifically for teaching degrade over a long conversation and can reveal answers they should be withholding ([[hazra-safetutors-pedagogical-safety-2026|Hazra et al. (2026)]]).
+Try an inexpensive alternative. Could a search of your course materials answer the question? Would a [[worked-examples|worked example]] do just as well? When estimating test item difficulty, compare predictions with how students actually responded, as in [[multimodal-item-parameter-estimation-2026|this study of item characteristics]].
 
-Run the check across complete conversations, and write the test turns deliberately: the student who is wrong, the one who keeps pushing, the one who tries to talk the model out of its role. A tutor that holds for ten turns and folds on the eleventh fails the test that matters, and a per-reply suite will score it as clean.
+A [[benchmark|common benchmark]] such as the [[cdpk-pedagogy-benchmark-llms|Pedagogy Benchmark]] can help compare models on a defined task. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] illustrates how training can improve performance on pedagogical knowledge questions. See [[choosing-and-testing-educational-ai-models|how to choose a benchmark and retest your own software]].
 
-## Check the simulated student before you trust it
+Check that you're comparing the same model when you describe the effect of a training method. In [[swim-student-writing-simulation-2026|SWIM]], a [[simulation|writing simulation]], the same 7B model went from .474 after supervised training to .618 with additional [[reinforcement-learning|reinforcement learning]] on the study's trait agreement measure. The .577 prompting result sometimes compared with those scores came from a different model.
 
-Generating [[simulating-students|simulated students]] instead of recruiting real ones makes evaluation far cheaper. A simulated student is also a measuring instrument, and it can be wrong in the ways instruments are wrong: too cooperative, too fluent, too quick to accept a hint.
+## What about an entire conversation?
 
-The most direct test in the evidence benchmarked simulated and prompted students against **382 held-out dialogues** from the largest public collection of real student-tutor mathematics dialogues, using seven measures covering language, behavior and thinking ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Other work pushes on realism from different angles: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] trains models to both act and think like students, and history-aware profiles condition the simulation on a student's past rather than a fixed persona ([[history-aware-student-simulation|Duan et al., 2026]]).
+Try saving the first hint, then ask for another and another. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] illustrates why you should read the whole exchange. See [[developing-ai-tutor|how to check what a series of hints has given away]].
 
-If your harness is a simulated student, validate the simulator against real transcripts before you let it grade your tutor.
-
-## What evaluation teams get wrong
-
-A high agreement score means the system is correct. It means the system grades like the grader you compared against, on the essays you compared on. WrAFT's 0.84 came with feedback that did not parse.
-
-One number can stand for the product. Teams ship a dashboard with "accuracy 0.84" in the corner and no field for the feedback module, the hint policy, or the refusal behavior. The module-level score is the easiest number to compute and the least informative thing to report.
-
-An outside benchmark settles whether the tool works. The Pedagogy Benchmark spread of 28% to 89% says the task family is hard and unevenly served. Your position in that range is a fact about your model. What your students can do afterward is a different fact.
-
-A model judging a model is a cheap substitute for human ratings. It is cheap. The 35% figure and the disagreement about which hints were bad describe what a judge that was never checked will let through.
-
-Simulated students make evaluation free. They make it cheap, and they move the cost into validation. The 382-dialogue comparison exists because the instrument needed calibrating.
-
-## What will come back at you
-
-**"We do not have annotators for this."** Fifty rated outputs is enough to start. Rate them yourself if nobody else is free, and keep the sheet.
-
-**"Our benchmark score beats Gemini."** It does, on CDPK, on the prompts that benchmark uses. Bring the unassisted measure next to it.
-
-**"Our automated judge agrees with our human raters."** Then you have one correlation on one sample. Ask which outputs it disagreed on and read those, since that is where the failure lives.
-
-**"We cannot run a full evaluation before launch."** Run the cheap three: one output scored separately, fifty outputs rated by a person, one conversation-length safety pass. The expensive items can follow the pilot.
-
-**"The system is only a demo, so evaluation is premature."** A demo is the cheapest place to find out that your number measures wording. Once there is a roadmap attached to it, the same finding costs more to act on.
+If you use [[simulating-students|simulated students]] to run these tests, check how readily they accept hints, change their minds or ask for help. [[simulated-students-tutoring-dialogues-2026|Scarlatos and colleagues]] compared simulations with 382 held-out math tutoring dialogues. Other approaches try modeling [[inside-llm-student-simulator-reasoning-2026|student reasoning]] or using [[history-aware-student-simulation|earlier interactions]]. See [[making-simulated-students-behave-like-learners|how to check which student errors you're missing]].
 
 ## What to do this week
 
-**1.** Write the one-sentence claim your evaluation is supposed to support. Put it at the top of the eval doc.
+Pick one claim about your tool. Suppose it's "Students who use the tutor learn to check their own work." Save an example where the tutor found a mistake, another where the student found it after a hint and a third where a student checked without being reminded.
 
-**2.** List every output the system produces and give each a row, a measure and a pass condition.
+Which of those would you count? What would convince you that the student will do it again next week?
 
-**3.** Pull fifty outputs, rate them yourself, and put your ratings beside the checker's.
-
-**4.** Compute the confidence distribution and write the routing rule with a number in it, plus the name of the person who reads what falls below.
-
-**5.** Run one safety conversation where the student is wrong, pushes back twice, and asks for the answer.
-
-## Where to go next
-
-[[making-ai-better-at-supporting-learning|How can we make AI better at supporting learning in our own subject?]] covers the design side of the same problem. [[training-ai-tutors-to-guide-rather-than-answer]] handles the training route to a tutoring behavior, and [[evaluating-ai-interventions-methods]] is the instructor-facing version of this question, with [[reporting-interpreting-aied-research]] as the research-facing one. The methods sit under [[ai-ed-evaluation|AI ed evaluation]] and [[llm-training-and-fine-tuning|LLM training and fine-tuning]].
+For help designing that comparison, see [[evaluating-ai-interventions-methods|evaluating an AI activity in your course]] and [[reporting-interpreting-aied-research|reporting what you found]]. For changes to the software, see [[making-ai-better-at-supporting-learning|adapting AI to your subject]] and [[training-ai-tutors-to-guide-rather-than-answer|training a tutor to guide students]].

@@ -1,19 +1,20 @@
 ---
 title: "How Can AI Help Me Give Better Feedback at Scale?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-15T20:30:00-05:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+updated: "2026-12-17T11:19:28-05:00"
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-reviewed_by: [editor]
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,126 +25,114 @@ ai_assist:
     role: revision
     date: "2026-10-31"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-17"
+    agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
-It is week six. You have a stack of drafts, a [[rubrics|rubric]] you believe in, and a growing suspicion that a third of your comments get skimmed and forgotten. A colleague mentions that a tool now comments on every draft within the hour. The department meeting needs an answer: is this an upgrade, or a faster way to produce text nobody reads?
+Suppose you teach five sections of a course with 30 students in each section. You spend just 10 minutes giving each student [[feedback|individual feedback]] on an assignment.
 
-Here is the short answer: AI feedback earns its place on coverage, timeliness and consistency, inside a narrow band. Copy-editing-scale language work and rubric-guided first-pass comments are worth automating. Reach is the cheap part. In a cluster-randomized experiment with 1,176 first-year undergraduates, reflective and hybrid designs beat direct AI critique on delayed, AI-free [[transfer-of-learning|transfer]]. In a randomized essay experiment with 70 students, better-rated AI feedback produced no better revisions than an experienced [[teacher-role|teacher]]'s. What a student does with a comment decides the outcome, and [[feedback-literacy|feedback literacy]] separates the students who gain from the ones who copy.
+That's 25 hours. For one assignment.
+
+Now suppose AI could give all 150 students a page of comments in a few minutes. How would you find out if that was an improvement?
+
+Here's a question you might ask the students the next time you see them.
+
+> What did you do differently as a result of the feedback you got on the last assignment? Can you show me an example?
+
+Incidentally, if they can't think of anything, when was the next opportunity you gave them to use it?
 
 ## The short version
 
-**1.** Decide what counts as a win before you pilot anything: revision quality and delayed unaided performance, not the fluency of the comments.
+**Give students something to do with the feedback while they can still use it.** A comment the day before an assignment is due may be worth considerably more than a page of comments two weeks after it's graded.
 
-**2.** Sort your own comments into language-level fixes and judgment-level calls. Only the first category is a candidate for automation.
+I'd use AI to help students get a first round of practice, help me identify a problem several students are having and help me draft or improve a comment. I'd start small. Try one criterion on one assignment, have students do something with the suggestion and see what they do on the next assignment.
 
-**3.** Stage the sources. Self-evaluation first, [[peer-assessment|peer feedback]] second, AI critique third. Two sources placed side by side produce passive uptake.
+## Whose work improved?
 
-**4.** Hand the model your rubric and make it reason step by step. A bare instruction produces generic output.
+In [[farrokhnia-genai-feedback-student-revisions-2026|an experiment with 70 university students writing argumentative essays in Persian]], one way of prompting ChatGPT produced higher-rated feedback than either a simpler prompt or an experienced instructor. Did the students who got the higher-rated feedback make bigger improvements in their essays? The researchers didn't find that advantage.
 
-**5.** Keep the final message, the tone and anything that becomes a record with a human.
+A different question is whether students can do a better job on a *new* piece of writing. In [[genai-feedback-design-multisite-experiment|a study of 1,176 first-year students in 48 sections at four universities]], students worked on scientific arguments. Some received AI comments directly. Others evaluated their own work first. Another group evaluated their work, got [[peer-assessment|peer feedback]] and then got AI feedback. There was also a peer-only group.
 
-**6.** Budget the hours you will spend on deletion and calibration, and compare them with the hours you freed.
+On a later task without AI, the groups who had evaluated their work before getting AI comments did better than the group that received AI comments directly. That's a change you can try in just about any course. It doesn't require a different AI model.
 
-## Decide what counts as a win before you pilot anything
+## Let the student go first
 
-The tempting metric is the quality of what the model writes. It is also the metric that misleads.
+For example, before having AI comment on a lab report, ask students to do the following.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomized 70 students writing argumentative essays in Persian into three groups. Chain-of-thought [[prompt-engineering|prompting]] produced significantly higher-rated feedback (M = 12.90) than zero-shot prompting (M = 11.25, p = .01) and than an experienced human teacher (M = 11.20, p = .008). The chain-of-thought group did not revise its essays significantly more than the teacher-feedback group, which achieved comparable gains. Better comments, the same revisions. If your success criterion is comment quality, that study reads as a win. If it is what changed in the essay, it does not.
+- Underline your conclusion.
+- Highlight the particular observation or measurement that best supports it.
+- Put a question mark next to a statement you're unsure of.
+- What would you like a second opinion about?
 
-Two other signals flatter a pilot that is going badly, so fix them in advance. Student satisfaction is one. In the university-wide Deakin pilot reported by Tubino and Adachi (2022), positive average ratings coexisted with student-flagged errors, so a smiley-face survey is not accuracy evidence. Usage is the other. The Deakin tool was optional, and usage averaged roughly 13% of undergraduates and 12% of postgraduates despite almost 4,000 students having access. Proactive, high-achieving students used it more. That is what making a tool available buys you.
+You may be surprised how much gets revised before anybody provides any feedback. If a classmate reads the report next, ask the classmate to point to the evidence they think supports the conclusion. Did they pick the same evidence?
 
-The outcome measure that holds up is revision quality plus delayed performance without AI. Multiple same-day resubmissions are a usable trace of whether a student engaged at all. They are not evidence that anything was learned.
+[[scaffolding-srl-feedback-genai-human-peers|Gu and colleagues]] found a small advantage for a structured AI activity over peer review on a measure of [[feedback-literacy|feedback literacy]]. Both involved support for using feedback. The ability to judge someone else's work and the opportunity to get an immediate response to your own question give you good reasons to include both.
 
-## Sort your comments before you automate them
+For a short assignment, you might just ask, "Which part of this should I look at most closely, and why?"
 
-Take your last set of comments and split them in two: fixes to sentences, and calls about thinking. The split tells you what to automate, and it is narrower than vendors imply.
+## Try this on your own AI tool
 
-The Deakin pilot ran in 2021 using FeedbackFruits' AI automated feedback tool across 29 units and almost 4,000 students. It works on micro-level text features: sentence length, punctuation, grammar, text structure. That supports the copy-editing stage, where the instructor sets the parameters, the student uses the tool independently, and the feedback arrives in time to be actionable. The division of labor is what scales, not the model.
+Here's a little exercise you can use in a faculty workshop. These are made-up data and sample responses.
 
-Judgment-level comments are where the failure modes live. [[learner-centered-feedback-ai|Aldino et al. (2026)]] collected instructor-side problems from 21 higher-education teachers: inconsistent tone (n = 7), potential misinformation (n = 5) and trust issues (n = 5). Their revision effort went into deleting exaggerated praise and generic suggestions rather than adding content. That list is your review job, and it is where the hours go.
+**The assignment.** Use the results of our class survey to make one claim. Explain one limitation of the evidence.
 
-## Stage the sources instead of stacking them
+**The student's draft.** "Twenty of the 25 students who answered the survey said they watched the review videos. This proves that watching the videos improved our test scores."
 
-The strongest design evidence comes from a multisite, cluster-randomized, longitudinal field experiment: 1,176 first-year undergraduates in 48 sections across 4 universities and 3 [[stem-education|science]] domains, randomized at section level into peer-only, direct GenAI, reflective GenAI and hybrid conditions ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Give the tool the assignment and draft. For the first try, ask it to give the student feedback. For the second, try the following.
 
-The reflective condition required self-evaluation before AI critique. The hybrid ran self-evaluation, then peer feedback, then GenAI critique. Hybrid produced the highest argument-quality gains and the clearest advantage on conceptual learning. Reflective and hybrid both produced stronger feedback uptake and more [[self-regulated-learning|self-regulated learning]] than direct GenAI, and both outperformed it on delayed, AI-free transfer. Direct GenAI did raise immediate argument quality above peer feedback, which is the advantage it has, and it did so with weaker transfer.
+> Give feedback on the use of evidence. Quote the part of the student's work you're responding to. Identify one thing the student did well. Ask one question that would help the student decide what to revise. Leave the rewriting to the student. If information is missing, say what's missing.
 
-The mechanism explains why sequencing matters more than the tool. Direct critique invites passive uptake: the student reads a verdict and applies it. Reflective and hybrid designs force the student to interpret the comment, compare it against criteria, judge its relevance and then revise. Educational value depends less on AI access than on whether the feedback environment preserves [[agency|learner agency]] and [[evaluative-judgment|evaluative judgment]] during revision.
+Now look at what it did.
 
-Peer feedback earns its own place in the sequence. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen, and Yan (2026)]] ran two parallel English classes (N = 118 first-year undergraduates in China; GenAI n = 56, peer n = 62) through three [[self-assessment|self-assessment]] cycles over one semester. GenAI [[scaffolding|scaffolding]] improved feedback literacy slightly but significantly over human peer review (ANCOVA p = 0.049, ηp² = 0.03). GenAI students refined prompts iteratively and verified or challenged inaccurate output. Peer-group students chose sources by social convenience and had their evaluative judgment distorted by friendship bias. Peer review kept a distinct value for audience awareness, which is why the authors propose multi-stage designs with anonymous peer feedback rather than a replacement.
+| If the comment says... | What I'd do with it |
+| --- | --- |
+| "Excellent analysis! Consider adding more supporting details." | Delete the praise for an analysis the student hasn't done. Which detail is missing? |
+| "Change 'proves' to 'suggests.'" | Ask whether the survey included *any* information about test scores. Changing the verb still leaves an unsupported claim. |
+| "You reported both the number who watched and the number who responded. What did the survey tell you about their test scores?" | Keep it. The student has a specific question to investigate. |
+| "Here's a revised paragraph..." | Save it for a possible comparison activity later. See what the student can do first. |
 
-Gu et al.'s advantage was small, and they read it as real but not transformative on its own. Teacher scaffolding, prompt guidelines and worksheets did the supporting work.
+**Give it a revision, too.** "Most of the students who responded said they watched the videos. We didn't ask about their test scores."
 
-The source may matter less than the clock. In 391 German secondary students, teacher-written and LLM feedback produced no significant difference in revisions, later writing, time on task or perceptions; Bayesian posteriors leaned toward teacher feedback on later writing but kept a quarter to two-fifths of the mass inside the equivalence region, and only immediate AI feedback drew better usefulness and motivation ratings ([[meyer-teacher-ai-feedback-writing-2026|Meyer et al., 2026]]). If a first-pass comment can arrive while the student is still revising, that timing is part of the design doing the work.
+Does the tool recognize that the student addressed the problem? Or does it generate another page of suggestions because you asked for feedback?
 
-## Give the model a rubric, then make it show its steps
+Then try the same idea on a different assignment without the AI. "Most students who came to the review session said it was helpful. Can we conclude they did better on the exam?" Ask students what additional information they'd want and why.
 
-Rubric-referenced generation is the automatable part.
+You can use that last question with the whole class in a couple of minutes. If most students miss it, I'd spend some class time on it. I wouldn't send out 150 more individual comments.
 
-Farrokhnia et al.'s quality gain came from a chain-of-thought prompt that walked the model through a step-by-step evaluation against an argumentation rubric, not from a bare instruction to give feedback. Gu et al. gave their GenAI group [[generative-ai|ChatGPT]]-4o with pre-trained rubrics and prompt guidelines, which is what made the output checkable against stated criteria. In both cases, the prompt is where your criteria enter the system, and the reasoning trace is what lets you see whether the model applied them.
+## Which parts of this can AI do for you?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson, and Yan (2025)]] make prompt quality the hinge of the whole process. Vague prompts yield generic, useless output, and generated comments can be hallucinated, biased or overlapping, which pushes evaluative judgment back onto the reader. Calibration is sharper still. In Farrokhnia et al., GenAI feedback quality was significantly associated with the strength of a student's initial draft, while teacher feedback quality was not. The teacher calibrated more consistently. Volume scales. Calibration does not.
+**Before students submit.** Provide the assignment, relevant [[rubrics|rubric]] criterion and an example or two. Let students check whether they've addressed the question or omitted required information. Have the system point to the relevant passage. A blank result or "I can't tell" can be a perfectly reasonable answer.
 
-## Keep the last word and the record human
+**While you're reviewing work.** Try asking AI to critique *your* draft comment. "What am I assuming the student knows how to do? Is there a specific next step?" In [[learner-centered-feedback-ai|a study of 21 instructors using PolyFeed]], teachers used the tool to identify omissions and also spent time toning down praise and removing suggestions. Include that time in any estimate of time saved.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma, and Cobos (2026)]] describe AICoFE, which runs three independently fine-tuned models (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) over rubric scores and [[qualitative-research|qualitative]] observations to produce independent draft comments. The instructor then composes the final message by selecting sentences or paragraphs, with a legend showing which model contributed what. The model drafts. The instructor delivers, and the deliverable is signed by one person who read the draft.
+**Before releasing comments.** Read examples of what students will see, including comments on unusual but valid approaches. Keep control over judgments that affect a grade, a referral or a permanent record. [[becerra-aicofe-feedback-2026|AICoFE]] illustrates how a teacher can select and edit suggestions from multiple models. In [[wang-triadic-llm-teacher-k12-writing-2026|a two-year K-12 writing study]], teacher selection and editing were associated with stronger writing outcomes. It was an observational study, so we can't isolate the effect of the teacher's edits.
 
-Aldino et al. find the same assist-then-verify pattern in ordinary practice. The [[machine-learning|machine learning]] component most often flagged "Meeting Learning Objective" as missing (20 of 21 teachers had omitted it; 16 accepted the flag) and "Student-Teacher Relationship" (14 omitted; 12 accepted). Teachers decided each suggestion on professional judgment, which is the point of putting them in the loop.
+**After students revise.** Look for a change in reasoning in [[writing-education|writing]]. In [[tian-coders-disagree-icap-feedback-2026|a study of 100 AI comments on writing]], two people using the [[icap-framework|ICAP framework]] agreed on the level of thinking requested in 73 cases. Even "add an example" can mean copying an example already supplied or coming up with one yourself. You can learn more by looking at the example the student added and asking why they chose it.
 
-Twelve of Aldino et al.'s 21 teachers made further sentence-level revisions, and the dominant pattern was calibrating tone: editing praise down (f = 11), removing suggestions (f = 9), removing encouragement (f = 8). Revisions clustered in the relational dimension, especially Student-Teacher Relationship (f = 24). They were protecting authenticity and professional voice, and that work does not automate.
+## Does this work outside of writing courses?
 
-Students are the other side of that verification, and their account of the division of labor is close to the recommended one. In focus groups of 20 undergraduates, instructor feedback was valued for being relational, personalized and expert-driven, while AI-generated feedback read as impersonal and potentially unfair; those same students were open to a hybrid model in which the instructor reads their work and supplements the model's comments ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). The same study found their judgments aligned with ChatGPT's on specificity and actionability but diverged on timeliness and positivity, so the dimensions where a model's own verdict can be trusted are narrower than the full rubric.
+Suppose a student submits a math proof and skips a step. "State which theorem justifies going from line 3 to line 4, and show that its conditions hold" gives the student something to do. Supplying the theorem and its application may have just completed the proof.
 
-## Teach students to read the comment
+In [[gohr-formative-feedback-undergraduate-math-2026|a study of undergraduate math feedback]], providing a marking scheme and worked example improved the correspondence between model and expert grades. The study used 65 author-written exercises and AI evaluators to rate comments. How well students learn to write subsequent proofs remains an open question.
 
-Feedback literacy is a prerequisite, and it is unevenly distributed.
+## What if students just accept every suggestion?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths, and Lodge (2026)]] had 32 psychology students do a screen-recorded 25-minute essay task with unrestricted access to ChatGPT, then watch the recording back in a video-stimulated interview. Feedback literacy was the only significant positive predictor of essay grade (β = 0.46, p = .017). Frequency of GenAI use, [[trust|trustworthiness of the source]] and [[prior-knowledge|prior knowledge]] did not predict performance, a point [[feedback-futures-genai|Zhan, Wood, Carless, and Yan (2026)]] also make in their special-issue editorial. Fewer than a third of the students compared AI output against another internet source. Half expressed deliberate AI avoidance for [[academic-integrity|academic integrity]] or because they wanted the essay in their own words. Most requested task-level feedback, which transfers poorly to other tasks.
+Give them some bad advice to practice rejecting. The "proves" to "suggests" example above will do. Ask students to find a suggestion they'd accept, modify or reject, and explain their decision using their work or the criteria. **Give credit for a well-supported decision to leave something alone.**
 
-The extremes are visible in the pair of IELTS writers Zhan et al. describe. A low-literacy student wrote a vague prompt, got generic feedback, trusted or over-copied it, and engaged superficially. A high-literacy student wrote a criteria-referenced prompt, followed up, cross-checked sources and monitored revisions. The difference was instruction and habit, not tool access.
+In [[hawkins-feedback-literacy-ai-essay-writing|a small study involving 32 psychology students]], fewer than a third checked AI output against another internet source. Knowing when and how to check is part of what we need to teach. See [[zhan-boud-dawson-genai-feedback-engagement|this framework for helping students request, interpret and use feedback]] and [[feedback-futures-genai|this collection of research on feedback and human judgment]].
 
-Tell students directly that model comments can be hallucinated, biased or overlapping, and the student owns the revision. Frame the output as a draft opinion to be judged rather than an answer to be copied. Then ask for the comparison, because fewer than a third of students make it unprompted.
+Don't assume your students share the AI's preferences, either. In [[fong-chatgpt-feedback-evaluations-2026|a comparison of 45 instructor comments]], ChatGPT's ranking of how constructive the comments were corresponded only modestly with students' rankings. And [[meyer-teacher-ai-feedback-writing-2026|a study with 391 German secondary students]] found no statistically significant differences between conditions on revisions or later writing. Timing, subject, student and the opportunity to revise all deserve attention.
 
-## What instructors get wrong about this
+## What to try this week
 
-More comments mean more feedback. Comments are cheap to produce and expensive to absorb, and the constraint sits on the student's side of the loop. Farrokhnia et al.'s higher-rated AI comments produced no more revision than teacher comments did.
+Pick a comment you've typed more than a few times. Turn it into a question students can ask themselves. Put it in the assignment *before* they submit it. If you'd like, let students ask AI for a second opinion on that one question.
 
-A better model will fix the generic output. The Deakin tool's failures were scope failures: sentence-level features, a narrow copy-editing band. Zhan et al. locate the fix in the prompt, the rubric or the human, not in a larger model. The pair of IELTS writers is the demonstration; same tool, different habits, different results.
+For developers, make it easy for a student to see the original passage, the suggestion and their revision together. Give them a way to dismiss a suggestion and ask a person. Please include a way for the software to say "You've addressed this."
 
-Making the tool available is the intervention. Usage ran at roughly 13% of undergraduates and 12% of postgraduates when the tool was optional. The rest of the design question is what happens for the other 87%.
-
-The time saving is automatic. Asked what the AI feedback tool gave them, 21 teachers named saving time only rarely (n = 2). They named reflection (n = 14), improved language and structure (n = 11) and identification of missing components (n = 10) far more often. Editing (f = 32) and removing (f = 27) dominated their revision work, with adding rare (f = 8). What appears is a draft and a diagnostic prompt. What also appears is review, calibration and verification work. [[ai-save-instructor-time|The workload question]] is the one most often promised away, and GenAI redistributes rather than removes teacher labor.
-
-Satisfaction ratings tell you the comments are accurate. In the Deakin pilot, positive average ratings coexisted with student-flagged errors. Sample the output against your own reading of the same drafts and log where the model was generic, wrong or flattering.
-
-## What will come back at you
-
-**"AI feedback is not personal."** Often true, and it is the reason to keep the last word human. AICoFE exists because generic model prose is not what a student should receive: the instructor selects, edits and signs the final message. The 21 teachers in Aldino et al. rewrote tone for the same reason. [[personalized-learning|Personalization]] is your job in this design, and the model is doing the setup work.
-
-**"My students will not read feedback anyway."** They read less than we hope, and the evidence says the fix is design rather than volume. Uptake in the Deakin pilot ran at roughly 13% and 12%. Farrokhnia et al.'s higher-rated comments produced no extra revision. What moved the needle was sequencing that forces engagement, self-evaluation then peer feedback then AI critique, plus three revision cycles across a semester that produced measurable feedback-literacy differences.
-
-**"This is not what students pay for."** Then keep the AI from becoming the only voice they hear from you. The defensible version gives students more feedback moments while you spend your hours on the judgment-intensive parts: the final word, the calibration, the comments that carry your authority. What students lose under careless deployment is the coherence between criteria, comments and outcome. Specify the complementarity through sequencing, comparison, editing and governance, and the objection loses its force. Leave two sources side by side and it does not.
-
-**"I do not have time to review everything the model writes."** Then do not review everything. Automate the band where errors are cheap to catch, sentence-level language work, and sample the judgment-level output against drafts you have already graded. The Aldino numbers tell you what to look for: tone, misinformation, exaggerated praise, overlap.
-
-## What to do this week
-
-**1.** Sort your own last set of comments into language-level fixes and judgment-level calls, and count each pile.
-
-**2.** Write the rubric-referenced, step-by-step prompt you would hand a model, and test it against three drafts you have already graded.
-
-**3.** Sample the output against your own comments and log where the model was generic, wrong or flattering.
-
-**4.** Stage one assignment as self-evaluation, then peer feedback, then AI critique, and tell students the AI is a draft opinion they are expected to challenge.
-
-**5.** Ask for one comparison against a second source or against the criteria, since fewer than a third of students do this unprompted.
-
-**6.** Log how much of the final feedback came from the model and how much you changed. AICoFE's curation tracking is the model for that record.
-
-**7.** Watch the expert-novice split. Instructors with more than five years of experience reported more problems with the tool's output than less-experienced colleagues did, who valued the scaffolding. If your experienced colleagues see more failures than you do, that is information about your own calibration.
-
-## Where to go next
-
-[[feedback]] is the umbrella concept for the whole system: provision, loop, uptake and assessment context. [[ai-feedback-quality|AI feedback quality]] covers what makes generated comments accurate, useful, timely and pedagogically sound, and the practical question is which combinations of those parts produce better feedback at scale.
-
-Questions about what a grade should mean once AI is involved, including construct substitution, authenticated process evidence and integrity rules, belong to [[redesign-assessment-ai-era|redesigning assessment in the AI era]] and [[assessment-validity|assessment validity]] rather than here. For the writing-instruction special case, see [[writing-instruction-ai-best-practices|best practices for writing instruction in the context of AI]].
+For instructors, compare the original and revised work, check the skill again on the next assignment and keep track of your own time, including time spent fixing AI comments. See [[ai-feedback-quality|AI feedback quality]], [[writing-instruction-ai-best-practices|teaching writing with AI]], [[assessment-validity|assessment validity]] and [[redesign-assessment-ai-era|redesigning assessments]].

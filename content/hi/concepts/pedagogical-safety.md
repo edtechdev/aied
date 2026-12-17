@@ -3,7 +3,7 @@ title: "पाठ्य-सुरक्षा: शिक्षा में प�
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-11-28T18:55:00-05:00"
 type: concept
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 foundations: [cognitive-offloading]
 technology: [llm, rag]
 ethics: [ethics, hallucination-risk]

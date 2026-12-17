@@ -3,7 +3,7 @@ connected_resources: [splatworks]
 title: Gizlilik
 created: "2026-10-14T21:38:00-04:00"
 updated: "2026-12-14T00:39:00-05:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data]
+connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
 type: concept
 technology: [learning-analytics, personalized-learning]
 ethics: [equity-in-ai-education, ethics]

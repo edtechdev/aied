@@ -3,7 +3,7 @@ connected_resources: [onmicro-ai]
 title: Andamiaje
 created: "2026-09-25T03:07:36-04:00"
 updated: "2026-12-17T04:24:11-05:00"
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

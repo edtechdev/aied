@@ -4,7 +4,7 @@ type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
-connected_faqs: [group-work-ai]
+connected_faqs: [group-work-ai, ai-tutor-memory]
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 audience: [learners]

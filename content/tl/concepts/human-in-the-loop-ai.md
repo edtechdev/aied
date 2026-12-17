@@ -2,7 +2,7 @@
 title: "Tao sa Loob ng Proseso (Human-in-the-Loop)"
 created: "2026-12-14T06:47:27-05:00"
 updated: "2026-12-14T06:47:27-05:00"
-connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 type: concept

@@ -3,7 +3,7 @@ title: "জ্ঞান ট্রেসিং"
 created: "2026-06-23T10:44:35-04:00"
 updated: "2026-12-10T19:13:58-05:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-tutor-memory]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
