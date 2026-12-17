@@ -20,6 +20,11 @@ Standing naming and sequencing rules for the AIEd markdown wiki, learned from us
 - Register the page in `src/data/faqIndex.ts` (every FAQ must appear exactly once) and add reciprocal `connected_faqs:` entries on the pages it belongs beside; link the concept pages inside the prose rather than only in frontmatter.
 - Role-scoped sections (learners, instructors, faculty developers, software developers, administrators, researchers) beat a flat list when the remedy differs by role.
 
+## House punctuation: serial (Oxford) comma
+
+- Use the serial comma before `and` or `or` in every series of three or more in article, FAQ, and concept prose, including author triples: "Toffolo, Vaassens, and Hargis (2026)". Two-item pairs take no comma.
+- Titles copied from a source stay verbatim; do not insert a comma into a quoted source title. Never apply a blind regex to the whole corpus: `A, B and C` also matches clause commas, appositives, ranges, and two-item pairs. Use the targeted sweep rules in `corpus-wide-markdown-sweeps` §9 and fix only reviewed candidates.
+
 ## Gate hygiene during edits
 
 - `run-gates.py` reads the working tree as it walks. Any edit made while it runs makes its verdict stale and unciteable for the tree you will commit: kill the process (`process_manage kill`), finish the edits, then start one fresh run. It takes 20–25 minutes, so batch edits first.

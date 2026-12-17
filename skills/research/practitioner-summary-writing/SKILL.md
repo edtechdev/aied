@@ -45,6 +45,9 @@ where it reads naturally:
 - three or more: "Campos et al. (2026) link..." or "Kaya and colleagues (2026) find..."; when the names are spelled out, use the serial (Oxford) comma before *and* or *or* in any series of three or more, e.g. "Toffolo, Vaassens, and Hargis (2026)";
 - one author: "Cervera (2026) asks...".
 
+The serial (Oxford) comma applies to every series of three or more throughout article, FAQ, and
+concept prose, including author triples. Source titles stay verbatim even when they omit it.
+
 Never given names ("Christopher Campos, Eric Chyn, Ryan Lee and John Singleton" is a
 bibliography, not a sentence), never "the authors" alone, never an impersonal finding with no
 attribution. `check-article-style.py --changed` fails a page whose first sentence names none
@@ -77,7 +80,10 @@ five defects ship green:
    teaching. An unlabeled bullet makes the reader work out whether it is for them.
 4. **Length as padding.** Target 750-1,000 words of body; 1,400+ reads as padding even when every
    section is on-topic. Supporting detail belongs on the concept pages the article feeds, not in the
-   article.
+   article. The exception is explicit: when the user authorizes expansion for an unusually long
+   source (for example a 133-page systematic survey), grow the page with task-by-task substance,
+   concrete examples and genuine inline links rather than republishing numbers. An `audit-article-sections.py`
+   over-budget note is then an authorized cleanup note, not a defect; report the final word count.
 5. **Numbers a practitioner cannot use.** A Synthesis and Key Findings block can carry no β, d,
    p, CI or M/SD and still be a results table flattened into prose: "5.35 points on the 60-point
    AI literacy scale, 10.235 on the physics scale, 47.62% of moves, 99.4% in one study". The gate

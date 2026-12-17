@@ -63,6 +63,13 @@ place on, and what the record has to say to prove it.
   nearby. The correction is to apply the same evidentiary standard to that category, not to lower it
   for everything else; most discipline and level pages still end in `no_change`, with a coverage
   count from that page as the evidence.
+- **"Was missing" means a missing claim, not a missing citation.** A page that already carries the
+  mechanism, boundary or class of evidence does not lack the source because it does not cite this
+  particular study; never manufacture a gap sentence just to satisfy the record shape. Record
+  `no_change` with coverage, and reject a delegated verdict whose only gap is that the page lacks
+  this study. A batch of perspective or benchmark papers can legitimately yield zero weaves; if
+  every article returns several pages, suspect the screening brief or the required-gap format rather
+  than the corpus.
 
 ## Disciplines and levels are candidates, never settings
 
@@ -77,6 +84,13 @@ place on, and what the record has to say to prove it.
   the page never mentions the paper's actual subject, and a zero for the source's own construct
   (`language-learning ('LOTE' 0)`, `statistics-and-data-science-education ('conversational' 0)`) is a
   gap to weave, not a dismissal to defend.
+- **Broad hub pages get the same read.** `benchmark`, `assessment`, and `learning-analytics` are long
+  and look saturated, but every new benchmark or evaluation construct still has to be checked against
+  the section it would touch. Search the page for the source's missing axis
+  (`student-profile-contingent safety`, `rubric-structure shift`, `annotation-reference reliability`);
+  a zero there is a gap to test for a weave, not a dismissal. One article keyword counted on every
+  candidate is not page-specific evidence, and passing `check-concept-screen.py` does not make that
+  screen real.
 - **Discipline pages are field surveys indexed by theme, so a design or implementation paper rarely
   matches one.** What such a paper usually contributes is the field's implementation gap, or a
   construct the survey has not named yet. Read the page's section headings against the paper's central
@@ -115,6 +129,23 @@ satisfy the gate; the narrative must mention the article.
 - Per weave: the claim in one line. Per drop: that it was screened on evidence, not overlooked.
 - That every woven page is now stale in each locale that translates it, so a locale refresh is queued
   work rather than a surprise.
+
+## Auditing weaves already applied
+
+When the maintainer challenges the volume of recent weaves, audit before defending: extract the day's
+article-to-concept pairs from the ingest commits and compare each current concept page with its
+pre-ingest revision (`git show <day-start-commit>:content/en/concepts/<slug>.md`). Judge each inserted
+passage with the delete test and return keep or remove per pair.
+
+- Remove only the new paragraph or bullet and the article's inline link, not pre-existing sentences
+  that share a rewritten line; verify every removal string against `git show` before editing.
+- A rejected pair also loses its `connected_articles:` slug, moves from `integrated` to `no_change` in
+  `concept-screen.yaml` with page-side coverage evidence, and runs `facet_copy.py --replace` for the
+  concept's locale twins. A page left with no kept weave can be restored to its pre-ingest file; a
+  page that keeps one weave while losing another is still changed relative to HEAD, so bump its
+  `updated:` and run `check-concept-updated-bump.py --changed` before the gate suite.
+- Do not rescue a rejected weave by relocating the same claim to another concept page; if no page
+  passes, the batch records zero integrations.
 
 ## Fanning a page list out to subagents
 

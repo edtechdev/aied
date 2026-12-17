@@ -24,12 +24,13 @@ page says.
    ```
    Read every hit before concluding: a hit in `raw/papers/` means the full text was fetched but
    never written up, a hit in `content/` means it is already a page.
-2. **Build the raw archive with the extractor, then finish its header by hand.** Run
-   `python3 <SKILLS_DIR>/non-empirical-source-ingest/scripts/extract_web_report.py <url> <slug>` when
-   that general skill is installed (see the file for the flags). It keeps only the
-   article element, drops the per-number provenance tooltips, review widgets, images and embedded
-   notebook cell source, and writes `raw/papers/<slug>.md` plus the raw HTML under
-   `raw/prefetch/`. Both are gitignored.
+2. **Build the raw archive with the extractor, then finish its header by hand.** Locate the installed
+   extractor with `find <AGENT> -name extract_web_report.py` and run
+   `python3 <path> <url> <slug>`; in this profile it sits at the skills root
+   (`<AGENT>/non-empirical-source-ingest/scripts/extract_web_report.py`), not under
+   `skills/research/`. It keeps only the article element, drops the per-number provenance tooltips,
+   review widgets, images and embedded notebook cell source, and writes `raw/papers/<slug>.md` plus the
+   raw HTML under `raw/prefetch/`. Both are gitignored.
 3. **State the release exactly as the source states it, including what is missing.** Read the
    extracted text for the release name and version, the series position (a report may call itself
    "Paper VI"), the corrections log and the AI-use section. Then on the page:
@@ -48,6 +49,33 @@ page says.
    `verify-number-grounding.py --changed`, `audit-article-sections.py --changed`,
    `check-us-english.py` on every file touched, `check-list-formatting` where it exists, and the
    inline-link pass below. Then the concept screen, then the build, then one commit.
+
+## Survey reports and institutional releases
+
+- **Fill the emitted header before drafting.** The extractor leaves `<fill in>` placeholders;
+  replace title, institutional author, release/version and the missing-DOI statement, and leave
+  no placeholder in the archive.
+- **Do not invent a DOI or a personal author for an institutional report.** Cite the organization
+  as author (`Organization. (Year). [*Title*](url).`) and omit the frontmatter `doi` field when the
+  page prints none. `check-citation-attribution.py` warns that an institutional author lacks a
+  `Surname, I.` pattern; that warning is expected for an organization, not a defect to silence by
+  fabricating a person or identifier.
+- **Separate the source's AI use from AI authorship.** When a report states that ChatGPT helped
+  analyze or summarize open-ended answers, put that in Methods or Limitations; it does not make
+  the tool an author and does not change the article's provenance fields, which record our own
+  drafting.
+- **Carry subgroup denominators and scale limits into the page.** Put the n beside any percentage
+  that rests on a small subgroup, in both Key Findings and Limitations. For single-item 0–100 trust
+  or priority ratings, call them single-item ratings and avoid reliability or causal claims.
+- **Charts stripped by the extractor are not a source of numbers.** The extractor removes images;
+  use figures only for direction or paraphrase in words unless the printed value also appears in
+  extracted prose or a table, because `verify-number-grounding.py` matches the archive.
+- **Name a companion release without ingesting it.** If the report cites its own companion
+  publication, report the companion finding as the report states it and name the companion; do not
+  create a second article or attribute numbers to it without its own raw archive.
+- **Budget the draft.** Reports rich in percentages draft long; the section audit allows up to
+  2,000 words but the house target is 750–1,000, so compress method details and repeated numbers
+  rather than letting a snapshot become a 1,300-word report.
 
 ## A series is one body of work, not two versions
 

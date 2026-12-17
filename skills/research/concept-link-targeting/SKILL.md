@@ -18,6 +18,10 @@ wording of the mention does not pick the target — the FRAME of the sentence do
 
 Apply it whenever a phrase names a population, a method, a system or a construct that two or more
 concept pages could plausibly own, and whenever someone questions an existing link's target.
+For a corpus-wide audit, start from `wiki-link-integrity` and its `mispointed-links` reference.
+`tooling/scripts/find-mispointed-links.py --locales en --pairs` catches exact title/alias collisions;
+compound display labels need the contained-phrase audit, and newly promoted concept pages are the usual
+source of a stale target on an otherwise reasonable label.
 
 ## Read the frame, not the wording
 
@@ -85,5 +89,12 @@ alone.
 - **A group name is not the concept.** Linking "first-generation students" to a group-differences
   page is defensible, but it does not replace linking "subgroup analysis" or "who benefits" there.
 - **Over-linking the fix.** One link at first occurrence; the second and third mentions stay plain.
+- **A compound anchor hides the owning phrase.** `[[target|phrase containing another concept name]]`
+  routes the whole label to one node; split the phrase into two links when both concepts are meant, or
+  retarget the whole label when the old target is wrong. Do not leave a concept name buried inside a
+  pipe aimed at an unrelated page.
 - **Bulk replace is the failure mode.** Every retarget that skipped the per-occurrence review moved
   the narrow sense and needed a second pass to put it back.
+- **Do not chase zero audit hits.** Product names, ambiguous acronyms, generic fragments and narrow
+  contexts are deliberate; retargeting them breaks the sense rather than fixing the link. Keep the
+  allowlisted classes and report what deliberately remains.

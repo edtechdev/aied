@@ -31,11 +31,13 @@ yaml.safe_load(m.group(1))
 ```
 
 - **Never rebuild the delimiters by concatenation.** `'---' + fm + '---' + body` fuses the closing
-delimiter onto the last YAML line (`connected_articles: [...]---`) whenever `fm` lost its trailing
-newline in a regex edit. The file then fails every downstream consumer with `frontmatter block
-missing` — on the English page as well as on every twin, which reads like a corpus-wide problem rather
-than the one edit you made. Write `'---\n' + fm.rstrip('\n') + '\n---\n' + body` and assert the regex
-above.
+  delimiter onto the last YAML line (`connected_articles: [...]---`) whenever `fm` lost its trailing
+  newline in a regex edit. The file then fails every downstream consumer with `frontmatter block
+  missing` — on the English page as well as on every twin, which reads like a corpus-wide problem rather
+  than the one edit you made. Write `'---\n' + fm.rstrip('\n') + '\n---\n' + body` and assert the regex
+  above. The opening delimiter has the same trap: joining YAML lines after a bare `'---'` drops the
+  mandatory newline, so the file begins `---title:` and the block is no longer recognized as
+  frontmatter. Prefix with `'---\n'` and keep the parse assertion above.
 - **A split-then-rejoin edit must be followed by a parse check on every file it touched**, in the same
 script, with a count printed. A silent `continue` in the loop is how a batch of broken pages ships.
 - **Symptom to recognize:** `frontmatter block missing` reported for pages you never named. Search the

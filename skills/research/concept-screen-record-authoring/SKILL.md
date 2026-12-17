@@ -75,6 +75,12 @@ string rather than splicing text into the middle of it; both keep the file valid
 
 - **`integrated` means the concept page names the article**, typically in `connected_articles`. A concept
   linked only from the article's own prose is a candidate, not an integration — record it as dismissed.
+- **An existing entry's `integrated` list is a claim to verify, not a completed weave.** A source screened
+  in an earlier pass (for example, while only its raw text existed) can leave a record naming a concept page
+  that was never edited because the article page did not exist yet. When the page is finally written, check
+  each `integrated` slug for the new article in the page's prose and `connected_articles`; if absent, either
+  weave it now or replace the entry with the current decisions. The gate reports this as `claims integration
+  into <concept>, but that page does not mention it`.
 - **A green run does not mean the screen was consulted.** `--changed` compares only newly changed articles; a
   record written for the previous batch keeps an older page green without describing it.
 - **Re-run after each group of edits while iterating.** The gate reports every failure at once, which hides

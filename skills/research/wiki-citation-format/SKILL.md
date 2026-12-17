@@ -26,7 +26,7 @@ Ganguly, A., Garika, S. S., & Johri, A. (2026). [*Uncovering Students' Mental Mo
 
 ## The rules, one by one
 
-1. **Authors in APA "Last, I." form.** `Ganguly, A., Garika, S. S., & Johri, A.` — NOT `Amrita Ganguly, Sai Sharanya Garika, Aditya Johri`. Surname first, initials only, `&` before the final author. Use `et al.` after roughly 6 authors.
+1. **Authors in APA "Last, I." form.** `Ganguly, A., Garika, S. S., & Johri, A.` — NOT `Amrita Ganguly, Sai Sharanya Garika, Aditya Johri`. Surname first, initials only, `&` before the final author. Use the serial (Oxford) comma before `&` when there are three or more authors, and the same comma in prose triples (e.g. `Toffolo, Vaassens, and Hargis (2026)`). Use `et al.` after roughly 6 authors.
 2. **Year in parentheses** after the author list: `(2026).`
 3. **Title italicized AND hyperlinked.** The title is wrapped in `[*…*](url)` — italics inside the link. The hyperlink goes on the **title only**, never on the authors, year, or venue.
 4. **Hyperlink ONLY the title.** No other text in the citation is a link. One hyperlink per citation.
@@ -41,6 +41,11 @@ Ganguly, A., Garika, S. S., & Johri, A. (2026). [*Uncovering Students' Mental Mo
    fails a citation with no author attribution.
 6. **Venue after the link.** Keep a real venue if one exists (journal, conference, "arXiv preprint"). Do NOT append a redundant `arXiv:2607.28210.` / `(arXiv:xxxx)` / `arXiv:xxxx [cs.CY; cs.AI]` after the link — the URL already identifies arXiv. Strip it, but keep real venues like "EDM 2026", "Accepted at CSCW 2026".
 
+## Inline author-year citations in prose
+
+- When concept or article prose cites an article by author and year, hyperlink the **first prose mention** directly: `[[toffolo-critical-ai-engagement-sotl-2026|Toffolo, Vaassens, and Hargis (2026)]] redesigned...`. Do not append a second parenthetical citation at the end such as `([[slug|Author (Year)]])`; it repeats the attribution and renders as nested parentheses. If an earlier mention is unlinked and a trailing parenthetical already exists, move the link to the earlier mention and delete the trailing parenthetical.
+- Use the same family-name form in the prose link text that the `## Citation` and frontmatter use. A compound-looking printed byline does not license a longer surname; take the Crossref `family` field for every mention and backlink display.
+
 ## Common mistakes (all wrong)
 
 - `Amrita Ganguly, Sai Sharanya Garika, Aditya Johri (2026). [Title](url).` — full names, not APA; title not italicized.
@@ -51,6 +56,7 @@ Ganguly, A., Garika, S. S., & Johri, A. (2026). [*Uncovering Students' Mental Mo
 ## Where the source of truth lives
 
 - The article's `sources:` frontmatter names the raw file at `raw/papers/<slug>.md`. Read it for the **real** author names (frontmatter `authors:`, a `**Authors:**` line, or the paper byline) and the `source_url:`.
+- The raw byline is not enough to split a personal name: use the publisher or Crossref record's `family` and `given` fields for the surname and initials. A multi-word printed byline can contain an extra given name before the family name, and treating the last two words as a compound surname gives the wrong citation. If the DOI record says the family name is one word, use that word in `authors`, the Citation, the synthesis attribution, and any concept-page backlink display; do not leave different variants across those places.
 - Never invent authors, titles, or URLs — always pull from the raw source.
 
 ## Related

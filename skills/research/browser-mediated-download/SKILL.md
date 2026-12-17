@@ -55,13 +55,28 @@ paywall), and the ingest that follows belongs to `publisher-fulltext-acquisition
 
    A `200` with a plausible byte count is the signal. `403` with a few KB means the challenge is still up.
 
-4. **Pull the base64 out in slices.** One `js()` return truncates around 400 KB, so a synchronous string
-   return silently yields a corrupt file — the failure mode looks like a PDF that opens to nothing:
+4. **Pull the base64 out in slices, or keep it inside the Python wrapper.** A `js()` result echoed into
+   the transcript truncates around 400 KB, so a printed string return silently yields a corrupt file —
+   the failure mode looks like a PDF that opens to nothing:
 
    ```python
    n = js("window.__pdf.length")
    b64 = "".join(js(f"window.__pdf.slice({i},{min(i+400000,n)})") for i in range(0, n, 400000))
    open(name + '.pdf', 'wb').write(base64.b64decode(b64))
+   ```
+
+   In `browser_exec`, the Python wrapper can instead receive one async `js()` return holding a multi-MB
+   base64 string (verified on a 1.5 MB PDF) and write it directly, printing only the decoded length:
+
+   ```python
+   b64 = js("""(async () => {
+     const r = await fetch('/pdf?id=<note-id>', {credentials:'include'});
+     const u = new Uint8Array(await r.arrayBuffer());
+     let s = ''; for (let i=0;i<u.length;i+=0x8000) s += String.fromCharCode.apply(null, u.subarray(i,i+0x8000));
+     return btoa(s);
+   })()""")
+   open(name + '.pdf', 'wb').write(base64.b64decode(b64))
+   print(len(b64))
    ```
 
 5. **Verify before trusting it.** Magic bytes, then text:
@@ -73,6 +88,15 @@ paywall), and the ingest that follows belongs to `publisher-fulltext-acquisition
 
    A 200 KB file with 3,000 words is a chapter; a 1.4 MB file with 12,000 words is an article. Zero words
    from a multi-hundred-KB file means you saved an HTML challenge page, not a PDF.
+
+## OpenReview workshop PDFs
+
+OpenReview may return `403` and a challenge page to `curl` and even to the API while still serving the PDF through a browser session:
+
+1. Load `https://openreview.net/forum?id=<note-id>` in the browser, not the PDF URL.
+2. Poll `document.title` until it no longer contains `Verifying your browser`; this may take a few seconds.
+3. Fetch `/pdf?id=<note-id>` inside the page with `credentials: 'include'`, expect `content-type: application/pdf`, then pull the base64 in 400 KB chunks and write the bytes as in the generic procedure.
+4. Verify `%PDF-` and word count. If you need only text, `web_extract` on the PDF URL may return the full extracted text without the raw file.
 
 ## Pitfalls
 

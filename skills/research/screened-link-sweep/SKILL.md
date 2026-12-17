@@ -79,6 +79,19 @@ articles at once. The errors read like broken links; they are bookkeeping.
 
 ## Pitfalls
 
+- **Pre-filter a wide sweep by the article-style gate, and apply links only to clean pages.** A
+  changed-page run audits the whole file: a 209-page level-link sweep surfaced 106 pre-existing style
+  failures (number-heavy syntheses, missing APA author openings) unrelated to the links. Before
+  inserting, run `check-article-style.py` on the candidate slugs, write the failing set to a skip
+  file, apply the sweep only to the rest, and report the skipped set as separate style debt. Do not
+  fold style rewrites into the link pass; reverting the link edits and reapplying to the passing
+  subset is faster and keeps the gates honest.
+- **Resolve level labels before auditing unlinked concepts, and dedupe targets per page.** `level:
+  [middle school]` and `level: [secondary]` both resolve through `src/data/metadataLinks.ts` to
+  `secondary-education`, while `k 12` resolves to `k-12` and `graduate` to `graduate-education`;
+  `declared_unlinked_audit.py` mirrors this map. Dedupe concept targets before inserting or two
+  values produce two links at the same phrase. Skip capitalized proper-name matches for `higher-ed`
+  (`University of …`) and never link bold audience labels in practice bullets.
 - **`inline_link_scan.py --apply` does not consult the screen record.** It links every
   non-denylisted match across the page set and thereby creates candidates the record never decided:
   a blanket pass over a week of articles produced hundreds of links and 155 undecided-candidate
