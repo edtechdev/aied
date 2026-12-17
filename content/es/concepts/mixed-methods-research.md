@@ -1,7 +1,7 @@
 ---
 title: Investigación con métodos mixtos
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-11-30T08:22:50-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 research_method: [survey]
 confidence: high
@@ -9,10 +9,14 @@ methods: [mixed-methods-research, qualitative-research, quantitative-research, r
 connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
 connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -25,7 +29,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **La investigación con métodos mixtos** — el diseño y la práctica de combinar intencionadamente líneas [[quantitative-research|cuantitativas]] y [[qualitative-research|cualitativas]] dentro de un mismo estudio, de modo que sus fortalezas se complementen y sus debilidades se compensen mutuamente. En la [[ai-education|IA en la educación]], los diseños de métodos mixtos se usan ampliamente porque los efectos de la IA son a la vez medibles ([[learning-gains|ganancias de aprendizaje]], [[student-engagement|implicación]]) y cargados de significado (confianza, [[agency|agencia]], identidad), y ni una encuesta ni una entrevista por sí solas capturan ambas cosas.
+> **La investigación con métodos mixtos** — el diseño y la práctica de combinar intencionadamente líneas [[quantitative-research|cuantitativas]] y [[qualitative-research|cualitativas]] dentro de un mismo estudio, de modo que sus fortalezas se complementen y sus debilidades se compensen mutuamente. En la [[ai-education|IA en la educación]], los diseños de métodos mixtos se usan ampliamente porque los efectos de la IA son a la vez medibles ([[learning-gains|ganancias de aprendizaje]], [[student-engagement|implicación]]) y cargados de significado ([[trust|confianza]], [[agency|agencia]], identidad), y ni una encuesta ni una entrevista por sí solas capturan ambas cosas.
 
 ## Preguntas para reflexionar
 
@@ -46,8 +50,8 @@ En 394 estudios sobre [[generative-ai|IA generativa]] en educación superior, lo
 - **Explicativo secuencial (CUAN → cual).** Los datos cuantitativos se recogen primero y después los datos cualitativos explican o contextualizan los hallazgos cuantitativos sorprendentes o significativos. [[genai-over-reliance-learning-2026|Un estudio de método mixto sobre la IA generativa y el aprendizaje sostenible]] empareja encuestas de tres oleadas con entrevistas a docentes para explicar el patrón cuantitativo de mejora hacia la dependencia excesiva.
 - **Exploratorio secuencial (CUAL → cuan).** El trabajo cualitativo construye teoría, genera hipótesis o informa el diseño de instrumentos que después se prueban cuantitativamente. [[becker-chatgpt-typology-physics-2026|Una tipología cualitativa de la adopción de ChatGPT]] produce categorías que pueden informar el diseño posterior de encuestas.
 - **Exploratorio secuencial con invariancia de medición.** [[trust-calibration-genai-collaborative-regulation-2026|Bu y Li (2026)]] codifican entrevistas para identificar las cuatro dimensiones del modelo, construyen a partir de ellas un instrumento de 22 ítems y después prueban la invariancia configural, métrica y escalar entre género y área disciplinar en una muestra analítica de 642 — mostrando una línea cualitativa que alimenta un [[self-report-measures|instrumento de encuesta]] y una prueba de invariancia que confirma que los constructos se comportan igual entre grupos.
-- **Convergente/paralelo.** Las líneas cuantitativa y cualitativa se ejecutan simultáneamente y se integran en el análisis. [[t2i-competence-paradox-2026|El estudio de la paradoja de la competencia]] usa grupos focales con docentes, una encuesta al estudiantado y entrevistas de seguimiento en paralelo; [[fouad-bentley-trust-utility-gap-physics-2026|el estudio de la brecha entre confianza y utilidad]] combina evidencia de encuesta y de entrevista sobre la adopción de IA por estudiantes de física.
-- **Una línea cuantitativa generada por máquina.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et al. (2026)]] generaron la línea cuantitativa BREQ a partir de las transcripciones de entrevistas de los participantes bajo un diseño de convergencia, una vía de integración que no depende únicamente del trabajo humano. Las correlaciones entre LLM y humanos oscilaron entre medias y altas (ρ = 0,5 a 0,73), los RMSE por ítem, por persona y por prueba cuantificaron la distancia respecto a las respuestas humanas, y los ítems redactados en negativo 6, 7 y 11 marcaron el beneficio de triangulación más claro, señalando dónde divergen la evidencia de entrevista y la de encuesta.
+- **Convergente/paralelo.** Las líneas cuantitativa y cualitativa se ejecutan simultáneamente y se integran en el análisis. [[t2i-competence-paradox-2026|El estudio de la paradoja de la competencia]] usa grupos focales con docentes, una encuesta al estudiantado y entrevistas de seguimiento en paralelo; [[fouad-bentley-trust-utility-gap-physics-2026|el estudio de la brecha entre confianza y utilidad]] combina evidencia de encuesta y de entrevista sobre la adopción de IA por estudiantes de [[physics-education|física]].
+- **Una línea cuantitativa generada por máquina.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et al. (2026)]] generaron la línea cuantitativa BREQ a partir de las transcripciones de entrevistas de los participantes bajo un diseño de convergencia, una vía de integración que no depende únicamente del trabajo humano. Las correlaciones entre [[llm|LLM]] y humanos oscilaron entre medias y altas (ρ = 0,5 a 0,73), los RMSE por ítem, por persona y por prueba cuantificaron la distancia respecto a las respuestas humanas, y los ítems redactados en negativo 6, 7 y 11 marcaron el beneficio de triangulación más claro, señalando dónde divergen la evidencia de entrevista y la de encuesta.
 
 ## Cómo aparecen los métodos mixtos en la investigación
 
@@ -58,7 +62,7 @@ En 394 estudios sobre [[generative-ai|IA generativa]] en educación superior, lo
 - **Evidencia de proceso dentro de un gran ensayo.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] emparejan la observación del sistema y conversaciones con administradores con una evaluación aleatorizada de cuatro años y 8.708 estudiantes a lo largo de ocho semestres, con potencia para detectar efectos de 0,05 desviaciones estándar, de modo que el mismo estudio explica las condiciones organizativas que sostuvieron un programa de [[conversational-ai|chatbot]] y reporta nulos estrechamente acotados en GPA y persistencia.
 - Una línea también puede perder la comparación para la que se recogió. En una encuesta emparejada en tres campus, 34 miembros del personal y 234 o 235 estudiantes respondieron diez ítems paralelos, y el texto libre de 33 miembros del personal y 121 estudiantes se agrupó después en un único análisis temático. Las valoraciones podían compararse por rol; los relatos no. La divergencia entre ambos, con el personal valorando los detectores por encima del estudiantado mientras ningún rol respaldaba los detectores en su texto abierto, quedó sin interpretación posible. La integración exige que la [[qualitative-research|línea cualitativa]] lleve la variable de agrupación que compara la cuantitativa ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
-- **Triangular un fenómeno de política.** Un estudio sobre el aplazamiento de la privacidad estudiantil en el EdTech empareja doce entrevistas semiestructuradas con una auditoría documental de 48 plataformas puntuada por dos codificadores para la fiabilidad interevaluador (κ de Cohen medio = 0,781), usando las entrevistas para explicar por qué se pospone la privacidad y la auditoría para mostrar el patrón de divulgación que produce ese aplazamiento — un diseño convergente en el que ninguna línea por sí sola podría sostener la afirmación ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
+- **Triangular un fenómeno de política.** Un estudio sobre el aplazamiento de la privacidad estudiantil en el EdTech empareja doce entrevistas semiestructuradas con una auditoría documental de 48 plataformas puntuada por dos codificadores para la fiabilidad interevaluador (κ de Cohen medio = 0,781), usando las entrevistas para explicar por qué se pospone la [[privacy|privacidad]] y la auditoría para mostrar el patrón de divulgación que produce ese aplazamiento — un diseño convergente en el que ninguna línea por sí sola podría sostener la afirmación ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
 
 ## Fortalezas y limitaciones
 
@@ -70,6 +74,20 @@ En 394 estudios sobre [[generative-ai|IA generativa]] en educación superior, lo
 ## Relación con el panorama metodológico más amplio
 
 Los métodos mixtos se sitúan entre las tradiciones [[quantitative-research|cuantitativa]] y [[qualitative-research|cualitativa]], aprovechando las fortalezas de cada una y añadiendo la disciplina de diseño de la integración intencionada. Es una respuesta metodológica al reconocimiento de que los fenómenos de la IA en la educación son a la vez portadores de efectos y cargados de significado, y de que el campo avanza más rápido cuando se combinan amplitud y profundidad (véase [[research-methods-aied|métodos de investigación en AIED]]). Conecta con la [[educational-measurement|medición educativa]] (instrumentos cuantitativos), el [[theory-development-aied|desarrollo teórico en AIED]] (construcción cualitativa de teoría) y la [[ai-ed-evaluation|evaluación de la IA en la educación]] (integración de evidencia de resultados y de experiencia).
+
+## Implicaciones para la práctica
+
+Quienes investigan pueden declarar el punto de integración antes de recoger los datos, en lugar de presentar dos líneas una al lado de la otra. Leer una línea como prueba de la otra convierte el emparejamiento en repetición.
+
+Quienes investigan pueden mantener la variable de agrupación dentro de la línea cualitativa cuando se comparan roles. Cuando el texto libre se agrupó entre personal y estudiantado, una divergencia en las valoraciones no pudo interpretarse.
+
+Quienes dirigen programas pueden exigir que cada línea tenga una tarea inferencial distinta cuando las muestras difieren. Una encuesta, textos codificados y registros de plataforma pueden coordinarse sin agruparlos si una línea sirve de prueba de límites y otra explica un mecanismo.
+
+Los responsables de la administración pueden presupuestar tiempo de integración y esperar competencia en ambas tradiciones. La integración es la parte costosa del diseño, y el informe superficial de líneas en paralelo es el fallo habitual.
+
+Quienes investigan pueden informar del número de clústeres y del clasificador que hay detrás de cualquier línea computacional. Dos clases intactas hacen optimistas las pruebas de significación, y dos modelos de sentimiento asignaron una valencia opuesta a la misma publicación.
+
+Quienes formulan políticas pueden preguntar si un instrumento se probó para la invariancia entre grupos antes de actuar sobre una comparación de grupos. Una escala construida a partir de temas de entrevista puede comprobarse para ver si mide el mismo constructo en todas partes.
 
 ## Concepciones erróneas
 

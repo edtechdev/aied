@@ -1,7 +1,7 @@
 ---
 title: "Pérdida de habilidades"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -13,6 +13,10 @@ connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge,
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -26,7 +30,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/deskilling
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -43,7 +47,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 ## Introducción
 
-La mayor parte de las orientaciones sobre IA en educación pregunta qué puede entregar un estudiante a una máquina. La pérdida de habilidades hace otra pregunta: qué queda en la persona después de un semestre o de una carrera profesional de entregarlo.
+La mayor parte de las orientaciones sobre [[ai-education|IA en educación]] pregunta qué puede entregar un estudiante a una máquina. La pérdida de habilidades hace otra pregunta: qué queda en la persona después de un semestre o de una carrera profesional de entregarlo.
 
 La distinción importa porque las dos preguntas pueden apuntar en direcciones opuestas. Descargar un paso rutinario libera capacidad para un trabajo más difícil. Descargar un paso que el estudiante aún no domina elimina la práctica que habría construido la capacidad. La misma delegación es buena o mala según lo que la persona ya posee.
 
@@ -55,17 +59,17 @@ En estos estudios reaparecen tres niveles distintos de pérdida, que a menudo se
 
 **Rol.** Un puesto se reclasifica de modo que las partes que exigen juicio pasan a la máquina y la persona se queda con el residuo. En el [[professional-training|aprendizaje en el lugar de trabajo]] y en la [[vocational-education|educación y formación profesional]] la pérdida no es el olvido, sino un cambio en lo que el rol practica a diario.
 
-El personal académico describe el nivel del rol desde dentro. En una encuesta de preguntas abiertas a todo el personal de una escuela de negocios británica (205 personas), 43 personas encuestadas conservaron la interpretación, la contextualización y la autoría final de sus propios casos mientras entregaban la redacción, el resumen y la escritura de preguntas. Nombraron la pérdida como cognitiva y no editorial: resumir elimina la lectura mediante la cual se mantiene el juicio disciplinar, y el uso habitual desalentaría la reflexión de la que depende el trabajo ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang y Christopoulou, 2026]]). Es autoinforme de una pérdida temida y no observada, así que localiza la práctica que quienes responden esperan dejar de practicar. En el nivel del rol la pérdida también puede aparecer como un aplanamiento: en una encuesta a 904 docentes universitarios chinos, el uso frecuente de IA generativa debilitó el vínculo entre la tecnoeficacia y la elaboración cognitiva que predecía la innovación pedagógica ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie y Zhao, 2026]]).
+El personal académico describe el nivel del rol desde dentro. En una encuesta de preguntas abiertas a todo el personal de una escuela de negocios británica (205 personas), 43 personas encuestadas conservaron la interpretación, la contextualización y la autoría final de sus propios casos mientras entregaban la redacción, el resumen y la escritura de preguntas. Nombraron la pérdida como cognitiva y no editorial: resumir elimina la lectura mediante la cual se mantiene el juicio disciplinar, y el uso habitual desalentaría la reflexión de la que depende el trabajo ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang y Christopoulou, 2026]]). Es autoinforme de una pérdida temida y no observada, así que localiza la práctica que quienes responden esperan dejar de practicar. En el nivel del rol la pérdida también puede aparecer como un aplanamiento: en una encuesta a 904 docentes [[higher-ed|universitarios]] chinos, el uso frecuente de IA generativa debilitó el vínculo entre la tecnoeficacia y la elaboración cognitiva que predecía la innovación pedagógica ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie y Zhao, 2026]]).
 
 **Profesión.** Los miembros junior se saltan el esfuerzo que antes producía la experiencia de los senior, de modo que se adelgaza la reserva del campo de personas capaces de comprobar la máquina. Es un problema de acción colectiva, no un fallo personal.
 
-Los niveles interactúan. Una profesión que deja de producir expertos pierde a los supervisores que advertirían la pérdida individual de habilidades. Por eso el caso del [[lifelong-learning|aprendizaje a lo largo de la vida]] acaba siendo una cuestión de gobernanza y no de plan de estudios.
+Los niveles interactúan. Una profesión que deja de producir expertos pierde a los supervisores que advertirían la pérdida individual de habilidades. Por eso el caso del [[lifelong-learning|aprendizaje a lo largo de la vida]] acaba siendo una cuestión de [[governance|gobernanza]] y no de plan de estudios.
 
 ## Qué muestra la evidencia sobre la habilidad individual
 
 Dos estudios prueban la retención de forma directa. [[chatgpt-programming-performance-retention-ownership-2026|Un experimento controlado con 55 estudiantes de grado de informática]] comparó el aprendizaje de C introductorio con y sin ChatGPT-4.5. El grupo asistido obtuvo un 89 % en la prueba de programación frente a un 69 %, pero después recordó menos del mismo material de inmediato (41 % frente a 53 %) y a las 48 horas (39 % frente a 52 %). También se atribuyó el 45 % del código entregado, frente al 81 % del grupo sin asistencia. Como el olvido a lo largo de 48 horas no difirió entre condiciones, la brecha se lee como una codificación más débil durante el [[cognitive-offloading|trabajo asistido por IA]], y no como un deterioro más rápido posterior. Es el espejo de la [[transfer-of-learning|transferencia]]: lo que nunca se codificó no puede transferirse.
 
-El segundo estudio es más amplio y más diagnóstico. Un experimento preregistrado con 704 participantes que practicaban aritmética de fracciones encontró que un aumento de diez puntos porcentuales en los ítems de aprendizaje descargados se asociaba con probabilidades un 32 % menores de responder correctamente a un ítem de prueba más tarde. La descarga también era persistente: tras descargar un ítem, los participantes descargaban el siguiente en el 69,7 % de los casos. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]] redujeron las probabilidades de descarga a 0,47 y elevaron las de éxito posterior sin ayuda a 1,51 al hacer visible la consecuencia, como [[metacognition|retroalimentación metacognitiva]], antes de cada elección. Una recompensa basada en el esfuerzo no cambió ninguna de las dos cosas.
+El segundo estudio es más amplio y más diagnóstico. Un experimento preregistrado con 704 participantes que practicaban aritmética de fracciones encontró que un aumento de diez puntos porcentuales en los ítems de aprendizaje descargados se asociaba con probabilidades un 32 % menores de responder correctamente a un ítem de prueba más tarde. La descarga también era persistente: tras descargar un ítem, los participantes descargaban el siguiente en el 69,7 % de los casos. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]] redujeron las probabilidades de descarga a 0,47 y elevaron las de éxito posterior sin ayuda a 1,51 al hacer visible la consecuencia, como [[metacognition|retroalimentación]] [[feedback|metacognitiva]], antes de cada elección. Una recompensa basada en el esfuerzo no cambió ninguna de las dos cosas.
 
 Ese par constituye la evidencia más sólida disponible, y conviene enunciar sus límites. Ambos son de horizonte corto y específicos de una tarea, ambos se refieren a la práctica y no al trabajo profesional, y ninguno sigue a nadie más allá de una sesión de prueba.
 
@@ -75,7 +79,7 @@ Ese par constituye la evidencia más sólida disponible, y conviene enunciar sus
 
 El [[prior-knowledge|conocimiento previo]] decide si una tarea es de orden superior o rutinaria para quien la realiza. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construye la *escalera de la descarga* sobre esa observación: a medida que se acumula experiencia, más pasos se vuelven rutinarios y pueden delegarse, liberando tiempo para el trabajo que la educación valora. La escalera se detiene en el núcleo que una persona debe seguir haciendo para alcanzar un [[evaluative-judgment|juicio evaluativo]] sobre el resultado de la herramienta.
 
-Dos hallazgos fijan lo que está en juego. El estudiantado que recibió apoyo de práctica con GPT-4 obtuvo un 48 % más en la práctica pero un 17 % menos en un examen a libro cerrado, y una sola sesión de 10–15 minutos bastó para reducir el rendimiento posterior. Entre endoscopistas con más de 2.000 colonoscopias cada uno, la detección sin ayuda cayó del 28,4 % al 22,4 % en cuanto llegó la asistencia de IA.
+Dos hallazgos fijan lo que está en juego. El estudiantado que recibió apoyo de práctica con GPT-4 obtuvo un 48 % más en la práctica pero un 17 % menos en un [[summative-assessment|examen a libro cerrado]], y una sola sesión de 10–15 minutos bastó para reducir el rendimiento posterior. Entre endoscopistas con más de 2.000 colonoscopias cada uno, la detección sin ayuda cayó del 28,4 % al 22,4 % en cuanto llegó la asistencia de IA.
 
 El caso de la endoscopia es el que conviene usar para enseñar. Esos clínicos eran expertos por cualquier medida, y aun así su trabajo rutinario se atrofió. «El experto puede descargar más» es cierto respecto de la escalera y falso respecto del resultado.
 
@@ -83,7 +87,7 @@ El caso de la endoscopia es el que conviene usar para enseñar. Esos clínicos e
 
 La pérdida de habilidades no se limita a los procedimientos. [[shastry-gray-empathy-offloading-2026|Shastry y Gray (2026)]] probaron si creer que la IA puede aportar [[empathy|empatía]] reduce la disposición a aportarla. En cuatro estudios (N = 249, 494, 743 y 737), la capacidad empática percibida de la IA se asoció con la disposición a descargar en b = 0,44, y manipular esa creencia movió la disposición únicamente a través de la capacidad percibida.
 
-Su cuarto estudio complica la tranquilidad. Cuando se les preguntó directamente, los participantes dijeron que descargarían menos en la IA que en sus amistades, porque valoraban baja la capacidad empática de la IA. En una medida conductual, esos mismos participantes usaron menos palabras de empatía y más de indiferencia, y juzgaron a un estudiante que acudía a la IA como más extraño y más desesperado. El autoinforme y la conducta no concuerdan, lo que es una advertencia general sobre medir la pérdida de habilidades preguntando.
+Su cuarto estudio complica la tranquilidad. Cuando se les preguntó directamente, los participantes dijeron que descargarían menos en la IA que en sus amistades, porque valoraban baja la capacidad empática de la IA. En una medida conductual, esos mismos participantes usaron menos palabras de empatía y más de indiferencia, y juzgaron a un estudiante que acudía a la IA como más extraño y más desesperado. El [[self-report-measures|autoinforme]] y la conducta no concuerdan, lo que es una advertencia general sobre medir la pérdida de habilidades preguntando.
 
 ## El problema colectivo
 
@@ -97,13 +101,13 @@ Rinta-Kahila et al. (2023) trazan el bucle dentro de una única firma de contabi
 
 ## La laguna en la medición
 
-[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nombra lo que casi nadie ha medido: qué ocurre después de retirar el asistente durante días o semanas. El artículo propone una curva de lavado con parámetros estimables, cuatro resultados cualitativos (rebote elástico, meseta parcial, andamiaje latente y sobrerrecuperación) y seis predicciones falsables. No informa de datos propios. [[favero-critical-ai-tutors-empower-enslave-2025|El artículo de posición de Favero (2025)]] fijó el vocabulario que los estudios posteriores ponen a prueba, al advertir de una generación de estudiantes cognitivamente atrofiados sin ofrecer evidencia de ninguna.
+[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nombra lo que casi nadie ha medido: qué ocurre después de retirar el asistente durante días o semanas. El artículo propone una curva de lavado con parámetros estimables, cuatro resultados cualitativos (rebote elástico, meseta parcial, andamiaje latente y sobrerrecuperación) y seis predicciones falsables. No informa de datos propios. [[favero-critical-ai-tutors-empower-enslave-2025|El artículo de posición de Favero (2025)]] fijó el vocabulario que los estudios posteriores ponen a prueba, al advertir de una generación de [[learners|estudiantes]] cognitivamente atrofiados sin ofrecer evidencia de ninguna.
 
 Trate las afirmaciones sobre una pérdida permanente como predicciones hasta que ese trabajo exista. «La asistencia desplaza la práctica que construye la habilidad» está mucho mejor respaldado que «la habilidad se ha perdido para siempre».
 
 ## ¿Puede la IA construir habilidades en lugar de eliminarlas?
 
-La herramienta no fija la dirección; la fija el modo de interacción. En una encuesta a 533 estudiantes universitarios, el [[davor-ai-supported-learning-higher-order-outcomes-2026|andamiaje de tareas con IA]] se asoció positivamente con el pensamiento crítico (0,185) y la resolución técnica de problemas (0,170). La descarga cognitiva en el mismo modelo iba en la dirección contraria, con −0,240 y −0,312. El diseño es transversal y autoinformado, así que esto es una correlación. Sigue siendo la afirmación más clara de estos estudios de que el signo depende de lo que el estudiante hace con la herramienta.
+La herramienta no fija la dirección; la fija el modo de interacción. En una encuesta a 533 estudiantes universitarios, el [[davor-ai-supported-learning-higher-order-outcomes-2026|andamiaje de tareas con IA]] se asoció positivamente con el [[critical-thinking|pensamiento crítico]] (0,185) y la [[problem-solving|resolución técnica de problemas]] (0,170). La descarga cognitiva en el mismo modelo iba en la dirección contraria, con −0,240 y −0,312. El diseño es transversal y autoinformado, así que esto es una correlación. Sigue siendo la afirmación más clara de estos estudios de que el signo depende de lo que el estudiante hace con la herramienta.
 
 Dos mecanismos son verificables y no solo aspiracionales. Hacer visible la consecuencia antes de cada elección redujo la descarga y elevó el éxito posterior sin ayuda, lo que convierte la propia decisión en la lección. Exigir una petición específica es el otro: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interviene solo cuando una pregunta es demasiado vaga, y define la [[help-seeking|búsqueda de ayuda]] dirigida por el componente de conocimiento que el estudiante necesita y el tipo de andamiaje que quiere.
 

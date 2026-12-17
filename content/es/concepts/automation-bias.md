@@ -1,7 +1,7 @@
 ---
 title: "Sesgo de automatización"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,9 +11,13 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-12-11T13:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -35,6 +39,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
+
+> **Sesgo de automatización** — un patrón por el cual las personas confían en una recomendación automatizada más que en su propio juicio y no la comprueban contra la evidencia disponible. Se refiere al lado humano de las decisiones automatizadas, especialmente cuando se espera que alguien revise el resultado.
 
 > **Síntesis:** El sesgo de automatización es el modo de fallo humano que hace que una decisión asistida por IA resulte errónea incluso cuando el sistema acierta. Las personas aceptan una recomendación automatizada que habrían cuestionado si hubieran llegado por sí mismas a la misma conclusión, y dejan de buscar la evidencia que la habría contradicho. En educación, los juicios decisivos ya están automatizados en varios puntos —puntuaciones, alertas de preparación, veredictos de supervisión, etiquetas de verdad de referencia, pistas—, así que el sesgo se adhiere a quien firma la salida. Es menos un rasgo de personalidad que una propiedad de un flujo de trabajo: aparece donde la verificación es opcional, donde la salida es fluida y donde quien comprueba paga un precio por dudar.
 
@@ -104,11 +110,11 @@ El concepto llega a la canalización de la investigación a través de la anotac
 
 Para el estudiantado, el mecanismo tiene que ver con a quién se le atribuye el pensamiento. [[polished-artifacts-fragile-engagement-2026|El análisis CSCL de los artefactos pulidos (2026)]] fundamenta su vertiente sociocognitiva en el sesgo de automatización —atribuir a la IA una competencia epistémica mayor de la que la situación justifica— y la empareja con una segunda vertiente en la que los productos externos pulidos inducen cierre. [[page-cognitive-partnership-cycle-human-ai-2026|El ciclo de asociación cognitiva (2026)]] incluye el sesgo de automatización entre cuatro modos de fallo que permiten que la iteración sustituya al pensamiento, junto con la [[cognitive-offloading|descarga]], la ilusión de comprensión y la amplificación recursiva del error. [[eight-mode-ai-engagement-typology-2026|La tipología de implicación (2026)]] lo trata como uno de ocho modos: preguntar al modelo qué dice la literatura es una jugada de Oráculo cuyo riesgo característico es aceptar la respuesta.
 
-Dos trabajos sostienen que el contrapeso es una disposición y no una regla. [[assessing-student-drive-framework-2025|El marco Drive (2025)]] propone la [[agency|agencia humana]] activa como salvaguarda cognitiva frente al sesgo de automatización y [[deskilling|la atrofia de habilidades]] que sigue a la descarga. [[sun-llm-nursing-education-professional-identity-2026|La revisión de enfermería (2026)]], que lee 489 estudios de 47 países a través de la adquisición de habilidades de Benner, la teoría de la carga cognitiva, el sesgo de automatización y la formación de identidad de Wenger, concluye que la misma herramienta ayuda o daña según desplace trabajo ajeno a la competencia o constitutivo de ella.
+Dos trabajos sostienen que el contrapeso es una disposición y no una regla. [[assessing-student-drive-framework-2025|El marco Drive (2025)]] propone la [[agency|agencia humana]] activa como salvaguarda cognitiva frente al sesgo de automatización y [[deskilling|la atrofia de habilidades]] que sigue a la descarga. [[sun-llm-nursing-education-professional-identity-2026|La revisión de enfermería (2026)]], que lee 489 estudios de 47 países a través de la adquisición de habilidades de Benner, la [[cognitive-load-theory|teoría de la carga cognitiva]], el sesgo de automatización y la formación de identidad de Wenger, concluye que la misma herramienta ayuda o daña según desplace trabajo ajeno a la competencia o constitutivo de ella.
 
 ### Cuando el sesgo se nombra como riesgo en lugar de medirse
 
-Una parte importante de la literatura incluye el sesgo de automatización en un modelo de amenazas sin ponerlo a prueba, y la distinción importa para cuánto peso puede cargar el concepto. [[ahmadfard-interactive-oer-review-2026|La revisión de REA interactivos (2026)]] lo incluye entre los riesgos recurrentes que erosionan la agencia de estudiantes y docentes, enumerado y no medido. [[alshahrani-health-sciences-ai-use-2026|La encuesta de ciencias de la salud (2026)]] lee las preocupaciones [[ethics|éticas]] de 310 estudiantes como un argumento a favor de una [[professional-training|formación profesional]] que cubra el sesgo de automatización de forma explícita. [[ai-literacy-legal-translation-2026|El estudio de traducción jurídica (2026)]] pide que la posedición y la verificación se enseñen como habilidades calificadas, y nombra las presiones del sesgo de automatización y de la ilusión de calidad que hacen fácil pasar por alto las malas traducciones. [[morales-cevallos-ai-forensic-science-education-2026|La revisión de ciencias forenses (2026)]] encuentra el sesgo de automatización documentado en sus estudios incluidos y propone ejercicios de casos construidos a partir de fallos reportados. [[rana-genai-design-thinking-2025|El estudio de pensamiento de diseño (2025)]] lo convierte en un requisito de diseño: [[scaffolding|andamiajes]] que mantienen el juicio humano en el centro y contrarrestan tanto la descarga como el sesgo de automatización.
+Una parte importante de la literatura incluye el sesgo de automatización en un modelo de amenazas sin ponerlo a prueba, y la distinción importa para cuánto peso puede cargar el concepto. [[ahmadfard-interactive-oer-review-2026|La revisión de REA interactivos (2026)]] lo incluye entre los riesgos recurrentes que erosionan la agencia de [[learners|estudiantes]] y docentes, enumerado y no medido. [[alshahrani-health-sciences-ai-use-2026|La encuesta de ciencias de la salud (2026)]] lee las preocupaciones [[ethics|éticas]] de 310 estudiantes como un argumento a favor de una [[professional-training|formación profesional]] que cubra el sesgo de automatización de forma explícita. [[ai-literacy-legal-translation-2026|El estudio de traducción jurídica (2026)]] pide que la posedición y la verificación se enseñen como habilidades calificadas, y nombra las presiones del sesgo de automatización y de la ilusión de calidad que hacen fácil pasar por alto las malas traducciones. [[morales-cevallos-ai-forensic-science-education-2026|La revisión de ciencias forenses (2026)]] encuentra el sesgo de automatización documentado en sus estudios incluidos y propone ejercicios de casos construidos a partir de fallos reportados. [[rana-genai-design-thinking-2025|El estudio de pensamiento de diseño (2025)]] lo convierte en un requisito de diseño: [[scaffolding|andamiajes]] que mantienen el juicio humano en el centro y contrarrestan tanto la descarga como el sesgo de automatización.
 
 Un sesgo distinto se asienta en la salida y no en la persona usuaria. En Esmeraldas (Ecuador), 90 actores educativos y comunitarios describieron que las herramientas de imagen alteraban el tono de piel, la textura del cabello y los rasgos faciales de participantes afroecuatorianos; uno lo calificó de «una forma de racismo, aunque sea digital»: un daño representacional que ninguna métrica de exactitud registra ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales y García Iturralde, 2026]]).
 
@@ -139,5 +145,5 @@ Un experimento de educación odontológica manipuló solo la etiqueta de la fuen
 - **«Solo importa cuando la IA se equivoca.»** Opera con más limpieza cuando la IA acierta y la persona deja de comprobar; los mecanismos del trabajo de campo no necesitan ninguna salida falsa.
 - **«Es lo mismo que confianza baja o confianza alta.»** La calibración es un estado; el sesgo de automatización es el error que permite un flujo de trabajo mal calibrado. La confianza insuficiente produce su propio fallo: rechazar buenas recomendaciones.
 - **«Una persona en el bucle lo arregla.»** El bucle vale lo que vale la oportunidad de intervenir, y los estudios de calificación no han medido el anclaje.
-- **«Es un problema del estudiantado.»** El profesorado, los evaluadores, los anotadores y los administradores son quienes firman en todos los diseños que describe la literatura.
+- **«Es un problema del estudiantado.»** El profesorado, los evaluadores, los anotadores y los [[administrator|administradores]] son quienes firman en todos los diseños que describe la literatura.
 - **«Es un defecto de carácter que una mejor formación elimina.»** La formación ayuda, pero la misma persona se comporta de forma distinta según si la verificación es barata, si la salida es fluida y si discrepar tiene un costo.

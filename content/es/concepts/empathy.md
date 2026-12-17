@@ -1,7 +1,7 @@
 ---
 title: Empatía
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [professional-training, experiential-learning, social-emotional-learning]
@@ -10,11 +10,15 @@ ethics: [pedagogical-safety, privacy]
 audience: [instructors, medical educators, curriculum designers, researchers]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_of: concepts/empathy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -29,12 +33,14 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, nissan-nur
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Síntesis:** La empatía entra en la educación desde tres direcciones a la vez: como un resultado que el profesorado intenta enseñar, como un constructo que intenta medir y como algo que se dice cada vez más que los sistemas de IA muestran. La evidencia es desigual en las tres. Enseñar empatía funciona —el juego de roles, la RV y el diálogo con LLM producen mejoras medibles antes y después—, pero el efecto se reduce a medida que la experiencia se vuelve menos corporeizada, y los estudios comparativos confunden la modalidad con el tiempo dedicado a la tarea. Medir la empatía es más difícil que enseñarla: las valoraciones de observadores se sostienen entre sí, mientras que los [[sensor-and-gaze-analytics|indicadores de visión artificial]] coinciden en el contacto físico, discrepan en el contacto visual y se invierten en la sonrisa. La IA puede ensayar conversaciones empáticas a escala, pero el estudio mejor controlado muestra un aumento de la competencia autoevaluada sin una comprobación del desempeño observado. Y la preocupación más reciente va en la dirección contraria: creer que la IA puede aportar empatía hace que las personas estén menos dispuestas a aportarla ellas mismas ([[shastry-gray-empathy-offloading-2026|Shastry y Gray, 2026]]).
+> **Empatía** — la capacidad de comprender la perspectiva de otra persona y de compartir su sentimiento, junto con el impulso de responder de forma útil y la habilidad de actuar sobre esa comprensión con cuidado.
+
+> **Síntesis:** La empatía entra en la educación desde tres direcciones a la vez: como un resultado que el [[teacher-role|profesorado]] intenta enseñar, como un constructo que intenta medir y como algo que se dice cada vez más que los sistemas de IA muestran. La evidencia es desigual en las tres. Enseñar empatía funciona —el juego de roles, la RV y el diálogo con LLM producen mejoras medibles antes y después—, pero el efecto se reduce a medida que la experiencia se vuelve menos [[embodied-learning|corporeizada]], y los estudios comparativos confunden la modalidad con el tiempo dedicado a la tarea. Medir la empatía es más difícil que enseñarla: las valoraciones de observadores se sostienen entre sí, mientras que los [[sensor-and-gaze-analytics|indicadores de visión artificial]] coinciden en el contacto físico, discrepan en el contacto visual y se invierten en la sonrisa. La IA puede ensayar conversaciones empáticas a escala, pero el estudio mejor controlado muestra un aumento de la competencia autoevaluada sin una comprobación del desempeño observado. Y la preocupación más reciente va en la dirección contraria: creer que la IA puede aportar empatía hace que las personas estén menos dispuestas a aportarla ellas mismas ([[shastry-gray-empathy-offloading-2026|Shastry y Gray, 2026]]).
 
 ## Preguntas para reflexionar
 
 - Si el juego de roles, la realidad virtual y un chatbot aumentan por igual las puntuaciones de empatía, ¿la diferencia es aprendizaje o tiempo dedicado a la tarea?
-- Una estudiante de enfermería sonríe a un paciente que siente dolor: los observadores lo leen como incongruencia y un detector de sonrisas lo lee como calidez. ¿En cuál debería confiar una evaluación?
+- Una estudiante de enfermería sonríe a un paciente que siente dolor: los observadores lo leen como incongruencia y un detector de sonrisas lo lee como calidez. ¿En cuál debería confiar una [[assessment|evaluación]]?
 - La mayoría de los estudios sobre formación en empatía apoyada por IA miden la confianza y no la conducta observada. Si la confianza sube pero la conducta no, ¿ha fracasado la formación o simplemente no se ha puesto a prueba?
 - Cuando un chatbot responde con calidez, el estudiantado informa que se siente comprendido. ¿Es eso empatía, una representación de la empatía o algo que importa independientemente de cuál sea?
 - Si las personas descargan la responsabilidad empática en cuanto creen que la IA puede asumirla, ¿qué implica eso para un currículo que enseña empatía en parte mediante la práctica con IA?
@@ -46,11 +52,11 @@ La empatía suele descomponerse en al menos dos componentes: un componente cogni
 
 La IA entra en tres puntos distintos, y confundirlos es la principal fuente de confusión en la literatura.
 
-1. **La IA como método de enseñanza de la empatía humana.** [[simulation|Simulaciones]], corporeización en RV, juego de roles con personajes generados por LLM e imágenes generativas usadas para volver vívida la experiencia de otra persona.
-2. **La IA como instrumento de medición.** Visión artificial que puntúa el lenguaje corporal en simulaciones grabadas, o escalas que tratan la empatía como una disposición que se expresa en la interacción con IA.
+1. **La IA como método de enseñanza de la empatía humana.** [[simulation|Simulaciones]], corporeización en RV, juego de roles con personajes generados por LLM e [[generative-ai|imágenes generativas]] usadas para volver vívida la experiencia de otra persona.
+2. **La IA como instrumento de medición.** Visión artificial que puntúa el lenguaje corporal en simulaciones grabadas, o escalas que tratan la empatía como una disposición que se expresa en la [[student-ai-interaction|interacción con IA]].
 3. **La IA como actor empático.** [[conversational-ai|Chatbots]] que interpretan a pacientes, entrenadores o acompañantes y están diseñados para parecer comprensivos, lo que plantea si la empatía es real, representada o un sustituto del contacto humano.
 
-Los dos primeros se refieren a quien aprende; el tercero, a los sistemas. Una página que los mezcle producirá afirmaciones como «la IA mejora la empatía» que significan tres cosas distintas.
+Los dos primeros se refieren a [[learners|quien aprende]]; el tercero, a los sistemas. Una página que los mezcle producirá afirmaciones como «la IA mejora la empatía» que significan tres cosas distintas.
 
 La [[deskilling|pérdida de habilidades]] también alcanza el dominio afectivo, cuando la empatía misma se delega a una máquina.
 
@@ -60,7 +66,7 @@ La comparación directa es inusualmente limpia en su diseño e inusualmente conf
 
 El orden es intuitivo y la interpretación no. Las tres condiciones duraron aproximadamente 125, 87 y 42 minutos, así que el estudio compara modalidad y dosis a la vez. Es justo decir que un diálogo de 42 minutos con un [[llm|LLM]] produjo una mejora menor que un ejercicio corporeizado de dos horas; no es justo decir que la corporeización vale tres veces más por minuto. Los autores son explícitos sobre esa confusión, y la recomendación de sus propios estudiantes —combinar la repetibilidad de la RV, la riqueza sensorial del mundo real y la adaptabilidad del LLM— es una lectura razonable de la evidencia.
 
-La literatura sobre [[medical-education|profesiones de la salud]] añade escala, pero no mucha claridad causal. [[ismail-affective-domain-ai-healthcare-review-2026|Ismail y Zafira (2026)]] revisaron 17 estudios sobre IA para el desarrollo del dominio afectivo y encontraron que las intervenciones se concentraban en la formación en comunicación, los pacientes virtuales, la retroalimentación reflexiva, la simulación para comunicar malas noticias y la evaluación estilo OSCE. La mayoría informaba mejoras en confianza, [[self-efficacy|autoeficacia]], implicación reflexiva o habilidad comunicativa percibida. La evidencia sobre la empatía en sí, la capacidad de respuesta emocional, la autenticidad relacional y la comunicación no verbal seguía siendo limitada. Ese es el hallazgo central: un campo que pretende enseñar empatía mide sobre todo comodidad.
+La literatura sobre [[medical-education|profesiones de la salud]] añade escala, pero no mucha claridad causal. [[ismail-affective-domain-ai-healthcare-review-2026|Ismail y Zafira (2026)]] revisaron 17 estudios sobre IA para el desarrollo del dominio afectivo y encontraron que las intervenciones se concentraban en la formación en comunicación, los pacientes virtuales, la [[feedback|retroalimentación reflexiva]], la simulación para comunicar malas noticias y la evaluación estilo OSCE. La mayoría informaba mejoras en confianza, [[self-efficacy|autoeficacia]], implicación reflexiva o habilidad comunicativa percibida. La evidencia sobre la empatía en sí, la capacidad de respuesta emocional, la autenticidad relacional y la comunicación no verbal seguía siendo limitada. Ese es el hallazgo central: un campo que pretende enseñar empatía mide sobre todo comodidad.
 
 Una cuarta línea hace explícita la ambigüedad: los sensores portátiles de activación y las imágenes generadas por IA pueden volver vívidas las circunstancias de otra persona, pero un aumento de la conductancia de la piel es evidencia de activación, no de empatía, y los estudios de esta línea a menudo se detienen ahí ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 

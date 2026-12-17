@@ -1,7 +1,7 @@
 ---
 title: Supervisión remota de exámenes
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -9,10 +9,14 @@ ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high
 translation_of: concepts/remote-proctoring
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -23,13 +27,13 @@ connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-on
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **La supervisión remota de exámenes** — el seguimiento de los exámenes cuando el estudiantado los realiza fuera de un espacio físico vigilado, desde una persona supervisora que observa por webcam o desde un centro de control hasta sistemas de supervisión totalmente automatizados basados en IA (AIPS) que usan aprendizaje automático y profundo para verificar la identidad y señalar conductas sospechosas. Es el principal medio para preservar la validez de la [[summative-assessment|evaluación sumativa]] y la [[academic-integrity|integridad académica]] en la [[online-teaching-and-learning|enseñanza en línea y a distancia]], donde la vigilancia presencial a menudo no es viable, pero suscita serias preocupaciones sobre la [[privacy|privacidad]], la vigilancia académica, la equidad, la justicia y la erosión de la [[trust|confianza]], unos costes que pueden dañar por sí mismos el entorno de aprendizaje que pretende proteger.
+> **La supervisión remota de exámenes** — el seguimiento de los exámenes cuando el estudiantado los realiza fuera de un espacio físico vigilado, desde una persona supervisora que observa por webcam o desde un centro de control hasta sistemas de supervisión totalmente automatizados basados en IA (AIPS) que usan aprendizaje automático y profundo para verificar la identidad y señalar conductas sospechosas. Es el principal medio para preservar la [[summative-assessment|evaluación sumativa]], su [[assessment-validity|validez]] y la [[academic-integrity|integridad académica]] en la [[online-teaching-and-learning|enseñanza en línea y a distancia]], donde la vigilancia presencial a menudo no es viable, pero suscita serias preocupaciones sobre la [[privacy|privacidad]], la vigilancia académica, la equidad, la justicia y la erosión de la [[trust|confianza]], unos costes que pueden dañar por sí mismos el entorno de aprendizaje que pretende proteger.
 
 ## Preguntas para reflexionar
 
 - Antes de leer, cuando imagina «la integridad académica en los exámenes en línea», ¿cuál es su primer instinto sobre cómo preservarla, y ese instinto trata de detectar a quien hace trampas o de construir confianza? Esos instintos reflejan dos filosofías muy distintas.
 - La supervisión remota va desde una persona que observa por webcam hasta sistemas de IA que analizan movimientos oculares, postura de la cabeza y expresiones faciales. ¿Qué observa *realmente* un sistema de IA cuando señala una «conducta sospechosa», y cuánta confianza tiene en que apartar la mirada de la pantalla equivale a hacer trampas?
-- La vigilancia puede ser contraproducente: la ansiedad aumenta cuando se siente uno observado, y el estudiantado estresado puede ser *más* proclive a hacer trampas. ¿Recuerda alguna vez en que la presión o la vigilancia afectaran a su propio rendimiento? ¿Socava esa experiencia el argumento a favor de la supervisión?
+- La vigilancia puede ser contraproducente: la [[anxiety-and-stress|ansiedad]] aumenta cuando se siente uno observado, y el estudiantado estresado puede ser *más* proclive a hacer trampas. ¿Recuerda alguna vez en que la presión o la vigilancia afectaran a su propio rendimiento? ¿Socava esa experiencia el argumento a favor de la supervisión?
 - La supervisión automatizada captura el espacio vital, la cara y la voz del estudiantado, a menudo sin más opción real que consentir. ¿Dónde está la línea entre una supervisión razonable del examen y una vigilancia que presume al estudiantado culpable hasta que demuestre ser honesto, y quién debería trazarla?
 - La investigación muestra que la supervisión puede señalar como sospechosa una conducta benigna, produciendo acusaciones falsas, y que la exactitud del modelo varía según la demografía y el entorno. Si usted es [[administrator|administrador]], ¿cómo sopesa la integridad que recupera frente a la equidad y la confianza que puede erosionar?
 - La supervisión es una herramienta, no una solución: existen alternativas como la evaluación oral y la [[process-oriented-assessment|evaluación basada en el proceso]]. Antes de leer, ¿qué enfoque defendería para la evaluación de alto impacto en un contexto remoto, y qué evidencia le haría cambiar de opinión?
@@ -54,7 +58,7 @@ La supervisión remota existe en un espectro. La **supervisión en línea** impl
 - **Privacidad y consentimiento.** Los AIPS acceden continuamente a imágenes faciales, patrones de voz, [[sensor-and-gaze-analytics|mirada]] y dinámica de tecleo, a menudo mediante una vigilancia audiovisual persistente. El tratamiento de datos debe cumplir marcos como el RGPD y el proyecto de ley PDP de India, y exige un consentimiento claro y un manejo seguro de los datos biométricos. El estudiantado a menudo no tiene más opción que aceptar la vigilancia si quiere hacer un examen, lo que suscita dudas sobre si el consentimiento es genuinamente voluntario.([[privacy|privacidad]])
 - **Falsos positivos, acusaciones falsas y ansiedad.** Los sistemas pueden señalar como sospechosa una conducta benigna (apartar la mirada, ajustar la postura), erosionando la confianza del estudiantado y produciendo acusaciones falsas de mala praxis, sobre todo cuando quienes supervisan o quienes hacen la prueba carecen de soltura.
 - **Estrés y ansiedad ante los exámenes.** Hacer un examen supervisado es en sí una fuente importante de estrés y ansiedad. La vigilancia continua, el miedo a ser señalado injustamente y la presión de sentirse observado pueden elevar la ansiedad ante los exámenes y mermar el rendimiento y, según la evidencia, el estudiantado estresado puede ser *más* proclive a recurrir a conductas deshonestas, lo que significa que la vigilancia puede ser contraproducente. Sentirse vigilado es estresante y puede inducir por sí mismo la conducta poco ética que pretende prevenir.
-- **Equidad y brecha digital.** La dependencia de dispositivos, la conexión inestable, la iluminación y la variabilidad del hardware perjudican de forma desproporcionada al estudiantado rural y con poco ancho de banda; la exactitud del modelo puede variar según la demografía y el entorno, con el riesgo de señalamientos injustos.([[digital-divide|brecha digital]]), [[equity-in-ai-education|equidad en la educación con IA]] Una revisión de alcance de la supervisión en la evaluación de [[nursing-education|enfermería]] muestra que no es un caso límite: cuatro de sus seis estudios incluidos informaron de problemas de conectividad a internet, uno informó de cortes de suministro eléctrico junto con paquetes de datos limitados, y la incompatibilidad de dispositivos, los fallos de extensiones del navegador y los escaneos ambientales fallidos eran rutinarios, así que la inequidad infraestructural, y no solo el sesgo del modelo, determina quién puede ser evaluado siquiera.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
+- **Equidad y brecha digital.** La dependencia de dispositivos, la conexión inestable, la iluminación y la variabilidad del hardware perjudican de forma desproporcionada al estudiantado rural y con poco ancho de banda; la exactitud del modelo puede variar según la demografía y el entorno, con el riesgo de señalamientos injustos ([[digital-divide|brecha digital]], [[equity-in-ai-education|equidad en la educación con IA]]). Una revisión de alcance de la supervisión en la evaluación de [[nursing-education|enfermería]] muestra que no es un caso límite: cuatro de sus seis estudios incluidos informaron de problemas de conectividad a internet, uno informó de cortes de suministro eléctrico junto con paquetes de datos limitados, y la incompatibilidad de dispositivos, los fallos de extensiones del navegador y los escaneos ambientales fallidos eran rutinarios, así que la inequidad infraestructural, y no solo el sesgo del modelo, determina quién puede ser evaluado siquiera.([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **Lagunas de detección y carrera armamentística.** La suplantación de identidad (fotos o vídeo que enmascaran), el uso del navegador y el copiar y pegar siguen siendo difíciles de detectar de forma fiable; la exactitud de la detección está limitada por las limitaciones de los conjuntos de datos, la evaluación con un solo modelo y las lagunas de reproducibilidad. La supervisión no resuelve del todo la integridad y puede crear una falsa sensación de seguridad.
 - La IA portátil elimina la señal conductual de la que depende la supervisión: [[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al. (2026)]] sostienen que las gafas de IA, los auriculares y los audífonos con IA ofrecen asistencia encubierta sin cambio de mirada, de atención ni de postura, de modo que la vigilancia presencial y la [[cognitive-surrender|entrega]] de dispositivos pierden las señales en las que se apoyaban.
 - **La cuestión de la gobernanza.** Si la vigilancia es la respuesta correcta frente al [[authentic-assessment|rediseño de la evaluación]] (oral, basada en el proceso, [[eportfolio|portafolio]]) es una decisión institucional abierta; la supervisión remota es una herramienta, no una solución completa.([[governance|gobernanza]]) La exposición que sigue cuando la aplicación de la norma sale mal —acusaciones que se apoyan en puntuaciones y registros de eventos, la conservación y el tratamiento posterior de los datos capturados, y reglas que recaen de forma desigual sobre el estudiantado con discapacidad o no hablante nativo— se traza en [[legal-issues-and-risks|cuestiones y riesgos legales]].
@@ -73,6 +77,20 @@ La supervisión remota existe en un espectro. La **supervisión en línea** impl
 - **Arquitectura que preserva la privacidad.** El procesamiento en el borde, la anonimización y el tratamiento en el dispositivo reducen la invasividad de la captura continua de datos.
 - **Despliegue consciente de la equidad.** Conjuntos de datos diversos y geográficamente inclusivos y modelos ligeros para entornos con pocos recursos; alternativas accesibles para el estudiantado sin dispositivos o conectividad fiables.
 - **Educar antes de vigilar.** Preferir fomentar la [[ai-literacy|alfabetización en IA]] y el [[reducing-ai-misuse|uso responsable]] mediante la cultura y la construcción de confianza, reservando la supervisión para los casos de alto impacto que realmente la requieren.
+
+## Implicaciones para la práctica
+
+La administración puede exigir una justificación declarada antes de adoptar una plataforma de supervisión, porque el mayor ensayo encontró que la ansiedad aumentó mientras la tentación de hacer trampas y las notas no cambiaron.
+
+Quienes diseñan evaluaciones pueden trasladar el peso de alto impacto hacia trabajos orales, basados en el proceso o de portafolio, y reservar la supervisión para los casos que realmente necesitan condiciones vigiladas.
+
+La administración puede comprobar si el estudiantado dispone de los dispositivos, la conectividad y el espacio que supone un sistema de supervisión antes de hacerlo obligatorio, ya que el fallo de la infraestructura puede decidir quién puede ser evaluado siquiera.
+
+El profesorado puede derivar las sesiones señaladas a revisión humana en lugar de actuar según una puntuación o un registro de eventos, porque una conducta benigna produce acusaciones falsas y una postura señalada no es evidencia de mala conducta.
+
+La administración puede fijar los plazos de conservación y apelación de los datos capturados de vídeo, voz y tecleo antes de desplegar a un proveedor.
+
+Quienes forman al profesorado pueden informar al estudiantado sobre lo que el sistema observa realmente, ya que los clasificadores de mirada y postura miden un indicador indirecto y no una transgresión.
 
 ## Concepciones erróneas
 

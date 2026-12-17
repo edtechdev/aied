@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje socioemocional
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -14,10 +14,14 @@ confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, cen-self-efficacy-favorability-2026, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -30,7 +34,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **El aprendizaje socioemocional (SEL)** — el proceso de desarrollar las competencias que permiten a las personas sincronizar pensamientos, emociones y acciones para favorecer interacciones positivas consigo mismas y con los demás: la autoconciencia, la autogestión, la conciencia social, las habilidades relacionales y la toma de decisiones responsables (el marco CASEL). En la IA en la educación, el SEL se reconoce cada vez más como crítico porque la rápida integración de la [[generative-ai|IA generativa]] en el aprendizaje plantea preguntas sobre el [[well-being|bienestar]], la sociabilidad, la empatía y la confianza del estudiantado, y porque la alfabetización técnica en IA por sí sola es insuficiente para desenvolverse en entornos de aprendizaje mediados por IA.
+> **El aprendizaje socioemocional (SEL)** — el proceso de desarrollar las competencias que permiten a las personas sincronizar pensamientos, emociones y acciones para favorecer interacciones positivas consigo mismas y con los demás: la autoconciencia, la autogestión, la conciencia social, las habilidades relacionales y la toma de decisiones responsables (el marco CASEL). En la IA en la educación, el SEL se reconoce cada vez más como crítico porque la rápida integración de la [[generative-ai|IA generativa]] en el aprendizaje plantea preguntas sobre el [[well-being|bienestar]], la sociabilidad, la empatía y la [[trust|confianza]] del estudiantado, y porque la alfabetización técnica en IA por sí sola es insuficiente para desenvolverse en entornos de aprendizaje mediados por IA.
 
 ## Preguntas para reflexionar
 
@@ -42,17 +46,17 @@ ai_assist:
 
 ## Introducción
 
-El aprendizaje socioemocional está estrechamente relacionado con la inteligencia emocional (IE), pero es distinto de ella: el SEL o las competencias socioemocionales (SEC) abarcan la capacidad de sincronizar pensamientos, emociones y acciones para lograr interacciones positivas, mientras que la IE es la capacidad de una persona para procesar información emocional (conceptualizada mediante modelos de habilidad —razonamiento y [[problem-solving|resolución de problemas]]— o modelos de rasgo —disposiciones y conductas emocionales). En la era de la IA, el SEL importa porque la IA puede remodelar el aprendizaje de formas que afectan al desarrollo relacional y emocional del estudiantado, y porque el personal educativo necesita tanto habilidad tecnológica como inteligencia emocional para apoyar a quienes aprenden con eficacia.
+El aprendizaje socioemocional está estrechamente relacionado con la inteligencia emocional (IE), pero es distinto de ella: el SEL o las competencias socioemocionales (SEC) abarcan la capacidad de sincronizar pensamientos, emociones y acciones para lograr interacciones positivas, mientras que la IE es la capacidad de una persona para procesar información emocional (conceptualizada mediante modelos de habilidad —razonamiento y [[problem-solving|resolución de problemas]]— o modelos de rasgo —disposiciones y conductas emocionales). En la era de la IA, el SEL importa porque la IA puede remodelar el aprendizaje de formas que afectan al desarrollo relacional y emocional del estudiantado, y porque el personal educativo necesita tanto habilidad tecnológica como inteligencia emocional para apoyar a [[learners|quienes aprenden]] con eficacia.
 
 ### Cómo aparece el SEL en la investigación
 
-- **La empatía es el borde afectivo del SEL y lo más difícil de evaluar.** [[empathy|La empatía]] reúne la evidencia sobre su enseñanza y medición: el juego de roles, la realidad virtual y el diálogo con LLM elevan las puntuaciones autoinformadas, las valoraciones de los observadores se mantienen coherentes y los indicadores de visión artificial se invierten ante la sonrisa. Lea esa evidencia antes de tomar una ganancia de empatía como prueba de que un programa funcionó.
+- **La empatía es el borde afectivo del SEL y lo más difícil de evaluar.** [[empathy|La empatía]] reúne la evidencia sobre su enseñanza y medición: el juego de roles, la realidad virtual y el diálogo con [[llm|LLM]] elevan las puntuaciones [[self-report-measures|autoinformadas]], las valoraciones de los observadores se mantienen coherentes y los indicadores de visión artificial se invierten ante la sonrisa. Lea esa evidencia antes de tomar una ganancia de empatía como prueba de que un programa funcionó.
 
 - **Integrar las competencias socioemocionales en la alfabetización en IA:** [[sec-ai-literacy-narrative-review-2026|la revisión narrativa de Palmquist et al.]] propone un marco integrado que combina la alfabetización en IA con las competencias socioemocionales, y sostiene que la competencia técnica por sí sola es insuficiente: el personal educativo y el estudiantado necesitan tanto inteligencia tecnológica como emocional para desenvolverse en entornos de aprendizaje mediados por IA, fomentando el [[personalized-learning|aprendizaje personalizado]], la colaboración y una [[student-engagement|implicación]] ética.
 
 - **El profesorado y la práctica relacional:** la investigación sobre [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|marcos de alfabetización en IA]] y sobre la [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|confianza entre profesorado y estudiantado]] subraya que el SEL sostiene las dimensiones relacionales del aprendizaje (las relaciones entre profesorado y estudiantado y entre el propio estudiantado), que la IA debe complementar y no reemplazar.
 
-- **Qué puede y qué no puede aportar un [[pedagogical-agent|agente pedagógico]] al SEL.** A lo largo de 108 observaciones evaluadas a ciegas, un agente pedagógico de IA generativa fue más constante que el personal educativo a la hora de mantener un tono respetuoso y un andamiaje procedimental rutinario, mientras que el personal educativo lo superó guiando la reflexión y promoviendo el conocimiento socioemocional — lo que respalda una división del trabajo, no una sustitución ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
+- **Qué puede y qué no puede aportar un [[pedagogical-agent|agente pedagógico]] al SEL.** A lo largo de 108 observaciones evaluadas a ciegas, un agente pedagógico de IA generativa fue más constante que el personal educativo a la hora de mantener un tono respetuoso y un andamiaje procedimental rutinario, mientras que el personal educativo lo superó guiando la [[reflection|reflexión]] y promoviendo el conocimiento socioemocional — lo que respalda una división del trabajo, no una sustitución ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
 
 - **Bienestar e impacto afectivo de la IA:** se examina cómo el uso creciente de la IA generativa afecta a las habilidades socioemocionales, el bienestar, la sociabilidad y el sentido de confianza y empatía del estudiantado, preocupaciones que motivaron el llamamiento de la OCDE a una alfabetización en IA basada en valores humanistas, sociales y emocionales.
 
@@ -78,7 +82,7 @@ La regulación emocional es una competencia clave del SEL con consecuencias dire
 ### Vergüenza, culpa y respuestas emocionales al uso de la IA
 Las emociones regulan *cómo* el estudiantado hace visible su uso de la IA. [[shame-guilt-ai-regulation-computing-education|«Atrapados en una espiral»]] (19 estudiantes de informática) encontró que la vergüenza y la culpa actúan como reguladores sociales del uso de la IA, impulsan conductas de ocultamiento y declaración selectiva y crean ciclos de menor agencia. [[ai-anxiety-strategic-regulation-writing-2026|La ansiedad ante la IA]] puede transformarse en una regulación estratégica de la IA como recurso de aprendizaje. Estas conexiones vinculan la conciencia social y la autogestión del SEL con la [[academic-integrity|integridad académica]] y el uso responsable de la IA.
 
-### Confianza y [[belonging|pertenencia]]
+### Confianza y pertenencia
 El SEL sostiene el aprendizaje relacional y la cohesión social. [[finkelstein-principled-ai-education-2025|La educación en IA basada en principios]] y los [[ai-chatbot-collective-efficacy-collaborative-learning|chatbots de IA para el aprendizaje colaborativo]] conectan con la **pertenencia** y la eficacia colectiva, es decir, la creencia compartida en la capacidad de un equipo para lograr tareas. El premortem de Brookings subraya que la dependencia excesiva de la IA amenaza el bienestar socioemocional, las relaciones entre profesorado y pares y la [[privacy|privacidad]] y la seguridad del estudiantado, dimensiones de la pertenencia y la conexión. La [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|confianza entre profesorado y estudiantado]] es central para que la IA se perciba como un apoyo.
 
 Aquí hay un filo más agudo en la pertenencia: buscar empatía en la IA puede penalizarse. [[shastry-gray-empathy-offloading-2026|Shastry y Gray (2026)]] hicieron que las personas participantes leyeran sobre un estudiante angustiado que acudía a un [[conversational-ai|chatbot]], a una amistad, a un terapeuta o a nadie. En la condición del chatbot, las personas participantes informaron en privado de la menor disposición a descargar la empatía, y después usaron más palabras de indiferencia sobre ese estudiante y lo valoraron como más ajeno y más desesperado. El juicio de los pares sobre la vía de búsqueda en la IA agrava el ocultamiento documentado más arriba, y por eso las normas de divulgación pertenecen al diseño del aprendizaje socioemocional y no solo a la política de integridad.

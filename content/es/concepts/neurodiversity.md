@@ -1,7 +1,7 @@
 ---
 title: Neurodiversidad
 created: "2026-09-28T20:10:38-04:00"
-updated: "2026-12-08T15:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -11,10 +11,14 @@ confidence: high
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
 connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: concepts/neurodiversity
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-08"
@@ -40,8 +44,8 @@ ai_assist:
 ## Preguntas para reflexionar
 
 - La neurodiversidad es la visión de que las diferencias neurológicas son variaciones naturales y no déficits que arreglar. ¿Cómo cambia ese giro de encuadre lo que debería significar «ayudar» a un estudiante con autismo, TDAH o dislexia en su propio contexto?
-- Piense en una herramienta de IA generativa que produce respuestas largas y cargadas de texto. ¿A qué estudiantes neurodivergentes podría ayudar y a cuáles podría perjudicar, y se le ocurren decisiones de diseño que inclinarían la balanza en uno u otro sentido?
-- La IA que reduce la [[cognitive-offloading|carga cognitiva]] puede apoyar a quienes tienen dificultades con la función ejecutiva o con las expectativas sociales, pero la IA que fomenta la dependencia puede socavarlos. ¿Dónde traza la línea entre apoyo y dependencia excesiva para un estudiante concreto?
+- Piense en una herramienta de IA generativa que produce respuestas largas y cargadas de texto. ¿A qué [[learners|estudiantes neurodivergentes]] podría ayudar y a cuáles podría perjudicar, y se le ocurren decisiones de diseño que inclinarían la balanza en uno u otro sentido?
+- La IA que reduce la [[cognitive-load-theory|carga cognitiva]] puede apoyar a quienes tienen dificultades con la función ejecutiva o con las expectativas sociales, pero la IA que fomenta la dependencia puede socavarlos. ¿Dónde traza la línea entre apoyo y dependencia excesiva para un estudiante concreto?
 - Las herramientas de IA que dan por supuesto un estilo de comunicación dominante pueden recapitular brechas de equidad. ¿Recuerda alguna ocasión en que una herramienta o un aula «de talla única» diera por supuesto que todo el mundo aprende igual, y qué pasó por alto?
 - ¿Cómo podría el neurotipo de un estudiante cambiar la forma en que se interpretan sus señales conductuales en la analítica del aprendizaje? ¿Qué riesgo surge cuando la IA lee la [[student-engagement|implicación]] o la dificultad sin saber cómo funciona un cerebro concreto?
 - La evidencia más sólida respalda un cambio de diseño general que ayudó a todos y cerró una brecha, no una herramienta creada para un diagnóstico. ¿Por qué los cambios universales podrían superar a los condicionados por diagnóstico, y qué implica eso sobre cómo gastaría un presupuesto limitado de accesibilidad?
@@ -58,11 +62,11 @@ Dos revisiones definen la forma del campo, y ambas describen fragmentación y no
 
 [[assistive-tech-neurodivergent-higher-ed-review-2026|Una revisión de alcance PRISMA-ScR (Rempel et al., 2026)]] buscó en cinco bases de datos y en una década de publicaciones (2015–2025), filtrando 766 registros hasta 40 estudios empíricos sobre tecnologías digitales de asistencia para estudiantes neurodivergentes en la [[higher-ed|educación superior]]. El campo se ha reorganizado en torno a la [[generative-ai|IA generativa]] —15 de los 40 estudios—, con los formatos inmersivos en segundo lugar, con 11. Su crítica central es una crítica de diseño: la acomodación individual y las herramientas específicas por neurotipo organizadas en torno a un diagnóstico formal no pueden abordar diferencias funcionales que atraviesan los neurotipos, por lo que recomienda el diseño universal y el desarrollo participativo. También señala que las herramientas más inmersivas son las menos escalables.
 
-- **Las aulas de primaria muestran la misma concentración.** Una revisión de alcance sobre tecnología educativa para aulas de primaria neuroinclusivas (3.340 registros examinados, 93 estudios) encontró evidencia concentrada en estudiantes autistas y en apoyo académico y cognitivo individualizado, con los resultados sociales, comunicativos y de interacción entre pares desatendidos y el valor educativo validado principalmente por investigadores y no por quienes usan las aulas ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola y Goodacre (2026)]]).
+- **Las aulas de primaria muestran la misma concentración.** Una revisión de alcance sobre tecnología educativa para aulas de [[k-12|primaria]] neuroinclusivas (3.340 registros examinados, 93 estudios) encontró evidencia concentrada en estudiantes autistas y en apoyo académico y cognitivo individualizado, con los resultados sociales, comunicativos y de interacción entre pares desatendidos y el valor educativo validado principalmente por investigadores y no por quienes usan las aulas ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola y Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|La revisión interdisciplinar de la IA para la dislexia (Dabaghi, D'Urso y Sciarrone, 2026)]] cubre 2018–2024 con 72 estudios y encuentra que la IA se usa para la detección, el apoyo asistencial y la [[personalized-learning|personalización]], con esas líneas evolucionando en paralelo en lugar de integrarse, y el campo impulsado más por la oportunidad tecnológica que por una teoría educativa consolidada. Su investigación sobre detección ([[sensor-and-gaze-analytics|EEG]], seguimiento ocular, modelos de [[machine-learning|aprendizaje automático]]) muestra potencial diagnóstico para la intervención temprana, pero a menudo necesita equipo especializado y condiciones controladas, lo que limita su uso en aulas ordinarias. Esa es la prueba práctica que esta línea entera no deja de suspender: el apoyo tiene que estar integrado en el curso que el estudiante está cursando de verdad.
 
-Un estudio primario observa el uso mismo en lugar de encuestarlo después. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett y Compton (2027)]] pidieron a 24 estudiantes, 12 neurodivergentes y 12 neurotípicos, que resumieran fuentes en Microsoft Copilot y narraran una repetición de su propia sesión. Ambos grupos resumieron, citaron fuentes, reformularon y comprobaron; los motivos difirieron. Las personas neurodivergentes nombraron sus necesidades de procesamiento, usaron la herramienta para conservar energía y gestionar demandas ejecutivas, la describieron como un andamiaje para el trabajo académico y algunas humanizaron la interacción, mientras que los relatos neurotípicos se apoyaban en la rapidez y la comodidad.
+Un estudio primario observa el uso mismo en lugar de encuestarlo después. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett y Compton (2027)]] pidieron a 24 estudiantes, 12 neurodivergentes y 12 neurotípicos, que resumieran fuentes en Microsoft Copilot y narraran una repetición de su propia sesión. Ambos grupos resumieron, citaron fuentes, reformularon y comprobaron; los motivos difirieron. Las personas neurodivergentes nombraron sus necesidades de procesamiento, usaron la herramienta para conservar energía y gestionar demandas ejecutivas, la describieron como un [[scaffolding|andamiaje]] para el trabajo académico y algunas humanizaron la interacción, mientras que los relatos neurotípicos se apoyaban en la rapidez y la comodidad.
 
 ## Autismo y TDAH en el aula
 
@@ -88,6 +92,20 @@ El lado del riesgo tiene su propia literatura. [[seung-basham-cognitive-offloadi
 - **Las señales conductuales las leen sistemas que no conocen a quien aprende.** La interpretación de la [[student-engagement|implicación]], la dificultad o la atención en la [[learning-analytics|analítica del aprendizaje]] y el [[student-modeling|modelado del estudiante]] da por supuesto un patrón normativo de respuesta; véase [[differential-effects-across-learner-groups|Efectos diferenciales entre grupos de aprendices]] para la evidencia sobre la equidad de ese supuesto.
 - **La dependencia es un resultado del diseño, no un fallo de quien aprende.** Dada la ruta hacia la dependencia descrita arriba, la pregunta que hay que hacer a cualquier función de IA es si sustituye el proceso de orden superior que la tarea existe para construir: el punto que Seung y Basham plantean para las dificultades de aprendizaje.
 
+## Implicaciones para la práctica
+
+Quienes diseñan la instrucción pueden hacer que el apoyo sea una característica general del curso en lugar de algo que se desbloquea con una carta de diagnóstico. La segmentación, la estructura clara y los roles explícitos llegan a quienes los necesitan sin exigir que revelen su situación.
+
+El profesorado puede revisar primero el vídeo y segmentarlo en fragmentos de una sola instrucción con pausas. El mismo cambio cerró la brecha: los errores de los participantes con TDAH bajaron al nivel de sus pares y todo el estudiantado se benefició.
+
+Quienes forman al profesorado pueden informar al personal sobre la diferencia entre un apoyo y un sustituto. La dependencia crece desde la dificultad de función ejecutiva a través de la comodidad, así que una herramienta que inicia el trabajo escolar también puede convertirse en la ruta por defecto.
+
+Quienes diseñan evaluaciones pueden revisar los procesos basados en detectores por las adaptaciones legítimas que disuaden. Una prohibición general puede penalizar precisamente el uso asistivo que se le había concedido a un estudiante neurodivergente.
+
+Quienes administran pueden auditar si la analítica interpreta la implicación y la dificultad frente a un único patrón normativo. La analítica puede codificar un supuesto normativo sobre cómo debería responder quien aprende, lo cual es una pregunta de equidad antes que personal.
+
+Quienes investigan pueden implicar a estudiantes neurodivergentes en el diseño de las funciones que dicen servirles. Las revisiones convergen en el desarrollo participativo, ya que la validez en el aula ha sido juzgada sobre todo por el equipo investigador.
+
 ## Dónde la evidencia es escasa
 
 - **Casi todo aquí es de un solo grupo.** El metaanálisis sobre discapacidad no tiene comparador neurotípico, así que establece que las intervenciones ayudaron, no que ayudaran de forma distinta a este grupo.
@@ -97,11 +115,11 @@ El lado del riesgo tiene su propia literatura. [[seung-basham-cognitive-offloadi
 
 - **Ya existe un estudio con comparador para el uso de IA generativa.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] encuestaron a 477 estudiantes universitarios y de posgrado japoneses con y sin trastornos del neurodesarrollo y no encontraron diferencias significativas entre los grupos en el uso semanal, las habilidades autovaloradas, los beneficios percibidos o las necesidades de apoyo. Solo las interacciones por voz e imagen se situaron ligeramente más altas en el grupo con trastorno del desarrollo, así que la brecha de un solo grupo descrita arriba ya cuenta con un comparador directo.
 
-**La postura de enseñanza puede ser el objetivo de diseño.** Un pequeño estudio con 21 adultos jóvenes, 10 de ellos con discapacidades intelectuales y del desarrollo, encontró que los participantes neurodivergentes trataban un robot impulsado por LLM como un compañero al que podían enseñar ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Le daban más retroalimentación y más orientación ambiental que los participantes neurotípicos. El estudio se hizo en un hogar simulado, no en un aula, pero sugiere que la agencia, y no solo el apoyo a la tarea, forma parte del diseño para estudiantes neurodivergentes.
+**La postura de enseñanza puede ser el objetivo de diseño.** Un pequeño estudio con 21 adultos jóvenes, 10 de ellos con discapacidades intelectuales y del desarrollo, encontró que los participantes neurodivergentes trataban un robot impulsado por [[llm|LLM]] como un compañero al que podían enseñar ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Le daban más retroalimentación y más orientación ambiental que los participantes neurotípicos. El estudio se hizo en un hogar simulado, no en un aula, pero sugiere que la [[agency|agencia]], y no solo el apoyo a la tarea, forma parte del diseño para estudiantes neurodivergentes.
 
 ## Conexiones
 
-La neurodiversidad conecta con la [[special-education|educación especial]], el [[inclusive-learning|aprendizaje inclusivo]], el [[universal-design-for-learning|diseño universal para el aprendizaje]] y la [[equity-in-ai-education|equidad en la educación con IA]]. Informa tanto de cómo se despliega la IA para la [[student-experience|experiencia del estudiantado]] como de cómo se diseñan las evaluaciones y los programas de alfabetización para ser justos ante la variabilidad cognitiva. Para ver cómo estos hallazgos se sitúan junto a otros grupos de aprendices —lengua, género, nivel socioeconómico, geografía—, véase [[differential-effects-across-learner-groups|Efectos diferenciales entre grupos de aprendices]].
+La neurodiversidad conecta con la [[special-education|educación especial]], el [[inclusive-learning|aprendizaje inclusivo]], el [[universal-design-for-learning|diseño universal para el aprendizaje]] y la [[equity-in-ai-education|equidad en la educación con IA]]. Informa tanto de cómo se despliega la IA para la [[student-experience|experiencia del estudiantado]] como de cómo se diseñan las [[assessment|evaluaciones]] y los programas de alfabetización para ser justos ante la variabilidad cognitiva. Para ver cómo estos hallazgos se sitúan junto a otros grupos de aprendices —lengua, género, nivel socioeconómico, geografía—, véase [[differential-effects-across-learner-groups|Efectos diferenciales entre grupos de aprendices]].
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|La revisión de Deep, Ghosh y Natoli]] de 28 estudios sobre IA para estudiantes universitarios con TDAH ordena la evidencia en apoyo, predicción y ética. La predicción es la parte más débil: un modelo pupilométrico alcanzó un AUROC de 0,856, mientras que un clasificador SVM alcanzó una precisión de entre el 66,1 y el 68,8 por ciento, por debajo de la utilidad clínica. El dilema de la función ejecutiva es el núcleo ético: una herramienta que compensa una demanda también puede absorber la práctica que habría construido la capacidad ([[executive-function|función ejecutiva]]).
 

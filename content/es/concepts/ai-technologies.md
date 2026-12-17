@@ -1,16 +1,20 @@
 ---
 title: Tecnologías
 created: "2026-09-28T20:12:29-04:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -36,7 +40,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - Enseñar bien no exige construir un LLM, pero las decisiones sobre el modelo y la recuperación que hay bajo una herramienta de IA siguen decidiendo lo que esta puede hacer en su aula. ¿De qué manera la tecnología subyacente de una herramienta de IA podría cambiar en silencio cómo aprende su estudiantado, aunque nunca vea el código?
 - Un supuesto habitual es que el modelo lo es todo, pero técnicas como la generación aumentada por recuperación (RAG) y la ingeniería de prompts existen precisamente para controlar y fundamentar la salida de un LLM. Antes de seguir leyendo: cuando le pide a una IA que «sea más precisa» o que «use esta fuente», ¿qué cree que ocurre en realidad por debajo?
 - La RAG se describe como una técnica central para reducir las alucinaciones y mejorar la seguridad. ¿Por qué cree que recuperar conocimiento relevante para «fundamentar» la respuesta de una IA importaría más en educación que, por ejemplo, en un chat informal, y qué podría salir mal si esa fundamentación falla?
-- Las decisiones técnicas encarnan supuestos pedagógicos: un tutor construido con prompts socráticos razona con quien aprende, mientras que un modelo que genera respuestas puede limitarse a entregar soluciones. ¿Recuerda alguna herramienta de IA que pareciera «asumir» una filosofía de enseñanza concreta? ¿Coincidía con cómo quería enseñar o aprender?
+- Las decisiones técnicas encarnan supuestos pedagógicos: un tutor construido con prompts socráticos razona con [[learners|quien aprende]], mientras que un modelo que genera respuestas puede limitarse a entregar soluciones. ¿Recuerda alguna herramienta de IA que pareciera «asumir» una filosofía de enseñanza concreta? ¿Coincidía con cómo quería enseñar o aprender?
 - Más allá de la precisión bruta, los sistemas de IA deberían evaluarse por su fiabilidad, su pedagogía y su equidad. ¿Qué métrica de titular sospecha que la mayoría de la gente (incluido mucho profesorado) usa por defecto para juzgar si una herramienta de IA «funciona», y por qué esa métrica podría ocultar más de lo que revela?
 - Se describe la IA agéntica como un desplazamiento de la IA «de herramienta que responde a prompts a colaboradora proactiva». ¿Cómo podría un sistema que inicia y orquesta flujos de trabajo de varios pasos por su cuenta cambiar aquello de lo que usted, como docente o como persona que aprende, es responsable? ¿Y quién le rinde cuentas?
 
@@ -54,7 +58,7 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Entornos simulados y laboratorios remotos.** Las [[simulation|simulaciones]] y los [[virtual-and-augmented-reality|entornos inmersivos]] ofrecen una práctica que de otro modo sería costosa, insegura o no estaría disponible; los [[virtual-labs|laboratorios virtuales y remotos]] son el caso del laboratorio, donde el software debe reproducir tanto el aparato como el razonamiento que el aparato pretende enseñar.
 - **Sistemas basados en conocimiento.** Los [[knowledge-graph|grafos de conocimiento]] y la [[educational-nlp|PLN educativa]] representan y procesan conocimiento de dominio, cada vez más combinados con LLM para una tutoría fundamentada y explicable.
 
-Una taxonomía basada en funciones llega más lejos en el [[educational-development|desarrollo profesional docente]] que una lista de arquitecturas de modelos. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf y Massey (2025)]] organizaron un taller de un día para nueve docentes de secundaria en torno a seis familias de aplicaciones de IA —clasificación, reconocimiento, memoria, toma de decisiones, optimización y predicción—, cada una emparejada con una aplicación que el profesorado ya utilizaba, desde el filtrado de spam hasta la puntuación crediticia. Los docentes llegaron divididos sobre si la IA era una amenaza: el 40% lo pensaba y el 40% estaba indeciso; todos los participantes informaron haber aprendido algo nuevo. La unidad organizadora es lo que hace el sistema, algo que un docente puede reconocer en una herramienta de aula sin saber cómo se entrenó.
+Una taxonomía basada en funciones llega más lejos en el [[educational-development|desarrollo profesional docente]] que una lista de arquitecturas de modelos. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf y Massey (2025)]] organizaron un taller de un día para nueve docentes de [[secondary-education|secundaria]] en torno a seis familias de aplicaciones de IA —clasificación, reconocimiento, memoria, toma de decisiones, optimización y predicción—, cada una emparejada con una aplicación que el profesorado ya utilizaba, desde el filtrado de spam hasta la puntuación crediticia. Los docentes llegaron divididos sobre si la IA era una amenaza: el 40% lo pensaba y el 40% estaba indeciso; todos los participantes informaron haber aprendido algo nuevo. La unidad organizadora es lo que hace el sistema, algo que un docente puede reconocer en una herramienta de aula sin saber cómo se entrenó.
 
 ## Técnicas y métodos
 
@@ -75,7 +79,7 @@ La vertiente técnica es inseparable de los demás temas del campo:
 
 **La atención investigadora se concentra en una franja estrecha del ecosistema de herramientas.** Al mapear 85 herramientas de IA frente a la literatura de STEM e ingeniería, [[beyond-chatgpt-stem-ai-tool-mapping-2026|Terkowsky et al. (2026)]] encontraron solo 36 visibles en la investigación y que la [[conversational-ai|IA conversacional]] y los LLM concentraban el 73,7% de 927 conexiones artículo–herramienta, con 23 publicaciones en un contexto de laboratorio consolidado.
 
-## Implicaciones para la IA en la educación
+## Implicaciones para la práctica
 
 - **La alfabetización técnica sostiene el uso crítico:** entender los modelos y las técnicas subyacentes ayuda al profesorado y a quienes aprenden a usar bien la IA y a evaluarla críticamente (véase [[ai-literacy|alfabetización en IA]]).
 - **Elija la tecnología por su intención pedagógica:** el sistema de IA y la técnica deben seguir a la [[pedagogy|estrategia de enseñanza]], y no al revés.

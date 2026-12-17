@@ -1,16 +1,20 @@
 ---
 title: Análisis de redes
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
 translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-10-04"
@@ -25,7 +29,7 @@ connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-trans
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **El análisis de redes** — la familia de [[research-methods-aied|métodos de investigación]] que modelan entidades (personas, conceptos, acciones o códigos) como **nodos** conectados por **aristas** que representan relaciones o transiciones, y después analizan la estructura y la dinámica de la red resultante para revelar patrones invisibles a los recuentos de frecuencia o a las comparaciones por pares. En la investigación sobre IA en educación, el análisis de redes se usa para mapear los patrones de interacción entre quien aprende y las herramientas de IA, modelar cómo coocurren el conocimiento o los elementos del discurso, y trazar secuencias temporales de comportamiento. Incluye variantes distintas —el **Análisis de Redes Epistémicas** (ENA, que modela la coocurrencia de códigos o constructos), el **Análisis de Redes Sociales** (SNA, que modela las relaciones entre personas) y el **Análisis de Redes de Transición** (TNA, que modela secuencias temporales de estados)—, y cada una operacionaliza «el aprendizaje como conexión» de una manera diferente. ([[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk et al., 2026]])
+> **El análisis de redes** — la familia de [[research-methods-aied|métodos de investigación]] que modelan entidades (personas, conceptos, acciones o códigos) como **nodos** conectados por **aristas** que representan relaciones o transiciones, y después analizan la estructura y la dinámica de la red resultante para revelar patrones invisibles a los recuentos de frecuencia o a las comparaciones por pares. En la investigación sobre IA en educación, el análisis de redes se usa para mapear los patrones de interacción entre [[learners|quien aprende]] y las herramientas de IA, modelar cómo coocurren el conocimiento o los elementos del discurso, y trazar secuencias temporales de comportamiento. Incluye variantes distintas —el **Análisis de Redes Epistémicas** (ENA, que modela la coocurrencia de códigos o constructos), el **Análisis de Redes Sociales** (SNA, que modela las relaciones entre personas) y el **Análisis de Redes de Transición** (TNA, que modela secuencias temporales de estados)—, y cada una operacionaliza «el aprendizaje como conexión» de una manera diferente. ([[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston et al., 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk et al., 2026]])
 
 ## Preguntas para reflexionar
 
@@ -70,7 +74,7 @@ Los métodos de redes se usan en toda la base de evidencia para responder pregun
 - **Redes que exponen lo que un agregado oculta.** [[genai-social-annotation-epistemic-network-analysis-2026|Pan et al. (2026)]] encontraron que la clase que anotaba con IA generativa superó en puntuación e implicación a su control, y luego dividieron la clase experimental por la mediana de rendimiento y mostraron que la ganancia no era compartida: los grupos de alto rendimiento iniciaron el 60,7 por ciento de las solicitudes de retroalimentación en sus anotaciones frente al 34,0 por ciento de los grupos de bajo rendimiento, que se quedaron en un bucle autorreferencial (separación de grupos significativa en el eje X del ENA, U = 25,00, p = 0,01). La lección de diseño es que un único efecto a nivel de grupo puede resumir dos estructuras de interacción diferentes, y los dos grupos eran clases intactas, así que la comparación identifica el patrón sin atribuirlo causalmente.
 - **Los conglomerados de co-palabras y co-autoría registran la práctica editorial tanto como la afinidad intelectual.** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] advierte de que la centralidad y el agrupamiento bibliométricos reflejan qué sedes, idiomas y regiones están indexados, así que un mapa de un campo no es una medición neutra de ese campo.
 
-## Implicaciones para la investigación sobre IA en educación
+## Implicaciones para la práctica
 
 1. **Preferir métodos de proceso frente a métricas solo de producto.** Para evaluar si las herramientas de IA apoyan el aprendizaje, modelar cómo interactúa realmente el estudiantado (aprovechamiento, diálogo, revisión) con métodos de secuencia y de redes, en lugar de depender solo de las puntuaciones finales.
 2. **Usar el ENA para comparar la estructuración cognitiva.** Cuando se pregunta cómo estructuran su razonamiento distintos estudiantes o modos (humano frente a IA), el ENA ofrece una comparación visual y directa de redes de coocurrencia: una técnica muy adecuada para el [[student-modeling|modelado del estudiantado]] de cómo quien aprende conecta ideas.
@@ -80,7 +84,7 @@ Los métodos de redes se usan en toda la base de evidencia para responder pregun
 
 ## Validación con ENA del diálogo colaborativo simulado
 
-- **El ENA como validación del diálogo simulado.** Fang (2026) aplica el Análisis de Redes Epistémicas para evaluar si agentes LLM ajustados reproducen la estructura del diálogo real de [[problem-solving|resolución de problemas]] colaborativa. Al comparar los vectores de adyacencia simulados con la red empírica, reporta una distancia ENA de 0,17 —dentro del umbral del percentil 95 de la distribución nula, con un valor p de permutación de 0,65—, lo que demuestra el poder del ENA como comprobación [[quantitative-research|cuantitativa]] de la fidelidad de las [[simulation|simulaciones]] generativas del discurso, junto a otras aplicaciones del ENA, el SNA y el TNA en la investigación educativa.
+- **El ENA como validación del diálogo simulado.** Fang (2026) aplica el Análisis de Redes Epistémicas para evaluar si [[agentic-ai|agentes LLM]] ajustados reproducen la estructura del diálogo real de [[problem-solving|resolución de problemas]] colaborativa. Al comparar los vectores de adyacencia simulados con la red empírica, reporta una distancia ENA de 0,17 —dentro del umbral del percentil 95 de la distribución nula, con un valor p de permutación de 0,65—, lo que demuestra el poder del ENA como comprobación [[quantitative-research|cuantitativa]] de la fidelidad de las [[simulation|simulaciones]] generativas del discurso, junto a otras aplicaciones del ENA, el SNA y el TNA en la investigación educativa.
 
 ## Concepciones erróneas
 

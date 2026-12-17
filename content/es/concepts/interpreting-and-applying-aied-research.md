@@ -1,7 +1,7 @@
 ---
 title: Interpretar y aplicar la investigación en AIED
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -18,10 +18,14 @@ connected_resources: [meet2learn]
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -38,13 +42,13 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Interpretar y aplicar la investigación en AIED** — cómo decidir si un hallazgo sobre la IA en la educación merece que se actúe en consecuencia, tanto si usted enseña, dirige un programa, diseña un curso o desarrolla software. No necesita estadística. Empiece por la pregunta que realmente tiene quien ejerce la práctica —*¿debería hacer esto?*—, recorre las pocas cosas que la responden y deja el detalle técnico para una sección posterior, para quien lo quiera o lo necesite. La versión breve: un hallazgo merece que se actúe en consecuencia cuando se sabe con qué se comparó, qué se midió, a quién se estudió y si la herramienta sigue existiendo en la forma en que se estudió. La mayoría de las afirmaciones que llegan al profesorado, a la administración y a quienes desarrollan software fallan en uno de esos cuatro puntos.
+> **Interpretar y aplicar la investigación en AIED** — cómo decidir si un hallazgo sobre la IA en la educación merece que se actúe en consecuencia, tanto si usted enseña, dirige un programa, diseña un curso o desarrolla software. No necesita estadística. Empiece por la pregunta que realmente tiene quien ejerce la práctica —*¿debería hacer esto?*—, recorre las pocas cosas que la responden y deja el detalle técnico para una sección posterior, para quien lo quiera o lo necesite. La versión breve: un hallazgo merece que se actúe en consecuencia cuando se sabe con qué se comparó, qué se midió, a quién se estudió y si la herramienta sigue existiendo en la forma en que se estudió. La mayoría de las afirmaciones que llegan al [[teacher-role|profesorado]], a la administración y a quienes desarrollan software fallan en uno de esos cuatro puntos.
 
 ## Preguntas para reflexionar
 
 - Un proveedor, una noticia o un colega dice que una herramienta de IA mejoró el aprendizaje. ¿Qué es lo único que querría ver antes de probarla en su propio curso, y sabría dónde buscarlo?
 - Las síntesis más recientes incluyen una sección **Qué significa esto para la práctica** y una sección **Limitaciones**. Leyendo las dos juntas, ¿qué le dice cada una que no le diga la otra?
-- El estudiantado practica con una herramienta de IA y mejora en el trabajo de práctica, pero luego empeora en el [[summative-assessment|examen a libro cerrado]]. ¿Cuál de las dos cifras es el resultado de aprendizaje que le importa a su curso, y detectarían sus evaluaciones actuales la diferencia?
+- El estudiantado practica con una herramienta de IA y mejora en el trabajo de práctica, pero luego empeora en el [[summative-assessment|examen a libro cerrado]]. ¿Cuál de las dos cifras es el resultado de aprendizaje que le importa a su curso, y detectarían sus [[assessment|evaluaciones]] actuales la diferencia?
 - Un estudio promete una mejora enorme, pero siguió a 30 estudiantes de un curso en una sola institución, y la versión de la herramienta estudiada ya no es la que usa nadie. ¿Cuál de esos dos hechos le preocupa más y por qué?
 - Muchas herramientas de IA aumentan cuánto las usa el estudiantado sin aumentar cuánto aprende. Si tuviera que elegir entre una herramienta que eleva la implicación y otra que eleva el rendimiento sin ayuda, ¿qué evidencia lo resolvería?
 - Le piden que apruebe o compre una herramienta basándose en las cifras de eficacia del propio proveedor. ¿Qué querría que se revelara sobre cómo se produjeron esas cifras?
@@ -129,7 +133,7 @@ Las mismas comprobaciones se invierten y se convierten en requisitos de diseño,
 - **Mida la condición sin apoyo.** Si su resultado es el aprendizaje, incluya una tarea completada sin la herramienta; el rendimiento con ayuda por sí solo le engañará tanto como engaña a sus compradores.
 - **Informe de cómo se validaron sus juicios automatizados** —el estándar de oro, el objetivo de calibración, quién resolvió los desacuerdos— e infórmelo como fiabilidad y no como calidad.
 - **Nombre la versión y la fecha** en cualquier afirmación de eficacia, porque su próxima versión la invalida.
-- **Muestre los contrapesos:** coste por estudiante, [[accessibility|accesibilidad]], tratamiento de los datos y qué ocurre con quien aprende en el nivel gratuito. Consulte [[ai-use-disclosure|Divulgación del uso de IA]], [[privacy|privacidad]] y [[governance|gobernanza]].
+- **Muestre los contrapesos:** coste por estudiante, [[accessibility|accesibilidad]], tratamiento de los datos y qué ocurre con [[learners|quien aprende]] en el nivel gratuito. Consulte [[ai-use-disclosure|Divulgación del uso de IA]], [[privacy|privacidad]] y [[governance|gobernanza]].
 
 ## Para quienes quieren la evidencia
 
@@ -160,6 +164,15 @@ Las comprobaciones anteriores no son sabiduría popular; proceden de fallos docu
 7. Calcule el coste: licencias, niveles, tiempo del personal, reglas sobre datos.
 8. Haga un piloto pequeño con una medida sin ayuda y luego decida.
 9. Anote una fecha de revisión a un año vista y esté listo para retirar la afirmación.
+
+## Implicaciones para la práctica
+
+- La administración puede exigir una condición de comparación nombrada antes de aprobar un piloto, ya que los tratamientos débilmente especificados produjeron los mayores efectos aparentes en los metaanálisis revisados.
+- El profesorado puede nombrar el resultado que el estudiantado debe alcanzar sin la herramienta antes de adoptarla, porque las notas de práctica obtenidas con un chatbot presente subieron mientras que las puntuaciones a libro cerrado cayeron.
+- Quien desarrolla al profesorado puede juzgar un cambio propuesto por una única pieza de trabajo estudiantil sin apoyo y no por una encuesta de confianza, ya que las personas califican su propia destreza con la IA muy por encima de lo que muestran las medidas de rendimiento.
+- Los investigadores pueden preguntar si una síntesis valoró los estudios que incluyó antes de citar una cifra agrupada, porque una revisión contó igual un cuasiexperimento que un ensayo.
+- Quienes elaboran políticas pueden convertir un estudio causal independiente que cubra los grupos estudiantiles prioritarios en una condición de adopción, ya que la mayoría de los productos dirigidos al estudiantado en una auditoría carecían de cualquier revisión independiente del rendimiento.
+- Quien forma al profesorado puede hacer que quienes ejercen la práctica lean un intervalo de confianza junto a un tamaño del efecto, ya que un intervalo que abarca el cero deja el hallazgo abierto al azar.
 
 ## Concepciones erróneas
 

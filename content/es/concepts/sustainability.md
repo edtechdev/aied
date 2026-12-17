@@ -1,7 +1,7 @@
 ---
 title: Sostenibilidad
 created: "2026-09-28T19:11:56-04:00"
-updated: "2026-12-04T12:16:56-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -15,10 +15,14 @@ institutions: [educational-policy-ai, governance]
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026]
 translation_of: concepts/sustainability
-source_updated: "2026-12-04T12:16:56-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -42,14 +46,14 @@ ai_assist:
 - El campo separa dos vías: «IA para la sostenibilidad» e «IA sostenible». ¿Se le ocurre una forma en que una herramienta de IA podría impulsar un objetivo y a la vez socavar el otro?
 - Entrenar y ejecutar [[llm|modelos de lenguaje grandes]] conlleva una huella real de carbono y agua. Cuando una institución promueve la sostenibilidad como valor mientras despliega IA intensiva en energía, ¿qué tensiones surgen y quién debería ponderarlas?
 - Antes de seguir leyendo, ¿cómo definiría la «educación sostenible»? Se la trata como un proyecto basado en valores y centrado en las personas, distinto de usar la educación como instrumento para la sostenibilidad; ¿en qué se diferencian?
-- Si se espera que la educación construya la «conciencia de sostenibilidad» de quienes aprenden, ¿qué papel podría desempeñar la IA en ello, y podría la integración de la IA en el currículo enseñar sostenibilidad mientras su propia huella contradice silenciosamente la lección?
+- Si se espera que la educación construya la «conciencia de sostenibilidad» de [[learners|quienes aprenden]], ¿qué papel podría desempeñar la IA en ello, y podría la integración de la IA en el currículo enseñar sostenibilidad mientras su propia huella contradice silenciosamente la lección?
 - ¿Qué significaría que una institución educativa fuera genuinamente sostenible en su uso de la IA, y cuáles de sus decisiones (compra, despliegue, docencia) cree que importan más?
 
 ## Introducción
 
 La sostenibilidad en el AIED abarca tres encuadres que se solapan: la **educación sostenible** (un proyecto educativo basado en valores y centrado en las personas), la **sostenibilidad en la educación** (usar la educación como instrumento para la sostenibilidad) y la **educación para el desarrollo sostenible** (EDS, la agenda política global, en especial el [[k-12|Objetivo de Desarrollo Sostenible 4]]). La IA se cruza con cada uno de ellos de forma distinta, y el campo distingue dos vías centrales: la **IA para la sostenibilidad** (la IA como herramienta para lograr resultados de sostenibilidad) y la **IA sostenible** (reducir la propia huella ambiental y ética de la IA).
 
-La vía ambiental tiene una laguna documentada: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] informan de que las consecuencias ambientales de la [[generative-ai|IA generativa]] no se discutían en los documentos de política de la universidad del sitio del estudio, y sostienen que una orientación institucional que las omite no aborda las preocupaciones que mantienen el profesorado y el estudiantado.
+La vía ambiental tiene una laguna documentada: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] informan de que las consecuencias ambientales de la [[generative-ai|IA generativa]] no se discutían en los [[educational-policy-ai|documentos de política]] de la universidad del sitio del estudio, y sostienen que una orientación institucional que las omite no aborda las preocupaciones que mantienen el profesorado y el estudiantado.
 
 ## La taxonomía en dos partes
 
@@ -66,7 +70,7 @@ Un corpus creciente de trabajo trata la IA como herramienta *para* la [[environm
 - **La IA en la educación verde y sostenible.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] encontró que el [[learning-design|diseño didáctico]] asistido por IA bajo restricciones de pedagogía del desarrollo sostenible mejoró los flujos de trabajo docentes y el diseño [[pedagogy|pedagógico]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] encontraron que el uso práctico de la IA por parte del profesorado en ciencias y energía verde, y su implicación en el desarrollo de materiales alineados con la EDS —más que el conocimiento o las actitudes abstractas sobre la IA—, predecía su capacidad para integrar la IA en la [[k-12|educación en energía verde]].
 - **La sostenibilidad como proyecto basado en valores.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami y Atallah (2026)]] sostienen que la contribución de la IA a la educación sostenible es condicional y está mediada por la gobernanza: solo apoya la sostenibilidad cuando la adopción se subordina a valores educativos explícitos y a propósitos centrados en las personas, y no a la tecnologización y la mercantilización. Esto vincula la sostenibilidad con la [[ethics|ética]] y la [[critical-pedagogy|pedagogía crítica]].
 
-La evidencia de la vía afectiva es más débil que el encuadre. En una demostración pequeña, unas imágenes generadas de un paisaje contaminado produjeron aproximadamente el doble de activación electrodérmica que una fotografía real, mientras que la empatía y la responsabilidad hacia el entorno no se midieron ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
+La evidencia de la vía afectiva es más débil que el encuadre. En una demostración pequeña, unas imágenes generadas de un paisaje contaminado produjeron aproximadamente el doble de activación electrodérmica que una fotografía real, mientras que la [[empathy|empatía]] y la responsabilidad hacia el entorno no se midieron ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## Hacer que la IA misma sea sostenible
 
@@ -85,6 +89,18 @@ Una línea relacionada enmarca la sostenibilidad no solo como una preocupación 
 ## Conexiones con otros conceptos
 
 La sostenibilidad y la IA en la educación se sitúan en la intersección de la [[ethics|ética]], la [[governance|gobernanza]], la [[ai-education|IA en la educación]] y las ciencias ambientales y energéticas. Se apoya en la [[teacher-education|formación del profesorado]] y el [[teacher-role|rol docente]] para el desarrollo de capacidades, en el [[learning-design|diseño del aprendizaje]] para la pedagogía, y conecta la [[cognitive-offloading|descarga cognitiva]] y el [[critical-thinking|pensamiento crítico]] a través de la lente del «aprendizaje sostenible». Como ambas vías son transversales, la sostenibilidad es un tema fundacional que aparece en la [[higher-ed|educación superior]], en K-12 y en contextos profesionales.
+
+## Implicaciones para la práctica
+
+La administración puede exigir cifras de carbono y agua en la política de IA y en cada solicitud de compra, ya que una orientación que las omite deja sin abordar una tensión que el estudiantado y el personal ya perciben.
+
+Quienes forman al profesorado pueden construir un taller en torno a la creación de un recurso didáctico de sostenibilidad con IA y no en torno a conceptos de IA. El dominio de la tecnología por parte del profesorado importó menos para la enseñanza de la energía verde que su implicación práctica en producir materiales alineados.
+
+Quienes ofrecen desarrollo profesional al profesorado pueden añadir un paso de cribado a cualquier diseño curricular asistido por IA, comprobando si las tareas generadas amplían el pensamiento sobre sostenibilidad o reciclan los ejemplos habituales del libro de texto. Un modelo hereda las prioridades de su material de origen a menos que intervenga quien revisa.
+
+El profesorado puede proponer a las clases una tarea que use la IA con un problema del campus o de un sistema y exija al estudiantado comprobar su salida frente a restricciones reales, de modo que la herramienta sirva al contenido de sostenibilidad en lugar de convertirse en la lección.
+
+La administración puede elegir un despliegue local en máquinas corrientes con material de licencia abierta para los asistentes de rutina. La misma disposición reduce a la vez el consumo energético y el gasto, y mantiene los datos del estudiantado en el centro.
 
 ## Concepciones erróneas
 

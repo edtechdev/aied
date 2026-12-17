@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecas"
 created: "2026-11-05T03:45:00-05:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -15,6 +15,10 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -30,7 +34,7 @@ ai_assist:
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 translation_of: "concepts/libraries"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -43,7 +47,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 - Antes, el mostrador de referencia respondía a la pregunta factual. Cuando un [[conversational-ai|chatbot]] la responde en segundos, ¿para qué sirve el servicio, y qué debería estar haciendo en su lugar el personal que lo atendía?
 - Las revisiones sistemáticas encuentran que la adopción de IA se concentra en referencia y catalogación, mientras que la financiación es la barrera más citada. ¿Es el dinero, la capacitación del personal o la ausencia de una decisión sobre para qué sirve la biblioteca la restricción vinculante?
 - Los sistemas bibliotecarios ven a toda la población, algo que una herramienta de curso nunca ve: personas que toman préstamos, personas que no los toman, miembros de la comunidad. ¿Eso convierte a la biblioteca en el lugar adecuado para alojar el acceso público a la IA, o en el lugar equivocado para concentrar la vigilancia?
-- La [[ai-literacy|alfabetización en IA]] y la alfabetización informacional las enseña el mismo personal bibliotecario y ambas carecen de una evaluación asentada. ¿Debería una biblioteca fusionarlas en un solo programa, o mantener los marcos distintos?
+- La [[ai-literacy|alfabetización en IA]] y la alfabetización informacional las enseña el mismo personal bibliotecario y ambas carecen de una [[assessment|evaluación]] asentada. ¿Debería una biblioteca fusionarlas en un solo programa, o mantener los marcos distintos?
 
 ## Introducción
 
@@ -55,13 +59,13 @@ El tema es deliberadamente distinto de [[librarians|Bibliotecarios]], que cubre 
 
 Una [[meta-analysis-systematic-review|revisión sistemática]] de 29 estudios publicados entre 2020 y 2024 organiza la adopción de IA en seis dimensiones —servicios técnicos, servicios de referencia e información, servicios administrativos y circulación, desarrollo de colecciones, alfabetización informacional y educación de usuarios, y [[educational-development|desarrollo profesional]] y colaboración— y encuentra el centro de gravedad en la referencia: la IA para responder preguntas direccionales y de referencia inmediata aparece en el 34,48% de los estudios revisados, con la catalogación y la referencia transcrita de chats a continuación, con un 27,58% cada una ([[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde, Ebiefung y Oladokun, 2026]]). La misma revisión registra lo que la literatura sobre adopción suele suavizar: la financiación se nombra como barrera crítica en el 48,28% de los estudios, las brechas de habilidades técnicas y la mala calidad de los datos en el 58,62%, y el miedo a perder el empleo en el 13,79%.
 
-La distribución importa porque describe una biblioteca que automatiza las partes de su trabajo que ya eran transaccionales —la pregunta direccional, el registro del catálogo, la transcripción del chat— mientras el trabajo con alta carga de juicio sigue siendo humano. Eso es coherente con la evidencia instruccional: una bibliotecaria integrada a la que se consultaba cuando un recomendador tenía menos confianza atendía sobre todo preguntas de evaluación de fuentes, no preguntas de localización ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+La distribución importa porque describe una biblioteca que automatiza las partes de su trabajo que ya eran transaccionales —la pregunta direccional, el registro del catálogo, la transcripción del chat— mientras el trabajo con alta carga de juicio sigue siendo humano. Eso es coherente con la evidencia instruccional: una bibliotecaria integrada a la que se consultaba cuando un [[recommender-systems-and-learning-paths|recomendador]] tenía menos confianza atendía sobre todo preguntas de evaluación de fuentes, no preguntas de localización ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
 Una revisión integradora de una década de publicaciones de acceso abierto traza ese movimiento como un desplazamiento desde la automatización específica de tareas hacia la asistencia conversacional y los servicios con rendición de cuentas. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] informa de cinco tendencias: un conjunto de aplicaciones en ampliación, expectativas crecientes de ayuda conversacional, una mayor demanda de alfabetización en IA entre el personal y las personas usuarias, un acceso desigual entre regiones e instituciones y un escrutinio creciente de la fiabilidad. La evidencia de resultados que respalda esas tendencias es escasa —la mayor parte se apoya en un puñado de evaluaciones de servicio pequeñas— y la revisión es integradora, sin pretender una nueva exportación de bases de datos ni una red de citas.
 
 ## La capa de búsqueda se mueve
 
-El sistema de descubrimiento de la biblioteca ya no es la única ruta hacia el registro. En una encuesta a 236 estudiantes universitarios estadounidenses, los motores de búsqueda siguieron siendo dominantes para la recuperación académica, pero la IA generativa se había convertido en una fuente significativa, con el estudiantado más joven y el internacional más propensos a usarla y el estudiantado de uso intensivo más satisfecho con las respuestas ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Los datos de comportamiento complican el [[self-report-measures|autoinforme]]: en una universidad china, nueve años de registros de préstamo que cubren 3,2 millones de transacciones no mostraron ningún cambio de nivel ni de tendencia en el punto de ruptura de la IA generativa de enero de 2023, aunque una encuesta paralela a 368 estudiantes encontró que el uso sustitutivo de la IA se asociaba débilmente con una menor intención de seguir usando el formato impreso ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). La lectura honesta es que el desplazamiento es real en la preferencia declarada y desigual en la conducta, que es exactamente el tipo de brecha que una biblioteca está en posición de medir y un curso no.
+El sistema de descubrimiento de la biblioteca ya no es la única ruta hacia el registro. En una encuesta a 236 estudiantes [[higher-ed|universitarios]] estadounidenses, los motores de búsqueda siguieron siendo dominantes para la recuperación académica, pero la IA generativa se había convertido en una fuente significativa, con el estudiantado más joven y el internacional más propensos a usarla y el estudiantado de uso intensivo más satisfecho con las respuestas ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Los datos de comportamiento complican el [[self-report-measures|autoinforme]]: en una universidad china, nueve años de registros de préstamo que cubren 3,2 millones de transacciones no mostraron ningún cambio de nivel ni de tendencia en el punto de ruptura de la IA generativa de enero de 2023, aunque una encuesta paralela a 368 estudiantes encontró que el uso sustitutivo de la IA se asociaba débilmente con una menor intención de seguir usando el formato impreso ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). La lectura honesta es que el desplazamiento es real en la preferencia declarada y desigual en la conducta, que es exactamente el tipo de brecha que una biblioteca está en posición de medir y un curso no.
 
 ## Instrucción, personal y base de investigación
 
@@ -71,7 +75,7 @@ La capacidad del personal es la restricción recurrente en el trabajo de encuest
 
 La dotación de personal es donde las revisiones discrepan del relato de la sustitución. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole y Osuagwu (2026)]] hicieron una búsqueda PRISMA que redujo 1.684 registros a 42 estudios y encontraron transformación de roles y no reemplazo: puestos dedicados de bibliotecario de IA, tareas de IA absorbidas por el trabajo de referencia, instrucción, metadatos y gestión, y cinco grupos de competencias recurrentes encabezados por la IA y la [[statistics-and-data-science-education|alfabetización en datos]] y la [[critical-thinking|evaluación crítica]] de la salida de las máquinas. Su hallazgo sobre la formación es el práctico: la literatura espera [[professional-training|recualificación]] mientras informa de poco apoyo estructurado para ella.
 
-Esa literatura cuenta la recualificación como disponible o ausente; un comentario de una sola institución pregunta quién queda dentro de ella. Murph sostiene que los programas para el personal bibliotecario se refieren a quienes administran y a los [[librarians|bibliotecarios]], mientras que el personal de apoyo y el estudiantado con becas de trabajo que se ocupa de buena parte del trabajo que ahora alcanzan las herramientas quedan fuera: estudiantes que son empleados según la Ley de Normas Laborales Justas (Fair Labor Standards Act) de 1938, en su versión enmendada, y de cuyas horas mal pagadas depende la biblioteca. Los supervisores que piden a quienes menos pueden negarse que prueben una herramienta de IA convierten la adopción en una prueba sobre las personas con menos posición, lo que hace de la brecha de formación una cuestión de quién cuenta como personal antes que una cuestión de horas ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
+Esa literatura cuenta la recualificación como disponible o ausente; un comentario de una sola institución pregunta quién queda dentro de ella. Murph sostiene que los programas para el personal bibliotecario se refieren a [[administrator|quienes administran]] y a los [[librarians|bibliotecarios]], mientras que el personal de apoyo y el estudiantado con becas de trabajo que se ocupa de buena parte del trabajo que ahora alcanzan las herramientas quedan fuera: estudiantes que son empleados según la Ley de Normas Laborales Justas (Fair Labor Standards Act) de 1938, en su versión enmendada, y de cuyas horas mal pagadas depende la biblioteca. Los supervisores que piden a quienes menos pueden negarse que prueben una herramienta de IA convierten la adopción en una prueba sobre las personas con menos posición, lo que hace de la brecha de formación una cuestión de quién cuenta como personal antes que una cuestión de horas ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## El acceso público como cuestión de IA
 

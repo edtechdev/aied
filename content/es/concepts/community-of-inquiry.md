@@ -1,7 +1,7 @@
 ---
 title: Comunidad de indagación
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,10 +12,14 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -40,7 +44,7 @@ ai_assist:
 
 ## Introducción
 
-El marco de la comunidad de indagación describe una experiencia de aprendizaje en línea valiosa como el producto de tres presencias que interactúan: la presencia cognitiva (quienes aprenden construyen y confirman significado mediante la reflexión sostenida y el discurso), la presencia social (quienes participan se proyectan social y emocionalmente) y la presencia docente (el diseño, la facilitación y la dirección del proceso). Anclado en las tradiciones [[constructivist|constructivista]] y deweyana, trata la indagación como social e iterativa, y hoy sirve de lente de diseño y evaluación para cursos mediados por IA, donde un [[pedagogical-agent|agente pedagógico]] puede sostener una presencia mientras erosiona otra en silencio.
+El marco de la comunidad de indagación describe una experiencia de aprendizaje en línea valiosa como el producto de tres presencias que interactúan: la presencia cognitiva ([[learners|quienes aprenden]] construyen y confirman significado mediante la [[reflection|reflexión]] sostenida y el discurso), la presencia social (quienes participan se proyectan social y emocionalmente) y la presencia docente (el diseño, la facilitación y la dirección del proceso). Anclado en las tradiciones [[constructivist|constructivista]] y deweyana, trata la indagación como social e iterativa, y hoy sirve de lente de diseño y evaluación para cursos mediados por IA, donde un [[pedagogical-agent|agente pedagógico]] puede sostener una presencia mientras erosiona otra en silencio.
 
 ## Las tres presencias
 
@@ -63,9 +67,9 @@ La IA generativa desestabiliza el supuesto de que los indicadores de presencia p
 - **Redistribuir la presencia docente** — el diseño, la facilitación y la instrucción directa se convierten en logros distribuidos, en los que el profesorado modela cómo interrogar las salidas generadas y detectar citas alucinadas.
 - **Intervenir con demasiada presteza:** en un estudio de debates en línea, las personas expertas en facilitación fueron sistemáticamente más cautas a la hora de intervenir que los jueces LLM, que se mostraban excesivamente deseosos de facilitar; el mejor clasificador entrenado siguió chocando con un techo bajo impuesto por los conjuntos de datos disponibles ([[llm-facilitation-timing-online-discussions|Tsirmpas, Korre y Pavlopoulos, 2026]]). La presencia docente redistribuida cambia por tanto el umbral de intervención, y un modelo se entrometerá donde una persona habría esperado, que es el modo de fallo que nota un foro de debate.
 
-Una revisión de alcance de 21 estudios encontró que la evidencia es desigual entre las tres presencias: la presencia social se examinó en 13 estudios, la cognitiva en 10 y la docente solo en 5, y todos los estudios de presencia docente la examinaban junto a otra presencia. La presencia cognitiva se concentró en la exploración y la integración, la resolución fue la menos evidente, y los diseños de discusión o basados en tareas se asociaron con la presencia cognitiva mientras que los agentes pedagógicos y los diseños socialmente expresivos se asociaron con la presencia social ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo y Park, 2026]]).
+Una [[meta-analysis-systematic-review|revisión de alcance]] de 21 estudios encontró que la evidencia es desigual entre las tres presencias: la presencia social se examinó en 13 estudios, la cognitiva en 10 y la docente solo en 5, y todos los estudios de presencia docente la examinaban junto a otra presencia. La presencia cognitiva se concentró en la exploración y la integración, la resolución fue la menos evidente, y los diseños de discusión o basados en tareas se asociaron con la presencia cognitiva mientras que los agentes pedagógicos y los diseños socialmente expresivos se asociaron con la presencia social ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo y Park, 2026]]).
 
-Ahora hay evidencia empírica de red bajo estas afirmaciones: en un cuasiexperimento en el que 63 [[undergraduate-education|estudiantes universitarios]] chinos (33 con un chatbot GPT-4o mini y 30 sin él) anotaron lecturas compartidas en CollaboRead a lo largo de cinco tareas semanales, el [[network-analysis|análisis de redes epistémicas]] mostró que la clase asistida vinculaba la presencia social con la integración y la resolución, mientras que la clase de control vinculaba la presencia social con el desencadenamiento y la exploración (eje X U = 25,00, p = 0,01, r = 1,00; eje Y U = 13,00, p = 1,00, r = 0,04), con una mayor [[self-report-measures|implicación]] cognitiva y emocional autoinformada en la clase asistida. Las presencias se separan entonces dentro de la condición y no entre condiciones: los grupos de alto rendimiento iniciaron 1407 solicitudes de retroalimentación en 2319 anotaciones (60,7%) frente a 737 en 2167 (34,0%) en el grupo de bajo rendimiento, que se quedó en un bucle autorreferencial y aprovechó débilmente el andamiaje.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Ahora hay evidencia empírica de red bajo estas afirmaciones: en un cuasiexperimento en el que 63 [[undergraduate-education|estudiantes universitarios]] chinos (33 con un chatbot GPT-4o mini y 30 sin él) anotaron lecturas compartidas en CollaboRead a lo largo de cinco tareas semanales, el [[network-analysis|análisis de redes epistémicas]] mostró que la clase asistida vinculaba la presencia social con la integración y la resolución, mientras que la clase de control vinculaba la presencia social con el desencadenamiento y la exploración (eje X U = 25,00, p = 0,01, r = 1,00; eje Y U = 13,00, p = 1,00, r = 0,04), con una mayor [[self-report-measures|implicación]] cognitiva y emocional autoinformada en la clase asistida. Las presencias se separan entonces dentro de la condición y no entre condiciones: los grupos de alto rendimiento iniciaron 1407 solicitudes de [[feedback|retroalimentación]] en 2319 anotaciones (60,7%) frente a 737 en 2167 (34,0%) en el grupo de bajo rendimiento, que se quedó en un bucle autorreferencial y aprovechó débilmente el andamiaje.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Más que una herramienta, un interlocutor dialógico o una especulativa «cuarta presencia», la IA generativa se entiende mejor como una **condición epistémica**: una influencia omnipresente que reconfigura cómo se ponen en acto, se interpretan, se evidencian y se gobiernan las presencias, tanto a través de las salidas visibles como de lógicas invisibles de datos de entrenamiento, algoritmos y plataformas.
 
@@ -74,7 +78,7 @@ Los propios autores del marco ofrecen una taxonomía de roles para esa condició
 ## Implicaciones prácticas
 
 - La relación entre la implicación de la IA generativa y la calidad de la indagación es **condicional a la rendición de cuentas humana** y no lineal: puede haber una presencia fuerte con implicación alta o baja de IA generativa cuando la rendición de cuentas es fuerte, y una presencia débil con cualquiera de las dos cuando la rendición de cuentas es débil.
-- La [[assessment|evaluación]] de la indagación debería pasar de las salidas finales pulidas a la **evidencia sensible al proceso**: rastros de [[prompt-engineering|prompts]] y de revisiones, prácticas de declaración y atribución, movimientos de verificación y registros de interacción. Esto se alinea con el giro más amplio hacia una evaluación [[authentic-assessment|auténtica]] y [[process-oriented-assessment|que revela el proceso]], y se aleja de las respuestas basadas en la detección.
+- La [[assessment|evaluación]] de la indagación debería pasar de las salidas finales pulidas a la **evidencia sensible al proceso**: rastros de [[prompt-engineering|prompts]] y de revisiones, prácticas de declaración y atribución, movimientos de verificación y registros de interacción. Esto se alinea con el giro más amplio hacia una evaluación [[authentic-assessment|auténtica]] y [[process-oriented-assessment|que revela el proceso]], y se aleja de las respuestas basadas en la [[ai-detection|detección]].
 - En términos pedagógicos, quienes aprenden suelen necesitar formación explícita (por ejemplo, práctica [[simulation|basada en simulación]] con roles guionizados y puntos de decisión con IA generativa) para sostener una indagación auténtica en condiciones de IA generativa, y el profesorado debería modelar cómo interrogar las salidas generadas, lo que depende de construir [[ai-literacy|alfabetización en IA]], [[critical-thinking|valoración crítica]] y una [[trust-calibration|confianza calibrada]].
 
 ## Concepciones erróneas

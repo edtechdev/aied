@@ -1,16 +1,20 @@
 ---
 title: "Educación secundaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-12T16:22:20-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-15"
@@ -32,7 +36,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 - Un tutor está a un clic, y aun así el estudiante mediano le pidió ayuda en el 17 % de las sesiones que contenían un error. ¿Qué hace que preguntar sea más barato que saltarse el problema en su clase?
 - El alumnado prefirió el [[conversational-ai|chatbot]] a tomar apuntes y aprendió menos con él. ¿Cómo detectaría esa trampa antes de que lo haga el examen?
-- Los detectores alcanzan F1 0.96 en ensayos completos, 0.88 en frases y pierden un tercio de su recuerdo tras una reescritura. ¿Qué política de integridad sobrevive a eso?
+- Los detectores alcanzan F1 0.96 en ensayos completos, 0.88 en frases y pierden un tercio de su recuerdo tras una reescritura. ¿Qué política de [[academic-integrity|integridad]] sobrevive a eso?
 - Casi todos los ensayos de secundaria duran de cuatro a doce semanas y se miden con un examen de unidad. ¿Qué justificaría una adopción departamental de un año?
 - El uso declarado sube de 12 a 17 mientras la [[trust|confianza]] en la salida se mantiene plana. ¿En qué punto de los grados 6 a 9 enseñaría a verificar?
 
@@ -44,7 +48,7 @@ Los mismos estudiantes son los que más rápido adoptan. En Suiza, el 84 % de lo
 
 ## Qué mide la investigación
 
-- **Las ganancias de la tutoría inteligente son modestas y se reducen con la distancia.** Dieciocho experimentos estadounidenses sobre 11 sistemas se agruparon en g = 0.271, casi idéntico en primaria (0.266) y en escuela media (0.256). Los efectos cayeron a 0.146 donde se incluían escuelas rurales y a un 0.110 no significativo más allá de los seis meses; los resultados de fin de año (0.155) fueron un tercio de los postests inmediatos (0.460) ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
+- **Las ganancias de la tutoría inteligente son modestas y se reducen con la distancia.** Dieciocho experimentos estadounidenses sobre 11 sistemas se agruparon en g = 0.271, casi idéntico en primaria (0.266) y en escuela media (0.256). Los efectos cayeron a 0.146 donde se incluían [[rural-education|escuelas rurales]] y a un 0.110 no significativo más allá de los seis meses; los resultados de fin de año (0.155) fueron un tercio de los postests inmediatos (0.460) ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
 
 - **Las revisiones de STEM informan efectos mayores con un control de calidad más débil.** Treinta y cinco estudios experimentales y cuasiexperimentales se agruparon en g = 0.670, con bachillerato en 1.099 y escuela media en 0.392. Los autores no aplicaron ningún instrumento formal de valoración, y la heterogeneidad de efectos fijos alcanzó I² = 82.98 % ([[ai-supported-instruction-stem-meta-analysis-2026|Doğan et al., 2026]]).
 
@@ -55,6 +59,8 @@ Los mismos estudiantes son los que más rápido adoptan. En Suiza, el 84 % de lo
 ## Tutoría, repaso y el problema del compromiso
 
 - **El acceso no es uso.** En 18 escuelas medias de Tennessee, Khanmigo elevó el rendimiento en matemáticas 0.06–0.08 DE al año a unos 15 dólares por estudiante, cerca de la ganancia de la misma práctica de Khan Academy sin IA. El 96 % del alumnado lo probó, pero el estudiante mediano le escribió en el 17 % de las sesiones que contenían un error ([[one-click-away-khanmigo-two-year-school-experiment-2026|Oreopoulos y Low, 2026]]).
+
+- **Las pistas específicas de errores amplían la retroalimentación docente en matemáticas de escuela media.** En dos ensayos aleatorizados con más de 20.000 estudiantes de séptimo grado en ASSISTments, las pistas escritas por LLM para respuestas incorrectas comunes elevaron modestamente la corrección y el éxito en el problema siguiente frente a la retroalimentación de corrección sola, con el mayor beneficio para el estudiantado que había fallado los cinco problemas anteriores; donde existían ambas, las pistas igualaron a los mensajes escritos por docentes ([[worden-llm-hints-math-feedback-2026|Worden et al. (2026)]]).
 
 - **Una persona en la sala cambia la experiencia de la dificultad.** Entre 149 estudiantes de bachillerato que trabajaban por encima del nivel del currículo, el 32.0 % de quienes buscaban en la web abierta declaró estrés, frente al 19.2 % de quienes usaban un tutor de IA generativa y el 5.8 % de quienes tenían un tutor humano. No se midió ningún resultado de aprendizaje ([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion y McLellan, 2026]]).
 
@@ -84,9 +90,11 @@ El uso en este nivel es casi universal; la evidencia es en gran medida una descr
 
 Lo que la revisión sí establece es condicional. La retroalimentación fue la aplicación más sólida, con retroalimentación de vocabulario adaptada que casi duplicó las puntuaciones en uno de los estudios incluidos, mientras que la delegación completa estrechó el aprendizaje y comparar o rechazar la salida lo profundizó. La precisión siguió la dificultad de la tarea más que la asignatura: BingChat y Bard alcanzaron el 92.11 % en preguntas básicas de biología, todas las herramientas cayeron por debajo del 20 % en ítems de orden superior, y la corrección automatizada alcanzó un 50.8 % de concordancia con evaluadores humanos. El trabajo con encuestas apunta a la profundidad y no a la dosis, ya que [[wu-genai-secondary-innovation-digital-literacy-2026|Wu y Zhang (2025)]] encontraron que la profundidad de uso seguía la capacidad de innovación autoevaluada mientras que la frecuencia no, en un diseño transversal en el que las rutas reformulan las correlaciones.
 
-**El uso se estructura por la descarga cognitiva, no por la intención de adopción.** En una encuesta con 3,415 estudiantes de secundaria, la descarga cognitiva mostró las asociaciones más fuertes con la creación de contenido y la resolución de problemas (β = 0.615), la producción creativa (β = 0.412) y la formulación de prompts (β = 0.407), mientras que el conocimiento operativo de la IA generativa se asoció con más fuerza con la evaluación crítica (β = 0.340). El modelo explicó el 37.9 % de la varianza en la creación de contenido y el 17.9 % en la evaluación crítica, y los autores tratan las rutas como especificaciones direccionales y no como efectos causales ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
+**El uso se estructura por la descarga cognitiva, no por la intención de adopción.** En una encuesta con 3,415 estudiantes de secundaria, la descarga cognitiva mostró las asociaciones más fuertes con la creación de contenido y la [[problem-solving|resolución de problemas]] (β = 0.615), la producción creativa (β = 0.412) y la formulación de prompts (β = 0.407), mientras que el conocimiento operativo de la IA generativa se asoció con más fuerza con la [[critical-thinking|evaluación crítica]] (β = 0.340). El modelo explicó el 37.9 % de la varianza en la creación de contenido y el 17.9 % en la evaluación crítica, y los autores tratan las rutas como especificaciones direccionales y no como efectos causales ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
-La adopción sigue a la intención; la ansiedad actúa después. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang y An (2026)]] encontraron que la [[anxiety-and-stress|ansiedad ante la IA]] no se relacionaba con la intención (β = 0.056, p = 0.123) pero era negativa para las tres conductas, con la más fuerte al aplicar la salida (β = −0.247), en un modelo donde la utilidad lideraba y las expectativas adultas superaban a la capacidad. La medición también es de nivel piloto: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi y Taibi (2026)]] retuvieron tres factores de una escala de actitudes de 19 ítems en 93 estudiantes, sin modelo confirmatorio.
+**Los datos objetivos de uso añaden una cautela cognitiva.** Registros pasivos de Android de 780 adolescentes estadounidenses (edad media 16) vincularon el uso educativo de chatbots de IA —el 5,1% de la muestra— con puntuaciones compuestas, cristalizadas y fluidas corregidas por edad más bajas; el uso de propósito general y de compañía no mostró asociación significativa ([[nagata-ai-chatbot-cognitive-outcomes-adolescents-2026|Nagata et al. (2026)]]). El diseño transversal no puede determinar si el uso desplazó la práctica o si estudiantes con puntuaciones cognitivas más bajas eligieron las aplicaciones, y las categorías de aplicaciones registran la función prevista, no lo que preguntó el estudiantado.
+
+La adopción sigue a la intención; la ansiedad actúa después. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang y An (2026)]] encontraron que la [[anxiety-and-stress|ansiedad ante la IA]] no se relacionaba con la intención (β = 0.056, p = 0.123) pero era negativa para las tres conductas, con la más fuerte al aplicar la salida (β = −0.247), en un modelo donde la utilidad lideraba y las expectativas adultas superaban a la capacidad. La [[educational-measurement|medición]] también es de nivel piloto: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi y Taibi (2026)]] retuvieron tres factores de una escala de actitudes de 19 ítems en 93 estudiantes, sin modelo confirmatorio.
 
 Por eso la pregunta sobre la evaluación pasa a ser qué certifica todavía un producto terminado. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] encontraron que el aprendizaje percibido era casi independiente de un índice de compromiso de leer, modificar y añadir a la salida (correlación agrupada 0.052), y [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] revisó asociaciones con el GPA de 0.31 en escritura y 0.18 en matemáticas que son sobre todo comparaciones entre usuarios y no usuarios. Recoja el prompt, la respuesta en borrador y las revisiones, y califique el proceso en lugar del producto final.
 

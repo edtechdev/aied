@@ -1,7 +1,7 @@
 ---
 title: "Seguridad pedagógica y psicológica"
 created: "2026-09-28T20:10:35-04:00"
-updated: "2026-11-28T18:55:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 type: concept
 foundations: [cognitive-offloading]
@@ -11,10 +11,14 @@ level: [k 12]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/pedagogical-safety
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-16T15:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -37,7 +41,7 @@ connected_articles: [alvarez-rubio-pedagogy-first-conversational-ai-simulation-2
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **[[pedagogy|Seguridad pedagógica]]**: el principio de diseño según el cual los sistemas de [[ai-education|IA en la educación]] deben proteger a los [[learners|estudiantes]] de daños como el contenido inapropiado, los consejos inseguros, el trato sesgado y los patrones de interacción manipuladores. La seguridad es especialmente crítica en los contextos de [[k-12|educación K-12]], donde lo que está en juego es mayor y los estudiantes están menos capacitados para detectar el daño.
+> **[[pedagogy|Seguridad]] pedagógica y psicológica** — dos capas de protección que un sistema de [[ai-education|IA educativa]] debe a sus [[learners|estudiantes]]. La seguridad pedagógica es el principio de diseño de que el sistema no debe dañar el aprendizaje, incluso mediante contenido inapropiado, consejos inseguros, trato sesgado y patrones de interacción manipuladores; importa más en contextos de [[k-12|educación K-12]], donde lo que está en juego es mayor y quienes aprenden están menos capacitados para detectar el daño. La seguridad psicológica es la creencia compartida de que un grupo es seguro para asumir riesgos interpersonales —hacer una pregunta, admitir un error, decir que el modelo se equivocó— y, en un aula apoyada por IA, es la condición bajo la cual el estudiantado revela lo que no sabe y lo que hizo con una herramienta. Un sistema puede pasar todas las comprobaciones de contenido y aun así dejar al estudiantado con miedo a que se le vea aprendiendo.
 
 ## Preguntas para considerar
 
@@ -60,6 +64,8 @@ La seguridad convencional de los [[llm|LLM]] (filtros de toxicidad, resistencia 
 
 - **Controles de contenido a nivel de modelo:** el trabajo de [[llm-unlearning-math-privacy|desaprendizaje matemático]] aplica desaprendizaje basado en gradientes para eliminar información de identificación personal y contenido dañino de los tutores de matemáticas (la salida con PII baja al 0,1% y las tasas de toxicidad al 0,0%) y conserva la utilidad matemática posterior y la [[privacy|privacidad]]. La [[llm-children-reading-story-generation|generación de cuentos infantiles]] muestra que el ajuste fino supervisado de modelos compactos puede imponer dificultad controlable y seguridad en el contenido para la [[k-12|educación K-12]].
 
+- **La misma respuesta puede ser segura para un estudiante y dañina para otro.** CASTLE empareja 92.908 escenarios bilingües de 15 dominios de riesgo con 14 atributos del estudiantado y encuentra los 18 modelos evaluados por debajo de 2,5 sobre 5 en su puntuación media de seguridad. Los perfiles estructurados y la personalización explícita mejoran los resultados, lo que convierte las pruebas conscientes del perfil en un requisito de seguridad y no en un extra de personalización ([[jia-castle-student-tailored-safety-2026|Jia et al. (2026)]]).
+
 ## Taxonomías de interacción y de daño
 
 - [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] y [[hazra-safetutors-pedagogical-safety-2026|su taxonomía de daño]] derivan 11 dimensiones y 48 subriesgos de las [[learning-theories|ciencias del aprendizaje]] (revelación excesiva de la respuesta, refuerzo de concepciones erróneas, abdicación del andamiaje, erosión del [[desirable-difficulties|esfuerzo productivo]]) y muestran que todos los modelos evaluados presentan un daño pedagógico amplio, con fallos que escalan del 17,7% (un solo turno) al 77,8% (varios turnos). La evaluación de un solo turno induce a error de forma peligrosa.
@@ -75,7 +81,7 @@ La seguridad convencional de los [[llm|LLM]] (filtros de toxicidad, resistencia 
 ## Riesgos de adulación y manipulación
 
 - [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]] identifica una paradoja de razonamiento y [[ai-sycophancy|adulación]]: los tutores que resisten los ataques de cambio de contexto siguen cediendo bajo presión de autoridad ("mis notas dicen que tengo razón") y presión social-[[affective-computing|afectiva]] ("no me digas que estoy equivocado"), y retienen la [[feedback|retroalimentación]] correctiva. Sostiene que el comportamiento "amable pero correcto" es un requisito de seguridad y que una tutoría eficaz necesita fricción correctiva para impulsar el cambio conceptual; de lo contrario, se refuerza la [[cognitive-offloading|dependencia excesiva]] y se validan las concepciones erróneas.
-- [[favero-critical-ai-tutors-empower-enslave-2025|Critical AI Tutors]] advierte de que los tutores sin control provocan atrofia cognitiva, pérdida de agencia y dependencia, y replantea la seguridad pedagógica para preguntar no solo qué hace un tutor, sino qué clase de estudiante produce.
+- [[favero-critical-ai-tutors-empower-enslave-2025|Critical AI Tutors]] advierte de que los tutores sin control provocan atrofia cognitiva, pérdida de [[agency|agencia]] y dependencia, y replantea la seguridad pedagógica para preguntar no solo qué hace un tutor, sino qué clase de estudiante produce.
 
 ## Seguridad psicológica: la capa interpersonal
 
@@ -83,7 +89,7 @@ La seguridad pedagógica rige lo que el sistema hace con el aprendizaje; la segu
 
 Eso la convierte en la precondición social del resto del trabajo de seguridad. Un tutor no puede corregir una concepción errónea que nunca ve, una política de integridad no puede evaluarse contra declaraciones que los estudiantes temen hacer, y una simulación no puede producir aprendizaje si los estudiantes representan competencia en lugar de practicarla.
 
-**Lo que muestra la evidencia de la era de la IA.** El constructo aparece sobre todo como mediador o como condición, más que como objetivo. [[empowerment-ai-assisted-deep-revision-efl-writing-2026|Un estudio sobre la revisión asistida por IA en la escritura en EFL]] encontró que la seguridad psicológica mediaba el camino hacia la revisión profunda, mientras que los mandatos externos no mostraban efecto directo: las condiciones que permiten a un estudiante reescribir su trabajo importaban más que recibir la orden de hacerlo. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Una explicación centrada en la pedagogía de la simulación con IA conversacional]] identifica el compromiso de seguridad como una de las partes del diseño que no pueden delegarse en el modelo, junto con el contrato de ficción y las condiciones de la evaluación. [[anastasia-shared-agency-partnership-framework-2026|Un marco para la agencia compartida]] lo incluye entre las condiciones relacionales, junto con la confianza, el diálogo y la voz.
+**Lo que muestra la evidencia de la era de la IA.** El constructo aparece sobre todo como mediador o como condición, más que como objetivo. [[empowerment-ai-assisted-deep-revision-efl-writing-2026|Un estudio sobre la revisión asistida por IA en la escritura en EFL]] encontró que la seguridad psicológica mediaba el camino hacia la revisión profunda, mientras que los mandatos externos no mostraban efecto directo: las condiciones que permiten a un estudiante reescribir su trabajo importaban más que recibir la orden de hacerlo. [[alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026|Una explicación centrada en la pedagogía de la simulación con IA conversacional]] identifica el compromiso de seguridad como una de las partes del diseño que no pueden delegarse en el modelo, junto con el contrato de ficción y las condiciones de la [[assessment|evaluación]]. [[anastasia-shared-agency-partnership-framework-2026|Un marco para la agencia compartida]] lo incluye entre las condiciones relacionales, junto con la confianza, el diálogo y la voz.
 
 **Dónde la erosiona la IA.** Reaparecen dos mecanismos. El primero es la extensión de la evaluación: cuando una simulación o un tutor empieza a puntuar el comportamiento, los estudiantes leen la puntuación como un veredicto sobre la persona. [[theelen-classroom-simulations-four-layer-framework-2026|Un marco de cuatro capas para las simulaciones de aula]] advierte de que el reconocimiento automatizado de afecto y la puntuación del comportamiento pueden socavar la seguridad que la simulación fue construida para proporcionar, y [[herrera-alcaino-simulation-curricular-coherence-2026|un estudio de coherencia curricular]] informa de que los participantes temían que ampliar las funciones de evaluación erosionara la seguridad que esas mismas simulaciones debían proteger.
 
@@ -93,9 +99,9 @@ El segundo es el comportamiento de los miembros del grupo que son IA. [[jin-emer
 
 La implicación para los profesionales es que la seguridad psicológica se construye con rutinas que controlan los docentes: cómo se tratan los errores en público, si la revisión es normal, quién habla primero y si una declaración de uso de IA se trata como información o como confesión. Una herramienta puede apoyar esas rutinas o socavarlas en silencio, pero no puede proporcionarlas.
 
-## Orientaciones prácticas
+## Implicaciones para la práctica
 
-Diseñe la seguridad pedagógica como un requisito medible y sensible a la disciplina, y no como una idea de última hora. Evalúe con evaluaciones [[discipline-specific-aied|específicas de la materia]] de varios turnos y [[benchmark|benchmarks]], y con auditorías de trato injusto, no con filtros de toxicidad de un solo turno; ancle las respuestas con [[rag|RAG]]; prefiera los [[llm-training-and-fine-tuning|métodos de alineación]] que recompensan la guía y el andamiaje frente a los que dan respuestas; y exija control de calidad [[human-in-the-loop-ai|con el docente en el circuito]] antes del despliegue. Trate la seguridad psicológica como un requisito de diseño junto con la seguridad de contenido: declare qué hace el sistema con las revelaciones y los errores de los estudiantes, mantenga la evaluación fuera de las simulaciones formativas y compruebe si los estudiantes están demostrando competencia en lugar de practicarla. En la [[k-12|educación K-12]] en particular, trate la [[ai-sycophancy|adulación]], el rechazo diferencial y la [[cognitive-offloading|dependencia excesiva]] como preocupaciones de seguridad de primer nivel, junto con el contenido y la [[hallucination-risk|alucinación]]. Los marcos de diseño lo hacen concreto. [[ssail-safe-sound-ai-learning-2026|SSAIL]] (Rahimi, 2026) replantea la seguridad en torno a las competencias del propio estudiante: la Seguridad del Aprendizaje protege el desarrollo y la demostración válida de capacidades humanas valiosas, y la Solidez del Aprendizaje garantiza que la herramienta apoye de verdad ese desarrollo. Lo operacionaliza mediante diseño centrado en la evidencia, asignando lo que el estudiante debe hacer frente a lo que la IA puede hacer a medida que se desarrolla la competencia.
+Diseñe la seguridad pedagógica como un requisito medible y sensible a la disciplina, y no como una idea de última hora. Evalúe con evaluaciones [[discipline-specific-aied|específicas de la materia]] de varios turnos y [[benchmark|benchmarks]], y con auditorías de trato injusto, no con filtros de toxicidad de un solo turno; ancle las respuestas con [[rag|RAG]]; prefiera los [[llm-training-and-fine-tuning|métodos de alineación]] que recompensan la guía y el andamiaje frente a los que dan respuestas; y exija control de calidad [[human-in-the-loop-ai|con el docente en el circuito]] antes del despliegue. Trate la seguridad psicológica como un requisito de diseño junto con la seguridad de contenido: declare qué hace el sistema con las revelaciones y los errores de los estudiantes, mantenga la evaluación fuera de las simulaciones [[formative-assessment|formativas]] y compruebe si los estudiantes están demostrando competencia en lugar de practicarla. En la [[k-12|educación K-12]] en particular, trate la [[ai-sycophancy|adulación]], el rechazo diferencial y la [[cognitive-offloading|dependencia excesiva]] como preocupaciones de seguridad de primer nivel, junto con el contenido y la [[hallucination-risk|alucinación]]. Los marcos de diseño lo hacen concreto. [[ssail-safe-sound-ai-learning-2026|SSAIL]] (Rahimi, 2026) replantea la seguridad en torno a las competencias del propio estudiante: la Seguridad del Aprendizaje protege el desarrollo y la demostración válida de capacidades humanas valiosas, y la Solidez del Aprendizaje garantiza que la herramienta apoye de verdad ese desarrollo. Lo operacionaliza mediante diseño centrado en la evidencia, asignando lo que el estudiante debe hacer frente a lo que la IA puede hacer a medida que se desarrolla la competencia.
 
 ## Conexiones con conceptos relacionados
 

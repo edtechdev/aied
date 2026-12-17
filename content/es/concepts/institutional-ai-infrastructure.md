@@ -1,7 +1,7 @@
 ---
 title: Infraestructura institucional de IA
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-10T17:56:05-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -12,6 +12,10 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-12"
@@ -27,7 +31,7 @@ ai_assist:
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-12-09T18:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -42,7 +46,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 - Si el noventa por ciento del uso viniera del diez por ciento de los usuarios, ¿le serviría mejor al presupuesto una licencia por puesto o una pasarela medida, y sabe qué forma tiene su uso?
 - Un documento de política dice que las peticiones no deben salir de la jurisdicción. ¿Qué hay en su pila tecnológica que lo imponga, en lugar de pedir a la gente que lo recuerde?
 - ¿Quién responde cuando una recomendación de articulación de cursos es errónea, y su infraestructura registra lo suficiente para responder a eso más adelante?
-- Para una escuela primaria, ¿qué cambia cuando el modelo es pequeño y se ejecuta en el edificio en lugar de ser de escala frontera y remoto?
+- Para una [[primary-education|escuela primaria]], ¿qué cambia cuando el modelo es pequeño y se ejecuta en el edificio en lugar de ser de escala frontera y remoto?
 
 ## Introducción
 
@@ -50,7 +54,7 @@ Las instituciones pasaron los primeros años de la [[generative-ai|IA generativa
 
 Tratar la IA como infraestructura es la respuesta. Significa una capa de servicio compartida, una pasarela que aplica las reglas de la institución a cada petición y telemetría suficiente para ver coste, carga y fallo. La afirmación de la literatura no es que esto sea más barato. Es que convierte a la institución en la parte que decide, lo cual es un tipo de afirmación distinto y más difícil de contrastar.
 
-Desde el lado de la docencia, la capa institucional se registra sobre todo como obstrucción. En 31 estudios sobre profesorado universitario de inglés, las carencias institucionales produjeron 68 referencias codificadas de frustración de la competencia frente a 51 para el estudiantado. El apoyo institucional explica 23 referencias de satisfacción de la competencia y 5 de relación; una [[educational-policy-ai|política]] poco clara o inexistente es una de las cuatro restricciones que nombra la revisión, junto a una formación que se detuvo en las funciones de las herramientas y un escaso apoyo entre pares. Una institución que no ha decidido se vive como una amenaza para la competencia y no como un permiso retenido, que es el lado del coste de la afirmación de que la infraestructura convierte a la institución en la parte que decide. Los recuentos ponderan la atención en la literatura, no al profesorado ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
+Desde el lado de la docencia, la capa institucional se registra sobre todo como obstrucción. En 31 estudios sobre profesorado universitario de [[language-learning|inglés]], las carencias institucionales produjeron 68 referencias codificadas de frustración de la competencia frente a 51 para el estudiantado. El apoyo institucional explica 23 referencias de satisfacción de la competencia y 5 de relación; una [[educational-policy-ai|política]] poco clara o inexistente es una de las cuatro restricciones que nombra la revisión, junto a una formación que se detuvo en las funciones de las herramientas y un escaso apoyo entre pares. Una institución que no ha decidido se vive como una amenaza para la competencia y no como un permiso retenido, que es el lado del coste de la afirmación de que la infraestructura convierte a la institución en la parte que decide. Los recuentos ponderan la atención en la literatura, no al profesorado ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Los artículos aquí reunidos también amplían lo que cuenta como infraestructura. Dos se ocupan de la inferencia para el chat y la docencia, uno de la oficina de registro y uno de los registros de evaluación. Una vez que la articulación de cursos, el [[learning-analytics|análisis de la carga de trabajo]] y la acumulación de evidencia dependen de embeddings y llamadas a modelos, la trastienda forma parte de la pila tanto como el bastidor de GPU. El argumento es que la infraestructura está allí donde una institución ha delegado silenciosamente una decisión en un modelo.
 
@@ -58,7 +62,7 @@ Los artículos aquí reunidos también amplían lo que cuenta como infraestructu
 
 El campo describe seis formas, no dos. Difieren en quién posee los datos, quién puede cambiar el modelo y quién absorbe el fallo.
 
-**Herramientas externalizadas gratuitas.** El personal o el estudiantado usan el servicio de un proveedor sin coste. [[intelligent-tutoring|AI Tutor]] Pro, de Contact North en Canadá, es el caso más claro: gratuito, anónimo, sin cuenta obligatoria, con modos para el debate, la [[self-assessment|autocomprobación]] y la construcción de guías de estudio. Playlab se sitúa en la misma franja, permitiendo a los educadores construir aplicaciones basadas en su propio [[curriculum-design|currículo]] mientras el proveedor aloja los modelos. El coste no es cero, sino diferido: sin pista de auditoría institucional, sin control de cuotas y con términos que pueden cambiar sin aviso. Es un lugar defendible para pilotar y un mal lugar para instalarse.
+**Herramientas externalizadas gratuitas.** El personal o el estudiantado usan el servicio de un proveedor sin coste. [[intelligent-tutoring|AI Tutor]] Pro, de Contact North en Canadá, es el caso más claro: gratuito, anónimo, sin cuenta obligatoria, con modos para el debate, la [[self-assessment|autocomprobación]] y la construcción de guías de estudio. Playlab se sitúa en la misma franja, permitiendo a [[teacher-role|los educadores]] construir aplicaciones basadas en su propio [[curriculum-design|currículo]] mientras el proveedor aloja los modelos. El coste no es cero, sino diferido: sin pista de auditoría institucional, sin control de cuotas y con términos que pueden cambiar sin aviso. Es un lugar defendible para pilotar y un mal lugar para instalarse.
 
 **Puestos en una instancia educativa comercial.** Un distrito o una universidad compra ChatGPT Edu, Microsoft 365 Copilot, Google Gemini for Education o un espacio comparable. La contratación es rápida, el SSO y una consola de administración vienen incluidos, y el proveedor posee la elección de modelo y la retención. La institución gana integración de identidad y pierde la capacidad de sortear a un proveedor.
 
@@ -68,7 +72,7 @@ El campo describe seis formas, no dos. Difieren en quién posee los datos, quié
 
 **Inferencia propia.** GPU, planificadores, servidores de modelos y las personas que los ejecutan. MindRouter en la Universidad de Idaho es el caso de referencia; SPIN en Georgia Tech es la misma apuesta hecha dentro de un centro de HPC. Es la única forma en la que la institución puede responder a una citación judicial, a un regulador o a un cambio de precio de un proveedor sin pedir permiso.
 
-**IA dentro de herramientas que ya ejecuta.** Un tipo de pregunta de Moodle, el socio de IA de una plataforma de debate, una herramienta de retroalimentación de ensayos. El esfuerzo organizativo es pequeño y el cambio llega curso a curso, que es también su límite: nada en el centro aprende de ello.
+**IA dentro de herramientas que ya ejecuta.** Un tipo de pregunta de Moodle, el socio de IA de una plataforma de debate, una herramienta de [[feedback|retroalimentación]] de ensayos. El esfuerzo organizativo es pequeño y el cambio llega curso a curso, que es también su límite: nada en el centro aprende de ello.
 
 Estas formas se anidan. Una pasarela puede situarse delante de una plataforma alojada; una plataforma alojada puede llamar a un modelo local; una herramienta gratuita puede ser el piloto que no justifica nada de lo anterior. La pregunta útil no es qué forma es mejor, sino qué decisión toma cada forma silenciosamente por usted.
 
@@ -96,7 +100,7 @@ Ninguno de los dos resultados se generaliza en una regla. Establecen que el rend
 
 ## El borde cambia el argumento
 
-[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar e Iqbal]] describen una alternativa a escala escolar: un escritorio o mini PC reacondicionado con una GPU de gama básica, que aloja un modelo de entre 1B y 13B parámetros, a un coste indicativo de varios cientos a varios miles de dólares australianos por servidor. Su caso económico es una escuela de 400 estudiantes que no puede absorber los costes acumulativos de las API en la nube a través de las aulas. Su honestidad es la admisión de que no existe una comparación integral del coste del ciclo de vida, así que el ahorro es una hipótesis y no un hallazgo.
+[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar e Iqbal]] describen una alternativa a escala escolar: un escritorio o mini PC reacondicionado con una GPU de gama básica, que aloja un modelo de entre 1B y 13B parámetros, a un coste indicativo de varios cientos a varios miles de dólares australianos por servidor. Su caso económico es una [[k-12|escuela]] de 400 estudiantes que no puede absorber los costes acumulativos de las API en la nube a través de las aulas. Su honestidad es la admisión de que no existe una comparación integral del coste del ciclo de vida, así que el ahorro es una hipótesis y no un hallazgo.
 
 A escala de curso, [[on-premises-rag-tutoring-business-education-2026|CourseChat]] muestra la misma lógica bajo una restricción distinta: un modelo de producción de 8B mantenido frente a candidatos mayores que no superaron un umbral de latencia para el aula. [[guadalupe-academic-chatbot-local-llm-2026|Guadalupe, Topón e Iza]] cumplieron un objetivo de mediana de 5 segundos con 3,57 s pero lo incumplieron en p95 con 6,47 s, y atribuyeron aproximadamente el 96% del tiempo de extremo a extremo a la generación.
 

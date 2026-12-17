@@ -17,8 +17,12 @@ connected_notebooks:
   - title: "AI in Education"
     url: https://notebooklm.link.google/YWqTAVViBwzo
 created: "2026-09-22T14:35:34-04:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-08"
@@ -48,7 +52,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/ai-education
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -63,7 +67,7 @@ contributors: [editor]
 - La historia del campo se enmarca como una tensión recurrente entre el control y la agencia de quien aprende. Cuando observa cómo se adoptan las herramientas de IA, ¿dónde nota que esa misma tensión se reproduce hoy?
 - La IA en la educación se sitúa en la intersección de la tecnología, las ciencias del aprendizaje, la política, la ética y la equidad. ¿Cuál de esas lentes aplica usted de forma natural al evaluar una herramienta de IA y cuál es probable que olvide?
 - El campo se divide en líneas temáticas: pedagogía, teorías del aprendizaje, tecnologías, disciplinas, evaluación, retroalimentación, actores y gobernanza. Si tuviera que mapear su propio uso de la IA, ¿en qué línea se situaría?
-- La AIED incluye enseñar al estudiantado a usar la IA de forma crítica como un objetivo en sí mismo. En su contexto, ¿se trata la IA más como una materia que se enseña o como una herramienta que se usa, y ese equilibrio refleja lo que el estudiantado necesita de verdad?
+- La AIED incluye enseñar al estudiantado a usar la IA de forma crítica como un objetivo en sí mismo. En su contexto, ¿se trata la IA más como una materia que se enseña o como una herramienta que se usa, y ese equilibrio refleja lo que el [[learners|estudiantado]] necesita de verdad?
 - El estudiantado puede aprender alfabetización en IA usándola de forma crítica, no solo aprendiendo sobre ella. ¿Cómo podría el uso práctico y crítico construir una comprensión que la instrucción pasiva no puede lograr?
 
 ## Introducción
@@ -201,6 +205,15 @@ El campo está en rápida evolución: de los primeros sistemas de tutoría intel
 ## Conexiones
 
 La IA en la educación se conecta con todos los demás conceptos del campo, ya que cada uno describe una parte de él. Es un punto de partida útil para navegar por el conjunto completo de conceptos.
+
+## Implicaciones para la práctica
+
+- Quien diseña el currículo puede secuenciar el uso de la IA por niveles, manteniendo al docente entre el estudiantado de secundaria y la herramienta, y ofreciendo a quienes cursan posgrado un socio humano responsable y apoyo de supervisión.
+- El profesorado puede diseñar tareas en las que el estudiantado compare la salida de la IA con su propio razonamiento, ya que las ganancias se desvanecen cuando la herramienta produce el trabajo.
+- La administración puede juzgar una herramienta por si impulsa la persistencia y la finalización y no solo la finalización de tareas, y preguntar a qué programa y nivel describe un hallazgo.
+- Quien elabora políticas puede exigir evidencia de la disciplina y el nivel pertinentes antes de ampliar una herramienta, porque los hallazgos de una línea no se transfieren entre niveles ni asignaturas.
+- Quien forma al profesorado puede desarrollar la capacidad docente de explicar las recomendaciones de la IA en el lenguaje del currículo, ya que las explicaciones basadas en el dominio suscitan más confianza que la salida de importancia de variables.
+- Quien forma a futuros docentes puede combinar el uso crítico práctico con la enseñanza sobre la IA, ya que las dos dimensiones del campo se enriquecen mutuamente.
 
 ## Concepciones erróneas
 

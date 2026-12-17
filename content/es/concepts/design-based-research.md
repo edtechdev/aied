@@ -1,7 +1,7 @@
 ---
 title: Investigación basada en el diseño
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -9,10 +9,14 @@ methods: [design-based-research, research-methods-aied]
 connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 translation_of: concepts/design-based-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -43,7 +47,7 @@ La IBD es una tradición de *diseño*, no de datos: no encaja limpiamente en el 
 
 La IBD no es un diseño único, sino un bucle iterativo que normalmente comprende:
 
-1. **Análisis de necesidades** — comprender el problema, el contexto y quienes aprenden en entornos auténticos.
+1. **Análisis de necesidades** — comprender el problema, el contexto y [[learners|quienes aprenden]] en entornos auténticos.
 2. **Diseño** — articular una intervención y su fundamento teórico subyacente.
 3. **Implementación** — desplegar la intervención en un aula o un programa reales.
 4. **Refinamiento** — analizar los datos, revisar el diseño e iterar (a menudo a lo largo de varios ciclos).
@@ -58,10 +62,10 @@ El ejemplo canónico en la investigación sobre IA educativa es el [[ai-assisted
 - **Diseño de estándares [[governance|institucionales]].** [[crompton-faculty-technology-integration-standards-2026|Crompton et al.]] usan la IBD a lo largo de dos macrociclos iterativos y con 114 participantes para desarrollar seis estándares de integración tecnológica del profesorado.
 - **Implementación iterativa de sistemas.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] describen seis estudios de IBD iterativos (18 meses, 498 participantes) que implementan el asistente de IA AIDA de la Open University con un enfoque de sistemas embebidos.
 - **[[scaffolding|Andamiaje]] y diseño de intervenciones.** [[critical-thinking-genai-scaffolding|El andamiaje de pensamiento crítico con IA generativa]] y otros estudios de desarrollo de intervenciones usan la IBD para diseñar y refinar andamiajes basados en IA.
-- **[[curriculum-design|Diseño curricular]] guiado por jóvenes y por especialistas.** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] usan un proceso de IBD de dos años con un consejo asesor de jóvenes y especialistas en IA para diseñar un currículo de [[ai-literacy|alfabetización en IA]] y aprendizaje automático integrado en ciencias para secundaria, refinando el diseño entre cohortes y midiendo las mejoras en conocimiento de aprendizaje automático: un ejemplo de IBD como codiseño participativo que integra la voz de los jóvenes en el ciclo de diseño.
-- **Correfinamiento iterativo de [[rubrics|rúbricas]] como IBD.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] ejemplifican el carácter de refinamiento iterativo de la IBD aplicado al propio instrumento de evaluación: trataron la rúbrica como un artefacto de diseño revisable y alternaron el correfinamiento con un [[llm|LLM]] —clarificando los descriptores de desempeño y aceptando explícitamente indicadores implícitos de aprendizaje—, lo que elevó la concordancia entre LLM y personas en 80 pósteres de diseño del estudiantado del 54,75% al 81,25% (alfa de Cronbach 0,393 → 0,798). El estudio sitúa la rúbrica como interfaz mediadora entre la intención pedagógica humana y la inferencia automática, y su [[prompt-engineering|ingeniería de prompts]] sensible al rol (docente, revisor entre pares, evaluador de subvenciones) muestra cómo las decisiones de diseño moldean la salida evaluativa: una demostración al estilo de la IBD de que el instrumento de evaluación, y no solo la intervención, es un objeto de diseño.
-- **Codiseño de alfabetización en IA en la primera infancia.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] usa la IBD para codiseñar, pilotar y refinar el currículo Play With AI (PL-AI) a lo largo de ciclos iterativos con dos docentes de preescolar y dos de [[early-childhood-elementary-ai-education|jardín de infancia]], apoyándose en encuestas al profesorado, 32 horas de vídeo de aula, notas de campo y transcripciones de reuniones de diseño. El estudio documenta cómo la IBD apoya el refinamiento iterativo de actividades de alfabetización en IA apropiadas para el desarrollo y produce principios de diseño transferibles (juego [[embodied-learning|corporeizado]], programación tangible, diálogo guiado, codiseño docente).
-- **La revisión por expertos como evidencia de refinamiento, y una declaración honesta de alcance.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] someten su currículo inicial de robótica de cuatro itinerarios a cinco expertos que lo valoran en ocho dimensiones y luego revisan en consecuencia: la implementación independiente de PPO pasa a una ampliación y se añade un prerrequisito de Python después de que cuatro de los cinco expertos señalaran la carga cognitiva. La dispersión impulsa las revisiones tanto como las medias —el contexto motivador promedió 4,00 con DE = 1,73 y una única valoración de 1/5—, y los autores afirman con claridad que el marco revisado sigue sin evaluar a la espera de datos del estudiantado.
+- **[[curriculum-design|Diseño curricular]] guiado por jóvenes y por especialistas.** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] usan un proceso de IBD de dos años con un consejo asesor de jóvenes y especialistas en IA para diseñar un currículo de [[ai-literacy|alfabetización en IA]] y aprendizaje automático integrado en ciencias para [[secondary-education|secundaria]], refinando el diseño entre cohortes y midiendo las mejoras en conocimiento de aprendizaje automático: un ejemplo de IBD como codiseño participativo que integra la voz de los jóvenes en el ciclo de diseño.
+- **Correfinamiento iterativo de [[rubrics|rúbricas]] como IBD.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] ejemplifican el carácter de refinamiento iterativo de la IBD aplicado al propio instrumento de [[assessment|evaluación]]: trataron la rúbrica como un artefacto de diseño revisable y alternaron el correfinamiento con un [[llm|LLM]] —clarificando los descriptores de desempeño y aceptando explícitamente indicadores implícitos de aprendizaje—, lo que elevó la concordancia entre LLM y personas en 80 pósteres de diseño del estudiantado del 54,75% al 81,25% (alfa de Cronbach 0,393 → 0,798). El estudio sitúa la rúbrica como interfaz mediadora entre la intención pedagógica humana y la inferencia automática, y su [[prompt-engineering|ingeniería de prompts]] sensible al rol (docente, revisor entre pares, evaluador de subvenciones) muestra cómo las decisiones de diseño moldean la salida evaluativa: una demostración al estilo de la IBD de que el instrumento de evaluación, y no solo la intervención, es un objeto de diseño.
+- **Codiseño de alfabetización en IA en la primera infancia.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] usa la IBD para codiseñar, pilotar y refinar el currículo Play With AI (PL-AI) a lo largo de ciclos iterativos con dos docentes de preescolar y dos de [[early-childhood-elementary-ai-education|jardín de infancia]], apoyándose en [[self-report-measures|encuestas al profesorado]], 32 horas de vídeo de aula, notas de campo y transcripciones de reuniones de diseño. El estudio documenta cómo la IBD apoya el refinamiento iterativo de actividades de alfabetización en IA apropiadas para el desarrollo y produce principios de diseño transferibles (juego [[embodied-learning|corporeizado]], programación tangible, diálogo guiado, codiseño docente).
+- **La revisión por expertos como evidencia de refinamiento, y una declaración honesta de alcance.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] someten su currículo inicial de [[educational-robotics|robótica]] de cuatro itinerarios a cinco expertos que lo valoran en ocho dimensiones y luego revisan en consecuencia: la implementación independiente de PPO pasa a una ampliación y se añade un prerrequisito de Python después de que cuatro de los cinco expertos señalaran la [[cognitive-load-theory|carga cognitiva]]. La dispersión impulsa las revisiones tanto como las medias —el contexto motivador promedió 4,00 con DE = 1,73 y una única valoración de 1/5—, y los autores afirman con claridad que el marco revisado sigue sin evaluar a la espera de datos del estudiantado.
 - **Triangulación, y el límite que no puede cruzar.** [[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva et al. (2026)]] someten un modelo de rotación de roles a cinco fases de IBD —análisis del problema, diseño pedagógico, implementación, evaluación y refinamiento— a lo largo de ocho semanas con 62 participantes, triangulando [[reflection|diarios reflexivos]], entrevistas, notas de observación y productos generados por el estudiantado con comprobación por los participantes. La lección de diseño está en lo que los autores afirman: sin una medida de competencia previa y posterior ni un grupo de comparación, presentan la evidencia como implicación durante la intervención y no como ganancias de competencia demostradas, que es exactamente la frontera que un diseño de IBD con múltiples fuentes puede y no puede cruzar.
 
 ## Fortalezas y limitaciones
@@ -74,6 +78,20 @@ La IBD cambia el control causal de los [[rct|experimentos]] por autenticidad eco
 ## Relación con otros métodos
 
 La IBD es el método característico de las [[learning-sciences|ciencias del aprendizaje]], el campo interdisciplinar que estudia el aprendizaje y el diseño de entornos de aprendizaje, y que trata construir una intervención y estudiarla como una sola actividad y no como dos. Es complementaria, y no rival, de otros métodos de investigación (véase [[research-methods-aied|métodos de investigación en IA educativa]] para el panorama completo). Donde los [[rct|experimentos]] establecen causalidad y las [[quantitative-research|encuestas]] establecen amplitud, la IBD establece *viabilidad y conocimiento de diseño*: si una intervención puede construirse para funcionar en la práctica auténtica y qué principios de diseño la sostienen. Se combina con frecuencia con la [[usability-research|evaluación de usabilidad]] (para refinar la interfaz) y con los [[qualitative-research|métodos cualitativos]] (para comprender cómo experimenta el estudiantado la intervención). Un programa de IBD maduro suele culminar en un [[rct|ensayo de eficacia]] o en un estudio de [[educational-measurement|medición educativa]] que pone a prueba los efectos causales de la intervención desarrollada a escala. Sus ciclos son también el instrumento natural de los [[learning-environments-as-systems|entornos de aprendizaje como sistemas]], donde una intervención introducida en un nivel debe reestudiarse en los demás.
+
+## Implicaciones para la práctica
+
+- El equipo investigador puede informar qué revisión de un diseño produjo qué resultado, porque un estudio de varios ciclos hace por lo demás afirmaciones sobre varias intervenciones distintas.
+
+- El equipo investigador puede incluir una medida de resultados sin herramienta o diferida en el ciclo final antes de afirmar mejoras de aprendizaje, ya que el desempeño asistido puede subir mientras la capacidad sin asistencia permanece sin cambios.
+
+- Los responsables de programa pueden encargar trabajo basado en el diseño para establecer la viabilidad y los principios de diseño en un contexto, y luego financiar un ensayo separado cuando se necesitan afirmaciones causales.
+
+- El profesorado puede implicar en sus ciclos de diseño a los docentes y estudiantes que sostendrán una innovación y llevar un registro de las adaptaciones hechas para su contexto.
+
+- El personal de desarrollo del profesorado puede tratar los instrumentos de evaluación, como las rúbricas, como artefactos revisables, alternando descriptores con evidencia hasta que converjan los juicios humanos y del modelo.
+
+- El personal de administración puede pedir el historial de revisiones y las condiciones de contexto que hay detrás de un diseño antes de adoptarlo en otro lugar, porque la viabilidad local no es una garantía transferible.
 
 ## Concepciones erróneas
 

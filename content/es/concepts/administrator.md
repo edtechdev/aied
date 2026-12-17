@@ -1,7 +1,7 @@
 ---
 title: Administradores
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-15T10:25:31-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -35,7 +39,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - La investigación encuentra una brecha recurrente entre la ambición de la política de alto nivel y la implementación cotidiana. ¿Dónde ha visto que una política sobre IA bien intencionada no llegara al aula, y por qué cree que se quedó corta?
 - Los administradores deben equilibrar la [[pedagogy|oportunidad pedagógica]] con el riesgo, la equidad y los recursos. Si tuviera que elegir entre financiar una nueva iniciativa de IA y reforzar la gobernanza de datos y la formación del profesorado, ¿qué elegiría y por qué?
 - Las decisiones de compra que se toman a nivel institucional pueden habilitar o limitar lo que docentes y estudiantado pueden hacer realmente. ¿Qué preguntas querría ver respondidas antes de que su institución firme un contrato con una plataforma de tecnología educativa con IA?
-- Las instituciones traducen la capacidad de la IA en marcos de uso aceptable y estándares de datos. ¿Cómo sopesa la promesa de innovación frente a las implicaciones para la privacidad y la equidad de los datos que recogen estas herramientas?
+- Las instituciones traducen la capacidad de la IA en marcos de uso aceptable y estándares de datos. ¿Cómo sopesa la promesa de innovación frente a las implicaciones para la [[privacy|privacidad]] y la equidad de los datos que recogen estas herramientas?
 - Las decisiones de los administradores sobre las [[well-being|herramientas de IA para el bienestar]] configuran directamente la experiencia del estudiantado. ¿Qué evidencia querría ver antes de desplegar una herramienta de IA pensada para apoyar —y no para vigilar— al estudiantado?
 
 ## Introducción
@@ -52,7 +56,7 @@ La adopción de la IA en la educación no es una decisión puramente de aula; ta
 
 - **Las estructuras de liderazgo van por detrás de la intención estratégica.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] encontró que solo el 7% de las instituciones había creado roles de liderazgo sénior en IA aunque el 49% trataba la IA como una prioridad estratégica, con estilos de liderazgo empoderador y distributivo asociados a un mayor compromiso del profesorado y la brecha teoría-implementación más amplia donde la política y la infraestructura son débiles.
 - **Bienestar y experiencia del estudiantado:** [[ai-campus-wellbeing-tools|las herramientas de IA para el bienestar en el campus]] examinan cómo las instituciones despliegan la IA para el [[student-support-and-success|apoyo al estudiantado]], vinculando las decisiones de los administradores con los resultados de [[student-experience|experiencia del estudiantado]].
-- **Gobernanza y regulación:** las decisiones de los administradores interactúan con la [[educational-policy-ai|política educativa sobre IA]], la [[governance|gobernanza]] y la [[regulation|regulación]]: las instituciones traducen la capacidad de la IA en marcos de uso aceptable, reglas de evaluación y estándares de gobernanza de datos (véase [[genai-policies-higher-ed-computing|el análisis de políticas institucionales sobre IA generativa]]).
+- **Gobernanza y regulación:** las decisiones de los administradores interactúan con la [[educational-policy-ai|política educativa sobre IA]], la [[governance|gobernanza]] y la [[regulation|regulación]]: las instituciones traducen la capacidad de la IA en marcos de uso aceptable, [[assessment|reglas de evaluación]] y estándares de gobernanza de datos (véase [[genai-policies-higher-ed-computing|el análisis de políticas institucionales sobre IA generativa]]).
 
 ## Conexiones
 

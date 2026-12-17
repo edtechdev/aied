@@ -8,12 +8,16 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -50,7 +54,7 @@ Aparecen tres patrones, y ninguno es un resultado limpio de intervención.
 
 **Puede amortiguar una amenaza específica de la IA.** [[ai-employment-threat-career-anxiety-2026|La encuesta de Chen (2026) a estudiantes universitarios chinos]] encontró que percibir la IA como una amenaza para la propia carrera futura se asociaba con una menor empleabilidad percibida, y que esa asociación desaparecía prácticamente en el estudiantado que declaraba una mentalidad de crecimiento más fuerte. El estudio es transversal y [[self-report-measures|autoinformado]], así que muestra un patrón y no una palanca, pero identifica al estudiantado que más apoyo necesita: amenaza alta, empleabilidad percibida baja y creencia de crecimiento más débil.
 
-**A menudo no modera lo que esperan sus defensores.** [[ai-literacy-graduate-employability-2026|Un estudio sobre alfabetización en IA y empleabilidad]] planteó la hipótesis de que la mentalidad de crecimiento reforzaría la ruta de la [[ai-literacy|alfabetización en IA]] a la [[career-development-and-readiness|adaptabilidad profesional]], y no encontró moderación alguna. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Una comparación aleatorizada de un tutor de IA frente al aprendizaje activo]] encontró mayor implicación y motivación en la condición de IA, mientras que el disfrute y la mentalidad de crecimiento no difirieron entre grupos. Una herramienta puede elevar el aprendizaje y la implicación sin tocar la creencia.
+**A menudo no modera lo que esperan sus defensores.** [[ai-literacy-graduate-employability-2026|Un estudio sobre alfabetización en IA y empleabilidad]] planteó la hipótesis de que la mentalidad de crecimiento reforzaría la ruta de la [[ai-literacy|alfabetización en IA]] a la [[career-development-and-readiness|adaptabilidad profesional]], y no encontró moderación alguna. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Una comparación aleatorizada de un tutor de IA frente al aprendizaje activo]] encontró mayor [[student-engagement|implicación]] y motivación en la condición de IA, mientras que el disfrute y la mentalidad de crecimiento no difirieron entre grupos. Una herramienta puede elevar el aprendizaje y la implicación sin tocar la creencia.
 
 **Aparece como ingrediente de diseño y no como resultado medido.** [[levonian-safe-relevant-generative-chats-math-its-2025|Un tutor de matemáticas de secundaria]] abrió con una breve conversación sobre la mentalidad de crecimiento iniciada por el sistema antes de empezar la práctica, limitada a ocho turnos. [[ada-female-coded-chatbot-gender-stereotypes-2026|Un estudio sobre un chatbot con codificación femenina]] incorporó lenguaje de mentalidad de crecimiento en el prompt del sistema como uno de varios mecanismos de modelo de rol, y [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|el marco CAFE-AI]] empareja la alfabetización en IA con la mentalidad de crecimiento como objetivo conjunto del programa. [[tran-preservice-genai-lesson-planning-mindset-2026|Un estudio sobre profesorado en formación]] incluyó contenidos de mentalidad de crecimiento en una sesión de [[educational-development|desarrollo profesional]] de dos horas junto a la [[pedagogy|pedagogías]] y la [[ethics|ética]].
 

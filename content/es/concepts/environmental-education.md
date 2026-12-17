@@ -1,7 +1,7 @@
 ---
 title: "Educación ambiental"
 created: "2026-09-28T18:15:49-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -13,10 +13,14 @@ confidence: medium
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 translation_of: concepts/environmental-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -34,13 +38,13 @@ ai_assist:
 ## Preguntas para reflexionar
 
 - «IA y educación ambiental» puede significar dos cosas muy distintas: usar la IA para enseñar *sobre* el clima y la sostenibilidad, y reducir el coste ambiental de *usar IA* en las aulas. ¿Cuál de las dos se oye en su institución, y cuál tiene una partida presupuestaria asignada?
-- Si una universidad enseña ciencia del clima con un [[llm|modelo de lenguaje grande]] intensivo en energía en el portátil de cada estudiante, ¿ha impulsado la educación ambiental o la ha socavado? ¿Qué tendría que ser cierto para que la respuesta fuera «ambas»?
+- Si una [[higher-ed|universidad]] enseña ciencia del clima con un [[llm|modelo de lenguaje grande]] intensivo en energía en el portátil de cada estudiante, ¿ha impulsado la educación ambiental o la ha socavado? ¿Qué tendría que ser cierto para que la respuesta fuera «ambas»?
 - [[ai-assisted-inquiry-ssi-climate|Un experimento]] encontró que la indagación asistida por IA mejoraba la toma de decisiones sobre el clima respecto de la indagación sola, con las ganancias concentradas en los pasos más débiles. ¿Confiaría en una unidad sobre el clima apoyada por IA en su aula, y qué necesitaría ver antes?
 - Casi ningún artículo de [[ai-education|AIED]] informa de su cómputo o su huella de carbono. ¿Es el impacto no declarado sobre la [[sustainability|sostenibilidad]] un problema de investigación, un problema de contratación, un problema de enseñanza o ninguno de ellos?
 
 ## Introducción
 
-La **educación ambiental** desarrolla la comprensión de quien aprende sobre los sistemas ecológicos, el clima y la interdependencia entre las personas y el medio ambiente, junto con las disposiciones y competencias para actuar al respecto; a menudo se enmarca institucionalmente como Educación para el Desarrollo Sostenible (EDS) o «educación verde». En un contexto de IA en la educación, el término conlleva una tensión que recorre el campo sin nombrarse siempre: **la IA como herramienta para la educación ambiental** (enseñar contenidos de clima y sostenibilidad con herramientas generativas) y **la huella ambiental de la propia IA** (el coste en carbono, agua y energía de los modelos que despliegan las instituciones). Son preguntas distintas, con evidencias, actores y remedios distintos; confundirlas —como hacen varios artículos y la mayoría de los documentos de estrategia— hace imposible decir quién responde de qué.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
+La **educación ambiental** desarrolla la comprensión de [[learners|quien aprende]] sobre los sistemas ecológicos, el clima y la interdependencia entre las personas y el medio ambiente, junto con las disposiciones y competencias para actuar al respecto; a menudo se enmarca institucionalmente como Educación para el Desarrollo Sostenible (EDS) o «educación verde». En un contexto de IA en la educación, el término conlleva una tensión que recorre el campo sin nombrarse siempre: **la IA como herramienta para la educación ambiental** (enseñar contenidos de clima y sostenibilidad con [[generative-ai|herramientas generativas]]) y **la huella ambiental de la propia IA** (el coste en carbono, agua y energía de los modelos que despliegan las instituciones). Son preguntas distintas, con evidencias, actores y remedios distintos; confundirlas —como hacen varios artículos y la mayoría de los documentos de estrategia— hace imposible decir quién responde de qué.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
 ## Dos cosas llamadas «educación ambiental con IA»
 
@@ -76,12 +80,12 @@ La [[meta-analysis-systematic-review|revisión de alcance]] que organiza esta li
 ## Lo que la evidencia aún no establece
 
 - **No hay evidencia de huella para la educación ambiental en concreto.** Las cifras de carbono y energía provienen de estudios generales sobre LLM y de un referente en contexto de informática; nada mide el coste ambiental de un currículo climático o de EDS apoyado por IA.
-- **No hay evidencia de ganancias de aprendizaje para las intervenciones sobre la huella.** La retroalimentación ecológica cambió las elecciones en un estudio de laboratorio; nada muestra que cambie hábitos, resultados de evaluación o contratación.
+- **No hay evidencia de ganancias de aprendizaje para las intervenciones sobre la huella.** La retroalimentación ecológica cambió las elecciones en un estudio de laboratorio; nada muestra que cambie hábitos, [[assessment|resultados de evaluación]] o contratación.
 - **No hay evidencia causal para los marcos curriculares.** AI-SEE es un caso autoinformado de un solo sitio y E3-HOT un plan de diseño sin estudio implementado; el resultado de diseño de clases de la SDP no tiene grupo de control.
 - **No hay evidencia a gran escala ni entre contextos.** Todos los resultados empíricos que aparecen aquí son de un solo sitio, y los estudios sobre profesorado se apoyan en muestras intencionales pequeñas con instrumentos débiles.
 - **Las dos mitades rara vez se estudian juntas**, aunque ambas inciden en la misma aula.
 
-## Implicaciones para la IA en la educación
+## Implicaciones para la práctica
 
 1. **Nombre qué pregunta está respondiendo.** Las estrategias que usan «sostenibilidad» tanto para la IA al servicio de la enseñanza del clima como para la huella de la propia IA ocultan la brecha de responsabilidad que identifican [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]]; mantenga las agendas separadas, con responsables separados.
 2. **Trate la divulgación de la huella como infraestructura del campo.** Informar del cómputo y el carbono junto a la precisión —con una declaración de sostenibilidad incluso cuando la medición sea imperfecta— es la única salida al problema de las métricas incompatibles.

@@ -1,7 +1,7 @@
 ---
 title: Normas sociales del uso de la IA
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -14,6 +14,10 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -29,13 +33,13 @@ ai_assist:
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Las normas sociales del uso de la IA**: las reglas informales, aplicadas localmente, que deciden cuándo pueden usar IA generativa quienes aprenden y quienes enseñan, con cuánta franqueza pueden reconocerlo y qué cuenta como [[academic-integrity|trampa]] en la práctica y no en la política. La investigación es escasa en las normas como tema y abundante en los mecanismos que las producen. Quienes aprenden no pueden inferir de forma fiable el uso de IA de los demás: la correlación mediana entre las estimaciones de un observador y su propio perfil de uso [[self-report-measures|autodeclarado]] fue r = 0,73 en ambas oleadas, y la precisión de rango para el *tipo* de uso de IA fue r = 0,34 en la segunda oleada. [[shame-guilt-ai-regulation-computing-education|La vergüenza y la culpa regulan la visibilidad y no el uso]], lo que produce ocultamiento y declaración selectiva en lugar de cambio de conducta. Las normas disciplinares divergen marcadamente: las tareas integradas con IA aparecían en el 27% de los programas de asignatura de empresariales y en el 5% de los de humanidades en 31.000 cursos. Y la literatura formal sobre [[ethics|ética]] hace llegar al usuario final las normas menos numerosas y menos accionables, lo que significa que las personas sujetas a las normas del aula están en gran medida ausentes de los documentos que hablan de ellas.
+> **Las normas sociales del uso de la IA**: las reglas informales, aplicadas localmente, que deciden cuándo pueden usar IA generativa [[learners|quienes aprenden]] y [[teacher-role|quienes enseñan]], con cuánta franqueza pueden reconocerlo y qué cuenta como [[academic-integrity|trampa]] en la práctica y no en la política. La investigación es escasa en las normas como tema y abundante en los mecanismos que las producen. Quienes aprenden no pueden inferir de forma fiable el uso de IA de los demás: la correlación mediana entre las estimaciones de un observador y su propio perfil de uso [[self-report-measures|autodeclarado]] fue r = 0,73 en ambas oleadas, y la precisión de rango para el *tipo* de uso de IA fue r = 0,34 en la segunda oleada. [[shame-guilt-ai-regulation-computing-education|La vergüenza y la culpa regulan la visibilidad y no el uso]], lo que produce ocultamiento y declaración selectiva en lugar de cambio de conducta. Las normas disciplinares divergen marcadamente: las tareas integradas con IA aparecían en el 27% de los programas de asignatura de empresariales y en el 5% de los de [[humanities-education|humanidades]] en 31.000 cursos. Y la literatura formal sobre [[ethics|ética]] hace llegar al usuario final las normas menos numerosas y menos accionables, lo que significa que las personas sujetas a las normas del aula están en gran medida ausentes de los documentos que hablan de ellas.
 
 ## Preguntas para reflexionar
 
@@ -49,7 +53,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 ## Introducción
 
-La [[regulation|regulación]] formal de la [[ai-education|IA en la educación]] llega como política: declaraciones de uso aceptable, cláusulas en los programas de asignatura, procedimientos de [[ai-detection|detección]], sistemas de [[remote-proctoring|supervisión de exámenes]], códigos de honor. Sin embargo, todo lo que el estudiantado vive realmente está por debajo de esa capa. Un compañero de clase que nunca menciona que usa ChatGPT, un docente que dice «me da igual cómo lo escribas» y luego lo prohíbe en el programa de asignatura, un grupo de estudio que ha acordado en silencio qué es justo, un departamento donde todo el mundo da por hecho que la curva de calificaciones ya ha cambiado. Estas son normas: expectativas compartidas sobre la conducta aceptable, aplicadas mediante la aprobación, la desaprobación y el riesgo de ser visto.
+La [[regulation|regulación]] formal de la [[ai-education|IA en la educación]] llega como [[educational-policy-ai|política]]: declaraciones de uso aceptable, cláusulas en los programas de asignatura, procedimientos de [[ai-detection|detección]], sistemas de [[remote-proctoring|supervisión de exámenes]], códigos de honor. Sin embargo, todo lo que el estudiantado vive realmente está por debajo de esa capa. Un compañero de clase que nunca menciona que usa ChatGPT, un docente que dice «me da igual cómo lo escribas» y luego lo prohíbe en el programa de asignatura, un grupo de estudio que ha acordado en silencio qué es justo, un departamento donde todo el mundo da por hecho que la curva de calificaciones ya ha cambiado. Estas son normas: expectativas compartidas sobre la conducta aceptable, aplicadas mediante la aprobación, la desaprobación y el riesgo de ser visto.
 
 La base de evidencia tiene mucho que decir sobre esa capa. Conviene separar con cuidado, porque «[[curriculum-design|currículo]] oculto» se usa a menudo de forma laxa para referirse a cualquier cosa no oficial. Aquí el tema es más estrecho: las reglas operativas sobre el uso de la IA, cómo se forman, cómo se aplican y qué débil es la conexión entre ellas y las reglas escritas. Casi ningún estudio mide las normas directamente, lo que es en sí mismo un hallazgo. Lo que tiene es evidencia repetida sobre los mecanismos: la inferencia, la declaración, la emoción y la variación disciplinar que determina en qué puede convertirse cualquier norma local.
 
@@ -83,7 +87,7 @@ La capa del aula también puede contradecir la capa del documento en un mismo cu
 
 ## Ética formal, normas vividas
 
-La literatura profesional sobre ética de la IA y la norma de aula a la que se supone que debe llegar se están distanciando, y la brecha está documentada. [[agarwal-ethical-values-norms-aied-2026|Una revisión sistemática de valores y normas éticos]] extrajo normas de 15 artículos y las mapeó sobre cuatro conjuntos de partes interesadas de Smuha (2022). Quienes desarrollan recibieron la mayoría de las normas, seguidos de las instituciones educativas y los reguladores. Los usuarios finales recibieron las menos y las menos accionables, sin ninguna norma dirigida directamente al estudiantado sobre no discriminación, custodia de datos o idoneidad educativa, y con las voces del estudiantado esencialmente ausentes del material.
+La literatura profesional sobre ética de la IA y la norma de aula a la que se supone que debe llegar se están distanciando, y la brecha está documentada. [[agarwal-ethical-values-norms-aied-2026|Una revisión sistemática de valores y normas éticos]] extrajo normas de 15 artículos y las mapeó sobre cuatro conjuntos de [[stakeholders|partes interesadas]] de Smuha (2022). Quienes desarrollan recibieron la mayoría de las normas, seguidos de las instituciones educativas y los reguladores. Los usuarios finales recibieron las menos y las menos accionables, sin ninguna norma dirigida directamente al estudiantado sobre no discriminación, custodia de datos o idoneidad educativa, y con las voces del estudiantado esencialmente ausentes del material.
 
 El resultado es una literatura que especifica obligaciones para quienes construyen y adquieren IA, y deja a quienes conviven con ella en el aula que elaboren sus propias reglas. Esa es una explicación plausible de por qué las normas que describe el estudiantado, como en el estudio sobre vergüenza y culpa, tratan tan a menudo de visibilidad y reputación y no de los valores que nombran los documentos éticos. Los dos sistemas regulan cosas distintas.
 
@@ -98,7 +102,7 @@ Dos estudios más explican por qué la vigilancia es una mala herramienta para f
 El coste de esa sustitución aparece en el lugar donde profesorado y estudiantado hablan de verdad. Entre 253.222 registros relacionados con la IA en 26 subreddits educativas, un tercio de todos los hilos entre profesorado y estudiantado eran disputas de detección o de aplicación, el estudiantado abrió el 68,4% de ellos, y la negatividad predijo la implicación (ρ = −0,72): el conflicto adversarial, y no la deliberación, es la forma de contacto entre roles de mayor volumen sobre la [[generative-ai|IA generativa]] ([[reddit-genai-education-discourse-analysis-2026|Yüce et al., 2026]]).
 
 ## Implicaciones para la práctica
-- **Hacer visible el uso en lugar de inferirlo.** El estudiantado no puede juzgarse con precisión unos a otros, y la colaboración repetida no lo arregla. Registros compartidos y ligeros del trabajo asistido por IA, anotaciones o historiales de prompts dan al grupo algo factual sobre lo que razonar.
+- **Hacer visible el uso en lugar de inferirlo.** El estudiantado no puede juzgarse con precisión unos a otros, y la [[collaborative-learning|colaboración]] repetida no lo arregla. Registros compartidos y ligeros del trabajo asistido por IA, anotaciones o historiales de prompts dan al grupo algo factual sobre lo que razonar.
 - **Contar con que la norma hablada vencerá a la escrita.** Si lo que se dice en clase contradice el programa de asignatura, el estudiantado seguirá el aula. La alineación entre ambas vale más que una cláusula más estricta.
 - **Tratar la declaración como un problema de diseño, no como un problema de virtud.** La declaración se vuelve probable cuando informar es más seguro o más valioso que ocultar. Eso significa hacer legible el uso declarado en la propia evaluación, en lugar de pedir honestidad como rasgo de carácter.
 - **Respetar la variación disciplinar.** Una horquilla del 27% al 5% entre departamentos no es una inconsistencia que haya que normalizar, son juicios distintos sobre qué certifica la titulación. Los mandatos de alcance institucional tienden a escribirse para una disciplina que no existe.

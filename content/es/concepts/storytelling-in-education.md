@@ -1,7 +1,7 @@
 ---
 title: Narrativa en la educación
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -11,10 +11,14 @@ confidence: high
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -23,7 +27,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **La narrativa en la educación** — el uso del relato como herramienta [[pedagogy|pedagógica]] para implicar al estudiantado, transmitir significado y apoyar la construcción de conocimiento, la creatividad y la conexión emocional. La narración de historias es una forma natural y motivadora de que quien aprende dé sentido al mundo, y se combina cada vez más con la tecnología —incluidas la IA y los [[educational-robotics|robots sociales]]— para crear experiencias narrativas interactivas y adaptativas. La narrativa digital y la mediada por robots puede añadir interactividad, [[personalized-learning|personalización]] y encarnación de las que carece la narrativa convencional (en papel o en diapositivas).
+> **La narrativa en la educación** — el uso del relato como herramienta [[pedagogy|pedagógica]] para implicar al [[learners|estudiantado]], transmitir significado y apoyar la construcción de conocimiento, la creatividad y la conexión emocional. La narración de historias es una forma natural y motivadora de que quien aprende dé sentido al mundo, y se combina cada vez más con la tecnología —incluidas la IA y los [[educational-robotics|robots sociales]]— para crear experiencias narrativas interactivas y adaptativas. La narrativa digital y la mediada por robots puede añadir interactividad, [[personalized-learning|personalización]] y encarnación de las que carece la narrativa convencional (en papel o en diapositivas).
 
 ## Preguntas para reflexionar
 
@@ -39,7 +43,7 @@ La narrativa se fundamenta en la [[motivation|motivación]], la [[student-engage
 
 ## Cómo aparece la narrativa en la investigación
 
-- **Narrativa mediada por robots:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] usa un robot narrador digital interactivo de aspecto humano y encuentra ganancias significativas en implicación conductual y cognitiva frente a los métodos de papel y PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] permite al profesorado crear actividades narrativas basadas en escenarios e impulsadas por LLM a partir del contenido del [[curriculum-design|currículo]].
+- **Narrativa mediada por robots:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] usa un robot narrador digital interactivo de aspecto humano y encuentra ganancias significativas en implicación conductual y cognitiva frente a los métodos de papel y PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] permite al [[teacher-role|profesorado]] crear actividades narrativas basadas en escenarios e impulsadas por LLM a partir del contenido del [[curriculum-design|currículo]].
 - **Las ganancias de implicación tienen un tamaño, y la motivación no las acompañó.** MotiBo quedó un 27,06% y un 30,00% por delante del papel y de PowerPoint en implicación conductual y cognitiva (ambas p < 0,05), mientras que la motivación intrínseca subió un 20,21% sin alcanzar significación (p = 0,07). La implicación se movió, la motivación no superó su umbral, y el cuasi-experimento de cinco días no midió ningún resultado de aprendizaje ([[motibo-digital-storytelling-robots-motivation-2026|Fung y Lui, 2026]]).
 - **HRI narrativa cocreativa:** [[icub-humanoid-storytelling-llm-hri-2025|el estudio narrativo con iCub]] explora la cocreación de historias entre personas y robots, integrando modelos generativos para lograr una interacción contextualmente adecuada.
 - **Narrativa y creatividad:** la narración apoya la [[creativity|creatividad]] y el desarrollo del [[language-learning|idioma]], y se usa para mejorar la motivación y la implicación en contextos de [[k-12]].
@@ -50,6 +54,15 @@ La narrativa se fundamenta en la [[motivation|motivación]], la [[student-engage
 - **La historia es el marco evaluativo, no solo el destino de la producción.** En un preescolar turco, 22 niños construyeron libros ilustrados con una docente que redactó todos los prompts de imagen. Sus juicios sobre las imágenes generadas trataban de la adecuación a la historia —cuál de cuatro candidatas conservaría la clase, si un objeto añadido «como un piloto» tenía lugar, si una imagen era fea porque faltaba una flor solicitada—, junto a juicios de verosimilitud como «una mariposa con gafas no puede ser» ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca y Yigit-Gencten, 2026]]). La narrativa dio a la clase una razón para inspeccionar las salidas característica por característica, y fue eso lo que hizo visible en absoluto su razonamiento sobre la herramienta.
 
 La narrativa se conecta con [[student-engagement|implicación del estudiantado]], [[motivation|motivación]], [[creativity|creatividad]], [[educational-robotics|robots en la educación]], [[language-learning|aprendizaje de lenguas]], [[social-emotional-learning|aprendizaje socioemocional]] y [[educational-robotics|robots en la educación]].
+
+## Implicaciones para la práctica
+
+- El profesorado puede dejar que una herramienta de sugerencias aporte detalles y reservar para el estudiantado la elección de la secuencia y el énfasis, ya que la autoría oracional sobrevivió a la cocreación pero no la estructura narrativa.
+- Quienes diseñan la instrucción pueden comprobar la estructura y la coherencia de las historias generadas antes que su pulido o su longitud, que es donde la ficción generada puntuó más débil.
+- Quienes diseñan el currículo pueden convertir la propia historia en la prueba, pidiendo a quien aprende que juzgue si una imagen o un giro argumental encaja en la narrativa, lo que le da una razón para inspeccionar de cerca la salida.
+- Quienes forman al profesorado pueden mostrar al profesorado las vías que preservan la autoría —la narración oral, el dibujo y el dictado— antes de recurrir por defecto al texto generado para estudiantes con dificultades de escritura.
+- Quienes administran pueden pedir una medida de aprendizaje más allá de la implicación antes de comprar un robot narrador, porque las ganancias de implicación informadas hasta ahora llegaron sin ella.
+- Quienes investigan pueden informar de narratividad y comprensión junto a la implicación, y tratar un resultado de motivación no significativo como parte del hallazgo.
 
 ## Concepciones erróneas
 

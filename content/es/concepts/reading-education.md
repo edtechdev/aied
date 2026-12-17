@@ -1,7 +1,7 @@
 ---
 title: "Enseñanza de la lectura"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -14,6 +14,10 @@ connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -33,13 +37,13 @@ ai_assist:
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
 translation_of: "concepts/reading-education"
-source_updated: "2026-12-06T01:53:31-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Enseñanza de la lectura** — la enseñanza y la evaluación de la lectura: comprensión, fluidez, vocabulario y motivación para leer, junto con el diseño de textos a la dificultad adecuada para cada lector. En la [[ai-education|educación con IA]] la literatura se despliega en cuatro líneas: herramientas que apoyan a los lectores mientras leen, herramientas que evalúan la lectura, herramientas que adaptan o generan texto para el nivel de un lector, y la cuestión de medición que subyace a las tres anteriores: qué hace difícil un texto y si la **legibilidad** lo capta. La lectura es un dominio propio, distinto del [[language-learning|aprendizaje de lenguas]] (adquirir otra lengua), de la [[english-education|enseñanza del inglés]] (EAP/EFL/ESL, que tiene su propia vertiente de lectura y legibilidad) y de la [[writing-education|escritura]] (componer texto): trata del encuentro del lector con el texto. La evidencia es prometedora pero desigual: varios pilotos, un puñado de instrumentos validados y pocas comparaciones controladas. Donde solo existe un estudio pequeño, la evidencia se informa como tal.
+> **Enseñanza de la lectura** — la enseñanza y la evaluación de la lectura: comprensión, fluidez, vocabulario y motivación para leer, junto con el diseño de textos a la dificultad adecuada para cada lector. En la [[ai-education|educación con IA]] la literatura se despliega en cuatro líneas: herramientas que apoyan a los lectores mientras leen, herramientas que evalúan la lectura, herramientas que adaptan o generan texto para el nivel de un lector, y la [[educational-measurement|cuestión de medición]] que subyace a las tres anteriores: qué hace difícil un texto y si la **legibilidad** lo capta. La lectura es un dominio propio, distinto del [[language-learning|aprendizaje de lenguas]] (adquirir otra lengua), de la [[english-education|enseñanza del inglés]] (EAP/EFL/ESL, que tiene su propia vertiente de lectura y legibilidad) y de la [[writing-education|escritura]] (componer texto): trata del encuentro del lector con el texto. La evidencia es prometedora pero desigual: varios pilotos, un puñado de instrumentos validados y pocas comparaciones controladas. Donde solo existe un estudio pequeño, la evidencia se informa como tal.
 
 ## Preguntas para reflexionar
 
@@ -62,7 +66,7 @@ Aparecen cuatro líneas de trabajo:
 
 ## Apoyar a los lectores mientras leen
 
-Leer con [[generative-ai|IA generativa]] produce resultados inconsistentes en comprensión —ganancias en un estudio, ninguna [[transfer-of-learning|transferencia del aprendizaje]] en otro— y el instrumento AIR se construyó sobre la hipótesis de que la varianza está en por qué los lectores recurren a la herramienta. Brann, Etgar y Sidi desarrollaron y validaron una escala de 21 ítems con cuatro motivos: orientado a la tarea, sentirse bien, traducción y bajo esfuerzo ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Su evidencia proviene de 425 estudiantes británicos de educación superior en la muestra exploratoria y 414 en la confirmatoria, con índices de ajuste de CFI 0,95 y RMSEA 0,056. La distinción importa para la práctica: un lector que usa la herramienta para terminar una tarea está en una postura distinta de quien la usa para evitar el esfuerzo, y el bajo esfuerzo es el motivo que los autores señalan como el que hay que vigilar por el procesamiento superficial.
+Leer con [[generative-ai|IA generativa]] produce resultados inconsistentes en comprensión —ganancias en un estudio, ninguna [[transfer-of-learning|transferencia del aprendizaje]] en otro— y el instrumento AIR se construyó sobre la hipótesis de que la varianza está en por qué los lectores recurren a la herramienta. Brann, Etgar y Sidi desarrollaron y validaron una escala de 21 ítems con cuatro motivos: orientado a la tarea, sentirse bien, traducción y bajo esfuerzo ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Su evidencia proviene de 425 estudiantes británicos de [[higher-ed|educación superior]] en la muestra exploratoria y 414 en la confirmatoria, con índices de ajuste de CFI 0,95 y RMSEA 0,056. La distinción importa para la práctica: un lector que usa la herramienta para terminar una tarea está en una postura distinta de quien la usa para evitar el esfuerzo, y el bajo esfuerzo es el motivo que los autores señalan como el que hay que vigilar por el procesamiento superficial.
 
 Ese es un resultado de medición, no un estudio de resultados, y la distinción importa. Ningún [[rct|ensayo controlado]] de un compañero de lectura muestra aún ganancias duraderas de comprensión.
 
@@ -80,14 +84,14 @@ Dos estudios más amplían la brecha. Bird fusiona la clasificación con transfo
 
 La consecuencia práctica es que una puntuación de nivel de grado es una garantía débil sobre cualquier texto, y una garantía particularmente débil sobre un texto escrito por IA.
 
-La percepción del público objetivo ahora puede medirse directamente. [[thome-perceived-text-complexity-student-profiles-2025|Thome et al., 2025]] recopilaron un conjunto de datos de 3.954 anotaciones de 193 estudiantes alemanes de secundaria que calificaron oraciones de guías de estudio de orientación profesional y de Wikipedia, y encontraron que los lectores discrepaban de la fórmula: el 72,8% de las anotaciones eran muy fáciles o fáciles a pesar de las bajas puntuaciones de Flesch-Reading-Ease de la muestra. El análisis SHAP de un modelo basado en perfiles mostró que los rasgos del lector impulsaban esa percepción: la lengua hablada en casa fue el rasgo personal más influyente (0,09), por delante del género (0,08) y de la habilidad autoevaluada en alemán (0,07), de modo que una puntuación de nivel de grado no solo pasa por alto las demandas de procesamiento del texto, sino también de quién es la experiencia de lectura que mide.
+La percepción del público objetivo ahora puede medirse directamente. [[thome-perceived-text-complexity-student-profiles-2025|Thome et al., 2025]] recopilaron un conjunto de datos de 3.954 anotaciones de 193 estudiantes alemanes de [[secondary-education|secundaria]] que calificaron oraciones de guías de estudio de orientación profesional y de Wikipedia, y encontraron que los lectores discrepaban de la fórmula: el 72,8% de las anotaciones eran muy fáciles o fáciles a pesar de las bajas puntuaciones de Flesch-Reading-Ease de la muestra. El análisis SHAP de un modelo basado en perfiles mostró que los rasgos del lector impulsaban esa percepción: la lengua hablada en casa fue el rasgo personal más influyente (0,09), por delante del género (0,08) y de la habilidad autoevaluada en alemán (0,07), de modo que una puntuación de nivel de grado no solo pasa por alto las demandas de procesamiento del texto, sino también de quién es la experiencia de lectura que mide.
 
 ## Adaptar y generar texto
 
 El mayor grupo de estudios genera o reescribe texto para un lector. Tres enfoques difieren en qué controlan:
 
 - **Generación controlada por nivel.** El [[llm-training-and-fine-tuning|ajuste fino]] de tres modelos de 8B con un [[curriculum-design|plan de estudios]] de lectura infantil diseñado por expertos e historias de GPT-4o y Llama 3.3 70B superó a ambos modelos mayores de cero disparos en métricas relacionadas con la dificultad, con problemas de seguridad insignificantes ([[llm-children-reading-story-generation|Li et al., 2026]]).
-- **Materiales diferenciados.** Un flujo de trabajo de IA generativa con roles para materiales de lectura de [[english-education|EAP]] mejoró los resultados principalmente añadiendo capas de apoyo específicas por nivel de dominio —glosas, descomposición de oraciones, señales retóricas, consignas críticas— en lugar de cambiar la complejidad del pasaje, con el mayor efecto entre estudiantes de alto dominio (d = 1,40) ([[genai-differentiated-eap-reading-materials-2026|Gao, 2026]]).
+- **Materiales diferenciados.** Un flujo de trabajo de IA generativa con roles para materiales de lectura de [[english-education|EAP]] mejoró los resultados principalmente añadiendo capas de apoyo específicas por nivel de dominio —glosas, descomposición de oraciones, señales retóricas, consignas críticas— en lugar de cambiar la complejidad del pasaje, con el mayor efecto entre [[learners|estudiantes]] de alto dominio (d = 1,40) ([[genai-differentiated-eap-reading-materials-2026|Gao, 2026]]).
 - **Lecturas de curso a medida.** Un curso de posgrado sustituyó su libro de texto por lecturas bajo demanda adaptadas al interés y al nivel de comprensión; 24 estudiantes las valoraron como útiles y el 75% coincidió en que aprendieron más, mientras que el análisis de los artefactos encontró falta de trazabilidad y citas inconsistentes ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]).
 
 La simplificación es la cuarta variante, y su cuello de botella es la evaluación y no la generación. MuTSE empareja una canalización de generación por modelo y consigna con un motor de alineación semántica por niveles, de modo que las simplificaciones pueden compararse y puntuarse con criterios pedagógicamente significativos en lugar de con un único número de legibilidad ([[text-simplification-its|Roscan et al., 2026]]).
@@ -98,17 +102,31 @@ La lectura es también una cuestión de acceso. AIRRI presenta el material de la
 
 Para estudiantes con dislexia, una revisión guiada por [[meta-analysis-systematic-review|PRISMA]] de 72 estudios de 2018 a 2024 encuentra que la IA se usa para la detección, el [[assistive-technology|apoyo asistivo]] y el [[personalized-learning|aprendizaje personalizado]], pero con una base de evidencia fragmentada y poca validación experimental; la IA generativa está mínimamente representada ([[dabaghi-ai-dyslexia-education-review-2026|Dabaghi et al., 2026]]). La dificultad de lectura es donde la [[neurodiversity|neurodiversidad]] y la [[accessibility|accesibilidad]] se encuentran con la agenda general de la lectura, sin tratarlas como un tema aparte.
 
+## Implicaciones para la práctica
+
+El profesorado puede preguntar a un lector por qué recurrió al asistente antes de juzgar su salida, ya que la escala validada separa el uso orientado a tareas de un motivo de bajo esfuerzo que los autores señalan para el procesamiento superficial.
+
+El profesorado puede combinar el asistente con la toma de notas en lugar de sustituir las notas por el diálogo, porque la toma de notas sola superó al chatbot en retención y comprensión, y algunos estudiantes copiaron su redacción en sus notas.
+
+Quienes diseñan el currículo pueden añadir capas de apoyo como glosas y descomposición de oraciones en torno a un pasaje en lugar de bajar su nivel, ya que el estudio de diferenciación situó sus ganancias en esos apoyos.
+
+Quienes diseñan la evaluación pueden exigir que la fuente del pasaje, la modalidad de aplicación y la vigilancia permanezcan fijas antes de leer un cambio de puntuación como aprendizaje, porque esas condiciones se variaron juntas en el caso de evaluación de la lectura.
+
+Quienes forman al profesorado pueden pedir a los candidatos que prueben la dificultad con lectores de la población prevista en lugar de con una fórmula de legibilidad, porque el estudiantado calificó los textos como fáciles donde la fórmula predecía dificultad.
+
+Quienes desarrollan al profesorado pueden comprobar que una herramienta de alfabetización temprana enseña la correspondencia sonido-símbolo en una secuencia validada y usa texto decodificable, ya que las herramientas generales de lectura y los puntos de referencia rara vez lo evalúan.
+
 ## Qué muestra y qué no muestra la evidencia
 
 La vertiente es rica en medición y pobre en resultados. Hay instrumentos validados (AIR), modelos de dificultad validados (CLARA, Bird) y un conjunto creciente de herramientas de generación y simplificación. Hay muy pocos estudios controlados que conecten una intervención de lectura con ganancias de comprensión, y varios de los estudios de evaluación confunden la fuente del pasaje con la modalidad de aplicación o la vigilancia. Los tamaños de muestra son pequeños: 53 estudiantes en el caso de evaluación de la lectura, 24 en el estudio de lecturas a medida, 200 estudiantes de séptimo grado en el cuasiexperimento más grande fuera de la evaluación de Irlanda del Norte de 2026. La evidencia documenta un espacio de diseño, no un efecto establecido.
 
-La fluidez en los primeros cursos de primaria es la excepción hasta ahora: en una escuela, el estudiantado de primero y segundo grado que registró al menos 10 minutos semanales durante 6 semanas superó a sus pares de baja dosis (g = 0.56), un contraste de dosis y no un ensayo ([[burns-ai-tutor-reading-growth-2026|Burns y Morton (2026)]]).
+La fluidez en los primeros cursos de [[primary-education|primaria]] es la excepción hasta ahora: en una [[k-12|escuela]], el estudiantado de primero y segundo grado que registró al menos 10 minutos semanales durante 6 semanas superó a sus pares de baja dosis (g = 0.56), un contraste de dosis y no un ensayo ([[burns-ai-tutor-reading-growth-2026|Burns y Morton (2026)]]).
 
-La prueba más grande de un tutor de lectura con IA hasta la fecha es un estudio de dosis-respuesta, no un ensayo. En Irlanda del Norte, 5.004 estudiantes de P3, P5, P7 y Year 8 usaron Amira Learning en 114 escuelas. La mejora en la propia medida de lectura de la plataforma pasó de un tamaño del efecto de 0,06 por debajo de 10 minutos semanales a 0,45 con 30 minutos o más. Una comparación emparejada de 778 pares situó la diferencia del nivel superior en 0,25. Solo el 7,03% del estudiantado alcanzó la dosis prevista, y todas las medidas procedían del interior de la plataforma, así que la curva describe la práctica con las tareas de Amira tanto como el crecimiento lector ([[afonso-reading-with-ai-northern-ireland-2026|Afonso y Alexander, 2026]]).
+La prueba más grande de un [[intelligent-tutoring|tutor de lectura con IA]] hasta la fecha es un estudio de dosis-respuesta, no un ensayo. En Irlanda del Norte, 5.004 estudiantes de P3, P5, P7 y Year 8 usaron Amira Learning en 114 escuelas. La mejora en la propia medida de lectura de la plataforma pasó de un tamaño del efecto de 0,06 por debajo de 10 minutos semanales a 0,45 con 30 minutos o más. Una comparación emparejada de 778 pares situó la diferencia del nivel superior en 0,25. Solo el 7,03% del estudiantado alcanzó la dosis prevista, y todas las medidas procedían del interior de la plataforma, así que la curva describe la práctica con las tareas de Amira tanto como el crecimiento lector ([[afonso-reading-with-ai-northern-ireland-2026|Afonso y Alexander, 2026]]).
 
-[[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes y sus colegas (2026)]] probaron si un chatbot ayuda a quienes leen en un experimento preregistrado con 344 estudiantes de Year 10 en siete escuelas secundarias inglesas. Cada estudiante leyó dos pasajes de historia con un LLM, con toma de notas o con ambos; tres días después, la toma de notas por sí sola superó al LLM en retención literal (d = 0.44), comprensión (d = 0.38) y recuerdo libre (d = 0.21). LLM + notas recuperó parte del terreno en las dos primeras pero no en el recuerdo libre (beta = -0.08, p = .854). El estudiantado valoró el LLM como más fácil, más útil y más agradable mientras obtenía puntuaciones más bajas, y el 25.63% de quienes estaban en la condición combinada copió más del 70% de su redacción en sus notas.
+[[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes y sus colegas (2026)]] probaron si un [[conversational-ai|chatbot]] ayuda a quienes leen en un experimento preregistrado con 344 estudiantes de Year 10 en siete escuelas secundarias inglesas. Cada estudiante leyó dos pasajes de historia con un LLM, con toma de notas o con ambos; tres días después, la toma de notas por sí sola superó al LLM en retención literal (d = 0.44), comprensión (d = 0.38) y recuerdo libre (d = 0.21). LLM + notas recuperó parte del terreno en las dos primeras pero no en el recuerdo libre (beta = -0.08, p = .854). El estudiantado valoró el LLM como más fácil, más útil y más agradable mientras obtenía puntuaciones más bajas, y el 25.63% de quienes estaban en la condición combinada copió más del 70% de su redacción en sus notas.
 
-**La alfabetización fundacional temprana es un problema de diseño distinto.** Una guía Fab AI de 2026 sostiene que un tutor de lectura con IA debe conocer la correspondencia sonido–símbolo de la lengua meta, introducir los sonidos en una secuencia validada y ofrecer texto decodificable, capacidades que las herramientas generales de lectura y los puntos de referencia existentes sobre tutoría con IA en gran medida no evalúan ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo y Davidson, 2026]]).
+**La alfabetización fundacional temprana es un problema de diseño distinto.** Una guía Fab AI de 2026 sostiene que un tutor de lectura con IA debe conocer la correspondencia sonido–símbolo de la lengua meta, introducir los sonidos en una secuencia validada y ofrecer texto decodificable, capacidades que las herramientas generales de lectura y los [[benchmark|puntos de referencia]] existentes sobre tutoría con IA en gran medida no evalúan ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo y Davidson, 2026]]).
 
 ## Concepciones erróneas
 

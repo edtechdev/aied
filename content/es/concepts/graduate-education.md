@@ -1,16 +1,20 @@
 ---
 title: "Educación de posgrado"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -30,7 +34,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Síntesis:** La educación de posgrado es el nivel en el que la IA deja de ser una ayuda de estudio y empieza a competir con el artefacto que certifica un título: el capítulo de tesis, la lectura diagnóstica, el encuentro clínico, el ensayo de admisión. Los estudios que existen se agrupan en programas profesionales y clínicos, donde la tutoría, los pacientes simulados y el apoyo a la decisión producen ganancias a corto plazo, y en la literatura de [[assessment|evaluación]], donde las mismas herramientas debilitan el valor probatorio del texto no supervisado. La supervisión es el entorno menos estudiado y más consecuente, y su evidencia ahora se mide pero es correlacional, con la mayor parte de la orientación todavía como argumento de diseño.
+> **Síntesis:** La educación de posgrado es el nivel en el que la IA deja de ser una ayuda de estudio y empieza a competir con el artefacto que certifica un título: el capítulo de tesis, la lectura diagnóstica, el encuentro clínico, el ensayo de admisión. Los estudios que existen se agrupan en programas profesionales y clínicos, donde la tutoría, los [[simulation|pacientes simulados]] y el apoyo a la decisión producen ganancias a corto plazo, y en la literatura de [[assessment|evaluación]], donde las mismas herramientas debilitan el valor probatorio del texto no supervisado. La supervisión es el entorno menos estudiado y más consecuente, y su evidencia ahora se mide pero es correlacional, con la mayor parte de la orientación todavía como argumento de diseño.
 
 ## Preguntas para reflexionar
 
@@ -50,7 +54,7 @@ La base de evidencia es más delgada de lo que sugiere el volumen de publicacion
 
 Un producto pulido solía ser evidencia razonable de que su autor entendía el trabajo. La [[generative-ai|IA generativa]] rompe esa inferencia, así que la respuesta ha sido rediseñar los entornos donde el razonamiento se hace visible en lugar de vigilar el artefacto.
 
-- **Una reunión de investigación puede diseñarse para exponer el razonamiento.** Prunuske y Adams-Phillips proponen tres ventanas para las reuniones de laboratorio: calibración [[metacognition|metacognitiva]], explicación conceptual y construcción colaborativa de sentido, cada una con preguntas diagnósticas. Su caso ilustrativo es un resumen de IA que nunca vio los registros de la incubadora, y un técnico que se quedó callado. Es un artículo de perspectiva sin datos ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]]).
+- **Una reunión de investigación puede diseñarse para exponer el razonamiento.** Prunuske y Adams-Phillips proponen tres ventanas para las reuniones de laboratorio: calibración [[metacognition|metacognitiva]], explicación conceptual y construcción [[collaborative-learning|colaborativa]] de sentido, cada una con preguntas diagnósticas. Su caso ilustrativo es un resumen de IA que nunca vio los registros de la incubadora, y un técnico que se quedó callado. Es un artículo de perspectiva sin datos ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]]).
 
 - **La declaración registra el uso; no establece la garantía.** Mirończuk separa la delegación rutinaria de la [[cognitive-offloading|delegación cognitiva]], en la que una salida moldea qué afirmaciones o métodos cuentan. Alrededor del 70 % de las revistas analizadas tienen [[educational-policy-ai|políticas de IA]], y sin embargo la declaración explícita aparece en aproximadamente el 0.1 % de las publicaciones desde 2023 ([[authorial-warrant-ai-supported-scholarship-2026|Mirończuk, 2026]]).
 
@@ -64,13 +68,13 @@ Un producto pulido solía ser evidencia razonable de que su autor entendía el t
 
 ## Qué sostiene la relación de supervisión
 
-La supervisión es donde la preparación para la IA se convierte en capacidad de investigación o se queda en una disposición personal. En una encuesta a 425 estudiantes de máster de 19 universidades chinas, todos usuarios habituales de IA, los facilitadores de la preparación llegaban a la [[self-efficacy|autoeficacia investigadora]] a través del apoyo percibido del supervisor y de la confianza en la IA, no de forma directa. La ruta del apoyo del supervisor fue β = 0.201, las rutas directas de la preparación no fueron significativas, y el apoyo del supervisor tuvo la asociación directa más fuerte con la autoeficacia ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo et al. (2026)]]). El alumnado preocupado por la fiabilidad y la dependencia excesiva declaró más confianza en la IA, lo que los autores leen como escrutinio crítico y no como evitación. El diseño es transversal y autodeclarado, así que la ruta es asociación y no causalidad.
+La supervisión es donde la preparación para la IA se convierte en capacidad de investigación o se queda en una disposición personal. En una encuesta a 425 estudiantes de máster de 19 universidades chinas, todos usuarios habituales de IA, los facilitadores de la preparación llegaban a la [[self-efficacy|autoeficacia investigadora]] a través del apoyo percibido del supervisor y de la [[trust|confianza]] en la IA, no de forma directa. La ruta del apoyo del supervisor fue β = 0.201, las rutas directas de la preparación no fueron significativas, y el apoyo del supervisor tuvo la asociación directa más fuerte con la autoeficacia ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo et al. (2026)]]). El alumnado preocupado por la fiabilidad y la dependencia excesiva declaró más confianza en la IA, lo que los autores leen como escrutinio crítico y no como evitación. El diseño es transversal y autodeclarado, así que la ruta es asociación y no causalidad.
 
-La frontera ética en la investigación original atraviesa la tarea, no la herramienta. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja et al. (2026)]] sostienen que la ayuda gramatical y la lluvia de ideas difieren del análisis o la síntesis no reconocidos, de modo que las reglas que nombran herramientas en lugar de funciones fallarán. Su revisión de 61 fuentes considera la declaración necesaria pero no suficiente: el uso declarado sigue fallando si el candidato no puede defender el razonamiento que hay detrás del texto. Los comentarios de la máquina son provisionales por diseño, y los autores proponen la gobernanza como un ciclo revisado en los hitos del doctorado. Sus propuestas son interpretativas, ofrecidas para ser puestas a prueba y no como efectos medidos.
+La frontera ética en la investigación original atraviesa la tarea, no la herramienta. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja et al. (2026)]] sostienen que la ayuda gramatical y la lluvia de ideas difieren del análisis o la síntesis no reconocidos, de modo que las reglas que nombran herramientas en lugar de funciones fallarán. Su revisión de 61 fuentes considera la declaración necesaria pero no suficiente: el uso declarado sigue fallando si el candidato no puede defender el razonamiento que hay detrás del texto. Los comentarios de la máquina son provisionales por diseño, y los autores proponen la [[governance|gobernanza]] como un ciclo revisado en los hitos del doctorado. Sus propuestas son interpretativas, ofrecidas para ser puestas a prueba y no como efectos medidos.
 
-Un seminario de un solo grupo muestra con qué facilidad se exageran esas ganancias. Trece estudiantes de posgrado de un curso de 16 semanas subieron de 80.62 a 87.38 en aprendizaje autodirigido en todas las respuestas, pero solo se pudieron emparejar ocho registros y no se realizó ninguna prueba sin ayuda ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). La propuesta utilizable del artículo es procedimental: declarar un objetivo y un juicio inicial antes de la herramienta, y luego explicar qué se aceptó o rechazó y qué se podría haber hecho sin ayuda.
+Un seminario de un solo grupo muestra con qué facilidad se exageran esas ganancias. Trece estudiantes de posgrado de un curso de 16 semanas subieron de 80.62 a 87.38 en [[self-directed-learning|aprendizaje autodirigido]] en todas las respuestas, pero solo se pudieron emparejar ocho registros y no se realizó ninguna prueba sin ayuda ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). La propuesta utilizable del artículo es procedimental: declarar un objetivo y un juicio inicial antes de la herramienta, y luego explicar qué se aceptó o rechazó y qué se podría haber hecho sin ayuda.
 
-La brecha de nivel se ve con más claridad en la comparación que la mayoría de los estudios omite. Entre 381 estudiantes de una universidad técnica, los de posgrado superaron a los de grado en d = 1.47 en ética y autonomía académica y en d = 1.29 en uso de IA, mientras la frecuencia de uso no predijo la competencia una vez que entraron en el modelo la ética y la autorregulación ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). El objetivo de posgrado que un programa puede diseñar es, por tanto, el juicio, no la exposición.
+La brecha de nivel se ve con más claridad en la comparación que la mayoría de los estudios omite. Entre 381 estudiantes de una universidad técnica, los de posgrado superaron a los de grado en d = 1.47 en ética y [[agency|autonomía]] académica y en d = 1.29 en uso de IA, mientras la frecuencia de uso no predijo la competencia una vez que entraron en el modelo la ética y la [[self-regulated-learning|autorregulación]] ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). El objetivo de posgrado que un programa puede diseñar es, por tanto, el juicio, no la exposición.
 
 ## Programas profesionales y clínicos
 
@@ -100,7 +104,7 @@ La [[automated-assessment|calificación automatizada]] entra con cautela. Cuatro
 
 La literatura sobre empleabilidad es en su mayor parte una promesa. Una síntesis de 46 publicaciones organiza la ruta del aprendizaje apoyado por IA al empleo a través del compromiso cognitivo, la [[self-efficacy|autoeficacia]] y la [[career-development-and-readiness|adaptabilidad profesional]], y luego encuentra que casi todo lo medido se sitúa en el extremo proximal: compromiso, confianza, empleabilidad percibida. Pocos estudios midieron el empleo siquiera ([[kong-ai-employability-cognitive-engagement-2026|Kong and Zhang, 2026]]).
 
-El constructo de alfabetización está mejor especificado que medido. Zhi, Yang y Huang entrevistaron a 14 profesores que supervisan a estudiantes de máster y doctorado y derivaron cinco dimensiones, desde la base cognitiva y las habilidades operativas hasta el [[critical-thinking|pensamiento de orden superior]], la reflexión metacognitiva y la responsabilidad ética. Su escala de 15 ítems se ajustó a 308 estudiantes de posgrado, pero cada indicador es un único ítem autodeclarado ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]]).
+El constructo de alfabetización está mejor especificado que medido. Zhi, Yang y Huang entrevistaron a 14 profesores que supervisan a estudiantes de máster y doctorado y derivaron cinco dimensiones, desde la base cognitiva y las habilidades operativas hasta el [[critical-thinking|pensamiento de orden superior]], la [[reflection|reflexión]] metacognitiva y la responsabilidad ética. Su escala de 15 ítems se ajustó a 308 estudiantes de posgrado, pero cada indicador es un único ítem autodeclarado ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]]).
 
 Dos hallazgos sobre el [[curriculum-design|currículo]] importan para los supervisores. Entre 36 programas estadounidenses de IA en salud, el 80.6 % enseñaba [[ethics|ética]] y el 22.2 % enseñaba procedencia de datos en el nivel que los autores fijaron, y el 76.1 % del profesorado nombrado provenía de disciplinas computacionales frente al 3.3 % de las ciencias sociales o las [[humanities-education|humanidades]]. Entre 1,157 estudiantes de posgrado en China, la dependencia funcional de la IA generativa se asoció con una mayor [[creativity|creatividad]] investigadora [[self-report-measures|autodeclarada]] (β = 0.457) mucho más que la dependencia existencial (β = 0.147), con el pensamiento crítico cargando cerca del 85 % de la ruta funcional.
 

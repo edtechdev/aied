@@ -1,7 +1,7 @@
 ---
 title: Riesgo de alucinación
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -13,10 +13,14 @@ methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
 connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -36,7 +40,7 @@ ai_assist:
 ---
 *Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
 
-> **Riesgo de alucinación** — el peligro de que los sistemas de IA generen contenido verosímil pero factualmente incorrecto o fabricado en contextos educativos, donde tales errores pueden inducir a error a los [[learners|quienes aprenden]], socavar la [[trust|confianza]] y producir evaluaciones inválidas. La alucinación tiene consecuencias especialmente graves en educación porque el estudiantado puede carecer del conocimiento de dominio necesario para detectar los errores de la IA, y el profesorado puede fiarse de diagnósticos o retroalimentaciones generados por IA que parecen autorizados pero carecen de fundamento.
+> **Riesgo de alucinación** — el peligro de que los sistemas de IA generen contenido verosímil pero factualmente incorrecto o fabricado en contextos educativos, donde tales errores pueden inducir a error a los [[learners|quienes aprenden]], socavar la [[trust|confianza]] y producir evaluaciones inválidas. La alucinación tiene consecuencias especialmente graves en educación porque el estudiantado puede carecer del conocimiento de dominio necesario para detectar los errores de la IA, y el profesorado puede fiarse de diagnósticos o [[feedback|retroalimentaciones]] generados por IA que parecen autorizados pero carecen de fundamento.
 
 ## Preguntas para reflexionar
 
@@ -83,7 +87,21 @@ Un modo de fallo distinto es el problema mal planteado. En [[bauyrzhan-genai-ino
 
 **La indiferencia epistemológica es un modo de fallo distinto.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] nombra las salidas fluidas desancladas de toda restricción probatoria, y su alfabetización epistémica apunta a la brecha entre un sistema seguro y verosímil y una fundamentación ausente.
 
-Detectar es una cosa; la disposición a mirar es otra. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] encontraron que los adultos con puntuaciones más altas en una medida de pensamiento crítico en el uso de la IA juzgaban la veracidad con mayor exactitud en una tarea de comprobación de datos con GPT-4o, y la ventaja se ampliaba cuando el chatbot no ofrecía evidencia funcional, la condición en la que una afirmación alucinada es más difícil de detectar. No fue la motivación general ni la reflexión, sino la faceta de verificación la que impulsó el efecto, lo que sitúa la resiliencia frente a las alucinaciones en un hábito de comprobación y no en las actitudes hacia la IA.
+Detectar es una cosa; la disposición a mirar es otra. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] encontraron que los adultos con puntuaciones más altas en una medida de [[critical-thinking|pensamiento crítico]] en el uso de la IA juzgaban la veracidad con mayor exactitud en una tarea de comprobación de datos con GPT-4o, y la ventaja se ampliaba cuando el [[conversational-ai|chatbot]] no ofrecía evidencia funcional, la condición en la que una afirmación alucinada es más difícil de detectar. No fue la [[motivation|motivación]] general ni la [[reflection|reflexión]], sino la faceta de verificación la que impulsó el efecto, lo que sitúa la resiliencia frente a las alucinaciones en un hábito de comprobación y no en las actitudes hacia la IA.
+
+## Implicaciones para la práctica
+
+El profesorado puede incluir ítems de verificación donde no existe evidencia utilizable, ya que el hábito de comprobación separa a quienes juzgan con precisión de quienes ceden cuando una afirmación parece respaldada.
+
+Quienes diseñan evaluaciones pueden marcar las listas de referencias por su exactitud además de por su formato, porque las referencias fabricadas y las autocontradicciones alcanzan actualmente una nota de aprobado.
+
+El profesorado puede exigir al estudiantado que verifique una lista de fuentes antes de pedir a una herramienta que reformatee las citas, ya que generar referencias invita a la fabricación mientras que reformatear un conjunto verificado resultó exacto.
+
+Quienes diseñan instrucción pueden encaminar la salida dirigida a quien aprende a través de revisión humana o de anclaje en recuperación, y pueden hacer que un sistema declare incertidumbre en lugar de aceptar en silencio una premisa defectuosa.
+
+Los administradores pueden exigir que los intentos bloqueados de inyección de prompts se notifiquen a la persona usuaria, porque el bloqueo silencioso deja al docente como única comprobación real sobre una salida de calificación manipulada.
+
+Los investigadores pueden medir el recuerdo demorado y la deferencia después de señales de credibilidad, y no solo la precisión de detección inmediata, porque un resumen engañoso puede distorsionar la memoria después de que el texto desaparezca.
 
 ## Concepciones erróneas
 
@@ -92,4 +110,4 @@ Detectar es una cosa; la disposición a mirar es otra. [[lau-critical-thinking-a
 - **«Una salida sin citas es un problema de formato.»** En un curso de posgrado que sustituyó su manual comercial por lecturas generadas con IA, solo **alrededor del 0,80% de 4.487 páginas registradas llevaba una cita en el texto en estilo APA**. Eso es una ausencia de procedencia en todo el conjunto, no una omisión ocasional, y significa que la verificación no tiene punto de partida.
 - **«La alucinación es un problema de generación del modelo que los modelos más nuevos resuelven.»** El rango de tasas abarca del 10 al 40% en 125 estudios, lo que es una propiedad de la tarea y del despliegue tanto como del modelo. Reducir la tasa es un progreso real y no cambia que quien lee tiene que poder comprobar.
 
-Las tasas de error no son un solo número. Una revisión sistemática de 53 estudios empíricos sobre IA generativa en educación superior de [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva y colegas]] informa de tasas de fabricación específicas por dominio de entre el 12 y el 28 por ciento, de que solo el 16 por ciento del contenido de curso generado cumplía los criterios de calidad de la revisión, y de una precisión casi perfecta en tareas de conjunto cerrado que se derrumbaba cuando los ítems quedaban fuera de la distribución de entrenamiento. El patrón importa para cualquiera que fije una regla de verificación: un modelo fiable en las preguntas que ya ha visto no es por ello fiable en las que no.
+Las tasas de error no son un solo número. Una [[meta-analysis-systematic-review|revisión sistemática]] de 53 estudios empíricos sobre [[generative-ai|IA generativa]] en educación superior de [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva y colegas]] informa de tasas de fabricación específicas por dominio de entre el 12 y el 28 por ciento, de que solo el 16 por ciento del contenido de curso generado cumplía los criterios de calidad de la revisión, y de una precisión casi perfecta en tareas de conjunto cerrado que se derrumbaba cuando los ítems quedaban fuera de la distribución de entrenamiento. El patrón importa para cualquiera que fije una regla de verificación: un modelo fiable en las preguntas que ya ha visto no es por ello fiable en las que no.

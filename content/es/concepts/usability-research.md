@@ -1,7 +1,7 @@
 ---
 title: Investigación sobre usabilidad
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,10 +9,14 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -31,7 +35,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **La investigación sobre usabilidad** — el estudio empírico de cómo las personas usuarias interactúan con un sistema de software, y de su usabilidad, utilidad y experiencia de usuario (UX). Tomada de la interacción persona-ordenador (HCI), la investigación sobre usabilidad evalúa si una herramienta educativa de IA es usable, aprendible, eficiente y satisfactoria, las cualidades que determinan si el estudiantado la adopta y se beneficia de ella de verdad. Es distinta de, pero complementaria a, la [[qualitative-research|indagación cualitativa]] sobre los fenómenos de aprendizaje y la [[quantitative-research|eficacia cuantitativa]]: la investigación sobre usabilidad se centra en la *interacción entre la persona y el sistema*, y no en los resultados de aprendizaje en sí.
+> **La investigación sobre usabilidad** — el estudio empírico de cómo las personas usuarias interactúan con un sistema de software, y de su usabilidad, utilidad y experiencia de usuario (UX). Tomada de la interacción persona-ordenador (HCI), la investigación sobre usabilidad evalúa si una herramienta educativa de IA es usable, aprendible, eficiente y satisfactoria, las cualidades que determinan si el [[learners|estudiantado]] la adopta y se beneficia de ella de verdad. Es distinta de, pero complementaria a, la [[qualitative-research|indagación cualitativa]] sobre los fenómenos de aprendizaje y la [[quantitative-research|eficacia cuantitativa]]: la investigación sobre usabilidad se centra en la *interacción entre la persona y el sistema*, y no en los resultados de aprendizaje en sí.
 
 ## Preguntas para reflexionar
 
@@ -44,13 +48,13 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## Introducción
 
-La investigación sobre usabilidad y UX responde a preguntas como: ¿puede el estudiantado averiguar cómo usar este tutor de IA? ¿La herramienta de IA es confusa, frustrante o propensa a errores? ¿Encaja en el flujo de trabajo del profesorado o del estudiantado? Estas preguntas son un requisito previo para —y a veces la causa oculta de— las [[learning-gains|ganancias de aprendizaje]] (o su ausencia) medidas en los estudios de eficacia. Una herramienta de IA pedagógicamente sólida pero inusable fracasará en la práctica; la evidencia de usabilidad explica por qué.
+La investigación sobre usabilidad y UX responde a preguntas como: ¿puede el estudiantado averiguar cómo usar este tutor de IA? ¿La herramienta de IA es confusa, frustrante o propensa a errores? ¿Encaja en el flujo de trabajo del [[teacher-role|profesorado]] o del estudiantado? Estas preguntas son un requisito previo para —y a veces la causa oculta de— las [[learning-gains|ganancias de aprendizaje]] (o su ausencia) medidas en los estudios de eficacia. Una herramienta de IA pedagógicamente sólida pero inusable fracasará en la práctica; la evidencia de usabilidad explica por qué.
 
 ## Métodos centrales
 
-- **Protocolos de pensamiento en voz alta.** Las personas usuarias verbalizan sus pensamientos mientras realizan tareas, revelando comprensión, confusión y modelos mentales en tiempo real. [[code-anchor-multi-view-visualization|Un estudio de visualizaciones de código con múltiples vistas]] y [[learn-framework-responsible-genai-pbl-2026|el marco LEARN]] usan el pensamiento en voz alta para entender cómo el estudiantado da sentido a las herramientas asistidas por IA; [[feedback-futures-genai|el futuro de la retroalimentación]] examina cómo procesa el estudiantado la retroalimentación generada por IA.
+- **Protocolos de pensamiento en voz alta.** Las personas usuarias verbalizan sus pensamientos mientras realizan tareas, revelando comprensión, confusión y modelos mentales en tiempo real. [[code-anchor-multi-view-visualization|Un estudio de visualizaciones de código con múltiples vistas]] y [[learn-framework-responsible-genai-pbl-2026|el marco LEARN]] usan el pensamiento en voz alta para entender cómo el estudiantado da sentido a las herramientas asistidas por IA; [[feedback-futures-genai|el futuro de la retroalimentación]] examina cómo procesa el estudiantado la [[feedback|retroalimentación]] generada por IA.
 - **Estudios con usuarios.** Las evaluaciones estructuradas basadas en tareas miden la eficiencia, las tasas de error, la satisfacción y la finalización. [[rhaimi-productivemath-2025|ProductiveMath]] evalúa la usabilidad de una aplicación de [[generative-ai|IA generativa]] para apoyar la enseñanza por [[productive-failure|fallo productivo]]; [[supplynet-visual-exploratory-learning|SupplyNet]] realiza un estudio con usuarios de una herramienta de aprendizaje exploratorio visual; [[llm-chatbots-cs-multiple-choice|los chatbots LLM para preguntas de elección múltiple de informática]] evalúan la calidad de la interacción.
-- **Entrevistas y observación.** Las entrevistas cualitativas de usabilidad y la observación capturan la experiencia, las preferencias y los puntos de dolor de las personas usuarias. [[icub-humanoid-storytelling-llm-hri-2025|Un estudio de usabilidad de un robot humanoide narrador]] usa una evaluación estructurada para preguntar si [[parents-and-families|las familias]] dejarían que el robot interactuara con un niño; [[genai-architectural-design-studios|la IA en los talleres de diseño]] observa y entrevista al estudiantado que usa IA en trabajo de diseño auténtico.
+- **Entrevistas y observación.** Las entrevistas cualitativas de usabilidad y la observación capturan la experiencia, las preferencias y los puntos de dolor de las personas usuarias. [[icub-humanoid-storytelling-llm-hri-2025|Un estudio de usabilidad de un robot humanoide narrador]] usa una evaluación estructurada para preguntar si [[parents-and-families|las familias]] dejarían que el [[educational-robotics|robot]] interactuara con un niño; [[genai-architectural-design-studios|la IA en los talleres de diseño]] observa y entrevista al estudiantado que usa IA en trabajo de diseño auténtico.
 - **Evaluación sistemática de la usabilidad.** La evaluación heurística, el recorrido cognitivo y las medidas de UX basadas en cuestionarios (por ejemplo, SUS) evalúan la usabilidad de forma sistemática frente a criterios establecidos.
 
 ## Cómo aparece la investigación sobre usabilidad en la literatura
@@ -70,6 +74,18 @@ La investigación sobre usabilidad comparte métodos de recogida de datos con la
 
 - **Fortalezas:** identifica directamente las barreras de usabilidad que bloquean la adopción y el aprendizaje; produce orientaciones de diseño accionables; complementa la investigación de eficacia y la cualitativa al explicar *por qué* una herramienta funciona o falla en su uso; es relativamente rápida y barata en comparación con los experimentos grandes.
 - **Limitaciones:** los hallazgos de usabilidad no establecen efectos de aprendizaje (una herramienta usable puede aun así no enseñar); las muestras pequeñas y los contextos específicos de tarea limitan la generalizabilidad; la satisfacción autoinformada puede divergir del rendimiento objetivo; y existe dependencia del personal investigador y del diseño de la tarea.
+
+## Implicaciones para la práctica
+
+Quienes diseñan instrucción pueden realizar una breve sesión de pensamiento en voz alta con personas usuarias reales mientras el concepto sigue abierto. Un hallazgo que llega cuando las decisiones ya están cerradas suele acabar en un parche apresurado o en el abandono.
+
+El profesorado puede juzgar una herramienta por la evidencia de aprendizaje y no por las valoraciones de aprobación. Una puntuación alta en una encuesta de usabilidad y los comentarios cálidos del estudiantado describen la interacción, y ninguno muestra que la comprensión haya cambiado.
+
+Quienes acompañan el desarrollo docente pueden leer el abandono como una retroalimentación sobre la interfaz y no como un problema de motivación, porque una herramienta que nadie abre no puede producir ningún efecto medido. Un estudiante que abandona tras un coste evitable le está diciendo a quien diseñó algo que la encuesta no captó.
+
+El personal investigador puede fijar el margen de equivalencia antes de realizar una comparación, porque las diferencias no significativas entre contextos no establecen que los contextos fueran equivalentes. Informar la varianza a nivel de evaluador junto con el acuerdo agregado mantiene honesta la cifra de un panel de expertos.
+
+Quienes coordinan evaluaciones pueden mantener las medidas de usabilidad y de aprendizaje en el mismo estudio e informar ambas, ya que la evidencia de usabilidad explica por qué un efecto apareció o no.
 
 ## Concepciones erróneas
 

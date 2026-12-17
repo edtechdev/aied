@@ -1,7 +1,7 @@
 ---
 title: Tutoría afectiva
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-11-17T16:10:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/affective-tutoring
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -31,13 +35,13 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - Un tutor afectivo que percibe tus emociones y responde a ellas puede mejorar los resultados: un estudio logró una tasa de acierto +23 puntos superior a la de un tutor no afectivo. Pero ¿qué podría costarle esa capacidad de respuesta emocional a la agencia de quien aprende?
 - La empatía de un tutor puede sentirse como apoyo, pero también puede crear dependencia parasocial u ocultar una desconexión [[metacognition|metacognitiva]]. ¿Cómo puedes saber si sentirte comprendido por una máquina te está ayudando a aprender o te está volviendo dependiente de ella?
 - Una tutoría demasiado comprensiva puede suprimir la frustración que impulsa la [[desirable-difficulties|lucha productiva]]. ¿Cuándo ayuda la comodidad emocional al aprendizaje y cuándo lo cortocircuita?
-- La monitorización facial indica atención, pero plantea problemas de privacidad reales. ¿Qué te gustaría saber antes de que un tutor rastreara tus expresiones faciales mientras aprendes?
+- La monitorización facial indica atención, pero plantea problemas de [[privacy|privacidad]] reales. ¿Qué te gustaría saber antes de que un tutor rastreara tus expresiones faciales mientras aprendes?
 - Los principios de diseño sugieren que los datos afectivos deben informar la autonomía de quien aprende, no sustituirla: deberías controlar lo que divulgas y saber cuándo se están infiriendo tus emociones. ¿Cómo te sentirías si un tutor cambiara su estrategia en silencio según el estado de ánimo que detecta en ti?
 - El estudiantado puede atribuir el apoyo emocional de un tutor de IA a una relación genuina, lo que refuerza la dependencia de él. ¿Cuál es la diferencia entre un tutor que se preocupa de verdad y uno diseñado para parecer que se preocupa?
 
 ## Introducción
 
-La tutoría afectiva es la mitad pedagógica de la [[affective-computing|computación afectiva]]: una vez que un sistema tiene alguna lectura del estado emocional de quien aprende, ¿qué debería hacer con esa lectura? La pregunta de diseño no es cómo detectar la frustración, sino qué cambiar una vez que se cree haberla detectado: el ritmo, el nivel de las pistas, el tono de la retroalimentación o si conviene detenerse y atender a la emoción misma. Esa capa de decisión es el tema: las estrategias con las que los tutores asignan el afecto, la evidencia de que ayudan y las razones por las que pueden volverse en contra. No trata de la empatía de quien aprende, que es un resultado distinto con una base de evidencia distinta ([[empathy|empatía]]), ni de cómo se percibe el afecto ([[sensor-and-gaze-analytics|la analítica de sensores y de la mirada]]).
+La tutoría afectiva es la mitad pedagógica de la [[affective-computing|computación afectiva]]: una vez que un sistema tiene alguna lectura del estado emocional de quien aprende, ¿qué debería hacer con esa lectura? La pregunta de diseño no es cómo detectar la frustración, sino qué cambiar una vez que se cree haberla detectado: el ritmo, el nivel de las pistas, el tono de la [[feedback|retroalimentación]] o si conviene detenerse y atender a la emoción misma. Esa capa de decisión es el tema: las estrategias con las que los tutores asignan el afecto, la evidencia de que ayudan y las razones por las que pueden volverse en contra. No trata de la empatía de quien aprende, que es un resultado distinto con una base de evidencia distinta ([[empathy|empatía]]), ni de cómo se percibe el afecto ([[sensor-and-gaze-analytics|la analítica de sensores y de la mirada]]).
 
 El ejemplo práctico más claro es MathBuddy, que modela el afecto del estudiantado a partir de dos modalidades:
 
@@ -85,7 +89,7 @@ Un límite a la inferencia del afecto a partir del diálogo: [[ecnuclaw-k12-pers
 
 La tutoría afectiva se cruza con [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] en la dimensión del daño [[motivation|motivacional]]-afectivo. Un tutor afectivo que es «demasiado comprensivo» puede suprimir la frustración que impulsa la lucha productiva y la [[self-regulated-learning|autorregulación]]. Véase también [[llm-fallacy-misattribution|Kim et al. (2026)]]: el estudiantado puede atribuir el apoyo emocional a una relación genuina, lo que refuerza la dependencia.
 
-## Poner en práctica la tutoría afectiva
+## Implicaciones para la práctica
 
 **Para el profesorado**
 
@@ -102,7 +106,7 @@ La tutoría afectiva se cruza con [[hazra-safetutors-pedagogical-safety-2026|Saf
 
 **Para quienes investigan**
 
-- Comunique la línea base frente a la que se mide su tasa de acierto y afirme con claridad que es un juicio comparativo. Después mida lo que el campo realmente necesita: la transferencia a contextos no adaptativos, la retención una vez retirado el tutor y si las ganancias se mantienen con el canal emocional apagado.
+- Comunique la línea base frente a la que se mide su tasa de acierto y afirme con claridad que es un juicio comparativo. Después mida lo que el campo realmente necesita: la [[transfer-of-learning|transferencia]] a contextos no adaptativos, la retención una vez retirado el tutor y si las ganancias se mantienen con el canal emocional apagado.
 - Valide los perfiles afectivos frente al juicio de personas expertas antes de usarlos como variables independientes.
 
 ## Concepciones erróneas

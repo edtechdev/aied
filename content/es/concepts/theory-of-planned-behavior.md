@@ -9,12 +9,16 @@ confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -43,11 +47,11 @@ La teoría de la conducta planificada responde a esa pregunta con tres creencias
 
 **La actitud** es la evaluación de la propia persona y, en esta literatura, suele ser el predictor más fuerte. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu y sus colegas (2026)]] encontraron que el estudiantado que veía la declaración veraz del uso de la IA como algo bueno era el más propenso a tener la intención de hacerla, por delante de la presión social y del control sentido. La lectura práctica no tiene nada de glamuroso: si una norma de declaración se vive como una trampa, ninguna maquinaria de aplicación hará que el estudiantado quiera cumplirla.
 
-**La norma subjetiva** es lo que la persona cree que los demás esperan y, en el caso del estudiantado en edad escolar, la expectativa que llega más lejos suele ser la de una persona adulta. En [[zhang-ai-learning-tools-tpb-high-school-2026|la encuesta de Zhang (2026) a estudiantes de secundaria]], lo que esperaban el profesorado, las [[parents-and-families|familias]] y los compañeros predecía la intención con más fuerza que la confianza del estudiantado en su propia habilidad. Una sala de profesorado que calla sobre la IA, o una familia que la trata como trampa, hacen por tanto un trabajo normativo haya o no una política en el centro.
+**La norma subjetiva** es lo que la persona cree que los demás esperan y, en el caso del estudiantado en edad escolar, la expectativa que llega más lejos suele ser la de una persona adulta. En [[zhang-ai-learning-tools-tpb-high-school-2026|la encuesta de Zhang (2026) a estudiantes de secundaria]], lo que esperaban el profesorado, las [[parents-and-families|familias]] y los compañeros predecía la intención con más fuerza que la confianza del estudiantado en su propia habilidad. Una sala de profesorado que calla sobre la IA, o una familia que la trata como [[academic-integrity|trampa]], hacen por tanto un trabajo normativo haya o no una política en el centro.
 
 **El control conductual percibido** es la creencia de que uno podría realizar la conducta: no la habilidad en sí, sino la sensación de tenerla y de contar con margen para usarla. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves y sus colegas (2025)]] describen la no declaración como algo en gran medida deliberado y no ignorante, impulsado por el miedo a las consecuencias y por la duda de que declarar se tratara con justicia. El estudiantado que cree que no puede declarar con seguridad no declarará, sea cual sea su idea de la honestidad en abstracto.
 
-El orden no es fijo. Una encuesta a 560 estudiantes universitarios indonesios que ya usaban [[generative-ai|IA generativa]], de [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana y sus colegas (2026)]], situó el control conductual percibido por delante de la actitud, dejó a las normas subjetivas sin asociación única significativa una vez que ambas estaban en el modelo, y encontró que la preocupación ética recortaba la intención solo ligeramente. Donde el estudiantado tiene la herramienta y se siente competente con ella, la capacidad sostiene el modelo; en contextos escolares donde una persona adulta controla el acceso y el permiso, la vía normativa se ensancha. La palanca que un docente puede mover es, por tanto, a menudo la que decide quién tiene permitido actuar.
+El orden no es fijo. Una encuesta a 560 estudiantes indonesios de [[higher-ed|universidad]] que ya usaban [[generative-ai|IA generativa]], de [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana y sus colegas (2026)]], situó el control conductual percibido por delante de la actitud, dejó a las normas subjetivas sin asociación única significativa una vez que ambas estaban en el modelo, y encontró que la preocupación [[ethics|ética]] recortaba la intención solo ligeramente. Donde el estudiantado tiene la herramienta y se siente competente con ella, la capacidad sostiene el modelo; en contextos escolares donde una persona adulta controla el acceso y el permiso, la vía normativa se ensancha. La palanca que un docente puede mover es, por tanto, a menudo la que decide quién tiene permitido actuar.
 
 ## Cuando la intención y la conducta se separan
 
@@ -69,10 +73,10 @@ La teoría trata de la conducta, no del aprendizaje. No dice nada sobre si el us
 
 Dos límites acotan su uso. La mayoría de las pruebas son transversales y [[self-report-measures|autoinformadas]], así que establecen asociación y no causalidad, y no pueden mostrar si la actitud produjo la conducta o al revés. Y la intención es un mal indicador de la acción justo donde más importa a los profesionales: el estudiantado ansioso, el sancionado y el que teme ser juzgado declaran intenciones que su conducta no iguala.
 
-## Orientaciones prácticas
+## Implicaciones para la práctica
 
 - **Diagnostique antes de anunciar.** Si se está ignorando una política, pregunte si el estudiantado juzga el acto como inútil, espera que sus compañeros y el personal lo desatiendan o duda de que pueda cumplirla sin penalización. Cada caso necesita una respuesta distinta.
-- **Haga visible la norma y encárnela en una persona adulta.** Como en los datos de secundaria las expectativas adultas pesaban más que la habilidad autoevaluada, el personal debería declarar su propia posición en clase en lugar de dejar que el estudiantado la infiera de sus compañeros.
+- **Haga visible la norma y encárnela en una persona adulta.** Como en los datos de [[secondary-education|secundaria]] las expectativas adultas pesaban más que la habilidad autoevaluada, el personal debería declarar su propia posición en clase en lugar de dejar que el estudiantado la infiera de sus compañeros.
 - **Diseñe la declaración para que no sea una confesión.** Las creencias sobre un trato justo pesaban más que el tamaño de la penalización, y las penalizaciones más duras coincidían con actitudes peores.
 - **Siga el uso, no la intención.** Las encuestas que se detienen en la disposición sobrestimarán lo que ocurre en la tarea, sobre todo en el estudiantado ansioso.
 

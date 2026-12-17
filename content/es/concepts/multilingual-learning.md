@@ -2,17 +2,21 @@
 connected_resources: [mglearn]
 title: Aprendizaje multilingüe
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-13T21:13:45-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -59,23 +63,23 @@ El aprendizaje multilingüe es una dimensión de equidad central de la [[ai-educ
 
 La IA multilingüe debe ir más allá de la traducción para reflejar una [[culturally-relevant-pedagogy|pedagogía culturalmente relevante]]: generar contenido que sea lingüística y contextualmente apropiado. Los estudios sobre la [[llm-cultural-relevance-k12|relevancia cultural de los LLM en K-12]] y sobre el [[scaffolding-critical-engagement-genai-minority-students|compromiso crítico con la IA generativa entre estudiantes de minorías]] muestran que la alineación lingüística y cultural determina si el estudiantado se beneficia de verdad. Si no se atiende, el sesgo monolingüe de la IA profundiza la [[digital-divide|brecha digital]] y socava la [[equity-in-ai-education|equidad]] en todo el [[global-south|Sur global]].
 
-Una auditoría de los principios sobre IA relacionados con la educación de 28 universidades australianas encontró que ninguno de los 28 aborda al estudiantado de origen no anglófono. Las únicas menciones a la lengua fueron un uso permitido en Edith Cowan y una prohibición de la traducción con IA en Bond, lo que deja la cuestión en manos de cada asignatura y no de un principio institucional ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
+Una auditoría de los principios sobre IA relacionados con la educación de 28 [[higher-ed|universidades]] australianas encontró que ninguno de los 28 aborda al estudiantado de origen no anglófono. Las únicas menciones a la lengua fueron un uso permitido en Edith Cowan y una prohibición de la traducción con IA en Bond, lo que deja la cuestión en manos de cada asignatura y no de un principio institucional ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
-El translenguaje es una posibilidad que los [[conversational-ai|chatbots]] generativos añaden y que las herramientas lingüísticas anteriores no ofrecían. En una [[meta-analysis-systematic-review|revisión sistemática]] de 24 estudios, quienes aprendían pedían frases y explicaciones contextualizadas en su propia lengua como puente hacia la lengua meta, un uso que los revisores clasifican como una subcapacidad nueva y no como otra reempaquetada ([[genai-chatbots-language-learning-affordances-review-2026|Lopez y Arabadzhy (2026)]]).
+El translenguaje es una posibilidad que los [[conversational-ai|chatbots]] generativos añaden y que las herramientas lingüísticas anteriores no ofrecían. En una [[meta-analysis-systematic-review|revisión sistemática]] de 24 estudios, quienes aprendían pedían frases y explicaciones contextualizadas en su propia lengua como puente hacia la [[language-learning|lengua meta]], un uso que los revisores clasifican como una subcapacidad nueva y no como otra reempaquetada ([[genai-chatbots-language-learning-affordances-review-2026|Lopez y Arabadzhy (2026)]]).
 
-El coste lingüístico de incorporarse a una herramienta es medible: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] encontraron que quienes aprendían inglés tardaban significativamente más que los hablantes nativos en un tutorial andamiado de creación de agentes, mientras que la tarea de diseño abierta no mostró diferencias.
+El coste lingüístico de incorporarse a una herramienta es medible: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] encontraron que quienes aprendían inglés tardaban significativamente más que los hablantes nativos en un tutorial andamiado de creación de [[agentic-ai|agentes]], mientras que la tarea de diseño abierta no mostró diferencias.
 
 El inglés domina incluso allí donde se usan a diario cuatro lenguas. Entre 42 estudiantes de Curazao y Aruba, dos tercios nombraron el inglés como su lengua preferida para la IA, y solo las sesiones con GPT se desplazaron hacia el papiamento a medida que la conversación se volvía local ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
 
-**Las lenguas sin apoyo son un muro estructural, no un problema de prompts.** En entrevistas con 30 docentes de K-12 de Sudáfrica, Taiwán y Estados Unidos, ocho no consiguieron una salida utilizable en sepedi, sesoto o afrikáans, y una docente taiwanesa no pudo obtener ninguna de dos lenguas locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Los autores llaman **distancia cultural** a la brecha entre el repertorio cultural por defecto de un modelo y las exigencias de un aula, y la gradúan por el esfuerzo que invierte el profesorado y por si ese esfuerzo produce una salida utilizable. Las ediciones menores marcan distancia baja, la reformulación sostenida marca distancia media, y las lenguas ausentes, el conocimiento no digitalizado y los filtros de contenido marcan distancia alta, que ningún esfuerzo docente cierra. La distancia se adhiere a una tarea y no a una herramienta o a una cultura, así que el mismo docente se situaba en varios niveles.
+**Las lenguas sin apoyo son un muro estructural, no un problema de prompts.** En entrevistas con 30 [[teacher-role|docentes]] de [[k-12|K-12]] de Sudáfrica, Taiwán y Estados Unidos, ocho no consiguieron una salida utilizable en sepedi, sesoto o afrikáans, y una docente taiwanesa no pudo obtener ninguna de dos lenguas locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Los autores llaman **distancia cultural** a la brecha entre el repertorio cultural por defecto de un modelo y las exigencias de un aula, y la gradúan por el esfuerzo que invierte el profesorado y por si ese esfuerzo produce una salida utilizable. Las ediciones menores marcan distancia baja, la reformulación sostenida marca distancia media, y las lenguas ausentes, el conocimiento no digitalizado y los filtros de contenido marcan distancia alta, que ningún esfuerzo docente cierra. La distancia se adhiere a una tarea y no a una herramienta o a una cultura, así que el mismo docente se situaba en varios niveles.
 
 ## Sesgo en la evaluación
 
 Las preocupaciones multilingües también afectan a la [[automated-assessment|evaluación automatizada]]: [[ai-scoring-language-bias-physics|la calificación con IA puede mostrar sesgo lingüístico]] (por ejemplo, en [[physics-education|física]]), penalizando a quienes no son hablantes nativos. Garantizar que las herramientas de evaluación sean justas entre lenguas forma parte de la [[assessment-validity|validez de la evaluación]].
 
-El juicio comparativo basado en LLM es un caso en el que el sesgo siguió la línea base humana y no al modelo: las puntuaciones de escritura informativa de los cursos 3.º a 6.º convergieron con las [[rubrics|rúbricas]] de los investigadores (r = .59–.73) y mostraron patrones de sesgo predictivo para quienes aprenden en varias lenguas similares a los de la calificación humana, sin evidencia de que una mayor capacidad o coste del modelo mejorara la validez ([[llm-comparative-judgment-writing-screening-2026|Mercer y Reed (2026)]]).
+El juicio comparativo basado en LLM es un caso en el que el sesgo siguió la línea base humana y no al modelo: las puntuaciones de [[writing-education|escritura]] informativa de los cursos 3.º a 6.º convergieron con las [[rubrics|rúbricas]] de los investigadores (r = .59–.73) y mostraron patrones de sesgo predictivo para quienes aprenden en varias lenguas similares a los de la calificación humana, sin evidencia de que una mayor capacidad o coste del modelo mejorara la validez ([[llm-comparative-judgment-writing-screening-2026|Mercer y Reed (2026)]]).
 
-## Implicaciones para el profesorado en contextos multilingües
+## Implicaciones para la práctica
 
 - **Extienda la IA a las propias lenguas de quienes aprenden, no solo al inglés.** Ajuste finamente o configure modelos para lenguas de bajos recursos y no dominantes ([[multilingual-adaptive-learning-nigeria-2026|plataforma de pidgin nigeriano]]) en lugar de imponer herramientas solo en inglés; combine la IA con [[rag|RAG]] y corpus locales cuando sea posible.
 - **Proteja la evaluación frente al sesgo lingüístico.** [[ai-scoring-language-bias-physics|La calificación con IA]] puede penalizar a quienes no son hablantes nativos: use una evaluación sensible a la lengua o moderada por personas para proteger la [[assessment-validity|validez de la evaluación]] y la [[equity-in-ai-education|equidad]].

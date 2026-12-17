@@ -1,7 +1,7 @@
 ---
 title: Analítica de sensores y de la mirada
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-04T11:30:18-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -13,6 +13,10 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -32,30 +36,30 @@ ai_assist:
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-12-04T11:30:18-05:00"
+source_updated: "2026-12-16T10:25:44-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Analítica de sensores y de la mirada** — el uso del seguimiento ocular, la electroencefalografía, la actividad electrodérmica, la variabilidad de la frecuencia cardíaca y la postura derivada de cámara para inferir estados de quien aprende, como la atención, la implicación, la carga cognitiva y el afecto. En la [[ai-education|IA en la educación]], estas señales prometen una visión continua y no verbal del aprendizaje que los cuestionarios y las autoevaluaciones no pueden ofrecer. También están en el centro del problema de inferencia más difícil del campo: un sensor registra un cuerpo, no una mente, y toda afirmación sobre lo que alguien piensa o siente es una interpretación superpuesta a ese registro ([[kim-ai-embodied-learning-review-2026|Kim y Han, 2026]]).
+> **Analítica de sensores y de la mirada** — el uso del seguimiento ocular, la electroencefalografía, la actividad electrodérmica, la variabilidad de la frecuencia cardíaca y la postura derivada de cámara para inferir estados de quien aprende, como la [[cognitive-psychology|atención]], la [[student-engagement|implicación]], la [[cognitive-load-theory|carga cognitiva]] y el afecto. En la [[ai-education|IA en la educación]], estas señales prometen una visión continua y no verbal del aprendizaje que los cuestionarios y las autoevaluaciones no pueden ofrecer. También están en el centro del problema de inferencia más difícil del campo: un sensor registra un cuerpo, no una mente, y toda afirmación sobre lo que alguien piensa o siente es una interpretación superpuesta a ese registro ([[kim-ai-embodied-learning-review-2026|Kim y Han, 2026]]).
 
 ## Preguntas para reflexionar
 
 - Una webcam puede mostrar que sus ojos permanecieron dentro del reproductor de vídeo durante toda una clase. ¿Significa eso que estaba prestando atención?
 - Si un tutor pudiera estimar su carga cognitiva en tiempo real, ¿debería actuar sobre esa estimación sin preguntárselo primero?
 - La mirada de un estudiante puede abandonar la pantalla por un tic, una discapacidad visual o una norma cultural. ¿Qué significa una marca de «atención baja» para ese estudiante?
-- ¿Debería permitirse a una universidad recoger datos cerebrales y cardíacos para mejorar un curso, y qué exigiría un consentimiento real?
+- ¿Debería permitirse a una [[higher-ed|universidad]] recoger datos cerebrales y cardíacos para mejorar un curso, y qué exigiría un consentimiento real?
 - Una cifra de «75% de exactitud en implicación» suena precisa. ¿A qué capa de la implicación llegó realmente el sensor y cuál se perdió?
 - La supervisión de exámenes ya lee la postura y el movimiento de la cabeza. ¿Dónde está la línea entre detectar una conducta indebida y juzgar un cuerpo?
 
 ## Introducción
 
-La analítica de sensores y de la mirada agrupa métodos que convierten mediciones físicas de quien aprende en inferencias educativas. Las mediciones incluyen dónde se posan los ojos y durante cuánto tiempo, la actividad eléctrica del cuero cabelludo, las respuestas de las glándulas sudoríparas, la variación latido a latido de la frecuencia cardíaca y la posición y el movimiento de la cabeza y el torso. Las inferencias incluyen atención, implicación, carga cognitiva, confusión, estrés y, en contextos de evaluación, sospecha. El foco es esa capa de medición: para el programa más amplio y sus afirmaciones, véase la [[affective-computing|computación afectiva]]; sobre cómo debe actuar un tutor una vez que tiene una inferencia, véase la [[affective-tutoring|tutoría afectiva]].
+La analítica de sensores y de la mirada agrupa métodos que convierten mediciones físicas de quien aprende en inferencias educativas. Las mediciones incluyen dónde se posan los ojos y durante cuánto tiempo, la actividad eléctrica del cuero cabelludo, las respuestas de las glándulas sudoríparas, la variación latido a latido de la frecuencia cardíaca y la posición y el movimiento de la cabeza y el torso. Las inferencias incluyen atención, implicación, carga cognitiva, confusión, estrés y, en contextos de [[assessment|evaluación]], sospecha. El foco es esa capa de medición: para el programa más amplio y sus afirmaciones, véase la [[affective-computing|computación afectiva]]; sobre cómo debe actuar un tutor una vez que tiene una inferencia, véase la [[affective-tutoring|tutoría afectiva]].
 
 El atractivo es directo. Las [[self-report-measures|autoevaluaciones]] son retrospectivas y gruesas, y los cuestionarios muestrean el aprendizaje en pocos momentos. Los sensores funcionan de forma continua y exigen poco esfuerzo consciente. Esa combinación ha hecho de la sensorización un elemento central de la [[learning-analytics|analítica del aprendizaje]] y del [[student-modeling|modelado del estudiantado]], y ha producido una literatura amplia en la que la sensorización es técnicamente impresionante y la interpretación es delgada.
 
-Una [[meta-analysis-systematic-review|revisión sistemática]] de 23 estudios que emparejan IA con [[embodied-learning|aprendizaje corporalizado]] hace concreta esa desproporción. El análisis y la evaluación supusieron el 40,0% de los roles de IA codificados, y el reconocimiento y la detección el 22,5%, mientras que la retroalimentación y el acompañamiento ocuparon el 15,0%. Los roles de sensorización sumaron el 62,5% de las etiquetas de rol frente al 35,0% de los participativos ([[kim-ai-embodied-learning-review-2026|Kim y Han, 2026]]). El campo es mejor observando a quien aprende que cambiando lo que ocurre después.
+Una [[meta-analysis-systematic-review|revisión sistemática]] de 23 estudios que emparejan IA con [[embodied-learning|aprendizaje corporalizado]] hace concreta esa desproporción. El análisis y la evaluación supusieron el 40,0% de los roles de IA codificados, y el reconocimiento y la detección el 22,5%, mientras que la retroalimentación y el acompañamiento ocuparon el 15,0%. Los roles de sensorización sumaron el 62,5% de las etiquetas de rol frente al 35,0% de los participativos ([[kim-ai-embodied-learning-review-2026|Kim y Han, 2026]]). El campo es mejor observando a los [[learners|quienes aprenden]] que cambiando lo que ocurre después.
 
 ## Qué mide realmente cada señal
 
@@ -95,6 +99,8 @@ La etiqueta suele ser el eslabón más débil. E3Sense predijo las valoraciones 
 
 **La inflación es sistemática y no el error de un laboratorio.** Volver a ejecutar 14 conjuntos de datos bajo un único protocolo independiente de la persona recortó la exactitud informada del campo hacia el azar. En el conjunto de datos chino de EEG, un AUC del 87,6% de la evaluación original dependiente del usuario pasó a 59,1% una vez que el estudiantado de prueba fue no visto, y ninguna modalidad (EEG, vídeo facial, seguimiento ocular o señales fisiológicas) superó el azar por mucho ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Los clasificadores más simples igualaron o superaron a los modelos profundos y federados, que es el aspecto que tiene una señal débil. La divagación mental es el caso de prueba; el protocolo es el argumento, porque toda afirmación de que un sensor lee un estado mental es una afirmación sobre generalizar a un estudiante que el modelo nunca ha visto.
 
+**Un detector de divagación mental puede alcanzar su métrica sin detectar nada.** Bodonhelyi et al. (2026) muestran que el F1 de la clase minoritaria tiene un suelo cuando los umbrales se ajustan con datos desequilibrados: etiquetar todos los clips como divagación mental produce F1 = 2p/(1+p). Una canalización amplia con webcam superó ese suelo en dos conjuntos de datos de implicación y alcanzó 91,2 de AUROC, pero ninguna configuración lo superó de forma significativa en tres bancos de pruebas de divagación mental, y dos evaluadores humanos ciegos a las etiquetas estaban en el azar. Concluyen que el vídeo puede ver solo los episodios de desacoplamiento de la atención que emergen en la conducta ([[bodonhelyi-mind-wandering-observability-2026|Bodonhelyi et al., 2026]]).
+
 La [[assessment-validity|validación]] puede inflar el modelo. Un banco de pruebas de quince modelos para la predicción de familiaridad con EEG alcanzó un F1 de 0,9853 con validación cruzada estratificada. El Group K-Fold independiente del ensayo, que respeta la estructura temporal, hizo caer el máximo a un F1 de 0,6038 frente a un nivel de azar del 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara y Halloluwa, 2026]]). El primer número describe fuga de información; el segundo describe aprendizaje.
 
 Un correlato neural no es una puntuación. Las imágenes reconstruidas a partir de EEG correlacionaron con el rendimiento en la prueba con R² = 0,79 en 55 observaciones participante-vídeo. Los ítems respondidos correctamente mostraron además mayor similitud semántica que los incorrectos. Aun así, un participante produjo reconstrucciones de alta calidad y respondió incorrectamente, de modo que la calidad de la reconstrucción no puede leerse como corrección ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
@@ -117,11 +123,20 @@ Por último, recoger no es integrar. Kim y Han encontraron que la mayoría de lo
 
 **La desviación de función es el camino normal.** El seguimiento del bienestar se convierte en marcado de riesgo, y este en evidencia para calificar. Corbin y colegas muestran la versión evaluativa de esa deriva: cuando la exclusión física falla, la inspección pasa de los artefactos a los cuerpos, y el estudiantado debe probar que sus gafas son correctivas y sus dispositivos terapéuticos ([[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et al., 2026]]).
 
-**Los fallos de [[equity-in-ai-education|equidad]] se agrupan en cuerpos distintos.** La estimación de atención por rostro depende del tono de piel, las gafas y la iluminación. La atención basada en la mirada penaliza a quienes evitan el contacto visual, incluidas algunas personas autistas y [[neurodiversity|estudiantes neurodivergentes]]. La supervisión basada en pose marca tics, stimming y normas culturales de movimiento. El estudio de supervisión no comprueba si la postura marcada corresponde a una conducta indebida, ni si el detector trata con justicia a [[inclusive-learning|estudiantes con discapacidad]] o las diferencias culturales en la mirada ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). La regulación no es una solución aquí; es una forma de blanquear el error convirtiéndolo en regla.
+**Los fallos de equidad se agrupan en cuerpos distintos.** La estimación de atención por rostro depende del tono de piel, las gafas y la iluminación. La atención basada en la mirada penaliza a quienes evitan el contacto visual, incluidas algunas personas autistas y [[neurodiversity|estudiantes neurodivergentes]]. La supervisión basada en pose marca tics, stimming y normas culturales de movimiento. El estudio de supervisión no comprueba si la postura marcada corresponde a una conducta indebida, ni si el detector trata con justicia a [[special-education|estudiantes con discapacidad]] o las diferencias culturales en la mirada ([[arif-automated-online-proctoring-yolov11-2026|Arif et al., 2026]]). La [[regulation|regulación]] no es una solución aquí; es una forma de blanquear el error convirtiéndolo en regla.
 
-**Las afirmaciones de equidad necesitan evidencia a nivel de sujeto.** Un regularizador dirigido al género redujo la brecha de MAE de validación de 0,02 a 0,005 y luego aumentó tanto la brecha como el error del peor grupo en sujetos reservados ([[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]). Informar de una única partición como prueba de equidad es un fallo de diseño con un costo de equidad.
+**Las afirmaciones de equidad necesitan evidencia a nivel de sujeto.** Un regularizador dirigido al género redujo la brecha de MAE de validación de 0,02 a 0,005 y luego aumentó tanto la brecha como el error del peor grupo en sujetos reservados ([[student-attention-estimation-fairness-2026|Fragkiadakis et al., 2026]]). Informar de una única partición como prueba de [[bias-mitigation|equidad]] es un fallo de diseño con un costo de [[equity-in-ai-education|equidad]].
 
 **La privacidad se puede diseñar.** TutorLoop ejecutó WebGazer en el lado del cliente, de modo que la mirada sin procesar nunca salió del navegador ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Esa elección muestra que parte del costo es arquitectónico y no inherente. La pregunta más difícil es si la inferencia debería existir siquiera.
+
+## Implicaciones para la práctica
+
+- El profesorado puede dejar de tratar una marca de mirada, postura o rostro como evidencia de atención o de conducta indebida, porque la señal registra un cuerpo y no un estado mental.
+- Quien diseña la evaluación puede exigir validación en estudiantes que el modelo nunca ha visto antes de dejar que cualquier detector basado en sensores informe una calificación.
+- La administración puede negarse a convertir la sensorización biométrica en un requisito de curso cuando un estudiante no puede declinarla sin penalización académica, y puede impedir que la monitorización del bienestar se convierta en una vía hacia evidencia para calificar.
+- Quien investiga puede informar de la fuente de las etiquetas, la partición reservada y una línea base de azar o de un modelo más simple junto a cada cifra de exactitud que publique.
+- Quien forma al profesorado puede informar a los equipos docentes sobre qué señales clasifican mal a estudiantes autistas, con discapacidad y culturalmente distintos, para que una marca nunca se lea como un veredicto.
+- Quien diseña la instrucción puede mantener los datos brutos de los sensores en el dispositivo cuando la inferencia lo permita, y preguntar primero si la inferencia debería existir siquiera.
 
 ## Concepciones erróneas
 

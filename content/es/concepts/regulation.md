@@ -1,7 +1,7 @@
 ---
 title: Regulación de la IA en educación
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
@@ -12,6 +12,10 @@ assessment: [academic-integrity]
 connected_concepts: [educational-policy-ai, governance, ethics, privacy, pedagogical-safety, academic-integrity, equity-in-ai-education, higher-ed, k-12, ai-literacy, trust-calibration, legal-issues-and-risks]
 connected_articles: [institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-lifelong-learning-policy, ai-ethics-education-public-discourse, ai-uk-higher-education-policy-2026, oecd-digital-education-outlook-2026, genai-declaration-frameworks-higher-education, genai-assessment-governance, league-ethical-governance-student-data-2026, student-regulatory-awareness-genai, dot-framework-survey-2026, raza-farooq-aied-review-2020-2025, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026, edtech-privacy-deferral-2026, wong-sun-agentic-ai-assessment-governance-2026, chan-ai-policy-gap-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -25,7 +29,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/regulation
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -67,13 +71,27 @@ Los sistemas [[agentic-ai|agénticos]] abren una brecha adicional. En un anális
 
 Una auditoría de las políticas de privacidad de [[edtech-platform|plataformas de tecnología educativa]] da a esa dependencia una instancia concreta. En 48 plataformas, la recopilación de datos se divulgaba comparativamente bien (media 1,81 de 2), mientras que la divulgación sobre IA (0,90) y la rendición de cuentas (1,07) iban por detrás, y el 33% no hacía ninguna divulgación significativa sobre IA pese a tener funciones de IA visibles; las plataformas estadounidenses de [[k-12]] obtuvieron la puntuación global más alta (M = 7,47 frente a 5,50 de la [[higher-ed|educación superior]] estadounidense) pero no ganaron nada en divulgación sobre IA ni en rendición de cuentas: la regulación, concluyen los autores, solo eleva aquello que nombra, así que deben ser las reglas exigibles y los estándares de contratación, y no los compromisos voluntarios, quienes hagan de la [[privacy|privacidad]] una condición del despliegue ([[edtech-privacy-deferral-2026|Nair y Greenstadt, 2026]]).
 
-Qué principios adquieren un mecanismo depende de dónde cree el derecho externo una obligación determinada. En 73 políticas de IA de alcance institucional de universidades de Alemania, Austria y Suiza, las cinco dimensiones de la IA responsable se separaron con nitidez en su operacionalización: la transparencia en el 74,3%, la supervisión humana en el 57,1%, la rendición de cuentas en el 37,1% y la [[equity-in-ai-education|equidad]] en el 32,9%. Egloffstein y Heil explican el gradiente por el anclaje legal: un deber de declaración abarata la operacionalización de la transparencia, el artículo 22 del RGPD y las normas del Reglamento de IA de la UE sobre la evaluación automatizada dan a la supervisión una obligación determinada que citar, mientras que la rendición de cuentas y la equidad necesitan definiciones de roles, procedimientos de apelación y herramientas licenciadas. Es una explicación que el diseño no puede poner a prueba, ofrecida y no demostrada ([[egloffstein-assessment-ai-policies-2026|Egloffstein y Heil, 2026]]).
+Qué principios adquieren un mecanismo depende de dónde cree el derecho externo una obligación determinada. En 73 políticas de IA de alcance institucional de universidades de Alemania, Austria y Suiza, las cinco dimensiones de la IA responsable se separaron con nitidez en su operacionalización: la transparencia en el 74,3%, la [[human-in-the-loop-ai|supervisión humana]] en el 57,1%, la rendición de cuentas en el 37,1% y la [[equity-in-ai-education|equidad]] en el 32,9%. Egloffstein y Heil explican el gradiente por el anclaje legal: un deber de declaración abarata la operacionalización de la transparencia, el artículo 22 del RGPD y las normas del Reglamento de IA de la UE sobre la [[automated-assessment|evaluación automatizada]] dan a la supervisión una obligación determinada que citar, mientras que la rendición de cuentas y la equidad necesitan definiciones de roles, procedimientos de apelación y herramientas licenciadas. Es una explicación que el diseño no puede poner a prueba, ofrecida y no demostrada ([[egloffstein-assessment-ai-policies-2026|Egloffstein y Heil, 2026]]).
 
 ## Conexiones
 
 La regulación se conecta con la [[educational-policy-ai|política educativa sobre IA]], la [[governance|gobernanza]], la [[ethics|ética]], la [[privacy|privacidad]], la [[pedagogical-safety|seguridad pedagógica]] y la [[academic-integrity|integridad académica]]. Es la capa institucional que da forma a cómo operan todas las demás prácticas de IA en educación. La regulación a la vez constriñe y habilita: fija los límites del uso aceptable de la IA mientras crea las condiciones —mediante la [[ai-literacy|alfabetización en IA]] y las expectativas de uso responsable— para una integración [[equity-in-ai-education|equitativa]] y segura.
 
 La regulación no se traslada hacia abajo de forma automática: 32 organismos financiadores que operan donde existen reglas estatales sobre IA publicaron políticas generales, pero ninguno emitió un instrumento específico de financiación que recogiera esas reglas ([[chan-ai-policy-gap-2026|Chan, 2026]]).
+
+## Implicaciones para la práctica
+
+Los administradores pueden tratar las reglas a nivel de tarea que el profesorado ya escribe como la política operativa y darles apoyo institucional, en lugar de suponer que un marco publicado gobierna la práctica del aula.
+
+Quien diseña evaluación puede escribir reglas sobre IA que nombren el acto que se restringe, como la generación de contenido frente a la transcripción, para que una prohibición no capture herramientas de accesibilidad ni recaiga de forma desigual sobre el estudiantado multilingüe.
+
+Los administradores pueden hacer de la privacidad y la divulgación sobre IA condiciones explícitas en la contratación, ya que los compromisos voluntarios no elevaron las puntuaciones de divulgación de las plataformas revisadas.
+
+Quien diseña evaluación puede exigir pruebas de inyección de prompts para las herramientas de calificación, ya que las entregas del equipo rojo alteraron calificaciones sin ninguna advertencia para el evaluador.
+
+Los líderes de programa pueden añadir reglas para agentes que retienen credenciales del estudiantado o actúan dentro de un sistema de gestión del aprendizaje antes de adoptar esas herramientas.
+
+Quienes formulan políticas pueden programar revisiones periódicas de la política como mecanismo permanente, porque el trabajo de consenso trata el mantenimiento como una tarea institucional recurrente y no como una publicación única.
 
 ## Concepciones erróneas
 

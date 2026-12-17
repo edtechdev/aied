@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje por refuerzo
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-11-15T10:16:55-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 type: concept
 pedagogy: [active-learning, scaffolding]
@@ -10,10 +10,14 @@ ethics: [pedagogical-safety]
 level: [special education, k 12, higher ed]
 confidence: medium
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -24,7 +28,7 @@ connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teachin
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Aprendizaje por refuerzo**: entrena tutores y agentes de IA mediante señales de recompensa: [[special-r1-rl-special-education|Lee et al., 2026]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa et al. (2026)]] y [[ai-coaching-rl-skill-development|Wang et al. (2026)]] alinean el aprendizaje por refuerzo con [[pedagogy|objetivos pedagógicos]], incluidos la seguridad y la transferencia de habilidades ([[intelligent-tutoring|tutoría inteligente]], [[agentic-ai|IA agéntica]]).
+> **Aprendizaje por refuerzo**: entrena tutores y agentes de IA mediante señales de recompensa: [[special-r1-rl-special-education|Lee et al., 2026]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa et al. (2026)]] y [[ai-coaching-rl-skill-development|Wang et al. (2026)]] alinean el aprendizaje por refuerzo con [[pedagogy|objetivos pedagógicos]], incluidos la seguridad y la [[transfer-of-learning|transferencia de habilidades]] ([[intelligent-tutoring|tutoría inteligente]], [[agentic-ai|IA agéntica]]).
 
 ## Preguntas para reflexionar
 
@@ -57,6 +61,20 @@ Una revisión sistemática del RL en la educación con estándar [[meta-analysis
 ## Conexión con el diseño de la IA en la educación
 
 El RL sustenta buena parte del diseño moderno de [[agentic-ai|IA agéntica]] y de [[intelligent-tutoring|tutoría inteligente]], donde el agente debe optimizar el aprendizaje a largo plazo y no una única respuesta correcta. Se conecta con el [[llm-training-and-fine-tuning|entrenamiento pedagógico de LLM]] (el RL como método de entrenamiento), con el [[scaffolding|andamiaje]] (un diseño de la recompensa que preserve el esfuerzo productivo) y con el [[self-regulated-learning|aprendizaje autorregulado]] (agentes que ayudan a quien aprende a regular su propia estrategia). Como el diseño de la recompensa codifica valores educativos, la investigación sobre RL en la AIED está estrechamente ligada a la [[pedagogical-safety|seguridad pedagógica]] y a las consideraciones de equidad del comportamiento [[equity-in-ai-education|equitativo]] de los tutores.
+
+## Implicaciones para la práctica
+
+Los responsables de programa pueden preguntar a un proveedor o a un equipo de desarrollo qué conductas puntúa la recompensa de un tutor, porque la recompensa enuncia qué valora el diseño y qué ignora.
+
+Quienes diseñan la instrucción pueden anclar el objetivo en la ganancia de aprendizaje y no en la finalización o la eficiencia temporal, y nombrar la actividad constructiva que la política debe preservar.
+
+Los responsables de programa pueden comprobar los efectos de asignación según el conocimiento previo, ya que una política recompensada por puntuación y velocidad puede dirigir el apoyo hacia estudiantes que ya lo hacen bien.
+
+El profesorado puede mantener la restricción de seguridad entre los términos por los que se paga al tutor, de modo que las ganancias de implicación no puedan superar el bienestar de quien aprende.
+
+Quienes diseñan la instrucción pueden evaluar la política a lo largo de toda la secuencia con la que se entrenó, porque un objetivo puede estar mal especificado en un horizonte largo aun cuando las puntuaciones de turnos cortos parezcan correctas.
+
+Quienes investigan pueden exigir que un estudio informe de sus términos de recompensa y los ponga a prueba, ya que la revisión del campo encontró que muchos estudios se saltaron la prueba estadística.
 
 ## Concepciones erróneas comunes
 

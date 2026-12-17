@@ -1,13 +1,17 @@
 ---
 title: Investigación longitudinal
 created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-12"
@@ -19,17 +23,17 @@ ai_assist:
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Investigación longitudinal** — diseños que miden las mismas unidades repetidamente a lo largo del tiempo, de modo que el cambio *dentro* de una persona, un aula o una institución puede separarse de las diferencias *entre* ellas. En la [[ai-education|educación con IA]], el trabajo longitudinal es lo que convierte las afirmaciones sobre adopción, crecimiento de habilidades e implicación de instantáneas en trayectorias: cuatro semestres de encuestas a la formación docente que muestran un uso creciente de la [[generative-ai|IA generativa]], un semestre de datos de autorregulación que muestra el conocimiento [[metacognition|metacognitivo]] cayendo bajo la presión de la evaluación, cinco oleadas de datos de implicación cuyas pendientes se mueven juntas. Su valor no es que mida más, sino que puede plantear una pregunta que una sola medición no puede responder: qué está cambiando, para quién y a qué ritmo.
+> **Investigación longitudinal** — diseños que miden las mismas unidades repetidamente a lo largo del tiempo, de modo que el cambio *dentro* de una persona, un aula o una institución puede separarse de las diferencias *entre* ellas. En la [[ai-education|educación con IA]], el trabajo longitudinal es lo que convierte las afirmaciones sobre adopción, crecimiento de habilidades e implicación de instantáneas en trayectorias: cuatro semestres de encuestas a la formación docente que muestran un uso creciente de la [[generative-ai|IA generativa]], un semestre de datos de autorregulación que muestra el conocimiento [[metacognition|metacognitivo]] cayendo bajo la presión de la [[assessment|evaluación]], cinco oleadas de datos de implicación cuyas pendientes se mueven juntas. Su valor no es que mida más, sino que puede plantear una pregunta que una sola medición no puede responder: qué está cambiando, para quién y a qué ritmo.
 
 ## Preguntas para reflexionar
 
-- Una encuesta transversal encuentra que el estudiantado que usa más IA informa de una mayor autoeficacia. ¿Qué otra cosa podría explicarlo, y qué diseño separaría las explicaciones?
+- Una encuesta transversal encuentra que el estudiantado que usa más IA informa de una mayor [[self-efficacy|autoeficacia]]. ¿Qué otra cosa podría explicarlo, y qué diseño separaría las explicaciones?
 - «Longitudinal» se usa a menudo para cualquier estudio con dos puntos temporales. ¿Qué establece un par pre/post, y qué deja abierto?
 - El modelo de panel de Xu separa un rasgo estable de la fluctuación específica de la ocasión. ¿Por qué importa eso para afirmar que la alfabetización en retroalimentación causa implicación?
 - Las herramientas de IA cambian durante un estudio: los modelos se actualizan, aparecen funciones, las licencias caducan. ¿Qué le hace eso a un diseño que supone un tratamiento constante?
@@ -52,13 +56,13 @@ Esta es la contribución central del diseño. La mayoría de las preguntas de es
 
 ## Trayectorias y qué covaría con ellas
 
-El modelado de crecimiento plantea una pregunta distinta: no si una persona difiere de su nivel habitual, sino qué forma toma el cambio y si dos procesos de cambio están vinculados. Zhang y Tang encuestaron a 850 estudiantes universitarios de música en cuatro universidades chinas cinco veces a lo largo de un semestre, midiendo la implicación en el aula, el flow y la inteligencia emocional musical autopercibida en clases asistidas por IA. Las tres subieron a lo largo de las cinco oleadas, y las pendientes se movieron juntas: la pendiente de la implicación correlacionó 0,39 con la del flow y 0,22 con la de la inteligencia emocional.
+El modelado de crecimiento plantea una pregunta distinta: no si una persona difiere de su nivel habitual, sino qué forma toma el cambio y si dos procesos de cambio están vinculados. Zhang y Tang encuestaron a 850 estudiantes universitarios de música en cuatro [[higher-ed|universidades]] chinas cinco veces a lo largo de un semestre, midiendo la implicación en el aula, el flow y la inteligencia emocional musical autopercibida en clases asistidas por IA. Las tres subieron a lo largo de las cinco oleadas, y las pendientes se movieron juntas: la pendiente de la implicación correlacionó 0,39 con la del flow y 0,22 con la de la inteligencia emocional.
 
-El hallazgo es correlacional respecto a las pendientes y no causal respecto a las herramientas, y los autores lo presentan así. Su valor es que sitúa el cambio en una tasa y no en un nivel, que es el tipo de afirmación sobre la que puede actuar quien diseña un currículo: si la implicación sube más rápido donde el flow sube más rápido, la pregunta de diseño pasa a ser qué produce el flow en primer lugar.
+El hallazgo es correlacional respecto a las pendientes y no causal respecto a las herramientas, y los autores lo presentan así. Su valor es que sitúa el cambio en una tasa y no en un nivel, que es el tipo de afirmación sobre la que puede actuar quien diseña un [[curriculum-design|currículo]]: si la implicación sube más rápido donde el flow sube más rápido, la pregunta de diseño pasa a ser qué produce el flow en primer lugar.
 
 ## Tendencias de adopción y actitud
 
-Una tercera familia sigue a una población y no a un proceso de crecimiento. Parker, Loper, Carter, Hayes y Karakas analizaron cuatro semestres de datos de encuesta de más de 300 estudiantes de un programa de [[teacher-education|formación docente]] del Medio Oeste estadounidense, siguiendo el uso de IA generativa y las percepciones éticas tras el lanzamiento de ChatGPT. El uso creció sustancialmente: la preparación de evaluaciones del 57% al 83%, el estudio del 44% al 76%, mientras las posturas éticas se volvieron más inciertas en lugar de asentarse, y las percepciones difirieron por subgrupo.
+Una tercera familia sigue a una población y no a un proceso de crecimiento. Parker, Loper, Carter, Hayes y Karakas analizaron cuatro semestres de datos de encuesta de más de 300 estudiantes de un programa de [[teacher-education|formación docente]] del Medio Oeste estadounidense, siguiendo el uso de IA generativa y las percepciones [[ethics|éticas]] tras el lanzamiento de ChatGPT. El uso creció sustancialmente: la preparación de evaluaciones del 57% al 83%, el estudio del 44% al 76%, mientras las posturas éticas se volvieron más inciertas en lugar de asentarse, y las percepciones difirieron por subgrupo.
 
 Este es un diseño transversal repetido: el mismo programa, no necesariamente los mismos estudiantes. Establece una tendencia en una población, que es exactamente lo que necesita una pregunta de política, y no puede establecer el cambio individual. La distinción importa cuando la tendencia se lee como desarrollo: un aumento del uso declarado entre semestres puede reflejar cohortes nuevas que entran con normas distintas tanto como estudiantes que cambian.
 
@@ -66,7 +70,7 @@ Este es un diseño transversal repetido: el mismo programa, no necesariamente lo
 
 El estudio de un semestre de Song y colaboradores con 75 estudiantes universitarios de primer año muestra por qué vale la pena plantear la pregunta intrapersonal sobre constructos que suelen tratarse como aptitudes. Las líneas base individuales de [[self-regulated-learning|aprendizaje autorregulado]] del estudiantado eran estables, pero su conocimiento metacognitivo y su [[well-being|bienestar]] disminuyeron sistemáticamente a lo largo del semestre, siguiendo demandas del currículo como los plazos de las evaluaciones principales. Una prueba de concepto mostró que se podía dar a un [[llm|LLM]] contexto por estudiante para apoyar la regulación en el momento en que se necesitaba.
 
-La lectura práctica es que un rasgo medido una sola vez habría ocultado el descenso. La lectura metodológica es que «estable» e «invariable» son afirmaciones distintas, y solo la medición repetida las distingue.
+La lectura práctica es que un rasgo medido una sola vez habría ocultado el descenso. La lectura [[research-methods-aied|metodológica]] es que «estable» e «invariable» son afirmaciones distintas, y solo la medición repetida las distingue.
 
 ## Las familias de diseño y lo que cuesta cada una
 
@@ -75,8 +79,8 @@ La lectura práctica es que un rasgo medido una sola vez habría ocultado el des
 - **Modelo de panel con efectos rezagados.** Oleadas espaciadas para modelar el orden, con rasgo y estado separados. Establece la precedencia temporal; necesita un espaciado y un tamaño de muestra adecuados.
 - **Modelo de curva de crecimiento.** Tres o más oleadas que modelan el intercepto y la pendiente. Establece la forma y la tasa del cambio, y la covariación entre procesos.
 - **Cuasiexperimento longitudinal.** Condiciones comparadas a través de medidas repetidas, como en el estudio de nueve semanas de Melanou y colaboradores con 87 estudiantes en tres condiciones de IA, donde el conocimiento subió en todos los grupos (F(1, 50) = 29,8) y el rendimiento previo moderó el beneficio. Establece si una condición cambia una trayectoria; sigue sin ser asignación aleatoria.
-- **Muestreo de experiencias y paneles de registros.** Medidas frecuentes in situ o datos de rastro. Establece dinámicas de grano fino; es débil en constructos que necesitan reflexión.
-- **Panel de entrevistas repetidas, estratificado por el cambio medido.** Tres entrevistas semiestructuradas con los mismos 74 docentes de [[k-12|K-12]] a lo largo de dos años, con un 93 % de retención, y la calidad de la integración clasificada en cada ronda, enviaron las 104 entrevistas de docentes cuyo nivel de práctica cambió al análisis de satisfacción de necesidades y las 44 de docentes cuyo nivel no cambió al de frustración de necesidades. El discurso sobre necesidades se indexa a un cambio en la práctica medida en lugar de tratarse como una actitud estable, aunque la comparación es entre dos conjuntos de entrevistas y no una prueba de qué causó qué. El autoinforme clasifica la muestra en lugar de servir como resultado, que es lo que hace factible un panel de dos años a nivel de escuela con este tamaño ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- **Muestreo de experiencias y paneles de registros.** Medidas frecuentes in situ o datos de rastro. Establece dinámicas de grano fino; es débil en constructos que necesitan [[reflection|reflexión]].
+- **Panel de entrevistas repetidas, estratificado por el cambio medido.** Tres entrevistas semiestructuradas con los mismos 74 docentes de [[k-12|K-12]] a lo largo de dos años, con un 93 % de retención, y la calidad de la integración clasificada en cada ronda, enviaron las 104 entrevistas de docentes cuyo nivel de práctica cambió al análisis de satisfacción de necesidades y las 44 de docentes cuyo nivel no cambió al de frustración de necesidades. El discurso sobre necesidades se indexa a un cambio en la práctica medida en lugar de tratarse como una actitud estable, aunque la comparación es entre dos conjuntos de entrevistas y no una prueba de qué causó qué. El [[self-report-measures|autoinforme]] clasifica la muestra en lugar de servir como resultado, que es lo que hace factible un panel de dos años a nivel de escuela con este tamaño ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 - El espaciado tiene que ser simétrico además de adecuado. Un estudio de tres oleadas con 54 estudiantes de un año de fundamentación calificó la argumentación oral en la semana 1, la semana 4 y el final de una intervención de quince semanas, así que la primera ventana dura tres semanas y la segunda la mayor parte del curso. Un dominio que solo se mueve entre la medición intermedia y la final (la calidad de la refutación lo hizo, de 2,25 a 2,58) no puede atribuirse a la ventana más larga que abarca; el diseño no puede separar una habilidad que emerge tarde de una medición tomada tarde. Un punto medio nominal en el primer cuarto de un curso incorpora esa ambigüedad ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Amenazas que muerden en los estudios de IA
@@ -93,13 +97,13 @@ Cuatro problemas se repiten, y los dos últimos son específicos de este campo.
 
 ## Implicaciones para la práctica
 
-El profesorado puede dejar de leer una única encuesta de fin de semestre como prueba de que un cambio funcionó. Una distribución que se movió entre dos semestres puede reflejar una cohorte nueva, un régimen de evaluación nuevo o un instrumento que perdió su novedad. Comparar al mismo estudiantado con sus propias puntuaciones anteriores responde a una pregunta más estrecha y más útil.
+El [[teacher-role|profesorado]] puede dejar de leer una única encuesta de fin de semestre como prueba de que un cambio funcionó. Una distribución que se movió entre dos semestres puede reflejar una cohorte nueva, un régimen de evaluación nuevo o un instrumento que perdió su novedad. Comparar al mismo estudiantado con sus propias puntuaciones anteriores responde a una pregunta más estrecha y más útil.
 
 Quienes dirigen programas pueden planificar la evaluación por oleadas. Tres o más mediciones a lo largo de un programa permiten a un departamento estimar una pendiente en lugar de comparar dos puntos, e informar de la atrición en cada oleada evita que un promedio creciente oculte al estudiantado que se marchó.
 
-Quienes desarrollan al profesorado pueden evaluar el desarrollo profesional del mismo modo, con medidas repetidas y al menos una tarea realizada sin la herramienta. Una serie de talleres que eleva la confianza y el uso mientras deja plano el desempeño sin ayuda ha mostrado algo sobre las actitudes, y la distinción merece comunicarse a quienes financian la siguiente serie.
+Quienes desarrollan al profesorado pueden evaluar el [[educational-development|desarrollo profesional]] del mismo modo, con medidas repetidas y al menos una tarea realizada sin la herramienta. Una serie de talleres que eleva la confianza y el uso mientras deja plano el desempeño sin ayuda ha mostrado algo sobre las actitudes, y la distinción merece comunicarse a quienes financian la siguiente serie.
 
-La administración puede registrar qué cambió durante un estudio o un piloto: versiones del modelo, cambios de licencia, actualizaciones de la interfaz. Un semestre es tiempo suficiente para que la herramienta se convierta en otro tratamiento, y dejar constancia es barato comparado con explicar un salto que nadie entiende.
+La [[administrator|administración]] puede registrar qué cambió durante un estudio o un piloto: versiones del modelo, cambios de licencia, actualizaciones de la interfaz. Un semestre es tiempo suficiente para que la herramienta se convierta en otro tratamiento, y dejar constancia es barato comparado con explicar un salto que nadie entiende.
 
 Quien investiga puede mantener dos afirmaciones separadas en su propia escritura. El orden temporal respalda la precedencia, no la causalidad, y un par pre/post es un diseño de medidas repetidas y no una trayectoria.
 

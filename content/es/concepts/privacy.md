@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacidad
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-12-13T21:13:45-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -13,10 +13,14 @@ institutions: [educational-policy-ai, governance, regulation]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/privacy
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -66,7 +70,7 @@ La privacidad es la condición previa para una IA fiable en la educación. Dado 
 
 - **La desidentificación depende de una calidad de detección medible.** [[ji-de-identification-personally-identifiable-information-2025|Ji et al. (2025)]] evalúan cinco configuraciones de detección de información personal identificable (PII) sobre texto estudiantil. GPT-4o-mini ajustado finamente alcanzó una exhaustividad de 0,9589 por 0,92 dólares por millón de tokens, alrededor de una sexta parte de los 4,90 dólares por millón de tokens de Azure AI Language. Un verificador de dos etapas elevó la precisión a 0,8893 donde los falsos positivos corromperían la utilidad del corpus, y el modo de fallo de baja precisión es semánticamente disruptivo: sustituye «Newton» por «David» en un pasaje de matemáticas o marca a Jesús, María y José en un relato cuya pista es Nazaret.
 
-**El profesorado es vigilado por los mismos sistemas que vigilan al estudiantado.** Una encuesta de la AAUP de 2026 recogió relatos de IA que escaneaba los programas de las asignaturas en busca de términos como DEI o género, cuentas de correo universitarias usadas por empresas externas y funciones de chatbot dentro de plataformas obligatorias sin forma de desactivarlas ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Nada de esto se describió como consentido, y quienes respondieron dijeron que no podían saber qué protecciones se aplicaban. Conviene separarlo de la supervisión de exámenes: el sistema no observa a un estudiante haciendo una prueba, observa a la persona contratada para enseñar, a través de una infraestructura que la institución controla y que el proveedor puede leer.
+**El profesorado es vigilado por los mismos sistemas que vigilan al estudiantado.** Una encuesta de la AAUP de 2026 recogió relatos de IA que escaneaba los programas de las asignaturas en busca de términos como DEI o género, cuentas de correo [[higher-ed|universitarias]] usadas por empresas externas y funciones de chatbot dentro de plataformas obligatorias sin forma de desactivarlas ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Nada de esto se describió como consentido, y quienes respondieron dijeron que no podían saber qué protecciones se aplicaban. Conviene separarlo de la supervisión de exámenes: el sistema no observa a un estudiante haciendo una prueba, observa a la persona contratada para enseñar, a través de una infraestructura que la institución controla y que el proveedor puede leer.
 
 - **La reescritura puede reducir la identificabilidad sin perder valor analítico.** Una canalización que descompone las publicaciones del estudiantado en contenido, estructura y estilo y agrega sobre particiones de ejemplos disjuntas por estudiante redujo el riesgo de atribución de autoría frente a tres atacantes, a la vez que mantuvo el rendimiento en la tarea posterior dentro de 1,8 puntos del entrenamiento con los originales ([[li-authorship-attribution-risk-student-texts-2026|Li et al. (2026)]]).
 
@@ -86,7 +90,7 @@ La privacidad es la condición previa para una IA fiable en la educación. Dado 
 
 - **La divulgación se acumula a lo largo de los turnos.** En una prueba comparativa sintética de conversaciones de asesoramiento de seis turnos, una salvaguarda local que retenía lo que los turnos anteriores habían revelado redujo la reconstrucción exacta de cuasiidentificadores e identidades de terceros de 0,835 a 0,390, mientras que el significado de un registro educativo siguió siendo recuperable en 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
-- **La competencia y la autoridad fallan por separado.** Un marco teórico (Hypothesis and Theory) sobre la protección de los datos de quien aprende nombra dos fallos contrastantes: docentes que reconocen un problema de privacidad pero carecen de la autoridad o de una alternativa aprobada para actuar, e instituciones que ofrecen servicios salvaguardados mientras el profesorado divulga información innecesaria o acepta inferencias no respaldadas ([[kaziya-learner-data-privacy-governance-2026|Kaziya y Lungu (2026)]]). Trata cada decisión de recoger, transmitir, inferir o divulgar datos del estudiantado como unidad de análisis, con la competencia demostrada y la habilitación institucional medidas por separado.
+- **La competencia y la autoridad fallan por separado.** Un marco teórico (Hypothesis and Theory) sobre la protección de los datos de quien aprende nombra dos fallos contrastantes: [[teacher-role|docentes]] que reconocen un problema de privacidad pero carecen de la autoridad o de una alternativa aprobada para actuar, e instituciones que ofrecen servicios salvaguardados mientras el profesorado divulga información innecesaria o acepta inferencias no respaldadas ([[kaziya-learner-data-privacy-governance-2026|Kaziya y Lungu (2026)]]). Trata cada decisión de recoger, transmitir, inferir o divulgar datos del estudiantado como unidad de análisis, con la competencia demostrada y la habilitación institucional medidas por separado.
 
 ## Seguridad infantil y protecciones en K-12
 
@@ -94,7 +98,7 @@ Los entornos de [[k-12|educación K-12]] exigen salvaguardas de privacidad más 
 
 - **Los umbrales de edad son estatutarios, no contractuales.** Un producto cuyos términos dicen «13 años o más» no escapa por ello de COPPA: la norma se aplica cuando un servicio está dirigido a la infancia o el proveedor tiene conocimiento real de que una persona usuaria tiene menos de 13 años, de modo que la comprobación de edad y la minimización de datos pertenecen a las condiciones de despliegue y no al texto del proveedor. Según los artículos 8 y 12 del RGPD, el suelo comparable es generalmente los 16 años para el consentimiento parental verificable, con información adaptada a la edad ([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
 
-## La privacidad en la práctica
+## Implicaciones para la práctica
 
 - **Trate la privacidad como un requisito de diseño, no como un añadido de política.** El ejemplo de [[teachlm-post-training-llms-education|TeachLM]] muestra que el consentimiento, el anonimato y el manejo seguro de los datos pueden integrarse en la propia canalización de datos: un modelo para obtener éticamente los datos auténticos que hacen eficaces a los [[intelligent-tutoring|tutores de IA]].
 - **Diseñe para la minimización de datos.** Prefiera los enfoques que recopilan solo lo que la adaptación requiere (IA en el borde o federada, procesamiento en el dispositivo) en lugar de acumular datos de interacción por defecto. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati et al. (2026)]] demuestran una forma federada concreta de esto para el [[cognitive-diagnosis|diagnóstico cognitivo]]: varias API comerciales de [[llm|LLM]] colaboran en el diagnóstico mientras añaden localmente ruido de privacidad diferencial local ε a la predicción de cada modelo antes de la agregación, de modo que ningún proveedor ve datos brutos de estudiantes, una arquitectura que preserva la privacidad y mantiene funcional la [[intelligent-tutoring|tutoría con IA]] sin centralizar trayectorias sensibles de los aprendices. El aprendizaje federado también permite una **analítica interinstitucional sin compartir datos**: [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] entrenan un modelo multitarea de riesgo académico entre instituciones mediante agregación federada, de modo que los datos brutos de los aprendices permanecen en local y solo se comparten los parámetros del modelo, una alternativa colaborativa y respetuosa con la privacidad a la [[learning-analytics|analítica del aprendizaje]] centralizada que mantiene la soberanía de los datos y a la vez capta patrones interinstitucionales.

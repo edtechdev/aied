@@ -1,7 +1,7 @@
 ---
 title: "Educación de grado"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -10,6 +10,10 @@ level: [undergraduate, higher ed]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -25,21 +29,21 @@ ai_assist:
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 translation_of: concepts/undergraduate-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Síntesis:** La educación de grado es donde la IA se encuentra con las clases más numerosas y la [[assessment|evaluación]] más estandarizada: cursos de acceso en primero y segundo año en los que un docente enseña a varios cientos de estudiantes con una [[rubrics|rúbrica]] compartida. Los ensayos en este nivel se dividen por el diseño, no por el modelo. Un tutor construido a partir de la propia pedagogía de un curso superó al [[active-learning|aprendizaje activo]] en el aula, mientras que un asistente de curso bien fundamentado pero desplegado sin integración instruccional bajó las notas y la participación. La evidencia más sólida se refiere a la [[feedback|retroalimentación]] a escala, a los [[scaffolding|andamiajes]] para la [[help-seeking|búsqueda de ayuda]], a los materiales de estudio verificados y a la divulgación que mueve plazos administrativos; la más débil, a las afirmaciones de que un asistente general eleva lo que el alumnado puede hacer sin ayuda.
+> **Síntesis:** La educación de grado es donde la IA se encuentra con las clases más numerosas y la [[assessment|evaluación]] más estandarizada: cursos de acceso en primero y segundo año en los que un docente enseña a varios cientos de estudiantes con una [[rubrics|rúbrica]] compartida. Los ensayos en este nivel se dividen por el diseño, no por el modelo. Un [[intelligent-tutoring|tutor]] construido a partir de la propia pedagogía de un curso superó al [[active-learning|aprendizaje activo]] en el aula, mientras que un asistente de curso bien fundamentado pero desplegado sin integración instruccional bajó las notas y la participación. La evidencia más sólida se refiere a la [[feedback|retroalimentación]] a escala, a los [[scaffolding|andamiajes]] para la [[help-seeking|búsqueda de ayuda]], a los materiales de estudio verificados y a la divulgación que mueve plazos administrativos; la más débil, a las afirmaciones de que un asistente general eleva lo que el alumnado puede hacer sin ayuda.
 
 ## Preguntas para reflexionar
 
 - Si un tutor eleva las notas de los deberes en dos puntos y medio pero el examen no se mueve, ¿qué ha comprado el curso?
 - Las notas cayeron en un curso donde seis de cada siete estudiantes nunca abrieron el [[conversational-ai|chatbot]]. ¿Qué cambió la disponibilidad por sí sola?
 - ¿Qué es más defendible en un curso de 600 estudiantes: detectar entregas escritas por IA o cambiar lo que la entrega debe contener?
-- ¿Qué puede suponer un curso de primer año sobre los hábitos de IA que el alumnado aprendió en la secundaria?
-- Cuando la unidad de diseño es una cohorte de 900 y no un solo aprendiz, ¿qué afirmaciones de [[personalized-learning|personalización]] sobreviven?
+- ¿Qué puede suponer un curso de primer año sobre los hábitos de IA que el alumnado aprendió en la [[secondary-education|secundaria]]?
+- Cuando la unidad de diseño es una cohorte de 900 y no un solo [[learners|aprendiz]], ¿qué afirmaciones de [[personalized-learning|personalización]] sobreviven?
 
 ## Introducción
 
@@ -87,15 +91,15 @@ El mecanismo que suele ofrecerse es la [[cognitive-offloading|descarga cognitiva
 
 Las encuestas en este nivel preguntan al alumnado qué ganó, y sus respuestas se relacionan de forma laxa con lo que dicen haber hecho. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] encuestaron a 1,477 personas en Sonora, México, incluidos 765 estudiantes universitarios. Su índice de compromiso se apoya en tres conductas declaradas —leer, modificar y añadir ideas propias— y apenas se movió con una única autovaloración del aprendizaje de 0 a 10, con una correlación agrupada de 0.052. El alumnado universitario usó ChatGPT más que el de bachillerato y valoró su aprendizaje solo ligeramente más alto. Los autores leen el resultado como una advertencia sobre la [[assessment-validity|validez de la evaluación]] y no como un veredicto sobre el aprendizaje, ya que no se midió ningún resultado.
 
-Cuando los predictores también son autodeclarados, un modelo describe un estado mental más que un mecanismo. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modelaron las rutas hacia el rendimiento autodeclarado en las tareas de 304 estudiantes de dos universidades de Karnataka. La alfabetización digital alcanzó β = 0.393 y la utilidad percibida β = 0.259, mientras la conciencia ética no predijo el rendimiento (β = −0.006, p = .924). El rendimiento, la alfabetización y la ética eran todos autoevaluados, así que la ruta más fuerte dice que quien se valora como más alfabetizado digitalmente también valora más alto su trabajo. El resultado nulo en ética sigue siendo el útil: los autores lo leen como que la ética moldea la conducta y no las notas, y recomiendan evaluar directamente la declaración y la citación.
+Cuando los predictores también son autodeclarados, un modelo describe un estado mental más que un mecanismo. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modelaron las rutas hacia el rendimiento autodeclarado en las tareas de 304 estudiantes de dos universidades de Karnataka. La alfabetización digital alcanzó β = 0.393 y la [[technology-acceptance-model|utilidad percibida]] β = 0.259, mientras la [[ethics|conciencia ética]] no predijo el rendimiento (β = −0.006, p = .924). El rendimiento, la alfabetización y la ética eran todos autoevaluados, así que la ruta más fuerte dice que quien se valora como más alfabetizado digitalmente también valora más alto su trabajo. El resultado nulo en ética sigue siendo el útil: los autores lo leen como que la ética moldea la conducta y no las notas, y recomiendan evaluar directamente la declaración y la citación.
 
-La comparación entre niveles hace que el lado de grado parezca desigual y no uniformemente bajo. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] compararon a 381 estudiantes de una universidad técnica de Uzbekistán en una submuestra equilibrada de 302. Los estudiantes de grado promediaron 3.527 en la escala de ética frente a 4.627 de los de posgrado, con d = 1.47 para ética y autonomía académica. La carga cognitiva percibida no difirió por nivel (p = .296). Las distribuciones sostienen el argumento de diseño: las desviaciones estándar de posgrado en ética y autorregulación eran aproximadamente un tercio de los valores de grado, mientras los estudiantes de grado alcanzaban el mínimo de la escala. Una cohorte de primer año reúne, por tanto, a estudiantes que evalúan críticamente la salida junto a otros que declaran casi nada de esa disposición.
+La comparación entre niveles hace que el lado de grado parezca desigual y no uniformemente bajo. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] compararon a 381 estudiantes de una universidad técnica de Uzbekistán en una submuestra equilibrada de 302. Los estudiantes de grado promediaron 3.527 en la escala de ética frente a 4.627 de los de posgrado, con d = 1.47 para ética y autonomía académica. La [[cognitive-load-theory|carga cognitiva]] percibida no difirió por nivel (p = .296). Las distribuciones sostienen el argumento de diseño: las desviaciones estándar de posgrado en ética y [[self-regulated-learning|autorregulación]] eran aproximadamente un tercio de los valores de grado, mientras los estudiantes de grado alcanzaban el mínimo de la escala. Una cohorte de primer año reúne, por tanto, a estudiantes que evalúan críticamente la salida junto a otros que declaran casi nada de esa disposición.
 
 Leídas en conjunto, las encuestas muestran qué puede y qué no puede establecer la [[self-report-measures|autodeclaración]]. Establecen distribución y autoconcepto —cuán dispersa es una cohorte, cómo se valora el alumnado— y no aprendizaje. La evidencia de rendimiento anterior es lo que separa ambas cosas, desde la prueba de retención de 57.5 % frente a 68.5 % hasta la ganancia de 0.54 DE que se desvaneció al retirar el chatbot. Las ganancias autodeclaradas y los predictores autodeclarados necesitan, por tanto, la misma cautela en direcciones opuestas. Una ganancia medida por autovaloración puede ser competencia o confianza, y un predictor medido del mismo modo puede seguir al resultado porque un solo instrumento produjo ambos. La prueba es si un diseño cambia algo que el estudiante hace: un borrador revisado, una fuente verificada, un uso declarado.
 
 ## Escritura, retroalimentación e integridad
 
-La escritura es donde el uso de IA es más visible y el contrato de evaluación más débil, porque una entrega fluida no lleva rastro del proceso que hay detrás.
+La [[writing-education|escritura]] es donde el uso de IA es más visible y el contrato de evaluación más débil, porque una entrega fluida no lleva rastro del proceso que hay detrás.
 
 - **La [[ai-feedback-quality|retroalimentación con IA]] igualó al profesorado en el ensayo y perdió en la relación.** En 312 escritores de primer año, la calidad del ensayo revisado subió d = 0.60 con retroalimentación de IA y d = 0.59 con retroalimentación del docente, equivalentes dentro de un margen preestablecido. La [[motivation|motivación intrínseca]] fue 4.90 frente a 5.16, una brecha de d = 0.31 mediada por la relación percibida ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu and Shi, 2026]]).
 
@@ -103,7 +107,7 @@ La escritura es donde el uso de IA es más visible y el contrato de evaluación 
 
 - **La salida de los detectores funciona como triaje, no como juicio.** Argus puntuó seis ofertas de un curso CS2 de Purdue: H-score medio 1.1 en 2020 frente a 11.9 en 2026, y el 45.7 % de 584 estudiantes fueron señalados tras revisión manual. Los estudiantes señalados promediaron 61.9 % en exámenes vigilados frente a 73.5 %, con una mediana de 1.5 minutos de revisión del personal por estudiante ([[argus-academic-integrity-genai-2026|Racovan, 2026]]).
 
-- **El error del detector descalifica la adjudicación.** Siete detectores aplicados a 91 ensayos TOEFL de escritores no nativos de inglés promediaron una tasa de falsos positivos del 61.22 %, y el 97 % fueron señalados por al menos uno ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Lo que sigue es una evaluación de competencia supervisada en los puntos de progresión, que traslada la carga a la política de [[academic-integrity|integridad académica]] y no al software.
+- **El error del detector descalifica la adjudicación.** Siete [[ai-detection|detectores]] aplicados a 91 ensayos TOEFL de escritores no nativos de inglés promediaron una tasa de falsos positivos del 61.22 %, y el 97 % fueron señalados por al menos uno ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Lo que sigue es una evaluación de competencia supervisada en los puntos de progresión, que traslada la carga a la política de [[academic-integrity|integridad académica]] y no al software.
 
 ## El primer año: transición, tutoría académica y apoyo
 
