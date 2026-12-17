@@ -3,7 +3,7 @@ title: "आपण संस्थात्मक AI धोरण कसे ल�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-13T22:38:08-05:00"
 translation_of: "faqs/institutional-ai-policy"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 connected_podcasts: [the-policy-cascade]

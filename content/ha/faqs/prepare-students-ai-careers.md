@@ -1,12 +1,13 @@
 ---
 title: "Me Ya Kamata Ɗalibai Su Koya Don Sanaʼoʼin da AI Ya Zama Ruwan Dare a Ciki?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/prepare-students-ai-careers"
-source_updated: "2026-11-12T06:25:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
+connected_resources: [ai-ready-learning-pathways]
 weight: 76
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, human-in-the-loop-ai]

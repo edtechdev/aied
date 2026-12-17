@@ -16,7 +16,7 @@ level: [higher ed, k 12]
 institutions: [change-management]
 updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/faculty-development-ai
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:

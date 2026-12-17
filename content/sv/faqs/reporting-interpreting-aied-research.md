@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Rabattera sedan ditt eget huvudresultat. [[bartos-ai-learning-meta-meta-analysis
 ## Säg hur långt påståendet räcker
 
 Rättvisa och räckvidd brister på samma sätt: en stor effekt som betyder mindre än den ser ut att göra. Elva av de 14 granskade metaanalyserna satte ingen befolkningsgräns, så ”studenter” spände från barn till medicinska praktikanter. En enda kurs, institution, disciplin eller ett enda land ger inget tillstånd till ett allmänt påstående, och resultat för ett verktyg överförs sällan till ett annat.
+
+Räckvidden har också en ålderssnedvridning. Compass Collaboratives karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) över 1 965 fritt tillgängliga artiklar (2022 till december 2026) finner att 80 % inkluderar personer från 18 till 25 år och att bara 8,5 % inkluderar barn under 12. Ett påstående om ”lärande” vilar därför vanligtvis på urval i universitetsåldern.
 
 Tre förklaringar står för de flesta stora effekter, och var och en är rapporterbar. Nyhet är en. Extra tid på uppgiften är en annan. Den tredje är ett jämförelsevillkor som fick undervisning som vanligt i stället för en aktiv kontroll. Rapportera vad kontrollen faktiskt gjorde, hur mycket tid varje arm lade ner och hur nytt verktyget var. Ange också befolkningsgränsen, eftersom effekter skiljer sig mellan inlärargrupper och en oangiven gräns är det som låter en poolad siffra stå för dem alla; [[differential-effects-across-learner-groups|Differentiella effekter mellan inlärargrupper]] redogör för variationen.
 

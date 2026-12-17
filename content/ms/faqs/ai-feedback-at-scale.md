@@ -3,7 +3,7 @@ title: "Bagaimanakah AI Boleh Membantu Saya Memberi Maklum Balas yang Lebih Baik
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-15T20:30:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
-source_updated: "2026-12-02T10:36:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

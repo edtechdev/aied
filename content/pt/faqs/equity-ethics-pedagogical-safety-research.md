@@ -1,7 +1,7 @@
 ---
 title: "Como a pesquisa em IA na educação deve incorporar equidade, acessibilidade, privacidade, ética e segurança pedagógica?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 audience: [researchers, instructors, instructional designers]
@@ -10,7 +10,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -54,7 +58,7 @@ Duas implicações de design decorrem disso. Mire instituições mais novas e re
 
 ## Coloque aprendizes com deficiência na sala de design
 
-Inclua [[inclusive-learning|aprendizes com deficiência]] no design e na avaliação, teste interfaces reais contra requisitos de acessibilidade, e ofereça rotas equivalentes para participar e para demonstrar aprendizagem. Conformidade técnica e [[inclusive-learning|ensino inclusivo]] são testes separados, e [[accessibility|Acessibilidade]] cobre os dois.
+Inclua [[special-education|aprendizes com deficiência]] no design e na avaliação, teste interfaces reais contra requisitos de acessibilidade, e ofereça rotas equivalentes para participar e para demonstrar aprendizagem. Conformidade técnica e [[inclusive-learning|ensino inclusivo]] são testes separados, e [[accessibility|Acessibilidade]] cobre os dois.
 
 Um [[ko-hughes-vsd-student-centered-its-2026|estudo de design sensível a valores]] com estudantes de faculdade comunitária, professores e desenvolvedores mostra o trabalho na prática. Ele produziu 16 funcionalidades alinhadas a valores em [[explainable-ai|explicabilidade]] (E1-E5), controle [[human-in-the-loop-ai|com humano no circuito]] (H1-H9) e [[privacy|privacidade]] (P1-P4), e revelou tensões em vez de respostas arrumadas: transparência contra interpretabilidade, privacidade contra insight instrucional, [[agency|autonomia]] do aprendiz contra [[scaffolding|andaime]] guiado pelo sistema. Espere adjudicar essas tensões, e registre para que lado você foi.
 

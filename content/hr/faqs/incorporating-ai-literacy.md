@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Zahtijevanje artefakata procesa jeftin je popravak. Povijest dijaloga, bilješka
 
 ## Dajte bodove kritici
 
-Studenti mogu anotirati odgovor umjetne inteligencije zbog činjeničnih pogrešaka, nepotkrijepljenih tvrdnji, pristranosti, perspektiva koje nedostaju, neprikladne sigurnosti ili slabašnog disciplinarnog zaključivanja. Mogu ga suprotstaviti literaturi, empirijskim dokazima, profesionalnim standardima ili [[assessment|rubrici]] kolegija.
+Studenti mogu anotirati odgovor umjetne inteligencije zbog činjeničnih pogrešaka, nepotkrijepljenih tvrdnji, pristranosti, perspektiva koje nedostaju, neprikladne sigurnosti ili slabašnog disciplinarnog zaključivanja. Mogu ga suprotstaviti literaturi, empirijskim dokazima, profesionalnim standardima ili [[rubrics|rubrici]] kolegija.
 
 Obrazac oko kojeg vrijedi graditi zadatak jest uvjerljiv, ali nesavršen rezultat plus student u stolici kritičara ili urednika. Pronalaženje pogrešaka jedan je od pouzdanijih putova do kalibracije i [[critical-thinking|višeg reda mišljenja]].
 
@@ -88,7 +92,7 @@ Biologija integrira aktivnosti u disciplinarno učenje, umjesto da predaje zaseb
 
 Jedno upozorenje dolazi s brojem. Redizajnirani uvodni kolegij fizike čestica dopustio je generativnu umjetnu inteligenciju kao izričitog partnera na problemskim zadacima istraživačkog tipa, a pisani ispit bez pomoći dao je prosjek 20,6 od 80, pri čemu je samo dvoje studenata dosegnulo 40 ([[ai-particle-physics-education-redesign-2026|Umjetna inteligencija u obrazovanju fizike čestica]]). Izvedba uz pomoć i samostalno dostupno znanje različita su postignuća. Autori zagovaraju rano poučavanje pismenosti u području umjetne inteligencije, uključujući provjeru i tretiranje umjetne inteligencije kao [[teacher-role|učitelja]], a ne kopirnog stroja, uz posvećenu praksu bez pomoći. [[physics-education|Obrazovanje fizike]] ima iscrpniji prikaz.
 
-Postoji i verzija u kojoj studenti nešto izrađuju za stvarnu publiku. Burriss i suradnici dali su 22 učenika jedanaestog razreda da sastave video javne spotove o problemima [[ethics|etike]] umjetne inteligencije s kojima su živjeli: nadzor u školi, elektroničke „propusnice“ i algoritamske optužbe za [[academic-integrity|akademsko varanje]]. Jedinica se oslanjala na kritičku posthumanističku pismenost i [[multimodal|multimodalno sastavljanje]]. Učenici su štetu prikazali kao nešto što proizlazi iz zapetljane odgovornosti ljudi i strojeva, a ne iz zlokobnog alata, preokrenuli priču o varanju prema pretjeranom oslanjanju odraslih na pogrešnu umjetnu inteligenciju i završili na [[agency|djelatnosti]] („rješenje je u našem dosegu“). Autori smještaju [[storytelling-in-education|pripovijedanje]] i suradničku proizvodnju u središte [[critical-pedagogy|kritičke pedagogije pismenosti u području umjetne inteligencije]] i tvrde da sastavljanje *o* umjetnoj inteligenciji za stvarnu publiku razvija kritičku kompetenciju koju ljestvice kompetencija ne mogu vidjeti ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Mladi znanstvenici na terenu“]]). Ta je tvrdnja argument iz jedne jedinice s 22 učenika, pa je čitajte kao dizajnersku ideju, a ne kao veličinu učinka.
+Postoji i verzija u kojoj studenti nešto izrađuju za stvarnu publiku. Burriss i suradnici dali su 22 učenika jedanaestog razreda da sastave video javne spotove o problemima [[ethics|etike]] umjetne inteligencije s kojima su živjeli: nadzor u školi, elektroničke „propusnice“ i algoritamske optužbe za [[academic-integrity|akademsko varanje]]. Jedinica se oslanjala na kritičku posthumanističku pismenost i [[multimodal|multimodalno sastavljanje]]. Učenici su štetu prikazali kao nešto što proizlazi iz zapetljane odgovornosti ljudi i strojeva, a ne iz zlokobnog alata, preokrenuli priču o varanju prema pretjeranom oslanjanju odraslih na pogrešnu umjetnu inteligenciju i završili na [[agency|djelatnosti]] („rješenje je u našem dosegu“). Autori smještaju [[storytelling-in-education|pripovijedanje]] i suradničku proizvodnju u središte [[critical-ai-literacy|kritičke pedagogije pismenosti u području umjetne inteligencije]] i tvrde da sastavljanje *o* umjetnoj inteligenciji za stvarnu publiku razvija kritičku kompetenciju koju ljestvice kompetencija ne mogu vidjeti ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Mladi znanstvenici na terenu“]]). Ta je tvrdnja argument iz jedne jedinice s 22 učenika, pa je čitajte kao dizajnersku ideju, a ne kao veličinu učinka.
 
 ## Zadržite društveni element gdje je jeftin
 

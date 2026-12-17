@@ -1,9 +1,9 @@
 ---
 title: "Menene Shaida kan Ayyukan Ilimin AI a Manyan Makarantu?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-literacy-evidence"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Karanta wannan a matsayin iyaka ga abin da kwas zai iya yi alkawari. Ilimin kara
 Şan da Orhan Karsak sun yi amfani da Gwajin Haɗa Kalmomi na ilimin tunani da ɗalibai 436 na digiri na farko na Turkiyya (amsoshi 1,376 da aka ƙididdige, κ tsakanin masu kimantawa = 0.87) don taswirar yadda ɗalibai ke wakiltar AI. Haɗin kalmomi ya taru a kan amfani na kayan aiki, inda sauƙi (f = 145) da sauri (f = 110) suka fi yawa. Bayyanar dabarar lissafi, sirri, da raʼayoyin [[governance|mulki]] ba su da yawa, kuma sun rabu a tsari daga wannan rukunin amfani (τ na Kendall = -0.819). Hujjarsu ta biyo baya: sashin ɗabiʼa da aka kawo cikin tsarin tunani marar tsarin karɓa zai iya kasawa. Manhajoji suna bukatar gadoji bayyanannu daga ilimin kayan aiki na yau da kullum zuwa tsarin ɗabiʼa da mulki, kuma shaidun ilimi na micro ya kamata su jera abubuwan da za su rufe wannan gibin maimakon maimaita abin da ɗalibai suka riga sun sani ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan et al., 2026]]).
 
 Bayanin [[situated-learning|yanayi]] ya fito daga ƙungiyoyin mai da hankali bakwai na Dai da Chan tare da masu bincike 28 na digiri na biyu, waɗanda suka yi amfani da AI ba daidai ba a cikin aikin bincike. Amfani ya fi yawa a cikin ayyukan tsari marasa babban haɗari kamar tsarawa, fassara, da bayani, kuma ya fi taka tsantsan inda gudummuwar ilimi ke cikin haɗari. Mahalarta sun zana iyakokinsu tsakanin taimakawa da maye gurbin tunaninsu. Marubutan suna ɗaukar [[ai-literacy|ilimin AI]] a matsayin iyawa ta yanayi maimakon jerin ƙwarewa a tsaye, kuma suna ba da shawarar [[scaffolding|tallafin koyo]] ga kowane ɓangare a cikin ayyuka na gaske maimakon tilasta dokoki biyu ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai et al., 2026]]).
+
+Mafarin ɗalibai yakan kasance a wajen aji. A cikin hirarraki da malamai da ɗalibai a duk faɗin tsarin Jamiʼar Jihar Kalifoniya, MacDougall da Ruediger (2026) sun gano cewa ɗalibai sun sami ilimin AI galibi daga kafofin watsa labarai na zamantakewa kuma ba safai suke amfani da albarkatun ɗakin karatu ko na harabar ba. Ƙungiyoyin biyu suna son tushe ɗaya kan yadda LLM ke samar da fitarwa, dalilin da yasa suke kuskure da yadda za a tabbatar da su ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall da Ruediger (2026)]]). Kalmar ilimin AI ita kanta tana da cece-kuce: wasu suna ɗaukar ta a matsayin wadda take tsammanin karɓuwa, kuma marubutan suna jayayya ya kamata ta haɗa da zaɓi da aka yi bayan sani na kin amfani da AI.
 
 ## Duba shaidar kafin ka ba da ita
 

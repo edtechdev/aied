@@ -8,7 +8,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -19,6 +19,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 audience: [researchers, instructors, instructional designers]
 ---
@@ -51,7 +55,7 @@ audience: [researchers, instructors, instructional designers]
 
 ## ضع المتعلمين ذوي الإعاقة في غرفة التصميم
 
-أشرك [[inclusive-learning|المتعلمين ذوي الإعاقة]] في التصميم والتقييم، واختبر الواجهات الفعلية مقابل متطلبات إمكانية الوصول، وقدّم مسارات مكافئة للمشاركة وإظهار التعلّم. فالامتثال التقني و[[inclusive-learning|التعليم الشامل]] اختباران منفصلان، وتغطي [[accessibility|إمكانية الوصول]] الاثنين.
+أشرك [[special-education|المتعلمين ذوي الإعاقة]] في التصميم والتقييم، واختبر الواجهات الفعلية مقابل متطلبات إمكانية الوصول، وقدّم مسارات مكافئة للمشاركة وإظهار التعلّم. فالامتثال التقني و[[inclusive-learning|التعليم الشامل]] اختباران منفصلان، وتغطي [[accessibility|إمكانية الوصول]] الاثنين.
 
 وتُظهر [[ko-hughes-vsd-student-centered-its-2026|دراسة تصميم مرهف للقيم]] مع طلاب كليات مجتمعية ومدرّسين ومطوّرين كيف يبدو العمل في الممارسة. أنتجت 16 خصيصة متوائمة مع القيم عبر [[explainable-ai|القابلية للتفسير]] (E1-E5)، والتحكم [[human-in-the-loop-ai|بالإشراف البشري]] (H1-H9)، و[[privacy|الخصوصية]] (P1-P4)، وأظهرت توترات لا أجوبة مرتّبة: الشفافية مقابل قابلية التأويل، والخصوصية مقابل البصيرة التعليمية، و[[agency|فاعلية]] المتعلّم مقابل [[scaffolding|السقالات]] الموجّهة من النظام. توقّع أن تحكم في هذه، وسجّل أي اتجاه سلكت.
 

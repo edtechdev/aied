@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:19:33-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Det finnes ingen studie av aldersbaserte forbud. Ingenting her kan avgjøre om f
 
 ## Hvor du kan gå videre
 
-[[how-ai-impacts-students|Hvordan AI påvirker studenter]] dekker hva verktøyene gjør med læring, og [[incorporating-ai-literacy|Å integrere AI-kompetanse]] sammen med [[ai-literacy|AI-kompetanse]] dekker hva man skal undervise i. [[parents-and-families|Foreldre og familier]] og [[early-childhood-elementary-ai-education|AI i barnehage og barnetrinn]] holder forskningsgrunnlaget for denne siden, og [[equity-ethics-pedagogical-safety-research|rettferdighet, etikk, personvern og trygghet]] er der argumentet om personvern og sikkerhet fortsetter. Hvis spørsmålet ditt er vurderingssiden for eldre studenter, tar [[should-we-use-ai-detectors|Bør vi bruke AI-detektorer]] og [[reduce-ai-cheating|Å redusere AI-juks]] det videre.
+[[how-ai-impacts-students|Hvordan AI påvirker studenter]] dekker hva verktøyene gjør med læring, og [[incorporating-ai-literacy|Å integrere AI-kompetanse]] sammen med [[ai-literacy|AI-kompetanse]] dekker hva man skal undervise i. For en utviklingsmessig oversikt etter alder viser [Compass Collaboratives AI-veiledning etter alder](https://compass.gse.harvard.edu/explore/) hva som utvikles i hvert bånd, og kartet [Utforsk belegget](https://compass.gse.harvard.edu/explore-the-evidence/) viser hvor lite av det aldersområdet som er studert. [[parents-and-families|Foreldre og familier]] og [[early-childhood-elementary-ai-education|AI i barnehage og barnetrinn]] holder forskningsgrunnlaget for denne siden, og [[equity-ethics-pedagogical-safety-research|rettferdighet, etikk, personvern og trygghet]] er der argumentet om personvern og sikkerhet fortsetter. Hvis spørsmålet ditt er vurderingssiden for eldre studenter, tar [[should-we-use-ai-detectors|Bør vi bruke AI-detektorer]] og [[reduce-ai-cheating|Å redusere AI-juks]] det videre.

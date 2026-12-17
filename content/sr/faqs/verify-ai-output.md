@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/verify-ai-output"
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 

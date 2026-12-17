@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:29:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Tämän ratkaiseminen vaatii suoriutumispohjaista arviointia yhdistettynä todel
 
 Yhden kurssin, oppilaitoksen, kielen tai [[learners|oppijapopulaation]] havainnot harvoin oikeuttavat päätöksiä muualla, minkä [[limitations-in-aied-research|Tekoälykoulutustutkimuksen rajoitukset]] -synteesi käsittelee toistuvana ongelmana. Miten vaikutukset vaihtelevat kehitysvaiheen, alan, aiemman tiedon, vammaisuuden, kielen ja resurssiolosuhteiden mukaan, jää suurelta osin mittaamatta.
 
+Osa kattavuuskuilusta koskee ikää ja roolia, ei vain sitä, mitä alaryhmää tutkitaan. Compass Collaborativen [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) kartoittaa 1 965 avoimesti saatavilla olevaa artikkelia (2022–joulukuu 2026) ja osoittaa, että 80 % niistä käsittää 18-25-vuotiaita ja vain 8,5 % alle 12-vuotiaita. Vain noin 2 % tutkii työssä oppimista muissa ammateissa, jättäen työpaikalla oppimisen lähelle kartan reunaa.
+
 Yhdenvertaisuustutkimuksen on myös erotettava pääsy, taidot ja tulokset. [[digital-divide|Digitaalinen kuilu]] -synteesi on selvä siitä, että laitteet ja työkalupääsy eivät osoita yhtäläistä kykyä hyötyä. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] seurasi 752 Hongkongin yläkoulun opiskelijaa: psykologisen valmiuden aukot kaventuivat, kun taas erot objektiivisessa tekoälylukutaidon testissä säilyivät. Jokainen ryhmä parani, eikä eriarvoisuus sulkeutunut. Aiempia oppimisprofiileja ei jaettu satunnaisesti, joten niiden kausaalinen rooli jää tuntemattomaksi.
 
-Kattavuus on ohutta tietyissä kohdissa. [[differential-effects-across-learner-groups|Erot oppijaryhmien välisissä vaikutuksissa]] laskee kirjallisuuden populaatioittain: toisen kielen ja [[multilingual-learning|monikieliset oppijat]] sekä [[inclusive-learning|oppijat, joilla on vammoja]], ovat syvimmät juonteet, sukupuoli ja [[neurodiversity|neurodiversiteetti]] seuraavat, ensimmäisen sukupolven opiskelijoilla on tässä korpuksessa kaksi tutkimusta – yksi käytön erosta ja yksi vaikutusarviosta – ja kansainvälisillä opiskelijoilla yksi, lahjakkaat ja hyvin suoriutuvat opiskelijat ovat käytännössä tutkimattomia, eikä pakolaisia, maahanmuuttajia ja siirtymään joutuneita oppijoita esiinny yhdessäkään. Sellaisen muodon näyttöpohja ei voi vastata yhdenvertaisuuskysymykseen aggregoimalla.
+Kattavuus on ohutta tietyissä kohdissa. [[differential-effects-across-learner-groups|Erot oppijaryhmien välisissä vaikutuksissa]] laskee kirjallisuuden populaatioittain: toisen kielen ja [[multilingual-learning|monikieliset oppijat]] sekä [[special-education|oppijat, joilla on vammoja]], ovat syvimmät juonteet, sukupuoli ja [[neurodiversity|neurodiversiteetti]] seuraavat, ensimmäisen sukupolven opiskelijoilla on tässä korpuksessa kaksi tutkimusta – yksi käytön erosta ja yksi vaikutusarviosta – ja kansainvälisillä opiskelijoilla yksi, lahjakkaat ja hyvin suoriutuvat opiskelijat ovat käytännössä tutkimattomia, eikä pakolaisia, maahanmuuttajia ja siirtymään joutuneita oppijoita esiinny yhdessäkään. Sellaisen muodon näyttöpohja ei voi vastata yhdenvertaisuuskysymykseen aggregoimalla.
 
 Kapasiteetti vaihtelee myös yhden kansallisen järjestelmän sisällä. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] pisteyttivät tekoälyintegraation 45 nigerialaisessa yliopistossa ja havaitsivat kohtalaista kokonaiskäyttöönottoa (M = 4,79, vaihteluväli 1,83-7,83, 10-pisteisellä asteikolla), eikä oppilaitoksen tyyppi ennustanut integraatiota, kun ikä ja maantiede oli kontrolloitu (ikä β = 0,43; sijainti Lounais-Nigeriassa β = 0,31). Sisäiset kyvykkyydet korreloivat keskenään r = 0,79-0,80 ja kansainväliset yhteistyöt toimialakumppanuuksien kanssa r = 0,74, joten verkottuneet oppilaitokset kerryttävät kumuloituvia etuja. Mitkä kapasiteetin rakentamisen mallit muuttavat tuloksia uudemmissa, vähemmän verkottuneissa oppilaitoksissa, on testaamatonta.
 

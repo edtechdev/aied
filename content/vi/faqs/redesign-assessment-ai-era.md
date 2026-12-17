@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Mục đích quan trọng ngang cơ chế. [[ai-agents-joyful-assessment-third-s
 
 **“Kiểm định và phê duyệt chương trình sẽ không dịch chuyển nhanh thế.”** Nghiên cứu ở trên nêu thời gian chờ dài và ràng buộc kiểm định của lớp đông là ma sát trung tâm. Một môn học có thể thay đổi điều xảy ra bên trong một bài đánh giá hiện có mà không đổi tên, trọng số hay chuẩn đầu ra, và thường thế là đủ để bắt đầu.
 
-**“Việc này phạt sinh viên lo âu và [[inclusive-learning|sinh viên khuyết tật]].”** Có thể. Các thành phần vấn đáp trực tiếp cần điều chỉnh hỗ trợ được lên kế hoạch trước, một lựa chọn hình thức khi cấu trúc cho phép, và sự chú ý đến khác biệt ngôn ngữ và thiên lệch của người chấm. Hãy kiểm chứng năng lực, không phải điều kiện trình diễn.
+**“Việc này phạt sinh viên lo âu và [[special-education|sinh viên khuyết tật]].”** Có thể. Các thành phần vấn đáp trực tiếp cần điều chỉnh hỗ trợ được lên kế hoạch trước, một lựa chọn hình thức khi cấu trúc cho phép, và sự chú ý đến khác biệt ngôn ngữ và thiên lệch của người chấm. Hãy kiểm chứng năng lực, không phải điều kiện trình diễn.
 
 **“Chúng ta chỉ nên mua một công cụ phát hiện.”** Kết quả về khả năng phân biệt chống lại việc biến nó thành xương sống của thiết kế: nếu dương tính giả tăng nhanh hơn dương tính thật, giám sát mạnh hơn làm việc che giấu trở nên hấp dẫn hơn một cách tương đối. Phát hiện có thể có chỗ trong một phản ứng đồng thời thiết kế lại nhiệm vụ, và [[should-we-use-ai-detectors|chúng ta có nên dùng công cụ phát hiện AI?]] bao phủ lập luận đó.
 

@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Het doel doet er evenveel toe als de mechaniek. [[ai-agents-joyful-assessment-th
 
 **'Accreditatie en opleidingsgoedkeuring gaan niet zo snel.'** De studie hierboven noemt lange doorlooptijden en accreditatiebeperkingen bij grote cohorten als de centrale wrijving. Een enkel vak kan veranderen wat er binnen een bestaande toetsing gebeurt zonder de naam, het gewicht of de leeruitkomsten te wijzigen, en dat is meestal genoeg om te beginnen.
 
-**'Dit benadeelt angstige studenten en [[inclusive-learning|studenten met een beperking]].'** Dat kan. Live mondelinge onderdelen vragen om aanpassingen die vooraf zijn gepland, om een keuze in vorm waar de constructie dat toelaat, en om aandacht voor taalkundige verschillen en vertekening bij de beoordelaar. Verifieer de bekwaamheid, niet de omstandigheden waaronder wordt gepresteerd.
+**'Dit benadeelt angstige studenten en [[special-education|studenten met een beperking]].'** Dat kan. Live mondelinge onderdelen vragen om aanpassingen die vooraf zijn gepland, om een keuze in vorm waar de constructie dat toelaat, en om aandacht voor taalkundige verschillen en vertekening bij de beoordelaar. Verifieer de bekwaamheid, niet de omstandigheden waaronder wordt gepresteerd.
 
 **'We kunnen beter gewoon een detector kopen.'** Het resultaat over onderscheidend vermogen pleit ertegen om die als ruggengraat van het ontwerp te nemen: als fout-positieven sneller stijgen dan terecht-positieven, maakt sterkere monitoring verberging relatief aantrekkelijker. Detectie kan een plaats hebben in een reactie die de taak ook herontwerpt, en [[should-we-use-ai-detectors|moeten we AI-detectoren gebruiken]] behandelt dat argument.
 

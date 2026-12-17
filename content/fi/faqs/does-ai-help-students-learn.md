@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T21:52:18-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -57,6 +61,8 @@ Näyttö tukee kahta väitettä yhtä aikaa, ja molempien pitäminen on se kurin
 
 Hyödyllisempiä ovat tutkimukset, jotka vaihtelevat suunnittelua yhden kokeen sisällä. [[genai-feedback-design-multisite-experiment|Monipaikkainen satunnaistettu tutkimus]], jossa oli 1 176 ensimmäisen vuoden opiskelijaa, vertasi [[peer-assessment|vertaispalautetta]], suoraa tekoälypalautetta, [[self-assessment|itsearviointia]], jota seurasi tekoälypalaute, ja hybridisarjaa itsearvioinnista, vertaispalautteesta ja tekoälykritiikistä. Reflektoivat ja hybridiehdot tuottivat vahvempaa [[transfer-of-learning|viivästettyä siirtämistä ilman tekoälyä]] kuin suora tekoälypalaute: opiskelijat suoriutuivat paremmin uudessa tieteellisen argumentoinnin tehtävässä, eivät vain esseessä, jota he olivat muokkaamassa. Ne ehdot vaativat myös enemmän arvioivaa työtä ja todennäköisesti enemmän aikaa, joten tutkimus tukee kokonaista palautesuunnitelmaa eikä sen yhtä komponenttia.
 
+**Koulupiirin hankinta on eri asia kuin opiskelijan kirjautuminen, ja kansallinen näyttö erottaa ne.** [[campos-teacher-facing-genai-district-achievement-2026|Campos ym. (2026)]] seurasi 353 koulupiiriä, jotka ostivat opettajille suunnattuja generatiivisen tekoälyn alustoja, ja havaitsi oppimistulosten olevan kaksi vuotta myöhemmin 0,066 keskihajontaa korkeammat ja nousevan 0,136:een yläkouluissa. Ilmoitettu kanava oli materiaalien eriyttäminen eikä vapautunut aika, ja lisenssin mediaanikustannus oli \$3,8 oppilasta kohti. Luettuna yllä olevien opiskelijoihin kohdistuvien tulosten rinnalla jako koskee sitä, keneen työkalu vaikuttaa: hankinnat, jotka muuttavat sitä, mitä opettajat valmistavat, voivat nostaa mitattua osaamista, vaikka opiskelijoiden pääsy rajoittamattomaan ohjaajaan laskee sitä.
+
 ## Tarkista, säilyykö hyöty, kun työkalu otetaan pois
 
 Tämä on informatiivisin käytettävissäsi oleva tarkistus, ja se on helppo jättää pilotista pois.
@@ -71,7 +77,7 @@ Ohjaamaton käyttö voi myös jättää osaamisen ennalleen väestötasolla. [[s
 
 Sitten on kysymys siitä, käyttävätkö opiskelijat apua lainkaan. Kahden vuoden satunnaistettu koulukoe 18 yläkoulussa, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], havaitsi vaatimattomia [[math-education|matematiikan]] oppimistulosten paranemisia, ja opiskelijat osallistuivat harvoin sisällöllisiin ohjauskeskusteluihin. Kirjoittajat huomauttivat, että paranemiset muistuttivat ilman tekoälyä tapahtuvan rakenteellisen harjoittelun tuloksia, ja suunnitelma yhdisti yksilöllisen harjoittelun [[intelligent-tutoring|tekoälyohjaukseen]], joten se ei eristänyt tekoälykomponentin osuutta. Kyvykäs ohjaaja saatavilla on eri tosiasia kuin se, että opiskelijat käyttävät sitä tuottavasti.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] tarjoaa terävämmän opetuksen yli 6 000 [[k-12|yläkoulun]] opiskelijasta. Tekoälytuki paransi toipumista virheistä ja hidasti etenemistä kysymysten läpi. Sääntö kolmesta peräkkäisestä oikeasta vastauksesta nosti alustan määrittelemää onnistumista parantamatta kuitenkaan yksinään oppimista viikkoa myöhemmin. Vahvin viivästetyn oppimisen signaali ilmeni, kun tekoäly upotettiin hallintatyönkulkuun, ja nuo hyödyt olivat marginaalisesti tilastollisesti merkitseviä ja keskittyivät tiettyyn harjoiteltuun materiaaliin. Se on viitteellistä näyttöä rakenteellisesta lähestymistavasta, ei todistettu resepti.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] tarjoaa terävämmän opetuksen yli 6 000 [[secondary-education|yläkoulun]] opiskelijasta. Tekoälytuki paransi toipumista virheistä ja hidasti etenemistä kysymysten läpi. Sääntö kolmesta peräkkäisestä oikeasta vastauksesta nosti alustan määrittelemää onnistumista parantamatta kuitenkaan yksinään oppimista viikkoa myöhemmin. Vahvin viivästetyn oppimisen signaali ilmeni, kun tekoäly upotettiin hallintatyönkulkuun, ja nuo hyödyt olivat marginaalisesti tilastollisesti merkitseviä ja keskittyivät tiettyyn harjoiteltuun materiaaliin. Se on viitteellistä näyttöä rakenteellisesta lähestymistavasta, ei todistettu resepti.
 
 ## Rakenna toiminta niin, että opiskelija tekee sen ajattelun, jolla on merkitystä
 
@@ -118,6 +124,8 @@ Tarkasta myös palaute, jota opiskelijat tosiasiassa saavat. Sujuva vastaus voi 
 Alustan mittarit ovat helpoin näyttö vietäväksi hankintapäätökseen ja helpoin lukea liikaa. [[zhang-platform-scores-miss-ai-teaching-agents-2026|Arvioinnissa kahdeksasta tekoälyn opetusagentista]] [[medical-education|lääketieteen koulutuksessa]] alustan oman pisteytyksen mukaiset sijoitukset erosivat asiantuntijavalidoidusta opetuksen laadun rubriikista. Alustalla kolmanneksi sijoitettu agentti sijoittui rubriikin laadussa viimeiseksi, koska alustan pisteytys seurasi opiskelijoiden suoriutumista vuorovaikutuksen aikana eikä agentin opetuskäyttäytymistä. Sisäänrakennettu mittari on validoitava hypoteesi.
 
 Sama skeptisyys pätee näyttöön, jonka tuotat itse. Tyytyväisyyskysely mittaa tyytyväisyyttä, ja koettu oppiminen on [[self-report-measures|itseraportointimittari]], joka ajautuu kauas mitatusta oppimisesta. Tehtäväarvosanat mittaavat tehtävää. Kumpikaan ei kerro, mitä opiskelija osaa kolmen viikon päästä työkalu kiinni, ja [[evaluating-ai-interventions-methods|millä mittareilla ja tutkimusmenetelmillä opettaja voi arvioida tekoälyyn liittyviä interventioita?]] esittää vertailusuunnitelmat, jotka vievät sinua lähemmäs.
+
+Käsitykset avusta riippuvat myös siitä, kuka arvioi. Handan ym. (2026) kyselyssä Clauden käyttäjistä 74 % opiskelijoiden kertomuksista ilmoitti tekoälyn auttaneen heidän omaa käyttöään, mutta vain 14 % opettajien kertomuksista sanoi sen auttaneen opiskelijoita; vanhemmat 62 %:ssa ja opiskelijat, jotka puhuivat luokkatovereistaan, 34 %:ssa sijoittuivat väliin ([[handa-half-million-people-want-ai-2026|Handa ym. (2026)]]). Tyytyväisyys- tai koetun oppimisen mittari kirjaa siis yhtä lailla näkökulman kuin oppimistuloksen, eikä mikään näkökulma tuossa kyselyssä ollut avustamaton koe.
 
 ## Mitä opettajat ymmärtävät tässä väärin
 

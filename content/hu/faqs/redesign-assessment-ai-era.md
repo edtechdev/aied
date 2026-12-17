@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ A cél ugyanannyit számít, mint a mechanika. [[ai-agents-joyful-assessment-thi
 
 **„Az akkreditáció és a képzési jóváhagyás nem mozdul ilyen gyorsan.”** A fenti kutatás a hosszú átfutási időket és a nagy létszámú kohorszok akkreditációs korlátait nevezi meg központi súrlódásként. Egyetlen kurzus meg tudja változtatni, mi történik egy meglévő értékelésen belül anélkül, hogy a nevét, a súlyát vagy a tanulási eredményeit megváltoztatná, és ez általában elég a kezdéshez.
 
-**„Ez bünteti a szorongó diákokat és a [[inclusive-learning|fogyatékossággal élőket]].”** Büntetheti. Az élő szóbeli elemekhez előre megtervezett méltányossági könnyítések kellenek, a formátum választása ott, ahol a konstruktum engedi, valamint figyelem a nyelvi különbségre és az értékelői torzításra. A képességet ellenőrizze, ne a teljesítés körülményeit.
+**„Ez bünteti a szorongó diákokat és a [[special-education|fogyatékossággal élőket]].”** Büntetheti. Az élő szóbeli elemekhez előre megtervezett méltányossági könnyítések kellenek, a formátum választása ott, ahol a konstruktum engedi, valamint figyelem a nyelvi különbségre és az értékelői torzításra. A képességet ellenőrizze, ne a teljesítés körülményeit.
 
 **„Vegyünk csak egy detektort.”** A megkülönböztetési eredmény ellene szól annak, hogy a tervezés gerince legyen: ha a téves riasztások gyorsabban nőnek, mint a helyes találatok, az erősebb megfigyelés viszonylag vonzóbbá teszi az eltitkolást. A detektálásnak lehet helye egy olyan válaszban, amely a feladatot is újratervezi, és a [[should-we-use-ai-detectors|használjunk-e MI-detektorokat]] ezt az érvet tárgyalja.
 

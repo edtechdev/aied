@@ -1,7 +1,7 @@
 ---
 title: "AI가 내 강좌의 장애와 신경다양성 학습자를 어떻게 지원할 수 있습니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ ai_assist:
 
 가장 강한 [[quantitative-research|정량적]] 결과는 가장 일반적인 결과이기도 하며, 구매 결정에 들고 가야 할 한계를 함께 지닙니다.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu and Peng (2024)]]은 [[inclusive-learning|장애 학생]]을 위한 AI 기반 개입의 (준)실험 연구 29건을 종합했습니다. 41개의 독립 표본에서 나온 효과 크기 239개, 학습 결과에 대한 통계적으로 유의한 중간 크기의 전체 효과 Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), 그리고 연구 간 이질성이 높았습니다. 학업 수행이 가장 큰 결과 하위집단이었고(k = 80, g = 0.929), 사회정서 기술이 가장 작았습니다(k = 144, g = 0.382). 컴퓨터 소프트웨어, 즉 [[speech-and-voice-technologies|음성 인식]], 전문가 시스템, [[intelligent-tutoring|지능형 튜터링 시스템]]은 강하게 수행했고(k = 74, g = 0.959), [[educational-robotics|로봇]]은 중간 정도였으며(k = 144, g = 0.509), 지능형 VR(g = 0.528)은 유의하지 않았습니다. 출판 편향이 존재했고(Egger's β = 2.837, p < .001), trim-and-fill은 추정치를 g = 0.269로 낮추었지만 여전히 유의했습니다.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu and Peng (2024)]]은 [[special-education|장애 학생]]을 위한 AI 기반 개입의 (준)실험 연구 29건을 종합했습니다. 41개의 독립 표본에서 나온 효과 크기 239개, 학습 결과에 대한 통계적으로 유의한 중간 크기의 전체 효과 Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), 그리고 연구 간 이질성이 높았습니다. 학업 수행이 가장 큰 결과 하위집단이었고(k = 80, g = 0.929), 사회정서 기술이 가장 작았습니다(k = 144, g = 0.382). 컴퓨터 소프트웨어, 즉 [[speech-and-voice-technologies|음성 인식]], 전문가 시스템, [[intelligent-tutoring|지능형 튜터링 시스템]]은 강하게 수행했고(k = 74, g = 0.959), [[educational-robotics|로봇]]은 중간 정도였으며(k = 144, g = 0.509), 지능형 VR(g = 0.528)은 유의하지 않았습니다. 출판 편향이 존재했고(Egger's β = 2.837, p < .001), trim-and-fill은 추정치를 g = 0.269로 낮추었지만 여전히 유의했습니다.
 
 모든 연구가 PK-12였습니다. 96.6%는 특수교육 또는 임상 환경에서 단계 기반 교수를 사용했고, 대부분은 [[generative-ai|생성형 AI]]가 아니라 오래된 규칙 기반 AI를 사용했습니다. 이것은 구조화된 교수 소프트웨어의 신중한 채택을 뒷받침합니다. 범용 챗봇으로 옮겨지지는 않으며, 옮겨진다고 다루는 것이 가능한 가장 비싼 실수입니다.
 

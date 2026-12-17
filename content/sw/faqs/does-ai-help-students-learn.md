@@ -12,7 +12,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,11 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
-updated: "2026-12-12T20:15:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 ---
 
@@ -60,6 +64,8 @@ Mkusanyiko unaunga mkono madai mawili kwa wakati mmoja, na kushikilia yote mawil
 
 Tafiti zenye matumizi zaidi ni zile zinazobadilisha muundo ndani ya jaribio moja. [[genai-feedback-design-multisite-experiment|Utafiti wa kubahatisha wa tovuti nyingi]] wenye wanafunzi 1,176 wa shahada ya kwanza mwaka wa kwanza ulilinganisha [[peer-assessment|maoni ya marika]], maoni ya AI ya moja kwa moja, [[self-assessment|tathmini binafsi]] ikifuatiwa na maoni ya AI, na mfuatano mseto wa tathmini binafsi, maoni ya marika na ukosoaji wa AI. Hali za kufikiri na za mseto zilizalisha [[transfer-of-learning|uhamisho ulioahirishwa bila AI]] wenye nguvu zaidi kuliko maoni ya AI ya moja kwa moja: wanafunzi walifanya vizuri zaidi kwenye kazi mpya ya hoja za kisayansi, si kwenye insha waliyokuwa wakiirekebisha tu. Hali hizo pia zilihitaji kazi zaidi ya tathmini na pengine muda zaidi, kwa hiyo utafiti unaunga mkono muundo kamili wa maoni badala ya sehemu moja ndani yake.
 
+**Ununuzi wa wilaya ni kitu tofauti na kuingia kwa mwanafunzi, na ushahidi wa kitaifa unavitenganisha.** [[campos-teacher-facing-genai-district-achievement-2026|Campos na wenzake (2026)]] walifuatilia wilaya 353 zilizonunua majukwaa ya AI jenereta yanayomlenga mwalimu na wakapata mafanikio ya juu kwa mikengeuko sanifu 0.066 miaka miwili baadaye, yakipanda hadi 0.136 katika shule za kati. Njia iliyoripotiwa ilikuwa utofautishaji wa nyenzo badala ya muda ulioachiliwa, na gharama ya wastani ya leseni ilikuwa \$3.8 kwa mwanafunzi. Ikisomwa kando ya matokeo yanayomlenga mwanafunzi hapo juu, mgawanyiko huo unahusu zana inamtenda nani: ununuzi unaobadilisha kile walimu wanachotayarisha unaweza kuinua mafanikio yaliyopimwa hata wakati ufikiaji wa mwanafunzi kwa mkufunzi asiye na kikomo unaishusha.
+
 ## Hakiki kama faida inaendelea baada ya zana kuondolewa
 
 Hiki ni kipimo chenye taarifa nyingi zaidi unachoweza kutumia, na ni rahisi kukiacha nje ya majaribio ya awali.
@@ -74,7 +80,7 @@ Matumizi yasiyoongozwa yanaweza pia kuacha mafanikio bila mabadiliko katika kiwa
 
 Kisha kuna swali la kama wanafunzi wanatumia msaada huo kabisa. Jaribio la shule la kubahatisha la miaka miwili katika shule 18 za kati, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], lilipata faida ndogo za mafanikio ya [[math-education|hisabati]], na wanafunzi mara chache walishiriki mazungumzo ya kimaudhui ya ualimu. Waandishi walibainisha kwamba faida hizo zilifanana na faida zilizoripotiwa kwa mazoezi yaliyopangwa bila AI, na muundo uliunganisha mazoezi ya mtu mmoja mmoja na [[intelligent-tutoring|ualimu wa AI]], kwa hiyo haukutenga mchango wa sehemu ya AI. Kuwepo kwa mwalimu wa programu mwenye uwezo ni ukweli tofauti na wanafunzi kuutumia kwa tija.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Kufanya Ualimu wa AI Uwe na Tija]] unaongeza somo kali zaidi kutoka kwa zaidi ya wanafunzi 6,000 wa [[k-12|shule za kati]] wanaotumia NUMI. Msaada wa AI uliboresha kupata nafuu baada ya makosa na kupunguza kasi ya maendeleo kupitia maswali. Kanuni ya umahiri ya majibu matatu sahihi mfululizo iliongeza mafanikio yaliyofafanuliwa na jukwaa bila, yenyewe, kuboresha ujifunzaji wiki moja baadaye. Ishara dhabiti zaidi ya ujifunzaji ulioahirishwa ilionekana pale AI ilipowekwa ndani ya mtiririko wa umahiri, na faida hizo zilikuwa na umuhimu mdogo wa kitakwimu na zilijikita kwenye nyenzo fulani zilizofanyiwa mazoezi. Huo ni ushahidi unaodokeza kwa mbinu iliyopangwa, si mapishi yaliyothibitishwa.
+[[making-ai-tutoring-productive-mastery-math-2026|Kufanya Ualimu wa AI Uwe na Tija]] unaongeza somo kali zaidi kutoka kwa zaidi ya wanafunzi 6,000 wa [[secondary-education|shule za kati]] wanaotumia NUMI. Msaada wa AI uliboresha kupata nafuu baada ya makosa na kupunguza kasi ya maendeleo kupitia maswali. Kanuni ya umahiri ya majibu matatu sahihi mfululizo iliongeza mafanikio yaliyofafanuliwa na jukwaa bila, yenyewe, kuboresha ujifunzaji wiki moja baadaye. Ishara dhabiti zaidi ya ujifunzaji ulioahirishwa ilionekana pale AI ilipowekwa ndani ya mtiririko wa umahiri, na faida hizo zilikuwa na umuhimu mdogo wa kitakwimu na zilijikita kwenye nyenzo fulani zilizofanyiwa mazoezi. Huo ni ushahidi unaodokeza kwa mbinu iliyopangwa, si mapishi yaliyothibitishwa.
 
 ## Jenga shughuli ili mwanafunzi afanye fikra zenye maana
 
@@ -121,6 +127,8 @@ Chunguza pia maoni ambayo wanafunzi wanapokea kwa kweli. Jibu la ufasaha linawez
 Vipimo vya jukwaa ni ushahidi rahisi zaidi kubeba kwenye uamuzi wa ununuzi, na pia rahisi zaidi kuvipindua maana. Katika [[zhang-platform-scores-miss-ai-teaching-agents-2026|tathmini ya mawakala wanane wa ualimu wa AI]] katika [[medical-education|elimu ya matibabu]], mpangilio kwa alama ya jukwaa lenyewe ulitofautiana na rubriki ya ubora wa ualimu iliyothibitishwa na wataalamu. Wakala aliyepangwa wa tatu kwa jukwaa alipangwa wa mwisho kwa ubora wa rubriki, kwa sababu alama ya jukwaa ilifuatilia utendaji wa mwanafunzi wakati wa mwingiliano badala ya tabia ya ualimu ya wakala. Kipimo kilichojengwa ndani ni dhana inayohitaji kuhakikiwa.
 
 Shaka hiyo hiyo inahusu ushahidi unaozalisha mwenyewe. Dodoso la kuridhika hupima kuridhika, na ujifunzaji unaodhaniwa ni [[self-report-measures|kipimo cha ripoti ya kibinafsi]] ambacho mkusanyiko unaandika kikiteleza mbali sana na ujifunzaji uliopimwa. Alama za kazi hupima kazi hiyo. Hakuna kinachokuambia mwanafunzi anaweza kufanya nini baada ya wiki tatu zana ikiwa imefungwa, na [[evaluating-ai-interventions-methods|vipimo]] inaweka wazi miundo ya ulinganisho inayokufikisha karibu zaidi.
+
+Mtazamo wa msaada pia hutegemea ni nani anayehukumu. Katika utafiti wa Handa na wenzake (2026) wa watumiaji wa Claude, 74% ya akaunti za wanafunzi zilisema AI ilisaidia matumizi yao wenyewe, lakini 14% pekee ya akaunti za walimu zilisema ilisaidia wanafunzi; wazazi kwa 62% na wanafunzi wanaozungumzia wanafunzi wenza kwa 34% walikuwa katikati ([[handa-half-million-people-want-ai-2026|Handa na wenzake (2026)]]). Kipimo cha kuridhika au ujifunzaji unaodhaniwa kwa hiyo hurekodi mtazamo kama vile kinavyorekodi matokeo ya ujifunzaji, na hakuna mtazamo wowote katika utafiti huo uliokuwa jaribio lisilosaidiwa.
 
 ## Wanachokosea waalimu kuhusu hili
 

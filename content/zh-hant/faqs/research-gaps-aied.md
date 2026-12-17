@@ -1,9 +1,9 @@
 ---
 title: "教育中 AI 的研究文獻有哪些值得注意的缺口？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/research-gaps-aied"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ AI 素養介入研究已足夠多，可以統合。[[liu-ai-literacy-interventio
 
 來自單一課程、機構、語言或[[learners|學習者族群]]的發現，很少能為其他地方的決定提供依據，這個問題在[[limitations-in-aied-research|AIEd 研究的限制]]統合中被視為反覆出現。效果如何隨發展階段、學科、先備知識、障礙、語言與資源條件而變化，大致仍未被測量。
 
+涵蓋缺口有一部分是年齡與角色，而不只是研究哪個次群體。Compass Collaborative 的 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地圖涵蓋 1,965 篇開放取用論文（2022 年至 2026 年 12 月），發現 80% 包含 18 至 25 歲的人，只有 8.5% 包含 12 歲以下的兒童。只有約 2% 研究其他職業中的在職學習，使職場學習接近地圖的邊緣。
+
 公平研究也必須把取用、技能與成果分開。[[digital-divide|數位落差]]統合清楚指出，裝置與工具取用並不確立同等的受益能力。[[school-ai-education-readiness-gaps-agency-2026|學校 AI 教育能縮小準備度落差嗎？]]追蹤 752 名香港國中學生：心理準備度落差縮小了，而客觀 AI 素養測驗的差異持續存在。每個群體都進步，不平等並未縮小。先備學習輪廓並非隨機分派，所以其因果角色仍未知。
 
-特定地方的涵蓋很薄。[[differential-effects-across-learner-groups|學習者群體間的差異效果]]按族群清點文獻：第二語言與[[multilingual-learning|多語學習者]]以及[[inclusive-learning|身心障礙學生]]是最深的支線，性別與[[neurodiversity|神經多樣性]]居次，第一代學生有兩項研究——一項使用差異、一項效果估計——國際學生有一項，資優與高成就學生實際上未被研究，而難民、移民與流離失所學習者則完全沒有出現。這種形狀的證據基礎無法靠聚合回答公平問題。
+特定地方的涵蓋很薄。[[differential-effects-across-learner-groups|學習者群體間的差異效果]]按族群清點文獻：第二語言與[[multilingual-learning|多語學習者]]以及[[special-education|身心障礙學生]]是最深的支線，性別與[[neurodiversity|神經多樣性]]居次，第一代學生有兩項研究——一項使用差異、一項效果估計——國際學生有一項，資優與高成就學生實際上未被研究，而難民、移民與流離失所學習者則完全沒有出現。這種形狀的證據基礎無法靠聚合回答公平問題。
 
 能力在單一國家體系內也有差異。[[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等人（2026）]]對 45 所奈及利亞大學評分 AI 整合，發現整體採用程度中等（M = 4.79，在 10 分量表上範圍 1.83-7.83），控制年齡與地理後，機構類型無法預測整合（年齡 β = 0.43；西南部位置 β = 0.31）。內部能力彼此相關 r = 0.79-0.80，國際合作與產業夥伴關係相關 r = 0.74，所以連結緊密的機構會累積複合優勢。哪種能力建構設計能改變較新、連結較少機構的成果，尚未被檢驗。
 

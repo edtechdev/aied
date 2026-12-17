@@ -1,8 +1,8 @@
 ---
 title: "13歳未満の子供とのAIに保護者と教師はどう向き合うべきでしょうか？"
 created: "2026-10-10T22:55:14-04:00"
-updated: "2026-11-15T15:43:36-05:00"
-source_updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-16T21:11:41-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## 次に行くべき場所
 
-[[how-ai-impacts-students|AIは学生にどのような影響を与えているでしょうか？]]はツールが学習に何をするかを扱い、[[incorporating-ai-literacy|コースにAIリテラシーをどう組み込むべきでしょうか？]]と[[ai-literacy|aIリテラシー]]は何を教えるかを扱っています。[[parents-and-families|親と家庭]]と[[early-childhood-elementary-ai-education|幼児教育]]がこのページの研究基盤を担い、[[equity-ethics-pedagogical-safety-research|教育におけるAI研究に、公平性・アクセシビリティ・プライバシー・倫理・教育的安全をどのように組み込むべきか]]でプライバシーと安全の議論が続きます。より年長の学生の評価面が問いなら、[[should-we-use-ai-detectors|AI検出ツールを使うべきですか?]]と[[reduce-ai-cheating|コースでのAIカンニングを減らすにはどうすればよいですか?]]が先へ進めます。
+[[how-ai-impacts-students|AIは学生にどのような影響を与えているでしょうか？]]はツールが学習に何をするかを扱い、[[incorporating-ai-literacy|コースにAIリテラシーをどう組み込むべきでしょうか？]]と[[ai-literacy|aIリテラシー]]は何を教えるかを扱っています。年齢別の発達の内訳については、Compass Collaborativeの[AI Guidance by Age](https://compass.gse.harvard.edu/explore/)が各帯で何が発達しているかを示し、同団体の[Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/)のマップが、その年齢層がどれほどわずかしか研究されていないかを示しています。[[parents-and-families|親と家庭]]と[[early-childhood-elementary-ai-education|幼児教育]]がこのページの研究基盤を担い、[[equity-ethics-pedagogical-safety-research|教育におけるAI研究に、公平性・アクセシビリティ・プライバシー・倫理・教育的安全をどのように組み込むべきか]]でプライバシーと安全の議論が続きます。より年長の学生の評価面が問いなら、[[should-we-use-ai-detectors|AI検出ツールを使うべきですか?]]と[[reduce-ai-cheating|コースでのAIカンニングを減らすにはどうすればよいですか?]]が先へ進めます。

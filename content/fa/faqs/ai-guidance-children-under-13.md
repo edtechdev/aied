@@ -1,7 +1,7 @@
 ---
 title: "والدین و معلمان چگونه باید با هوش مصنوعی و کودکان زیر 13 سال برخورد کنند؟"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 
@@ -172,4 +176,4 @@ translation_note: "این ترجمه به‌صورت ماشینی از صفحه�
 
 ## قدم بعدی
 
-[[how-ai-impacts-students]] پوشش می‌دهد که ابزارها با یادگیری چه می‌کنند، و [[incorporating-ai-literacy]] همراه با [[ai-literacy|سواد هوش مصنوعی]] پوشش می‌دهند چه چیزی را آموزش دهیم. [[parents-and-families|والدین و خانواده‌ها]] و [[early-childhood-elementary-ai-education|آموزش اوایل کودکی]] پایهٔ پژوهشی را در خود دارند، و [[equity-ethics-pedagogical-safety-research]] جایی است که استدلال حریم خصوصی و ایمنی ادامه می‌یابد. اگر پرسش شما سویهٔ سنجش برای دانش‌آموزان بزرگ‌تر است، [[should-we-use-ai-detectors]] و [[reduce-ai-cheating]] آن را پیش‌تر می‌برند.
+[[how-ai-impacts-students]] پوشش می‌دهد که ابزارها با یادگیری چه می‌کنند، و [[incorporating-ai-literacy]] همراه با [[ai-literacy|سواد هوش مصنوعی]] پوشش می‌دهند چه چیزی را آموزش دهیم. برای تفکیک تحولی بر حسب سن، [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) از Compass Collaborative نشان می‌دهد در هر رده چه چیزی در حال تحول است، و نقشهٔ [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) آن نشان می‌دهد چه مقدار کم از آن دامنهٔ سنی مطالعه شده است. [[parents-and-families|والدین و خانواده‌ها]] و [[early-childhood-elementary-ai-education|آموزش اوایل کودکی]] پایهٔ پژوهشی را در خود دارند، و [[equity-ethics-pedagogical-safety-research]] جایی است که استدلال حریم خصوصی و ایمنی ادامه می‌یابد. اگر پرسش شما سویهٔ سنجش برای دانش‌آموزان بزرگ‌تر است، [[should-we-use-ai-detectors]] و [[reduce-ai-cheating]] آن را پیش‌تر می‌برند.

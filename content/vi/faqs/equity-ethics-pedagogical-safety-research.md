@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T16:56:07-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Hai hàm ý thiết kế đi theo. Hãy nhắm vào các cơ sở mới hơn và
 
 ## Đưa người học khuyết tật vào phòng thiết kế
 
-Hãy đưa [[inclusive-learning|người học khuyết tật]] vào việc thiết kế và đánh giá, kiểm thử giao diện thật đối chiếu với các yêu cầu về khả năng tiếp cận, và cung cấp những đường đi tương đương để tham gia và để thể hiện việc học. Tuân thủ kỹ thuật và [[inclusive-learning|dạy học bao trùm]] là hai phép kiểm tra riêng, và [[accessibility|Khả năng tiếp cận]] bao quát cả hai.
+Hãy đưa [[special-education|người học khuyết tật]] vào việc thiết kế và đánh giá, kiểm thử giao diện thật đối chiếu với các yêu cầu về khả năng tiếp cận, và cung cấp những đường đi tương đương để tham gia và để thể hiện việc học. Tuân thủ kỹ thuật và [[inclusive-learning|dạy học bao trùm]] là hai phép kiểm tra riêng, và [[accessibility|Khả năng tiếp cận]] bao quát cả hai.
 
 Một [[ko-hughes-vsd-student-centered-its-2026|nghiên cứu thiết kế nhạy cảm với giá trị]] với sinh viên cao đẳng cộng đồng, giảng viên và nhà phát triển cho thấy công việc đó trên thực tế. Nó tạo ra 16 tính năng gắn với giá trị trên ba nhóm: [[explainable-ai|khả năng giải thích]] (E1-E5), quyền kiểm soát [[human-in-the-loop-ai|con người trong vòng lặp]] (H1-H9), và [[privacy|quyền riêng tư]] (P1-P4), và làm nổi lên những căng thẳng chứ không phải những câu trả lời gọn gàng: minh bạch đối lại khả năng diễn giải, quyền riêng tư đối lại hiểu biết về dạy học, [[agency|quyền hành]] của người học đối lại [[scaffolding|giàn giáo]] do hệ thống dẫn dắt. Hãy dự liệu sẽ phải phân xử những căng thẳng đó, và ghi lại bạn đã đi theo hướng nào.
 

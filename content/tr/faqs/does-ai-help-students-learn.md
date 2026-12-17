@@ -1,7 +1,7 @@
 ---
 title: "YZ Kullanmak Gerçekten Öğrencilerimin Öğrenmesine Yardımcı Oluyor mu?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-12T17:41:55-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -14,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,8 @@ Kanıt aynı anda iki iddiayı destekliyor ve her ikisini birden tutmak gereken 
 
 Daha yararlı çalışmalar, tasarımı tek bir deneyin içinde değiştirenlerdir. 1.176 birinci sınıf lisans öğrencisiyle yapılan [[genai-feedback-design-multisite-experiment|çok merkezli randomize bir çalışma]], [[peer-assessment|akran geri bildirimi]], doğrudan YZ geri bildirimi, [[self-assessment|öz değerlendirmeyi]] izleyen YZ geri bildirimi ve öz değerlendirme, akran geri bildirimi ve YZ eleştirisinden oluşan hibrit bir sırayı karşılaştırdı. Yansıtıcı ve hibrit koşullar, doğrudan YZ geri bildiriminden daha güçlü [[transfer-of-learning|gecikmeli ve YZ'siz aktarım]] üretti: öğrenciler yalnızca gözden geçirdikleri denemede değil, yeni bir bilimsel argümantasyon görevinde de daha iyiydi. Bu koşullar ayrıca daha fazla değerlendirme emeği ve muhtemelen daha fazla zaman istedi, dolayısıyla çalışma içindeki tek bir bileşeni değil, bütün geri bildirim tasarımını destekliyor.
 
+**Bir okul bölgesinin satın alımı, öğrenci girişinden farklı bir nesnedir ve ulusal kanıt ikisini ayırır.** [[campos-teacher-facing-genai-district-achievement-2026|Campos ve ark. (2026)]] öğretmenlere yönelik üretken YZ platformları satın alan 353 okul bölgesini izledi ve iki yıl sonra başarının 0,066 standart sapma daha yüksek olduğunu, ortaokullarda bunun 0,136'ya çıktığını buldu. Bildirilen kanal, serbest kalan zamandan çok materyallerin farklılaştırılmasıydı ve medyan lisans maliyeti öğrenci başına \$3.8 idi. Yukarıdaki öğrenciye yönelik sonuçlarla birlikte okunduğunda ayrım, aracın kime etki ettiğiyle ilgilidir: öğretmenlerin hazırladıklarını değiştiren satın alımlar, öğrencilerin kısıtsız bir özel ders aracına erişimi ölçülen başarıyı düşürürken bile ölçülen başarıyı yükseltebilir.
+
 ## Kazanımın araç elinizden alındığında sürüp sürmediğini kontrol edin
 
 Bu, elinizdeki en bilgilendirici kontroldür ve bir pilot çalışmadan kolayca dışarıda bırakılır.
@@ -78,7 +84,7 @@ Rehbersiz kullanım, nüfus ölçeğinde başarıyı değiştirmeden bırakabili
 
 Sonra öğrencilerin yardımı hiç kullanıp kullanmadığı sorusu var. 18 ortaokulu kapsayan iki yıllık randomize bir okul deneyi olan [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], mütevazı [[math-education|matematik]] başarı kazanımları buldu ve öğrenciler nadiren anlamlı özel ders konuşmalarına girdi. Yazarlar, kazanımların YZ olmadan yapılandırılmış alıştırma için bildirilen kazanımlara benzediğini not etti ve tasarım bireyselleştirilmiş alıştırmayı [[intelligent-tutoring|YZ özel dersi]] ile birleştirdiği için YZ bileşeninin katkısını yalıtmadı. Kapasiteli bir özel ders aracının mevcut olması, öğrencilerin onu verimli biçimde kullanmasından farklı bir olgudur.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]], NUMI kullanan 6.000'i aşkın [[k-12|ortaokul]] öğrencisinden daha keskin bir ders ekliyor. YZ desteği hatalardan sonra toparlanmayı iyileştirdi ve sorular boyunca ilerlemeyi yavaşlattı. Üst üste üç doğru kuralı platformun tanımladığı başarıyı artırdı ama tek başına bir hafta sonra öğrenmeyi iyileştirmedi. En güçlü gecikmeli öğrenme sinyali, YZ ustalık iş akışına gömüldüğünde ortaya çıktı ve bu kazanımlar sınırda istatistiksel olarak anlamlıydı ve belirli alıştırılmış materyalde yoğunlaştı. Bu, yapılandırılmış bir yaklaşım için ima edici kanıttır, kanıtlanmış bir tarif değil.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]], NUMI kullanan 6.000'i aşkın [[secondary-education|ortaokul]] öğrencisinden daha keskin bir ders ekliyor. YZ desteği hatalardan sonra toparlanmayı iyileştirdi ve sorular boyunca ilerlemeyi yavaşlattı. Üst üste üç doğru kuralı platformun tanımladığı başarıyı artırdı ama tek başına bir hafta sonra öğrenmeyi iyileştirmedi. En güçlü gecikmeli öğrenme sinyali, YZ ustalık iş akışına gömüldüğünde ortaya çıktı ve bu kazanımlar sınırda istatistiksel olarak anlamlıydı ve belirli alıştırılmış materyalde yoğunlaştı. Bu, yapılandırılmış bir yaklaşım için ima edici kanıttır, kanıtlanmış bir tarif değil.
 
 ## Etkinliği, öğrenci önemli olan düşünmeyi yapacak biçimde kurun
 
@@ -125,6 +131,8 @@ Bir sınıf değerlendirmesi için sonuçları ders ortalaması olarak raporlama
 Platform ölçütleri, bir satın alma kararına taşıması en kolay ve fazla okumaya en açık kanıttır. [[zhang-platform-scores-miss-ai-teaching-agents-2026|Sekiz YZ öğretim ajanının değerlendirmesinde]], [[medical-education|tıp eğitimi]] alanında, platformun kendi puanına göre sıralamalar uzman doğrulamalı bir öğretim kalitesi ölçütünden ayrıştı. Platformda üçüncü sıradaki ajan, ölçüt kalitesinde sonuncuydu; çünkü platform puanı ajanın öğretim davranışını değil, etkileşim sırasındaki öğrenci performansını izliyordu. Yerleşik bir ölçüt, doğrulanmayı bekleyen bir hipotezdir.
 
 Aynı şüphecilik kendi ürettiğiniz kanıt için de geçerlidir. Bir memnuniyet anketi memnuniyeti ölçer ve algılanan öğrenme ise, ölçülen öğrenmeden çok uzaklaşan bir [[self-report-measures|öz bildirim]] ölçüsüdür. Ödev notları ödevi ölçer. İkisi de bir öğrencinin üç hafta sonra araç kapalıyken ne yapabildiğini söylemez ve [[evaluating-ai-interventions-methods|bir eğitmen YZ i̇le i̇lgili müdahaleleri değerlendirmek i̇çin hangi ölçütleri]] sizi buna yaklaştıran karşılaştırma tasarımlarını ortaya koyar.
+
+Yardım algıları da kimin yargıladığına bağlıdır. Handa ve ark. (2026) Claude kullanıcıları anketinde öğrenci hesaplarının %74'ü YZ'nin kendi kullanımlarına yardım ettiğini söylerken öğretmen hesaplarının yalnızca %14'ü öğrencilere yardım ettiğini söyledi; ebeveynler %62 ve sınıf arkadaşlarını tartışan öğrenciler %34 ile arada kaldı ([[handa-half-million-people-want-ai-2026|Handa ve ark. (2026)]]). Dolayısıyla bir memnuniyet ya da algılanan öğrenme ölçüsü, bir öğrenme çıktısı olduğu kadar bir bakış açısını da kaydeder ve o anketteki hiçbir bakış açısı desteksiz bir sınav değildi.
 
 ## Eğitmenler bu konuda neyi yanlış yapıyor
 

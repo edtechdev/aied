@@ -10,7 +10,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-12-13T02:08:06-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 ---
 
@@ -64,7 +68,7 @@ Kuhitaji kumbukumbu za mchakato ni suluhisho la bei nafuu. Historia ya mazungumz
 
 ## Weka alama kwenye ukosoaji
 
-Wanafunzi wanaweza kuweka maelezo kwenye jibu la AI kuhusu makosa ya ukweli, madai yasiyotegemezwa, upendeleo, mitazamo inayokosekana, kujiamini kupita kiasi au hoja dhaifu za kitawaaluma. Wanaweza kulinganisha na usomaji, ushahidi wa kivitendo, viwango vya kitaaluma au [[assessment|vigezo]] vya kozi.
+Wanafunzi wanaweza kuweka maelezo kwenye jibu la AI kuhusu makosa ya ukweli, madai yasiyotegemezwa, upendeleo, mitazamo inayokosekana, kujiamini kupita kiasi au hoja dhaifu za kitawaaluma. Wanaweza kulinganisha na usomaji, ushahidi wa kivitendo, viwango vya kitaaluma au [[rubrics|vigezo]] vya kozi.
 
 Muundo unaostahili kujengewa kazi ni matokeo yanayowezekana lakini hayakamiliki pamoja na mwanafunzi katika kiti cha mkosoaji au mhariri. Kupata makosa ni mojawapo ya njia za kuaminika zaidi za kusawazisha na [[critical-thinking|fikra za ngazi ya juu]].
 

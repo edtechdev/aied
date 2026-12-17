@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T11:57:26-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Z toho plynou dva důsledky pro design. Zaměřte se na novější instituce a n
 
 ## Přiveďte žáky s postižením do designové místnosti
 
-Zapojte [[inclusive-learning|žáky s postižením]] do designu a hodnocení, testujte skutečná rozhraní proti požadavkům na přístupnost a zajistěte rovnocenné cesty k účasti a k prokázání učení. Technický soulad a [[inclusive-learning|inkluzivní výuka]] jsou dva oddělené testy a [[accessibility|přístupnost]] pokrývá oba.
+Zapojte [[special-education|žáky s postižením]] do designu a hodnocení, testujte skutečná rozhraní proti požadavkům na přístupnost a zajistěte rovnocenné cesty k účasti a k prokázání učení. Technický soulad a [[inclusive-learning|inkluzivní výuka]] jsou dva oddělené testy a [[accessibility|přístupnost]] pokrývá oba.
 
 [[ko-hughes-vsd-student-centered-its-2026|Studie designu citlivého na hodnoty]] se studenty, vyučujícími a vývojáři z komunitní vysoké školy ukazuje tu práci v praxi. Vytvořila 16 funkcí sladěných s hodnotami napříč [[explainable-ai|vysvětlitelností]] (E1-E5), kontrolou v [[human-in-the-loop-ai|režimu člověk ve smyčce]] (H1-H9) a [[privacy|soukromím]] (P1-P4) a odhalila spíš napětí než úhledné odpovědi: transparentnost proti interpretovatelnosti, soukromí proti vhledu do výuky, [[agency|agenturnost žáka]] proti systémem vedenému [[scaffolding|scaffolding]]. Očekávejte, že o nich budete muset rozhodovat, a zaznamenejte, kterou cestou jste šli.
 

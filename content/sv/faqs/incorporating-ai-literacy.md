@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Att kräva processartefakter är den billiga lösningen. Dialoghistoriken, en re
 
 ## Sätt poäng på kritiken
 
-Studenter kan annotera ett AI-svar för sakfel, påståenden utan stöd, partiskhet, saknade perspektiv, olämplig säkerhet eller svagt disciplinärt resonemang. De kan hålla det mot litteraturen, den empiriska evidensen, yrkesstandarder eller kursens [[assessment|bedömningsmatris]].
+Studenter kan annotera ett AI-svar för sakfel, påståenden utan stöd, partiskhet, saknade perspektiv, olämplig säkerhet eller svagt disciplinärt resonemang. De kan hålla det mot litteraturen, den empiriska evidensen, yrkesstandarder eller kursens [[rubrics|bedömningsmatris]].
 
 Mönstret som är värt att bygga en uppgift kring är trovärdiga men ofullkomliga utdata plus en student i kritikerns eller redaktörens stol. Att hitta felen är en av de mer pålitliga vägarna till kalibrering och [[critical-thinking|högre ordningens tänkande]].
 
@@ -88,7 +92,7 @@ Biologi integrerar aktiviteterna i det disciplinära lärandet i stället för a
 
 En varning kommer med en siffra. En omdesignad introduktionskurs i partikelfysik tillät generativ AI som uttalad partner i forskningsliknande problem, och en oassisterad skriftlig tentamen gav ett medelvärde på 20,6 av 80, där endast två studenter nådde 40 ([[ai-particle-physics-education-redesign-2026|AI i partikelfysikutbildning]]). Assisterad prestation och självständigt återhämtningsbar kunskap är olika bedrifter. Författarna argumenterar för att tidigt undervisa i AI-kompetens, inklusive verifiering och att behandla AI som en lärare snarare än en kopiator, vid sidan av dedikerad oassisterad övning. [[physics-education|Fysikutbildning]] har det fylligare fallet.
 
-Det finns också en version där studenterna gör något för en verklig publik. Burriss m.fl. lät 22 elever i elfte klass skriva videoreklamsnuttar om de AI-[[ethics|etiska]] frågor de levde med: skolövervakning, elektroniska ”hallpass” och algoritmisk anklagelse om [[academic-integrity|plagiering]]. Enheten byggde på kritisk posthumanistisk litteracitet och [[multimodal|multimodal komposition]]. Eleverna skildrade skada som uppstående ur trassligt människa-maskin-ansvar snarare än ur ett skurkaktigt verktyg, vände fuskberättelsen mot vuxnas överberoende av felaktig AI och avslutade med [[agency|handlingskraft]] (”lösningen är inom räckhåll”). Författarna placerar [[storytelling-in-education|berättande]] och samarbetsinriktad produktion i centrum för [[critical-pedagogy|kritisk AI-kompetenspedagogik]], och argumenterar för att komponera *om* AI för en verklig publik utvecklar kritisk kompetens som kompetensskalor inte kan se ([[burriss-multimodal-composition-critical-ai-literacy-2026|”Young Scholar[s] on the Beat”]]). Det påståendet är ett argument från en enhet med 22 elever, så läs det som en designidé snarare än som en effektstorlek.
+Det finns också en version där studenterna gör något för en verklig publik. Burriss m.fl. lät 22 elever i elfte klass skriva videoreklamsnuttar om de AI-[[ethics|etiska]] frågor de levde med: skolövervakning, elektroniska ”hallpass” och algoritmisk anklagelse om [[academic-integrity|plagiering]]. Enheten byggde på kritisk posthumanistisk litteracitet och [[multimodal|multimodal komposition]]. Eleverna skildrade skada som uppstående ur trassligt människa-maskin-ansvar snarare än ur ett skurkaktigt verktyg, vände fuskberättelsen mot vuxnas överberoende av felaktig AI och avslutade med [[agency|handlingskraft]] (”lösningen är inom räckhåll”). Författarna placerar [[storytelling-in-education|berättande]] och samarbetsinriktad produktion i centrum för [[critical-ai-literacy|kritisk AI-kompetenspedagogik]], och argumenterar för att komponera *om* AI för en verklig publik utvecklar kritisk kompetens som kompetensskalor inte kan se ([[burriss-multimodal-composition-critical-ai-literacy-2026|”Young Scholar[s] on the Beat”]]). Det påståendet är ett argument från en enhet med 22 elever, så läs det som en designidé snarare än som en effektstorlek.
 
 ## Håll det socialt där det är billigt
 

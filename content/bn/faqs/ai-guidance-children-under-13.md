@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:03:17-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## এরপর কোথায় যাবেন
 
-[[how-ai-impacts-students|এআই শিক্ষার্থীদের কীভাবে প্রভাবিত করে]] কভার করে সরঞ্জামগুলো শিখনের সঙ্গে কী করে, আর [[incorporating-ai-literacy|এআই সাক্ষরতা অন্তর্ভুক্ত করা]] সহ [[ai-literacy|এআই সাক্ষরতা]] কভার করে কী শেখাতে হবে। [[parents-and-families|অভিভাবক ও পরিবার]] এবং [[early-childhood-elementary-ai-education|প্রাক-প্রাথমিক ও প্রাথমিক শিক্ষায় এআই]] এই পাতার গবেষণাভিত্তি ধরে রাখে, আর [[equity-ethics-pedagogical-safety-research|ন্যায্যতা, নৈতিকতা ও নিরাপত্তার গবেষণা]] সেখানেই গোপনীয়তা ও নিরাপত্তার যুক্তি চলতে থাকে। আপনার প্রশ্ন যদি বড় শিক্ষার্থীদের মূল্যায়নের দিক হয়, [[should-we-use-ai-detectors|এআই ডিটেক্টর ব্যবহার করা উচিত কি না]] ও [[reduce-ai-cheating|এআই দিয়ে প্রতারণা কমানো]] তা আরও এগিয়ে নেয়।
+[[how-ai-impacts-students|এআই শিক্ষার্থীদের কীভাবে প্রভাবিত করে]] কভার করে সরঞ্জামগুলো শিখনের সঙ্গে কী করে, আর [[incorporating-ai-literacy|এআই সাক্ষরতা অন্তর্ভুক্ত করা]] সহ [[ai-literacy|এআই সাক্ষরতা]] কভার করে কী শেখাতে হবে। বয়স অনুযায়ী একটি বিকাশগত বিভাজনের জন্য, [Compass Collaborative-এর AI Guidance by Age](https://compass.gse.harvard.edu/explore/) দেখায় প্রতিটি বয়সবন্ধে কী বিকাশ হচ্ছে, আর এর [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) মানচিত্র দেখায় সেই বয়সপরিসরের কতটা সামান্য অধ্যয়ন করা হয়েছে। [[parents-and-families|অভিভাবক ও পরিবার]] এবং [[early-childhood-elementary-ai-education|প্রাক-প্রাথমিক ও প্রাথমিক শিক্ষায় এআই]] এই পাতার গবেষণাভিত্তি ধরে রাখে, আর [[equity-ethics-pedagogical-safety-research|ন্যায্যতা, নৈতিকতা ও নিরাপত্তার গবেষণা]] সেখানেই গোপনীয়তা ও নিরাপত্তার যুক্তি চলতে থাকে। আপনার প্রশ্ন যদি বড় শিক্ষার্থীদের মূল্যায়নের দিক হয়, [[should-we-use-ai-detectors|এআই ডিটেক্টর ব্যবহার করা উচিত কি না]] ও [[reduce-ai-cheating|এআই দিয়ে প্রতারণা কমানো]] তা আরও এগিয়ে নেয়।

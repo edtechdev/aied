@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:00:21-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## آگے کہاں جائیں
 
-[[how-ai-impacts-students|AI طلبہ پر کیسے اثر ڈالتی ہے]] یہ محیط ہے کہ اوزار سیکھنے کے ساتھ کیا کرتے ہیں، اور [[incorporating-ai-literacy|AI لیٹریسی کو شامل کرنا]] بمع [[ai-literacy|AI لیٹریسی]] یہ کہ کیا پڑھانا ہے۔ [[parents-and-families|والدین اور خاندان]] اور [[early-childhood-elementary-ai-education|ابتدائی بچپن کی تعلیم]] تحقیقی بنیاد رکھتے ہیں، اور [[equity-ethics-pedagogical-safety-research|مساوات، اخلاقیات، رازداری اور حفاظت کی تحقیق]] وہ جگہ ہے جہاں رازداری اور حفاظت کی دلیل آگے چلتی ہے۔ اگر آپ کا سوال بڑے طلبہ کے جائزے کا پہلو ہو، تو [[should-we-use-ai-detectors|کیا ہمیں AI ڈیٹیکٹر استعمال کرنے چاہئیں]] اور [[reduce-ai-cheating|AI سے بےایمانی کم کرنا]] اسے آگے لے جاتے ہیں۔
+[[how-ai-impacts-students|AI طلبہ پر کیسے اثر ڈالتی ہے]] یہ محیط ہے کہ اوزار سیکھنے کے ساتھ کیا کرتے ہیں، اور [[incorporating-ai-literacy|AI لیٹریسی کو شامل کرنا]] بمع [[ai-literacy|AI لیٹریسی]] یہ کہ کیا پڑھانا ہے۔ عمر کے حساب سے نشوونما کی تفصیل کے لیے Compass Collaborative کی [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) دکھاتی ہے کہ ہر حصے میں کیا نشوونما پا رہا ہے، اور اس کا [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) نقشہ دکھاتا ہے کہ اس عمر کے دائرے میں کتنی کم تحقیق ہوئی ہے۔ [[parents-and-families|والدین اور خاندان]] اور [[early-childhood-elementary-ai-education|ابتدائی بچپن کی تعلیم]] تحقیقی بنیاد رکھتے ہیں، اور [[equity-ethics-pedagogical-safety-research|مساوات، اخلاقیات، رازداری اور حفاظت کی تحقیق]] وہ جگہ ہے جہاں رازداری اور حفاظت کی دلیل آگے چلتی ہے۔ اگر آپ کا سوال بڑے طلبہ کے جائزے کا پہلو ہو، تو [[should-we-use-ai-detectors|کیا ہمیں AI ڈیٹیکٹر استعمال کرنے چاہئیں]] اور [[reduce-ai-cheating|AI سے بےایمانی کم کرنا]] اسے آگے لے جاتے ہیں۔

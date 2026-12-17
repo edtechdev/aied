@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:23:57-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Apoi aplică o reducere propriei cifre de titlu. [[bartos-ai-learning-meta-meta-
 ## Spune cât de departe ajunge afirmația
 
 Corectitudinea și aria de aplicare eșuează în același fel: un efect mare care înseamnă mai puțin decât pare. Unsprezece dintre cele 14 meta-analize auditate nu au stabilit nicio graniță de populație, așa că „studenții” acopereau de la copii la rezidenți în medicină. Un singur curs, o singură instituție, o singură disciplină sau o singură țară nu justifică o afirmație generală, iar rezultatele pentru un instrument se transferă rar la altul.
+
+Aria de aplicare are și un decalaj de vârstă. Harta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de la Compass Collaborative, cuprinzând 1.965 de lucrări cu acces liber (2022 până în decembrie 2026), arată că 80% includ tineri de 18-25 de ani și doar 8,5% includ copii sub 12 ani. O afirmație despre „învățăcei” se sprijină, așadar, de obicei pe eșantioane de vârstă universitară.
 
 Trei explicații acoperă majoritatea efectelor mari, și fiecare poate fi raportată. Noutatea este una. Timpul suplimentar de lucru la sarcină este alta. A treia este o condiție de comparație care a primit predare obișnuită, nu un control activ. Raportează ce a făcut efectiv controlul, cât timp a petrecut fiecare braț și cât de nou era instrumentul. Enunță și granița de populație, pentru că efectele diferă între grupurile de învățăcei, iar o graniță nedeclarată este ce permite unei singure cifre cumulate să stea în locul tuturor; [[differential-effects-across-learner-groups|Efecte diferențiate între grupurile de învățăcei]] expune variația.
 

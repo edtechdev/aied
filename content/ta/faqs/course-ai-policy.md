@@ -3,7 +3,7 @@ title: "பாடநெறி AI கொள்கையை எழுதி அத
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

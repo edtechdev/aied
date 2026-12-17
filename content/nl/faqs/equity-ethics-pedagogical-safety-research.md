@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T14:57:55-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Daaruit volgen twee ontwerpimplicaties. Richt u op nieuwere instellingen en onde
 
 ## Zet lerenden met een beperking in de ontwerpkamer
 
-Betrek [[inclusive-learning|lerenden met een beperking]] bij ontwerp en evaluatie, test werkelijke interfaces tegen toegankelijkheidseisen, en bied gelijkwaardige routes om deel te nemen en om te laten zien wat men heeft geleerd. Technische naleving en [[inclusive-learning|inclusief onderwijs]] zijn aparte toetsen, en [[accessibility|Toegankelijkheid]] dekt beide.
+Betrek [[special-education|lerenden met een beperking]] bij ontwerp en evaluatie, test werkelijke interfaces tegen toegankelijkheidseisen, en bied gelijkwaardige routes om deel te nemen en om te laten zien wat men heeft geleerd. Technische naleving en [[inclusive-learning|inclusief onderwijs]] zijn aparte toetsen, en [[accessibility|Toegankelijkheid]] dekt beide.
 
 Een [[ko-hughes-vsd-student-centered-its-2026|waardengevoelig ontwerponderzoek]] met studenten van een community college, docenten en ontwikkelaars laat het werk in de praktijk zien. Het leverde 16 waardeafgestemde functies op over [[explainable-ai|uitlegbaarheid]] (E1-E5), [[human-in-the-loop-ai|mens-in-de-lus]]-controle (H1-H9) en [[privacy]] (P1-P4), en bracht spanningen aan het licht in plaats van nette antwoorden: transparantie tegen interpreteerbaarheid, privacy tegen onderwijskundig inzicht, [[agency|handelingsvermogen]] van de lerende tegen systeemgestuurde [[scaffolding]]. Verwacht dat u die moet beslechten, en leg vast welke kant u op ging.
 

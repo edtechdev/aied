@@ -1,7 +1,7 @@
 ---
 title: "Wie gestalte ich Assessment neu, damit eine Note weiterhin etwas Vertretbares darüber sagt, was die Person weiß oder kann?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -97,7 +101,7 @@ Der Zweck zählt so viel wie die Mechanik. [[ai-agents-joyful-assessment-third-s
 
 **„Akkreditierung und Studiengangsgenehmigung bewegen sich nicht so schnell."** Die Studie oben nennt lange Vorlaufzeiten und Akkreditierungszwänge bei großen Kohorten als zentrale Reibung. Ein einzelner Kurs kann ändern, was innerhalb einer bestehenden Prüfung geschieht, ohne deren Namen, Gewicht oder Lernziele zu ändern, und das reicht meist zum Anfangen.
 
-**„Das benachteiligt ängstliche Studierende und [[inclusive-learning|Studierende mit Behinderungen]]."** Das kann es. Mündliche Live-Komponenten brauchen vorab geplante Nachteilsausgleiche, eine Formatwahl, wo das Konstrukt es zulässt, und Aufmerksamkeit für sprachliche Unterschiede und Beurteilungsbias. Prüfen Sie die Fähigkeit, nicht die Aufführungsbedingungen.
+**„Das benachteiligt ängstliche Studierende und [[special-education|Studierende mit Behinderungen]]."** Das kann es. Mündliche Live-Komponenten brauchen vorab geplante Nachteilsausgleiche, eine Formatwahl, wo das Konstrukt es zulässt, und Aufmerksamkeit für sprachliche Unterschiede und Beurteilungsbias. Prüfen Sie die Fähigkeit, nicht die Aufführungsbedingungen.
 
 **„Wir sollten einfach einen Detektor kaufen."** Das Trennschärfe-Ergebnis spricht dagegen, ihn zum Rückgrat des Designs zu machen: Wenn falsch positive Befunde schneller steigen als richtig positive, macht stärkere Überwachung das Verbergen relativ attraktiver. Erkennung kann in einer Antwort einen Platz haben, die auch die Aufgabe neu gestaltet, und [[should-we-use-ai-detectors|Sollten wir KI-Detektoren nutzen?]] behandelt dieses Argument.
 

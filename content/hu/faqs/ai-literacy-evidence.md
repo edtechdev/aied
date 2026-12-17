@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:21:23-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Ezt úgy olvassa, mint egy korlátot arra, mit ígérhet egy kurzus. Az írástu
 Şan és Orhan Karsak pszicholingvisztikai szóasszociációs tesztet használt 436 török alapképzési hallgatóval (1 376 kódolt válasz, értékelők közötti κ = 0,87), hogy feltérképezze, hogyan reprezentálják a hallgatók az MI-t. Az asszociációk az instrumentális hasznosság köré csoportosultak, a kényelem (f = 145) és a sebesség (f = 110) dominanciájával. Az algoritmikus átláthatóság, az adatvédelem és a [[governance|irányítás]] fogalmai ritkák voltak, és szerkezetileg elszigeteltek ettől a hasznossági klasztertől (Kendall τ = -0,819). Érvük ebből következik: egy etikai modul, amelyet olyan kognitív szerkezetbe szállítanak, amelyben nincs fogadó séma, valószínűleg megbukik. A tanterveknek kifejezett hidakra van szükségük a mindennapi eszköztudástól az etikai és irányítási keretrendszerek felé, a mikrotanúsítványoknak pedig úgy kell sorrendezniük a tartalmat, hogy betömjék ezt a rést, ne ismételjék azt, amit a hallgatók már tudnak ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Egy [[situated-learning|szituált]] beszámoló Dai és Chan hét fókuszcsoportjából származik 28 posztgraduális kutatóval, akik egyenetlenül használták az MI-t a kutatási munkafolyamat során. A használat erősebb volt az alacsony tétű procedurális munkában, például a formázásban, a fordításban és a magyarázatban, és észrevehetően óvatosabb ott, ahol a tudományos hozzájárulás forgott kockán. A résztvevők maguk húzták meg a határokat az érvelésük segítése és helyettesítése között. A szerzők az [[ai-literacy|MI-írástudást]] szituált kapacitásként kezelik, nem statikus kompetencialistaként, és azt javasolják, hogy minden dimenziót valódi feladatokon keresztül [[scaffolding|állványozzanak]], ne bináris szabályokat kényszerítsenek ki ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+A diákok kiindulópontja gyakran az osztálytermen kívül van. A California State University rendszer oktatóival és hallgatóival készült interjúkban MacDougall és Ruediger (2026) azt találta, hogy a hallgatók az MI-tudásukat többnyire a közösségi médiából szedték, és ritkán használták a könyvtári vagy campus-erőforrásokat. Mindkét csoport ugyanazt az alapot akarta: hogyan állítják elő az LLM-ek a kimeneteiket, miért hibáznak, és hogyan kell ellenőrizni őket ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall és Ruediger (2026)]]). Maga az MI-írástudás kifejezés is vitatott: egyesek úgy olvassák, hogy a használat elfogadását feltételezi, a szerzők pedig amellett érvelnek, hogy a fogalomnak tartalmaznia kell a MI nem használatára vonatkozó tájékozott döntést is.
 
 ## Ellenőrizze a tanúsítványt, mielőtt kiadja
 

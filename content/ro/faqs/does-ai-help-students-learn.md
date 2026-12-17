@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-12T19:14:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Dovezile susțin două afirmații deodată, iar a le ține pe amândouă este di
 
 Studiile mai utile sunt cele care variază designul în interiorul unui singur experiment. [[genai-feedback-design-multisite-experiment|Un studiu randomizat multi-site]] cu 1.176 studenți din anul întâi a comparat [[peer-assessment|feedbackul între colegi]], feedbackul direct de IA, [[self-assessment|autoevaluarea]] urmată de feedback de IA și o secvență hibridă de autoevaluare, feedback între colegi și critică IA. Condițiile reflexive și hibride au produs un [[transfer-of-learning|transfer întârziat fără IA]] mai puternic decât feedbackul direct de IA: studenții s-au descurcat mai bine la o sarcină nouă de argumentare științifică, nu doar la eseul pe care îl revizuiau. Acele condiții au cerut și mai multă muncă evaluativă și probabil mai mult timp, așa că studiul susține designul complet de feedback, nu o singură componentă din el.
 
+**O achiziție la nivel de district este altfel de obiect decât un cont de student, iar dovezile naționale le separă.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] au urmărit 353 de districte care au cumpărat platforme de IA generativă destinate cadrelor didactice și au constatat o performanță mai mare cu 0,066 de deviații standard după doi ani, urcând la 0,136 în școlile gimnaziale. Canalul raportat era diferențierea materialelor, nu timpul eliberat, iar costul median al licenței era \$3.8 pe elev. Citite alături de rezultatele centrate pe studenți de mai sus, separarea ține de cine acționează instrumentul: achizițiile care schimbă ce pregătesc profesorii pot ridica performanța măsurată chiar în timp ce accesul studenților la un tutore fără restricții o scade.
+
 ## Verifică dacă câștigul supraviețuiește după ce instrumentul este luat
 
 Aceasta este cea mai informativă verificare disponibilă pentru tine și este ușor să o omiți dintr-un pilot.
@@ -70,7 +76,7 @@ Utilizarea neghidată poate lăsa de asemenea rezultatele neschimbate la scară 
 
 Apoi este întrebarea dacă studenții folosesc deloc ajutorul. Un experiment școlar randomizat de doi ani în 18 școli gimnaziale, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], a găsit câștiguri modeste la [[math-education|matematică]], iar elevii s-au implicat rar în conversații de tutoriat substanțiale. Autorii au notat că câștigurile semănau cu cele raportate pentru exersarea structurată fără IA, iar designul combina exersarea individualizată cu [[intelligent-tutoring|tutoriatul cu IA]], așa că nu a izolat contribuția componentei de IA. Disponibilitatea unui tutor capabil este un fapt diferit de folosirea lui productivă de către studenți.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] adaugă o lecție mai ascuțită, de la peste 6.000 de [[k-12|elevi de gimnaziu]] care foloseau NUMI. Sprijinul IA a îmbunătățit recuperarea după greșeli și a încetinit progresul prin întrebări. O regulă de stăpânire de trei răspunsuri corecte la rând a ridicat succesul definit de platformă fără a îmbunătăți, prin ea însăși, învățarea o săptămână mai târziu. Cel mai puternic semnal de învățare întârziată a apărut când IA a fost integrată în fluxul de stăpânire, iar acele câștiguri erau marginal semnificative statistic și concentrate pe un material exersat anume. Este o dovadă sugestivă pentru o abordare structurată, nu o rețetă dovedită.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] adaugă o lecție mai ascuțită, de la peste 6.000 de [[secondary-education|elevi de gimnaziu]] care foloseau NUMI. Sprijinul IA a îmbunătățit recuperarea după greșeli și a încetinit progresul prin întrebări. O regulă de stăpânire de trei răspunsuri corecte la rând a ridicat succesul definit de platformă fără a îmbunătăți, prin ea însăși, învățarea o săptămână mai târziu. Cel mai puternic semnal de învățare întârziată a apărut când IA a fost integrată în fluxul de stăpânire, iar acele câștiguri erau marginal semnificative statistic și concentrate pe un material exersat anume. Este o dovadă sugestivă pentru o abordare structurată, nu o rețetă dovedită.
 
 ## Construiește activitatea astfel încât studentul să facă gândirea care contează
 
@@ -117,6 +123,8 @@ Inspectează și feedbackul pe care îl primesc de fapt studenții. Un răspuns 
 Indicatorii platformei sunt cele mai ușor de dus într-o decizie de achiziție și cele mai ușor de suprainterpretat. În [[zhang-platform-scores-miss-ai-teaching-agents-2026|o evaluare a opt agenți de predare cu IA]] în [[medical-education|educația medicală]], clasamentele după scorul propriu al platformei au divergat de o grilă de calitate didactică validată de experți. Agentul clasat pe locul trei de platformă a ieșit ultimul la calitatea pe grilă, pentru că scorul platformei urmărea performanța studentului în timpul interacțiunii, nu comportamentul didactic al agentului. Un indicator încorporat este o ipoteză de validat.
 
 Același scepticism se aplică dovezilor pe care le generezi singur. Un chestionar de satisfacție măsoară satisfacția, iar învățarea percepută este o [[self-report-measures|măsură de autodeclarare]] despre care se știe că se îndepărtează mult de învățarea măsurată. Notele la teme măsoară tema. Niciuna nu îți spune ce poate face un student peste trei săptămâni cu instrumentul închis, iar [[evaluating-ai-interventions-methods|ce măsuri]] expune designurile de comparație care te apropie de asta.
+
+Percepțiile asupra ajutorului depind și de cine judecă. În sondajul lui Handa et al. (2026) privind utilizatorii Claude, 74% dintre conturile studenților au spus că IA a ajutat propria lor folosire, dar numai 14% dintre conturile profesorilor au spus că a ajutat studenții; părinții, la 62%, și studenții care discutau despre colegi, la 34%, s-au situat între ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). O măsură de satisfacție sau de învățare percepută înregistrează, așadar, o perspectivă la fel de mult ca un rezultat de învățare, iar nicio perspectivă din acel sondaj nu a fost un test fără asistență.
 
 ## Ce greșesc cadrele didactice aici
 

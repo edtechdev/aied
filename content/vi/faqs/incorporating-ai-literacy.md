@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Nghĩ trước, AI sau. Hãy yêu cầu sinh viên hình thành một cách hi�
 
 ## Cho điểm cho phần phê bình
 
-Sinh viên có thể chú giải một câu trả lời của AI để tìm lỗi thực tế, khẳng định không được chống đỡ, thiên lệch, góc nhìn còn thiếu, sự tự tin không thích hợp hoặc lập luận chuyên ngành yếu. Họ có thể đối chiếu nó với bài đọc, bằng chứng thực nghiệm, chuẩn mực nghề nghiệp hoặc [[assessment|rubric]] của khóa học.
+Sinh viên có thể chú giải một câu trả lời của AI để tìm lỗi thực tế, khẳng định không được chống đỡ, thiên lệch, góc nhìn còn thiếu, sự tự tin không thích hợp hoặc lập luận chuyên ngành yếu. Họ có thể đối chiếu nó với bài đọc, bằng chứng thực nghiệm, chuẩn mực nghề nghiệp hoặc [[rubrics|rubric]] của khóa học.
 
 Mẫu đáng để xây một nhiệm vụ quanh nó là đầu ra nghe hợp lý nhưng chưa hoàn hảo, cộng với một sinh viên ngồi ở ghế phê bình hoặc biên tập. Tìm ra các lỗi là một trong những con đường đáng tin cậy hơn để đạt tới hiệu chỉnh và [[critical-thinking|tư duy bậc cao]].
 

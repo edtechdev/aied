@@ -1,9 +1,9 @@
 ---
 title: "Yaya Iyaye da Malamai Za Su Tunkari AI da Yara Ƙasa da Shekaru 13?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Babu wani bincike kan haramcin da aka gina bisa shekaru. Babu wani abu a nan da 
 
 ## Inda za a je gaba
 
-[[how-ai-impacts-students]] yana rufe abin da kayan aikin ke yi wa koyo, kuma [[incorporating-ai-literacy]] tare da [[ai-literacy|ilimin AI]] suna rufe abin da za a koyar. [[parents-and-families|Iyaye da iyalai]] da [[early-childhood-elementary-ai-education|ilimin yara ƙanana]] suna riƙe da tushen bincike, kuma [[equity-ethics-pedagogical-safety-research]] shi ne inda hujjar sirri da lafiya ke ci gaba. Idan tambayarka ta shafi ɓangaren kimantawa ga manyan ɗalibai, [[should-we-use-ai-detectors]] da [[reduce-ai-cheating]] suna ci gaba da shi.
+[[how-ai-impacts-students]] yana rufe abin da kayan aikin ke yi wa koyo, kuma [[incorporating-ai-literacy]] tare da [[ai-literacy|ilimin AI]] suna rufe abin da za a koyar. Don rarraba ci gaban ɗan adam bisa shekaru, [AI Guidance by Age na Compass Collaborative](https://compass.gse.harvard.edu/explore/) yana nuna abin da yake tasowa a kowane rukunin shekaru, kuma taswirarsa ta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) tana nuna yadda kaɗan daga wannan kewayon shekarun aka yi nazari. [[parents-and-families|Iyaye da iyalai]] da [[early-childhood-elementary-ai-education|ilimin yara ƙanana]] suna riƙe da tushen bincike, kuma [[equity-ethics-pedagogical-safety-research]] shi ne inda hujjar sirri da lafiya ke ci gaba. Idan tambayarka ta shafi ɓangaren kimantawa ga manyan ɗalibai, [[should-we-use-ai-detectors]] da [[reduce-ai-cheating]] suna ci gaba da shi.

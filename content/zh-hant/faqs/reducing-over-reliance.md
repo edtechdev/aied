@@ -1,9 +1,9 @@
 ---
 title: "我要怎麼讓學生不要過度依賴 AI？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/reducing-over-reliance"
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ ai_assist:
 
 你在這裡能測到的大部分是[[self-report-measures|自陳測量]]。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich（2025）]]調查了 666 位英國參與者並進行 50 場訪談，發現 AI 使用與[[critical-thinking|批判性思考]]呈負相關（r = -0.68），其中卸載有部分中介效果（總效果 b = -0.42；間接效果 b = -0.25）。[[genai-over-reliance-learning-2026|Gao、Sun 與 Khan（2026）]]使用 623 位中國學生的三波時間延遲調查資料，加上教育者訪談，發現有效的 AI 使用會同時提高永續的學習表現與過度依賴。兩種設計都是相關性研究，兩篇也都這麼說。
 
-行為工具更單薄。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE（Alam, 2026）]]是一個只能在瀏覽器上做的自我檢查，沒有信度或效度證據，作者自己也對題項效度提出警告。這些題項記錄的是 AI 何時、多常進入工作流程，而不是學生自己的推理是否仍在運作；所以一個刻意提早用 AI 搭支架的學生，會誠實地得到「卸載者」的分數。PAUSE 也引用 Padmakumar 等人（2026）的卸載分數，該分數從行為紀錄估計被卸載的努力比例（n = 40 位開發者）。你真正想知道的是：學生在沒有工具時會做什麼。
+行為工具更單薄。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE（Alam, 2026）]]是一個只能在瀏覽器上做的自我檢查，沒有信度或效度證據，作者自己也對題項效度提出警告。這些題項記錄的是 AI 何時、多常進入工作流程，而不是學生自己的推理是否仍在運作；所以一個刻意提早用 AI 搭支架的學生，會誠實地得到「卸載者」的分數。PAUSE 也引用 Padmakumar 等人（2026）的卸載分數，該分數從行為紀錄估計被卸載的努力比例（n = 40 位開發者）。你真正想知道的是：學生在沒有工具時會做什麼。 [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya（2026）]]從五年的研究生 IT 專案紀錄（2,783 名學生）建構這樣一個指數，把 AI 依賴、提示效率與工作資料合成一個調適性的卸載分數。使用量與卸載只有弱關聯，而中等程度的卸載對應最好的專案成果；這些證據是相關性的，且來自一所機構。
 
 ## 把學生的嘗試放在工具之前
 
@@ -143,6 +147,8 @@ ai_assist:
 年齡與習慣和同一個模式相關。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich（2025）]]發現 17–25 歲的參與者比 46 歲以上的人展現更高的 AI 依賴與卸載、以及更低的批判性思考；而學歷成就在不考慮 AI 使用的情況下預測更好的批判性思考（r = +0.34），且有顯著的交互作用顯示學歷成就緩和了負向效果。[[genai-over-reliance-learning-2026|Gao、Sun 與 Khan（2026）]]發現多工傾向（polychronicity）會調節這條路徑，多工傾向高的學生風險更大。
 
 對一個班級來說，這主張要最密切留意準備最弱的學生，並檢查你自己的任務是否創造了「查證會停止」的條件。一個要求高的任務配上一個能力強的模型，正是 Biswas 模型標示為後悔值最高的組合，而它很容易在無意間被造出來。
+
+這種擔憂很普遍，即使證據還很薄弱。在 Handa 等人（2026）對 Claude 使用者的調查中，215,038 人提出過度依賴；其中 62% 說他們見過它（30% 只在自己身上，22% 只在別人身上，10% 兩者都有），38% 擔心它會發生（[[handa-half-million-people-want-ai-2026|Handa 等人（2026）]]）。提到「失去技能或思考得更少」的比例在 2025 年 12 月到 2026 年 10 月之間從 16% 升到 29%，儘管後面的問題更直接地提示了擔憂，而且樣本不能直接比較。這些是 Claude 使用者的自陳，因此它們確立的是這個模式被廣泛注意到，而不是它在一個課堂裡有多常見。
 
 情境和個人一樣重要，而你的課程掌控了部分情境。[[ai-overreliance-complex-adaptive-system-2026|Biswas（2026）]]顯示任務難度與 AI 品質設定了基線：過度依賴隨難度從約 0.02 升到 0.38；在困難任務上，AI 差時是 0.38，AI 好時是 0.16。後悔值最高的是困難任務配上高品質 AI（0.441），因為行動者過度聽從、很少自己來。社會證明又把它疊加：當可見的使用從 0 升到 0.6，查證從 0.29 崩到 0.002。查證恰恰在模型最強、任務最難的地方停止，而那很少是講師第一個會看的地方。
 

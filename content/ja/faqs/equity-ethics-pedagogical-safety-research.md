@@ -1,9 +1,9 @@
 ---
 title: "教育におけるAI研究に、公平性・アクセシビリティ・プライバシー・倫理・教育的安全をどのように組み込むべきか"
 created: "2026-10-10T22:55:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 audience: [researchers, instructors, instructional designers]
 weight: 60
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -54,7 +58,7 @@ ai_assist:
 
 ## 障害のある学習者を設計の場に入れる
 
-[[inclusive-learning|障害のある学習者]]を設計と評価に含め、実際のインターフェースをアクセシビリティ要件に対して試し、参加し学んだことを示す同等の経路を用意してください。技術的な準拠と[[inclusive-learning|包摂的な教育]]は別のテストであり、[[accessibility|アクセシビリティ]]はその両方を扱います。
+[[special-education|障害のある学習者]]を設計と評価に含め、実際のインターフェースをアクセシビリティ要件に対して試し、参加し学んだことを示す同等の経路を用意してください。技術的な準拠と[[inclusive-learning|包摂的な教育]]は別のテストであり、[[accessibility|アクセシビリティ]]はその両方を扱います。
 
 [[ko-hughes-vsd-student-centered-its-2026|価値感受性設計の研究]]は、コミュニティカレッジの学生、教員、開発者とともに、その仕事を実践のうちに示しています。それは[[explainable-ai|説明可能性]]（E1-E5）、[[human-in-the-loop-ai|ヒューマン・イン・ザ・ループ]]の制御（H1-H9）、[[privacy|プライバシー]]（P1-P4）にわたる16の価値に沿った機能を生み、整った答えではなく緊張を浮かび上がらせました。透明性と解釈可能性、プライバシーと教育上の洞察、学習者の[[agency|主体性]]とシステムが導く[[scaffolding|足場]]です。それらを裁定することになり、どちらに進んだかを記録しておいてください。
 

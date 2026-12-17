@@ -1,9 +1,9 @@
 ---
 title: "Yaya Zan Hana Ɗalibai Dogaro da AI Fiye da Kima?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/reducing-over-reliance"
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Rarrabe su a cikin kwas ɗinka yana buƙatar kwatance maimakon lamba. Duba aikin
 
 Yawancin abin da za ka iya aunawa a nan [[self-report-measures|rahoton kai]] ne. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ya yi bincike a kan mahalarta 666 na Biritaniya tare da hira 50 kuma ya gano cewa amfani da AI yana da dangantaka mara kyau da [[critical-thinking|tunanin suka]] (r = -0.68), tare da sauke aiki yana tsaka-tsaki a wani bangare (jimillar tasiri b = -0.42; tasiri a kaikaice b = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun da Khan (2026)]] sun yi amfani da bayanan bincike na lokaci uku a kan ɗaliban Sinawa 623 tare da hira da malamai kuma sun gano cewa ingantaccen amfani da AI yana ƙara aikin koyo mai dorewa da kuma dogaro da ya wuce kima a lokaci ɗaya. Duka ƙirar biyu na dangantaka ne kawai, kuma dukansu sun faɗi haka.
 
-Kayan aikin ɗabiʼa sun fi siriri. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] dubawa ne na kai a cikin burauza kawai ba tare da wata shaida ta tabbaci ko inganci ba, kuma marubutansa suna gargaɗi game da ingancin abubuwansa. Abubuwan suna rubuta lokacin da kuma yawan da AI ke shiga cikin aiki, ba ko tunanin ɗalibin kansa ya kasance a faɗake ba, don haka ɗalibin da ke yin tallafin koyo da gangan da AI tun da wuri zai sami maki a matsayin mai sauke aiki da gaskiya. PAUSE kuma ya ambaci Maʼaunin Sauke Aiki na Padmakumar et al. (2026), wanda ke kimanta kaso na ƙoƙarin da aka sauke daga bayanan ɗabiʼa (n = 40 masu ƙirƙira). Abin da kake son sani shi ne abin da ɗalibin zai iya yi ba tare da taimako ba.
+Kayan aikin ɗabiʼa sun fi siriri. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] dubawa ne na kai a cikin burauza kawai ba tare da wata shaida ta tabbaci ko inganci ba, kuma marubutansa suna gargaɗi game da ingancin abubuwansa. Abubuwan suna rubuta lokacin da kuma yawan da AI ke shiga cikin aiki, ba ko tunanin ɗalibin kansa ya kasance a faɗake ba, don haka ɗalibin da ke yin tallafin koyo da gangan da AI tun da wuri zai sami maki a matsayin mai sauke aiki da gaskiya. PAUSE kuma ya ambaci Maʼaunin Sauke Aiki na Padmakumar et al. (2026), wanda ke kimanta kaso na ƙoƙarin da aka sauke daga bayanan ɗabiʼa (n = 40 masu ƙirƙira). Abin da kake son sani shi ne abin da ɗalibin zai iya yi ba tare da taimako ba. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] ya gina irin wannan maʼaunin daga bayanan ayyukan IT na digiri na biyu na shekaru biyar (ɗalibai 2,783), yana haɗa dogaro da AI, ingancin prompt da bayanan aiki zuwa maʼaunin sauke aiki mai daidaitawa. Yawan amfani yana da alaƙa marar ƙarfi kawai da sauke aiki, kuma matsakaicin sauke aiki yana da alaƙa da mafi kyawun sakamakon aikin; shaida ta alaƙa ce kuma ta fito ne daga cibiya ɗaya.
 
 ## Sanya yunƙurin ɗalibi a gaban kayan aiki
 
@@ -143,6 +147,8 @@ Sigar da ke fuskantar ɗalibi na wannan tsari tana cikin [[study-with-ai]].
 Shekaru da ɗabiʼa suna da alaƙa da wannan tsari. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ya gano mahalarta masu shekaru 17-25 sun nuna dogaro da AI da sauke aiki mafi girma da kuma tunanin suka mafi ƙanƙanta fiye da waɗanda suke da shekaru 46 zuwa sama, kuma samun ilimi ya hasashen ingantaccen tunanin suka ba tare da laʼakari da amfani da AI ba (r = +0.34), tare da maʼamala mai muhimmanci da ke nuna cewa ilimi yana rage tasirin mara kyau. [[genai-over-reliance-learning-2026|Gao, Sun da Khan (2026)]] sun gano cewa polychronicity, wato ɗabiʼar yin ayyuka da yawa a lokaci ɗaya, tana daidaita hanyar, inda ɗalibai masu yawan polychronicity ke cikin haɗari mafi girma.
 
 Ga sashe, wannan yana ba da hujjar lura da ɗaliban da suka fi ƙarancin shiri sosai, da kuma duba ko aikin naka ya haifar da yanayin da dubawa ke tsayawa. Aiki mai wuya tare da ingantaccen samfuri shi ne haɗin da samfurin Biswas ke nunawa a matsayin mafi nadama, kuma yana da sauƙi a haifar da shi bisa kuskure.
+
+Damuwar ta yadu ko da inda shaida ba ta da yawa. A cikin binciken Handa et al. (2026) na masu amfani da Claude, mutane 215,038 sun ambaci dogaro da ya wuce kima; daga cikinsu, 62% sun ce sun gan shi (30% a kansu kawai, 22% a wasu kawai, 10% a duka biyu), kuma 38% sun damu cewa zai faru ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Kashin da suka ambaci "rasa ƙwarewa ko yin tunani kaɗan" ya tashi daga 16% zuwa 29% tsakanin Disamba 2025 da Oktoba 2026, ko da yake tambayoyin baya sun cusa damuwa kai tsaye kuma samfuran ba su iya kwatance kai tsaye ba. Waɗannan rahotannin kai ne daga masu amfani da Claude, don haka sun tabbatar da cewa an lura da tsarin ko'ina, ba yadda ya yadu a cikin aji ba.
 
 Yanayi yana da muhimmanci kamar mutum, kuma kwas ɗinka yana kula da wani ɓangare na yanayin. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] ya nuna cewa wahalar aiki da ingancin AI suna kafa tushe: dogaro da ya wuce kima yana tashi daga kusan 0.02 zuwa 0.38 tare da wahala, kuma a kan ayyuka masu wuya yana gudana a 0.38 da AI mara inganci idan aka kwatanta da 0.16 da ingantaccen AI. Mafi nadama yana zuwa daga ingantaccen AI a kan ayyuka masu wuya (0.441), domin maʼaikata suna wuce gona da iri wajen dogaro kuma ba safai suke dogaro da kansu ba. Hujjar zamantakewa tana ƙara: yayin da bayyanannen amfani ke tashi daga 0 zuwa 0.6, tabbatarwa tana faɗuwa daga 0.29 zuwa 0.002. Dubawa yana tsayawa daidai inda samfurin ya fi ƙarfi kuma aikin ya fi wuya, wanda ba safai inda malami ke fara duba ba.
 

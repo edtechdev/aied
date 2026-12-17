@@ -1,7 +1,7 @@
 ---
 title: "Notanın Öğrencinin Ne Bildiği ya da Ne Yapabildiği Konusunda Hâlâ Savunulabilir Bir Şey Söylemesi İçin Değerlendirmeyi Nasıl Yeniden Tasarlarım?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -97,7 +101,7 @@ Amaç, mekanik kadar önemlidir. [[ai-agents-joyful-assessment-third-space-2026|
 
 **“Akreditasyon ve program onayı bu kadar hızlı hareket etmez.”** Yukarıdaki çalışma, merkezî sürtünme olarak uzun hazırlık sürelerini ve büyük kohort akreditasyon kısıtlarını adlandırıyor. Tek bir ders, var olan bir değerlendirmenin içinde olanı, adını, ağırlığını ya da öğrenme çıktılarını değiştirmeden değiştirebilir ve başlamak için bu genellikle yeterlidir.
 
-**“Bu, kaygılı öğrencileri ve [[inclusive-learning|engelli öğrencileri]] cezalandırıyor.”** Cezalandırabilir. Canlı sözlü bileşenler önceden planlanmış uyarlamalar, yapının izin verdiği yerde biçim seçeneği ve dilsel farka ve değerlendirici yanlılığına dikkat gerektirir. Yetkinliği doğrulayın, performans koşullarını değil.
+**“Bu, kaygılı öğrencileri ve [[special-education|engelli öğrencileri]] cezalandırıyor.”** Cezalandırabilir. Canlı sözlü bileşenler önceden planlanmış uyarlamalar, yapının izin verdiği yerde biçim seçeneği ve dilsel farka ve değerlendirici yanlılığına dikkat gerektirir. Yetkinliği doğrulayın, performans koşullarını değil.
 
 **“Sadece bir dedektör satın almalıyız.”** Ayırt edicilik sonucu, tasarımın omurgası olarak buna karşı çıkıyor: yanlış pozitifler doğru pozitiflerden hızlı artarsa daha güçlü izleme gizlemeyi görece daha çekici kılar. Tespitin, görevi de yeniden tasarlayan bir yanıt içinde yeri olabilir ve [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] o argümanı kapsar.
 

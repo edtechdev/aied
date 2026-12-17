@@ -1,7 +1,7 @@
 ---
 title: "Öğrencilerin YZ’ye Aşırı Güvenmesini Nasıl Önlerim?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -14,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,7 +68,7 @@ Bunları kendi dersinizde ayırt etmek bir sayı değil bir karşılaştırma ge
 
 Burada ölçebileceğiniz şeylerin çoğu [[self-report-measures|öz bildirimdir]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] 50 görüşmeyle birlikte 666 Birleşik Krallık katılımcısıyla anket yaptı ve YZ kullanımının [[critical-thinking|eleştirel düşünmeyle]] negatif ilişkili olduğunu (r = -0,68), yük boşaltmanın kısmen aracılık ettiğini buldu (toplam etki b = -0,42; dolaylı b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun ve Khan (2026)]] 623 Çinli öğrenciden üç dalgalı zaman gecikmeli anket verisi ve eğitimci görüşmeleri kullandı; etkili YZ kullanımının sürdürülebilir öğrenme performansını ve aşırı güveni aynı anda yükselttiğini buldular. İki tasarım da bağıntısaldır ve ikisi de bunu söylüyor.
 
-Davranışsal araçlar daha zayıf. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] güvenirlik ya da geçerlik kanıtı olmayan, yalnızca tarayıcıda çalışan bir öz kontroldür ve yazarları madde geçerliği konusunda uyarıyor. Maddeler YZ'nin bir iş akışına ne zaman ve ne sıklıkla girdiğini kaydediyor, öğrencinin kendi akıl yürütmesinin devrede kalıp kalmadığını değil; yani YZ ile bilinçli olarak iskele kuran bir öğrenci dürüstçe "yük boşaltan" olarak puanlanacak. PAUSE ayrıca Padmakumar et al.'ın (2026) davranış günlüklerinden boşaltılan emek oranını kestiren Yük Boşaltma Puanına (n = 40 geliştirici) atıf yapıyor. Sizin bilmek istediğiniz, öğrencinin desteksizken ne yapabildiği.
+Davranışsal araçlar daha zayıf. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] güvenirlik ya da geçerlik kanıtı olmayan, yalnızca tarayıcıda çalışan bir öz kontroldür ve yazarları madde geçerliği konusunda uyarıyor. Maddeler YZ'nin bir iş akışına ne zaman ve ne sıklıkla girdiğini kaydediyor, öğrencinin kendi akıl yürütmesinin devrede kalıp kalmadığını değil; yani YZ ile bilinçli olarak iskele kuran bir öğrenci dürüstçe "yük boşaltan" olarak puanlanacak. PAUSE ayrıca Padmakumar et al.'ın (2026) davranış günlüklerinden boşaltılan emek oranını kestiren Yük Boşaltma Puanına (n = 40 geliştirici) atıf yapıyor. Sizin bilmek istediğiniz, öğrencinin desteksizken ne yapabildiği. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] beş yıllık lisansüstü BT proje günlüklerinden (2.783 öğrenci) böyle bir endeks oluşturdu; YZ bağımlılığını, istem verimliliğini ve çalışma verilerini uyarlanabilir bir yük boşaltma puanında birleştirdi. Kullanım hacmi yük boşaltmayla yalnızca zayıf biçimde ilişkiliydi ve orta düzeyde yük boşaltma en iyi proje sonuçlarıyla birlikte gitti; kanıt bağıntısal ve tek bir kurumdan geliyor.
 
 ## Öğrencinin denemesini aracın önüne koyun
 
@@ -151,6 +155,8 @@ Bu rutinin öğrenciye dönük sürümü [[study-with-ai|çalışma pratiği]] s
 Yaş ve alışkanlık aynı örüntüyle bağıntılı. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] 17-25 yaş arası katılımcıların 46 ve üzerindekilere göre daha yüksek YZ bağımlılığı ve yük boşaltma, daha düşük eleştirel düşünme gösterdiğini ve YZ kullanımından bağımsız olarak başarının daha iyi eleştirel düşünmeyi yordadığını (r = +0,34) buldu; anlamlı bir etkileşim, başarının olumsuz etkiyi hafiflettiğini gösteriyordu. [[genai-over-reliance-learning-2026|Gao, Sun ve Khan (2026)]] çoklu görev eğilimi olan polikronisitenin yolu düzenlediğini ve yüksek polikronisiteye sahip öğrencilerin daha büyük risk altında olduğunu buldu.
 
 Bir şube için bu, hazırlığı en zayıf öğrencileri en yakından izlemek ve kendi görevinizin kontrolün durduğu koşulları yaratıp yaratmadığını denetlemek için bir gerekçe. Zorlu bir görevle yetkin bir modelin eşleşmesi, Biswas'ın modelinin en çok pişmanlık işaretlediği bileşimdir ve kazara kurulması kolaydır.
+
+Endişe, kanıtın ince olduğu yerlerde bile yaygındır. Handa ve ark. (2026) Claude kullanıcıları anketinde 215.038 kişi aşırı güvenden söz etti; bunların %62'si bunu gördüğünü söyledi (%30 yalnızca kendinde, %22 yalnızca başkalarında, %10 her ikisinde) ve %38'i bunun olacağından endişe etti ([[handa-half-million-people-want-ai-2026|Handa ve ark. (2026)]]). “Becerileri kaybetmek ya da daha az düşünmek”ten söz edenlerin oranı Aralık 2025 ile Ekim 2026 arasında %16'dan %29'a çıktı, ancak sonraki sorular endişeleri daha doğrudan kışkırttı ve örneklemler doğrudan karşılaştırılabilir değil. Bunlar Claude kullanıcılarının öz bildirimleridir, dolayısıyla örüntünün yaygın biçimde fark edildiğini gösterirler, bir sınıfta ne kadar yaygın olduğunu değil.
 
 Bağlam kişi kadar önemli ve bağlamın bir kısmını dersiniz denetler. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] görev zorluğu ve YZ kalitesinin taban çizgisini belirlediğini gösteriyor: aşırı güven zorlukla birlikte yaklaşık 0,02'den 0,38'e çıkıyor ve zor görevlerde kötü YZ ile 0,38, iyi YZ ile 0,16 düzeyinde seyrediyor. En yüksek pişmanlık, zor görevlerde yüksek kaliteli YZ'den geliyor (0,441), çünkü ajanlar aşırı ölçüde devrediyor ve nadiren kendine güveniyor. Toplumsal kanıt bunu katlıyor: görünür kullanım 0'dan 0,6'ya çıkarken doğrulama 0,29'dan 0,002'ye çöküyor. Kontrol tam da modelin en güçlü, görevin en zor olduğu yerde duruyor; bir eğitmenin ilk baktığı yer genellikle burası değildir.
 

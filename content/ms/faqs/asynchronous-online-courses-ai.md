@@ -3,7 +3,7 @@ title: "Bagaimanakah Kita Patut Merekabentuk dan Memudahcara Kursus Dalam Talian
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/asynchronous-online-courses-ai"
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68

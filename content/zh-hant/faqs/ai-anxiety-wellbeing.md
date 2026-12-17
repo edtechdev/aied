@@ -3,7 +3,7 @@ title: "AI 如何影響學生的焦慮與身心福祉，我們又能做什麼？
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/ai-anxiety-wellbeing"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [how-ai-impacts-students, study-with-ai]

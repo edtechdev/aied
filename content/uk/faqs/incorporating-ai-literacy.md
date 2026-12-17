@@ -1,7 +1,7 @@
 ---
 title: "Як інтегрувати ШІ-грамотність у свій курс?"
 created: "2026-10-13T21:47:00-04:00"
-updated: "2026-12-13T02:08:06-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 audience: [instructors, instructional designers]
 ---
@@ -64,7 +68,7 @@ audience: [instructors, instructional designers]
 
 ## Поставте бали за критику
 
-Студенти можуть анотувати відповідь ШІ на фактичні помилки, непідкріплені твердження, упередженість, відсутні перспективи, недоречну впевненість або слабке дисциплінарне міркування. Вони можуть зіставити її з читанням, емпіричними свідченнями, професійними стандартами або [[assessment|рубрикою]] курсу.
+Студенти можуть анотувати відповідь ШІ на фактичні помилки, непідкріплені твердження, упередженість, відсутні перспективи, недоречну впевненість або слабке дисциплінарне міркування. Вони можуть зіставити її з читанням, емпіричними свідченнями, професійними стандартами або [[rubrics|рубрикою]] курсу.
 
 Патерн, навколо якого варто будувати завдання, — правдоподібний, але недосконалий вихід плюс студент у кріслі критика чи редактора. Пошук помилок — один із надійніших шляхів до калібрації й [[critical-thinking|мислення вищого порядку]].
 

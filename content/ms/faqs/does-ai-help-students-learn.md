@@ -1,9 +1,9 @@
 ---
 title: "Adakah Penggunaan AI Benar-benar Membantu Pelajar Saya Belajar?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-14T14:53:07-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-14T09:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -68,7 +72,7 @@ Penggunaan tanpa bimbingan juga boleh membiarkan pencapaian tidak berubah pada s
 
 Kemudian timbul persoalan sama ada pelajar menggunakan bantuan itu langsung. Satu eksperimen sekolah rawak selama dua tahun merentas 18 sekolah menengah, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], mendapati keuntungan pencapaian [[math-education|matematik]] yang sederhana, dan pelajar jarang melibatkan diri dalam perbualan tutor yang substantif. Penulis mencatat bahawa keuntungan itu menyerupai keuntungan yang dilaporkan bagi latihan berstruktur tanpa AI, dan reka bentuk kajian menggabungkan latihan individu dengan [[intelligent-tutoring|tutoran AI]], jadi ia tidak mengasingkan sumbangan komponen AI. Ketersediaan tutor yang berkemampuan ialah fakta yang berbeza daripada pelajar yang menggunakannya secara produktif.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] menambah pengajaran yang lebih tajam daripada lebih 6,000 pelajar [[k-12|sekolah menengah rendah]] yang menggunakan NUMI. Sokongan AI memperbaiki pemulihan selepas kesilapan dan memperlambat kemajuan melalui soalan. Peraturan penguasaan tiga jawapan betul berturut-turut meningkatkan kejayaan seperti yang ditakrifkan oleh platform tanpa, dengan sendirinya, memperbaiki pembelajaran seminggu kemudian. Isyarat pembelajaran tertunda yang paling kuat muncul apabila AI dibenamkan dalam aliran kerja penguasaan, dan keuntungan itu hanya signifikan secara statistik secara marginal dan tertumpu pada bahan latihan tertentu. Itu ialah bukti yang mencadangkan pendekatan berstruktur, bukan resipi yang terbukti.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] menambah pengajaran yang lebih tajam daripada lebih 6,000 pelajar [[secondary-education|sekolah menengah rendah]] yang menggunakan NUMI. Sokongan AI memperbaiki pemulihan selepas kesilapan dan memperlambat kemajuan melalui soalan. Peraturan penguasaan tiga jawapan betul berturut-turut meningkatkan kejayaan seperti yang ditakrifkan oleh platform tanpa, dengan sendirinya, memperbaiki pembelajaran seminggu kemudian. Isyarat pembelajaran tertunda yang paling kuat muncul apabila AI dibenamkan dalam aliran kerja penguasaan, dan keuntungan itu hanya signifikan secara statistik secara marginal dan tertumpu pada bahan latihan tertentu. Itu ialah bukti yang mencadangkan pendekatan berstruktur, bukan resipi yang terbukti.
 
 ## Bina aktiviti supaya pelajar melakukan pemikiran yang penting
 
@@ -115,6 +119,8 @@ Periksa juga maklum balas yang sebenarnya diterima oleh pelajar. Respons yang fa
 Metrik platform ialah bukti paling mudah dibawa ke dalam keputusan perolehan, dan paling mudah ditafsir berlebihan. Dalam [[zhang-platform-scores-miss-ai-teaching-agents-2026|satu penilaian terhadap lapan agen pengajaran AI]] dalam [[medical-education|pendidikan perubatan]], kedudukan mengikut skor platform itu sendiri menyimpang daripada rubrik kualiti pengajaran yang disahkan pakar. Agen yang menduduki tempat ketiga mengikut platform menduduki tempat terakhir dari segi kualiti rubrik, kerana skor platform menjejaki prestasi pelajar semasa interaksi dan bukan tingkah laku pengajaran agen itu. Metrik terbina dalam ialah hipotesis yang perlu disahkan.
 
 Sikap skeptikal yang sama terpakai kepada bukti yang anda hasilkan sendiri. Tinjauan kepuasan mengukur kepuasan, dan pembelajaran yang ditanggap ialah [[self-report-measures|ukuran laporan kendiri]] yang jauh tersimpang daripada pembelajaran yang diukur. Gred tugasan mengukur tugasan itu. Kedua-duanya tidak memberitahu anda apa yang pelajar boleh lakukan dalam tempoh tiga minggu dengan alat itu ditutup, dan [[evaluating-ai-interventions-methods]] membentangkan reka bentuk perbandingan yang membawa anda lebih dekat.
+
+Persepsi tentang bantuan juga bergantung kepada siapa yang menilai. Dalam tinjauan Handa et al. (2026) terhadap pengguna Claude, 74% akaun pelajar berkata AI membantu penggunaan mereka sendiri, tetapi hanya 14% akaun guru berkata ia membantu pelajar; ibu bapa pada 62% dan pelajar yang membincangkan rakan sekelas pada 34% berada di antaranya ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Oleh itu, ukuran kepuasan atau pembelajaran yang ditanggap merekodkan perspektif sama seperti hasil pembelajaran, dan tiada perspektif dalam tinjauan itu merupakan ujian tanpa bantuan.
 
 ## Apa yang pensyarah salah faham tentang perkara ini
 

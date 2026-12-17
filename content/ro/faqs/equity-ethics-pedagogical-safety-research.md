@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T15:41:26-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Urmează două implicații de design. Țintește instituțiile mai noi și regiu
 
 ## Adu cursanții cu dizabilități în camera de design
 
-Include [[inclusive-learning|cursanți cu dizabilități]] în design și în evaluare, testează interfețele reale față de cerințele de accesibilitate și oferă rute echivalente de participare și de demonstrare a învățării. Conformarea tehnică și [[inclusive-learning|predarea incluzivă]] sunt teste separate, iar [[accessibility|accesibilitatea]] le acoperă pe amândouă.
+Include [[special-education|cursanți cu dizabilități]] în design și în evaluare, testează interfețele reale față de cerințele de accesibilitate și oferă rute echivalente de participare și de demonstrare a învățării. Conformarea tehnică și [[inclusive-learning|predarea incluzivă]] sunt teste separate, iar [[accessibility|accesibilitatea]] le acoperă pe amândouă.
 
 Un [[ko-hughes-vsd-student-centered-its-2026|studiu de design sensibil la valori]] cu studenți, instructori și dezvoltatori dintr-un colegiu comunitar arată munca în practică. A produs 16 funcții aliniate la valori în [[explainable-ai|explicabilitate]] (E1-E5), control [[human-in-the-loop-ai|cu omul în buclă]] (H1-H9) și [[privacy|confidențialitate]] (P1-P4) și a scos la suprafață tensiuni, nu răspunsuri ordonate: transparență împotriva interpretabilității, confidențialitate împotriva perspectivei didactice, [[agency|agentivitatea]] cursantului împotriva [[scaffolding|sprijinului de tip schelă]] ghidat de sistem. Așteaptă-te să arbitrezi aceste tensiuni și să notezi în ce direcție ai mers.
 

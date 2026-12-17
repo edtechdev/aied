@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ La stessa cautela vale per le statistiche di gruppo. [[differential-effects-acro
 
 Il risultato [[quantitative-research|quantitativo]] più forte è anche il più generale, e arriva con limiti che dovresti portare nella decisione di acquisto.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu e Peng (2024)]] hanno sintetizzato 29 studi (quasi-)sperimentali su interventi basati sull'IA per [[inclusive-learning|studenti con disabilità]]: 239 dimensioni dell'effetto da 41 campioni indipendenti, un effetto medio complessivo statisticamente significativo sugli esiti di apprendimento di g = 0,588 (IC 95% [0,349, 0,826], p < .01) e un'eterogeneità elevata tra studi. La prestazione accademica era il sottogruppo di esito più ampio (k = 80, g = 0,929) e le competenze socioemotive il più piccolo (k = 144, g = 0,382). Il software per computer, cioè [[speech-and-voice-technologies|riconoscimento vocale]], sistemi esperti e [[intelligent-tutoring|sistemi di tutoring intelligente]], ha performato bene (k = 74, g = 0,959) e i [[educational-robotics|robot]] moderatamente (k = 144, g = 0,509), mentre la realtà virtuale intelligente (g = 0,528) non era significativa. Il bias di pubblicazione era presente (β di Egger = 2,837, p < .001); il trim-and-fill ha ridotto la stima a g = 0,269, ancora significativa.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu e Peng (2024)]] hanno sintetizzato 29 studi (quasi-)sperimentali su interventi basati sull'IA per [[special-education|studenti con disabilità]]: 239 dimensioni dell'effetto da 41 campioni indipendenti, un effetto medio complessivo statisticamente significativo sugli esiti di apprendimento di g = 0,588 (IC 95% [0,349, 0,826], p < .01) e un'eterogeneità elevata tra studi. La prestazione accademica era il sottogruppo di esito più ampio (k = 80, g = 0,929) e le competenze socioemotive il più piccolo (k = 144, g = 0,382). Il software per computer, cioè [[speech-and-voice-technologies|riconoscimento vocale]], sistemi esperti e [[intelligent-tutoring|sistemi di tutoring intelligente]], ha performato bene (k = 74, g = 0,959) e i [[educational-robotics|robot]] moderatamente (k = 144, g = 0,509), mentre la realtà virtuale intelligente (g = 0,528) non era significativa. Il bias di pubblicazione era presente (β di Egger = 2,837, p < .001); il trim-and-fill ha ridotto la stima a g = 0,269, ancora significativa.
 
 Ogni studio era PK-12. Il 96,6% usava istruzione a passi in contesti di educazione speciale o clinici, e la maggior parte usava IA più vecchia, basata su regole, invece che [[generative-ai|IA generativa]]. Questo sostiene un'adozione cauta del software didattico strutturato. Non si trasferisce a un chatbot generalista, e trattarlo come se lo facesse è l'errore più costoso disponibile.
 

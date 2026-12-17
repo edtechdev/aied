@@ -1,7 +1,7 @@
 ---
 title: "Eğitimde Yapay Zeka Araştırma Literatüründeki Kayda Değer Boşluklar Nelerdir?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -111,9 +115,11 @@ Bunu çözmek için performansa dayalı değerlendirme, gerçek kararların göz
 
 Tek bir dersten, kurumdan, dilden veya [[learners|öğrenci popülasyonundan]] gelen bulgular, başka yerlerdeki kararları nadiren meşrulaştırır; bu, [[limitations-in-aied-research|YZED Kanıt Tabanının Sınırlılıkları]] sentezinin yinelenen bir sorun olarak ele aldığı bir konudur. Etkilerin gelişim aşaması, disiplin, önceki bilgi, engellilik, dil ve kaynak koşulları arasında nasıl değiştiği büyük ölçüde ölçülmemiş durumda.
 
+Kapsam açığının bir kısmı yalnızca hangi alt grubun çalışıldığıyla değil, yaş ve rolle de ilgilidir. Compass Collaborative'ın 1.965 açık erişimli makale (2022'den Aralık 2026'ya) üzerine [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) haritası, %80'inin 18-25 yaş aralığındakileri içerdiğini ve yalnızca %8,5'inin 12 yaş altı çocukları içerdiğini buluyor. Yalnızca yaklaşık %2'si diğer mesleklerde iş üzerinde öğrenmeyi inceliyor, bu da işyeri öğrenmesini haritanın kenarına yakın bırakıyor.
+
 Hakkaniyet araştırması da erişimi, becerileri ve çıktıları ayırmak zorundadır. [[digital-divide|Dijital Uçurum]] sentezi, cihazların ve araç erişiminin eşit yararlanma kapasitesi kurmadığı konusunda açıktır. [[school-ai-education-readiness-gaps-agency-2026|Okul Temelli YZ Eğitimi Hazırlık Farklarını Daraltıyor mu?]] 752 Hong Kong ortaokul öğrencisini izledi: psikolojik hazırlık farkları daralırken nesnel bir YZ okuryazarlığı testindeki farklar sürdü. Her grup iyileşti ve eşitsizlik kapanmadı. Önceki öğrenme profilleri rastgele atanmadığı için nedensel rolleri bilinmiyor.
 
-Kapsam belirli yerlerde incedir. [[differential-effects-across-learner-groups|Öğrenci Grupları Arasında Farklılaşan Etkiler]] yazını popülasyona göre sayıyor: ikinci dil ve [[multilingual-learning|çok dilli öğrenciler]] ile [[inclusive-learning|engelli öğrenciler]] en derin damarlar, cinsiyet ve [[neurodiversity|nöroçeşitlilik]] onları izliyor, birinci kuşak öğrencilerin bu derlemde iki çalışması var (biri kullanım farkı, biri etki tahmini), uluslararası öğrencilerin ise bir çalışması var, üstün yetenekli ve yüksek başarılı öğrenciler fiilen çalışılmamış, mülteci, göçmen ve yerinden edilmiş öğrenciler ise hiçbirinde görünmüyor. Böyle bir şekle sahip bir kanıt tabanı, bir hakkaniyet sorusunu toplama yoluyla yanıtlayamaz.
+Kapsam belirli yerlerde incedir. [[differential-effects-across-learner-groups|Öğrenci Grupları Arasında Farklılaşan Etkiler]] yazını popülasyona göre sayıyor: ikinci dil ve [[multilingual-learning|çok dilli öğrenciler]] ile [[special-education|engelli öğrenciler]] en derin damarlar, cinsiyet ve [[neurodiversity|nöroçeşitlilik]] onları izliyor, birinci kuşak öğrencilerin bu derlemde iki çalışması var (biri kullanım farkı, biri etki tahmini), uluslararası öğrencilerin ise bir çalışması var, üstün yetenekli ve yüksek başarılı öğrenciler fiilen çalışılmamış, mülteci, göçmen ve yerinden edilmiş öğrenciler ise hiçbirinde görünmüyor. Böyle bir şekle sahip bir kanıt tabanı, bir hakkaniyet sorusunu toplama yoluyla yanıtlayamaz.
 
 Kapasite tek bir ulusal sistemin içinde de değişir. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye ve ark. (2026)]] 45 Nijerya üniversitesinde YZ entegrasyonunu puanladı ve orta düzeyde bir genel benimseme buldu (M = 4,79, 10 puanlık ölçekte aralık 1,83-7,83); yaş ve coğrafya kontrol edildiğinde kurum türü entegrasyonu öngörmedi (yaş β = 0,43; Güneybatı konumu β = 0,31). İç kapasiteler r = 0,79-0,80 düzeyinde, uluslararası iş birlikleri ise sektör ortaklıklarıyla r = 0,74 düzeyinde ilişkiliydi; yani bağlantılı kurumlar birikimli avantajlar topluyor. Daha yeni ve daha az bağlantılı kurumlarda hangi kapasite geliştirme tasarımlarının çıktıları değiştirdiği test edilmemiş durumda.
 

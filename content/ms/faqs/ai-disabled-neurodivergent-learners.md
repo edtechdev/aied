@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah AI Boleh Menyokong Pelajar Kurang Upaya dan Neurodivergen dalam Kursus Saya?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Amaran yang sama terpakai pada statistik kumpulan. [[differential-effects-across
 
 Hasil [[quantitative-research|kuantitatif]] terkuat juga ialah yang paling umum, dan ia datang dengan had yang patut anda bawa ke dalam keputusan pembelian.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu dan Peng (2024)]] mensintesis 29 kajian (kuasi-)eksperimen tentang intervensi berasaskan AI untuk [[inclusive-learning|pelajar kurang upaya]]: 239 saiz kesan daripada 41 sampel bebas, dengan kesan keseluruhan sederhana yang signifikan secara statistik terhadap hasil pembelajaran sebanyak Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), dan heterogeniti antara kajian yang tinggi. Prestasi akademik ialah subkumpulan hasil terbesar (k = 80, g = 0.929) dan kemahiran sosioemosi yang terkecil (k = 144, g = 0.382). Perisian komputer, iaitu [[speech-and-voice-technologies|pengecaman pertuturan]], sistem pakar dan [[intelligent-tutoring|sistem tuisyen pintar]], menunjukkan prestasi yang kukuh (k = 74, g = 0.959) dan [[educational-robotics|robot]] secara sederhana (k = 144, g = 0.509), manakala VR pintar (g = 0.528) tidak signifikan. Bias penerbitan hadir (Egger's β = 2.837, p < .001); trim-and-fill mengurangkan anggaran kepada g = 0.269, masih signifikan.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu dan Peng (2024)]] mensintesis 29 kajian (kuasi-)eksperimen tentang intervensi berasaskan AI untuk [[special-education|pelajar kurang upaya]]: 239 saiz kesan daripada 41 sampel bebas, dengan kesan keseluruhan sederhana yang signifikan secara statistik terhadap hasil pembelajaran sebanyak Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), dan heterogeniti antara kajian yang tinggi. Prestasi akademik ialah subkumpulan hasil terbesar (k = 80, g = 0.929) dan kemahiran sosioemosi yang terkecil (k = 144, g = 0.382). Perisian komputer, iaitu [[speech-and-voice-technologies|pengecaman pertuturan]], sistem pakar dan [[intelligent-tutoring|sistem tuisyen pintar]], menunjukkan prestasi yang kukuh (k = 74, g = 0.959) dan [[educational-robotics|robot]] secara sederhana (k = 144, g = 0.509), manakala VR pintar (g = 0.528) tidak signifikan. Bias penerbitan hadir (Egger's β = 2.837, p < .001); trim-and-fill mengurangkan anggaran kepada g = 0.269, masih signifikan.
 
 Setiap kajian ialah PK-12. 96.6% menggunakan pengajaran berasaskan langkah dalam tetapan pendidikan khas atau klinikal, dan kebanyakannya menggunakan AI berasaskan peraturan yang lebih lama dan bukan [[generative-ai|AI generatif]]. Itu menyokong penggunaan perisian pengajaran berstruktur secara berhati-hati. Ia tidak berpindah kepada chatbot tujuan umum, dan menganggapnya begitu ialah kesilapan paling mahal yang tersedia.
 

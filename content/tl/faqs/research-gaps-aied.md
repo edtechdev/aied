@@ -1,7 +1,7 @@
 ---
 title: "Ano ang mga Kapansin-pansing Puwang sa Literaturang Pananaliksik Tungkol sa AI sa Edukasyon?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -20,8 +20,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/research-gaps-aied"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -107,9 +111,11 @@ Kailangan ng pagtatasa batay sa pagganap na sinamahan ng obserbasyon sa aktwal n
 
 Bihirang lisensyado ng natuklasan mula sa isang kurso, institusyon, wika o [[learners|populasyon ng mag-aaral]] ang mga pasya sa ibang lugar, isang problemang itinuturing na paulit-ulit ng synthesis ng [[limitations-in-aied-research|Limitations in AIEd Research]]. Kalimitan hindi pa nasusukat kung paano nag-iiba ang epekto sa yugto ng pag-unlad, disiplina, paunang kaalaman, kapansanan, wika at kondisyon ng yaman.
 
+Ang bahagi ng agwat sa saklaw ay tungkol sa edad at papel, hindi lamang sa kung aling subgroup ang pinag-aaralan. Natuklasan ng mapa ng [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) ng Compass Collaborative sa 1,965 open-access na papel (2022 hanggang Disyembre 2026) na 80% ay may kasamang 18 hanggang 25 taong gulang at 8.5% lamang ang may kasamang mga batang wala pang 12 taong gulang. Mga 2% lamang ang nag-aaral ng pagkatuto habang nasa trabaho sa ibang propesyon, kaya nananatiling malapit sa gilid ng mapa ang pagkatuto sa workplace.
+
 Kailangan ding ihiwalay ng pananaliksik sa patas na pagkakataon ang access, kasanayan at kinalabasan. Malinaw ang synthesis ng [[digital-divide|Digital Divide]] na hindi pinatutunayan ng device at access sa kasangkapan ang pantay na kakayahang makinabang. Sinundan ng [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] ang 752 junior-secondary na mag-aaral sa Hong Kong: lumiit ang puwang sa psychological readiness habang nanatili ang pagkakaiba sa isang obhetibong pagsusulit sa AI literacy. Bumuti ang bawat grupo, at hindi nagsara ang hindi pagkakapantay. Hindi random na itinalaga ang prior-learning profile, kaya hindi pa alam ang kausal na papel nito.
 
-Manipis ang saklaw sa tiyak na mga lugar. Binibilang ng [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] ang literatura ayon sa populasyon: ang mga mag-aaral sa ikalawang wika at [[multilingual-learning|multilingguwal]] at ang [[inclusive-learning|mga mag-aaral na may kapansanan]] ang pinakamalalim na strand, sumusunod ang kasarian at [[neurodiversity|neurodiversity]], may dalawang pag-aaral ang first-generation na mag-aaral — isang pagkakaiba sa paggamit at isang pagtatantya ng epekto — at isa ang mga international student, halos hindi pinag-aralan ang gifted at high-achieving, at wala sa alinman ang refugee, immigrant at displaced na mag-aaral. Hindi masasagot ng base ng ebidensyang may ganoong hugis ang tanong ng patas na pagkakataon sa pamamagitan ng agregasyon.
+Manipis ang saklaw sa tiyak na mga lugar. Binibilang ng [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] ang literatura ayon sa populasyon: ang mga mag-aaral sa ikalawang wika at [[multilingual-learning|multilingguwal]] at ang [[special-education|mga mag-aaral na may kapansanan]] ang pinakamalalim na strand, sumusunod ang kasarian at [[neurodiversity|neurodiversity]], may dalawang pag-aaral ang first-generation na mag-aaral — isang pagkakaiba sa paggamit at isang pagtatantya ng epekto — at isa ang mga international student, halos hindi pinag-aralan ang gifted at high-achieving, at wala sa alinman ang refugee, immigrant at displaced na mag-aaral. Hindi masasagot ng base ng ebidensyang may ganoong hugis ang tanong ng patas na pagkakataon sa pamamagitan ng agregasyon.
 
 Nag-iiba rin ang kapasidad sa loob ng isang pambansang sistema. Sinukat nina [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] ang integrasyon ng AI sa 45 unibersidad sa Nigeria at natuklasan ang katamtamang pangkalahatang adopsyon (M = 4.79, saklaw 1.83-7.83 sa 10-point scale), kung saan nabigo ang uri ng institusyon na hulaan ang integrasyon matapos makontrol ang edad at heograpiya (edad β = 0.43; lokasyon sa South-West β = 0.31). Nagkakaugnay ang mga panloob na kakayahan sa r = 0.79-0.80 at ang internasyonal na kolaborasyon sa pakikipagsosyo sa industriya sa r = 0.74, kaya nag-iipon ng palalim nang palalim na kalamangan ang konektadong institusyon. Hindi pa nasusubok kung aling disenyo ng pagbuo ng kapasidad ang nagbabago ng kinalabasan sa mas bago at hindi gaanong konektadong institusyon.
 

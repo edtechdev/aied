@@ -14,7 +14,7 @@ audience: [instructors, assessment designers, assessment professionals]
 level: [higher ed, secondary]
 updated: "2026-12-15T20:30:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-02T10:36:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

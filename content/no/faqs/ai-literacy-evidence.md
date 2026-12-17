@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:21:41-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Les det som en grense for hva et emne kan love. Kompetanseopplæring kan ikke b�
 Şan og Orhan Karsak brukte en psykolingvistisk ordassosiasjonstest med 436 tyrkiske bachelorstudenter (1 376 kodede svar, mellomvurderer-κ = 0,87) for å kartlegge hvordan studentene representerer AI. Assosiasjonene klumpet seg rundt instrumentell nytte, med bekvemmelighet (f = 145) og hastighet (f = 110) dominerende. Algoritmisk åpenhet, personvern og [[governance|styring]] var sjeldne og strukturelt isolert fra den nyttklumpen (Kendalls τ = -0,819). Argumentet deres følger: en etikkmodul som leveres inn i en kognitiv struktur uten skjema til å ta imot den, vil sannsynligvis feile. Læreplaner trenger eksplisitte broer fra hverdagskunnskap om verktøy til etiske rammeverk og styringsrammeverk, og mikrokrediteringer bør sekvensere innholdet for å lukke det gapet i stedet for å gjenta det studentene allerede kan ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan og Orhan Karsak, 2026]]).
 
 En [[situated-learning|situert]] redegjørelse kommer fra Dai og Chans sju fokusgrupper med 28 forskerstudenter, som brukte AI ujevnt gjennom forskningsarbeidsflyten. Bruken var tyngre i prosedyrarbeid med lave innsatser, som formatering, oversettelse og forklaring, og markert mer forsiktig der det faglige bidraget sto på spill. Deltakerne trakk egne grenser mellom å støtte og å erstatte resonnementet sitt. Forfatterne behandler [[ai-literacy|AI-kompetanse]] som en situert kapasitet snarere enn en statisk kompetanseliste, og anbefaler å bygge [[scaffolding|støtte]] for hver dimensjon gjennom ekte oppgaver i stedet for å håndheve binære regler ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai og Chan, 2026]]).
+
+Studentenes utgangspunkt er ofte utenfor klasserommet. I intervjuer med undervisere og studenter ved California State University-systemet fant MacDougall og Ruediger (2026) at studentene plukket opp AI-kunnskap mest fra sosiale medier og sjelden brukte biblioteks- eller campusressurser. Begge gruppene ønsket det samme grunnlaget i hvordan LLM-er genererer resultater, hvorfor de tar feil og hvordan man verifiserer dem ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall og Ruediger (2026)]]). Selve begrepet AI-kompetanse er omstridt: noen leser det som en forutsetning om adopsjon, og forfatterne argumenterer for at det bør omfatte det informerte valget å ikke bruke AI.
 
 ## Sjekk krediteringen før du gir den
 

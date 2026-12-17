@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puedo rediseñar la evaluación para que una calificación siga diciéndome algo defendible sobre lo que el estudiante sabe o puede hacer?"
 created: "2026-09-22T18:29:05-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -10,7 +10,7 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -101,7 +105,7 @@ El propósito importa tanto como la mecánica. [[ai-agents-joyful-assessment-thi
 
 **"La acreditación y la aprobación de los programas no se moverán tan rápido."** El estudio citado señala los plazos largos y las restricciones de acreditación de las cohortes grandes como la fricción central. Un solo curso puede cambiar lo que ocurre dentro de una evaluación existente sin cambiar su nombre, su peso ni sus resultados de aprendizaje, y eso suele bastar para empezar.
 
-**"Esto penaliza al estudiantado ansioso y al estudiantado con [[inclusive-learning|discapacidad]]."** Puede hacerlo. Los componentes orales en vivo necesitan ajustes planificados de antemano, una elección de formato cuando el constructo lo permite, y atención a la diferencia lingüística y al sesgo de quien evalúa. Verifique la capacidad, no las condiciones de la actuación.
+**"Esto penaliza al estudiantado ansioso y al estudiantado con [[special-education|discapacidad]]."** Puede hacerlo. Los componentes orales en vivo necesitan ajustes planificados de antemano, una elección de formato cuando el constructo lo permite, y atención a la diferencia lingüística y al sesgo de quien evalúa. Verifique la capacidad, no las condiciones de la actuación.
 
 **"Deberíamos comprar un detector y ya está."** El resultado sobre la discriminación argumenta en contra de usarlo como columna vertebral del diseño: si los falsos positivos crecen más rápido que los verdaderos positivos, una vigilancia más intensa hace que ocultarse resulte relativamente más atractivo. La detección puede tener un lugar en una respuesta que también rediseñe la tarea, y [[should-we-use-ai-detectors|¿Deberíamos usar detectores de IA?]] cubre ese argumento.
 

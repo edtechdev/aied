@@ -1,7 +1,7 @@
 ---
 title: "教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-11-07T17:27:43-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 60
 audience: [researchers, instructors, instructional designers]
@@ -9,7 +9,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ ai_assist:
 
 ## 让残障学习者进入设计室
 
-把[[inclusive-learning|残障学习者]]纳入设计与评估，对照可及性要求测试真实界面，并提供等效的参与路径和展示学习的路径。技术合规与[[inclusive-learning|包容性教学]]是两场不同的检验，[[accessibility|可及性]]两个都覆盖。
+把[[special-education|残障学习者]]纳入设计与评估，对照可及性要求测试真实界面，并提供等效的参与路径和展示学习的路径。技术合规与[[inclusive-learning|包容性教学]]是两场不同的检验，[[accessibility|可及性]]两个都覆盖。
 
 一项与社区学院学生、教师和开发者共同进行的[[ko-hughes-vsd-student-centered-its-2026|价值敏感设计研究]]展示了这在实践中是什么样。它产出了 16 项价值对齐的功能，分布在[[explainable-ai|可解释性]]（E1-E5）、[[human-in-the-loop-ai|人在回路]]控制（H1-H9）和[[privacy|隐私]]（P1-P4）之上，并且浮现出的是张力而不是干净的答案：透明与可解释、隐私与教学洞察、学习者[[agency|能动性]]与系统引导的[[scaffolding|脚手架]]。要预期自己得去裁定这些张力，并记下你选了哪一边。
 

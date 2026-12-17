@@ -1,7 +1,7 @@
 ---
 title: "Ano ang Ebidensya sa mga Interbensyong Literasiya sa AI sa Mas Mataas na Edukasyon?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 weight: 50
@@ -16,8 +16,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-literacy-evidence"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -78,6 +82,8 @@ Basahin iyon bilang hangganan sa maipapangako ng isang kurso. Hindi kayang pasan
 Gumamit sina Şan at Orhan Karsak ng psycholinguistic na Word Association Test sa 436 Turkish undergraduate (1,376 na na-code na sagot, inter-rater κ = 0.87) upang imapa kung paano kinakatawan ng mga mag-aaral ang AI. Nagkumpol ang mga asosasyon sa instrumental na gamit, at nangingibabaw ang convenience (f = 145) at bilis (f = 110). Bihira ang algorithmic transparency, privacy at mga konsepto ng [[governance|governance]], at istruktural na hiwalay sa kumpol ng gamit (Kendall's τ = -0.819). Sumusunod ang kanilang argumento: ang isang ethics module na ihahatid sa isang kognitibong istrukturang walang schema na tatanggap dito ay malamang na mabibigo. Kailangan ng mga kurikulum ang tahasang tulay mula sa araw-araw na kaalaman sa kasangkapan tungo sa etikal at governance na balangkas, at dapat isaayos ng mga micro-credential ang nilalaman upang isara ang agwat na iyon sa halip na ulitin ang alam na ng mga mag-aaral ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan et al., 2026]]).
 
 Isang [[situated-learning|situated]] na salaysay ang nagmula sa pitong focus group nina Dai at Chan kasama ang 28 postgraduate researcher, na gumamit ng AI nang hindi pantay sa buong workflow ng pananaliksik. Mas mabigat ang paggamit sa low-stakes na pamamaraan na gawain tulad ng formatting, pagsasalin at paliwanag, at kapansin-pansing mas maingat kung nakasalalay ang scholarly contribution. Gumuhit ang mga kalahok ng sariling hangganan sa pagitan ng pagtulong at ng paghalili sa kanilang pangangatwiran. Tinatrato ng mga may-akda ang [[ai-literacy|literasiya sa AI]] bilang situated na kakayahan sa halip na static na listahan ng competency, at inirerekomenda ang [[scaffolding|scaffolding]] sa bawat dimensyon sa mga tunay na gawain sa halip na ipatupad ang binary na tuntunin ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai et al., 2026]]).
+
+Madalas nasa labas ng silid-aralan ang panimulang punto ng mga mag-aaral. Sa mga panayam sa faculty at mga mag-aaral sa buong sistemang California State University, natuklasan nina MacDougall at Ruediger (2026) na karamihan sa kaalaman ng mga mag-aaral tungkol sa AI ay nakuha nila sa social media at bihirang gumamit ng mga resource sa library o campus. Pareho ang gustong pundasyon ng dalawang grupo sa kung paano naglalabas ng output ang mga LLM, bakit nagkakamali ang mga ito at paano ito i-verify ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall at Ruediger (2026)]]). Ang terminong literasiya sa AI mismo ay pinagtatalunan: ang ilan ay binabasa ito bilang nagpapalagay ng adopsyon, at ipinapahayag ng mga may-akda na dapat itong isama ang may kaalamang pagpili na hindi gumamit ng AI.
 
 ## Suriin ang credential bago mo ito ibigay
 

@@ -3,7 +3,7 @@ title: "ተማሪዎች የAI ውጤትን እንዲያረጋግጡ እንዴት
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/verify-ai-output"
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65

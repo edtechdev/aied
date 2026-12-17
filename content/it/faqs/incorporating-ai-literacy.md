@@ -9,10 +9,10 @@ weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
-updated: "2026-12-12T20:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -70,7 +74,7 @@ Richiedere artefatti di processo è la soluzione economica. La cronologia del di
 
 ## Metti punti sulla critica
 
-Gli studenti possono annotare una risposta dell'IA per errori fattuali, affermazioni non supportate, bias, prospettive mancanti, fiducia inappropriata o ragionamento disciplinare debole. Possono confrontarla con le letture, l'evidenza empirica, gli standard professionali o la [[assessment|rubrica]] del corso.
+Gli studenti possono annotare una risposta dell'IA per errori fattuali, affermazioni non supportate, bias, prospettive mancanti, fiducia inappropriata o ragionamento disciplinare debole. Possono confrontarla con le letture, l'evidenza empirica, gli standard professionali o la [[rubrics|rubrica]] del corso.
 
 Il pattern su cui vale la pena costruire un compito è un output plausibile ma imperfetto più uno studente sedia del critico o dell'editor. Trovare gli errori è una delle vie più affidabili alla calibrazione e al [[critical-thinking|pensiero di ordine superiore]].
 

@@ -1,9 +1,10 @@
 ---
 title: "دانشجویان برای مشاغلی که هوش مصنوعی در آن‌ها عادی است چه باید بیاموزند؟"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
+connected_resources: [ai-ready-learning-pathways]
 weight: 76
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -19,7 +20,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/prepare-students-ai-careers"
-source_updated: "2026-11-12T06:25:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "교육에서 AI 연구를 보고하고 해석하는 모범 사례는 무엇입니까?"
 created: "2026-09-16T15:05:00-04:00"
-updated: "2026-11-15T15:46:45-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ O'Neill의 46편 무작위 선정 일차 연구 증거 감사에서 28편(61%)�
 ## 주장이 어디까지 미치는지 말하십시오
 
 공정성과 범위도 같은 방식으로 실패합니다. 겉보기보다 적은 것을 뜻하는 큰 효과입니다. 감사한 메타분석 14편 중 11편은 모집단 경계를 정하지 않았고, 그래서 "학생"은 어린이에서 의학 전공 수련생까지 걸쳤습니다. 하나의 강좌, 기관, 학문 분야, 국가는 일반적 주장을 허용하지 않으며, 한 도구의 결과가 다른 도구로 전이되는 경우는 드뭅니다.
+
+범위에는 연령 편중도 있습니다. Compass Collaborative의 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 지도는 오픈 액세스 논문 1,965편(2022년~2026년 12월)을 대상으로 80%가 18~25세를 포함하고 12세 미만 어린이를 포함하는 것은 8.5%에 불과하다는 것을 발견합니다. 따라서 "학습자"에 관한 주장은 보통 대학 연령 표본에 기대고 있습니다.
 
 큰 효과 대부분을 설명하는 세 가지가 있고, 각각은 보고 가능합니다. 신규성이 하나입니다. 과제에 추가로 투입된 시간이 또 하나입니다. 세 번째는 능동적 통제가 아니라 기존 수업을 받은 비교 조건입니다. 통제군이 실제로 무엇을 했는지, 각 군이 얼마나 많은 시간을 썼는지, 도구가 얼마나 새로웠는지를 보고하십시오. 모집단 경계도 함께 밝히십시오. 효과는 학습자 집단에 따라 다르고, 밝혀지지 않은 경계가 하나의 통합된 숫자로 그 모두를 대신하게 만들기 때문입니다. 그 변이는 [[differential-effects-across-learner-groups|학습자 집단별 차등 효과]]에 정리되어 있습니다.
 

@@ -1,7 +1,7 @@
 ---
 title: "Was belegen die Studien zu KI-Kompetenz-Interventionen in der Hochschulbildung?"
 created: "2026-08-24T09:52:00-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 weight: 50
@@ -11,7 +11,7 @@ research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Lesen Sie das als Grenze dessen, was ein Kurs versprechen kann. Kompetenzbildung
 Şan und Orhan Karsak nutzten einen psycholinguistischen Wortassoziationstest mit 436 türkischen Bachelorstudierenden (1.376 kodierte Antworten, Interrater-κ = 0.87), um abzubilden, wie Studierende KI repräsentieren. Die Assoziationen clusterten um instrumentellen Nutzen, wobei Bequemlichkeit (f = 145) und Geschwindigkeit (f = 110) dominierten. Algorithmische Transparenz, Privatsphäre und [[governance|Governance]]-Konzepte waren selten und strukturell von diesem Nutzencluster isoliert (Kendalls τ = -0.819). Daraus folgt ihr Argument: Ein Ethikmodul, das in eine kognitive Struktur geliefert wird, die kein Schema hat, es aufzunehmen, wird wahrscheinlich scheitern. Curricula brauchen ausdrückliche Brücken vom Alltagswissen über Werkzeuge zu ethischen und Governance-Frameworks, und Micro-Credentials sollten Inhalte so sequenzieren, dass sie diese Lücke schließen, statt zu wiederholen, was Studierende schon wissen ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Eine [[situated-learning|situierte]] Darstellung liefern Dai und Chan mit sieben Fokusgruppen und 28 Postgraduierten-Forschenden, die KI ungleichmäßig über den Forschungsablauf hinweg nutzten. Die Nutzung war intensiver in risikoarmen prozeduralen Arbeiten wie Formatierung, Übersetzung und Erklärung und merklich vorsichtiger, wo der wissenschaftliche Beitrag auf dem Spiel stand. Die Teilnehmenden zogen ihre eigenen Grenzen zwischen dem Unterstützen und dem Ersetzen ihres Schlussfolgerns. Die Autoren behandeln [[ai-literacy|KI-Kompetenz]] als situierte Fähigkeit statt als statische Kompetenzliste und empfehlen, jede Dimension über echte Aufgaben hinweg zu [[scaffolding|scaffolden]], statt binäre Regeln durchzusetzen ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Der Ausgangspunkt der Studierenden liegt oft außerhalb des Klassenzimmers. In Interviews mit Lehrenden und Studierenden im gesamten California-State-University-System fanden MacDougall und Ruediger (2026), dass Studierende KI-Wissen überwiegend aus sozialen Medien aufnahmen und Bibliotheks- oder Campusressourcen selten nutzten. Beide Gruppen wünschten sich dieselbe Grundlage dazu, wie LLMs Ausgaben erzeugen, warum sie sich irren und wie man sie überprüft ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall und Ruediger (2026)]]). Auch der Begriff KI-Kompetenz selbst ist umstritten: Manche lesen ihn als vorausgesetzte Übernahme, und die Autorinnen und Autoren argumentieren, dass er die informierte Entscheidung, KI nicht zu nutzen, einschließen sollte.
 
 ## Prüfen Sie das Zertifikat, bevor Sie es vergeben
 

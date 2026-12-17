@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T14:24:49-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Iz toga slijede dvije dizajnerske implikacije. Ciljajte novije institucije i ned
 
 ## Stavite učenike s invaliditetom u sobu za dizajn
 
-Uključite [[inclusive-learning|učenike s invaliditetom]] u dizajn i evaluaciju, testirajte stvarna sučelja prema zahtjevima pristupačnosti i osigurajte jednakovrijedne putove sudjelovanja i pokazivanja učenja. Tehnička usklađenost i [[inclusive-learning|inkluzivna nastava]] odvojeni su testovi, a [[accessibility|pristupačnost]] pokriva oba.
+Uključite [[special-education|učenike s invaliditetom]] u dizajn i evaluaciju, testirajte stvarna sučelja prema zahtjevima pristupačnosti i osigurajte jednakovrijedne putove sudjelovanja i pokazivanja učenja. Tehnička usklađenost i [[inclusive-learning|inkluzivna nastava]] odvojeni su testovi, a [[accessibility|pristupačnost]] pokriva oba.
 
 [[ko-hughes-vsd-student-centered-its-2026|Studija dizajna osjetljivog na vrijednosti]] sa studentima, nastavnicima i programerima više škole pokazuje taj rad u praksi. Proizvela je 16 značajki usklađenih s vrijednostima u području [[explainable-ai|objašnjivosti]] (E1-E5), kontrole s [[human-in-the-loop-ai|čovjekom u petlji]] (H1-H9) i [[privacy|privatnosti]] (P1-P4) i iznijela napetosti, a ne uredne odgovore: transparentnost nasuprot interpretabilnosti, privatnost nasuprot nastavnom uvidu, [[agency|agenciju]] učenika nasuprot [[scaffolding|postupnoj potpori]] koju vodi sustav. Očekujte da ćete te napetosti presuditi i zabilježite kojim ste putem krenuli.
 

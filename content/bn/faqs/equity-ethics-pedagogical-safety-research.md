@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T16:28:01-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ ai_assist:
 
 ## প্রতিবন্ধী শিক্ষার্থীদের নকশা-ঘরে রাখুন
 
-নকশা ও মূল্যায়নে [[inclusive-learning|প্রতিবন্ধিতাসম্পন্ন শিক্ষার্থীদের]] অন্তর্ভুক্ত করুন, অভিগম্যতার চাহিদার বিপরীতে প্রকৃত ইন্টারফেস পরীক্ষা করুন, এবং অংশগ্রহণ ও শিখন প্রদর্শনের সমতুল্য পথ দিন। প্রযুক্তিগত সম্মতি ও [[inclusive-learning|অন্তর্ভুক্তিমূলক শিক্ষাদান]] আলাদা পরীক্ষা, আর [[accessibility|অভিগম্যতা]] দুটোই কভার করে।
+নকশা ও মূল্যায়নে [[special-education|প্রতিবন্ধিতাসম্পন্ন শিক্ষার্থীদের]] অন্তর্ভুক্ত করুন, অভিগম্যতার চাহিদার বিপরীতে প্রকৃত ইন্টারফেস পরীক্ষা করুন, এবং অংশগ্রহণ ও শিখন প্রদর্শনের সমতুল্য পথ দিন। প্রযুক্তিগত সম্মতি ও [[inclusive-learning|অন্তর্ভুক্তিমূলক শিক্ষাদান]] আলাদা পরীক্ষা, আর [[accessibility|অভিগম্যতা]] দুটোই কভার করে।
 
 কমিউনিটি কলেজের শিক্ষার্থী, প্রশিক্ষক ও ডেভেলপারদের সঙ্গে একটি [[ko-hughes-vsd-student-centered-its-2026|মূল্য-সংবেদনশীল নকশা গবেষণা]] কাজটি বাস্তবে দেখায়। এটি [[explainable-ai|ব্যাখ্যাযোগ্যতা]] (E1-E5), [[human-in-the-loop-ai|মানব-চক্রে]] নিয়ন্ত্রণ (H1-H9) এবং [[privacy|গোপনীয়তা]] (P1-P4) জুড়ে 16টি মূল্য-সংগত বৈশিষ্ট্য তৈরি করেছে, এবং পরিপাটি উত্তরের বদলে টানাপোড়েন সামনে এনেছে: স্বচ্ছতা বনাম ব্যাখ্যাযোগ্যতা, গোপনীয়তা বনাম শিক্ষাদানগত অন্তর্দৃষ্টি, শিক্ষার্থীর [[agency|কর্তৃত্ব]] বনাম সিস্টেম-পরিচালিত [[scaffolding|স্ক্যাফোল্ডিং]]। এগুলোর নিষ্পত্তি হবে বলে ধরে নিন, আর কোন দিকে গেলেন তা লিখে রাখুন।
 

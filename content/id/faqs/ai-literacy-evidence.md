@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Bacalah itu sebagai batas atas apa yang dapat dijanjikan sebuah mata kuliah. Pen
 Şan dan Orhan Karsak memakai Word Association Test psikolinguistik dengan 436 mahasiswa sarjana Turki (1.376 respons terkode, kesepakatan antarpenilai κ = 0,87) untuk memetakan bagaimana siswa merepresentasikan AI. Asosiasi berkelompok di sekitar kegunaan instrumental, dengan kemudahan (f = 145) dan kecepatan (f = 110) mendominasi. Transparansi algoritmik, privasi dan konsep [[governance|tata kelola]] jarang muncul, dan terisolasi secara struktural dari kelompok kegunaan itu (τ Kendall = -0,819). Argumen mereka menyusul: modul etika yang disampaikan ke dalam struktur kognitif tanpa skema untuk menerimanya kemungkinan besar akan gagal. Kurikulum perlu jembatan eksplisit dari pengetahuan alat sehari-hari ke kerangka etika dan tata kelola, dan kredensial mikro sebaiknya mengurutkan isinya untuk menutup kesenjangan itu alih-alih mengulang apa yang sudah diketahui siswa ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan et al., 2026]]).
 
 Uraian [[situated-learning|situatif]] datang dari tujuh kelompok fokus Dai dan Chan dengan 28 peneliti pascasarjana, yang memakai AI secara tidak merata di sepanjang alur kerja penelitian. Pemakaiannya lebih berat pada kerja prosedural berisiko rendah seperti pemformatan, penerjemahan dan penjelasan, dan jauh lebih hati-hati ketika kontribusi ilmiah menjadi taruhannya. Peserta menarik batas mereka sendiri antara membantu dan menggantikan penalaran mereka. Penulisnya memperlakukan [[ai-literacy|literasi AI]] sebagai kapasitas situatif alih-alih daftar kompetensi yang statis, dan merekomendasikan [[scaffolding|perancah]] untuk setiap dimensinya di sepanjang tugas nyata alih-alih menegakkan aturan biner ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai et al., 2026]]).
+
+Titik awal mahasiswa sering berada di luar kelas. Dalam wawancara dengan dosen dan mahasiswa di seluruh sistem California State University, MacDougall dan Ruediger (2026) menemukan bahwa mahasiswa memperoleh pengetahuan AI terutama dari media sosial dan jarang memakai sumber daya perpustakaan atau kampus. Kedua kelompok menginginkan dasar yang sama tentang bagaimana LLM menghasilkan keluaran, mengapa LLM melakukan kesalahan, dan cara memverifikasinya ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall dan Ruediger (2026)]]). Istilah literasi AI itu sendiri diperdebatkan: sebagian menganggapnya mengandaikan adopsi, dan para penulis berargumen bahwa istilah itu harus mencakup pilihan yang terinformasi untuk tidak menggunakan AI.
 
 ## Periksa kredensialnya sebelum Anda memberikannya
 

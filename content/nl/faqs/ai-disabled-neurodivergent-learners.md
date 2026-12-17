@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Dezelfde waarschuwing geldt voor groepsstatistieken. [[differential-effects-acro
 
 Het sterkste [[quantitative-research|kwantitatieve]] resultaat is ook het meest algemene, en het komt met beperkingen die u in de aankoopbeslissing moet meenemen.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu en Peng (2024)]] synthetiseerden 29 (quasi-)experimentele studies naar AI-gebaseerde interventies voor [[inclusive-learning|studenten met een beperking]]: 239 effectgroottes uit 41 onafhankelijke samples, een statistisch significant middelgroot algemeen effect op leeruitkomsten van Hedges' g = 0,588 (95% CI [0,349, 0,826], p < 0,01), en grote heterogeniteit tussen studies. Academische prestatie was de grootste subgroep van uitkomsten (k = 80, g = 0,929) en sociaal-emotionele vaardigheden de kleinste (k = 144, g = 0,382). Computersoftware, dat wil zeggen [[speech-and-voice-technologies|spraakherkenning]], expertsystemen en [[intelligent-tutoring|intelligente tutorsystemen]], presteerde sterk (k = 74, g = 0,959) en [[educational-robotics|robots]] matig (k = 144, g = 0,509), terwijl intelligente VR (g = 0,528) niet significant was. Er was publicatiebias (Egger's β = 2,837, p < 0,001); trim-and-fill bracht de schatting terug tot g = 0,269, nog steeds significant.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu en Peng (2024)]] synthetiseerden 29 (quasi-)experimentele studies naar AI-gebaseerde interventies voor [[special-education|studenten met een beperking]]: 239 effectgroottes uit 41 onafhankelijke samples, een statistisch significant middelgroot algemeen effect op leeruitkomsten van Hedges' g = 0,588 (95% CI [0,349, 0,826], p < 0,01), en grote heterogeniteit tussen studies. Academische prestatie was de grootste subgroep van uitkomsten (k = 80, g = 0,929) en sociaal-emotionele vaardigheden de kleinste (k = 144, g = 0,382). Computersoftware, dat wil zeggen [[speech-and-voice-technologies|spraakherkenning]], expertsystemen en [[intelligent-tutoring|intelligente tutorsystemen]], presteerde sterk (k = 74, g = 0,959) en [[educational-robotics|robots]] matig (k = 144, g = 0,509), terwijl intelligente VR (g = 0,528) niet significant was. Er was publicatiebias (Egger's β = 2,837, p < 0,001); trim-and-fill bracht de schatting terug tot g = 0,269, nog steeds significant.
 
 Elke studie betrof primair of voortgezet onderwijs. 96,6% gebruikte stapsgewijze instructie in settings van speciaal onderwijs of klinische settings, en de meeste gebruikten oudere regelgebaseerde AI in plaats van [[generative-ai|generatieve AI]]. Dat ondersteunt voorzichtig gebruik van gestructureerde onderwijssoftware. Het is niet overdraagbaar naar een algemene chatbot, en doen alsof dat wel zo is, is de duurste fout die te maken is.
 

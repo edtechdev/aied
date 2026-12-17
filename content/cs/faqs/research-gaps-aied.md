@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:30:24-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Vyřešit to vyžaduje hodnocení založené na výkonu spojené s pozorováním
 
 Zjištění z jednoho kurzu, instituce, jazyka nebo [[learners|populace žáků]] zřídka opravňují k rozhodnutím jinde, což je problém, který syntéza [[limitations-in-aied-research|Omezení výzkumu AI ve vzdělávání]] označuje za opakující se. Jak se účinky liší podle vývojové fáze, oboru, předchozích znalostí, zdravotního postižení, jazyka a podmínek zdrojů, zůstává z velké části nezměřeno.
 
+Část mezery v pokrytí se týká věku a role, ne jen toho, která podskupina je studována. Mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) od Compass Collaborative z 1 965 studií s otevřeným přístupem (2022 až prosinec 2026) zjišťuje, že 80 % zahrnuje 18- až 25leté a jen 8,5 % děti mladší 12 let. Jen asi 2 % zkoumají učení na pracovišti v jiných profesích, což nechává pracovištní učení na okraji mapy.
+
 Výzkum spravedlnosti také musí oddělit přístup, dovednosti a výsledky. Syntéza o [[digital-divide|digitální propasti]] jasně říká, že zařízení a přístup k nástrojům neustavují stejnou schopnost těžit z nich. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] sledovala 752 hongkongských studentů nižšího stupně střední školy: mezery v psychologické připravenosti se zúžily, zatímco rozdíly v objektivním testu gramotnosti v oblasti AI přetrvaly. Každá skupina se zlepšila a nerovnost se nezavřela. Profily předchozího učení nebyly přiřazeny náhodně, takže jejich kauzální role zůstává neznámá.
 
-Pokrytí je na konkrétních místech řídké. Literaturu podle populací počítá [[differential-effects-across-learner-groups|rozdílné účinky napříč skupinami žáků]]: nejhlubší linie tvoří žáci učící se druhý jazyk, [[multilingual-learning|vícejazyční žáci]] a [[inclusive-learning|žáci s postižením]], následují gender a [[neurodiversity|neurodiverzita]], studenti první generace mají v tomto korpusu dvě studie (jeden rozdíl ve využívání a jeden odhad účinku) a zahraniční studenti jednu, nadaní a vysoce výkonní studenti jsou fakticky neprostudovaní a uprchlíci, imigranti a vysídlení žáci se neobjevují v žádné. Důkazní základna takového tvaru nemůže odpovědět na otázku spravedlnosti agregací.
+Pokrytí je na konkrétních místech řídké. Literaturu podle populací počítá [[differential-effects-across-learner-groups|rozdílné účinky napříč skupinami žáků]]: nejhlubší linie tvoří žáci učící se druhý jazyk, [[multilingual-learning|vícejazyční žáci]] a [[special-education|žáci s postižením]], následují gender a [[neurodiversity|neurodiverzita]], studenti první generace mají v tomto korpusu dvě studie (jeden rozdíl ve využívání a jeden odhad účinku) a zahraniční studenti jednu, nadaní a vysoce výkonní studenti jsou fakticky neprostudovaní a uprchlíci, imigranti a vysídlení žáci se neobjevují v žádné. Důkazní základna takového tvaru nemůže odpovědět na otázku spravedlnosti agregací.
 
 Kapacita se liší i uvnitř jednoho národního systému. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye a kol. (2026)]] ohodnotili integraci AI na 45 nigerijských univerzitách a našli mírnou celkovou adopci (M = 4,79, rozpětí 1,83 až 7,83 na škále o 10 bodech), přičemž typ instituce integraci nepředpovídal, jakmile se kontroloval věk a geografie (věk β = 0,43; umístění na jihozápadě β = 0,31). Vnitřní kapacity spolu korelovaly při r = 0,79 až 0,80 a mezinárodní spolupráce s partnerstvími s průmyslem při r = 0,74, takže propojené instituce kumulují složené výhody. Které designy budování kapacit mění výsledky v novějších a méně propojených institucích, není otestováno.
 

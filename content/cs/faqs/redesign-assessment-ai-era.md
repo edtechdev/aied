@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ V [[qualitative-research|kvalitativní]] studii 12 akademiků a 17 studentů na 
 
 **„Akreditace a schvalování programu se tak rychle nepohnou.“** Výše uvedená studie označuje dlouhé lhůty a omezení akreditace u velkých ročníků za ústřední tření. Jediný kurz může změnit to, co se děje v rámci stávajícího hodnocení, aniž by měnil jeho název, váhu nebo výsledky učení, a to obvykle stačí na začátek.
 
-**„Tohle znevýhodňuje úzkostné studenty a [[inclusive-learning|studenty s postižením]].“** Může. Živé ústní složky vyžadují úpravy naplánované předem, volbu formátu tam, kde to konstrukt dovolí, a pozornost k jazykové odlišnosti a ke zkreslení hodnotitele. Ověřujte schopnost, ne podmínky předvedení.
+**„Tohle znevýhodňuje úzkostné studenty a [[special-education|studenty s postižením]].“** Může. Živé ústní složky vyžadují úpravy naplánované předem, volbu formátu tam, kde to konstrukt dovolí, a pozornost k jazykové odlišnosti a ke zkreslení hodnotitele. Ověřujte schopnost, ne podmínky předvedení.
 
 **„Měli bychom prostě koupit detektor.“** Výsledek o rozlišovací schopnosti mluví proti tomu, aby byl páteří návrhu: pokud falešně pozitivní případy rostou rychleji než skutečně pozitivní, silnější monitoring činí zatajování relativně přitažlivějším. Detekce může mít místo v reakci, která zároveň přepracovává úlohu, a tomuto argumentu se věnuje [[should-we-use-ai-detectors|máme používat AI detektory?]].
 

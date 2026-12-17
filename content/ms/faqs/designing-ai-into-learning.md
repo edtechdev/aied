@@ -3,7 +3,7 @@ title: "Bagaimanakah AI Patut Direka Bentuk ke Dalam Pengalaman Pembelajaran?"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]

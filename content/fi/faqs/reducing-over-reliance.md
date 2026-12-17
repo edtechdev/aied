@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Niiden erottaminen omalla kurssillasi vaatii vertailua, ei lukua. Etsi työtä, 
 
 Suurin osa siitä, mitä tässä voi mitata, on [[self-report-measures|itseraportointia]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] kyseli 666 brittiläiseltä osallistujalta ja teki 50 haastattelua ja havaitsi, että tekoälyn käyttö korreloi negatiivisesti [[critical-thinking|kriittisen ajattelun]] kanssa (r = -0,68) ja että siirtokuormitus välitti yhteyttä osittain (kokonaisvaikutus b = -0,42; epäsuora b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun ja Khan (2026)]] käyttivät kolmen aallon aikaviivästettyä kyselyaineistoa 623 kiinalaiselta opiskelijalta sekä kasvattajien haastatteluja ja havaitsivat, että tehokas tekoälyn käyttö nostaa kestävää oppimistulosta ja liiallista nojautumista samaan aikaan. Molemmat asetelmat ovat korrelatiivisia, ja molemmat sanovat sen itse.
 
-Käyttäytymiseen perustuvat mittarit ovat ohuempia. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] on vain selaimessa toimiva itsetarkistus, josta ei ole reliaabelius- eikä validiteettinäyttöä, ja sen tekijät varoittavat väittämien validiteetista. Väittämät kirjaavat, milloin ja kuinka usein tekoäly tulee työnkulkuun, eivät sitä, pysyikö opiskelijan oma päättely mukana, joten opiskelija, joka tukee itseään tarkoituksella tekoälyllä varhain, saa rehellisesti siirtokuormittajan pistemäärän. PAUSE viittaa myös Padmakumarin ym. (2026) Offloading Score -mittariin, joka arvioi käyttäytymislokeista sen osuuden työstä, joka on siirretty (n = 40 kehittäjää). Se, mitä haluat tietää, on se, mihin opiskelija pystyy ilman apua.
+Käyttäytymiseen perustuvat mittarit ovat ohuempia. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] on vain selaimessa toimiva itsetarkistus, josta ei ole reliaabelius- eikä validiteettinäyttöä, ja sen tekijät varoittavat väittämien validiteetista. Väittämät kirjaavat, milloin ja kuinka usein tekoäly tulee työnkulkuun, eivät sitä, pysyikö opiskelijan oma päättely mukana, joten opiskelija, joka tukee itseään tarkoituksella tekoälyllä varhain, saa rehellisesti siirtokuormittajan pistemäärän. PAUSE viittaa myös Padmakumarin ym. (2026) Offloading Score -mittariin, joka arvioi käyttäytymislokeista sen osuuden työstä, joka on siirretty (n = 40 kehittäjää). Se, mitä haluat tietää, on se, mihin opiskelija pystyy ilman apua. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] rakensi tällaisen indeksin viiden vuoden jatko-opiskelijoiden IT-projektilokeista (2 783 opiskelijaa) yhdistämällä tekoälyriippuvuuden, kehotteiden tehokkuuden ja työdatan mukautuvaksi siirtokuormituspisteeksi. Käytön määrä oli vain heikosti yhteydessä siirtokuormitukseen, ja kohtalainen siirtokuormitus seurasi parhaita projektituloksia; näyttö on korrelatiivista ja tulee yhdestä oppilaitoksesta.
 
 ## Aseta opiskelijan yritys työkalun eteen
 
@@ -143,6 +147,8 @@ Opiskelijalle suunnattu versio tästä rutiinista on sivulla [[study-with-ai]].
 Ikä ja tottumus korreloivat saman kuvion kanssa. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] havaitsi, että 17-25-vuotiaat vastaajat osoittivat suurempaa tekoälyriippuvuutta ja siirtokuormitusta ja heikompaa kriittistä ajattelua kuin 46-vuotiaat ja sitä vanhemmat, ja että koulutustaso ennusti parempaa kriittistä ajattelua tekoälyn käytöstä riippumatta (r = +0,34), ja merkitsevä interaktio osoitti, että koulutustaso lieventää kielteistä vaikutusta. [[genai-over-reliance-learning-2026|Gao, Sun ja Khan (2026)]] havaitsivat, että moniaikaisuus eli taipumus tehdä useita asioita yhtä aikaa muunteli polkua, ja voimakkaasti moniaikaiset opiskelijat olivat suuremmassa riskissä.
 
 Osastolle se puoltaa sitä, että tarkkailet eniten heikoimmin valmistautuneita opiskelijoita, ja sitä, että tarkistat, onko oma tehtäväsi luonut olosuhteet, joissa tarkistaminen lakkaa. Vaativa tehtävä yhdistettynä pätevään malliin on yhdistelmä, jonka Biswasin malli merkitsee suurimman katumuksen lähteeksi, ja se on helppo luoda vahingossa.
+
+Huoli on laaja myös siellä, missä näyttö on ohutta. Handan ym. (2026) kyselyssä Clauden käyttäjistä 215 038 ihmistä nosti esiin liiallisen nojautumisen; heistä 62 % sanoi nähneensä sitä (30 % vain itsessään, 22 % vain muissa, 10 % molemmissa), ja 38 % huolestui siitä, että niin kävisi ([[handa-half-million-people-want-ai-2026|Handa ym. (2026)]]). Maininta ”taitojen menettämisestä tai vähemmästä ajattelemisesta” nousi 16 %:sta 29 %:iin joulukuun 2025 ja lokakuun 2026 välillä, vaikka myöhemmät kysymykset virittivät huolia suoremmin eivätkä otokset ole suoraan vertailukelpoisia. Nämä ovat Clauden käyttäjien itseraportteja, joten ne osoittavat, että kuvio on havaittu laajasti, eivät sitä, kuinka yleinen se on luokkahuoneessa.
 
 Konteksti merkitsee yhtä paljon kuin henkilö, ja kurssisi hallitsee osaa kontekstista. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] osoittaa, että tehtävän vaikeus ja tekoälyn laatu asettavat perustason: liiallinen nojautuminen nousee noin 0,02:sta 0,38:aan vaikeuden mukana, ja vaikeissa tehtävissä se on 0,38 heikolla tekoälyllä ja 0,16 hyvällä. Suurin katumus syntyy laadukkaasta tekoälystä vaikeissa tehtävissä (0,441), koska agentit nojautuvat liikaa työkaluun ja turvautuvat itseensä harvoin. Sosiaalinen todistus vahvistaa sitä: kun näkyvä käyttö nousee 0:sta 0,6:een, tarkistaminen romahtaa 0,29:stä 0,002:een. Tarkistaminen lakkaa täsmälleen siellä, missä malli on vahvimmillaan ja tehtävä vaikein, mikä on harvoin se, mihin opettaja katsoo ensin.
 

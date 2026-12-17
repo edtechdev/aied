@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo debería incorporar la alfabetización en IA a mi curso?"
 created: "2026-09-22T18:57:28-04:00"
-updated: "2026-12-13T02:09:45-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/incorporating-ai-literacy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -27,6 +27,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -68,7 +72,7 @@ Exigir artefactos del proceso es la solución barata. El historial del diálogo,
 
 ## Ponga puntos en la crítica
 
-Los estudiantes pueden anotar una respuesta de IA en busca de errores fácticos, afirmaciones sin respaldo, sesgos, perspectivas ausentes, confianza inapropiada o razonamiento disciplinar débil. Pueden contrastarla con las lecturas, la evidencia empírica, los estándares profesionales o la [[assessment|rúbrica]] del curso.
+Los estudiantes pueden anotar una respuesta de IA en busca de errores fácticos, afirmaciones sin respaldo, sesgos, perspectivas ausentes, confianza inapropiada o razonamiento disciplinar débil. Pueden contrastarla con las lecturas, la evidencia empírica, los estándares profesionales o la [[rubrics|rúbrica]] del curso.
 
 El patrón sobre el que vale la pena construir una tarea es una salida verosímil pero imperfecta más un estudiante en la silla del crítico o del editor. Encontrar los errores es una de las vías más fiables hacia la calibración y el [[critical-thinking|pensamiento de orden superior]].
 

@@ -3,7 +3,7 @@ title: "Ta Yaya Zan Tsara Ci Gaban Malamai don AI Wanda Zai Haƙiƙa Canza Aikin
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/faculty-development-ai"
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

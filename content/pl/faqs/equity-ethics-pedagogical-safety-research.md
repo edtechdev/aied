@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T15:22:02-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Wynikają z tego dwie konsekwencje projektowe. Kierować działania do nowszych 
 
 ## Wprowadzić uczących się z niepełnosprawnościami do pokoju projektowego
 
-Włączać [[inclusive-learning|uczących się z niepełnosprawnościami]] w projektowanie i ewaluację, testować rzeczywiste interfejsy wobec wymogów dostępności i zapewniać równoważne drogi uczestnictwa oraz pokazania tego, czego się nauczyli. Zgodność techniczna i [[inclusive-learning|inkluzywne nauczanie]] to dwa osobne testy, a [[accessibility|Dostępność]] obejmuje oba.
+Włączać [[special-education|uczących się z niepełnosprawnościami]] w projektowanie i ewaluację, testować rzeczywiste interfejsy wobec wymogów dostępności i zapewniać równoważne drogi uczestnictwa oraz pokazania tego, czego się nauczyli. Zgodność techniczna i [[inclusive-learning|inkluzywne nauczanie]] to dwa osobne testy, a [[accessibility|Dostępność]] obejmuje oba.
 
 [[ko-hughes-vsd-student-centered-its-2026|Badanie projektowania wrażliwego na wartości]] ze studentami college'u, prowadzącymi i deweloperami pokazuje tę pracę w praktyce. Dało ono 16 cech zgodnych z wartościami w obszarach [[explainable-ai|wyjaśnialności]] (E1-E5), kontroli [[human-in-the-loop-ai|z człowiekiem w obiegu]] (H1-H9) i [[privacy|prywatności]] (P1-P4) i wydobyło napięcia, a nie uporządkowane odpowiedzi: przejrzystość wobec interpretowalności, prywatność wobec wglądu dydaktycznego, [[agency|sprawczość]] uczącego się wobec prowadzonego przez system [[scaffolding|rusztowania]]. Trzeba się tych napięć spodziewać i zapisać, w którą stronę się poszło.
 

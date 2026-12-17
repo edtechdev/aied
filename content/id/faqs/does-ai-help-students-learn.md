@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-12T20:22:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Bukti mendukung dua klaim sekaligus, dan menahan keduanya adalah disiplin yang d
 
 Studi yang lebih berguna adalah yang memvariasikan rancangan di dalam satu eksperimen. [[genai-feedback-design-multisite-experiment|Sebuah studi acak multisitus]] dengan 1.176 mahasiswa tingkat pertama membandingkan [[peer-assessment|umpan balik teman sebaya]], umpan balik AI langsung, [[self-assessment|evaluasi diri]] yang diikuti umpan balik AI, dan urutan hibrida evaluasi diri, umpan balik teman sebaya, serta kritik AI. Kondisi reflektif dan hibrida menghasilkan [[transfer-of-learning|transfer tertunda tanpa AI]] yang lebih kuat daripada umpan balik AI langsung: siswa berkinerja lebih baik pada tugas argumentasi ilmiah yang baru, bukan hanya pada esai yang sedang mereka revisi. Kondisi itu juga menuntut lebih banyak kerja evaluatif dan mungkin lebih banyak waktu, sehingga studi itu mendukung rancangan umpan balik secara lengkap, bukan satu komponen di dalamnya.
 
+**Pembelian distrik adalah objek yang berbeda dari login siswa, dan bukti nasional memisahkan keduanya.** [[campos-teacher-facing-genai-district-achievement-2026|Campos dkk. (2026)]] melacak 353 distrik yang membeli platform AI generatif untuk guru dan menemukan capaian 0,066 simpangan baku lebih tinggi dua tahun kemudian, naik menjadi 0,136 di sekolah menengah. Saluran yang dilaporkan adalah diferensiasi materi alih-alih waktu yang dibebaskan, dan biaya lisensi median \$3.8 per siswa. Dibaca di samping hasil yang ditujukan kepada siswa di atas, pemisahan itu tentang siapa yang dikenai alat: pembelian yang mengubah apa yang disiapkan guru dapat menaikkan capaian terukur bahkan ketika akses siswa ke tutor tanpa batas menurunkannya.
+
 ## Periksa apakah perolehan itu bertahan ketika alatnya diambil
 
 Ini adalah pemeriksaan paling informatif yang tersedia bagi Anda, dan paling mudah dihilangkan dari sebuah uji coba.
@@ -70,7 +76,7 @@ Penggunaan tanpa panduan juga dapat membuat capaian tidak berubah pada skala pop
 
 Lalu ada pertanyaan apakah siswa menggunakan bantuannya sama sekali. Eksperimen sekolah acak selama dua tahun di 18 sekolah menengah, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], menemukan perolehan capaian [[math-education|matematika]] yang sederhana, dan siswa jarang terlibat dalam percakapan tutor yang substantif. Para penulis mencatat bahwa perolehan itu menyerupai perolehan yang dilaporkan untuk latihan terstruktur tanpa AI, dan rancangannya menggabungkan latihan individual dengan [[intelligent-tutoring|tutor AI]], sehingga tidak mengisolasi kontribusi komponen AI. Tutor yang mampu tersedia adalah fakta yang berbeda dari siswa yang menggunakannya secara produktif.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] menambahkan pelajaran yang lebih tajam dari lebih dari 6.000 siswa [[k-12|sekolah menengah]] yang menggunakan NUMI. Dukungan AI memperbaiki pemulihan setelah kesalahan dan memperlambat kemajuan melalui pertanyaan. Aturan penguasaan tiga benar berturut-turut menaikkan keberhasilan yang didefinisikan platform tanpa, dengan sendirinya, memperbaiki pembelajaran satu minggu kemudian. Sinyal pembelajaran tertunda terkuat muncul ketika AI ditanamkan dalam alur kerja penguasaan, dan perolehan itu nyaris signifikan secara statistik serta terkonsentrasi pada materi tertentu yang dilatih. Itu bukti yang sugestif bagi pendekatan terstruktur, bukan resep yang terbukti.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] menambahkan pelajaran yang lebih tajam dari lebih dari 6.000 siswa [[secondary-education|sekolah menengah]] yang menggunakan NUMI. Dukungan AI memperbaiki pemulihan setelah kesalahan dan memperlambat kemajuan melalui pertanyaan. Aturan penguasaan tiga benar berturut-turut menaikkan keberhasilan yang didefinisikan platform tanpa, dengan sendirinya, memperbaiki pembelajaran satu minggu kemudian. Sinyal pembelajaran tertunda terkuat muncul ketika AI ditanamkan dalam alur kerja penguasaan, dan perolehan itu nyaris signifikan secara statistik serta terkonsentrasi pada materi tertentu yang dilatih. Itu bukti yang sugestif bagi pendekatan terstruktur, bukan resep yang terbukti.
 
 ## Bangun aktivitas sehingga siswa melakukan pemikiran yang penting
 
@@ -117,6 +123,8 @@ Periksa juga umpan balik yang benar-benar diterima siswa. Respons yang lancar da
 Metrik platform adalah bukti paling mudah dibawa ke keputusan pengadaan, dan paling mudah ditafsirkan berlebihan. Dalam [[zhang-platform-scores-miss-ai-teaching-agents-2026|evaluasi atas delapan agen pengajaran AI]] dalam [[medical-education|pendidikan kedokteran]], peringkat menurut skor platform itu sendiri berbeda dari rubrik kualitas pengajaran yang divalidasi ahli. Agen yang diperingkat ketiga oleh platform diperingkat terakhir pada kualitas rubrik, karena skor platform melacak kinerja siswa selama interaksi alih-alih perilaku mengajar agen. Metrik bawaan adalah hipotesis yang perlu divalidasi.
 
 Skeptisisme yang sama berlaku bagi bukti yang Anda hasilkan sendiri. Survei kepuasan mengukur kepuasan, dan pembelajaran yang dipersepsikan adalah [[self-report-measures|ukuran laporan diri]] yang menyimpang jauh dari pembelajaran yang terukur. Nilai tugas mengukur tugasnya. Keduanya tidak memberi tahu Anda apa yang dapat dilakukan siswa dalam tiga minggu dengan alatnya tertutup, dan [[evaluating-ai-interventions-methods|Ukuran dan Metode Penelitian untuk Mengevaluasi Intervensi AI]] menguraikan rancangan perbandingan yang membawa Anda lebih dekat.
+
+Persepsi tentang bantuan juga bergantung pada siapa yang menilai. Dalam survei Handa dkk. (2026) atas pengguna Claude, 74% laporan siswa mengatakan AI membantu penggunaan mereka sendiri, tetapi hanya 14% laporan guru yang mengatakan AI membantu siswa; orang tua pada 62% dan siswa yang membicarakan teman sekelas pada 34% berada di antaranya ([[handa-half-million-people-want-ai-2026|Handa dkk. (2026)]]). Ukuran kepuasan atau pembelajaran yang dipersepsikan karena itu mencatat sebuah perspektif sama seperti hasil pembelajaran, dan tidak ada perspektif dalam survei itu yang merupakan tes tanpa bantuan.
 
 ## Apa yang salah dipahami pengajar tentang hal ini
 

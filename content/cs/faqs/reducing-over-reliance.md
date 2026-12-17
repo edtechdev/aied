@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Rozeznat je ve vlastním kurzu vyžaduje srovnání, ne číslo. Hledejte práci
 
 Většina toho, co zde lze měřit, jsou [[self-report-measures|sebevýpovědi]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] dotazoval 666 účastníků v Británii a vedl 50 rozhovorů; našel negativní korelaci používání AI s [[critical-thinking|kritickým myšlením]] (r = -0,68), přičemž odklánění vztah částečně zprostředkovává (celkový efekt b = -0,42; nepřímý b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun a Khan (2026)]] použili tři vlny zpožděných dotazníkových dat od 623 čínských studentů a rozhovory s pedagogy a zjistili, že efektivní používání AI zvyšuje udržitelný studijní výkon a zároveň nadměrná závislost. Oba návrhy jsou korelační a oba to samy říkají.
 
-Behaviorální nástroje jsou slabší. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] je sebekontrola jen v prohlížeči, bez důkazů o [[educational-measurement|reliabilitě či validitě]], a její autoři sami varují před validitou položek. Položky zaznamenávají, kdy a jak často AI vstupuje do pracovního postupu, ne zda zůstalo zapojené vlastní uvažování studenta, takže student, který s AI cíleně staví scaffolding v rané fázi, poctivě vyjde jako odklánějící. PAUSE také cituje Offloading Score Padmakumara et al. (2026), který odhaduje podíl úsilí odkloněného z behaviorálních logů (n = 40 vývojářů). Co chcete vědět, je, co student dokáže bez pomoci.
+Behaviorální nástroje jsou slabší. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] je sebekontrola jen v prohlížeči, bez důkazů o [[educational-measurement|reliabilitě či validitě]], a její autoři sami varují před validitou položek. Položky zaznamenávají, kdy a jak často AI vstupuje do pracovního postupu, ne zda zůstalo zapojené vlastní uvažování studenta, takže student, který s AI cíleně staví scaffolding v rané fázi, poctivě vyjde jako odklánějící. PAUSE také cituje Offloading Score Padmakumara et al. (2026), který odhaduje podíl úsilí odkloněného z behaviorálních logů (n = 40 vývojářů). Co chcete vědět, je, co student dokáže bez pomoci. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] postavil takový index z pěti let záznamů postgraduálních IT projektů (2 783 studentů), který kombinuje závislost na AI, efektivitu promptů a data o práci do adaptivního skóre odklánění. Objem používání byl s odkláněním spojen jen slabě a mírné odklánění se pojilo s nejlepšími výsledky projektů; důkazy jsou korelační a pocházejí z jedné instituce.
 
 ## Postavte pokus studenta před nástroj
 
@@ -143,6 +147,8 @@ Studentská verze té rutiny je v [[study-with-ai|studiu s AI]].
 Věk a návyk korelují se stejným vzorcem. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] zjistil, že účastníci ve věku 17 až 25 let vykazovali vyšší závislost na AI a odklánění a nižší kritické myšlení než ti ve věku 46 a více let, a že dosažené vzdělání předpovídalo lepší kritické myšlení bez ohledu na používání AI (r = +0,34), přičemž významná interakce naznačovala, že vzdělání tento negativní efekt zmírňuje. [[genai-over-reliance-learning-2026|Gao, Sun a Khan (2026)]] zjistili, že polychronicita, sklon k multitaskingu, tento vztah moderuje, přičemž studenti s vysokou polychronicitou jsou ve větším riziku.
 
 Pro seminář to znamená sledovat nejpozorněji studenty s nejslabší přípravou a kontrolovat, zda váš úkol nevytvořil podmínky, v nichž se kontrola zastavuje. Náročný úkol spojený se schopným modelem je kombinace, kterou Biswasův model označuje za nejvyšší lítost, a snadno vznikne nedopatřením.
+
+Obava je rozšířená i tam, kde jsou důkazy řídké. V průzkumu Handa a kol. (2026) mezi uživateli Claude zmínilo 215 038 lidí nadměrné spoléhání; z nich 62 % uvedlo, že ji vidělo (30 % jen u sebe, 22 % jen u druhých, 10 % u obou) a 38 % se obávalo, že k ní dojde ([[handa-half-million-people-want-ai-2026|Handa a kol. (2026)]]). Podíl těch, kteří zmínili „ztrátu dovedností nebo menší přemýšlení“, vzrostl z 16 % na 29 % mezi prosincem 2025 a říjnem 2026, i když pozdější otázky směřovaly k obavám přímoji a vzorky nejsou přímo srovnatelné. Jde o sebevýpovědi uživatelů Claude, takže dokládají, že je vzorec široce vnímán, ne jak častý je ve třídě.
 
 Kontext je stejně důležitý jako osoba a váš kurz část kontextu ovládá. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] ukazuje, že obtížnost úkolu a kvalita AI stanovují základní linii: nadměrná závislost roste s obtížností zhruba z 0,02 na 0,38 a u těžkých úkolů běží na 0,38 u slabé AI proti 0,16 u dobré AI. Nejvyšší lítost přichází u kvalitní AI na těžkých úkolech (0,441), protože agenti příliš odkazují na nástroj a zřídka se spoléhají sami na sebe. Sociální důkaz to násobí: jak viditelné používání roste z 0 na 0,6, ověřování se hroutí z 0,29 na 0,002. Kontrola se zastavuje právě tam, kde je model nejsilnější a úkol nejtěžší, což je zřídka místo, kam se vyučující podívá první.
 

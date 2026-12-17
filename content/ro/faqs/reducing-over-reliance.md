@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T16:13:07-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Să le deosebești în propriul curs cere o comparație, nu un număr. Caută mu
 
 Cea mai mare parte din ce poți măsura aici este [[self-report-measures|autodeclarare]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] a chestionat 666 de participanți din Regatul Unit, cu 50 de interviuri, și a constatat că folosirea IA era corelată negativ cu [[critical-thinking|gândirea critică]] (r = -0,68), cu descărcarea ca mediator parțial (efect total b = -0,42; b indirect = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun și Khan (2026)]] au folosit date de sondaj cu întârziere în trei valuri de la 623 de studenți chinezi, plus interviuri cu educatori, și au constatat că folosirea eficace a IA ridică performanța durabilă de învățare și supra-dependența în același timp. Ambele modele sunt corelaționale și ambele o spun.
 
-Instrumentele comportamentale sunt mai subțiri. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] este o autoverificare doar în browser, fără dovezi de fiabilitate sau validitate, iar autorii ei avertizează asupra validității itemilor. Itemii înregistrează când și cât de des intră IA într-un flux de lucru, nu dacă raționamentul propriu al studentului a rămas angajat, așa că un student care își construiește deliberat sprijinul de tip schelă cu IA la început va apărea sincer ca unul care descarcă. PAUSE citează de asemenea scorul de descărcare al lui Padmakumar et al. (2026), care estimează fracția de efort descărcată din jurnale comportamentale (n = 40 de dezvoltatori). Ce vrei să știi este ce poate face studentul neasistat.
+Instrumentele comportamentale sunt mai subțiri. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] este o autoverificare doar în browser, fără dovezi de fiabilitate sau validitate, iar autorii ei avertizează asupra validității itemilor. Itemii înregistrează când și cât de des intră IA într-un flux de lucru, nu dacă raționamentul propriu al studentului a rămas angajat, așa că un student care își construiește deliberat sprijinul de tip schelă cu IA la început va apărea sincer ca unul care descarcă. PAUSE citează de asemenea scorul de descărcare al lui Padmakumar et al. (2026), care estimează fracția de efort descărcată din jurnale comportamentale (n = 40 de dezvoltatori). Ce vrei să știi este ce poate face studentul neasistat. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] a construit un astfel de indice din cinci ani de jurnale de proiect IT postuniversitare (2.783 de studenți), combinând dependența de IA, eficiența prompturilor și datele despre muncă într-un scor adaptiv de descărcare. Volumul de utilizare era legat doar slab de descărcare, iar descărcarea moderată corespundea celor mai bune rezultate de proiect; dovezile sunt corelaționale și provin dintr-o singură instituție.
 
 ## Pune încercarea studentului în fața instrumentului
 
@@ -143,6 +147,8 @@ Versiunea pentru studenți a acelei rutine este în [[study-with-ai|Cum să înv
 Vârsta și obiceiul corelează cu același tipar. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] a constatat că participanții de 17-25 de ani arătau dependență de IA și descărcare mai mari și gândire critică mai slabă decât cei de 46 de ani și peste, și că nivelul de studii prezicea o gândire critică mai bună indiferent de folosirea IA (r = +0,34), cu o interacțiune semnificativă care indică faptul că nivelul de studii atenuează efectul negativ. [[genai-over-reliance-learning-2026|Gao, Sun și Khan (2026)]] au constatat că policronicitatea, tendința de a face mai multe lucruri deodată, moderează calea, studenții cu policronicitate ridicată fiind la risc mai mare.
 
 Pentru o grupă, asta pledează pentru a-i urmări mai atent pe studenții cu cea mai slabă pregătire și pentru a verifica dacă propria ta sarcină a creat condițiile în care verificarea se oprește. O sarcină solicitantă împerecheată cu un model capabil este combinația pe care modelul lui Biswas o semnalează pentru cel mai mare regret, și este ușor de creat din greșeală.
+
+Îngrijorarea este răspândită chiar acolo unde dovezile sunt subțiri. În sondajul lui Handa et al. (2026) privind utilizatorii Claude, 215.038 de persoane au ridicat problema supra-dependenței; dintre acestea, 62% au spus că au văzut-o (30% doar la ei înșiși, 22% doar la alții, 10% la ambele), iar 38% se îngrijorau că se va întâmpla ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Ponderea celor care menționează „pierderea competențelor sau gândirea mai puțin” a urcat de la 16% la 29% între decembrie 2025 și octombrie 2026, deși întrebările ulterioare au provocat mai direct îngrijorări și eșantioanele nu sunt direct comparabile. Acestea sunt autodeclarații ale utilizatorilor Claude, așa că stabilesc că tiparul este observat pe scară largă, nu cât de comun este într-o sală de clasă.
 
 Contextul contează tot atât cât persoana, iar cursul tău controlează o parte din context. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] arată că dificultatea sarcinii și calitatea IA stabilesc linia de bază: supra-dependența urcă de la circa 0,02 la 0,38 odată cu dificultatea, iar la sarcinile grele rulează la 0,38 cu IA slabă față de 0,16 cu IA bună. Cel mai mare regret vine de la IA de calitate ridicată la sarcini grele (0,441), pentru că agenții se lasă prea mult în seama altora și rareori se bazează pe ei înșiși. Dovada socială îl amplifică: pe măsură ce folosirea vizibilă urcă de la 0 la 0,6, verificarea se prăbușește de la 0,29 la 0,002. Verificarea se oprește exact acolo unde modelul este cel mai puternic și sarcina este cea mai grea, ceea ce rareori este locul în care se uită întâi un instructor.
 

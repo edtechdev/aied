@@ -1,7 +1,7 @@
 ---
 title: "Comment les parents et les enseignants devraient-ils aborder l'IA avec les enfants de moins de 13 ans ?"
 created: "2026-09-22T19:16:30-04:00"
-updated: "2026-11-13T19:05:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 75
 type: faq
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/ai-guidance-children-under-13
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -28,6 +28,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 ---
@@ -180,4 +184,4 @@ Il n'existe aucune étude sur les interdictions fondées sur l'âge. Rien ici ne
 
 ## Où aller ensuite
 
-[[how-ai-impacts-students|Quel est l'impact de l'IA sur les étudiants ?]] couvre ce que les outils font à l'apprentissage, et [[incorporating-ai-literacy|comment intégrer la littératie en IA dans mon cours ?]] avec [[ai-literacy|littératie en IA]] couvre ce qu'il faut enseigner. [[parents-and-families|Parents]] et [[early-childhood-elementary-ai-education|éducation de la petite enfance]] contiennent la base de recherche, et [[equity-ethics-pedagogical-safety-research|comment la recherche sur l'IA en éducation doit-elle intégrer l'équité, l'accessibilité, la confidentialité, l'éthique]] est où se poursuit l'argument sur la confidentialité et la sécurité. Si votre question porte sur l'évaluation pour des élèves plus âgés, [[should-we-use-ai-detectors|devrait-on utiliser des détecteurs d'IA ?]] et [[reduce-ai-cheating|comment puis-je réduire la triche par IA dans mon cours ?]] vont plus loin.
+[[how-ai-impacts-students|Quel est l'impact de l'IA sur les étudiants ?]] couvre ce que les outils font à l'apprentissage, et [[incorporating-ai-literacy|comment intégrer la littératie en IA dans mon cours ?]] avec [[ai-literacy|littératie en IA]] couvre ce qu'il faut enseigner. Pour une ventilation développementale par âge, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) de Compass Collaborative montre ce qui se développe à chaque tranche, et sa carte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) montre combien peu de cette tranche d'âge a été étudiée. [[parents-and-families|Parents]] et [[early-childhood-elementary-ai-education|éducation de la petite enfance]] contiennent la base de recherche, et [[equity-ethics-pedagogical-safety-research|comment la recherche sur l'IA en éducation doit-elle intégrer l'équité, l'accessibilité, la confidentialité, l'éthique]] est où se poursuit l'argument sur la confidentialité et la sécurité. Si votre question porte sur l'évaluation pour des élèves plus âgés, [[should-we-use-ai-detectors|devrait-on utiliser des détecteurs d'IA ?]] et [[reduce-ai-cheating|comment puis-je réduire la triche par IA dans mon cours ?]] vont plus loin.

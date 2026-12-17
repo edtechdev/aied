@@ -8,10 +8,10 @@ foundations: [ai-literacy]
 assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -88,6 +92,8 @@ Leggilo come un confine su ciò che un corso può promettere. L'educazione all'a
 Şan e Orhan Karsak hanno usato un test psicollinguistico di associazione di parole con 436 studenti universitari turchi (1.376 risposte codificate, κ inter-valutatore = 0,87) per mappare come gli studenti rappresentano l'IA. Le associazioni si addensavano intorno all'utilità strumentale, con la comodità (f = 145) e la velocità (f = 110) dominanti. Trasparenza algoritmica, privacy e concetti di [[governance|governance]] erano rari, e strutturalmente isolati da quel cluster di utilità (τ di Kendall = -0,819). Il loro argomento segue: un modulo di etica consegnato dentro una struttura cognitiva che non ha schemi per riceverlo probabilmente fallirà. I curricula hanno bisogno di ponti espliciti dalla conoscenza quotidiana degli strumenti ai quadri etici e di governance, e i micro-crediti dovrebbero ordinare i contenuti per colmare quel divario invece di ripetere ciò che gli studenti già sanno ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Un resoconto [[situated-learning|situato]] viene dai sette focus group di Dai e Chan con 28 ricercatori post-laurea, che usavano l'IA in modo disomogeneo lungo il flusso di lavoro della ricerca. L'uso era più intenso nel lavoro procedurale a bassa posta in gioco, come formattazione, traduzione e spiegazione, e decisamente più cauto dove era in gioco il contributo scientifico. I partecipanti tracciavano da sé i propri confini tra assistere e sostituire il proprio ragionamento. Gli autori trattano l'[[ai-literacy|alfabetizzazione all'IA]] come capacità situata più che come elenco statico di competenze, e raccomandano di [[scaffolding|scaffoldare]] ogni dimensione attraverso compiti reali invece di imporre regole binarie ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Il punto di partenza degli studenti è spesso fuori dall'aula. In interviste con docenti e studenti del sistema della California State University, MacDougall e Ruediger (2026) hanno trovato che gli studenti acquisivano conoscenze sull'IA soprattutto dai social media e usavano raramente le biblioteche o le risorse del campus. Entrambi i gruppi volevano la stessa base su come gli LLM generano output, perché sbagliano e come verificarli ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall e Ruediger (2026)]]). Il termine stesso alfabetizzazione all'IA è contestato: alcuni lo leggono come un'assunzione di adozione, e gli autori sostengono che dovrebbe includere la scelta informata di non usare l'IA.
 
 ## Controlla il credito prima di rilasciarlo
 

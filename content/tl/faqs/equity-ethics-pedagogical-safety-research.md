@@ -1,7 +1,7 @@
 ---
 title: "Paano Dapat Isama ng Pananaliksik sa AI sa Edukasyon ang Equity, Accessibility, Privacy, Etika at Pedagogical Safety?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 weight: 60
@@ -14,8 +14,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -47,7 +51,7 @@ Dalawang implikasyon sa disenyo ang sumusunod. I-target ang mas bagong mga insti
 
 ## Isama ang mga mag-aaral na may kapansanan sa silid ng disenyo
 
-Isama ang [[inclusive-learning|mga mag-aaral na may kapansanan]] sa disenyo at ebalwasyon, subukan ang aktwal na interface laban sa mga pangangailangan sa accessibility, at magbigay ng katumbas na daan upang makilahok at makapagpakita ng pagkatuto. Hiwalay na pagsubok ang teknikal na pagsunod at ang [[inclusive-learning|inclusive teaching]], at sinasaklaw ng [[accessibility|accessibility]] ang dalawa.
+Isama ang [[special-education|mga mag-aaral na may kapansanan]] sa disenyo at ebalwasyon, subukan ang aktwal na interface laban sa mga pangangailangan sa accessibility, at magbigay ng katumbas na daan upang makilahok at makapagpakita ng pagkatuto. Hiwalay na pagsubok ang teknikal na pagsunod at ang [[inclusive-learning|inclusive teaching]], at sinasaklaw ng [[accessibility|accessibility]] ang dalawa.
 
 Ipinapakita ng [[ko-hughes-vsd-student-centered-its-2026|pag-aaral sa value-sensitive design]] kasama ang mga mag-aaral, instruktor at developer ng community college ang gawain sa praktika. Gumawa ito ng 16 na tampok na naaayon sa pagpapahalaga sa [[explainable-ai|explainability]] (E1-E5), kontrol na [[human-in-the-loop-ai|human-in-the-loop]] (H1-H9), at [[privacy|privacy]] (P1-P4), at naglabas ng mga tensyon sa halip na malinis na sagot: transparency laban sa interpretability, privacy laban sa instruksyonal na pananaw, [[agency|pagkukusa]] ng mag-aaral laban sa [[scaffolding|scaffold]] na pinapatnubayan ng sistema. Asahan na hahatulan mo ang mga iyon, at itala kung saang panig ka pumunta.
 

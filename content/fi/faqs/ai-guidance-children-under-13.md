@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:18:10-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Ikäperusteisista kielloista ei ole tutkimusta. Mikään täällä ei voi ratkai
 
 ## Mihin mennä seuraavaksi
 
-[[how-ai-impacts-students|Tekoälyn vaikutus oppilaisiin]] käsittelee sitä, mitä työkalut tekevät oppimiselle, ja [[incorporating-ai-literacy|tekoälylukutaidon sisällyttäminen]] yhdessä [[ai-literacy|tekoälylukutaidon]] kanssa käsittelee sitä, mitä pitää opettaa. [[parents-and-families|Vanhemmat ja perheet]] ja [[early-childhood-elementary-ai-education|varhaiskasvatus ja alakoulu]] pitävät tämän sivun tutkimuspohjan, ja [[equity-ethics-pedagogical-safety-research|yhdenvertaisuuden, etiikan, yksityisyyden ja turvallisuuden synteesi]] on paikka, jossa yksityisyyden ja turvallisuuden argumentti jatkuu. Jos kysymyksesi on arvioinnin puoli vanhemmille oppilaille, [[should-we-use-ai-detectors|pitäisikö meidän käyttää tekoälyntunnistimia]] ja [[reduce-ai-cheating|tekoälyhuijauksen vähentäminen]] vievät pidemmälle.
+[[how-ai-impacts-students|Tekoälyn vaikutus oppilaisiin]] käsittelee sitä, mitä työkalut tekevät oppimiselle, ja [[incorporating-ai-literacy|tekoälylukutaidon sisällyttäminen]] yhdessä [[ai-literacy|tekoälylukutaidon]] kanssa käsittelee sitä, mitä pitää opettaa. Kehityksen ikäkausittaisen erittelyn esittää Compass Collaborativen [AI Guidance by Age](https://compass.gse.harvard.edu/explore/), joka näyttää, mitä kullakin ikäkaudella on kehittymässä, ja sen [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) näyttää kartallaan, kuinka vähän tuota ikähaarukkaa on tutkittu. [[parents-and-families|Vanhemmat ja perheet]] ja [[early-childhood-elementary-ai-education|varhaiskasvatus ja alakoulu]] pitävät tämän sivun tutkimuspohjan, ja [[equity-ethics-pedagogical-safety-research|yhdenvertaisuuden, etiikan, yksityisyyden ja turvallisuuden synteesi]] on paikka, jossa yksityisyyden ja turvallisuuden argumentti jatkuu. Jos kysymyksesi on arvioinnin puoli vanhemmille oppilaille, [[should-we-use-ai-detectors|pitäisikö meidän käyttää tekoälyntunnistimia]] ja [[reduce-ai-cheating|tekoälyhuijauksen vähentäminen]] vievät pidemmälle.

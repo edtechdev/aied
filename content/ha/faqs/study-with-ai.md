@@ -3,7 +3,7 @@ title: "Yaya Zan Yi Amfani da AI don Karatu da Koyo Yadda Ya Kamata?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-13T21:52:02-05:00"
 translation_of: "faqs/study-with-ai"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 weight: 60

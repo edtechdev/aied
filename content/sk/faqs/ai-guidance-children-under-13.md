@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ O zákazoch podľa veku nie je žiadna štúdia. Nič tu nedokáže rozhodnúť,
 
 ## Kam ďalej
 
-[[how-ai-impacts-students|Ako AI ovplyvňuje študentov?]] pokrýva, čo nástroje robia s učením, a [[incorporating-ai-literacy|ako začleniť AI gramotnosť do svojho kurzu?]] spolu s [[ai-literacy|AI gramotnosťou]] pokrývajú, čo učiť. [[parents-and-families|Rodičia a rodiny]] a [[early-childhood-elementary-ai-education|predškolské a základné vzdelávanie]] držia výskumnú základňu a [[equity-ethics-pedagogical-safety-research|ako by mal výskum AI vo vzdelávaní zohľadňovať rovnosť, prístupnosť, súkromie, etiku a pedagogickú bezpečnosť?]] je miesto, kde argument o súkromí a bezpečnosti pokračuje. Ak je vaša otázka o strane hodnotenia pre starších študentov, [[should-we-use-ai-detectors|mali by sme používať detektory AI?]] a [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]] ju berú ďalej.
+[[how-ai-impacts-students|Ako AI ovplyvňuje študentov?]] pokrýva, čo nástroje robia s učením, a [[incorporating-ai-literacy|ako začleniť AI gramotnosť do svojho kurzu?]] spolu s [[ai-literacy|AI gramotnosťou]] pokrývajú, čo učiť. Pre rozklad vývoja podľa veku [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) od Compass Collaborative ukazuje, čo sa rozvíja v každom pásme, a jej mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) ukazuje, ako málo z toho vekového rozsahu bolo preskúmané. [[parents-and-families|Rodičia a rodiny]] a [[early-childhood-elementary-ai-education|predškolské a základné vzdelávanie]] držia výskumnú základňu a [[equity-ethics-pedagogical-safety-research|ako by mal výskum AI vo vzdelávaní zohľadňovať rovnosť, prístupnosť, súkromie, etiku a pedagogickú bezpečnosť?]] je miesto, kde argument o súkromí a bezpečnosti pokračuje. Ak je vaša otázka o strane hodnotenia pre starších študentov, [[should-we-use-ai-detectors|mali by sme používať detektory AI?]] a [[reduce-ai-cheating|ako môžem vo svojom predmete znížiť podvádzanie s AI?]] ju berú ďalej.

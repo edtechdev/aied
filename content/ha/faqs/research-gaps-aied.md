@@ -1,9 +1,9 @@
 ---
 title: "Menene Manyan Gibin da Ke Cikin Adabin Bincike Kan AI a Ilimi?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/research-gaps-aied"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Warware wannan yana buƙatar kimantawa bisa aiki tare da lura da ainihin shawarw
 
 Sakamakon daga kwas ɗaya, cibiya ɗaya, harshe ɗaya, ko [[learners|rukunin ɗalibai]] ɗaya ba safai ya ba da damar yanke shawara a wani wuri ba, matsalar da haɗa-hadɗen bayanai na [[limitations-in-aied-research|Iyakokin Bincike a cikin AIEd]] ke ɗauka a matsayin mai maimaituwa. Yadda tasiri ke bambanta bisa matakin ci gaba, fanni, ilimin da aka riga aka samu, nakasa, harshe, da yanayin albarkatu ya kasance ba a auna shi ba.
 
+Wasu daga cikin gibin ɗaukar hoto sun shafi shekaru da rawar aiki, ba kawai wane rukunin ne ake nazari ba. Taswirar [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) na Compass Collaborative na takardu 1,965 masu buɗaɗɗen isa (2022 zuwa Disamba 2026) ta gano cewa kashi 80% sun haɗa da masu shekaru 18 zuwa 25 kuma kashi 8.5% kawai sun haɗa da yara ƙasa da 12. Kashi 2% kawai ne ke nazarin koyo a kan aiki a wasu sanaʼoʼi, wanda ke barin koyon wurin aiki kusa da gefen taswirar.
+
 Binciken daidaito ma dole ya raba samun dama, ƙwarewa, da sakamako. Haɗa-hadɗen bayanai na [[digital-divide|Rabuwar Dijital]] ya bayyana a fili cewa naʼurori da samun kayan aiki ba sa tabbatar da daidaitaccen iya cin gajiyar. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] ya bi ɗaliban makarantar sakandare na Hong Kong 752: gibin shirye-shiryen tunani ya ragu yayin da bambance-bambance a gwajin ilimin AI mai aunawa suka ci gaba. Kowace ƙungiya ta inganta, kuma rashin daidaito bai rufe ba. Ba a ba da bayanan ilimin da suka gabata ta hanyar bazuwar ba, don haka rawar da suke da ita ta sanadi ta kasance ba a sani ba.
 
-Rufewa ba ta da yawa a wurare na musamman. [[differential-effects-across-learner-groups|Bambancin Tasiri tsakanin Rukunin Ɗalibai]] yana ƙidayar adabin bisa alƙaluma: ɗalibai masu koyon harshe na biyu da [[multilingual-learning|masu harsuna da yawa]] da [[inclusive-learning|ɗalibai masu nakasa]] su ne mafi zurfin sassa, jinsi da [[neurodiversity|bambancin tunani]] suna biye, ɗaliban ƙarni na farko suna da bincike biyu — ɗaya kan bambancin amfani da ɗaya kan kimanta tasiri — ɗaliban ƙasa da ƙasa kuma ɗaya, ɗalibai masu hazaka da manyan nasarori ba a yi musu bincike sosai ba, kuma ɗaliban ʼyan gudun hijira, baƙi, da waɗanda aka raba da muhallinsu ba su bayyana a kowane ba. Tushen shaida mai irin wannan siffa ba zai iya amsa tambayar daidaito ta hanyar haɗawa ba.
+Rufewa ba ta da yawa a wurare na musamman. [[differential-effects-across-learner-groups|Bambancin Tasiri tsakanin Rukunin Ɗalibai]] yana ƙidayar adabin bisa alƙaluma: ɗalibai masu koyon harshe na biyu da [[multilingual-learning|masu harsuna da yawa]] da [[special-education|ɗalibai masu nakasa]] su ne mafi zurfin sassa, jinsi da [[neurodiversity|bambancin tunani]] suna biye, ɗaliban ƙarni na farko suna da bincike biyu — ɗaya kan bambancin amfani da ɗaya kan kimanta tasiri — ɗaliban ƙasa da ƙasa kuma ɗaya, ɗalibai masu hazaka da manyan nasarori ba a yi musu bincike sosai ba, kuma ɗaliban ʼyan gudun hijira, baƙi, da waɗanda aka raba da muhallinsu ba su bayyana a kowane ba. Tushen shaida mai irin wannan siffa ba zai iya amsa tambayar daidaito ta hanyar haɗawa ba.
 
 Ƙarfin iya ma yana bambanta cikin tsarin ƙasa ɗaya. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] sun ba da maki ga haɗakar AI a jamiʼoʼin Najeriya 45 kuma sun gano matsakaicin karɓa (M = 4.79, tazara 1.83-7.83 a kan sikeli mai maki 10), inda nauʼin cibiya ya kasa hasashen haɗaka da zarar an daidaita shekaru da yanayin ƙasa (shekaru β = 0.43; wurin Kudu-maso-Yamma β = 0.31). Ƙarfin cikin gida sun haɗa juna a r = 0.79-0.80 kuma haɗin gwiwar ƙasa da ƙasa da haɗin gwiwar masanaʼantu a r = 0.74, don haka cibiyoyin da ke da alaƙa suna tara faʼidar da ke ƙaruwa. Wane irin ƙirar gina ƙarfin iya ne ke canza sakamako a sabbin cibiyoyi marasa yawan alaƙa, ba a gwada shi ba.
 

@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Aceeași precauție se aplică statisticilor de grup. [[differential-effects-acr
 
 Cel mai puternic rezultat [[quantitative-research|cantitativ]] este și cel mai general, iar el vine cu limite pe care ar trebui să le duci cu tine în decizia de cumpărare.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu și Peng (2024)]] au sintetizat 29 de studii (cvasi)experimentale despre intervenții bazate pe IA pentru [[inclusive-learning|studenții cu dizabilități]]: 239 de mărimi ale efectului din 41 de eșantioane independente, un efect mediu general semnificativ statistic asupra rezultatelor învățării, Hedges g = 0,588 (IC 95% [0,349, 0,826], p < 0,01), și o heterogenitate mare între studii. Performanța academică a fost cel mai mare subgrup de rezultate (k = 80, g = 0,929), iar abilitățile social-emoționale cel mai mic (k = 144, g = 0,382). Software-ul de calculator, adică [[speech-and-voice-technologies|recunoașterea vocală]], sistemele expert și [[intelligent-tutoring|sistemele de tutorat inteligent]], a avut performanțe puternice (k = 74, g = 0,959), iar [[educational-robotics|roboții]] performanțe moderate (k = 144, g = 0,509), în timp ce RV inteligentă (g = 0,528) nu a fost semnificativă. Părtinirea de publicare a fost prezentă (β Egger = 2,837, p < 0,001); trim-and-fill a redus estimarea la g = 0,269, încă semnificativă.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu și Peng (2024)]] au sintetizat 29 de studii (cvasi)experimentale despre intervenții bazate pe IA pentru [[special-education|studenții cu dizabilități]]: 239 de mărimi ale efectului din 41 de eșantioane independente, un efect mediu general semnificativ statistic asupra rezultatelor învățării, Hedges g = 0,588 (IC 95% [0,349, 0,826], p < 0,01), și o heterogenitate mare între studii. Performanța academică a fost cel mai mare subgrup de rezultate (k = 80, g = 0,929), iar abilitățile social-emoționale cel mai mic (k = 144, g = 0,382). Software-ul de calculator, adică [[speech-and-voice-technologies|recunoașterea vocală]], sistemele expert și [[intelligent-tutoring|sistemele de tutorat inteligent]], a avut performanțe puternice (k = 74, g = 0,959), iar [[educational-robotics|roboții]] performanțe moderate (k = 144, g = 0,509), în timp ce RV inteligentă (g = 0,528) nu a fost semnificativă. Părtinirea de publicare a fost prezentă (β Egger = 2,837, p < 0,001); trim-and-fill a redus estimarea la g = 0,269, încă semnificativă.
 
 Toate studiile au fost PK-12. 96,6% au folosit instruire pas cu pas în contexte de educație specială sau clinice, iar majoritatea au folosit IA mai veche, bazată pe reguli, nu [[generative-ai|IA generativă]]. Asta susține adoptarea prudentă a software-ului didactic structurat. Nu se transferă la un chatbot de uz general, iar a te comporta ca și cum s-ar transfera este cea mai costisitoare greșeală posibilă.
 

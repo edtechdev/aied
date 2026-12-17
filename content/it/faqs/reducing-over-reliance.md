@@ -26,9 +26,13 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T04:50:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ---
 
@@ -64,7 +68,7 @@ Distinguerli nel tuo corso richiede un confronto, non un numero. Cerca lavoro mi
 
 Gran parte di ciò che puoi misurare qui sono [[self-report-measures|autodichiarazioni]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ha intervistato 666 partecipanti britannici con 50 interviste e ha trovato l'uso dell'IA correlato negativamente con il [[critical-thinking|pensiero critico]] (r = -0,68), con lo scaricamento che media parzialmente (effetto totale b = -0,42; indiretto b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun e Khan (2026)]] hanno usato dati di indagine a tre ondate sfasate nel tempo su 623 studenti cinesi più interviste a docenti e hanno trovato che un uso efficace dell'IA alza la prestazione di apprendimento sostenibile e la dipendenza eccessiva allo stesso tempo. Entrambi i disegni sono correlazionali, e entrambi lo dicono.
 
-Gli strumenti comportamentali sono più sottili. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] è un autocheck solo per browser senza prove di affidabilità o validità, e i suoi autori avvertono sulla validità degli item. Gli item registrano quando e quanto spesso l'IA entra in un flusso di lavoro, non se il ragionamento dello studente è rimasto attivo, quindi uno studente che fa da [[scaffolding|impalcatura]] a se stesso deliberatamente con l'IA finirà per risultare onestamente come uno che scarica. PAUSE cita anche l'Offloading Score di Padmakumar et al. (2026), che stima la frazione di sforzo scaricata da log comportamentali (n = 40 sviluppatori). Quello che vuoi sapere è cosa lo studente sa fare senza aiuto.
+Gli strumenti comportamentali sono più sottili. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] è un autocheck solo per browser senza prove di affidabilità o validità, e i suoi autori avvertono sulla validità degli item. Gli item registrano quando e quanto spesso l'IA entra in un flusso di lavoro, non se il ragionamento dello studente è rimasto attivo, quindi uno studente che fa da [[scaffolding|impalcatura]] a se stesso deliberatamente con l'IA finirà per risultare onestamente come uno che scarica. PAUSE cita anche l'Offloading Score di Padmakumar et al. (2026), che stima la frazione di sforzo scaricata da log comportamentali (n = 40 sviluppatori). Quello che vuoi sapere è cosa lo studente sa fare senza aiuto. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] ha costruito un indice simile da cinque anni di log di progetti IT post-laurea (2.783 studenti), combinando dipendenza dall'IA, efficienza dei prompt e dati sul lavoro in un punteggio adattivo di scaricamento. Il volume d'uso era legato solo debolmente allo scaricamento, e uno scaricamento moderato corrispondeva ai migliori esiti di progetto; l'evidenza è correlazionale e proviene da un solo istituto.
 
 ## Metti il tentativo dello studente davanti allo strumento
 
@@ -151,6 +155,8 @@ La versione per gli studenti di quella routine è in [[study-with-ai]].
 Età e abitudini correlano con lo stesso schema. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ha trovato che i partecipanti tra i 17 e i 25 anni mostravano maggiore dipendenza dall'IA e maggiore scaricamento e un pensiero critico più debole rispetto a quelli dai 46 anni in su, e che il titolo di studio prediceva un pensiero critico migliore a prescindere dall'uso dell'IA (r = +0,34), con un'interazione significativa che indica che il titolo attenua l'effetto negativo. [[genai-over-reliance-learning-2026|Gao, Sun e Khan (2026)]] hanno trovato che la policronicità, la tendenza al multitasking, modera il percorso, con gli studenti ad alta policronicità a rischio maggiore.
 
 Per una sezione, questo è un argomento per guardare più da vicino gli studenti con la preparazione più debole, e per controllare se il tuo compito ha creato le condizioni in cui il controllo si ferma. Un compito impegnativo abbinato a un modello capace è la combinazione che il modello di Biswas segnala come quella con più rimpianto, ed è facile crearla per caso.
+
+La preoccupazione è diffusa anche dove l'evidenza è sottile. Nel sondaggio di Handa et al. (2026) sugli utenti di Claude, 215.038 persone hanno sollevato la dipendenza eccessiva; tra queste, il 62% ha detto di averla vista (30% solo in sé stessi, 22% solo negli altri, 10% in entrambi), e il 38% temeva che sarebbe accaduta ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). La quota che menzionava «perdere competenze o pensare di meno» è salita dal 16% al 29% tra dicembre 2025 e ottobre 2026, anche se le domande successive sollecitavano le preoccupazioni più direttamente e i campioni non sono direttamente confrontabili. Questi sono autodichiarazioni di utenti di Claude, quindi stabiliscono che lo schema è ampiamente notato, non quanto sia comune in una classe.
 
 Il contesto conta quanto la persona, e il tuo corso ne controlla una parte. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] mostra che difficoltà del compito e qualità dell'IA fissano la base: la dipendenza eccessiva sale da circa 0,02 a 0,38 con la difficoltà, e sui compiti difficili corre a 0,38 con un'IA scarsa contro 0,16 con un'IA buona. Il rimpianto più alto viene da un'IA di alta qualità sui compiti difficili (0,441), perché gli agenti si affidano troppo e raramente si affidano a se stessi. La prova sociale lo amplifica: quando l'uso visibile sale da 0 a 0,6, la verifica crolla da 0,29 a 0,002. Il controllo si ferma esattamente dove il modello è più forte e il compito è più difficile, che è raramente dove un docente guarda per primo.
 

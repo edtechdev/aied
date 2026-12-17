@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Ibu Bapa dan Guru Patut Mendekati AI dengan Kanak-kanak Bawah 13 Tahun?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Tiada kajian tentang larangan berasaskan umur. Tiada apa di sini dapat menyelesa
 
 ## Ke mana untuk pergi seterusnya
 
-[[how-ai-impacts-students]] merangkumi apa yang dilakukan oleh alat itu terhadap pembelajaran, dan [[incorporating-ai-literacy]] bersama [[ai-literacy|literasi AI]] merangkumi apa yang perlu diajar. [[parents-and-families|Ibu bapa dan keluarga]] dan [[early-childhood-elementary-ai-education|pendidikan awal kanak-kanak]] memegang asas penyelidikan, dan [[equity-ethics-pedagogical-safety-research]] ialah tempat hujah privasi dan keselamatan diteruskan. Jika soalan anda ialah sisi pentaksiran untuk pelajar yang lebih tua, [[should-we-use-ai-detectors]] dan [[reduce-ai-cheating]] membawanya lebih jauh.
+[[how-ai-impacts-students]] merangkumi apa yang dilakukan oleh alat itu terhadap pembelajaran, dan [[incorporating-ai-literacy]] bersama [[ai-literacy|literasi AI]] merangkumi apa yang perlu diajar. Untuk pecahan perkembangan mengikut umur, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) oleh Compass Collaborative menunjukkan apa yang sedang berkembang pada setiap jalur, dan peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) menunjukkan betapa sedikitnya julat umur itu telah dikaji. [[parents-and-families|Ibu bapa dan keluarga]] dan [[early-childhood-elementary-ai-education|pendidikan awal kanak-kanak]] memegang asas penyelidikan, dan [[equity-ethics-pedagogical-safety-research]] ialah tempat hujah privasi dan keselamatan diteruskan. Jika soalan anda ialah sisi pentaksiran untuk pelajar yang lebih tua, [[should-we-use-ai-detectors]] dan [[reduce-ai-cheating]] membawanya lebih jauh.

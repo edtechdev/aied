@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থীদের এআই সাক্ষরতা শেখানো"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-12T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -13,12 +13,16 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 contributors: [editor]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -59,7 +63,7 @@ ai_assist:
 
 ## সমালোচনার ওপর নম্বর দিন
 
-শিক্ষার্থীরা একটি এআই উত্তরকে তথ্যগত ভুল, অসমর্থিত দাবি, পক্ষপাত, অনুপস্থিত দৃষ্টিভঙ্গি, অনুপযুক্ত আত্মবিশ্বাস বা দুর্বল শাস্ত্রীয় যুক্তির জন্য টিকা দিতে পারে। তারা এটিকে পাঠ্য, অভিজ্ঞতামূলক প্রমাণ, পেশাদার মান বা কোর্সের [[assessment|মূল্যায়ন রুব্রিক]]-এর সঙ্গে তুলনা করতে পারে।
+শিক্ষার্থীরা একটি এআই উত্তরকে তথ্যগত ভুল, অসমর্থিত দাবি, পক্ষপাত, অনুপস্থিত দৃষ্টিভঙ্গি, অনুপযুক্ত আত্মবিশ্বাস বা দুর্বল শাস্ত্রীয় যুক্তির জন্য টিকা দিতে পারে। তারা এটিকে পাঠ্য, অভিজ্ঞতামূলক প্রমাণ, পেশাদার মান বা কোর্সের [[rubrics|মূল্যায়ন রুব্রিক]]-এর সঙ্গে তুলনা করতে পারে।
 
 যে ধরনের কাজ গড়ে তোলা মূল্যবান তা হলো বিশ্বাসযোগ্য কিন্তু অপূর্ণ আউটপুট এবং সমালোচক বা সম্পাদকের আসনে বসা একজন শিক্ষার্থী। ভুলগুলো খুঁজে বের করা হলো ক্রমাঙ্কন ও [[critical-thinking|উচ্চতর চিন্তার]] অন্যতম নির্ভরযোগ্য পথ।
 

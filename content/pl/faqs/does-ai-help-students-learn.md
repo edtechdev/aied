@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-12T19:44:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Baza wiedzy wspiera dwa twierdzenia jednocześnie i utrzymywanie obu naraz jest 
 
 Bardziej użyteczne są badania, które zmieniają projekt w obrębie jednego eksperymentu. [[genai-feedback-design-multisite-experiment|Wieloośrodkowe badanie randomizowane]] z 1 176 studentami pierwszego roku studiów licencjackich porównało [[peer-assessment|informację zwrotną rówieśniczą]], bezpośrednią informację zwrotną od SI, [[self-assessment|samoocenę]] po której następuje informacja zwrotna od SI, oraz hybrydową sekwencję samooceny, informacji zwrotnej rówieśniczej i krytyki SI. Warunki refleksyjny i hybrydowy dały silniejszy [[transfer-of-learning|odroczony transfer bez SI]] niż bezpośrednia informacja zwrotna od SI: studenci wypadli lepiej w nowym zadaniu argumentacji naukowej, a nie tylko w eseju, który poprawiali. Warunki te wymagały też więcej pracy oceniającej i prawdopodobnie więcej czasu, więc badanie wspiera cały projekt informacji zwrotnej, a nie jeden jego komponent.
 
+**Zakup dokonany przez dystrykt to inny obiekt niż logowanie studenta, a krajowe dowody rozdzielają te dwie rzeczy.** [[campos-teacher-facing-genai-district-achievement-2026|Campos i in. (2026)]] śledzili 353 dystrykty, które kupiły platformy generatywnej SI skierowane do nauczycieli, i stwierdzili, że wyniki były o 0,066 odchylenia standardowego wyższe dwa lata później, rosnąc do 0,136 w szkołach średnich I stopnia. Zgłoszonym kanałem było różnicowanie materiałów, a nie uwolniony czas, a mediana kosztu licencji wyniosła \$3,8 na studenta. Czytany obok przedstawionych wyżej wyników dotyczących studentów, podział dotyczy tego, na kogo działa narzędzie: zakupy, które zmieniają to, co nauczyciele przygotowują, mogą podnieść mierzone osiągnięcia, nawet gdy dostęp studentów do nieograniczonego korepetytora je obniża.
+
 ## Sprawdzenie, czy przyrost przetrwa odebranie narzędzia
 
 To najbardziej informacyjne sprawdzenie, jakie jest dostępne, i łatwo je pominąć w pilotażu.
@@ -70,7 +76,7 @@ Niekierowane użycie może też pozostawić osiągnięcia bez zmian w skali popu
 
 Zostaje jeszcze pytanie, czy studenci w ogóle korzystają z pomocy. Dwuletni randomizowany eksperyment szkolny w 18 gimnazjach, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], wykazał skromne przyrosty osiągnięć z [[math-education|matematyki]], a uczniowie rzadko prowadzili merytoryczne rozmowy tutoringowe. Autorzy zauważyli, że przyrosty przypominały te raportowane dla ustrukturyzowanego ćwiczenia bez SI, a projekt łączył ćwiczenie zindywidualizowane z [[intelligent-tutoring|tutoringiem z SI]], więc nie wyizolował wkładu komponentu SI. Dostępność zdolnego tutora to inny fakt niż produktywne korzystanie z niego przez uczniów.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] dodaje ostrzejszą lekcję od ponad 6 000 [[k-12|uczniów gimnazjów]] korzystających z NUMI. Wsparcie SI poprawiało odbudowę po błędach i spowalniało przechodzenie przez pytania. Reguła opanowania wymagająca trzech poprawnych odpowiedzi z rzędu podniosła sukces definiowany przez platformę, nie poprawiając sama z siebie uczenia się po tygodniu. Najsilniejszy sygnał odroczonego uczenia się pojawił się wtedy, gdy SI była osadzona w procesie opanowania, a przyrosty te były na granicy istotności statystycznej i skupione na określonym materiale objętym ćwiczeniem. To sugestywny dowód na ustrukturyzowane podejście, a nie sprawdzony przepis.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] dodaje ostrzejszą lekcję od ponad 6 000 [[secondary-education|uczniów gimnazjów]] korzystających z NUMI. Wsparcie SI poprawiało odbudowę po błędach i spowalniało przechodzenie przez pytania. Reguła opanowania wymagająca trzech poprawnych odpowiedzi z rzędu podniosła sukces definiowany przez platformę, nie poprawiając sama z siebie uczenia się po tygodniu. Najsilniejszy sygnał odroczonego uczenia się pojawił się wtedy, gdy SI była osadzona w procesie opanowania, a przyrosty te były na granicy istotności statystycznej i skupione na określonym materiale objętym ćwiczeniem. To sugestywny dowód na ustrukturyzowane podejście, a nie sprawdzony przepis.
 
 ## Takie zbudowanie zajęcia, by student wykonał istotną pracę myślową
 
@@ -117,6 +123,8 @@ Sprawdź też informację zwrotną, którą studenci faktycznie otrzymują. Pły
 Wskaźniki platformy są najłatwiejszym dowodem do przeniesienia w decyzję zakupową i najłatwiejszym do nadinterpretacji. W [[zhang-platform-scores-miss-ai-teaching-agents-2026|ewaluacji ośmiu agentów nauczających z SI]] w [[medical-education|edukacji medycznej]] rankingi według własnego wyniku platformy rozeszły się z rubryką jakości nauczania zwalidowaną przez ekspertów. Agent sklasyfikowany przez platformę na trzecim miejscu znalazł się na ostatnim pod względem jakości według rubryki, ponieważ wynik platformy śledził wyniki studentów w trakcie interakcji, a nie zachowanie dydaktyczne agenta. Wbudowany wskaźnik to hipoteza do zwalidowania.
 
 Ten sam sceptycyzm dotyczy dowodów, które generuje się samemu. Ankieta satysfakcji mierzy satysfakcję, a postrzegane uczenie się to [[self-report-measures|miara samoopisowa]], która według dokumentacji w bazie wiedzy odbiega daleko od mierzonego uczenia się. Oceny z zadań mierzą zadanie. Żadna z tych rzeczy nie mówi, co student potrafi zrobić za trzy tygodnie przy zamkniętym narzędziu, a [[evaluating-ai-interventions-methods|metody ewaluacji interwencji z SI]] przedstawiają projekty porównań, które przybliżają do odpowiedzi.
+
+Postrzeganie pomocy zależy też od tego, kto ocenia. W badaniu Handa i in. (2026) wśród użytkowników Claude 74% wypowiedzi studentów wskazywało, że AI pomogła w ich własnym użyciu, ale tylko 14% wypowiedzi nauczycieli wskazywało, że pomogła studentom; rodzice z 62% i studenci rozmawiający o kolegach z roku z 34% znaleźli się pomiędzy ([[handa-half-million-people-want-ai-2026|Handa i in. (2026)]]). Miara satysfakcji lub postrzeganego uczenia się rejestruje więc perspektywę tak samo jak wynik uczenia się, a żadna perspektywa w tym badaniu nie była testem bez pomocy.
 
 ## Co nauczyciele akademiccy rozumieją tu błędnie
 

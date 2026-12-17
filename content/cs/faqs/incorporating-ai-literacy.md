@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Vyžadovat artefakty procesu je levná oprava. Historie dialogu, reflektivní po
 
 ## Dejte body za kritiku
 
-Studenti mohou anotovat odpověď AI na faktické chyby, nepodložená tvrzení, zkreslení, chybějící perspektivy, nevhodnou jistotu nebo slabé oborové uvažování. Mohou ji konfrontovat s texty, empirickými důkazy, profesními standardy nebo s [[assessment|rubrikou]] kurzu.
+Studenti mohou anotovat odpověď AI na faktické chyby, nepodložená tvrzení, zkreslení, chybějící perspektivy, nevhodnou jistotu nebo slabé oborové uvažování. Mohou ji konfrontovat s texty, empirickými důkazy, profesními standardy nebo s [[rubrics|rubrikou]] kurzu.
 
 Vzorec, kolem kterého stojí za to stavět úkol, je věrohodně vypadající, ale nedokonalý výstup a student v roli kritika nebo editora. Hledání chyb je jednou ze spolehlivějších cest ke kalibraci a [[critical-thinking|vyššímu myšlení]].
 
@@ -88,7 +92,7 @@ Biologie integruje aktivity do oborového učení, místo aby učila samostatné
 
 Jedno varování přichází s číslem. Redesignovaný úvodní kurz částicové fyziky povolil generativní AI jako explicitního partnera u výzkumně pojatých problémů a písemná zkouška bez pomoci vrátila průměr 20,6 z 80, přičemž jen dva studenti dosáhli 40 ([[ai-particle-physics-education-redesign-2026|AI in particle physics education]]). Výkon s pomocí a samostatně vybavitelná znalost jsou odlišné výkony. Autoři argumentují pro výuku gramotnosti v oblasti AI, včetně ověřování a zacházení s AI jako s [[teacher-role|učitelem]], ne jako s kopírovacím strojem, brzy a vedle vyhrazeného procvičování bez pomoci. [[physics-education|Fyzikální vzdělávání]] má plnější případ.
 
-Existuje i verze, kde studenti něco vytvářejí pro skutečné publikum. Burriss et al. nechali 22 studentů jedenáctého ročníku složit videospoty o otázkách [[ethics|etiky]] AI, se kterými žili: školní sledování, elektronické „propustky“ a algoritmické obvinění z [[academic-integrity|plagiátorství]]. Jednotka vycházela z kritické posthumanistické gramotnosti a [[multimodal|multimodální kompozice]]. Studenti zobrazovali škodu jako vznikající ze zamotaných lidsko-strojových odpovědností, ne z darebáckého nástroje, obrátili narativ podvádění k nadměrné závislosti dospělých na chybnou AI a skončili u [[agency|autonomie]] („řešení je na dosah“). Autoři staví [[storytelling-in-education|vyprávění]] a kolektivní tvorbu do centra [[critical-pedagogy|kritické pedagogiky AI gramotnosti]] a tvrdí, že komponování *o* AI pro skutečné publikum rozvíjí kritickou kompetenci, kterou kompetenční škály nevidí ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Young Scholar[s] on the Beat“]]). To tvrzení je argument z jedné jednotky s 22 studenty, takže ho čtěte jako nápad na design, ne jako velikost efektu.
+Existuje i verze, kde studenti něco vytvářejí pro skutečné publikum. Burriss et al. nechali 22 studentů jedenáctého ročníku složit videospoty o otázkách [[ethics|etiky]] AI, se kterými žili: školní sledování, elektronické „propustky“ a algoritmické obvinění z [[academic-integrity|plagiátorství]]. Jednotka vycházela z kritické posthumanistické gramotnosti a [[multimodal|multimodální kompozice]]. Studenti zobrazovali škodu jako vznikající ze zamotaných lidsko-strojových odpovědností, ne z darebáckého nástroje, obrátili narativ podvádění k nadměrné závislosti dospělých na chybnou AI a skončili u [[agency|autonomie]] („řešení je na dosah“). Autoři staví [[storytelling-in-education|vyprávění]] a kolektivní tvorbu do centra [[critical-ai-literacy|kritické pedagogiky AI gramotnosti]] a tvrdí, že komponování *o* AI pro skutečné publikum rozvíjí kritickou kompetenci, kterou kompetenční škály nevidí ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Young Scholar[s] on the Beat“]]). To tvrzení je argument z jedné jednotky s 22 studenty, takže ho čtěte jako nápad na design, ne jako velikost efektu.
 
 ## Nechte to sociální tam, kde je to levné
 

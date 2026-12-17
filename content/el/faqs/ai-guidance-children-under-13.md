@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:22:18-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## Πού να πάτε μετά
 
-Η σελίδα [[how-ai-impacts-students|πώς η ΤΝ επηρεάζει τους μαθητές]] καλύπτει τι κάνουν τα εργαλεία στη μάθηση, και οι σελίδες [[incorporating-ai-literacy|ενσωμάτωση επάρκειας σε ΤΝ]] και [[ai-literacy|επάρκεια σε τεχνητή νοημοσύνη]] καλύπτουν τι να διδάξετε. Οι σελίδες [[parents-and-families|γονείς και οικογένειες]] και [[early-childhood-elementary-ai-education|ΤΝ στην προσχολική και δημοτική εκπαίδευση]] κρατούν την ερευνητική βάση αυτής της σελίδας, και το [[equity-ethics-pedagogical-safety-research|ισότητα, δεοντολογία, παιδαγωγική ασφάλεια]] είναι όπου συνεχίζεται το επιχείρημα για την ιδιωτικότητα και την ασφάλεια. Αν το ερώτημά σας είναι η πλευρά της αξιολόγησης για μεγαλύτερους μαθητές, το [[should-we-use-ai-detectors|πρέπει να χρησιμοποιούμε ανιχνευτές ΤΝ]] και το [[reduce-ai-cheating|μείωση της απάτης με ΤΝ]] το προχωρούν περαιτέρω.
+Η σελίδα [[how-ai-impacts-students|πώς η ΤΝ επηρεάζει τους μαθητές]] καλύπτει τι κάνουν τα εργαλεία στη μάθηση, και οι σελίδες [[incorporating-ai-literacy|ενσωμάτωση επάρκειας σε ΤΝ]] και [[ai-literacy|επάρκεια σε τεχνητή νοημοσύνη]] καλύπτουν τι να διδάξετε. Για μια αναπτυξιακή ανάλυση κατά ηλικία, το [AI Guidance by Age του Compass Collaborative](https://compass.gse.harvard.edu/explore/) δείχνει τι αναπτύσσεται σε κάθε ζώνη, και ο χάρτης [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) δείχνει πόσο λίγο από αυτό το ηλικιακό εύρος έχει μελετηθεί. Οι σελίδες [[parents-and-families|γονείς και οικογένειες]] και [[early-childhood-elementary-ai-education|ΤΝ στην προσχολική και δημοτική εκπαίδευση]] κρατούν την ερευνητική βάση αυτής της σελίδας, και το [[equity-ethics-pedagogical-safety-research|ισότητα, δεοντολογία, παιδαγωγική ασφάλεια]] είναι όπου συνεχίζεται το επιχείρημα για την ιδιωτικότητα και την ασφάλεια. Αν το ερώτημά σας είναι η πλευρά της αξιολόγησης για μεγαλύτερους μαθητές, το [[should-we-use-ai-detectors|πρέπει να χρησιμοποιούμε ανιχνευτές ΤΝ]] και το [[reduce-ai-cheating|μείωση της απάτης με ΤΝ]] το προχωρούν περαιτέρω.

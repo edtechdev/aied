@@ -1,7 +1,7 @@
 ---
 title: "Talaga Bang Nakakatulong ang Paggamit ng AI sa Pagkatuto ng Aking mga Mag-aaral?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-14T14:54:05-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -23,8 +23,12 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-14T09:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -72,7 +76,7 @@ Ipinapakita ng [[cs-education|edukasyon sa computing]] ang parehong estruktura. 
 
 At may tanong pa kung ginagamit man ng mga mag-aaral ang tulong. Isang dalawang taong randomized na eksperimento sa paaralan sa 18 middle school, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], ang nakakita ng katamtamang pakinabang sa achievement sa [[math-education|matematika]], at bihirang makilahok ang mga mag-aaral sa makabuluhang pag-uusap sa tutoring. Tinukoy ng mga may-akda na kahawig ng mga pakinabang ang iniulat para sa structured practice na walang AI, at pinagsama ng disenyo ang indibidwal na pagsasanay sa [[intelligent-tutoring|AI tutoring]], kaya hindi nito nahiwalay ang ambag ng bahaging AI. Ibang katotohanan ang pagkakaroon ng isang may kakayahang tutor kaysa sa produktibong paggamit nito ng mga mag-aaral.
 
-Dinadagdagan ng [[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ang mas matalas na aral mula sa mahigit 6,000 [[k-12|middle school]] na mag-aaral na gumagamit ng NUMI. Pinabuti ng suporta ng AI ang pagbangon pagkatapos ng pagkakamali at pinabagal ang pag-usad sa mga tanong. Itinaas ng tuntuning tatlong tama nang sunod-sunod sa mastery ang tagumpay na tinukoy ng platform nang walang pagpapabuti, sa sarili nito, sa pagkatuto makalipas ang isang linggo. Ang pinakamalakas na senyales ng naantalang pagkatuto ay lumitaw nang naka-embed ang AI sa mastery workflow, at ang mga pakinabang na iyon ay bahagya lamang na makabuluhan sa istatistika at nakatuon sa partikular na sinanay na materyal. Iyon ay nagpapahiwatig na ebidensya para sa isang istrukturang pamamaraan, at hindi napatunayang resipe.
+Dinadagdagan ng [[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ang mas matalas na aral mula sa mahigit 6,000 [[secondary-education|middle school]] na mag-aaral na gumagamit ng NUMI. Pinabuti ng suporta ng AI ang pagbangon pagkatapos ng pagkakamali at pinabagal ang pag-usad sa mga tanong. Itinaas ng tuntuning tatlong tama nang sunod-sunod sa mastery ang tagumpay na tinukoy ng platform nang walang pagpapabuti, sa sarili nito, sa pagkatuto makalipas ang isang linggo. Ang pinakamalakas na senyales ng naantalang pagkatuto ay lumitaw nang naka-embed ang AI sa mastery workflow, at ang mga pakinabang na iyon ay bahagya lamang na makabuluhan sa istatistika at nakatuon sa partikular na sinanay na materyal. Iyon ay nagpapahiwatig na ebidensya para sa isang istrukturang pamamaraan, at hindi napatunayang resipe.
 
 ## Buuin ang gawain upang ang mag-aaral ang mag-isip tungkol sa mahalaga
 
@@ -119,6 +123,8 @@ Suriin din ang feedback na aktwal na natatanggap ng mga mag-aaral. Kayang mali-d
 Ang mga sukatan ng platform ang pinakamadaling ebidensyang dalhin sa desisyon sa procurement, at pinakamadaling sobrahan ang pagbasa. Sa [[zhang-platform-scores-miss-ai-teaching-agents-2026|isang ebalwasyon ng walong AI teaching agent]] sa [[medical-education|edukasyong medikal]], nagkaiba ang ranggo ayon sa sariling score ng platform mula sa rubric ng kalidad ng pagtuturo na binidahan ng eksperto. Ang agent na pangatlo sa ranggo ng platform ang huli sa kalidad ayon sa rubric, dahil sinusubaybayan ng score ng platform ang pagganap ng mag-aaral habang nagaganap ang interaksyon at hindi ang pag-uugali ng agent sa pagtuturo. Ang built-in na sukatan ay hiptesis na kailangang bidahan.
 
 Ganito rin ang pagdududa na dapat ilapat sa ebidensyang ikaw mismo ang gumagawa. Sinusukat ng satisfaction survey ang kasiyahan, at ang perceived learning ay [[self-report-measures|self-report measure]] na malayo ang layo mula sa sinukat na pagkatuto. Sinusukat ng mga grado sa takdang-aralin ang takdang-aralin. Wala sa dalawa ang nagsasabi kung ano ang kaya ng isang mag-aaral pagkalipas ng tatlong linggo nang sarado ang kasangkapan, at inilalatag ng [[evaluating-ai-interventions-methods]] ang mga disenyo ng paghahambing na naglalapit sa iyo doon.
+
+Ang mga persepsiyon sa tulong ay nakadepende rin sa kung sino ang humahatol. Sa survey nina Handa et al. (2026) sa mga gumagamit ng Claude, 74% ng mga account ng mga mag-aaral ang nagsabing tumulong ang AI sa sarili nilang paggamit, pero 14% lamang ng mga account ng mga guro ang nagsabing tumulong ito sa mga mag-aaral; nasa pagitan ang mga magulang sa 62% at ang mga mag-aaral na nag-uusap tungkol sa mga kaklase sa 34% ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Kaya ang sukatan ng kasiyahan o ng perceived learning ay nagtatala ng perspektiba kasing dami ng kinalabasan ng pagkatuto, at walang perspektiba sa survey na iyon ang pagsusulit na walang tulong.
 
 ## Ano ang nagkakamali sa mga instruktor tungkol dito
 

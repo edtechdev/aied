@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo evito que el estudiantado dependa en exceso de la IA?"
 created: "2026-09-22T18:57:28-04:00"
-updated: "2026-11-28T10:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -13,7 +13,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,7 +68,7 @@ Distinguirlos en su propio curso exige una comparación, no un número. Busque t
 
 La mayor parte de lo que puede medirse aquí es [[self-report-measures|autoinforme]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] encuestó a 666 participantes del Reino Unido con 50 entrevistas y encontró que el uso de IA se correlacionaba negativamente con el [[critical-thinking|pensamiento crítico]] (r = -0,68), con una mediación parcial de la delegación (efecto total b = -0,42; indirecto b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun y Khan (2026)]] usaron datos de encuesta de tres oleadas con desfase temporal de 623 estudiantes chinos, además de entrevistas a educadores, y encontraron que el uso eficaz de la IA eleva a la vez el rendimiento sostenible del aprendizaje y el exceso de dependencia. Ambos diseños son correlacionales, y ambos lo dicen.
 
-Los instrumentos conductuales son más escasos. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] es una autoevaluación que funciona solo en el navegador, sin evidencia de fiabilidad ni de validez, y sus autores advierten sobre la validez de los ítems. Los ítems registran cuándo y con qué frecuencia entra la IA en un flujo de trabajo, no si el razonamiento propio del estudiante siguió implicado, de modo que un estudiante que se apoya deliberadamente en la IA al principio puntuará con honestidad como delegador. PAUSE también cita la Puntuación de Delegación de Padmakumar et al. (2026), que estima la fracción de esfuerzo delegado a partir de registros conductuales (n = 40 desarrolladores). Lo que usted quiere saber es qué puede hacer el estudiante sin ayuda.
+Los instrumentos conductuales son más escasos. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] es una autoevaluación que funciona solo en el navegador, sin evidencia de fiabilidad ni de validez, y sus autores advierten sobre la validez de los ítems. Los ítems registran cuándo y con qué frecuencia entra la IA en un flujo de trabajo, no si el razonamiento propio del estudiante siguió implicado, de modo que un estudiante que se apoya deliberadamente en la IA al principio puntuará con honestidad como delegador. PAUSE también cita la Puntuación de Delegación de Padmakumar et al. (2026), que estima la fracción de esfuerzo delegado a partir de registros conductuales (n = 40 desarrolladores). Lo que usted quiere saber es qué puede hacer el estudiante sin ayuda. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] construyó un índice así a partir de cinco años de registros de proyectos de posgrado en informática (2.783 estudiantes), combinando dependencia de la IA, eficiencia de las consignas y datos de trabajo en una puntuación adaptativa de delegación. El volumen de uso solo estaba débilmente vinculado a la delegación, y la delegación moderada se asoció con los mejores resultados de proyecto; la evidencia es correlacional y proviene de una sola institución.
 
 ## Ponga el intento del estudiante delante de la herramienta
 
@@ -151,6 +155,8 @@ La versión de esa rutina dirigida al estudiantado está en [[study-with-ai|¿C�
 La edad y el hábito se correlacionan con el mismo patrón. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] encontró que los participantes de 17 a 25 años mostraban mayor dependencia de la IA y mayor delegación y menor pensamiento crítico que los de 46 años o más, y que el nivel de estudios predecía un mejor pensamiento crítico con independencia del uso de IA (r = +0,34), con una interacción significativa que indica que el nivel de estudios mitiga el efecto negativo. [[genai-over-reliance-learning-2026|Gao, Sun y Khan (2026)]] encontraron que la policronicidad, la tendencia a hacer varias cosas a la vez, modera la vía, con los estudiantes de alta policronicidad en mayor riesgo.
 
 Para un grupo, eso aboga por observar con más atención a los estudiantes con la preparación más débil y por comprobar si su propia tarea ha creado las condiciones para que la comprobación se detenga. Una tarea exigente combinada con un modelo capaz es la combinación que el modelo de Biswas señala como la de mayor arrepentimiento, y es fácil de crear por accidente.
+
+La preocupación está muy extendida incluso donde la evidencia es escasa. En la encuesta de Handa et al. (2026) a usuarios de Claude, 215.038 personas mencionaron el exceso de dependencia; de ellas, el 62% dijo haberlo visto (30% solo en sí mismas, 22% solo en otras, 10% en ambas), y el 38% se preocupaba de que ocurriera ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). La proporción que mencionó "perder habilidades o pensar menos" subió del 16% al 29% entre diciembre de 2025 y octubre de 2026, aunque las preguntas posteriores suscitaron preocupaciones de forma más directa y las muestras no son directamente comparables. Son autoinformes de usuarios de Claude, así que establecen que el patrón se nota ampliamente, no cuán común es en un aula.
 
 El contexto importa tanto como la persona, y su curso controla una parte del contexto. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] muestra que la dificultad de la tarea y la calidad de la IA fijan la línea base: el exceso de dependencia sube de alrededor de 0,02 a 0,38 con la dificultad, y en tareas difíciles va de 0,38 con una IA deficiente a 0,16 con una buena IA. El mayor arrepentimiento proviene de una IA de alta calidad en tareas difíciles (0,441), porque los agentes confían demasiado y rara vez se apoyan en sí mismos. La prueba social lo agrava: a medida que el uso visible sube de 0 a 0,6, la verificación se derrumba de 0,29 a 0,002. La comprobación se detiene justo donde el modelo es más fuerte y la tarea más difícil, que rara vez es donde un docente mira primero.
 

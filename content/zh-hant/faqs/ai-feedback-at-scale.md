@@ -3,7 +3,7 @@ title: "AI 如何幫我在大規模下給出更好的回饋？"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-15T20:30:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
-source_updated: "2026-12-02T10:36:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

@@ -3,7 +3,7 @@ title: "如何設計真正能改變實務的 AI 教師發展？"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/faculty-development-ai"
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

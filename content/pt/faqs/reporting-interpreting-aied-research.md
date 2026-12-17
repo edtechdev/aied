@@ -1,7 +1,7 @@
 ---
 title: "Quais são as melhores práticas para relatar e interpretar pesquisa em IA na educação?"
 created: "2026-09-16T15:05:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Depois desconte o seu próprio número de destaque. [[bartos-ai-learning-meta-me
 ## Diga até onde a afirmação viaja
 
 Justiça e escopo falham do mesmo modo: um efeito grande que significa menos do que aparenta. Onze das 14 meta-análises auditadas não estabeleceram nenhuma fronteira populacional, de modo que "estudantes" ia de crianças a residentes médicos. Um único curso, instituição, disciplina ou país não autoriza uma afirmação geral, e resultados de uma ferramenta raramente se transferem para outra.
+
+O escopo também tem uma inclinação etária. O mapa [Explore as evidências](https://compass.gse.harvard.edu/explore-the-evidence/) da Compass Collaborative com 1.965 artigos de acesso aberto (2022 a dezembro de 2026) constata que 80% incluem pessoas de 18 a 25 anos e apenas 8,5% incluem crianças com menos de 12 anos. Uma afirmação sobre "aprendizes" portanto costuma se apoiar em amostras em idade universitária.
 
 Três explicações respondem pela maioria dos efeitos grandes, e cada uma é relatável. A novidade é uma. O tempo extra na tarefa é outra. A terceira é uma condição de comparação que recebeu ensino habitual em vez de um controle ativo. Relate o que o controle de fato fez, quanto tempo cada braço passou, e o quão nova era a ferramenta. Declare também a fronteira populacional, porque os efeitos diferem entre grupos de aprendizes e uma fronteira não declarada é o que permite que um único número agrupado represente todos eles; [[differential-effects-across-learner-groups|Efeitos Diferenciais entre Grupos de Aprendizes]] expõe a variação.
 

@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Lời cảnh báo tương tự áp dụng cho các thống kê nhóm. [[differen
 
 Kết quả [[quantitative-research|định lượng]] mạnh nhất cũng là kết quả chung nhất, và nó đi kèm những giới hạn bạn nên mang theo vào quyết định mua sắm.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu và Peng (2024)]] tổng hợp 29 nghiên cứu (bán) thực nghiệm về các can thiệp dựa trên AI cho [[inclusive-learning|học sinh khuyết tật]]: 239 cỡ hiệu ứng từ 41 mẫu độc lập, một hiệu ứng tổng thể mức trung bình có ý nghĩa thống kê đối với kết quả học tập là g Hedges = 0.588 (95% CI [0.349, 0.826], p < .01), và độ không đồng nhất giữa các nghiên cứu cao. Hiệu suất học tập là phân nhóm kết quả lớn nhất (k = 80, g = 0.929) và kỹ năng cảm xúc xã hội là nhỏ nhất (k = 144, g = 0.382). Phần mềm máy tính, tức [[speech-and-voice-technologies|nhận dạng giọng nói]], hệ chuyên gia và [[intelligent-tutoring|hệ gia sư thông minh]], đạt kết quả mạnh (k = 74, g = 0.959) và [[educational-robotics|robot]] ở mức trung bình (k = 144, g = 0.509), trong khi VR thông minh (g = 0.528) không có ý nghĩa thống kê. Có thiên lệch công bố (β của Egger = 2.837, p < .001); phương pháp trim-and-fill hạ ước lượng xuống g = 0.269, vẫn có ý nghĩa thống kê.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu và Peng (2024)]] tổng hợp 29 nghiên cứu (bán) thực nghiệm về các can thiệp dựa trên AI cho [[special-education|học sinh khuyết tật]]: 239 cỡ hiệu ứng từ 41 mẫu độc lập, một hiệu ứng tổng thể mức trung bình có ý nghĩa thống kê đối với kết quả học tập là g Hedges = 0.588 (95% CI [0.349, 0.826], p < .01), và độ không đồng nhất giữa các nghiên cứu cao. Hiệu suất học tập là phân nhóm kết quả lớn nhất (k = 80, g = 0.929) và kỹ năng cảm xúc xã hội là nhỏ nhất (k = 144, g = 0.382). Phần mềm máy tính, tức [[speech-and-voice-technologies|nhận dạng giọng nói]], hệ chuyên gia và [[intelligent-tutoring|hệ gia sư thông minh]], đạt kết quả mạnh (k = 74, g = 0.959) và [[educational-robotics|robot]] ở mức trung bình (k = 144, g = 0.509), trong khi VR thông minh (g = 0.528) không có ý nghĩa thống kê. Có thiên lệch công bố (β của Egger = 2.837, p < .001); phương pháp trim-and-fill hạ ước lượng xuống g = 0.269, vẫn có ý nghĩa thống kê.
 
 Mọi nghiên cứu đều ở cấp PK-12. 96.6% dùng giảng dạy theo bước trong bối cảnh giáo dục đặc biệt hoặc lâm sàng, và phần lớn dùng AI dựa trên luật cũ hơn thay vì [[generative-ai|AI sinh tạo]]. Điều đó ủng hộ việc áp dụng thận trọng phần mềm dạy học có cấu trúc. Nó không chuyển sang được cho một chatbot đa dụng, và coi như nó chuyển được là sai lầm tốn kém nhất có thể mắc phải.
 

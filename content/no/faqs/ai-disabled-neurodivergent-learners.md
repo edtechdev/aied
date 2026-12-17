@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Den samme forsiktigheten gjelder gruppestatistikk. [[differential-effects-across
 
 Det sterkeste [[quantitative-research|kvantitative]] resultatet er også det mest generelle, og det har begrensninger du bør ta med inn i innkjøpsbeslutningen.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu og Peng (2024)]] syntetiserte 29 (kvasieksperimentelle) studier av AI-baserte intervensjoner for [[inclusive-learning|studenter med funksjonsnedsettelser]]: 239 effektstørrelser fra 41 uavhengige utvalg, en statistisk signifikant middels samlet effekt på læringsutfall på Hedges' g = 0,588 (95 % KI [0,349, 0,826], p < 0,01), og høy heterogenitet mellom studiene. Akademisk prestasjon var den største utfallsundergruppen (k = 80, g = 0,929) og sosioemosjonelle ferdigheter den minste (k = 144, g = 0,382). Dataprogramvare, altså [[speech-and-voice-technologies|talegjenkjenning]], ekspertsystemer og [[intelligent-tutoring|intelligente veiledningssystemer]], presterte sterkt (k = 74, g = 0,959) og [[educational-robotics|roboter]] middels (k = 144, g = 0,509), mens intelligent VR (g = 0,528) ikke var signifikant. Publikasjonsskjevhet var til stede (Eggers β = 2,837, p < 0,001); trim-and-fill reduserte estimatet til g = 0,269, fortsatt signifikant.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu og Peng (2024)]] syntetiserte 29 (kvasieksperimentelle) studier av AI-baserte intervensjoner for [[special-education|studenter med funksjonsnedsettelser]]: 239 effektstørrelser fra 41 uavhengige utvalg, en statistisk signifikant middels samlet effekt på læringsutfall på Hedges' g = 0,588 (95 % KI [0,349, 0,826], p < 0,01), og høy heterogenitet mellom studiene. Akademisk prestasjon var den største utfallsundergruppen (k = 80, g = 0,929) og sosioemosjonelle ferdigheter den minste (k = 144, g = 0,382). Dataprogramvare, altså [[speech-and-voice-technologies|talegjenkjenning]], ekspertsystemer og [[intelligent-tutoring|intelligente veiledningssystemer]], presterte sterkt (k = 74, g = 0,959) og [[educational-robotics|roboter]] middels (k = 144, g = 0,509), mens intelligent VR (g = 0,528) ikke var signifikant. Publikasjonsskjevhet var til stede (Eggers β = 2,837, p < 0,001); trim-and-fill reduserte estimatet til g = 0,269, fortsatt signifikant.
 
 Hver studie var fra PK-12. 96,6 % brukte trinnbasert undervisning i spesialundervisning eller kliniske settinger, og de fleste brukte eldre regelbasert AI snarere enn [[generative-ai|generativ AI]]. Det støtter en forsiktig adopsjon av strukturert undervisningsprogramvare. Det overføres ikke til en allmenn chatbot, og å behandle det som om det gjør det, er den dyreste feilen som er tilgjengelig.
 

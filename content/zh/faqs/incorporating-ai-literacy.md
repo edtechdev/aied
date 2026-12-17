@@ -1,7 +1,7 @@
 ---
 title: "我应当如何把人工智能素养融入我的课程？"
 created: "2026-09-22T19:48:12-04:00"
-updated: "2026-12-13T02:08:57-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -11,7 +11,7 @@ connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-acad
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/incorporating-ai-literacy
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -27,6 +27,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -68,7 +72,7 @@ ai_assist:
 
 ## 给批评计分
 
-学生可以标注 AI 回答中的事实错误、无依据的主张、偏见、缺失的视角、不恰当的自信或薄弱的学科推理。他们可以把它对照阅读材料、实证证据、专业标准或课程[[assessment|评分量表]]来检验。
+学生可以标注 AI 回答中的事实错误、无依据的主张、偏见、缺失的视角、不恰当的自信或薄弱的学科推理。他们可以把它对照阅读材料、实证证据、专业标准或课程[[rubrics|评分量表]]来检验。
 
 值得围绕它设计任务的模式是：看似合理但不完美的输出，加上一个坐在批评者或编辑位置上的学生。找出错误是通往校准和[[critical-thinking|高阶思维]]较可靠的路径之一。
 

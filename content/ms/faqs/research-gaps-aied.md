@@ -1,9 +1,9 @@
 ---
 title: "Apakah Jurang Ketara dalam Literatur Penyelidikan tentang AI dalam Pendidikan?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/research-gaps-aied"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Menyelesaikannya memerlukan pentaksiran berasaskan prestasi yang digabungkan den
 
 Penemuan daripada satu kursus, institusi, bahasa, atau [[learners|populasi pelajar]] jarang membenarkan keputusan di tempat lain, masalah yang dianggap berulang oleh sintesis [[limitations-in-aied-research|Batasan dalam Penyelidikan AIEd]]. Bagaimana kesan berbeza merentas peringkat perkembangan, disiplin, pengetahuan sedia ada, ketidakupayaan, bahasa, dan keadaan sumber kekal sebahagian besarnya tidak diukur.
 
+Sebahagian daripada jurang liputan adalah tentang umur dan peranan, bukan hanya tentang subkumpulan mana yang dikaji. Peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) Compass Collaborative bagi 1,965 kertas akses terbuka (2022 hingga Disember 2026) mendapati 80% menyertakan mereka yang berumur 18 hingga 25 tahun dan hanya 8.5% menyertakan kanak-kanak di bawah 12 tahun. Hanya kira-kira 2% mengkaji pembelajaran di tempat kerja dalam profesion lain, meninggalkan pembelajaran di tempat kerja berhampiran tepi peta.
+
 Penyelidikan ekuiti juga perlu memisahkan akses, kemahiran, dan hasil. Sintesis [[digital-divide|Jurang Digital]] jelas bahawa peranti dan akses alat tidak menetapkan kapasiti yang sama untuk memperoleh manfaat. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] mengikuti 752 pelajar menengah rendah Hong Kong: jurang kesediaan psikologi menyempit manakala perbezaan pada ujian literasi AI objektif kekal. Setiap kumpulan bertambah baik, dan ketidaksamaan tidak menutup. Profil pembelajaran terdahulu tidak ditugaskan secara rawak, jadi peranan kausal mereka kekal tidak diketahui.
 
-Liputan nipis di tempat-tempat tertentu. [[differential-effects-across-learner-groups|Kesan Berbeza Merentas Kumpulan Pelajar]] mengira literatur mengikut populasi: [[multilingual-learning|pelajar bahasa kedua dan pelbagai bahasa]] dan [[inclusive-learning|pelajar dengan ketidakupayaan]] ialah untaian paling dalam, jantina dan [[neurodiversity|kepelbagaian neuro]] menyusul, pelajar generasi pertama mempunyai dua kajian — satu perbezaan penggunaan dan satu anggaran kesan — dan pelajar antarabangsa satu, pelajar berbakat dan berprestasi tinggi secara praktikalnya tidak dikaji, dan pelajar pelarian, pendatang, dan yang tersingkir tidak muncul dalam mana-mana. Asas bukti dengan bentuk itu tidak boleh menjawab soalan ekuiti melalui agregasi.
+Liputan nipis di tempat-tempat tertentu. [[differential-effects-across-learner-groups|Kesan Berbeza Merentas Kumpulan Pelajar]] mengira literatur mengikut populasi: [[multilingual-learning|pelajar bahasa kedua dan pelbagai bahasa]] dan [[special-education|pelajar dengan ketidakupayaan]] ialah untaian paling dalam, jantina dan [[neurodiversity|kepelbagaian neuro]] menyusul, pelajar generasi pertama mempunyai dua kajian — satu perbezaan penggunaan dan satu anggaran kesan — dan pelajar antarabangsa satu, pelajar berbakat dan berprestasi tinggi secara praktikalnya tidak dikaji, dan pelajar pelarian, pendatang, dan yang tersingkir tidak muncul dalam mana-mana. Asas bukti dengan bentuk itu tidak boleh menjawab soalan ekuiti melalui agregasi.
 
 Kapasiti berbeza-beza dalam satu sistem kebangsaan juga. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] menilai integrasi AI di 45 universiti Nigeria dan mendapati penggunaan keseluruhan yang sederhana (M = 4.79, julat 1.83-7.83 pada skala 10 mata), dengan jenis institusi gagal meramalkan integrasi setelah umur dan geografi dikawal (umur β = 0.43; lokasi Barat Daya β = 0.31). Keupayaan dalaman berkorelasi antara satu sama lain pada r = 0.79-0.80 dan kerjasama antarabangsa dengan perkongsian industri pada r = 0.74, jadi institusi yang terhubung mengumpul kelebihan yang berganda. Reka bentuk pembinaan kapasiti mana yang mengubah hasil di institusi yang lebih baharu dan kurang terhubung masih belum diuji.
 

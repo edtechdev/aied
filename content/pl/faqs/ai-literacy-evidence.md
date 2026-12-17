@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T15:43:08-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ To należy czytać jako granicę tego, co kurs może obiecać. Edukacja w zakres
 Şan i Orhan Karsak użyli psycholingwistycznego testu skojarzeń słownych z 436 osobami studiującymi na tureckich uczelniach (1 376 zakodowanych odpowiedzi, zgodność między oceniającymi κ = 0,87), by zmapować, jak studenci przedstawiają sobie SI. Skojarzenia skupiały się wokół użyteczności instrumentalnej, z dominacją wygody (f = 145) i szybkości (f = 110). Przejrzystość algorytmiczna, prywatność i pojęcia [[governance|ładu]] były rzadkie i strukturalnie odizolowane od tego klastra użyteczności (τ Kendalla = -0,819). Ich argument z tego wynika: moduł etyczny dostarczony do struktury poznawczej, która nie ma schematu, by go przyjąć, prawdopodobnie zawiedzie. Programy nauczania potrzebują wyraźnych mostów od codziennej wiedzy o narzędziach do ram etycznych i ram ładu, a mikropoświadczenia powinny ustawiać treść w sekwencję zamykającą tę lukę, a nie powtarzać to, co studenci już wiedzą ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan i in., 2026]]).
 
 [[situated-learning|Usytuowane]] ujęcie pochodzi z siedmiu grup fokusowych Dai i Chana z 28 osobami prowadzącymi badania na studiach podyplomowych, które używały SI nierówno w całym procesie badawczym. Użycie było cięższe w pracy proceduralnej o niskiej stawce, takiej jak formatowanie, tłumaczenie i wyjaśnianie, i wyraźnie ostrożniejsze tam, gdzie stawką był wkład naukowy. Uczestnicy sami wyznaczali granice między wspomaganiem a zastępowaniem własnego rozumowania. Autorzy traktują [[ai-literacy|kompetencje w zakresie SI]] jako zdolność usytuowaną, a nie statyczną listę kompetencji, i zalecają [[scaffolding|rusztowanie]] każdego wymiaru w realnych zadaniach, zamiast egzekwowania binarnych reguł ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai i in., 2026]]).
+
+Punktem wyjścia studentów jest często miejsce poza salą wykładową. W wywiadach z kadrą i studentami w całym systemie California State University MacDougall i Ruediger (2026) stwierdzili, że studenci zdobywali wiedzę o SI głównie z mediów społecznościowych i rzadko korzystali z zasobów bibliotecznych lub kampusowych. Obie grupy chciały tego samego fundamentu: jak LLM-y generują wyniki, dlaczego się mylą i jak je weryfikować ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall i Ruediger (2026)]]). Sam termin „kompetencje w zakresie SI” jest sporny: niektórzy odczytują go jako zakładający adopcję, a autorzy argumentują, że powinien obejmować świadomą decyzję o niekorzystaniu z SI.
 
 ## Sprawdzić poświadczenie, zanim się je przyzna
 

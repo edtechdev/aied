@@ -1,7 +1,7 @@
 ---
 title: "Paano Ko Muling Didisenyuhin ang Pagtatasa Upang ang Marka ay Magsabi Pa Rin ng Isang Bagay na Maipagtatanggol Tungkol sa Alam o Kayang Gawin ng Mag-aaral?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -16,8 +16,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/redesign-assessment-ai-era"
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -93,7 +97,7 @@ Mahalaga ang layunin kasing dami ng mekaniks. Nangangatwiran sina [[ai-agents-jo
 
 **"Hindi ganoon kabilis gumalaw ang akreditasyon at pag-apruba ng programa."** Pinapangalanan ng pag-aaral sa itaas ang mahabang lead time at hadlang sa akreditasyon ng malalaking cohort bilang sentral na friction. Kayang baguhin ng isang kurso ang nangyayari sa loob ng umiiral na pagtatasa nang hindi binabago ang pangalan, bigat o learning outcome nito, at kadalasan sapat na iyon para magsimula.
 
-**"Pinaparusahan nito ang mga mag-aaral na balisa at ang [[inclusive-learning|mga mag-aaral na may kapansanan]]."** Maaari. Ang live na oral component ay nangangailangan ng accommodation na planado nang maaga, pagpili ng format kung saan pinapayagan ng konstruk, at pansin sa pagkakaiba ng wika at bias ng tagatasa. Beripikahin ang kakayahan, hindi ang mga kondisyon ng pagganap.
+**"Pinaparusahan nito ang mga mag-aaral na balisa at ang [[special-education|mga mag-aaral na may kapansanan]]."** Maaari. Ang live na oral component ay nangangailangan ng accommodation na planado nang maaga, pagpili ng format kung saan pinapayagan ng konstruk, at pansin sa pagkakaiba ng wika at bias ng tagatasa. Beripikahin ang kakayahan, hindi ang mga kondisyon ng pagganap.
 
 **"Bumili na lang tayo ng detector."** Ang resulta sa discrimination ay tumutol dito bilang gulugod ng disenyo: kung mas mabilis tumaas ang false positive kaysa true positive, ginagawang mas kaakit-akit ng mas malakas na monitoring ang pagtatago. Maaaring may lugar ang detection sa isang tugon na muling nagdidisenyo rin ng gawain, at sinasaklaw ng [[should-we-use-ai-detectors]] ang argumentong iyon.
 

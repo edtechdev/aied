@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ To samo zastrzeżenie dotyczy statystyk grupowych. [[differential-effects-across
 
 Najmocniejszy wynik [[quantitative-research|ilościowy]] jest także najbardziej ogólny i wiąże się z ograniczeniami, które należy wziąć ze sobą do decyzji o zakupie.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu i Peng (2024)]] zsyntetyzowali 29 (quasi-)eksperymentalnych badań nad interwencjami opartymi na SI dla [[inclusive-learning|studentów z niepełnosprawnościami]]: 239 wielkości efektów z 41 niezależnych prób, istotny statystycznie średni ogólny efekt dla wyników uczenia się wynoszący g Hedgesa = 0,588 (95% CI [0,349; 0,826], p < 0,01) oraz wysoką heterogeniczność między badaniami. Wyniki akademickie były największą podgrupą wyników (k = 80, g = 0,929), a umiejętności społeczno-emocjonalne najmniejszą (k = 144, g = 0,382). Oprogramowanie komputerowe, czyli [[speech-and-voice-technologies|rozpoznawanie mowy]], systemy ekspertowe i [[intelligent-tutoring|systemy tutoringu inteligentnego]], działało mocno (k = 74, g = 0,959), a [[educational-robotics|roboty]] umiarkowanie (k = 144, g = 0,509), podczas gdy inteligentna VR (g = 0,528) nie była istotna. Stronniczość publikacyjna była obecna (β Eggera = 2,837, p < 0,001); trim-and-fill obniżył oszacowanie do g = 0,269, wciąż istotnego.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu i Peng (2024)]] zsyntetyzowali 29 (quasi-)eksperymentalnych badań nad interwencjami opartymi na SI dla [[special-education|studentów z niepełnosprawnościami]]: 239 wielkości efektów z 41 niezależnych prób, istotny statystycznie średni ogólny efekt dla wyników uczenia się wynoszący g Hedgesa = 0,588 (95% CI [0,349; 0,826], p < 0,01) oraz wysoką heterogeniczność między badaniami. Wyniki akademickie były największą podgrupą wyników (k = 80, g = 0,929), a umiejętności społeczno-emocjonalne najmniejszą (k = 144, g = 0,382). Oprogramowanie komputerowe, czyli [[speech-and-voice-technologies|rozpoznawanie mowy]], systemy ekspertowe i [[intelligent-tutoring|systemy tutoringu inteligentnego]], działało mocno (k = 74, g = 0,959), a [[educational-robotics|roboty]] umiarkowanie (k = 144, g = 0,509), podczas gdy inteligentna VR (g = 0,528) nie była istotna. Stronniczość publikacyjna była obecna (β Eggera = 2,837, p < 0,001); trim-and-fill obniżył oszacowanie do g = 0,269, wciąż istotnego.
 
 Każde badanie dotyczyło poziomu PK-12. 96,6% wykorzystywało nauczanie oparte na krokach w placówkach edukacji specjalnej lub klinicznych, a większość używała starszej SI opartej na regułach, a nie [[generative-ai|generatywnej SI]]. To wspiera ostrożne przyjęcie ustrukturyzowanego oprogramowania dydaktycznego. Nie przenosi się to na chatbot ogólnego przeznaczenia, a traktowanie tego tak, jakby się przenosiło, jest najdroższym błędem, jaki można popełnić.
 

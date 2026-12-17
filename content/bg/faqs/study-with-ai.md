@@ -15,7 +15,7 @@ connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 updated: "2026-12-13T22:14:25-05:00"
 translation_of: faqs/study-with-ai
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:

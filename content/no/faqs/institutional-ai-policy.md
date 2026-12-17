@@ -13,7 +13,7 @@ level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 updated: "2026-12-13T22:49:34-05:00"
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:

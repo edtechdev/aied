@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T16:03:43-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ ai_assist:
 
 ## Сложи обучаеми с увреждания в стаята за дизайн
 
-Включи [[inclusive-learning|обучаеми с увреждания]] в дизайна и оценяването, тествай действителните интерфейси срещу изискванията за достъпност и осигури равностойни пътища за участие и за демонстриране на учене. Техническото съответствие и [[inclusive-learning|приобщаващото преподаване]] са отделни тестове, а [[accessibility|Достъпността]] покрива и двете.
+Включи [[special-education|обучаеми с увреждания]] в дизайна и оценяването, тествай действителните интерфейси срещу изискванията за достъпност и осигури равностойни пътища за участие и за демонстриране на учене. Техническото съответствие и [[inclusive-learning|приобщаващото преподаване]] са отделни тестове, а [[accessibility|Достъпността]] покрива и двете.
 
 [[ko-hughes-vsd-student-centered-its-2026|Изследване с дизайн, чувствителен към ценности]] със студенти от колеж, преподаватели и разработчици показва работата на практика. То произвежда 16 съобразени с ценности функции в [[explainable-ai|обяснимостта]] (E1-E5), контрола с [[human-in-the-loop-ai|човек в цикъла]] (H1-H9) и [[privacy|поверителността]] (P1-P4) и извежда на повърхността напрежения, а не подредени отговори: прозрачност срещу интерпретируемост, поверителност срещу преподавателско прозрение, [[agency|агентност]] на обучаемия срещу воден от системата [[scaffolding|скафолдинг]]. Очаквай да отсъждаш по тези напрежения и запиши накъде си тръгнал.
 

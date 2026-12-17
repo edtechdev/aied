@@ -3,7 +3,7 @@ title: "AI በስፋት የተሻለ ግብረመልስ እንድሰጥ እን�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-15T20:30:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
-source_updated: "2026-12-02T10:36:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

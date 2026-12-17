@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Penyelidikan AI dalam Pendidikan Harus Mengambil Kira Ekuiti, Kebolehcapaian, Privasi, Etika dan Keselamatan Pedagogi?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Dua implikasi reka bentuk menyusul. Sasarkan institusi baharu dan wilayah yang k
 
 ## Letakkan pelajar kurang upaya di dalam bilik reka bentuk
 
-Sertakan [[inclusive-learning|pelajar kurang upaya]] dalam reka bentuk dan penilaian, uji antara muka sebenar terhadap keperluan kebolehcapaian, dan sediakan laluan setara untuk menyertai dan menunjukkan pembelajaran. Pematuhan teknikal dan [[inclusive-learning|pengajaran inklusif]] ialah ujian berasingan, dan [[accessibility|Kebolehcapaian]] merangkumi kedua-duanya.
+Sertakan [[special-education|pelajar kurang upaya]] dalam reka bentuk dan penilaian, uji antara muka sebenar terhadap keperluan kebolehcapaian, dan sediakan laluan setara untuk menyertai dan menunjukkan pembelajaran. Pematuhan teknikal dan [[inclusive-learning|pengajaran inklusif]] ialah ujian berasingan, dan [[accessibility|Kebolehcapaian]] merangkumi kedua-duanya.
 
 Satu [[ko-hughes-vsd-student-centered-its-2026|kajian reka bentuk peka nilai]] bersama pelajar, pengajar dan pembangun kolej komuniti menunjukkan kerja itu dalam amalan. Ia menghasilkan 16 ciri sejajar nilai merentas [[explainable-ai|kebolehjelasan]] (E1-E5), kawalan [[human-in-the-loop-ai|manusia dalam gelung]] (H1-H9), dan [[privacy|privasi]] (P1-P4), dan menimbulkan ketegangan dan bukan jawapan yang kemas: ketelusan berbanding kebolehtafsiran, privasi berbanding wawasan pengajaran, [[agency|agensi]] pelajar berbanding [[scaffolding|perancah]] yang dipandu sistem. Jangkakan untuk mengadili perkara itu, dan rekodkan arah yang anda pilih.
 

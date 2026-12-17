@@ -1,9 +1,9 @@
 ---
 title: "13 வயதுக்குக் குறைவான குழந்தைகளுடன் பெற்றோரும் ஆசிரியர்களும் AI-ஐ எவ்வாறு அணுக வேண்டும்?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 *இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை.*
@@ -171,4 +175,4 @@ PreK-12-ல் உருவாக்கும் AI பற்றிய 271 அ�
 
 ## அடுத்து எங்கு செல்வது
 
-கருவிகள் கற்றலுக்கு என்ன செய்கின்றன என்பதை [[how-ai-impacts-students]] உள்ளடக்குகிறது; என்ன கற்பிப்பது என்பதை [[incorporating-ai-literacy]] மற்றும் [[ai-literacy|AI கல்வியறிவு]] உள்ளடக்குகின்றன. ஆய்வு அடிப்படை [[parents-and-families|பெற்றோரும் குடும்பங்களும்]], [[early-childhood-elementary-ai-education|ஆரம்பக் குழந்தைப் பருவக் கல்வி]] ஆகியவற்றில் உள்ளது; தனியுரிமை மற்றும் பாதுகாப்பு வாதம் தொடர்வது [[equity-ethics-pedagogical-safety-research]]-ல். உங்கள் கேள்வி வயதான மாணவர்களுக்கான மதிப்பீட்டுப் பக்கம் என்றால், [[should-we-use-ai-detectors]] மற்றும் [[reduce-ai-cheating]] அதை மேலும் எடுத்துச் செல்கின்றன.
+கருவிகள் கற்றலுக்கு என்ன செய்கின்றன என்பதை [[how-ai-impacts-students]] உள்ளடக்குகிறது; என்ன கற்பிப்பது என்பதை [[incorporating-ai-literacy]] மற்றும் [[ai-literacy|AI கல்வியறிவு]] உள்ளடக்குகின்றன. வயதிற்கேற்ப வளர்ச்சிப் பிரிவினைப் பொறுத்தவரை, [Compass Collaborative-இன் வயதுக்கேற்ற AI வழிகாட்டல்](https://compass.gse.harvard.edu/explore/) ஒவ்வொரு பட்டியிலும் எது வளர்ந்து கொண்டிருக்கிறது என்பதைக் காட்டுகிறது; அதன் [சான்றுகளை ஆராயுங்கள்](https://compass.gse.harvard.edu/explore-the-evidence/) வரைபடம் அந்த வயது வீச்சில் எவ்வளவு குறைவே ஆய்வு செய்யப்பட்டுள்ளது என்பதைக் காட்டுகிறது. ஆய்வு அடிப்படை [[parents-and-families|பெற்றோரும் குடும்பங்களும்]], [[early-childhood-elementary-ai-education|ஆரம்பக் குழந்தைப் பருவக் கல்வி]] ஆகியவற்றில் உள்ளது; தனியுரிமை மற்றும் பாதுகாப்பு வாதம் தொடர்வது [[equity-ethics-pedagogical-safety-research]]-ல். உங்கள் கேள்வி வயதான மாணவர்களுக்கான மதிப்பீட்டுப் பக்கம் என்றால், [[should-we-use-ai-detectors]] மற்றும் [[reduce-ai-cheating]] அதை மேலும் எடுத்துச் செல்கின்றன.

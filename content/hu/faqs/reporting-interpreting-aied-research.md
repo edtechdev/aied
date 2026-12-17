@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:24:09-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Aztán diszkontálja a saját főszámát. [[bartos-ai-learning-meta-meta-analys
 ## Mondja meg, meddig ér az állítás
 
 A méltányosság és a hatókör ugyanúgy hibázik: nagy hatás, amely kevesebbet jelent, mint amilyennek látszik. A 14 átvizsgált metaanalízisből tizenegy nem állított fel népességi határt, így a diákok a gyerekektől az orvostanhallgatókig terjedtek. Egyetlen kurzus, intézmény, szakterület vagy ország nem jogosít általános állításra, és egy eszköz eredményei ritkán vihetők át egy másikra.
+
+A hatókörnek is van életkori torzítása. A Compass Collaborative [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) térképe 1 965 nyílt hozzáférésű tanulmány (2022-től 2026 decemberéig) alapján azt találja, hogy 80%-uk kiterjed a 18 és 25 év közöttiekre, és csak 8,5%-uk a 12 év alatti gyerekekre. A „tanulókról” szóló állítás ezért rendszerint egyetemi korú mintákon nyugszik.
 
 Három magyarázat ad számot a nagy hatások többségéről, és mindegyik jelenthető. Az egyik az újdonság. A másik a feladatra fordított többletidő. A harmadik egy olyan összehasonlítási feltétel, amely szokásos tanítást kapott, nem aktív kontrollt. Számoljon be arról, mit tett valójában a kontroll, mennyi időt töltött az egyes kar, és mennyire volt új az eszköz. A népességi határt is mondja meg, mert a hatások tanulócsoportonként eltérnek, és a ki nem mondott határ az, ami lehetővé teszi, hogy egyetlen összevont szám álljon mindegyik helyett; a [[differential-effects-across-learner-groups|eltérő hatások a tanulócsoportok között]] fejti ki a szórást.
 

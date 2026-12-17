@@ -1,7 +1,7 @@
 ---
 title: "家长和教师应当如何对待 13 岁以下儿童使用人工智能？"
 created: "2026-09-22T19:42:07-04:00"
-updated: "2026-11-15T15:41:03-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 75
 type: faq
 foundations: [ai-literacy]
@@ -13,7 +13,7 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/ai-guidance-children-under-13
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -180,4 +184,4 @@ ai_assist:
 
 ## 接下来可以去哪里
 
-[[how-ai-impacts-students|人工智能正在如何影响学生？]]讲这些工具对学习做了什么，[[incorporating-ai-literacy|我应当如何把人工智能素养融入我的课程？]]与[[ai-literacy|AI 素养]]讲该教什么。[[parents-and-families|家长与家庭]]和[[early-childhood-elementary-ai-education|幼儿与小学 AI 教育]]构成研究基础，[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]是隐私与安全论证继续的地方。如果你的问题是大龄学生的评估方面，[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]和[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]会把它带得更远。
+[[how-ai-impacts-students|人工智能正在如何影响学生？]]讲这些工具对学习做了什么，[[incorporating-ai-literacy|我应当如何把人工智能素养融入我的课程？]]与[[ai-literacy|AI 素养]]讲该教什么。若要看按年龄划分的发展情况，[Compass Collaborative's AI Guidance by Age](https://compass.gse.harvard.edu/explore/)展示了每个年龄段正在发展什么，而其 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地图则显示了这一年龄段被研究得多么少。[[parents-and-families|家长与家庭]]和[[early-childhood-elementary-ai-education|幼儿与小学 AI 教育]]构成研究基础，[[equity-ethics-pedagogical-safety-research|教育领域的人工智能研究应当如何纳入公平、无障碍、隐私、伦理与教学安全？]]是隐私与安全论证继续的地方。如果你的问题是大龄学生的评估方面，[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]和[[reduce-ai-cheating|我怎样才能减少课程中的人工智能作弊？]]会把它带得更远。

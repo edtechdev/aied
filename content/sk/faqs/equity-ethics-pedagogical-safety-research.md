@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T12:11:33-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Z toho vyplývajú dva dôsledky pre dizajn. Cieľte na novšie inštitúcie a n
 
 ## Pustite študentov so zdravotným postihnutím do dizajnérskej miestnosti
 
-Zahrňte [[inclusive-learning|študentov so zdravotným postihnutím]] do dizajnu a hodnotenia, testujte skutočné rozhrania proti požiadavkám prístupnosti a poskytnite rovnocenné cesty k účasti aj k preukázaniu učenia. Technická zhoda s predpismi a [[inclusive-learning|inkluzívne vyučovanie]] sú dve oddelené skúšky a [[accessibility|prístupnosť]] pokrýva obe.
+Zahrňte [[special-education|študentov so zdravotným postihnutím]] do dizajnu a hodnotenia, testujte skutočné rozhrania proti požiadavkám prístupnosti a poskytnite rovnocenné cesty k účasti aj k preukázaniu učenia. Technická zhoda s predpismi a [[inclusive-learning|inkluzívne vyučovanie]] sú dve oddelené skúšky a [[accessibility|prístupnosť]] pokrýva obe.
 
 [[ko-hughes-vsd-student-centered-its-2026|Štúdia dizajnu citlivého na hodnoty]] so študentmi komunitnej vysokej školy, vyučujúcimi a vývojármi ukazuje túto prácu v praxi. Vytvorila 16 funkcií zosúladených s hodnotami naprieč [[explainable-ai|vysvetliteľnosťou]] (E1-E5), kontrolou [[human-in-the-loop-ai|s človekom v slučke]] (H1-H9) a [[privacy|súkromím]] (P1-P4) a odhalila napätia namiesto uprataných odpovedí: transparentnosť proti interpretovateľnosti, súkromie proti pedagogickému vhľadu, [[agency|konanie študenta]] proti [[scaffolding|lešeniu]] vedenému systémom. Očakávajte, že o týchto napätiach budete rozhodovať, a zaznamenajte, ktorú stranu ste zvolili.
 

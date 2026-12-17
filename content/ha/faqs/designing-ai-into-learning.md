@@ -3,7 +3,7 @@ title: "Yaya Ya Kamata a Tsara AI Cikin Ƙwarewar Koyo?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]

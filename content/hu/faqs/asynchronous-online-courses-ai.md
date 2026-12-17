@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 updated: "2026-11-08T04:01:00-05:00"
 translation_of: faqs/asynchronous-online-courses-ai
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:

@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, adult learning]
 updated: "2026-11-08T04:26:08-05:00"
 translation_of: faqs/asynchronous-online-courses-ai
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:

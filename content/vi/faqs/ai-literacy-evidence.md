@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:04:40-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Hãy đọc điều đó như một ranh giới cho những gì một khóa họ
 Şan và Orhan Karsak dùng một Bài kiểm tra Liên tưởng Từ theo tâm lý ngôn ngữ với 436 sinh viên đại học Thổ Nhĩ Kỳ (1,376 câu trả lời được mã hóa, κ giữa người chấm = 0.87) để lập bản đồ cách sinh viên hình dung AI. Các liên tưởng tụ lại quanh tính hữu dụng công cụ, với sự tiện lợi (f = 145) và tốc độ (f = 110) chiếm ưu thế. Các khái niệm về tính minh bạch thuật toán, quyền riêng tư và [[governance|quản trị]] thì hiếm, và tách rời về cấu trúc khỏi cụm hữu dụng đó (τ của Kendall = -0.819). Lập luận của họ theo sau: một mô-đun đạo đức được đưa vào một cấu trúc nhận thức không có lược đồ nào để tiếp nhận nó thì nhiều khả năng sẽ thất bại. Chương trình học cần những cầu nối rõ ràng từ tri thức công cụ hằng ngày tới các khung đạo đức và quản trị, và các chứng chỉ vi mô nên sắp xếp nội dung để lấp khoảng trống đó thay vì lặp lại điều sinh viên đã biết ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Một cách giải thích theo [[situated-learning|học tập tình huống]] đến từ bảy nhóm thảo luận của Dai và Chan với 28 nhà nghiên cứu sau đại học, những người dùng AI không đồng đều trên toàn bộ quy trình nghiên cứu. Việc sử dụng nặng hơn ở những công việc thủ tục ít hệ quả như định dạng, dịch và giải thích, và thận trọng rõ rệt hơn ở những chỗ đóng góp học thuật là vấn đề. Những người tham gia tự vạch ranh giới giữa việc hỗ trợ và việc thay thế lập luận của mình. Các tác giả coi [[ai-literacy|năng lực AI]] là một năng lực tình huống chứ không phải một danh sách năng lực tĩnh, và đề nghị [[scaffolding|giàn giáo]] từng chiều qua các nhiệm vụ thật thay vì áp đặt các quy tắc nhị phân ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Điểm xuất phát của sinh viên thường nằm ngoài lớp học. Trong các cuộc phỏng vấn với giảng viên và sinh viên trong hệ thống Đại học Bang California, MacDougall và Ruediger (2026) thấy sinh viên tiếp thu kiến thức về AI chủ yếu từ mạng xã hội và hiếm khi dùng thư viện hay các nguồn lực của trường. Cả hai nhóm đều muốn cùng một nền tảng về cách LLM tạo ra kết quả, vì sao chúng mắc lỗi và cách kiểm chứng chúng ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall và Ruediger (2026)]]). Bản thân thuật ngữ năng lực AI cũng đang được tranh luận: một số người đọc nó như một giả định chấp nhận việc sử dụng, còn các tác giả lập luận rằng nó nên bao gồm cả lựa chọn có hiểu biết là không dùng AI.
 
 ## Kiểm tra chứng chỉ trước khi bạn cấp nó
 

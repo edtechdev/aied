@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Tarkoitus merkitsee yhtä paljon kuin mekaniikka. [[ai-agents-joyful-assessment-
 
 **”Akkreditointi ja ohjelman hyväksyntä eivät liiku niin nopeasti.”** Yllä oleva tutkimus nimeää pitkät läpimenoajat ja suurten kohorttien akkreditointirajoitteet keskeiseksi kitkaksi. Yksi kurssi voi muuttaa sitä, mitä olemassa olevan arvioinnin sisällä tapahtuu, muuttamatta sen nimeä, painoarvoa tai oppimistavoitteita, ja se riittää yleensä alkuun.
 
-**”Tämä rankaisee ahdistuneita opiskelijoita ja [[inclusive-learning|vammaisia opiskelijoita]].”** Voi rankaista. Suulliset osat vaativat etukäteen suunnitellut mukautukset, muotovaihtoehdon silloin kun konstrukti sen sallii, ja huomiota kielelliselle erolle ja arvioijan vinoumalle. Varmista osaaminen, älä suorituksen olosuhteita.
+**”Tämä rankaisee ahdistuneita opiskelijoita ja [[special-education|vammaisia opiskelijoita]].”** Voi rankaista. Suulliset osat vaativat etukäteen suunnitellut mukautukset, muotovaihtoehdon silloin kun konstrukti sen sallii, ja huomiota kielelliselle erolle ja arvioijan vinoumalle. Varmista osaaminen, älä suorituksen olosuhteita.
 
 **”Meidän pitäisi vain ostaa ilmaisin.”** Erottelukykyä koskeva tulos puhuu sitä vastaan suunnittelun selkärankana: jos vääriä hälytyksiä tulee nopeammin kuin oikeita osumia, vahvempi valvonta tekee salaamisesta suhteellisesti houkuttavampaa. Ilmaisimella voi olla paikkansa vastauksessa, joka myös suunnittelee tehtävän uudelleen, ja [[should-we-use-ai-detectors|Pitäisikö meidän käyttää tekoälyilmaisimia]] kattaa sen argumentin.
 

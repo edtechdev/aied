@@ -23,9 +23,13 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-12-02T20:30:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ---
 
@@ -101,7 +105,7 @@ Lo scopo conta quanto la meccanica. [[ai-agents-joyful-assessment-third-space-20
 
 **«L'accreditamento e l'approvazione del programma non si muoveranno così in fretta.»** Lo studio sopra nomina i tempi lunghi e i vincoli di accreditamento delle coorti numerose come l'attrito centrale. Un singolo corso può cambiare ciò che accade dentro una valutazione esistente senza cambiarne il nome, il peso o i risultati di apprendimento, e di solito questo basta per iniziare.
 
-**«Questo penalizza gli studenti ansiosi e gli [[inclusive-learning|studenti con disabilità]].»** Può succedere. Le componenti orali dal vivo richiedono adattamenti pianificati in anticipo, una scelta del formato dove il costrutto lo permette, e attenzione alla differenza linguistica e al bias del valutatore. Verifica la capacità, non le condizioni di prestazione.
+**«Questo penalizza gli studenti ansiosi e gli [[special-education|studenti con disabilità]].»** Può succedere. Le componenti orali dal vivo richiedono adattamenti pianificati in anticipo, una scelta del formato dove il costrutto lo permette, e attenzione alla differenza linguistica e al bias del valutatore. Verifica la capacità, non le condizioni di prestazione.
 
 **«Dovremmo solo comprare un rilevatore.»** Il risultato sulla discriminazione argomenta contro di esso come spina dorsale del progetto: se i falsi positivi crescono più rapidamente dei veri positivi, un monitoraggio più forte rende il nascondere relativamente più attraente. Il rilevamento può avere un posto in una risposta che riprogetta anche il compito, e [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] copre quell'argomento.
 

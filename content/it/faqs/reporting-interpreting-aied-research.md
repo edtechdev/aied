@@ -11,9 +11,9 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Poi sconta il tuo stesso numero di richiamo. [[bartos-ai-learning-meta-meta-anal
 ## Di' fin dove arriva l'affermazione
 
 Equità e portata falliscono allo stesso modo: un effetto grande che significa meno di quanto sembri. Undici delle 14 meta-analisi esaminate non fissavano alcun confine di popolazione, per cui «gli studenti» andavano dai bambini ai medici in formazione. Un singolo corso, istituto, disciplina o paese non autorizza un'affermazione generale, e i risultati per uno strumento raramente si trasferiscono a un altro.
+
+Anche la portata ha uno sbilanciamento per età. La mappa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) di Compass Collaborative su 1.965 articoli ad accesso aperto (dal 2022 a dicembre 2026) rileva che l'80% include persone tra i 18 e i 25 anni e solo l'8,5% include bambini sotto i 12 anni. Un'affermazione sugli «studenti» poggia quindi di solito su campioni di età universitaria.
 
 Tre spiegazioni rendono conto della maggior parte degli effetti grandi, e ciascuna è rendicontabile. La novità è una. Il tempo aggiuntivo sul compito è un'altra. La terza è una condizione di confronto che ha ricevuto la didattica abituale invece di un controllo attivo. Riporta cosa ha fatto davvero il controllo, quanto tempo ha speso ciascun braccio e quanto era nuovo lo strumento. Dichiara anche il confine di popolazione, perché gli effetti differiscono tra gruppi di studenti e un confine non dichiarato è ciò che permette a un unico numero aggregato di valere per tutti; [[differential-effects-across-learner-groups|Effetti differenziali tra gruppi di studenti]] espone la variazione.
 

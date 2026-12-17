@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Stejná opatrnost platí pro skupinové statistiky. [[differential-effects-acros
 
 Nejsilnější [[quantitative-research|kvantitativní]] výsledek je zároveň nejobecnější a přichází s omezeními, která byste měli vzít do rozhodnutí o nákupu.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu a Peng (2024)]] syntetizovali 29 (kvazi)experimentálních studií intervencí založených na AI pro [[inclusive-learning|studenty s postižením]]: 239 velikostí účinku ze 41 nezávislých vzorků, statisticky významný středně velký celkový účinek na výsledky učení podle Hedgesova g = 0,588 (95 % CI [0,349; 0,826], p < 0,01) a vysokou heterogenitu mezi studiemi. Akademický výkon byl největší podskupinou výsledků (k = 80, g = 0,929) a socioemocionální dovednosti nejmenší (k = 144, g = 0,382). Počítačový software, tedy [[speech-and-voice-technologies|rozpoznávání řeči]], expertní systémy a [[intelligent-tutoring|inteligentní tutoriální systémy]], si vedl silně (k = 74, g = 0,959) a [[educational-robotics|roboti]] středně (k = 144, g = 0,509), zatímco inteligentní VR (g = 0,528) nebylo významné. Publikační zkreslení bylo přítomno (Eggerovo β = 2,837, p < 0,001); trim-and-fill snížil odhad na g = 0,269, stále významný.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu a Peng (2024)]] syntetizovali 29 (kvazi)experimentálních studií intervencí založených na AI pro [[special-education|studenty s postižením]]: 239 velikostí účinku ze 41 nezávislých vzorků, statisticky významný středně velký celkový účinek na výsledky učení podle Hedgesova g = 0,588 (95 % CI [0,349; 0,826], p < 0,01) a vysokou heterogenitu mezi studiemi. Akademický výkon byl největší podskupinou výsledků (k = 80, g = 0,929) a socioemocionální dovednosti nejmenší (k = 144, g = 0,382). Počítačový software, tedy [[speech-and-voice-technologies|rozpoznávání řeči]], expertní systémy a [[intelligent-tutoring|inteligentní tutoriální systémy]], si vedl silně (k = 74, g = 0,959) a [[educational-robotics|roboti]] středně (k = 144, g = 0,509), zatímco inteligentní VR (g = 0,528) nebylo významné. Publikační zkreslení bylo přítomno (Eggerovo β = 2,837, p < 0,001); trim-and-fill snížil odhad na g = 0,269, stále významný.
 
 Všechny studie byly z PK-12. 96,6 % použilo výuku po krocích ve speciálněpedagogickém nebo klinickém prostředí a většina použila starší AI založenou na pravidlech, a ne [[generative-ai|generativní AI]]. To podporuje opatrné zavádění strukturovaného výukového softwaru. Nepřenáší se to na chatbot pro obecné použití a zacházet s tím, jako by se to přenášelo, je nejdražší chyba, kterou můžete udělat.
 

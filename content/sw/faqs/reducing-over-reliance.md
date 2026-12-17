@@ -13,7 +13,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-29T03:40:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -60,7 +64,7 @@ Kuwatofautisha katika kozi yako mwenyewe kunahitaji ulinganisho badala ya nambar
 
 Sehemu kubwa ya unachoweza kupima hapa ni [[self-report-measures|ripoti ya kibinafsi]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] alidodosa washiriki 666 wa Uingereza pamoja na mahojiano 50 na akagundua matumizi ya AI yana uhusiano hasi na [[critical-thinking|fikra makini]] (r = -0.68), huku uhamishaji ukipatanisha kwa sehemu (athari ya jumla b = -0.42; b isiyo ya moja kwa moja = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun na Khan (2026)]] walitumia data ya dodoso ya mawimbi matatu yenye ucheleweshaji kutoka kwa wanafunzi 623 wa Kichina pamoja na mahojiano ya waelimishaji na wakagundua kuwa matumizi bora ya AI huinua utendaji endelevu wa kujifunza na kutegemea kupita kiasi kwa wakati mmoja. Miundo yote miwili ni ya uhusiano, na wote wanasema hivyo.
 
-Vyombo vya kitabia ni hafifu zaidi. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ni ukaguzi wa kibinafsi wa kivinjari pekee bila ushahidi wa kutegemewa au uhalali, na waandishi wake wanaonya kuhusu uhalali wa vipengele. Vipengele hivyo hurekodi wakati na mara ngapi AI inaingia katika mtiririko wa kazi, si kama hoja ya mwanafunzi mwenyewe ilibaki hai, kwa hivyo mwanafunzi anayejipangia ngazi za msaada kwa makusudi mapema atapata alama ya kuwa mhamishaji kwa uaminifu. PAUSE pia inataja Alama ya Uhamishaji ya Padmakumar et al. (2026), ambayo hukadiria sehemu ya juhudi iliyohamishwa kutoka kwa kumbukumbu za tabia (n = 40 watengenezaji). Unachotaka kujua ni kile ambacho mwanafunzi anaweza kufanya bila msaada.
+Vyombo vya kitabia ni hafifu zaidi. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ni ukaguzi wa kibinafsi wa kivinjari pekee bila ushahidi wa kutegemewa au uhalali, na waandishi wake wanaonya kuhusu uhalali wa vipengele. Vipengele hivyo hurekodi wakati na mara ngapi AI inaingia katika mtiririko wa kazi, si kama hoja ya mwanafunzi mwenyewe ilibaki hai, kwa hivyo mwanafunzi anayejipangia ngazi za msaada kwa makusudi mapema atapata alama ya kuwa mhamishaji kwa uaminifu. PAUSE pia inataja Alama ya Uhamishaji ya Padmakumar et al. (2026), ambayo hukadiria sehemu ya juhudi iliyohamishwa kutoka kwa kumbukumbu za tabia (n = 40 watengenezaji). Unachotaka kujua ni kile ambacho mwanafunzi anaweza kufanya bila msaada. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] alijenga kipimo kama hicho kutoka kumbukumbu za miaka mitano za miradi ya IT ya shahada ya uzamili (wanafunzi 2,783), akichanganya utegemezi wa AI, ufanisi wa ilani na data ya kazi kuwa alama inayobadilika ya uhamishaji. Wingi wa matumizi ulihusiana kwa hafifu tu na uhamishaji, na uhamishaji wa wastani ulifuata matokeo bora ya mradi; ushahidi ni wa uhusiano na unatoka taasisi moja.
 
 ## Weka jaribio la mwanafunzi mbele ya zana
 
@@ -147,6 +151,8 @@ Toleo linalomkabili mwanafunzi la utaratibu huo liko katika [[study-with-ai|nitu
 Umri na mazoea yanahusiana na mtindo huo huo. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] aligundua washiriki wenye umri wa 17-25 walionyesha utegemezi mkubwa zaidi wa AI na uhamishaji na fikra makini dhaifu zaidi kuliko wale wenye umri wa 46 na zaidi, na kwamba ufaulu ulitabiri fikra makini bora bila kujali matumizi ya AI (r = +0.34), huku mwingiliano muhimu ukionyesha kuwa ufaulu hupunguza athari hasi. [[genai-over-reliance-learning-2026|Gao, Sun na Khan (2026)]] waligundua polychronicity, tabia ya kufanya kazi nyingi kwa wakati mmoja, inapatanisha njia hiyo, huku wanafunzi wenye polychronicity ya juu wakiwa katika hatari kubwa zaidi.
 
 Kwa sehemu, hiyo inashauri kuangalia kwa karibu zaidi wanafunzi wenye maandalizi dhaifu zaidi, na kukagua kama kazi yako mwenyewe imeunda hali ambapo ukaguzi huacha. Kazi inayohitaji juhudi ikioanishwa na modeli yenye uwezo ni mchanganyiko ambao modeli ya Biswas huutaja kuwa na majuto mengi zaidi, na ni rahisi kuuunda kwa bahati mbaya.
+
+Wasiwasi huo umeenea hata pale ushahidi ulipo hafifu. Katika utafiti wa Handa na wenzake (2026) wa watumiaji wa Claude, watu 215,038 walitaja kutegemea kupita kiasi; kati yao, 62% walisema walikuwa wameona (30% wao wenyewe tu, 22% kwa wengine tu, 10% kwa wote wawili), na 38% waliogopa kwamba ingetokea ([[handa-half-million-people-want-ai-2026|Handa na wenzake (2026)]]). Sehemu waliotaja "kupoteza ujuzi au kufikiri kidogo" ilipanda kutoka 16% hadi 29% kati ya Desemba 2025 na Oktoba 2026, ingawa maswali ya baadaye yalichochea wasiwasi zaidi moja kwa moja na sampuli hazilinganishwi moja kwa moja. Hizi ni ripoti za kibinafsi kutoka kwa watumiaji wa Claude, kwa hiyo zinaonyesha kwamba mtindo huo unatambulika kwa upana, si jinsi unavyojitokeza darasani.
 
 Muktadha ni muhimu kama mtu, na kozi yako inadhibiti sehemu ya muktadha. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] anaonyesha kuwa ugumu wa kazi na ubora wa AI huweka msingi: kutegemea kupita kiasi hupanda kutoka takriban 0.02 hadi 0.38 kwa ugumu, na kwenye kazi ngumu hufikia 0.38 na AI dhaifu dhidi ya 0.16 na AI nzuri. Majuto makubwa zaidi hutokana na AI ya ubora wa juu kwenye kazi ngumu (0.441), kwa sababu mawakala huchelewa sana na mara chache hujitegemea. Ushahidi wa kijamii huongeza hilo: matumizi yanayoonekana yanapopanda kutoka 0 hadi 0.6, uthibitishaji huanguka kutoka 0.29 hadi 0.002. Ukaguzi huacha hasa pale modeli iko imara zaidi na kazi ni ngumu zaidi, ambayo mara chache ndipo mwalimu huangalia kwanza.
 

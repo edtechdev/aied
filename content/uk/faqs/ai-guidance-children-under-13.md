@@ -1,7 +1,7 @@
 ---
 title: "Як батькам і викладачам варто підходити до ШІ з дітьми молодше 13 років?"
 created: "2026-10-13T21:36:00-04:00"
-updated: "2026-11-15T15:40:18-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## Куди рухатися далі
 
-[[how-ai-impacts-students|Як ШІ впливає на студентів]] охоплює те, що інструменти роблять із навчанням, а [[incorporating-ai-literacy|упровадження ШІ-грамотності]] разом з [[ai-literacy|ШІ-грамотністю]] — те, чого навчати. [[parents-and-families|Батьки й родини]] і [[early-childhood-elementary-ai-education|рання освіта]] містять дослідницьку базу, а [[equity-ethics-pedagogical-safety-research|як дослідження зі ШІ в освіті мають інтегрувати справедливість, доступність, приватність, етику]] — це місце, де продовжується аргумент про приватність і безпеку. Якщо ваше питання стосується оцінювання для старших студентів, [[should-we-use-ai-detectors|чи варто використовувати детектори ШІ?]] і [[reduce-ai-cheating|як я можу зменшити списування за допомогою ШІ на своєму курсі?]] ведуть далі.
+[[how-ai-impacts-students|Як ШІ впливає на студентів]] охоплює те, що інструменти роблять із навчанням, а [[incorporating-ai-literacy|упровадження ШІ-грамотності]] разом з [[ai-literacy|ШІ-грамотністю]] — те, чого навчати. Для вікового розпису розвитку [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) від Compass Collaborative показує, що розвивається в кожній смузі, а його карта [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) показує, як мало цього вікового діапазону досліджено. [[parents-and-families|Батьки й родини]] і [[early-childhood-elementary-ai-education|рання освіта]] містять дослідницьку базу, а [[equity-ethics-pedagogical-safety-research|як дослідження зі ШІ в освіті мають інтегрувати справедливість, доступність, приватність, етику]] — це місце, де продовжується аргумент про приватність і безпеку. Якщо ваше питання стосується оцінювання для старших студентів, [[should-we-use-ai-detectors|чи варто використовувати детектори ШІ?]] і [[reduce-ai-cheating|як я можу зменшити списування за допомогою ШІ на своєму курсі?]] ведуть далі.

@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-12T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -66,6 +70,8 @@ L'evidenza sostiene due affermazioni insieme, e tenerle entrambe è la disciplin
 
 Gli studi più utili sono quelli che fanno variare il design dentro un singolo esperimento. [[genai-feedback-design-multisite-experiment|Uno studio randomizzato multi-sito]] con 1.176 studenti al primo anno ha confrontato [[peer-assessment|feedback tra pari]], feedback diretto dell'IA, [[self-assessment|autovalutazione]] seguita da feedback dell'IA e una sequenza ibrida di autovalutazione, feedback tra pari e critica dell'IA. Le condizioni riflessiva e ibrida hanno prodotto un [[transfer-of-learning|transfert differito senza IA]] più forte del feedback diretto dell'IA: gli studenti sono andati meglio su un nuovo compito di argomentazione scientifica, non solo sul saggio che stavano rivedendo. Quelle condizioni richiedevano anche più lavoro valutativo e probabilmente più tempo, quindi lo studio sostiene il design completo del feedback e non una sua componente.
 
+**L'acquisto di un distretto è un oggetto diverso dall'accesso di uno studente, e l'evidenza nazionale li separa.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] hanno seguito 353 distretti che avevano acquistato piattaforme di IA generativa rivolte ai docenti e hanno trovato un rendimento misurato più alto di 0,066 deviazioni standard due anni dopo, salito a 0,136 nelle scuole medie. Il canale riportato era la differenziazione dei materiali piuttosto che il tempo liberato, e il costo mediano della licenza era di \$3.8 per alunno. Letto accanto ai risultati rivolti agli studenti qui sopra, la separazione riguarda chi subisce l'azione dello strumento: acquisti che cambiano ciò che i docenti preparano possono alzare il rendimento misurato anche mentre l'accesso degli studenti a un tutor senza restrizioni lo abbassa.
+
 ## Verifica se il guadagno sopravvive alla rimozione dello strumento
 
 Questo è il controllo più informativo a tua disposizione, ed è facile lasciarlo fuori da un progetto pilota.
@@ -80,7 +86,7 @@ L'[[cs-education|informatica]] mostra la stessa struttura. La [[kumar-genai-comp
 
 Poi c'è la questione se gli studenti usino o meno l'aiuto. Un esperimento scolastico randomizzato di due anni in 18 scuole medie, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], ha trovato guadagni modesti in [[math-education|matematica]], e gli studenti raramente hanno avuto conversazioni di tutoraggio sostanziali. Gli autori hanno notato che i guadagni somigliavano a quelli riportati per la pratica strutturata senza IA, e il design univa pratica individualizzata e [[intelligent-tutoring|tutoraggio con IA]], quindi non isolava il contributo della componente IA. Avere un tutor capace disponibile è un fatto diverso dal fatto che gli studenti lo usino produttivamente.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] aggiunge una lezione più affilata da più di 6.000 [[k-12|studenti delle scuole medie]] che usavano NUMI. Il supporto dell'IA migliorava il recupero dopo gli errori e rallentava l'avanzamento tra le domande. Una regola di padronanza basata su tre risposte corrette di fila alzava il successo definito dalla piattaforma senza, da sola, migliorare l'apprendimento una settimana dopo. Il segnale più forte di apprendimento differito è comparso quando l'IA era incorporata nel flusso di lavoro della padronanza, e quei guadagni erano marginalmente significativi dal punto di vista statistico e concentrati su un materiale specifico già esercitato. È un'evidenza suggestiva per un approccio strutturato, non una ricetta dimostrata.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] aggiunge una lezione più affilata da più di 6.000 [[secondary-education|studenti delle scuole medie]] che usavano NUMI. Il supporto dell'IA migliorava il recupero dopo gli errori e rallentava l'avanzamento tra le domande. Una regola di padronanza basata su tre risposte corrette di fila alzava il successo definito dalla piattaforma senza, da sola, migliorare l'apprendimento una settimana dopo. Il segnale più forte di apprendimento differito è comparso quando l'IA era incorporata nel flusso di lavoro della padronanza, e quei guadagni erano marginalmente significativi dal punto di vista statistico e concentrati su un materiale specifico già esercitato. È un'evidenza suggestiva per un approccio strutturato, non una ricetta dimostrata.
 
 ## Costruisci l'attività perché sia lo studente a fare il pensiero che conta
 
@@ -127,6 +133,8 @@ Ispeziona anche il feedback che gli studenti ricevono davvero. Una risposta flue
 Le metriche di piattaforma sono l'evidenza più facile da portare in una decisione di acquisto, e la più facile da sovrainterpretare. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|una valutazione di otto agenti didattici di IA]] nell'[[medical-education|educazione medica]], le classifiche basate sul punteggio della piattaforma divergevano da una rubrica di qualità didattica validata da esperti. L'agente terzo per la piattaforma era ultimo per qualità secondo la rubrica, perché il punteggio della piattaforma tracciava la prestazione degli studenti durante l'interazione e non il comportamento didattico dell'agente. Una metrica incorporata è un'ipotesi da validare.
 
 Lo stesso scetticismo vale per l'evidenza che generi tu. Un sondaggio di soddisfazione misura la soddisfazione, e l'apprendimento percepito è un'[[self-report-measures|autodichiarazione]] che si allontana molto dall'apprendimento misurato. I voti delle consegne misurano la consegna. Nessuno dei due ti dice cosa saprà fare uno studente tra tre settimane con lo strumento chiuso, e [[evaluating-ai-interventions-methods|valutare gli interventi di IA]] espone i disegni di confronto che ti avvicinano.
+
+Anche le percezioni di aiuto dipendono da chi giudica. Nel sondaggio di Handa et al. (2026) sugli utenti di Claude, il 74% degli account degli studenti ha detto che l'IA aveva aiutato il proprio uso, ma solo il 14% degli account dei docenti ha detto che aveva aiutato gli studenti; i genitori al 62% e gli studenti che parlavano dei compagni al 34% si collocavano in mezzo ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Una misura di soddisfazione o di apprendimento percepito registra quindi una prospettiva tanto quanto un esito di apprendimento, e nessuna prospettiva in quel sondaggio era una prova senza assistenza.
 
 ## Cosa sbagliano gli insegnanti su questo
 

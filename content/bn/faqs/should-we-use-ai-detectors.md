@@ -13,7 +13,7 @@ audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
 contributors: [editor]
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

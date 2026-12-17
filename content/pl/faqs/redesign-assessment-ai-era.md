@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Cel ma znaczenie tak samo jak mechanika. [[ai-agents-joyful-assessment-third-spa
 
 **„Akredytacja i zatwierdzanie programu nie ruszą się tak szybko.”** Powyższe badanie wskazuje długie terminy i ograniczenia akredytacyjne przy dużych rocznikach jako główne tarcie. Pojedynczy kurs może zmienić to, co dzieje się wewnątrz istniejącego zadania, nie zmieniając jego nazwy, wagi ani efektów uczenia się, i to zwykle wystarcza na start.
 
-**„To karze studentów lękliwych i [[inclusive-learning|studentów z niepełnosprawnościami]].”** Może karać. Ustne elementy na żywo wymagają dostosowań zaplanowanych z wyprzedzeniem, wyboru formatu tam, gdzie konstrukt na to pozwala, oraz uwagi na różnice językowe i stronniczość oceniającego. Weryfikować trzeba kompetencję, a nie warunki jej prezentacji.
+**„To karze studentów lękliwych i [[special-education|studentów z niepełnosprawnościami]].”** Może karać. Ustne elementy na żywo wymagają dostosowań zaplanowanych z wyprzedzeniem, wyboru formatu tam, gdzie konstrukt na to pozwala, oraz uwagi na różnice językowe i stronniczość oceniającego. Weryfikować trzeba kompetencję, a nie warunki jej prezentacji.
 
 **„Trzeba po prostu kupić detektor.”** Wynik dotyczący rozróżniania przemawia przeciw temu jako kręgosłupowi projektu: jeśli fałszywe alarmy rosną szybciej niż trafne wykrycia, silniejsze monitorowanie czyni ukrywanie względnie bardziej atrakcyjnym. Wykrywanie może mieć miejsce w odpowiedzi, która także przeprojektowuje zadanie, a [[should-we-use-ai-detectors|argument o detektorach]] omawia ten spór.
 

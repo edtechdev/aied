@@ -9,10 +9,10 @@ weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -70,7 +74,7 @@ ai_assist:
 
 ## שימו נקודות על הביקורת
 
-סטודנטים יכולים להעיר על תגובת בינה מלאכותית: שגיאות עובדתיות, טענות לא מבוססות, הטיה, פרספקטיבות חסרות, ביטחון לא הולם או חשיבה דיסציפלינרית חלשה. הם יכולים להעמיד אותה מול הקריאות, הראיה האמפירית, הסטנדרטים המקצועיים או ה[[assessment|רובריקה]] של הקורס.
+סטודנטים יכולים להעיר על תגובת בינה מלאכותית: שגיאות עובדתיות, טענות לא מבוססות, הטיה, פרספקטיבות חסרות, ביטחון לא הולם או חשיבה דיסציפלינרית חלשה. הם יכולים להעמיד אותה מול הקריאות, הראיה האמפירית, הסטנדרטים המקצועיים או ה[[rubrics|רובריקה]] של הקורס.
 
 הדפוס שכדאי לבנות סביבו מטלה הוא פלט סביר אך לא מושלם ועוד סטודנט/ית בכיסא המבקר או העורך. מציאת השגיאות היא אחד המסלולים המהימנים יותר לכיול ול[[critical-thinking|חשיבה מסדר גבוה]].
 

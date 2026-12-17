@@ -1,14 +1,14 @@
 ---
 title: "Comment intégrer la littératie en IA dans mon cours ?"
 created: "2026-09-22T19:14:32-04:00"
-updated: "2026-12-13T02:09:45-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/incorporating-ai-literacy
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -72,7 +76,7 @@ Exiger des artefacts de processus est la solution la moins coûteuse. L'historiq
 
 ## Mettez des points sur la critique
 
-Les étudiants peuvent annoter une réponse d'IA pour des erreurs factuelles, des affirmations non étayées, des biais, des perspectives manquantes, une confiance inappropriée ou un raisonnement disciplinaire faible. Ils peuvent la confronter aux lectures, aux preuves empiriques, aux normes professionnelles ou à la [[assessment|grille d'évaluation]] du cours.
+Les étudiants peuvent annoter une réponse d'IA pour des erreurs factuelles, des affirmations non étayées, des biais, des perspectives manquantes, une confiance inappropriée ou un raisonnement disciplinaire faible. Ils peuvent la confronter aux lectures, aux preuves empiriques, aux normes professionnelles ou à la [[rubrics|grille d'évaluation]] du cours.
 
 Le schéma autour duquel bâtir une tâche est une production plausible mais imparfaite, plus un étudiant dans le fauteuil du critique ou de l'éditeur. Trouver les erreurs est l'une des voies les plus fiables vers la calibration et la [[critical-thinking|pensée d'ordre supérieur]].
 

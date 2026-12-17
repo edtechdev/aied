@@ -1,7 +1,7 @@
 ---
 title: "关于教育中人工智能的研究文献有哪些值得注意的空白？"
 created: "2026-09-22T19:50:48-04:00"
-updated: "2026-11-15T15:43:33-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -14,7 +14,7 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/research-gaps-aied
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -115,9 +119,11 @@ AI 素养干预研究已经足够多，可以做综合了。[[liu-ai-literacy-in
 
 来自一门课程、一所机构、一种语言或一个[[learners|学习者人群]]的研究发现，很少能为别处的决策背书；[[limitations-in-aied-research|AIEd 研究中的局限]]综述把这一点视为反复出现的问题。效应在发展阶段、学科、先备知识、残障、语言与资源条件之间如何变化，基本仍未被测量。
 
+覆盖缺口有一部分是年龄与角色的问题，而不只是研究哪个亚群体。Compass Collaborative 的 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地图涵盖 1,965 篇开放获取论文（2022 年至 2026 年 12 月），发现 80% 包含 18 至 25 岁的人，只有 8.5% 包含 12 岁以下的儿童。只有约 2% 研究其他职业中的在职学习，使职场学习接近地图的边缘。
+
 公平性研究还必须把可及性、技能与结果分开。[[digital-divide|数字鸿沟]]综述明确指出，拥有设备与工具访问权并不等于具备同等的受益能力。[[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]]追踪了 752 名香港初中生：心理准备度上的差距缩小了，而客观 AI 素养测验上的差异依然存在。每一组都有进步，不平等并没有缩小。先前的学习画像不是随机分配的，因此其在因果上的作用仍然未知。
 
-覆盖的薄弱之处也很具体。[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]按人群清点文献：第二语言与[[multilingual-learning|多语学习者]]和[[inclusive-learning|残障学生]]是最深的两条线，性别与[[neurodiversity|神经多样性]]次之，第一代大学生在这个语料库中有两项研究——一项是使用差异，一项是效应估计——国际学生则只有一项，资优与高成就学生实际上无人研究，难民、移民与流离失所的学习者一项都没有。这样形状的证据基础无法靠聚合来回答公平性问题。
+覆盖的薄弱之处也很具体。[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]按人群清点文献：第二语言与[[multilingual-learning|多语学习者]]和[[special-education|残障学生]]是最深的两条线，性别与[[neurodiversity|神经多样性]]次之，第一代大学生在这个语料库中有两项研究——一项是使用差异，一项是效应估计——国际学生则只有一项，资优与高成就学生实际上无人研究，难民、移民与流离失所的学习者一项都没有。这样形状的证据基础无法靠聚合来回答公平性问题。
 
 能力在一个国家体系内部也有差异。[[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 等人（2026）]]给 45 所尼日利亚高校的 AI 整合程度打分，发现总体采用处于中等水平（M = 4.79，10 分制上范围 1.83-7.83），在控制校龄与地理之后，机构类型并不能预测整合程度（校龄 β = 0.43；位于西南部 β = 0.31）。各项内部能力之间相关为 r = 0.79-0.80，国际合作与产业合作之间为 r = 0.74，因此联系紧密的机构会累积起叠加的优势。哪些能力建设设计能改变较新、联系较少的机构的结果，尚未被检验。
 

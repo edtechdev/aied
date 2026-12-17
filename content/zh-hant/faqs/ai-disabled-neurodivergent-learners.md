@@ -1,9 +1,9 @@
 ---
 title: "AI 如何支持我課程中的身心障礙與神經多樣學習者？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ ai_assist:
 
 最強的[[quantitative-research|量化]]結果也是最籠統的，而它帶著一些你該一併帶進採購決定的限制。
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang、Carter、Liu 與 Peng（2024）]]統合了 29 項針對[[inclusive-learning|身心障礙學生]]的 AI 介入（準）實驗研究：來自 41 個獨立樣本的 239 個效果量，學習成果的整體效果為統計顯著的中等效果，Hedges' g = 0.588（95% CI [0.349, 0.826], p < .01），研究間異質性高。學業表現是最大的成果子群（k = 80, g = 0.929），社會情緒技能最小（k = 144, g = 0.382）。電腦軟體，也就是[[speech-and-voice-technologies|語音辨識]]、專家系統與[[intelligent-tutoring|智慧家教系統]]，表現強勁（k = 74, g = 0.959），[[educational-robotics|機器人]]中等（k = 144, g = 0.509），而智慧 VR（g = 0.528）不顯著。出版偏誤存在（Egger's β = 2.837, p < .001）；剪補法把估計值降到 g = 0.269，仍然顯著。
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang、Carter、Liu 與 Peng（2024）]]統合了 29 項針對[[special-education|身心障礙學生]]的 AI 介入（準）實驗研究：來自 41 個獨立樣本的 239 個效果量，學習成果的整體效果為統計顯著的中等效果，Hedges' g = 0.588（95% CI [0.349, 0.826], p < .01），研究間異質性高。學業表現是最大的成果子群（k = 80, g = 0.929），社會情緒技能最小（k = 144, g = 0.382）。電腦軟體，也就是[[speech-and-voice-technologies|語音辨識]]、專家系統與[[intelligent-tutoring|智慧家教系統]]，表現強勁（k = 74, g = 0.959），[[educational-robotics|機器人]]中等（k = 144, g = 0.509），而智慧 VR（g = 0.528）不顯著。出版偏誤存在（Egger's β = 2.837, p < .001）；剪補法把估計值降到 g = 0.269，仍然顯著。
 
 每一項研究都是 PK-12。96.6% 在特殊教育或臨床情境使用步驟式教學，且多數使用較早的規則式 AI，而不是[[generative-ai|生成式 AI]]。這支持審慎採用結構化教學軟體。它不能轉移到通用聊天機器人上，而把它當成可以，是代價最高的錯誤。
 

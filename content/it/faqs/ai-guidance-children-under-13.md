@@ -12,9 +12,9 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T15:42:15-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ Non esiste alcuno studio sui divieti basati sull'età in questa knowledge base. 
 
 ## Dove andare ora
 
-[[how-ai-impacts-students|Qual è l'impatto dell'IA sugli studenti?]] copre cosa fanno gli strumenti all'apprendimento, e [[incorporating-ai-literacy|come posso integrare l'alfabetizzazione sull'IA nel mio corso?]] con l'[[ai-literacy|alfabetizzazione all'IA]] copre cosa insegnare. [[parents-and-families|Genitori e famiglie]] e [[early-childhood-elementary-ai-education|educazione della prima infanzia]] contengono la base di ricerca, e [[equity-ethics-pedagogical-safety-research|come dovrebbe la ricerca sull'AI nell'educazione integrare equità, accessibilità, privacy, etica]] è dove prosegue l'argomento su privacy e sicurezza. Se la tua domanda riguarda il lato della valutazione per studenti più grandi, [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] e [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]] la portano più avanti.
+[[how-ai-impacts-students|Qual è l'impatto dell'IA sugli studenti?]] copre cosa fanno gli strumenti all'apprendimento, e [[incorporating-ai-literacy|come posso integrare l'alfabetizzazione sull'IA nel mio corso?]] con l'[[ai-literacy|alfabetizzazione all'IA]] copre cosa insegnare. Per una ripartizione dello sviluppo per età, [AI Guidance by Age di Compass Collaborative](https://compass.gse.harvard.edu/explore/) mostra cosa si sviluppa in ciascuna fascia, e la sua mappa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) mostra quanto poco di quella fascia d'età sia stato studiato. [[parents-and-families|Genitori e famiglie]] e [[early-childhood-elementary-ai-education|educazione della prima infanzia]] contengono la base di ricerca, e [[equity-ethics-pedagogical-safety-research|come dovrebbe la ricerca sull'AI nell'educazione integrare equità, accessibilità, privacy, etica]] è dove prosegue l'argomento su privacy e sicurezza. Se la tua domanda riguarda il lato della valutazione per studenti più grandi, [[should-we-use-ai-detectors|dovremmo usare i rilevatori di IA?]] e [[reduce-ai-cheating|come posso ridurre gli imbrogli con l'IA nel mio corso?]] la portano più avanti.

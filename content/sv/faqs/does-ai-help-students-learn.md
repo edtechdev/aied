@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T23:14:32-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Evidensen stöder två påståenden samtidigt, och att hålla båda är den disc
 
 De mer användbara studierna är de som varierar designen inom ett enda experiment. [[genai-feedback-design-multisite-experiment|En randomiserad studie på flera platser]] med 1 176 förstaårsstudenter jämförde [[peer-assessment|kamratåterkoppling]], direkt AI-återkoppling, [[self-assessment|självvärdering]] följd av AI-återkoppling och en hybridsekvens av självvärdering, kamratåterkoppling och AI-kritik. De reflekterande och hybrida betingelserna gav starkare [[transfer-of-learning|fördröjd transfer utan AI]] än direkt AI-återkoppling: studenterna presterade bättre på en ny uppgift i vetenskaplig argumentation, inte bara på uppsatsen de reviderade. De betingelserna krävde också mer bedömningsarbete och förmodligen mer tid, så studien stöder den kompletta återkopplingsdesignen snarare än en komponent i den.
 
+**Ett inköp för ett skoldistrikt är ett annat slags objekt än en studentinloggning, och den nationella evidensen skiljer dem åt.** [[campos-teacher-facing-genai-district-achievement-2026|Campos m.fl. (2026)]] följde 353 distrikt som köpte lärarinriktade generativa AI-plattformar och fann att prestationen var 0,066 standardavvikelser högre två år senare, stigande till 0,136 i högstadieskolor. Den rapporterade kanalen var differentiering av material snarare än frigjord tid, och mediankostnaden för licensen var \$3.8 per elev. Läst vid sidan av de studentinriktade resultaten ovan handlar uppdelningen om vem verktyget verkar på: inköp som förändrar vad lärarna förbereder kan höja mätt prestation även medan studenternas tillgång till en obegränsad handledare sänker den.
+
 ## Kontrollera om vinsten överlever att verktyget tas bort
 
 Det här är den mest informativa kontrollen du har tillgång till, och den är lätt att lämna utanför en pilot.
@@ -70,7 +76,7 @@ Oledd användning kan också lämna prestationen oförändrad i befolkningsskala
 
 Sedan är det frågan om studenterna använder hjälpen över huvud taget. Ett tvåårigt randomiserat skolexperiment i 18 högstadieskolor, [[one-click-away-khanmigo-two-year-school-experiment-2026|Ett klick bort]], fann blygsamma prestationsökningar i [[math-education|matematik]], och eleverna förde sällan substantiella handledningssamtal. Författarna noterade att ökningarna liknade de vinster som rapporteras för strukturerad övning utan AI, och designen kombinerade individualiserad övning med [[intelligent-tutoring|AI-handledning]], så den isolerade inte AI-komponentens bidrag. Att en kapabel handledare är tillgänglig är ett annat faktum än att studenterna använder den produktivt.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Att göra AI-handledning produktiv]] lägger till en skarpare lärdom från fler än 6 000 [[k-12|högstadieelever]] som använde NUMI. AI-stöd förbättrade återhämtningen efter misstag och saktade ned framstegen genom frågorna. En behärskningsregel om tre rätt i rad höjde den plattformsdefinierade framgången utan att i sig förbättra lärandet en vecka senare. Den starkaste signalen om fördröjt lärande uppträdde när AI:n bäddades in i behärskningsarbetsflödet, och dessa vinster var marginellt statistiskt signifikanta och koncentrerade till visst övat material. Det är suggestiv evidens för ett strukturerat angreppssätt, inte ett bevisat recept.
+[[making-ai-tutoring-productive-mastery-math-2026|Att göra AI-handledning produktiv]] lägger till en skarpare lärdom från fler än 6 000 [[secondary-education|högstadieelever]] som använde NUMI. AI-stöd förbättrade återhämtningen efter misstag och saktade ned framstegen genom frågorna. En behärskningsregel om tre rätt i rad höjde den plattformsdefinierade framgången utan att i sig förbättra lärandet en vecka senare. Den starkaste signalen om fördröjt lärande uppträdde när AI:n bäddades in i behärskningsarbetsflödet, och dessa vinster var marginellt statistiskt signifikanta och koncentrerade till visst övat material. Det är suggestiv evidens för ett strukturerat angreppssätt, inte ett bevisat recept.
 
 ## Bygg aktiviteten så att studenten gör tänkandet som spelar roll
 
@@ -117,6 +123,8 @@ Granska också den återkoppling studenterna faktiskt får. Ett flytande svar ka
 Plattformsmått är den evidens som är lättast att bära in i ett upphandlingsbeslut, och den lättaste att överläsa. I [[zhang-platform-scores-miss-ai-teaching-agents-2026|en utvärdering av åtta AI-undervisningsagenter]] i [[medical-education|läkarutbildning]] skilde sig rangordningen enligt plattformens egen poäng från en expertvaliderad matris för undervisningskvalitet. Agenten som rankades trea av plattformen rankades sist på matriskvalitet, eftersom plattformspoängen följde studenternas prestation under interaktionen snarare än agentens undervisningsbeteende. Ett inbyggt mått är en hypotes att validera.
 
 Samma skepsis gäller den evidens du genererar själv. En nöjdhetsenkät mäter nöjdhet, och upplevt lärande är ett [[self-report-measures|självrapporterat mått]] som dokumenterat glider långt från uppmätt lärande. Uppgiftsbetyg mäter uppgiften. Inget av dem säger vad en student kan om tre veckor med verktyget stängt, och [[evaluating-ai-interventions-methods|att utvärdera AI-interventioner: metoder]] anger de jämförelsedesigner som för dig närmare.
+
+Uppfattningar om hjälp beror också på vem som bedömer. I enkäten från Handa m.fl. (2026) med Claude-användare sade 74 % av studenternas konton att AI hjälpte deras egen användning, men bara 14 % av lärarnas konton sade att den hjälpte studenter; föräldrar på 62 % och studenter som diskuterade klasskamrater på 34 % låg emellan ([[handa-half-million-people-want-ai-2026|Handa m.fl. (2026)]]). Ett mått på nöjdhet eller upplevt lärande registrerar därför ett perspektiv lika mycket som ett läranderesultat, och inget perspektiv i den enkäten var ett prov utan stöd.
 
 ## Vad lärare missförstår om detta
 

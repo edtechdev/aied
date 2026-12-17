@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Phân biệt hai điều đó trong khóa học của bạn đòi hỏi một ph
 
 Phần lớn những gì bạn đo được ở đây là [[self-report-measures|tự báo cáo]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] khảo sát 666 người tham gia tại Anh với 50 cuộc phỏng vấn và thấy việc dùng AI tương quan nghịch với [[critical-thinking|tư duy phản biện]] (r = -0.68), trong đó giảm tải làm trung gian một phần (tổng hiệu ứng b = -0.42; hiệu ứng gián tiếp b = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun và Khan (2026)]] dùng dữ liệu khảo sát trễ ba đợt từ 623 sinh viên Trung Quốc cùng các cuộc phỏng vấn nhà giáo dục và thấy rằng việc dùng AI hiệu quả vừa nâng cao hiệu suất học tập bền vững vừa nâng cao mức phụ thuộc quá mức cùng một lúc. Cả hai thiết kế đều là tương quan, và cả hai đều nói rõ điều đó.
 
-Các công cụ đo hành vi thì mỏng hơn. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] là một bảng tự kiểm tra chỉ chạy trên trình duyệt, không có bằng chứng về độ tin cậy hay hiệu lực, và chính các tác giả cảnh báo về hiệu lực của từng mục hỏi. Các mục hỏi ghi lại AI xuất hiện trong quy trình khi nào và bao nhiêu lần, không ghi lại việc lập luận của chính sinh viên có còn được huy động hay không, nên một sinh viên chủ động dựng giàn giáo bằng AI từ sớm sẽ được tính điểm một cách trung thực như một người giảm tải. PAUSE cũng dẫn Điểm giảm tải của Padmakumar và cộng sự (2026), vốn ước lượng tỉ lệ nỗ lực được giảm tải từ nhật ký hành vi (n = 40 lập trình viên). Điều bạn muốn biết là sinh viên làm được gì khi không có hỗ trợ.
+Các công cụ đo hành vi thì mỏng hơn. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] là một bảng tự kiểm tra chỉ chạy trên trình duyệt, không có bằng chứng về độ tin cậy hay hiệu lực, và chính các tác giả cảnh báo về hiệu lực của từng mục hỏi. Các mục hỏi ghi lại AI xuất hiện trong quy trình khi nào và bao nhiêu lần, không ghi lại việc lập luận của chính sinh viên có còn được huy động hay không, nên một sinh viên chủ động dựng giàn giáo bằng AI từ sớm sẽ được tính điểm một cách trung thực như một người giảm tải. PAUSE cũng dẫn Điểm giảm tải của Padmakumar và cộng sự (2026), vốn ước lượng tỉ lệ nỗ lực được giảm tải từ nhật ký hành vi (n = 40 lập trình viên). Điều bạn muốn biết là sinh viên làm được gì khi không có hỗ trợ. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] đã xây một chỉ số như vậy từ năm năm nhật ký dự án IT sau đại học (2,783 sinh viên), kết hợp mức phụ thuộc AI, hiệu quả prompt và dữ liệu công việc thành một điểm giảm tải thích ứng. Khối lượng sử dụng chỉ gắn yếu với việc giảm tải, và mức giảm tải vừa phải gắn với kết quả dự án tốt nhất; bằng chứng là tương quan và đến từ một cơ sở.
 
 ## Đặt nỗ lực của sinh viên lên trước công cụ
 
@@ -143,6 +147,8 @@ Phiên bản dành cho sinh viên của thói quen đó nằm ở [[study-with-a
 Tuổi và thói quen tương quan với cùng mẫu hình đó. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] thấy những người 17-25 tuổi có mức phụ thuộc AI và giảm tải cao hơn, đồng thời tư duy phản biện thấp hơn nhóm từ 46 tuổi trở lên, và rằng trình độ học vấn dự báo tư duy phản biện tốt hơn bất kể việc dùng AI (r = +0.34), với một tương tác có ý nghĩa cho thấy trình độ học vấn làm giảm nhẹ tác động tiêu cực. [[genai-over-reliance-learning-2026|Gao, Sun và Khan (2026)]] thấy tính đa nhiệm, tức xu hướng làm nhiều việc cùng lúc, điều tiết con đường này, với sinh viên có tính đa nhiệm cao gặp rủi ro lớn hơn.
 
 Với một bộ môn, điều đó ủng hộ việc theo dõi sát nhất những sinh viên có sự chuẩn bị yếu nhất, và kiểm tra xem chính nhiệm vụ của bạn có tạo ra điều kiện khiến việc kiểm tra dừng lại hay không. Một nhiệm vụ đòi hỏi cao đi kèm một mô hình giỏi là tổ hợp mà mô hình của Biswas đánh dấu là có hối tiếc cao nhất, và rất dễ tạo ra nó do vô tình.
+
+Nỗi lo này lan rộng ngay cả ở nơi bằng chứng còn mỏng. Trong khảo sát của Handa và cộng sự (2026) với người dùng Claude, 215,038 người nêu vấn đề phụ thuộc quá mức; trong số đó, 62% nói họ đã thấy nó (30% chỉ ở bản thân, 22% chỉ ở người khác, 10% ở cả hai), và 38% lo rằng nó sẽ xảy ra ([[handa-half-million-people-want-ai-2026|Handa và cộng sự (2026)]]). Tỉ lệ nhắc đến “mất kỹ năng hoặc suy nghĩ ít đi” tăng từ 16% lên 29% giữa tháng 12 năm 2025 và tháng 10 năm 2026, dù các câu hỏi sau gợi mở nỗi lo trực tiếp hơn và các mẫu không thể so sánh trực tiếp. Đây là tự báo cáo từ người dùng Claude, nên chúng xác lập rằng mẫu hình này được chú ý rộng rãi, chứ không phải nó phổ biến đến mức nào trong một lớp học.
 
 Bối cảnh quan trọng ngang với con người, và khóa học của bạn kiểm soát được một phần bối cảnh. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] cho thấy độ khó nhiệm vụ và chất lượng AI đặt ra mức nền: phụ thuộc quá mức tăng từ khoảng 0.02 lên 0.38 theo độ khó, và trên các nhiệm vụ khó thì ở mức 0.38 với AI kém so với 0.16 với AI tốt. Hối tiếc cao nhất đến từ AI chất lượng cao trên nhiệm vụ khó (0.441), vì các tác nhân quá dựa vào AI và hiếm khi tự dựa vào mình. Bằng chứng xã hội làm điều đó nặng thêm: khi mức sử dụng nhìn thấy được tăng từ 0 lên 0.6, kiểm chứng sụp từ 0.29 xuống 0.002. Việc kiểm tra dừng đúng ở chỗ mô hình mạnh nhất và nhiệm vụ khó nhất, mà đó hiếm khi là chỗ giảng viên nhìn trước tiên.
 

@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T22:42:56-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ A bizonyítékok egyszerre két állítást támogatnak, és e lap fegyelme, hog
 
 A hasznosabb vizsgálatok azok, amelyek egyetlen kísérleten belül változtatják a tervezést. Egy [[genai-feedback-design-multisite-experiment|többhelyszínes randomizált vizsgálat]] 1 176 elsőéves egyetemi hallgatóval a [[peer-assessment|társak visszajelzését]], a közvetlen MI-visszajelzést, az [[self-assessment|önértékelést]] követő MI-visszajelzést és az önértékelés, társ-visszajelzés és MI-kritika hibrid sorrendjét hasonlította össze. A reflektív és a hibrid feltétel erősebb [[transfer-of-learning|késleltetett, MI nélküli transzfert]] termelt, mint a közvetlen MI-visszajelzés: a diákok egy új tudományos érvelési feladatban is jobban teljesítettek, nem csak abban az esszében, amelyet éppen átdolgoztak. Ezek a feltételek több értékelési munkát és valószínűleg több időt is igényeltek, így a vizsgálat a teljes visszajelzés-tervezést támogatja, nem annak egyetlen összetevőjét.
 
+**A tankerületi beszerzés más dolog, mint a diákok belépése, és az országos bizonyítékok szétválasztják a kettőt.** [[campos-teacher-facing-genai-district-achievement-2026|Campos és mtsai (2026)]] 353 olyan tankerületet követett, amely tanároknak szóló generatív MI-platformot vásárolt, és azt találta, hogy a teljesítmény két évvel később 0,066 szórással magasabb volt, a középiskolákban 0,136-ra emelkedve. A jelentett csatorna az anyagok differenciálása volt, nem a felszabadított idő, a licenc medián költsége pedig \$3.8 volt tanulónként. A fenti, diákoknak szóló eredmények mellé olvasva a kettéválás arról szól, kit ér el az eszköz: azok a beszerzések, amelyek megváltoztatják, mit készítenek elő a tanárok, emelhetik a mért teljesítményt, miközben a diákok korlátlan tutorhoz való hozzáférése csökkenti azt.
+
 ## Ellenőrizze, hogy a nyereség túléli-e az eszköz elvételét
 
 Ez a leginformatívabb ellenőrzés, amely az Ön rendelkezésére áll, és könnyű kihagyni egy pilotból.
@@ -70,7 +76,7 @@ A [[cs-education|számítástechnikai oktatás]] ugyanezt a szerkezetet mutatja.
 
 Aztán ott van a kérdés, hogy a diákok egyáltalán használják-e a segítséget. Egy két éves randomizált iskolai kísérlet 18 középiskolában, az [[one-click-away-khanmigo-two-year-school-experiment-2026|Egy kattintásnyira]], szerény [[math-education|matematikai]] teljesítménynyereséget talált, és a diákok ritkán folytattak tartalmi tutori beszélgetéseket. A szerzők megjegyezték, hogy a nyereség a MI nélküli strukturált gyakorlatnál jelentett nyereséghez hasonlított, és a tervezés az egyéni gyakorlást [[intelligent-tutoring|MI-tutorozással]] kombinálta, így nem izolálta a MI-komponens hozzájárulását. Az, hogy egy képességes tutor elérhető, más tény, mint hogy a diákok produktívan használják.
 
-A [[making-ai-tutoring-productive-mastery-math-2026|A MI-tutorozás produktívvá tétele]] élesebb tanulsággal szolgál több mint 6 000, a NUMI-t használó [[k-12|középiskolás]] diák alapján. A MI-támogatás javította a hibák utáni felépülést és lassította a kérdéseken való haladást. A három helyes válasz egymás után szabálya növelte a platform által definiált sikert anélkül, hogy önmagában javította volna a tanulást egy hét múlva. A legerősebb késleltetett tanulási jelzés akkor jelent meg, amikor a MI az elsajátítási munkafolyamatba volt ágyazva, és ezek a nyereségek marginálisan statisztikailag szignifikánsak voltak, és bizonyos gyakorolt anyagra összpontosultak. Ez szuggesztív bizonyíték egy strukturált megközelítés mellett, nem bizonyított recept.
+A [[making-ai-tutoring-productive-mastery-math-2026|A MI-tutorozás produktívvá tétele]] élesebb tanulsággal szolgál több mint 6 000, a NUMI-t használó [[secondary-education|középiskolás]] diák alapján. A MI-támogatás javította a hibák utáni felépülést és lassította a kérdéseken való haladást. A három helyes válasz egymás után szabálya növelte a platform által definiált sikert anélkül, hogy önmagában javította volna a tanulást egy hét múlva. A legerősebb késleltetett tanulási jelzés akkor jelent meg, amikor a MI az elsajátítási munkafolyamatba volt ágyazva, és ezek a nyereségek marginálisan statisztikailag szignifikánsak voltak, és bizonyos gyakorolt anyagra összpontosultak. Ez szuggesztív bizonyíték egy strukturált megközelítés mellett, nem bizonyított recept.
 
 ## Építse fel a tevékenységet úgy, hogy a diák végezze el a lényeges gondolkodást
 
@@ -117,6 +123,8 @@ Vizsgálja meg azt is, milyen visszajelzést kapnak a diákok valójában. Egy f
 A platformmutatók a legkönnyebben beszerzési döntésbe vihető bizonyítékok, és a legkönnyebben túlértelmezhetők. Egy [[zhang-platform-scores-miss-ai-teaching-agents-2026|nyolc MI-tanítási ügynök értékelése]] során a [[medical-education|orvosi képzésben]] a platform saját pontszáma szerinti rangsor eltért egy szakértőkkel validált tanítási minőségi rubrikától. A platform szerint harmadik helyen álló ügynök a rubrika szerinti minőségben az utolsó lett, mert a platform pontszáma a diákok interakció közbeni teljesítményét követte, nem az ügynök tanítási viselkedését. Egy beépített mérőszám validálandó hipotézis.
 
 Ugyanez a szkepszis vonatkozik az Ön által termelt bizonyítékra. Egy elégedettségi felmérés az elégedettséget méri, és az észlelt tanulás [[self-report-measures|önbeszámolós mérőszám]], amely messze eltér a mért tanulástól. A beadási jegyek a beadandót mérik. Egyik sem mondja meg, mit tud egy diák három hét múlva zárt eszköz mellett, és az [[evaluating-ai-interventions-methods|MI-beavatkozások értékelése]] mutatja be azokat az összehasonlítási tervezéseket, amelyek közelebb visznek.
+
+A segítség észlelése attól is függ, ki ítél. Handa és mtsai (2026) Claude-felhasználók körében végzett felmérésében 215 038 ember vetette fel a túlzott támaszkodást; közülük 62% mondta, hogy látta (30% csak magán, 22% csak másokon, 10% mindkettőn), és 38% tartott tőle, hogy előfordul ([[handa-half-million-people-want-ai-2026|Handa és mtsai (2026)]]). Azok aránya, akik „készségek elvesztését vagy kevesebb gondolkodást” említettek, 16%-ról 29%-ra nőtt 2025 decembere és 2026 októbere között, bár a későbbi kérdések közvetlenebben ösztönöztek az aggodalmak említésére, és a minták nem közvetlenül összehasonlíthatók. Ezek Claude-felhasználók önbeszámolói, tehát azt igazolják, hogy a mintát széles körben észreveszik, nem azt, hogy milyen gyakori egy osztályteremben.
 
 ## Amit az oktatók ebben elrontanak
 

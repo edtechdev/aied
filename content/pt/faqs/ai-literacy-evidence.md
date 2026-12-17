@@ -1,7 +1,7 @@
 ---
 title: "Quais são as evidências sobre intervenções de alfabetização em IA no ensino superior?"
 created: "2026-08-24T09:52:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 audience: [instructors, researchers, administrators]
@@ -11,7 +11,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -84,6 +88,8 @@ Leia isso como um limite ao que um curso pode prometer. A educação para o letr
 Şan e Orhan Karsak usaram um Teste de Associação de Palavras psicolinguístico com 436 graduandos turcos (1.376 respostas codificadas, κ interavaliador = 0,87) para mapear como os estudantes representam a IA. As associações se agruparam em torno da utilidade instrumental, com conveniência (*f* = 145) e velocidade (*f* = 110) dominando. Transparência algorítmica, privacidade e conceitos de [[governance|governança]] eram raros e estruturalmente isolados desse agrupamento de utilidade (τ de Kendall = -0,819). O argumento deles decorre disso: um módulo de ética entregue dentro de uma estrutura cognitiva sem esquema para recebê-lo provavelmente falhará. Os currículos precisam de pontes explícitas do conhecimento cotidiano da ferramenta para quadros éticos e de governança, e as microcredenciais deveriam sequenciar conteúdo para fechar essa lacuna em vez de repetir o que os estudantes já sabem ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Um relato [[situated-learning|situado]] vem dos sete grupos focais de Dai e Chan com 28 pesquisadores de pós-graduação, que usaram IA de forma desigual ao longo do fluxo de trabalho de pesquisa. O uso foi mais intenso em trabalho procedimental de baixo risco, como formatação, tradução e explicação, e nitidamente mais cauteloso onde a contribuição acadêmica estava em jogo. Os participantes traçaram suas próprias fronteiras entre assistir e substituir o próprio raciocínio. Os autores tratam o [[ai-literacy|letramento em IA]] como capacidade situada e não como lista estática de competências, e recomendam [[scaffolding|andaime]] de cada dimensão ao longo de tarefas reais, em vez de impor regras binárias ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+O ponto de partida dos estudantes costuma estar fora da sala de aula. Em entrevistas com professores e estudantes de todo o sistema California State University, MacDougall e Ruediger (2026) constataram que os estudantes adquiriam conhecimento sobre IA principalmente das redes sociais e raramente usavam recursos da biblioteca ou do campus. Ambos os grupos queriam a mesma base sobre como os LLMs geram saídas, por que erram e como verificá-los ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall e Ruediger (2026)]]). O próprio termo letramento em IA é contestado: alguns o leem como pressupondo adoção, e os autores argumentam que deveria incluir a escolha informada de não usar IA.
 
 ## Verifique a credencial antes de concedê-la
 

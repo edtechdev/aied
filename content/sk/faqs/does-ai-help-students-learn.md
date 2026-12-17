@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T23:14:10-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Dôkazy podporujú dve tvrdenia naraz a držať obe je potrebná disciplína. Sy
 
 Užitočnejšie sú štúdie, ktoré menia dizajn vnútri jedného experimentu. [[genai-feedback-design-multisite-experiment|Viaclokalizovaná randomizovaná štúdia]] s 1 176 študentmi prvého ročníka porovnala [[peer-assessment|spätnú väzbu rovesníkov]], priamu spätnú väzbu AI, [[self-assessment|sebahodnotenie]] nasledované spätnou väzbou AI a hybridnú sekvenciu sebahodnotenia, spätnej väzby rovesníkov a kritiky AI. Reflexívne a hybridné podmienky priniesli silnejší [[transfer-of-learning|oneskorený transfer bez AI]] než priama spätná väzba AI: študenti si viedli lepšie v novej úlohe vedeckej argumentácie, nielen v eseji, ktorú revidovali. Tieto podmienky tiež vyžadovali viac hodnotiacej práce a pravdepodobne viac času, takže štúdia podporuje celý dizajn spätnej väzby, nie jeden jeho komponent.
 
+**Kúpa na úrovni okresu je iný objekt než prihlásenie študenta a národné dôkazy ich oddeľujú.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] sledovali 353 okresov, ktoré kúpili generatívne AI platformy orientované na učiteľov, a zistili, že výsledok bol o 0,066 smerodajnej odchýlky vyšší po dvoch rokoch a stúpol na 0,136 na stredných školách. Vykazovaným kanálom bola diferenciácia materiálov, nie uvoľnený čas, a medián nákladov na licenciu bol \$3.8 na žiaka. Pri čítaní popri vyššie uvedených výsledkoch orientovaných na študentov ide o rozdelenie podľa toho, na koho nástroj pôsobí: obstarania, ktoré menia to, čo učitelia pripravujú, môžu zvýšiť meraný výkon, aj keď prístup študentov k neobmedzenému tútorovi ho znižuje.
+
 ## Overte, či prínos prežije odňatie nástroja
 
 To je najinformovanejšia kontrola, ktorú máte k dispozícii, a v pilotnom projekte sa dá ľahko vynechať.
@@ -70,7 +76,7 @@ Nevedené používanie môže nechať výsledky nezmenené aj v populácii. [[sc
 
 Potom je tu otázka, či študenti pomoc vôbec používajú. Dvojročný randomizovaný školský experiment na 18 stredných školách, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], našiel mierne prírastky v [[math-education|matematike]] a študenti sa len zriedka zapájali do vecných doučovacích rozhovorov. Autori poznamenali, že prínosy sa podobali prínosom hláseným pre štruktúrované precvičovanie bez AI, a dizajn spájal individualizované precvičovanie s [[intelligent-tutoring|doučovaním s AI]], takže neizoloval prínos komponentu AI. Schopný doučovateľ, ktorý je k dispozícii, je iný fakt než študenti, ktorí ho produktívne používajú.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] pridáva ostrejšiu lekciu od viac ako 6 000 [[k-12|stredoškolákov]] používajúcich NUMI. Podpora AI zlepšila zotavenie po chybách a spomalila postup cez otázky. Pravidlo troch správnych odpovedí za sebou zvýšilo úspech definovaný platformou bez toho, aby samo o sebe zlepšilo učenie o týždeň neskôr. Najsilnejší signál oneskoreného učenia sa objavil vtedy, keď bola AI vložená do pracovného postupu zvládnutia, a tieto prínosy boli na hranici štatistickej významnosti a sústredili sa na konkrétny precvičovaný materiál. To je naznačujúci dôkaz pre štruktúrovaný prístup, nie osvedčený recept.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] pridáva ostrejšiu lekciu od viac ako 6 000 [[secondary-education|stredoškolákov]] používajúcich NUMI. Podpora AI zlepšila zotavenie po chybách a spomalila postup cez otázky. Pravidlo troch správnych odpovedí za sebou zvýšilo úspech definovaný platformou bez toho, aby samo o sebe zlepšilo učenie o týždeň neskôr. Najsilnejší signál oneskoreného učenia sa objavil vtedy, keď bola AI vložená do pracovného postupu zvládnutia, a tieto prínosy boli na hranici štatistickej významnosti a sústredili sa na konkrétny precvičovaný materiál. To je naznačujúci dôkaz pre štruktúrovaný prístup, nie osvedčený recept.
 
 ## Postavte aktivitu tak, aby študent robil to uvažovanie, na ktorom záleží
 
@@ -117,6 +123,8 @@ Prezrite si aj spätnú väzbu, ktorú študenti skutočne dostávajú. Plynná 
 Metriky platformy sú najľahší dôkaz na prenesenie do rozhodnutia o obstarávaní a najľahšie sa prečítajú priveľa. V [[zhang-platform-scores-miss-ai-teaching-agents-2026|hodnotení ôsmich vyučovacích agentov AI]] v [[medical-education|medicínskom vzdelávaní]] sa poradie podľa vlastného skóre platformy rozišlo s rubrikou kvality vyučovania validovanou expertmi. Agent, ktorý bol podľa platformy tretí, bol v kvalite podľa rubriky posledný, pretože skóre platformy sledovalo výkon študenta počas interakcie, nie vyučovacie správanie agenta. Vstavaná metrika je hypotéza na validáciu.
 
 Rovnaká skepsa platí na dôkazy, ktoré si vytvárate sami. Prieskum spokojnosti meria spokojnosť a vnímané učenie je [[self-report-measures|sebaposudzovacou mierou]], ktorá sa výrazne odchyľuje od meraného učenia. Známky z úloh merajú úlohu. Ani jedno vám nepovie, čo študent dokáže o tri týždne so zavretým nástrojom, a [[evaluating-ai-interventions-methods|aké meradlá a výskumné metódy môže inštruktor použiť]] uvádza porovnávacie dizajny, ktoré vás dostanú bližšie.
+
+Vnímanie pomoci tiež závisí od toho, kto hodnotí. V prieskume Handa et al. (2026) medzi používateľmi Claude 74 % účtov študentov uviedlo, že AI pomohla ich vlastnému používaniu, ale iba 14 % účtov učiteľov uviedlo, že pomohla študentom; rodičia na 62 % a študenti diskutujúci o spolužiakoch na 34 % sa ocitli medzi nimi ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Miera spokojnosti alebo vnímaného učenia preto zaznamenáva perspektívu rovnako ako výsledok učenia a žiadna perspektíva v tomto prieskume nebola testom bez pomoci.
 
 ## Čo vyučujúci na tomto chápu nesprávne
 

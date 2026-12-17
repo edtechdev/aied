@@ -1,7 +1,7 @@
 ---
 title: "我该如何重新设计评价，使成绩仍然能够可靠地说明学生知道什么、能做什么？"
 created: "2026-09-22T19:50:48-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
@@ -10,7 +10,7 @@ connected_resources: [georgia-tech-academic-ai-playbook]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -101,7 +105,7 @@ ai_assist:
 
 **“认证和项目审批不会动得这么快。”** 上面那项研究把漫长的审批周期和大规模学生群体的认证约束列为核心摩擦。单门课程可以在不改名称、不改权重、不改学习成果的前提下，改变既有评价内部发生的事，而这通常足以起步。
 
-**“这会惩罚焦虑的学生和[[inclusive-learning|有残障的学生]]。”** 确实可能。现场口头环节需要提前安排好合理便利、在构念允许时提供形式选择，并注意语言差异和评价者偏倚。核验的是能力，不是表现条件。
+**“这会惩罚焦虑的学生和[[special-education|有残障的学生]]。”** 确实可能。现场口头环节需要提前安排好合理便利、在构念允许时提供形式选择，并注意语言差异和评价者偏倚。核验的是能力，不是表现条件。
 
 **“我们直接买个检测器就行。”** 那个区分度的结果反对把它当作设计的脊梁：如果假阳性比真阳性上升更快，更强的监控会让隐瞒变得相对更有吸引力。在同时重新设计任务的应对方案里，检测可以有它的位置，[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]讨论了这一论证。
 

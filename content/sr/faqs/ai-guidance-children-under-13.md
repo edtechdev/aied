@@ -1,7 +1,7 @@
 ---
 title: "Како родитељи и наставници треба да приступе AI с децом млађом од 13 година?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 
@@ -172,4 +176,4 @@ translation_note: "Овај превод је машински генериса�
 
 ## Куда даље
 
-[[how-ai-impacts-students]] покрива шта алати раде с учењем, а [[incorporating-ai-literacy]] с [[ai-literacy|AI писменошћу]] покрива шта предавати. [[parents-and-families|Родитељи и породице]] и [[early-childhood-elementary-ai-education|образовање у раном детињству]] држе истраживачку основу, а [[equity-ethics-pedagogical-safety-research]] је место где се наставља аргумент о приватности и безбедности. Ако је ваше питање страна оцењивања за старије ученике, [[should-we-use-ai-detectors]] и [[reduce-ai-cheating]] га воде даље.
+[[how-ai-impacts-students]] покрива шта алати раде с учењем, а [[incorporating-ai-literacy]] с [[ai-literacy|AI писменошћу]] покрива шта предавати. За развојну поделу по узрасту, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) организације Compass Collaborative показује шта се развија у сваком узрасном опсегу, а његова мапа [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) показује колико је мало тог узрасног опсега проучено. [[parents-and-families|Родитељи и породице]] и [[early-childhood-elementary-ai-education|образовање у раном детињству]] држе истраживачку основу, а [[equity-ethics-pedagogical-safety-research]] је место где се наставља аргумент о приватности и безбедности. Ако је ваше питање страна оцењивања за старије ученике, [[should-we-use-ai-detectors]] и [[reduce-ai-cheating]] га воде даље.

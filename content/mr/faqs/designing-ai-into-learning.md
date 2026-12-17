@@ -3,7 +3,7 @@ title: "अध्ययन-अनुभवात AI ची रचना कश�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]

@@ -1,7 +1,7 @@
 ---
 title: "Eğitimde Yapay Zeka Araştırmalarını Bildirmenin ve Yorumlamanın En İyi Uygulamaları Nelerdir?"
 created: "2026-10-14T10:36:01-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Sonra kendi manşetinizi iskonto edin. [[bartos-ai-learning-meta-meta-analysis-2
 ## İddianın ne kadar uzağa gittiğini söyleyin
 
 Adalet ve kapsam aynı biçimde başarısız olur: göründüğünden azını ifade eden büyük bir etki. Denetlenen 14 meta-analizden 11’i hiçbir popülasyon sınırı koymadı; böylece “öğrenciler” çocuklardan tıp uzmanlığı öğrencilerine uzandı. Tek bir ders, kurum, disiplin ya da ülke genel bir iddiaya yetki vermez ve bir aracın sonuçları nadiren bir başkasına aktarılır.
+
+Kapsamın bir de yaş çarpıklığı var. Compass Collaborative'ın 1.965 açık erişimli makale (2022'den Aralık 2026'ya) üzerine [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) haritası, %80'inin 18-25 yaş aralığındakileri içerdiğini ve yalnızca %8,5'inin 12 yaş altı çocukları içerdiğini buluyor. Dolayısıyla “öğrenenler” hakkındaki bir iddia genellikle üniversite çağındaki örneklemlere dayanır.
 
 Büyük etkilerin çoğunu üç açıklama karşılar ve her biri bildirilebilirdir. Bunlardan biri yeniliktir. Bir diğeri göreve ayrılan fazladan zamandır. Üçüncüsü, etkin bir kontrol yerine her zamanki öğretimi almış bir karşılaştırma koşuludur. Kontrolün gerçekte ne yaptığını, her kolun ne kadar zaman harcadığını ve aracın ne kadar yeni olduğunu bildirin. Popülasyon sınırını da belirtin, çünkü etkiler öğrenen grupları arasında farklılaşır ve sınırın belirtilmemesi, tek bir birleştirilmiş sayının hepsinin yerine geçmesine izin veren şeydir; [[differential-effects-across-learner-groups|Öğrenen Grupları Arasındaki Farklı Etkiler]] bu değişkenliği ortaya koyar.
 

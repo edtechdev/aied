@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Dat vereist prestatiegerichte beoordeling gecombineerd met observatie van feitel
 
 Bevindingen uit één cursus, instelling, taal of [[learners|leerlingpopulatie]] rechtvaardigen zelden beslissingen elders, een probleem dat de synthese [[limitations-in-aied-research|Beperkingen in AIEd-onderzoek]] als terugkerend behandelt. Hoe effecten variëren naar ontwikkelingsfase, discipline, voorkennis, beperking, taal en hulpbronnen blijft grotendeels ongemeten.
 
+Een deel van de dekkingskloof gaat over leeftijd en rol, niet alleen over welke subgroep wordt bestudeerd. De kaart [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) van Compass Collaborative van 1.965 openaccessartikelen (2022 tot december 2026) laat zien dat 80% 18- tot 25-jarigen omvat en slechts 8,5% kinderen onder de 12. Slechts ongeveer 2% bestudeert leren op de werkplek in andere beroepen, waardoor werkplekleren dicht bij de rand van de kaart blijft.
+
 Onderzoek naar kansengelijkheid moet ook toegang, vaardigheden en uitkomsten scheiden. De synthese [[digital-divide|Digitale kloof]] is duidelijk dat apparaten en toegang tot hulpmiddelen geen gelijk vermogen opleveren om ervan te profiteren. [[school-ai-education-readiness-gaps-agency-2026|Vermindert AI-onderwijs op school de kloven in gereedheid?]] volgde 752 leerlingen in het junior secundair onderwijs in Hongkong: kloven in psychologische gereedheid vernauwden terwijl verschillen op een objectieve AI-geletterdheidstoets bleven bestaan. Elke groep verbeterde, en de ongelijkheid sloot niet. Eerdere leerprofielen waren niet willekeurig toegewezen, dus hun causale rol blijft onbekend.
 
-De dekking is op specifieke plaatsen dun. [[differential-effects-across-learner-groups|Differentiële effecten tussen leerlinggroepen]] telt de literatuur per populatie: tweede-taalleerders en [[multilingual-learning|meertalige leerlingen]] en [[inclusive-learning|leerlingen met een beperking]] vormen de diepste stromen, gender en [[neurodiversity|neurodiversiteit]] komen daarna, eerste-generatiestudenten hebben twee studies (één verschil in gebruik en één effectschatting), en internationale studenten één, hoogbegaafde en zeer sterk presterende leerlingen zijn feitelijk onbestudeerd, en vluchtelingen, immigranten en ontheemde leerlingen komen in geen enkele studie voor. Een bewijsbasis met die vorm kan een vraag over kansengelijkheid niet door aggregatie beantwoorden.
+De dekking is op specifieke plaatsen dun. [[differential-effects-across-learner-groups|Differentiële effecten tussen leerlinggroepen]] telt de literatuur per populatie: tweede-taalleerders en [[multilingual-learning|meertalige leerlingen]] en [[special-education|leerlingen met een beperking]] vormen de diepste stromen, gender en [[neurodiversity|neurodiversiteit]] komen daarna, eerste-generatiestudenten hebben twee studies (één verschil in gebruik en één effectschatting), en internationale studenten één, hoogbegaafde en zeer sterk presterende leerlingen zijn feitelijk onbestudeerd, en vluchtelingen, immigranten en ontheemde leerlingen komen in geen enkele studie voor. Een bewijsbasis met die vorm kan een vraag over kansengelijkheid niet door aggregatie beantwoorden.
 
 Ook binnen één nationaal systeem verschilt de capaciteit. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] scoorden AI-integratie bij 45 Nigeriaanse universiteiten en vonden een matige adoptie overall (M = 4,79, bereik 1,83-7,83 op een schaal van 10 punten), waarbij het type instelling de integratie niet voorspelde zodra leeftijd en geografie waren gecontroleerd (leeftijd β = 0,43; ligging in het zuidwesten β = 0,31). Interne capaciteiten correleerden onderling met r = 0,79-0,80 en internationale samenwerkingen met partnerschappen met het bedrijfsleven met r = 0,74, zodat verbonden instellingen elkaar versterkende voordelen opbouwen. Welke ontwerpen voor capaciteitsopbouw uitkomsten veranderen bij nieuwere, minder verbonden instellingen is ongetoetst.
 

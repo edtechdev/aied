@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-14T00:18:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Het corpus ondersteunt twee claims tegelijk, en beide vasthouden is de disciplin
 
 De nuttigere studies zijn die het ontwerp binnen één experiment variëren. [[genai-feedback-design-multisite-experiment|Een gerandomiseerde studie op meerdere locaties]] met 1.176 eerstejaarsstudenten vergeleek [[peer-assessment|feedback van medestudenten]], directe AI-feedback, [[self-assessment|zelfevaluatie]] gevolgd door AI-feedback, en een hybride reeks van zelfevaluatie, feedback van medestudenten en AI-kritiek. De reflectieve en hybride condities leverden sterkere [[transfer-of-learning|uitgestelde transfer zonder AI]] op dan directe AI-feedback: studenten presteerden beter op een nieuwe taak in wetenschappelijke argumentatie, niet alleen op het essay dat ze herzagen. Die condities vroegen ook meer evaluatief werk en waarschijnlijk meer tijd, dus de studie ondersteunt het volledige feedbackontwerp en niet één component ervan.
 
+**Een aankoop door een district is een ander object dan de login van een student, en het landelijke bewijs scheidt ze.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] volgde 353 districten die generatieve AI-platforms voor docenten kochten en vond dat de prestaties twee jaar later 0,066 standaarddeviatie hoger waren, oplopend tot 0,136 op middelbare scholen. Het gerapporteerde kanaal was differentiatie van materiaal in plaats van vrijgemaakte tijd, en de mediane licentieprijs bedroeg \$3.8 per leerling. Gelezen naast de leerlinggerichte resultaten hierboven, gaat het bij de splitsing erom op wie het hulpmiddel inwerkt: aankopen die veranderen wat docenten voorbereiden, kunnen de gemeten prestaties verhogen, terwijl toegang van studenten tot een onbeperkte tutor die verlaagt.
+
 ## Controleer of de winst het weghalen van het hulpmiddel overleeft
 
 Dit is de meest informatieve controle die u ter beschikking hebt, en ze is gemakkelijk uit een pilot weg te laten.
@@ -70,7 +76,7 @@ Onbegeleid gebruik kan op populatieschaal de prestatie ook onveranderd laten. [[
 
 Dan is er de vraag of studenten de hulp überhaupt gebruiken. Een twee jaar durend gerandomiseerd schoolexperiment in 18 middelbare scholen, [[one-click-away-khanmigo-two-year-school-experiment-2026|Eén klik verwijderd]], vond bescheiden winst in [[math-education|wiskunde]]prestaties, en studenten gingen zelden inhoudelijke tutoringgesprekken aan. De auteurs merkten op dat de winst leek op de winst die wordt gerapporteerd voor gestructureerde oefening zonder AI, en het ontwerp combineerde geïndividualiseerde oefening met [[intelligent-tutoring|AI-tutoring]], zodat het de bijdrage van de AI-component niet isoleerde. Dat een capabele tutor beschikbaar is, is een ander feit dan dat studenten hem productief gebruiken.
 
-[[making-ai-tutoring-productive-mastery-math-2026|AI-tutoring productief maken]] voegt een scherpere les toe uit meer dan 6.000 [[k-12|middelbare scholieren]] die NUMI gebruikten. AI-ondersteuning verbeterde het herstel na fouten en vertraagde de voortgang door de vragen. Een beheersingsregel van drie goede antwoorden op rij verhoogde het door het platform gedefinieerde succes zonder op zichzelf het leren een week later te verbeteren. Het sterkste signaal van uitgesteld leren verscheen toen AI in de beheersingsworkflow was ingebed, en die winst was marginaal statistisch significant en geconcentreerd op bepaald geoefend materiaal. Dat is suggestief bewijs voor een gestructureerde aanpak, geen bewezen recept.
+[[making-ai-tutoring-productive-mastery-math-2026|AI-tutoring productief maken]] voegt een scherpere les toe uit meer dan 6.000 [[secondary-education|middelbare scholieren]] die NUMI gebruikten. AI-ondersteuning verbeterde het herstel na fouten en vertraagde de voortgang door de vragen. Een beheersingsregel van drie goede antwoorden op rij verhoogde het door het platform gedefinieerde succes zonder op zichzelf het leren een week later te verbeteren. Het sterkste signaal van uitgesteld leren verscheen toen AI in de beheersingsworkflow was ingebed, en die winst was marginaal statistisch significant en geconcentreerd op bepaald geoefend materiaal. Dat is suggestief bewijs voor een gestructureerde aanpak, geen bewezen recept.
 
 ## Bouw de activiteit zo dat de student het denkwerk doet dat ertoe doet
 
@@ -117,6 +123,8 @@ Kijk ook naar de feedback die studenten feitelijk ontvangen. Een vloeiend antwoo
 Platformstatistieken zijn het gemakkelijkste bewijs om mee te nemen in een inkoopbeslissing, en het gemakkelijkst om te overinterpreteren. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|een evaluatie van acht AI-docentagenten]] in [[medical-education|medisch onderwijs]] weken rangordes op basis van de eigen score van het platform af van een door experts gevalideerde rubric voor onderwijskwaliteit. De agent die door het platform als derde werd gerangschikt, stond op rubric kwaliteit laatste, omdat de platformscore de prestaties van studenten tijdens de interactie volgde en niet het didactische gedrag van de agent. Een ingebouwde statistiek is een hypothese die u moet valideren.
 
 Hetzelfde scepticisme geldt voor het bewijs dat u zelf produceert. Een tevredenheidsenquête meet tevredenheid, en ervaren leren is een [[self-report-measures|zelfrapportagemaat]] waarvan het corpus documenteert dat ze ver van gemeten leren afdrijft. Cijfers voor opdrachten meten de opdracht. Geen van beide vertelt u wat een student over drie weken kan met het hulpmiddel dicht, en [[evaluating-ai-interventions-methods|evaluatiemethoden voor AI-interventies]] zet de vergelijkingsontwerpen uiteen die u dichterbij brengen.
+
+De perceptie van hulp hangt ook af van wie oordeelt. In de survey van Handa et al. (2026) onder Claude-gebruikers zei 74% van de studentenaccounts dat AI hun eigen gebruik hielp, maar slechts 14% van de docentaccounts zei dat AI studenten hielp; ouders op 62% en studenten die over klasgenoten spraken op 34% lagen daartussen ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Een maat voor tevredenheid of ervaren leren registreert dus evenzeer een perspectief als een leeruitkomst, en geen enkel perspectief in die survey was een toets zonder hulp.
 
 ## Wat docenten hier verkeerd doen
 

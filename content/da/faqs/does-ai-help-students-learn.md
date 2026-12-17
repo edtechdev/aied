@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T21:52:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Evidensen understøtter to påstande på én gang, og det at holde begge er den 
 
 De mere nyttige undersøgelser er dem, der varierer designet inde i et enkelt eksperiment. [[genai-feedback-design-multisite-experiment|En multisite-randomiseret undersøgelse]] med 1.176 førsteårsstuderende på bacheloruddannelser sammenlignede [[peer-assessment|peer-feedback]], direkte AI-feedback, [[self-assessment|selvevaluering]] efterfulgt af AI-feedback og en hybridsekvens af selvevaluering, peer-feedback og AI-kritik. De reflekterende og hybride betingelser gav stærkere [[transfer-of-learning|forsinket AI-fri transfer]] end direkte AI-feedback: de studerende klarede sig bedre på en ny videnskabelig argumentationsopgave, ikke kun på det essay, de reviderede. De betingelser krævede også mere evaluerende arbejde og sandsynligvis mere tid, så undersøgelsen understøtter det komplette feedbackdesign frem for én komponent i det.
 
+**Et skoledistriktsindkøb er et andet objekt end en studerendes login, og den nationale evidens adskiller dem.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] fulgte 353 skoledistrikter, der købte lærervendte generative AI-platforme, og fandt, at præstationen var 0,066 standardafvigelser højere to år senere og steg til 0,136 på mellemskoler. Den rapporterede kanal var differentiering af materialer snarere end frigjort tid, og medianlicensomkostningen var \$3,8 pr. elev. Læst ved siden af de elevvendte resultater ovenfor handler opdelingen om, hvem værktøjet virker på: indkøb, der ændrer, hvad lærerne forbereder, kan hæve målt præstation, selv mens studerendes adgang til en ubegrænset vejleder sænker den.
+
 ## Undersøg, om gevinsten overlever, at værktøjet tages væk
 
 Det er den mest informative kontrol, du har til rådighed, og den er let at udelade af et pilotprojekt.
@@ -70,7 +76,7 @@ Ustyret brug kan også lade præstationen være uændret i befolkningsskala. [[s
 
 Så er der spørgsmålet, om de studerende overhovedet bruger hjælpen. Et toårigt randomiseret skoleeksperiment på 18 mellemskoler, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], fandt beskedne præstationsgevinster i [[math-education|matematik]], og de studerende indgik sjældent i substantielle vejledningssamtaler. Forfatterne bemærkede, at gevinsterne lignede de gevinster, der rapporteres for struktureret øvelse uden AI, og designet kombinerede individualiseret øvelse med [[intelligent-tutoring|AI-vejledning]], så det isolerede ikke AI-komponentens bidrag. At en dygtig vejleder er tilgængelig, er en anden kendsgerning end at studerende bruger den produktivt.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] tilføjer en skarpere lektie fra mere end 6.000 [[k-12|mellemskoleelever]], der brugte NUMI. AI-støtte forbedrede genopretningen efter fejl og bremsede fremdriften gennem spørgsmålene. En mestringsregel om tre rigtige i træk hævede den platformsdefinerede succes uden i sig selv at forbedre læringen en uge senere. Det stærkeste signal om forsinket læring optrådte, når AI'en blev indlejret i mestringsarbejdsgangen, og de gevinster var marginalt statistisk signifikante og koncentreret om bestemt øvet materiale. Det er suggestiv evidens for en struktureret tilgang, ikke en bevist opskrift.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] tilføjer en skarpere lektie fra mere end 6.000 [[secondary-education|mellemskoleelever]], der brugte NUMI. AI-støtte forbedrede genopretningen efter fejl og bremsede fremdriften gennem spørgsmålene. En mestringsregel om tre rigtige i træk hævede den platformsdefinerede succes uden i sig selv at forbedre læringen en uge senere. Det stærkeste signal om forsinket læring optrådte, når AI'en blev indlejret i mestringsarbejdsgangen, og de gevinster var marginalt statistisk signifikante og koncentreret om bestemt øvet materiale. Det er suggestiv evidens for en struktureret tilgang, ikke en bevist opskrift.
 
 ## Byg aktiviteten, så den studerende gør den tænkning, der betyder noget
 
@@ -117,6 +123,8 @@ Inspicér også den feedback, de studerende faktisk får. Et flydende svar kan f
 Platformsmetrikker er det letteste bevis at bære med ind i en indkøbsbeslutning og det letteste at overtolke. I [[zhang-platform-scores-miss-ai-teaching-agents-2026|en evaluering af otte AI-undervisningsagenter]] i [[medical-education|medicinsk uddannelse]] afveg rangordenen efter platformens egen score fra en ekspertvalideret rubrik for undervisningskvalitet. Den agent, der blev rangeret som nummer tre af platformen, blev rangeret sidst på rubrikkvalitet, fordi platformscooren sporede de studerendes præstation under interaktionen frem for agentens undervisningsadfærd. En indbygget metrik er en hypotese, der skal valideres.
 
 Samme skepsis gælder for den evidens, du selv producerer. En tilfredshedsundersøgelse måler tilfredshed, og oplevet læring er et [[self-report-measures|selvrapporteringsmål]], som korpuset dokumenterer driver langt væk fra målt læring. Opgavekarakterer måler opgaven. Ingen af dem fortæller dig, hvad en studerende kan om tre uger med værktøjet lukket, og [[evaluating-ai-interventions-methods|metoder til evaluering af AI-interventioner]] fremstiller de sammenligningsdesign, der bringer dig tættere på.
+
+Opfattelser af hjælp afhænger også af, hvem der vurderer. I Handa et al.s (2026) undersøgelse af Claude-brugere sagde 74 % af studerendes beretninger, at AI hjalp deres egen brug, men kun 14 % af underviseres beretninger sagde, at den hjalp studerende; forældre på 62 % og studerende, der diskuterede klassekammerater, på 34 % lå imellem ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Et tilfredsheds- eller oplevet læringsmål registrerer derfor et perspektiv lige så meget som et læringsudfald, og intet perspektiv i den undersøgelse var en ustøttet test.
 
 ## Hvad undervisere tager fejl af her
 

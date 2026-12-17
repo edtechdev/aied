@@ -12,7 +12,7 @@ institutions: [educational-policy-ai, governance]
 updated: "2026-11-29T04:50:00-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:

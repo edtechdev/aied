@@ -10,7 +10,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,11 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-updated: "2026-12-04T18:40:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -61,7 +65,7 @@ Tahadhari hiyo hiyo inahusu takwimu za vikundi. [[differential-effects-across-le
 
 Tokeo imara zaidi la [[quantitative-research|kiasi]] pia ni lile la jumla zaidi, na linakuja na mipaka unayopaswa kuibeba hadi kwenye uamuzi wa ununuzi.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu na Peng (2024)]] waliunganisha tafiti 29 za (karibu-)majaribio kuhusu hatua za AI kwa [[inclusive-learning|wanafunzi wenye ulemavu]]: ukubwa wa athari 239 kutoka sampuli huru 41, athari ya jumla ya kati yenye umuhimu wa kitakwimu kwa matokeo ya kujifunza ya Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), na tofauti kubwa kati ya tafiti. Utendaji wa kitaaluma ulikuwa kikundi kikubwa cha matokeo (k = 80, g = 0.929) na ujuzi wa kijamii na kihisia kidogo zaidi (k = 144, g = 0.382). Programu za kompyuta, yaani [[speech-and-voice-technologies|utambuzi wa sauti]], mifumo ya kitaalamu na [[intelligent-tutoring|mifumo mahiri ya ufundishaji]], zilifanya vizuri sana (k = 74, g = 0.959) na [[educational-robotics|roboti]] kwa kiasi (k = 144, g = 0.509), wakati ukweli pepe mahiri (g = 0.528) haukuwa na umuhimu. Upendeleo wa uchapishaji ulikuwepo (Egger's β = 2.837, p < .001); trim-and-fill ilipunguza makadirio hadi g = 0.269, bado yenye umuhimu.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu na Peng (2024)]] waliunganisha tafiti 29 za (karibu-)majaribio kuhusu hatua za AI kwa [[special-education|wanafunzi wenye ulemavu]]: ukubwa wa athari 239 kutoka sampuli huru 41, athari ya jumla ya kati yenye umuhimu wa kitakwimu kwa matokeo ya kujifunza ya Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), na tofauti kubwa kati ya tafiti. Utendaji wa kitaaluma ulikuwa kikundi kikubwa cha matokeo (k = 80, g = 0.929) na ujuzi wa kijamii na kihisia kidogo zaidi (k = 144, g = 0.382). Programu za kompyuta, yaani [[speech-and-voice-technologies|utambuzi wa sauti]], mifumo ya kitaalamu na [[intelligent-tutoring|mifumo mahiri ya ufundishaji]], zilifanya vizuri sana (k = 74, g = 0.959) na [[educational-robotics|roboti]] kwa kiasi (k = 144, g = 0.509), wakati ukweli pepe mahiri (g = 0.528) haukuwa na umuhimu. Upendeleo wa uchapishaji ulikuwepo (Egger's β = 2.837, p < .001); trim-and-fill ilipunguza makadirio hadi g = 0.269, bado yenye umuhimu.
 
 Kila utafiti ulikuwa wa PK-12. 96.6% ulitumia ufundishaji wa hatua kwa hatua katika mazingira ya elimu maalum au kliniki, na wengi walitumia AI ya zamani inayotegemea kanuni badala ya [[generative-ai|AI inayozalisha]]. Hilo linaunga mkono uchukuzi wa tahadhari wa programu za ufundishaji zenye muundo. Haliendelei kwa chatbot ya matumizi ya jumla, na kuichukulia kana kwamba inaendelea ni kosa ghali zaidi linalopatikana.
 

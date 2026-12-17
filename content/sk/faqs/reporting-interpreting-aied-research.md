@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:27:26-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Potom zľavte zo svojho vlastného titulku. [[bartos-ai-learning-meta-meta-analy
 ## Povedzte, ako ďaleko tvrdenie dosiahne
 
 Spravodlivosť a rozsah zlyhávajú rovnako: veľký účinok, ktorý znamená menej, než vyzerá. Jedenásť zo 14 auditovaných metaanalýz nestanovilo hranicu populácie, takže „študenti“ siahlali od detí po medikov v príprave. Jeden kurz, jedna inštitúcia, jedna disciplína alebo jedna krajina neoprávňujú všeobecné tvrdenie a výsledky pre jeden nástroj sa na iný prenášajú len zriedka.
+
+Rozsah má aj vekový posun. Mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) od Compass Collaborative s 1 965 článkami s otvoreným prístupom (2022 až december 2026) zisťuje, že 80 % zahŕňa ľudí vo veku 18 až 25 rokov a iba 8,5 % zahŕňa deti mladšie ako 12 rokov. Tvrdenie o „študentoch“ sa preto zvyčajne opiera o vzorky univerzitného veku.
 
 Väčšinu veľkých účinkov vysvetľujú tri dôvody a každý sa dá vykázať. Jedným je novosť. Ďalším je čas navyše na úlohe. Tretím je porovnávacia podmienka, ktorá dostala bežnú výučbu, a nie aktívnu kontrolu. Vykážte, čo kontrola skutočne robila, koľko času každé rameno strávilo a ako nový nástroj bol. Uveďte aj hranicu populácie, pretože účinky sa medzi skupinami študentov líšia a práve neuvedená hranica umožňuje, aby jedno zhrnuté číslo zastupovalo všetky; [[differential-effects-across-learner-groups|Rozdielne účinky naprieč skupinami študentov]] vykladá tú variáciu.
 

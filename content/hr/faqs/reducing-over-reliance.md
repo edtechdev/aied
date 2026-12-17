@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T16:00:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Razlikovanje u vlastitom kolegiju zahtijeva usporedbu, a ne broj. Tražite rad k
 
 Većina onoga što ovdje možete izmjeriti jesu [[self-report-measures|samoizvješća]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] anketirao je 666 sudionika iz Ujedinjenog Kraljevstva uz 50 intervjua i našao da je upotreba umjetne inteligencije negativno povezana s [[critical-thinking|kritičkim mišljenjem]] (r = -0,68), pri čemu rasterećenje djelomično posreduje (ukupni učinak b = -0,42; neizravni b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun i Khan (2026)]] upotrijebili su podatke trovalne ankete s vremenskim odmakom od 623 kineska učenika, uz intervjue s edukatorima, i našli da djelotvorna upotreba umjetne inteligencije istodobno podiže održivi učinak učenja i pretjerano oslanjanje. Oba su dizajna korelacijska i oba to i kažu.
 
-Bihevioralni su instrumenti slabije razvijeni. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] samoprovjera je samo u pregledniku, bez dokaza o pouzdanosti i valjanosti, a autori upozoravaju na valjanost čestica. Čestice bilježe kada i koliko često umjetna inteligencija ulazi u radni tijek, a ne je li učeničko vlastito rasuđivanje ostalo uključeno, pa će učenik koji namjerno gradi postupnu potporu s umjetnom inteligencijom na početku iskreno biti ocijenjen kao onaj koji rasterećuje. PAUSE također citira Offloading Score Padmakumara i sur. (2026), koji procjenjuje udio napora rasterećenog iz bihevioralnih zapisa (n = 40 programera). Ono što želite znati jest što učenik može bez pomoći.
+Bihevioralni su instrumenti slabije razvijeni. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] samoprovjera je samo u pregledniku, bez dokaza o pouzdanosti i valjanosti, a autori upozoravaju na valjanost čestica. Čestice bilježe kada i koliko često umjetna inteligencija ulazi u radni tijek, a ne je li učeničko vlastito rasuđivanje ostalo uključeno, pa će učenik koji namjerno gradi postupnu potporu s umjetnom inteligencijom na početku iskreno biti ocijenjen kao onaj koji rasterećuje. PAUSE također citira Offloading Score Padmakumara i sur. (2026), koji procjenjuje udio napora rasterećenog iz bihevioralnih zapisa (n = 40 programera). Ono što želite znati jest što učenik može bez pomoći. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] izgradio je takav indeks iz pet godina dnevnika poslijediplomskih IT projekata (2.783 studenta), kombinirajući ovisnost o umjetnoj inteligenciji, učinkovitost upita i podatke o radu u adaptivni rezultat rasterećenja. Opseg uporabe bio je samo slabo povezan s rasterećenjem, a umjereno rasterećenje pratilo je najbolje ishode projekta; dokazi su korelacijski i dolaze iz jedne ustanove.
 
 ## Stavite učenički pokušaj ispred alata
 
@@ -143,6 +147,8 @@ Verzija te rutine za učenike nalazi se u [[study-with-ai|učenju s umjetnom int
 Dob i navika koreliraju s istim obrascem. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] našao je da su sudionici u dobi od 17 do 25 godina pokazivali veću ovisnost o umjetnoj inteligenciji i veće rasterećenje te slabije kritičko mišljenje od onih u dobi od 46 i više godina, i da je razina obrazovanja predviđala bolje kritičko mišljenje neovisno o upotrebi umjetne inteligencije (r = +0,34), uz značajnu interakciju koja pokazuje da razina obrazovanja ublažava negativni učinak. [[genai-over-reliance-learning-2026|Gao, Sun i Khan (2026)]] našli su da polikroničnost, sklonost višezadaćnosti, moderira taj put, pri čemu su učenici s visokom polikroničnošću pod većim rizikom.
 
 Za odjel to zagovara pomnije praćenje učenika s najslabijom pripremom i provjeru je li vaš zadatak stvorio uvjete u kojima provjera prestaje. Zahtjevan zadatak u paru sa sposobnim modelom kombinacija je koju Biswasov model označuje najvećim žaljenjem, a lako ju je stvoriti slučajno.
+
+Briga je raširena čak i tamo gdje su dokazi tanki. U anketi Handa i sur. (2026) među korisnicima Claudea 215.038 ljudi spomenulo je pretjerano oslanjanje; od njih 62% reklo je da su to vidjeli (30% samo na sebi, 22% samo na drugima, 10% na oba), a 38% brinulo je da će se dogoditi ([[handa-half-million-people-want-ai-2026|Handa i sur. (2026)]]). Udio onih koji spominju „gubitak vještina ili manje razmišljanje“ porastao je sa 16% na 29% između prosinca 2025. i listopada 2026., iako su kasnija pitanja izravnije poticala brige i uzorci nisu izravno usporedivi. To su samoprocjene korisnika Claudea, pa utvrđuju da je obrazac naširoko zapažen, a ne koliko je čest u učionici.
 
 Kontekst je važan koliko i osoba, a vaš kolegij kontrolira dio konteksta. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] pokazuje da težina zadatka i kvaliteta umjetne inteligencije postavljaju osnovicu: pretjerano oslanjanje raste s oko 0,02 na 0,38 s težinom, a na teškim zadatcima iznosi 0,38 uz slabu umjetnu inteligenciju nasuprot 0,16 uz dobru. Najveće žaljenje dolazi od visokokvalitetne umjetne inteligencije na teškim zadatcima (0,441), jer agenti pretjerano popuštaju i rijetko se oslanjaju na sebe. Društveni dokaz to pojačava: kako vidljiva upotreba raste od 0 do 0,6, provjera se urušava od 0,29 na 0,002. Provjera prestaje upravo tamo gdje je model najjači, a zadatak najteži, što je rijetko mjesto na koje nastavnik prvo pogleda.
 

@@ -1,7 +1,7 @@
 ---
 title: "我怎样才能让学生不过度依赖人工智能？"
 created: "2026-09-22T19:50:28-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -13,7 +13,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,7 +68,7 @@ ai_assist:
 
 你在这里能测到的东西大多是[[self-report-measures|自我报告]]。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich（2025）]] 调查了 666 名英国参与者并做了 50 次访谈，发现 AI 使用与[[critical-thinking|批判性思维]]呈负相关（r = -0.68），卸载起部分中介作用（总效应 b = -0.42；间接效应 b = -0.25）。[[genai-over-reliance-learning-2026|Gao、Sun 和 Khan（2026）]] 使用 623 名中国学生的三波滞后调查数据，加上对教育者的访谈，发现有效的 AI 使用会同时提升可持续的学习表现和过度依赖。两项设计都是相关性研究，作者也都这么说明了。
 
-行为测量工具则更单薄。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE（Alam，2026）]] 是一个只在浏览器里运行的自查工具，没有信度或效度证据，作者自己也对题目效度提出警告。它的题目记录的是 AI 何时、以多高的频率进入工作流程，而不是学生自己的推理是否一直在场，所以一个有意用 AI 做脚手架的学生，会诚实地被记成卸载者。PAUSE 还引用了 Padmakumar 等（2026）的 Offloading Score，它从行为日志中估计被卸载的努力所占比例（n = 40 名开发者）。而你真正想知道的是：这个学生在没有帮助时能做什么。
+行为测量工具则更单薄。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE（Alam，2026）]] 是一个只在浏览器里运行的自查工具，没有信度或效度证据，作者自己也对题目效度提出警告。它的题目记录的是 AI 何时、以多高的频率进入工作流程，而不是学生自己的推理是否一直在场，所以一个有意用 AI 做脚手架的学生，会诚实地被记成卸载者。PAUSE 还引用了 Padmakumar 等（2026）的 Offloading Score，它从行为日志中估计被卸载的努力所占比例（n = 40 名开发者）。而你真正想知道的是：这个学生在没有帮助时能做什么。 [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya（2026）]] 从五年的研究生 IT 项目日志（2,783 名学生）中构建了这样一个指数，把 AI 依赖、提示效率和工作数据合成一个自适应的卸载分数。使用量与卸载只有弱关联，而中等程度的卸载对应最好的项目结果；这些证据是相关性的，且来自一所机构。
 
 ## 把学生的尝试放在工具之前
 
@@ -151,6 +155,8 @@ ai_assist:
 年龄和习惯与同一模式相关。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich（2025）]] 发现 17-25 岁的参与者比 46 岁及以上者表现出更高的 AI 依赖和卸载、更低的批判性思维；学业成就无论 AI 使用如何都能预测更好的批判性思维（r = +0.34），且存在显著交互作用，说明学业成就会缓解负面效应。[[genai-over-reliance-learning-2026|Gao、Sun 和 Khan（2026）]] 发现多时性倾向（polychronicity，即倾向于同时处理多项事务）会调节这条路径，高多时性的学生风险更大。
 
 对一个教学组来说，这意味着要最密切地关注准备最薄弱的学生，也要检查你自己的任务是否造出了“核查会停下来”的条件。一项要求高的任务配上一个能力强的模型，正是 Biswas 的模型标为后悔最高的组合，而它很容易被无意中造出来。
+
+这种担忧很普遍，即使证据还很薄弱。在 Handa 等人（2026）对 Claude 用户的调查中，215,038 人提出了过度依赖；其中 62% 说他们见过它（30% 只在自己身上，22% 只在别人身上，10% 两者都有），38% 担心它会发生（[[handa-half-million-people-want-ai-2026|Handa 等人（2026）]]）。提到“失去技能或思考得更少”的比例在 2025 年 12 月到 2026 年 10 月之间从 16% 升至 29%，尽管后面的问题更直接地提示了担忧，而且样本不能直接比较。这些是 Claude 用户的自述，因此它们确立的是这一模式被广泛注意到，而不是它在一个课堂里有多常见。
 
 情境与个人同样重要，而你的课程控制着其中一部分情境。[[ai-overreliance-complex-adaptive-system-2026|Biswas（2026）]] 显示，任务难度和 AI 质量设定了基线：过度依赖随难度从约 0.02 升到 0.38；在难任务上，AI 质量差时是 0.38，质量好时是 0.16。后悔最高出现在难任务配高质量 AI 的情形（0.441），因为智能体会过度遵从、很少自己动手。社会证明会叠加放大：当可见的使用率从 0 升到 0.6，核验从 0.29 崩塌到 0.002。核查恰恰停在模型最强、任务最难的地方，而那很少是教师最先去看的地方。
 

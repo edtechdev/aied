@@ -1,7 +1,7 @@
 ---
 title: "Como devo incorporar a alfabetização em IA no meu curso?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-13T02:25:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -12,7 +12,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -66,7 +70,7 @@ Exigir artefatos de processo é a correção barata. O histórico do diálogo, u
 
 ## Coloque pontos na crítica
 
-Os estudantes podem anotar uma resposta de IA em busca de erros factuais, afirmações sem apoio, viés, perspectivas ausentes, confiança inadequada ou raciocínio disciplinar fraco. Podem confrontá-la com as leituras, a evidência empírica, os padrões profissionais ou a [[assessment|rubrica]] do curso.
+Os estudantes podem anotar uma resposta de IA em busca de erros factuais, afirmações sem apoio, viés, perspectivas ausentes, confiança inadequada ou raciocínio disciplinar fraco. Podem confrontá-la com as leituras, a evidência empírica, os padrões profissionais ou a [[rubrics|rubrica]] do curso.
 
 O padrão em torno do qual vale construir uma tarefa é a produção plausível mas imperfeita mais um estudante na cadeira do crítico ou do editor. Encontrar os erros é uma das rotas mais confiáveis para a calibração e para o [[critical-thinking|pensamento de ordem superior]].
 

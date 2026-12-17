@@ -1,7 +1,7 @@
 ---
 title: "ما أفضل الممارسات في الإبلاغ عن أبحاث الذكاء الاصطناعي في التعليم وتفسيرها؟"
 created: "2026-10-12T19:05:00-04:00"
-updated: "2026-11-15T16:08:22-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ ai_assist:
 ## قُل إلى أي مدى يسافر الادعاء
 
 ويفشل الإنصاف والنطاق بالطريقة نفسها: أثر كبير يعني أقل مما يبدو. فلم تضع أحد عشر من التحليلات التلوية الأربعة عشر المدقّقة أي حدّ سكاني، فامتد «الطلاب» من الأطفال إلى متدربي الطب. ومقرر واحد أو مؤسسة واحدة أو تخصص واحد أو بلد واحد لا يرخّص ادعاءً عامًا، ونتائج أداة واحدة نادرًا ما تنتقل إلى أخرى.
+
+وللنطاق أيضًا ميل عمري. فخريطة [استكشف الأدلة](https://compass.gse.harvard.edu/explore-the-evidence/) من Compass Collaborative، التي تغطي 1,965 ورقة مفتوحة الوصول (2022 إلى ديسمبر 2026)، تجد أن 80% منها يشمل من هم في 18 إلى 25 سنة، و8.5% فقط يشمل أطفالًا تحت 12 سنة. لذا فإن ادعاءً عن «المتعلمين» غالبًا ما يستند إلى عيّنات في عمر الجامعة.
 
 وثلاثة تفسيرات تحسب لمعظم الآثار الكبيرة، وكل منها قابل للإبلاغ. الجِدّة أحدها. والوقت الإضافي على المهمة آخر. والثالث شرط مقارنة تلقّى تعليمًا كالمعتاد لا ضابطًا نشطًا. أبلِغ عمّا فعله الضابط فعلًا، وكم من الوقت أنفقت كل ذراع، وكم كانت الأداة جديدة. وأعلن الحدّ السكاني كذلك، لأن الآثار تختلف بين مجموعات المتعلمين، والحدّ غير المعلن هو ما يسمح لرقم مجمّع واحد بأن ينوب عن جميعها؛ و[[differential-effects-across-learner-groups|الآثار التفاضلية بين مجموعات المتعلمين]] تعرض هذا التباين.
 

@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA peut-elle soutenir les apprenants en situation de handicap et neurodivergents dans mon cours ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -9,7 +9,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 ---
@@ -65,7 +69,7 @@ La même prudence vaut pour les statistiques de groupe. [[differential-effects-a
 
 Le résultat [[quantitative-research|quantitatif]] le plus solide est aussi le plus général, et il vient avec des limites que vous devez emporter dans la décision d'achat.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu et Peng (2024)]] ont synthétisé 29 études (quasi) expérimentales sur des interventions fondées sur l'IA pour des [[inclusive-learning|étudiants handicapés]] : 239 tailles d'effet issues de 41 échantillons indépendants, un effet global moyen statistiquement significatif sur les résultats d'apprentissage de g de Hedges = 0.588 (IC à 95% [0.349, 0.826], p < .01), et une forte hétérogénéité inter-études. La performance académique constituait le plus grand sous-groupe de résultats (k = 80, g = 0.929) et les compétences socio-émotionnelles le plus petit (k = 144, g = 0.382). Les logiciels, c'est-à-dire la [[speech-and-voice-technologies|reconnaissance vocale]], les systèmes experts et les [[intelligent-tutoring|systèmes de tutorat intelligent]], obtenaient de bons résultats (k = 74, g = 0.959) et les [[educational-robotics|robots]] des résultats modérés (k = 144, g = 0.509), tandis que la réalité virtuelle intelligente (g = 0.528) n'était pas significative. Un biais de publication était présent (β d'Egger = 2.837, p < .001) ; la méthode trim-and-fill a réduit l'estimation à g = 0.269, toujours significative.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu et Peng (2024)]] ont synthétisé 29 études (quasi) expérimentales sur des interventions fondées sur l'IA pour des [[special-education|étudiants handicapés]] : 239 tailles d'effet issues de 41 échantillons indépendants, un effet global moyen statistiquement significatif sur les résultats d'apprentissage de g de Hedges = 0.588 (IC à 95% [0.349, 0.826], p < .01), et une forte hétérogénéité inter-études. La performance académique constituait le plus grand sous-groupe de résultats (k = 80, g = 0.929) et les compétences socio-émotionnelles le plus petit (k = 144, g = 0.382). Les logiciels, c'est-à-dire la [[speech-and-voice-technologies|reconnaissance vocale]], les systèmes experts et les [[intelligent-tutoring|systèmes de tutorat intelligent]], obtenaient de bons résultats (k = 74, g = 0.959) et les [[educational-robotics|robots]] des résultats modérés (k = 144, g = 0.509), tandis que la réalité virtuelle intelligente (g = 0.528) n'était pas significative. Un biais de publication était présent (β d'Egger = 2.837, p < .001) ; la méthode trim-and-fill a réduit l'estimation à g = 0.269, toujours significative.
 
 Toutes les études portaient sur la prématernelle à la 12e année. 96.6% utilisaient un enseignement par étapes en contexte d'éducation spécialisée ou clinique, et la plupart utilisaient une IA plus ancienne fondée sur des règles plutôt que l'[[generative-ai|IA générative]]. Cela appuie une adoption prudente de logiciels pédagogiques structurés. Cela ne se transpose pas à un agent conversationnel polyvalent, et le traiter comme si c'était le cas est l'erreur la plus coûteuse disponible.
 

@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Kewaspadaan yang sama berlaku bagi statistik kelompok. [[differential-effects-ac
 
 Hasil [[quantitative-research|kuantitatif]] terkuat juga yang paling umum, dan ia datang dengan batasan yang sebaiknya Anda bawa ke dalam keputusan pembelian.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu dan Peng (2024)]] menyintesis 29 studi (kuasi-)eksperimental tentang intervensi berbasis AI bagi [[inclusive-learning|siswa disabilitas]]: 239 ukuran efek dari 41 sampel independen, efek keseluruhan berukuran sedang yang signifikan secara statistik terhadap hasil belajar sebesar g Hedges = 0,588 (95% CI [0,349, 0,826], p < .01), dan heterogenitas antarstudi yang tinggi. Kinerja akademik adalah subkelompok hasil terbesar (k = 80, g = 0,929) dan keterampilan sosial-emosional yang terkecil (k = 144, g = 0,382). Perangkat lunak komputer, yakni [[speech-and-voice-technologies|pengenalan ucapan]], sistem pakar, dan [[intelligent-tutoring|sistem tutor cerdas]], berkinerja kuat (k = 74, g = 0,959) dan [[educational-robotics|robot]] berkinerja sedang (k = 144, g = 0,509), sementara VR cerdas (g = 0,528) tidak signifikan. Bias publikasi hadir (β Egger = 2,837, p < .001); trim-and-fill menurunkan estimasi menjadi g = 0,269, yang masih signifikan.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu dan Peng (2024)]] menyintesis 29 studi (kuasi-)eksperimental tentang intervensi berbasis AI bagi [[special-education|siswa disabilitas]]: 239 ukuran efek dari 41 sampel independen, efek keseluruhan berukuran sedang yang signifikan secara statistik terhadap hasil belajar sebesar g Hedges = 0,588 (95% CI [0,349, 0,826], p < .01), dan heterogenitas antarstudi yang tinggi. Kinerja akademik adalah subkelompok hasil terbesar (k = 80, g = 0,929) dan keterampilan sosial-emosional yang terkecil (k = 144, g = 0,382). Perangkat lunak komputer, yakni [[speech-and-voice-technologies|pengenalan ucapan]], sistem pakar, dan [[intelligent-tutoring|sistem tutor cerdas]], berkinerja kuat (k = 74, g = 0,959) dan [[educational-robotics|robot]] berkinerja sedang (k = 144, g = 0,509), sementara VR cerdas (g = 0,528) tidak signifikan. Bias publikasi hadir (β Egger = 2,837, p < .001); trim-and-fill menurunkan estimasi menjadi g = 0,269, yang masih signifikan.
 
 Setiap studi berlangsung di PK-12. 96,6% menggunakan instruksi berbasis langkah di lingkungan pendidikan khusus atau klinis, dan sebagian besar memakai AI berbasis aturan yang lebih tua alih-alih [[generative-ai|AI generatif]]. Itu mendukung adopsi hati-hati atas perangkat lunak instruksional terstruktur. Itu tidak dapat dipindahkan ke chatbot serba guna, dan memperlakukannya seolah-olah bisa adalah kesalahan termahal yang tersedia.
 

@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Scopul contează tot atât cât mecanica. [[ai-agents-joyful-assessment-third-sp
 
 **„Acreditarea și aprobarea programului nu se vor mișca atât de repede.”** Studiul de mai sus numește termenele lungi și constrângerile de acreditare pentru cohorte mari drept frecarea centrală. Un singur curs poate schimba ce se întâmplă în interiorul unei evaluări existente fără să îi schimbe numele, ponderea sau rezultatele învățării, și de obicei asta este suficient pentru început.
 
-**„Asta îi penalizează pe studenții anxioși și pe [[inclusive-learning|studenții cu dizabilități]].”** Poate. Componentele orale live au nevoie de adaptări planificate dinainte, de o alegere a formatului acolo unde constructul permite și de atenție la diferența lingvistică și la părtinirea evaluatorului. Verifică competența, nu condițiile de performanță.
+**„Asta îi penalizează pe studenții anxioși și pe [[special-education|studenții cu dizabilități]].”** Poate. Componentele orale live au nevoie de adaptări planificate dinainte, de o alegere a formatului acolo unde constructul permite și de atenție la diferența lingvistică și la părtinirea evaluatorului. Verifică competența, nu condițiile de performanță.
 
 **„Ar trebui pur și simplu să cumpărăm un detector.”** Rezultatul despre discriminare argumentează împotriva lui ca coloană vertebrală a proiectării: dacă pozitivele false cresc mai repede decât cele reale, o monitorizare mai strictă face ascunderea relativ mai atractivă. Detectarea poate avea un loc într-un răspuns care regândește și sarcina, iar [[should-we-use-ai-detectors|Ar trebui să folosim detectoare de IA?]] acoperă acel argument.
 

@@ -1,7 +1,7 @@
 ---
 title: "부모와 교사는 13세 미만 아동에게 AI를 어떻게 다가가게 해야 합니까?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-11-15T15:45:28-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## 다음으로 갈 곳
 
-[[how-ai-impacts-students|AI가 학생들에게 어떤 영향을 미치고 있습니까?]]는 도구가 학습에 무엇을 하는지 다루고, [[incorporating-ai-literacy|제 강의에 AI 리터러시를 어떻게 통합해야 할까요?]]와 [[ai-literacy|AI 리터러시]]는 무엇을 가르칠지 다룹니다. [[parents-and-families|학부모와 가족]]와 [[early-childhood-elementary-ai-education|유아·초등 AI 교육]]이 연구 기반을 담고 있으며, [[equity-ethics-pedagogical-safety-research|교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?]]에서 프라이버시와 안전 논의가 이어집니다. 나이가 더 많은 학생의 평가 측면이 궁금하다면 [[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]와 [[reduce-ai-cheating|제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]이 더 나아갑니다.
+[[how-ai-impacts-students|AI가 학생들에게 어떤 영향을 미치고 있습니까?]]는 도구가 학습에 무엇을 하는지 다루고, [[incorporating-ai-literacy|제 강의에 AI 리터러시를 어떻게 통합해야 할까요?]]와 [[ai-literacy|AI 리터러시]]는 무엇을 가르칠지 다룹니다. 연령별 발달의 세부 내역은 Compass Collaborative의 [AI Guidance by Age](https://compass.gse.harvard.edu/explore/)가 각 단계에서 무엇이 발달하는지 보여 주며, 같은 기관의 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 지도는 그 연령대가 얼마나 적게 연구되어 왔는지 보여 줍니다. [[parents-and-families|학부모와 가족]]와 [[early-childhood-elementary-ai-education|유아·초등 AI 교육]]이 연구 기반을 담고 있으며, [[equity-ethics-pedagogical-safety-research|교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?]]에서 프라이버시와 안전 논의가 이어집니다. 나이가 더 많은 학생의 평가 측면이 궁금하다면 [[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]와 [[reduce-ai-cheating|제 강좌에서 AI 부정행위를 줄이려면 어떻게 해야 합니까?]]이 더 나아갑니다.

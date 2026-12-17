@@ -1,7 +1,7 @@
 ---
 title: "Was sind bemerkenswerte Lücken in der Forschungsliteratur zu KI in der Bildung?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -15,7 +15,7 @@ audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -111,9 +115,11 @@ Das zu klären braucht leistungsbasierte Bewertung kombiniert mit Beobachtung ta
 
 Befunde aus einem Kurs, einer Institution, einer Sprache oder einer [[learners|Lernendenpopulation]] rechtfertigen selten Entscheidungen anderswo – ein Problem, das die Synthese [[limitations-in-aied-research|Grenzen in der AIED-Forschung]] als wiederkehrend behandelt. Wie Effekte über Entwicklungsstufe, Disziplin, Vorwissen, Behinderung, Sprache und Ressourcenbedingungen variieren, bleibt weitgehend ungemessen.
 
+Ein Teil der Abdeckungslücke betrifft Alter und Rolle, nicht nur, welche Untergruppe untersucht wird. Die Karte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) von Compass Collaborative zu 1.965 Open-Access-Arbeiten (2022 bis Dezember 2026) findet, dass 80% 18- bis 25-Jährige einschließen und nur 8.5% Kinder unter 12. Nur etwa 2% untersuchen Lernen am Arbeitsplatz in anderen Berufen, sodass berufliches Lernen am Rand der Karte bleibt.
+
 Gerechtigkeitsforschung muss außerdem Zugang, Fähigkeiten und Outcomes trennen. Die Synthese [[digital-divide|Digitale Spaltung]] ist eindeutig, dass Geräte und Werkzeugzugang keine gleiche Fähigkeit zum Nutzen begründen. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] begleitete 752 Schülerinnen und Schüler der Junior-Sekundarstufe in Hongkong: Psychologische Bereitschaftslücken verengten sich, während Unterschiede in einem objektiven KI-Kompetenztest bestehen blieben. Jede Gruppe verbesserte sich, und die Ungleichheit schloss sich nicht. Vorlernprofile waren nicht zufällig zugewiesen, ihre kausale Rolle bleibt also unbekannt.
 
-Die Abdeckung ist an bestimmten Stellen dünn. [[differential-effects-across-learner-groups|Unterschiedliche Effekte über Lernendengruppen hinweg]] zählt die Literatur nach Population: Zweitsprach- und [[multilingual-learning|mehrsprachige Lernende]] sowie [[inclusive-learning|Studierende mit Behinderungen]] sind die tiefsten Stränge, Geschlecht und [[neurodiversity|Neurodiversität]] folgen als Nächstes, Erststudierende haben zwei Studien – eine Nutzungsdifferenz und eine Effektschätzung – und internationale Studierende eine, begabte und leistungsstarke Studierende sind praktisch unerforscht, und geflüchtete, eingewanderte und vertriebene Lernende erscheinen in keiner. Eine Belegbasis mit dieser Form kann eine Gerechtigkeitsfrage nicht durch Aggregation beantworten.
+Die Abdeckung ist an bestimmten Stellen dünn. [[differential-effects-across-learner-groups|Unterschiedliche Effekte über Lernendengruppen hinweg]] zählt die Literatur nach Population: Zweitsprach- und [[multilingual-learning|mehrsprachige Lernende]] sowie [[special-education|Studierende mit Behinderungen]] sind die tiefsten Stränge, Geschlecht und [[neurodiversity|Neurodiversität]] folgen als Nächstes, Erststudierende haben zwei Studien – eine Nutzungsdifferenz und eine Effektschätzung – und internationale Studierende eine, begabte und leistungsstarke Studierende sind praktisch unerforscht, und geflüchtete, eingewanderte und vertriebene Lernende erscheinen in keiner. Eine Belegbasis mit dieser Form kann eine Gerechtigkeitsfrage nicht durch Aggregation beantworten.
 
 Auch innerhalb eines einzigen nationalen Systems variiert die Kapazität. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] bewerteten die KI-Integration an 45 nigerianischen Universitäten und fanden eine moderate Gesamtdurchdringung (M = 4.79, Spanne 1.83-7.83 auf einer 10-Punkte-Skala), wobei der Institutionstyp die Integration nicht vorhersagte, sobald Alter und Geografie kontrolliert wurden (Alter β = 0.43; Lage im Südwesten β = 0.31). Interne Kapazitäten korrelierten untereinander mit r = 0.79-0.80 und internationale Kooperationen mit Industriepartnerschaften mit r = 0.74, sodass vernetzte Institutionen kumulierende Vorteile anhäufen. Welche Kapazitätsaufbau-Designs an neueren, weniger vernetzten Institutionen Outcomes verändern, ist ungetestet.
 

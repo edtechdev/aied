@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Sama varoitus koskee ryhmätilastoja. [[differential-effects-across-learner-grou
 
 Vahvin [[quantitative-research|määrällinen]] tulos on myös yleisin, ja se tulee rajoitusten kanssa, jotka sinun pitäisi kantaa ostopäätökseen.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu ja Peng (2024)]] syntetisoivat 29 (kvasikokeellista) tutkimusta tekoälypohjaisista interventioista [[inclusive-learning|opiskelijoille, joilla on vammoja]]: 239 vaikutuskokoa 41 riippumattomasta otoksesta, tilastollisesti merkitsevän keskisuuren kokonaisvaikutuksen oppimistuloksiin (Hedgesin g = 0,588, 95 %:n luottamusväli [0,349; 0,826], p < 0,01) ja suuren tutkimusten välisen heterogeenisuuden. Akateeminen suoriutuminen oli suurin tulosalaryhmä (k = 80, g = 0,929) ja sosioemotionaaliset taidot pienin (k = 144, g = 0,382). Tietokoneohjelmistot eli [[speech-and-voice-technologies|puheentunnistus]], asiantuntijajärjestelmät ja [[intelligent-tutoring|älykkäät ohjausjärjestelmät]] suoriutuivat vahvasti (k = 74, g = 0,959) ja [[educational-robotics|robotit]] kohtuullisesti (k = 144, g = 0,509), kun taas älykäs VR (g = 0,528) ei ollut merkitsevä. Julkaisuharhaa oli läsnä (Eggerin β = 2,837, p < 0,001); trim-and-fill-menetelmä pienensi estimaatin arvoon g = 0,269, joka oli edelleen merkitsevä.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu ja Peng (2024)]] syntetisoivat 29 (kvasikokeellista) tutkimusta tekoälypohjaisista interventioista [[special-education|opiskelijoille, joilla on vammoja]]: 239 vaikutuskokoa 41 riippumattomasta otoksesta, tilastollisesti merkitsevän keskisuuren kokonaisvaikutuksen oppimistuloksiin (Hedgesin g = 0,588, 95 %:n luottamusväli [0,349; 0,826], p < 0,01) ja suuren tutkimusten välisen heterogeenisuuden. Akateeminen suoriutuminen oli suurin tulosalaryhmä (k = 80, g = 0,929) ja sosioemotionaaliset taidot pienin (k = 144, g = 0,382). Tietokoneohjelmistot eli [[speech-and-voice-technologies|puheentunnistus]], asiantuntijajärjestelmät ja [[intelligent-tutoring|älykkäät ohjausjärjestelmät]] suoriutuivat vahvasti (k = 74, g = 0,959) ja [[educational-robotics|robotit]] kohtuullisesti (k = 144, g = 0,509), kun taas älykäs VR (g = 0,528) ei ollut merkitsevä. Julkaisuharhaa oli läsnä (Eggerin β = 2,837, p < 0,001); trim-and-fill-menetelmä pienensi estimaatin arvoon g = 0,269, joka oli edelleen merkitsevä.
 
 Jokainen tutkimus oli PK-12-tasolta. 96,6 % käytti vaihepohjaista opetusta erityisopetuksen tai kliinisissä ympäristöissä, ja useimmat käyttivät vanhempaa sääntöpohjaista tekoälyä eivätkä [[generative-ai|generatiivista tekoälyä]]. Tämä tukee jäsennellyn opetusohjelmiston varovaista käyttöönottoa. Se ei siirry yleistarkoitukselliseen chatbottiin, ja sen kohteleminen siirtyvänä on kallein mahdollinen virhe.
 

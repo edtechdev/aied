@@ -1,7 +1,7 @@
 ---
 title: "教育分野のAIに関する研究文献には、どのような注目すべきギャップがあるでしょうか。"
 created: "2026-10-10T23:07:06-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 audience: [researchers, instructors]
 weight: 45
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -113,9 +117,11 @@ AIリテラシーの介入研究は、総説を作れるほど実質的です。
 
 1つのコース、機関、言語、[[learners|学習者集団]]から得られた知見が、他の場所での決定を許すことはめったにありません。これは[[limitations-in-aied-research|AIEd研究における限界]]の総説が繰り返し現れる問題として扱っている点です。効果が発達段階、専門分野、事前知識、障害、言語、資源の条件をまたいでどう変わるのかは、大部分が測定されないままです。
 
+カバレッジのギャップの一部は、どの下位集団が研究されているかだけでなく、年齢と役割にも関わっています。Compass Collaborativeの[Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/)マップは、オープンアクセスの論文1,965本（2022年から2026年12月）を対象に、80%が18〜25歳を含み、12歳未満の子どもを含むのは8.5%だけであることを見出しています。他の職業における職場学習を研究しているのは約2%にすぎず、職場学習はマップの端近くに置かれています。
+
 公平性の研究はまた、アクセス、技能、成果を分離しなければなりません。[[digital-divide|デジタルデバイド]]の総説は、デバイスとツールへのアクセスが、利益を得る平等な能力を確立しないことを明瞭に述べています。[[school-ai-education-readiness-gaps-agency-2026|学校でのAI教育は準備のギャップを狭めるのか]]は、香港の前期中等教育の生徒752人を追跡しました。心理的な準備のギャップは狭まった一方で、客観的なAIリテラシーテストの差は残りました。すべての群が改善し、不平等は縮まりませんでした。事前学習のプロファイルは無作為に割り当てられていないため、その因果的な役割は不明のままです。
 
-カバレッジは特定の場所で薄くなっています。[[differential-effects-across-learner-groups|学習者集団をまたぐ差異効果]]は、文献を母集団ごとに数えています。第二言語と[[multilingual-learning|多言語の学習者]]、および[[inclusive-learning|障害のある学生]]が最も厚い層であり、ジェンダーと[[neurodiversity|ニューロダイバーシティ]]がそれに続き、第一世代の学生はこのコーパスでは2研究（一方は利用の違い、他方は効果推定）があり、留学生は1研究、優秀で高達成の学生は事実上未研究であり、難民、移民、避難を強いられた学習者はどれにも現れません。そうした形の証拠基盤は、集計によって公平性の問いに答えることはできません。
+カバレッジは特定の場所で薄くなっています。[[differential-effects-across-learner-groups|学習者集団をまたぐ差異効果]]は、文献を母集団ごとに数えています。第二言語と[[multilingual-learning|多言語の学習者]]、および[[special-education|障害のある学生]]が最も厚い層であり、ジェンダーと[[neurodiversity|ニューロダイバーシティ]]がそれに続き、第一世代の学生はこのコーパスでは2研究（一方は利用の違い、他方は効果推定）があり、留学生は1研究、優秀で高達成の学生は事実上未研究であり、難民、移民、避難を強いられた学習者はどれにも現れません。そうした形の証拠基盤は、集計によって公平性の問いに答えることはできません。
 
 能力は単一の国内制度の内部でもばらつきます。[[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranyeら（2026年）]]はナイジェリアの45の大学でAI統合を採点し、全体としては中程度の採用（M = 4.79、10点尺度で範囲1.83-7.83）を見出し、年齢と地理を統制すると機関の種類は統合を予測できませんでした（年齢β = 0.43、南西部の立地β = 0.31）。内部の能力はr = 0.79-0.80で相互に相関し、国際的な連携は産業界との提携とr = 0.74で相関していたため、つながりのある機関は複利的な優位を蓄積します。新しい、つながりの薄い機関で成果を変える能力構築の設計がどれかは、検証されていません。
 

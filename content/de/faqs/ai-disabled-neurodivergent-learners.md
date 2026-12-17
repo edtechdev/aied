@@ -1,7 +1,7 @@
 ---
 title: "Wie kann KI behinderte und neurodivergente Lernende in meinem Kurs unterstützen?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ Dieselbe Vorsicht gilt für Gruppenstatistiken. [[differential-effects-across-le
 
 Das stärkste [[quantitative-research|quantitative]] Ergebnis ist zugleich das allgemeinste, und es kommt mit Grenzen, die Sie in die Kaufentscheidung mitnehmen sollten.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu und Peng (2024)]] synthetisierten 29 (quasi-)experimentelle Studien zu KI-basierten Interventionen für [[inclusive-learning|Studierende mit Behinderungen]]: 239 Effektstärken aus 41 unabhängigen Stichproben, einen statistisch signifikanten mittleren Gesamteffekt auf die Lernergebnisse von Hedges' g = 0.588 (95%-KI [0.349, 0.826], p < .01) und eine hohe Heterogenität zwischen den Studien. Akademische Leistung war die größte Ergebnisteilgruppe (k = 80, g = 0.929) und sozioemotionale Fähigkeiten die kleinste (k = 144, g = 0.382). Computersoftware, also [[speech-and-voice-technologies|Spracherkennung]], Expertensysteme und [[intelligent-tutoring|intelligente Tutorsysteme]], schnitt stark ab (k = 74, g = 0.959) und [[educational-robotics|Roboter]] mittelmäßig (k = 144, g = 0.509), während intelligente VR (g = 0.528) nicht signifikant war. Publikationsbias lag vor (Egger's β = 2.837, p < .001); Trim-and-fill reduzierte die Schätzung auf g = 0.269, weiterhin signifikant.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu und Peng (2024)]] synthetisierten 29 (quasi-)experimentelle Studien zu KI-basierten Interventionen für [[special-education|Studierende mit Behinderungen]]: 239 Effektstärken aus 41 unabhängigen Stichproben, einen statistisch signifikanten mittleren Gesamteffekt auf die Lernergebnisse von Hedges' g = 0.588 (95%-KI [0.349, 0.826], p < .01) und eine hohe Heterogenität zwischen den Studien. Akademische Leistung war die größte Ergebnisteilgruppe (k = 80, g = 0.929) und sozioemotionale Fähigkeiten die kleinste (k = 144, g = 0.382). Computersoftware, also [[speech-and-voice-technologies|Spracherkennung]], Expertensysteme und [[intelligent-tutoring|intelligente Tutorsysteme]], schnitt stark ab (k = 74, g = 0.959) und [[educational-robotics|Roboter]] mittelmäßig (k = 144, g = 0.509), während intelligente VR (g = 0.528) nicht signifikant war. Publikationsbias lag vor (Egger's β = 2.837, p < .001); Trim-and-fill reduzierte die Schätzung auf g = 0.269, weiterhin signifikant.
 
 Jede Studie war PK-12. 96.6% nutzten schrittbasierte Unterweisung in Sonderbildungs- oder klinischen Settings, und die meisten nutzten ältere regelbasierte KI statt [[generative-ai|generativer KI]]. Das stützt eine vorsichtige Übernahme strukturierter Lernsoftware. Auf einen Allzweck-Chatbot lässt es sich nicht übertragen, und es zu behandeln, als wäre es so, ist der teuerste Fehler, der möglich ist.
 

@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T15:48:37-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Potem trzeba zdyskontować własny nagłówek. [[bartos-ai-learning-meta-meta-an
 ## Powiedzieć, jak daleko sięga twierdzenie
 
 Uczciwość i zakres zawodzą w ten sam sposób: duży efekt znaczy mniej, niż wygląda. Jedenaście z 14 audytowanych metaanaliz nie wyznaczyło granicy populacji, więc „studenci” obejmowali dzieci i osoby kształcące się na kierunkach medycznych. Jeden kurs, jedna instytucja, jedna dyscyplina albo jeden kraj nie uprawniają do twierdzenia ogólnego, a wyniki dla jednego narzędzia rzadko przenoszą się na inne.
+
+Zakres ma też skos w stronę wieku. Mapa [Poznaj dowody](https://compass.gse.harvard.edu/explore-the-evidence/) Compass Collaborative obejmująca 1 965 otwartych artykułów (od 2022 do grudnia 2026) wskazuje, że 80% obejmuje osoby w wieku 18–25 lat, a tylko 8,5% obejmuje dzieci poniżej 12 lat. Twierdzenie o „uczących się” opiera się więc zwykle na próbach w wieku uniwersyteckim.
 
 Trzy wyjaśnienia tłumaczą większość dużych efektów i każde z nich da się zaraportować. Nowość to jedno. Dodatkowy czas na zadaniu to drugie. Trzecim jest warunek porównawczy, który otrzymał nauczanie prowadzone jak dotychczas, a nie aktywną kontrolę. Trzeba raportować, co właściwie robiła grupa kontrolna, ile czasu spędziło każde ramię i jak nowe było narzędzie. Trzeba też podać granicę populacji, bo efekty różnią się między grupami uczących się, a niepodana granica pozwala jednej połączonej liczbie zastępować je wszystkie; [[differential-effects-across-learner-groups|Zróżnicowane efekty między grupami uczących się]] przedstawiają ten rozrzut.
 
