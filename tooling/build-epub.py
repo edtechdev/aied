@@ -996,7 +996,8 @@ def built_group_headings(stem):
     Pairing them by index silently mislabels every group after the first
     difference, and a length check only catches the case where the counts differ.
     """
-    region = _export_region(os.path.join(WORK_DIR, LOCALE, stem, 'index.html'))
+    page_base = WORK_DIR if IS_DEFAULT else os.path.join(WORK_DIR, LOCALE)
+    region = _export_region(os.path.join(page_base, stem, 'index.html'))
     if not region:
         return {}
     out = {}
@@ -1294,16 +1295,15 @@ for path in resource_paths:
         'connected': _rlist(fm, 'connected_resources'),
     }
 
-# Group labels: the default edition titles each group from its resource_type
-# slug; a translated edition takes the localized labels from its built resources
-# page, paired in order and guarded by the group count so a mismatch falls back
-# to the English label rather than mislabelling a group.
+# Group labels: every edition takes the labels from its built resources page,
+# keyed by resource_type slug. English reads dist/resources; translated editions
+# read dist/<locale>/resources. A missing label falls back to the slug title.
 _groups_present = [
     g for g in RESOURCE_GROUP_ORDER
     if any((resource_fields[os.path.basename(p)[:-3]]['type'] or [''])[0] == g
            for p in resource_paths)
 ]
-_group_label_for = {} if IS_DEFAULT else built_group_headings('resources')
+_group_label_for = built_group_headings('resources')
 
 for group_type in RESOURCE_GROUP_ORDER:
     members = [os.path.basename(p)[:-3] for p in resource_paths
@@ -1324,7 +1324,7 @@ for group_type in RESOURCE_GROUP_ORDER:
             head.append("- **" + SOURCE_CODE_LABEL + ":** [" + f['source_code'] + "](" + f['source_code'] + ")")
         bits = []
         if f['type']:
-            bits.append(TYPE_LABEL + ': ' + ', '.join(t.title() for t in f['type']))
+            bits.append(TYPE_LABEL + ': ' + ', '.join(_group_label_for.get(t) or t.title() for t in f['type']))
         if f['access']:
             bits.append(ACCESS_LABEL + ': ' + ', '.join(a.title() for a in f['access']))
         if f['license']:
