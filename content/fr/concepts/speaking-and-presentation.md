@@ -1,7 +1,7 @@
 ---
 title: "L'expression orale et la présentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 translation_of: concepts/speaking-and-presentation
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [oral-assessment, speech-and-voice-technologies, language-learning, feedback, rubrics, assessment, ai-literacy, anxiety-and-stress, self-efficacy, higher-ed]
 connected_articles: [automated-presentation-coaching, aissa-slides-analysis, multimodal-affective-its-presentation, kuhail-great-debaters-ai-facilitators-2026, petricini-ai-literacy-communication-equity-2026, ai-speaking-practice-communicative-readiness-2026, zou-continuance-intention-speaking-practice-ai-2026, sutama-chatgpt-eportfolio-speaking-2026, ai-supported-oral-assessment-tvet-2026]
@@ -35,7 +39,7 @@ connected_articles: [automated-presentation-coaching, aissa-slides-analysis, mul
 
 - Lorsqu'un étudiant répète un exposé avec un auditeur d'IA, qu'est-ce qui se transfère exactement dans la salle ?
 - Un cours doit-il noter les diapositives, la prestation ou l'argument — et laquelle de ces dimensions un modèle peut-il juger ?
-- Si un modérateur d'IA anime un débat de classe de manière compétente, que devient le rôle de l'enseignant ?
+- Si un modérateur d'IA anime un débat de classe de manière compétente, que devient le rôle de l'[[teacher-role|enseignant]] ?
 - Une anxiété moindre à l'égard de la parole signifie-t-elle que l'on parle davantage, ou seulement que l'on évite plus confortablement ?
 - Quelles compétences orales de votre cours un étudiant perdrait-il si le partenaire de répétition faisait le travail d'observation ?
 
@@ -53,15 +57,15 @@ Trois pages voisines portent du matériel adjacent. L'[[oral-assessment|évaluat
 
 **Les systèmes d'entraînement retiennent les étudiants qui en ont le plus besoin.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou et ses collègues (2026)]] ont interrogé 245 étudiants internationaux chinois au Royaume-Uni et en ont interviewé 16. La satisfaction et l'[[technology-acceptance-model|utilité perçue]] prédédisaient la poursuite de l'usage, comme attendu. Trois facteurs de stress acculturatif aussi — le stress académique, l'insuffisance linguistique et l'isolement social —, ce qui est le résultat qui compte pour l'enseignement : la rétention suit un besoin non satisfait, si bien qu'une application orale populaire n'est pas la preuve qu'elle fonctionne.
 
-**Les coachs d'IA peuvent noter la prestation, et la notation en est la partie solide.** Une [[automated-presentation-coaching|revue du coaching automatisé de présentation]] organise le domaine selon cinq dimensions : la prononciation segmentale, l'accent lexical, la prosodie suprasegmentale, le débit et la fidélité au contenu. Elle constate que les quatre premières sont bien servies et les deux dernières minces, le débit et la rétroaction sur le contenu constituant les lacunes persistantes. [[multimodal-affective-its-presentation|Suen et Hung (2026)]] vont le plus loin sur la prestation, en notant des présentations filmées selon une échelle à sept dimensions ancrée dans des comportements observables, à partir de signaux faciaux, vocaux, textuels et oculomoteurs. Avec 204 apprenants adultes sur 30 jours, ils rapportent des effets de 0,39 à 0,90 écart-type sur les sept dimensions, ce qui compte parmi les résultats les plus solides de cette littérature.
+**Les coachs d'IA peuvent noter la prestation, et la notation en est la partie solide.** Une [[automated-presentation-coaching|revue du coaching automatisé de présentation]] organise le domaine selon cinq dimensions : la prononciation segmentale, l'accent lexical, la prosodie suprasegmentale, le débit et la fidélité au contenu. Elle constate que les quatre premières sont bien servies et les deux dernières minces, le débit et la [[feedback|rétroaction]] sur le contenu constituant les lacunes persistantes. [[multimodal-affective-its-presentation|Suen et Hung (2026)]] vont le plus loin sur la prestation, en notant des présentations filmées selon une échelle à sept dimensions ancrée dans des comportements observables, à partir de signaux faciaux, vocaux, textuels et oculomoteurs. Avec 204 [[adult-learning|apprenants adultes]] sur 30 jours, ils rapportent des effets de 0,39 à 0,90 écart-type sur les sept dimensions, ce qui compte parmi les résultats les plus solides de cette littérature.
 
-**Les classes de langue portent l'essentiel des preuves sur la pratique.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama et ses collègues (2026)]] ont associé ChatGPT à l'[[eportfolio|évaluation par e-portfolio]] pour 60 étudiants de première session en anglais professionnel et mesuré la performance orale en regard de la [[feedback-literacy|littératie en matière de rétroaction]], qui est précisément la combinaison que la littérature sur le coaching dit manquante : une note plus la capacité d'agir sur elle. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] prend la position de conception inverse dans un collège technique, en gardant le modèle dans le rôle de révélateur d'éléments de preuve plutôt que de juge, dans quatre classes d'automobile et une classe d'ingénierie.
+**Les classes de langue portent l'essentiel des preuves sur la pratique.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama et ses collègues (2026)]] ont associé [[generative-ai|ChatGPT]] à l'[[eportfolio|évaluation par e-portfolio]] pour 60 étudiants de première session en anglais professionnel et mesuré la performance orale en regard de la [[feedback-literacy|littératie en matière de rétroaction]], qui est précisément la combinaison que la littérature sur le coaching dit manquante : une note plus la capacité d'agir sur elle. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] prend la position de conception inverse dans un [[higher-ed|collège]] technique, en gardant le modèle dans le rôle de révélateur d'éléments de preuve plutôt que de juge, dans quatre classes d'automobile et une classe d'ingénierie.
 
 **Les diapositives sont la partie d'une présentation qu'un modèle lit déjà bien.** [[aissa-slides-analysis|AISSA]] applique un modèle à la structure d'un diaporama et à son alignement sur le barème, et renvoie une rétroaction sous forme de tableau de bord à une échelle qu'aucun enseignant ne peut égaler. La cible est réelle : la conception des diapositives est l'endroit où la rétroaction sur la présentation est le plus souvent omise, et c'est aussi la partie d'un exposé qu'un modèle peut évaluer sans rien entendre.
 
 **Les modérateurs d'IA sont acceptés, et l'acceptation n'est pas le critère.** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail et ses collègues (2026)]] ont mené 32 sessions de débat avec 32 étudiants en sciences et ingénierie selon quatre conditions de modération, humaine et robotique dans les deux ordres. Les étudiants n'ont pas évalué la modération par l'IA différemment de la [[human-in-the-loop-ai|modération humaine]] sur l'efficacité, le plaisir, la satisfaction, l'utilité perçue ou l'intention d'usage. Ce qui différait était la voie vers la réutilisation : sous modération par l'IA, l'utilité perçue déterminait l'intention, tandis que sous modération humaine la satisfaction comptait davantage. Un résultat nul sur la préférence est un constat sur la tolérance, non sur l'apprentissage.
 
-**Un cours d'art oratoire peut enseigner la littératie en IA sans déplacer la parole.** [[petricini-ai-literacy-communication-equity-2026|Petricini et Cruz (2026)]] ont intégré dix activités à faible enjeu dans les semaines 2 à 11 d'une section asynchrone de CAS 100A Effective Speech, avec 133 réponses exploitables sur 200 étudiants répartis en quatre sections. L'intérêt pour le cours a augmenté, la valeur accordée à l'apprentissage de l'IA est restée stable à un niveau élevé, et l'[[anxiety-and-stress|anxiété liée à l'usage de l'IA]] a baissé. La compétence perçue a aussi baissé, ce que les auteurs lisent comme un recalibrage productif plutôt qu'une perte.
+**Un cours d'art oratoire peut enseigner la littératie en IA sans déplacer la parole.** [[petricini-ai-literacy-communication-equity-2026|Petricini et Cruz (2026)]] ont intégré dix activités à faible enjeu dans les semaines 2 à 11 d'une section asynchrone de CAS 100A Effective Speech, avec 133 réponses exploitables sur 200 étudiants répartis en quatre sections. L'intérêt pour le cours a augmenté, la valeur accordée à l'[[ai-literacy|apprentissage de l'IA]] est restée stable à un niveau élevé, et l'[[anxiety-and-stress|anxiété liée à l'usage de l'IA]] a baissé. La compétence perçue a aussi baissé, ce que les auteurs lisent comme un recalibrage productif plutôt qu'une perte.
 
 ## Pourquoi le canal parlé appelle un autre type de rétroaction
 
@@ -75,7 +79,7 @@ L'anxiété est le troisième fil, et elle n'est pas un proxy de la compétence.
 
 ## Limites des preuves
 
-Presque rien ici n'observe un public réel. Les études sur la répétition mesurent des intentions et des déclarations ; les études sur le coaching mesurent des enregistrements notés, non une performance ultérieure dans une salle ; l'étude sur la modération mesure des évaluations d'une session. La parole est la seule compétence de communication dont le résultat d'intérêt — comment une personne se comporte devant des gens — coûte cher à saisir, et le domaine n'a en grande partie pas payé ce coût.
+Presque rien ici n'observe un public réel. Les études sur la répétition mesurent des intentions et des [[self-report-measures|déclarations]] ; les études sur le coaching mesurent des enregistrements notés, non une performance ultérieure dans une salle ; l'étude sur la modération mesure des évaluations d'une session. La parole est la seule compétence de communication dont le résultat d'intérêt — comment une personne se comporte devant des gens — coûte cher à saisir, et le domaine n'a en grande partie pas payé ce coût.
 
 Les preuves de classe sont aussi minces sur le transfert. Un cours d'art oratoire, un enseignant, quatre sections. La revue sur le coaching de présentation trouve une rétroaction au niveau du contenu rare dans tout le domaine. Et aucune étude ici ne suit un étudiant d'une répétition encadrée vers une présentation notée, puis vers un cadre professionnel.
 
@@ -83,7 +87,7 @@ Les preuves de classe sont aussi minces sur le transfert. Un cours d'art oratoir
 
 - **Les enseignants d'art oratoire.** Enseigner le barème avant l'enregistrement. Les étudiants qui comprennent quelle dimension nomme une note peuvent agir sur la rétroaction ; les autres lisent un chiffre comme un verdict.
 - **Les enseignants disciplinaires.** Inscrire explicitement la fidélité au contenu dans votre barème de présentation. C'est la dimension qu'aucun outil actuel ne note bien, et celle qui porte réellement votre cours.
-- **Les concepteurs de cours.** Utiliser un auditeur d'IA pour la fréquence, non pour le jugement. Le volume de répétition est ce que les preuves soutiennent ; l'évaluation du point de savoir si un exposé a fonctionné reste à une personne.
+- **Les concepteurs de cours.** Utiliser un auditeur d'IA pour la fréquence, non pour le jugement. Le volume de répétition est ce que les preuves soutiennent ; l'[[assessment|évaluation]] du point de savoir si un exposé a fonctionné reste à une personne.
 - **Les directeurs de programme.** Vérifier si votre exigence d'oral n'est évaluée qu'une fois, à la fin. Les preuves sur le coaching suggèrent que la valeur vient d'une pratique répétée assortie d'une rétroaction nommée, ce qu'une présentation notée unique ne peut pas fournir.
 
 ## Idées fausses courantes

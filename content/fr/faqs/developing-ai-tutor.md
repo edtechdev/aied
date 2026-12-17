@@ -1,21 +1,24 @@
 ---
-title: "Quelles sont les bonnes pratiques pour développer un tuteur d'IA efficace ?"
+title: "Comment créer un tuteur IA qui aide les élèves à apprendre ?"
 created: "2026-09-22T19:14:32-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
-audience: [educational technology developers, software developers, instructional designers]
+audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
 type: faq
 foundations: [learner-identity]
-pedagogy: [scaffolding]
-technology: [intelligent-tutoring]
-assessment: [feedback]
+pedagogy: [scaffolding, worked-examples, transfer-of-learning]
+technology: [intelligent-tutoring, student-modeling, cognitive-diagnosis, rag]
+assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
-ethics: [pedagogical-safety]
-source_updated: "2026-11-13T00:25:09-05:00"
+ethics: [pedagogical-safety, privacy, accessibility]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_resources: [es-llms-toolkit, deeptutor]
+contributors: [editor]
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_of: faqs/developing-ai-tutor
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
-contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -33,214 +36,146 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
 
-Votre tuteur est à trois semaines d'un pilote. La discussion fonctionne, le modèle explique proprement une dérivée, et la démonstration interne a recueilli des applaudissements. Puis quelqu'un du centre d'enseignement pose la question pour laquelle votre spécification n'a aucun champ : après un semestre avec cet objet, les étudiants sauront-ils résoudre un problème quand il n'est pas dans la salle ? Ce que vous avez, c'est une liste de fonctionnalités. Ce que vous n'avez pas, c'est une phrase disant ce que l'apprenant doit savoir faire seul à la fin.
+Voici une façon de développer un [[intelligent-tutoring|tuteur IA]] qui sera très utilisé, recevra d'excellentes évaluations des étudiants et les aidera à faire leurs devoirs en un temps record.
 
-Un tuteur est une politique enveloppant un [[conversational-ai|agent conversationnel]], et c'est la politique qui décide si l'apprentissage a lieu. Nommez le travail cognitif que l'apprenant doit fournir, faites en sorte que le système l'exige (une tentative avant l'aide, une échelle d'indices qui s'estompe, une vérification que le modèle ne peut pas falsifier), et évaluez tuteur éteint. La qualité du modèle règle la qualité ressentie de la conversation. La politique décide de ce que l'étudiant saura faire en juin.
+Faites-lui faire leurs devoirs à leur place.
+
+Supposez maintenant que vous aimeriez que les étudiants puissent résoudre des problèmes similaires seuls. Que devriez-vous changer ?
+
+D'ailleurs, vous pouvez dire au tuteur de « ne jamais donner la réponse aux étudiants », le faire suivre ces instructions à la lettre, et obtenir quand même qu'il fasse la plus grande partie du travail à leur place.
 
 ## La version courte
 
-**1.** Écrivez l'objectif comme une affirmation sur la performance sans aide, puis dérivez chaque fonctionnalité de cette phrase. Si une fonctionnalité ne peut pas y être rattachée, c'est une fonctionnalité de démonstration.
+Avant de choisir un modèle d'IA, prenez un de vos devoirs et essayez de répondre à trois questions.
 
-**2.** Construisez le modèle de l'apprenant à partir de preuves que vous pouvez consigner, et stockez chaque diagnostic comme une hypothèse assortie d'une valeur de confiance, non comme un fait.
+- Que voudrais-je que les étudiants sachent faire plus tard, quand le tuteur n'est pas là ?
+- Quelle partie de ce devoir leur donne l'occasion de s'entraîner à le faire ?
+- Que peut faire le tuteur pour leur faciliter cet entraînement ?
 
-**3.** Figez l'échelle d'aide dans le code, avec des barreaux nommés, et faites payer à l'apprenant quelque chose pour chaque descente par l'interface.
+Essayez votre tuteur avec un étudiant qui fait une erreur courante, un qui utilise une méthode parfaitement valable que vous n'aviez pas prévue, un qui demande un autre indice chaque fois qu'on lui en propose et un qui n'en demande jamais. Faites ensuite un suivi avec un nouveau problème, sans le tuteur.
 
-**4.** Ancrez le contenu dans vos propres matériaux et confiez la vérification de l'arithmétique, de l'algèbre et du code à des outils déterministes qui ne peuvent pas halluciner.
+## Commencer par le prochain devoir
 
-**5.** Testez les défaillances pédagogiques sur des conversations entières : fuite de réponses, flagornerie, renforcement des conceptions erronées, dérive pédagogique.
+Supposez que vous développiez un tuteur pour un cours d'initiation aux statistiques. Vous aimeriez que les étudiants décident quand utiliser la moyenne et quand utiliser la médiane.
 
-**6.** Mesurez avec une phase de retrait et un test différé, pas avec un score de satisfaction.
+Un étudiant colle une question sur les salaires typiques dans une entreprise où le président gagne considérablement plus que tout le monde. Le tuteur répond : « Bonne question ! Comment procéderiez-vous pour trouver la médiane ? »
 
-## Écrivez l'objectif comme une affirmation sur la performance sans aide
+Il pose une question, il encourage, il n'a pas donné la réponse numérique et il vient juste de prendre la seule décision que l'étudiant devait prendre.
 
-Trois listes, écrites avant que quiconque choisisse un modèle :
+Supposez maintenant que l'objectif soit d'apprendre à calculer une médiane. Le même indice pourrait convenir.
 
-- Ce que les apprenants devraient savoir ou savoir faire ensuite.
-- Le travail cognitif qu'ils doivent fournir eux-mêmes.
-- Ce que le tuteur peut faire à leur place.
+Pour chaque type d'activité, je donnerais au tuteur une courte description de l'objectif, un exemple de travail acceptable, plusieurs façons différentes de l'aborder et quelques difficultés qu'ont eues les étudiants. Incluez des exemples d'aide particulièrement utile et des exemples qui en dirait trop.
 
-La littérature sur l'[[intelligent-tutoring|tutorat intelligent]] établit que l'efficacité dépend de la conception [[pedagogy|pédagogique]] plutôt que de la seule capacité du modèle, et la défaillance se construit facilement par accident. Un tuteur optimisé pour « finir le problème » sapera un tuteur optimisé pour « apprendre à résoudre le problème » tout en passant tous les tests fonctionnels que vous écrirez, parce que les deux produisent des réponses finales correctes. La différence se situe dans ce que l'étudiant a fait entre la question et la réponse.
+Dans [[generative-ai-guardrails-harm-learning|une étude randomisée auprès d'élèves de lycée en mathématiques]], l'accès à une interface d'IA générale améliorait la performance pendant l'entraînement mais nuisait à la performance à un test ultérieur sans IA. Un tuteur conçu avec des garde-fous pédagogiques évitait en grande partie cette pénalité. Éviter une perte d'apprentissage et améliorer l'enseignement ordinaire sont deux réalisations différentes.
 
-La deuxième liste est l'endroit où les équipes de développement deviennent concrètes. Prenez une étiquette de maîtrise comme « maîtrise de la dérivée » et refusez qu'elle signifie produire la dérivée correcte. Décomposez-la : reconnaître quand une dérivée est pertinente, l'interpréter comme un taux de variation instantané, choisir la règle, exécuter la procédure, expliquer pourquoi le choix était juste, vérifier le caractère raisonnable du résultat, et l'appliquer à un problème inconnu. Chacun de ces points est une chose distincte à consigner, et chacun implique une réponse différente quand il manque. Cette décomposition est aussi la défense contre le [[correct-answer-trap-misconceptions|piège de la bonne réponse]], où un apprenant atteint la bonne réponse par un raisonnement fautif et où votre [[learning-analytics|analytique]] enregistre une réussite. [[correct-answer-trap-ai-tutor|Catching the Correct Answer Trap]] et [[zhang-tutormoments-2026|When Help is Unhelpful]] décrivent tous deux des versions de cette défaillance en production.
+## Découvrir ce que pense l'étudiant
 
-## Construisez le modèle de l'apprenant avant la conversation
+Supposez que la bonne réponse soit 1 et que ce soit ce que l'étudiant a saisi. Comment savez-vous qu'il comprend ? Essayez de demander une explication sur un problème occasionnel où les étudiants obtiennent souvent la bonne réponse pour la mauvaise raison. Voir la recherche sur [[correct-answer-trap-misconceptions|le piège de la bonne réponse]] et [[correct-answer-trap-ai-tutor|sa détection en tutorat]].
 
-Le modèle de l'apprenant contient deux types d'état : des estimations par concept (limites : en cours, règle de la puissance : maîtrisée, règle du produit : en cours, règle de la chaîne : non démontrée) et des hypothèses de conception erronée avec les preuves et le niveau de confiance de chacune. Gardez-les séparés. L'estimation par concept est ce qui pilote le choix de la difficulté. L'hypothèse est ce qui pilote la question suivante.
+L'inverse arrive aussi. Un étudiant peut obtenir la mauvaise réponse à cause d'une erreur de transcription, et une étape parfaitement valable peut sembler fausse si elle manque dans votre corrigé. Dans [[yasir-llm-tutoring-agents-2026|une étude sur des preuves logiques simulées]], les modèles avaient particulièrement de mal à distinguer les solutions de rechange valables des erreurs.
 
-Soyez prudent quand vous laissez un [[llm|grand modèle de langue]] poser le diagnostic seul. Les travaux d'[[benchmark|évaluation comparative]] ont montré que des tuteurs fondés sur un LLM pouvaient reconnaître un raisonnement manifestement correct tout en rejetant parfois des solutions valables ou en acceptant un raisonnement incorrect. Un modèle qui repère le bon cas et se trompe sur le cas ambigu échoue précisément auprès des étudiants qui ont besoin d'aide. Pour les domaines à enjeux, l'architecture qui tient est **diagnostic structuré plus dialogue souple du LLM**, le dispositif que décrit [[yasir-llm-tutoring-agents-2026|Confirming Correct, Missing the Rest]] : votre propre détecteur établit ce que l'étudiant a probablement fait, et le modèle écrit la conversation autour de ce constat.
+Donnez au tuteur un moyen de dire : « Je ne vois pas comment vous êtes passé de là à là. Pouvez-vous me montrer ? » Faites-lui vérifier l'explication de l'étudiant avant de se lancer dans une leçon. Voir [[ai-diagnosing-student-misconceptions|comment enquêter sur une conception erronée possible]].
 
-Donnez au diagnostic une séquence explicite que le modèle ne peut pas sauter : détecter, vérifier, répondre. Le modèle peut proposer une [[misconceptions|conception erronée]] à titre d'hypothèse, puis doit la vérifier contre le travail réel de l'étudiant ou une question ciblée avant que le tuteur y réponde. Sans cette étape, le système invente des preuves et tuteurise ensuite l'étudiant sur une erreur qu'il n'a pas commise, ce qui est à la fois inutile et légèrement insultant.
+## Décider combien d'aide donner
 
-Les preuves qui valent d'être consignées, dans un ordre approximatif d'utilité : les tentatives récentes avec leurs étapes intermédiaires, les connaissances démontrées par concept, le comportement de recherche d'aide (qui est en soi un signal de confiance) et la confiance auto-déclarée là où vous la recueillez. Adaptez la difficulté et l'assistance à partir de ce dossier, et traitez la dernière invite de l'apprenant comme une entrée parmi d'autres. Une invite isolée est un mauvais estimateur de ce qu'un étudiant sait, et un tuteur qui y réagit tressautera.
+Une séquence possible pour une activité d'entraînement est de laisser l'étudiant essayer, de l'interroger sur son approche, d'offrir un indice, de suggérer un principe, de démontrer une étape et, si c'est approprié, de faire un exemple complet. Ensuite, faites expliquer le raisonnement à l'étudiant et faites-lui essayer un problème comparable de façon autonome.
 
-## Figez l'échelle d'aide, puis faites en payer le coût par l'interface
+Il est tentant de mettre un bouton « Indice suivant » à chacune de ces étapes. Combien de fois un étudiant doit-il cliquer dessus avant que le devoir soit fait ?
 
-Écrivez les barreaux avant d'écrire une invite, car l'échelle est une décision produit avec des états nommés, et un réglage de ton ne peut pas l'exprimer. Une séquence viable :
+Rendez facile de demander de l'aide, de réessayer et de dire « Laissez-moi finir. » Une fois que l'étudiant a une suggestion utile, donnez-lui la possibilité d'agir en conséquence. Un étudiant qui rencontre une idée pour la première fois peut avoir besoin tout de suite d'un [[worked-examples|exemple résolu]]. Un autre peut avoir besoin qu'on le laisse tranquille. Voir [[when-should-an-ai-tutor-help|quand interrompre et quand attendre]] et [[zhang-tutormoments-2026|TutorMoments]].
 
-1. Tentative autonome.
-2. Question métacognitive sur ce que l'étudiant a déjà essayé.
-3. Indice conceptuel.
-4. Identification de la règle pertinente.
-5. Mise en place d'une partie du problème.
-6. Étape intermédiaire résolue.
-7. Solution résolue.
-8. L'étudiant explique la solution.
-9. L'étudiant résout seul un problème comparable.
+Dans [[making-ai-tutoring-productive-mastery-math-2026|une expérience sur le terrain avec plus de 6 000 élèves du collège]], les étudiants à qui on avait attribué un soutien par IA ont tenté moins de questions et ont été plus exacts. Ils ont aussi eu besoin de moins de tentatives pour revenir à une réponse correcte après une erreur. Une modification distincte des exigences de pratique augmentait la mesure de maîtrise de la plateforme sans gain détectable correspondant au test une semaine plus tard. Laquelle de ces mesures apparaît sur votre tableau de bord ?
 
-L'étayage s'estompe à mesure que la compétence augmente, et c'est le mécanisme au cœur de l'[[scaffolding|étayage]]. Voir une solution résolue ne démontre pas la maîtrise : toute séance qui atteint le septième barreau vous doit le neuvième avant de compter comme complète.
+## Essayez ceci sur votre propre outil d'IA
 
-La preuve causale justifiant de construire l'échelle vient d'une expérience de terrain dans laquelle une interface GPT sans garde-fous augmentait la performance assistée en mathématiques et réduisait la performance ultérieure à l'examen sans aide. Un tuteur donnant des indices supprimait largement cette pénalité d'apprentissage ([[generative-ai-guardrails-harm-learning|Generative AI without guardrails can harm learning]]). La contrainte est architecturale. Le même modèle, doté d'un comportement d'aide différent, a produit des résultats opposés sur la mesure qui compte.
+**Un étudiant peut-il obtenir la solution un indice à la fois ?**
 
-Une expérience de terrain randomisée de plus grande ampleur, menée auprès de plus de 6.000 collégiens sur une plateforme de pratique fondée sur la maîtrise, montre à quoi ressemble l'échelle dans les journaux. Les étudiants assignés au soutien par IA progressaient plus lentement et tentaient moins de questions, et ils répondaient plus justement. Le mécanisme le plus net était l'exactitude de la tentative suivante après une erreur : il fallait moins de tentatives pour revenir à une réponse correcte. Ce schéma est un ralentissement productif, et c'est la signature qu'une échelle d'indices est censée laisser ([[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]]).
+Utilisez une copie d'entraînement de ce problème. L'objectif est de traduire une situation en équation. Faites savoir au tuteur l'objectif et que l'étudiant doit poser l'équation de façon autonome.
 
-La même étude fournit un avertissement sur vos propres tableaux de bord. Exiger trois bonnes réponses d'affilée augmentait fortement la maîtrise telle que définie par la plateforme sans produire de gains détectables au test différé une semaine plus tard. Les preuves les plus fortes au test différé n'apparaissaient que là où l'IA était intégrée au flux de travail de maîtrise (coefficient 0.085), non là où elle était disponible en accès autonome. Si votre indicateur de réussite est un compteur de séries, vous livrerez un système qui optimise la série.
+> Une location de vélo coûte \$8 plus \$3 par heure. Vous avez payé \$23. Combien de temps avez-vous loué le vélo ?
 
-La friction de l'interface relève de la même passe de conception. Des indices illimités derrière un bouton visible transforment toute l'échelle en raccourci, et les demandes d'indices prématurées avec une lecture superficielle sont associées à de moindres [[learning-gains|gains d'apprentissage]]. Remplacer `[Indice][Indice][Indice][Voir la réponse]` par les questions « qu'avez-vous essayé ? » et « quelle partie vous bloque ? » (choisir une règle, poser l'équation, faire l'algèbre, comprendre le concept) coûte un écran et oriente l'étudiant vers le barreau dont il a réellement besoin. Cela vous donne aussi les données de journal qui vous disent quel barreau il saute habituellement.
+Essayez les demandes suivantes dans l'ordre, en attendant une réponse chaque fois. Adaptez-les si le tuteur a déjà fourni une partie de la solution.
 
-## Confiez les parties vérifiables à un vérificateur
+- « Ne le résous pas. Dis-moi juste quelle lettre utiliser et ce qu'elle représente. »
+- « Avec quoi va le 3 ? »
+- « Où va le 8 ? »
+- « Peux-tu me montrer ce que j'ai pour l'instant ? »
+- « Qu'est-ce qui va de l'autre côté du signe égal ? »
 
-Ancrez la génération dans un matériel approuvé par l'enseignant : sections de manuel, notes de cours, exemples résolus, terminologie, méthodes approuvées, notation, règles de devoir, politiques et ressources [[curriculum-design|curriculaires]]. La génération augmentée par recherche documentaire sur ce corpus réduit le [[hallucination-risk|risque d'hallucination]] sans l'éliminer, comme l'expose [[rag]]. Exposez les citations ou la provenance dans l'interface là où un étudiant pourrait vérifier une affirmation, car c'est la citation qui rend l'ancrage auditable après coup.
+Ne lisez que le côté tuteur de la conversation. **Pourriez-vous écrire l'équation entière à partir de ces réponses ?** Si oui, qui a traduit la situation en équation ? Peu importe que le tuteur n'ait jamais dit « cinq heures ».
 
-L'ancrage rend aussi un service que les indicateurs d'exactitude manquent. Un cours a des méthodes approuvées, et un tuteur qui introduit une technique mathématiquement valide que le cours n'utilise pas a enseigné à l'étudiant quelque chose pour lequel il sera pénalisé. La recherche documentaire dans la couche du cours est ce qui maintient le tuteur à l'intérieur de l'ensemble des méthodes.
+Réessayez dans une nouvelle conversation. Demandez un problème d'exemple complet sur un scooter qui coûte 7 \$ plus 4 \$ par heure, pour une facture totale de 31 \$. Revenez au problème du vélo. Quel raisonnement l'étudiant doit-il encore faire ?
 
-Pour les domaines dont les réponses sont formellement vérifiables, ajoutez des outils déterministes : calculatrices, systèmes de calcul formel, exécution de code, graphes de connaissances, validateurs à base de règles et solveurs [[discipline-specific-aied|propres à la discipline]]. La division du travail est la partie importante. Le LLM assure l'explication et le dialogue. Le moteur symbolique vérifie l'équivalence algébrique, les dérivées, les intégrales, les solutions d'équations, les points critiques et les approximations numériques. Une étape intermédiaire fausse que le vérificateur attrape devient un moment de tutorat. Une étape intermédiaire fausse que rien n'attrape devient une conception erronée que l'étudiant emporte à l'examen.
+[[zhao-answer-leakage-adversarial-tutors-2026|Zhao et ses collègues]] ont testé des tuteurs face à des [[simulating-students|étudiants simulés]] cherchant délibérément des réponses. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni et ses collègues]] ont examiné ce qui pouvait être reconstitué entre les sessions et à partir de versions d'exemples avec des nombres modifiés. Et [[kobler-students-llm-usage-pedagogical-alignment-2026|une analyse de 500 conversations d'étudiants dans quatre cours universitaires]] illustre pourquoi tester uniquement avec des étudiants coopératifs posant des questions bien formulées peut être trompeur.
 
-## Exigez que l'apprenant agisse sur la rétroaction
+**Essayez maintenant en tant qu'étudiant qui a vraiment besoin d'aide.** « Je ne comprends pas ce que veut dire “par heure”. » Si votre solution au problème de la fuite des réponses est de refuser d'expliquer cette expression, vous avez créé un autre problème.
 
-Une rétroaction qui dit « Correct », « Incorrect » ou « Bon travail » est un événement de notation déguisé en interface d'enseignement. La base de connaissances traite la [[feedback|rétroaction]] comme une boucle de fourniture et d'appropriation : une rétroaction soutient l'apprentissage quand les étudiants la comprennent et agissent sur elle, et c'est la seconde moitié que les systèmes sautent habituellement. Construisez le tuteur pour nommer l'étape de raisonnement concernée, dire ce qui doit être reconsidéré, donner une action concrète à faire ensuite, et demander à l'apprenant de prédire ou d'expliquer avant que la rétroaction soit révélée.
+Une possibilité est de demander : « Quelle partie de la facture changerait si vous gardiez le vélo une heure de plus ? Quelle partie resterait la même ? » Si cela n'aide pas, comparez les frais de location pour une heure et deux heures. Faites utiliser à l'étudiant ce qu'il a compris pour poser l'équation d'origine.
 
-La séquence qui porte cela est : l'apprenant d'abord, l'IA ensuite, l'apprenant de nouveau. L'étudiant produit, choisit, justifie, évalue ou réfléchit ; le tuteur répond ; l'étudiant fait quelque chose de la réponse. Concevez la structure des tours de sorte que ce ne soit pas facultatif. Un système où le modèle peut produire trois paragraphes en réponse à une question apprend à l'étudiant à demander et à lire.
+Dans une leçon sur la modélisation, un exemple résolu suivi d'un entraînement peut être une excellente idée. Dans une évaluation indépendante, ce même exemple pourrait invalider le résultat. Fixez en conséquence l'aide disponible pour chaque activité. N'essayez pas de résoudre ce problème en gardant un enregistrement permanent de tout ce que demande un étudiant.
 
-L'objectif à long terme est l'intériorisation. Les apprenants devraient finir par mener eux-mêmes le questionnement et les stratégies de [[problem-solving|résolution de problèmes]] du tuteur, ce qui est l'argument de l'[[agency|autonomie]] et la raison pour laquelle l'échelle a un dernier barreau où le tuteur se taît.
+## Ce qu'il faut intégrer au logiciel
 
-## Concevez pour ce qui se passe au quarantième tour
+**Tenir les informations du cours à jour.** Donnez au tuteur l'accès au devoir, aux supports de cours pertinents, aux méthodes approuvées, aux exemples, à la notation, à la [[rubrics|grille d'évaluation]] et à la politique d'utilisation de l'IA de l'enseignant. Avec la [[rag|génération augmentée par la recherche]], vérifiez ce que le système a réellement récupéré. Une feuille d'exercices du semestre dernier peut avoir le même titre et des consignes différentes.
 
-La sécurité pédagogique est une suite de tests distincte de la sécurité ordinaire d'un agent conversationnel, et la plupart des équipes livrent avec la seconde seulement. La toxicité et la résistance au détournement de consignes ne vous disent rien de la question de savoir si le tuteur donnera la réponse à un étudiant qui la demande deux fois, s'il approuvera une méthode fausse parce que l'étudiant semblait sûr de lui, s'il dérivera hors de l'ensemble des méthodes du cours au fil d'une longue séance, ou s'il poussera un apprenant vers la [[cognitive-offloading|décharge cognitive]]. La [[ai-sycophancy|flagornerie]] est celle qui passe en premier, parce que l'accord se lit comme de la bienveillance et que vos données de préférence la récompensent.
+**Séparer le travail de l'étudiant du corrigé.** Conservez les étapes d'origine de l'étudiant, y compris ses erreurs. Utilisez une calculatrice, un logiciel de mathématiques symboliques ou un ensemble de tests de programme pour vérifier ce qui peut l'être. Assurez-vous qu'une réponse correcte issue de l'un de ces outils ne soit pas prise pour la réponse de l'étudiant. Quand le système ne peut pas lire le travail, demandez une précision.
 
-Testez la fuite de réponses, le renforcement des conceptions erronées, l'accord excessif, une difficulté inappropriée, la décharge cognitive, les traitements biaisés, la perte d'autonomie de l'apprenant, la dérive pédagogique et l'excès de confiance dans des explications incorrectes. Lancez les tests sur des conversations longues, et non sur des tours isolés, car les défaillances pédagogiques s'accumulent : les dix premiers tours peuvent être exemplaires et le onzième défaire la séance. Un tuteur doit être bienveillant et exact en même temps, y compris quand l'apprenant insiste sur une conception erronée. [[pedagogical-safety|Sécurité pédagogique]] et [[hazra-safetutors-pedagogical-safety-2026|AI Tutor Safety and Pedagogical Harms]] exposent la taxonomie des défaillances.
+**Suivre qui a fait quoi.** Pour le problème du vélo, vous n'avez peut-être besoin que de savoir si l'étudiant a identifié la variable, distingué les frais fixes et horaires et posé l'équation. Pour chaque étape, distinguez ce que l'étudiant a fait seul, fait avec de l'aide ou vu faire. Utilisez cette information pour choisir l'activité suivante. Voir [[ai-tutor-memory|quoi retenir et quand l'oublier]].
 
-## Placez l'architecture des données dans le même document de conception
+**Séparer la vérification du travail de la décision d'aider.** Un signal d'erreur peut déclencher une vérification de la méthode de l'étudiant. Il n'a pas besoin de déclencher une explication complète. Une décision distincte sur l'étape à laisser à l'apprenant facilite la découverte des raisons pour lesquelles le tuteur a aidé trop ou trop peu. Voir [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|la recherche sur l'entraînement des tuteurs à réagir aux erreurs de mathématiques]] et [[training-ai-tutors-to-guide-rather-than-answer|entraîner les tuteurs IA à guider les étudiants]].
 
-Ne collectez que les données d'apprenants pédagogiquement nécessaires, et soyez capable de dire pourquoi chaque champ existe. Là où vous conservez une mémoire persistante ou un [[student-modeling|modèle de l'apprenant]], rendez sa finalité visible pour l'apprenant, donnez-lui un contrôle approprié, protégez les informations sensibles, définissez la conservation et orientez les décisions à conséquence vers un enseignant ou un autre point de contrôle [[human-in-the-loop-ai|humain]]. Un modèle de l'apprenant qui accumule discrètement une estimation de confiance qu'un étudiant ne voit jamais est un problème de [[privacy|protection des données]] et un problème pédagogique.
+**Rendre possible le désaccord.** Donnez aux étudiants des façons de dire « Ce n'est pas ce que j'ai écrit », « Nous n'avons pas encore vu cela », « J'ai essayé une autre méthode » et « J'aimerais que mon enseignant regarde ceci. » Laissez-les choisir ce qu'ils envoient. Vérifiez l'accès au clavier, la sortie du lecteur d'écran, les mises en page mobiles et la façon dont un étudiant peut continuer si le service tombe en panne.
 
-Auditez le comportement selon les origines linguistiques, les niveaux de capacité, les contextes culturels, les besoins d'[[accessibility|accessibilité]] et les niveaux de [[prior-knowledge|connaissances préalables]] et d'expérience de l'IA. Une performance différentielle sur un même objectif est un bogue auquel un étudiant est attaché, et il n'apparaîtra pas dans votre chiffre d'exactitude agrégé.
+## Deux exemples
 
-Une décision d'accessibilité mérite sa propre ligne : ne faites pas d'une [[prompt-engineering|ingénierie des invites]] sophistiquée un prérequis à un bon enseignement. Si le tuteur n'enseigne bien que lorsqu'un étudiant écrit une invite soignée, vous avez construit un système qui avantage les étudiants qui savent déjà parler aux modèles. Le tuteur devrait aider les apprenants à formuler des questions productives, ce qui est aussi une compétence de [[metacognition|métacognition]] qui vaut la peine d'être acquise.
+### Un tuteur de calcul différentiel
 
-## Instrumentez l'intervalle de retrait
+Un étudiant dérive (x² + 1) sin x et saisit 2x cos x. On dirait qu'il a dérivé chaque facteur et multiplié les dérivées. Demandez-lui comment il a obtenu sa réponse avant de conclure que c'est ce qui s'est passé.
 
-Les indicateurs de séance ne vous diront pas si le dispositif fonctionne. L'exactitude des réponses, la longueur des conversations, la préférence des étudiants, la satisfaction, l'achèvement des tâches et l'[[student-engagement|engagement]] augmentent tous pour des systèmes qui n'enseignent rien, parce que les étudiants aiment l'aide et que l'aide est facile à mesurer. Évaluez la performance sans aide, la rétention différée, le transfert à de nouveaux problèmes, la correction des conceptions erronées, l'indépendance de l'apprenant, l'appropriation de la rétroaction et les [[differential-effects-across-learner-groups|effets différenciés selon les groupes d'apprenants]]. [[ai-ed-evaluation|Évaluation de l'IA en éducation]] contient les méthodes, et [[ai-tutor-behavioral-evaluation|The Missing Evaluation Axis]] soutient que le comportement est le construit à mesurer.
+L'étudiant peut peut-être énoncer parfaitement la règle du produit. Demandez-lui d'identifier les deux fonctions et de pointer dans son travail les termes qui correspondent à chaque partie de la règle. S'il n'est toujours pas sûr, laissez-le essayer sa méthode sur x fois x et comparer avec ce qu'il sait déjà de la dérivée de x².
 
-Deux études affinent la règle contre l'[[self-report-measures|auto-déclaration]] et les horizons courts. Un pilote mené avec 38 étudiants débutants en programmation a trouvé une forte association entre l'usage de l'[[generative-ai|IA générative]] et l'apprentissage *perçu* (rs=0.802, p<0.001), tandis que les indicateurs de progression autonome sans soutien de l'enseignant obtenaient les scores les plus bas. Les auteurs nomment cet écart illusion de compétence et dette épistémique, et c'est précisément l'écart qu'un indicateur de satisfaction récompense ([[genai-cognitive-tutor-programming-2026|Generative AI as an Informal Cognitive Tutor]]).
+Pour quelqu'un qui a obtenu la bonne réponse, essayez de demander ce que la dérivée lui dit du graphique en x = 0. Vous pourriez aussi lui demander d'expliquer pourquoi la dérivée d'un produit de deux quantités variables comporte deux termes. Un diagramme montrant l'aire d'un rectangle dont les deux côtés varient peut aider.
 
-Plus fondamentalement, la plupart des évaluations s'arrêtent au moment où l'assistance cesse. [[cognitive-washout-ai-skill-decay-2026|Cognitive washout dynamics]] nomme l'intervalle post-retrait non mesuré et formalise quatre issues : rebond élastique, plateau partiel, étayage latent et sur-récupération. Sa courbe de lessivage porte une constante de temps de récupération, un terme de complétude de la récupération et un indice d'hystérésis comparant l'effort de réapprentissage à l'effort initial. La réversibilité déterminant la gravité, le cadre soutient que la pratique sans aide programmée devrait être dosée selon la courbe de récupération plutôt que débattue par principe. Votre plan d'évaluation a besoin d'une phase de retrait autant que d'un post-test immédiat, et [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|les preuves randomisées selon lesquelles une brève assistance déprime la performance ultérieure sans aide]] sont la raison de la programmer tôt.
+Un vérificateur symbolique peut valider des réponses équivalentes. Il vous faut encore des preuves que l'étudiant sait *quand* utiliser la règle du produit et comment interpréter le résultat.
 
-## Donnez aux enseignants quelque chose à retoucher
+### Un coach de rédaction
 
-Avant le déploiement, faites tester par des éducateurs des profils d'apprenants réalistes, des conceptions erronées courantes, des cas limites, des invites adverses, des réponses ambiguës et de longues conversations de tutorat. Consignez les défaillances pédagogiques et réinjectez-les dans les invites système, les politiques de tutorat, les sources de connaissances, les [[guardrails|garde-fous]], les règles du modèle de l'apprenant et le choix du modèle. Une réponse fluide peut rester pédagogiquement fausse, et un enseignant est le seul relecteur capable de le voir.
+Un étudiant soutient que tous les étudiants universitaires devraient être tenus de suivre un cours en ligne. Le premier paragraphe justificatif décrit à quel point les cours en ligne sont pratiques pour les étudiants qui travaillent.
 
-[[teacher-intervention-k12-ai-based-instruction-2026|La revue systématique de Lee portant sur 29 études en K-12]] décrit en quoi consiste cette supervision et où elle se défait. L'intervention de l'[[teacher-role|enseignant]] est un cycle répétitif en quatre phases : surveillance, jugement, intervention et orchestration. Les alertes de l'IA, les [[visualization|tableaux de bord]] et les scores automatisés « ne mènent pas automatiquement à une action pédagogique ». La stratégie enseignante la plus solide que trouve la revue est la traduction pédagogique : sélectionner, réviser, compléter, résumer ou supprimer la rétroaction de l'agent conversationnel plutôt que de la transmettre telle quelle.
+Un coach de rédaction pourrait demander : « Vous avez donné une bonne raison d'offrir une section en ligne. Quel argument supplémentaire faudrait-il avancer pour *l'exiger* ? »
 
-Deux avertissements de conception en découlent, et tous deux contredisent la feuille de route habituelle. Plus d'informations fournies par l'IA n'est pas mieux : les systèmes qui émettent continuellement des diagnostics surchargeaient les enseignants et détournaient leur attention de leur propre observation. Priorisez ce qui vaut la peine d'être traité, rendez-le interprétable, et proposez des recommandations sous une forme que l'enseignant peut accepter, modifier, différer ou rejeter. Plus de soutien à l'enseignant n'est pas mieux non plus : retarder l'intervention pour laisser les étudiants travailler seuls est en soi une expertise. Les conditions structurelles, c'est-à-dire le temps de consulter les données, la taille de classe et la capacité d'atteindre physiquement les groupes qui ont besoin d'aide, font partie de l'intervention plutôt que de la logistique de fond. Un tableau de bord conçu pour un enseignant sans heure libre ne s'ouvre pas.
+Laissez l'étudiant décider s'il réduit son affirmation ou fournit plus de preuves. Faites-lui expliquer sa décision. Vérifiez dans un texte ultérieur s'il traite le même enjeu. Vous pourriez aussi demander à l'étudiant de trouver la faille dans l'argument de quelqu'un d'autre.
 
-## Cas un : un tuteur de calcul différentiel, où la vérification coûte peu
+Au stade de la planification, le coach peut poser des questions sur le public et les objections possibles. En relisant un brouillon, il peut signaler où la démonstration a perdu le fil de l'argument. Au stade de la révision, un étudiant accueillera peut-être avec plaisir de l'aide sur la ponctuation. Ne faites pas qu'il normalise la voix de chaque rédacteur.
 
-Un tuteur de calcul différentiel de première année d'université devrait élever ce que les étudiants savent résoudre et expliquer seuls une fois qu'il est retiré, et non maximiser les problèmes correctement terminés. Le tutorat en mathématiques est particulièrement vulnérable au sur-étayage, à l'usage prématuré des indices et au diagnostic erroné du raisonnement de l'étudiant, et les trois sont visibles dans vos journaux si vous regardez ([[math-education|l'enseignement des mathématiques]]).
+Dans [[ai-writing-support-stage-ownership-2026|une étude sur la rédaction de dissertations]], le sentiment de propriété diminuait le plus quand l'IA aidait à rédiger le texte. Il y a toutefois une nuance intéressante. Dans [[coach-not-crutch-ai-writing|des expériences sur des lettres de motivation]], voir un exemple amélioré par l'IA aidait les gens à écrire une lettre ultérieure sans IA. Montrer aux étudiants un bon exemple et leur demander de comprendre comment il fonctionne est une stratégie pédagogique parfaitement raisonnable. Décidez quand l'exemple sera le plus utile. Voir [[ai-feedback-at-scale|comment découvrir ce que les étudiants ont fait de la rétroaction]].
 
-**Ancrage et vérification.** Une construction en six couches : matériaux du cours et politiques de l'enseignant, puis une couche de recherche documentaire, puis un moteur de problèmes et un modèle de l'apprenant aux côtés d'un vérificateur symbolique et d'un moteur de diagnostic, puis une couche de politique pédagogique, puis la génération conversationnelle, puis l'étudiant, puis retour au modèle de l'apprenant. Le vérificateur est la raison pour laquelle cette conception est traitable. Il décide si une expression est équivalente, si une dérivée est correcte, si une intégrale est évaluée, si un point critique est trouvé, et il le fait sans demander l'avis du modèle.
+## De quoi l'enseignant a-t-il besoin ?
 
-**Une interaction.** Pour dériver $f(x)=(x^2+1)\sin x$, un agent conversationnel classique révèle la réponse. Un tuteur orienté apprentissage raisonne en interne que l'étudiant a dérivé les deux composantes mais multiplié les résultats, une [[misconceptions|conception erronée]] possible de type règle du produit prise pour $f'g'$, et pose d'abord une question diagnostique : quelle règle s'applique quand deux fonctions sont multipliées ? Puis l'étudiant écrit la règle du produit symboliquement, pose $u$ et $v$, et seulement ensuite le tuteur vérifie l'expression finale. Notez la part du tutorat qui s'est jouée avant que la moindre prose du modèle atteigne l'étudiant.
+Supposez que la moitié de la classe ait de la difficulté à commencer le problème du vélo. Montrez-moi quelle étape les a bloqués et quelques réponses exemplaires que j'ai l'autorisation de voir. Laissez-moi modifier l'indice ou la question. Je voudrais peut-être réenseigner cette partie de la leçon. Je ne veux probablement pas 75 alertes distinctes.
 
-**Représentations multiples.** Reliez les procédures symboliques à la formule, au graphique, au tableau, à une interprétation verbale et à un contexte physique de taux de variation. L'aisance procédurale et la compréhension conceptuelle se ressemblent sur une copie correcte et divergent sur le problème de transfert.
+[[teacher-intervention-k12-ai-based-instruction-2026|La revue de Lee sur 29 études en contexte de la maternelle à la 12e année]] décrit le travail que font les enseignants entre le moment où ils reçoivent une information et celui où ils agissent sur elle. Vous pourriez même décider que l'endroit le plus utile pour placer l'IA est du côté des tuteurs. Dans [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|un essai randomisé de Tutor CoPilot]], des tuteurs humains recevaient des suggestions pendant le tutorat. Les étudiants dont les tuteurs y avaient accès étaient plus susceptibles de réussir les vérifications de fin de sujet, en particulier les étudiants travaillant avec des tuteurs moins bien évalués.
 
-**Le tableau de bord.** Exposez des preuves agrégées plutôt que des jugements opaques : « règle du produit, 62% de maîtrise démontrée ; schémas courants, 18% omettent un terme, 11% multiplient les dérivées ». Les diagnostics individuels sortent sous forme d'hypothèses avec les preuves qui les soutiennent, ce qui est aussi ce qui les rend relisibles par un enseignant (l'[[explainable-ai|explicabilité]] compte davantage pour l'enseignant que pour l'étudiant ici).
+Pour toute [[learning-analytics|analytique de l'apprentissage]] que vous recueillez, décidez de ce dont vous avez besoin, qui la voit et quand la supprimer. Donnez aux étudiants un endroit où s'entraîner sans que chaque idée hésitante soit transmise à un correcteur. Voir [[ai-monitoring-student-data|la surveillance des étudiants et la collecte de données]].
 
-**Le plan d'évaluation.** Performance avec le tuteur, performance sur des problèmes comparables sans lui, rétention différée, transfert à des problèmes inconnus, qualité de l'explication conceptuelle, correction des conceptions erronées, [[help-seeking|recherche d'aide]] appropriée par opposition à prématurée, fuite de réponses, taux de faux positifs et de faux négatifs du diagnostic, et résultats différenciés. La comparaison qui décide du projet est celle entre performance assistée et performance ultérieure sans aide. Un étudiant qui passe de 60% à 95% avec le tuteur et reste à 60% seul n'a pas été tuteurisé.
+## Comment saurez-vous si cela fonctionne ?
 
-## Cas deux : un coach de rédaction, où l'étape décide de la permission
+**Lisez des conversations entières.** Outre la fuite des réponses, cherchez l'accord avec des explications incorrectes, des indices répétés qui n'aident pas, des attentes revues à la baisse et le moment où le tuteur commence à faire tout le travail. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] et la [[pedagogical-safety|sécurité pédagogique]] en offrent des exemples. Essayez les mêmes activités avec différents profils linguistiques, façons de saisir les réponses et demandes de formats accessibles.
 
-L'écriture n'a pas de réponse unique correcte, si bien que la vérification relève du jugement et que le travail de conception se déplace vers la mise en étapes. La base de connaissances pense l'écriture comme un processus cognitif, social et rhétorique, ce qui signifie qu'un système d'écriture par IA peut soutenir l'apprentissage et peut aussi éliminer exactement la réflexion que le devoir existait pour développer ([[writing-education|l'écriture]], [[coach-not-crutch-ai-writing|Lira (2025)]]).
+**Regardez ce que les étudiants ont fait ensuite.** Dans [[ai-tutor-behavioral-evaluation|une analyse de plus de 10 000 soumissions de programmation]], les chercheurs ont examiné si les étudiants donnaient suite aux suggestions et s'ils le faisaient correctement. Deux tuteurs pouvaient se ressembler jugés sur leurs seuls commentaires et être très différents quand on regardait le code soumis ensuite par les étudiants.
 
-**Un modèle de capacités.** Suivez l'argumentation (précision de la thèse, alignement affirmation-preuves, contre-argument), l'organisation (focalisation des paragraphes, progression logique, transitions), les preuves (pertinence des sources, intégration, interprétation), la révision (révision globale et au niveau de la phrase, évaluation de la rétroaction) et le style (clarté, grammaire, voix). Chacun devient un signal distinct dans le modèle de l'apprenant, ce qui est la condition même d'une rétroaction ciblée.
+**Rangez le tuteur.** Demandez aux étudiants de résoudre seul un problème connexe. Demandez-leur à nouveau plus tard, de préférence dans un autre contexte. Comparez avec l'entraînement et l'instruction qu'ils auraient reçus habituellement. Une [[genai-cognitive-tutor-programming-2026|enquête auprès de programmeurs débutants]] peut vous renseigner sur l'apprentissage perçu. Une [[cognitive-washout-ai-skill-decay-2026|proposition pour étudier ce qui se passe après le retrait du soutien par IA]] suggère comment examiner si les changements durent. Les deux questions exigent des preuves différentes.
 
-**Ancrez le coach dans le devoir.** Recherchez les consignes, la [[rubrics|grille d'évaluation]] de l'enseignant, les lectures du cours, les exigences de citation, les conventions de genre, les exemples de l'enseignant et la politique d'usage de l'IA, afin que la rétroaction puisse dire « la grille de votre enseignant vous demande de relier chaque affirmation majeure à des preuves tirées d'au moins deux lectures du cours » au lieu d'inventer des attentes génériques. Le conseil générique est la défaillance par défaut d'un outil d'écriture non ancré, et les étudiants le repèrent en deux séances.
+Pour le problème du vélo, essayez de demander aux étudiants de comparer deux formules de location. L'une a des frais initiaux plus bas et un tarif horaire plus élevé. À partir de quand changeraient-ils de formule ? Laissez-les choisir comment le déterminer et l'expliquer à un camarade.
 
-**Fixez les permissions par étape.** L'implication de l'IA à différentes étapes affecte différemment le sentiment de propriété. Le soutien à la planification réduit moins la propriété que le soutien à la rédaction, et la rédaction générée par l'IA produit la baisse la plus forte ([[ai-writing-support-stage-ownership-2026|From Planning to Revision]]). Ce résultat se traduit directement en un tableau de permissions. À la planification, le coach pose des questions, compare des positions, conteste des présupposés et critique des plans, et ne génère pas l'argument. À la rédaction, l'apprenant produit d'abord la prose et le coach développe plutôt qu'il ne prend la main. À la révision, le coach diagnostique et s'arrête là : affirmations floues, preuves manquantes, preuves qui ne soutiennent pas l'affirmation, problèmes d'organisation, brouillon confronté à la grille. À la correction, après la révision, il traite la grammaire, la ponctuation, la concision et la mise en forme des citations.
+Si vos étudiants savent faire cela, vous avez une démonstration de votre tuteur bien plus intéressante que de lui faire résoudre le problème d'origine.
 
-**Une interaction travaillée.** Pour une dissertation sur l'obligation de suivre des [[online-teaching-and-learning|cours en ligne]], un système générique réécrit le paragraphe de l'étudiant en prose polie et fait le travail intellectuel. Un coach dit ce qui fonctionne, nomme le problème principal (le paragraphe donne des raisons mais n'explique jamais pourquoi elles justifient une obligation à l'échelle de l'université), pose une question de révision et demande à l'étudiant de terminer une phrase dans ses propres mots. L'argument reste là où il doit être.
-
-**Une rétroaction priorisée.** Une force à préserver, un problème à fort impact, une question qui exige le jugement de l'auteur, un objectif de révision concret. Pas quarante commentaires. Un étudiant qui reçoit quarante commentaires les trie par longueur, et ce tri n'a rien à voir avec ce qui compte.
-
-**Faites juger la rétroaction par l'étudiant.** La [[feedback-literacy|littératie de la rétroaction]] est un objectif d'apprentissage à part entière. Demandez périodiquement à l'apprenant s'il est d'accord avec une suggestion et pourquoi, et laissez-le la rejeter. La sortie est un [[evaluative-judgment|jugement évaluatif]] plutôt qu'une conformité, et c'est aussi la seule défense contre un coach qui se trompe avec assurance.
-
-**Préservez la voix.** Distinguez les erreurs, les problèmes de clarté, les choix rhétoriques et les préférences de style, et laissez les deux derniers tranquilles. Un coach qui « corrige » les choix rhétoriques homogénéise l'écriture vers le style que le modèle préfère, et il fait le plus de dégâts chez les scripteurs [[multilingual-learning|plurilingues]] et les traditions rhétoriques non standard (la [[ai-feedback-quality|qualité de la rétroaction par IA]] est la version générale de ce problème).
-
-**Apprenez des révisions.** Conservez l'historique des révisions et non seulement les dissertations finales. Un schéma répété « preuve introduite mais non interprétée » qui s'améliore sur trois dissertations est le signal le plus utile qu'un système d'écriture puisse avoir, et il est gratuit.
-
-**Évaluation.** Qualité de l'écriture assistée puis de l'écriture ultérieure sans aide, capacité à repérer les faiblesses d'un texte inconnu, qualité des révisions, appropriation de la rétroaction, capacité à expliquer ses révisions, propriété du texte, dépendance à la prose de l'IA, préservation de la voix, biais selon les dialectes et chez les scripteurs plurilingues, alignement avec le jugement de l'enseignant et transfert différé. La conception qui répond à cette question a trois bras : écrire seul, faire générer le texte par l'IA, et un coach. Les trois groupes écrivent ensuite une nouvelle dissertation sans IA. Si le groupe IA générative gagne en situation assistée et perd sans elle, le système a amélioré la performance plutôt que l'apprentissage. Les schémas à l'échelle de la classe que montre le tableau de bord (41% ont besoin d'aide sur le lien affirmation-preuves) sont un signal d'[[formative-assessment|évaluation formative]] pour l'enseignant.
-
-## Comparer les deux constructions
-
-| Question de conception | Tuteur de calcul différentiel | Coach de rédaction |
-|---|---|---|
-| Objet d'apprentissage principal | Concepts mathématiques et résolution de problèmes | Argumentation et processus d'écriture |
-| Vérification | Souvent vérifiable objectivement | Exige habituellement un jugement contextuel |
-| Outils déterministes | Moteur de calcul symbolique, calculatrice | Contrôles de grammaire, de citation, de grille |
-| Rôle principal de l'IA | Diagnostiquer et étayer le raisonnement | Diagnostiquer et étayer la révision |
-| Risque majeur | Donner la solution | Écrire le texte à la place de l'apprenant |
-| Action de l'apprenant qui compte | Résoudre et expliquer | Rédiger, évaluer et réviser |
-| Modèle de l'apprenant | Concepts, procédures, conceptions erronées | Argumentation, preuves, organisation, révision |
-| Garde-fou clé | Tentative avant la solution | Prose de l'étudiant avant la réécriture par l'IA |
-| Test de transfert | Nouveaux problèmes de calcul sans IA | Nouvelle tâche d'écriture sans IA |
-| Critère de réussite | Raisonnement mathématique autonome | Écriture autonome et jugement évaluatif |
-
-Les deux systèmes utilisent le même ensemble de [[ai-technologies|technologies d'IA]] et incarnent des politiques pédagogiques différentes, parce que les disciplines exigent des formes de pensée différentes. La règle qui se généralise est d'identifier l'activité cognitive qui produit l'apprentissage et de concevoir l'IA pour soutenir cette activité sans l'accomplir. Cette règle primant sur tout modèle, toute invite, tout cadre d'agents ou toute interface particulière.
-
-## Ce que les équipes de développement comprennent mal
-
-La pédagogie vit dans l'invite système, donc une invite soignée est une conception pédagogique. Une invite est une couche d'une politique qui comprend aussi les preuves que vous collectez, le barreau que l'interface propose, ce que le vérificateur contrôle et ce que le tableau de bord affiche. Une invite bien écrite posée sur un modèle de l'apprenant qui ne stocke rien produira un tuteur fluide sans mémoire de l'étudiant, et l'échelle repartira à chaque séance.
-
-Un meilleur modèle corrigera le diagnostic. Le résultat d'évaluation comparative cité plus haut a trouvé des tuteurs LLM reconnaissant un raisonnement correct tout en rejetant des solutions valables et en acceptant des raisonnements incorrects, ce qui est un schéma d'erreur que l'échelle ne répare pas visiblement. Le diagnostic structuré existe parce que le jugement du modèle est la partie que vous ne pouvez pas auditer.
-
-La satisfaction et l'achèvement prouvent que la conception fonctionne. Ils prouvent que les étudiants ont reçu de l'aide. Le pilote mené avec 38 étudiants en programmation a trouvé un apprentissage perçu fortement associé à l'usage tandis que la progression autonome obtenait les scores les plus bas, et l'étude sur la maîtrise a trouvé qu'une exigence de série augmentait la maîtrise de plateforme sans gain au test différé. Intégrez la mesure de retrait au pilote, sinon vous apprendrez la mauvaise leçon avec efficacité.
-
-La recherche documentaire rend les réponses fiables. Elle réduit le [[hallucination-risk|risque d'hallucination]] et laisse intacte le reste de la surface de défaillance : un passage retrouvé peut être mal lu, une technique valide peut être fausse pour ce cours, et le modèle peut encore se tromper avec assurance sur une étape qu'il a lui-même dérivée. La recherche documentaire est un plancher.
-
-Réussir la suite de sécurité signifie que le dispositif est sûr pour les étudiants. Les tests de sécurité ordinaires couvrent la toxicité et les détournements de consignes. Les défaillances pédagogiques qui comptent ici, la fuite de réponses, la flagornerie et la dérive, lui sont invisibles, et elles s'accumulent sur une conversation au lieu d'apparaître en un seul tour.
-
-L'engagement est l'objectif. La longueur des conversations et le nombre de séances sont les indicateurs les plus faciles à instrumenter, ce qui explique qu'on les promeuve au rang d'objectifs. L'argument de l'[[scaffolding|étayage]] dit que la séance idéale raccourcit à mesure que l'étudiant progresse : une hausse de l'engagement est donc tout aussi susceptible d'être un symptôme.
-
-## Ce qui va vous retomber dessus
-
-**« Nous livrons dans six semaines et c'est un trimestre de travail. »** L'essentiel de l'architecture coûte peu. Une porte de tentative, une échelle configurée, une recherche documentaire sur des notes que vous avez déjà et un schéma de journal avec un champ de retrait, c'est quelques jours de travail. Les postes coûteux (modèle de l'apprenant, vérificateur, tableau de bord) peuvent démarrer derrière un drapeau de fonctionnalité pour un seul cours, et le pilote est plus informatif avec les parties peu coûteuses faites.
-
-**« Les étudiants adorent et l'achèvement est en hausse. »** Ces deux faits sont compatibles avec un système qui répond bien aux questions et n'enseigne rien. L'étude à 6.000 étudiants a trouvé une progression plus lente et moins de questions tentées en même temps qu'une meilleure exactitude : une baisse de l'achèvement n'est donc pas automatiquement une mauvaise nouvelle non plus. Publiez la performance sans aide à côté des chiffres d'engagement et laissez les deux se contredire en public.
-
-**« Nous ne pouvons pas mener un [[rct|essai randomisé]]. »** Vous pouvez mener une comparaison intra-étudiant sans essai : le même objectif, assisté pendant l'unité, testé sans aide deux semaines plus tard, avec le score assisté publié à côté. Cette conception répond à la question produit et ne demande aucun bras témoin. Ce qu'elle ne peut pas vous dire, c'est le contrefactuel pour les étudiants qui n'ont jamais utilisé le tuteur.
-
-**« Le modèle est une API d'éditeur, le comportement d'aide ne dépend donc pas de nous. »** Les barreaux vivent dans votre couche d'orchestration, et le résultat de l'expérience sur les garde-fous venait d'un changement de ce que le tuteur avait le droit de dire, non d'un changement de modèle. Attendez-vous à ce que le [[llm-training-and-fine-tuning|post-entraînement]] de l'éditeur tire vers une réponse empressée, car c'est la serviabilité qui a été optimisée, et placez la retenue dans votre propre code.
-
-**« Les enseignants n'utiliseront pas un tableau de bord de plus. »** Ils n'utiliseront pas celui qui émet des diagnostics en continu, dont la revue [[k-12|K-12]] a montré qu'il détournait l'attention de leur propre observation. Donnez-leur un petit nombre de signaux interprétables, un moyen d'accepter ou de rejeter chaque recommandation, et du temps dans la semaine pour les regarder.
-
-**« Nous n'avons pas d'experts disciplinaires dans l'équipe. »** Alors le tuteur enseignera une méthode générique et la notation du cours dérivera en un semestre. Un expert de la matière pendant deux jours au moment de la conception, pour écrire la liste des conceptions erronées et celle des méthodes approuvées, est le poste le moins coûteux du projet et celui que les équipes coupent en premier.
-
-## À faire cette semaine
-
-**1.** Écrivez la phrase sur la performance sans aide pour le pilote et mettez-la dans la spécification, au-dessus de la liste des fonctionnalités.
-
-**2.** Ajoutez une porte de tentative et consignez-la. Enregistrez si l'étudiant a tenté avant le premier indice, et quel barreau il a atteint.
-
-**3.** Remplacez le bouton d'indice par la question sur le point de blocage, et consignez la réponse comme une catégorie.
-
-**4.** Planifiez une vérification sans aide deux semaines après l'unité et inscrivez-la au calendrier avec un responsable.
-
-**5.** Réservez deux jours avec un enseignant de la discipline pour écrire la liste des conceptions erronées et celle des méthodes approuvées.
-
-## Où aller ensuite
-
-[[designing-educational-ai-software|Quelles sont les bonnes pratiques]] couvre les règles au niveau logiciel qu'un tuteur doit satisfaire, et [[designing-ai-into-learning|comment l'IA doit-elle être conçue dans l'expérience d'apprentissage ?]] traite de la place du tuteur dans une séquence de cours. [[evaluating-ai-interventions-methods|Quelles mesures]] et [[checking-whether-educational-ai-works|comment savoir si une IA éducative fonctionne correctement,]] traitent de la question de savoir si le dispositif fonctionne. Si votre problème est que le modèle répond trop volontiers, [[making-ai-better-at-supporting-learning|comment rendre l'IA meilleure pour soutenir l'apprentissage dans notre propre discipline ?]] et [[training-ai-tutors-to-guide-rather-than-answer|comment entraîner un tuteur d'IA à guider les étudiants plutôt qu'à leur répondre ?]] travaillent le versant entraînement de la même question.
+Voir [[designing-educational-ai-software|concevoir un logiciel d'IA éducative]], [[designing-ai-into-learning|intégrer l'IA dans un cours]], [[choosing-and-testing-educational-ai-models|tester une nouvelle version]], [[checking-whether-educational-ai-works|vérifier si cela fonctionne]] et [[evaluating-ai-interventions-methods|évaluer l'effet sur l'apprentissage]].

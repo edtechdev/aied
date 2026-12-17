@@ -1,7 +1,7 @@
 ---
 title: "La recherche sur l'utilisabilité"
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-12-05T05:43:16-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,13 +25,17 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **La recherche sur l'utilisabilité (Usability research)** — l'étude empirique de la manière dont les utilisateurs interagissent avec un système logiciel, et de son utilisabilité, de son utilité et de l'expérience utilisateur (UX). Issue de l'interaction humain-machine (HCI), la recherche sur l'utilisabilité évalue si un outil éducatif fondé sur l'IA est utilisable, apprenable, efficace et satisfaisant — les qualités qui déterminent si les apprenants l'adoptent réellement et en tirent profit. Elle se distingue de l'[[qualitative-research|enquête qualitative]] sur les phénomènes d'apprentissage et de l'[[quantitative-research|efficacité quantitative]], tout en leur étant complémentaire : la recherche sur l'utilisabilité se concentre sur l'*interaction entre la personne et le système*, et non sur les résultats d'apprentissage en soi.
+> **La recherche sur l'utilisabilité (Usability research)** — l'étude empirique de la manière dont les utilisateurs interagissent avec un système logiciel, et de son utilisabilité, de son utilité et de l'expérience utilisateur (UX). Issue de l'interaction humain-machine (HCI), la recherche sur l'utilisabilité évalue si un outil éducatif fondé sur l'IA est utilisable, apprenable, efficace et satisfaisant — les qualités qui déterminent si les [[learners|apprenants]] l'adoptent réellement et en tirent profit. Elle se distingue de l'[[qualitative-research|enquête qualitative]] sur les phénomènes d'apprentissage et de l'[[quantitative-research|efficacité quantitative]], tout en leur étant complémentaire : la recherche sur l'utilisabilité se concentre sur l'*interaction entre la personne et le système*, et non sur les résultats d'apprentissage en soi.
 
 ## Questions à examiner
 
@@ -44,13 +48,13 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 
 ## Introduction
 
-La recherche sur l'utilisabilité et l'UX répond à des questions telles que : les étudiants peuvent-ils comprendre comment utiliser ce tuteur IA ? L'outil d'IA est-il déroutant, frustrant ou sujet aux erreurs ? S'adapte-t-il au flux de travail des enseignants ou des apprenants ? Ces questions sont un préalable à — et parfois la cause cachée de — la présence ou de l'absence de [[learning-gains|gains d'apprentissage]] mesurés dans les études d'efficacité. Un outil d'IA pédagogiquement solide mais inutilisable échouera dans la pratique ; les preuves d'utilisabilité expliquent pourquoi.
+La recherche sur l'utilisabilité et l'UX répond à des questions telles que : les étudiants peuvent-ils comprendre comment utiliser ce tuteur IA ? L'outil d'IA est-il déroutant, frustrant ou sujet aux erreurs ? S'adapte-t-il au flux de travail des [[teacher-role|enseignants]] ou des apprenants ? Ces questions sont un préalable à — et parfois la cause cachée de — la présence ou de l'absence de [[learning-gains|gains d'apprentissage]] mesurés dans les études d'efficacité. Un outil d'IA pédagogiquement solide mais inutilisable échouera dans la pratique ; les preuves d'utilisabilité expliquent pourquoi.
 
 ## Méthodes centrales
 
-- **Les protocoles de pensée à voix haute.** Les utilisateurs verbalisent leurs pensées pendant qu'ils accomplissent des tâches, révélant en temps réel la compréhension, la confusion et les modèles mentaux. [[code-anchor-multi-view-visualization|Une étude des visualisations de code à vues multiples]] et [[learn-framework-responsible-genai-pbl-2026|le cadre LEARN]] utilisent la pensée à voix haute pour comprendre comment les apprenants donnent un sens aux outils assistés par l'IA ; [[feedback-futures-genai|les futurs de la rétroaction]] examinent comment les apprenants traitent la rétroaction générée par l'IA.
+- **Les protocoles de pensée à voix haute.** Les utilisateurs verbalisent leurs pensées pendant qu'ils accomplissent des tâches, révélant en temps réel la compréhension, la confusion et les modèles mentaux. [[code-anchor-multi-view-visualization|Une étude des visualisations de code à vues multiples]] et [[learn-framework-responsible-genai-pbl-2026|le cadre LEARN]] utilisent la pensée à voix haute pour comprendre comment les apprenants donnent un sens aux outils assistés par l'IA ; [[feedback-futures-genai|les futurs de la rétroaction]] examinent comment les apprenants traitent la [[feedback|rétroaction]] générée par l'IA.
 - **Les études d'utilisateurs.** Des évaluations structurées par tâches mesurent l'efficacité, les taux d'erreur, la satisfaction et l'achèvement. [[rhaimi-productivemath-2025|ProductiveMath]] évalue l'utilisabilité d'une application fondée sur l'[[generative-ai|IA générative]] pour soutenir un enseignement du [[productive-failure|échec productif]] ; [[supplynet-visual-exploratory-learning|SupplyNet]] mène une étude d'utilisateurs d'un outil visuel d'apprentissage exploratoire ; [[llm-chatbots-cs-multiple-choice|les chatbots LLM pour les questions à choix multiples en informatique]] évaluent la qualité de l'interaction.
-- **Les entretiens et l'observation.** Les entretiens d'utilisabilité qualitatifs et l'observation captent l'expérience utilisateur, les préférences et les points de friction. [[icub-humanoid-storytelling-llm-hri-2025|Une étude d'utilisabilité d'un robot humanoïde conteur d'histoires]] recourt à une évaluation structurée pour demander si des [[parents-and-families|parents]] laisseraient le robot interagir avec un enfant ; [[genai-architectural-design-studios|l'IA dans les ateliers de design]] observe et interroge des étudiants utilisant l'IA dans un travail de conception authentique.
+- **Les entretiens et l'observation.** Les entretiens d'utilisabilité qualitatifs et l'observation captent l'expérience utilisateur, les préférences et les points de friction. [[icub-humanoid-storytelling-llm-hri-2025|Une étude d'utilisabilité d'un robot humanoïde conteur d'histoires]] recourt à une évaluation structurée pour demander si des [[parents-and-families|parents]] laisseraient le [[educational-robotics|robot]] interagir avec un enfant ; [[genai-architectural-design-studios|l'IA dans les ateliers de design]] observe et interroge des étudiants utilisant l'IA dans un travail de conception authentique.
 - **L'évaluation systématique de l'utilisabilité.** L'évaluation heuristique, le parcours cognitif et les mesures d'UX par questionnaire (par exemple le SUS) évaluent systématiquement l'utilisabilité au regard de critères établis.
 
 ## Comment la recherche sur l'utilisabilité apparaît dans la littérature
@@ -70,6 +74,18 @@ La recherche sur l'utilisabilité partage ses méthodes de collecte de données 
 
 - **Forces :** identifie directement les barrières d'utilisabilité qui bloquent l'adoption et l'apprentissage ; produit des recommandations de conception actionnables ; complète la recherche d'efficacité et la recherche qualitative en expliquant *pourquoi* un outil fonctionne ou échoue à l'usage ; relativement rapide et peu coûteuse comparée à de grandes expérimentations.
 - **Limites :** les constats d'utilisabilité n'établissent pas d'effets sur l'apprentissage (un outil utilisable peut encore échouer à enseigner) ; les petits échantillons et les cadres propres à une tâche limitent la généralisabilité ; la satisfaction auto-déclarée peut diverger de la performance objective ; dépendance à l'égard du chercheur et de la conception des tâches.
+
+## Implications pour la pratique
+
+Les concepteurs pédagogiques peuvent mener une courte séance de pensée à voix haute avec de vrais utilisateurs pendant que la conception est encore ouverte. Un constat qui arrive une fois les décisions verrouillées se termine généralement par un correctif hâtif ou par un classement sans suite.
+
+Les enseignants peuvent juger un outil à partir des preuves d'apprentissage plutôt que des taux d'approbation. Un score élevé dans une enquête d'utilisabilité et des commentaires chaleureux des étudiants décrivent l'interaction, et ni l'un ni l'autre ne montre que la compréhension a changé.
+
+Les conseillers pédagogiques peuvent lire l'abandon comme une rétroaction sur l'interface plutôt que comme un problème de motivation, car un outil que personne n'ouvre ne peut produire aucun effet mesuré. Un étudiant qui renonce après un coût évitable dit au concepteur quelque chose que l'enquête n'a pas capté.
+
+Les chercheurs peuvent fixer la marge d'équivalence avant de lancer une comparaison, car des différences non significatives entre contextes n'établissent pas que les contextes étaient équivalents. Rapporter la variance au niveau de l'évaluateur à côté de l'accord agrégé garde honnête le chiffre d'un panel d'experts.
+
+Les responsables de l'évaluation peuvent réunir les mesures d'utilisabilité et d'apprentissage dans une même étude et rapporter les deux, puisque les preuves d'utilisabilité expliquent pourquoi un effet a ou n'a pas apparu.
 
 ## Idées fausses courantes
 

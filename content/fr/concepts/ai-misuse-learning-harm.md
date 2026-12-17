@@ -1,7 +1,7 @@
 ---
 title: "Usages abusifs de l'IA et préjudices pour l'apprentissage"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
 connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 ---
@@ -39,13 +43,13 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 - Un étudiant peut mieux performer sur le moment tout en apprenant moins sur la durée — l'IA peut élever la performance assistée tout en dégradant la réussite ultérieure, non assistée. Quand avez-vous eu le sentiment d'avoir « appris » une chose qui s'est évanouie dès que l'outil a disparu ?
 - Le constat central est un écart entre performance et apprentissage : les étudiants qui ont utilisé un [[intelligent-tutoring|tuteur d'IA]] sans garde-fous ont scoré 48% plus haut à l'entraînement, mais 17% plus bas aux examens à livre fermé. Comment cela change-t-il votre interprétation d'une bonne note obtenue avec l'aide de l'IA ?
 - L'usage abusif porte sur la substitution — déléguer la rédaction, le rappel ou l'analyse qui bâtissent une compréhension durable — plutôt que sur l'usage de l'IA comme complément. Où traceriez-vous la frontière entre une IA qui vous aide à apprendre et une IA qui apprend à votre place ?
-- Les étudiants du groupe lésé n'ont pas perçu qu'ils apprenaient moins. Si les apprenants ne peuvent pas se rendre compte qu'ils subissent un préjudice, à quoi un enseignant devrait-il prêter attention, au lieu de se fier aux auto-déclarations des étudiants ?
+- Les étudiants du groupe lésé n'ont pas perçu qu'ils apprenaient moins. Si les [[learners|apprenants]] ne peuvent pas se rendre compte qu'ils subissent un préjudice, à quoi un enseignant devrait-il prêter attention, au lieu de se fier aux auto-déclarations des étudiants ?
 - Le préjudice est sélectif selon le type d'évaluation : il apparaît sur des mesures surveillées et à livre fermé, mais peut être dissimulé lorsque les travaux de cours ne peuvent distinguer le travail assisté par l'IA du travail indépendant. Quel type d'évaluation révélerait réellement si les étudiants ont appris ?
 - Un tuteur garde-fouté du type « indice et non réponse » a éliminé le préjudice tout en préservant le bénéfice. Que faudrait-il pour concevoir une aide par l'IA qui soutienne l'apprentissage sans devenir une béquille ?
 
 ## Introduction
 
-L'usage abusif de l'IA se distingue de l'usage de l'IA. L'usage décrit l'emploi de l'IA comme complément de l'apprentissage — une [[feedback|rétroaction]], un remue-méninges ou une aide à la révision qui maintient le travail cognitif de l'apprenant dans la boucle. L'usage abusif décrit la substitution : déléguer à l'IA les processus mentaux mêmes (rédiger, se remémorer, analyser, réviser) qui bâtissent une compréhension durable. Le préjudice documenté n'est pas que l'usage abusif ne parvient pas à aider ; c'est qu'il dégrade activement la réussite ultérieure, non assistée.
+L'usage abusif de l'IA se distingue de l'usage de l'IA. L'usage décrit l'emploi de l'IA comme complément de l'apprentissage — une [[feedback|rétroaction]], un remue-méninges ou une aide à la révision qui maintient le travail cognitif de l'apprenant dans la boucle. L'usage abusif décrit la substitution : déléguer à l'IA les processus mentaux mêmes (rédiger, se remémorer, analyser, réviser) qui bâtissent une compréhension durable. Le préjudice documenté n'est pas que l'usage abusif ne parvient pas à aider ; c'est qu'il dégrade activement la [[learning-gains|réussite]] ultérieure, non assistée.
 
 Les préjudices anticipés sont eux-mêmes documentés : dans des données suédoises d'enquête et de groupes de discussion, [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] rapportent la même crainte à partir de données suédoises : 51% des participants (n = 106) estimaient que l'usage de l'IA générative pouvait freiner le développement individuel, évoquant une érosion de la [[critical-thinking|pensée critique]], de la [[creativity|créativité]] et de l'autonomie plutôt que des infractions aux règles.
 
@@ -57,14 +61,14 @@ Le concept central, articulé dans [[genai-performance-vs-learning|Yan (2025)]],
 
 - **[[cognitive-surrender|La capitulation cognitive]]** — le terme qu'emploient les chercheurs pour désigner le fait que les étudiants déchargent leur réflexion vers l'IA en une dépendance passive et non réflexive, par opposition à la forme délibérée et stratégique du [[cognitive-offloading|délestage cognitif]]. Elle produit un déclin mesurable, au niveau de la population, du savoir durable.
 - **La copie de réponses comme béquille** — l'usage abusif est moins motivé par des erreurs de l'IA qui induiraient les étudiants en erreur que par le fait que les étudiants copient les réponses au lieu d'apprendre. Lorsque l'analyse de l'[[student-engagement|engagement]] montre que les étudiants « demandent surtout la réponse », un préjudice pour l'apprentissage s'ensuit.
-- **L'érosion de la motivation** — la disponibilité perçue d'un raccourci sans effort offert par l'IA réduit la motivation autonome et la persévérance, selon la [[self-determination-theory|théorie de l'autodétermination]]. Parce que la persévérance est ce qui produit l'apprentissage profond, son érosion compose le préjudice direct.
+- **L'érosion de la motivation** — la disponibilité perçue d'un raccourci sans effort offert par l'IA réduit la [[motivation|motivation]] autonome et la persévérance, selon la [[self-determination-theory|théorie de l'autodétermination]]. Parce que la persévérance est ce qui produit l'apprentissage profond, son érosion compose le préjudice direct.
 - **Le déplacement de l'apprentissage** — la substitution de la production de l'IA aux processus exigeants (élaboration, rappel, auto-explication) qui consolident le savoir, conformément au [[cognitive-offloading|délestage cognitif]].
 - **La confusion prise pour de l'intention.** Lorsque les enseignants ne nomment pas le rôle prévu de l'IA dans un devoir, les étudiants le définissent par ce qui est le plus facile, et les enseignants lisent le décalage qui en résulte comme de la tricherie plutôt que comme une frontière qui n'a jamais été énoncée ([[this-is-how-we-ai-teaching-guide-2026|Hanshaw et al., 2026]]).
 
 ## Le corpus de preuves
 
 - **Essai contrôlé randomisé causal de terrain (environ 1,000 élèves de mathématiques du secondaire) :** un tuteur de type ChatGPT sans garde-fous a élevé la performance assistée à l'entraînement de **+48%**, mais réduit de **−17%** les scores à l'[[summative-assessment|examen à livre fermé]] et sans assistance — les étudiants qui n'avaient jamais eu accès à l'IA ont surpassé ceux qui en avaient. Un tuteur garde-fouté du type « indice et non réponse » a éliminé le préjudice. Fait notable, les étudiants du groupe lésé n'ont pas perçu qu'ils apprenaient moins.
-- **Données comportementales à l'échelle de la population (3.2M interactions ALEKS) :** le temps d'étude consacré aux problèmes susceptibles d'être résolus par l'IA a chuté de **−26.9%** de manière cumulative chez les étudiants du supérieur (−31.3% au secondaire) après la sortie de ChatGPT, avec un **déclin de 25% des probabilités d'une réponse correcte sur les items de rétention surveillés**. L'effet a entièrement disparu sous surveillance, ce qui l'impute à l'usage de l'IA hors plateforme.
+- **Données comportementales à l'échelle de la population (3.2M interactions ALEKS) :** le temps d'étude consacré aux problèmes susceptibles d'être résolus par l'IA a chuté de **−26.9%** de manière cumulative chez les [[higher-ed|étudiants du supérieur]] (−31.3% [[secondary-education|au secondaire]]) après la sortie de ChatGPT, avec un **déclin de 25% des probabilités d'une réponse correcte sur les items de rétention surveillés**. L'effet a entièrement disparu sous surveillance, ce qui l'impute à l'usage de l'IA hors plateforme.
 - **Un large résultat nul :** en exploitant la chute saisonnière de l'usage de ChatGPT pendant l'été, on n'observe **aucun changement net des moyennes aux tests standardisés du secondaire** — vraisemblablement parce que le préjudice de l'usage abusif est compensé dans l'agrégat par un usage productif de l'IA. Cela ne contredit pas le préjudice causal porté à l'apprentissage durable ; cela met en garde contre une généralisation excessive à partir de scores de tests agrégés.
 
 ## La dépendance comme voie vers l'épuisement professionnel
@@ -123,6 +127,6 @@ La littérature sur le gaming-the-system (l'abus d'indices, les réponses devin�
 
 **« Le risque, c'est la quantité d'IA qu'un étudiant utilise. »** Le risque tient à ce à quoi l'IA se substitue. L'usage abusif désigne ici le fait de déléguer la rédaction, le rappel ou l'analyse qui bâtit une compréhension durable — une substitution plutôt qu'un complément — et un étudiant peut substituer massivement dans une tâche et compléter de façon productive dans la suivante. Le volume d'usage est la mauvaise variable ; la répartition du travail cognitif est la bonne.
 
-**« Si la performance à l'entraînement s'améliore, l'outil fonctionne. »** Dans l'essai contrôlé randomisé causal de terrain portant sur environ 1,000 élèves de mathématiques du secondaire, un tuteur de type ChatGPT sans garde-fous a élevé la performance assistée à l'entraînement de **+48%** tout en *réduisant* de **17%** les scores à l'[[summative-assessment|examen à livre fermé]] sans assistance. Les directions sont opposées, si bien que toute évaluation qui lit le chiffre de l'entraînement comme le résultat certifiera exactement le préjudice qu'elle est censée détecter.
+**« Si la performance à l'entraînement s'améliore, l'outil fonctionne. »** Dans l'essai contrôlé randomisé causal de terrain portant sur environ 1,000 élèves de [[math-education|mathématiques]] du secondaire, un tuteur de type ChatGPT sans garde-fous a élevé la performance assistée à l'entraînement de **+48%** tout en *réduisant* de **17%** les scores à l'[[summative-assessment|examen à livre fermé]] sans assistance. Les directions sont opposées, si bien que toute évaluation qui lit le chiffre de l'entraînement comme le résultat certifiera exactement le préjudice qu'elle est censée détecter.
 
 **« Les apprenants qui utilisent l'IA craignent surtout d'être pris. »** Leurs préoccupations déclarées sont développementales. Dans une étude, **51% des participants (n = 106)** craignaient que l'usage de l'IA générative puisse entraver le développement individuel, citant des pertes pour la [[critical-thinking|pensée critique]], la créativité et l'autonomie plutôt que des infractions aux règles. Le cadrage par l'[[academic-integrity|intégrité]] qui domine le discours institutionnel n'est pas celui auquel les étudiants eux-mêmes recourent.

@@ -1,7 +1,7 @@
 ---
 title: "Conception universelle de l'apprentissage"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T17:55:06-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -9,10 +9,8 @@ connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-tea
 audience: [learners]
 level: [special education]
 confidence: high
-translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-09T12:30:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -26,13 +24,19 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
-connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/universal-design-for-learning
+source_updated: "2026-12-17T09:52:30-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Conception universelle de l'apprentissage (Universal Design for Learning, UDL)** — un cadre pédagogique qui conçoit l'enseignement de manière à le rendre accessible et efficace pour la plus large gamme d'apprenants, en intégrant de façon proactive des moyens flexibles d'[[student-engagement|engagement]], de représentation et d'action/expression, plutôt qu'en ajoutant a posteriori des aménagements pour des individus.
+> **Conception universelle de l'apprentissage (Universal Design for Learning, UDL)** — un cadre pédagogique qui conçoit l'enseignement de manière à le rendre accessible et efficace pour la plus large gamme d'[[learners|apprenants]], en intégrant de façon proactive des moyens flexibles d'[[student-engagement|engagement]], de représentation et d'action/expression, plutôt qu'en ajoutant a posteriori des aménagements pour des individus.
 
 ## Questions à examiner
 
@@ -52,24 +56,28 @@ L'UDL repose sur l'idée que la variabilité des apprenants est la norme, et non
 - **Moyens multiples d'engagement** — le « pourquoi » de l'apprentissage : des façons variées de motiver et de soutenir l'intérêt, de le rattacher à des enjeux et d'accompagner l'[[self-regulated-learning|autorégulation]].
 - **Moyens multiples de représentation** — le « quoi » de l'apprentissage : présenter l'information dans des formats variés (texte, audio, visuel, interactif) afin que tous les apprenants puissent la percevoir et la comprendre.
 - **Moyens multiples d'action et d'expression** — le « comment » de l'apprentissage : offrir des façons variées aux apprenants de montrer ce qu'ils savent (écrire, parler, construire, interpréter).
-- **Les trois moyens ne se réalisent pas au même rythme, et le moins réalisé est le plus difficile à juger.** Six évaluateurs ont noté un programme postsecondaire de deux ans destiné à des étudiants en situation de déficience intellectuelle au regard de 26 indicateurs adaptés des lignes directrices de l'UDL. La représentation atteignait en moyenne 4,50 indicateurs sur 5 pleinement satisfaits (90,0 %), contre 6,50 sur 11 pour l'action et l'expression (59,1 %), où 19,7 % des notations étaient signalées et où l'accord corrigé du hasard tombait à .38 depuis .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et coll., 2026]]). Les indicateurs les moins bien notés étaient la fixation d'objectifs par l'étudiant, l'autosurveillance des progrès et l'estompage du soutien. Ces notations mesurent l'alignement plutôt que l'effet, et les six évaluateurs étaient des initiés du programme, dont trois coauteurs.
+- **Les trois moyens ne se réalisent pas au même rythme, et le moins réalisé est le plus difficile à juger.** Six évaluateurs ont noté un programme [[higher-ed|postsecondaire]] de deux ans destiné à des étudiants en situation de déficience intellectuelle au regard de 26 indicateurs adaptés des lignes directrices de l'UDL. La représentation atteignait en moyenne 4,50 indicateurs sur 5 pleinement satisfaits (90,0 %), contre 6,50 sur 11 pour l'action et l'expression (59,1 %), où 19,7 % des notations étaient signalées et où l'accord corrigé du hasard tombait à .38 depuis .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et coll., 2026]]). Les indicateurs les moins bien notés étaient la fixation d'objectifs par l'étudiant, l'autosurveillance des progrès et l'estompage du soutien. Ces notations mesurent l'alignement plutôt que l'effet, et les six évaluateurs étaient des initiés du programme, dont trois coauteurs.
 
 ### L'UDL à l'ère de l'IA
 
 L'[[generative-ai|IA générative]] crée de nouvelles opportunités et de nouveaux risques pour l'UDL. L'IA peut personnaliser la représentation et offrir des voies alternatives, au service de l'[[personalized-learning|apprentissage personnalisé]] et de l'accessibilité. Mais elle peut aussi encoder des biais, présupposer des styles de communication dominants et — si elle réduit l'autonomie de l'apprenant — saper le principe d'engagement. La [[research-methods-aied|recherche]] sur l'[[ai-misuse-learning-harm|usage néfaste de l'IA]] et l'équité montre que les outils d'IA doivent être conçus selon des principes inclusifs, sans quoi ils reconduisent les écarts d'[[equity-in-ai-education|équité]]. L'UDL éclaire donc à la fois la manière dont l'IA est déployée et la façon dont la littératie en IA et l'évaluation sont conçues pour être équitables face à la variabilité des apprenants.
 
-**Le rythme est une propriété de l'accessibilité, et non un détail de livraison.** Quatre enseignants en formation initiale ont placé des agents Gemini sur un [[educational-robotics|robot Raspberry Pi 5]] pour la pratique de l'anglais avec des apprenants lents, et constatent que la cadence décide de la participation avant le contenu : une réponse trop rapide, ou une relance déclenchée immédiatement, met fin à l'échange. Ils mettent aussi en œuvre l'UDL à l'intérieur d'un cadre fourni plutôt qu'en l'inventant, à partir d'une référence de prompt système orientée UDL couvrant un vocabulaire simple, des réponses courtes, la répétition, une rétroaction encourageante et des options de voix, ce qui étaye une thèse d'adaptation contextuelle plutôt que de conception indépendante ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee et Kim, 2026]]).
+**Le rythme est une propriété de l'accessibilité, et non un détail de livraison.** Quatre [[teacher-role|enseignants]] en formation initiale ont placé des agents Gemini sur un [[educational-robotics|robot Raspberry Pi 5]] pour la [[language-learning|pratique de l'anglais]] avec des apprenants lents, et constatent que la cadence décide de la participation avant le contenu : une réponse trop rapide, ou une relance déclenchée immédiatement, met fin à l'échange. Ils mettent aussi en œuvre l'UDL à l'intérieur d'un cadre fourni plutôt qu'en l'inventant, à partir d'une référence de prompt système orientée UDL couvrant un vocabulaire simple, des réponses courtes, la répétition, une [[feedback|rétroaction]] encourageante et des options de voix, ce qui étaye une thèse d'adaptation contextuelle plutôt que de conception indépendante ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee et Kim, 2026]]).
 
 L'équité par la conception est une manière concrète d'opérationnaliser cette position. Wenzel, Geiger et Liening (2026) fondent leur cadre CAIS-GBL pour les [[conversational-ai|agents conversationnels]] d'IA dans des jeux de [[simulation]] en gestion sur une approche explicite d'**équité par la conception** alignée sur la conception universelle de l'apprentissage, et en dérivent des méta-exigences couvrant l'engagement cognitif, [[motivation|motivationnel]], [[affective-computing|affectif]] et [[sociocultural-learning|socioculturel]]. Leurs principes et fonctionnalités de conception visent à prendre en charge les différences individuelles de forces, de difficultés et d'intérêts — une application concrète des principes de l'UDL à la conception d'un [[game-based-learning|apprentissage par le jeu]] adaptatif et assisté par l'IA.
 Un outil peut servir les trois principes de la CUA et néanmoins restreindre ce qu'un enseignant décide. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] soutient pour cette raison que rattacher un outil à un principe de la CUA est nécessaire mais non suffisant, et propose un audit annuel de déprofessionnalisation ainsi qu'un registre de dépendance aux fournisseurs parmi ses contrôles.
 
 L'IA apparaît aussi dans cette littérature comme un obstacle à l'UDL plutôt que comme un instrument de celui-ci. Dans l'étude [[mixed-methods-research|à méthodes mixtes]] de [[faculty-accessible-course-design-ai-2026|Sidhu, Atif et Newland (2026)]] portant sur 69 professeurs d'une université ontarienne, l'un des quatre thèmes clés est que l'[[generative-ai|IA générative]] inverse les progrès réalisés en matière de conception de cours accessibles ; la citation qui donne son titre à l'article, « AI is reducing options I had used », vient de leurs entretiens, parce que les devoirs fondés sur la prise à domicile et la rédaction étaient précisément ceux qui faisaient le travail d'inclusion que l'IA peut désormais accomplir entièrement. Leurs résultats au niveau des enseignants montrent pourquoi ce revers s'abat sur une base déjà mince : 90 % des répondants estiment créer un environnement d'apprentissage accessible et 87 % disent prendre activement en compte l'accessibilité, mais moins de la moitié (46 %) pensent que l'université offre des ressources suffisantes à cet égard, et environ un cinquième n'avait jamais entendu parler de techniques aussi élémentaires que les PDF lisibles par OCR ou les liens indépendants de la couleur. La demande dépasse l'offre — les inscriptions dans les universités ontariennes ont augmenté de 17 % entre 2013 et 2022, tandis que les inscriptions aux services d'accessibilité progressaient de 126 % — si bien que la thèse de l'étude est que le soutien à l'UDL doit être doté en ressources pour compenser les options d'évaluation que l'IA a supprimées.
 
+- **Une conception de plateforme UDL+IA commence par l'accès, et non par l'adaptation.** [[jamil-inclusia-ai-inclusive-education-2026|Jamil et Muallif (2026)]] proposent INCLUSIA.ID pour l'éducation inclusive à Malang City : un diagnostic des besoins de soutien, un contenu [[multimodal|multimodal]] et des modes de réponse flexibles, les enseignants décidant et l'IA ne faisant que conseiller. L'article est une synthèse conceptuelle sans prototype testé.
+
+Un petit test qualitatif d'un outil de rétroaction par IA construit sur un cadre de conception pédagogique inclusive complique la promesse du cadre. Dans l'étude de Pieterson et al. (2026) portant sur 18 étudiants de premier cycle, les étudiants trouvaient intuitive une application de rétroaction par IA sur des présentations, mais les deux groupes souhaitaient des explications plus claires de ce qu'elle détectait, et les étudiants neurodivergents demandaient plus souvent de la chaleur humaine et des options visuelles personnalisables ([[pieterson-inclusive-ai-neurodivergent-neurotypical-2026|Pieterson et al., 2026]]). Les auteurs y voient des signes que les outils d'IA fondés sur l'UDL ont encore besoin de tests participatifs et que la « variabilité des apprenants » peut masquer des différences au sein des populations neurodivergentes.
+
 ### Connexions
 
 L'UDL se rattache à l'[[inclusive-learning|apprentissage inclusif]], à l'[[equity-in-ai-education|équité]], à l'[[special-education|éducation spécialisée]], au [[learning-design|design pédagogique]] et à la [[culturally-relevant-pedagogy|pédagogie culturellement pertinente]]. En évaluation, il recoupe l'accent mis par l'[[authentic-assessment|évaluation authentique]] sur l'équité [[bias-mitigation|représentationnelle]] et [[reducing-ai-misuse|la réduction des usages abusifs de l'IA]] comme garde-fou contre les outils qui pénalisent certains styles de communication. Parce que l'UDL est le cadre le plus fréquemment invoqué dans les contextes universitaires liés au handicap (où l'« éducation spécialisée » est un terme du [[k-12|primaire]]), c'est souvent la bonne page à lier pour la recherche sur les apprenants handicapés dans l'enseignement collégial et universitaire.
 
-## Implications et exemples pour les enseignants et les concepteurs pédagogiques
+## Implications pour la pratique
 
 L'UDL transforme « réparer l'apprenant » en « réparer la conception ». Pour les enseignants et les concepteurs qui travaillent avec l'IA, les trois principes se traduisent par des gestes concrets :
 
@@ -90,15 +98,15 @@ Le choix n'est inclusif que lorsque les options semblent également crédibles. 
 
 **Concevoir pour la littératie en IA et l'autonomie.**
 - Enseignez aux élèves comment et quand utiliser l'IA, et instaurez des points de contrôle qui maintiennent l'apprenant (et non l'outil) responsable — voir [[ai-literacy|littératie en IA]] et [[reducing-ai-misuse|réduction des usages abusifs de l'IA]].
-- *Exemple :* un devoir aligné sur l'UDL laisse les élèves utiliser l'IA pour rédiger mais exige une réflexion [[metacognition|métacognitive]] sur leur propre contribution, préservant les principes d'engagement et d'autonomie.
+- *Exemple :* un devoir aligné sur l'UDL laisse les élèves utiliser l'IA pour rédiger mais exige une [[reflection|réflexion]] [[metacognition|métacognitive]] sur leur propre contribution, préservant les principes d'engagement et d'autonomie.
 
 **Utiliser l'IA pour supprimer des obstacles, pas pour en ajouter.**
 - Déployez l'IA pour réduire les écarts de performance (par exemple les vidéos segmentées par l'IA avec pauses ont aidé les apprenants TDAH) et pour abaisser le coût des formats accessibles.
 - Prémunissez-vous contre une IA qui présuppose un seul style de communication ou pénalise l'expression neurodivergente — reliez cela à l'[[accessibility|accessibilité]], à l'[[equity-in-ai-education|équité]] et à la [[neurodiversity|neurodiversité]].
 
-- **Cibler les obstacles fonctionnels, et non les diagnostics.** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]] ont constaté que le corpus de 40 études sur les technologies d'assistance destinées aux élèves neurodivergents s'organisait autour de l'aménagement et d'outils conditionnés par le diagnostic, et soutiennent que concevoir en fonction des obstacles transversaux que les élèves rencontrent réellement est ce qui rend un outil plausiblement universel.
+- **Cibler les obstacles fonctionnels, et non les diagnostics.** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]] ont constaté que le corpus de 40 études sur les [[assistive-technology|technologies d'assistance]] destinées aux élèves neurodivergents s'organisait autour de l'aménagement et d'outils conditionnés par le diagnostic, et soutiennent que concevoir en fonction des obstacles transversaux que les élèves rencontrent réellement est ce qui rend un outil plausiblement universel.
 
-**L'équivalence sans l'identique.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]] étendent le menu de l'UDL au travail réflexif assisté par IA : les étudiants devraient disposer de voies comparables — réflexion textuelle ou audio, parcours assisté par IA ou sans IA, soutien humain synchrone, critères transparents qui ne récompensent pas une aisance technique sans rapport avec l'objectif — et, surtout, les droits applicables, un choix significatif de l'apprenant et l'accessibilité essentielle sont des prérequis non compensatoires plutôt que des notes qu'une forte performance ailleurs peut contrebalancer. Le principe est « l'équivalence sans l'identique » : différents médias ou niveaux d'automatisation peuvent être utilisés, mais ils doivent offrir des possibilités comparables d'atteindre le même résultat, et l'inclusion doit être conçue plutôt que traitée comme un aménagement apporté après coup.
+**L'équivalence sans l'identique.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]] étendent le menu de l'UDL au travail réflexif assisté par IA : les étudiants devraient disposer de voies comparables — réflexion textuelle ou audio, parcours assisté par IA ou sans IA, soutien humain synchrone, critères transparents qui ne récompensent pas une aisance technique sans rapport avec l'objectif. Surtout, les droits applicables, un choix significatif de l'apprenant et l'accessibilité essentielle sont des prérequis non compensatoires plutôt que des notes qu'une forte performance ailleurs peut contrebalancer. Le principe est « l'équivalence sans l'identique » : différents médias ou niveaux d'automatisation peuvent être utilisés, mais ils doivent offrir des possibilités comparables d'atteindre le même résultat, et l'inclusion doit être conçue plutôt que traitée comme un aménagement apporté après coup.
 
 ## Idées fausses courantes
 

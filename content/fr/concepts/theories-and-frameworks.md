@@ -1,7 +1,7 @@
 ---
 title: "Théories et cadres"
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026, dawson-owl-assessment-frameworks-tasks-ai-2026]
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,10 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -47,13 +51,13 @@ ai_assist:
 
 ## Introduction
 
-Chaque tuteur IA, système de rétroaction et tableau de bord incorpore des hypothèses sur la manière dont les gens apprennent, que les concepteurs les énoncent ou non. L'inventaire rassemble les théories, les cadres et les modèles d'où proviennent ces hypothèses, ordonnés sommairement selon l'ampleur de leur usage dans la littérature de recherche actuelle, et indique brièvement à quoi chacun est utile. Les distinctions entre les trois étiquettes sont réelles mais mineures, et elles sont résumées vers la fin plutôt que traitées comme le sujet. Ce qui importe pratiquement est de savoir sur quelle lunette repose une affirmation, et si cette lunette peut la soutenir.
+Chaque tuteur IA, [[feedback|système de rétroaction]] et tableau de bord incorpore des hypothèses sur la manière dont les gens apprennent, que les concepteurs l'énoncent ou non. L'inventaire rassemble les théories, les cadres et les modèles d'où proviennent ces hypothèses, ordonnés sommairement selon l'ampleur de leur usage dans la littérature de recherche actuelle, et indique brièvement à quoi chacun est utile. Les distinctions entre les trois étiquettes sont réelles mais mineures, et elles sont résumées vers la fin plutôt que traitées comme le sujet. Ce qui importe pratiquement est de savoir sur quelle lunette repose une affirmation, et si cette lunette peut la soutenir.
 
 ## Les théories de l'apprentissage appliquées par la littérature
 
 Celles-ci expliquent des mécanismes : elles nomment les pièces qui font le travail et prédisent ce qui suit lorsque ces pièces changent. Dans la littérature sur l'IA, elles sont pour l'essentiel empruntées à la psychologie et aux [[learning-sciences|sciences de l'apprentissage]], et employées comme cadres interprétatifs autour d'un nouvel outil.
 
-- **Les [[learning-theories|théories de l'apprentissage (parapluie)]]** — la famille dans son ensemble, incluant les pôles classiques du [[behaviorism|béhaviorisme]] et du [[constructivist|constructivisme]], ainsi que l'écart « constructivisme de nom, béhaviorisme de fait » qui revient dans les implémentations d'IA. Le connexionnisme et la théorie de la charge cognitive sont également couverts ici.
+- **Les [[learning-theories|théories de l'apprentissage (parapluie)]]** — la famille dans son ensemble, incluant les pôles classiques du [[behaviorism|béhaviorisme]] et du [[constructivist|constructivisme]], ainsi que l'écart « constructivisme de nom, béhaviorisme de fait » qui revient dans les implémentations d'IA. Le connexionnisme et la [[cognitive-load-theory|théorie de la charge cognitive]] sont également couverts ici.
 - **Le [[constructivist|constructivisme]]** — l'apprentissage comme construction active des connaissances. Il sous-tend le travail par [[project-based-learning|projets]], le tutorat par dialogue [[intelligent-tutoring|fondé sur l'IA]], et la critique selon laquelle les systèmes d'exercices et de rétroaction violent leur propre pédagogie déclarée.
 - **La [[sociocultural-learning|théorie socioculturelle]]** — l'apprentissage comme médiatisé par les outils et l'interaction sociale, ce qui explique que l'IA soit théorisée comme un artefact médiateur plutôt que comme une simple aide.
 - **L'[[mindset|état d'esprit]] et l'[[belonging|appartenance]]** — deux croyances sur soi qui expliquent la persévérance : le fait de considérer la capacité comme développable, et celui de compter l'étudiant comme membre du groupe dont le savoir est proposé. Ni l'une ni l'autre n'est une propriété d'un outil, si bien que toutes deux s'appliquent quelle que soit la technologie employée.
@@ -70,7 +74,7 @@ Celles-ci expliquent des mécanismes : elles nomment les pièces qui font le tra
 
 - **L'[[self-regulated-learning|apprentissage autorégulé]]** — planifier, surveiller et évaluer son propre apprentissage. Le construit de travail pour demander si le soutien par l'IA atteint les phases qui comptent ou seulement l'exécution.
 - **La [[metacognition|métacognition]]** — penser à sa propre pensée, et le construit le plus souvent nommé lorsque l'IA est accusée de penser à la place des étudiants.
-- **La [[motivation|motivation]]** — pourquoi les apprenants s'engagent, et le construit qui sépare l'engagement de l'apprentissage dans les études sur l'IA.
+- **La [[motivation|motivation]]** — pourquoi les [[learners|apprenants]] s'engagent, et le construit qui sépare l'engagement de l'apprentissage dans les études sur l'IA.
 - **L'[[self-efficacy|auto-efficacité]]** — la croyance en sa propre capacité, distincte de la compétence, et un médiateur fréquent entre l'usage de l'IA et les résultats.
 - **L'[[agency|agentivité]]** — qui dirige le travail : le construit qui sous-tend la tension du champ entre contrôle et autonomie, ainsi que le mécanisme d'agentivité déléguée dans la plus récente des théories.
 - **Les [[desirable-difficulties|difficultés désirables]]**, la [[retrieval-spacing-interleaving|récupération, l'espacement et l'entrelacement]], et le [[refutation-text|texte de réfutation]]** — des constats qui rendent la friction pédagogiquement précieuse, appliqués aux décisions sur ce qu'une IA devrait faire.
@@ -80,8 +84,8 @@ Celles-ci expliquent des mécanismes : elles nomment les pièces qui font le tra
 
 - **Le [[tpack|TPACK]]** — le savoir de l'enseignant qui mêle technologie, pédagogie et contenu ; le cadre par défaut des études d'IA tournées vers les enseignants.
 - **La [[bloom-taxonomy|taxonomie de Bloom]]** — le vocabulaire partagé pour la demande cognitive des tâches, utilisé tant pour coder les items que pour les séquencer ; en IA en éducation, elle est devenue un problème de mesure autant que de conception.
-- **Le modèle de confirmation des attentes (ECM)** — la satisfaction comme confirmation des attentes antérieures, pour un résultat de continuité plutôt que d'adoption initiale. Dans un pilote d'un semestre sur les méthodes de sociologie avec 24 [[undergraduate-education|étudiants de premier cycle]], 87 % ont jugé Copilot bon ou excellent et 91 % le recommanderaient, mais seuls 57 % avaient l'intention de continuer à l'utiliser ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). L'écart est précisément le point du modèle : un utilisateur satisfait peut refuser de revenir, si bien que satisfaction et continuité exigent des mesures distinctes.
 - **Les [[technology-acceptance-model|modèles d'adoption]]** — l'intention comme fonction de l'utilité perçue et de la facilité d'usage perçue. Assez utilisés pour que le recours du champ à l'intention plutôt qu'au comportement constitue une critique récurrente. La [[theory-of-planned-behavior|théorie du comportement planifié]] est l'autre moitié de cette famille : elle conserve l'attente sociale que les modèles d'adoption abandonnent et explique les écarts intention-comportement que l'utilité perçue seule ne peut expliquer.
+- **Le modèle de confirmation des attentes (ECM)** — la satisfaction comme confirmation des attentes antérieures, pour un résultat de continuité plutôt que d'adoption initiale. Dans un pilote d'un semestre sur les méthodes de sociologie avec 24 [[undergraduate-education|étudiants de premier cycle]], 87 % ont jugé Copilot bon ou excellent et 91 % le recommanderaient, mais seuls 57 % avaient l'intention de continuer à l'utiliser ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). L'écart est précisément le point du modèle : un utilisateur satisfait peut refuser de revenir, si bien que satisfaction et continuité exigent des mesures distinctes.
 - **Le [[icap-framework|cadre ICAP]]** — classe l'engagement en passif, actif, constructif et interactif ; utile pour demander quel mode une [[student-ai-interaction|interaction avec l'IA]] rend réellement possible.
 - **Le [[samr-model|SAMR]]** — de la substitution à la redéfinition. Populaire comme récit de maturité, faible comme instrument de mesure.
 - **La [[universal-design-for-learning|conception universelle de l'apprentissage]], l'[[inclusive-learning|apprentissage inclusif]] et l'[[accessibility|accessibilité]]** — des cadres de conception portant sur qui est servi, et ceux que l'on invoque le plus souvent dans les travaux sur le handicap et l'[[equity-in-ai-education|équité]].
@@ -119,9 +123,9 @@ Les mots sont employés librement dans la littérature, et la différence mérit
 
 ## Couches connexes
 
-Deux pages voisines portent délibérément sur autre chose. La [[philosophy-of-ai-in-education|philosophie de l'IA en éducation]] pose des questions normatives et conceptuelles — à quoi l'éducation sert-elle, une machine peut-elle enseigner — et ne prédit pas de tailles d'effet ; une étude peut être philosophiquement naïve et théoriquement solide, ou l'inverse. Le [[theory-development-aied|développement théorique]] est la méta-activité de construction, d'emprunt et de révision de la théorie, incluant la critique récurrente selon laquelle une grande partie des travaux en [[ai-education|AIED]] applique la théorie existante plutôt qu'ils ne la testent. Rassembler des cadres est un travail de catalogage ; le développement théorique porte sur leur production et leur révision. [[learning-environments-as-systems|Les environnements d'apprentissage considérés comme des systèmes]] sont un troisième voisin. Ce n'est pas une théorie de l'apprentissage et elle ne prédit aucune taille d'effet, mais une position sur l'unité d'analyse : un environnement d'apprentissage est un système à plusieurs niveaux dont les parties interagissent, si bien que le niveau mesuré par une étude est une décision théorique, et non une commodité d'échantillonnage.
+Deux pages voisines portent délibérément sur autre chose. La [[philosophy-of-ai-in-education|philosophie de l'IA en éducation]] pose des questions normatives et conceptuelles — à quoi l'éducation sert-elle, une machine peut-elle enseigner — et ne prédit pas de tailles d'effet ; une étude peut être philosophiquement naïve et théoriquement solide, ou l'inverse. Le [[theory-development-aied|développement théorique]] est la méta-activité de construction, d'emprunt et de révision de la théorie, incluant la critique récurrente selon laquelle une grande partie des travaux en [[ai-education|AIED]] applique la théorie existante plutôt qu'elle ne la teste. Rassembler des cadres est un travail de catalogage ; le développement théorique porte sur leur production et leur révision. [[learning-environments-as-systems|Les environnements d'apprentissage considérés comme des systèmes]] sont un troisième voisin. Ce n'est pas une théorie de l'apprentissage et elle ne prédit aucune taille d'effet, mais une position sur l'unité d'analyse : un environnement d'apprentissage est un système à plusieurs niveaux dont les parties interagissent, si bien que le niveau mesuré par une étude est une décision théorique, et non une commodité d'échantillonnage.
 
-## Choisir une lunette lorsque la question est pratique
+## Implications pour la pratique
 
 - Les **enseignants** partant d'un problème peuvent remonter le fil : si les apprenants ne s'engagent pas, le [[icap-framework|cadre ICAP]] et la [[self-determination-theory|théorie de l'autodétermination]] nomment des causes différentes et suggèrent des solutions différentes ; si la question est de savoir s'il faut adopter un outil, les [[technology-acceptance-model|modèles d'adoption]] et le [[samr-model|SAMR]] posent à son sujet des questions différentes.
 - **Les concepteurs pédagogiques** tirent le plus des cadres de conception — la [[universal-design-for-learning|conception universelle de l'apprentissage]], la [[learning-design|conception pédagogique]] et l'[[scaffolding|étayage]] — associés à une théorie qui prédit ce qui se produit lorsque l'étayage est retiré.
@@ -131,6 +135,8 @@ Deux pages voisines portent délibérément sur autre chose. La [[philosophy-of-
 ## Ce que les cadres ne peuvent pas faire
 
 Les cadres ne sont pas des données probantes. Ils sont généralement empruntés à des contextes antérieurs aux LLM et localisés par quiconque les applique, ils peuvent fonctionner comme des marqueurs, et les modèles par stades invitent à une adoption par cases à cocher qui rapporte un mouvement à travers les niveaux plutôt qu'un apprentissage. Les affirmations qui reposent sur un cadre devraient être lues parallèlement aux [[limitations-in-aied-research|limites transversales du champ]], à la [[assessment-validity|validité]] de ce qui a mesuré le résultat, et aux limites connues de l'[[self-report-measures|auto-déclaration]].
+
+**Les cadres ne se traduisent pas d'eux-mêmes en tâches.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson et al. (2026)]] ont codé 33 conceptions d'[[assessment|évaluation]] dans l'[[higher-ed|enseignement supérieur]] à l'aune du cadre national australien d'évaluation de l'IA et ont constaté que l'alignement se concentrait là où les exigences correspondaient à des routines de tâches familières et disparaissait presque entièrement là où des termes transférables exigeaient une interprétation locale ou une autorité de programme. Ils appellent à des traductions travaillées, non à des définitions plus serrées.
 
 L'alignement du mécanisme sur la théorie peut néanmoins être décisif : une synthèse thématique de 55 études sur l'[[game-based-learning|apprentissage par le jeu]] soutenu par l'IA a montré que l'efficacité dépendait de la mesure où le mécanisme d'IA mettait en œuvre la pédagogie qu'il était censé servir, et non de la sophistication algorithmique ([[ai-game-based-learning-systematic-review-2026|Kaşarcı et Yurt (2026)]]).
 

@@ -1,5 +1,7 @@
 ---
 title: "Théorie du comportement planifié"
+created: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -8,17 +10,19 @@ level: [higher ed, secondary]
 confidence: high
 connected_concepts: [technology-acceptance-model, motivation, academic-integrity, ai-misuse-learning-harm, self-efficacy, social-norms-ai-use, trust, student-ai-interaction, psychology-education, anxiety-and-stress]
 connected_articles: [gomargana-tpb-ethical-genai-use-indonesia-2026, zhang-ai-learning-tools-tpb-high-school-2026, liu-genai-truthful-declaration-tpb-deterrence-2026, genai-learning-procrastination-planned-behavior-2026, gonsalves-student-non-compliance-ai-declarations-2025, intentions-academic-misconduct-gait-2026, genai-chatgpt-adoption-ethics-students-2026, sheridan-teaching-academics-genai-plans-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, capability-decision-model-teacher-readiness-2026, feng-ai-literacy-psychological-dimensions-2026]
-created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
-translation_of: concepts/theory-of-planned-behavior
-source_updated: "2026-11-28T16:10:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/theory-of-planned-behavior
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-15T07:57:47-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -43,11 +47,11 @@ La théorie du comportement planifié répond à cette question avec trois croya
 
 **L'attitude** est l'évaluation propre à la personne, et dans cette littérature c'est généralement le prédicteur le plus fort. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu et coll. (2026)]] ont trouvé que les étudiants qui voyaient la déclaration sincère de l'usage de l'IA comme une bonne chose étaient les plus susceptibles d'en avoir l'intention, devant la pression sociale et le contrôle ressenti. La lecture pratique est peu flatteuse : si une règle de déclaration est vécue comme un piège, aucun dispositif de contrôle ne fera vouloir aux étudiants de s'y conformer.
 
-**La norme subjective** est ce que la personne croit que les autres attendent, et pour les élèves d'âge scolaire, l'attente qui porte le plus loin est souvent celle d'un adulte. Dans [[zhang-ai-learning-tools-tpb-high-school-2026|l'enquête de Zhang (2026) auprès de lycéens]], ce que les enseignants, les [[parents-and-families|parents]] et les pairs attendaient prédisait l'intention plus fortement que la confiance des étudiants dans leur propre compétence. Une salle des professeurs silencieuse sur l'IA, ou un parent qui la traite comme une tricherie, fait donc un travail normatif, que l'école ait une politique ou non.
+**La norme subjective** est ce que la personne croit que les autres attendent, et pour les élèves d'âge scolaire, l'attente qui porte le plus loin est souvent celle d'un adulte. Dans [[zhang-ai-learning-tools-tpb-high-school-2026|l'enquête de Zhang (2026) auprès de lycéens]], ce que les enseignants, les [[parents-and-families|parents]] et les pairs attendaient prédisait l'intention plus fortement que la confiance des étudiants dans leur propre compétence. Une salle des professeurs silencieuse sur l'IA, ou un parent qui la traite comme une [[academic-integrity|tricherie]], fait donc un travail normatif, que l'école ait une politique ou non.
 
 **Le contrôle comportemental perçu** est la croyance que l'on pourrait accomplir le comportement — non la compétence elle-même, mais le sentiment de disposer de la compétence et de la latitude pour l'utiliser. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves et coll. (2025)]] décrivent la non-déclaration comme largement délibérée plutôt qu'ignorante, portée par la peur des conséquences et par le doute que la déclaration soit traitée équitablement. Les étudiants qui croient ne pas pouvoir déclarer en sécurité ne déclareront pas, quoi qu'ils pensent de l'honnêteté dans l'abstrait.
 
-L'ordre n'est pas fixe. Une enquête auprès de 560 étudiants universitaires indonésiens qui utilisaient déjà l'[[generative-ai|IA générative]], menée par [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana et coll. (2026)]], plaçait le contrôle comportemental perçu devant l'attitude, laissait les normes subjectives sans association unique significative une fois les deux dans le modèle, et trouvait que la préoccupation éthique n'entamait l'intention que légèrement. Là où les étudiants disposent de l'outil et s'y sentent compétents, la capacité porte le modèle ; dans les contextes scolaires où un adulte contrôle l'accès et la permission, la voie normative s'élargit. Le levier qu'un enseignant peut actionner est donc souvent celui qui décide qui est autorisé à agir.
+L'ordre n'est pas fixe. Une enquête auprès de 560 étudiants [[higher-ed|universitaires]] indonésiens qui utilisaient déjà l'[[generative-ai|IA générative]], menée par [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana et coll. (2026)]], plaçait le contrôle comportemental perçu devant l'attitude, laissait les normes subjectives sans association unique significative une fois les deux dans le modèle, et trouvait que la préoccupation [[ethics|éthique]] n'entamait l'intention que légèrement. Là où les étudiants disposent de l'outil et s'y sentent compétents, la capacité porte le modèle ; dans les contextes scolaires où un adulte contrôle l'accès et la permission, la voie normative s'élargit. Le levier qu'un enseignant peut actionner est donc souvent celui qui décide qui est autorisé à agir.
 
 ## Quand l'intention et le comportement se séparent
 
@@ -69,10 +73,10 @@ La théorie porte sur la conduite, pas sur l'apprentissage. Elle ne dit rien de 
 
 Deux limites bornent son usage. La plupart des tests sont transversaux et [[self-report-measures|auto-déclarés]], si bien qu'ils établissent une association plutôt qu'une causalité, et ne peuvent montrer si l'attitude a produit le comportement ou l'inverse. Et l'intention est un piètre proxy de l'action précisément là où les praticiens se soucient le plus : les étudiants anxieux, les étudiants sanctionnés et les étudiants qui craignent d'être jugés déclarent tous des intentions que leur comportement ne suit pas.
 
-## Conseils pratiques
+## Implications pour la pratique
 
 - **Diagnostiquez avant d'annoncer.** Si une politique est ignorée, demandez si les étudiants jugent l'acte inutile, s'ils attendent des pairs et du personnel qu'ils la négligent, ou s'ils doutent de pouvoir s'y conformer sans sanction. Ces cas appellent des réponses différentes.
-- **Rendez la norme visible et adulte.** Puisque les attentes des adultes pesaient plus que la compétence auto-évaluée dans les données du lycée, le personnel devrait énoncer sa propre position en classe plutôt que de laisser les étudiants la déduire les uns des autres.
+- **Rendez la norme visible et adulte.** Puisque les attentes des adultes pesaient plus que la compétence auto-évaluée dans les données du [[secondary-education|lycée]], le personnel devrait énoncer sa propre position en classe plutôt que de laisser les étudiants la déduire les uns des autres.
 - **Concevez la déclaration pour qu'elle ne soit pas un aveu.** Les croyances sur un traitement équitable pesaient plus que la taille de la sanction, et des sanctions plus lourdes coïncidaient avec de moins bonnes attitudes.
 - **Suivez l'usage, pas l'intention.** Les enquêtes qui s'arrêtent à la volonté surestimeront ce qui se passe dans le devoir, en particulier pour les étudiants anxieux.
 

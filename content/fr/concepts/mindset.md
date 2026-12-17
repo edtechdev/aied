@@ -8,15 +8,19 @@ confidence: medium
 connected_concepts: [motivation, self-efficacy, anxiety-and-stress, career-development-and-readiness, feedback, metacognition, learner-identity, psychology-education, ai-literacy, reflection]
 connected_articles: [ai-employment-threat-career-anxiety-2026, ai-literacy-graduate-employability-2026, suartama-cafe-ai-pedagogy-technology-ai-literacy-2026, levonian-safe-relevant-generative-chats-math-its-2025, kestin-ai-tutoring-outperforms-active-learning-rct-2025, alatoai-ai-learning-environments-self-regulation-2026, ada-female-coded-chatbot-gender-stereotypes-2026, tran-preservice-genai-lesson-planning-mindset-2026, ai-literacy-determinants-university-students-2026, ai-mindset-psychological-framework-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 translation_of: concepts/mindset
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -50,7 +54,7 @@ Trois schémas apparaissent, et aucun n'est un résultat d'intervention net.
 
 **Il peut amortir une menace propre à l'IA.** [[ai-employment-threat-career-anxiety-2026|L'enquête de Chen (2026) auprès d'étudiants de premier cycle chinois]] a trouvé que percevoir l'IA comme une menace pour son avenir professionnel allait avec une employabilité perçue plus faible, et que cette association disparaissait essentiellement chez les étudiants déclarant un état d'esprit de croissance plus fort. L'étude est transversale et [[self-report-measures|auto-déclarée]], si bien qu'elle montre un schéma plutôt qu'un levier, mais elle identifie les étudiants qui ont le plus besoin de soutien : menace élevée, employabilité perçue faible, croyance de croissance plus faible.
 
-**Il ne modère souvent pas ce que les promoteurs attendent.** [[ai-literacy-graduate-employability-2026|Une étude sur la littératie en IA et l'employabilité]] posait l'hypothèse que l'état d'esprit de croissance renforcerait le chemin de la [[ai-literacy|littératie en IA]] vers l'[[career-development-and-readiness|adaptabilité de carrière]], et n'a trouvé aucune modération. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Une comparaison randomisée d'un tuteur IA avec l'apprentissage actif]] a trouvé l'engagement et la motivation plus élevés dans la condition IA tandis que le plaisir et l'état d'esprit de croissance ne différaient pas entre les groupes. Un outil peut élever l'apprentissage et l'engagement sans toucher la croyance.
+**Il ne modère souvent pas ce que les promoteurs attendent.** [[ai-literacy-graduate-employability-2026|Une étude sur la littératie en IA et l'employabilité]] posait l'hypothèse que l'état d'esprit de croissance renforcerait le chemin de la [[ai-literacy|littératie en IA]] vers l'[[career-development-and-readiness|adaptabilité de carrière]], et n'a trouvé aucune modération. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Une comparaison randomisée d'un tuteur IA avec l'apprentissage actif]] a trouvé l'[[student-engagement|engagement]] et la motivation plus élevés dans la condition IA tandis que le plaisir et l'état d'esprit de croissance ne différaient pas entre les groupes. Un outil peut élever l'apprentissage et l'engagement sans toucher la croyance.
 
 **Il apparaît comme ingrédient de conception plutôt que comme résultat mesuré.** [[levonian-safe-relevant-generative-chats-math-its-2025|Un tuteur de mathématiques au collège]] ouvrait par une courte conversation sur l'état d'esprit de croissance initiée par le système avant le début de la pratique, limitée à huit tours. [[ada-female-coded-chatbot-gender-stereotypes-2026|Une étude d'un agent conversationnel à codage féminin]] encodait un langage d'état d'esprit de croissance dans l'invite système comme l'un de plusieurs mécanismes de modèle de rôle, et [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|le cadre CAFE-AI]] associe littératie en IA et état d'esprit de croissance comme objectif conjoint du programme. [[tran-preservice-genai-lesson-planning-mindset-2026|Une étude sur des enseignants en formation initiale]] incluait un contenu sur l'état d'esprit de croissance dans une séance de [[educational-development|développement professionnel]] de deux heures, aux côtés de la [[pedagogy|pédagogies]] et de l'[[ethics|l'éthique]].
 
@@ -66,7 +70,7 @@ Les preuves soutiennent une approche modeste, au niveau de la conception. Puisqu
 
 L'IA peut servir cet objectif ou le saper. Elle le sert quand elle donne à un étudiant un moyen rapide et à faible enjeu de voir qu'une autre approche fonctionne, et quand elle rend la révision moins coûteuse que de recommencer. Elle le sape quand la compétence de l'outil supprime le milieu de la tâche, ne laissant aux étudiants qu'un jugement d'accepter ou de rejeter sur un produit qu'ils n'ont pas construit. La distinction est concevable : demandez le raisonnement avant la réponse, exigez un journal de révision, ou notez le processus plutôt que l'artefact.
 
-## Conseils pratiques
+## Implications pour la pratique
 
 - **Visez l'interprétation, pas l'encouragement.** Quand un étudiant est en difficulté, nommez ce dont la difficulté est la preuve — la stratégie, les [[prior-knowledge|connaissances préalables]], la formulation de la tâche — et non son aptitude.
 - **Rendez la révision normale et peu coûteuse.** Un cours où les seconds essais sont routiniers enseigne la malléabilité par sa [[assessment|conception de l'évaluation]], quoi qu'il dise sur l'état d'esprit.

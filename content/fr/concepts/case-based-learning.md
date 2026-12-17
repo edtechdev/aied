@@ -8,9 +8,9 @@ technology: [generative-ai, simulation, intelligent-tutoring]
 audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,11 +22,17 @@ ai_assist:
     role: translation
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
+
+> **Apprentissage par cas** — une approche pédagogique dans laquelle les étudiants examinent une situation précise, comme un cas clinique ou un litige, et construisent leur compréhension en analysant ses faits, ses contraintes et les décisions possibles. L'enseignant structure la discussion autour du cas.
 
 > **Synthèse** : L'apprentissage par cas enseigne à travers des cas particuliers : une présentation de patient, un litige, une décision d'entreprise, un épisode de classe, ou une paire d'exemples contrastés. Le cas fournit le contexte, les faits et l'ambiguïté ; l'enseignant conçoit les questions et la discussion qui le transforment en apprentissage. L'approche est une [[pedagogy|pédagogie]] emblématique de l'enseignement du droit et de la gestion, où la méthode des cas et le [[socratic-method|questionnement socratique]] organisent depuis longtemps la classe, ainsi que de la [[medical-education|formation aux professions de santé]], où les cas cliniques et les patients simulés offrent une pratique contrôlée. Son mécanisme d'apprentissage recoupe celui de l'[[problem-based-learning|apprentissage par problèmes]] et de l'[[productive-failure|échec productif]], mais ce n'est pas la même chose : les cas sont généralement des récits délimités dotés d'un espace de problème conçu, tandis que l'apprentissage par problèmes part d'un problème mal structuré que les étudiants investiguent. Les nouvelles preuves sur l'IA sont prometteuses mais étroites. Une étude de faisabilité portant sur cinq cas périopératoires a constaté qu'un [[llm|LLM]] ancré répondait de manière appropriée à 99.3% (543/547) des questions des stagiaires et ne produisait aucun contenu fabriqué. Une étude de faisabilité en sciences infirmières a constaté que [[generative-ai|ChatGPT]] réduisait le temps de création d'un cas de 106 à 71 minutes sans changement mesurable de la qualité de la discussion. Une [[meta-analysis-systematic-review|méta-analyse]] de six essais randomisés a constaté que l'apprentissage par problèmes et par cas assisté par l'IA améliorait les connaissances et la satisfaction, mais seuls deux essais testaient l'apprentissage par cas et la revue n'a jamais analysé les formats séparément. La littérature manque encore d'une étude qui isole la qualité du cas, la facilitation de la discussion et les résultats d'apprentissage dans un même dispositif.
 
@@ -41,7 +47,7 @@ connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashit
 
 ## Introduction
 
-Un cas est une situation particulière et délimitée. Il réunit des acteurs, des faits, des contraintes, et généralement une décision ou un diagnostic à atteindre. Le cas ne porte pas sa propre leçon. La leçon vient des questions qu'un enseignant pose, des comparaisons que les étudiants font et du raisonnement qu'ils extériorisent dans la discussion. C'est pourquoi l'enseignement par cas est une pratique de conception, et pas seulement un genre de matériel de lecture.
+Un cas est une situation particulière et délimitée. Il donne aux [[learners|apprenants]] une situation comportant des acteurs, des faits, des contraintes, et généralement une décision ou un diagnostic à atteindre. Le cas ne porte pas sa propre leçon. La leçon vient des questions qu'un enseignant pose, des comparaisons que les étudiants font et du raisonnement qu'ils extériorisent dans la discussion. C'est pourquoi l'enseignement par cas est une pratique de conception, et pas seulement un genre de matériel de lecture.
 
 Le terme recouvre une famille de techniques. **L'apprentissage par cas** désigne généralement des cas structurés utilisés pour appliquer des connaissances et développer un raisonnement clinique ou professionnel. La **méthode des cas** est la tradition juridique et gestionnaire qui enseigne à travers des décisions de juridictions d'appel ou des situations managériales, souvent avec un questionnement socratique. Les **études de cas** peuvent désigner des cas pédagogiques, mais la même expression nomme aussi un [[research-methods-aied|devis de recherche]] ; une étude de cas portant sur une école n'est pas une leçon fondée sur un cas. Les **cas contrastés** affinent la perception en demandant aux apprenants de comparer deux exemples ou plus qui diffèrent sur une caractéristique que l'enseignant veut leur faire remarquer. La **discussion de cas** est la couche de facilitation qui transforme un cas écrit en raisonnement collectif.
 
@@ -53,7 +59,7 @@ La première distinction est avec l'apprentissage par problèmes. L'apprentissag
 
 La deuxième distinction est avec l'étude de cas de recherche. Une étude de cas [[qualitative-research|qualitative]] est une méthode pour étudier un système délimité. Un cas pédagogique est un artefact conçu. Le même mot apparaît dans les deux, et de nombreuses études utilisent l'étude de cas comme méthode de recherche sans enseigner par cas. Une page de concept doit garder le sens pédagogique séparé, faute de quoi le décompte des preuves gonfle.
 
-La troisième distinction est entre les formats de cas. Un cas narratif complet peut courir sur plusieurs pages et exiger une préparation substantielle. Une courte vignette peut tenir dans une seule séance ou dans une évaluation. Un ensemble de cas contrastés apparie délibérément des exemples qui diffèrent sur une caractéristique cible. Un cas simulé peut être interactif, avec un patient standardisé, un [[conversational-ai|agent conversationnel]] ou un [[virtual-and-augmented-reality|environnement virtuel]] qui répond à l'apprenant. Le format change le travail cognitif : les cas longs exigent synthèse et priorisation, les vignettes testent la reconnaissance, les cas contrastés soutiennent la discrimination, et les simulations ajoutent la prise de décision en temps réel.
+La troisième distinction est entre les formats de cas. Un cas narratif complet peut courir sur plusieurs pages et exiger une préparation substantielle. Une courte vignette peut tenir dans une seule séance ou dans une [[assessment|évaluation]]. Un ensemble de cas contrastés apparie délibérément des exemples qui diffèrent sur une caractéristique cible. Un cas simulé peut être interactif, avec un patient standardisé, un [[conversational-ai|agent conversationnel]] ou un [[virtual-and-augmented-reality|environnement virtuel]] qui répond à l'apprenant. Le format change le travail cognitif : les cas longs exigent synthèse et priorisation, les vignettes testent la reconnaissance, les cas contrastés soutiennent la discrimination, et les simulations ajoutent la prise de décision en temps réel.
 
 ## Pourquoi les cas fonctionnent
 
@@ -85,10 +91,24 @@ Les revues environnantes ajoutent du contexte sans ajouter d'estimation propre �
 - **Évaluer le raisonnement, pas le rappel du cas.** Demandez une justification, un diagnostic différentiel, une comparaison ou une note de décision. Un questionnaire sur les faits du cas peut être réussi alors que le raisonnement sous-jacent reste absent.
 - **Traiter la facilitation de l'enseignant comme partie de la conception.** La séquence des questions, le moment de l'explication et la gestion d'une fausse route ne sont pas de la décoration. Ils déterminent si le cas devient un échec productif ou un échec confus.
 
+## Implications pour la pratique
+
+- Les enseignants peuvent partir du raisonnement qu'ils veulent voir les étudiants défendre et laisser cette cible déterminer quels faits un cas fournit, lesquels il dissimule et où réside l'ambiguïté dans le cas.
+
+- Les concepteurs d'évaluation peuvent exiger une défense du jugement face à des alternatives concurrentes plutôt que la reconnaissance des détails du cas, afin qu'un questionnaire ne puisse pas être réussi sur la seule base du rappel.
+
+- Les responsables de programme peuvent compter la facilitation de cas et la conception des questions comme charge d'enseignement, car la gestion d'une fausse route décide si le cas enseigne ou égare.
+
+- Les concepteurs pédagogiques peuvent configurer un assistant intégré au cas pour offrir des invites et des indices, mais jamais le diagnostic ni la conclusion juridique.
+
+- Les développeurs de corps enseignant peuvent former les enseignants à laisser la tension d'un cas irrésolue afin que les étudiants doivent choisir entre des lectures plutôt que confirmer l'une d'elles.
+
+- Les chercheurs peuvent faire varier la qualité du cas et la facilitation indépendamment dans la même étude, afin qu'un effet puisse être attribué à un facteur plutôt qu'aux deux.
+
 ## Limites des preuves
 Les preuves sont minces d'une manière spécifique. L'étude périopératoire teste si un modèle ancré peut répondre à des questions sur cinq cas, et non si l'enseignement par cas améliore l'apprentissage. L'étude en sciences infirmières teste le temps de création de cas et la qualité de la discussion avec neuf étudiants. La méta-analyse regroupe six essais, dont seuls deux testaient l'apprentissage par cas, et son résultat sur les connaissances mélange ABP et apprentissage par cas. Les revues juridiques et gestionnaires décrivent des usages et des contextes institutionnels ; elles n'isolent pas les effets de la méthode des cas. L'étude sur les cas contrastés est une évaluation de cours, et non une comparaison contrôlée de formats de cas.
 
-Il existe aussi un risque conceptuel. Un cas peut être mémorable parce qu'il est vivant, et non parce qu'il a produit de la compréhension. Une discussion peut sembler productive parce que les étudiants ont parlé, et non parce qu'ils ont raisonné. Le champ a besoin de conceptions qui séparent le cas de la facilitation, le format du contenu disciplinaire, et l'engagement immédiat du transfert différé. D'ici là, l'affirmation honnête est que les cas sont une pédagogie professionnelle bien établie avec un soutien plausible de l'IA, et non que les cas assistés par l'IA ont un avantage d'apprentissage démontré.
+Il existe aussi un risque conceptuel. Un cas peut être mémorable parce qu'il est vivant, et non parce qu'il a produit de la compréhension. Une discussion peut sembler productive parce que les étudiants ont parlé, et non parce qu'ils ont raisonné. Le champ a besoin de conceptions qui séparent le cas de la facilitation, le format du contenu disciplinaire, et l'engagement immédiat du [[transfer-of-learning|transfert]] différé. D'ici là, l'affirmation honnête est que les cas sont une pédagogie professionnelle bien établie avec un soutien plausible de l'IA, et non que les cas assistés par l'IA ont un avantage d'apprentissage démontré.
 
 ## Idées fausses courantes
 

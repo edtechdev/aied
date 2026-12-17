@@ -1,7 +1,7 @@
 ---
 title: "Neurodiversité"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-17T09:01:06-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
 connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
 ---
@@ -36,8 +40,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 ## Questions à examiner
 
 - La neurodiversité est la thèse selon laquelle les différences neurologiques sont des variations naturelles plutôt que des déficits à corriger. Comment ce changement de cadrage modifie-t-il ce que devrait être « aider » un apprenant autiste, TDAH ou dyslexique dans votre propre contexte ?
-- Imaginez un outil d'IA générative qui produit de longues réponses très textuelles. Quels apprenants neurodivergents pourrait-il aider, et quels apprenants pourrait-il désavantager — et pouvez-vous penser à des choix de conception qui feraient pencher la balance dans un sens ou dans l'autre ?
-- Une IA qui réduit la [[cognitive-offloading|charge cognitive]] peut soutenir les apprenants qui ont du mal avec les fonctions exécutives ou les attentes sociales, alors qu'une IA qui encourage la dépendance peut les saper. Où placez-vous la frontière entre soutien et dépendance excessive pour un apprenant donné ?
+- Imaginez un outil d'IA générative qui produit de longues réponses très textuelles. Quels [[learners|apprenants]] neurodivergents pourrait-il aider, et quels apprenants pourrait-il désavantager — et pouvez-vous penser à des choix de conception qui feraient pencher la balance dans un sens ou dans l'autre ?
+- Une IA qui réduit la [[cognitive-load-theory|charge cognitive]] peut soutenir les apprenants qui ont du mal avec les fonctions exécutives ou les attentes sociales, alors qu'une IA qui encourage la dépendance peut les saper. Où placez-vous la frontière entre soutien et dépendance excessive pour un apprenant donné ?
 - Les outils d'IA qui supposent un style de communication dominant peuvent reconduire les inégalités. Vous souvenez-vous d'un moment où un outil ou une salle de classe « taille unique » a supposé que tout le monde apprenait de la même manière, et de ce qu'il négligeait ?
 - Comment le neurotype d'un apprenant pourrait-il changer la manière dont ses signaux comportementaux sont interprétés dans les analytiques de l'apprentissage ? Quel risque apparaît lorsque l'IA lit l'[[student-engagement|engagement]] ou la difficulté sans savoir comment fonctionne un cerveau particulier ?
 - Les données probantes les plus solides portent sur un changement de conception général qui a aidé tout le monde et réduit un écart, et non sur un outil construit pour un seul diagnostic. Pourquoi des changements universels pourraient-ils surpasser ceux conditionnés au diagnostic — et qu'est-ce que cela implique quant à la manière dont vous dépenseriez un budget d'accessibilité limité ?
@@ -54,11 +58,11 @@ Deux revues définissent la forme du champ, et toutes deux décrivent une fragme
 
 [[assistive-tech-neurodivergent-higher-ed-review-2026|Une revue de cadrage PRISMA-ScR (Rempel et al., 2026)]] a interrogé cinq bases de données et une décennie de publications (2015–2025), passant au crible 766 références pour retenir 40 études empiriques sur les technologies d'assistance numériques destinées aux étudiants neurodivergents dans l'[[higher-ed|enseignement supérieur]]. Le champ s'est réorganisé autour de l'[[generative-ai|IA générative]] — 15 des 40 études — les formats immersifs arrivant en deuxième position avec 11. Sa critique centrale est une critique de conception : l'accommodement individuel et les outils spécifiques à un neurotype, organisés autour du diagnostic formel, ne peuvent pas traiter les différences fonctionnelles qui traversent les neurotypes, si bien qu'elle recommande à la place une conception universelle et un développement participatif. Elle note également que les outils les plus immersifs sont les moins extensibles.
 
-- **Les classes du primaire montrent la même concentration.** Une revue de cadrage sur les technologies éducatives destinées à des classes primaires neuro-inclusives (3 340 références examinées, 93 études) a trouvé des données probantes concentrées sur les apprenants autistes et sur un soutien académique et cognitif individualisé, les résultats sociaux, communicationnels et d'interaction entre pairs étant négligés et la valeur éducative étant validée principalement par les chercheurs plutôt que par les usagers des classes ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
+- **Les classes du primaire montrent la même concentration.** Une revue de cadrage sur les technologies éducatives destinées à des [[k-12|classes primaires]] neuro-inclusives (3 340 références examinées, 93 études) a trouvé des données probantes concentrées sur les apprenants autistes et sur un soutien académique et cognitif individualisé, les résultats sociaux, communicationnels et d'interaction entre pairs étant négligés et la valeur éducative étant validée principalement par les chercheurs plutôt que par les usagers des classes ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|La revue interdisciplinaire sur l'IA et la dyslexie (Dabaghi, D'Urso et Sciarrone, 2026)]] couvre la période 2018–2024 sur 72 études et montre que l'IA est employée pour la détection, le soutien à l'assistance et la [[personalized-learning|personnalisation]], ces trois volets évoluant en parallèle plutôt qu'en intégration, et le champ étant davantage mû par l'opportunité technologique que par une théorie éducative consolidée. Ses travaux de détection ([[sensor-and-gaze-analytics|EEG]], oculométrie, modèles de [[machine-learning|apprentissage automatique]]) montrent une promesse diagnostique pour l'intervention précoce mais nécessitent souvent un équipement spécialisé et des conditions contrôlées, ce qui limite l'emploi dans les classes ordinaires. C'est le test pratique que ce pan entier ne cesse d'échouer : le soutien doit être intégré au cours que l'étudiant suit réellement.
 
-Une étude primaire observe l'usage lui-même plutôt que de l'enquêter après coup. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett et Compton (2027)]] ont demandé à 24 étudiants, 12 neurodivergents et 12 neurotypiques, de résumer des sources dans Microsoft Copilot et de commenter la rediffusion de leur propre session. Les deux groupes résumaient, sourçaient, reformulaient et vérifiaient ; les raisons différaient. Les participants neurodivergents nommaient leurs besoins de traitement, utilisaient l'outil pour conserver de l'énergie et gérer les demandes exécutives, le décrivaient comme un étai du travail universitaire, et certains humanisaient l'interaction, tandis que les récits neurotypiques reposaient sur la rapidité et la commodité.
+Une étude primaire observe l'usage lui-même plutôt que de l'enquêter après coup. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett et Compton (2027)]] ont demandé à 24 étudiants, 12 neurodivergents et 12 neurotypiques, de résumer des sources dans Microsoft Copilot et de commenter la rediffusion de leur propre session. Les deux groupes résumaient, sourçaient, reformulaient et vérifiaient ; les raisons différaient. Les participants neurodivergents nommaient leurs besoins de traitement, utilisaient l'outil pour conserver de l'énergie et gérer les demandes exécutives, le décrivaient comme un [[scaffolding|étayage]] du travail universitaire, et certains humanisaient l'interaction, tandis que les récits neurotypiques reposaient sur la rapidité et la commodité.
 
 ## Autisme et TDAH dans la classe
 
@@ -78,11 +82,26 @@ Le versant du risque a sa propre littérature. [[seung-basham-cognitive-offloadi
 
 ## Précautions de conception
 
+- **La chaleur humaine et la personnalisation font partie du cahier des charges de conception.** Dans une étude qualitative portant sur 18 étudiants de premier cycle utilisant un outil de rétroaction par IA pour leurs présentations, les étudiants neurodivergents demandaient plus souvent de la chaleur humaine et des options visuelles personnalisables, tandis que les deux groupes souhaitaient que le système explique ce qu'il avait détecté ([[pieterson-inclusive-ai-neurodivergent-neurotypical-2026|Pieterson et coll., 2026]]). L'étude est petite et repose sur l'auto-identification, si bien qu'il faut la traiter comme un signal de conception plutôt qu'une estimation de population.
 - **Un soutien conditionné au diagnostic exclut les apprenants qu'il ne nomme pas.** La critique de la [[meta-analysis-systematic-review|revue de cadrage]] s'applique directement à la manière dont les fonctionnalités d'IA sont déployées : si une fonctionnalité se déverrouille avec une lettre d'accommodement, les apprenants présentant des différences fonctionnelles mais aucun diagnostic ne la voient jamais.
 - **Des processus guidés par des détecteurs peuvent dissuader un usage légitime des accommodements.** Lorsqu'une technologie linguistique fonctionne comme un accommodement efficace pour un apprenant neurodivergent, une interdiction générale ou un processus guidé par un détecteur qui dissuade son usage légitime soulève des considérations d'égalité : le cas de faute annulé que documente la littérature sur la [[ai-detection|détection]] concernait un étudiant inscrit à un programme de soutien au spectre de l'autisme ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier (2026)]]).
 - **Les outils peuvent exclure de manière épistémique, et pas seulement mal.** [[genai-minoritized-knowledges-disability|Tali-Otmani (2026)]] soutient que les données d'entraînement anglophones et centrées sur l'Occident marginalisent les manières de savoir non hégémoniques, et place la situation des apprenants handicapés au centre de cette critique — avertissant qu'une IA « inclusive » peut néanmoins encoder la question de savoir quels savoirs comptent.
 - **Les signaux comportementaux sont lus par des systèmes qui ne connaissent pas l'apprenant.** L'interprétation de l'[[student-engagement|engagement]], de la difficulté ou de l'attention dans les [[learning-analytics|analytiques de l'apprentissage]] et la [[student-modeling|modélisation de l'apprenant]] suppose un schéma normatif de réponse ; voir [[differential-effects-across-learner-groups|Effets différentiels selon les groupes d'apprenants]] pour les données probantes d'équité relatives à cette hypothèse.
 - **La dépendance est un résultat de conception, non un manquement de l'apprenant.** Étant donné le chemin de dépendance décrit plus haut, la question à poser de toute fonctionnalité d'IA est de savoir si elle se substitue au processus d'ordre supérieur que le devoir existe pour construire — le point que font Seung et Basham pour les troubles de l'apprentissage.
+
+## Implications pour la pratique
+
+Les concepteurs pédagogiques peuvent faire du soutien une caractéristique générale du cours plutôt qu'un élément déverrouillé par une lettre d'aménagement. La segmentation, une structure claire et des rôles explicites atteignent les apprenants qui en ont besoin sans exiger de divulgation.
+
+Les enseignants peuvent d'abord regarder la vidéo et la segmenter en blocs d'une seule instruction avec des pauses. Le même changement a comblé l'écart : les erreurs des participants TDAH sont tombées au niveau de leurs pairs, et tous les apprenants en ont bénéficié.
+
+Les responsables du développement professionnel du corps enseignant peuvent sensibiliser le personnel à la différence entre un soutien et un substitut. La dépendance naît de la difficulté des fonctions exécutives par le chemin de la commodité, si bien qu'un outil qui aide à entamer le travail scolaire peut aussi devenir la voie par défaut.
+
+Les concepteurs d'évaluation peuvent examiner les processus guidés par des détecteurs pour les aménagements légitimes qu'ils dissuadent. Une interdiction générale peut pénaliser précisément l'usage d'assistance accordé à un étudiant neurodivergent.
+
+Les administrateurs peuvent vérifier si les analytiques interprètent l'engagement et la difficulté à l'aune d'un modèle normatif unique. Les analytiques peuvent encoder une supposition normative sur la manière dont un apprenant devrait réagir, ce qui est une question d'équité avant d'être une question personnelle.
+
+Les chercheurs peuvent associer les apprenants neurodivergents à la conception des fonctionnalités qui prétendent les servir. Les revues convergent vers un développement participatif, car la validité en classe a été jugée surtout par l'équipe de recherche.
 
 ## Là où les données probantes sont minces
 
@@ -93,11 +112,11 @@ Le versant du risque a sa propre littérature. [[seung-basham-cognitive-offloadi
 
 - **Une étude comparative existe désormais pour l'usage de l'IA générative.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] ont interrogé 477 étudiants japonais d'université et de cycles supérieurs, avec et sans troubles neurodéveloppementaux, et n'ont trouvé aucune différence significative entre les groupes sur l'usage hebdomadaire, les compétences autoévaluées, les bénéfices perçus ou les besoins de soutien. Seules les interactions vocales et visuelles apparaissaient légèrement plus élevées dans le groupe DD, si bien que l'écart à groupe unique décrit plus haut dispose désormais d'un comparateur direct.
 
-**Une posture d'enseignement peut être la cible de conception.** Une petite étude d'usagers portant sur 21 jeunes adultes, dont 10 avec une déficience intellectuelle et développementale, a constaté que les participants ND traitaient un robot propulsé par un LLM comme un partenaire à instruire, lui donnant plus de rétroaction et plus d'orientations sur l'environnement que les participants NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). L'étude se déroulait dans un logement simulé, et non dans une classe, mais elle suggère que l'autonomie, et pas seulement le soutien à la tâche, appartient au cahier des charges de conception pour les apprenants neurodivergents.
+**Une posture d'enseignement peut être la cible de conception.** Une petite étude d'usagers portant sur 21 jeunes adultes, dont 10 avec une déficience intellectuelle et développementale, a constaté que les participants ND traitaient un robot propulsé par un [[llm|LLM]] comme un partenaire à instruire, lui donnant plus de rétroaction et plus d'orientations sur l'environnement que les participants NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). L'étude se déroulait dans un logement simulé, et non dans une classe, mais elle suggère que l'[[agency|autonomie]], et pas seulement le soutien à la tâche, appartient au cahier des charges de conception pour les apprenants neurodivergents.
 
 ## Connexions
 
-La neurodiversité est liée à l'[[special-education|éducation spécialisée]], à l'[[inclusive-learning|apprentissage inclusif]], à la [[universal-design-for-learning|conception universelle de l'apprentissage]] et à l'[[equity-in-ai-education|équité dans l'IA en éducation]]. Elle informe à la fois la manière dont l'IA est déployée pour l'[[student-experience|expérience étudiante]] et la manière dont les évaluations et les programmes de littératie sont conçus pour être équitables face à la variabilité cognitive. Pour savoir comment ces résultats se situent aux côtés d'autres groupes d'apprenants — langue, genre, statut socioéconomique, géographie — voir [[differential-effects-across-learner-groups|Effets différentiels selon les groupes d'apprenants]].
+La neurodiversité est liée à l'[[special-education|éducation spécialisée]], à l'[[inclusive-learning|apprentissage inclusif]], à la [[universal-design-for-learning|conception universelle de l'apprentissage]] et à l'[[equity-in-ai-education|équité dans l'IA en éducation]]. Elle informe à la fois la manière dont l'IA est déployée pour l'[[student-experience|expérience étudiante]] et la manière dont les [[assessment|évaluations]] et les programmes de littératie sont conçus pour être équitables face à la variabilité cognitive. Pour savoir comment ces résultats se situent aux côtés d'autres groupes d'apprenants — langue, genre, statut socioéconomique, géographie — voir [[differential-effects-across-learner-groups|Effets différentiels selon les groupes d'apprenants]].
 
 La revue de [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh et Natoli]] portant sur 28 études sur l'IA pour les étudiants universitaires ayant un TDAH répartit les preuves entre soutien, prédiction et éthique. La prédiction en est la partie la plus mince : un modèle pupillométrique atteignait un AUROC de 0.856, tandis qu'un classificateur SVM atteignait une exactitude de 66.1 à 68.8 pour cent, sous l'utilité clinique. L'arbitrage sur les fonctions exécutives en est le cœur éthique — un outil qui compense une exigence peut aussi absorber la pratique qui aurait construit la capacité ([[executive-function|fonction exécutive]]).
 

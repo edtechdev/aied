@@ -1,14 +1,14 @@
 ---
 title: Apprentissage par projets
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [active-learning, collaborative-learning, project-based-learning]
 technology: [educational-robotics]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/project-based-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [problem-based-learning, active-learning, experiential-learning, collaborative-learning, educational-robotics, game-based-learning, computational-thinking, higher-ed, pedagogy, arts-and-media-education]
 connected_articles: [chen-pbl-pjbl-genai-meta-analysis-2026, pbl-structural-conditions-ai-2026, genai-counter-learner-groupthink-2025, bots-blocks-project-based-robotics-education-2026, game-based-gamified-robotics-education-review-2026, genai-literacy-training-teacher-education-dbr-2026, roboblockly-conversational-block-robotics-ct-2026, white-wu-robotics-ai-education-2026, educational-robotics-pathways-2026, tsingidou-ct-robotics-kindergarten-2026, creative-project-approach-ai-early-childhood-2025, spec-driven-development-ai-agents-sdpbl-2026, ai-ive-pbl-vocational-design-creativity-2026]
 connected_faqs: [ai-help-hurt-collaborative-learning]
@@ -31,7 +35,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning]
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'apprentissage par projets (PjBL)** — une [[pedagogy|pédagogie]] active et centrée sur l'apprenant dans laquelle les étudiants apprennent en s'engageant dans des projets étendus et ancrés dans le monde réel, qui exigent investigation, résolution de problèmes et application des connaissances pour produire des résultats tangibles. Le PjBL met l'accent sur l'[[agency|autonomie]] de l'étudiant, la collaboration et les [[authentic-assessment|tâches authentiques]], et est largement utilisé avec la technologie — notamment la [[educational-robotics|robotique éducative]] et l'IA — pour offrir aux apprenants des projets concrets et porteurs de sens. Il s'oppose à un enseignement purement théorique ou magistral.
+> **L'apprentissage par projets (PjBL)** — une [[pedagogy|pédagogie]] active et centrée sur l'apprenant dans laquelle les étudiants apprennent en s'engageant dans des projets étendus et ancrés dans le monde réel, qui exigent investigation, résolution de problèmes et application des connaissances pour produire des résultats tangibles. Le PjBL met l'accent sur l'[[agency|autonomie]] de l'étudiant, la collaboration et les [[authentic-assessment|tâches authentiques]], et est largement utilisé avec la technologie — notamment la [[educational-robotics|robotique éducative]] et l'IA — pour offrir aux [[learners|apprenants]] des projets concrets et porteurs de sens. Il s'oppose à un enseignement purement théorique ou magistral.
 
 ## Questions à examiner
 
@@ -58,13 +62,13 @@ La seule [[meta-analysis-systematic-review|méta-analyse]] à trois niveaux de c
 - **Littératie en IA et co-conception :** le PjBL sous-tend de nombreuses interventions de [[ai-literacy|littératie en IA]] et de [[teacher-education|formation des enseignants]], où les apprenants co-créent des outils ou des ressources d'IA.
 - **Les étudiants comme concepteurs d'agents à grande échelle :** [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et coll. (2026)]] ont demandé à 345 [[undergraduate-education|étudiants de premier cycle]] d'un cours de conception logiciel comptant 700 étudiants de construire chacun un [[conversational-ai|agent conversationnel]] expliquant trois patrons de conception à un pair — la partie A étant un tutoriel Dialogflow CX étayé, la partie B une tâche de conception ouverte. L'ouverture a été le thème positif le plus fréquent (22,3 %) tandis que le manque de clarté des consignes dominait les points négatifs (23,7 %), et l'apprentissage perçu n'était que modestement corrélé aux scores de quiz (r = 0,161 à 0,315). La leçon de conception pour le PjBL : les artefacts créés par les étudiants peuvent porter les bénéfices d'appropriation des classes inversées autonomes dans les contextes d'outils d'IA, mais les données exploratoires sans groupe témoin étayent les affirmations d'engagement, non la supériorité causale.
 - **PjBL logiciel soutenu par des agents d'IA :** [[spec-driven-development-ai-agents-sdpbl-2026|Tanaka et coll. (2026)]] ont intégré le Spec-Driven Development avec des [[agentic-ai|agents d'IA]] dans un cours de PjBL logiciel en équipe de premier cycle, structurant les projets en phases d'investigation, de planification, de mise en œuvre et de revue, assorties de contrôles de compréhension menés par l'enseignant.
-- **Studios VR immersifs avec un agent d'enseignement intégré :** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et coll. (2026)]] spécifient le modèle **AI-IVE-PBL** pour l'[[design-education|enseignement du design]] en filière professionnelle, associant le PjBL à un environnement virtuel immersif doté d'IA (casques [[virtual-and-augmented-reality|VR]] et assistant pédagogique adossé à un [[llm|LLM]]). Les contraintes coutumières du PjBL pour les apprenants de filière professionnelle — équipement limité, scénarios difficiles à reproduire, [[scaffolding|étayage]] tardif de l'enseignant — sont absorbées par l'immersion et par un agent présent en séance, et le modèle est énoncé comme une boucle en cinq phases (découverte, envisagement, modélisation, communication, raffinement) avec un acteur et un artefact nommés par phase, mue par un discours soutenu de développement d'idées. Dans une quasi-expérience de 12 semaines (n = 63), la condition a accru la capacité de design et la capacité créative et a relevé l'[[student-engagement|engagement]] cognitif et comportemental, tout en laissant inchangée la nouveauté idéationnelle (pensée innovante) et l'engagement affectif — un rappel que les volets propres au design et les volets idéationnels de la valeur d'un projet n'évoluent pas de concert.
+- **Studios VR immersifs avec un agent d'enseignement intégré :** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et coll. (2026)]] spécifient le modèle **AI-IVE-PBL** pour l'[[design-education|enseignement du design]] en [[vocational-education|filière professionnelle]], associant le PjBL à un environnement virtuel immersif doté d'IA (casques [[virtual-and-augmented-reality|VR]] et assistant pédagogique adossé à un [[llm|LLM]]). Les contraintes coutumières du PjBL pour les apprenants de filière professionnelle — équipement limité, scénarios difficiles à reproduire, [[scaffolding|étayage]] tardif de l'enseignant — sont absorbées par l'immersion et par un agent présent en séance, et le modèle est énoncé comme une boucle en cinq phases (découverte, envisagement, modélisation, communication, raffinement) avec un acteur et un artefact nommés par phase, mue par un discours soutenu de développement d'idées. Dans une quasi-expérience de 12 semaines (n = 63), la condition a accru la capacité de design et la capacité créative et a relevé l'[[student-engagement|engagement]] cognitif et comportemental, tout en laissant inchangée la nouveauté idéationnelle (pensée innovante) et l'engagement affectif — un rappel que les volets propres au design et les volets idéationnels de la valeur d'un projet n'évoluent pas de concert.
 
 - **Perturber le plan pour tester la compréhension.** Dans un cours de gestion du développement logiciel de 96 heures, l'équipe pédagogique introduit une exigence non annoncée à chaque démonstration de sprint, au motif qu'une équipe incapable d'absorber un changement de cap dans les sprints restants n'a pas compris l'architecture que son [[agentic-ai|agent]] a construite. Les auteurs qualifient cette demande de changement de l'un de leurs instruments les plus efficaces : générer un système fonctionnel est facile, le refactoriser autour d'un changement soudain de périmètre ne l'est pas. Le contrôle est porté par le rythme des sprints lui-même plutôt qu'ajouté une fois l'artefact terminé, si bien qu'une équipe le rencontre sept fois avant la soutenance finale ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela et Schenone, 2026]]).
 
 Le PjBL se relie à l'[[active-learning|apprentissage actif]], à l'[[experiential-learning|apprentissage expérientiel]], à l'[[collaborative-learning|apprentissage collaboratif]], à la [[educational-robotics|robotique éducative]], à l'[[game-based-learning|apprentissage par le jeu]], à la [[computational-thinking|pensée computationnelle]] et aux pédagogies de l'[[higher-ed|enseignement supérieur]] et de l'[[k-12|enseignement primaire et secondaire]].
 
-- **Le PjBL soutient l'apprentissage de la robotique assistée par IA.** Les [[educational-robotics-pathways-2026|recherches Pathways]] montrent que les programmes de robotique et d'IA fondés sur le projet laissent les lycéens apprendre par l'engagement dans une pratique réelle, la conception et l'expression créative ludique.
+- **Le PjBL soutient l'apprentissage de la robotique assistée par IA.** Les [[educational-robotics-pathways-2026|recherches Pathways]] montrent que les programmes de robotique et d'IA fondés sur le projet laissent les élèves du [[secondary-education|secondaire]] apprendre par l'engagement dans une pratique réelle, la conception et l'expression créative ludique.
 
 ## Le PjBL dans les cours de littératie en IA
 

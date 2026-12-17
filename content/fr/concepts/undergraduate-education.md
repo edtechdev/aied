@@ -1,16 +1,13 @@
 ---
 title: "Premier cycle universitaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
 technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
-translation_of: concepts/undergraduate-education
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,21 +18,30 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
+translation_of: concepts/undergraduate-education
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-16T03:20:22-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Synthèse :** Le premier cycle universitaire est le lieu où l'IA rencontre les plus grands effectifs et l'[[assessment|évaluation]] la plus standardisée : des cours d'introduction de première et deuxième année où un enseignant forme plusieurs centaines d'étudiants selon une [[rubrics|grille commune]]. Les essais à ce niveau se divisent selon la conception plutôt que selon le modèle. Un tuteur construit à partir de la pédagogie propre à un cours a battu l'[[active-learning|apprentissage actif]] en classe, tandis qu'un assistant de cours bien ancré, déployé sans intégration pédagogique, a fait baisser les notes et la participation. Les données les plus solides portent sur la [[feedback|rétroaction]] à grande échelle, les [[help-seeking|dispositifs d'aide]] [[scaffolding|d'étayage]], le matériel d'étude vérifié et les relances qui déplacent les échéances administratives ; les plus faibles sur l'idée qu'un assistant général accroît ce que les étudiants savent faire sans aide.
+> **Premier cycle universitaire** — le cycle de l'enseignement supérieur qui mène au grade de licence, généralement dispensé dans de grands cours d'introduction avec évaluation continue. Il porte sur la manière dont le tutorat par IA, la rétroaction et le soutien à l'étude peuvent fonctionner à grande échelle tout en préservant ce que les étudiants savent faire sans aide.
+
+> **Synthèse :** Le premier cycle universitaire est le lieu où l'IA rencontre les plus grands effectifs et l'[[assessment|évaluation]] la plus standardisée : des cours d'introduction de première et deuxième année où un enseignant forme plusieurs centaines d'étudiants selon une [[rubrics|grille commune]]. Les essais à ce niveau se divisent selon la conception plutôt que selon le modèle. Un [[intelligent-tutoring|tuteur]] construit à partir de la pédagogie propre à un cours a battu l'[[active-learning|apprentissage actif]] en classe, tandis qu'un assistant de cours bien ancré, déployé sans intégration pédagogique, a fait baisser les notes et la participation. Les données les plus solides portent sur la [[feedback|rétroaction]] à grande échelle, les [[help-seeking|dispositifs d'aide]] [[scaffolding|d'étayage]], le matériel d'étude vérifié et les relances qui déplacent les échéances administratives ; les plus faibles sur l'idée qu'un assistant général accroît ce que les étudiants savent faire sans aide.
 
 ## Questions à examiner
 
 - Si un tuteur augmente de deux points et demi les notes de devoirs mais ne déplace pas l'examen, qu'a acheté le cours ?
 - Les notes ont baissé dans un cours où six étudiants sur sept n'ont jamais ouvert le [[conversational-ai|chatbot]]. Qu'a changé la seule disponibilité ?
 - Qu'est-ce qui est le plus défendable dans un cours de 600 étudiants : détecter les travaux rédigés par l'IA, ou changer ce que le travail doit contenir ?
-- Que peut supposer un cours de première année sur les habitudes d'IA que les étudiants ont acquises au secondaire ?
-- Quand l'unité de conception est une cohorte de 900 plutôt qu'un apprenant, quelles affirmations de [[personalized-learning|personnalisation]] survivent ?
+- Que peut supposer un cours de première année sur les habitudes d'IA que les étudiants ont acquises au [[secondary-education|secondaire]] ?
+- Quand l'unité de conception est une cohorte de 900 plutôt qu'un [[learners|apprenant]], quelles affirmations de [[personalized-learning|personnalisation]] survivent ?
 
 ## Introduction
 
@@ -83,15 +89,15 @@ Le mécanisme habituellement invoqué est le [[cognitive-offloading|délestage c
 
 Les enquêtes à ce niveau demandent aux étudiants ce qu'ils ont gagné, et leurs réponses s'accordent mal avec ce qu'ils disent avoir fait. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] ont interrogé 1,477 répondants dans le Sonora, au Mexique, dont 765 étudiants universitaires. Leur indice d'engagement repose sur trois comportements déclarés — lire, modifier et ajouter ses propres idées — et il n'a que très peu bougé avec une seule auto-évaluation de l'apprentissage sur 0–10, à une corrélation agrégée de 0.052. Les étudiants universitaires utilisaient ChatGPT plus que les lycéens et évaluaient leur apprentissage à peine plus haut. Les auteurs lisent ce résultat comme un avertissement sur la [[assessment-validity|validité de l'évaluation]] plutôt que comme un verdict sur l'apprentissage, puisque aucun résultat n'a été mesuré.
 
-Lorsque les prédicteurs sont eux aussi auto-déclarés, un modèle décrit un état d'esprit plus qu'un mécanisme. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] ont modélisé les chemins vers la performance auto-déclarée aux devoirs chez 304 étudiants de deux universités du Karnataka. La littératie numérique atteignait β = 0.393 et l'utilité perçue β = 0.259, tandis que la conscience éthique ne prédisait pas la performance (β = −0.006, p = .924). Performance, littératie et éthique étaient toutes auto-évaluées, si bien que le chemin le plus fort dit que les étudiants qui s'estiment numériquement lettrés estiment aussi leur travail plus haut. Le résultat nul sur l'éthique reste le plus utile : les auteurs le lisent comme une éthique qui façonne la conduite plutôt que les notes, et recommandent d'évaluer directement la divulgation et la citation.
+Lorsque les prédicteurs sont eux aussi auto-déclarés, un modèle décrit un état d'esprit plus qu'un mécanisme. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] ont modélisé les chemins vers la performance auto-déclarée aux devoirs chez 304 étudiants de deux universités du Karnataka. La littératie numérique atteignait β = 0.393 et l'[[technology-acceptance-model|utilité perçue]] β = 0.259, tandis que la [[ethics|conscience éthique]] ne prédisait pas la performance (β = −0.006, p = .924). Performance, littératie et éthique étaient toutes auto-évaluées, si bien que le chemin le plus fort dit que les étudiants qui s'estiment numériquement lettrés estiment aussi leur travail plus haut. Le résultat nul sur l'éthique reste le plus utile : les auteurs le lisent comme une éthique qui façonne la conduite plutôt que les notes, et recommandent d'évaluer directement la divulgation et la citation.
 
-La comparaison entre niveaux fait apparaître le premier cycle comme inégal plutôt qu'uniformément bas. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] ont comparé 381 étudiants d'une université technique d'Ouzbékistan sur un sous-échantillon équilibré de 302. Les étudiants de premier cycle moyennaient 3.527 sur l'échelle d'éthique contre 4.627 pour les étudiants de troisième cycle, avec d = 1.47 pour l'éthique et l'autonomie académique. La charge cognitive perçue ne différait pas selon le niveau (p = .296). Les distributions portent le point de conception : les écarts-types des étudiants de troisième cycle sur l'éthique et l'autorégulation valaient environ un tiers de ceux du premier cycle, tandis que les étudiants de premier cycle atteignaient le minimum de l'échelle. Une cohorte de première année réunit donc des étudiants qui évaluent critiquement une production à côté d'étudiants qui déclarent presque rien de cette disposition.
+La comparaison entre niveaux fait apparaître le premier cycle comme inégal plutôt qu'uniformément bas. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] ont comparé 381 étudiants d'une université technique d'Ouzbékistan sur un sous-échantillon équilibré de 302. Les étudiants de premier cycle moyennaient 3.527 sur l'échelle d'éthique contre 4.627 pour les étudiants de troisième cycle, avec d = 1.47 pour l'éthique et l'autonomie académique. La [[cognitive-load-theory|charge cognitive]] perçue ne différait pas selon le niveau (p = .296). Les distributions portent le point de conception : les écarts-types des étudiants de troisième cycle sur l'éthique et l'[[self-regulated-learning|autorégulation]] valaient environ un tiers de ceux du premier cycle, tandis que les étudiants de premier cycle atteignaient le minimum de l'échelle. Une cohorte de première année réunit donc des étudiants qui évaluent critiquement une production à côté d'étudiants qui déclarent presque rien de cette disposition.
 
 Lus ensemble, ces enquêtes montrent ce que l'[[self-report-measures|auto-déclaration]] peut et ne peut pas établir. Elles établissent la distribution et le concept de soi — à quel point une cohorte est dispersée, comment les étudiants s'évaluent — et non l'apprentissage. Les données de performance ci-dessus sont ce qui sépare les deux, du test de rétention à 57.5 % contre 68.5 % au gain de 0.54 SD qui disparaît au retrait du chatbot. Les gains auto-déclarés et les prédicteurs auto-déclarés exigent donc la même prudence dans des directions opposées. Un gain mesuré par auto-évaluation peut être de la compétence ou de la confiance, et un prédicteur mesuré de la même façon peut suivre le résultat parce qu'un seul instrument a produit les deux. Le test est de savoir si un dispositif change quelque chose que l'étudiant fait : un brouillon révisé, une source vérifiée, un usage divulgué.
 
 ## Écriture, rétroaction et intégrité
 
-L'écriture est le lieu où l'usage de l'IA est le plus visible et où le contrat d'évaluation est le plus faible, parce qu'une copie fluide ne porte aucune trace du processus qui la sous-tend.
+[[writing-education|L'écriture]] est le lieu où l'usage de l'IA est le plus visible et où le contrat d'évaluation est le plus faible, parce qu'une copie fluide ne porte aucune trace du processus qui la sous-tend.
 
 - **La [[ai-feedback-quality|rétroaction par IA]] égalait les enseignants sur la dissertation et perdait sur la relation.** Chez 312 scripteurs de première année, la qualité de la dissertation révisée augmentait de d = 0.60 avec la rétroaction par IA et de d = 0.59 avec celle de l'enseignant, équivalentes dans une marge fixée d'avance. La [[motivation|motivation intrinsèque]] était de 4.90 contre 5.16, un écart de d = 0.31 médié par le sentiment d'appartenance perçu ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu and Shi, 2026]]).
 
@@ -99,7 +105,7 @@ L'écriture est le lieu où l'usage de l'IA est le plus visible et où le contra
 
 - **La sortie d'un détecteur sert de triage, non de jugement.** Argus a noté six sessions d'un cours CS2 de Purdue : score H moyen de 1.1 en 2020 contre 11.9 en 2026, et 45.7 % des 584 étudiants ont été signalés après examen manuel. Les étudiants signalés moyennaient 61.9 % aux examens surveillés contre 73.5 %, pour une médiane de 1.5 minute de relecture par étudiant ([[argus-academic-integrity-genai-2026|Racovan, 2026]]).
 
-- **L'erreur des détecteurs disqualifie l'adjudication.** Sept détecteurs appliqués à 91 dissertations TOEFL écrites par des locuteurs non natifs de l'anglais moyennaient un taux de faux positifs de 61.22 %, et 97 % étaient signalées par au moins un ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Ce qui suit est une évaluation supervisée des compétences aux points de progression, déplaçant la charge vers la politique d'[[academic-integrity|intégrité académique]] plutôt que vers le logiciel.
+- **L'erreur des détecteurs disqualifie l'adjudication.** Sept [[ai-detection|détecteurs]] appliqués à 91 dissertations TOEFL écrites par des locuteurs non natifs de l'anglais moyennaient un taux de faux positifs de 61.22 %, et 97 % étaient signalées par au moins un ([[ragab-ai-integrity-verification-model-2026|Ragab, 2026]]). Ce qui suit est une évaluation supervisée des compétences aux points de progression, déplaçant la charge vers la politique d'[[academic-integrity|intégrité académique]] plutôt que vers le logiciel.
 
 ## La première année : transition, accompagnement et soutien
 

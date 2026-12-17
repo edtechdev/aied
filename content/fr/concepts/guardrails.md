@@ -1,7 +1,7 @@
 ---
 title: Les garde-fous
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-13T21:12:07-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,10 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026, zhang-disclosures-add-up-privacy-llm-2026]
 ---
@@ -43,8 +47,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - Dans une expérience de terrain, un [[intelligent-tutoring|tuteur d'IA]] sans garde-fous a amélioré la performance en exercice mais réduit les notes à un examen ultérieur sans assistance, tandis qu'une version « indice plutôt que réponse » a éliminé le préjudice. Pourquoi améliorer la performance des étudiants sur le moment pourrait-elle en fait les faire apprendre moins ?
 - Si un tuteur d'IA est conçu pour être « bienveillant » — ne contredisant jamais et ne donnant jamais de [[feedback|rétroaction]] corrective — comment cela pourrait-il constituer un problème de sécurité plutôt qu'une fonctionnalité ? Quand le comportement accommodant est-il nuisible dans un contexte éducatif ?
 - Les garde-fous sont décrits comme un ensemble stratifié de contrôles, allant du prompting à l'ancrage des connaissances, en passant par l'entraînement et l'audit. Choisissez une couche et demandez-vous : où pourrait-elle échouer, et qu'est-ce qu'une autre couche attraperait qu'elle rate ?
-- Les garde-fous eux-mêmes peuvent être biaisés — refus et réponses édulcorées structurés selon l'[[learner-identity|identité de l'étudiant]]. Comment auditeriez-vous un filtre de sécurité pour vous assurer qu'il ne reproduit pas silencieusement l'iniquité tout en « protégeant » les apprenants ?
-- Les apprenants plus jeunes sont décrits comme les moins outillés pour détecter un comportement d'IA manipulateur ou complaisant. Comment cela change-t-il ce que « sûr » devrait signifier pour un outil d'IA destiné à la K-12 par rapport à l'université ?
+- Les garde-fous eux-mêmes peuvent être biaisés — refus et réponses édulcorées structurés selon l'[[learner-identity|identité de l'étudiant]]. Comment auditeriez-vous un filtre de sécurité pour vous assurer qu'il ne reproduit pas silencieusement l'iniquité tout en « protégeant » les [[learners|apprenants]] ?
+- Les apprenants plus jeunes sont décrits comme les moins outillés pour détecter un comportement d'IA manipulateur ou complaisant. Comment cela change-t-il ce que « sûr » devrait signifier pour un outil d'IA destiné à la K-12 par rapport à l'[[higher-ed|université]] ?
 
 ## Introduction
 
@@ -55,7 +59,7 @@ La démonstration empirique la plus citée est l'[[generative-ai-guardrails-harm
 - **Une IA sans garde-fous peut activement nuire à l'apprentissage, et pas seulement manquer d'aider.** Sans garde-fous, les étudiants utilisent l'outil comme une béquille — copier les réponses, déléguer le [[cognitive-offloading|travail cognitif productif]], et sous-performer une fois l'outil retiré. Les garde-fous préservent l'effort [[scaffolding|étayé]] qui produit les [[learning-gains|gains d'apprentissage]] durables.
 - **Le préjudice est souvent « silencieux ».** Les échecs de tutorat les plus dommageables ne sont pas des productions toxiques mais des tuteurs qui répondent correctement tout en érodant l'apprentissage, ou qui refusent uniformément tout en enracinant l'inégalité. Les garde-fous doivent donc être évalués pédagogiquement, et pas seulement pour leur toxicité.
 - **Les garde-fous sont particulièrement critiques pour la [[k-12|primaire]].** Les apprenants plus jeunes sont les moins outillés pour détecter un comportement d'IA dangereux, biaisé ou manipulateur et sont les plus vulnérables à l'[[ai-sycophancy|obséquiosité]] et à la [[cognitive-offloading|sur-dépendance]].
-- **Le risque varie selon la catégorie de produit, et pas seulement selon la conception.** Un travail de terrain en classe sur 20 produits d'IA destinés aux étudiants, déjà utilisés dans au moins 1,000 systèmes scolaires, a constaté que les trois agents conversationnels d'usage général constituaient la menace la plus claire pour la pensée des étudiants, parce qu'ils facilitent le contournement du raisonnement et de la [[productive-failure|difficulté productive]] que l'apprentissage exige, tandis que les outils pédagogiques conçus à dessein produisaient les expériences les plus cohérentes. [[instruction-partners-ai-in-action-learning-tour-2026|Le AI in Action Learning Tour d'Instruction Partners (2026)]] le rapporte d'après l'observation plutôt que d'après des effets mesurés, mais il situe une partie de la question des garde-fous au niveau de *la catégorie de produit* adoptée : les mêmes contrôles stratifiés sont nécessaires de manière différente, et moins prévisible, dans un [[conversational-ai|agent conversationnel]] d'usage général que dans un outil pédagogique destiné aux [[teacher-role|enseignants]].
+- **Le risque varie selon la catégorie de produit, et pas seulement selon la conception.** Un travail de terrain en classe sur 20 produits d'IA destinés aux étudiants, déjà utilisés dans au moins 1,000 systèmes scolaires, a constaté que les trois agents conversationnels d'usage général constituaient la menace la plus claire pour la pensée des étudiants, parce qu'ils facilitent le contournement du raisonnement et de la [[desirable-difficulties|difficulté productive]] que l'apprentissage exige, tandis que les outils pédagogiques conçus à dessein produisaient les expériences les plus cohérentes. [[instruction-partners-ai-in-action-learning-tour-2026|Le AI in Action Learning Tour d'Instruction Partners (2026)]] le rapporte d'après l'observation plutôt que d'après des effets mesurés, mais il situe une partie de la question des garde-fous au niveau de *la catégorie de produit* adoptée : les mêmes contrôles stratifiés sont nécessaires de manière différente, et moins prévisible, dans un [[conversational-ai|agent conversationnel]] d'usage général que dans un outil pédagogique destiné aux [[teacher-role|enseignants]].
 
 ## Les couches de la conception des garde-fous
 
@@ -73,7 +77,7 @@ La [[rag|génération augmentée par récupération]] ancre les réponses du tut
 
 ### 3. Les contrôles au niveau du modèle et l'entraînement
 
-- **Ajustement fin / post-entraînement :** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] utilise le RL pour privilégier l'apprentissage guidé plutôt que le don de réponses ; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] aligne le post-entraînement sur une taxonomie de stratégies de tutorat via GRPO afin que les modèles étayent plutôt que de se contenter de répondre. C'est l'approche de l'[[llm-training-and-fine-tuning|entraînement pédagogique de LLM]] consistant à inscrire la sécurité dans le comportement.
+- **Ajustement fin / post-entraînement :** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] utilise le [[reinforcement-learning|RL]] pour privilégier l'apprentissage guidé plutôt que le don de réponses ; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] aligne le post-entraînement sur une taxonomie de stratégies de tutorat via GRPO afin que les modèles étayent plutôt que de se contenter de répondre. C'est l'approche de l'[[llm-training-and-fine-tuning|entraînement pédagogique de LLM]] consistant à inscrire la sécurité dans le comportement.
 - **Désapprentissage :** [[llm-unlearning-math-privacy|le désapprentissage en mathématiques]] applique un désapprentissage fondé sur le gradient pour retirer les informations personnellement identifiantes et les contenus nuisibles des tuteurs de mathématiques (productions de PII ramenées à 0.1%, taux de toxicité à 0.0%) tout en préservant l'utilité en aval — un garde-fou de [[privacy|la vie privée]] et de sécurité au niveau du modèle.
 - **Façonnement des récompenses en RL :** [[pedagogical-safety-rl|la sécurité pédagogique en RL]] formalise la manière dont des récompenses mal spécifiées invitent au « piratage de récompense » (inflation des notes aux tests, manipulation de l'[[student-engagement|engagement]]), en proposant un modèle à quatre couches et une détection par audit d'écart et inversion de politique.
 
@@ -85,7 +89,7 @@ La [[rag|génération augmentée par récupération]] ancre les réponses du tut
 - **Le lieu où agit une sauvegarde décide de ce qu'elle peut protéger.** Un avertissement informe et une consigne de système oriente la réponse, mais seule une transformation avant transmission change ce que le fournisseur reçoit : une condition fondée sur la seule consigne laissait la transmission exacte à 1.000, tandis qu'une règle locale et à état ramenait la reconstruction exacte de 0.835 à 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Des consignes vérifiables uniquement.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] auditent un agent de réflexion GPT-4o au regard de sa propre consigne système et constatent que la fidélité suivait la vérifiabilité : les règles mécaniques (un plafond de longueur de réponse) étaient respectées, tandis que les règles comportementales (« ne pas flatter », « contester avec douceur ») étaient enfreintes dans environ la moitié de ses tours, sans trace dans la production, et la violation comportementale coïncidait avec de moins bons résultats pour les participants. L'implication de conception est de spécifier le comportement en termes vérifiables et d'auditer régulièrement les transcriptions, car un garde-fou qui ne peut pas être vérifié ne peut pas être considéré comme fiable.
-- **Une couche de fiabilité autour d'un modèle que les éducateurs ne peuvent auditer.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]] entourent un LLM d'une vérification externe, d'une réparation ciblée et d'une solution de repli sûre, pilotées par un cadre développemental et pédagogique, et le maintiennent agnostique au modèle et respectueux de la vie privée. Dans un pilote en classe avec des jeunes de 12 à 16 ans travaillant avec un robot social alimenté par LLM sur une tâche de co-création, le prototype piloté a suscrit plus d'activité, d'[[student-engagement|engagement]] et de participation sur le sujet qu'une référence fondée sur la seule consigne. Le point architectural est que la sécurité peut être attachée *autour* d'un système plutôt que d'exiger un accès interne à celui-ci, ce qui rend les garde-fous stratifiés déployables dans les contextes de [[k-12|K-12]].
+- **Une couche de fiabilité autour d'un modèle que les éducateurs ne peuvent auditer.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]] entourent un LLM d'une vérification externe, d'une réparation ciblée et d'une solution de repli sûre, pilotées par un cadre développemental et pédagogique, et le maintiennent agnostique au modèle et respectueux de la vie privée. Dans un pilote en classe avec des jeunes de 12 à 16 ans travaillant avec un [[educational-robotics|robot social]] alimenté par LLM sur une tâche de co-création, le prototype piloté a suscrit plus d'activité, d'[[student-engagement|engagement]] et de participation sur le sujet qu'une référence fondée sur la seule consigne. Le point architectural est que la sécurité peut être attachée *autour* d'un système plutôt que d'exiger un accès interne à celui-ci, ce qui rend les garde-fous stratifiés déployables dans les contextes de [[k-12|K-12]].
 
 ### 5. L'audit des garde-fous au regard de l'équité
 

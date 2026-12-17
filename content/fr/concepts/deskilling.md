@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-12T17:12:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -39,7 +43,7 @@ ai_assist:
 
 ## Introduction
 
-La plupart des recommandations sur l'éducation à l'IA demandent ce qu'un apprenant peut confier à une machine. La déqualification pose une autre question : que reste-t-il dans la personne après un semestre ou une carrière à le confier.
+La plupart des recommandations en matière d'[[ai-education|éducation à l'IA]] demandent ce qu'un apprenant peut confier à une machine. La déqualification pose une autre question : que reste-t-il dans la personne après un semestre ou une carrière à le confier.
 
 La distinction compte parce que les deux questions peuvent pointer dans des directions opposées. Délester une étape routinière libère de la capacité pour un travail plus difficile. Délester une étape que l'apprenant ne maîtrise pas encore supprime la pratique qui aurait construit la capacité. La même délégation est bonne ou mauvaise selon ce que la personne détient déjà.
 
@@ -51,17 +55,17 @@ Trois niveaux distincts de perte reviennent dans ces études, et ils sont souven
 
 **Rôle.** Un emploi est reclassé de sorte que les parties exigeant du jugement passent à la machine et que la personne garde le résidu. Dans la [[professional-training|formation professionnelle]] et l'[[vocational-education|enseignement professionnel]], la perte n'est pas un oubli mais un changement de ce que le rôle pratique au quotidien.
 
-Les universitaires décrivent le niveau du rôle de l'intérieur. Dans une enquête à questions ouvertes auprès des 205 membres du personnel d'une école de gestion britannique, 43 répondants conservaient l'interprétation, la contextualisation et la paternité finale de leurs propres cas tout en déléguant la rédaction, le résumé et l'écriture des questions. Ils nommaient la perte comme cognitive plutôt que rédactionnelle : résumer supprime la lecture par laquelle le jugement disciplinaire se maintient, et un usage habituel découragerait la réflexion dont le travail dépend ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang et Christopoulou, 2026]]). Il s'agit d'un auto-rapport d'une perte crainte plutôt qu'observée, ce qui localise la pratique que les répondants s'attendent à cesser de pratiquer. Au niveau du rôle, la perte peut aussi apparaître comme un aplatissement : dans une enquête auprès de 904 enseignants universitaires chinois, l'usage fréquent de l'IA générative affaiblissait le lien entre la techno-efficacité et le façonnage cognitif qui prédisait l'innovation pédagogique ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie et Zhao, 2026]]).
+Les universitaires décrivent le niveau du rôle de l'intérieur. Dans une enquête à questions ouvertes auprès des 205 membres du personnel d'une école de gestion britannique, 43 répondants conservaient l'interprétation, la contextualisation et la paternité finale de leurs propres cas tout en déléguant la rédaction, le résumé et l'écriture des questions. Ils nommaient la perte comme cognitive plutôt que rédactionnelle : résumer supprime la lecture par laquelle le jugement disciplinaire se maintient, et un usage habituel découragerait la réflexion dont le travail dépend ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang et Christopoulou, 2026]]). Il s'agit d'un auto-rapport d'une perte crainte plutôt qu'observée, ce qui localise la pratique que les répondants s'attendent à cesser de pratiquer. Au niveau du rôle, la perte peut aussi apparaître comme un aplatissement : dans une enquête auprès de 904 enseignants [[higher-ed|universitaires]] chinois, l'usage fréquent de l'IA générative affaiblissait le lien entre la techno-efficacité et le façonnage cognitif qui prédisait l'innovation pédagogique ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie et Zhao, 2026]]).
 
 **Profession.** Les juniors sautent la lutte qui produisait autrefois l'expertise senior, si bien que le stock de personnes capables de vérifier la machine s'amincit dans le champ. C'est un problème d'action collective, pas une défaillance personnelle.
 
-Les niveaux interagissent. Une profession qui cesse de produire des experts perd les superviseurs qui remarqueraient la déqualification individuelle. C'est pourquoi le dossier de l'[[lifelong-learning|apprentissage tout au long de la vie]] finit comme une question de gouvernance plutôt que de programme.
+Les niveaux interagissent. Une profession qui cesse de produire des experts perd les superviseurs qui remarqueraient la déqualification individuelle. C'est pourquoi le dossier de l'[[lifelong-learning|apprentissage tout au long de la vie]] finit comme une question de [[governance|gouvernance]] plutôt que de programme.
 
 ## Ce que les preuves montrent sur la compétence individuelle
 
 Deux études testent la rétention directement. [[chatgpt-programming-performance-retention-ownership-2026|Une expérience contrôlée auprès de 55 étudiants de premier cycle en informatique]] a comparé l'apprentissage du C introductif avec et sans ChatGPT-4.5. Le groupe assisté a obtenu 89 % à l'évaluation de programmation contre 69 %, puis a moins rappelé le même matériel immédiatement (41 % contre 53 %) et à 48 heures (39 % contre 52 %). Il a aussi attribué 45 % de son code soumis à lui-même, contre 81 % dans le groupe non assisté. Parce que l'oubli sur 48 heures ne différait pas entre les conditions, l'écart se lit comme un encodage plus faible pendant le [[cognitive-offloading|travail assisté par l'IA]], et non comme une dégradation plus rapide ensuite. C'est le miroir du [[transfer-of-learning|transfert]] : ce qui n'a jamais été encodé ne peut pas se transférer.
 
-La seconde étude est plus vaste et plus diagnostique. Une expérience préenregistrée auprès de 704 participants s'exerçant à l'arithmétique des fractions a trouvé qu'une hausse de dix points de pourcentage des items d'apprentissage délestés était associée à des chances réduites de 32 % de répondre correctement à un item de test plus tard. Le délestage était aussi collant : après avoir délesté un item, les participants délestaient le suivant dans 69,7 % des cas. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et coll. (2026)]] ont ramené les chances de délestage à 0,47 et élevé les chances de réussite ultérieure sans aide à 1,51 en rendant la conséquence visible, sous forme de rétroaction [[metacognition|métacognitive]], avant chaque choix. Une récompense fondée sur l'effort n'a changé ni l'un ni l'autre.
+La seconde étude est plus vaste et plus diagnostique. Une expérience préenregistrée auprès de 704 participants s'exerçant à l'arithmétique des fractions a trouvé qu'une hausse de dix points de pourcentage des items d'apprentissage délestés était associée à des chances réduites de 32 % de répondre correctement à un item de test plus tard. Le délestage était aussi collant : après avoir délesté un item, les participants délestaient le suivant dans 69,7 % des cas. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et coll. (2026)]] ont ramené les chances de délestage à 0,47 et élevé les chances de réussite ultérieure sans aide à 1,51 en rendant la conséquence visible, sous forme de [[feedback|rétroaction]] [[metacognition|métacognitive]], avant chaque choix. Une récompense fondée sur l'effort n'a changé ni l'un ni l'autre.
 
 Cette paire constitue les preuves les plus solides disponibles, et il vaut la peine d'en énoncer les limites. Les deux sont à court terme et propres à une tâche, les deux portent sur la pratique plutôt que sur le travail professionnel, et aucune ne suit quelqu'un au-delà d'une séance de test.
 
@@ -71,7 +75,7 @@ Cette paire constitue les preuves les plus solides disponibles, et il vaut la pe
 
 Les [[prior-knowledge|connaissances préalables]] décident si une tâche est d'ordre supérieur ou routinière pour la personne qui l'accomplit. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construit l'*échelle du délestage* sur cette observation : à mesure que l'expérience s'accumule, davantage d'étapes deviennent routinières et peuvent être déléguées, libérant du temps pour le travail que l'éducation valorise. L'échelle s'arrête au noyau qu'une personne doit continuer d'exécuter pour parvenir au [[evaluative-judgment|jugement évaluatif]] sur la production de l'outil.
 
-Deux résultats fixent les enjeux. Des étudiants bénéficiant d'un soutien de pratique par GPT-4 ont obtenu 48 % de plus en pratique mais 17 % de moins à un examen à livres fermés, et une seule séance de 10 à 15 minutes a suffi à abaisser la performance ultérieure. Chez des endoscopistes ayant chacun réalisé plus de 2 000 coloscopies, la détection sans aide est passée de 28,4 % à 22,4 % dès l'arrivée de l'assistance par IA.
+Deux résultats fixent les enjeux. Des étudiants bénéficiant d'un soutien de pratique par GPT-4 ont obtenu 48 % de plus en pratique mais 17 % de moins à un [[summative-assessment|examen à livres fermés]], et une seule séance de 10 à 15 minutes a suffi à abaisser la performance ultérieure. Chez des endoscopistes ayant chacun réalisé plus de 2 000 coloscopies, la détection sans aide est passée de 28,4 % à 22,4 % dès l'arrivée de l'assistance par IA.
 
 Le cas endoscopique est celui qu'il faut utiliser pour enseigner. Ces cliniciens étaient des experts à tout point de vue, et le travail routinier s'est tout de même atrophié. « L'expert peut délester davantage » est vrai de l'échelle et faux du résultat.
 
@@ -79,7 +83,7 @@ Le cas endoscopique est celui qu'il faut utiliser pour enseigner. Ces cliniciens
 
 La perte de compétence ne se limite pas aux procédures. [[shastry-gray-empathy-offloading-2026|Shastry et Gray (2026)]] ont testé si croire que l'IA peut fournir de l'[[empathy|empathie]] réduit la volonté d'en fournir. Sur quatre études (N = 249, 494, 743 et 737), la capacité empathique perçue de l'IA suivait la volonté de délester à b = 0,44, et la manipulation de cette croyance déplaçait la volonté par la seule capacité perçue.
 
-Leur quatrième étude complique la rassurance. Interrogés directement, les participants disaient qu'ils délesteraient moins vers l'IA que vers des amis, parce qu'ils jugeaient faible la capacité empathique de l'IA. Sur une mesure comportementale, les mêmes participants employaient moins de mots d'empathie et plus de mots d'indifférence, et jugeaient un étudiant qui s'était tourné vers l'IA plus étrange et plus désespéré. L'auto-déclaration et le comportement sont en désaccord, ce qui est un avertissement général sur la mesure de la déqualification par la question.
+Leur quatrième étude complique la rassurance. Interrogés directement, les participants disaient qu'ils délesteraient moins vers l'IA que vers des amis, parce qu'ils jugeaient faible la capacité empathique de l'IA. Sur une mesure comportementale, les mêmes participants employaient moins de mots d'empathie et plus de mots d'indifférence, et jugeaient un étudiant qui s'était tourné vers l'IA plus étrange et plus désespéré. L'[[self-report-measures|auto-déclaration]] et le comportement sont en désaccord, ce qui est un avertissement général sur la mesure de la déqualification par la question.
 
 ## Le problème collectif
 
@@ -93,13 +97,13 @@ Rinta-Kahila et coll. (2023) retracent la boucle au sein d'un cabinet comptable.
 
 ## La lacune de mesure
 
-[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomme ce que presque personne n'a mesuré : ce qui se passe après que l'assistant a été retiré pendant des jours ou des semaines. L'article propose une courbe de décroissance après retrait, aux paramètres estimables, quatre issues qualitatives (rebond élastique, plateau partiel, étayage latent, sur-récupération) et six prédictions falsifiables. Il ne rapporte aucune donnée propre. [[favero-critical-ai-tutors-empower-enslave-2025|L'article de position de Favero (2025)]] a fixé le vocabulaire que les études ultérieures testent, en avertissant d'une génération d'apprenants cognitivement atrophiés sans en offrir la preuve.
+[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomme ce que presque personne n'a mesuré : ce qui se passe après que l'assistant a été retiré pendant des jours ou des semaines. L'article propose une courbe de décroissance après retrait, aux paramètres estimables, quatre issues qualitatives (rebond élastique, plateau partiel, étayage latent, sur-récupération) et six prédictions falsifiables. Il ne rapporte aucune donnée propre. [[favero-critical-ai-tutors-empower-enslave-2025|L'article de position de Favero (2025)]] a fixé le vocabulaire que les études ultérieures testent, en avertissant d'une génération d'[[learners|apprenants]] cognitivement atrophiés sans en offrir la preuve.
 
 Traitez les affirmations sur une perte permanente comme des prédictions jusqu'à ce que ce travail existe. « L'assistance déplace la pratique qui construit la compétence » est bien mieux étayé que « la compétence a disparu pour de bon ».
 
 ## L'IA peut-elle construire la compétence plutôt que la retirer ?
 
-L'outil ne fixe pas la direction ; le mode d'interaction le fait. Dans une enquête auprès de 533 étudiants universitaires, l'[[davor-ai-supported-learning-higher-order-outcomes-2026|étayage des tâches par l'IA]] était associé positivement à la pensée critique (0,185) et à la résolution de problèmes techniques (0,170). Le délestage cognitif dans le même modèle allait en sens inverse, à −0,240 et −0,312. Le plan d'étude est transversal et auto-déclaré, si bien qu'il s'agit d'une corrélation. C'est néanmoins l'énoncé le plus clair de ces études : le signe dépend de ce que l'étudiant fait de l'outil.
+L'outil ne fixe pas la direction ; le mode d'interaction le fait. Dans une enquête auprès de 533 étudiants universitaires, l'[[davor-ai-supported-learning-higher-order-outcomes-2026|étayage des tâches par l'IA]] était associé positivement à la [[critical-thinking|pensée critique]] (0,185) et à la [[problem-solving|résolution de problèmes techniques]] (0,170). Le délestage cognitif dans le même modèle allait en sens inverse, à −0,240 et −0,312. Le plan d'étude est transversal et auto-déclaré, si bien qu'il s'agit d'une corrélation. C'est néanmoins l'énoncé le plus clair de ces études : le signe dépend de ce que l'étudiant fait de l'outil.
 
 Deux mécanismes sont testables plutôt qu'aspirationnels. Rendre la conséquence visible avant chaque choix a réduit le délestage et élevé la réussite ultérieure sans aide, ce qui transforme la décision elle-même en leçon. Exiger une demande spécifique est l'autre : [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] n'intervient que lorsqu'une question est trop vague, et définit la [[help-seeking|recherche d'aide]] ciblée par la composante de connaissance dont un étudiant a besoin et le type d'étayage qu'il souhaite.
 

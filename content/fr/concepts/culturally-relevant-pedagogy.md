@@ -1,7 +1,7 @@
 ---
 title: "Pédagogie culturellement pertinente"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/culturally-relevant-pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [equity-in-ai-education, curriculum-design, ai-literacy, k-12, teacher-ai-competency, teacher-role, bias-mitigation, critical-pedagogy, human-in-the-loop-ai, student-experience, higher-ed, language-learning, cs-education, pedagogy]
 connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cultural-relevance-k12, civic-education-ai-lesson-plans, ojeda-ramirez-community-based-ai-learning, genai-minoritized-knowledges-disability, nsmq-riddles-science-math-benchmark, cross-cultural-student-perceptions-genai-computing, international-students-conversational-ai-adaptation, connected-ai-lesson-planning-vietnam, culturally-aware-student-stress-chatbot-2026]
 ---
@@ -39,7 +43,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 - La pédagogie culturellement pertinente repose sur la réussite scolaire, la compétence culturelle et la conscience sociopolitique. Lequel de ces piliers est le plus difficile à atteindre avec des outils d'IA — et pourquoi ?
 - Une étude a montré que 94% des plans de leçon générés par l'IA ne contenaient aucun contenu multiculturel discernable, et que presque aucun n'atteignait le niveau de la transformation ou de l'action sociale. Si l'IA produit par défaut des résultats monoculturels, à qui revient la responsabilité d'injecter les perspectives manquantes ?
 - Les données d'entraînement de l'IA sont majoritairement occidentales et anglophones. Que signifie, pour un système, « marginaliser activement » des façons de connaître — et en quoi cela diffère-t-il du simple manque d'accès ?
-- L'apprentissage de l'IA ancré dans la communauté propose que les épistémologies vécues des apprenants eux-mêmes constituent l'étalon d'évaluation des productions de l'IA, le refus et la non-utilisation étant traités comme des réponses valides. Comment placeriez-vous le savoir communautaire comme juge de la pertinence et du tort d'une IA ?
+- L'apprentissage de l'IA ancré dans la communauté propose que les épistémologies vécues des [[learners|apprenants]] eux-mêmes constituent l'étalon d'évaluation des productions de l'IA, le refus et la non-utilisation étant traités comme des réponses valides. Comment placeriez-vous le savoir communautaire comme juge de la pertinence et du tort d'une IA ?
 - Des données culturellement ancrées peuvent améliorer considérablement la pertinence d'une IA — un jeu de données sur les savoirs indiens a fait passer un petit modèle de près de zéro à un niveau rivalisant avec un modèle généraliste bien plus grand. Si de meilleures données sont la solution, qui devrait les construire et les détenir ?
 - Une étude transculturelle a montré que des comportements d'usage de l'IA identiques étaient jugés [[ethics|éthiques]] dans un pays et non éthiques dans un autre, indépendamment de la politique écrite. Qu'est-ce que cela vous apprend sur la tentative de gouverner l'usage de l'IA par des règles uniformes ?
 
@@ -57,8 +61,8 @@ L'IA peut aider les enseignants à rendre l'enseignement culturellement adapté,
 
 Au-delà de la génération de leçons, la pédagogie culturellement pertinente rejoint une critique plus profonde : les données d'entraînement et les processus de conception de l'IA encodent des cadres épistémiques occidentaux et anglophones qui marginalisent d'autres façons de connaître.
 
-- **Colonialité épistémique :** Tali-Otmani (2026) soutient que les systèmes d'IA générative ne sont pas épistémiquement neutres — des données d'entraînement majoritairement centrées sur l'Occident **marginalisent activement les savoirs minorisés**, produisant une « double marginalisation » pour les [[inclusive-learning|apprenants en situation de handicap]], dont les épistémologies sont à la fois sous-représentées dans les données d'entraînement et exclues de la conception. Cela étend la conversation sur l'[[equity-in-ai-education|équité]] de l'*accès* à la question de *dont le savoir est validé*.
-- **Redistribuer l'autorité épistémique :** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] proposent l'**apprentissage de l'IA ancré dans la communauté**, un cadre qui repositionne les épistémologies vécues et communautaires des apprenants comme étalon d'évaluation des productions de l'IA. Ses trois engagements — l'**[[llm-training-and-fine-tuning|ajustement fin]] épistémique**, la **redistribution de l'autorité** et le **discernement [[situated-learning|situé]]** — calibrent la confiance en fonction des histoires locales et de l'expertise communautaire, traitant le refus et la non-utilisation stratégique comme des réponses valides de pédagogie culturellement pertinente à l'IA.
+- **Colonialité épistémique :** Tali-Otmani (2026) soutient que les systèmes d'IA générative ne sont pas épistémiquement neutres — des données d'entraînement majoritairement centrées sur l'Occident **marginalisent activement les savoirs minorisés**, produisant une « double marginalisation » pour les [[special-education|apprenants en situation de handicap]], dont les épistémologies sont à la fois sous-représentées dans les données d'entraînement et exclues de la conception. Cela étend la conversation sur l'[[equity-in-ai-education|équité]] de l'*accès* à la question de *dont le savoir est validé*.
+- **Redistribuer l'autorité épistémique :** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles & Peppler (2026)]] proposent l'**apprentissage de l'IA ancré dans la communauté**, un cadre qui repositionne les épistémologies vécues et communautaires des apprenants comme étalon d'évaluation des productions de l'IA. Ses trois engagements — l'**[[llm-training-and-fine-tuning|ajustement fin]] épistémique**, la **redistribution de l'autorité** et le **discernement [[situated-learning|situé]]** — calibrent la [[trust|confiance]] en fonction des histoires locales et de l'expertise communautaire, traitant le refus et la non-utilisation stratégique comme des réponses valides de pédagogie culturellement pertinente à l'IA.
 
 ## Données culturellement ancrées et évaluation
 
@@ -68,7 +72,7 @@ Un ensemble de travaux traite des lacunes de *contenu* et d'*évaluation* sous-j
 - **Repères de référence du [[global-south|Sud global]] :** le repère **NSMQ Riddles** puise 1.8K devinettes scientifiques et mathématiques dans 11 ans du National Science and Maths Quiz du Ghana — l'un des premiers repères de [[benchmark|référence]] éducatifs du Sud global — et a montré que les LLM les plus avancés **obtiennent de moins bons résultats que les meilleurs candidats étudiants**, exposant un biais géographique dans la façon dont les modèles sont évalués.
 - **La culture avant la politique :** une enquête transculturelle menée auprès d'étudiants en [[cs-education|informatique]] canadiens et sud-coréens a montré que **c'était la culture, et non le texte de la politique, qui déterminait les perceptions de l'éthique de l'usage de l'IA** — des comportements identiques étant jugés différemment selon les cohortes, ce qui renforce la nécessité d'une communication culturellement informée plutôt que de règles abstraites.
 - **La navigation culturelle est le domaine où le soutien de l'IA est le plus faible :** les étudiants internationaux ont évalué l'IA conversationnelle au plus haut pour la grammaire, la structure et le résumé (moyenne 4.27) et au plus bas pour la navigation culturelle (moyenne 3.49) ([[international-students-conversational-ai-adaptation|Nourian et al. (2026)]]).
-- **L'adaptation culturelle comme gestes de conception :** [[culturally-aware-student-stress-chatbot-2026|Bashir et Afzal (2026)]] opérationnalisent la pertinence culturelle dans un système d'IA de soutien au [[well-being|le bien-être]] ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) à travers trois gestes : une évaluation bilingue de 20 questions avec des libellés parallèles en anglais et en ourdou ; une invite système demandant au modèle de répondre en cohérence avec les normes sociales et culturelles pakistanaises et d'employer des expressions en ourdou et en ourdou romanisé le cas échéant ; et une sensibilité explicite aux facteurs de stress localement saillants (attentes familiales, pression financière, relations hiérarchiques entre enseignants et étudiants). Leur justification est empirique autant qu'éthique — l'[[explainable-ai|importance des variables]] plaçait la relation enseignant-étudiant au deuxième rang des prédicteurs du stress — mais ils concèdent que l'adaptation réside dans l'invite plutôt que dans le pipeline de traitement du langage naturel, et que l'adéquation culturelle n'a été évaluée que par des tests informels, et non par les étudiants que le système cible.
+- **L'adaptation culturelle comme gestes de conception :** [[culturally-aware-student-stress-chatbot-2026|Bashir et Afzal (2026)]] opérationnalisent la pertinence culturelle dans un système d'IA de soutien au [[well-being|le bien-être]] ([[culturally-aware-student-stress-chatbot-2026|Sukoon]]) à travers trois gestes. Premièrement, une évaluation bilingue de 20 questions avec des libellés parallèles en anglais et en ourdou ; deuxièmement, une invite système demandant au modèle de répondre en cohérence avec les normes sociales et culturelles pakistanaises et d'employer des expressions en ourdou et en ourdou romanisé le cas échéant ; et troisièmement, une sensibilité explicite aux facteurs de stress localement saillants (attentes familiales, pression financière, relations hiérarchiques entre enseignants et étudiants). Leur justification est empirique autant qu'éthique — l'[[explainable-ai|importance des variables]] plaçait la relation enseignant-étudiant au deuxième rang des prédicteurs du stress — mais ils concèdent que l'adaptation réside dans l'invite plutôt que dans le pipeline de traitement du langage naturel, et que l'adéquation culturelle n'a été évaluée que par des tests informels, et non par les étudiants que le système cible.
 
 ## Conseils pratiques
 

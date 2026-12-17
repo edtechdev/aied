@@ -1,18 +1,18 @@
 ---
 title: "Littératie en rétroaction"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]
 discipline: [writing education]
 confidence: high
-translation_of: concepts/feedback-literacy
-source_updated: "2026-12-13T08:05:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
+connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -30,10 +30,13 @@ ai_assist:
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
-connected_podcasts: [correct-answer-trap]
-connected_videos: [ai-in-the-feedback-loop]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/feedback-literacy
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-17T09:30:00-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -68,7 +71,7 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 
 - **La littératie en rétroaction comme modérateur de la valeur de la rétroaction par IA :** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] montrent que la littératie en rétroaction modère le lien entre l'acceptation de ChatGPT et [[self-regulated-learning|l'apprentissage autorégulé]] : les étudiants dont la littératie est plus forte perçoivent un bénéfice d'apprentissage autorégulé plus grand de la rétroaction par IA, tandis que les étudiants dont la littératie est plus faible n'en retirent que des effets minimes, voire négatifs ([[cognitive-offloading|dépendance excessive]]). La littératie en rétroaction est une condition auxiliaire de la capacité des étudiants à « donner du sens » à une rétroaction produite par l'IA.
 
-- **La comparaison entre IA et humain peut s'inverser selon la littératie.** Face à une base humaine fixe, les apprenants ayant une littératie plus faible ont davantage profité de la rétroaction par IA que des commentaires rédigés par des enseignants, tandis que les conditions étaient équivalentes à une littératie moyenne ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Les deux interactions avec la littératie étaient négatives : B = -2.72, SE = 1.09, p = .013 pour la réponse immédiate accompagnée d'une explication et B = -2.10, SE = 0.96, p = .029 pour l'étagement « indice d'abord ». Cela contredit [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], qui constatent qu'une littératie plus forte prédit un plus grand bénéfice de l'IA. Les deux sont compatibles dès que l'on nomme la comparaison : Mendoza mesure le bénéfice de l'IA seule, Cao mesure l'IA face à une alternative humaine. La fiabilité était modeste (11 items, α = .62), les interactions sont donc indicatives.
+- **La comparaison entre IA et humain peut s'inverser selon la littératie.** Face à une base humaine fixe, les [[learners|apprenants]] ayant une littératie plus faible ont davantage profité de la rétroaction par IA que des commentaires rédigés par des enseignants, tandis que les conditions étaient équivalentes à une littératie moyenne ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Les deux interactions avec la littératie étaient négatives : B = -2.72, SE = 1.09, p = .013 pour la réponse immédiate accompagnée d'une explication et B = -2.10, SE = 0.96, p = .029 pour l'étagement « indice d'abord ». Cela contredit [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], qui constatent qu'une littératie plus forte prédit un plus grand bénéfice de l'IA. Les deux sont compatibles dès que l'on nomme la comparaison : Mendoza mesure le bénéfice de l'IA seule, Cao mesure l'IA face à une alternative humaine. La fiabilité était modeste (11 items, α = .62), les interactions sont donc indicatives.
 - **La littératie en rétroaction comme voie allant de l'usage de l'IA générative à la pensée critique :** chez 421 [[undergraduate-education|étudiants de premier cycle]] chinois, l'association entre l'usage de l'IA générative et la [[self-report-measures|pensée critique auto-rapportée]] passait presque entièrement par la littératie en rétroaction vis-à-vis de l'IA générative (β=0.185, 71.98% de l'effet total), et cette voie se renforçait à mesure que la pensée réflexive augmentait (indice de médiation modérée = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 - **La littératie en rétroaction prédit l'apprentissage dans la rédaction assistée par IA :** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] constatent que la littératie en rétroaction était le seul prédicteur positif significatif de la note de dissertation dans une tâche de rédaction augmentée par l'IA, tandis que [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] élaborent et valident une échelle de littératie en rétroaction à l'IA (AIFL) et montrent qu'elle prédit la reprise de la rétroaction.
 - **La boucle entre littératie et engagement joue dans les deux sens.** Un panel à trois vagues avec ordonnée à l'origine aléatoire, mené auprès de 399 étudiants de premier cycle chinois, a trouvé que la littératie en rétroaction à l'IA prédit ultérieurement l'engagement agentique (β = 0.222) et que la voie inverse est tout aussi forte (β = 0.263), un test de Wald ne parvenant pas à séparer leurs tailles ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).
@@ -86,6 +89,7 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 - **La littératie en rétroaction peut s'enseigner, et l'IA peut fournir le matériau d'exercice.** Un guide conceptuel propose aux enseignants de générer un spectre gradué d'échantillons de travaux produits par l'IA, répondant à tous, à certains ou à aucun des critères, puis de conduire les étudiants à travers une critique modélisée, une analyse guidée en classe et une évaluation autonome ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington et Hock (2026)]]).
 - **La littératie en rétroaction est la voie allant de la rétroaction par IA à l'autorégulation.** Dans une étude à deux vagues menée auprès de 520 étudiants de premier cycle chinois, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] a constaté que la littératie en rétroaction expliquait 32.4 % de l'association entre l'usage de la rétroaction de l'IA générative et l'autorégulation ultérieure de l'écriture, contre 9.1 % par le biais d'une anxiété rédactionnelle plus faible.
 - **Sonder est une capacité à part entière, pas seulement plus de recherche d'information.** Une échelle de comportements de littératie en rétroaction par IA à 26 items, validée auprès de 489 étudiants chinois de premier cycle, sépare la recherche d'information du *sondage et de l'interaction* : demander des raisons, contester une recommandation et présenter des preuves contre elle ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma et Tu (2026)]]). Son réseau d'items plaçait le jugement de crédibilité et l'interaction critique dans un même groupe dense, le fait de juger si un conseil correspond à son besoin et de l'appliquer à la tâche en cours constituant les ponts les plus forts vers les autres dimensions.
+- **S'engager sur un jugement avant de recevoir un conseil change la reprise.** Dans une expérience randomisée avec 520 étudiants de premier cycle, les étudiants qui choisissaient une révision avant de voir une recommandation de GPT-4o révisaient mieux lorsque celle-ci les contredisait (8,22 contre 4,98 points sur une grille de dissertation sur 100), en adoptant moins de suggestions et en en intégrant davantage ([[yu-ai-recommendation-disagreement-revision-2026|Yu (2026)]]).
 
 ## Pourquoi la littératie en rétroaction importe pour l'IA en éducation
 
@@ -95,13 +99,28 @@ L'IA fait évoluer la rétroaction dans deux directions qui renforcent l'une et 
 
 ## Connexions avec les concepts voisins
 
-La littératie en rétroaction se relie à [[ai-feedback-quality|qualité de la rétroaction par IA]] et à [[feedback|la boucle de rétroaction]] (le versant production qu'elle complète), à [[formative-assessment|l'évaluation formative]] (le cycle d'évaluation qu'elle alimente) et à [[self-regulated-learning|l'apprentissage autorégulé]] (l'[[self-assessment|auto-évaluation]] et l'adaptation qu'elle soutient). Elle est un sous-ensemble de [[ai-literacy|la littératie en IA]] lorsqu'elle s'applique à une rétroaction générée par l'IA, recoupe [[peer-assessment|l'évaluation par les pairs]] dans les contextes collaboratifs, et revêt une importance particulière pour [[writing-education|l'enseignement de l'écrit]]. Elle se relie également à [[metacognition|la métacognition]] et à [[trust-calibration|la calibration de la confiance]] — la capacité de juger si une rétroaction est digne de confiance.
+La littératie en rétroaction se relie à [[ai-feedback-quality|qualité de la rétroaction par IA]] et à [[feedback|la boucle de rétroaction]] (le versant production qu'elle complète), à [[formative-assessment|l'évaluation formative]] (le cycle d'évaluation qu'elle alimente) et à [[self-regulated-learning|l'apprentissage autorégulé]] (l'[[self-assessment|auto-évaluation]] et l'adaptation qu'elle soutient). Elle est un sous-ensemble de [[ai-literacy|la littératie en IA]] lorsqu'elle s'applique à une rétroaction générée par l'IA, recoupe [[peer-assessment|l'évaluation par les pairs]] dans les contextes [[collaborative-learning|collaboratifs]], et revêt une importance particulière pour [[writing-education|l'enseignement de l'écrit]]. Elle se relie également à [[metacognition|la métacognition]] et à [[trust-calibration|la calibration de la confiance]] — la capacité de juger si une rétroaction est digne de confiance.
 
-Agir sur une rétroaction ne revient pas à améliorer l'artefact. Parmi 22 professeurs de mathématiques en formation initiale, l'acceptation sélective de la rétroaction produite par l'IA et par les pairs était la norme (32 épisodes sur 44), et pourtant cinq seulement ont amélioré la qualité de la tâche qu'ils avaient conçue — un décalage de traduction que les auteurs attribuent à l'[[evaluative-judgment|jugement évaluatif]] plutôt qu'à la reprise de la rétroaction ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+Agir sur une rétroaction ne revient pas à améliorer l'artefact. Parmi 22 professeurs de [[math-education|mathématiques]] en formation initiale, l'acceptation sélective de la rétroaction produite par l'IA et par les pairs était la norme (32 épisodes sur 44), et pourtant cinq seulement ont amélioré la qualité de la tâche qu'ils avaient conçue — un décalage de traduction que les auteurs attribuent à l'[[evaluative-judgment|jugement évaluatif]] plutôt qu'à la reprise de la rétroaction ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang et Guo (2026)]] traitent la littératie en rétroaction comme développable par la pratique : les relecteurs pairs d'anglais langue étrangère qui travaillaient dialogiquement avec l'IA générative pour produire des commentaires ont amélioré leur propre capacité à juger et à utiliser la rétroaction, et pas seulement les commentaires qu'ils ont livrés.
 
-**La littératie en rétroaction doit couvrir une source machine comme une source humaine.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] demandent aux étudiants d'évaluer la rétroaction des pairs et celle d'un chatbot sur le même brouillon, dans la même réflexion, ce qui fait de la comparaison elle-même la tâche d'apprentissage. Leurs étudiants ont déclassé l'autorité du chatbot par rapport à celle d'un enseignant, et les auteurs lisent ce déclassement comme de la littératie plutôt que comme de la réticence.
+**La littératie en rétroaction doit couvrir une source machine comme une source humaine.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] demandent aux étudiants d'évaluer la rétroaction des pairs et celle d'un [[conversational-ai|chatbot]] sur le même brouillon, dans la même [[reflection|réflexion]], ce qui fait de la comparaison elle-même la tâche d'apprentissage. Leurs étudiants ont déclassé l'autorité du chatbot par rapport à celle d'un enseignant, et les auteurs lisent ce déclassement comme de la littératie plutôt que comme de la réticence.
+
+## Implications pour la pratique
+
+Les enseignants peuvent distribuer une courte fiche d'interprétation avant que les étudiants ne révisent seuls, afin qu'ils analysent les commentaires avant d'essayer d'agir dessus.
+
+Les concepteurs d'évaluations peuvent construire un devoir dans lequel les étudiants critiquent des échantillons de travaux générés par l'IA au regard d'une grille, sur un spectre de qualité, afin que l'évaluation des commentaires de l'IA fasse partie de la tâche évaluée plutôt que d'une leçon distincte.
+
+Les concepteurs de programmes peuvent enseigner le sondage comme une compétence distincte, en demandant aux étudiants de demander des raisons, de contester une recommandation et de présenter des contre-preuves.
+
+Les responsables du développement professionnel des enseignants peuvent fixer une attente de délai de réponse pour les commentaires du personnel, car des remarques silencieuses ou vagues envoient les étudiants chercher des conseils auprès de sources non vérifiées.
+
+Les chercheurs peuvent traiter la littératie en rétroaction comme un résultat en développement plutôt que comme une caractéristique d'entrée fixe, car elle prédit l'engagement ultérieur et la voie inverse est de force similaire.
+
+Les enseignants peuvent demander aux relecteurs pairs de comparer les commentaires d'un chatbot et ceux d'un pair sur le même brouillon, faisant de la comparaison elle-même l'objet de la réflexion.
+
 ## Idées fausses courantes
 
 - **« La rétroaction de l'IA améliore directement la pensée critique. »** Le volume n'est pas le mécanisme : ajouter de la rétroaction par l'IA sans construire la capacité de la lire agit sur le mauvais terme, et les gains [[self-report-measures|auto-déclarés]] ne sont pas des gains démontrés.

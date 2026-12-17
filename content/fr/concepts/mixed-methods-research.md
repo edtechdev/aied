@@ -1,13 +1,13 @@
 ---
 title: "Recherche à méthodes mixtes"
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -19,13 +19,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
 connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Recherche à méthodes mixtes (Mixed-methods research)** — la conception et la pratique consistant à combiner intentionnellement des fils [[quantitative-research|quantitatifs]] et [[qualitative-research|qualitatifs]] au sein d'une même étude, afin que leurs forces se complètent et que leurs faiblesses se compensent. Dans l'[[ai-education|IA en éducation]], les dispositifs à méthodes mixtes sont largement utilisés parce que les effets de l'IA sont à la fois mesurables ([[learning-gains|gains d'apprentissage]], [[student-engagement|engagement]]) et chargés de sens (confiance, [[agency|autonomie]], identité) — et qu'une enquête ni un entretien ne capture à lui seul les deux.
+> **Recherche à méthodes mixtes (Mixed-methods research)** — la conception et la pratique consistant à combiner intentionnellement des fils [[quantitative-research|quantitatifs]] et [[qualitative-research|qualitatifs]] au sein d'une même étude, afin que leurs forces se complètent et que leurs faiblesses se compensent. Dans l'[[ai-education|IA en éducation]], les dispositifs à méthodes mixtes sont largement utilisés parce que les effets de l'IA sont à la fois mesurables ([[learning-gains|gains d'apprentissage]], [[student-engagement|engagement]]) et chargés de sens ([[trust|confiance]], [[agency|autonomie]], identité) — et qu'une enquête ni un entretien ne capture à lui seul les deux.
 
 ## Questions à examiner
 
@@ -46,8 +50,8 @@ Sur 394 études de [[generative-ai|GenAI]] dans l'enseignement supérieur, 213 (
 - **Explicatif séquentiel (QUANT → qual).** Les données quantitatives sont recueillies d'abord, puis les données qualitatives expliquent ou contextualisent les constats quantitatifs surprenants ou significatifs. [[genai-over-reliance-learning-2026|Une étude à méthode mixte sur l'IA générative et l'apprentissage durable]] associe des enquêtes à trois vagues à des entretiens d'éducateurs pour expliquer le schéma quantitatif allant de l'amélioration à la dépendance excessive.
 - **Exploratoire séquentiel (QUAL → quant).** Le travail qualitatif bâtit la théorie, génère des hypothèses, ou éclaire la conception d'un instrument qui est ensuite testé quantitativement. [[becker-chatgpt-typology-physics-2026|Une typologie qualitative de l'adoption de ChatGPT]] produit des catégories qui peuvent éclairer la conception d'une enquête ultérieure.
 - **Séquentiel exploratoire avec invariance de mesure.** [[trust-calibration-genai-collaborative-regulation-2026|Bu et Li (2026)]] codent des entretiens pour identifier les quatre dimensions du modèle, construisent à partir d'elles un instrument à 22 items, puis testent l'invariance configurationnelle, métrique et scalaire selon le genre et le domaine disciplinaire sur un échantillon analytique de 642. Le dispositif montre un fil qualitatif alimentant un [[self-report-measures|instrument d'enquête]] et un test d'invariance confirmant que les construits se comportent de la même manière selon les groupes.
-- **Convergent/parallèle.** Les fils quantitatif et qualitatif se déroulent simultanément et sont intégrés dans l'analyse. [[t2i-competence-paradox-2026|L'étude du paradoxe des compétences]] utilise en parallèle des groupes de discussion d'enseignants, une enquête d'étudiants et des entretiens de suivi ; [[fouad-bentley-trust-utility-gap-physics-2026|l'étude sur l'écart confiance–utilité]] combine des preuves d'enquête et d'entretien sur l'adoption de l'IA par les étudiants en physique.
-- **Un fil quantitatif généré par machine.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et coll. (2026)]] ont généré le fil quantitatif BREQ à partir des transcriptions d’entretiens des participants selon un dispositif convergent — une voie d’intégration qui ne repose pas sur le seul travail humain. Les corrélations LLM–humain allaient de moyennes à élevées (ρ = 0,5 à 0,73), les RMSE de l’item, de la personne et du test quantifiaient la distance par rapport aux réponses humaines, et les items à formulation négative 6, 7 et 11 marquaient le bénéfice de triangulation le plus net, signalant où les preuves d’entretien et d’enquête divergent.
+- **Convergent/parallèle.** Les fils quantitatif et qualitatif se déroulent simultanément et sont intégrés dans l'analyse. [[t2i-competence-paradox-2026|L'étude du paradoxe des compétences]] utilise en parallèle des groupes de discussion d'enseignants, une enquête d'étudiants et des entretiens de suivi ; [[fouad-bentley-trust-utility-gap-physics-2026|l'étude sur l'écart confiance–utilité]] combine des preuves d'enquête et d'entretien sur l'adoption de l'IA par les étudiants en [[physics-education|physique]].
+- **Un fil quantitatif généré par machine.** [[zhang-interview-informed-llms-survey-response-modeling-2026|Zhang et coll. (2026)]] ont généré le fil quantitatif BREQ à partir des transcriptions d’entretiens des participants selon un dispositif convergent — une voie d’intégration qui ne repose pas sur le seul travail humain. Les corrélations [[llm|LLM]]–humain allaient de moyennes à élevées (ρ = 0,5 à 0,73), les RMSE de l’item, de la personne et du test quantifiaient la distance par rapport aux réponses humaines, et les items à formulation négative 6, 7 et 11 marquaient le bénéfice de triangulation le plus net, signalant où les preuves d’entretien et d’enquête divergent.
 
 ## Comment les méthodes mixtes apparaissent dans la recherche
 
@@ -58,7 +62,7 @@ Sur 394 études de [[generative-ai|GenAI]] dans l'enseignement supérieur, 213 (
 - **Preuves de processus au sein d'un grand essai.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] associent l'observation du système et des discussions avec des administrateurs à une évaluation randomisée de quatre ans portant sur 8 708 étudiants sur huit semestres, dotée de la puissance nécessaire pour détecter des effets de 0,05 écart-type, si bien que la même étude explique les conditions organisationnelles qui ont soutenu un programme d'[[conversational-ai|agent conversationnel]] et rapporte des nuls étroitement bornés sur la moyenne générale et la persévérance.
 - Un fil peut aussi perdre la comparaison pour laquelle il avait été recueilli. Dans une enquête appariée menée sur trois campus, 34 membres du personnel et 234 ou 235 étudiants ont répondu à dix items parallèles, puis le texte libre de 33 membres du personnel et de 121 étudiants a été réuni dans une seule analyse thématique. Les notes pouvaient être comparées par rôle ; les récits, non. La divergence entre les deux — le personnel jugeant les détecteurs plus fiables que les étudiants alors qu'aucun des deux rôles n'endossait ces détecteurs dans son texte libre — est restée ininterprétable. L'intégration exige que le [[qualitative-research|fil qualitatif]] porte la variable de regroupement que le fil quantitatif compare ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
-- **Trianguler un phénomène de politique publique.** Une étude sur l'ajournement de la vie privée des étudiants dans les technologies éducatives associe douze entretiens semidirectifs à un audit documentaire de 48 plateformes noté par deux codeurs pour la fiabilité inter-juges (κ de Cohen moyen = 0,781), utilisant les entretiens pour expliquer pourquoi la vie privée est ajournée et l'audit pour montrer le schéma de divulgation que cet ajournement produit — un dispositif convergent dans lequel aucun fil seul ne pouvait étayer l'affirmation ([[edtech-privacy-deferral-2026|Nair et Greenstadt, 2026]]).
+- **Trianguler un phénomène de politique publique.** Une étude sur l'ajournement de la vie privée des étudiants dans les technologies éducatives associe douze entretiens semidirectifs à un audit documentaire de 48 plateformes noté par deux codeurs pour la fiabilité inter-juges (κ de Cohen moyen = 0,781), utilisant les entretiens pour expliquer pourquoi la [[privacy|vie privée]] est ajournée et l'audit pour montrer le schéma de divulgation que cet ajournement produit — un dispositif convergent dans lequel aucun fil seul ne pouvait étayer l'affirmation ([[edtech-privacy-deferral-2026|Nair et Greenstadt, 2026]]).
 
 ## Forces et limites
 
@@ -70,6 +74,20 @@ Sur 394 études de [[generative-ai|GenAI]] dans l'enseignement supérieur, 213 (
 ## Relation avec le paysage méthodologique plus large
 
 La recherche à méthodes mixtes se situe entre les traditions [[quantitative-research|quantitative]] et [[qualitative-research|qualitative]], puisant dans les forces de chacune tout en ajoutant la discipline de conception que constitue l'intégration intentionnelle. C'est une réponse méthodologique à la reconnaissance du fait que les phénomènes de l'IA en éducation sont à la fois producteurs d'effets et chargés de sens — et que le champ progresse le plus vite lorsque l'ampleur et la profondeur sont combinées (voir [[research-methods-aied|les méthodes de recherche en AIED]]). Elle se relie à l'[[educational-measurement|mesure en éducation]] (instruments quantitatifs), au [[theory-development-aied|développement théorique]] (construction théorique qualitative) et à l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] (intégration des preuves de résultats et d'expérience).
+
+## Implications pour la pratique
+
+Les chercheurs peuvent énoncer le point d'intégration avant la collecte des données plutôt que de rapporter deux fils côte à côte. Lire un fil comme la preuve de l'autre transforme l'appariement en répétition.
+
+Les chercheurs peuvent conserver la variable de regroupement à l'intérieur du fil qualitatif lorsque des rôles sont comparés. Là où le texte libre a été regroupé entre le personnel et les étudiants, une divergence dans les notes ne pouvait pas être interprétée.
+
+Les responsables de programme peuvent exiger que chaque fil ait une tâche inférentielle distincte lorsque les échantillons diffèrent. Une enquête, des textes codés et des journaux de plateforme peuvent être coordonnés sans regroupement si un fil sert de test de frontière et un autre explique un mécanisme.
+
+Les administrateurs peuvent budgéter le temps d'intégration et attendre une maîtrise des deux traditions. L'intégration est la partie coûteuse du dispositif, et le rapport superficiel côte à côte est l'échec habituel.
+
+Les chercheurs peuvent rapporter le nombre de grappes et le classificateur derrière tout fil computationnel. Deux classes intactes rendent les tests de signification optimistes, et deux modèles de sentiment ont attribué une valence opposée au même billet.
+
+Les décideurs publics peuvent demander si un instrument a été testé pour l'invariance entre les groupes avant d'agir sur une comparaison de groupes. Une échelle construite à partir de thèmes d'entretien peut être vérifiée pour savoir si elle mesure le même construit partout.
 
 ## Idées fausses courantes
 

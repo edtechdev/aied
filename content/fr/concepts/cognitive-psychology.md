@@ -1,15 +1,13 @@
 ---
 title: "Psychologie cognitive"
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-translation_of: concepts/cognitive-psychology
-source_updated: "2026-12-04T11:30:18-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -19,8 +17,14 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
-connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/cognitive-psychology
+source_updated: "2026-12-15T07:57:47-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -32,13 +36,13 @@ connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-202
 - Lorsque vous pensez à l'« apprentissage », imaginez-vous un changement dans ce que quelqu'un fait, ou un changement dans ce qu'il sait et peut retrouver ? En quoi cette distinction pourrait-elle changer la manière dont vous jugez si un outil de tutorat par IA fonctionne réellement ?
 - Le tutorat par IA est construit sur une « métaphore informatique » — traiter l'esprit comme un système de traitement de l'information doté de limites de mémoire. Où cette métaphore vous semble-t-elle puissante, et où pourrait-elle manquer quelque chose d'important sur la façon dont les humains apprennent ?
 - Un outil d'IA rend une tâche apparemment sans effort : il explique l'étape suivante, réduit la friction, et l'apprenant réussit brillamment pendant qu'il l'utilise. Cela compte-t-il comme un [[teacher-role|enseignement]] réussi ? Comment sauriez-vous si l'apprenant sait désormais le faire sans l'outil ?
-- La théorie de la charge cognitive distingue la charge intrinsèque, la charge extrinsèque et la charge pertinente (germane). Si vous conceviez un assistant d'IA, quel type de charge essaieriez-vous délibérément de réduire, et lequel vous garderiez-vous soigneusement de supprimer ?
+- La [[cognitive-load-theory|théorie de la charge cognitive]] distingue la charge intrinsèque, la charge extrinsèque et la charge pertinente (germane). Si vous conceviez un assistant d'IA, quel type de charge essaieriez-vous délibérément de réduire, et lequel vous garderiez-vous soigneusement de supprimer ?
 - Si un apprenant sait qu'il peut déléguer mémoire et raisonnement à une IA, quand est-ce une stratégie intelligente et quand est-ce un raccourci qui empêche silencieusement l'apprentissage ? Qu'est-ce qui fait la différence ?
 - Le cognitivisme postule que les connaissances peuvent être décomposées en composantes et suivies au fil du temps. Que pourrait-on perdre lorsqu'on réduit la compréhension d'un apprenant à un ensemble de composantes de connaissances traçables ?
 
 ## Introduction
 
-La psychologie cognitive est la tradition théorique de l'apprentissage qui traite l'apprentissage comme un changement des représentations mentales internes — concepts, schémas et procédures détenus en mémoire — plutôt que comme un changement du comportement observable. Son vocabulaire de traitement de l'information (attention, encodage, récupération, mémoire de travail bornée) a fourni à la fois le langage diagnostique de la difficulté d'apprentissage et l'architecture sous-jacente de l'[[intelligent-tutoring|tutorat intelligent]] et du [[knowledge-tracing|traçage des connaissances]] : des systèmes qui infèrent l'état interne d'un apprenant et s'y adaptent. Elle reste le cadre de référence de la [[metacognition|métacognition]], des [[desirable-difficulties|difficultés souhaitables]] et de l'[[self-regulated-learning|apprentissage autorégulé]].
+La psychologie cognitive est la tradition [[learning-theories|théorique de l'apprentissage]] qui traite l'apprentissage comme un changement des représentations mentales internes — concepts, schémas et procédures détenus en mémoire — plutôt que comme un changement du comportement observable. Son vocabulaire de traitement de l'information (attention, encodage, récupération, mémoire de travail bornée) a fourni à la fois le langage diagnostique de la difficulté d'apprentissage et l'architecture sous-jacente de l'[[intelligent-tutoring|tutorat intelligent]] et du [[knowledge-tracing|traçage des connaissances]] : des systèmes qui infèrent l'état interne d'un apprenant et s'y adaptent. Elle reste le cadre de référence de la [[metacognition|métacognition]], des [[desirable-difficulties|difficultés souhaitables]] et de l'[[self-regulated-learning|apprentissage autorégulé]].
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su et coll. (2026)]] ont reconstruit des images à partir de l'EEG d'apprenants pendant des vidéos de sciences et ont constaté que la fidélité des représentations suivait la performance au test (coefficient de régression 0.8481, R² = 0.79) : preuve directe qu'une mesure de la représentation interne peut indexer l'encodage.
 
@@ -62,7 +66,7 @@ La théorie de la charge cognitive (CLT) est le cadre cognitiviste le plus large
 
 La charge reflétait l'organisation de l'effort, non son volume : parmi 67 futurs enseignants concevant des plans de cours avec l'IA générative, le groupe de meilleure qualité ne différait pas sur l'effort déclaré (2.85 contre 3.26) mais déclarait une demande mentale (3.09 contre 4.03) et une frustration (2.12 contre 3.82) plus faibles ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et coll. (2026)]]).
 
-La théorie cognitive de l'apprentissage multimédia (CTML) de Mayer applique les mêmes postulats sur la mémoire de travail aux matériaux eux-mêmes, et ses préconisations sont exceptionnellement concrètes : les apprenants réussissent mieux avec des mots et des images ensemble qu'avec des mots seuls, lorsque le matériel extrinsèque est exclu, lorsqu'une leçon est segmentée et au rythme de l'utilisateur plutôt que présentée comme une unité continue, lorsque les mots et les images correspondants apparaissent à proximité et au même moment, et lorsque la narration est conversationnelle et d'une voix humaine amicale plutôt que formelle ou générée par une machine.
+La théorie cognitive de l'apprentissage multimédia (CTML) de Mayer applique les mêmes postulats sur la mémoire de travail aux matériaux eux-mêmes, et ses préconisations sont exceptionnellement concrètes : les apprenants réussissent mieux avec des mots et des images ensemble qu'avec des mots seuls, lorsque le matériel extrinsèque est exclu, lorsqu'une leçon est segmentée et au rythme de l'utilisateur plutôt que présentée comme une unité continue, lorsque les mots et les images correspondants apparaissent à proximité et au même moment. Ils réussissent aussi mieux lorsque la narration est conversationnelle et d'une voix humaine amicale plutôt que formelle ou générée par une machine.
 
 ### L'attention : mesurée constamment, rarement définie
 
@@ -70,7 +74,7 @@ Le cognitivisme a placé l'attention parmi ses processus centraux, puis a laiss�
 
 La détection de l'esprit vagabond montre le coût de ce flou. Bodonhelyi et ses collègues ont passé en revue 60 études, puis réexécuté 14 jeux de données sous un protocole unique indépendant de la personne : l'AUC moyenne est tombée de 87.6 % telle que rapportée à 59.1 % une fois le modèle testé sur des apprenants non vus ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et coll., 2027]]). Aucune modalité n'est descendue au niveau du hasard, et aucune ne l'a dépassé de beaucoup : c'est l'état honnête de l'art pour [[sensor-and-gaze-analytics|mesurer l'attention]] en classe.
 
-L'attention est aussi un résultat que l'usage de l'IA est accusé de dégrader, et les preuves se séparent selon le mécanisme. Parmi 530 étudiants de premier cycle, les stratégies qui co-occurrent avec une moindre distraction numérique étaient des stratégies d'autorégulation — fixation d'objectifs, structuration de l'environnement, gestion du temps — et non la volonté ([[decreasing-digital-distraction-college-online-learning-2026|Shi et coll., 2026]]). Treize enfants de six à sept ans et seize adultes ont tenu la même conversation de cinq minutes avec ChatGPT dans un scanner ; les adultes montraient une connectivité intra-réseau plus forte dans le réseau fronto-pariétal (F(1,27) = 8.77, P = 0.006) et dans le réseau de saillance (F(1,27) = 5.65, P = 0.025), et les enfants non ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et coll., 2026]]). Il s'agit d'une petite différence développementale sur une tâche, pas d'un verdict sur l'attention.
+L'attention est aussi un résultat que l'usage de l'IA est accusé de dégrader, et les preuves se séparent selon le mécanisme. Parmi 530 [[higher-ed|étudiants de premier cycle]], les stratégies qui co-occurrent avec une moindre distraction numérique étaient des stratégies d'autorégulation — fixation d'objectifs, structuration de l'environnement, gestion du temps — et non la volonté ([[decreasing-digital-distraction-college-online-learning-2026|Shi et coll., 2026]]). Treize enfants de six à sept ans et seize adultes ont tenu la même conversation de cinq minutes avec ChatGPT dans un scanner ; les adultes montraient une connectivité intra-réseau plus forte dans le réseau fronto-pariétal (F(1,27) = 8.77, P = 0.006) et dans le réseau de saillance (F(1,27) = 5.65, P = 0.025), et les enfants non ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et coll., 2026]]). Il s'agit d'une petite différence développementale sur une tâche, pas d'un verdict sur l'attention.
 
 Pour la pratique, la distinction compte : un outil qui rapporte l'« attention » rapporte généralement le regard ou un classificateur de hors-tâche, et ni l'un ni l'autre n'autorise à affirmer que l'apprenant est engagé ou qu'il apprend. Voir [[student-engagement|engagement des étudiants]] pour le versant résultat.
 
@@ -84,9 +88,9 @@ Pour la pratique, la distinction compte : un outil qui rapporte l'« attention �
 
 L'[[generative-ai|IA générative]] étend et met au défi le cognitivisme à la fois. Elle l'étend en rendant les représentations des connaissances plus puissantes (les LLM comme moteurs de connaissances traçables via le [[knowledge-tracing|traçage des connaissances]] et adaptables via la [[student-modeling|modélisation de l'apprenant]]). Elle le met au défi en compliquant l'endroit où la cognition « se trouve » : lorsque l'IA effectue le raisonnement, la mémoire et même des fonctions apparentées à la métacognition, le postulat cognitiviste que l'apprentissage est un traitement interne dans l'esprit individuel est ébranlé — comme le soutiennent la [[distributed-cognition|cognition distribuée]], la [[ai-cognitive-partner-co-regulation-learning|co-régulation]] et les cadrages post-humanistes, la cognition peut être distribuée entre systèmes humains et artificiels. Or la question cognitiviste demeure la question centrale du domaine : *l'apprenant intériorise-t-il la connaissance, ou l'outil la détient-il ?* C'est la question du délestage cognitif et de l'écart entre performance et apprentissage dans sa forme la plus pure.
 
-Une expérience de 2026 donne au versant mémoire de cette frontière un mode de défaillance concret. Seuls 44.8% des 328 adultes qui avaient lu un résumé d'IA trompeur ont ensuite identifié correctement un détail de la vidéo, contre 83.6% de ceux qui avaient lu un résumé cohérent. L'étiquette IA ou humaine n'a fait aucune différence, pas plus que la confiance déclarée envers l'IA ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger et Kohno, 2026]]). Il s'agit de mémoire de la source plutôt que d'apprentissage en classe, mais un résumé fluide peut écraser la trace que l'apprenant garde de la source, ce qui compte pour l'étude et pour l'évaluation.
+Une expérience de 2026 donne au versant mémoire de cette frontière un mode de défaillance concret. Seuls 44.8% des 328 adultes qui avaient lu un résumé d'IA trompeur ont ensuite identifié correctement un détail de la vidéo, contre 83.6% de ceux qui avaient lu un résumé cohérent. L'étiquette IA ou humaine n'a fait aucune différence, pas plus que la [[trust|confiance]] déclarée envers l'IA ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger et Kohno, 2026]]). Il s'agit de mémoire de la source plutôt que d'apprentissage en classe, mais un résumé fluide peut écraser la trace que l'apprenant garde de la source, ce qui compte pour l'étude et pour l'évaluation.
 
-## Implications pour la conception et la recherche
+## Implications pour la pratique
 
 1. **Concevoir pour l'intériorisation, et pas seulement pour la performance.** L'AIED cognitiviste devrait être évaluée sur la question de savoir si l'apprenant peut retrouver et appliquer les connaissances *sans* l'outil — et non sur la performance assistée. C'est l'[[ai-misuse-learning-harm|écart entre performance et apprentissage]] et le motif de la mesure du [[transfer-of-learning|transfert]] non assisté.
 2. **Représenter l'apprenant, ne pas seulement répondre.** Attachez une [[student-modeling|modélisation de l'apprenant]] et un [[knowledge-tracing|traçage des connaissances]] structurés au dialogue d'IA afin que le système s'adapte aux connaissances inférées plutôt que de répondre avec fluidité mais aveuglément. ([[educlaw-bench-pedagogical-llm-agents-2026|Lee, 2026]])

@@ -1,15 +1,13 @@
 ---
 title: "Analyse de réseaux"
 created: "2026-08-22T01:40:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 technology: [knowledge-graph, learning-analytics]
 confidence: high
 methods: [network-analysis, research-methods-aied]
-translation_of: concepts/network-analysis
-source_updated: "2026-11-23T11:40:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
+connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -23,13 +21,19 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learning-analytics, knowledge-graph, meta-analysis-systematic-review, student-modeling, student-engagement, collaborative-learning, metacognition, ai-literacy, scaffolding, feedback]
-connected_articles: [caeai-response-length-ai-ethics-education-2026, penny-transition-network-analysis-efl-writing-2026, tracing-genai-literacy-interaction-patterns, hao-human-ai-collaborative-problem-solving-cognition, misiejuk-cognitive-offloading-prompting-2026, youtube-frames-chatgpt-education, agency-gap-ai-writing, synthetic-educational-data-structural-fidelity-2026, dang-human-ai-collaboration-competency-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/network-analysis
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-15T07:57:47-05:00"
+contributors: [editor]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Analyse de réseaux (Network analysis)** — la famille de [[research-methods-aied|méthodes de recherche]] qui modélisent des entités (personnes, concepts, actions ou codes) comme des **nœuds** reliés par des **arêtes** représentant des relations ou des transitions, puis analysent la structure et la dynamique du réseau résultant pour révéler des régularités invisibles aux décomptes de fréquences ou aux comparaisons par paires. Dans la recherche sur l'IA en éducation, l'analyse de réseaux sert à cartographier les régularités d'interaction entre apprenants et outils d'IA, à modéliser la manière dont des éléments de connaissance ou de discours cooccurrent, et à retracer des séquences temporelles de comportement. Elle comprend des variantes distinctes — l'**analyse de réseaux épistémiques** (ENA, modélisant la cooccurrence de codes/construits), l'**analyse de réseaux sociaux** (SNA, modélisant les relations entre personnes), et l'**analyse des réseaux de transition** (TNA, modélisant les séquences temporelles d'états) — chacune opérationnalisant différemment « l'apprentissage comme connexion ». ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
+> **Analyse de réseaux (Network analysis)** — la famille de [[research-methods-aied|méthodes de recherche]] qui modélisent des entités (personnes, concepts, actions ou codes) comme des **nœuds** reliés par des **arêtes** représentant des relations ou des transitions, puis analysent la structure et la dynamique du réseau résultant pour révéler des régularités invisibles aux décomptes de fréquences ou aux comparaisons par paires. Dans la recherche sur l'IA en éducation, l'analyse de réseaux sert à cartographier les régularités d'interaction entre [[learners|apprenants]] et outils d'IA, à modéliser la manière dont des éléments de connaissance ou de discours cooccurrent, et à retracer des séquences temporelles de comportement. Elle comprend des variantes distinctes — l'**analyse de réseaux épistémiques** (ENA, modélisant la cooccurrence de codes/construits), l'**analyse de réseaux sociaux** (SNA, modélisant les relations entre personnes), et l'**analyse des réseaux de transition** (TNA, modélisant les séquences temporelles d'états) — chacune opérationnalisant différemment « l'apprentissage comme connexion ». ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]]) ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]]) ([[misiejuk-cognitive-offloading-prompting-2026|Misiejuk, 2026]])
 
 ## Questions à examiner
 
@@ -56,7 +60,7 @@ Celles-ci se distinguent d'un **[[knowledge-graph|graphe de connaissances]]**, q
 
 Les méthodes de réseau sont utilisées à travers les données probantes pour répondre à des questions que les métriques agrégées ne peuvent pas traiter :
 
-- **Ouvrir la « boîte noire » de l'interaction apprenant–IA.** La TNA révèle le *processus* — les boucles et trajectoires comportementales que les apprenants empruntent lorsqu'ils utilisent des outils d'IA (par exemple, une « boucle de révision » contre une « boucle de conversation » dans l'[[writing-education|écriture]] étayée par un [[conversational-ai|agent conversationnel]]) plutôt que la seule production finale. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]])
+- **Ouvrir la « boîte noire » de l'interaction apprenant–IA.** La TNA révèle le *processus* — les boucles et trajectoires comportementales que les apprenants empruntent lorsqu'ils utilisent des outils d'IA (par exemple, une « boucle de révision » contre une « boucle de conversation » dans un [[conversational-ai|chatbot]] qui étaye l'[[writing-education|écriture]]) plutôt que la seule production finale. ([[penny-transition-network-analysis-efl-writing-2026|Woollaston, 2026]])
 - **Comparer la structuration cognitive entre groupes.** L'ENA montre comment différents groupes connectent différemment les construits — par exemple, comment la [[metacognition|métacognition]] cooccurrent avec la délégation contre le raisonnement humain dans la collaboration humain–IA, révélant différents modes de collaboration. ([[hao-human-ai-collaborative-problem-solving-cognition|Hao, 2026]])
 - **Retracer les signatures de littératie en IA et d'interaction.** L'ENA appliquée aux journaux d'interaction identifie des régularités distinctes d'usage des [[llm|grands modèles de langue]] (affinage stratégique itératif contre commandes linéaires), distinguant la [[ai-literacy|compétence]] et le développement de l'apprenant. ([[tracing-genai-literacy-interaction-patterns|Chen and Jia, 2026]])
 - **Analyser le discours et le cadrage.** L'ENA est appliquée à des données [[qualitative-research|qualitatives]] et [[multimodal|multimodales]] (par exemple, les cadrages de [[generative-ai|ChatGPT]] sur YouTube dans l'éducation) pour révéler la structure du discours public ou disciplinaire. ([[youtube-frames-chatgpt-education|Chen, 2026]])
@@ -75,7 +79,7 @@ Les méthodes de réseau sont utilisées à travers les données probantes pour 
 - **Des réseaux qui exposent ce qu'un agrégat masque.** [[genai-social-annotation-epistemic-network-analysis-2026|Pan et al. (2026)]] ont constaté que la classe annotant avec l'IA générative surpassait son groupe témoin et s'y engageait davantage, puis ont scindé la classe expérimentale par la performance médiane et ont montré que le gain n'était pas partagé : les groupes à haute performance initiaient 60,7 pour cent des demandes de rétroaction dans leurs annotations, contre 34,0 pour cent pour les groupes à faible performance, qui restaient dans une boucle autoréférentielle (séparation des groupes significative sur l'axe X de l'ENA, U = 25,00, p = 0,01). La leçon de conception est qu'un effet au niveau du groupe peut résumer deux structures d'interaction différentes — et les deux groupes étaient des classes intactes, si bien que la comparaison identifie la régularité sans l'attribuer causalement.
 - **Les clusters de co-mots et de co-autorat enregistrent les pratiques de publication autant que les affinités intellectuelles.** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] avertit que la centralité et le regroupement bibliométriques reflètent les revues, langues et régions qui sont indexées, si bien qu'une carte d'un champ n'est pas une mesure neutre de ce champ.
 
-## Implications pour la recherche sur l'IA en éducation
+## Implications pour la pratique
 
 1. **Préférer les méthodes de processus aux métriques centrées sur le seul produit.** Pour évaluer si les outils d'IA soutiennent l'apprentissage, modélisez la manière dont les apprenants s'engagent réellement (appropriation, dialogue, révision) avec des méthodes de séquence/réseau plutôt que de vous appuyer sur les seuls scores finaux.
 2. **Utiliser l'ENA pour comparer la structuration cognitive.** Lorsqu'on demande comment différents apprenants ou modes (humain contre IA) structurent leur raisonnement, l'ENA fournit une comparaison directe et visuelle des réseaux de cooccurrence — une technique bien adaptée à la [[student-modeling|modélisation de l'apprenant]] de la manière dont les apprenants connectent les idées.
@@ -85,7 +89,7 @@ Les méthodes de réseau sont utilisées à travers les données probantes pour 
 
 ## Validation par ENA du dialogue collaboratif simulé
 
-- **L'ENA comme validation du dialogue simulé.** Fang (2026) applique l'analyse de réseaux épistémiques pour évaluer si des agents fondés sur des grands modèles de langue ajustés reproduisent la structure du véritable dialogue de résolution collaborative de [[problem-solving|problèmes]]. En comparant les vecteurs d'adjacence simulés au réseau empirique, il rapporte une distance ENA de 0,17 — dans le seuil du 95e centile de la distribution nulle, avec une valeur p de permutation de 0,65 — ce qui démontre la puissance de l'ENA comme contrôle [[quantitative-research|quantitatif]] de la fidélité des [[simulation|simulations]] génératives du discours, aux côtés d'autres applications de l'ENA/SNA/TNA dans la recherche en éducation.
+- **L'ENA comme validation du dialogue simulé.** Fang (2026) applique l'analyse de réseaux épistémiques pour évaluer si des [[agentic-ai|agents]] fondés sur des grands modèles de langue ajustés reproduisent la structure du véritable dialogue de résolution collaborative de [[problem-solving|problèmes]]. En comparant les vecteurs d'adjacence simulés au réseau empirique, il rapporte une distance ENA de 0,17 — dans le seuil du 95e centile de la distribution nulle, avec une valeur p de permutation de 0,65 — ce qui démontre la puissance de l'ENA comme contrôle [[quantitative-research|quantitatif]] de la fidélité des [[simulation|simulations]] génératives du discours, aux côtés d'autres applications de l'ENA/SNA/TNA dans la recherche en éducation.
 
 ## Idées fausses courantes
 

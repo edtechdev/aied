@@ -1,14 +1,14 @@
 ---
 title: "Apprentissage incarné"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [educational-robotics, active-learning, experiential-learning, situated-learning, distributed-cognition, computational-thinking, social-emotional-learning, learning-theories, multimodal, assessment-validity, virtual-and-augmented-reality]
 connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-2026, multimodal-embodied-cognition-oral-explanations-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, roboblockly-conversational-block-robotics-ct-2026, motibo-digital-storytelling-robots-motivation-2026, remind-robot-mediated-roleplay-antibullying-2026, pepper-robot-sign-language-lis-2025, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, robot-assisted-language-learning-meta-analysis-2026, vargas-situated-learning-ai-review-2024, li-ai-science-situated-learning-teachers-2025, vargas-ai-catalyst-situated-learning-2026, videla-embodied-ai-education-choreography, embodied-inquiry-ai-facilitator-physics-2026, kim-ai-embodied-learning-review-2026, videla-why-education-cannot-be-automated-2026]
 ---
@@ -35,7 +39,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 ## Questions à examiner
 
 - Nous pensons souvent que l'apprentissage se produit « dans la tête », le corps se contentant de transporter le cerveau. Et si l'apprentissage était réellement ancré dans l'expérience corporelle et l'interaction avec l'environnement ? Quelle est la matière que vous avez apprise et qui semblait requérir votre corps — et aurait-elle pu s'apprendre purement de façon abstraite ?
-- Les démarches incarnées affirment qu'un agent physique et manipulable aide les apprenants à relier des idées abstraites à des résultats concrets — voir un programme faire bouger un robot, par exemple. Quand avez-vous remarqué que faire quelque chose de physique avait fait enfin « cliquer » un concept abstrait ?
+- Les démarches incarnées affirment qu'un agent physique et manipulable aide les [[learners|apprenants]] à relier des idées abstraites à des résultats concrets — voir un programme faire bouger un robot, par exemple. Quand avez-vous remarqué que faire quelque chose de physique avait fait enfin « cliquer » un concept abstrait ?
 - Certains [[research-methods-aied|chercheurs]] traitent le geste comme une preuve de compréhension — suivant les mouvements des mains des étudiants parallèlement à leur parole pour évaluer la saisie conceptuelle. Si les mains d'un étudiant « savent » le concept avant ses mots, qu'est-ce que cela pourrait impliquer quant à la manière dont nous devrions évaluer l'apprentissage ?
 - Une critique émergente met en cause une IA « désincarnée » qui opère sur des symboles abstraits, soutenant que l'IA devrait être conçue autour d'une intelligence incarnée pour soutenir la pensée des apprenants plutôt que de la déléguer. Pensez-vous qu'une IA qui n'a jamais eu de corps puisse pleinement soutenir l'apprentissage incarné ?
 
@@ -68,6 +72,20 @@ L'apprentissage incarné rejoint la [[educational-robotics|robotique éducative]
 - **L'IA observe surtout le corps plutôt que d'y participer.** Dans une revue PRISMA de 23 études sur l'IA pour l'apprentissage incarné, les 40 rôles d'IA codés étaient dominés par la détection : analyse et évaluation 40.0% et reconnaissance et détection 22.5%, contre 35.0% pour les rôles agissant à l'intérieur de l'activité (rétroaction et coaching 15.0%, interaction 12.5%, création de contenu 7.5%). Retirer les trois articles notés faibles et les quatre non évaluables réduit l'interaction à 6.7% et la création de contenu à 3.3% ; les preuves que l'IA rejoint la boucle incarnée reposent donc sur les articles les plus faibles ([[kim-ai-embodied-learning-review-2026|Kim et Han (2026)]]).
 
 - **La littérature la plus corporelle mesure le moins le corps.** Sur 32 étiquettes de résultats, les résultats cognitifs en représentaient 43.8%, les affectifs 34.4% et les psychomoteurs 21.9%, un ordre qui se maintenait parmi les 16 articles les mieux notés (24.0% des 25 étiquettes). Les auteurs incriminent la difficulté de sélectionner des mesures psychomotrices et une habitude de privilégier les gains cognitifs, non un faible effet sur l'habileté corporelle. Aucun des systèmes examinés n'avait été conçu pour des apprenants agissant ensemble ; la collaboration qui apparaît est une coopération entre l'[[teacher-role|enseignant]] et l'IA ([[kim-ai-embodied-learning-review-2026|Kim et Han (2026)]]).
+
+## Implications pour la pratique
+
+Les enseignants peuvent faire construire aux étudiants un modèle physique avant qu'un facilitateur IA purement langagier ne les rejoigne, puis utiliser ce facilitateur pour appliquer ce modèle à un nouveau phénomène.
+
+Les concepteurs de programmes peuvent organiser une leçon incarnée autour de l'activité et de son regroupement, car les caractéristiques du robot ne modéraient pas l'apprentissage et les formats en groupe surpassaient les arrangements en tête-à-tête.
+
+Les concepteurs d'évaluation peuvent recueillir des preuves gestuelles ou de mouvement en parallèle de la parole lorsqu'ils jugent la compréhension conceptuelle, et peuvent valider le schéma de codage avant de l'utiliser pour des décisions à conséquences.
+
+Les concepteurs pédagogiques peuvent spécifier un rôle d'IA qui participe à l'activité plutôt que de se contenter de percevoir ou d'évaluer les apprenants, car les rôles d'observateur dominent les systèmes examinés.
+
+Les chercheurs peuvent ajouter des mesures de résultats psychomoteurs et des dispositifs où les apprenants agissent ensemble, car les résultats cognitifs remplissent la plupart des étiquettes et la collaboration entre pairs est presque absente.
+
+Les formateurs d'enseignants peuvent préparer les enseignants à remarquer qu'un facilitateur éloquent invente des valeurs non mesurées ou accomplit un cycle physique sans le corps, et à faire passer l'enquête pratique en premier.
 
 ## Idées fausses courantes
 

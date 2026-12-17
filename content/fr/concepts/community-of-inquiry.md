@@ -1,7 +1,7 @@
 ---
 title: "Communauté d'enquête"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
@@ -40,7 +44,7 @@ connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-s
 
 ## Introduction
 
-Le cadre de la communauté d'enquête décrit une expérience d'apprentissage en ligne digne d'intérêt comme le produit de trois présences en interaction : la présence cognitive (les apprenants construisant et confirmant du sens par la réflexion et le discours soutenus), la présence sociale (les participants se projetant socialement et émotionnellement), et la présence enseignante (la conception, la facilitation et l'orientation du processus). Ancré dans les traditions [[constructivist|constructivistes]] et deweyennes, il traite l'enquête comme sociale et itérative, et il sert désormais de lentille de conception et d'évaluation pour les cours médiatisés par l'IA — où un [[pedagogical-agent|agent pédagogique]] peut soutenir une présence tout en érodant silencieusement une autre.
+Le cadre de la communauté d'enquête décrit une expérience d'apprentissage en ligne digne d'intérêt comme naissant de l'interaction entre trois présences : la présence cognitive (les [[learners|apprenants]] construisant et confirmant du sens par la [[reflection|réflexion]] et le discours soutenus), la présence sociale (les participants se projetant socialement et émotionnellement), et la présence enseignante (la conception, la facilitation et l'orientation du processus). Ancré dans les traditions [[constructivist|constructivistes]] et deweyennes, il traite l'enquête comme sociale et itérative, et il sert désormais de lentille de conception et d'évaluation pour les cours médiatisés par l'IA — où un [[pedagogical-agent|agent pédagogique]] peut soutenir une présence tout en érodant silencieusement une autre.
 
 ## Les trois présences
 
@@ -63,18 +67,18 @@ L'IA générative déstabilise le postulat que les indicateurs de présence peuv
 - **Redistribuer la présence enseignante** — la conception, la facilitation et l'enseignement direct deviennent des accomplissements distribués, les enseignants montrant comment interroger les productions générées et détecter les citations hallucinées.
 - **Intervenir trop empressément** — dans une étude sur des discussions en ligne, les facilitateurs experts se sont systématiquement montrés plus prudents avant d'intervenir que les juges à base de grands modèles de langue, excessivement empressés de faciliter ; le meilleur classifieur entraîné atteignait encore un plafond bas imposé par les jeux de données disponibles ([[llm-facilitation-timing-online-discussions|Tsirmpas, Korre et Pavlopoulos, 2026]]). La redistribution de la présence enseignante modifie donc le seuil d'intervention, et un modèle interviendra là où une personne aurait attendu — le mode de défaillance qu'un forum de discussion remarque.
 
-Une revue de portée de 21 études a constaté des données probantes inégales entre les trois présences : la présence sociale était examinée dans 13 études, la présence cognitive dans 10 et la présence enseignante dans 5 seulement, et chaque étude sur la présence enseignante l'examinait aux côtés d'une autre présence. La présence cognitive se concentrait sur l'exploration et l'intégration, la résolution était la moins évidente, et les conceptions fondées sur la discussion ou sur la tâche étaient associées à la présence cognitive, tandis que les agents pédagogiques et les conceptions à expression sociale étaient associés à la présence sociale ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo et Park, 2026]]).
+Une [[meta-analysis-systematic-review|revue de portée]] de 21 études a constaté des données probantes inégales entre les trois présences : la présence sociale était examinée dans 13 études, la présence cognitive dans 10 et la présence enseignante dans 5 seulement, et chaque étude sur la présence enseignante l'examinait aux côtés d'une autre présence. La présence cognitive se concentrait sur l'exploration et l'intégration, la résolution était la moins évidente, et les conceptions fondées sur la discussion ou sur la tâche étaient associées à la présence cognitive, tandis que les agents pédagogiques et les conceptions à expression sociale étaient associés à la présence sociale ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo et Park, 2026]]).
 
-Des données probantes empiriques fondées sur les réseaux reposent désormais sous ces affirmations : dans une quasi-expérience où 63 [[undergraduate-education|étudiants chinois de premier cycle]] (33 avec, 30 sans chatbot GPT-4o mini) ont annoté des lectures partagées sur CollaboRead au fil de cinq tâches hebdomadaires. L'[[network-analysis|analyse de réseaux épistémiques]] a montré que la classe assistée liait la présence sociale à l'intégration et à la résolution alors que la classe témoin la liait au déclenchement et à l'exploration (axe X U = 25.00, p = 0.01, r = 1.00 ; axe Y U = 13.00, p = 1.00, r = 0.04). L'engagement cognitif et émotionnel [[self-report-measures|auto-déclaré]] était plus élevé dans la classe assistée. Les présences se séparent alors à l'intérieur de la condition plutôt qu'entre elles : les groupes à haut niveau ont initié 1407 demandes de rétroaction sur 2319 annotations (60.7%) contre 737 sur 2167 (34.0%) dans le groupe à bas niveau, qui restait dans une boucle auto-référentielle et exploitait faiblement l'étayage. ([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Des données probantes empiriques fondées sur les réseaux reposent désormais sous ces affirmations : dans une quasi-expérience où 63 [[undergraduate-education|étudiants chinois de premier cycle]] (33 avec, 30 sans chatbot GPT-4o mini) ont annoté des lectures partagées sur CollaboRead au fil de cinq tâches hebdomadaires. L'[[network-analysis|analyse de réseaux épistémiques]] a montré que la classe assistée liait la présence sociale à l'intégration et à la résolution alors que la classe témoin la liait au déclenchement et à l'exploration (axe X U = 25.00, p = 0.01, r = 1.00 ; axe Y U = 13.00, p = 1.00, r = 0.04). L'engagement cognitif et émotionnel [[self-report-measures|auto-déclaré]] était plus élevé dans la classe assistée. Les présences se séparent alors à l'intérieur de la condition plutôt qu'entre elles : les groupes à haut niveau ont initié 1407 demandes de [[feedback|rétroaction]] sur 2319 annotations (60.7%) contre 737 sur 2167 (34.0%) dans le groupe à bas niveau, qui restait dans une boucle auto-référentielle et exploitait faiblement l'étayage. ([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Plutôt qu'un outil, un partenaire dialogique, ou une « quatrième présence » spéculative, l'IA générative est mieux comprise comme une **condition épistémique** — une influence pervasive qui reconfigure la manière dont les présences sont mises en œuvre, interprétées, documentées et gouvernées, à travers à la fois des productions visibles et des logiques invisibles de données d'entraînement, d'algorithmes et de plateformes.
 
 Les auteurs mêmes du cadre fournissent une taxonomie des rôles pour cette condition : [[ai-communities-of-inquiry-2026|Stenbom et Garrison (2026)]] placent l'IA comme soutien à la [[learning-design|conception pédagogique]], ressource d'apprentissage indépendante, fonction de soutien à l'enseignant par l'[[learning-analytics|analytique]], membre de la communauté, et partenaire dialogique durable, et proposent la [[metacognition|métacognition]] partagée — l'auto- et la co-[[self-regulated-learning|régulation]] — comme ce qui maintient les apprenants en train d'auditer les productions de l'IA.
 
-## Implications pratiques
+## Implications pour la pratique
 
 - La relation entre l'implication de l'IA générative et la qualité de l'enquête est **conditionnée par la responsabilité humaine**, et non linéaire : une forte présence peut survenir avec une implication élevée ou faible de l'IA générative lorsque la responsabilité est forte, et une faible présence dans les deux cas lorsque la responsabilité est faible.
-- L'[[assessment|évaluation]] de l'enquête devrait passer des productions finales polies à des **preuves sensibles au processus** — les traces d'[[prompt-engineering|formulation des invites]] et de révision, les pratiques de divulgation et d'attribution, les gestes de vérification, et les journaux d'interaction. Cela s'aligne sur le mouvement plus large vers une évaluation [[authentic-assessment|authentique]] et [[process-oriented-assessment|révélant le processus]], et à l'écart des réponses fondées sur la détection.
+- L'[[assessment|évaluation]] de l'enquête devrait passer des productions finales polies à des **preuves sensibles au processus** — les traces d'[[prompt-engineering|formulation des invites]] et de révision, les pratiques de divulgation et d'attribution, les gestes de vérification, et les journaux d'interaction. Cela s'aligne sur le mouvement plus large vers une évaluation [[authentic-assessment|authentique]] et [[process-oriented-assessment|révélant le processus]], et à l'écart des réponses fondées sur la [[ai-detection|détection]].
 - Pédagogiquement, les apprenants ont souvent besoin d'une formation explicite (par ex. une pratique [[simulation|fondée sur la simulation]] avec des rôles scriptés et des points de décision liés à l'IA générative) pour soutenir une enquête authentique dans des conditions d'IA générative — et les enseignants devraient montrer comment interroger les productions générées, ce qui suppose de bâtir l'[[ai-literacy|IA literacy]], l'[[critical-thinking|évaluation critique]] et une [[trust-calibration|confiance]] calibrée.
 
 ## Idées fausses courantes

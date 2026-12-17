@@ -11,9 +11,9 @@ connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cogni
 connected_faqs: [when-should-an-ai-tutor-help]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 translation_of: concepts/worked-examples
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -21,11 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Exemples travaillés** — des problèmes entièrement ou partiellement résolus qu'un apprenant étudie avant d'en tenter de semblables sans aide. La thèse didactique est que les novices dépensent leur mémoire de travail à traduire un énoncé en un chemin de solution, et qu'un exemple montre ce chemin pour que l'effort aille à le comprendre plutôt qu'à le chercher. La thèse tient surtout pour les apprenants dépourvus des [[prior-knowledge|connaissances préalables]] pertinentes et surtout pour les compétences plutôt que pour les faits, ce qui explique que les exemples travaillés fonctionnent mieux comme étayage programmé que comme mobilier par défaut de l'enseignement.
+> **Exemples travaillés** — des problèmes entièrement ou partiellement résolus qu'un [[learners|apprenant]] étudie avant d'en tenter de semblables sans aide. La thèse didactique est que les novices dépensent leur mémoire de travail à traduire un énoncé en un chemin de solution, et qu'un exemple montre ce chemin pour que l'effort aille à le comprendre plutôt qu'à le chercher. La thèse tient surtout pour les apprenants dépourvus des [[prior-knowledge|connaissances préalables]] pertinentes et surtout pour les compétences plutôt que pour les faits, ce qui explique que les exemples travaillés fonctionnent mieux comme étayage programmé que comme mobilier par défaut de l'enseignement.
 
 ## Questions à examiner
 
@@ -43,7 +47,7 @@ La distinction compte davantage dans un enseignement soutenu par l'IA qu'elle ne
 
 ## Pourquoi ils fonctionnent, et pour qui
 
-Le mécanisme concerne l'attention. Quand un apprenant n'a pas de connaissances préalables pertinentes, un énoncé de problème accompagné d'une page blanche consomme de l'attention sur le choix de la procédure, et il en reste peu pour comprendre la structure. Un exemple fournit la structure, si bien que la même attention peut aller au pourquoi de chaque étape.
+Le mécanisme concerne l'[[cognitive-psychology|attention]]. Quand un apprenant n'a pas de connaissances préalables pertinentes, un énoncé de problème accompagné d'une page blanche consomme de l'attention sur le choix de la procédure, et il en reste peu pour comprendre la structure. Un exemple fournit la structure, si bien que la même attention peut aller au pourquoi de chaque étape.
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Les expériences de Yusuf avec un soutien par IA générative]] montrent clairement la frontière. Le soutien réduisait la charge extrinsèque et élevait le plus la performance non assistée chez les apprenants de moindre expertise, et un guidage détaillé les aidait. Chez les apprenants de plus haute expertise, le même guidage élevé augmentait la charge extrinsèque et abaissait les scores, parce que le guidage était devenu du matériel à traiter plutôt qu'une structure à emprunter. C'est l'effet d'inversion de l'expertise, et c'est la mise en garde la plus importante pour quiconque est tenté d'uniformiser les exemples sur une cohorte.
 
@@ -67,11 +71,11 @@ Le risque pratique dans un cours soutenu par l'IA est que l'exemple devienne la 
 
 Deux règles de conception découlent des études ci-dessus. Premièrement, liez l'exemple au savoir appris — des exemples pour les compétences, de la pratique et de la récupération pour les faits. Deuxièmement, faites du retrait une règle visible plutôt qu'un jugement au cas par cas, afin qu'un étudiant qui n'a plus besoin de l'exemple ne continue pas de le recevoir.
 
-La règle plus difficile concerne le calendrier. Un étudiant qui n'a pas encore essayé ne sait pas quoi chercher dans un exemple, et un étudiant qui a lutté de façon productive est prêt à voir la structure. Placer l'exemple après une tentative — même infructueuse — préserve la [[productive-failure|lutte productive]] que l'exemple est censé éclairer.
+La règle plus difficile concerne le calendrier. Un étudiant qui n'a pas encore essayé ne sait pas quoi chercher dans un exemple, et un étudiant qui a lutté de façon productive est prêt à voir la structure. Placer l'exemple après une tentative — même infructueuse — préserve la [[desirable-difficulties|lutte productive]] que l'exemple est censé éclairer.
 
-L'accès à un solveur génératif est un problème de conception différent de la présentation d'un exemple statique. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González et Dans Álvarez de Sotomayor (2026)]] proposent la *latence cognitive productive* : l'intervalle régulé dans lequel une opération formativement précieuse doit encore être accomplie par l'apprenant avant que le système ne la résolve. Le paradoxe qu'ils nomment est la même asymétrie qui gouverne l'usage des exemples : les apprenants plus savants évaluent mieux l'assistance, si bien qu'un accès non régulé élargit l'écart qu'il est censé combler. Leur règle est que l'intervalle est conçu plutôt que laissé à un délai fixe.
+L'accès à un [[generative-ai|solveur génératif]] est un problème de conception différent de la présentation d'un exemple statique. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González et Dans Álvarez de Sotomayor (2026)]] proposent la *latence cognitive productive* : l'intervalle régulé dans lequel une opération formativement précieuse doit encore être accomplie par l'apprenant avant que le système ne la résolve. Le paradoxe qu'ils nomment est la même asymétrie qui gouverne l'usage des exemples : les apprenants plus savants évaluent mieux l'assistance, si bien qu'un accès non régulé élargit l'écart qu'il est censé combler. Leur règle est que l'intervalle est conçu plutôt que laissé à un délai fixe.
 
-## Conseils pratiques
+## Implications pour la pratique
 
 - **Placez les exemples avant la pratique, pas à sa place.** Étudiez un cas résolu, puis tentez-en un semblable sans aide, puis comparez. C'est la comparaison qui consolide l'apprentissage.
 - **Faites correspondre l'exemple aux connaissances préalables.** Les étudiants qui ont le bagage pertinent gagnent moins et peuvent perdre du terrain ; laissez-les tenter d'abord et consulter l'exemple comme référence.

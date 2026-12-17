@@ -1,7 +1,7 @@
 ---
 title: "Partenariats pédagogiques"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 ---
@@ -37,7 +41,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## Questions à examiner
 
 - Lorsque vous concevez un cours, un devoir ou une politique, qui prend généralement les décisions — et quelle perspective est laissée de côté ? Que changerait-il si les personnes les plus touchées par ces décisions étaient de véritables collaboratrices et collaborateurs plutôt que des destinataires ?
-- Une hypothèse courante est que les étudiants n'ont pas l'expertise pour contribuer à la conception de l'enseignement. Or la [[research-methods-aied|recherche]] sur le partenariat soutient que les étudiants sont experts de leur propre expérience d'apprenants. Où se situe la frontière entre l'expertise expérientielle légitime d'un étudiant et l'expertise disciplinaire du membre du corps professoral ?
+- Une hypothèse courante est que les étudiants n'ont pas l'expertise pour contribuer à la conception de l'enseignement. Or la [[research-methods-aied|recherche]] sur le partenariat soutient que les étudiants sont experts de leur propre expérience d'[[learners|apprenants]]. Où se situe la frontière entre l'expertise expérientielle légitime d'un étudiant et l'expertise disciplinaire du membre du corps professoral ?
 - Le mot « partenariat » peut masquer de réelles différences de pouvoir — un étudiant invité à « co-concevoir » un cours dépend encore de l'enseignant pour ses notes et ses recommandations. Quelles conditions rendent un partenariat authentique plutôt que performatif ?
 - À l'ère de l'IA générative, les étudiants sont souvent présentés soit comme des fraudeurs, soit comme des victimes. Comment les recadrer comme partenaires de la conception des usages et des politiques liées à l'IA pourrait-il changer à la fois les outils construits et les conversations que les éducateurs ont avec les étudiants ?
 - Le partenariat peut s'étendre à des classes entières, à de petits groupes ou à des individus. Quelle forme est la plus équitable, et quelles contraintes pratiques et de ressources limitent une participation plus large ?
@@ -47,7 +51,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 Les partenariats pédagogiques, aussi appelés **étudiants comme partenaires (SaP)**, décrivent un éventail de pratiques dans lesquelles les étudiants collaborent avec le personnel académique pour façonner l'enseignement, l'apprentissage, l'évaluation, le programme d'études et l'[[student-experience|expérience étudiante]] au sens large. L'approche s'appuie sur le guide fondateur de Cook-Sather, Bovill et Felten (2014) et sur le cadre pour l'enseignement supérieur de Healey, Flint et Harrington (2014), qui décrivent le partenariat comme ancré dans trois valeurs centrales : **respect, réciprocité et responsabilité**. Le partenariat ne consiste pas à faire des étudiants des experts en pédagogie, ni à ce que le corps professoral renonce à son autorité disciplinaire ; il reconnaît plutôt les rôles complémentaires que chaque partenaire apporte — le corps professoral comme experts disciplinaires et guides intellectuels, les étudiants comme experts de leur propre expérience d'apprenants, dotés de talents et d'intérêts divers.
 
-Le partenariat pédagogique met au défi l'hypothèse enracinée selon laquelle les étudiants ne peuvent pas être crus habilités à collaborer à l'enseignement et à l'apprentissage, et il perturbe activement les hiérarchies traditionnelles centrées sur le corps professoral. Il recoupe conceptuellement l'[[collaborative-learning|apprentissage collaboratif]], l'[[agency|autonomie de l'apprenant]] et l'[[student-engagement|engagement étudiant]], mais il se distingue en centrant les étudiants dans la *conception* de l'éducation elle-même — programme d'études, évaluation, activités d'enseignement, ressources éducatives ouvertes et politique — plutôt que comme simples participants actifs au sein d'un cours préconçu.
+Le partenariat pédagogique met au défi l'hypothèse enracinée selon laquelle les étudiants ne peuvent pas être jugés capables de collaborer à l'enseignement et à l'apprentissage, et il perturbe activement les hiérarchies traditionnelles centrées sur le corps professoral. Il recoupe conceptuellement l'[[collaborative-learning|apprentissage collaboratif]], l'[[agency|autonomie de l'apprenant]] et l'[[student-engagement|engagement étudiant]], mais il se distingue en centrant les étudiants dans la *conception* de l'éducation elle-même — programme d'études, évaluation, activités d'enseignement, ressources éducatives ouvertes et politique — plutôt que comme simples participants actifs au sein d'un cours préconçu.
 
 À l'ère de l'[[generative-ai|IA générative]], le partenariat pédagogique a pris une urgence nouvelle. Alors que l'IA amplifie les récits déficitaires qui présentent les étudiants soit comme des fraudeurs, soit comme des victimes (voir l'[[ai-misuse-learning-harm|usage abusif de l'IA et les préjudices pour l'apprentissage]] et [[framing-ai-use-for-students|la manière dont l'usage de l'IA est présenté aux étudiants]]), le partenariat offre un contre-récit : plutôt que de surveiller les étudiants ou de présumer l'usage abusif, les éducateurs et les institutions peuvent engager les étudiants comme co-concepteurs des politiques, des outils et des pratiques liées à l'IA. Cela se reflète à travers la recherche : d'étudiants co-concevant des politiques d'IA de cours à la co-création d'outils d'IA personnalisés et à la co-construction de critères d'évaluation.
 
@@ -78,14 +82,14 @@ L'intersection du partenariat pédagogique et de l'IA est l'un des fils à la cr
 
 - La limite d'un partenariat tient à l'endroit où siège l'autorité d'interprétation, et non à la quantité de voix qu'il admet. Dans l'étude d'une université britannique sur l'IA générative, deux ambassadeurs étudiants formés ont aidé à fixer les objectifs et produit les premiers codes ouverts, ce qui explique pourquoi la frontière de l'évaluation a émergé dans les termes mêmes des étudiants ; le personnel universitaire senior a ensuite mené la passe déductive qui a projeté ces codes sur la [[self-determination-theory|théorie de l'autodétermination]], et c'est cette passe qui a décidé du résultat principal. Le rapport ne donne aucun indice d'accord entre codeurs et aucun cas négatif. Le partenariat a apporté des catégories ancrées et a laissé le cadre au personnel, ce qui est une affirmation plus étroite que la fermeture d'un déficit de voix ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
-Ces fils partagent une affirmation centrale : les personnes qui vivront avec l'[[ai-education|IA en éducation]] — les étudiants — doivent être engagées de manière significative dans sa conformation, sous peine que les outils, les politiques et les pratiques qui en résultent ne risquent d'être indignes de confiance, inéquitables ou inefficaces.
+Ces fils partagent une affirmation centrale : les personnes qui vivront avec l'[[ai-education|IA en éducation]] — les étudiants — doivent être engagées de manière significative dans sa conception, sous peine que les outils, les politiques et les pratiques qui en résultent ne risquent d'être indignes de confiance, inéquitables ou inefficaces.
 
 ## Relations avec les concepts liés
 
 Le partenariat pédagogique est apparenté à, mais distinct de, plusieurs concepts voisins :
 
 - **L'[[agency|autonomie de l'apprenant]] et l'[[self-directed-learning|apprentissage autodirigé]] :** le partenariat soutient l'autonomie de l'apprenant en donnant aux étudiants une voix sur ce qu'ils apprennent et comment, et il recoupe l'apprentissage autodirigé. Cependant, le partenariat est fondamentalement *relationnel* — l'autonomie et la direction émergent de la relation enseignant–étudiant plutôt qu'en isolement. Certains cadres conceptualisent cela comme une « autonomie partagée » qui existe dans la relation entre l'étudiant et l'enseignant, et non au sein de l'une ou l'autre partie seule.
-- Anastasia (2026) nomme les huit conditions qu'un tel partenariat exige — présence de l'enseignant, confiance, sécurité psychologique, dialogue, voix et choix, rétroaction significative, réflexion, et responsabilité partagée — et soutient que le choix seul ne crée pas l'autonomie : on peut remettre des options aux étudiants alors qu'ils manquent de l'information, de la confiance ou de la sécurité psychologique pour les exercer ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
+- Anastasia (2026) nomme les huit conditions qu'un tel partenariat exige — présence de l'enseignant, confiance, sécurité psychologique, dialogue, voix et choix, [[feedback|rétroaction]] significative, [[reflection|réflexion]], et responsabilité partagée — et soutient que le choix seul ne crée pas l'autonomie : on peut remettre des options aux étudiants alors qu'ils manquent de l'information, de la confiance ou de la sécurité psychologique pour les exercer ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **L'[[collaborative-learning|apprentissage collaboratif]] :** les deux impliquent de travailler ensemble, mais l'apprentissage collaboratif désigne généralement des étudiants apprenant *les uns avec les autres* au sein d'une activité conçue, tandis que le partenariat pédagogique centre les étudiants et le personnel collaborant à la *conception* de l'éducation elle-même.
 - **L'[[student-engagement|engagement étudiant]] :** le partenariat est une forme profonde d'engagement, mais l'engagement décrit l'implication d'un étudiant dans l'apprentissage tandis que le partenariat décrit une relation de pouvoir transformée, dans laquelle les étudiants partagent la responsabilité de façonner cet apprentissage.
 - **Le [[teacher-role|rôle de l'enseignant]] :** le partenariat redéfinit le rôle de l'enseignant, d'autorité unique et de gardien du savoir à co-concepteur et guide intellectuel, sans diminuer l'expertise du corps professoral.
@@ -103,7 +107,7 @@ Le partenariat pédagogique est apparenté à, mais distinct de, plusieurs conce
 - Comment le partenariat se rattache aux pédagogies décolonisatrices, critiques et [[critical-pedagogy|critiques]] qui mettent au défi les hiérarchies traditionnelles et centrent de multiples manières de connaître.
 - **Le mentorat peut aller dans les deux sens.** Dans un programme de 20 fellows et 15 stagiaires réparti sur 14 départements de Columbia, les stagiaires enseignaient les outils d'IA aux enseignants tandis que les enseignants enseignaient les normes disciplinaires, la plupart des binômes s'installant dans un modèle de Traducteur ([[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]).
 
-## Implications pratiques
+## Implications pour la pratique
 
 Pour les éducateurs et les institutions cherchant à adopter le partenariat pédagogique, la recherche suggère :
 

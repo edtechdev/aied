@@ -1,7 +1,7 @@
 ---
 title: "L'écriture créative"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: medium
 translation_of: concepts/creative-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [writing-education, composition, technical-and-professional-writing, creativity, feedback, assessment, academic-integrity, ai-literacy, generative-ai]
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
@@ -41,11 +45,11 @@ connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writi
 
 ## Introduction
 
-L'écriture créative est l'enseignement du métier : la fiction, la poésie et l'atelier qui répond aux deux, et une branche de l'[[writing-education|enseignement de l'écriture]] dont l'évaluation repose sur des preuves différentes du reste. Son évaluation diffère de celle de la [[composition|composition]] d'une manière qui compte ici. Une dissertation argumentative est jugée sur la solidité du raisonnement ; un poème est jugé sur la question de savoir si les choix sont ceux de l'auteur et s'ils fonctionnent. Les deux jugements sont portés par un lecteur, mais seul le second s'effondre lorsque le lecteur ne peut pas dire de qui sont les choix qu'il lit.
+L'écriture créative est l'enseignement du métier : la fiction, la poésie et l'atelier qui répond aux deux, et une branche de l'[[writing-education|enseignement de l'écriture]] dont l'[[assessment|évaluation]] repose sur des preuves différentes du reste. Son évaluation diffère de celle de la [[composition|composition]] d'une manière qui compte ici. Une dissertation argumentative est jugée sur la solidité du raisonnement ; un poème est jugé sur la question de savoir si les choix sont ceux de l'auteur et s'ils fonctionnent. Les deux jugements sont portés par un lecteur, mais seul le second s'effondre lorsque le lecteur ne peut pas dire de qui sont les choix qu'il lit.
 
 Le métier est aussi la part de la [[creativity|créativité]] qu'un cours peut enseigner, et c'est pourquoi un outil qui le fournit déstabilise ce genre plus que les autres. C'est la ligne de faille que les preuves ci-dessous ne cessent de trouver. L'[[generative-ai|IA générative]] est très bonne sur la surface conventionnelle d'un genre — le registre d'une nouvelle, la forme d'une pièce lyrique —, qui est exactement la couche avec laquelle les auteurs les moins expérimentés d'un atelier luttent, et exactement la couche qui distingue le moins un auteur d'un autre. Le résultat est un genre où l'IA élève la qualité jugée tout en aplatissant la variation qui rendait l'écriture digne d'être lue.
 
-Trois des quatre études rassemblées ici portent sur des auteurs d'âge scolaire plutôt que sur des ateliers universitaires. C'est une limite des preuves, non un choix de cadrage, et elle est énoncée clairement à la fin.
+Trois des quatre études rassemblées ici portent sur des auteurs d'âge scolaire plutôt que sur des ateliers [[higher-ed|universitaires]]. C'est une limite des preuves, non un choix de cadrage, et elle est énoncée clairement à la fin.
 
 ## Ce que les preuves montrent
 

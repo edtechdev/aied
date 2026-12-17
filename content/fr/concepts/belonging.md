@@ -9,15 +9,19 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -71,9 +75,9 @@ Le deuxième est de savoir si les échanges du groupe restent réciproques. [[ni
 
 Le troisième est le calendrier. [[studente-chatbot-design-international-students-2026|Les entretiens de Studente]] situent la formation de la communauté dans les premières semaines, avant le pic des pressions académiques. Une intervention sur l'appartenance programmée à la mi-semestre vise le mauvais mois.
 
-## Conseils pratiques
+## Implications pour la pratique
 
-- **Allouez un budget au contact humain.** Traitez le travail relationnel — conversations de rétroaction, points d'étape en petits groupes, fait de nommer les étudiants — comme la partie du cours que l'IA ne doit pas absorber, et dites-le lorsque vous décidez quoi automatiser.
+- **Allouez un budget au contact humain.** Traitez le travail relationnel — conversations de [[feedback|rétroaction]], points d'étape en petits groupes, fait de nommer les étudiants — comme la partie du cours que l'IA ne doit pas absorber, et dites-le lorsque vous décidez quoi automatiser.
 - **Représentez les étudiants dans le matériel.** Des contextes de problèmes personnalisés et des exemples tirés de la vie des étudiants font un travail d'appartenance que les éloges génériques ne font pas.
 - **Protégez la réciprocité dans le travail de groupe.** Si un modèle rejoint un groupe, donnez-lui un rôle délimité et vérifiez si les étudiants s'appuient encore les uns sur les autres, et pas seulement s'ils produisent.
 - **Surveillez le premier mois.** Orientez l'effort vers la formation précoce de la communauté, en particulier pour les étudiants internationaux et ceux qui font la navette, plutôt que d'attendre les signes d'isolement.

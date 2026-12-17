@@ -1,7 +1,7 @@
 ---
 title: "Portefeuille électronique (e-portfolio)"
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [language learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/eportfolio
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,13 +26,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [assessment, authentic-assessment, formative-assessment, feedback, feedback-literacy, generative-ai, self-regulated-learning, metacognition, student-engagement, language-learning, higher-ed, reflection]
 connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Portefeuille électronique (e-portfolio)** — une collection numérique des travaux d'un apprenant, de ses réflexions et des preuves de ses acquis, utilisée pour l'[[assessment|évaluation]], l'apprentissage et l'appréciation. À l'ère de l'IA, les portefeuilles électroniques sont apparus comme une forme d'évaluation relativement **robuste face à l'IA et assistée par l'IA** : ils saisissent le *processus* d'apprentissage (raisonnement, rédaction, réflexion) plutôt que le seul artefact final, ce qui les rend précieux face à l'effondrement de l'artefact-comme-indicateur, et l'[[generative-ai|IA générative]] peut soutenir leur création, la [[feedback|rétroaction]] et leur évaluation.
+> **Portefeuille électronique (e-portfolio)** — une collection numérique des travaux d'un [[learners|apprenant]], de ses réflexions et des preuves de ses acquis, utilisée pour l'[[assessment|évaluation]], l'apprentissage et l'appréciation. À l'ère de l'IA, les portefeuilles électroniques sont apparus comme une forme d'évaluation relativement **robuste face à l'IA et assistée par l'IA** : ils saisissent le *processus* d'apprentissage (raisonnement, rédaction, réflexion) plutôt que le seul artefact final, ce qui les rend précieux face à l'effondrement de l'artefact-comme-indicateur, et l'[[generative-ai|IA générative]] peut soutenir leur création, la [[feedback|rétroaction]] et leur évaluation.
 
 ## Questions à examiner
 
@@ -50,7 +54,7 @@ Les portefeuilles électroniques sont une forme d'[[authentic-assessment|évalua
 La recherche montre que les portefeuilles électroniques occupent une place de plus en plus centrale dans l'intégration productive de l'IA et la refonte de l'évaluation.
 
 - **L'évaluation par portefeuille est relativement robuste face à l'IA générative.** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud et Du (2025)]] identifient les **portefeuilles de contribution sociale** et les artefacts co-créés dotés de chaînes de provenance vérifiables parmi les formes d'évaluation authentique les plus robustes face à l'IA générative. [[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] recommande de même les **portefeuilles annotés / soutenances orales / parcours enregistrés** pour sonder le raisonnement en temps réel, à l'image de la pratique professionnelle.
-- **L'évaluation de portefeuille assistée par l'IA.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni et Lam (2026)]] étudient les perceptions des étudiants concernant l'**évaluation de portefeuille assistée par l'IA** pour le développement des multilittératies, montrant que l'IA peut soutenir le *processus* du portefeuille (rétroaction, rédaction, réflexion) et renforcer l'engagement, tandis que les étudiants évaluent de manière critique la [[ai-feedback-quality|rétroaction de l'IA]].
+- **L'évaluation de portefeuille assistée par l'IA.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni et Lam (2026)]] étudient les perceptions des étudiants concernant l'**évaluation de portefeuille assistée par l'IA** pour le développement des multilittératies, montrant que l'IA peut soutenir le *processus* du portefeuille (rétroaction, rédaction, réflexion) et renforcer l'[[student-engagement|engagement]], tandis que les étudiants évaluent de manière critique la [[ai-feedback-quality|rétroaction de l'IA]].
 - **ChatGPT + portefeuille électronique pour l'[[language-learning|apprentissage des langues]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et coll. (2026)]] associent ChatGPT à l'évaluation par portefeuille électronique (modèle CEA) pour l'expression orale en EFL : la MANOVA a montré des gains significatifs en performance orale (F(1)=48.554, p<.001) et en [[feedback-literacy|littératie de la rétroaction]] (F(1)=16.135, p<.001), les portefeuilles électroniques soutenant à la fois la capacité orale et les capacités [[metacognition|métacognitives]] à exploiter efficacement la rétroaction.
 - **Les portefeuilles comme stratégie d'évaluation à l'ère de l'IA.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] plaide pour passer de l'épreuve unique à une **évaluation continue et intégrée par les portefeuilles** et aux approches par compétences. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] désigne les portefeuilles (accompagnés d'oraux et de pratique observée) comme des réponses partielles au problème ouvert de l'évaluation à grande échelle lorsque l'artefact-comme-indicateur s'est brisé.
 - **Les portefeuilles comme traces d'apprentissage évaluables.** [[learn-framework-responsible-genai-pbl-2026|Uden et Hwang (2026)]] emploient des **portefeuilles d'apprentissage personnels** comme mécanisme du cadre LEARN — des traces d'apprentissage évaluables (portefeuilles, déclaration des usages de l'IA) qui rendent la dépendance à l'IA transparente et vérifiable.
