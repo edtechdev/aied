@@ -1,7 +1,7 @@
 ---
 title: Biology Education
 created: "2026-08-19T13:10:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T06:06:33-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [stem-education, chemistry-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity, ethics, intelligent-tutoring, simulation, feedback, assessment, reducing-ai-misuse, cognitive-offloading, higher-ed, k-12, educational-policy-ai]
-connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-degree-integrity-genai-cheating-2026, chatgpt-virtual-lab-teaching-assistant-biology-2026, beyond-chatgpt-ai-tools-biological-education-2026, critical-thinking-biological-sciences-ai-2025, chatgpt-math-biology-challenge-based-learning-2025, zha-ai-literacy-biology-case-study, genai-socratic-tutor-biology-argumentation-2026]
+connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-degree-integrity-genai-cheating-2026, chatgpt-virtual-lab-teaching-assistant-biology-2026, beyond-chatgpt-ai-tools-biological-education-2026, critical-thinking-biological-sciences-ai-2025, chatgpt-math-biology-challenge-based-learning-2025, zha-ai-literacy-biology-case-study, genai-socratic-tutor-biology-argumentation-2026, zhang-ai-secondary-biology-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -46,6 +46,8 @@ The biology-education literature on AI clusters around a tension. Computational 
 **Socratic AI argumentation practice in teacher preparation.** A quasi-experiment with 124 prospective biology teachers found a ChatGPT-4 [[socratic-method|Socratic tutor]] on socio-scientific issues raised argumentation quality over offline peer discussion (adjusted 3.91 vs. 3.21, F(1,121) = 14.23, p < .001), with the largest gains in rebuttal and counter-evidence skills ([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 
 **Specialized AI tools and the broader review.** **[[beyond-chatgpt-ai-tools-biological-education-2026|Cotton & Cotton]]** review the full landscape of AI tools in biological education, including **iNaturalist and Google Lens** for species identification, bioimaging and machine-learning tools, assistive technologies, and predictive modeling of at-risk students — alongside the integrity, assessment-design, misinformation, and critical-thinking challenges of [[generative-ai|generative AI]].
+
+**Secondary-school classroom applications.** [[zhang-ai-secondary-biology-review-2026|Zhang (2026)]] maps the K-12 secondary-school strand that the higher-ed literature here leaves out: student-trained image classifiers for morphology and histology, augmented-reality field-identification kits, adaptive assistants for large classes, and AI-supported projects. An AR field kit raised scores for 149 Thai high-school students, but reviewed designs still favored recall over hypothesis generation, so the secondary-school lesson is to shift assessment toward inquiry rather than add tools.
 - **LLMs answer better than they mark.** Across 1,344 answers to 336 open-ended biological-statistics questions spanning Bloom's levels, [[llm-open-ended-questions-biology-statistics-2026|Nguyen et al. (2026)]] found three models rated above a 20-student group, yet a single [[llm|LLM]] marker agreed with an experienced instructor so poorly that no student reached fair agreement.
 
 **How much of the grade is actually exposed.** Weighting each graded category of one department's 38 core-course syllabi by instructor-rated vulnerability put 33% of course points at high exposure and 81% at least somewhat exposed - 41% and 100% online - with only in-person proctored exams rated minimally vulnerable ([[biology-degree-integrity-genai-cheating-2026|Chan et al., 2026]]).
