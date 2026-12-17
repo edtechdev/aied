@@ -1,83 +1,279 @@
 ---
 title: "What Should Educators Know About AI Monitoring and Student Data Collection?"
 created: "2026-12-17T08:12:00-05:00"
-updated: "2026-12-17T08:12:00-05:00"
+updated: "2026-12-17T09:45:30-05:00"
 type: faq
-connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research]
+connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
 weight: 70
-foundations: [ai-education]
-technology: [learning-analytics, affective-computing, sensor-and-gaze-analytics, edtech-platform]
+foundations: [ai-education, agency]
+pedagogy: [help-seeking, student-engagement]
+technology: [learning-analytics, affective-computing, sensor-and-gaze-analytics, edtech-platform, human-in-the-loop-ai]
+assessment: [assessment-validity, remote-proctoring, ai-detection]
 ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedagogical-safety]
 institutions: [governance, regulation, educational-policy-ai]
-audience: [instructors, administrators, policymakers, researchers]
+audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-17"
+    agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
-AI monitoring in education ranges from the ordinary to the intimate. It can mean a [[learning-analytics|learning analytics]] dashboard that tracks engagement, a proctoring system that records a room, or [[affective-computing|affect recognition]] that infers confusion from a face or voice. The common feature is not a particular technology but a data-collection relationship: a school asks a student to leave traces, and a system turns those traces into judgments about attention, effort, emotion, risk, or honesty. Those judgments can support teaching, and they can also misread students, widen inequity, and create a permanent record. The right question is therefore not whether a tool can collect the data, but whether the collection is necessary, valid, understandable, and governed.
+Suppose your department chair asked how many students came to see you during your office hours this semester.
 
-## What is being collected?
+You might have to estimate.
 
-It helps to separate four kinds of collection, because they carry different risks and need different safeguards.
+What if you were asked to provide a list of the students, along with the questions each one asked you?
 
-- **Behavioral and learning records.** Platforms collect clicks, reading time, submissions, revisions, attendance, and messages. This is the familiar material of [[learning-analytics|learning analytics]]. It can answer useful questions about where students struggle, but it is also the raw material for continuous surveillance when every interaction becomes a metric.
-- **Affective and physiological signals.** Webcams, microphones, wearables, and even neural sensors can be used to infer emotion, attention, or cognitive state. [[affective-computing|Affective computing]] treats the signal as a prompt for interpretation, not a fact about the student. A raised eyebrow or silent camera can mean confusion, boredom, embarrassment, fatigue, or strategic self-presentation. A system that cannot tell those apart is collecting noise with a student's name attached.
-- **Secure assessment and attention monitoring.** [[remote-proctoring|Remote proctoring]] may capture facial images, identity documents, room scans, microphone audio, screen recordings, keystrokes, and mouse movement. [[sensor-and-gaze-analytics|Sensor and gaze analytics]] add another layer of inference. These tools can misread normal behavior as suspicion and can collect far more than an assessment needs.
-- **Emotional data and inferred records.** Some of the most sensitive data are never volunteered. An emotion-support tool can infer affect from faces, voices, typing, and interaction patterns. This is why [[privacy|privacy]] is not only a consent-form question: notice-and-consent for what a student types does not govern what the system infers from the interaction.
+How about a recording of each conversation? An estimate of how anxious or confused each student appeared to be? A prediction of how likely each one was to fail your course?
 
-## What the evidence says can go wrong
+Incidentally, if you'd told your students ahead of time that you'd be providing all this information, how many of them would have come to see you?
 
-**Emotion data are inferred, and privacy concerns change trust.** In a survey of 112 first-year university English learners, Ironsi found that perceived emotional-data privacy risk was negatively correlated with trust in emotion interpretation (r = − .52), while informed consent correlated positively with trust (.48) and perceived learning benefit (.39) ([[ironsi-emotional-data-privacy-ai-elt-2026|Ironsi, 2026]]). Learning benefit was rated highest (3.87) alongside moderate privacy concern (3.61). International students reported higher privacy risk, lower trust, and lower prior exposure to AI tools than domestic students. The finding is not an argument against emotion-aware tools; it is an argument for treating emotional-data privacy as its own construct, with awareness, perceived control, and boundary protection as distinct parts of what students experience.
+Now suppose you're adding an [[intelligent-tutoring|AI tutor]] to your online course. Which of the above would you like to see on your instructor dashboard?
 
-**Affect signals are culturally mediated and easy to misread.** Tettegah argues that emotion is a shared substrate, but its expression is culturally specific; systems trained on one culture's faces, voices, and gestures can treat another expressive style as noise or deviance ([[tettegah-lived-affective-ethical-ai-2026|Tettegah, 2026]]). That is an [[equity-in-ai-education|equity]] problem in the affective channel, not just a missing feature. The same point appears in practical form: a 31-student interview rehearsal platform showed that camera discomfort changed what students said and how they said it, and comfort with webcam affect monitoring averaged 3.42 on a five-point scale, with 32.3% reporting camera self-consciousness ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]). The monitor changes what it measures. Neural decoding adds an even sharper edge: EEG reconstruction can expose what learners were viewing during instruction, and governance of that neural data is unsettled ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
+**Which of those things will be recorded even if you never look at the dashboard?**
 
-**Privacy and transparency can pull against each other.** In a four-scenario vignette study with 1,198 students, teachers, and parents, Karran et al. found that in the Emotion-AI scenario teachers rated higher privacy as lower confidence because it reduced transparency, and that lower confidence carried the path to intention to use ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Explainability raised perceived utility for students in the emotion-support scenario, while the same levers produced different judgments across grading, question answering, tutoring, and emotional support. This is why [[educational-policy-ai|application-specific policy]] matters. A single district rule that says "more privacy is better" or "more explanation is better" misses the trade-off the data actually show.
+## If you only have a minute
 
-**Collection can outrun the educational purpose.** The privacy literature documents what students are asked to give up. A scoping review of [[harerimana-remote-proctoring-nursing-scoping-2026|remote proctoring]] catalogued facial images, identity documents, room scans, microphone audio, screen recordings, keystrokes, and mouse tracking, with privacy and algorithmic accountability largely absent from the six studies that met inclusion criteria. [[automated-online-exam-proctoring-decade-review-2026|A review of 80 proctoring studies]] found that 35% did not disclose their dataset and only 25% addressed ethical issues. [[aaup-state-of-ai-in-higher-education-2026|Faculty are also subject to the same monitoring infrastructure]]. These are not hypothetical harms. They are the ordinary collection surface of a system that schools adopt for a narrow purpose.
+**Decide what you would do differently for a student if you had the information. Then see how little information you need to do it.**
 
-**Collection is not automatically useful or fair.** A fairness audit of an early-warning system built from 168,550 student records found that six post-hoc fairness interventions delivered no consistent gains; disparities were redistributed rather than reduced ([[fairness-theatre-early-warning-systems-2026|McConvey et al., 2026]]). More data can make a dashboard look more precise while leaving the underlying label, referral, or intervention unchanged. Tettegah's BEETS framework makes the governance point explicit: bias, equity, ethics, trust, and security are interdependent, and [[ethics|ethics]] is the layer that operationalizes accountability rather than a separate umbrella above the others ([[tettegah-beets-responsible-ai-2026|Tettegah, 2026]]). Collecting more student data does not repair a weak decision process.
+If 20 students ask your AI tutor what you mean by "critically evaluate," you might want to provide an example. Do you need their names? Their entire conversations? A measure of each student's frustration?
 
-**Privacy is often deferred, and leakage is ordinary.** Interviews with edtech professionals and an audit of 48 platform privacy policies found privacy recognized as important and then postponed across the product lifecycle ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]). In one audit of 42 AI chat platforms, 21 sent conversation titles to third-party trackers; the education platforms averaged about 367 tracker requests each ([[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al., 2026]]). Collection that looks contained in a dashboard can travel through vendors, integrations, and logs. The practical lesson is to treat data collection as a pathway with owners, contracts, retention limits, and breach procedures, not as a setting a teacher chooses in a tool.
+If a student wants you to look at a particular exchange, give them a way to send it to you.
 
-## Best practices that reduce the risk
+I'd leave automated attention and emotion scoring turned off. Don't use a student's requests for help as evidence against them when grading, advising, or making admissions decisions.
 
-**1. Name the decision before naming the tool.** Say what decision the data will change: a tutor adaptation, a teacher check-in, an early support contact, an accessibility accommodation. If the data will not change a decision, do not collect it. Start with the least invasive signal and ask whether existing information already answers the question.
+**Will students still feel comfortable asking for help, making mistakes, and trying out ideas once they know who's watching?** That's an educational question as well as a [[privacy|data privacy]] question.
 
-**2. Treat inferred emotion as a separate category of data.** Do not assume that consent to a learning platform covers affect inference, emotion recognition, or attention scoring. Ask the vendor what is inferred, from which channels, for how long it is retained, whether it trains models on the data, and who can see it. Prefer tools that collect only what the stated purpose requires, and prefer on-device or aggregated processing where it fits the task.
+## What exactly are we monitoring?
 
-**3. Validate the signal across students and contexts.** Require accuracy evidence by group, task, language, and setting, and ask about false positives before deployment. A model that performs well on average can still misread neurodivergent students, multilingual speakers, or students whose culture expresses emotion differently. [[ai-bias-fairness-education|Bias and fairness]] and [[equity-ethics-pedagogical-safety-research|equity, ethics, and pedagogical safety]] are not optional add-ons to a monitoring pilot.
+We've been doing [[learning-analytics|learning analytics]] since long before ChatGPT. You can use information about students to improve a course without AI. And you can use [[ai-education|AI in your teaching]] without giving it any information about individual students.
 
-**4. Make collection understandable and genuinely optional.** Explain what is collected, what is inferred, who sees it, how long it is kept, and what happens if a student declines. Offer a non-camera or non-monitoring route that does not penalize learning or grades. In [[k-12|K-12]] settings, involve [[parents-and-families|families]] and follow [[ai-guidance-children-under-13|age-specific guidance]]; for affected students, co-design is more useful than a one-time notice. The community college students, instructors, and developers in a [[ko-hughes-vsd-student-centered-its-2026|value-sensitive design study]] wanted control over [[learning-analytics|learning analytics]] and affective data, while instructors wanted visibility to support learning. Those are both defensible goals, and the tension needs a named decision owner.
+For example, suppose your [[edtech-platform|learning management system]] reports that a student hasn't opened Chapter 4.
 
-**5. Keep a human in the decision and a route to contest it.** An emotion alert, attention score, or risk flag is a prompt for a person to look, not a verdict about a student. [[human-in-the-loop-ai|Human oversight]] should include a way for students or families to ask what evidence led to a flag, correct a wrong record, or request human review. Do not let a monitoring score become the sole basis for discipline, grades, accommodations, or access to a program. [[pedagogical-safety|Pedagogical safety]] includes the learner's [[agency|agency]] and [[well-being|well-being]], not only prediction accuracy.
+- **What was recorded?** There's no record of the student opening the link to Chapter 4 in your course.
+- **What did we conclude?** The student didn't do the reading.
+- **What did we do about it?** We took off participation points.
 
-**6. Separate support from punishment.** The same data can be used to offer help or to build a case. State which use is approved, limit access by role, and audit whether the data are being used for a purpose students were not told about. If an early-warning system routes students to support, document whether it actually reaches them and whether outcomes improve. If it mostly routes them to sanctions, it is a different system with a different consent problem.
+What if the student downloaded the entire textbook the first week of class?
 
-**7. Govern collection through procurement and review.** Put purpose limitation, data minimization, no secondary use or model training, retention and deletion, breach notification, security, and deletion on cancellation into the contract. Record who owns the data and who can authorize a new use. A privacy policy or transparency notice is not a governance system; [[governance|governance]] needs a review across all tools and a regular decision about whether collection still earns its cost.
+The software could have kept a perfectly accurate record. We supplied the mistake. AI can automate the last two steps as well.
 
-**8. Audit for differential impact and false alarms.** Measure who gets flagged, who gets helped, and who gets wrongly flagged. Check whether a monitoring feature changes behavior or anxiety rather than only producing a reading. Evaluate the pilot with a comparison or at minimum a clear baseline, and report subgroup results rather than a single accuracy figure. [[checking-whether-educational-ai-works|Check whether the educational AI works]] before scaling it.
+And suppose the student *didn't* do the reading. Would you respond differently if you found out that the link to Chapter 4 was broken for everybody using a phone?
 
-## What this means by role
+## What kinds of student data are sometimes collected?
 
-- **Instructors.** Do not turn on optional affect, attention, or camera features because they are available. Ask what the feature changes in your teaching, explain it to students, and use alerts as one cue among what you can observe. Keep a non-camera route and never make participation in monitoring a condition of learning.
-- **Administrators and data owners.** Maintain an inventory of monitoring tools and the data each collects, including inferred data. Require a privacy and equity review before purchase, set retention and access rules, and give students a way to contest a record. Treat vendor terms as a governance document, not a formality.
-- **Procurement and IT.** Ask vendors for model accuracy by subgroup, data flows, subprocessors, retention, training use, security, and deletion. Do not accept "FERPA-compliant" or "anonymized" as a complete answer; ask what the system infers and how it handles small-group data.
-- **Researchers and evaluators.** Study both the claimed benefit and the lived experience. Report false positives, differential effects, and student awareness, not only correlations between a score and an outcome. Include students and families in the interpretation of results.
+What a particular tool **observes, infers, saves, and shares** can be four different things. These examples come from different products and research projects. Check which features your institution actually uses.
 
-## Common misconceptions
+| Data | What might be collected or inferred? | What could go wrong, and what might you do differently? |
+| --- | --- | --- |
+| Course activity | Logins, clicks, time on a page, video pauses, attendance, and discussion posts. | Leaving a page open can look like hours of studying. Ask students to apply an idea from the reading. |
+| Student work and practice | Answers, incorrect attempts, requests for hints, drafts, revisions, code, and feedback. | Counting every mistake against students gives them a pretty good incentive to practice elsewhere. Tell them which attempts count and keep practice separate from grading. |
+| Conversations and files | Prompts, responses, chat titles, audio, transcripts, uploaded papers, photos, and documents. | A student may mention a disability, a family problem, or someone else's personal information. Let the student share a selected exchange. Check who can retrieve the rest. |
+| Writing and computer activity | Typing rhythm, pauses, pasted text, edits, switching windows, and screen captures. | A student may compose offline, use dictation, or switch to an approved reference. Ask about the work before drawing conclusions about authorship. |
+| Account, device, and location information | Email addresses, IP addresses, device identifiers, cookies, login times, and sometimes location or campus Wi-Fi records. | Records collected to troubleshoot a connection can be combined to track someone's movements. Limit access and rule out unrelated uses. |
+| Exam surroundings | Webcam and microphone recordings, room scans, background voices, and other people who happen to be home. | A roommate never enrolled in your course. Consider a supervised campus option or a different way to demonstrate the skill. |
+| Identity and biometric data | ID photos, face matching, or a numerical representation of a face or voice used to recognize someone. | A failed match could lock a student out of an exam. Provide another way to verify identity promptly. Ask whether the system keeps a reusable biometric record. |
+| Attention and emotion | Gaze, head movements, facial expressions, voice, or word choice used to estimate boredom, anxiety, attention, or confusion. | Looking down to work a problem on paper can look like inattention. Ask students to show you how they approached the problem. |
+| Physiological signals | Heart rate, skin conductance, or, in some research settings, electrical activity in the brain recorded using [[seeing-cognitive-representations-eeg-reconstruction|EEG]]. | A change in arousal has many possible explanations. Ask what educational decision warrants collecting a bodily signal in the first place. |
+| Combined records and predictions | Grades, enrollment history, advising notes, and financial aid records combined with activity data to predict withdrawal or recommend a course. | An estimate can follow a student into another course or influence an advisor's recommendation. Show the evidence, let students correct it, and specify when the prediction expires. |
 
-- **"Consent to the platform covers emotion recognition."** Consent to collect submitted work is not consent to infer affect from faces, voices, or interaction patterns. Those are separate collection practices and need their own purpose and notice.
-- **"The data are anonymous, so nothing sensitive is collected."** Affective inferences, small-group records, and interaction traces can be identifying in context. Anonymizing names is not the same as making monitoring harmless.
-- **"An emotion reading tells us what a student feels."** A signal is a cue with error and cultural framing. The student's own account, task context, and teacher judgment come first.
-- **"More data will improve the decision."** Added data adds surveillance and can make a dashboard more confident without making it more valid. The evidence on early-warning systems shows that a fair-looking model can still fail the students it was meant to help.
-- **"Privacy and transparency are the same good."** They can trade against each other. Students need control over what is collected, while teachers and families also need enough transparency to understand a decision. The right balance is application-specific and should be written down.
+What about race, age, disability, or first language? You might have good reason to check whether a system flags one group of students more often than another. Give the people authorized to do that analysis only the information they need. That doesn't mean the tutoring software needs to know a student's disability status to offer a hint.
 
-## The bottom line
+One easily overlooked source of student data is **you**. Have you ever pasted a student's email, discussion post, or assignment into an AI tool to help you respond?
 
-AI monitoring can help a school notice when a student is struggling, make a feedback loop more responsive, or give a teacher a timely cue. It also collects data that students did not volunteer, in systems that are often opaque and hard to contest. The defensible practice is modest and concrete: collect only what a named educational decision needs, treat inferred affect as sensitive, validate accuracy and equity before deployment, keep a human accountable, and give students a real choice. If a school cannot explain what is collected, why, who sees it, and how a student can challenge it, it is not ready to monitor.
+Even after you remove the name, how anonymous is an email from the only student in your Tuesday night clinical group who missed last week's rotation? You could ask for help explaining the makeup policy using a fictitious example.
 
-For adjacent questions, see [[ai-bias-fairness-education|AI bias and fairness]], [[ai-anxiety-wellbeing|AI, anxiety, and well-being]], and [[institutional-ai-policy|institutional AI policy]].
+## How could I use learning analytics to improve my teaching?
+
+Suppose you ask your class what a \$100 textbook will cost if the price goes up 20% and then down 20%.
+
+Quite a few answer \$100.
+
+I'd be interested in knowing why. Here's a prompt you could give an AI assistant without giving it the gradebook.
+
+> My students think a 20% increase followed by a 20% decrease leaves the price unchanged. Suggest two possible explanations for their answer and one question that would help me tell them apart.
+
+For example, do students think the two percentages automatically cancel, or are they having difficulty calculating the second percentage?
+
+Try asking, "What's 20% of \$120?"
+
+Now have students explain why the price went up \$20 and came down \$24, leaving you with a \$96 textbook. A week later, try a similar question involving a pay raise and a pay cut.
+
+You've just used information about your students to assess the effectiveness of *your teaching*.
+
+In [[lim-assignment-report-intelligent-tutoring-randomized-encouragement-2025|a study of the ASSISTments math tutoring system]], researchers randomly encouraged some teachers to look at an assignment report. They found evidence that viewing the report helped more students finish the next assignment. They didn't find a reliable improvement on the study's measure of learning.
+
+If you do need to reach an individual student, which message would you rather receive?
+
+> Our early warning system has identified you as a disengaged student at high risk of failure.
+
+> I don't see your first assignment in the gradebook. If you submitted it, please let me know so I can check what happened. If you're having trouble getting started, would it help to go through the first question together?
+
+Incidentally, did you need AI to send the second message?
+
+## What if the early warning system is 90% accurate?
+
+Suppose we evaluated a system using last semester's records. We only gave it information that would have been available a week before an assignment was due. Of 100 students, 10 missed the assignment.
+
+The system correctly identifies 90% of the students who missed it and 90% of those who turned it in.
+
+**Of the students who were flagged, how many actually missed the assignment?**
+
+| What happened | Flagged | Not flagged |
+| --- | ---: | ---: |
+| Missed the assignment | 9 | 1 |
+| Turned it in | 9 | 81 |
+
+**Half.** Nine of the 18 alerts were false alarms. The system also missed one student who might have benefited from some help.
+
+Here's another way to be 90% accurate. Predict that *everybody* will turn in the assignment.
+
+These are made-up numbers. Ask your vendor to fill in the same table using data from courses like yours. Ask who gets flagged unnecessarily and who gets overlooked. In [[fairness-theatre-early-warning-systems-2026|a preprint using 168,550 records from an Ontario college]], researchers tried six ways of making a reconstructed early warning system fairer. Some changes shifted errors from one group to another. None consistently solved the problem.
+
+Would you use those 18 alerts to send a reminder? To put a warning in each student's advising record? To recommend a change of major?
+
+Incidentally, how much would it cost to remind all 100 students that the assignment is due?
+
+Once you start contacting students, there's another complication. If a student turns in the assignment *because* you contacted them, was that a false alarm? Compare the new approach with your usual outreach. Find out who received useful help in time, who completed the work, and what they learned. Keep a way for students to request help whether or not they were flagged.
+
+## Wouldn't it help to know when students are confused?
+
+Sure. I'd also like to know *what* they're confused about.
+
+Suppose you're watching a student work a math problem. The student frowns, looks away, and stops typing. Should the AI tutor interrupt? Give a hint? Make the problem easier?
+
+What if the student was just about to figure it out?
+
+One way to find out is to give the student a choice.
+
+> Would you like a hint, a similar example, or a little more time?
+
+You can do that without turning on the webcam.
+
+[[affective-computing|Affective computing]] includes efforts to infer feelings from facial expressions, voice, and behavior. [[sensor-and-gaze-analytics|Eye tracking]] can estimate where you looked. What would it take to establish [[student-engagement|whether you were engaged]]?
+
+[[tettegah-lived-affective-ethical-ai-2026|Sharon Tettegah]] raises a question worth considering. Whose way of expressing interest, discomfort, or respect did we teach the system to recognize? How comfortable would you be having your participation grade depend on making the expected amount of eye contact?
+
+And the camera itself can change what you're trying to observe. In [[fernando-multi-agent-scaffolding-articulation-gap-2026|a study of 31 students practicing technical interviews]], about a third reported feeling self-conscious with the webcam monitoring their reactions.
+
+There are two other questions I think we tend to confuse.
+
+- Do you trust the AI tutor to help you with English?
+- Do you trust it to figure out how you're feeling and report that information to your instructor?
+
+In [[ironsi-emotional-data-privacy-ai-elt-2026|Ironsi's survey of 112 first-year students]] after a 15-minute demonstration, students saw potential benefits and expressed concerns about emotional privacy. Greater privacy concerns went along with less trust in the software's interpretations. This was a study of students' perceptions. It didn't test whether the software could tell how anyone felt.
+
+In [[huang-trust-emotions-agency-ai-language-2026|another survey of 732 language learners]], greater trust in AI feedback went along with feeling more in control of one's learning. What would happen to that trust if you added emotional monitoring to a tool students already found helpful?
+
+## What if I'm concerned about cheating?
+
+Suppose your [[remote-proctoring|online proctoring]] service reports that a student looked off screen 14 times during an exam.
+
+**How many times would an honest student look off screen?**
+
+Had you allowed scratch paper? Where was the student's calculator? Could they read the entire question without scrolling? Did you try taking the exam yourself under the same conditions?
+
+A [[harerimana-remote-proctoring-nursing-scoping-2026|review of remote proctoring in nursing education]] describes the range of data these systems collect. Verifying who's taking an exam and recording everything that happens in their bedroom for two hours are two separate decisions.
+
+I'd handle a proctoring flag much as I would an [[ai-detection|AI writing detector]] score. I wouldn't use either as proof of misconduct. Check the relevant evidence, explain the concern privately, and give the student an opportunity to respond before making a decision. Provide a timely appeal to someone who can change the outcome and correct the record.
+
+If you need to find out whether students can interpret a lab result, try giving them a slightly different result and asking what, if anything, they'd change in their interpretation. That's a question about [[assessment-validity|what the assessment actually measures]].
+
+## We don't save the chat. What else could anyone find out?
+
+Suppose the title of a student's conversation is "How do I tell my instructor I'm living in my car?"
+
+How much of the conversation would you need to read?
+
+In [[bekos-contextual-leakage-ai-chat-platforms-2026|a 2026 preprint reporting an audit of 42 AI chat websites]], researchers found that 21 sent conversation titles to third-party trackers. Nine sent the actual text of prompts. They tested a mix of general-purpose and specialized sites, including educational tools, with tracking consent accepted. Your institution's version may be configured differently. Ask your IT staff to check with a test account.
+
+And what if the company deletes the chat but keeps a summary, an estimate of the student's financial situation, or a risk score based in part on that conversation?
+
+**An inference about a student is also information about the student.** Include it when you ask who has access, what gets corrected, and what gets deleted.
+
+There's an ethical issue here even if every word is accurate and the information is stored securely. A student might be quite willing to share that conversation with someone who can help them find housing. Would they want it shared with the faculty member deciding who gets a competitive internship?
+
+## Didn't the students agree to this?
+
+What happens if they click "I disagree"?
+
+If the answer is that they can't complete the assignment, what have you found out about their willingness to be monitored?
+
+In [[karran-multi-stakeholder-responsible-ai-2025|a study involving 1,198 students, teachers, and parents]], participants considered four uses of AI, including answering questions, tutoring, grading, and providing emotional support. What people found acceptable varied with the application and who was being asked. I'd be wary of a campus survey that simply asked whether people supported "using AI in education."
+
+Give students a say in what gets shared. In [[ko-hughes-vsd-student-centered-its-2026|a community college tutoring project]], students wanted control over what their instructors could see. Instructors wanted enough information to help. One design I'd try is a **"Share this question with my instructor"** button. Show students exactly what will be sent, let them edit it, and tell them when to expect a reply.
+
+That's also a way to encourage [[help-seeking|help-seeking behavior]] and give students some [[agency|control over their learning]]. If I have to wonder whether asking a question will lower my grade, I may decide to keep it to myself.
+
+### What could I tell my students?
+
+Here's a hypothetical example for an optional practice tool. Check each promise, including the 30 days, before adapting it for your class.
+
+> You can practice as often as you like. I can see which questions gave the class the most difficulty. I can't see your individual conversations unless you choose to send me part of one. Your practice attempts and requests for hints don't count toward your grade.
+>
+> The company that runs the tutor keeps chats for 30 days to troubleshoot problems. Its support staff can see them. Please leave out names and personal details. You can use the practice problems and answer explanations in the course instead, with no effect on your grade.
+>
+> If you'd like help, think a record is wrong, or would like to know more about what gets saved, send me a private course message.
+
+If you can't fill in part of that explanation, you've just identified a question to ask before assigning the tool.
+
+## What would I ask the people developing or purchasing the software?
+
+I'd ask them to **follow one fictitious student's question from the time it's typed until it's deleted**. Use a test account. Open the student's view, the instructor's view, and the administrator's view. Then find out what the company and any other companies it uses can see.
+
+[[tettegah-beets-responsible-ai-2026|Tettegah's proposed BEETS framework]] connects [[bias-mitigation|bias]], [[equity-in-ai-education|equity]], [[ethics|ethical accountability]], [[trust|student trust]], and security. Here's how I'd apply it to an AI tutor that flags students who repeatedly ask for help.
+
+| Issue | What I'd ask |
+| --- | --- |
+| Bias | Does asking the same question in a second language, using dictation, or taking longer to type change the flag? Test it. |
+| Equity | Who gets a tutor as a result? Who gets moved to easier work? What happens to struggling students who never log in? |
+| Ethics | We encouraged students to ask for help. Did we also decide to let an admissions committee see how often they asked? Who could authorize that change? |
+| Trust | Can students find out why they were flagged, disagree, and see what was done about it? Would they ask the next question? |
+| Security | Can an instructor in another section, a former employee, or someone with a forwarded link see the record? What happens to downloaded copies? |
+
+**If you teach or design courses**, try the activity as a student. Turn off unnecessary monitoring. Make sure declining an optional feature leaves students a comparable way to participate, with the same credit, deadlines, and access to help. Preserve individual accommodations.
+
+**If you develop educational software**, separate the information needed to give a hint now from what gets saved about a person. When possible, process the information on the student's device and discard it after use. Check logs, third-party trackers, and exports for copies. Keep optional monitoring off by default. Let users review what the system inferred and request a correction. Test what happens after a correction. Does tomorrow's automated update put the erroneous label right back?
+
+**If you administer a program or purchase software**, specify in the contract who can use each type of data, for what purpose, and for how long. Rule out advertising and unauthorized reuse for model training or research. Include subcontractors, incident notification, backups, exports, and deletion when the contract ends. Ask someone to demonstrate deletion. Budget time for staff to review alerts and respond to students.
+
+**If you're reviewing an alert**, look at the underlying work before you read the AI's recommendation, when possible. [[human-in-the-loop-ai|Human review]] doesn't accomplish a whole lot if the reviewer has five seconds, a red icon, and no authority to disagree.
+
+### What about laws and institutional policies?
+
+Check the [[regulation|rules that apply where you teach]] with your institution's privacy, [[accessibility|digital accessibility]], and legal staff. Ask which records must be kept, which uses are permitted, and when students or [[parents-and-families|families]] must be notified or asked for permission. Keep required records separate from optional monitoring. If you're working with children, explain the practice to them in terms they understand even when an adult makes the decision.
+
+In the U.S., start with the Department of Education's [student privacy and education technology](https://studentprivacy.ed.gov/privacy-and-education-technology) resources on FERPA and the Federal Trade Commission's [guidance on children's online privacy and schools under COPPA](https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions). In the European Union, [Article 5(1)(f) of the AI Act](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5) prohibits using AI to infer emotions from biometric data in educational institutions, with limited exceptions for medical or safety reasons.
+
+Your institution can also decide to rule out a practice in its [[educational-policy-ai|AI policy]] even where it's legally permissible.
+
+## One last question
+
+Suppose the number of students asking your AI tutor for help drops by half the week after you tell them you can read their conversations.
+
+Did your students suddenly get better at the subject?
+
+If you're evaluating a new system, ask students privately what they *stopped* doing, too. Include students who quit using it. Agree in advance on who can act on the answers. If monitoring discourages students from practicing, asking questions, or admitting they're confused, turn it off while you investigate.
+
+Include students in deciding [[governance|what happens to their data]]. As with your office hours, a good place to start is to [[pedagogical-safety|make it safe to ask a question]].
+
+## Where to go next
+
+- [[ai-bias-fairness-education|How can we recognize and address bias in educational AI?]]
+- [[ai-anxiety-wellbeing|How does AI affect student anxiety and well-being?]]
+- [[should-we-use-ai-detectors|Should we use AI detectors?]]
+- [[adopting-ai-options-and-issues|What should we consider when adopting AI tools?]]
+- [[institutional-ai-policy|How do we write and implement an institutional AI policy?]]
+- [[checking-whether-educational-ai-works|How do we know whether an educational AI is working?]]
+- [[equity-ethics-pedagogical-safety-research|How should researchers address equity, accessibility, privacy, ethics, and pedagogical safety?]]
