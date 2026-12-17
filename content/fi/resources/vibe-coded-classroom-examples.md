@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Jälkimmäinen puolisko on rakennusohje. Bowenin ensimmäinen kehote pyytää vi
 
 ## Kenelle se on tarkoitettu
 
-Kaikkien alojen kouluttajille, jotka haluavat oman alansa työkalusta valmiin esimerkin ennen rakentamista, sekä [[learning-design|opetussuunnittelijoille]], jotka päättävät, mitä työkalun pitäisi saada opiskelija tekemään eikä mitä sen pitäisi näyttää. Työpajoja vetävät koulutuksen kehittäjät saavat valmiin esimerkki- ja kehotepaketin, ja rakentamalla [[ai-literacy|tekoälylukutaitoa]] opettavat kurssit saavat sekä artefaktit että niihin liittyvän varoituksen.
+Kaikkien alojen kouluttajille, jotka haluavat oman alansa työkalusta valmiin esimerkin ennen rakentamista, sekä [[stakeholders|opetussuunnittelijoille]], jotka päättävät, mitä työkalun pitäisi saada opiskelija tekemään eikä mitä sen pitäisi näyttää. Työpajoja vetävät koulutuksen kehittäjät saavat valmiin esimerkki- ja kehotepaketin, ja rakentamalla [[ai-literacy|tekoälylukutaitoa]] opettavat kurssit saavat sekä artefaktit että niihin liittyvän varoituksen.
 
 ## Huomioita ja varauksia
 

@@ -3,7 +3,7 @@ title: "MyEssayFeedback"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/my-essay-feedback"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一個由教師掌控的大學作文 AI 回饋平台：回饋提示取自 200 多種類型的 OER 庫、學生對每項 AI 建議撰寫結構化反思、教師儀表板附有 AI 班級摘要，並透過 LTI 與 Canvas、Blackboard 和 Moodle 整合。"
@@ -29,7 +29,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-MyEssayFeedback 把教師放在學生與模型之間。教師不把通用[[conversational-ai|聊天機器人]]交給學生，而是設定作業、選擇 AI 可以提供哪幾種回饋，然後同時閱讀草稿與學生對 AI 說法的書面反思。這個設計押注的是：[[feedback|AI 回饋]]的價值在於它開啟的修改對話，而不在於它產出的評語數量。
+MyEssayFeedback 把教師放在學生與模型之間。教師不把通用[[conversational-ai|聊天機器人]]交給學生，而是設定作業、選擇 AI 可以提供哪幾種回饋，然後同時閱讀草稿與學生對 AI 說法的書面反思。這個設計押注的是：[[ai-feedback-quality|AI 回饋]]的價值在於它開啟的修改對話，而不在於它產出的評語數量。
 
 ## 你可以用它做什麼
 

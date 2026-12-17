@@ -14,7 +14,7 @@ technology: [generative-ai]
 audience: [instructors, assessment professionals, researchers]
 level: [higher ed]
 translation_of: resources/gradebench
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:

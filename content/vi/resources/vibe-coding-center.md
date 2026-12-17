@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Trang [ví dụ EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) �
 
 ## Dành cho ai
 
-Giáo viên và [[learning-design|nhà thiết kế học tập]] ở [[k-12|K-12]] và [[higher-ed|giáo dục đại học]], những người có thể mô tả công cụ mình muốn và sẵn sàng kiểm tra điều trợ lý đã tạo ra. Nó cũng phù hợp với một khoa muốn có một danh sách kiểm tra dùng chung trước khi bất kỳ ai xuất bản một công cụ dành cho sinh viên, và với giảng viên dạy [[ai-literacy|năng lực AI]] qua việc xây dựng thay vì qua phê phán.
+Giáo viên và [[stakeholders|nhà thiết kế học tập]] ở [[k-12|K-12]] và [[higher-ed|giáo dục đại học]], những người có thể mô tả công cụ mình muốn và sẵn sàng kiểm tra điều trợ lý đã tạo ra. Nó cũng phù hợp với một khoa muốn có một danh sách kiểm tra dùng chung trước khi bất kỳ ai xuất bản một công cụ dành cho sinh viên, và với giảng viên dạy [[ai-literacy|năng lực AI]] qua việc xây dựng thay vì qua phê phán.
 
 ## Ghi chú và lưu ý
 

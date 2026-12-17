@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ La pagina complementare [esempi di EduSynth Hub](https://mguhlin.github.io/funqu
 
 ## A chi si rivolge
 
-Insegnanti e [[learning-design|progettisti didattici]] nella scuola [[k-12|K-12]] e nell'[[higher-ed|istruzione superiore]] che sanno descrivere lo strumento che vogliono e sono disposti a controllare ciò che l'assistente ha prodotto. Si adatta anche a un dipartimento che vuole un'unica lista di controllo condivisa prima che qualcuno pubblichi uno strumento rivolto agli studenti, e a docenti che insegnano l'[[ai-literacy|alfabetizzazione sull'IA]] costruendo anziché criticando.
+Insegnanti e [[stakeholders|progettisti didattici]] nella scuola [[k-12|K-12]] e nell'[[higher-ed|istruzione superiore]] che sanno descrivere lo strumento che vogliono e sono disposti a controllare ciò che l'assistente ha prodotto. Si adatta anche a un dipartimento che vuole un'unica lista di controllo condivisa prima che qualcuno pubblichi uno strumento rivolto agli studenti, e a docenti che insegnano l'[[ai-literacy|alfabetizzazione sull'IA]] costruendo anziché criticando.
 
 ## Note e avvertenze
 

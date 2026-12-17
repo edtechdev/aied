@@ -3,7 +3,7 @@ title: "Papan pendahulu penanda aras RAID"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/raid-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Papan pendahulu awam bagi pengesan teks AI yang dinilai pada RAID, penanda aras yang dibina untuk menguji ketahanan terhadap model, domain, tetapan penyahkodan dan serangan adversarial."

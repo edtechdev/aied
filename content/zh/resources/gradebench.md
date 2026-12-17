@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: resources/gradebench
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [automated-assessment, assessment-validity, benchmark]
 ---

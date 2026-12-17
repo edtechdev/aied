@@ -3,7 +3,7 @@ title: "ES-LLMs Research Toolkit"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Kayan aikin sake tabbatarwa na MIT don gine-ginen koyarwa na ES-LLMs: dokokin koyarwa, maʼaunin gwajin aminci na yanayi 24, naʼurar kwaikwayon ɗalibi na wucin gadi, maʼaunin kimantawa, da alƙalin LLM da yawa."

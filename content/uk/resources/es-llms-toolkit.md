@@ -21,7 +21,7 @@ level: [middle school]
 contributors: [editor]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

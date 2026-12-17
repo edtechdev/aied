@@ -3,7 +3,7 @@ title: "Jerin matsayin maʼaunin awo na Fab AI"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/fab-ai-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Jerin matsayi na model ɗin maʼaunan awo na ilimi da aka yi wa ƙasashe masu ƙaramin kuɗi da matsakaicin kuɗi, wanda ya shafi hanyar koyarwa, karatun farko, SEND, lissafi na gani da aikin harsuna da yawa, tare da ginshiƙan farashi da na nauyin buɗaɗɗe."

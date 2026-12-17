@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-MyEssayFeedback staví vyučujícího mezi studenta a model. Místo aby studentům dal [[conversational-ai|obecného chatbota]], vyučující zadá úkol, zvolí, jaké druhy zpětné vazby smí AI dávat, a potom čte jak koncepty, tak písemné reflexe studentů nad tím, co AI řekla. Návrh sází na to, že hodnota [[feedback|zpětné vazby od AI]] spočívá v rozhovoru o revizi, který spustí, nikoli v objemu komentářů, které vytvoří.
+MyEssayFeedback staví vyučujícího mezi studenta a model. Místo aby studentům dal [[conversational-ai|obecného chatbota]], vyučující zadá úkol, zvolí, jaké druhy zpětné vazby smí AI dávat, a potom čte jak koncepty, tak písemné reflexe studentů nad tím, co AI řekla. Návrh sází na to, že hodnota [[ai-feedback-quality|zpětné vazby od AI]] spočívá v rozhovoru o revizi, který spustí, nikoli v objemu komentářů, které vytvoří.
 
 ## Co s ním můžete dělat
 

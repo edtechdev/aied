@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [deeptutor, lesson-md]
 connected_videos: [openmaic-one-click-classroom]
 translation_of: resources/openmaic
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:

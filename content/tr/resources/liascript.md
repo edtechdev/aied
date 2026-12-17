@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 
@@ -46,7 +46,7 @@ Kısa sınavlar, çoktan seçmeli, matris soruları, metin girişi, açılır li
 
 ## Kurs oluşturmaya yarayan öğretim ajanı
 
-Proje ayrıca LiaScript kursları yazmak için, Boost Software License 1.0 altında lisanslı bir **[öğretim ajanı](https://github.com/LiaScript/teaching-agent)** yayınlıyor. Öğretme, görsel tasarım, öğrenen gözden geçirme ve yayınlama için dört ajan, kurs durumunu tutan tek bir proje dosyası etrafında çalışır; önce tanım iş akışıyla: hedefler, kitle ve didaktik, herhangi bir materyal yazılmadan önce belirlenir ve ardından doğrulama kapıları gelir. Bir taslak, [[cognitive-offloading|bilişsel yük]] ve varsayılan ön bilgiyi denetlemek için adlandırılmış bir öğrenen personasından gözden geçirilebilir. Ajan düzenleyiciden bağımsızdır: tek bir şartnameden Claude Code, Copilot, Codex, Cursor veya bir web sohbeti için yapılandırmalar üretir ve depo, AB NIS2 Direktifi üzerine altı birimlik bir kurs ile bunun nasıl üretildiğini anlatan bir belge tutarak işlenmiş bir örnek olarak da işlev görür.
+Proje ayrıca LiaScript kursları yazmak için, Boost Software License 1.0 altında lisanslı bir **[öğretim ajanı](https://github.com/LiaScript/teaching-agent)** yayınlıyor. Öğretme, görsel tasarım, öğrenen gözden geçirme ve yayınlama için dört ajan, kurs durumunu tutan tek bir proje dosyası etrafında çalışır; önce tanım iş akışıyla: hedefler, kitle ve didaktik, herhangi bir materyal yazılmadan önce belirlenir ve ardından doğrulama kapıları gelir. Bir taslak, [[cognitive-load-theory|bilişsel yük]] ve varsayılan ön bilgiyi denetlemek için adlandırılmış bir öğrenen personasından gözden geçirilebilir. Ajan düzenleyiciden bağımsızdır: tek bir şartnameden Claude Code, Copilot, Codex, Cursor veya bir web sohbeti için yapılandırmalar üretir ve depo, AB NIS2 Direktifi üzerine altı birimlik bir kurs ile bunun nasıl üretildiğini anlatan bir belge tutarak işlenmiş bir örnek olarak da işlev görür.
 
 ## Notlar ve uyarılar
 

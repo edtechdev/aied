@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quizzes kommer i de former, en underviser forventer, herunder multiple choice, m
 
 ## Undervisningsagenten til at bygge kurser
 
-Projektet offentliggør også en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** til at forfatte LiaScript-kurser, licenseret under Boost Software License 1.0. Fire agenter til undervisning, visuelt design, elevgennemgang og udgivelse arbejder omkring én projektfil, der holder kursets tilstand, med en define-first-arbejdsgang: mål, målgruppe og didaktik fastlægges, før noget materiale skrives, og valideringsgates følger. Et udkast kan gennemgås ud fra en navngivet elevpersona for at tjekke [[cognitive-offloading|kognitiv belastning]] og antaget forhåndsviden. Agenten er editoragnostisk og genererer konfigurationer til Claude Code, Copilot, Codex, Cursor eller en webchat ud fra én specifikation, og repositoriet fungerer selv som gennemarbejdet eksempel med et kursus i seks enheder om EU's NIS2-direktiv og et dokument, der beskriver, hvordan det blev produceret.
+Projektet offentliggør også en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** til at forfatte LiaScript-kurser, licenseret under Boost Software License 1.0. Fire agenter til undervisning, visuelt design, elevgennemgang og udgivelse arbejder omkring én projektfil, der holder kursets tilstand, med en define-first-arbejdsgang: mål, målgruppe og didaktik fastlægges, før noget materiale skrives, og valideringsgates følger. Et udkast kan gennemgås ud fra en navngivet elevpersona for at tjekke [[cognitive-load-theory|kognitiv belastning]] og antaget forhåndsviden. Agenten er editoragnostisk og genererer konfigurationer til Claude Code, Copilot, Codex, Cursor eller en webchat ud fra én specifikation, og repositoriet fungerer selv som gennemarbejdet eksempel med et kursus i seks enheder om EU's NIS2-direktiv og et dokument, der beskriver, hvordan det blev produceret.
 
 ## Noter og forbehold
 

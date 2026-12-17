@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Neljä vaihetta jäsentää taidot. Alueanalyysi poimii yksiköt ja pilkkoo oppi
 
 ## Kenelle se on tarkoitettu
 
-Opettajille, jotka haluavat nähdä kurssin taustalla olevan esitietorakenteen, [[learning-design|opetussuunnittelijoille]], jotka rakentavat [[adaptive-learning|mukautuvia]] polkuja, ja kehittäjille, jotka tarvitsevat periaatteellisen mallin ad hoc -merkinnän sijaan. Tutkijat voivat käyttää putkea rakenteiden tuottamiseen tutkimusta varten, mutta heidän tulisi pitää syntyviä graafeja hypoteeseina eikä validoituina aluemalleina.
+Opettajille, jotka haluavat nähdä kurssin taustalla olevan esitietorakenteen, [[stakeholders|opetussuunnittelijoille]], jotka rakentavat [[adaptive-learning|mukautuvia]] polkuja, ja kehittäjille, jotka tarvitsevat periaatteellisen mallin ad hoc -merkinnän sijaan. Tutkijat voivat käyttää putkea rakenteiden tuottamiseen tutkimusta varten, mutta heidän tulisi pitää syntyviä graafeja hypoteeseina eikä validoituina aluemalleina.
 
 ## Huomioita ja varauksia
 

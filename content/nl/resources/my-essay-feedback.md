@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-MyEssayFeedback zet de docent tussen de student en het model. In plaats van studenten een algemene [[conversational-ai|chatbot]] te geven, stelt een docent een opdracht in, kiest welke soorten feedback de AI mag geven, en leest vervolgens zowel de concepten als de schriftelijke reflecties van studenten op wat de AI zei. Het ontwerp gokt erop dat de waarde van [[feedback|AI-feedback]] zit in het revisiegesprek dat ze op gang brengt, niet in het volume aan opmerkingen dat ze produceert.
+MyEssayFeedback zet de docent tussen de student en het model. In plaats van studenten een algemene [[conversational-ai|chatbot]] te geven, stelt een docent een opdracht in, kiest welke soorten feedback de AI mag geven, en leest vervolgens zowel de concepten als de schriftelijke reflecties van studenten op wat de AI zei. Het ontwerp gokt erop dat de waarde van [[ai-feedback-quality|AI-feedback]] zit in het revisiegesprek dat ze op gang brengt, niet in het volume aan opmerkingen dat ze produceert.
 
 ## Wat je ermee kunt doen
 

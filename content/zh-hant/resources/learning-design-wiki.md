@@ -3,7 +3,7 @@ title: "學習設計維基（Learning Design Wiki）"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/learning-design-wiki"
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一份以開放授權發布的學習設計參考維基，收錄原則、要素、樣式、設計、策略與附有證據代碼的主張，由語言模型而非人所撰寫與互動連結，目前每一頁都標為未經查證。"

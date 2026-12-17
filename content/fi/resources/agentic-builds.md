@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Kuusi polkua jäsentävät kokoelman. Itsenäiset oppimissovellukset ovat yksi k
 
 ## Kenelle se on tarkoitettu
 
-Opettajille ja [[learning-design|opetussuunnittelijoille]], jotka haluavat työstetyn esimerkin pienestä sovelluksesta sidottuna yhteen opetusongelmaan, sekä tiedekunnan kehittäjille, jotka etsivät malleja kollegoilleen annettaviksi. Jokainen rakennus on [[vibe-coding|vibe-koodattu]] staattinen sivusto eikä alusta: lukija voi avata sen selaimessa, ja osasto näkee, miltä hylly näyttää, kun jokainen projekti on tarpeeksi pieni valmiiksi saamiseen.
+Opettajille ja [[stakeholders|opetussuunnittelijoille]], jotka haluavat työstetyn esimerkin pienestä sovelluksesta sidottuna yhteen opetusongelmaan, sekä tiedekunnan kehittäjille, jotka etsivät malleja kollegoilleen annettaviksi. Jokainen rakennus on [[vibe-coding|vibe-koodattu]] staattinen sivusto eikä alusta: lukija voi avata sen selaimessa, ja osasto näkee, miltä hylly näyttää, kun jokainen projekti on tarpeeksi pieni valmiiksi saamiseen.
 
 ## Huomioita ja varauksia
 

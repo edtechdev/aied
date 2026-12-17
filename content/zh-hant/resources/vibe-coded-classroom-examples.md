@@ -3,7 +3,7 @@ title: "氛圍編程課堂範例"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/vibe-coded-classroom-examples"
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "José Antonio Bowen 的藝廊，收錄三十多個由教育者透過提示 AI 模型打造的課堂模擬、遊戲與視覺化作品，依學科分類，並附上他建置時使用的兩輪提示與分享前檢查清單。"
@@ -39,7 +39,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## 適用對象
 
-任何科系、想在動手建置之前先看到同類工具完整範例的教師，以及正在決定工具應該讓學生做什麼、而不是顯示什麼的[[learning-design|教學設計師]]。帶領工作坊的教師發展人員可取得一套現成的範例與提示，而以動手建置來教[[ai-literacy|AI 素養]]的課程，則同時得到這些成品與隨之而來的警惕。
+任何科系、想在動手建置之前先看到同類工具完整範例的教師，以及正在決定工具應該讓學生做什麼、而不是顯示什麼的[[stakeholders|教學設計師]]。帶領工作坊的教師發展人員可取得一套現成的範例與提示，而以動手建置來教[[ai-literacy|AI 素養]]的課程，則同時得到這些成品與隨之而來的警惕。
 
 ## 注意事項與限制
 

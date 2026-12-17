@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-MyEssayFeedback menempatkan pengajar di antara siswa dan model. Alih-alih memberi siswa [[conversational-ai|chatbot]] umum, pengajar menetapkan tugas, memilih jenis umpan balik apa yang boleh diberikan AI, lalu membaca draf dan refleksi tertulis siswa tentang apa yang dikatakan AI. Desainnya bertaruh bahwa nilai [[feedback|umpan balik AI]] terletak pada percakapan revisi yang ia mulai, bukan pada volume komentar yang ia hasilkan.
+MyEssayFeedback menempatkan pengajar di antara siswa dan model. Alih-alih memberi siswa [[conversational-ai|chatbot]] umum, pengajar menetapkan tugas, memilih jenis umpan balik apa yang boleh diberikan AI, lalu membaca draf dan refleksi tertulis siswa tentang apa yang dikatakan AI. Desainnya bertaruh bahwa nilai [[ai-feedback-quality|umpan balik AI]] terletak pada percakapan revisi yang ia mulai, bukan pada volume komentar yang ia hasilkan.
 
 ## Apa yang dapat Anda lakukan dengannya
 

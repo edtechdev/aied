@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Négy fázis szervezi a skilleket. A tartományelemzés elemeket nyer ki és fel
 
 ## Kinek szól
 
-Oktatók, akik látni akarják egy kurzus mögötti előfeltétel-struktúrát, [[learning-design|oktatástervezők]], akik [[adaptive-learning|adaptív]] útvonalakat építenek, és fejlesztők, akiknek elvi modellre van szükségük ad hoc címkézés helyett. A kutatók használhatják a folyamatot struktúrák előállítására vizsgálathoz, de a kapott gráfokat hipotézisként, nem validált tartománymodellként kell kezelniük.
+Oktatók, akik látni akarják egy kurzus mögötti előfeltétel-struktúrát, [[stakeholders|oktatástervezők]], akik [[adaptive-learning|adaptív]] útvonalakat építenek, és fejlesztők, akiknek elvi modellre van szükségük ad hoc címkézés helyett. A kutatók használhatják a folyamatot struktúrák előállítására vizsgálathoz, de a kapott gráfokat hipotézisként, nem validált tartománymodellként kell kezelniük.
 
 ## Megjegyzések és fenntartások
 

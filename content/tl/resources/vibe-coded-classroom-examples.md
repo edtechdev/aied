@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
 translation_of: "resources/vibe-coded-classroom-examples"
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 
 ---
@@ -41,7 +41,7 @@ Ang ikalawang kalahati ay isang pamamaraan ng pagbuo. Ang unang prompt ni Bowen 
 
 ## Para kanino ito
 
-Para sa mga instruktor sa anumang disiplina na gusto ng isang natapos nang halimbawa ng sarili nilang uri ng kasangkapan bago gumawa ng isa, at sa [[learning-design|mga tagadisenyo ng pagkatuto]] na nagpapasya kung ano ang dapat ipagawa ng isang kasangkapan sa mag-aaral, hindi kung ano ang dapat nitong ipakita. Ang mga tagapagpaunlad ng fakulti na nagpapatakbo ng workshop ay may nakahandang set ng mga halimbawa at prompt, at ang mga kursong nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo ay nakakakuha ng mga nilikha at ng paalala na kasama nila.
+Para sa mga instruktor sa anumang disiplina na gusto ng isang natapos nang halimbawa ng sarili nilang uri ng kasangkapan bago gumawa ng isa, at sa [[stakeholders|mga tagadisenyo ng pagkatuto]] na nagpapasya kung ano ang dapat ipagawa ng isang kasangkapan sa mag-aaral, hindi kung ano ang dapat nitong ipakita. Ang mga tagapagpaunlad ng fakulti na nagpapatakbo ng workshop ay may nakahandang set ng mga halimbawa at prompt, at ang mga kursong nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo ay nakakakuha ng mga nilikha at ng paalala na kasama nila.
 
 ## Mga Tala at Paalala
 

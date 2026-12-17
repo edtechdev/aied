@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Một ví, SDK và mạng lưới mã nguồn mở cho W3C Verifiable Credentials, với một CLI và kỹ năng cho tác nhân để cấp huy hiệu, cùng một trình kết nối MCP cho phép Claude hoặc ChatGPT đọc chứng chỉ của người học và lưu tóm tắt phiên học trở lại thành bản ghi có thể xác minh."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**LearnCard** là nỗ lực mã nguồn mở của Learning Economy Foundation nhằm tạo một [[learner-identity|hồ sơ học tập suốt đời]] do người học giữ thay vì nhà trường: một ứng dụng ví trên web, iOS và Android cùng một SDK và mạng lưới để cấp W3C Verifiable Credentials, thường là Open Badges 3.0, để một huy hiệu nhận được ở hệ thống này có thể được xác minh ở hệ thống khác mà không cần gọi tới đơn vị cấp.
+**LearnCard** là nỗ lực mã nguồn mở của Learning Economy Foundation nhằm tạo một [[learner-identity|hồ sơ học tập suốt đời]] do người học giữ thay vì nhà trường, hỗ trợ [[lifelong-learning|học tập suốt đời]]: một ứng dụng ví trên web, iOS và Android cùng một SDK và mạng lưới để cấp W3C Verifiable Credentials, thường là Open Badges 3.0, để một huy hiệu nhận được ở hệ thống này có thể được xác minh ở hệ thống khác mà không cần gọi tới đơn vị cấp.
 
 ## Bạn có thể làm gì với nó
 

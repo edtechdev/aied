@@ -3,7 +3,7 @@ title: "MyEssayFeedback"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/my-essay-feedback"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Dandalin martanin AI da malami ke sarrafawa don maƙalolin kwaleji: shawarwarin martani da aka ɗauko daga ɗakin karatu na OER mai nauʼi sama da 200, tunanin ɗalibai da aka tsara kan kowace shawara ta AI, allon dubawa na malami mai taƙaitaccen bayanin aji da AI ya yi, da haɗin LTI da Canvas, Blackboard da Moodle."
@@ -28,7 +28,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 ---
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
 
-MyEssayFeedback yana sanya malami a tsakanin ɗalibi da ƙirar. Maimakon ba wa ɗalibai [[conversational-ai|AI na tattaunawa]] na gama gari, malami yana saita aiki, yana zaɓar irin nauʼin martanin da AI zai iya bayarwa, sannan yana karanta duka daftari da kuma rubutattun tunanin ɗalibai kan abin da AI ya faɗa. Ƙirar tana dogara ne kan cewa darajar [[feedback|martanin AI]] tana cikin tattaunawar gyara da take fara, ba cikin yawan sharhin da take samarwa ba.
+MyEssayFeedback yana sanya malami a tsakanin ɗalibi da ƙirar. Maimakon ba wa ɗalibai [[conversational-ai|AI na tattaunawa]] na gama gari, malami yana saita aiki, yana zaɓar irin nauʼin martanin da AI zai iya bayarwa, sannan yana karanta duka daftari da kuma rubutattun tunanin ɗalibai kan abin da AI ya faɗa. Ƙirar tana dogara ne kan cewa darajar [[ai-feedback-quality|martanin AI]] tana cikin tattaunawar gyara da take fara, ba cikin yawan sharhin da take samarwa ba.
 
 ## Abin da za ka iya yi da shi
 

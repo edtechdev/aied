@@ -17,7 +17,7 @@ audience: [learners, instructors, researchers]
 level: [secondary, higher ed]
 confidence: high
 translation_of: resources/gemini-notebook
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:

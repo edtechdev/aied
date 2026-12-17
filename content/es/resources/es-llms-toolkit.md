@@ -19,7 +19,7 @@ ethics: [explainable-ai, trust-calibration]
 audience: [researchers, educational technology developers, instructional designers]
 level: [middle school]
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

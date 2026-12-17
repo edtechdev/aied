@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-MyEssayFeedback đặt giảng viên giữa sinh viên và mô hình. Thay vì đưa cho sinh viên một [[conversational-ai|chatbot]] chung, giảng viên đặt bài tập, chọn những kiểu phản hồi AI được phép đưa ra, rồi đọc cả bản nháp lẫn phần phản tư bằng văn bản của sinh viên về điều AI đã nói. Thiết kế này đặt cược rằng giá trị của [[feedback|phản hồi AI]] nằm ở cuộc trò chuyện sửa bài mà nó bắt đầu, không phải ở lượng nhận xét nó tạo ra.
+MyEssayFeedback đặt giảng viên giữa sinh viên và mô hình. Thay vì đưa cho sinh viên một [[conversational-ai|chatbot]] chung, giảng viên đặt bài tập, chọn những kiểu phản hồi AI được phép đưa ra, rồi đọc cả bản nháp lẫn phần phản tư bằng văn bản của sinh viên về điều AI đã nói. Thiết kế này đặt cược rằng giá trị của [[ai-feedback-quality|phản hồi AI]] nằm ở cuộc trò chuyện sửa bài mà nó bắt đầu, không phải ở lượng nhận xét nó tạo ra.
 
 ## Bạn có thể làm gì với nó
 

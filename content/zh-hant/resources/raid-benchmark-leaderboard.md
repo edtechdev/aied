@@ -3,7 +3,7 @@ title: "RAID 基準排行榜"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/raid-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "AI 文字偵測器的公開排行榜，以 RAID 評分；RAID 是一套旨在測試對模型、領域、解碼設定與對抗攻擊之穩健性的基準。"

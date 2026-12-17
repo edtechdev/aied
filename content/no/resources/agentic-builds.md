@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Seks undervisningsveier organiserer samlingen. Frittstående læringsapper er é
 
 ## Hvem den er for
 
-Undervisere og [[learning-design|undervisningsdesignere]] som vil ha et gjennomarbeidet eksempel på en liten app knyttet til ett undervisningsproblem, og fakultetsutviklere som ser etter modeller å gi videre til kolleger. Hvert bygg er et [[vibe-coding|vibe-kodet]] statisk nettsted snarere enn en plattform: en leser kan åpne det i en nettleser, og en avdeling kan se hvordan en hylle ser ut når hvert prosjekt er lite nok til å bli ferdig.
+Undervisere og [[stakeholders|undervisningsdesignere]] som vil ha et gjennomarbeidet eksempel på en liten app knyttet til ett undervisningsproblem, og fakultetsutviklere som ser etter modeller å gi videre til kolleger. Hvert bygg er et [[vibe-coding|vibe-kodet]] statisk nettsted snarere enn en plattform: en leser kan åpne det i en nettleser, og en avdeling kan se hvordan en hylle ser ut når hvert prosjekt er lite nok til å bli ferdig.
 
 ## Merknader og forbehold
 

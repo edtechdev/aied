@@ -3,7 +3,7 @@ title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 translation_of: resources/skillnet
-source_updated: "2026-12-04T10:43:15-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 type: resource
 summary: "Créateur de cours auto-hébergé et open source qui transforme un sujet ou des documents téléversés en leçons, exercices, tuteur ancré dans les sources et interfaces générées à la volée avec OpenUI."

@@ -25,7 +25,7 @@ ai_assist:
 verified: [links]
 connected_concepts: [rag, ai-literacy, self-directed-learning, retrieval-spacing-interleaving, generative-ai, multimodal, video-education, hallucination-risk]
 translation_of: "resources/gemini-notebook"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 

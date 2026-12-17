@@ -14,7 +14,7 @@ level: [primary education, secondary]
 audience: [policymakers, researchers, educational technology developers]
 contributors: [editor]
 translation_of: resources/fab-ai-benchmark-leaderboard
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 ai_assist:
   - model: qwen/qwen4-max:free

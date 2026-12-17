@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-11-28T18:30:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Quatre phases organisent les compétences. L'analyse de domaine extrait les item
 
 ## À qui cela s'adresse
 
-Aux enseignants qui veulent voir la structure de prérequis derrière un cours, aux [[learning-design|concepteurs pédagogiques]] qui construisent des parcours [[adaptive-learning|adaptatifs]], et aux développeurs qui ont besoin d'un modèle fondé sur des principes plutôt que d'un étiquetage ad hoc. Les chercheurs peuvent utiliser le pipeline pour générer des structures à étudier, mais doivent traiter les graphes obtenus comme des hypothèses plutôt que comme des modèles de domaine validés.
+Aux enseignants qui veulent voir la structure de prérequis derrière un cours, aux [[stakeholders|concepteurs pédagogiques]] qui construisent des parcours [[adaptive-learning|adaptatifs]], et aux développeurs qui ont besoin d'un modèle fondé sur des principes plutôt que d'un étiquetage ad hoc. Les chercheurs peuvent utiliser le pipeline pour générer des structures à étudier, mais doivent traiter les graphes obtenus comme des hypothèses plutôt que comme des modèles de domaine validés.
 
 ## Remarques et réserves
 

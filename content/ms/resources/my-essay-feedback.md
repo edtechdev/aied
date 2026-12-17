@@ -3,7 +3,7 @@ title: "MyEssayFeedback"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/my-essay-feedback"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Platform maklum balas AI yang dikawal pensyarah untuk esei kolej: prompt maklum balas diambil daripada pustaka OER lebih 200 jenis, refleksi pelajar berstruktur tentang setiap cadangan AI, papan pemuka pensyarah dengan ringkasan kelas AI, dan integrasi LTI dengan Canvas, Blackboard dan Moodle."
@@ -29,7 +29,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-MyEssayFeedback meletakkan pensyarah antara pelajar dan model. Daripada memberi pelajar [[conversational-ai|chatbot]] umum, pensyarah menetapkan tugasan, memilih jenis maklum balas yang boleh diberikan oleh AI, dan kemudian membaca kedua-dua draf dan refleksi bertulis pelajar tentang apa yang dikatakan AI. Reka bentuk itu bertaruh bahawa nilai [[feedback|maklum balas AI]] terletak pada perbualan semakan yang dimulakannya, bukan pada jumlah komen yang dihasilkannya.
+MyEssayFeedback meletakkan pensyarah antara pelajar dan model. Daripada memberi pelajar [[conversational-ai|chatbot]] umum, pensyarah menetapkan tugasan, memilih jenis maklum balas yang boleh diberikan oleh AI, dan kemudian membaca kedua-dua draf dan refleksi bertulis pelajar tentang apa yang dikatakan AI. Reka bentuk itu bertaruh bahawa nilai [[ai-feedback-quality|maklum balas AI]] terletak pada perbualan semakan yang dimulakannya, bukan pada jumlah komen yang dihasilkannya.
 
 ## Apa yang boleh anda lakukan dengannya
 

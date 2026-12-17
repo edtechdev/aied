@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-design, pedagogical-patterns, theories-and-frameworks, ai-assisted-educational-research, limitations-in-aied-research, interpreting-and-applying-aied-research]
 translation_of: "resources/learning-design-wiki"
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 

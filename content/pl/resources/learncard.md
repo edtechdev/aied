@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Portfel, SDK i sieć o otwartym kodzie źródłowym dla W3C Verifiable Credentials, z CLI i umiejętnością dla agenta do wydawania odznak oraz konektorem MCP, który pozwala Claude'owi lub ChatGPT czytać poświadczenia ucznia i zapisywać podsumowania sesji jako weryfikowalne zapisy."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**LearnCard** to próba Learning Economy Foundation stworzenia [[learner-identity|całożyciowego zapisu uczenia się]] o otwartym kodzie źródłowym, który uczeń trzyma u siebie, a nie w instytucji: aplikacja portfela w przeglądarce, na iOS i Androidzie oraz SDK i sieć do wydawania W3C Verifiable Credentials, zwykle Open Badges 3.0, dzięki czemu odznakę odebraną w jednym systemie można zweryfikować w innym bez kontaktowania się z wystawcą.
+**LearnCard** to próba Learning Economy Foundation stworzenia [[learner-identity|całożyciowego zapisu uczenia się]] o otwartym kodzie źródłowym, który wspiera [[lifelong-learning|uczenie się przez całe życie]] i który uczeń trzyma u siebie, a nie w instytucji: aplikacja portfela w przeglądarce, na iOS i Androidzie oraz SDK i sieć do wydawania W3C Verifiable Credentials, zwykle Open Badges 3.0, dzięki czemu odznakę odebraną w jednym systemie można zweryfikować w innym bez kontaktowania się z wystawcą.
 
 ## Co można z nim zrobić
 

@@ -20,7 +20,7 @@ level: [k 12]
 confidence: high
 connected_resources: [education-agent-skills]
 translation_of: resources/claw-ed
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:

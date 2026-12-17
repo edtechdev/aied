@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Dompet, SDK dan jaringan sumber terbuka untuk W3C Verifiable Credentials, dengan CLI dan keterampilan agen untuk menerbitkan lencana serta konektor MCP yang memungkinkan Claude atau ChatGPT membaca kredensial seorang pembelajar dan menyimpan ringkasan sesi kembali sebagai catatan yang dapat diverifikasi."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**LearnCard** adalah upaya sumber terbuka Learning Economy Foundation untuk [[learner-identity|catatan pembelajaran seumur hidup]] yang dipegang pembelajar, bukan institusi: aplikasi dompet di web, iOS dan Android plus SDK dan jaringan untuk menerbitkan W3C Verifiable Credentials, biasanya Open Badges 3.0, sehingga lencana yang diklaim di satu sistem dapat diverifikasi di sistem lain tanpa menghubungi penerbitnya.
+**LearnCard** adalah upaya sumber terbuka Learning Economy Foundation untuk [[learner-identity|catatan pembelajar portabel]] yang mendukung [[lifelong-learning|pembelajaran seumur hidup]] yang dipegang pembelajar, bukan institusi: aplikasi dompet di web, iOS dan Android plus SDK dan jaringan untuk menerbitkan W3C Verifiable Credentials, biasanya Open Badges 3.0, sehingga lencana yang diklaim di satu sistem dapat diverifikasi di sistem lain tanpa menghubungi penerbitnya.
 
 ## Apa yang dapat Anda lakukan dengannya
 

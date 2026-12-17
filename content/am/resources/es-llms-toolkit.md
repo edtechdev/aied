@@ -3,7 +3,7 @@ title: "የES-LLMs ምርምር መሣሪያ ስብስብ"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "የMIT ፈቃድ ያለው፣ ለES-LLMs የማስተማሪያ አርክቴክቸር የመልሶ ማምረት መሣሪያ ስብስብ፦ የማስተማር ዘዴ ሕጎች፣ የ24 ሁኔታ ደህንነት መመዘኛ፣ ሰው ሠራሽ ተማሪ ማስመሰያ፣ የግምገማ መስፈርቶችና ብዙ-LLM ዳኛ።"

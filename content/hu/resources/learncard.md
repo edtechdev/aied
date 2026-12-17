@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Nyílt forráskódú tárca, SDK és hálózat W3C Verifiable Credentials hitelesítő adatokhoz, CLI-vel és ügynökkészséggel jelvények kiadásához, valamint MCP-csatlakozóval, amellyel a Claude vagy a ChatGPT beolvashatja egy tanuló hitelesítő adatait, és a munkamenet-összefoglalókat ellenőrizhető rekordként mentheti vissza."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-**LearnCard** a Learning Economy Foundation nyílt forráskódú kísérlete egy [[learner-identity|élethosszig tartó tanulási rekordra]], amelyet a tanuló tart, nem az intézmény: tárcaalkalmazás weben, iOS-en és Androidon, valamint SDK és hálózat W3C Verifiable Credentials, általában Open Badges 3.0 kiadásához, hogy az egyik rendszerben átvett jelvény egy másikban is ellenőrizhető legyen a kiadó megkeresése nélkül.
+**LearnCard** a Learning Economy Foundation nyílt forráskódú kísérlete egy [[learner-identity|hordozható tanulói rekordra]], amely az [[lifelong-learning|élethosszig tartó tanulást]] támogatja, és amelyet a tanuló tart, nem az intézmény: tárcaalkalmazás weben, iOS-en és Androidon, valamint SDK és hálózat W3C Verifiable Credentials, általában Open Badges 3.0 kiadásához, hogy az egyik rendszerben átvett jelvény egy másikban is ellenőrizhető legyen a kiadó megkeresése nélkül.
 
 ## Mire használható
 

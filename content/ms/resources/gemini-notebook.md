@@ -3,7 +3,7 @@ title: "Gemini Notebook"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/gemini-notebook"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Pembantu buku nota berlandaskan sumber daripada Google (NotebookLM sehingga Julai 2026): muat naik satu set dokumen dan ajukan soalan, jana bahan bantu belajar, serta hasilkan output audio, video dan slaid yang berlandaskan sumber tersebut."

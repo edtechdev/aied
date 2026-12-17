@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## 강좌 제작을 위한 티칭 에이전트
 
-프로젝트는 LiaScript 강좌를 저작하기 위한 **[티칭 에이전트](https://github.com/LiaScript/teaching-agent)**도 공개하며, Boost Software License 1.0으로 라이선스됩니다. 교수, 시각 설계, 학습자 검토, 배포를 위한 네 에이전트가 강좌 상태를 담은 단일 프로젝트 파일을 중심으로 동작하며, 정의 우선 워크플로를 따릅니다. 학습목표, 대상, 교수법이 어떤 자료가 쓰이기 전에 확정되고, 그 뒤에 검증 단계가 따릅니다. 초안은 명명된 학습자 페르소나의 관점에서 검토하여 [[cognitive-offloading|인지 부하]]와 가정된 선수 지식을 점검할 수 있습니다. 이 에이전트는 편집기에 구애받지 않아 하나의 명세로부터 Claude Code, Copilot, Codex, Cursor, 웹 채팅용 구성을 생성하며, 저장소는 EU NIS2 지침에 관한 여섯 단원 강좌와 그것이 어떻게 만들어졌는지를 설명하는 문서를 담아 그 자체로 작업 사례로 기능합니다.
+프로젝트는 LiaScript 강좌를 저작하기 위한 **[티칭 에이전트](https://github.com/LiaScript/teaching-agent)**도 공개하며, Boost Software License 1.0으로 라이선스됩니다. 교수, 시각 설계, 학습자 검토, 배포를 위한 네 에이전트가 강좌 상태를 담은 단일 프로젝트 파일을 중심으로 동작하며, 정의 우선 워크플로를 따릅니다. 학습목표, 대상, 교수법이 어떤 자료가 쓰이기 전에 확정되고, 그 뒤에 검증 단계가 따릅니다. 초안은 명명된 학습자 페르소나의 관점에서 검토하여 [[cognitive-load-theory|인지 부하]]와 가정된 선수 지식을 점검할 수 있습니다. 이 에이전트는 편집기에 구애받지 않아 하나의 명세로부터 Claude Code, Copilot, Codex, Cursor, 웹 채팅용 구성을 생성하며, 저장소는 EU NIS2 지침에 관한 여섯 단원 강좌와 그것이 어떻게 만들어졌는지를 설명하는 문서를 담아 그 자체로 작업 사례로 기능합니다.
 
 ## 참고 사항과 주의점
 

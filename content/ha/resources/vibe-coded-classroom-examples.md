@@ -3,7 +3,7 @@ title: "Misalan aji da aka ƙirƙira da vibe coding"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/vibe-coded-classroom-examples"
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Tarin misalan da José Antonio Bowen ya tattara na sama da talatin kwaikwayo, wasanni da kallon bayanai na aji waɗanda malamai suka gina ta hanyar ba da prompt ga model ɗin AI, an tsara su bisa fanni, tare da prompt na zagaye biyu da jerin bincike kafin rabawa da yake amfani da shi wajen gina ɗaya."
@@ -38,7 +38,7 @@ Rabin na biyu tsarin gini ne. Prompt na farko na Bowen yana neman raʼayoyi biya
 
 ## Wa ya dace da shi
 
-Malamai a kowace fanni waɗanda suke son misalin aiki na irin kayan aikin nasu kafin su gina ɗaya, da [[learning-design|masu tsara koyarwa]] da ke yanke shawarar abin da kayan aiki ya kamata ya sa ɗalibi ya yi maimakon abin da ya kamata ya nuna. Masu haɓaka ƙwarewar malamai da ke gudanar da bita suna samun shirye-shiryen misalai da prompt, kuma kwasa-kwasan da ke koyar da [[ai-literacy|ilimin AI]] ta hanyar gini suna samun duka kayan aikin da taka tsantsan da ke tare da su.
+Malamai a kowace fanni waɗanda suke son misalin aiki na irin kayan aikin nasu kafin su gina ɗaya, da [[stakeholders|masu tsara koyarwa]] da ke yanke shawarar abin da kayan aiki ya kamata ya sa ɗalibi ya yi maimakon abin da ya kamata ya nuna. Masu haɓaka ƙwarewar malamai da ke gudanar da bita suna samun shirye-shiryen misalai da prompt, kuma kwasa-kwasan da ke koyar da [[ai-literacy|ilimin AI]] ta hanyar gini suna samun duka kayan aikin da taka tsantsan da ke tare da su.
 
 ## Bayanai da gargadi
 

@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Druhá polovina je postup stavby. Bowenův první prompt žádá pět nápadů, 
 
 ## Pro koho je určen
 
-Vyučující v jakémkoli oboru, kteří chtějí hotový příklad svého druhu nástroje, než nějaký postaví, a [[learning-design|návrháři výuky]], kteří rozhodují, co má nástroj studenta nechat udělat, nikoli co má zobrazit. Rozvojoví pracovníci fakult, kteří vedou workshopy, dostávají hotovou sadu příkladů a promptů a kurzy vyučující [[ai-literacy|gramotnost v oblasti AI]] skrze stavění dostávají jak artefakty, tak opatrnost, která k nim patří.
+Vyučující v jakémkoli oboru, kteří chtějí hotový příklad svého druhu nástroje, než nějaký postaví, a [[stakeholders|návrháři výuky]], kteří rozhodují, co má nástroj studenta nechat udělat, nikoli co má zobrazit. Rozvojoví pracovníci fakult, kteří vedou workshopy, dostávají hotovou sadu příkladů a promptů a kurzy vyučující [[ai-literacy|gramotnost v oblasti AI]] skrze stavění dostávají jak artefakty, tak opatrnost, která k nim patří.
 
 ## Poznámky a upozornění
 

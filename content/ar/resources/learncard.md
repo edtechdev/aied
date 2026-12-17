@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "محفظة وSDK وشبكة مفتوحة المصدر لـW3C Verifiable Credentials، مع CLI ومهارة وكيل لإصدار الشارات ومِوصِل MCP يتيح لـClaude أو ChatGPT قراءة بيانات اعتماد المتعلم وحفظ ملخّصات الجلسات كسجلات قابلة للتحقق."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-**LearnCard** هو محاولة Learning Economy Foundation مفتوحة المصدر لـ[[learner-identity|سجل تعلّم مدى الحياة]] يحمله المتعلم لا المؤسسة: تطبيق محفظة على الويب وiOS وAndroid، مع SDK وشبكة لإصدار W3C Verifiable Credentials، وهي عادةً Open Badges 3.0، بحيث يمكن التحقق من شارة مُطالَب بها في نظام ما في نظام آخر دون الاتصال بالمُصدِر.
+**LearnCard** هو محاولة Learning Economy Foundation مفتوحة المصدر لـ[[learner-identity|سجل تعلّم مدى الحياة]] الذي يدعم [[lifelong-learning|التعلّم مدى الحياة]] ويحمله المتعلم لا المؤسسة: تطبيق محفظة على الويب وiOS وAndroid، مع SDK وشبكة لإصدار W3C Verifiable Credentials، وهي عادةً Open Badges 3.0، بحيث يمكن التحقق من شارة مُطالَب بها في نظام ما في نظام آخر دون الاتصال بالمُصدِر.
 
 ## ما يمكنك فعله به
 

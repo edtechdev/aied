@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Seks spor organiserer samlingen. Fritstående læringsapps er én fokuseret akti
 
 ## Hvem den er for
 
-Undervisere og [[learning-design|undervisningsdesignere]], der vil have et gennemarbejdet eksempel på en lille app knyttet til ét undervisningsproblem, og fakultetsudviklere, der leder efter modeller at give videre til kolleger. Hvert byggeri er et [[vibe-coding|vibe-kodet]] statisk site frem for en platform: en læser kan åbne det i en browser, og en afdeling kan se, hvordan en hylde ser ud, når hvert projekt er lille nok til at blive færdigt.
+Undervisere og [[stakeholders|undervisningsdesignere]], der vil have et gennemarbejdet eksempel på en lille app knyttet til ét undervisningsproblem, og fakultetsudviklere, der leder efter modeller at give videre til kolleger. Hvert byggeri er et [[vibe-coding|vibe-kodet]] statisk site frem for en platform: en læser kan åbne det i en browser, og en afdeling kan se, hvordan en hylde ser ud, når hvert projekt er lille nok til at blive færdigt.
 
 ## Noter og forbehold
 

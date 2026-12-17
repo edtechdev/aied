@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Walat ce ta buɗaɗɗen tushe, SDK da cibiya don W3C Verifiable Credentials, tare da CLI da ƙwarewar wakili don bayar da baj, da mai haɗawa na MCP wanda ke barin Claude ko ChatGPT su karanta takardun shaidar ɗalibi sannan su ajiye taƙaitaccen zama a matsayin rikodin da ake iya tabbatarwa."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
 
-**LearnCard** ƙoƙarin buɗaɗɗen tushe ne na Gidauniyar Learning Economy don [[learner-identity|rikodin koyo na rayuwa baki ɗaya]] wanda ɗalibin kansa ke riƙe maimakon cibiyar: manhajar walat a yanar gizo, iOS da Android tare da SDK da cibiya don bayar da W3C Verifiable Credentials, yawanci Open Badges 3.0, don haka baj da aka karɓa a wani tsari za a iya tabbatar da shi a wani ba tare da kiran wanda ya bayar ba.
+**LearnCard** ƙoƙarin buɗaɗɗen tushe ne na Gidauniyar Learning Economy don [[learner-identity|rikodin koyo]] da ke tallafawa [[lifelong-learning|koyo na rayuwa baki ɗaya]], wanda ɗalibin kansa ke riƙe maimakon cibiyar: manhajar walat a yanar gizo, iOS da Android tare da SDK da cibiya don bayar da W3C Verifiable Credentials, yawanci Open Badges 3.0, don haka baj da aka karɓa a wani tsari za a iya tabbatar da shi a wani ba tare da kiran wanda ya bayar ba.
 
 ## Abin da za ka iya yi da shi
 

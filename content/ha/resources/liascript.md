@@ -3,7 +3,7 @@ title: "LiaScript"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/liascript"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Buɗaɗɗen yare na Markdown da ke mai da fayil ɗin rubutu na fili ya zama kwas mai muʼamala a cikin burauza, tare da tambayoyin gwaji da lambar da za a iya gudanarwa, da kuma mataimaki na wakilai da yawa don gina kwasa-kwasai da shi."
@@ -40,7 +40,7 @@ Tambayoyin gwaji suna zuwa cikin siffofin da malami yake tsammani, ciki har da z
 
 ## Wakilin koyarwa don gina kwasa-kwasai
 
-Aikin yana kuma wallafa **[wakilin koyarwa](https://github.com/LiaScript/teaching-agent)** don rubuta kwasa-kwasan LiaScript, wanda aka ba da lasisi a ƙarƙashin Boost Software License 1.0. Wakilai huɗu na koyarwa, zane na gani, bitar ɗalibi, da wallafawa suna aiki a kan fayil ɗin aiki guda ɗaya da ke riƙe yanayin kwas, tare da tsarin aiki na fara bayyanawa: ana kammala manufofi, masu sauraro, da dabarun koyarwa kafin a rubuta wani abu, sannan ƙofofin tabbatarwa su biyo baya. Ana iya duba daftari daga wani hali na ɗalibi mai suna don duba [[cognitive-offloading|nauyin tunani]] da ilimin da aka riga aka ɗauka. Wakilin bai dogara da wani edita ba, yana samar da jeri-jeri don Claude Code, Copilot, Codex, Cursor, ko hira ta yanar gizo daga ƙayyadaddun bayanai guda ɗaya, kuma ajiyar aikin tana aiki a matsayin misali da aka yi aiki a kai, wanda ke riƙe da kwas mai sassa shida kan umarnin NIS2 na Tarayyar Turai da takarda da ke bayanin yadda aka samar da shi.
+Aikin yana kuma wallafa **[wakilin koyarwa](https://github.com/LiaScript/teaching-agent)** don rubuta kwasa-kwasan LiaScript, wanda aka ba da lasisi a ƙarƙashin Boost Software License 1.0. Wakilai huɗu na koyarwa, zane na gani, bitar ɗalibi, da wallafawa suna aiki a kan fayil ɗin aiki guda ɗaya da ke riƙe yanayin kwas, tare da tsarin aiki na fara bayyanawa: ana kammala manufofi, masu sauraro, da dabarun koyarwa kafin a rubuta wani abu, sannan ƙofofin tabbatarwa su biyo baya. Ana iya duba daftari daga wani hali na ɗalibi mai suna don duba [[cognitive-load-theory|nauyin tunani]] da ilimin da aka riga aka ɗauka. Wakilin bai dogara da wani edita ba, yana samar da jeri-jeri don Claude Code, Copilot, Codex, Cursor, ko hira ta yanar gizo daga ƙayyadaddun bayanai guda ɗaya, kuma ajiyar aikin tana aiki a matsayin misali da aka yi aiki a kai, wanda ke riƙe da kwas mai sassa shida kan umarnin NIS2 na Tarayyar Turai da takarda da ke bayanin yadda aka samar da shi.
 
 ## Bayanai da gargaɗi
 

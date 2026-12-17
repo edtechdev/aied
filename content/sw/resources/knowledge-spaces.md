@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Awamu nne hupanga ujuzi huo. Uchanganuzi wa kikoa hutoa vipengele na kutenganish
 
 ## Ni kwa nani
 
-Waalimu wanaotaka kuona muundo wa masharti ya awali nyuma ya kozi, [[learning-design|wabunifu wa mafunzo]] wanaojenga njia [[adaptive-learning|zinazobadilika]], na watengenezaji wanaohitaji modeli yenye kanuni badala ya kuweka lebo kwa njia ya papo hapo. Watafiti wanaweza kutumia mchakato huo kuzalisha miundo ya kusoma, lakini wanapaswa kuichukulia grafu zinazotokana kama dhana za kudhaniwa badala ya modeli za kikoa zilizothibitishwa.
+Waalimu wanaotaka kuona muundo wa masharti ya awali nyuma ya kozi, [[stakeholders|wabunifu wa mafunzo]] wanaojenga njia [[adaptive-learning|zinazobadilika]], na watengenezaji wanaohitaji modeli yenye kanuni badala ya kuweka lebo kwa njia ya papo hapo. Watafiti wanaweza kutumia mchakato huo kuzalisha miundo ya kusoma, lakini wanapaswa kuichukulia grafu zinazotokana kama dhana za kudhaniwa badala ya modeli za kikoa zilizothibitishwa.
 
 ## Vidokezo na tahadhari
 

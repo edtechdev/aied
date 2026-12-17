@@ -15,7 +15,7 @@ assessment: [ai-feedback-quality, feedback-literacy, formative-assessment]
 ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: resources/my-essay-feedback
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -33,7 +33,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-MyEssayFeedback 把教师放在学生和模型之间。教师不是把通用[[conversational-ai|聊天机器人]]交给学生，而是布置作业、选择 AI 可以给哪几类反馈，然后既读草稿，也读学生就 AI 所说内容写下的反思。这个设计押的是：[[feedback|AI 反馈]]的价值在于它开启的修改对话，而不在于它产出的评语数量。
+MyEssayFeedback 把教师放在学生和模型之间。教师不是把通用[[conversational-ai|聊天机器人]]交给学生，而是布置作业、选择 AI 可以给哪几类反馈，然后既读草稿，也读学生就 AI 所说内容写下的反思。这个设计押的是：[[ai-feedback-quality|AI 反馈]]的价值在于它开启的修改对话，而不在于它产出的评语数量。
 
 ## 你可以用它做什么
 

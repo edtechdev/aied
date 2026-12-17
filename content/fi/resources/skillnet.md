@@ -3,7 +3,7 @@ title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 translation_of: resources/skillnet
-source_updated: "2026-12-04T10:43:15-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 type: resource
 summary: "Itsenäisesti ylläpidettävä avoimen lähdekoodin kurssinrakentaja, joka muuttaa aiheen tai ladatut asiakirjat tunneiksi, harjoituksiksi, lähteisiin nojaavaksi ohjaajaksi ja OpenUI:lla lennossa tuotetuiksi käyttöliittymiksi."

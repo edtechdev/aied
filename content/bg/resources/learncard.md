@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Портфейл, SDK и мрежа с отворен код за W3C Verifiable Credentials, с CLI и умение за агент за издаване на значки и MCP конектор, който позволява на Claude или ChatGPT да чете удостоверенията на учещ и да запазва обобщения на сесии като проверими записи."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика.*
 
-**LearnCard** е опитът с отворен код на Learning Economy Foundation за [[learner-identity|доживотен учебен запис]], който учещият държи, а не институцията: приложение портфейл за уеб, iOS и Android плюс SDK и мрежа за издаване на W3C Verifiable Credentials, обикновено Open Badges 3.0, така че значка, получена в една система, може да се провери в друга, без да се вика издателят.
+**LearnCard** е опитът с отворен код на Learning Economy Foundation за [[learner-identity|доживотен учебен запис]] в подкрепа на [[lifelong-learning|ученето през целия живот]], който учещият държи, а не институцията: приложение портфейл за уеб, iOS и Android плюс SDK и мрежа за издаване на W3C Verifiable Credentials, обикновено Open Badges 3.0, така че значка, получена в една система, може да се провери в друга, без да се вика издателят.
 
 ## Какво можете да правите с него
 

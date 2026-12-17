@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Visailut tulevat muodoissa, joita opettaja odottaa, mukaan lukien monivalinta, m
 
 ## Opetusagentti kurssien rakentamiseen
 
-Projekti julkaisee myös **[opetusagentin](https://github.com/LiaScript/teaching-agent)** LiaScript-kurssien kirjoittamiseen, lisensoitu Boost Software License 1.0 -lisenssillä. Neljä agenttia – opetus, visuaalinen suunnittelu, oppijakatselmointi ja julkaisu – työskentelevät yhden kurssin tilan sisältävän projektitiedoston ympärillä määrittele-ensin-työnkululla: tavoitteet, kohdeyleisö ja didaktiikka sovitaan ennen kuin mitään materiaalia kirjoitetaan, ja validointiportit seuraavat perässä. Luonnoksen voi katselmoida nimetyn oppijapersoonan näkökulmasta [[cognitive-offloading|kognitiivisen kuormituksen]] ja oletetun ennakkotiedon tarkistamiseksi. Agentti on editoririippumaton ja tuottaa kokoonpanot Claude Codelle, Copilotille, Codexille, Cursorille tai verkkokeskustelulle yhdestä spesifikaatiosta, ja repositorio toimii samalla valmiina esimerkkinä: se sisältää kuuden yksikön kurssin EU:n NIS2-direktiivistä ja asiakirjan, joka kuvaa, miten se tuotettiin.
+Projekti julkaisee myös **[opetusagentin](https://github.com/LiaScript/teaching-agent)** LiaScript-kurssien kirjoittamiseen, lisensoitu Boost Software License 1.0 -lisenssillä. Neljä agenttia – opetus, visuaalinen suunnittelu, oppijakatselmointi ja julkaisu – työskentelevät yhden kurssin tilan sisältävän projektitiedoston ympärillä määrittele-ensin-työnkululla: tavoitteet, kohdeyleisö ja didaktiikka sovitaan ennen kuin mitään materiaalia kirjoitetaan, ja validointiportit seuraavat perässä. Luonnoksen voi katselmoida nimetyn oppijapersoonan näkökulmasta [[cognitive-load-theory|kognitiivisen kuormituksen]] ja oletetun ennakkotiedon tarkistamiseksi. Agentti on editoririippumaton ja tuottaa kokoonpanot Claude Codelle, Copilotille, Codexille, Cursorille tai verkkokeskustelulle yhdestä spesifikaatiosta, ja repositorio toimii samalla valmiina esimerkkinä: se sisältää kuuden yksikön kurssin EU:n NIS2-direktiivistä ja asiakirjan, joka kuvaa, miten se tuotettiin.
 
 ## Huomioita ja varauksia
 

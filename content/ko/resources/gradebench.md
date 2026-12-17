@@ -15,7 +15,7 @@ audience: [instructors, assessment professionals, researchers]
 level: [higher ed]
 contributors: [editor]
 translation_of: resources/gradebench
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: qwen/qwen4-max:free

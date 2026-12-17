@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "resources/openmaic"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 
 ---

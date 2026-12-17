@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Empat fase mengorganisasi skill-skill itu. Analisis domain mengekstrak butir dan
 
 ## Untuk siapa
 
-Dosen yang ingin melihat struktur prasyarat di balik suatu mata kuliah, [[learning-design|perancang pembelajaran]] yang membangun jalur [[adaptive-learning|adaptif]], dan pengembang yang membutuhkan model berprinsip alih-alih pelabelan ad hoc. Peneliti dapat memakai pipeline untuk menghasilkan struktur guna diteliti, tetapi sebaiknya memperlakukan graf yang dihasilkan sebagai hipotesis, bukan model domain yang tervalidasi.
+Dosen yang ingin melihat struktur prasyarat di balik suatu mata kuliah, [[stakeholders|perancang pembelajaran]] yang membangun jalur [[adaptive-learning|adaptif]], dan pengembang yang membutuhkan model berprinsip alih-alih pelabelan ad hoc. Peneliti dapat memakai pipeline untuk menghasilkan struktur guna diteliti, tetapi sebaiknya memperlakukan graf yang dihasilkan sebagai hipotesis, bukan model domain yang tervalidasi.
 
 ## Catatan dan peringatan
 

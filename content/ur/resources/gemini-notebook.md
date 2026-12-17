@@ -17,7 +17,7 @@ level: [secondary, higher ed]
 confidence: high
 verified: [links]
 translation_of: resources/gemini-notebook
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

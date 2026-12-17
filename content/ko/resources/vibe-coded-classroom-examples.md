@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## 누구를 위한 것인가
 
-자기 분야의 도구를 만들기 전에 실제 사례를 보고 싶어 하는 모든 분야의 교수자, 그리고 도구가 무엇을 보여 줄지가 아니라 학생에게 무엇을 하게 할지를 결정하는 [[learning-design|교수 설계자]]입니다. 워크숍을 운영하는 교수진 개발자는 예시와 프롬프트 묶음을 바로 쓸 수 있고, 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 수업은 결과물과 그에 따르는 주의를 함께 얻습니다.
+자기 분야의 도구를 만들기 전에 실제 사례를 보고 싶어 하는 모든 분야의 교수자, 그리고 도구가 무엇을 보여 줄지가 아니라 학생에게 무엇을 하게 할지를 결정하는 [[stakeholders|교수 설계자]]입니다. 워크숍을 운영하는 교수진 개발자는 예시와 프롬프트 묶음을 바로 쓸 수 있고, 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 수업은 결과물과 그에 따르는 주의를 함께 얻습니다.
 
 ## 참고사항과 유의점
 

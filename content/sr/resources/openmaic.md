@@ -21,7 +21,7 @@ connected_resources: [deeptutor, lesson-md]
 connected_videos: [openmaic-one-click-classroom]
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
 translation_of: "resources/openmaic"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:

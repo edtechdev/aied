@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Een opensource-wallet, SDK en netwerk voor W3C Verifiable Credentials, met een CLI en agentskill voor het uitgeven van badges en een MCP-connector waarmee Claude of ChatGPT de credentials van een lerende kan lezen en sessiesamenvattingen kan opslaan als verifieerbare records."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-**LearnCard** is de opensourcepoging van de Learning Economy Foundation tot een [[learner-identity|levenslang leerrecord]] dat de lerende bezit in plaats van de instelling: een wallet-app op web, iOS en Android plus een SDK en netwerk voor het uitgeven van W3C Verifiable Credentials, meestal Open Badges 3.0, zodat een badge die in het ene systeem is geclaimd in het andere kan worden geverifieerd zonder de uitgever te bellen.
+**LearnCard** is de opensourcepoging van de Learning Economy Foundation tot een [[learner-identity|levenslang leerrecord]] voor [[lifelong-learning|levenslang leren]], dat de lerende bezit in plaats van de instelling: een wallet-app op web, iOS en Android plus een SDK en netwerk voor het uitgeven van W3C Verifiable Credentials, meestal Open Badges 3.0, zodat een badge die in het ene systeem is geclaimd in het andere kan worden geverifieerd zonder de uitgever te bellen.
 
 ## Wat u ermee kunt doen
 

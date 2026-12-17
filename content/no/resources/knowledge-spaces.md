@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Fire faser organiserer skillene. Domeneanalyse trekker ut elementer og bryter ne
 
 ## Hvem den er for
 
-Undervisere som vil se forkunnskapsstrukturen bak et emne, [[learning-design|undervisningsdesignere]] som bygger [[adaptive-learning|adaptive]] læringsstier, og utviklere som trenger en prinsipiell modell i stedet for ad hoc-tagging. Forskere kan bruke pipelinen til å generere strukturer for studier, men bør behandle grafene som hypoteser og ikke som validerte domenemodeller.
+Undervisere som vil se forkunnskapsstrukturen bak et emne, [[stakeholders|undervisningsdesignere]] som bygger [[adaptive-learning|adaptive]] læringsstier, og utviklere som trenger en prinsipiell modell i stedet for ad hoc-tagging. Forskere kan bruke pipelinen til å generere strukturer for studier, men bør behandle grafene som hypoteser og ikke som validerte domenemodeller.
 
 ## Merknader og forbehold
 

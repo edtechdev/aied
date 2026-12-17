@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 translation_of: "resources/fab-ai-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 

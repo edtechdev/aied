@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Druga połowa to procedura budowania. Pierwszy prompt Bowena prosi o pięć pomy
 
 ## Dla kogo jest przeznaczone
 
-Prowadzący z dowolnej dyscypliny, którzy chcą zobaczyć rozebrany przykład narzędzia swojego typu, zanim sami je zbudują, oraz [[learning-design|projektanci nauczania]], którzy decydują, co narzędzie ma kazać studentowi zrobić, a nie co ma wyświetlać. Specjaliści ds. rozwoju kadry prowadzący warsztaty dostają gotowy zestaw przykładów i promptów, a kursy uczące [[ai-literacy|kompetencji w zakresie AI]] przez budowanie zyskują zarówno gotowe artefakty, jak i ostrzeżenia, które idą z nimi w parze.
+Prowadzący z dowolnej dyscypliny, którzy chcą zobaczyć rozebrany przykład narzędzia swojego typu, zanim sami je zbudują, oraz [[stakeholders|projektanci nauczania]], którzy decydują, co narzędzie ma kazać studentowi zrobić, a nie co ma wyświetlać. Specjaliści ds. rozwoju kadry prowadzący warsztaty dostają gotowy zestaw przykładów i promptów, a kursy uczące [[ai-literacy|kompetencji w zakresie AI]] przez budowanie zyskują zarówno gotowe artefakty, jak i ostrzeżenia, które idą z nimi w parze.
 
 ## Uwagi i zastrzeżenia
 

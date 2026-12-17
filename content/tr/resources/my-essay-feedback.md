@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-MyEssayFeedback, öğretim elemanını öğrenci ile model arasına koyar. Öğrencilere genel bir [[conversational-ai|sohbet robotu]] vermek yerine bir öğretim elemanı ödev verir, YZ'nin hangi tür geri bildirim verebileceğini seçer ve sonra hem taslakları hem de öğrencilerin YZ'nin söylediklerine dair yazılı yansımalarını okur. Tasarım şuna oynuyor: [[feedback|YZ geri bildiriminin]] değeri ürettiği yorum hacminde değil, başlattığı revizyon konuşmasındadır.
+MyEssayFeedback, öğretim elemanını öğrenci ile model arasına koyar. Öğrencilere genel bir [[conversational-ai|sohbet robotu]] vermek yerine bir öğretim elemanı ödev verir, YZ'nin hangi tür geri bildirim verebileceğini seçer ve sonra hem taslakları hem de öğrencilerin YZ'nin söylediklerine dair yazılı yansımalarını okur. Tasarım şuna oynuyor: [[ai-feedback-quality|YZ geri bildiriminin]] değeri ürettiği yorum hacminde değil, başlattığı revizyon konuşmasındadır.
 
 ## Bu kaynakla neler yapılabilir
 

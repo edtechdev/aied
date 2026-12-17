@@ -3,7 +3,7 @@ title: "OpenMAIC"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/openmaic"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Keluaran sumber terbuka MAIC: bilik darjah berbilang agen yang menukar sesuatu topik atau dokumen kepada slaid, kuiz, simulasi interaktif dan aktiviti berasaskan projek, disampaikan oleh guru dan rakan sekelas AI."

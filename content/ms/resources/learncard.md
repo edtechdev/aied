@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Dompet, SDK dan rangkaian sumber terbuka untuk W3C Verifiable Credentials, dengan CLI dan kemahiran ejen untuk mengeluarkan lencana serta penyambung MCP yang membolehkan Claude atau ChatGPT membaca kelayakan pelajar dan menyimpan ringkasan sesi semula sebagai rekod yang boleh disahkan."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**LearnCard** ialah percubaan sumber terbuka Learning Economy Foundation untuk [[learner-identity|rekod pembelajaran sepanjang hayat]] yang dipegang oleh pelajar dan bukan oleh institusi: aplikasi dompet di web, iOS dan Android serta SDK dan rangkaian untuk mengeluarkan W3C Verifiable Credentials, biasanya Open Badges 3.0, supaya lencana yang dituntut dalam satu sistem boleh disahkan dalam sistem lain tanpa menghubungi pengeluar.
+**LearnCard** ialah percubaan sumber terbuka Learning Economy Foundation untuk [[learner-identity|rekod pembelajaran sepanjang hayat]] bagi [[lifelong-learning|pembelajaran sepanjang hayat]] yang dipegang oleh pelajar dan bukan oleh institusi: aplikasi dompet di web, iOS dan Android serta SDK dan rangkaian untuk mengeluarkan W3C Verifiable Credentials, biasanya Open Badges 3.0, supaya lencana yang dituntut dalam satu sistem boleh disahkan dalam sistem lain tanpa menghubungi pengeluar.
 
 ## Apa yang boleh anda lakukan dengannya
 

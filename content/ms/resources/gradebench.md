@@ -3,7 +3,7 @@ title: "GradeBench"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/gradebench"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Papan pendahulu awam untuk model terdepan yang menggred jawapan tulisan tangan sebenar universiti dalam STEM terhadap item rubrik yang dipilih oleh pensyarah."

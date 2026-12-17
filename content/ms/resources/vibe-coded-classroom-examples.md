@@ -3,7 +3,7 @@ title: "Contoh Bilik Darjah Vibe-Coded"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/vibe-coded-classroom-examples"
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Galeri José Antonio Bowen dengan lebih daripada tiga puluh simulasi, permainan dan visualisasi bilik darjah yang dibina oleh pendidik dengan memberi prompt kepada model AI, disusun mengikut disiplin, berserta prompt dua pusingan dan senarai semak sebelum berkongsi yang digunakannya untuk membina satu."
@@ -39,7 +39,7 @@ Separuh kedua ialah prosedur pembinaan. Prompt pertama Bowen meminta lima idea, 
 
 ## Untuk siapa ia
 
-Pensyarah dalam mana-mana disiplin yang mahukan contoh yang dikerjakan bagi jenis alat mereka sendiri sebelum membinanya, dan [[learning-design|pereka pengajaran]] yang memutuskan apa yang patut dilakukan oleh alat kepada pelajar dan bukannya apa yang patut dipaparkannya. Pemudah cara fakulti yang menjalankan bengkel mendapat set contoh dan prompt yang sedia ada, dan kursus yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan mendapat kedua-dua artifak dan amaran yang menyertainya.
+Pensyarah dalam mana-mana disiplin yang mahukan contoh yang dikerjakan bagi jenis alat mereka sendiri sebelum membinanya, dan [[stakeholders|pereka pengajaran]] yang memutuskan apa yang patut dilakukan oleh alat kepada pelajar dan bukannya apa yang patut dipaparkannya. Pemudah cara fakulti yang menjalankan bengkel mendapat set contoh dan prompt yang sedia ada, dan kursus yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan mendapat kedua-dua artifak dan amaran yang menyertainya.
 
 ## Nota dan kaveat
 

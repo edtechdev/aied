@@ -13,7 +13,7 @@ technology: [generative-ai]
 level: [primary education, secondary]
 audience: [policymakers, researchers, educational technology developers]
 translation_of: resources/fab-ai-benchmark-leaderboard
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

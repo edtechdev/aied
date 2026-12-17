@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Vier fasen ordenen de skills. Domeinanalyse extraheert items en splitst leerdoel
 
 ## Voor wie het is
 
-Docenten die de voorwaardelijke structuur achter een cursus willen zien, [[learning-design|onderwijsontwikkelaars]] die [[adaptive-learning|adaptieve]] leerroutes bouwen, en ontwikkelaars die een principieel model nodig hebben in plaats van ad-hoc tagging. Onderzoekers kunnen de pijplijn gebruiken om structuren voor onderzoek te genereren, maar moeten de resulterende grafen als hypothesen behandelen en niet als gevalideerde domeinmodellen.
+Docenten die de voorwaardelijke structuur achter een cursus willen zien, [[stakeholders|onderwijsontwikkelaars]] die [[adaptive-learning|adaptieve]] leerroutes bouwen, en ontwikkelaars die een principieel model nodig hebben in plaats van ad-hoc tagging. Onderzoekers kunnen de pijplijn gebruiken om structuren voor onderzoek te genereren, maar moeten de resulterende grafen als hypothesen behandelen en niet als gevalideerde domeinmodellen.
 
 ## Opmerkingen en kanttekeningen
 

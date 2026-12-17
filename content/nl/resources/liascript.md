@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quizzen komen in de vormen die een docent verwacht, waaronder meerkeuze, matrixv
 
 ## De onderwijsagent voor het bouwen van cursussen
 
-Het project publiceert ook een **[onderwijsagent](https://github.com/LiaScript/teaching-agent)** voor het schrijven van LiaScript-cursussen, onder de Boost Software License 1.0. Vier agenten voor onderwijs, visueel ontwerp, beoordeling door lerenden en publicatie werken rond één projectbestand dat de cursustoestand bevat, met een define-first-werkstroom: doelen, doelgroep en didactiek worden vastgesteld voordat er materiaal wordt geschreven, en validatiepoorten volgen. Een schets kan worden beoordeeld vanuit een benoemde persona van een lerende om [[cognitive-offloading|cognitieve belasting]] en veronderstelde voorkennis te controleren. De agent is editor-agnostisch en genereert configuraties voor Claude Code, Copilot, Codex, Cursor of een webchat vanuit één specificatie, en de repository dient tegelijk als uitgewerkt voorbeeld, met een cursus van zes eenheden over de EU NIS2-richtlijn en een document dat beschrijft hoe die is gemaakt.
+Het project publiceert ook een **[onderwijsagent](https://github.com/LiaScript/teaching-agent)** voor het schrijven van LiaScript-cursussen, onder de Boost Software License 1.0. Vier agenten voor onderwijs, visueel ontwerp, beoordeling door lerenden en publicatie werken rond één projectbestand dat de cursustoestand bevat, met een define-first-werkstroom: doelen, doelgroep en didactiek worden vastgesteld voordat er materiaal wordt geschreven, en validatiepoorten volgen. Een schets kan worden beoordeeld vanuit een benoemde persona van een lerende om [[cognitive-load-theory|cognitieve belasting]] en veronderstelde voorkennis te controleren. De agent is editor-agnostisch en genereert configuraties voor Claude Code, Copilot, Codex, Cursor of een webchat vanuit één specificatie, en de repository dient tegelijk als uitgewerkt voorbeeld, met een cursus van zes eenheden over de EU NIS2-richtlijn en een document dat beschrijft hoe die is gemaakt.
 
 ## Opmerkingen en kanttekeningen
 

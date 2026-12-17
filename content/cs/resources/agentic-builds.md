@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Sbírku člení šest výukových cest. Samostatné výukové aplikace jsou jedn
 
 ## Pro koho je určen
 
-Vyučující a [[learning-design|návrháři výuky]], kteří chtějí rozpracovaný příklad malé aplikace vázané na jeden výukový problém, a rozvojoví pracovníci fakult, kteří hledají vzory k předání kolegům. Každá stavba je statický web vytvořený [[vibe-coding|vibe codingem]], nikoli platforma: čtenář jej otevře v prohlížeči a katedra vidí, jak taková sbírka vypadá, když je každý projekt dost malý na dokončení.
+Vyučující a [[stakeholders|návrháři výuky]], kteří chtějí rozpracovaný příklad malé aplikace vázané na jeden výukový problém, a rozvojoví pracovníci fakult, kteří hledají vzory k předání kolegům. Každá stavba je statický web vytvořený [[vibe-coding|vibe codingem]], nikoli platforma: čtenář jej otevře v prohlížeči a katedra vidí, jak taková sbírka vypadá, když je každý projekt dost malý na dokončení.
 
 ## Poznámky a upozornění
 

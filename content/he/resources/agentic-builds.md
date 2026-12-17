@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## למי זה מיועד
 
-מרצים ו[[learning-design|מעצבי הוראה]] שרוצים דוגמה מעובדת של אפליקציה קטנה הקשורה לבעיית הוראה אחת, ומפתחי סגל שמחפשים מודלים להעביר לעמיתים. כל בנייה היא אתר סטטי [[vibe-coding|בקידוד אווירה]] ולא פלטפורמה: קורא/ת יכול/ה לפתוח אותה בדפדפן, ומחלקה יכולה לראות איך נראה מדף כשכל פרויקט קטן מספיק כדי להסתיים.
+מרצים ו[[stakeholders|מעצבי הוראה]] שרוצים דוגמה מעובדת של אפליקציה קטנה הקשורה לבעיית הוראה אחת, ומפתחי סגל שמחפשים מודלים להעביר לעמיתים. כל בנייה היא אתר סטטי [[vibe-coding|בקידוד אווירה]] ולא פלטפורמה: קורא/ת יכול/ה לפתוח אותה בדפדפן, ומחלקה יכולה לראות איך נראה מדף כשכל פרויקט קטן מספיק כדי להסתיים.
 
 ## הערות ואזהרות
 

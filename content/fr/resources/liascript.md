@@ -19,7 +19,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ Les quiz prennent les formes qu'un enseignant attend, notamment choix multiple, 
 
 ## L'agent d'enseignement pour construire des cours
 
-Le projet publie aussi un **[agent d'enseignement](https://github.com/LiaScript/teaching-agent)** pour créer des cours LiaScript, sous licence Boost Software License 1.0. Quatre agents pour l'enseignement, le design visuel, l'examen par l'apprenant et la publication travaillent autour d'un unique fichier de projet contenant l'état du cours, selon un flux « définir d'abord » : objectifs, public et didactique sont arrêtés avant que le moindre matériel ne soit écrit, et des portes de validation suivent. Un brouillon peut être examiné depuis un persona d'apprenant nommé pour vérifier la [[cognitive-offloading|charge cognitive]] et les connaissances préalables supposées. L'agent est agnostique de l'éditeur, générant des configurations pour Claude Code, Copilot, Codex, Cursor ou un dialogue web à partir d'une seule spécification, et le dépôt sert aussi d'exemple concret, contenant un cours de six unités sur la directive NIS2 de l'UE et un document décrivant sa production.
+Le projet publie aussi un **[agent d'enseignement](https://github.com/LiaScript/teaching-agent)** pour créer des cours LiaScript, sous licence Boost Software License 1.0. Quatre agents pour l'enseignement, le design visuel, l'examen par l'apprenant et la publication travaillent autour d'un unique fichier de projet contenant l'état du cours, selon un flux « définir d'abord » : objectifs, public et didactique sont arrêtés avant que le moindre matériel ne soit écrit, et des portes de validation suivent. Un brouillon peut être examiné depuis un persona d'apprenant nommé pour vérifier la [[cognitive-load-theory|charge cognitive]] et les connaissances préalables supposées. L'agent est agnostique de l'éditeur, générant des configurations pour Claude Code, Copilot, Codex, Cursor ou un dialogue web à partir d'une seule spécification, et le dépôt sert aussi d'exemple concret, contenant un cours de six unités sur la directive NIS2 de l'UE et un document décrivant sa production.
 
 ## Remarques et réserves
 

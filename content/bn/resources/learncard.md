@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials-এর জন্য একটি ওপেন-সোর্স ওয়ালেট, SDK ও নেটওয়ার্ক, সঙ্গে ব্যাজ ইস্যু করার একটি CLI ও এজেন্ট স্কিল এবং একটি MCP কানেক্টর যা Claude বা ChatGPT-কে শিক্ষার্থীর ক্রেডেনশিয়াল পড়তে ও সেশন-সারাংশ যাচাইযোগ্য রেকর্ড হিসেবে ফেরত সংরক্ষণ করতে দেয়।"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
-**LearnCard** হলো Learning Economy Foundation-এর একটি ওপেন-সোর্স প্রচেষ্টা — এমন একটি [[learner-identity|আজীবন শেখার রেকর্ড]] যা প্রতিষ্ঠানের নয়, শিক্ষার্থীর হাতে থাকে: ওয়েব, iOS ও Android-এ একটি ওয়ালেট অ্যাপ, সঙ্গে W3C Verifiable Credentials ইস্যু করার একটি SDK ও নেটওয়ার্ক, সাধারণত Open Badges 3.0, যাতে এক সিস্টেমে নেওয়া একটি ব্যাজ ইস্যুকারীকে ডাকতে না হয়েই অন্য সিস্টেমে যাচাই করা যায়।
+**LearnCard** হলো Learning Economy Foundation-এর একটি ওপেন-সোর্স প্রচেষ্টা — এমন একটি [[learner-identity|আজীবন শেখার রেকর্ড]], যা [[lifelong-learning|সারাজীবনের শিক্ষা]]কে সমর্থন করে এবং প্রতিষ্ঠানের নয়, শিক্ষার্থীর হাতে থাকে: ওয়েব, iOS ও Android-এ একটি ওয়ালেট অ্যাপ, সঙ্গে W3C Verifiable Credentials ইস্যু করার একটি SDK ও নেটওয়ার্ক, সাধারণত Open Badges 3.0, যাতে এক সিস্টেমে নেওয়া একটি ব্যাজ ইস্যুকারীকে ডাকতে না হয়েই অন্য সিস্টেমে যাচাই করা যায়।
 
 ## এটি দিয়ে যা করতে পারেন
 

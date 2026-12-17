@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ La seconde moitié est une procédure de construction. Le premier [[prompt-engin
 
 ## À qui cela s'adresse
 
-Les enseignants de toutes disciplines qui veulent un exemple abouti de leur propre type d'outil avant d'en construire un, et les [[learning-design|concepteurs pédagogiques]] qui décident ce qu'un outil doit faire faire à un étudiant plutôt que ce qu'il doit afficher. Les développeurs de corps enseignant qui animent des ateliers disposent d'un ensemble prêt d'exemples et de prompts, et les cours qui enseignent la [[ai-literacy|littératie en IA]] par la construction obtiennent à la fois les artefacts et la prudence qui va avec.
+Les enseignants de toutes disciplines qui veulent un exemple abouti de leur propre type d'outil avant d'en construire un, et les [[stakeholders|concepteurs pédagogiques]] qui décident ce qu'un outil doit faire faire à un étudiant plutôt que ce qu'il doit afficher. Les développeurs de corps enseignant qui animent des ateliers disposent d'un ensemble prêt d'exemples et de prompts, et les cours qui enseignent la [[ai-literacy|littératie en IA]] par la construction obtiennent à la fois les artefacts et la prudence qui va avec.
 
 ## Remarques et réserves
 

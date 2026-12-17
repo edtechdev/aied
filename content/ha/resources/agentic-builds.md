@@ -3,7 +3,7 @@ title: "Agentic Builds"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/agentic-builds"
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Buɗaɗɗen shaleti na app ɗin aji da aka gina ta hanyar ba da umarni ga wakilin rubuta lamba, an tsara shi a cikin hanyoyin koyarwa shida tare da cikakken galerin gine-gine 35 a bayansa — kowane app yana farawa daga matsalar koyarwa kuma yana fitowa tare da bayanin AI nasa."
@@ -39,7 +39,7 @@ Hanyoyi shida ne ke tsara tarin. App ɗin koyo na kai su kaɗai aiki ne guda ɗa
 
 ## Ga wa aka yi shi
 
-Malamai da [[learning-design|masu ƙirar koyarwa]] waɗanda suke son misalin aiki na wani ƙaramin app da ke da alaƙa da matsala ɗaya ta koyarwa, da masu haɓaka ƙwarewar malamai waɗanda ke neman samfura da za su miƙa wa abokan aiki. Kowanne gini shafin yanar gizo ne na tsaye da aka yi da [[vibe-coding|vibe coding]] maimakon dandali: mai karatu zai iya buɗe shi a burauza, kuma sashen ilimi zai iya ganin yadda shaleti yake idan kowane aiki ya yi ƙanƙanta har ya kammala.
+Malamai da [[stakeholders|masu ƙirar koyarwa]] waɗanda suke son misalin aiki na wani ƙaramin app da ke da alaƙa da matsala ɗaya ta koyarwa, da masu haɓaka ƙwarewar malamai waɗanda ke neman samfura da za su miƙa wa abokan aiki. Kowanne gini shafin yanar gizo ne na tsaye da aka yi da [[vibe-coding|vibe coding]] maimakon dandali: mai karatu zai iya buɗe shi a burauza, kuma sashen ilimi zai iya ganin yadda shaleti yake idan kowane aiki ya yi ƙanƙanta har ya kammala.
 
 ## Bayanai da gargadi
 

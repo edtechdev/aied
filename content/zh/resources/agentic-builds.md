@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## 适用对象
 
-想要一个「一个小应用对应一个教学问题」的完整范例的教师与[[learning-design|教学设计者]]，以及寻找可以交给同事的模型的教师发展人员。每个构建都是一个[[vibe-coding|氛围编程]]出来的静态站点，而不是一个平台：读者可以在浏览器里打开它，一个院系也能看到，当每个项目都小到可以完成时，一个陈列架是什么样子。
+想要一个「一个小应用对应一个教学问题」的完整范例的教师与[[stakeholders|教学设计者]]，以及寻找可以交给同事的模型的教师发展人员。每个构建都是一个[[vibe-coding|氛围编程]]出来的静态站点，而不是一个平台：读者可以在浏览器里打开它，一个院系也能看到，当每个项目都小到可以完成时，一个陈列架是什么样子。
 
 ## 说明与注意事项
 

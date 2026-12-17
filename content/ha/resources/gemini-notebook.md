@@ -3,7 +3,7 @@ title: "Gemini Notebook"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/gemini-notebook"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Mataimakin littafin rubutu na Google da ke dogaro kan tushe (NotebookLM har zuwa Yulin 2026): loda jerin takardu ka yi tambayoyi, ƙirƙiri kayan taimakon nazari, kuma samar da fitowar sauti, bidiyo da faifan gabatarwa waɗanda suka dogara kan waɗannan tushen."

@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-MyEssayFeedback stavlja nastavnika između studenta i modela. Umjesto da studentima preda opći [[conversational-ai|chatbot]], nastavnik postavlja zadatak, odabire koje vrste povratnih informacija AI smije davati, a zatim čita i nacrte i studentske pisane refleksije o onome što je AI rekao. Dizajn se kladi da vrijednost [[feedback|AI povratne informacije]] leži u razgovoru o reviziji koji pokreće, a ne u količini komentara koje proizvede.
+MyEssayFeedback stavlja nastavnika između studenta i modela. Umjesto da studentima preda opći [[conversational-ai|chatbot]], nastavnik postavlja zadatak, odabire koje vrste povratnih informacija AI smije davati, a zatim čita i nacrte i studentske pisane refleksije o onome što je AI rekao. Dizajn se kladi da vrijednost [[ai-feedback-quality|AI povratne informacije]] leži u razgovoru o reviziji koji pokreće, a ne u količini komentara koje proizvede.
 
 ## Što možete raditi s njom
 

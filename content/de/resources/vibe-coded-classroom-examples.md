@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Die zweite Hälfte ist ein Bauverfahren. Bowens erster Prompt fragt nach fünf I
 
 ## Für wen es gedacht ist
 
-Lehrende in jedem Fach, die ein ausgearbeitetes Beispiel für ihre eigene Art von Werkzeug sehen wollen, bevor sie eines bauen, und [[learning-design|Instructional Designer]], die entscheiden, wozu ein Werkzeug eine Lernende bringen soll, statt was es anzeigen soll. Faculty Developer, die Workshops leiten, bekommen ein fertiges Set an Beispielen und Prompts, und Kurse, die [[ai-literacy|KI-Kompetenz]] durch Bauen vermitteln, bekommen sowohl die Artefakte als auch die Vorsicht, die mit ihnen einhergeht.
+Lehrende in jedem Fach, die ein ausgearbeitetes Beispiel für ihre eigene Art von Werkzeug sehen wollen, bevor sie eines bauen, und [[stakeholders|Instructional Designer]], die entscheiden, wozu ein Werkzeug eine Lernende bringen soll, statt was es anzeigen soll. Faculty Developer, die Workshops leiten, bekommen ein fertiges Set an Beispielen und Prompts, und Kurse, die [[ai-literacy|KI-Kompetenz]] durch Bauen vermitteln, bekommen sowohl die Artefakte als auch die Vorsicht, die mit ihnen einhergeht.
 
 ## Anmerkungen und Vorbehalte
 

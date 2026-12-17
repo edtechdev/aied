@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Druhá polovica je postup, ako taký nástroj postaviť. Bowenov prvý prompt ž
 
 ## Pre koho je určený
 
-Učitelia v akejkoľvek disciplíne, ktorí chcú vidieť rozpracovaný príklad nástroja svojho druhu skôr, než si nejaký postavia, a [[learning-design|inštrukční dizajnéri]], ktorí rozhodujú o tom, čo má nástroj od študenta vyžadovať, a nie čo má zobrazovať. Rozvojoví pracovníci pre fakulty, ktorí vedú workshopy, dostanú hotovú sadu príkladov a promptov, a kurzy, ktoré učia [[ai-literacy|AI gramotnosť]] budovaním, dostanú artefakty aj upozornenie, ktoré k nim patrí.
+Učitelia v akejkoľvek disciplíne, ktorí chcú vidieť rozpracovaný príklad nástroja svojho druhu skôr, než si nejaký postavia, a [[stakeholders|inštrukční dizajnéri]], ktorí rozhodujú o tom, čo má nástroj od študenta vyžadovať, a nie čo má zobrazovať. Rozvojoví pracovníci pre fakulty, ktorí vedú workshopy, dostanú hotovú sadu príkladov a promptov, a kurzy, ktoré učia [[ai-literacy|AI gramotnosť]] budovaním, dostanú artefakty aj upozornenie, ktoré k nim patrí.
 
 ## Poznámky a upozornenia
 

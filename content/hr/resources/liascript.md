@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Kvizovi dolaze u oblicima koje nastavnik očekuje, uključujući višestruki oda
 
 ## Nastavni agent za izradu kolegija
 
-Projekt objavljuje i **[nastavnog agenta](https://github.com/LiaScript/teaching-agent)** za izradu LiaScript kolegija, pod licencijom Boost Software License 1.0. Četiri agenta — za poučavanje, vizualni dizajn, pregled iz perspektive učenika i objavljivanje — rade oko jedne datoteke projekta koja drži stanje kolegija, u tijeku rada koji prvo definira: ciljevi, publika i didaktika rješavaju se prije nego se napiše ijedan materijal, a slijede provjere valjanosti. Nacrt se može pregledati iz perspektive imenovane persone učenika kako bi se provjerili [[cognitive-offloading|kognitivno opterećenje]] i pretpostavljeno prethodno znanje. Agent ne ovisi o uređivaču i iz jedne specifikacije generira konfiguracije za Claude Code, Copilot, Codex, Cursor ili web-razgovor, a repozitorij je ujedno razrađen primjer, s kolegijem od šest cjelina o direktivi NIS2 EU-a i dokumentom koji opisuje kako je nastao.
+Projekt objavljuje i **[nastavnog agenta](https://github.com/LiaScript/teaching-agent)** za izradu LiaScript kolegija, pod licencijom Boost Software License 1.0. Četiri agenta — za poučavanje, vizualni dizajn, pregled iz perspektive učenika i objavljivanje — rade oko jedne datoteke projekta koja drži stanje kolegija, u tijeku rada koji prvo definira: ciljevi, publika i didaktika rješavaju se prije nego se napiše ijedan materijal, a slijede provjere valjanosti. Nacrt se može pregledati iz perspektive imenovane persone učenika kako bi se provjerili [[cognitive-load-theory|kognitivno opterećenje]] i pretpostavljeno prethodno znanje. Agent ne ovisi o uređivaču i iz jedne specifikacije generira konfiguracije za Claude Code, Copilot, Codex, Cursor ili web-razgovor, a repozitorij je ujedno razrađen primjer, s kolegijem od šest cjelina o direktivi NIS2 EU-a i dokumentom koji opisuje kako je nastao.
 
 ## Napomene i upozorenja
 

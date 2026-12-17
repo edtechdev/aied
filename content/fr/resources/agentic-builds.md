@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ Six parcours organisent la collection. Les applications d'apprentissage autonome
 
 ## À qui cela s'adresse
 
-Aux enseignants et aux [[learning-design|concepteurs pédagogiques]] qui veulent un exemple concret d'une petite application liée à un seul problème pédagogique, et aux responsables du développement du corps enseignant en quête de modèles à transmettre à leurs collègues. Chaque création est un site statique [[vibe-coding|vibe-codé]] plutôt qu'une plateforme : un lecteur peut l'ouvrir dans un navigateur, et un département peut voir à quoi ressemble une collection quand chaque projet est assez petit pour être mené à terme.
+Aux enseignants et aux [[stakeholders|concepteurs pédagogiques]] qui veulent un exemple concret d'une petite application liée à un seul problème pédagogique, et aux responsables du développement du corps enseignant en quête de modèles à transmettre à leurs collègues. Chaque création est un site statique [[vibe-coding|vibe-codé]] plutôt qu'une plateforme : un lecteur peut l'ouvrir dans un navigateur, et un département peut voir à quoi ressemble une collection quand chaque projet est assez petit pour être mené à terme.
 
 ## Remarques et réserves
 

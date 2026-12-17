@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 translation_of: "resources/liascript"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 
 ---
@@ -43,7 +43,7 @@ Dumarating ang mga pagsusulit sa mga anyong inaasahan ng isang guro, kabilang an
 
 ## Ang teaching agent para sa pagbuo ng mga kurso
 
-Naglalathala rin ang proyekto ng isang **[teaching agent](https://github.com/LiaScript/teaching-agent)** para sa pagsulat ng mga kursong LiaScript, na lisensiyado sa ilalim ng Boost Software License 1.0. Apat na agent para sa pagtuturo, biswal na disenyo, pagsusuri ng mag-aaral at paglalathala ang gumagana sa paligid ng isang file ng proyekto na may hawak ng estado ng kurso, na may define-first na workflow: inaayos muna ang mga layunin, audience at didactics bago sumulat ng anumang materyal, at sinusundan ito ng mga validation gate. Maaaring suriin ang isang draft mula sa isang pinangalanang learner persona upang tingnan ang [[cognitive-offloading|kognitibong karga]] at ang ipinapalagay na naunang kaalaman. Editor-agnostic ang agent, na gumagawa ng mga configuration para sa Claude Code, Copilot, Codex, Cursor o isang web chat mula sa isang espesipikasyon, at ang repositoryo ay nagsisilbing isang halimbawang akda, na may hawak na anim na yunit na kurso tungkol sa EU NIS2 Directive at isang dokumentong naglalarawan kung paano ito ginawa.
+Naglalathala rin ang proyekto ng isang **[teaching agent](https://github.com/LiaScript/teaching-agent)** para sa pagsulat ng mga kursong LiaScript, na lisensiyado sa ilalim ng Boost Software License 1.0. Apat na agent para sa pagtuturo, biswal na disenyo, pagsusuri ng mag-aaral at paglalathala ang gumagana sa paligid ng isang file ng proyekto na may hawak ng estado ng kurso, na may define-first na workflow: inaayos muna ang mga layunin, audience at didactics bago sumulat ng anumang materyal, at sinusundan ito ng mga validation gate. Maaaring suriin ang isang draft mula sa isang pinangalanang learner persona upang tingnan ang [[cognitive-load-theory|kognitibong karga]] at ang ipinapalagay na naunang kaalaman. Editor-agnostic ang agent, na gumagawa ng mga configuration para sa Claude Code, Copilot, Codex, Cursor o isang web chat mula sa isang espesipikasyon, at ang repositoryo ay nagsisilbing isang halimbawang akda, na may hawak na anim na yunit na kurso tungkol sa EU NIS2 Directive at isang dokumentong naglalarawan kung paano ito ginawa.
 
 ## Mga tala at pag-iingat
 

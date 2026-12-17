@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## 用于构建课程的教学智能体
 
-该项目还发布了一个用于编写 LiaScript 课程的 **[teaching agent](https://github.com/LiaScript/teaching-agent)**，采用 Boost Software License 1.0 许可。四个分别负责教学、视觉设计、学习者评审和发布的智能体围绕一个保存课程状态的单一项目文件协同工作，采用"先定义"的工作流：目标、受众和教学法在任何材料撰写之前就确定下来，之后还有验证关卡。草稿可以从指定的学习者人格出发进行评审，以检查[[cognitive-offloading|认知负荷]]和假定的先备知识。该智能体与编辑器无关，能从一份规格说明生成 Claude Code、Copilot、Codex、Cursor 或网页聊天的配置；同时这个仓库本身也是一个完整的示例，内含一门关于欧盟 NIS2 指令的六单元课程，以及一份描述其制作过程的文档。
+该项目还发布了一个用于编写 LiaScript 课程的 **[teaching agent](https://github.com/LiaScript/teaching-agent)**，采用 Boost Software License 1.0 许可。四个分别负责教学、视觉设计、学习者评审和发布的智能体围绕一个保存课程状态的单一项目文件协同工作，采用"先定义"的工作流：目标、受众和教学法在任何材料撰写之前就确定下来，之后还有验证关卡。草稿可以从指定的学习者人格出发进行评审，以检查[[cognitive-load-theory|认知负荷]]和假定的先备知识。该智能体与编辑器无关，能从一份规格说明生成 Claude Code、Copilot、Codex、Cursor 或网页聊天的配置；同时这个仓库本身也是一个完整的示例，内含一门关于欧盟 NIS2 指令的六单元课程，以及一份描述其制作过程的文档。
 
 ## 注意事项与限制
 

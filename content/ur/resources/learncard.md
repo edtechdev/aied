@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials کے لیے ایک اوپن سورس والٹ، SDK اور نیٹ ورک، ساتھ CLI اور ایجنٹ اسکل برائے بیج جاری کرنا، اور ایک MCP کنیکٹر جو Claude یا ChatGPT کو سیکھنے والے کی اسناد پڑھنے اور سیشن کے خلاصے قابلِ تصدیق ریکارڈ کے طور پر واپس محفوظ کرنے دیتا ہے۔"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
-**LearnCard**، Learning Economy Foundation کی طرف سے ایک [[learner-identity|عمر بھر سیکھنے کا ریکارڈ]] بنانے کی اوپن سورس کوشش ہے جو ادارے کے بجائے سیکھنے والے کے پاس ہو: ویب، iOS اور Android پر ایک والٹ ایپ کے ساتھ W3C Verifiable Credentials، عموماً Open Badges 3.0، جاری کرنے کے لیے ایک SDK اور نیٹ ورک، تاکہ ایک نظام میں حاصل کیا گیا بیج جاری کرنے والے سے رابطہ کیے بغیر دوسرے نظام میں تصدیق ہو سکے۔
+**LearnCard**، Learning Economy Foundation کی طرف سے ایک [[learner-identity|عمر بھر سیکھنے کا ریکارڈ]] بنانے کی اوپن سورس کوشش ہے جو ادارے کے بجائے سیکھنے والے کے پاس ہو اور [[lifelong-learning|عمر بھر سیکھنے]] کو سہارا دے: ویب، iOS اور Android پر ایک والٹ ایپ کے ساتھ W3C Verifiable Credentials، عموماً Open Badges 3.0، جاری کرنے کے لیے ایک SDK اور نیٹ ورک، تاکہ ایک نظام میں حاصل کیا گیا بیج جاری کرنے والے سے رابطہ کیے بغیر دوسرے نظام میں تصدیق ہو سکے۔
 
 ## اس سے آپ کیا کر سکتے ہیں
 

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C の検証可能な資格情報のためのオープンソースのウォレット、SDK、ネットワーク。バッジ発行用の CLI とエージェントスキル、そして Claude や ChatGPT が学習者の資格情報を読み、セッションの要約を検証可能な記録として保存できる MCP コネクターを備えています。"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-**LearnCard** は、Learning Economy Foundation による [[learner-identity|生涯学習の記録]] のオープンソースの試みで、機関ではなく学習者自身が持つ記録を目指します。ウェブ、iOS、Android のウォレットアプリに加え、W3C の検証可能な資格情報（多くは Open Badges 3.0）を発行するための SDK とネットワークを提供し、あるシステムで受け取ったバッジを発行元に問い合わせることなく別のシステムで検証できます。
+**LearnCard** は、Learning Economy Foundation による、[[lifelong-learning|生涯学習]]を支える [[learner-identity|持ち運べる学習記録]] のオープンソースの試みで、機関ではなく学習者自身が持つ記録を目指します。ウェブ、iOS、Android のウォレットアプリに加え、W3C の検証可能な資格情報（多くは Open Badges 3.0）を発行するための SDK とネットワークを提供し、あるシステムで受け取ったバッジを発行元に問い合わせることなく別のシステムで検証できます。
 
 ## できること
 

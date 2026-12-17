@@ -3,7 +3,7 @@ title: "Learning Design Wiki"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/learning-design-wiki"
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Wiki na bayani mai lasisi a buɗe na kaʼidojin tsara koyarwa, abubuwa, tsare-tsare, zane-zane, dabaru da daʼiwoyi masu lambar shaida, wanda manyan samfuran harshe suka rubuta kuma suka haɗa da juna maimakon mutane, kuma a yanzu an yi wa kowane shafi alama a matsayin wanda ba a tabbatar da shi ba."

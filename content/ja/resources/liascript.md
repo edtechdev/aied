@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## コース構築のための教育エージェント
 
-プロジェクトはまた、LiaScript コースの制作のための **[教育エージェント](https://github.com/LiaScript/teaching-agent)** も公開しており、Boost Software License 1.0 のもとで提供されています。教育・視覚設計・学習者レビュー・公開の 4 つのエージェントが、コースの状態を保持する単一のプロジェクトファイルを中心に動作し、定義優先のワークフローを採用しています。すなわち、教材が書かれる前に学習目標、対象者、教授法が確定され、その後に検証のゲートが設けられています。下書きは、指名された学習者ペルソナの立場から [[cognitive-offloading|認知負荷]] と前提とされる既有知識を確認する形でレビューできます。このエージェントはエディタに依存せず、1 つの仕様から Claude Code、Copilot、Codex、Cursor、あるいはウェブチャット用の設定を生成でき、リポジトリは作業例としても機能し、EU の NIS2 指令に関する 6 ユニットのコースと、それがどのように作られたかを記した文書を収めています。
+プロジェクトはまた、LiaScript コースの制作のための **[教育エージェント](https://github.com/LiaScript/teaching-agent)** も公開しており、Boost Software License 1.0 のもとで提供されています。教育・視覚設計・学習者レビュー・公開の 4 つのエージェントが、コースの状態を保持する単一のプロジェクトファイルを中心に動作し、定義優先のワークフローを採用しています。すなわち、教材が書かれる前に学習目標、対象者、教授法が確定され、その後に検証のゲートが設けられています。下書きは、指名された学習者ペルソナの立場から [[cognitive-load-theory|認知負荷]] と前提とされる既有知識を確認する形でレビューできます。このエージェントはエディタに依存せず、1 つの仕様から Claude Code、Copilot、Codex、Cursor、あるいはウェブチャット用の設定を生成でき、リポジトリは作業例としても機能し、EU の NIS2 指令に関する 6 ユニットのコースと、それがどのように作られたかを記した文書を収めています。
 
 ## 注記と注意点
 

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "กระเป๋าเงิน SDK และเครือข่ายโอเพนซอร์สสำหรับ W3C Verifiable Credentials พร้อม CLI และ agent skill สำหรับออกแบดจ์ และคอนเนกเตอร์ MCP ที่ให้ Claude หรือ ChatGPT อ่านข้อมูลรับรองของผู้เรียนและบันทึกสรุปเซสชันกลับเป็นบันทึกที่ตรวจสอบได้"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
-**LearnCard** คือความพยายามแบบโอเพนซอร์สของ Learning Economy Foundation ใน[[learner-identity|บันทึกการเรียนรู้ตลอดชีวิต]]ที่ผู้เรียนถือเองแทนสถาบัน: แอปกระเป๋าเงินบนเว็บ iOS และ Android พร้อม SDK และเครือข่ายสำหรับออก W3C Verifiable Credentials ซึ่งมักเป็น Open Badges 3.0 แบดจ์ที่รับในระบบหนึ่งจึงตรวจสอบได้ในอีกระบบโดยไม่ต้องติดต่อผู้ออก
+**LearnCard** คือความพยายามแบบโอเพนซอร์สของ Learning Economy Foundation ใน[[learner-identity|บันทึกการเรียนรู้ตลอดชีวิต]]ที่รองรับ[[lifelong-learning|การเรียนรู้ตลอดชีวิต]]ที่ผู้เรียนถือเองแทนสถาบัน: แอปกระเป๋าเงินบนเว็บ iOS และ Android พร้อม SDK และเครือข่ายสำหรับออก W3C Verifiable Credentials ซึ่งมักเป็น Open Badges 3.0 แบดจ์ที่รับในระบบหนึ่งจึงตรวจสอบได้ในอีกระบบโดยไม่ต้องติดต่อผู้ออก
 
 ## สิ่งที่คุณทำได้กับเครื่องมือนี้
 

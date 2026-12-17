@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ ai_assist:
 
 ## Za koga je
 
-Nastavnici koji žele vidjeti strukturu preduvjeta iza kolegija, [[learning-design|dizajneri nastave]] koji grade [[adaptive-learning|prilagodljive]] putove i developeri kojima treba utemeljen model, a ne ad hoc označavanje. Istraživači mogu rabiti postupak za stvaranje struktura za proučavanje, ali rezultirajuće grafove trebaju tretirati kao hipoteze, a ne kao validirane modele domene.
+Nastavnici koji žele vidjeti strukturu preduvjeta iza kolegija, [[stakeholders|dizajneri nastave]] koji grade [[adaptive-learning|prilagodljive]] putove i developeri kojima treba utemeljen model, a ne ad hoc označavanje. Istraživači mogu rabiti postupak za stvaranje struktura za proučavanje, ali rezultirajuće grafove trebaju tretirati kao hipoteze, a ne kao validirane modele domene.
 
 ## Napomene i upozorenja
 

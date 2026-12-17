@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Pochi ya chanzo huria, SDK na mtandao kwa W3C Verifiable Credentials, pamoja na CLI na ujuzi wa wakala kwa kutoa beji na kiunganishi cha MCP kinachomruhusu Claude au ChatGPT kusoma sifa za mwanafunzi na kuhifadhi muhtasari wa vikao kama rekodi zinazothibitishika."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**LearnCard** ni jaribio la chanzo huria la Learning Economy Foundation la [[learner-identity|rekodi ya kujifunza ya maisha yote]] ambayo mwanafunzi anaimiliki badala ya taasisi: programu ya pochi kwenye wavuti, iOS na Android pamoja na SDK na mtandao wa kutoa W3C Verifiable Credentials, kwa kawaida Open Badges 3.0, ili beji iliyodaiwa katika mfumo mmoja iweze kuthibitishwa katika mwingine bila kumpigia mtoaji.
+**LearnCard** ni jaribio la chanzo huria la Learning Economy Foundation la [[learner-identity|rekodi ya kujifunza ya maisha yote]] inayounga mkono [[lifelong-learning|kujifunza kwa maisha yote]], ambayo mwanafunzi anaimiliki badala ya taasisi: programu ya pochi kwenye wavuti, iOS na Android pamoja na SDK na mtandao wa kutoa W3C Verifiable Credentials, kwa kawaida Open Badges 3.0, ili beji iliyodaiwa katika mfumo mmoja iweze kuthibitishwa katika mwingine bila kumpigia mtoaji.
 
 ## Unachoweza kufanya nacho
 

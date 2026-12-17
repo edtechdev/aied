@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Avoimen lähdekoodin lompakko, SDK ja verkosto W3C Verifiable Credentials -valtuuksille, sekä CLI ja agenttitaito merkkien myöntämiseen ja MCP-liitin, joka antaa Clauden tai ChatGPT:n lukea oppijan valtuudet ja tallentaa istunnon yhteenvedot takaisin varmennettavina tietueina."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-**LearnCard** on Learning Economy Foundationin avoimen lähdekoodin yritys [[learner-identity|elinikäisen oppimisen tietueeksi]], jota oppija pitää hallussaan instituution sijaan: lompakkosovellus verkossa, iOS:ssä ja Androidissa sekä SDK ja verkosto W3C Verifiable Credentials -valtuuksien myöntämiseen, yleensä Open Badges 3.0 -merkkien, niin että yhdessä järjestelmässä lunastettu merkki voidaan varmentaa toisessa ilman yhteydenottoa myöntäjään.
+**LearnCard** on Learning Economy Foundationin avoimen lähdekoodin yritys [[learner-identity|siirrettäväksi oppijatietueeksi]], joka tukee [[lifelong-learning|elinikäistä oppimista]] ja jota oppija pitää hallussaan instituution sijaan: lompakkosovellus verkossa, iOS:ssä ja Androidissa sekä SDK ja verkosto W3C Verifiable Credentials -valtuuksien myöntämiseen, yleensä Open Badges 3.0 -merkkien, niin että yhdessä järjestelmässä lunastettu merkki voidaan varmentaa toisessa ilman yhteydenottoa myöntäjään.
 
 ## Mitä sillä voi tehdä
 

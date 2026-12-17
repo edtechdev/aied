@@ -3,7 +3,7 @@ title: "GradeBench"
 created: "2026-11-19T04:10:00-05:00"
 updated: "2026-11-19T04:10:00-05:00"
 type: resource
-summary: "A public leaderboard for frontier models grading real handwritten university STEM answers against the rubric items the instructor selected."
+summary: "教員が選択したルーブリック項目に照らして、フロンティアモデルが大学 STEM の実際の手書き答案を採点する性能を比較する公開リーダーボードです。"
 url: https://gradebench.com/
 author: "Yoonseok Yang, Hayoung Lim, Minjune Kim (Pensive)"
 resource_type: [research collection, dataset or benchmark]
@@ -14,7 +14,7 @@ technology: [generative-ai]
 audience: [instructors, assessment professionals, researchers]
 level: [higher ed]
 translation_of: resources/gradebench
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

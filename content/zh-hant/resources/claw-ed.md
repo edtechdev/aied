@@ -20,7 +20,7 @@ level: [k 12]
 confidence: high
 connected_resources: [education-agent-skills]
 translation_of: "resources/claw-ed"
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:

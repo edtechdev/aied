@@ -3,7 +3,7 @@ title: "Learning Design Wiki"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/learning-design-wiki"
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Wiki rujukan berlesen terbuka bagi prinsip, elemen, corak, reka bentuk, strategi dan dakwaan berkod bukti dalam reka bentuk pengajaran, yang ditulis dan dipautkan silang oleh model bahasa dan bukan oleh manusia, dengan setiap halaman kini ditandakan belum disahkan."

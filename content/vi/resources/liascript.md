@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Trắc nghiệm có đủ những dạng mà giáo viên mong đợi, gồm tr�
 
 ## Tác tử giảng dạy để dựng khóa học
 
-Dự án cũng công bố một **[tác tử giảng dạy](https://github.com/LiaScript/teaching-agent)** để soạn các khóa học LiaScript, cấp phép theo Boost Software License 1.0. Bốn tác tử cho giảng dạy, thiết kế trực quan, rà soát người học và xuất bản làm việc quanh một tệp dự án duy nhất giữ trạng thái khóa học, với quy trình định nghĩa trước: mục tiêu, độc giả và phương pháp dạy được chốt trước khi viết bất kỳ học liệu nào, và các cổng kiểm tra theo sau. Một bản nháp có thể được rà soát từ một persona người học có tên để kiểm tra [[cognitive-offloading|tải nhận thức]] và kiến thức nền được giả định. Tác tử không phụ thuộc trình soạn thảo, tạo cấu hình cho Claude Code, Copilot, Codex, Cursor hoặc một khung chat web từ một đặc tả duy nhất, và kho mã đồng thời là một ví dụ hoàn chỉnh, chứa một khóa học sáu đơn vị về Chỉ thị NIS2 của EU và một tài liệu mô tả cách nó được tạo ra.
+Dự án cũng công bố một **[tác tử giảng dạy](https://github.com/LiaScript/teaching-agent)** để soạn các khóa học LiaScript, cấp phép theo Boost Software License 1.0. Bốn tác tử cho giảng dạy, thiết kế trực quan, rà soát người học và xuất bản làm việc quanh một tệp dự án duy nhất giữ trạng thái khóa học, với quy trình định nghĩa trước: mục tiêu, độc giả và phương pháp dạy được chốt trước khi viết bất kỳ học liệu nào, và các cổng kiểm tra theo sau. Một bản nháp có thể được rà soát từ một persona người học có tên để kiểm tra [[cognitive-load-theory|tải nhận thức]] và kiến thức nền được giả định. Tác tử không phụ thuộc trình soạn thảo, tạo cấu hình cho Claude Code, Copilot, Codex, Cursor hoặc một khung chat web từ một đặc tả duy nhất, và kho mã đồng thời là một ví dụ hoàn chỉnh, chứa một khóa học sáu đơn vị về Chỉ thị NIS2 của EU và một tài liệu mô tả cách nó được tạo ra.
 
 ## Ghi chú và lưu ý
 

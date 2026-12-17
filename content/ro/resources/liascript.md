@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quiz-urile vin în formele pe care le așteaptă un profesor, inclusiv variante 
 
 ## Agentul didactic pentru construirea cursurilor
 
-Proiectul publică și un **[agent didactic](https://github.com/LiaScript/teaching-agent)** pentru autorarea cursurilor LiaScript, licențiat sub Boost Software License 1.0. Patru agenți — pentru predare, design vizual, revizuire din partea cursantului și publicare — lucrează în jurul unui singur fișier de proiect care ține starea cursului, cu un flux care definește mai întâi: obiectivele, publicul și didactica sunt stabilite înainte de a se scrie vreun material, iar porțile de validare urmează. O schiță poate fi revizuită din perspectiva unui cursant numit, pentru a verifica [[cognitive-offloading|încărcarea cognitivă]] și cunoștințele anterioare presupuse. Agentul este agnostic față de editor, generând configurații pentru Claude Code, Copilot, Codex, Cursor sau un chat web pornind de la o singură specificație, iar depozitul servește și ca exemplu lucrat, ținând un curs de șase unități despre Directiva NIS2 a UE și un document care descrie cum a fost produs.
+Proiectul publică și un **[agent didactic](https://github.com/LiaScript/teaching-agent)** pentru autorarea cursurilor LiaScript, licențiat sub Boost Software License 1.0. Patru agenți — pentru predare, design vizual, revizuire din partea cursantului și publicare — lucrează în jurul unui singur fișier de proiect care ține starea cursului, cu un flux care definește mai întâi: obiectivele, publicul și didactica sunt stabilite înainte de a se scrie vreun material, iar porțile de validare urmează. O schiță poate fi revizuită din perspectiva unui cursant numit, pentru a verifica [[cognitive-load-theory|încărcarea cognitivă]] și cunoștințele anterioare presupuse. Agentul este agnostic față de editor, generând configurații pentru Claude Code, Copilot, Codex, Cursor sau un chat web pornind de la o singură specificație, iar depozitul servește și ca exemplu lucrat, ținând un curs de șase unități despre Directiva NIS2 a UE și un document care descrie cum a fost produs.
 
 ## Note și precauții
 

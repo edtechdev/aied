@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C 검증 가능 자격 증명을 위한 오픈소스 지갑, SDK, 네트워크로, 배지 발급을 위한 CLI와 에이전트 스킬, 그리고 Claude나 ChatGPT가 학습자의 자격 증명을 읽고 세션 요약을 검증 가능한 기록으로 저장하게 하는 MCP 커넥터를 갖추고 있습니다."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-**LearnCard**는 Learning Economy Foundation이 기관이 아니라 학습자가 직접 보유하는 [[learner-identity|평생 학습 기록]]을 만들려는 오픈소스 시도입니다. 웹, iOS, Android 지갑 앱에 더해 W3C 검증 가능 자격 증명(보통 Open Badges 3.0)을 발급하는 SDK와 네트워크를 제공하므로, 한 시스템에서 받은 배지를 발급자에게 묻지 않고 다른 시스템에서 검증할 수 있습니다.
+**LearnCard**는 Learning Economy Foundation이 기관이 아니라 학습자가 직접 보유하는 [[learner-identity|평생 학습 기록]]을 만들려는 오픈소스 시도이며, [[lifelong-learning|평생 학습]]을 뒷받침합니다. 웹, iOS, Android 지갑 앱에 더해 W3C 검증 가능 자격 증명(보통 Open Badges 3.0)을 발급하는 SDK와 네트워크를 제공하므로, 한 시스템에서 받은 배지를 발급자에게 묻지 않고 다른 시스템에서 검증할 수 있습니다.
 
 ## 이것으로 할 수 있는 것
 

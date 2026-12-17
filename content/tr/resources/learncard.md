@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials için açık kaynaklı bir cüzdan, SDK ve ağ; rozet vermek için bir CLI ve ajan becerisi, Claude ya da ChatGPT'nin bir öğrencinin kimlik bilgilerini okumasına ve oturum özetlerini doğrulanabilir kayıt olarak geri kaydetmesine izin veren bir MCP bağlayıcısıyla."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**LearnCard**, Learning Economy Foundation'ın kurumun değil öğrencinin elinde tuttuğu bir [[learner-identity|yaşam boyu öğrenme kaydı]] için açık kaynaklı girişimidir: web, iOS ve Android'de bir cüzdan uygulaması ile W3C Verifiable Credentials (genellikle Open Badges 3.0) vermek için bir SDK ve ağ; böylece bir sistemde alınan rozet, düzenleyiciyi aramadan başka bir sistemde doğrulanabilir.
+**LearnCard**, Learning Economy Foundation'ın kurumun değil öğrencinin elinde tuttuğu, [[lifelong-learning|yaşam boyu öğrenmeyi]] destekleyen bir [[learner-identity|öğrenme kaydı]] için açık kaynaklı girişimidir: web, iOS ve Android'de bir cüzdan uygulaması ile W3C Verifiable Credentials (genellikle Open Badges 3.0) vermek için bir SDK ve ağ; böylece bir sistemde alınan rozet, düzenleyiciyi aramadan başka bir sistemde doğrulanabilir.
 
 ## Bu kaynakla neler yapılabilir
 

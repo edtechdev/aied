@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ mata kuliah LiaScript, berlisensi Boost Software License 1.0. Empat agen untuk p
 tinjauan pembelajar, dan penerbitan bekerja di sekitar satu berkas proyek yang menyimpan keadaan mata
 kuliah, dengan alur kerja yang mendahulukan definisi: tujuan, audiens dan didaktik diselesaikan sebelum
 materi apa pun ditulis, dan gerbang validasi menyusul. Sebuah draf dapat ditinjau dari persona pembelajar
-bernama untuk memeriksa [[cognitive-offloading|beban kognitif]] dan asumsi pengetahuan awal. Agennya
+bernama untuk memeriksa [[cognitive-load-theory|beban kognitif]] dan asumsi pengetahuan awal. Agennya
 agnostik editor, menghasilkan konfigurasi untuk Claude Code, Copilot, Codex, Cursor, atau obrolan web dari
 satu spesifikasi, dan repositorinya sekaligus menjadi contoh kerja, memuat mata kuliah enam unit tentang
 EU NIS2 Directive dan dokumen yang menjelaskan bagaimana mata kuliah itu dihasilkan.

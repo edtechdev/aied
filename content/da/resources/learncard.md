@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "En open source-tegnebog, SDK og netværk til W3C Verifiable Credentials med en CLI og et agentskill til at udstede badges og en MCP-connector, der lader Claude eller ChatGPT læse en learners kvalifikationer og gemme sessionsresuméer tilbage som verificerbare poster."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-**LearnCard** er Learning Economy Foundations open source-forsøg på en [[learner-identity|livslang læringsrecord]], som den lærende har i hånden i stedet for institutionen: en tegnebogsapp på web, iOS og Android plus et SDK og et netværk til at udstede W3C Verifiable Credentials, oftest Open Badges 3.0, så et badge, der er hentet i ét system, kan verificeres i et andet uden at ringe til udstederen.
+**LearnCard** er Learning Economy Foundations open source-forsøg på en [[learner-identity|bærbar læringsrecord]], der understøtter [[lifelong-learning|livslang læring]], og som den lærende har i hånden i stedet for institutionen: en tegnebogsapp på web, iOS og Android plus et SDK og et netværk til at udstede W3C Verifiable Credentials, oftest Open Badges 3.0, så et badge, der er hentet i ét system, kan verificeres i et andet uden at ringe til udstederen.
 
 ## Hvad du kan gøre med det
 

@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quiz kommer i de former en lärare förväntar sig, bland annat flerval, matrisf
 
 ## Undervisningsagenten för att bygga kurser
 
-Projektet publicerar också en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** för att författa LiaScript-kurser, licensierad under Boost Software License 1.0. Fyra agenter för undervisning, visuell design, elevgranskning och publicering arbetar kring en enda projektfil som håller kursens tillstånd, med ett arbetsflöde som definierar först: mål, målgrupp och didaktik fastställs innan något material skrivs, och valideringsgrindar följer. Ett utkast kan granskas utifrån en namngiven elevpersona för att kontrollera [[cognitive-offloading|kognitiv belastning]] och förkunskaper som antas. Agenten är redigeraroberoende och genererar konfigurationer för Claude Code, Copilot, Codex, Cursor eller en webbchatt utifrån en specifikation, och förrådet fungerar samtidigt som ett genomarbetat exempel med en kurs i sex enheter om EU:s NIS2-direktiv och ett dokument som beskriver hur den togs fram.
+Projektet publicerar också en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** för att författa LiaScript-kurser, licensierad under Boost Software License 1.0. Fyra agenter för undervisning, visuell design, elevgranskning och publicering arbetar kring en enda projektfil som håller kursens tillstånd, med ett arbetsflöde som definierar först: mål, målgrupp och didaktik fastställs innan något material skrivs, och valideringsgrindar följer. Ett utkast kan granskas utifrån en namngiven elevpersona för att kontrollera [[cognitive-load-theory|kognitiv belastning]] och förkunskaper som antas. Agenten är redigeraroberoende och genererar konfigurationer för Claude Code, Copilot, Codex, Cursor eller en webbchatt utifrån en specifikation, och förrådet fungerar samtidigt som ett genomarbetat exempel med en kurs i sex enheter om EU:s NIS2-direktiv och ett dokument som beskriver hur den togs fram.
 
 ## Anteckningar och förbehåll
 

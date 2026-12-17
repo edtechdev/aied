@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-MyEssayFeedback sætter underviseren mellem den studerende og modellen. I stedet for at give studerende en generel [[conversational-ai|chatbot]] sætter en underviser en opgave, vælger hvilke slags feedback AI'en må give, og læser derefter både udkastene og de studerendes skriftlige refleksioner over, hvad AI'en sagde. Designet satser på, at værdien af [[feedback|AI-feedback]] ligger i den revisionssamtale, den starter, ikke i mængden af kommentarer, den producerer.
+MyEssayFeedback sætter underviseren mellem den studerende og modellen. I stedet for at give studerende en generel [[conversational-ai|chatbot]] sætter en underviser en opgave, vælger hvilke slags feedback AI'en må give, og læser derefter både udkastene og de studerendes skriftlige refleksioner over, hvad AI'en sagde. Designet satser på, at værdien af [[ai-feedback-quality|AI-feedback]] ligger i den revisionssamtale, den starter, ikke i mængden af kommentarer, den producerer.
 
 ## Hvad du kan gøre med det
 

@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Nusu ya pili ni mchakato wa kujenga. Ilani ya kwanza ya Bowen huomba mawazo mata
 
 ## Ni kwa nani
 
-Waalimu wa fani yoyote wanaotaka mfano uliofanyiwa kazi wa aina yao ya zana kabla ya kujenga moja, na [[learning-design|wabunifu wa mafunzo]] wanaoamua kile zana inapaswa kumfanya mwanafunzi afanye badala ya kile inapaswa kuonyesha. Waendelezaji wa kitivo wanaoendesha warsha hupata seti tayari ya mifano na ilani, na kozi zinazofundisha [[ai-literacy|ujuzi wa AI]] kwa kujenga hupata vitu vyenyewe pamoja na tahadhari inayokuja navyo.
+Waalimu wa fani yoyote wanaotaka mfano uliofanyiwa kazi wa aina yao ya zana kabla ya kujenga moja, na [[stakeholders|wabunifu wa mafunzo]] wanaoamua kile zana inapaswa kumfanya mwanafunzi afanye badala ya kile inapaswa kuonyesha. Waendelezaji wa kitivo wanaoendesha warsha hupata seti tayari ya mifano na ilani, na kozi zinazofundisha [[ai-literacy|ujuzi wa AI]] kwa kujenga hupata vitu vyenyewe pamoja na tahadhari inayokuja navyo.
 
 ## Vidokezo na tahadhari
 

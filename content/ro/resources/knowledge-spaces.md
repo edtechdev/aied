@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-11-28T18:30:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Patru faze organizează abilitățile. Analiza domeniului extrage elemente și d
 
 ## Pentru cine este
 
-Cadre didactice care vor să vadă structura de prerechizite din spatele unui curs, [[learning-design|designeri instrucționali]] care construiesc trasee [[adaptive-learning|adaptive]] și dezvoltatori care au nevoie de un model principial, nu de etichetare ad hoc. Cercetătorii pot folosi conducta pentru a genera structuri de studiu, dar ar trebui să trateze grafurile rezultate ca ipoteze, nu ca modele de domeniu validate.
+Cadre didactice care vor să vadă structura de prerechizite din spatele unui curs, [[stakeholders|designeri instrucționali]] care construiesc trasee [[adaptive-learning|adaptive]] și dezvoltatori care au nevoie de un model principial, nu de etichetare ad hoc. Cercetătorii pot folosi conducta pentru a genera structuri de studiu, dar ar trebui să trateze grafurile rezultate ca ipoteze, nu ca modele de domeniu validate.
 
 ## Note și precauții
 

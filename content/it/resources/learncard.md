@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Un portafoglio, un SDK e una rete open source per le credenziali verificabili W3C, con una CLI e una competenza per agenti per emettere badge e un connettore MCP che permette a Claude o a ChatGPT di leggere le credenziali di uno studente e di salvare i riassunti di sessione come registrazioni verificabili."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-**LearnCard** è il tentativo open source della Learning Economy Foundation di costruire un [[learner-identity|percorso di apprendimento permanente]] che appartiene allo studente e non all'istituzione: un'app portafoglio per web, iOS e Android, più un SDK e una rete per emettere credenziali verificabili W3C, di norma Open Badges 3.0, così un badge riscattato in un sistema può essere verificato in un altro senza contattare l'emittente.
+**LearnCard** è il tentativo open source della Learning Economy Foundation di costruire un [[learner-identity|percorso di apprendimento portabile]] a sostegno dell'[[lifelong-learning|apprendimento permanente]], che appartiene allo studente e non all'istituzione: un'app portafoglio per web, iOS e Android, più un SDK e una rete per emettere credenziali verificabili W3C, di norma Open Badges 3.0, così un badge riscattato in un sistema può essere verificato in un altro senza contattare l'emittente.
 
 ## Cosa puoi farci
 

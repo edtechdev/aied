@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## 対象となる人
 
-1 つの授業上の問題に結びついた小さなアプリの実例を求める教員と [[learning-design|インストラクショナルデザイナー]]、そして同僚に渡せる見本を探すファカルティディベロッパーです。各ビルドはプラットフォームではなく [[vibe-coding|バイブコーディング]]で作られた静的サイトであり、読者はブラウザで開け、部門はすべてのプロジェクトが仕上げられるほど小さい棚がどんなものかを見られます。
+1 つの授業上の問題に結びついた小さなアプリの実例を求める教員と [[stakeholders|インストラクショナルデザイナー]]、そして同僚に渡せる見本を探すファカルティディベロッパーです。各ビルドはプラットフォームではなく [[vibe-coding|バイブコーディング]]で作られた静的サイトであり、読者はブラウザで開け、部門はすべてのプロジェクトが仕上げられるほど小さい棚がどんなものかを見られます。
 
 ## 注記と注意点
 

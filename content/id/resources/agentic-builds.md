@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Enam jalur mengorganisasi koleksinya. Aplikasi pembelajaran mandiri adalah satu 
 
 ## Untuk siapa
 
-Dosen dan [[learning-design|perancang pembelajaran]] yang menginginkan contoh nyata aplikasi kecil yang terikat pada satu masalah pengajaran, serta pengembang fakultas yang mencari model untuk diberikan kepada kolega. Setiap karya adalah situs statis yang dibuat dengan [[vibe-coding|vibe coding]] alih-alih platform: pembaca dapat membukanya di peramban, dan departemen dapat melihat seperti apa sebuah rak ketika setiap proyek cukup kecil untuk diselesaikan.
+Dosen dan [[stakeholders|perancang pembelajaran]] yang menginginkan contoh nyata aplikasi kecil yang terikat pada satu masalah pengajaran, serta pengembang fakultas yang mencari model untuk diberikan kepada kolega. Setiap karya adalah situs statis yang dibuat dengan [[vibe-coding|vibe coding]] alih-alih platform: pembaca dapat membukanya di peramban, dan departemen dapat melihat seperti apa sebuah rak ketika setiap proyek cukup kecil untuk diselesaikan.
 
 ## Catatan dan peringatan
 

@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Cztery fazy porządkują umiejętności. Analiza dziedziny wyodrębnia elementy 
 
 ## Dla kogo
 
-Wykładowcy, którzy chcą zobaczyć strukturę poprzedzania stojącą za kursem, [[learning-design|projektanci nauczania]] budujący [[adaptive-learning|adaptacyjne]] ścieżki oraz deweloperzy, którzy potrzebują ugruntowanego modelu, a nie doraźnego tagowania. Badacze mogą używać potoku do generowania struktur na potrzeby badań, ale powinni traktować powstałe grafy jako hipotezy, a nie zwalidowane modele dziedziny.
+Wykładowcy, którzy chcą zobaczyć strukturę poprzedzania stojącą za kursem, [[stakeholders|projektanci nauczania]] budujący [[adaptive-learning|adaptacyjne]] ścieżki oraz deweloperzy, którzy potrzebują ugruntowanego modelu, a nie doraźnego tagowania. Badacze mogą używać potoku do generowania struktur na potrzeby badań, ale powinni traktować powstałe grafy jako hipotezy, a nie zwalidowane modele dziedziny.
 
 ## Uwagi i zastrzeżenia
 

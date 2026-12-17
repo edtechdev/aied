@@ -3,7 +3,7 @@ title: "Vibe-Coding Center"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/vibe-coding-center"
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一份給教育者的實用指南，說明如何用 AI 編碼助理建置靜態教育網站：四份分別處理設計、安全、學生隱私與修復的 Markdown 指令檔，外加一座可供代理使用的技能庫與可下載的完整套件。"
@@ -43,7 +43,7 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## 適用對象
 
-[[k-12|K-12]] 與[[higher-ed|高等教育]]中，能說清楚自己想要什麼工具、也願意檢查助理產出結果的教師與[[learning-design|教學設計師]]。它也適合想在任何人發布面向學生的工具之前，先有一套共同檢查清單的系所，以及以動手建置、而非以批判來教[[ai-literacy|AI 素養]]的教師。
+[[k-12|K-12]] 與[[higher-ed|高等教育]]中，能說清楚自己想要什麼工具、也願意檢查助理產出結果的教師與[[stakeholders|教學設計師]]。它也適合想在任何人發布面向學生的工具之前，先有一套共同檢查清單的系所，以及以動手建置、而非以批判來教[[ai-literacy|AI 素養]]的教師。
 
 ## 注意事項與限制
 

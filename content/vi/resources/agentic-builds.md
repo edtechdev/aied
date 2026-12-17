@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Sáu lộ trình tổ chức bộ sưu tập. Ứng dụng học tập độc l�
 
 ## Dành cho ai
 
-Giảng viên và [[learning-design|nhà thiết kế học tập]] muốn một ví dụ đã làm xong về một ứng dụng nhỏ gắn với một vấn đề dạy học, cùng chuyên gia phát triển giảng viên đang tìm mẫu để đưa cho đồng nghiệp. Mỗi bản dựng là một trang tĩnh [[vibe-coding|viết bằng vibe coding]] chứ không phải một nền tảng: người đọc có thể mở nó trong trình duyệt, và một khoa có thể thấy một kệ trông thế nào khi mọi dự án đều nhỏ đến mức hoàn thành được.
+Giảng viên và [[stakeholders|nhà thiết kế học tập]] muốn một ví dụ đã làm xong về một ứng dụng nhỏ gắn với một vấn đề dạy học, cùng chuyên gia phát triển giảng viên đang tìm mẫu để đưa cho đồng nghiệp. Mỗi bản dựng là một trang tĩnh [[vibe-coding|viết bằng vibe coding]] chứ không phải một nền tảng: người đọc có thể mở nó trong trình duyệt, và một khoa có thể thấy một kệ trông thế nào khi mọi dự án đều nhỏ đến mức hoàn thành được.
 
 ## Ghi chú và lưu ý
 

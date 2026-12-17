@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ De tweede helft is een bouwprocedure. Bowens eerste prompt vraagt om vijf ideeë
 
 ## Voor wie het is
 
-Docenten in elke discipline die een uitgewerkt voorbeeld van hun eigen soort tool willen zien voordat ze er zelf een bouwen, en [[learning-design|onderwijsontwerpers]] die beslissen wat een tool een student moet laten doen in plaats van wat hij moet tonen. Docentontwikkelaars die workshops geven, krijgen een kant-en-klare set voorbeelden en prompts, en cursussen die [[ai-literacy|AI-geletterdheid]] via bouwen onderwijzen krijgen zowel de artefacten als de waarschuwing die erbij hoort.
+Docenten in elke discipline die een uitgewerkt voorbeeld van hun eigen soort tool willen zien voordat ze er zelf een bouwen, en [[stakeholders|onderwijsontwerpers]] die beslissen wat een tool een student moet laten doen in plaats van wat hij moet tonen. Docentontwikkelaars die workshops geven, krijgen een kant-en-klare set voorbeelden en prompts, en cursussen die [[ai-literacy|AI-geletterdheid]] via bouwen onderwijzen krijgen zowel de artefacten als de waarschuwing die erbij hoort.
 
 ## Opmerkingen en kanttekeningen
 

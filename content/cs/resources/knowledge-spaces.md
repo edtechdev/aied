@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Dovednosti organizují čtyři fáze. Analýza domény vytahuje jednotky a rozkl
 
 ## Pro koho je určena
 
-Pro učitele, kteří chtějí vidět strukturu předpokladů za kurzem, [[learning-design|návrháře výuky]], kteří stavějí [[adaptive-learning|adaptivní]] cesty, a vývojáře, kteří potřebují principiální model, ne ad hoc značkování. Výzkumníci mohou postup použít ke generování struktur pro studium, ale výsledné grafy by měli brát jako hypotézy, ne jako validované doménové modely.
+Pro učitele, kteří chtějí vidět strukturu předpokladů za kurzem, [[stakeholders|návrháře výuky]], kteří stavějí [[adaptive-learning|adaptivní]] cesty, a vývojáře, kteří potřebují principiální model, ne ad hoc značkování. Výzkumníci mohou postup použít ke generování struktur pro studium, ale výsledné grafy by měli brát jako hypotézy, ne jako validované doménové modely.
 
 ## Poznámky a upozornění
 

@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 translation_of: "resources/liascript"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 
@@ -45,7 +45,7 @@ I quiz assumono le forme che un docente si aspetta, tra cui scelta multipla, dom
 
 ## L'agente didattico per costruire corsi
 
-Il progetto pubblica anche un **[teaching agent](https://github.com/LiaScript/teaching-agent)** per la scrittura di corsi LiaScript, con licenza Boost Software License 1.0. Quattro agenti — per la didattica, il design visivo, la revisione da parte di chi apprende e la pubblicazione — lavorano intorno a un unico file di progetto che conserva lo stato del corso, con un flusso di lavoro "define-first": obiettivi, pubblico e didattica vengono stabiliti prima che sia scritto qualsiasi materiale, e ad essi seguono porte di validazione. Una bozza può essere revisionata dal punto di vista di una persona che apprende con un nome preciso, per verificare il [[cognitive-offloading|carico cognitivo]] e le conoscenze pregresse presunte. L'agente è agnostico rispetto all'editor, e genera configurazioni per Claude Code, Copilot, Codex, Cursor o una chat web a partire da un'unica specifica; il repository funge anche da esempio svolto, contenendo un corso di sei unità sulla Direttiva NIS2 dell'UE e un documento che descrive come è stato prodotto.
+Il progetto pubblica anche un **[teaching agent](https://github.com/LiaScript/teaching-agent)** per la scrittura di corsi LiaScript, con licenza Boost Software License 1.0. Quattro agenti — per la didattica, il design visivo, la revisione da parte di chi apprende e la pubblicazione — lavorano intorno a un unico file di progetto che conserva lo stato del corso, con un flusso di lavoro "define-first": obiettivi, pubblico e didattica vengono stabiliti prima che sia scritto qualsiasi materiale, e ad essi seguono porte di validazione. Una bozza può essere revisionata dal punto di vista di una persona che apprende con un nome preciso, per verificare il [[cognitive-load-theory|carico cognitivo]] e le conoscenze pregresse presunte. L'agente è agnostico rispetto all'editor, e genera configurazioni per Claude Code, Copilot, Codex, Cursor o una chat web a partire da un'unica specifica; il repository funge anche da esempio svolto, contenendo un corso di sei unità sulla Direttiva NIS2 dell'UE e un documento che descrive come è stato prodotto.
 
 ## Note e avvertenze
 

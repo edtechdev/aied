@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Koleksiyonu altı yol düzenler. Bağımsız öğrenme uygulamaları, öğrencin
 
 ## Kimler için
 
-Tek bir öğretim sorununa bağlı küçük bir uygulamanın işlenmiş bir örneğini isteyen öğretim elemanları ve [[learning-design|öğretim tasarımcıları]]; meslektaşlarına verecek modeller arayan öğretim geliştiricileri. Her yapım bir platform değil, [[vibe-coding|vibe coding]] ile üretilmiş statik bir sitedir: bir okuyucu onu tarayıcıda açabilir ve bir bölüm, her proje bitecek kadar küçük olduğunda bir rafın nasıl göründüğünü görebilir.
+Tek bir öğretim sorununa bağlı küçük bir uygulamanın işlenmiş bir örneğini isteyen öğretim elemanları ve [[stakeholders|öğretim tasarımcıları]]; meslektaşlarına verecek modeller arayan öğretim geliştiricileri. Her yapım bir platform değil, [[vibe-coding|vibe coding]] ile üretilmiş statik bir sitedir: bir okuyucu onu tarayıcıda açabilir ve bir bölüm, her proje bitecek kadar küçük olduğunda bir rafın nasıl göründüğünü görebilir.
 
 ## Notlar ve uyarılar
 

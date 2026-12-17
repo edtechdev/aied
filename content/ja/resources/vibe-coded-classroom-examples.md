@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## 対象となる人
 
-自分の分野のツールの実例を、自分で作る前に見たいあらゆる分野の教員と、ツールが何を表示するかではなく学生に何をさせるべきかを決める [[learning-design|インストラクショナルデザイナー]]です。ワークショップを開くファカルティディベロッパーは実例とプロンプトの一式をすぐに使え、制作を通じて [[ai-literacy|AI リテラシー]]を教える授業は成果物とそれに伴う注意を同時に得られます。
+自分の分野のツールの実例を、自分で作る前に見たいあらゆる分野の教員と、ツールが何を表示するかではなく学生に何をさせるべきかを決める [[stakeholders|インストラクショナルデザイナー]]です。ワークショップを開くファカルティディベロッパーは実例とプロンプトの一式をすぐに使え、制作を通じて [[ai-literacy|AI リテラシー]]を教える授業は成果物とそれに伴う注意を同時に得られます。
 
 ## 注記と注意点
 

@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Sprievodná stránka [príkladov EduSynth Hub](https://mguhlin.github.io/funquiz
 
 ## Pre koho je určený
 
-Učitelia a [[learning-design|inštrukční dizajnéri]] v [[k-12|K-12]] a vo [[higher-ed|vysokom školstve]], ktorí dokážu opísať nástroj, aký chcú, a sú ochotní skontrolovať, čo asistent vytvoril. Hodí sa aj pre katedru, ktorá chce jeden zdieľaný kontrolný zoznam predtým, než niekto zverejní nástroj pre študentov, a pre učiteľov, ktorí učia [[ai-literacy|AI gramotnosť]] budovaním, nie kritikou.
+Učitelia a [[stakeholders|inštrukční dizajnéri]] v [[k-12|K-12]] a vo [[higher-ed|vysokom školstve]], ktorí dokážu opísať nástroj, aký chcú, a sú ochotní skontrolovať, čo asistent vytvoril. Hodí sa aj pre katedru, ktorá chce jeden zdieľaný kontrolný zoznam predtým, než niekto zverejní nástroj pre študentov, a pre učiteľov, ktorí učia [[ai-literacy|AI gramotnosť]] budovaním, nie kritikou.
 
 ## Poznámky a upozornenia
 

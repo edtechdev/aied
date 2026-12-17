@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Un portefeuille, un SDK et un réseau open source pour les W3C Verifiable Credentials, avec une CLI et une compétence d'agent pour émettre des badges, et un connecteur MCP qui permet à Claude ou ChatGPT de lire les titres d'un apprenant et d'enregistrer des résumés de séance comme dossiers vérifiables."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-**LearnCard** est la tentative open source de la Learning Economy Foundation pour un [[learner-identity|dossier d'apprentissage tout au long de la vie]] que l'apprenant détient plutôt que l'établissement : une application portefeuille sur le web, iOS et Android, plus un SDK et un réseau pour émettre des W3C Verifiable Credentials, le plus souvent des Open Badges 3.0, afin qu'un badge obtenu dans un système puisse être vérifié dans un autre sans appeler l'émetteur.
+**LearnCard** est la tentative open source de la Learning Economy Foundation pour un [[learner-identity|dossier d'apprentissage portable]] qui soutient [[lifelong-learning|l'apprentissage tout au long de la vie]], que l'apprenant détient plutôt que l'établissement : une application portefeuille sur le web, iOS et Android, plus un SDK et un réseau pour émettre des W3C Verifiable Credentials, le plus souvent des Open Badges 3.0, afin qu'un badge obtenu dans un système puisse être vérifié dans un autre sans appeler l'émetteur.
 
 ## Ce que vous pouvez en faire
 

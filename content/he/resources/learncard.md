@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "ארנק, SDK ורשת בקוד פתוח ל-W3C Verifiable Credentials, עם CLI ומיומנות סוכן להנפקת תגים ומחבר MCP שמאפשר ל-Claude או ל-ChatGPT לקרוא את האישורים של לומד ולשמור סיכומי מפגש בחזרה כרשומות ניתנות לאימות."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-**LearnCard** הוא הניסיון בקוד פתוח של קרן Learning Economy ל[[learner-identity|רשומת למידה לכל החיים]] שהלומד מחזיק ולא המוסד: אפליקציית ארנק ב-web, ב-iOS וב-Android, ובנוסף SDK ורשת להנפקת W3C Verifiable Credentials, בדרך כלל Open Badges 3.0, כך שתג שנדרש במערכת אחת יכול להיבדק באחרת בלי לפנות למנפיק.
+**LearnCard** הוא הניסיון בקוד פתוח של קרן Learning Economy ל[[learner-identity|רשומת לומד]] שתומכת ב[[lifelong-learning|למידה לכל החיים]], רשומה שהלומד מחזיק ולא המוסד: אפליקציית ארנק ב-web, ב-iOS וב-Android, ובנוסף SDK ורשת להנפקת W3C Verifiable Credentials, בדרך כלל Open Badges 3.0, כך שתג שנדרש במערכת אחת יכול להיבדק באחרת בלי לפנות למנפיק.
 
 ## מה אפשר לעשות איתו
 

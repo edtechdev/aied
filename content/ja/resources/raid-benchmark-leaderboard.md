@@ -3,7 +3,7 @@ title: "RAID"
 created: "2026-11-19T04:10:00-05:00"
 updated: "2026-11-19T04:10:00-05:00"
 type: resource
-summary: "A public leaderboard of AI-text detectors scored on RAID, a benchmark built to test robustness against models, domains, decoding settings and adversarial attacks."
+summary: "AI テキスト検出器を RAID で評価する公開リーダーボード。RAID は、モデル、ドメイン、デコード設定、敵対的攻撃に対する頑健性を試すために作られたベンチマークです。"
 url: https://raid-bench.xyz/leaderboard
 author: "Liam Dugan and the RAID team (University of Pennsylvania)"
 resource_type: [research collection, dataset or benchmark]
@@ -13,7 +13,7 @@ assessment: [ai-detection, academic-integrity]
 audience: [researchers, administrators, instructors]
 level: [higher ed]
 translation_of: resources/raid-benchmark-leaderboard
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

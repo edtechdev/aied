@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials साठी मुक्त-स्रोत वॉलेट, SDK आणि नेटवर्क, बॅज वितरित करण्यासाठी CLI व एजंट स्किलसह, आणि असा MCP कनेक्टर जो Claude किंवा ChatGPT ला शिकणाऱ्याची प्रमाणपत्रे वाचू देतो व सत्र-सारांश पुन्हा सत्यापनीय नोंदी म्हणून जतन करू देतो."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही.*
 
-**LearnCard** हा Learning Economy Foundation चा [[learner-identity|आजीवन शिक्षण-नोंद]] संस्थेकडे नव्हे, तर शिकणाऱ्याकडे राहील असा मुक्त-स्रोत प्रयत्न आहे: वेब, iOS आणि Android वरील वॉलेट ॲप, शिवाय W3C Verifiable Credentials — सामान्यतः Open Badges 3.0 — वितरित करण्यासाठी SDK व नेटवर्क, त्यामुळे एका प्रणालीत घेतलेला बॅज वितरकाशी संपर्क न करता दुसऱ्या प्रणालीत सत्यापित होऊ शकतो.
+**LearnCard** हा Learning Economy Foundation चा [[learner-identity|आजीवन शिक्षण-नोंद]] संस्थेकडे नव्हे, तर शिकणाऱ्याकडे राहील असा मुक्त-स्रोत प्रयत्न आहे आणि तो [[lifelong-learning|आजीवन शिक्षणाला]] पाठिंबा देतो: वेब, iOS आणि Android वरील वॉलेट ॲप, शिवाय W3C Verifiable Credentials — सामान्यतः Open Badges 3.0 — वितरित करण्यासाठी SDK व नेटवर्क, त्यामुळे एका प्रणालीत घेतलेला बॅज वितरकाशी संपर्क न करता दुसऱ्या प्रणालीत सत्यापित होऊ शकतो.
 
 ## याच्यासह तुम्ही काय करू शकता
 

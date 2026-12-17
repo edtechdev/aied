@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## 适用对象
 
-任何学科中希望在动手构建之前先看到一个本行工具的完整范例的教师，以及正在决定工具应该让学生做什么、而不是应该显示什么的[[learning-design|教学设计者]]。举办工作坊的教师发展人员可以得到一套现成的实例和提示，而以构建来教授[[ai-literacy|AI 素养]]的课程则同时得到成品和随之而来的告诫。
+任何学科中希望在动手构建之前先看到一个本行工具的完整范例的教师，以及正在决定工具应该让学生做什么、而不是应该显示什么的[[stakeholders|教学设计者]]。举办工作坊的教师发展人员可以得到一套现成的实例和提示，而以构建来教授[[ai-literacy|AI 素养]]的课程则同时得到成品和随之而来的告诫。
 
 ## 说明与注意事项
 

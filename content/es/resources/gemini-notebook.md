@@ -2,7 +2,7 @@
 title: "Gemini Notebook"
 created: "2026-09-27T02:34:00-04:00"
 updated: "2026-09-27T02:34:00-04:00"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 type: resource
 summary: "El asistente de cuaderno fundamentado en fuentes de Google (NotebookLM hasta julio de 2026): suba un conjunto de documentos y haga preguntas, genere ayudas de estudio y produzca salidas de audio, vídeo y diapositivas fundamentadas en esas fuentes."
 url: https://notebook.google/

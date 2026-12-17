@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -39,7 +39,7 @@ Apat na yugto ang nag-aayos sa mga skill. Sinusuri ng domain analysis ang mga it
 
 ## Para kanino ito
 
-Para sa mga gurong gustong makita ang estrukturang prerekwisito sa likod ng isang kurso, sa mga [[learning-design|instructional designer]] na bumubuo ng [[adaptive-learning|adaptibong]] landas, at sa mga developer na nangangailangan ng may-prinsipyong modelo kaysa sa basta-bastang pag-tag. Magagamit ng mga mananaliksik ang pipeline upang lumikha ng mga estruktura para sa pag-aaral, ngunit dapat nilang ituring ang mga resultang graph bilang mga haypotesis kaysa sa beripikadong modelo ng domain.
+Para sa mga gurong gustong makita ang estrukturang prerekwisito sa likod ng isang kurso, sa mga [[stakeholders|instructional designer]] na bumubuo ng [[adaptive-learning|adaptibong]] landas, at sa mga developer na nangangailangan ng may-prinsipyong modelo kaysa sa basta-bastang pag-tag. Magagamit ng mga mananaliksik ang pipeline upang lumikha ng mga estruktura para sa pag-aaral, ngunit dapat nilang ituring ang mga resultang graph bilang mga haypotesis kaysa sa beripikadong modelo ng domain.
 
 ## Mga tala at pag-iingat
 

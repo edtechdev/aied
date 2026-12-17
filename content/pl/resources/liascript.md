@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quizy przybierają formy, których nauczyciel oczekuje, w tym wybór odpowiedzi,
 
 ## Agent dydaktyczny do budowania kursów
 
-Projekt publikuje też **[agenta dydaktycznego](https://github.com/LiaScript/teaching-agent)** do tworzenia kursów LiaScript, na licencji Boost Software License 1.0. Cztery agenty — do nauczania, projektowania wizualnego, przeglądu z perspektywy uczącego się i publikowania — pracują wokół jednego pliku projektu trzymającego stan kursu, w przepływie najpierw-definiuj: cele, odbiorcy i dydaktyka są ustalane, zanim powstanie jakikolwiek materiał, a potem następują bramki walidacji. Szkic można przejrzeć z perspektywy nazwanej persony uczącego się, by sprawdzić [[cognitive-offloading|obciążenie poznawcze]] i zakładaną wcześniejszą wiedzę. Agent nie zależy od edytora i generuje konfiguracje dla Claude Code, Copilota, Codexa, Cursora albo czatu webowego z jednej specyfikacji, a repozytorium służy zarazem jako opracowany przykład, mieszcząc sześciojednostkowy kurs o unijnej dyrektywie NIS2 i dokument opisujący, jak powstał.
+Projekt publikuje też **[agenta dydaktycznego](https://github.com/LiaScript/teaching-agent)** do tworzenia kursów LiaScript, na licencji Boost Software License 1.0. Cztery agenty — do nauczania, projektowania wizualnego, przeglądu z perspektywy uczącego się i publikowania — pracują wokół jednego pliku projektu trzymającego stan kursu, w przepływie najpierw-definiuj: cele, odbiorcy i dydaktyka są ustalane, zanim powstanie jakikolwiek materiał, a potem następują bramki walidacji. Szkic można przejrzeć z perspektywy nazwanej persony uczącego się, by sprawdzić [[cognitive-load-theory|obciążenie poznawcze]] i zakładaną wcześniejszą wiedzę. Agent nie zależy od edytora i generuje konfiguracje dla Claude Code, Copilota, Codexa, Cursora albo czatu webowego z jednej specyfikacji, a repozytorium służy zarazem jako opracowany przykład, mieszcząc sześciojednostkowy kurs o unijnej dyrektywie NIS2 i dokument opisujący, jak powstał.
 
 ## Uwagi i zastrzeżenia
 

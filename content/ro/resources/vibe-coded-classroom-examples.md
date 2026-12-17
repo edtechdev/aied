@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ A doua jumătate este o procedură de construcție. Primul prompt al lui Bowen c
 
 ## Pentru cine este
 
-Instructori din orice disciplină care vor un exemplu lucrat al propriului tip de instrument înainte de a construi unul, și [[learning-design|designeri instrucționali]] care decid ce ar trebui un instrument să facă un student să facă, nu ce ar trebui să afișeze. Formatorii de cadre didactice care țin ateliere primesc un set gata de exemple și prompturi, iar cursurile care predau [[ai-literacy|alfabetizarea în IA]] prin construcție primesc atât artefactele, cât și precauția care vine cu ele.
+Instructori din orice disciplină care vor un exemplu lucrat al propriului tip de instrument înainte de a construi unul, și [[stakeholders|designeri instrucționali]] care decid ce ar trebui un instrument să facă un student să facă, nu ce ar trebui să afișeze. Formatorii de cadre didactice care țin ateliere primesc un set gata de exemple și prompturi, iar cursurile care predau [[ai-literacy|alfabetizarea în IA]] prin construcție primesc atât artefactele, cât și precauția care vine cu ele.
 
 ## Note și precauții
 

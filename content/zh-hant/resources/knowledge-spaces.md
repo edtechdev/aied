@@ -3,7 +3,7 @@ title: "Knowledge Spaces（知識空間）"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一套免費、MIT 授權的十個 Claude Code Agent Skills，可把課程材料轉成知識空間理論的知識圖譜、適性評量與個人化教學計畫。"
@@ -39,7 +39,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 
 ## 適用對象
 
-想看見一門課程背後先修結構的教師、建構[[adaptive-learning|適性]]學習路徑的[[learning-design|教學設計師]]，以及需要一套有原則的模型、而非臨時標記的開發者。研究者可以用這條流程為研究生成結構，但應把產出的圖譜視為假設，而不是經過驗證的領域模型。
+想看見一門課程背後先修結構的教師、建構[[adaptive-learning|適性]]學習路徑的[[stakeholders|教學設計師]]，以及需要一套有原則的模型、而非臨時標記的開發者。研究者可以用這條流程為研究生成結構，但應把產出的圖譜視為假設，而不是經過驗證的領域模型。
 
 ## 說明與注意事項
 
