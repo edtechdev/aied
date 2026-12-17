@@ -12,7 +12,7 @@ level: [higher ed]
 audience: [instructors, administrators, assessment professionals]
 institutions: [educational-policy-ai, governance]
 translation_of: "faqs/should-we-use-ai-detectors"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:

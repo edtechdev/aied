@@ -3,7 +3,7 @@ title: "AI கல்வி ஆய்வுக்கு எவ்வாறு உ
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/how-can-ai-assist-with-educational-research"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 weight: 72
 type: faq

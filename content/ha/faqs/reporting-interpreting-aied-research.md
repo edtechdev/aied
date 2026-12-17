@@ -1,9 +1,9 @@
 ---
 title: "Wace Hanya Ce Mafi Kyau wajen Ba da Rahoto da Fassara Binciken AI a Ilimi?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/reporting-interpreting-aied-research"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Sannan ka rage darajar babbar lambarka. [[bartos-ai-learning-meta-meta-analysis-
 ## Faɗi yadda daʼawar za ta yi nisa
 
 Adalci da iyaka suna gazawa ta hanya ɗaya: babban tasiri da ke nufin ƙasa da yadda yake kama. Goma sha ɗaya daga cikin nazarce-nazarcen haɗa bincike 14 da aka duba ba su kafa iyakar yawan mutane ba, don haka "ɗalibai" ya haɗa da yara har zuwa masu horar da likita. Kwas ɗaya, cibiya ɗaya, fanni ɗaya ko ƙasa ɗaya ba ya ba da izinin daʼawa ta gama gari, kuma sakamakon kayan aiki ɗaya ba kasafai yake canja wuri zuwa wani ba.
+
+Iyakar kuma tana da karkata a shekaru. Taswirar [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) na Compass Collaborative na takardu 1,965 masu buɗaɗɗen isa (2022 zuwa Disamba 2026) ta gano cewa kashi 80% sun haɗa da masu shekaru 18 zuwa 25 kuma kashi 8.5% kawai sun haɗa da yara ƙasa da 12. Don haka daʼawar game da "masu koyo" yawanci tana dogara kan samfuran masu shekarun jami'a.
 
 Bayani uku ne ke bayar da lissafin yawancin manyan tasiri, kuma kowanne ana iya ba da rahotonsa. Sabon abu ɗaya ne. Ƙarin lokaci a kan aiki wani ne. Na uku shi ne yanayin kwatance da ya sami koyarwar yadda aka saba yi maimakon kwatanci mai aiki. Ba da rahoton abin da kwatancin ya yi a zahiri, yawan lokacin da kowane ɓangare ya yi amfani da shi, da yadda kayan aikin ya kasance sabo. Faɗi iyakar yawan mutane kuma, domin tasiri sun bambanta tsakanin rukunan ɗalibai kuma iyakar da ba a faɗa ita ce ke barin lamba ɗaya da aka haɗa ta tsaya a madadin dukansu; [[differential-effects-across-learner-groups|Bambancin Tasiri tsakanin Rukunan Ɗalibai]] ya bayyana bambancin.
 

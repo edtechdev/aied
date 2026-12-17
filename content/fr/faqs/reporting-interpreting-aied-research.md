@@ -1,7 +1,7 @@
 ---
 title: "Quelles sont les bonnes pratiques pour rapporter et interpréter la recherche sur l'IA en éducation ?"
 created: "2026-09-22T19:14:36-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]
@@ -11,7 +11,7 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -31,6 +31,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 ---
@@ -86,6 +90,8 @@ Remisez ensuite votre propre chiffre vedette. [[bartos-ai-learning-meta-meta-ana
 ## Dire jusqu'où porte l'affirmation
 
 L'équité et la portée échouent de la même manière : un effet important qui signifie moins qu'il n'y paraît. Onze des 14 méta-analyses auditées ne fixaient aucune frontière de population, si bien que « les étudiants » allaient des enfants aux internes en médecine. Un seul cours, un seul établissement, une seule discipline ou un seul pays n'autorisent pas une affirmation générale, et les résultats obtenus avec un outil se transfèrent rarement à un autre.
+
+La portée présente aussi un déséquilibre d'âge. La carte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de Compass Collaborative portant sur 1.965 articles en accès libre (2022 à décembre 2026) constate que 80% incluent des 18-25 ans et seulement 8.5% des enfants de moins de 12 ans. Une affirmation sur « les apprenants » repose donc généralement sur des échantillons universitaires.
 
 Trois explications rendent compte de la plupart des effets importants, et chacune est déclarable. La nouveauté en est une. Le temps supplémentaire passé sur la tâche en est une autre. La troisième est une condition de comparaison qui recevait un enseignement habituel plutôt qu'un contrôle actif. Rapportez ce que le contrôle a réellement fait, combien de temps chaque bras a passé, et à quel point l'outil était nouveau. Énoncez aussi la frontière de population, car les effets diffèrent selon les groupes d'apprenants et c'est une frontière non énoncée qui permet à un chiffre combiné de tenir lieu de tous ; [[differential-effects-across-learner-groups|Effets différenciés selon les groupes d'apprenants]] expose cette variation.
 

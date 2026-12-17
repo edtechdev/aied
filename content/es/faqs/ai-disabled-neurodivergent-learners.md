@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo puede la IA apoyar al estudiantado con discapacidad y neurodivergente en mi curso?"
 created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -65,7 +69,7 @@ La misma cautela se aplica a las estadísticas de grupo. [[differential-effects-
 
 El resultado [[quantitative-research|cuantitativo]] más sólido es también el más general, y viene con límites que conviene llevar a la decisión de compra.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu y Peng (2024)]] sintetizaron 29 estudios (cuasi)experimentales de intervenciones basadas en IA para [[inclusive-learning|estudiantes con discapacidad]]: 239 tamaños del efecto de 41 muestras independientes, un efecto global medio estadísticamente significativo en los resultados de aprendizaje, con una g de Hedges = 0,588 (IC del 95% [0,349, 0,826], p < 0,01) y una alta heterogeneidad entre estudios. El rendimiento académico fue el subgrupo de resultados más grande (k = 80, g = 0,929) y las habilidades socioemocionales el más pequeño (k = 144, g = 0,382). El software informático, es decir, el [[speech-and-voice-technologies|reconocimiento de voz]], los sistemas expertos y los [[intelligent-tutoring|sistemas de tutoría inteligente]], rindió con fuerza (k = 74, g = 0,959) y los [[educational-robotics|robots]] de forma moderada (k = 144, g = 0,509), mientras que la RV inteligente (g = 0,528) no fue significativa. Había sesgo de publicación (β de Egger = 2,837, p < 0,001); el método trim-and-fill redujo la estimación a g = 0,269, aún significativa.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu y Peng (2024)]] sintetizaron 29 estudios (cuasi)experimentales de intervenciones basadas en IA para [[special-education|estudiantes con discapacidad]]: 239 tamaños del efecto de 41 muestras independientes, un efecto global medio estadísticamente significativo en los resultados de aprendizaje, con una g de Hedges = 0,588 (IC del 95% [0,349, 0,826], p < 0,01) y una alta heterogeneidad entre estudios. El rendimiento académico fue el subgrupo de resultados más grande (k = 80, g = 0,929) y las habilidades socioemocionales el más pequeño (k = 144, g = 0,382). El software informático, es decir, el [[speech-and-voice-technologies|reconocimiento de voz]], los sistemas expertos y los [[intelligent-tutoring|sistemas de tutoría inteligente]], rindió con fuerza (k = 74, g = 0,959) y los [[educational-robotics|robots]] de forma moderada (k = 144, g = 0,509), mientras que la RV inteligente (g = 0,528) no fue significativa. Había sesgo de publicación (β de Egger = 2,837, p < 0,001); el método trim-and-fill redujo la estimación a g = 0,269, aún significativa.
 
 Todos los estudios eran de PK-12. El 96,6% usaba instrucción basada en pasos en entornos de educación especial o clínicos, y la mayoría empleaba IA basada en reglas más antigua y no [[generative-ai|IA generativa]]. Eso respalda una adopción prudente del software instruccional estructurado. No se transfiere a un chatbot de propósito general, y tratarlo como si lo hiciera es el error más costoso.
 

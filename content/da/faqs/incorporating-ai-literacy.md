@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ At kræve procesartefakter er den billige løsning. Dialoghistorikken, et reflek
 
 ## Sæt point på kritikken
 
-Studerende kan annotere et AI-svar for faktuelle fejl, uunderstøttede påstande, bias, manglende perspektiver, upassende selvtillid eller svag faglig ræsonnering. De kan holde det op mod læsestoffet, den empiriske evidens, professionelle standarder eller kursets [[assessment|rubrik]].
+Studerende kan annotere et AI-svar for faktuelle fejl, uunderstøttede påstande, bias, manglende perspektiver, upassende selvtillid eller svag faglig ræsonnering. De kan holde det op mod læsestoffet, den empiriske evidens, professionelle standarder eller kursets [[rubrics|rubrik]].
 
 Det mønster, der er værd at bygge en opgave omkring, er plausibelt, men ufuldkomment output plus en studerende i kritikerens eller redaktørens stol. At finde fejlene er en af de mere pålidelige veje til kalibrering og [[critical-thinking|højere ordens tænkning]].
 
@@ -88,7 +92,7 @@ Biologi integrerer aktiviteterne i faglig læring snarere end at undervise i et 
 
 Én advarsel kommer med et tal. Et redesignet indledende kursus i partikelfysik tillod generativ AI som en eksplicit partner på forskningslignende problemer, og en skriftlig eksamen uden hjælpemidler gav et gennemsnit på 20,6 ud af 80, hvor kun to studerende nåede 40 ([[ai-particle-physics-education-redesign-2026|AI i partikelfysikundervisning]]). Assisteret præstation og selvstændigt hentbar viden er forskellige præstationer. Forfatterne argumenterer for at undervise i AI-kompetence, herunder verifikation og at behandle AI som en [[teacher-role|lærer]] snarere end som en kopimaskine, tidligt og side om side med dedikeret øvelse uden hjælpemidler. [[physics-education|Fysikundervisning]] har den fyldigere redegørelse.
 
-Der er også en version, hvor studerende laver noget til et rigtigt publikum. Burriss et al. lod 22 studerende i 11. klasse komponere video-PSA'er om de AI-[[ethics|etik]]problemer, de levede med: skoleovervågning, elektroniske »gangpas« og algoritmisk anklage om [[academic-integrity|plagiering]]. Forløbet trak på kritisk posthumanistisk kompetence og [[multimodal|multimodal komposition]]. De studerende fremstillede skade som noget, der opstår af sammenfiltret menneske-maskine-ansvar snarere end af et ondt værktøj, vendte snydfortællingen mod voksnes overafhængighed af fejlbehæftet AI og sluttede på [[agency|agens]] (»løsningen er inden for rækkevidde«). Forfatterne placerer [[storytelling-in-education|fortælling]] og kollaborativ produktion i centrum af [[critical-pedagogy|kritisk AI-kompetencepædagogik]] og argumenterer for, at det at komponere *om* AI til et rigtigt publikum udvikler en kritisk kompetence, som kompetenceskalaer ikke kan se ([[burriss-multimodal-composition-critical-ai-literacy-2026|»Young Scholar[s] on the Beat«]]). Det er et argument fra et enkelt forløb med 22 studerende, så læs det som en designidé snarere end som en effektstørrelse.
+Der er også en version, hvor studerende laver noget til et rigtigt publikum. Burriss et al. lod 22 studerende i 11. klasse komponere video-PSA'er om de AI-[[ethics|etik]]problemer, de levede med: skoleovervågning, elektroniske »gangpas« og algoritmisk anklage om [[academic-integrity|plagiering]]. Forløbet trak på kritisk posthumanistisk kompetence og [[multimodal|multimodal komposition]]. De studerende fremstillede skade som noget, der opstår af sammenfiltret menneske-maskine-ansvar snarere end af et ondt værktøj, vendte snydfortællingen mod voksnes overafhængighed af fejlbehæftet AI og sluttede på [[agency|agens]] (»løsningen er inden for rækkevidde«). Forfatterne placerer [[storytelling-in-education|fortælling]] og kollaborativ produktion i centrum af [[critical-ai-literacy|kritisk AI-kompetencepædagogik]] og argumenterer for, at det at komponere *om* AI til et rigtigt publikum udvikler en kritisk kompetence, som kompetenceskalaer ikke kan se ([[burriss-multimodal-composition-critical-ai-literacy-2026|»Young Scholar[s] on the Beat«]]). Det er et argument fra et enkelt forløb med 22 studerende, så læs det som en designidé snarere end som en effektstørrelse.
 
 ## Gør det socialt, hvor det er billigt
 

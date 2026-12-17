@@ -1,9 +1,9 @@
 ---
 title: "高等教育中 AI 素養介入的證據是什麼？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-literacy-evidence"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Burriss 等人把「什麼算數」講得更清楚。他們研究 22 位十一�
 Şan 與 Orhan Karsak 用一份心理語言學的詞語聯想測驗，調查 436 位土耳其大學生（1,376 筆編碼回應，評分者間 κ = 0.87），描繪學生如何表徵 AI。聯想集中在工具性用途，便利（f = 145）與速度（f = 110）居主導。演算法透明、隱私與[[governance|治理]]概念很少出現，且在結構上與那個工具性叢集隔離（Kendall's τ = -0.819）。他們的論證隨之而來：把倫理模組送進一個沒有可接收它的基模的認知結構，很可能會失敗。課程需要從日常工具知識通往倫理與治理架構的明確橋樑，而微學分應該安排內容順序來補上這個缺口，而不是重複學生已經知道的東西（[[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan 等人，2026]]）。
 
 一個[[situated-learning|情境]]取向的說明，來自 Dai 與 Chan 的七個焦點團體、28 位研究生研究者，他們在研究流程中不均等地使用 AI。在低風險的程序性工作，例如排版、翻譯與解釋上使用較重；在涉及學術貢獻的地方則明顯更謹慎。參與者自己在協助與取代其推理之間劃出界線。作者把[[ai-literacy|AI 素養]]視為一種情境能力，而不是靜態的能力清單，並建議在真實任務中為每個面向提供[[scaffolding|鷹架]]，而不是執行二分的規則（[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai 等人，2026]]）。
+
+學生的起點往往在課堂之外。在對加州州立大學系統教師與學生的訪談中，MacDougall 與 Ruediger（2026）發現，學生的 AI 知識多半來自社群媒體，很少使用圖書館或校園資源。兩個群體都希望在 LLM 如何產生輸出、為何會出錯以及如何核實它們上建立同樣的基礎（[[macdougall-negotiating-ai-literacy-csu-2026|MacDougall 與 Ruediger（2026）]]）。「AI 素養」這個詞本身就有爭議：一些人把它讀成預設採用，而作者主張它應包括知情後選擇不使用 AI。
 
 ## 頒發證書之前先檢查它
 

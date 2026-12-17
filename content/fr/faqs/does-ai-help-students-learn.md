@@ -1,7 +1,7 @@
 ---
 title: "Utiliser l'IA aide-t-il réellement mes étudiants à apprendre ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -15,7 +15,7 @@ page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 contributors: [editor]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,8 @@ Les preuves soutiennent deux affirmations à la fois, et tenir les deux est la d
 
 Les études les plus utiles sont celles qui font varier la conception à l'intérieur d'une même expérience. [[genai-feedback-design-multisite-experiment|Une étude randomisée multisite]] portant sur 1.176 étudiants de première année a comparé la [[peer-assessment|rétroaction par les pairs]], la rétroaction directe par IA, l'[[self-assessment|auto-évaluation]] suivie d'une rétroaction par IA, et une séquence hybride d'auto-évaluation, de rétroaction par les pairs et de critique par IA. Les conditions réflexive et hybride ont produit un [[transfer-of-learning|transfert différé sans IA]] plus fort que la rétroaction directe par IA : les étudiants réussissaient mieux sur une nouvelle tâche d'argumentation scientifique, pas seulement sur la dissertation qu'ils révisaient. Ces conditions exigeaient aussi plus de travail évaluatif et probablement plus de temps, si bien que l'étude soutient la conception complète de la rétroaction plutôt qu'une de ses composantes.
 
+**Un achat de district est un objet différent d'une connexion d'étudiant, et les preuves nationales les séparent.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] ont suivi 353 districts qui avaient acheté des plateformes d'IA générative destinées aux enseignants et ont trouvé des résultats supérieurs de 0.066 écart-type deux ans plus tard, atteignant 0.136 au collège. Le canal rapporté était la différenciation des supports plutôt que du temps libéré, et le coût médian de la licence était de \$3.8 par élève. À lire avec les résultats côté étudiants plus haut, la césure porte sur qui l'outil vise : les achats qui changent ce que les enseignants préparent peuvent élever la réussite mesurée alors même que l'accès des étudiants à un tuteur sans restriction la fait baisser.
+
 ## Vérifier si le gain survit au retrait de l'outil
 
 C'est la vérification la plus informative dont vous disposez, et c'est celle qu'il est le plus facile d'omettre d'un pilote.
@@ -78,7 +84,7 @@ L'[[cs-education|enseignement de l'informatique]] montre la même structure. La 
 
 Se pose ensuite la question de savoir si les étudiants utilisent l'aide. Une expérience scolaire randomisée de deux ans dans 18 collèges, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], a trouvé des gains modestes en [[math-education|mathématiques]], et les étudiants s'engageaient rarement dans des conversations de tutorat substantielles. Les auteurs ont noté que les gains ressemblaient à ceux rapportés pour une pratique structurée sans IA, et la conception combinait pratique individualisée et [[intelligent-tutoring|tutorat par IA]], si bien qu'elle n'isolait pas la contribution de la composante IA. Un tuteur compétent disponible est un fait différent d'étudiants qui l'utilisent de façon productive.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ajoute une leçon plus nette à partir de plus de 6.000 [[k-12|élèves de collège]] utilisant NUMI. Le soutien par IA améliorait la reprise après erreur et ralentissait la progression dans les questions. Une règle de maîtrise fondée sur trois bonnes réponses consécutives augmentait la réussite telle que définie par la plateforme sans, à elle seule, améliorer l'apprentissage une semaine plus tard. Le signal d'apprentissage différé le plus fort est apparu lorsque l'IA était intégrée au flux de travail de maîtrise, et ces gains étaient marginalement significatifs statistiquement et concentrés sur une matière particulière déjà pratiquée. C'est une preuve suggestive en faveur d'une approche structurée, pas une recette prouvée.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ajoute une leçon plus nette à partir de plus de 6.000 [[secondary-education|élèves de collège]] utilisant NUMI. Le soutien par IA améliorait la reprise après erreur et ralentissait la progression dans les questions. Une règle de maîtrise fondée sur trois bonnes réponses consécutives augmentait la réussite telle que définie par la plateforme sans, à elle seule, améliorer l'apprentissage une semaine plus tard. Le signal d'apprentissage différé le plus fort est apparu lorsque l'IA était intégrée au flux de travail de maîtrise, et ces gains étaient marginalement significatifs statistiquement et concentrés sur une matière particulière déjà pratiquée. C'est une preuve suggestive en faveur d'une approche structurée, pas une recette prouvée.
 
 ## Construire l'activité pour que l'étudiant fasse la pensée qui compte
 
@@ -125,6 +131,8 @@ Inspectez aussi la rétroaction que les étudiants reçoivent réellement. Une r
 Les métriques de plateforme sont les preuves les plus faciles à porter dans une décision d'achat, et les plus faciles à surinterpréter. Dans [[zhang-platform-scores-miss-ai-teaching-agents-2026|une évaluation de huit agents pédagogiques à IA]] en [[medical-education|éducation médicale]], les classements selon le score propre à la plateforme divergeaient d'une grille de qualité pédagogique validée par des experts. L'agent classé troisième par la plateforme était dernier sur la qualité selon la grille, parce que le score de la plateforme suivait la performance des étudiants pendant l'interaction plutôt que le comportement pédagogique de l'agent. Une métrique intégrée est une hypothèse à valider.
 
 Le même scepticisme s'applique aux preuves que vous produisez vous-même. Une enquête de satisfaction mesure la satisfaction, et l'apprentissage perçu est une [[self-report-measures|mesure auto-déclarée]] qui s'écarte considérablement de l'apprentissage mesuré. Les notes de devoirs mesurent le devoir. Ni l'une ni les autres ne vous disent ce qu'un étudiant saura faire dans trois semaines avec l'outil fermé, et [[evaluating-ai-interventions-methods|quelles mesures]] expose les conceptions de comparaison qui vous en rapprochent.
+
+Les perceptions de l'aide dépendent aussi de qui la juge. Dans l'enquête de Handa et al. (2026) auprès d'utilisateurs de Claude, 74% des témoignages d'étudiants disaient que l'IA avait aidé leur propre usage, mais seulement 14% des témoignages d'enseignants disaient qu'elle avait aidé les étudiants ; les parents à 62% et les étudiants parlant de leurs camarades à 34% se situaient entre les deux ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Une mesure de satisfaction ou d'apprentissage perçu enregistre donc un point de vue autant qu'un résultat d'apprentissage, et aucun point de vue dans cette enquête n'était un test sans aide.
 
 ## Ce que les enseignants comprennent mal ici
 

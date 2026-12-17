@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ A kettő megkülönböztetése a saját kurzusában összehasonlítást igényel
 
 Amit itt mérni tud, annak nagy része [[self-report-measures|önbeszámoló]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] 666 brit résztvevőt kérdezett meg 50 interjúval, és azt találta, hogy a MI használata negatívan korrelál a [[critical-thinking|kritikai gondolkodással]] (r = -0,68), a tehermentesítés pedig részben mediál (teljes hatás b = -0,42; indirekt b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun és Khan (2026)]] három hullámú, időben késleltetett felmérés adatait használta 623 kínai diáktól, oktatói interjúkkal kiegészítve, és azt találta, hogy a hatékony MI-használat egyszerre növeli a fenntartható tanulási teljesítményt és a túlzott támaszkodást. Mindkét kutatás korrelációs felépítésű, és mindkettő ezt maga is kimondja.
 
-A viselkedéses eszközök vékonyabbak. [[pause-ai-cognitive-offloading-self-reflection-2026|A PAUSE (Alam, 2026)]] csak böngészőben futó önellenőrzés, megbízhatósági és érvényességi bizonyíték nélkül, a szerzők pedig maguk figyelmeztetnek a tételek érvényességére. A tételek azt rögzítik, mikor és milyen gyakran kerül be a MI egy munkafolyamatba, nem azt, hogy a diák saját gondolkodása bekapcsolva maradt-e, így az a diák, aki tudatosan állványoz a MI-vel a folyamat elején, őszintén tehermentesítőként fog pontozódni. A PAUSE hivatkozik Padmakumar és mtsai (2026) Offloading Score-jára is, amely a viselkedési naplókból becsüli meg a tehermentesített erőfeszítés arányát (n = 40 fejlesztő). Ön azt szeretné tudni, mit tud a diák segítség nélkül.
+A viselkedéses eszközök vékonyabbak. [[pause-ai-cognitive-offloading-self-reflection-2026|A PAUSE (Alam, 2026)]] csak böngészőben futó önellenőrzés, megbízhatósági és érvényességi bizonyíték nélkül, a szerzők pedig maguk figyelmeztetnek a tételek érvényességére. A tételek azt rögzítik, mikor és milyen gyakran kerül be a MI egy munkafolyamatba, nem azt, hogy a diák saját gondolkodása bekapcsolva maradt-e, így az a diák, aki tudatosan állványoz a MI-vel a folyamat elején, őszintén tehermentesítőként fog pontozódni. A PAUSE hivatkozik Padmakumar és mtsai (2026) Offloading Score-jára is, amely a viselkedési naplókból becsüli meg a tehermentesített erőfeszítés arányát (n = 40 fejlesztő). Ön azt szeretné tudni, mit tud a diák segítség nélkül. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] ilyen indexet épített öt évnyi posztgraduális IT-projektnaplóból (2 783 diák), a MI-függőséget, a promptok hatékonyságát és a munkára vonatkozó adatokat adaptív tehermentesítési pontszámmá ötvözve. A használat mennyisége csak gyengén kapcsolódott a tehermentesítéshez, a mérsékelt tehermentesítés pedig a legjobb projekt-eredményekkel járt együtt; a bizonyíték korrelációs, és egyetlen intézményből származik.
 
 ## Tegye a diák saját próbálkozását az eszköz elé
 
@@ -143,6 +147,8 @@ Ennek a rutinnak a hallgatói változata a [[study-with-ai]] oldalon van.
 A kor és a szokás ugyanezzel a mintával korrelál. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] azt találta, hogy a 17 és 25 év közötti résztvevők nagyobb MI-függőséget és tehermentesítést, valamint gyengébb kritikai gondolkodást mutattak, mint a 46 évesek és idősebbek, és hogy az iskolai végzettség a MI-használattól függetlenül jobb kritikai gondolkodást jelzett előre (r = +0,34), egy szignifikáns interakció pedig arra utalt, hogy a végzettség mérsékli a negatív hatást. [[genai-over-reliance-learning-2026|Gao, Sun és Khan (2026)]] azt találták, hogy a polikronitás, a többfeladatoskodásra való hajlam moderálja az utat, a magas polikronitású diákok pedig nagyobb kockázatot hordoznak.
 
 Egy szakasz számára ez azt indokolja, hogy a leggyengébb felkészültségű diákokat figyelje a legszorosabban, és hogy ellenőrizze, nem teremtette-e a saját feladata azokat a feltételeket, amelyek között az ellenőrzés leáll. Egy igényes feladat és egy képességes modell párosa az a kombináció, amelyet Biswas modellje a legnagyobb megbánással jelez, és ezt könnyű véletlenül létrehozni.
+
+A aggodalom széles körű még ott is, ahol vékony a bizonyíték. Handa és mtsai (2026) Claude-felhasználók körében végzett felmérésében 215 038 ember vetette fel a túlzott támaszkodást; közülük 62% mondta, hogy látta (30% csak magán, 22% csak másokon, 10% mindkettőn), és 38% tartott tőle, hogy előfordul ([[handa-half-million-people-want-ai-2026|Handa és mtsai (2026)]]). Azok aránya, akik „készségek elvesztését vagy kevesebb gondolkodást” említettek, 16%-ról 29%-ra nőtt 2025 decembere és 2026 októbere között, bár a későbbi kérdések közvetlenebben ösztönöztek az aggodalmak említésére, és a minták nem közvetlenül összehasonlíthatók. Ezek Claude-felhasználók önbeszámolói, tehát azt igazolják, hogy a mintát széles körben észreveszik, nem azt, hogy milyen gyakori egy osztályteremben.
 
 A kontextus ugyanannyit számít, mint a személy, a kurzus pedig a kontextus egy részét irányítja. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] megmutatja, hogy a feladat nehézsége és a MI minősége állítja be az alapvonalat: a túlzott támaszkodás a nehézséggel nagyjából 0,02-ről 0,38-ra emelkedik, nehéz feladatokon pedig 0,38 gyenge MI mellett, szemben 0,16-tal jó MI mellett. A legnagyobb megbánás a jó minőségű MI-től származik nehéz feladatokon (0,441), mert az ügynökök túlzottan engednek, és ritkán támaszkodnak magukra. A társadalmi bizonyíték fokozza: ahogy a látható használat 0-ról 0,6-ra nő, az ellenőrzés 0,29-ről 0,002-re omlik össze. Az ellenőrzés pontosan ott áll le, ahol a modell a legerősebb és a feladat a legnehezebb, ami ritkán az a hely, ahová egy oktató először néz.
 

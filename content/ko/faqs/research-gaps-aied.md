@@ -1,7 +1,7 @@
 ---
 title: "교육에서 AI에 관한 연구 문헌에서 주목할 만한 격차는 무엇입니까?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 audience: [researchers, instructors]
 weight: 45
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -113,9 +117,11 @@ AI 리터러시 중재 연구는 종합할 만큼 충분합니다. [[liu-ai-lite
 
 한 강좌, 기관, 언어, [[learners|학습자 집단]]의 발견은 다른 곳의 결정을 정당화하는 경우가 드물며, 이는 [[limitations-in-aied-research|AIEd 연구의 한계]] 종합이 반복되는 문제로 다룹니다. 효과가 발달 단계, 학문 분야, 사전 지식, 장애, 언어, 자원 조건에 따라 어떻게 달라지는지는 대부분 측정되지 않은 채 남아 있습니다.
 
+범위 격차의 일부는 어떤 하위집단이 연구되는지뿐 아니라 연령과 역할에 관한 것입니다. Compass Collaborative의 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 지도는 오픈 액세스 논문 1,965편(2022년~2026년 12월)을 대상으로 80%가 18~25세를 포함하고 12세 미만 어린이를 포함하는 것은 8.5%에 불과하다는 것을 발견합니다. 다른 직업의 직장 학습을 연구하는 것은 약 2%에 불과해, 직장 학습은 지도의 가장자리 근처에 놓여 있습니다.
+
 형평성 연구는 접근, 기술, 성과를 분리해야 합니다. [[digital-divide|디지털 격차]] 종합은 기기와 도구에 대한 접근이 동등한 이익 능력을 확립하지 않는다는 점을 분명히 합니다. [[school-ai-education-readiness-gaps-agency-2026|학교 기반 AI 교육은 준비도 격차를 좁히는가?]]는 홍콩 중학교 학생 752명을 추적했습니다. 심리적 준비도 격차는 좁혀졌지만 객관적 AI 리터러시 검사에서의 차이는 지속되었습니다. 모든 집단이 향상되었고 불평등은 좁혀지지 않았습니다. 사전 학습 프로필은 무작위로 배정되지 않았으므로 그 인과적 역할은 알 수 없습니다.
 
-특정 지점에서 범위는 얇습니다. [[differential-effects-across-learner-groups|학습자 집단별 차별적 효과]]는 인구집단별로 문헌을 셉니다. 제2언어 및 [[multilingual-learning|다언어 학습자]]와 [[inclusive-learning|장애 학생]]이 가장 두꺼운 줄기이고, 성별과 [[neurodiversity|신경다양성]]이 그다음이며, 1세대 학생은 이 코퍼스에 두 연구(하나는 활용 방식의 차이, 하나는 효과 추정)가 있고, 국제 학생은 한 연구이며, 영재 및 고성취 학생은 사실상 연구되지 않았으며, 난민, 이민자, 실향 학습자는 어디에도 나타나지 않습니다. 그런 모양의 증거 기반은 통합으로 형평성 질문에 답할 수 없습니다.
+특정 지점에서 범위는 얇습니다. [[differential-effects-across-learner-groups|학습자 집단별 차별적 효과]]는 인구집단별로 문헌을 셉니다. 제2언어 및 [[multilingual-learning|다언어 학습자]]와 [[special-education|장애 학생]]이 가장 두꺼운 줄기이고, 성별과 [[neurodiversity|신경다양성]]이 그다음이며, 1세대 학생은 이 코퍼스에 두 연구(하나는 활용 방식의 차이, 하나는 효과 추정)가 있고, 국제 학생은 한 연구이며, 영재 및 고성취 학생은 사실상 연구되지 않았으며, 난민, 이민자, 실향 학습자는 어디에도 나타나지 않습니다. 그런 모양의 증거 기반은 통합으로 형평성 질문에 답할 수 없습니다.
 
 역량은 단일 국가 체계 안에서도 다릅니다. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye 등(2026)]]은 나이지리아 대학 45곳의 AI 통합을 점수화해 전반적으로 중간 수준의 도입(M = 4.79, 10점 척도에서 범위 1.83-7.83)을 발견했으며, 연령과 지리를 통제하면 기관 유형이 통합을 예측하지 못했습니다(연령 β = 0.43; 남서부 소재 β = 0.31). 내부 역량은 r = 0.79-0.80으로, 국제 협력은 산업 파트너십과 r = 0.74로 상호상관되어, 연결된 기관이 복리로 이점을 축적합니다. 더 새롭고 덜 연결된 기관에서 어떤 역량 구축 설계가 성과를 바꾸는지는 검증되지 않았습니다.
 

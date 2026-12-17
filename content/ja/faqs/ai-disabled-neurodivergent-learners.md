@@ -1,8 +1,8 @@
 ---
 title: "AIは私の講義において障害のある学習者と神経多様性のある学習者をどう支援できますか？"
 created: "2026-10-10T22:55:14-04:00"
-updated: "2026-12-04T18:40:00-05:00"
-source_updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ ai_assist:
 
 最も強い[[quantitative-research|量的]]結果は、同時に最も一般的な結果でもあり、購入の判断に持ち込むべき限界を伴っています。
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang、Carter、Liu、Peng（2024）]]は、[[inclusive-learning|障害のある学生]]向けのAIベースの介入に関する29件の（準）実験研究を統合しました。41の独立サンプルから239の効果量、学習成果に対する統計的に有意な中程度の全体的効果 Hedges' g = 0.588（95% CI [0.349, 0.826]、p < .01）、そして研究間の高い異質性です。学業成績が最大のアウトカムサブグループ（k = 80、g = 0.929）で、社会情動的スキルが最小（k = 144、g = 0.382）でした。コンピュータソフトウェア、すなわち[[speech-and-voice-technologies|音声認識]]、エキスパートシステム、[[intelligent-tutoring|知的チューターシステム]]は強い効果を示し（k = 74、g = 0.959）、[[educational-robotics|ロボット]]は中程度（k = 144、g = 0.509）でしたが、知的VR（g = 0.528）は有意ではありませんでした。出版バイアスが存在し（Egger's β = 2.837、p < .001）、trim-and-fill法によって推定値は g = 0.269 まで下がりましたが、なお有意でした。
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang、Carter、Liu、Peng（2024）]]は、[[special-education|障害のある学生]]向けのAIベースの介入に関する29件の（準）実験研究を統合しました。41の独立サンプルから239の効果量、学習成果に対する統計的に有意な中程度の全体的効果 Hedges' g = 0.588（95% CI [0.349, 0.826]、p < .01）、そして研究間の高い異質性です。学業成績が最大のアウトカムサブグループ（k = 80、g = 0.929）で、社会情動的スキルが最小（k = 144、g = 0.382）でした。コンピュータソフトウェア、すなわち[[speech-and-voice-technologies|音声認識]]、エキスパートシステム、[[intelligent-tutoring|知的チューターシステム]]は強い効果を示し（k = 74、g = 0.959）、[[educational-robotics|ロボット]]は中程度（k = 144、g = 0.509）でしたが、知的VR（g = 0.528）は有意ではありませんでした。出版バイアスが存在し（Egger's β = 2.837、p < .001）、trim-and-fill法によって推定値は g = 0.269 まで下がりましたが、なお有意でした。
 
 すべての研究がPK-12でした。96.6%が特別支援教育または臨床の場でのステップベースの指導を用いており、多くは[[generative-ai|生成AI]]ではなく旧来のルールベースAIでした。これは構造化された教授用ソフトウェアの慎重な採用を支持します。汎用のチャットボットには移行できませんし、移行できるかのように扱うことが、取りうる最も高くつく誤りです。
 

@@ -1,7 +1,7 @@
 ---
 title: "माता-पिता और शिक्षकों को 13 वर्ष से कम उम्र के बच्चों के साथ एआई के बारे में कैसे पेश आना चाहिए?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-11-15T16:08:33-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## आगे कहाँ जाएँ
 
-[[how-ai-impacts-students|एआई छात्रों को कैसे प्रभावित कर रहा है?]] बताता है कि ये टूल सीखने के साथ क्या करते हैं, और [[incorporating-ai-literacy|मैं अपने पाठ्यक्रम में AI साक्षरता को कैसे शामिल करूँ?]] तथा [[ai-literacy|AI साक्षरता]] बताते हैं कि क्या पढ़ाना है। [[parents-and-families|माता-पिता और परिवार]] और [[early-childhood-elementary-ai-education|प्रारंभिक बाल्यावस्था शिक्षा]] शोध-आधार रखते हैं, और [[equity-ethics-pedagogical-safety-research|शिक्षा अनुसंधान में एआई में समानता, सुगम्यता, निजता, नैतिकता और शैक्षणिक सुरक्षा को कैसे शामिल किया जाना चाहिए?]] वह जगह है जहाँ गोपनीयता और सुरक्षा की बहस आगे चलती है। यदि आपका सवाल बड़े विद्यार्थियों के मूल्यांकन पक्ष का है, तो [[should-we-use-ai-detectors|क्या हमें एआई डिटेक्टर का उपयोग करना चाहिए?]] और [[reduce-ai-cheating|मैं अपने पाठ्यक्रम में एआई नकल कैसे कम कर सकता हूँ?]] उसे आगे ले जाते हैं।
+[[how-ai-impacts-students|एआई छात्रों को कैसे प्रभावित कर रहा है?]] बताता है कि ये टूल सीखने के साथ क्या करते हैं, और [[incorporating-ai-literacy|मैं अपने पाठ्यक्रम में AI साक्षरता को कैसे शामिल करूँ?]] तथा [[ai-literacy|AI साक्षरता]] बताते हैं कि क्या पढ़ाना है। उम्र के हिसाब से विकासात्मक विभाजन के लिए, [Compass Collaborative का AI Guidance by Age](https://compass.gse.harvard.edu/explore/) दिखाता है कि हर पट्टी पर क्या विकसित हो रहा है, और उसका [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) नक्शा दिखाता है कि उस आयु-सीमा का कितना थोड़ा अध्ययन हुआ है। [[parents-and-families|माता-पिता और परिवार]] और [[early-childhood-elementary-ai-education|प्रारंभिक बाल्यावस्था शिक्षा]] शोध-आधार रखते हैं, और [[equity-ethics-pedagogical-safety-research|शिक्षा अनुसंधान में एआई में समानता, सुगम्यता, निजता, नैतिकता और शैक्षणिक सुरक्षा को कैसे शामिल किया जाना चाहिए?]] वह जगह है जहाँ गोपनीयता और सुरक्षा की बहस आगे चलती है। यदि आपका सवाल बड़े विद्यार्थियों के मूल्यांकन पक्ष का है, तो [[should-we-use-ai-detectors|क्या हमें एआई डिटेक्टर का उपयोग करना चाहिए?]] और [[reduce-ai-cheating|मैं अपने पाठ्यक्रम में एआई नकल कैसे कम कर सकता हूँ?]] उसे आगे ले जाते हैं।

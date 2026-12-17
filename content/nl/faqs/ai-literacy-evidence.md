@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Lees dat als een grens aan wat een vak kan beloven. Geletterdheidsonderwijs kan 
 Şan en Orhan Karsak gebruikten een psycholinguïstische Word Association Test onder 436 Turkse bachelorstudenten (1.376 gecodeerde responsen, interbeoordelaars-κ = 0,87) om in kaart te brengen hoe studenten AI representeren. Associaties clusterden rond instrumenteel nut, met gemak (f = 145) en snelheid (f = 110) als overheersende thema's. Algorithmische transparantie, privacy en [[governance|bestuurlijke]] concepten waren zeldzaam en structureel geïsoleerd van dat nut-cluster (Kendall's τ = -0,819). Hun argument volgt daaruit: een ethiekmodule die wordt afgeleverd in een cognitieve structuur zonder schema om haar op te vangen, zal waarschijnlijk mislukken. Curricula hebben expliciete bruggen nodig van alledaagse toolkennis naar ethische en bestuurlijke kaders, en microcredentials zouden inhoud zo moeten sequencen dat die kloof wordt gedicht in plaats van te herhalen wat studenten al weten ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Een [[situated-learning|gesitueerde]] analyse komt van Dai en Chan, die zeven focusgroepen hielden met 28 onderzoekers in opleiding. Zij gebruikten AI ongelijkmatig over de onderzoeksworkflow. Het gebruik was zwaarder in werk met lage inzet zoals formatteren, vertalen en uitleggen, en opvallend voorzichtiger waar de wetenschappelijke bijdrage op het spel stond. Deelnemers trokken hun eigen grenzen tussen het ondersteunen en het vervangen van hun redenering. De auteurs behandelen [[ai-literacy|AI-geletterdheid]] als een gesitueerde capaciteit in plaats van een statische competentielijst, en bevelen aan elke dimensie te [[scaffolding|scaffolden]] binnen echte taken in plaats van binaire regels te handhaven ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Het startpunt van studenten ligt vaak buiten het klaslokaal. In interviews met docenten en studenten in het hele California State University-systeem vonden MacDougall en Ruediger (2026) dat studenten AI-kennis vooral van sociale media opdeden en zelden bibliotheek- of campushulpbronnen gebruikten. Beide groepen wilden dezelfde basis: hoe LLM's output genereren, waarom ze fouten maken en hoe je ze verifieert ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall en Ruediger (2026)]]). De term AI-geletterdheid zelf is omstreden: sommigen lezen die als het veronderstellen van adoptie, en de auteurs betogen dat hij de geïnformeerde keuze om AI niet te gebruiken moet omvatten.
 
 ## Controleer het certificaat voordat u het uitreikt
 

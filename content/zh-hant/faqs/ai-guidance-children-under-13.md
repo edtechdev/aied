@@ -1,9 +1,9 @@
 ---
 title: "家長與教師該如何面對 13 歲以下兒童的 AI 使用？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## 接下來讀什麼
 
-[[how-ai-impacts-students]]涵蓋這些工具對學習做了什麼，而[[incorporating-ai-literacy]]與[[ai-literacy|AI 素養]]涵蓋該教什麼。[[parents-and-families|家長與家庭]]與[[early-childhood-elementary-ai-education|幼兒與小學 AI 教育]]是研究基礎所在，而[[equity-ethics-pedagogical-safety-research]]是隱私與安全論證延續的地方。如果你的問題是較年長學生的評量面，[[should-we-use-ai-detectors]]與[[reduce-ai-cheating]]會把它帶得更遠。
+[[how-ai-impacts-students]]涵蓋這些工具對學習做了什麼，而[[incorporating-ai-literacy]]與[[ai-literacy|AI 素養]]涵蓋該教什麼。若要按年齡看發展分期，[Compass Collaborative's AI Guidance by Age](https://compass.gse.harvard.edu/explore/)顯示每個年齡段正在發展什麼，而它的 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地圖則顯示那個年齡範圍被研究得有多少。[[parents-and-families|家長與家庭]]與[[early-childhood-elementary-ai-education|幼兒與小學 AI 教育]]是研究基礎所在，而[[equity-ethics-pedagogical-safety-research]]是隱私與安全論證延續的地方。如果你的問題是較年長學生的評量面，[[should-we-use-ai-detectors]]與[[reduce-ai-cheating]]會把它帶得更遠。

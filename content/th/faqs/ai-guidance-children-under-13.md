@@ -1,7 +1,7 @@
 ---
 title: "พ่อแม่และครูควรรับมือกับ AI สำหรับเด็กอายุต่ำกว่า 13 ปีอย่างไร?"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 ---
 
@@ -172,4 +176,4 @@ translation_note: "คำแปลนี้สร้างด้วยเคร�
 
 ## ไปต่อที่ไหน
 
-[[how-ai-impacts-students]] ครอบคลุมว่าเครื่องมือทำอะไรกับการเรียนรู้ และ[[incorporating-ai-literacy]] กับ[[ai-literacy|การรู้เท่าทัน AI]]ครอบคลุมสิ่งที่ต้องสอน [[parents-and-families|ผู้ปกครองและครอบครัว]]และ[[early-childhood-elementary-ai-education|การศึกษาในวัยเด็กตอนต้น]]เป็นฐานงานวิจัย และ[[equity-ethics-pedagogical-safety-research]]คือที่ที่ข้อโต้แย้งเรื่องความเป็นส่วนตัวและความปลอดภัยดำเนินต่อไป หากคำถามของคุณคือด้านการประเมินสำหรับผู้เรียนที่โตกว่า [[should-we-use-ai-detectors]] และ[[reduce-ai-cheating]] พาไปได้ไกลกว่านั้น
+[[how-ai-impacts-students]] ครอบคลุมว่าเครื่องมือทำอะไรกับการเรียนรู้ และ[[incorporating-ai-literacy]] กับ[[ai-literacy|การรู้เท่าทัน AI]]ครอบคลุมสิ่งที่ต้องสอน สำหรับการแจกแจงพัฒนาการตามช่วงอายุ [AI Guidance by Age ของ Compass Collaborative](https://compass.gse.harvard.edu/explore/) แสดงว่าอะไรกำลังพัฒนาที่แต่ละช่วงอายุ และแผนที่ [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) ของหน่วยงานแสดงให้เห็นว่าช่วงอายุนั้นถูกศึกษาน้อยเพียงใด [[parents-and-families|ผู้ปกครองและครอบครัว]]และ[[early-childhood-elementary-ai-education|การศึกษาในวัยเด็กตอนต้น]]เป็นฐานงานวิจัย และ[[equity-ethics-pedagogical-safety-research]]คือที่ที่ข้อโต้แย้งเรื่องความเป็นส่วนตัวและความปลอดภัยดำเนินต่อไป หากคำถามของคุณคือด้านการประเมินสำหรับผู้เรียนที่โตกว่า [[should-we-use-ai-detectors]] และ[[reduce-ai-cheating]] พาไปได้ไกลกว่านั้น

@@ -3,7 +3,7 @@ title: "AI உண்மையில் நடைமுறையை மாற்�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/faculty-development-ai"
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

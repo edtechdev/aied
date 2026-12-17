@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Att avgöra detta kräver prestationsbaserad bedömning kombinerad med observati
 
 Fynd från en kurs, ett lärosäte, ett språk eller en [[learners|elevpopulation]] ger sällan tillstånd att fatta beslut någon annanstans, ett problem som syntesen [[limitations-in-aied-research|Begränsningar]] behandlar som återkommande. Hur effekter varierar över utvecklingsstadium, disciplin, förkunskaper, funktionsnedsättning, språk och resursvillkor är fortfarande till stor del omätt.
 
+En del av täckningsgapet handlar om ålder och roll, inte bara om vilken delgrupp som studeras. Compass Collaboratives karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) över 1 965 fritt tillgängliga artiklar (2022 till december 2026) finner att 80 % inkluderar personer från 18 till 25 år och att bara 8,5 % inkluderar barn under 12. Bara omkring 2 % studerar lärande i arbetet inom andra yrken, vilket lämnar arbetsplatslärande nära kartans kant.
+
 Rättviseforskning måste också skilja på tillgång, färdigheter och utfall. Syntesen om [[digital-divide|den digitala klyftan]] är tydlig med att enheter och verktygstillgång inte fastställer lika förmåga att dra nytta. [[school-ai-education-readiness-gaps-agency-2026|Minskar skolbaserad AI-undervisning beredskapsklyftor?]] följde 752 elever i Hongkongs högstadium: psykologiska beredskapsklyftor minskade medan skillnaderna på ett objektivt AI-kompetenstest bestod. Varje grupp förbättrades, och ojämlikheten slöts inte. Förkunskapliga profiler var inte slumpmässigt tilldelade, så deras kausala roll förblir okänd.
 
-Täckningen är tunn på specifika ställen. [[differential-effects-across-learner-groups|Differentiella effekter mellan elevgrupper]] räknar litteraturen per population: andraspråks- och [[multilingual-learning|flerspråkiga lärande]] och [[inclusive-learning|studenter med funktionsnedsättning]] är de djupaste strängarna, kön och [[neurodiversity|neurodiversitet]] kommer därnäst, förstagenerationsstudenter har i den här korpusen två studier (en användningsskillnad och en effektskattning) och internationella studenter en, begåvade och högpresterande studenter är i praktiken ostuderade, och flyktingar, invandrare och fördrivna lärande förekommer inte alls. En evidensbas med den formen kan inte svara på en rättvisefråga genom aggregering.
+Täckningen är tunn på specifika ställen. [[differential-effects-across-learner-groups|Differentiella effekter mellan elevgrupper]] räknar litteraturen per population: andraspråks- och [[multilingual-learning|flerspråkiga lärande]] och [[special-education|studenter med funktionsnedsättning]] är de djupaste strängarna, kön och [[neurodiversity|neurodiversitet]] kommer därnäst, förstagenerationsstudenter har i den här korpusen två studier (en användningsskillnad och en effektskattning) och internationella studenter en, begåvade och högpresterande studenter är i praktiken ostuderade, och flyktingar, invandrare och fördrivna lärande förekommer inte alls. En evidensbas med den formen kan inte svara på en rättvisefråga genom aggregering.
 
 Kapaciteten varierar också inom ett enda nationellt system. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye m.fl. (2026)]] poängsatte AI-integration vid 45 nigerianska universitet och fann måttlig övergripande adoption (M = 4,79, intervall 1,83-7,83 på en 10-gradig skala), där institutionstyp inte förutsade integration när ålder och geografi kontrollerades (ålder β = 0,43; placering i sydväst β = 0,31). Interna kapaciteter korrelerade med varandra vid r = 0,79-0,80 och internationella samarbeten med branschpartnerskap vid r = 0,74, så sammankopplade institutioner ackumulerar förstärkande fördelar. Vilka kapacitetsuppbyggande designer som förändrar utfall vid nyare, mindre sammankopplade institutioner är oprövat.
 

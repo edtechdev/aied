@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-13T22:25:43-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Dokazi podupiru dvije tvrdnje istodobno, a držati obje disciplina je koja se tr
 
 Korisnije su studije one koje mijenjaju dizajn unutar jednog eksperimenta. [[genai-feedback-design-multisite-experiment|Višelokacijska randomizirana studija]] s 1.176 studenata prve godine usporedila je [[peer-assessment|povratnu informaciju vršnjaka]], izravnu UI povratnu informaciju, [[self-assessment|samovrednovanje]] nakon kojeg slijedi UI povratna informacija te hibridni slijed samovrednovanja, povratne informacije vršnjaka i kritike umjetne inteligencije. Refleksivni i hibridni uvjeti proizveli su snažniji [[transfer-of-learning|odgođeni prijenos bez umjetne inteligencije]] od izravne UI povratne informacije: studenti su bili bolji na novom zadatku znanstvene argumentacije, ne samo na eseju koji su dorađivali. Ti su uvjeti također zahtijevali više evaluacijskog rada i vjerojatno više vremena, pa studija podupire cijeli dizajn povratne informacije, a ne jednu njegovu komponentu.
 
+**Kupnja na razini okruga nešto je drugo od studentske prijave, a nacionalni dokazi ih razdvajaju.** [[campos-teacher-facing-genai-district-achievement-2026|Campos i sur. (2026)]] pratili su 353 okruga koji su kupili generativne platforme umjetne inteligencije namijenjene nastavnicima i našli da su postignuća dvije godine kasnije bila viša za 0,066 standardnih devijacija, a u nižim razredima srednje škole za 0,136. Kanal koji se navodi bio je diferencijacija materijala, a ne oslobođeno vrijeme, a medijalna cijena licence bila je \$3.8 po učeniku. Čitano uz rezultate usmjerene na studente gore, podjela je u tome na koga alat djeluje: nabave koje mijenjaju ono što nastavnici pripremaju mogu podići izmjereno postignuće čak i dok pristup studenata neograničenom tutoru ga spušta.
+
 ## Provjerite preživljava li dobitak kada se alat oduzme
 
 To je provjera koja vam daje najviše informacija i lako ju je izostaviti iz pilot-projekta.
@@ -70,7 +76,7 @@ Neusmjereno korištenje može i ostaviti postignuća nepromijenjenima na razini 
 
 Zatim je tu pitanje rabe li studenti pomoć uopće. Dvogodišnji randomizirani školski eksperiment u 18 srednjih škola, [[one-click-away-khanmigo-two-year-school-experiment-2026|Jedan klik dalje]], našao je skromne dobitke u postignućima iz [[math-education|matematike]], a studenti su rijetko sudjelovali u suštinskim tutorskim razgovorima. Autori su napomenuli da su dobici nalikovali dobicima izviještenima za strukturiranu vježbu bez umjetne inteligencije, a dizajn je spojio individualiziranu vježbu s [[intelligent-tutoring|tutorstvom uz umjetnu inteligenciju]], pa nije izolirao doprinos UI komponente. To što je sposoban tutor dostupan drukčija je činjenica od toga da ga studenti produktivno rabe.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Kako poučavanje uz umjetnu inteligenciju učiniti produktivnim]] dodaje oštriju lekciju dobivenu na više od 6.000 [[k-12|učenika srednjih škola]] koji rabe NUMI. UI podrška poboljšala je oporavak nakon pogrešaka i usporila napredovanje kroz pitanja. Pravilo savladanosti „tri točna odgovora zaredom“ podiglo je uspjeh definiran na platformi, a da samo po sebi nije poboljšalo učenje tjedan dana kasnije. Najsnažniji signal odgođenog učenja pojavio se kada je umjetna inteligencija bila ugrađena u tijek savladavanja, a ti su dobici bili granično statistički značajni i koncentrirani na određeni uvježbani materijal. To je sugestivan dokaz za strukturirani pristup, a ne dokazan recept.
+[[making-ai-tutoring-productive-mastery-math-2026|Kako poučavanje uz umjetnu inteligenciju učiniti produktivnim]] dodaje oštriju lekciju dobivenu na više od 6.000 [[secondary-education|učenika srednjih škola]] koji rabe NUMI. UI podrška poboljšala je oporavak nakon pogrešaka i usporila napredovanje kroz pitanja. Pravilo savladanosti „tri točna odgovora zaredom“ podiglo je uspjeh definiran na platformi, a da samo po sebi nije poboljšalo učenje tjedan dana kasnije. Najsnažniji signal odgođenog učenja pojavio se kada je umjetna inteligencija bila ugrađena u tijek savladavanja, a ti su dobici bili granično statistički značajni i koncentrirani na određeni uvježbani materijal. To je sugestivan dokaz za strukturirani pristup, a ne dokazan recept.
 
 ## Oblikujte aktivnost tako da student obavlja mišljenje koje je važno
 
@@ -117,6 +123,8 @@ Pregledajte i povratnu informaciju koju studenti doista dobivaju. Tečan odgovor
 Pokazatelji platforme najlakši su dokaz koji se nosi u odluku o nabavi i najlakše ih je pretumačiti. U [[zhang-platform-scores-miss-ai-teaching-agents-2026|evaluaciji osam UI agenata za poučavanje]] u [[medical-education|medicinskom obrazovanju]], poredak prema vlastitom rezultatu platforme razlikovao se od rubrike kvalitete poučavanja koju su validirali stručnjaci. Agent kojeg je platforma svrstala na treće mjesto bio je posljednji po kvaliteti prema rubrici, jer je rezultat platforme pratio izvedbu studenata tijekom interakcije, a ne ponašanje agenta u poučavanju. Ugrađeni pokazatelj hipoteza je koju treba validirati.
 
 Isto se nepovjerenje odnosi na dokaze koje sami proizvodite. Anketa o zadovoljstvu mjeri zadovoljstvo, a percipirano učenje [[self-report-measures|mjera je samoprocjene]] koja znatno odstupa od izmjerenog učenja. Ocjene zadataka mjere zadatak. Nijedno vam ne kaže što student može učiniti za tri tjedna sa zatvorenim alatom, a [[evaluating-ai-interventions-methods|metode evaluacije UI intervencija]] izlažu dizajne usporedbe koji vas približavaju tome.
+
+Percepcija pomoći ovisi i o tome tko procjenjuje. U anketi Handa i sur. (2026) među korisnicima Claudea 215.038 ljudi spomenulo je pretjerano oslanjanje; od njih 62% reklo je da su to vidjeli (30% samo na sebi, 22% samo na drugima, 10% na oba), a 38% brinulo je da će se dogoditi ([[handa-half-million-people-want-ai-2026|Handa i sur. (2026)]]). Udio onih koji spominju „gubitak vještina ili manje razmišljanje“ porastao je sa 16% na 29% između prosinca 2025. i listopada 2026., iako su kasnija pitanja izravnije poticala brige i uzorci nisu izravno usporedivi. To su samoprocjene korisnika Claudea, pa utvrđuju da je obrazac naširoko zapažen, a ne koliko je čest u učionici.
 
 ## U čemu nastavnici griješe u vezi s ovim
 

@@ -1,9 +1,9 @@
 ---
 title: "Ta Yaya AI Za Ta Taimaka wa Ɗalibai Nakasassu da Masu Bambancin Ƙwaƙwalwa a Kwas ɗina?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Irin wannan taka tsantsan ta shafi ƙididdigar rukuni. [[differential-effects-ac
 
 [[quantitative-research|Ƙaƙƙarfan sakamakon]] ƙididdiga shi ne kuma mafi gama gari, kuma yana zuwa da iyakoki da ya kamata ka ɗauka cikin shawarar saye.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu da Peng (2024)]] sun haɗa nazari 29 na gwaji da kusan gwaji kan ayyukan AI don [[inclusive-learning|ɗalibai masu nakasa]]: girman tasiri 239 daga samfura masu zaman kansu 41, matsakaicin tasiri mai muhimmanci a ƙididdiga kan sakamakon koyo na Hedges g = 0.588 (95% CI [0.349, 0.826], p < .01), da babban bambancin tsakanin nazari. Aikin karatu shi ne mafi girman rukunin sakamako (k = 80, g = 0.929) kuma ƙwarewar zamantakewa da motsin rai ita ce mafi ƙanƙanta (k = 144, g = 0.382). Manhajar kwamfuta, wato [[speech-and-voice-technologies|fahimtar magana]], tsarin ƙwararru da [[intelligent-tutoring|tsarin koyarwa mai hankali]], sun yi ƙarfi (k = 74, g = 0.959) kuma [[educational-robotics|robots]] a matsakaici (k = 144, g = 0.509), alhali intelligent VR (g = 0.528) bai kai matakin muhimmanci ba. An sami nuna son kai na wallafawa (Eggerʼs β = 2.837, p < .001); gyaran trim-and-fill ya rage ƙiyasin zuwa g = 0.269, wanda har yanzu yana da muhimmanci.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu da Peng (2024)]] sun haɗa nazari 29 na gwaji da kusan gwaji kan ayyukan AI don [[special-education|ɗalibai masu nakasa]]: girman tasiri 239 daga samfura masu zaman kansu 41, matsakaicin tasiri mai muhimmanci a ƙididdiga kan sakamakon koyo na Hedges g = 0.588 (95% CI [0.349, 0.826], p < .01), da babban bambancin tsakanin nazari. Aikin karatu shi ne mafi girman rukunin sakamako (k = 80, g = 0.929) kuma ƙwarewar zamantakewa da motsin rai ita ce mafi ƙanƙanta (k = 144, g = 0.382). Manhajar kwamfuta, wato [[speech-and-voice-technologies|fahimtar magana]], tsarin ƙwararru da [[intelligent-tutoring|tsarin koyarwa mai hankali]], sun yi ƙarfi (k = 74, g = 0.959) kuma [[educational-robotics|robots]] a matsakaici (k = 144, g = 0.509), alhali intelligent VR (g = 0.528) bai kai matakin muhimmanci ba. An sami nuna son kai na wallafawa (Eggerʼs β = 2.837, p < .001); gyaran trim-and-fill ya rage ƙiyasin zuwa g = 0.269, wanda har yanzu yana da muhimmanci.
 
 Kowanne nazari na PK-12 ne. 96.6% sun yi amfani da koyarwa bisa matakai a wuraren ilimi na musamman ko na asibiti, kuma yawancin sun yi amfani da tsohon AI bisa kaʼida maimakon [[generative-ai|AI mai ƙirƙira]]. Wannan yana tallafa wa karɓar manhajar koyarwa mai tsari cikin taka tsantsan. Ba ya miƙa zuwa ga chatbot na gama-gari, kuma ɗaukan cewa yana miƙa shi ne kuskure mafi tsada da ake da shi.
 

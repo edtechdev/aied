@@ -1,7 +1,7 @@
 ---
 title: "Hilft KI-Nutzung meinen Studierenden tatsächlich beim Lernen?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
@@ -14,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,8 @@ Die Evidenz stützt zwei Aussagen gleichzeitig, und beide zugleich zu halten ist
 
 Aufschlussreicher sind die Studien, die das Design innerhalb eines einzigen Experiments variieren. [[genai-feedback-design-multisite-experiment|Eine randomisierte Studie an mehreren Standorten]] mit 1.176 Erstsemesterstudierenden verglich [[peer-assessment|Peer-Feedback]], direktes KI-Feedback, [[self-assessment|Selbsteinschätzung]] mit anschließendem KI-Feedback sowie eine hybride Abfolge aus Selbsteinschätzung, Peer-Feedback und KI-Kritik. Die reflektierenden und hybriden Bedingungen erzeugten einen stärkeren [[transfer-of-learning|verzögerten Transfer ohne KI]] als direktes KI-Feedback: Die Studierenden schnitten bei einer neuen Aufgabe zur wissenschaftlichen Argumentation besser ab, nicht nur beim Aufsatz, den sie überarbeiteten. Diese Bedingungen verlangten zudem mehr bewertende Arbeit und vermutlich mehr Zeit, sodass die Studie das vollständige Feedback-Design stützt und nicht eine einzelne seiner Komponenten.
 
+**Ein Kauf durch einen Schulbezirk ist ein anderes Objekt als eine Anmeldung von Studierenden, und die nationale Evidenz trennt beide.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] verfolgten 353 Bezirke, die lehrkraftseitige generative KI-Plattformen kauften, und fanden zwei Jahre später eine um 0.066 Standardabweichungen höhere Leistung, die in Mittelschulen auf 0.136 stieg. Der berichtete Kanal war die Differenzierung von Materialien und nicht freigesetzte Zeit, und die mittleren Lizenzkosten betrugen \$3.8 pro Schülerin oder Schüler. Im Vergleich mit den oben genannten studierendenseitigen Ergebnissen geht es bei der Spaltung darum, auf wen das Werkzeug wirkt: Käufe, die verändern, was Lehrkräfte vorbereiten, können die gemessene Leistung steigen lassen, selbst während der Zugang von Studierenden zu einem unbeschränkten Tutor sie senkt.
+
 ## Prüfen Sie, ob der Zugewinn das Entfernen des Werkzeugs übersteht
 
 Das ist die aussagekräftigste Prüfung, die Ihnen zur Verfügung steht, und sie fällt in einem Pilotprojekt leicht weg.
@@ -78,7 +84,7 @@ Ungelenkte Nutzung kann auch auf Bevölkerungsebene die Leistung unverändert la
 
 Dann ist da die Frage, ob Studierende die Hilfe überhaupt nutzen. Ein zweijähriges randomisiertes Schulexperiment in 18 Mittelschulen, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], fand bescheidene Zugewinne in [[math-education|Mathematik]], und die Lernenden führten selten substanzielle Tutoring-Gespräche. Die Autorinnen und Autoren merkten an, dass die Zugewinne denen glichen, die für strukturiertes Üben ohne KI berichtet werden, und das Design verband individualisiertes Üben mit [[intelligent-tutoring|KI-Tutoring]], sodass es den Beitrag der KI-Komponente nicht isolierte. Ein leistungsfähiger Tutor, der verfügbar ist, ist eine andere Tatsache als Studierende, die ihn produktiv nutzen.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ergänzt eine schärfere Lehre aus mehr als 6.000 [[k-12|Mittelschülerinnen und -schülern]], die NUMI nutzten. KI-Unterstützung verbesserte die Erholung nach Fehlern und verlangsamte das Vorankommen durch die Aufgaben. Eine Mastery-Regel mit drei richtigen Antworten in Folge steigerte den plattformdefinierten Erfolg, ohne für sich genommen das Lernen eine Woche später zu verbessern. Das stärkste Signal für verzögertes Lernen zeigte sich, als die KI in den Mastery-Arbeitsablauf eingebettet war, und diese Zugewinne waren marginal statistisch signifikant und konzentrierten sich auf bestimmtes geübtes Material. Das ist ein Hinweis auf einen strukturierten Ansatz, kein erprobter Bauplan.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] ergänzt eine schärfere Lehre aus mehr als 6.000 [[secondary-education|Mittelschülerinnen und -schülern]], die NUMI nutzten. KI-Unterstützung verbesserte die Erholung nach Fehlern und verlangsamte das Vorankommen durch die Aufgaben. Eine Mastery-Regel mit drei richtigen Antworten in Folge steigerte den plattformdefinierten Erfolg, ohne für sich genommen das Lernen eine Woche später zu verbessern. Das stärkste Signal für verzögertes Lernen zeigte sich, als die KI in den Mastery-Arbeitsablauf eingebettet war, und diese Zugewinne waren marginal statistisch signifikant und konzentrierten sich auf bestimmtes geübtes Material. Das ist ein Hinweis auf einen strukturierten Ansatz, kein erprobter Bauplan.
 
 ## Gestalten Sie die Aktivität so, dass die Studierenden das entscheidende Denken selbst leisten
 
@@ -125,6 +131,8 @@ Prüfen Sie auch das Feedback, das Studierende tatsächlich erhalten. Eine flüs
 Plattformkennzahlen sind der einfachste Beleg, den man in eine Beschaffungsentscheidung trägt, und der am leichtesten überinterpretierte. In [[zhang-platform-scores-miss-ai-teaching-agents-2026|einer Evaluation von acht KI-Lehragenten]] in der [[medical-education|medizinischen Ausbildung]] wichen die Rangfolgen nach dem eigenen Score der Plattform von einem expertenvalidierten Raster zur Lehrqualität ab. Der Agent, der nach der Plattform an dritter Stelle stand, lag beim Raster zur Qualität auf dem letzten Platz, weil der Plattform-Score die Leistung der Studierenden während der Interaktion abbildete und nicht das Lehrverhalten des Agenten. Eine eingebaute Kennzahl ist eine Hypothese, die zu validieren ist.
 
 Dieselbe Skepsis gilt für die Belege, die Sie selbst erzeugen. Eine Zufriedenheitsbefragung misst Zufriedenheit, und wahrgenommenes Lernen ist ein [[self-report-measures|Selbstauskunftsmaß]], das weit von gemessenem Lernen abweicht. Eine Aufgabennote misst die Aufgabe. Nichts davon sagt Ihnen, was eine Studierende oder ein Studierender in drei Wochen mit geschlossenem Werkzeug kann, und [[evaluating-ai-interventions-methods|Welche Maße]] legt die Vergleichsdesigns dar, die Sie näher heranbringen.
+
+Wahrnehmungen von Hilfe hängen ebenfalls davon ab, wer urteilt. In Handas et al. (2026) Umfrage unter Claude-Nutzenden gaben 74% der Studierenden an, KI habe ihrer eigenen Nutzung geholfen, aber nur 14% der Lehrkräfte gaben an, sie habe Studierenden geholfen; Eltern mit 62% und Studierende, die über Kommilitonen sprachen, mit 34% lagen dazwischen ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Ein Zufriedenheits- oder wahrgenommenes-Lernen-Maß erfasst daher ebenso sehr eine Perspektive wie ein Lernergebnis, und keine Perspektive in dieser Umfrage war ein Test ohne Unterstützung.
 
 ## Was Lehrkräfte hier falsch verstehen
 

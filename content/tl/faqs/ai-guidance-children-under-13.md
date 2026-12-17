@@ -1,7 +1,7 @@
 ---
 title: "Paano Dapat Harapin ng mga Magulang at Guro ang AI Kasama ng mga Batang Wala Pang 13 Taong Gulang?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -172,4 +176,4 @@ Walang pag-aaral tungkol sa mga pagbabawal batay sa edad. Wala rito ang makakapa
 
 ## Saan pumunta susunod
 
-Sinasaklaw ng [[how-ai-impacts-students]] ang ginagawa ng mga kasangkapan sa pagkatuto, at sinasaklaw ng [[incorporating-ai-literacy]] kasama ang [[ai-literacy|literasiya sa AI]] ang dapat ituro. Nasa [[parents-and-families|Mga magulang at pamilya]] at [[early-childhood-elementary-ai-education|edukasyon sa early childhood]] ang base ng pananaliksik, at sa [[equity-ethics-pedagogical-safety-research]] nagpapatuloy ang argumento sa privacy at kaligtasan. Kung ang tanong mo ay sa panig ng pagtatasa para sa mas matatandang mag-aaral, dalhin ka pa ng [[should-we-use-ai-detectors]] at [[reduce-ai-cheating]].
+Sinasaklaw ng [[how-ai-impacts-students]] ang ginagawa ng mga kasangkapan sa pagkatuto, at sinasaklaw ng [[incorporating-ai-literacy]] kasama ang [[ai-literacy|literasiya sa AI]] ang dapat ituro. Para sa isang paghahati-hati ng pag-unlad ayon sa edad, ipinapakita ng [AI Guidance by Age ng Compass Collaborative](https://compass.gse.harvard.edu/explore/) kung ano ang umuunlad sa bawat banda, at ipinapakita ng mapa nitong [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) kung gaano kakaunti sa hanay ng edad na iyon ang napag-aralan. Nasa [[parents-and-families|Mga magulang at pamilya]] at [[early-childhood-elementary-ai-education|edukasyon sa early childhood]] ang base ng pananaliksik, at sa [[equity-ethics-pedagogical-safety-research]] nagpapatuloy ang argumento sa privacy at kaligtasan. Kung ang tanong mo ay sa panig ng pagtatasa para sa mas matatandang mag-aaral, dalhin ka pa ng [[should-we-use-ai-detectors]] at [[reduce-ai-cheating]].

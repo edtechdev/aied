@@ -14,7 +14,7 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/study-with-ai
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]

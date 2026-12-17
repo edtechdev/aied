@@ -1,7 +1,7 @@
 ---
 title: "고등교육에서 AI 리터러시 중재의 증거는 무엇인가?"
 created: "2026-08-24T09:52:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 audience: [instructors, researchers, administrators]
@@ -11,7 +11,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -84,6 +88,8 @@ Burriss 외는 무엇이 증거로 인정되는지를 더 날카롭게 만듭니
 Şan과 Orhan Karsak은 터키 학부생 436명에게 심리언어학적 단어연상검사를 실시해(코딩된 응답 1,376개, 평가자 간 κ = 0.87) 학생들이 AI를 어떻게 표상하는지 지도로 그렸습니다. 연상은 도구적 효용을 중심으로 군집했고, 편의성(f = 145)과 속도(f = 110)가 두드러졌습니다. 알고리즘 투명성, 프라이버시, [[governance|거버넌스]] 개념은 드물었고 그 효용 군집과 구조적으로 분리되어 있었습니다(Kendall의 τ = -0.819). 그들의 논증은 이렇게 이어집니다. 받아 줄 도식이 없는 인지 구조에 전달된 윤리 모듈은 실패할 가능성이 높습니다. 교육과정은 일상적 도구 지식에서 윤리·거버넌스 프레임워크로 가는 명시적 다리가 필요하고, 마이크로 자격증은 학생들이 이미 아는 것을 반복하는 대신 그 격차를 메우도록 내용을 배열해야 합니다([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 [[situated-learning|상황적]] 설명은 Dai와 Chan이 대학원 연구자 28명과 진행한 일곱 개 표적집단면접에서 나옵니다. 그들은 연구 워크플로 전반에서 AI를 고르지 않게 사용했습니다. 서식 맞추기, 번역, 설명 같은 부담이 낮은 절차적 작업에서 사용이 많았고, 학문적 기여가 걸린 지점에서는 뚜렷이 신중했습니다. 참가자들은 추론을 돕는 것과 대체하는 것 사이의 경계를 스스로 그었습니다. 저자들은 [[ai-literacy|AI 리터러시]]를 정적인 역량 목록이 아니라 상황적 역량으로 다루고, 이분법적 규칙을 강제하는 대신 실제 과제 전반에 각 차원의 [[scaffolding|비계]]를 세울 것을 권합니다([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+학생들의 출발점은 교실 밖에 있는 경우가 많습니다. 캘리포니아 주립대 시스템 전반의 교수진과 학생들을 인터뷰한 결과, MacDougall과 Ruediger(2026)는 학생들이 AI 지식을 주로 소셜 미디어에서 얻었고 도서관이나 캠퍼스 자원은 거의 이용하지 않는다는 것을 발견했습니다. 두 집단 모두 LLM이 출력을 생성하는 방식, 왜 오류를 내는지, 그리고 그것을 어떻게 검증하는지에 관한 같은 기초를 원했습니다([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall and Ruediger (2026)]]). AI 리터러시라는 용어 자체는 논쟁적입니다. 어떤 이들은 이를 채택을 전제하는 것으로 읽으며, 저자들은 AI를 사용하지 않는 정보에 기반한 선택이 포함되어야 한다고 주장합니다.
 
 ## 수여하기 전에 자격증을 점검하십시오
 

@@ -3,7 +3,7 @@ title: "Yaya Ya Kamata Mu Tsara da Gudanar da Kwas ɗin Kan Layi da Ba a Lokaci 
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/asynchronous-online-courses-ai"
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68

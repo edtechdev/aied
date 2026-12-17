@@ -1,12 +1,13 @@
 ---
 title: "जिथे AI सर्वसामान्य आहे अशा करिअरसाठी विद्यार्थ्यांनी काय शिकायला हवे?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/prepare-students-ai-careers"
-source_updated: "2026-11-12T06:25:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
+connected_resources: [ai-ready-learning-pathways]
 weight: 76
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, human-in-the-loop-ai]

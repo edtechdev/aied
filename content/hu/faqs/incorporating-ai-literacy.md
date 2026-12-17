@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ A folyamattermékek megkövetelése az olcsó megoldás. A párbeszéd-előzmén
 
 ## Adjon pontot a bírálatra
 
-A hallgatók megjelölhetik egy MI-válaszban a ténybeli hibákat, a nem alátámasztott állításokat, a torzítást, a hiányzó nézőpontokat, a nem megfelelő magabiztosságot vagy a gyenge szakterületi érvelést. Szembesíthetik az olvasmányokkal, az empirikus bizonyítékokkal, a szakmai standardokkal vagy a kurzus [[assessment|rubrikájával]].
+A hallgatók megjelölhetik egy MI-válaszban a ténybeli hibákat, a nem alátámasztott állításokat, a torzítást, a hiányzó nézőpontokat, a nem megfelelő magabiztosságot vagy a gyenge szakterületi érvelést. Szembesíthetik az olvasmányokkal, az empirikus bizonyítékokkal, a szakmai standardokkal vagy a kurzus [[rubrics|rubrikájával]].
 
 A minta, amely köré érdemes feladatot építeni: hihető, de tökéletlen kimenet, és a bíráló vagy szerkesztő székében ülő hallgató. A hibák megtalálása a kalibráció és a [[critical-thinking|magasabb rendű gondolkodás]] egyik megbízhatóbb útja.
 
@@ -88,7 +92,7 @@ A biológia a tevékenységeket a szakterületi tanulásba integrálja, ahelyett
 
 Egy figyelmeztetés számot is hoz. Egy újratervezett bevezető részecskefizika-kurzus a generatív MI-t kifejezett partnerként engedte a kutatás jellegű problémákban, és egy segítség nélküli írásbeli vizsga átlaga 20,6 lett a 80-ból, miközben csak két hallgató érte el a 40-et ([[ai-particle-physics-education-redesign-2026|MI a részecskefizika oktatásában]]). A támogatott teljesítmény és az önállóan előhívható tudás külön teljesítmények. A szerzők amellett érvelnek, hogy az MI-írástudást, az ellenőrzést és a MI [[teacher-role|tanárként]], nem másolóként való kezelését is beleértve, korán, a külön erre szánt segítség nélküli gyakorlással együtt tanítsák. A [[physics-education|fizikaoktatás]] tartalmazza a teljesebb esetet.
 
-Van olyan változat is, amelyben a hallgatók valódi közönségnek készítenek valamit. Burriss és mtsai 22 tizenegyedikes hallgatóval olyan videós közérdekű hirdetéseket készíttettek, amelyek azokkal a MI-[[ethics|etikai]] kérdésekkel foglalkoznak, amelyekben éltek: iskolai megfigyelés, elektronikus „folyosójegyek” és algoritmikus [[academic-integrity|plágiumvád]]. Az egység a kritikai poszthumanista írástudásra és a [[multimodal|multimodális kompozícióra]] épült. A hallgatók az ártalmat összegabalyodott ember-gép felelősségből eredőnek ábrázolták, nem gonosz eszközből, a csalás narratíváját a felnőttek hibás MI-re támaszkodása felé fordították, és az [[agency|cselekvőképességre]] zárultak („a megoldás elérhető távolságban van”). A szerzők a [[storytelling-in-education|történetmesélést]] és a közös alkotást a [[critical-pedagogy|kritikai MI-írástudás pedagógiájának]] középpontjába helyezik, és amellett érvelnek, hogy a valódi közönségnek *a MI-ről* való alkotás olyan kritikai kompetenciát fejleszt, amelyet a kompetenciaskálák nem látnak ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Fiatal tudósok a terepen”]]). Ez az állítás egyetlen, 22 hallgatóval dolgozó egységből származó érv, ezért tervezési ötletként olvassa, ne hatásméretként.
+Van olyan változat is, amelyben a hallgatók valódi közönségnek készítenek valamit. Burriss és mtsai 22 tizenegyedikes hallgatóval olyan videós közérdekű hirdetéseket készíttettek, amelyek azokkal a MI-[[ethics|etikai]] kérdésekkel foglalkoznak, amelyekben éltek: iskolai megfigyelés, elektronikus „folyosójegyek” és algoritmikus [[academic-integrity|plágiumvád]]. Az egység a kritikai poszthumanista írástudásra és a [[multimodal|multimodális kompozícióra]] épült. A hallgatók az ártalmat összegabalyodott ember-gép felelősségből eredőnek ábrázolták, nem gonosz eszközből, a csalás narratíváját a felnőttek hibás MI-re támaszkodása felé fordították, és az [[agency|cselekvőképességre]] zárultak („a megoldás elérhető távolságban van”). A szerzők a [[storytelling-in-education|történetmesélést]] és a közös alkotást a [[critical-ai-literacy|kritikai MI-írástudás pedagógiájának]] középpontjába helyezik, és amellett érvelnek, hogy a valódi közönségnek *a MI-ről* való alkotás olyan kritikai kompetenciát fejleszt, amelyet a kompetenciaskálák nem látnak ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Fiatal tudósok a terepen”]]). Ez az állítás egyetlen, 22 hallgatóval dolgozó egységből származó érv, ezért tervezési ötletként olvassa, ne hatásméretként.
 
 ## Tartsa társassá ott, ahol olcsó
 

@@ -1,7 +1,7 @@
 ---
 title: "كيف أُدمج ثقافة الذكاء الاصطناعي في مقرري؟"
 created: "2026-10-12T16:10:00-04:00"
-updated: "2026-12-13T02:08:06-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -12,7 +12,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -70,7 +74,7 @@ ai_assist:
 
 ## ضع نقاطًا على النقد
 
-يستطيع الطلاب التعليق على ردّ الذكاء الاصطناعي رصدًا للأخطاء الواقعية، والادعاءات غير المسندة، والتحيز، والمنظورات الغائبة، والثقة غير المناسبة، والاستدلال التخصصي الضعيف. ويستطيعون محاسبته على القراءات، أو الدليل التجريبي، أو المعايير المهنية، أو [[assessment|معايير تصحيح]] المقرر.
+يستطيع الطلاب التعليق على ردّ الذكاء الاصطناعي رصدًا للأخطاء الواقعية، والادعاءات غير المسندة، والتحيز، والمنظورات الغائبة، والثقة غير المناسبة، والاستدلال التخصصي الضعيف. ويستطيعون محاسبته على القراءات، أو الدليل التجريبي، أو المعايير المهنية، أو [[rubrics|معايير تصحيح]] المقرر.
 
 والنمط الذي يستحق بناء مهمة حوله هو مخرجات معقولة لكن ناقصة، مع طالب في مقعد الناقد أو المحرر. فالعثور على الأخطاء من أكثر الطرق موثوقية إلى المعايرة و[[critical-thinking|التفكير عالي الرتبة]].
 

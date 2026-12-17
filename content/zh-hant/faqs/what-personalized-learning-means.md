@@ -3,7 +3,7 @@ title: "個人化學習到底是什麼意思，什麼時候才真的有幫助？
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/what-personalized-learning-means"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [designing-ai-into-learning, checking-whether-educational-ai-works, reducing-over-reliance, does-ai-help-students-learn]

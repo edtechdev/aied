@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:27:51-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Potom si slevte ze svého vlastního hlavního čísla. [[bartos-ai-learning-met
 ## Řekněte, jak daleko tvrzení dojde
 
 Spravedlnost a rozsah selhávají stejně: velký efekt, který znamená méně, než se zdá. Jedenáct ze 14 auditovaných metaanalýz nestanovilo žádnou hranici populace, takže „studenti“ zahrnovali děti až po lékaře ve specializační přípravě. Jediný kurz, instituce, obor nebo země neopravňují k obecnému tvrzení a výsledky pro jeden nástroj se zřídka přenášejí na jiný.
+
+Rozsah má také věkový sklon. Mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) od Compass Collaborative z 1 965 studií s otevřeným přístupem (2022 až prosinec 2026) zjišťuje, že 80 % zahrnuje 18- až 25leté a jen 8,5 % děti mladší 12 let. Tvrzení o „studentech“ proto obvykle stojí na vzorcích vysokoškolského věku.
 
 Většinu velkých efektů vysvětlují tři vysvětlení a každé je reportovatelné. Jedním je novost. Dalším je čas navíc strávený úlohou. Třetím je srovnávací podmínka, která dostala dosavadní výuku, a ne aktivní kontrolu. Reportujte, co kontrola skutečně dělala, kolik času každá větev strávila a jak nový nástroj byl. Uveďte také hranici populace, protože efekty se mezi skupinami žáků liší a neuvedená hranice je to, co dovoluje jednomu sdruženému číslu zastupovat je všechny; [[differential-effects-across-learner-groups|Rozdílné efekty mezi skupinami žáků]] vykládají tuto variaci.
 

@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Zet daarna een korting op uw eigen kopcijfer. [[bartos-ai-learning-meta-meta-ana
 ## Zeg hoe ver de bewering reikt
 
 Rechtvaardigheid en reikwijdte falen op dezelfde manier: een groot effect dat minder betekent dan het lijkt. Elf van de 14 geauditeerde meta-analyses stelden geen populatiegrens, zodat 'studenten' liepen van kinderen tot medisch specialisten in opleiding. Een enkel vak, een enkele instelling, discipline of land rechtvaardigt geen algemene bewering, en resultaten voor de ene tool dragen zelden over naar een andere.
+
+Ook de reikwijdte is leeftijdsmatig scheef. De kaart [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) van Compass Collaborative van 1.965 openaccessartikelen (2022 tot december 2026) laat zien dat 80% 18- tot 25-jarigen omvat en slechts 8,5% kinderen onder de 12. Een bewering over "lerenden" rust dus meestal op steekproeven op universiteitsleeftijd.
 
 Drie verklaringen dekken het meeste van grote effecten, en elk ervan is te rapporteren. Nieuwheid is er een. Extra tijd op de taak een andere. De derde is een vergelijkingsconditie die onderwijs zoals gebruikelijk kreeg in plaats van een actieve controle. Rapporteer wat de controle feitelijk deed, hoeveel tijd elke arm besteedde en hoe nieuw de tool was. Vermeld ook de populatiegrens, want effecten verschillen tussen groepen lerenden en een niet vermelde grens is wat een gepoold getal voor allemaal laat staan; [[differential-effects-across-learner-groups|Differentiële effecten tussen groepen lerenden]] zet de variatie uiteen.
 

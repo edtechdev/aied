@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:02:54-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Giải quyết điều này cần đánh giá dựa trên thực hiện, kết h
 
 Phát hiện từ một khóa học, một cơ sở, một ngôn ngữ hay một [[learners|nhóm người học]] hiếm khi cho phép đưa ra quyết định ở nơi khác, một vấn đề mà tổng quan [[limitations-in-aied-research|Những hạn chế trong nghiên cứu AIEd]] coi là lặp đi lặp lại. Mức độ hiệu ứng thay đổi theo giai đoạn phát triển, ngành học, kiến thức tiền đề, khuyết tật, ngôn ngữ và điều kiện nguồn lực phần lớn vẫn chưa được đo.
 
+Một phần của khoảng trống độ phủ là về độ tuổi và vai trò, không chỉ về việc nghiên cứu nhóm con nào. Bản đồ [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) của Compass Collaborative về 1,965 bài báo truy cập mở (2022 đến tháng 12 năm 2026) cho thấy 80% bao gồm người từ 18 đến 25 tuổi và chỉ 8.5% bao gồm trẻ em dưới 12 tuổi. Chỉ khoảng 2% nghiên cứu việc học trong công việc ở các nghề khác, khiến việc học tại nơi làm việc nằm gần rìa bản đồ.
+
 Nghiên cứu về công bằng cũng phải tách quyền tiếp cận, kỹ năng và kết quả. Tổng quan [[digital-divide|Khoảng cách số]] nói rõ rằng thiết bị và quyền tiếp cận công cụ không xác lập năng lực hưởng lợi ngang nhau. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] theo dõi 752 học sinh trung học cơ sở ở Hồng Kông: khoảng cách về mức sẵn sàng tâm lý thu hẹp trong khi khác biệt trên một bài kiểm tra năng lực AI khách quan vẫn tồn tại. Mọi nhóm đều tiến bộ, và bất bình đẳng không được thu hẹp. Các hồ sơ học tập trước đó không được phân bổ ngẫu nhiên, nên vai trò nhân quả của chúng vẫn chưa rõ.
 
-Độ phủ mỏng ở những chỗ cụ thể. [[differential-effects-across-learner-groups|Hiệu ứng khác biệt giữa các nhóm người học]] đếm tài liệu theo nhóm người học: người học song ngữ và [[multilingual-learning|đa ngữ]] cùng [[inclusive-learning|sinh viên khuyết tật]] là những mạch sâu nhất, giới tính và [[neurodiversity|đa dạng thần kinh]] đến tiếp theo, sinh viên thế hệ thứ nhất có hai nghiên cứu trong cơ sở này (một về khác biệt trong cách sử dụng và một về ước lượng tác động), còn sinh viên quốc tế chỉ có một, học sinh năng khiếu và thành tích cao thực tế chưa được nghiên cứu, và người học tị nạn, nhập cư và di dời không xuất hiện ở nghiên cứu nào. Một nền bằng chứng có hình dạng như vậy không thể trả lời câu hỏi về công bằng bằng cách gộp lại.
+Độ phủ mỏng ở những chỗ cụ thể. [[differential-effects-across-learner-groups|Hiệu ứng khác biệt giữa các nhóm người học]] đếm tài liệu theo nhóm người học: người học song ngữ và [[multilingual-learning|đa ngữ]] cùng [[special-education|sinh viên khuyết tật]] là những mạch sâu nhất, giới tính và [[neurodiversity|đa dạng thần kinh]] đến tiếp theo, sinh viên thế hệ thứ nhất có hai nghiên cứu trong cơ sở này (một về khác biệt trong cách sử dụng và một về ước lượng tác động), còn sinh viên quốc tế chỉ có một, học sinh năng khiếu và thành tích cao thực tế chưa được nghiên cứu, và người học tị nạn, nhập cư và di dời không xuất hiện ở nghiên cứu nào. Một nền bằng chứng có hình dạng như vậy không thể trả lời câu hỏi về công bằng bằng cách gộp lại.
 
 Năng lực cũng thay đổi trong cùng một hệ thống quốc gia. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye và cộng sự (2026)]] chấm điểm mức tích hợp AI tại 45 trường đại học Nigeria và thấy mức áp dụng tổng thể ở mức trung bình (M = 4.79, khoảng 1.83-7.83 trên thang 10 điểm), với loại hình cơ sở không dự báo được mức tích hợp khi đã kiểm soát tuổi và vị trí địa lý (tuổi β = 0.43; vị trí Tây Nam β = 0.31). Các năng lực nội tại tương quan với nhau ở r = 0.79-0.80 và hợp tác quốc tế tương quan với quan hệ đối tác công nghiệp ở r = 0.74, nên những cơ sở có nhiều kết nối tích lũy lợi thế cộng dồn. Những thiết kế xây dựng năng lực nào thay đổi kết quả tại các cơ sở mới hơn, ít kết nối hơn thì chưa được kiểm nghiệm.
 

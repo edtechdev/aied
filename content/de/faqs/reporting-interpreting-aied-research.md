@@ -1,7 +1,7 @@
 ---
 title: "Was sind Best Practices für das Berichten und Deuten von Forschung zu KI in der Bildung?"
 created: "2026-09-16T15:05:00-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Diskontieren Sie dann Ihre eigene Schlagzeile. [[bartos-ai-learning-meta-meta-an
 ## Sagen Sie, wie weit die Aussage trägt
 
 Fairness und Reichweite scheitern auf dieselbe Weise: ein großer Effekt, der weniger bedeutet, als er zu bedeuten scheint. Elf der 14 geprüften Metaanalysen setzten keine Populationsgrenze, sodass „Studierende" von Kindern bis zu Medizinstudierenden reichte. Ein einzelner Kurs, eine Institution, eine Disziplin oder ein Land rechtfertigen keine allgemeine Aussage, und Ergebnisse für ein Werkzeug übertragen sich selten auf ein anderes.
+
+Auch die Reichweite hat eine Altersschieflage. Die Karte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) von Compass Collaborative zu 1.965 Open-Access-Arbeiten (2022 bis Dezember 2026) findet, dass 80% 18- bis 25-Jährige einschließen und nur 8.5% Kinder unter 12. Eine Aussage über „Lernende" stützt sich daher meist auf Stichproben im Universitätsalter.
 
 Drei Erklärungen decken die meisten großen Effekte ab, und jede ist berichtbar. Neuheit ist eine. Zusätzliche Zeit auf der Aufgabe ist eine weitere. Die dritte ist eine Vergleichsbedingung, die Unterricht nach dem Muster „weiter wie bisher" statt einer aktiven Kontrolle erhielt. Berichten Sie, was die Kontrolle tatsächlich tat, wie viel Zeit jeder Arm aufwendete und wie neu das Werkzeug war. Nennen Sie ebenso die Populationsgrenze, denn Effekte unterscheiden sich zwischen Lernendengruppen, und eine ungenannte Grenze ist das, was eine gepoolte Zahl für alle stehen lässt; [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] legt die Variation dar.
 

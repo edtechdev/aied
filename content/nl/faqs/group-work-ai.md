@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, assessment designers]
 level: [higher ed, secondary]
 updated: "2026-11-29T04:50:00-05:00"
 translation_of: faqs/group-work-ai
-source_updated: "2026-11-26T04:20:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:

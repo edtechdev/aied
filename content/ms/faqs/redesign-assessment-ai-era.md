@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Saya Mereka Bentuk Semula Pentaksiran Supaya Gred Masih Memberitahu Saya Sesuatu yang Boleh Dipertahankan tentang Apa yang Pelajar Tahu atau Boleh Lakukan?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/redesign-assessment-ai-era"
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Tujuannya sama pentingnya dengan mekaniknya. [[ai-agents-joyful-assessment-third
 
 **"Akreditasi dan kelulusan program tidak akan bergerak secepat itu."** Kajian di atas menamakan masa menunggu yang panjang dan kekangan akreditasi kohort besar sebagai geseran utamanya. Satu kursus tunggal boleh mengubah apa yang berlaku di dalam pentaksiran sedia ada tanpa mengubah namanya, pemberatnya atau hasil pembelajarannya, dan itu biasanya cukup untuk bermula.
 
-**"Ini menghukum pelajar yang cemas dan [[inclusive-learning|pelajar kurang upaya]]."** Ia boleh. Komponen lisan langsung memerlukan penyesuaian yang dirancang lebih awal, pilihan format di tempat konstruk membenarkannya, dan perhatian terhadap perbezaan linguistik dan bias penaksir. Sahkan keupayaannya, bukan syarat persembahannya.
+**"Ini menghukum pelajar yang cemas dan [[special-education|pelajar kurang upaya]]."** Ia boleh. Komponen lisan langsung memerlukan penyesuaian yang dirancang lebih awal, pilihan format di tempat konstruk membenarkannya, dan perhatian terhadap perbezaan linguistik dan bias penaksir. Sahkan keupayaannya, bukan syarat persembahannya.
 
 **"Kita patut beli pengesan sahaja."** Keputusan keupayaan membezakan berhujah menentangnya sebagai tulang belakang reka bentuk: jika positif palsu meningkat lebih cepat daripada positif benar, pemantauan yang lebih kuat menjadikan penyembunyian secara relatifnya lebih menarik. Pengesanan mungkin mempunyai tempat dalam satu respons yang turut mereka bentuk semula tugasan, dan [[should-we-use-ai-detectors]] merangkumi hujah itu.
 

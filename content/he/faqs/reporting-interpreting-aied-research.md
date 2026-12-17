@@ -11,9 +11,9 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ RAISE עוברת מהצדקה חינוכית, דרך מפרט ברמת ה-API, [
 ## אמרו עד לאן הטענה מגיעה
 
 הגינות והיקף נכשלים באותו אופן: אפקט גדול שמשמעותו פחות מכפי שהוא נראה. אחת-עשרה מ-14 המטה-אנליזות שנבדקו לא קבעו גבול אוכלוסייה, כך ש"סטודנטים" השתרעו מילדים ועד מתמחים ברפואה. קורס אחד, מוסד אחד, תחום דעת אחד או מדינה אחת אינם מתירים טענה כללית, ותוצאות לגבי כלי אחד רק לעיתים נדירות עוברות לכלי אחר.
+
+גם להיקף יש נטיית גיל. המפה [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) של Compass Collaborative, של 1,965 מאמרים בגישה פתוחה (2022 עד דצמבר 2026), מוצאת ש-80% כוללים צעירים בני 18 עד 25 ורק 8.5% כוללים ילדים מתחת לגיל 12. טענה על "לומדים" נשענת אפוא בדרך כלל על מדגמים בגיל אוניברסיטאי.
 
 שלושה הסברים מסבירים את רוב האפקטים הגדולים, וכל אחד מהם ניתן לדיווח. חדשנות היא אחד. זמן נוסף על המשימה הוא אחר. השלישי הוא תנאי השוואה שקיבל הוראה כהרגלה ולא ביקורת פעילה. דווחו מה קבוצת הביקורת באמת עשתה, כמה זמן בילתה כל זרוע, ועד כמה הכלי היה חדש. הצהירו גם על גבול האוכלוסייה, מפני שאפקטים שונים בין קבוצות לומדים וגבול שלא הוצהר הוא מה שמאפשר למספר מאגד אחד לעמוד במקום כולם; [[differential-effects-across-learner-groups|אפקטים דיפרנציאליים בין קבוצות לומדים]] פורש את השונות.
 

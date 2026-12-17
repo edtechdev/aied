@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Vyžadovanie procesných artefaktov je lacná oprava. História dialógu, reflex
 
 ## Dajte body za kritiku
 
-Študenti môžu anotovať odpoveď AI na faktické chyby, nepodložené tvrdenia, zaujatosť, chýbajúce perspektívy, neprimeranú istotu alebo slabé odborové uvažovanie. Môžu ju konfrontovať s čítankou, empirickými dôkazmi, profesijnými štandardmi alebo kurzovou [[assessment|rubrikou]].
+Študenti môžu anotovať odpoveď AI na faktické chyby, nepodložené tvrdenia, zaujatosť, chýbajúce perspektívy, neprimeranú istotu alebo slabé odborové uvažovanie. Môžu ju konfrontovať s čítankou, empirickými dôkazmi, profesijnými štandardmi alebo kurzovou [[rubrics|rubrikou]].
 
 Vzorec, okolo ktorého sa oplatí postaviť úlohu, je vierohodný, ale nedokonalý výstup plus študent v kresle kritika alebo redaktora. Hľadanie chýb je jednou zo spoľahlivejších ciest ku kalibrácii a [[critical-thinking|mysleniu vyššieho rádu]].
 
@@ -88,7 +92,7 @@ Biológia vkladá aktivity do odborového učenia namiesto výučby samostatnej 
 
 Jedno upozornenie prichádza s číslom. Prepracovaný úvodný kurz časticovej fyziky povolil generatívnu AI ako výslovného partnera pri problémoch v tvare výskumu a skúška písaná bez pomoci priniesla priemer 20,6 z 80, pričom len dvaja študenti dosiahli 40 ([[ai-particle-physics-education-redesign-2026|AI vo vzdelávaní vo fyzike častíc]]). Asistovaný výkon a samostatne vybaviteľné vedomosti sú odlišné úspechy. Autori argumentujú za včasnú výučbu AI gramotnosti vrátane overovania a chápania AI ako [[teacher-role|učiteľa]], a nie kopírovača, popri venovanej praxi bez pomoci. [[physics-education|Fyzikálne vzdelávanie]] má plnší opis.
 
-Existuje aj verzia, kde študenti vytvárajú niečo pre skutočné publikum. Burriss a kol. nechali 22 študentov jedenásteho ročníka zostaviť videospoty o otázkach [[ethics|etiky]] AI, s ktorými žili: školský dohľad, elektronické „priepustky“ a obvinenia z algoritmického [[academic-integrity|plagiátorstva]]. Jednotka vychádzala z kritickej posthumanistickej gramotnosti a [[multimodal|multimodálnej kompozície]]. Študenti zobrazili škodu ako vznikajúcu zo zamotaného ľudsko-strojového spoluzodpovedania, a nie z darebáckeho nástroja, obrátili naratív o podvádzaní smerom k nadmernej závislosti dospelých na chybnej AI a uzavreli na [[agency|agentúre]] („riešenie je v našom dosahu“). Autori stavajú [[storytelling-in-education|rozprávanie príbehov]] a kolektívnu produkciu do stredu [[critical-pedagogy|kritickej pedagogiky AI gramotnosti]] a argumentujú, že tvorenie *o* AI pre skutočné publikum rozvíja kritickú kompetenciu, ktorú kompetenčné škály nevidia ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Mladí vedci v teréne“]]). To tvrdenie je argument z jednej jednotky s 22 študentmi, takže ho čítajte ako nápad na dizajn, nie ako veľkosť účinku.
+Existuje aj verzia, kde študenti vytvárajú niečo pre skutočné publikum. Burriss a kol. nechali 22 študentov jedenásteho ročníka zostaviť videospoty o otázkach [[ethics|etiky]] AI, s ktorými žili: školský dohľad, elektronické „priepustky“ a obvinenia z algoritmického [[academic-integrity|plagiátorstva]]. Jednotka vychádzala z kritickej posthumanistickej gramotnosti a [[multimodal|multimodálnej kompozície]]. Študenti zobrazili škodu ako vznikajúcu zo zamotaného ľudsko-strojového spoluzodpovedania, a nie z darebáckeho nástroja, obrátili naratív o podvádzaní smerom k nadmernej závislosti dospelých na chybnej AI a uzavreli na [[agency|agentúre]] („riešenie je v našom dosahu“). Autori stavajú [[storytelling-in-education|rozprávanie príbehov]] a kolektívnu produkciu do stredu [[critical-ai-literacy|kritickej pedagogiky AI gramotnosti]] a argumentujú, že tvorenie *o* AI pre skutočné publikum rozvíja kritickú kompetenciu, ktorú kompetenčné škály nevidia ([[burriss-multimodal-composition-critical-ai-literacy-2026|„Mladí vedci v teréne“]]). To tvrdenie je argument z jednej jednotky s 22 študentmi, takže ho čítajte ako nápad na dizajn, nie ako veľkosť účinku.
 
 ## Nechajte ju sociálnou tam, kde je to lacné
 

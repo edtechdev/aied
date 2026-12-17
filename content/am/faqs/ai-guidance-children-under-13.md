@@ -1,9 +1,9 @@
 ---
 title: "ወላጆችና አስተማሪዎች ከ13 ዓመት በታች ከሆኑ ልጆች ጋር የAIን ጉዳይ እንዴት መቅረብ አለባቸው?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## ወደ ሚቀጥለው የሚሄዱበት
 
-[[how-ai-impacts-students]] መሣሪያዎቹ በትምህርት ላይ ምን እንደሚያደርጉ ይሸፍናል፤ [[incorporating-ai-literacy]] ከ[[ai-literacy|የAI ክህሎት]] ጋር ምን ማስተማር እንዳለበት ይሸፍናል። [[parents-and-families|ወላጆችና ቤተሰቦች]] እና [[early-childhood-elementary-ai-education|የቅድመ-መዋዕለ ሕፃናት ትምህርት]] የምርምር መሠረቱን ይይዛሉ፤ [[equity-ethics-pedagogical-safety-research]] የግላዊነትና የደህንነት ክርክሩ የሚቀጥልበት ቦታ ነው። ጥያቄዎ ለትልቅ ተማሪዎች የግምገማ ጎን ከሆነ [[should-we-use-ai-detectors]] እና [[reduce-ai-cheating]] የበለጠ ይወስዱታል።
+[[how-ai-impacts-students]] መሣሪያዎቹ በትምህርት ላይ ምን እንደሚያደርጉ ይሸፍናል፤ [[incorporating-ai-literacy]] ከ[[ai-literacy|የAI ክህሎት]] ጋር ምን ማስተማር እንዳለበት ይሸፍናል። በዕድሜ የተከፋፈለ የዕድገት ማብራሪያ ለማግኘት፣ የCompass Collaborative [በዕድሜ መሠረት የAI መመሪያ](https://compass.gse.harvard.edu/explore/) በየዕድሜ ክልሉ ምን እየተሻሻለ እንደሆነ ያሳያል፣ [ማስረጃውን ይመልከቱ](https://compass.gse.harvard.edu/explore-the-evidence/) ካርታው ደግሞ ከዚያ የዕድሜ ክልል ምን ያህል ጥቂቱ እንደተጠና ያሳያል። [[parents-and-families|ወላጆችና ቤተሰቦች]] እና [[early-childhood-elementary-ai-education|የቅድመ-መዋዕለ ሕፃናት ትምህርት]] የምርምር መሠረቱን ይይዛሉ፤ [[equity-ethics-pedagogical-safety-research]] የግላዊነትና የደህንነት ክርክሩ የሚቀጥልበት ቦታ ነው። ጥያቄዎ ለትልቅ ተማሪዎች የግምገማ ጎን ከሆነ [[should-we-use-ai-detectors]] እና [[reduce-ai-cheating]] የበለጠ ይወስዱታል።

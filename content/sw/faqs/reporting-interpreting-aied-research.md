@@ -12,7 +12,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -78,6 +82,8 @@ Kisha punguza uzito wa nambari yako ya kichwa. [[bartos-ai-learning-meta-meta-an
 ## Sema dai linasafiri mbali kiasi gani
 
 Haki na wigo hushindwa kwa namna moja: athari kubwa inayomaanisha kidogo kuliko inavyoonekana. Kumi na moja kati ya meta-analysis 14 zilizokaguliwa hazikuweka mpaka wa watu, kwa hiyo "wanafunzi" ilijumuisha watoto hadi wafunzwa wa matibabu. Kozi moja, taasisi moja, taaluma moja au nchi moja hairuhusu dai la jumla, na matokeo ya chombo kimoja mara chache huhamia kwa kingine.
+
+Wigo pia una upendeleo wa umri. Ramani ya [Chunguza Ushahidi](https://compass.gse.harvard.edu/explore-the-evidence/) ya Compass Collaborative ya karatasi 1,965 za ufikiaji huria (2022 hadi Desemba 2026) inagundua kwamba 80% zinajumuisha watu wa miaka 18 hadi 25 na 8.5% pekee zinajumuisha watoto chini ya miaka 12. Dai kuhusu "wanafunzi" kwa hiyo kwa kawaida hutegemea sampuli za umri wa chuo kikuu.
 
 Maelezo matatu hushughulikia athari nyingi kubwa, na kila moja linaweza kuripotiwa. Upya ni mmoja. Muda wa ziada wa kufanya kazi ni mwingine. La tatu ni hali ya ulinganisho iliyopata ufundishaji wa kawaida badala ya kikundi cha udhibiti hai. Ripoti kikundi cha udhibiti kilifanya nini kwa kweli, kila mkono ulitumia muda kiasi gani, na chombo kilikuwa kipya kiasi gani. Sema mpaka wa watu pia, kwa sababu athari hutofautiana kati ya makundi ya wanafunzi na mpaka usiotajwa ndio unaoruhusu nambari moja ya pamoja kusimama kwa makundi yote; [[differential-effects-across-learner-groups|Athari Tofauti Kati ya Makundi ya Wanafunzi]] inaeleza tofauti hizo.
 

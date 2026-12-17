@@ -1,7 +1,7 @@
 ---
 title: "成績が、学生の知識や遂行能力について私が擁護できることをまだ教えてくれるように、評価を再設計するにはどうすればよいですか？"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -10,7 +10,7 @@ connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -97,7 +101,7 @@ ai_assist:
 
 **「認証やプログラムの承認はそんなに速く動かない。」** 上の研究は、長いリードタイムと大人数コホートの認証の制約を中心的な摩擦として挙げています。1つのコースは、その名称、配点、学習成果を変えずに、既存の評価の中で起きることを変えられます。そしてたいていはそれで始められます。
 
-**「これは不安の強い学生や[[inclusive-learning|障害のある学生]]を不利にする。」** そうなりえます。その場での口頭の要素には、事前に計画された配慮、構成概念が許す場合の形式の選択肢、言語的な違いと評価者のバイアスへの注意が必要です。検証すべきは能力であり、パフォーマンスの条件ではありません。
+**「これは不安の強い学生や[[special-education|障害のある学生]]を不利にする。」** そうなりえます。その場での口頭の要素には、事前に計画された配慮、構成概念が許す場合の形式の選択肢、言語的な違いと評価者のバイアスへの注意が必要です。検証すべきは能力であり、パフォーマンスの条件ではありません。
 
 **「検出器を買えばいい。」** 識別に関する結果は、それを設計の背骨にすることに反対します。偽陽性が真陽性より速く増えるなら、より強い監視は隠蔽を相対的により魅力的にします。検出は、課題も設計し直す対応の中で居場所を持ちえます。その論点は[[should-we-use-ai-detectors|AI検出ツールを使うべきですか?]]で扱っています。
 

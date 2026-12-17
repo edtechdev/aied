@@ -3,7 +3,7 @@ title: "Bagaimana Saya Merekabentuk Pembangunan Fakulti untuk AI yang Benar-bena
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/faculty-development-ai"
-source_updated: "2026-11-20T08:06:12-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

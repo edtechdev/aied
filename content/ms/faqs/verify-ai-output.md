@@ -3,7 +3,7 @@ title: "Bagaimanakah Saya Mengajar Pelajar Mengesahkan Output AI?"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/verify-ai-output"
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]

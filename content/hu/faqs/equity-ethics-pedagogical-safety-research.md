@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T14:37:59-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Két tervezési következmény adódik. Célozza az újabb intézményeket és a
 
 ## Ültesse be a fogyatékossággal élő tanulókat a tervezőszobába
 
-Vonja be a [[inclusive-learning|fogyatékossággal élő tanulókat]] a tervezésbe és az értékelésbe, tesztelje a tényleges felületeket az akadálymentességi követelmények ellen, és biztosítson egyenértékű utakat a részvételre és a tanulás bemutatására. A technikai megfelelés és a [[inclusive-learning|befogadó tanítás]] külön tesztek, és az [[accessibility|akadálymentesség]] mindkettőt fedi.
+Vonja be a [[special-education|fogyatékossággal élő tanulókat]] a tervezésbe és az értékelésbe, tesztelje a tényleges felületeket az akadálymentességi követelmények ellen, és biztosítson egyenértékű utakat a részvételre és a tanulás bemutatására. A technikai megfelelés és a [[inclusive-learning|befogadó tanítás]] külön tesztek, és az [[accessibility|akadálymentesség]] mindkettőt fedi.
 
 Egy [[ko-hughes-vsd-student-centered-its-2026|értékérzékeny tervezési vizsgálat]] közösségi főiskolai hallgatókkal, oktatókkal és fejlesztőkkel megmutatja a munkát a gyakorlatban. 16 értékhez igazított funkciót állított elő az [[explainable-ai|magyarázhatóság]] (E1-E5), az [[human-in-the-loop-ai|ember a folyamatban]] elvű kontroll (H1-H9) és az [[privacy|adatvédelem]] (P1-P4) területén, és feszültségeket hozott felszínre, nem rendezett válaszokat: az átláthatóságot az értelmezhetőséggel szemben, az adatvédelmet a tanítási betekintéssel szemben, a tanuló [[agency|cselekvőképességét]] a rendszer által vezetett [[scaffolding|állványozással]] szemben. Számítson arra, hogy ezeket el kell döntenie, és jegyezze fel, melyik irányba ment.
 

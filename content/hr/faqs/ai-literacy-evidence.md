@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:19:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Obuka studenata da bolje oblikuju upite ili bolje rabe umjetnu inteligenciju ne 
 Şan i Orhan Karsak rabili su psiholingvistički test asocijacija riječi sa 436 turskih studenata preddiplomskog studija (1.376 kodiranih odgovora, κ = 0,87 među ocjenjivačima) kako bi mapirali kako studenti predstavljaju umjetnu inteligenciju. Asocijacije su se grupirale oko instrumentalne korisnosti, pri čemu su dominirale praktičnost (f = 145) i brzina (f = 110). Algoritamska transparentnost, privatnost i pojmovi [[governance|upravljanja]] bili su rijetki i strukturno odvojeni od tog klastera korisnosti (Kendallov τ = -0,819). Njihov argument slijedi: etički modul koji se predaje u kognitivnu strukturu bez sheme koja bi ga primila vjerojatno će propasti. Nastavni planovi trebaju izričite mostove od svakodnevnog znanja o alatima do etičkih okvira i okvira upravljanja, a mikrokvalifikacije trebaju slijedom sadržaja zatvoriti taj jaz umjesto ponavljanja onoga što studenti već znaju ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan i sur., 2026]]).
 
 [[situated-learning|Situirano]] tumačenje dolazi iz sedam fokusnih skupina Daija i Chana s 28 istraživača na poslijediplomskom studiju, koji su umjetnu inteligenciju rabili neravnomjerno kroz tijek istraživanja. Upotreba je bila jača u postupovnom radu s malim ulogom, poput oblikovanja, prijevoda i objašnjavanja, i znatno opreznija tamo gdje je bio u pitanju znanstveni doprinos. Sudionici su sami povlačili granice između pomaganja vlastitom zaključivanju i njegove zamjene. Autori tretiraju [[ai-literacy|pismenost u području umjetne inteligencije]] kao situiranu sposobnost, a ne statičan popis kompetencija, i preporučuju [[scaffolding|postupnu potporu]] svake dimenzije kroz stvarne zadatke umjesto provedbe binarnih pravila ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai i sur., 2026]]).
+
+Polazna točka studenata često je izvan učionice. U intervjuima s nastavnicima i studentima diljem sustava California State University, MacDougall i Ruediger (2026) našli su da su studenti znanje o umjetnoj inteligenciji uglavnom pokupili s društvenih mreža i rijetko rabili knjižnične ili kampusne resurse. Obje skupine željele su istu osnovu: kako LLM-ovi generiraju izlaze, zašto griješe i kako ih provjeriti ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall i Ruediger (2026)]]). Sam je pojam pismenosti u području umjetne inteligencije sporan: neki ga čitaju kao pretpostavku usvajanja, a autori tvrde da bi trebao uključivati i informiranu odluku da se umjetnom inteligencijom ne služi.
 
 ## Provjerite kvalifikaciju prije nego što je dodijelite
 

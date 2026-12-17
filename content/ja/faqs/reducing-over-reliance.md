@@ -1,7 +1,7 @@
 ---
 title: "学生がAIに過度に依存するのを防ぐにはどうすればよいですか？"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -13,7 +13,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ ai_assist:
 
 ここで測れるものの多くは[[self-report-measures|自己報告]]です。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]]は英国の参加者666人を調査し50件のインタビューを行い、AI利用が[[critical-thinking|批判的思考]]と負の相関にあり（r = -0.68）、オフローディングが部分的に媒介することを見出しました（総効果 b = -0.42、間接効果 b = -0.25）。[[genai-over-reliance-learning-2026|Gao, Sun and Khan (2026)]]は中国の学生623人を対象とした3波の時間差調査データに教育者へのインタビューを加え、効果的なAI利用が持続可能な学習パフォーマンスと過度の依存を同時に高めることを見出しました。どちらの設計も相関的であり、どちらもそう明言しています。
 
-行動指標はさらに薄いものです。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]]はブラウザ内だけで完結する自己チェックで、信頼性や妥当性の証拠はなく、著者自身が項目の妥当性について警告しています。項目が記録するのは、AIがワークフローに入る時と頻度であり、学生自身の推論が関与し続けたかどうかではありません。そのため、早い段階で意図的にAIを足場として使う学生は、正直に答えるとオフローダーとして点数が出ます。PAUSEはさらにPadmakumar et al.（2026）のオフローディング・スコアを引用します。これは行動ログからオフロードされた努力の割合を推定するものでした（n = 40の開発者）。あなたが知りたいのは、支援なしで学生が何をできるかです。
+行動指標はさらに薄いものです。[[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]]はブラウザ内だけで完結する自己チェックで、信頼性や妥当性の証拠はなく、著者自身が項目の妥当性について警告しています。項目が記録するのは、AIがワークフローに入る時と頻度であり、学生自身の推論が関与し続けたかどうかではありません。そのため、早い段階で意図的にAIを足場として使う学生は、正直に答えるとオフローダーとして点数が出ます。PAUSEはさらにPadmakumar et al.（2026）のオフローディング・スコアを引用します。これは行動ログからオフロードされた努力の割合を推定するものでした（n = 40の開発者）。あなたが知りたいのは、支援なしで学生が何をできるかです。[[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]]は、大学院のITプロジェクト記録5年分（学生2,783人）から、AI依存、プロンプト効率、作業データを組み合わせて適応的なオフローディング・スコアを構築しました。使用量はオフローディングと弱くしか結びついておらず、中程度のオフローディングが最も良いプロジェクト成果と対応していました。証拠は相関的であり、1つの機関からのものです。
 
 ## 学生の試行をツールの前に置く
 
@@ -147,6 +151,8 @@ ai_assist:
 年齢と習慣も同じパターンと相関します。[[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]]は、17-25歳の参加者が46歳以上よりAI依存とオフローディングが高く批判的思考が低いこと、学歴がAI利用にかかわらず批判的思考を予測すること（r = +0.34）、学歴が負の効果を緩和することを示す有意な交互作用を見出しました。[[genai-over-reliance-learning-2026|Gao, Sun and Khan (2026)]]は、マルチタスクの傾向であるポリクロニシティが経路を調整し、ポリクロニシティの高い学生ほどリスクが高いことを見出しました。
 
 学科としては、準備の最も弱い学生を最も注意して見ることと、あなた自身の課題が確認を止める条件を作っていないかを点検することが求められます。要求の高い課題と有能なモデルの組み合わせは、Biswasのモデルが最も後悔が大きいと示す組み合わせであり、うっかり作りやすいものです。
+
+懸念は、証拠が薄いところでも広く見られます。Handa et al.（2026）のClaudeユーザー調査では、215,038人が過度の依存を挙げました。そのうち62%がそれを目にしたと述べ（30%は自分自身だけで、22%は他人だけで、10%は両方で）、38%は起こることを心配していました（[[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]）。「技能を失う、あるいは考えることが減る」に言及する割合は、2025年12月から2026年10月の間に16%から29%に上昇しましたが、後の質問は懸念をより直接的に促したものであり、サンプルは直接比較できません。これらはClaudeユーザーの自己報告であり、そのパターンが広く認識されていることを示すのであって、教室でどれほど一般的かは示しません。
 
 文脈は個人と同じくらい重要で、その文脈の一部はあなたのコースが握っています。[[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]]は、課題の難しさとAIの質が基準線を決めることを示します。過度の依存は難易度とともに約0.02から0.38へ上がり、難しい課題では質の悪いAIで0.38、質の良いAIで0.16です。最も後悔が大きいのは、難しい課題に高品質のAIを組み合わせた場合（0.441）で、エージェントは過度に委ね、自力に戻ることがまれだからです。社会的証明がそれを増幅します。見える利用が0から0.6へ上がると、検証は0.29から0.002へ崩れます。確認が止まるのはまさにモデルが最も強く課題が最も難しいところで、教員が最初に見る場所はたいていそこではありません。
 

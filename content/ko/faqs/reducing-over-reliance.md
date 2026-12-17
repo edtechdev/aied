@@ -1,7 +1,7 @@
 ---
 title: "학생들이 AI에 과잉 의존하지 않게 하려면 어떻게 해야 합니까?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -14,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ ai_assist:
 
 여기서 측정할 수 있는 것의 대부분은 [[self-report-measures|자기보고]]입니다. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich(2025)]]는 영국 참가자 666명을 설문하고 50건의 인터뷰를 실시하여, AI 사용이 [[critical-thinking|비판적 사고]]와 부적으로 상관됨을(r = -0.68) 발견했으며 오프로딩이 부분적으로 매개했습니다(총효과 b = -0.42, 간접효과 b = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun and Khan(2026)]]은 중국 학생 623명의 3차 시차 설문 자료와 교육자 인터뷰를 사용하여, 효과적인 AI 사용이 지속 가능한 학습 수행과 과잉 의존을 동시에 높인다는 것을 발견했습니다. 두 설계 모두 상관연구이며, 두 연구 모두 그 점을 밝히고 있습니다.
 
-행동 측정 도구는 더 빈약합니다. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE(Alam, 2026)]]는 신뢰도나 타당도 근거가 없는 브라우저 기반 자기 점검이며, 저자들 스스로 문항 타당도를 경고합니다. 이 문항들은 AI가 언제, 얼마나 자주 작업 흐름에 들어오는지를 기록할 뿐, 학생 자신의 추론이 계속 작동했는지는 기록하지 않습니다. 그래서 AI로 의도적으로 비계를 세우는 학생도 정직하게 오프로더로 채점됩니다. PAUSE는 또한 Padmakumar 등(2026)의 오프로딩 점수를 인용하는데, 이는 행동 로그로부터 오프로딩된 노력의 비율을 추정합니다(n = 40명의 개발자). 알고 싶은 것은 학생이 도움 없이 무엇을 할 수 있는가입니다.
+행동 측정 도구는 더 빈약합니다. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE(Alam, 2026)]]는 신뢰도나 타당도 근거가 없는 브라우저 기반 자기 점검이며, 저자들 스스로 문항 타당도를 경고합니다. 이 문항들은 AI가 언제, 얼마나 자주 작업 흐름에 들어오는지를 기록할 뿐, 학생 자신의 추론이 계속 작동했는지는 기록하지 않습니다. 그래서 AI로 의도적으로 비계를 세우는 학생도 정직하게 오프로더로 채점됩니다. PAUSE는 또한 Padmakumar 등(2026)의 오프로딩 점수를 인용하는데, 이는 행동 로그로부터 오프로딩된 노력의 비율을 추정합니다(n = 40명의 개발자). 알고 싶은 것은 학생이 도움 없이 무엇을 할 수 있는가입니다. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]]는 5년치 대학원 IT 프로젝트 기록(학생 2,783명)으로 AI 의존, 프롬프트 효율, 작업 데이터를 결합해 적응형 오프로딩 점수를 만들었습니다. 사용량은 오프로딩과 약하게만 연결되었고, 중간 정도의 오프로딩이 가장 좋은 프로젝트 결과와 함께 나타났습니다. 증거는 상관적이며 한 기관에서 나온 것입니다.
 
 ## 도구보다 학생의 시도를 먼저 두기
 
@@ -147,6 +151,8 @@ ai_assist:
 나이와 습관도 같은 패턴과 상관됩니다. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich(2025)]]는 17-25세 참가자가 46세 이상보다 더 높은 AI 의존과 오프로딩, 더 낮은 비판적 사고를 보였으며, 학력이 AI 사용과 무관하게 더 나은 비판적 사고를 예측했고(r = +0.34), 유의한 상호작용이 학력이 부정적 효과를 완화함을 보여 주었다고 발견했습니다. [[genai-over-reliance-learning-2026|Gao, Sun and Khan(2026)]]는 멀티태스킹 성향인 폴리크로니시티가 그 경로를 조절하며, 폴리크로니시티가 높은 학생이 더 큰 위험에 놓인다고 발견했습니다.
 
 한 분반에 대해서는, 준비가 가장 약한 학생을 가장 면밀히 지켜보고, 과제가 확인이 멈추는 조건을 만들어 냈는지 점검하라는 뜻입니다. 까다로운 과제와 유능한 모델의 조합은 Biswas의 모델이 가장 큰 후회를 표시하는 조합이며, 그것은 실수로 만들기 쉽습니다.
+
+우려는 증거가 빈약한 곳에서도 널리 퍼져 있습니다. Handa 등(2026)의 Claude 사용자 설문에서 215,038명이 과잉 의존을 제기했습니다. 그중 62%는 그것을 목격했다고 말했고(30%는 자신에게서만, 22%는 다른 사람에게서만, 10%는 둘 다에서), 38%는 그것이 일어날 것을 걱정했습니다([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). "기술을 잃거나 덜 생각하게 되는 것"을 언급한 비율은 2025년 12월에서 2026년 10월 사이에 16%에서 29%로 상승했지만, 후자의 질문들은 우려를 더 직접적으로 유도했고 표본은 직접 비교할 수 없습니다. 이는 Claude 사용자의 자기보고이므로 그 패턴이 널리 인식되고 있다는 것을 보여 줄 뿐, 교실에서 얼마나 흔한지는 보여 주지 않습니다.
 
 맥락은 사람만큼 중요하고, 과목 설계는 맥락의 일부를 통제합니다. [[ai-overreliance-complex-adaptive-system-2026|Biswas(2026)]]는 과제 난이도와 AI 품질이 기준선을 정한다는 것을 보여 줍니다. 과잉 의존은 난이도에 따라 약 0.02에서 0.38로 상승하며, 어려운 과제에서는 나쁜 AI에서 0.38, 좋은 AI에서 0.16으로 나타납니다. 가장 큰 후회는 어려운 과제에 고품질 AI를 쓸 때 나옵니다(0.441). 행위자들이 과도하게 미루고 스스로 의지하는 경우가 드물기 때문입니다. 사회적 증거가 이를 증폭합니다. 가시적 사용이 0에서 0.6으로 오르면 검증은 0.29에서 0.002로 붕괴합니다. 확인은 모델이 가장 강하고 과제가 가장 어려운 곳에서 정확히 멈추는데, 그곳은 교수자가 가장 먼저 보는 곳이 아닙니다.
 

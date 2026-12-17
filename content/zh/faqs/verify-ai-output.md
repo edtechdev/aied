@@ -10,7 +10,7 @@ assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/verify-ai-output
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]

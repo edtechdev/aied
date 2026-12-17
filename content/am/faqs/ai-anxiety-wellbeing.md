@@ -3,7 +3,7 @@ title: "AI በተማሪዎች ጭንቀትና ደህንነት ላይ እንዴ�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/ai-anxiety-wellbeing"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [how-ai-impacts-students, study-with-ai]
 weight: 60

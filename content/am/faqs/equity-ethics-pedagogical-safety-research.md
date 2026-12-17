@@ -1,9 +1,9 @@
 ---
 title: "በትምህርት ውስጥ የAI ምርምር እኩልነትን፣ ተደራሽነትን፣ ግላዊነትን፣ ሥነ-ምግባርንና የማስተማር ዘዴን የሚመለከት ደህንነትን እንዴት ማካተት አለበት?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ ai_assist:
 
 ## የአካል ጉዳተኛ ተማሪዎችን ወደ ንድፍ ክፍሉ ያስገቡ
 
-[[inclusive-learning|የአካል ጉዳተኛ ተማሪዎችን]] በንድፍና በግምገማ ውስጥ ያካትቱ፤ ትክክለኛ በይነገጾችን ከተደራሽነት መስፈርቶች ጋር ይፈትኑ፤ ለመሳተፍና ትምህርትን ለማሳየትም ተመጣጣኝ መንገዶችን ያዘጋጁ። በቴክኒክ መስፈርቱን ማክበርና [[inclusive-learning|አካታች ማስተማር]] የተለያዩ ፈተናዎች ናቸው፤ [[accessibility|ተደራሽነት]] ሁለቱንም ይሸፍናል።
+[[special-education|የአካል ጉዳተኛ ተማሪዎችን]] በንድፍና በግምገማ ውስጥ ያካትቱ፤ ትክክለኛ በይነገጾችን ከተደራሽነት መስፈርቶች ጋር ይፈትኑ፤ ለመሳተፍና ትምህርትን ለማሳየትም ተመጣጣኝ መንገዶችን ያዘጋጁ። በቴክኒክ መስፈርቱን ማክበርና [[inclusive-learning|አካታች ማስተማር]] የተለያዩ ፈተናዎች ናቸው፤ [[accessibility|ተደራሽነት]] ሁለቱንም ይሸፍናል።
 
 [[ko-hughes-vsd-student-centered-its-2026|የእሴት-ተኮር ንድፍ ጥናት]] ከማህበረሰብ ኮሌጅ ተማሪዎች፣ አስተማሪዎችና ገንቢዎች ጋር ሥራውን በተግባር ያሳያል። በ[[explainable-ai|ማብራራት የሚችልነት]] (E1-E5)፣ በ[[human-in-the-loop-ai|ሰው በዑደቱ ውስጥ]] ቁጥጥር (H1-H9) እና በ[[privacy|ግላዊነት]] (P1-P4) 16 ከእሴት ጋር የተጣጣሙ ባህሪያትን አመንጭቷል፤ ከተስተካከሉ መልሶች ይልቅ ውጥረቶችን አጋልጧል፦ ግልጽነት ከትርጓሜ አሰጣጥ ጋር፣ ግላዊነት ከማስተማር ግንዛቤ ጋር፣ የተማሪ [[agency|ተዋንያንነት]] ከስርዓት-መሪ [[scaffolding|ድጋፍ ማዕቀፍ]] ጋር። እነዚህን መፍረድ ይጠብቁ፤ የትኛውን መንገድ እንደመረጡም ይመዝግቡ።
 

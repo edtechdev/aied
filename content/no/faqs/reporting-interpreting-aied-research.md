@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Rabatter så ditt eget hovedtall. [[bartos-ai-learning-meta-meta-analysis-2026|B
 ## Si hvor langt påstanden rekker
 
 Rettferdighet og rekkevidde svikter på samme måte: en stor effekt som betyr mindre enn den ser ut som. Elleve av de 14 reviderte metaanalysene satte ingen populasjonsgrense, så «studenter» spente fra barn til medisinske kandidater. Ett emne, én institusjon, én disiplin eller ett land gir ikke grunnlag for en generell påstand, og resultater for ett verktøy overføres sjelden til et annet.
+
+Rekkevidden har også en aldersskjevhet. Compass Collaboratives kart [Utforsk belegget](https://compass.gse.harvard.edu/explore-the-evidence/) over 1 965 fritt tilgjengelige artikler (2022 til desember 2026) finner at 80 % inkluderer 18- til 25-åringer og bare 8,5 % inkluderer barn under 12. En påstand om «lærende» hviler derfor vanligvis på utvalg i universitetsalder.
 
 Tre forklaringer dekker det meste av store effekter, og hver av dem er rapporterbar. Nyhet er én. Ekstra tid på oppgaven er en annen. Den tredje er en sammenligningsbetingelse som fikk undervisning som vanlig i stedet for en aktiv kontroll. Rapporter hva kontrollen faktisk gjorde, hvor mye tid hver arm brukte, og hvor nytt verktøyet var. Oppgi også populasjonsgrensen, for effekter varierer mellom lærendegrupper, og en uoppgitt grense er det som lar ett samlet tall stå for dem alle; [[differential-effects-across-learner-groups|Ulike effekter på tvers av lærendegrupper]] legger fram variasjonen.
 

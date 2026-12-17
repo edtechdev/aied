@@ -13,7 +13,7 @@ foundations: [learning-design, reducing-ai-misuse]
 pedagogy: [active-learning, pedagogy, scaffolding]
 contributors: [editor]
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

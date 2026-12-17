@@ -1,9 +1,10 @@
 ---
 title: "Τι πρέπει να μάθουν οι φοιτητές για σταδιοδρομίες όπου η ΤΝ είναι καθημερινότητα;"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:51-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, ai-anxiety-wellbeing, reducing-over-reliance, does-ai-help-students-learn]
+connected_resources: [ai-ready-learning-pathways]
 weight: 76
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -12,7 +13,7 @@ methods: [quantitative-research, ai-ed-evaluation]
 research_method: [survey, case study]
 audience: [instructors, curriculum designers, administrators, faculty developers]
 level: [higher ed]
-source_updated: "2026-11-12T06:25:00-05:00"
+source_updated: "2026-12-16T08:25:18-05:00"
 translation_of: faqs/prepare-students-ai-careers
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]

@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:31:03-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ ai_assist:
 
 ## Накъде след това
 
-[[how-ai-impacts-students|Как AI влияе на учениците]] покрива какво правят инструментите с ученето, а [[incorporating-ai-literacy|Включване на AI грамотността]] с [[ai-literacy|AI грамотност]] покрива какво да се преподава. [[parents-and-families|Родители и семейства]] и [[early-childhood-elementary-ai-education|AI в предучилищното и началното образование]] държат изследователската база, а [[equity-ethics-pedagogical-safety-research|справедливост, етика, поверителност и педагогическа безопасност]] е мястото, където аргументът за поверителност и безопасност продължава. Ако въпросът ти е за оценяването при по-големи ученици, [[should-we-use-ai-detectors|Трябва ли да използваме AI детектори]] и [[reduce-ai-cheating|Намаляване на измамите с AI]] го отвеждат по-нататък.
+[[how-ai-impacts-students|Как AI влияе на учениците]] покрива какво правят инструментите с ученето, а [[incorporating-ai-literacy|Включване на AI грамотността]] с [[ai-literacy|AI грамотност]] покрива какво да се преподава. За разбивка на развитието по възраст, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) на Compass Collaborative показва какво се развива във всяка възрастова група, а картата [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) показва колко малко от този възрастов диапазон е изследвано. [[parents-and-families|Родители и семейства]] и [[early-childhood-elementary-ai-education|AI в предучилищното и началното образование]] държат изследователската база, а [[equity-ethics-pedagogical-safety-research|справедливост, етика, поверителност и педагогическа безопасност]] е мястото, където аргументът за поверителност и безопасност продължава. Ако въпросът ти е за оценяването при по-големи ученици, [[should-we-use-ai-detectors|Трябва ли да използваме AI детектори]] и [[reduce-ai-cheating|Намаляване на измамите с AI]] го отвеждат по-нататък.

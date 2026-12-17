@@ -3,7 +3,7 @@ title: "Menene Koyo na Musamman Ke Nufi da Gaske, kuma Yaushe Yake Taimakawa?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/what-personalized-learning-means"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [designing-ai-into-learning, checking-whether-educational-ai-works, reducing-over-reliance, does-ai-help-students-learn]

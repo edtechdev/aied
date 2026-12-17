@@ -10,7 +10,7 @@ audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,7 +56,7 @@ ai_assist:
 
 ## Запросіть учнів з інвалідністю до кімнати дизайну
 
-Включайте [[inclusive-learning|учнів з інвалідністю]] в дизайн та оцінювання, тестуйте реальні інтерфейси проти вимог доступності й забезпечуйте еквівалентні шляхи для участі й для демонстрації навчання. Технічна відповідність і [[inclusive-learning|інклюзивне викладання]] — це окремі тести, і [[accessibility|Доступність]] охоплює обидва.
+Включайте [[special-education|учнів з інвалідністю]] в дизайн та оцінювання, тестуйте реальні інтерфейси проти вимог доступності й забезпечуйте еквівалентні шляхи для участі й для демонстрації навчання. Технічна відповідність і [[inclusive-learning|інклюзивне викладання]] — це окремі тести, і [[accessibility|Доступність]] охоплює обидва.
 
 [[ko-hughes-vsd-student-centered-its-2026|Дослідження чутливого до цінностей дизайну]] зі студентами коледжу, викладачами й розробниками показує цю роботу на практиці. Воно дало 16 функцій, узгоджених із цінностями, у межах [[explainable-ai|пояснюваності]] (E1-E5), [[human-in-the-loop-ai|контролю з людиною в контурі]] (H1-H9) і [[privacy|приватності]] (P1-P4), і виявило напруження, а не охайні відповіді: прозорість проти інтерпретовності, приватність проти викладацького розуміння, [[agency|агентність]] учня проти керованих системою [[scaffolding|опор]]. Очікуйте, що ці напруження доведеться розсудити, і запишіть, у який бік ви пішли.
 

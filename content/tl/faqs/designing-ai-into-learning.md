@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 

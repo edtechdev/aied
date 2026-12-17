@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Formålet betyr like mye som mekanikken. [[ai-agents-joyful-assessment-third-spa
 
 **«Akkreditering og programgodkjenning beveger seg ikke så fort.»** Studien over navngir lange ledetider og akkrediteringsbegrensninger ved store kull som den sentrale friksjonen. Et enkelt emne kan endre hva som skjer inne i en eksisterende vurdering uten å endre navnet, vekten eller læringsutbyttene, og det er vanligvis nok til å begynne.
 
-**«Dette straffer engstelige studenter og [[inclusive-learning|studenter med funksjonsnedsettelser]].»** Det kan det. Muntlige komponenter krever tilrettelegging planlagt på forhånd, et valg av format der konstruktet tillater det, og oppmerksomhet mot språkforskjeller og sensorforutinntatthet. Verifiser kompetansen, ikke prestasjonsbetingelsene.
+**«Dette straffer engstelige studenter og [[special-education|studenter med funksjonsnedsettelser]].»** Det kan det. Muntlige komponenter krever tilrettelegging planlagt på forhånd, et valg av format der konstruktet tillater det, og oppmerksomhet mot språkforskjeller og sensorforutinntatthet. Verifiser kompetansen, ikke prestasjonsbetingelsene.
 
 **«Vi bør bare kjøpe en detektor.»** Diskrimineringsresultatet taler imot det som designets ryggrad: hvis falske positive stiger raskere enn sanne positive, gjør sterkere overvåking skjuling relativt mer attraktivt. Deteksjon kan ha en plass i en respons som også redesigner oppgaven, og [[should-we-use-ai-detectors|bør vi bruke AI-detektorer?]] dekker det argumentet.
 

@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T17:10:58-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Två designimplikationer följer. Rikta in dig på nyare institutioner och efter
 
 ## Sätt studenter med funktionsnedsättning i designrummet
 
-Inkludera [[inclusive-learning|studenter med funktionsnedsättning]] i design och utvärdering, testa faktiska gränssnitt mot tillgänglighetskrav, och erbjud likvärdiga vägar att delta och att visa vad man lärt sig. Teknisk efterlevnad och [[inclusive-learning|inkluderande undervisning]] är två separata prov, och [[accessibility|tillgänglighet]] omfattar båda.
+Inkludera [[special-education|studenter med funktionsnedsättning]] i design och utvärdering, testa faktiska gränssnitt mot tillgänglighetskrav, och erbjud likvärdiga vägar att delta och att visa vad man lärt sig. Teknisk efterlevnad och [[inclusive-learning|inkluderande undervisning]] är två separata prov, och [[accessibility|tillgänglighet]] omfattar båda.
 
 En [[ko-hughes-vsd-student-centered-its-2026|värdekänslig designstudie]] med studenter, lärare och utvecklare vid ett community college visar arbetet i praktiken. Den tog fram 16 värdeanpassade funktioner inom [[explainable-ai|förklaringsbarhet]] (E1-E5), [[human-in-the-loop-ai|människa-i-loopen]]-kontroll (H1-H9) och [[privacy|integritet]] (P1-P4), och synliggjorde spänningar i stället för prydliga svar: transparens mot tolkningsbarhet, integritet mot pedagogisk insikt, studentens [[agency|agens]] mot systemstyrd [[scaffolding|stöttning]]. Räkna med att behöva avgöra dem, och skriv ner vilken väg du valde.
 

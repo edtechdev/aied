@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Prosessiarfaktien vaatiminen on halpa korjaus. Keskusteluhistoria, reflektiomuis
 
 ## Anna pisteitä kritiikille
 
-Opiskelijat voivat merkitä tekoälyn vastauksesta asiavirheet, perustelemattomat väitteet, harhan, puuttuvat näkökulmat, sopimattoman itsevarmuuden tai heikon alakohtaisen päättelyn. He voivat peilata sitä luettuihin teksteihin, empiiriseen näyttöön, ammattistandardeihin tai kurssin [[assessment|arviointikriteeristöön]].
+Opiskelijat voivat merkitä tekoälyn vastauksesta asiavirheet, perustelemattomat väitteet, harhan, puuttuvat näkökulmat, sopimattoman itsevarmuuden tai heikon alakohtaisen päättelyn. He voivat peilata sitä luettuihin teksteihin, empiiriseen näyttöön, ammattistandardeihin tai kurssin [[rubrics|arviointikriteeristöön]].
 
 Kuvio, jonka ympärille tehtävä kannattaa rakentaa, on uskottava mutta epätäydellinen tuotos ja opiskelija kriitikon tai toimittajan tuolissa. Virheiden löytäminen on yksi luotettavimmista reiteistä kalibraatioon ja [[critical-thinking|korkeamman asteen ajatteluun]].
 
@@ -88,7 +92,7 @@ Biologia integroi aktiviteetit alakohtaiseen oppimiseen sen sijaan että opettai
 
 Yksi varoitus tulee luvun kera. Uudelleensuunniteltu hiukkasfysiikan johdantokurssi salli generatiivisen tekoälyn eksplisiittisenä kumppanina tutkimuksen muotoisissa ongelmissa, ja avustamaton kirjallinen koe tuotti keskiarvon 20,6 pisteestä 80:stä, ja vain kaksi opiskelijaa ylsi 40:een ([[ai-particle-physics-education-redesign-2026|Tekoäly hiukkasfysiikan opetuksessa]]). Avustettu suoritus ja itsenäisesti palautettava tieto ovat erillisiä saavutuksia. Kirjoittajat esittävät tekoälylukutaidon opettamista, mukaan lukien varmistaminen ja tekoälyn kohteleminen [[teacher-role|opettajana]] eikä kopiokoneena, varhain ja omistetun avustamattoman harjoittelun rinnalla. [[physics-education|Fysiikan opetus]] sisältää täydemmän tapauksen.
 
-On myös versio, jossa opiskelijat tekevät jotain todelliselle yleisölle. Burriss ym. antoivat 22 yhdennentoista luokan opiskelijan koostaa videomuotoisia palveluviestejä tekoälyn [[ethics|eettisistä]] kysymyksistä, joiden kanssa he elivät: koulujen valvonta, sähköiset ”kulkuluvat” ja algoritminen [[academic-integrity|plagiointisyytös]]. Yksikkö nojasi kriittiseen posthumanistiseen lukutaitoon ja [[multimodal|multimodaaliseen]] koostamiseen. Opiskelijat kuvasivat haitan nousevan sotkeutuneesta ihmisen ja koneen vastuusta eikä pahantahtoisesta työkalusta, käänsivät huijauskertomuksen aikuisten liialliseen luottamukseen virheelliseen tekoälyyn ja päättivät [[agency|toimijuuteen]] (”ratkaisu on ulottuvillamme”). Kirjoittajat asettavat [[storytelling-in-education|tarinankerronnan]] ja yhteistoiminnallisen tuottamisen [[critical-pedagogy|kriittisen tekoälylukutaidon pedagogiikan]] keskiöön ja esittävät, että *tekoälystä* koostaminen todelliselle yleisölle kehittää kriittistä osaamista, jota osaamismittarit eivät näe ([[burriss-multimodal-composition-critical-ai-literacy-2026|”Young Scholar[s] on the Beat”]]). Tuo väite on argumentti yhdestä yksiköstä 22 opiskelijan kanssa, joten lue se suunnitteluideana eikä vaikutuskokona.
+On myös versio, jossa opiskelijat tekevät jotain todelliselle yleisölle. Burriss ym. antoivat 22 yhdennentoista luokan opiskelijan koostaa videomuotoisia palveluviestejä tekoälyn [[ethics|eettisistä]] kysymyksistä, joiden kanssa he elivät: koulujen valvonta, sähköiset ”kulkuluvat” ja algoritminen [[academic-integrity|plagiointisyytös]]. Yksikkö nojasi kriittiseen posthumanistiseen lukutaitoon ja [[multimodal|multimodaaliseen]] koostamiseen. Opiskelijat kuvasivat haitan nousevan sotkeutuneesta ihmisen ja koneen vastuusta eikä pahantahtoisesta työkalusta, käänsivät huijauskertomuksen aikuisten liialliseen luottamukseen virheelliseen tekoälyyn ja päättivät [[agency|toimijuuteen]] (”ratkaisu on ulottuvillamme”). Kirjoittajat asettavat [[storytelling-in-education|tarinankerronnan]] ja yhteistoiminnallisen tuottamisen [[critical-ai-literacy|kriittisen tekoälylukutaidon pedagogiikan]] keskiöön ja esittävät, että *tekoälystä* koostaminen todelliselle yleisölle kehittää kriittistä osaamista, jota osaamismittarit eivät näe ([[burriss-multimodal-composition-critical-ai-literacy-2026|”Young Scholar[s] on the Beat”]]). Tuo väite on argumentti yhdestä yksiköstä 22 opiskelijan kanssa, joten lue se suunnitteluideana eikä vaikutuskokona.
 
 ## Pidä se sosiaalisena siellä, missä se on halpaa
 

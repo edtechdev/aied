@@ -1,7 +1,7 @@
 ---
 title: "शिक्षा अनुसंधान में एआई में समानता, सुगम्यता, निजता, नैतिकता और शैक्षणिक सुरक्षा को कैसे शामिल किया जाना चाहिए?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 audience: [researchers, instructors, instructional designers]
@@ -9,7 +9,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -53,7 +57,7 @@ ai_assist:
 
 ## दिव्यांग शिक्षार्थियों को डिज़ाइन के कमरे में रखें
 
-डिज़ाइन और मूल्यांकन में [[inclusive-learning|दिव्यांगता वाले शिक्षार्थियों]] को शामिल करें, असली इंटरफ़ेसों को सुगम्यता-आवश्यकताओं के सामने परखें, और भाग लेने तथा सीखना दिखाने के समतुल्य रास्ते दें। तकनीकी अनुरूपता और [[inclusive-learning|समावेशी शिक्षण]] अलग-अलग परीक्षाएँ हैं, और [[accessibility|सुगम्यता]] दोनों को कवर करती है।
+डिज़ाइन और मूल्यांकन में [[special-education|दिव्यांगता वाले शिक्षार्थियों]] को शामिल करें, असली इंटरफ़ेसों को सुगम्यता-आवश्यकताओं के सामने परखें, और भाग लेने तथा सीखना दिखाने के समतुल्य रास्ते दें। तकनीकी अनुरूपता और [[inclusive-learning|समावेशी शिक्षण]] अलग-अलग परीक्षाएँ हैं, और [[accessibility|सुगम्यता]] दोनों को कवर करती है।
 
 [[ko-hughes-vsd-student-centered-its-2026|मूल्य-संवेदी डिज़ाइन अध्ययन]], जिसमें कम्युनिटी कॉलेज के विद्यार्थी, शिक्षक और डेवलपर शामिल थे, यह काम व्यवहार में दिखाता है। इसने [[explainable-ai|व्याख्येयता]] (E1-E5), [[human-in-the-loop-ai|मानव-इन-द-लूप]] नियंत्रण (H1-H9) और [[privacy|निजता]] (P1-P4) में 16 मूल्य-संरेखित विशेषताएँ पैदा कीं, और साफ़-सुथरे जवाबों की बजाय तनाव उजागर किए: पारदर्शिता बनाम व्याख्यायिता, गोपनीयता बनाम शैक्षणिक अंतर्दृष्टि, शिक्षार्थी की [[agency|शिक्षार्थी सक्रियता]] बनाम सिस्टम-निर्देशित [[scaffolding|स्कैफोल्डिंग]]। इनका निपटारा होने की अपेक्षा रखें, और दर्ज करें कि आप किस ओर गए।
 

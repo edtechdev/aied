@@ -9,10 +9,10 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-12-13T02:10:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,7 +68,7 @@ ai_assist:
 
 ## تنقید پر نمبر رکھیں
 
-طلبہ AI کے جواب پر حقائق کی غلطیوں، غیر مدلل دعووں، تعصب، غائب نقطہ ہائے نظر، نامناسب اعتماد یا کمزور شعبہ جاتی استدلال کے لیے حاشیے لگا سکتے ہیں۔ وہ اسے قرأتوں، تجرباتی ثبوت، پیشہ ورانہ معیارات یا کورس کے [[assessment|روبرک]] کے سامنے رکھ سکتے ہیں۔
+طلبہ AI کے جواب پر حقائق کی غلطیوں، غیر مدلل دعووں، تعصب، غائب نقطہ ہائے نظر، نامناسب اعتماد یا کمزور شعبہ جاتی استدلال کے لیے حاشیے لگا سکتے ہیں۔ وہ اسے قرأتوں، تجرباتی ثبوت، پیشہ ورانہ معیارات یا کورس کے [[rubrics|روبرک]] کے سامنے رکھ سکتے ہیں۔
 
 جس نمونے کے گرد کام بنانا چاہیے وہ قابلِ یقین مگر ناقص نتیجہ اور تنقید کرنے والے یا ایڈیٹر کی کرسی پر بیٹھا طالب علم ہے۔ غلطیاں ڈھونڈنا کیلبریشن اور [[critical-thinking|اعلیٰ درجے کی سوچ]] کے زیادہ قابلِ اعتماد راستوں میں سے ہے۔
 

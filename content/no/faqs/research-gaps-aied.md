@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:28:17-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Det skarpere hullet er hvorvidt opplæring i kompetanse endrer hva folk gjør n�
 
 Funn fra ett kurs, én institusjon, ett språk eller én [[learners|studentpopulasjon]] gir sjelden grunnlag for beslutninger andre steder, et problem som syntesen om [[limitations-in-aied-research|begrensninger i AIEd-forskningen]] behandler som tilbakevendende. Hvordan effekter varierer på tvers av utviklingsstadium, fag, forkunnskaper, funksjonsnedsettelse, språk og ressurssituasjon, er fortsatt stort sett umålt.
 
+Noe av dekningsgapet handler om alder og rolle, ikke bare om hvilken undergruppe som studeres. Compass Collaboratives kart [Utforsk belegget](https://compass.gse.harvard.edu/explore-the-evidence/) over 1 965 fritt tilgjengelige artikler (2022 til desember 2026) finner at 80 % inkluderer 18- til 25-åringer og bare 8,5 % inkluderer barn under 12. Bare rundt 2 % studerer læring i jobben i andre yrker, noe som etterlater arbeidsplasslæring nær kanten av kartet.
+
 Likestillingsforskning må også skille tilgang, ferdigheter og utfall. Syntesen om [[digital-divide|digitalt skille]] er tydelig på at enheter og verktøytilgang ikke etablerer lik kapasitet til å dra nytte av det. [[school-ai-education-readiness-gaps-agency-2026|Reduserer skolebasert AI-opplæring beredskapsgap?]] fulgte 752 ungdomsskoleelever i Hongkong: psykologiske beredskapsgap ble mindre, mens forskjeller på en objektiv test i AI-kompetanse besto. Hver gruppe ble bedre, og ulikheten lukket seg ikke. Profilene for forkunnskaper var ikke tilfeldig fordelt, så deres kausale rolle er ukjent.
 
-Dekningen er tynn på bestemte steder. [[differential-effects-across-learner-groups|Differensielle effekter på tvers av studentgrupper]] teller litteraturen etter populasjon: andre-språklige og [[multilingual-learning|flerspråklige studenter]] og [[inclusive-learning|studenter med funksjonsnedsettelser]] er de dypeste trådene, kjønn og [[neurodiversity|nevromangfold]] kommer deretter, førstegenerasjonsstudenter har to studier (én forskjell i bruk og ett effektestimat), og internasjonale studenter én, evnerike og høytpresterende studenter er i praksis ustudert, og flyktninger, innvandrere og fordrevne studenter forekommer ikke i noen. En evidensbase med den formen kan ikke svare på et likestillingsspørsmål ved aggregering.
+Dekningen er tynn på bestemte steder. [[differential-effects-across-learner-groups|Differensielle effekter på tvers av studentgrupper]] teller litteraturen etter populasjon: andre-språklige og [[multilingual-learning|flerspråklige studenter]] og [[special-education|studenter med funksjonsnedsettelser]] er de dypeste trådene, kjønn og [[neurodiversity|nevromangfold]] kommer deretter, førstegenerasjonsstudenter har to studier (én forskjell i bruk og ett effektestimat), og internasjonale studenter én, evnerike og høytpresterende studenter er i praksis ustudert, og flyktninger, innvandrere og fordrevne studenter forekommer ikke i noen. En evidensbase med den formen kan ikke svare på et likestillingsspørsmål ved aggregering.
 
 Kapasiteten varierer også innenfor ett og samme nasjonale system. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye mfl. (2026)]] skåret AI-integrasjon ved 45 nigerianske universiteter og fant moderat samlet adopsjon (M = 4,79, spennvidde 1,83-7,83 på en 10-punkts skala), der institusjonstype ikke predikerte integrasjon når alder og geografi var kontrollert (alder β = 0,43; beliggenhet i sørvest β = 0,31). Interne kapabiliteter korrelerte med hverandre på r = 0,79-0,80, og internasjonale samarbeid med bransjesamarbeid på r = 0,74, så tilknyttede institusjoner akkumulerer forsterkende fordeler. Hvilke design for kapasitetsbygging som endrer utfall ved nyere, mindre tilknyttede institusjoner, er utestet.
 

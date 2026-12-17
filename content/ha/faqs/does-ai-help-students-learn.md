@@ -1,9 +1,9 @@
 ---
 title: "Shin Amfani da AI Yana Taimaka wa Ɗalibaina Su Koya Da Gaske?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-13T21:52:02-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,6 +56,8 @@ Shaidar tana goyon bayan daʼawa biyu a lokaci ɗaya, kuma riƙe duka biyun shi 
 
 Binciken da ya fi amfani shi ne wanda ke bambanta ƙira a cikin gwaji ɗaya. [[genai-feedback-design-multisite-experiment|Wani binciken bazuwar wurare da yawa]] da ɗaliban shekara ta farko 1,176 ya kwatanta [[peer-assessment|martanin abokan karatu]], martanin AI kai tsaye, [[self-assessment|kimanta kai]] wanda martanin AI ya biyo baya, da jeri mai gauraya na kimanta kai, martanin abokan karatu, da sukar AI. Yanayin tunani da gauraye sun samar da [[transfer-of-learning|canja wuri mai jinkiri ba tare da AI ba]] mafi ƙarfi fiye da martanin AI kai tsaye: ɗalibai sun yi fice a sabon aikin muhawara ta kimiyya, ba kawai a kan rubutun da suke gyara ba. Waɗannan yanayi kuma sun buƙaci ƙarin aikin kimantawa da wataƙila ƙarin lokaci, don haka binciken yana goyon bayan cikakken ƙirar martani maimakon sashe ɗaya a cikinta.
 
+**Sayen gunduma wani abu ne dabam da shigewar ɗalibi, kuma shaidar ƙasa tana raba su.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] sun bi gundumomi 353 da suka sayi dandamalin AI mai ƙirƙira da ke fuskantar malami kuma sun sami nasara mafi girma da 0.066 na karkataccen maʼauni bayan shekaru biyu, wanda ya tashi zuwa 0.136 a makarantun tsakiya. Hanyar da aka bayar da rahoto ita ce bambantar kayan koyarwa maimakon lokacin da aka 'yantar, kuma matsakaicin kuɗin lasisi ya kai \$3.8 ga kowane ɗalibi. Idan aka karanta shi tare da sakamakon da ke fuskantar ɗalibi a sama, rabuwar tana kan wanda kayan aikin ke aiki a kansa: saye da ke canza abin da malamai ke shiryawa na iya ɗaga nasarar da aka auna ko da yake damar ɗalibai ga malamin AI marar shinge yana rage ta.
+
 ## Duba ko ribar tana wanzuwa bayan an cire kayan aikin
 
 Wannan shi ne duba mafi amfani da kake da shi, kuma yana da sauƙi a bar shi a cikin gwaji na farko.
@@ -66,7 +72,7 @@ Amfani marar jagora kuma na iya barin nasara ba ta canza a matakin yawan jamaʼa
 
 Sannan akwai tambayar ko ɗalibai suna amfani da taimakon kwata-kwata. Wani gwajin makaranta na bazuwar shekaru biyu a makarantun tsakiya 18, [[one-click-away-khanmigo-two-year-school-experiment-2026|Danna Ɗaya Kawai]], ya sami ƙananan ribobin nasara a [[math-education|lissafi]], kuma ɗalibai ba safai suke shiga tattaunawar koyarwa mai mahimmanci ba. Marubutan sun lura cewa ribobin sun yi kama da ribobin da aka ruwaito don aikin tsari ba tare da AI ba, kuma ƙirar ta haɗa aikin mutum ɗaya da [[intelligent-tutoring|koyarwar AI]], don haka ba ta ware gudummawar sashen AI ba. Kasancewar malami mai iyawa a samuwa wata hujja ce dabam da ɗalibai yin amfani da shi yadda ya kamata.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Yin Koyarwar AI Mai Amfani]] yana ƙara darasi mai kaifi daga ɗaliban [[k-12|makarantar tsakiya]] sama da 6,000 da ke amfani da NUMI. Tallafin AI ya inganta murmurewa bayan kuskure kuma ya jinkirta ci gaba cikin tambayoyi. Ƙaʼidar ƙwarewar daidai uku a jere ta ƙara nasarar da dandamali ya ayyana, amma ita kaɗai ba ta inganta koyo mako ɗaya daga baya ba. Mafi ƙarfin alamar koyo mai jinkiri ya bayyana lokacin da aka saka AI cikin tsarin ƙwarewar, kuma waɗannan ribobin sun kasance da muhimmanci a kididdiga kaɗan kuma sun taru kan wani abin da aka yi aiki da shi musamman. Wannan shaida ce mai nuni ga tsarin da aka tsara, ba girke-girken da aka tabbatar ba.
+[[making-ai-tutoring-productive-mastery-math-2026|Yin Koyarwar AI Mai Amfani]] yana ƙara darasi mai kaifi daga ɗaliban [[secondary-education|makarantar tsakiya]] sama da 6,000 da ke amfani da NUMI. Tallafin AI ya inganta murmurewa bayan kuskure kuma ya jinkirta ci gaba cikin tambayoyi. Ƙaʼidar ƙwarewar daidai uku a jere ta ƙara nasarar da dandamali ya ayyana, amma ita kaɗai ba ta inganta koyo mako ɗaya daga baya ba. Mafi ƙarfin alamar koyo mai jinkiri ya bayyana lokacin da aka saka AI cikin tsarin ƙwarewar, kuma waɗannan ribobin sun kasance da muhimmanci a kididdiga kaɗan kuma sun taru kan wani abin da aka yi aiki da shi musamman. Wannan shaida ce mai nuni ga tsarin da aka tsara, ba girke-girken da aka tabbatar ba.
 
 ## Gina aikin don ɗalibi ya yi tunanin da ke da muhimmanci
 
@@ -113,6 +119,8 @@ Duba martanin da ɗalibai suke samu a zahiri ma. Amsa mai gudana na iya yin kusk
 Maʼaunin dandamali shi ne shaida mafi sauƙi da za a kai cikin shawarar saye, kuma mafi sauƙi a wuce gona da iri wajen karanta shi. A cikin [[zhang-platform-scores-miss-ai-teaching-agents-2026|kimantawar wakilan koyarwa na AI takwas]] a [[medical-education|ilimin likita]], jeri bisa makin dandamalin kansa ya bambanta da maʼaunin ingancin koyarwa da masani ya tabbatar. Wakilin da ya kasance na uku a dandamali ya kasance na ƙarshe a ingancin maʼaunin, domin makin dandamali yana bin diddigin aikin ɗalibi yayin hulɗar maimakon halin koyarwa na wakilin. Maʼaunin da ke ciki hasashe ne da za a tabbatar.
 
 Wannan shakku ɗaya ya shafi shaidar da kake samarwa da kanka. Binciken gamsuwa yana auna gamsuwa, kuma koyon da aka gane [[self-report-measures|maʼaunin rahoton kai]] ne da ke nisa da nisa daga koyon da aka auna. Makin aiki yana auna aikin. Babu ɗaya daga cikinsu da zai gaya maka abin da ɗalibi zai iya yi cikin makonni uku da kayan aikin a rufe, kuma [[evaluating-ai-interventions-methods]] yana bayyana ƙirar kwatancen da za su kai ka kusa.
+
+Ra'ayin taimako kuma ya dogara da wanda ke yin hukunci. A cikin binciken Handa et al. (2026) na masu amfani da Claude, kashi 74% na bayanan ɗalibai sun ce AI ya taimaka wa nasu amfani, amma kashi 14% kawai na bayanan malamai sun ce ya taimaka wa ɗalibai; iyaye a 62% da ɗalibai da ke magana kan abokan karatu a 34% sun kasance tsakanin ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Don haka maʼaunin gamsuwa ko koyon da aka gane yana rubuta ra'ayi kamar yadda yake rubuta sakamakon koyo, kuma babu wani ra'ayi a cikin wancan binciken da ya kasance gwajin ba tare da taimako ba.
 
 ## Abin da malamai suke kuskure game da wannan
 

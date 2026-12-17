@@ -1,7 +1,7 @@
 ---
 title: "Paano Ko Isasama ang Literasiya sa AI (AI Literacy) sa Aking Kurso?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/incorporating-ai-literacy"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -60,7 +64,7 @@ Ang paghingi ng mga prosesong artifact ang murang solusyon. Ang kasaysayan ng di
 
 ## Bigyan ng puntos ang pagpuna
 
-Maaaring mag-annotate ang mga mag-aaral ng tugon ng AI para sa mga pagkakamaling factual, mga pahayag na walang suporta, pagkiling, nawawalang perspektiba, hindi angkop na kumpiyansa o mahinang pangangatwirang disiplinaryo. Maaari nilang ihambing ito sa mga babasahin, sa empirikal na ebidensya, sa mga pamantayang propesyonal o sa [[assessment|rubrik]] ng kurso.
+Maaaring mag-annotate ang mga mag-aaral ng tugon ng AI para sa mga pagkakamaling factual, mga pahayag na walang suporta, pagkiling, nawawalang perspektiba, hindi angkop na kumpiyansa o mahinang pangangatwirang disiplinaryo. Maaari nilang ihambing ito sa mga babasahin, sa empirikal na ebidensya, sa mga pamantayang propesyonal o sa [[rubrics|rubrik]] ng kurso.
 
 Ang pattern na sulit pagtayuan ng gawain ay output na kapani-paniwala pero hindi perpekto, kasama ang isang mag-aaral sa upuan ng kritiko o editor. Ang paghahanap ng mga pagkakamali ay isa sa mas mapagkakatiwalaang ruta tungo sa kalibrasyon at [[critical-thinking|mas mataas na antas ng pag-iisip]].
 
@@ -88,7 +92,7 @@ Isinasama ng biyolohiya ang mga aktibidad sa pagkatutong disiplinaryo kaysa magt
 
 May kasamang bilang ang isang babala. Pinahintulutan ng isang muling dinisenyong introductory na kursong particle physics ang generative AI bilang tahasang katuwang sa mga problemang hugis-pananaliksik, at ang isang walang-tulong nakasulat na pagsusulit ay nagbalik ng mean na 20.6 sa 80, at dalawa lamang na mag-aaral ang umabot sa 40 ([[ai-particle-physics-education-redesign-2026|AI sa edukasyon ng particle physics]]). Magkaibang tagumpay ang tinulungang pagganap at ang malayang naaabot na kaalaman. Nangangatwiran ang mga may-akda para sa pagtuturo ng literasiya sa AI, kabilang ang beripikasyon at ang pagtrato sa AI bilang isang [[teacher-role|guro]] kaysa kopya, nang maaga, kasabay ng nakalaang walang-tulong pagsasanay. Nasa [[physics-education|edukasyon sa physics]] ang mas buong kaso.
 
-May bersyon din kung saan gumagawa ang mga mag-aaral ng bagay para sa tunay na audience. Pinabuo ni Burriss et al. sa 22 mag-aaral sa ika-labing-isang baitang ang mga video public service announcement tungkol sa mga isyu ng [[ethics|etika]] sa AI na kanilang nararanasan: pagmamatyag sa paaralan, elektronikong "hall pass," at algoritmikong paratang ng [[academic-integrity|plagiarism]]. Umasa ang yunit sa Critical Posthumanist Literacy at [[multimodal|multimodal na komposisyon]]. Inilarawan ng mga mag-aaral ang pinsala bilang nagmumula sa magusot na responsibilidad ng tao at makina kaysa sa isang kontrabidang kasangkapan, binaligtad ang salaysay ng pangongopya tungo sa labis na pag-asa ng mga matatanda sa maling AI, at nagtapos sa [[agency|ahensya]] ("nasa abot ng ating kamay ang solusyon"). Inilalagay ng mga may-akda ang [[storytelling-in-education|pagkukuwento]] at kolaboratibong produksyon sa sentro ng [[critical-pedagogy|kritikal na pedagohiya ng literasiya sa AI]], at nangangatwiran na ang paglikha *tungkol* sa AI para sa tunay na audience ay nagpapaunlad ng kritikal na kakayahan na hindi nakikita ng mga competency scale ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Argumento iyon mula sa isang yunit na may 22 mag-aaral, kaya basahin ito bilang ideya sa disenyo kaysa sukat ng epekto.
+May bersyon din kung saan gumagawa ang mga mag-aaral ng bagay para sa tunay na audience. Pinabuo ni Burriss et al. sa 22 mag-aaral sa ika-labing-isang baitang ang mga video public service announcement tungkol sa mga isyu ng [[ethics|etika]] sa AI na kanilang nararanasan: pagmamatyag sa paaralan, elektronikong "hall pass," at algoritmikong paratang ng [[academic-integrity|plagiarism]]. Umasa ang yunit sa Critical Posthumanist Literacy at [[multimodal|multimodal na komposisyon]]. Inilarawan ng mga mag-aaral ang pinsala bilang nagmumula sa magusot na responsibilidad ng tao at makina kaysa sa isang kontrabidang kasangkapan, binaligtad ang salaysay ng pangongopya tungo sa labis na pag-asa ng mga matatanda sa maling AI, at nagtapos sa [[agency|ahensya]] ("nasa abot ng ating kamay ang solusyon"). Inilalagay ng mga may-akda ang [[storytelling-in-education|pagkukuwento]] at kolaboratibong produksyon sa sentro ng [[critical-ai-literacy|kritikal na pedagohiya ng literasiya sa AI]], at nangangatwiran na ang paglikha *tungkol* sa AI para sa tunay na audience ay nagpapaunlad ng kritikal na kakayahan na hindi nakikita ng mga competency scale ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Argumento iyon mula sa isang yunit na may 22 mag-aaral, kaya basahin ito bilang ideya sa disenyo kaysa sukat ng epekto.
 
 ## Panatilihin itong panlipunan kung saan mura ito
 

@@ -1,7 +1,7 @@
 ---
 title: "Как родителям и преподавателям подходить к ИИ с детьми младше 13 лет?"
 created: "2026-10-13T21:05:00-04:00"
-updated: "2026-11-15T15:52:51-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## Куда идти дальше
 
-[[how-ai-impacts-students|Как ИИ влияет на студентов?]] освещает, что инструменты делают с обучением, а [[incorporating-ai-literacy|как включить иИ-грамотность в мой курс?]] вместе с [[ai-literacy|грамотностью в области ИИ]] — что преподавать. [[parents-and-families|Родители]] и [[early-childhood-elementary-ai-education|образование в раннем детстве и начальной школе]] содержат исследовательскую базу, а [[equity-ethics-pedagogical-safety-research|как исследования ИИ в образовании должны учитывать справедливость, доступность, конфиденциальность, этику]] — там, где продолжается аргумент о конфиденциальности и безопасности. Если ваш вопрос — сторона оценивания для старших учащихся, [[should-we-use-ai-detectors|стоит ли использовать детекторы ИИ?]] и [[reduce-ai-cheating|как я могу снизить списывание с ИИ в своём курсе?]] ведут дальше.
+[[how-ai-impacts-students|Как ИИ влияет на студентов?]] освещает, что инструменты делают с обучением, а [[incorporating-ai-literacy|как включить иИ-грамотность в мой курс?]] вместе с [[ai-literacy|грамотностью в области ИИ]] — что преподавать. Для разбивки развития по возрасту [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) от Compass Collaborative показывает, что формируется на каждой возрастной ступени, а её карта [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) — насколько мало изучен этот возрастной диапазон. [[parents-and-families|Родители]] и [[early-childhood-elementary-ai-education|образование в раннем детстве и начальной школе]] содержат исследовательскую базу, а [[equity-ethics-pedagogical-safety-research|как исследования ИИ в образовании должны учитывать справедливость, доступность, конфиденциальность, этику]] — там, где продолжается аргумент о конфиденциальности и безопасности. Если ваш вопрос — сторона оценивания для старших учащихся, [[should-we-use-ai-detectors|стоит ли использовать детекторы ИИ?]] и [[reduce-ai-cheating|как я могу снизить списывание с ИИ в своём курсе?]] ведут дальше.

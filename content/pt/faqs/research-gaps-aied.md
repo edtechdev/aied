@@ -1,7 +1,7 @@
 ---
 title: "Quais são as lacunas notáveis na literatura de pesquisa sobre IA na Educação?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 audience: [researchers, instructors]
 weight: 45
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -113,9 +117,11 @@ Resolver isso exige avaliação baseada em desempenho combinada com observação
 
 Achados de um curso, instituição, idioma ou [[learners|população de aprendizes]] raramente autorizam decisões em outro lugar, problema que a síntese [[limitations-in-aied-research|Limitações na pesquisa em IA na educação]] trata como recorrente. Como os efeitos variam por estágio de desenvolvimento, disciplina, conhecimento prévio, deficiência, idioma e condições de recursos continua em grande parte não medido.
 
+Parte da lacuna de cobertura diz respeito à idade e ao papel, não apenas a qual subgrupo é estudado. O mapa [Explore as evidências](https://compass.gse.harvard.edu/explore-the-evidence/) da Compass Collaborative com 1.965 artigos de acesso aberto (2022 a dezembro de 2026) constata que 80% incluem pessoas de 18 a 25 anos e apenas 8,5% incluem crianças com menos de 12 anos. Apenas cerca de 2% estudam a aprendizagem no trabalho em outras profissões, deixando a aprendizagem no local de trabalho perto da borda do mapa.
+
 A pesquisa sobre equidade também tem de separar acesso, habilidades e resultados. A síntese sobre a [[digital-divide|exclusão digital]] é clara que dispositivos e acesso a ferramentas não estabelecem capacidade igual de se beneficiar. [[school-ai-education-readiness-gaps-agency-2026|A educação em IA baseada na escola reduz lacunas de prontidão?]] acompanhou 752 estudantes do ensino fundamental II de Hong Kong: as lacunas de prontidão psicológica se estreitaram enquanto as diferenças em um teste objetivo de letramento em IA persistiram. Todos os grupos melhoraram, e a desigualdade não se fechou. Os perfis de aprendizagem prévia não foram atribuídos aleatoriamente, então seu papel causal permanece desconhecido.
 
-A cobertura é fina em lugares específicos. [[differential-effects-across-learner-groups|Efeitos diferenciais entre grupos de aprendizes]] conta a literatura por população: aprendizes de segunda língua e [[multilingual-learning|multilíngues]] e [[inclusive-learning|estudantes com deficiência]] são as vertentes mais profundas, gênero e [[neurodiversity|neurodiversidade]] vêm em seguida, estudantes de primeira geração têm dois estudos (uma diferença de uso e uma estimativa de efeito), e estudantes internacionais um, estudantes superdotados e de alto desempenho são efetivamente não estudados, e aprendizes refugiados, imigrantes e deslocados não aparecem em nenhum. Uma base de evidência com esse formato não consegue responder a uma questão de equidade por agregação.
+A cobertura é fina em lugares específicos. [[differential-effects-across-learner-groups|Efeitos diferenciais entre grupos de aprendizes]] conta a literatura por população: aprendizes de segunda língua e [[multilingual-learning|multilíngues]] e [[special-education|estudantes com deficiência]] são as vertentes mais profundas, gênero e [[neurodiversity|neurodiversidade]] vêm em seguida, estudantes de primeira geração têm dois estudos (uma diferença de uso e uma estimativa de efeito), e estudantes internacionais um, estudantes superdotados e de alto desempenho são efetivamente não estudados, e aprendizes refugiados, imigrantes e deslocados não aparecem em nenhum. Uma base de evidência com esse formato não consegue responder a uma questão de equidade por agregação.
 
 A capacidade também varia dentro de um único sistema nacional. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] pontuaram a integração de IA em 45 universidades nigerianas e encontraram adoção geral moderada (M = 4,79, faixa 1,83-7,83 em uma escala de 10 pontos), com o tipo de instituição falhando em prever a integração quando idade e geografia eram controladas (idade β = 0,43; localização no Sudoeste β = 0,31). Capacidades internas se intercorrelacionaram em r = 0,79-0,80 e colaborações internacionais com parcerias com a indústria em r = 0,74, então instituições conectadas acumulam vantagens compostas. Quais desenhos de construção de capacidade mudam resultados em instituições mais novas e menos conectadas não foi testado.
 

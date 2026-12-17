@@ -1,7 +1,7 @@
 ---
 title: "제 강의에 AI 리터러시를 어떻게 통합해야 할까요?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-13T02:10:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -12,7 +12,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -66,7 +70,7 @@ ai_assist:
 
 ## 비판에 점수를 부여하십시오
 
-학생은 AI 응답에 사실 오류, 근거 없는 주장, 편향, 빠진 관점, 부적절한 확신, 약한 학문적 추론을 표시할 수 있습니다. 읽기 자료, 실증 증거, 전문직 기준, 또는 강좌 [[assessment|루브릭]]에 비추어 그것을 견줄 수 있습니다.
+학생은 AI 응답에 사실 오류, 근거 없는 주장, 편향, 빠진 관점, 부적절한 확신, 약한 학문적 추론을 표시할 수 있습니다. 읽기 자료, 실증 증거, 전문직 기준, 또는 강좌 [[rubrics|루브릭]]에 비추어 그것을 견줄 수 있습니다.
 
 과제를 설계할 만한 패턴은 그럴듯하지만 불완전한 출력에, 비평자 또는 편집자 자리에 앉은 학생을 붙이는 것입니다. 오류를 찾는 일은 교정(calibration)과 [[critical-thinking|고차 사고]]로 가는 더 신뢰할 만한 경로 중 하나입니다.
 

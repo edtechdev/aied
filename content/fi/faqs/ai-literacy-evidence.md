@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:22:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Lue se rajana sille, mitä kurssi voi luvata. Lukutaidon opetus ei voi kantaa ko
 Şan ja Orhan Karsak käyttivät psykolingvististä sanayhdistystestiä 436 turkkilaisella kandidaattiopiskelijalla (1 376 koodattua vastausta, arvioijien välinen κ = 0,87) kartoittaakseen, miten opiskelijat hahmottavat tekoälyn. Yhdistykset klusteroituivat välineellisen hyödyn ympärille, ja mukavuus (f = 145) ja nopeus (f = 110) hallitsivat. Algoritminen läpinäkyvyys, yksityisyys ja [[governance|hallinnointi]] olivat harvinaisia ja rakenteellisesti erillään tuosta hyötyklusterista (Kendallin τ = -0,819). Heidän argumenttinsa seuraa: eettinen moduuli, joka viedään kognitiiviseen rakenteeseen, jossa ei ole sitä vastaanottavaa skeemaa, epäonnistuu todennäköisesti. Opetussuunnitelmat tarvitsevat eksplisiittisiä siltoja arjen työkalutiedosta eettisiin ja hallinnon kehikkoihin, ja mikrotutkinnot pitäisi järjestää niin, että ne sulkevat tuon kuilun sen sijaan että toistavat sen, minkä opiskelijat jo tietävät ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 [[situated-learning|Situationaalinen]] tulkinta tulee Dain ja Chanin seitsemästä fokusryhmästä 28 jatko-opiskelijan kanssa, jotka käyttivät tekoälyä epätasaisesti tutkimusprosessin eri vaiheissa. Käyttö oli runsaampaa matalan panoksen prosessityössä, kuten muotoilussa, kääntämisessä ja selittämisessä, ja selvästi varovaisempaa siellä, missä oli kyse tieteellisestä panoksesta. Osallistujat vetivät omat rajansa sen välille, mitä avustetaan ja mitä korvataan omassa päättelyssä. Kirjoittajat pitävät [[ai-literacy|tekoälylukutaitoa]] situationaalisena kykynä eivätkä staattisena osaamisen luettelona, ja suosittelevat [[scaffolding|tukemaan]] jokaista ulottuvuutta todellisissa tehtävissä sen sijaan että otettaisiin käyttöön binäärisiä sääntöjä ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Opiskelijoiden lähtöpiste on usein luokkahuoneen ulkopuolella. Haastatteluissa Kalifornian osavaltionyliopistojärjestelmän (California State University) opettajien ja opiskelijoiden kanssa MacDougall ja Ruediger (2026) havaitsivat, että opiskelijat omaksuivat tekoälytietonsa pääosin sosiaalisesta mediasta ja käyttivät harvoin kirjaston tai kampuksen resursseja. Molemmat ryhmät halusivat saman perustan: miten LLM:t tuottavat tuloksia, miksi ne tekevät virheitä ja miten ne voi tarkistaa ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall ja Ruediger (2026)]]). Itse termi tekoälylukutaito on kiistelty: jotkut tulkitsevat sen olettavan käyttöönottoa, ja kirjoittajat väittävät, että sen pitäisi sisältää tietoinen valinta olla käyttämättä tekoälyä.
 
 ## Tarkista pätevyys ennen kuin myönnät sen
 

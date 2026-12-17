@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las mejores prácticas para informar e interpretar la investigación sobre IA en educación?"
 created: "2026-09-22T18:29:07-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -12,7 +12,7 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Después descuente su propio titular. [[bartos-ai-learning-meta-meta-analysis-20
 ## Diga hasta dónde llega la afirmación
 
 La equidad y el alcance fallan del mismo modo: un efecto grande que significa menos de lo que parece. Once de los 14 metaanálisis auditados no fijaron ningún límite poblacional, de modo que "estudiantes" abarcaba desde niños hasta residentes de medicina. Un solo curso, una sola institución, una sola disciplina o un solo país no autorizan una afirmación general, y los resultados de una herramienta rara vez se transfieren a otra.
+
+El alcance también tiene un sesgo de edad. El mapa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de Compass Collaborative de 1.965 artículos de acceso abierto (2022 a diciembre de 2026) encuentra que el 80% incluye a personas de 18 a 25 años y solo el 8,5% a niños menores de 12. Una afirmación sobre "estudiantes" descansa, por tanto, normalmente en muestras de edad universitaria.
 
 Tres explicaciones dan cuenta de la mayoría de los efectos grandes, y todas son notificables. La novedad es una. El tiempo extra en la tarea es otra. La tercera es una condición de comparación que recibió enseñanza habitual en lugar de un control activo. Informe de qué hizo realmente el control, cuánto tiempo pasó cada brazo y cuán novedosa era la herramienta. Exponga también el límite poblacional, porque los efectos difieren entre grupos de estudiantes y un límite no declarado es lo que permite que una sola cifra agrupada represente a todos; [[differential-effects-across-learner-groups|Efectos diferenciales entre grupos de estudiantes]] expone la variación.
 

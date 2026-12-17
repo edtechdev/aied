@@ -1,9 +1,9 @@
 ---
 title: "Yaya Zan Sake Fasalin Kimantawa Domin Maki Ya Kasance Yana Gaya Mini Wani Abu Da Za a Iya Karewa Game da Abin da Ɗalibi Ya Sani ko Zai Iya Yi?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/redesign-assessment-ai-era"
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Manufar tana da muhimmanci kamar yadda injiniyan ke da shi. [[ai-agents-joyful-a
 
 **“Amincewa da amincewar shiri ba za su yi sauri haka ba.”** Binciken da ke sama ya ambaci dogon lokacin shiri da ƙuntatawar amincewa da manyan ƙungiyoyi a matsayin babban cikas. Kwas ɗaya zai iya canza abin da ke faruwa a cikin kimantawa da take akwai ba tare da canza sunanta, nauyinta ko sakamakon koyonta ba, kuma hakan yawanci ya isa don farawa.
 
-**“Wannan yana cutar da ɗalibai masu damuwa da [[inclusive-learning|ɗalibai masu nakasa]].”** Yana iya. Ɓangaren baki kai tsaye yana buƙatar shirye-shiryen taimako da aka tsara a gaba, zaɓin tsari inda raʼayin ya yarda, da kulawa ga bambancin harshe da son zuciyar mai ba da maki. Tabbatar da iya aiki, ba yanayin aiwatarwa ba.
+**“Wannan yana cutar da ɗalibai masu damuwa da [[special-education|ɗalibai masu nakasa]].”** Yana iya. Ɓangaren baki kai tsaye yana buƙatar shirye-shiryen taimako da aka tsara a gaba, zaɓin tsari inda raʼayin ya yarda, da kulawa ga bambancin harshe da son zuciyar mai ba da maki. Tabbatar da iya aiki, ba yanayin aiwatarwa ba.
 
 **“Ya kamata mu sayi naʼurar ganowa kawai.”** Sakamakon bambance-bambance yana adawa da hakan a matsayin kashin bayan ƙira: idan sakamako na ƙarya suna ƙaruwa da sauri fiye da na gaskiya, ƙarfafa sa ido yana sa ɓoyewa ta zama mafi jan hankali. Gano yana iya samun wuri a cikin amsar da kuma sake fasalin aikin, kuma [[should-we-use-ai-detectors]] yana magance wannan hujja.
 

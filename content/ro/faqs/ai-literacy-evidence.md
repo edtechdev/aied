@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:18:40-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Citește asta ca pe o limită a ce poate promite un curs. Educația pentru alfab
 Şan și Orhan Karsak au folosit un Test de Asociere a Cuvintelor psiholingvistic cu 436 de studenți de licență turci (1.376 de răspunsuri codate, κ inter-evaluatori = 0,87) pentru a cartografia modul în care studenții reprezintă IA. Asociațiile s-au grupat în jurul utilității instrumentale, cu confortul (f = 145) și viteza (f = 110) dominante. Transparența algoritmică, confidențialitatea și conceptele de [[governance|guvernanță]] erau rare și structural izolate de acel grup al utilității (τ al lui Kendall = -0,819). Argumentul lor urmează: un modul de etică livrat într-o structură cognitivă fără schemă care să îl primească va eșua probabil. Curricula au nevoie de punți explicite de la cunoașterea zilnică a instrumentelor la cadrele etice și de guvernanță, iar micro-acreditările ar trebui să ordoneze conținutul ca să închidă acel gol în loc să repete ce studenții știu deja ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 O relatare [[situated-learning|situată]] vine din cele șapte grupuri de discuție ale lui Dai și Chan cu 28 de cercetători postuniversitari, care foloseau IA inegal de-a lungul fluxului de cercetare. Utilizarea era mai grea în munca procedurală cu miză mică, precum formatarea, traducerea și explicarea, și vizibil mai precaută acolo unde era în joc contribuția științifică. Participanții și-au tras propriile limite între asistarea și substituirea raționamentului lor. Autorii tratează [[ai-literacy|alfabetizarea în IA]] ca pe o capacitate situată, nu ca pe o listă statică de competențe, și recomandă [[scaffolding|sprijin de tip schelă]] pentru fiecare dimensiune de-a lungul sarcinilor reale, în loc să impună reguli binare ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Punctul de plecare al studenților este adesea în afara sălii de clasă. În interviuri cu cadre didactice și studenți din sistemul California State University, MacDougall și Ruediger (2026) au constatat că studenții dobândeau cunoștințe despre IA în mare parte din rețelele sociale și rareori foloseau biblioteca sau resursele campusului. Ambele grupuri doreau aceeași bază despre cum generează rezultate LLM-urile, de ce greșesc și cum să le verifice ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall și Ruediger (2026)]]). Însuși termenul de alfabetizare în IA este contestat: unii îl citesc ca presupunând adoptarea, iar autorii susțin că ar trebui să includă alegerea informată de a nu folosi IA.
 
 ## Verifică acreditarea înainte să o acorzi
 

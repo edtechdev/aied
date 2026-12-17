@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T16:42:57-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ ai_assist:
 
 ## معذور طلبہ کو ڈیزائن کے کمرے میں لائیں
 
-[[inclusive-learning|معذوریوں والے طلبہ]] کو ڈیزائن اور جائزے میں شامل کریں، حقیقی انٹرفیس کو رسائی کے تقاضوں کے خلاف جانچیں، اور شرکت اور سیکھنے کے مظاہرے کے لیے مساوی راستے فراہم کریں۔ تکنیکی تعمیل اور [[inclusive-learning|شامل تدریس]] دو الگ امتحان ہیں، اور [[accessibility|رسائی]] دونوں کو محیط ہے۔
+[[special-education|معذوریوں والے طلبہ]] کو ڈیزائن اور جائزے میں شامل کریں، حقیقی انٹرفیس کو رسائی کے تقاضوں کے خلاف جانچیں، اور شرکت اور سیکھنے کے مظاہرے کے لیے مساوی راستے فراہم کریں۔ تکنیکی تعمیل اور [[inclusive-learning|شامل تدریس]] دو الگ امتحان ہیں، اور [[accessibility|رسائی]] دونوں کو محیط ہے۔
 
 [[ko-hughes-vsd-student-centered-its-2026|قدرت کے لحاظ سے حساس ڈیزائن کا مطالعہ]]، جو کمیونٹی کالج کے طلبہ، اساتذہ، اور ڈویلپرز کے ساتھ کیا گیا، عملی کام دکھاتا ہے۔ اس نے [[explainable-ai|وضاحت پذیری]] (E1-E5)، [[human-in-the-loop-ai|انسان کے زیرِ نگرانی]] کنٹرول (H1-H9)، اور [[privacy|رازداری]] (P1-P4) میں 16 قدر کے مطابق خصوصیات پیدا کیں، اور صاف جوابات کے بجائے کشمکشیں سامنے لائے: شفافیت بمقابلہ تفسیر پذیری، رازداری بمقابلہ تدریسی بصیرت، سیکھنے والے کی [[agency|ایجنسی]] بمقابلہ نظام کی رہنمائی والی [[scaffolding|سکافولڈنگ]]۔ ان پر فیصلہ کرنے کی توقع رکھیں، اور ریکارڈ کریں کہ آپ کس طرف گئے۔
 

@@ -3,7 +3,7 @@ title: "የAI መለያየት መሣሪያዎችን መጠቀም አለብን?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/should-we-use-ai-detectors"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]

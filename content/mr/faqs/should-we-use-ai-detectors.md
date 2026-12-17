@@ -3,7 +3,7 @@ title: "आपण AI शोधक वापरावे का?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/should-we-use-ai-detectors"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]

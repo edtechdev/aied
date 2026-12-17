@@ -1,9 +1,9 @@
 ---
 title: "Yaya Zan Shigar da Ilimin AI cikin Kwas na?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/incorporating-ai-literacy"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Neman kayan aiki na tsari shi ne mafi arha gyara. Tarihin tattaunawa, takardar t
 
 ## Ba da maki ga sukar
 
-Ɗalibai na iya yin bayani a kan amsar AI don kurakuran gaskiya, ikirarin da ba shi da tushe, son zuciya, raʼayoyin da suka ɓace, amincewa da bai dace ba ko tunani mara ƙarfi na fanni. Suna iya kwatanta ta da abin karatu, shaidar gwaji, ƙaʼidojin sanaʼa ko [[assessment|maʼaunin kimantawa]] na kwas.
+Ɗalibai na iya yin bayani a kan amsar AI don kurakuran gaskiya, ikirarin da ba shi da tushe, son zuciya, raʼayoyin da suka ɓace, amincewa da bai dace ba ko tunani mara ƙarfi na fanni. Suna iya kwatanta ta da abin karatu, shaidar gwaji, ƙaʼidojin sanaʼa ko [[rubrics|maʼaunin kimantawa]] na kwas.
 
 Tsarin da ya cancanci gina aiki a kansa shi ne fitowa mai yuwuwa amma mara kyau tare da ɗalibi a matsayin mai suka ko edita. Gano kurakurai ɗaya ne daga cikin hanyoyin da suka fi dogaro zuwa daidaito da [[critical-thinking|tunanin mataki mafi girma]].
 
@@ -88,7 +92,7 @@ Ilmin halitta yana haɗa ayyukan cikin koyon fanni maimakon koyar da wani batun 
 
 Gargaɗi ɗaya yana zuwa da lamba. Wani kwas na gabatarwa a ilimin ƙwayoyin halitta wanda aka sake ƙira ya ba da izinin AI mai ƙirƙira a matsayin abokin aiki na bayyane a kan matsaloli masu siffar bincike, kuma jarrabawar rubutu ba tare da taimako ba ta dawo da matsakaicin 20.6 cikin 80, inda ɗalibai biyu kawai suka isa 40 ([[ai-particle-physics-education-redesign-2026|AI in particle physics education]]). Aikin da aka taimaka da ilimin da ake iya samu da kansa sun kasance nasarori daban-daban. Marubutan suna ba da shawarar koyar da ilimin AI, gami da tabbatarwa da ɗaukar AI a matsayin [[teacher-role|malami]] maimakon naʼurar kwafa, da wuri, tare da aikin da ba shi da taimako na musamman. [[physics-education|Ilimin kimiyyar lissafi]] yana da cikakken bayani.
 
-Akwai kuma wata sigar inda ɗalibai ke yin wani abu don masu sauraro na gaske. Burriss et al. sun sa ɗalibai 22 na aji sha ɗaya su tsara sanarwar watsa labarai ta bidiyo kan batutuwan [[ethics|ɗabiʼa]] na AI da suke rayuwa da su: sa ido a makaranta, "hall passes" na lantarki, da zargin [[academic-integrity|kwafin littafi]] na algorithm. Sashen ya dogara da Critical Posthumanist Literacy da [[multimodal|haɗin siga da yawa]]. Ɗalibai sun kwatanta cutarwa a matsayin abin da ke fitowa daga alhakin mutum da naʼura da suka haɗe maimakon kayan aiki mai mugunta, sun juya labarin zamba zuwa ga dogaro da manya kan AI mara inganci, kuma sun rufe da [[agency|ikon kai]] ("the solution is in our reach"). Marubutan suna sanya [[storytelling-in-education|ba da labari]] da samar da haɗin gwiwa a tsakiyar [[critical-pedagogy|hanyar koyarwa mai zurfi ta ilimin AI]], kuma suna jayayya cewa tsara *game da* AI don masu sauraro na gaske yana haɓaka ƙwarewar zurfi da maʼaunin ƙwarewa ba zai iya gani ba ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Wannan daʼawa hujja ce daga sashe ɗaya da ɗalibai 22, don haka ka karanta ta a matsayin raʼayin ƙira maimakon girman tasiri.
+Akwai kuma wata sigar inda ɗalibai ke yin wani abu don masu sauraro na gaske. Burriss et al. sun sa ɗalibai 22 na aji sha ɗaya su tsara sanarwar watsa labarai ta bidiyo kan batutuwan [[ethics|ɗabiʼa]] na AI da suke rayuwa da su: sa ido a makaranta, "hall passes" na lantarki, da zargin [[academic-integrity|kwafin littafi]] na algorithm. Sashen ya dogara da Critical Posthumanist Literacy da [[multimodal|haɗin siga da yawa]]. Ɗalibai sun kwatanta cutarwa a matsayin abin da ke fitowa daga alhakin mutum da naʼura da suka haɗe maimakon kayan aiki mai mugunta, sun juya labarin zamba zuwa ga dogaro da manya kan AI mara inganci, kuma sun rufe da [[agency|ikon kai]] ("the solution is in our reach"). Marubutan suna sanya [[storytelling-in-education|ba da labari]] da samar da haɗin gwiwa a tsakiyar [[critical-ai-literacy|hanyar koyarwa mai zurfi ta ilimin AI]], kuma suna jayayya cewa tsara *game da* AI don masu sauraro na gaske yana haɓaka ƙwarewar zurfi da maʼaunin ƙwarewa ba zai iya gani ba ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Wannan daʼawa hujja ce daga sashe ɗaya da ɗalibai 22, don haka ka karanta ta a matsayin raʼayin ƙira maimakon girman tasiri.
 
 ## Ka riƙe shi na zamantakewa inda yake da arha
 

@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:21:30-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Zatim umanjite vlastiti istaknuti broj. [[bartos-ai-learning-meta-meta-analysis-
 ## Recite dokle tvrdnja dopire
 
 Pravičnost i doseg propadaju na isti način: velik efekt koji znači manje nego što izgleda. Jedanaest od 14 revidiranih meta-analiza nije postavilo granicu populacije, pa su „studenti“ obuhvaćali djecu do medicinskih specijalizanata. Jedan kolegij, ustanova, disciplina ili zemlja ne daju pravo na opću tvrdnju, a rezultati za jedan alat rijetko se prenose na drugi.
+
+Doseg je također dobno iskrivljen. Karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) inicijative Compass Collaborative, koja obuhvaća 1.965 radova otvorenog pristupa (od 2022. do prosinca 2026.), nalazi da 80% njih uključuje osobe od 18 do 25 godina, a samo 8,5% djecu mlađu od 12 godina. Tvrdnja o „učenicima“ stoga se obično oslanja na uzorke sveučilišne dobi.
 
 Tri objašnjenja pokrivaju većinu velikih efekata i o svakome se može izvijestiti. Novost je jedno. Dodatno vrijeme na zadatku drugo. Treće je usporedni uvjet koji je dobio nastavu kao i obično, a ne aktivnu kontrolnu skupinu. Izvijestite što je kontrolna skupina doista radila, koliko je vremena svaki krak proveo i koliko je alat bio nov. Navedite i granicu populacije, jer se efekti razlikuju među skupinama učenika, a neizrečena granica je ono što dopušta da jedan objedinjeni broj stoji za sve njih; [[differential-effects-across-learner-groups|Različiti efekti među skupinama učenika]] izlažu tu varijaciju.
 

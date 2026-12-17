@@ -3,7 +3,7 @@ title: "Bagaimana Saya Patut Menggunakan AI untuk Belajar dengan Berkesan?"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-13T22:25:53-05:00"
 translation_of: "faqs/study-with-ai"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 weight: 60

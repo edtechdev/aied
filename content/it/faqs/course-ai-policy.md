@@ -17,7 +17,7 @@ institutions: [educational-policy-ai]
 contributors: [editor]
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: faqs/course-ai-policy
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

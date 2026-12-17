@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-12-12T20:20:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Mewajibkan artefak proses adalah perbaikan yang murah. Riwayat dialog, catatan r
 
 ## Beri poin pada kritiknya
 
-Mahasiswa dapat menganotasi respons AI untuk kesalahan faktual, klaim tanpa dukungan, bias, perspektif yang hilang, keyakinan yang tidak tepat, atau penalaran disipliner yang lemah. Mereka dapat mengujinya terhadap bacaan, bukti empiris, standar profesional, atau [[assessment|rubrik]] kursus.
+Mahasiswa dapat menganotasi respons AI untuk kesalahan faktual, klaim tanpa dukungan, bias, perspektif yang hilang, keyakinan yang tidak tepat, atau penalaran disipliner yang lemah. Mereka dapat mengujinya terhadap bacaan, bukti empiris, standar profesional, atau [[rubrics|rubrik]] kursus.
 
 Pola yang layak dijadikan dasar tugas adalah keluaran yang masuk akal tetapi tidak sempurna ditambah mahasiswa di kursi kritikus atau editor. Menemukan kesalahannya adalah salah satu jalur yang lebih andal menuju kalibrasi dan [[critical-thinking|berpikir tingkat tinggi]].
 

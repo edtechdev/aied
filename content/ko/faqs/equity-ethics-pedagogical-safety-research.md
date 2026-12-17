@@ -1,7 +1,7 @@
 ---
 title: "교육에서의 AI 연구는 형평성, 접근성, 프라이버시, 윤리, 교수법적 안전을 어떻게 통합해야 하는가?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 audience: [researchers, instructors, instructional designers]
@@ -10,7 +10,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -54,7 +58,7 @@ ai_assist:
 
 ## 장애가 있는 학습자를 설계실에 들이십시오
 
-[[inclusive-learning|장애가 있는 학습자]]를 설계와 평가에 포함하고, 실제 인터페이스를 접근성 요구 사항에 비추어 시험하고, 참여하고 학습을 입증할 동등한 경로를 제공하십시오. 기술적 준수와 [[inclusive-learning|포용적 교수]]는 별개의 시험이며, [[accessibility|접근성]]은 둘 다를 다룹니다.
+[[special-education|장애가 있는 학습자]]를 설계와 평가에 포함하고, 실제 인터페이스를 접근성 요구 사항에 비추어 시험하고, 참여하고 학습을 입증할 동등한 경로를 제공하십시오. 기술적 준수와 [[inclusive-learning|포용적 교수]]는 별개의 시험이며, [[accessibility|접근성]]은 둘 다를 다룹니다.
 
 지역대학 학생, 교수자, 개발자와 함께한 [[ko-hughes-vsd-student-centered-its-2026|가치 민감 설계 연구]]는 그 작업이 실제로 어떤 모습인지 보여 줍니다. 이 연구는 [[explainable-ai|설명가능성]](E1-E5), [[human-in-the-loop-ai|인간 참여]] 통제(H1-H9), [[privacy|프라이버시]](P1-P4)에 걸쳐 가치 정렬된 기능 16개를 만들어 냈고, 깔끔한 답이 아니라 긴장을 드러냈습니다. 투명성 대 해석가능성, 프라이버시 대 교수적 통찰, 학습자 [[agency|주체성]] 대 시스템 안내 [[scaffolding|비계]]입니다. 그런 것들을 판정할 각오를 하고, 어느 쪽을 택했는지 기록하십시오.
 

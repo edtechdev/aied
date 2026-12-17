@@ -1,12 +1,12 @@
 ---
 title: "Comment repenser l'évaluation pour qu'une note me dise encore quelque chose de défendable sur ce que l'étudiant sait ou sait faire ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
@@ -106,7 +110,7 @@ La finalité compte autant que la mécanique. [[ai-agents-joyful-assessment-thir
 
 **« L'accréditation et l'approbation des programmes n'iront pas si vite. »** L'étude citée plus haut nomme les délais longs et les contraintes d'accréditation des grands effectifs comme la friction centrale. Un cours isolé peut changer ce qui se passe à l'intérieur d'une évaluation existante sans changer son nom, son poids ni ses résultats d'apprentissage, et cela suffit généralement pour commencer.
 
-**« Cela pénalise les étudiants anxieux et les [[inclusive-learning|étudiants en situation de handicap]]. »** C'est possible. Les volets oraux en direct exigent des aménagements planifiés à l'avance, un choix de format lorsque le construit le permet, et une attention à la différence linguistique et au biais de l'évaluateur. Vérifiez la capacité, pas les conditions de performance.
+**« Cela pénalise les étudiants anxieux et les [[special-education|étudiants en situation de handicap]]. »** C'est possible. Les volets oraux en direct exigent des aménagements planifiés à l'avance, un choix de format lorsque le construit le permet, et une attention à la différence linguistique et au biais de l'évaluateur. Vérifiez la capacité, pas les conditions de performance.
 
 **« Il suffit d'acheter un détecteur. »** Le résultat sur la discrimination plaide contre cette solution comme colonne vertébrale du dispositif : si les faux positifs augmentent plus vite que les vrais, une surveillance plus forte rend la dissimulation relativement plus attrayante. La détection peut avoir sa place dans une réponse qui refond aussi la tâche, et [[should-we-use-ai-detectors|devrait-on utiliser des détecteurs d'IA ?]] couvre cet argument.
 

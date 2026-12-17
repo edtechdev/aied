@@ -9,7 +9,7 @@ weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-12-02T20:30:00-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 ---
 
@@ -97,7 +101,7 @@ Lengo ni muhimu kama vile utaratibu. [[ai-agents-joyful-assessment-third-space-2
 
 **"Idhini na uidhinishaji wa programu hautakwenda haraka hivyo."** Utafiti hapo juu unataja muda mrefu wa maandalizi na vikwazo vya idhini kwa makundi makubwa kama msuguano mkuu. Kozi moja inaweza kubadilisha kinachotokea ndani ya tathmini iliyopo bila kubadilisha jina lake, uzito wake, au matokeo yake ya kujifunza, na kwa kawaida hiyo inatosha kuanza.
 
-**"Hii inawaadhibu wanafunzi wenye wasiwasi na [[inclusive-learning|wanafunzi wenye ulemavu]]."** Inaweza. Vipengele vya mdomo vya moja kwa moja vinahitaji marekebisho yaliyopangwa mapema, uchaguzi wa muundo pale dhana inaporuhusu, na umakini kwa tofauti za lugha na upendeleo wa mkaguzi. Thibitisha uwezo, si masharti ya utendaji.
+**"Hii inawaadhibu wanafunzi wenye wasiwasi na [[special-education|wanafunzi wenye ulemavu]]."** Inaweza. Vipengele vya mdomo vya moja kwa moja vinahitaji marekebisho yaliyopangwa mapema, uchaguzi wa muundo pale dhana inaporuhusu, na umakini kwa tofauti za lugha na upendeleo wa mkaguzi. Thibitisha uwezo, si masharti ya utendaji.
 
 **"Tunapaswa kununua kigunduzi tu."** Tokeo la utofautishaji linapinga hilo kama uti wa mgongo wa ubuni: ikiwa matokeo ya uongo yanapanda kwa kasi zaidi kuliko ya kweli, ufuatiliaji mkali zaidi hufanya kuficha kuwe kuvutia zaidi kwa uwiano. Ugunduzi unaweza kuwa na nafasi katika jibu linalobuni kazi upya pia, na [[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]] inashughulikia hoja hiyo.
 

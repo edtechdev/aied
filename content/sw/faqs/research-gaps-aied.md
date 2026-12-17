@@ -14,7 +14,7 @@ level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -111,9 +115,11 @@ Kufunga hili kunahitaji tathmini ya msingi wa utendaji iliyounganishwa na uangal
 
 Matokeo kutoka kozi moja, taasisi moja, lugha moja au [[learners|kundi moja la wanafunzi]] mara chache huruhusu maamuzi mahali pengine, tatizo ambalo muhtasari wa [[limitations-in-aied-research|Mapungufu katika Utafiti wa AIEd]] unauchukua kama linalojirudia. Jinsi athari zinavyotofautiana kwa hatua ya ukuaji, taaluma, maarifa ya awali, ulemavu, lugha na masharti ya rasilimali bado haijapimwa kwa kiasi kikubwa.
 
+Sehemu ya pengo la ufikiaji inahusu umri na nafasi, si tu ni kikundi kipi kinachosomwa. Ramani ya [Chunguza Ushahidi](https://compass.gse.harvard.edu/explore-the-evidence/) ya Compass Collaborative ya karatasi 1,965 za ufikiaji huria (2022 hadi Desemba 2026) inagundua kwamba 80% zinajumuisha watu wa miaka 18 hadi 25 na 8.5% pekee zinajumuisha watoto chini ya miaka 12. Ni takriban 2% pekee wanaosoma ujifunzaji kazini katika taaluma nyingine, na kuiweka ujifunzaji wa mahali pa kazi karibu na ukingo wa ramani.
+
 Utafiti wa usawa pia unapaswa kutenganisha ufikivu, ujuzi na matokeo. Muhtasari wa [[digital-divide|Mgawanyiko wa Kidijitali]] uko wazi kwamba vifaa na ufikivu wa zana hauweki uwezo sawa wa kufaidika. [[school-ai-education-readiness-gaps-agency-2026|Je, Elimu ya AI Shuleni Hupunguza Mapengo ya Utayari?]] ulifuatilia wanafunzi 752 wa sekondari ya chini wa Hong Kong: mapengo ya utayari wa kisaikolojia yalipungua wakati tofauti katika jaribio la lengo la ujuzi wa AI ziliendelea. Kila kundi liliboreka, na ukosefu wa usawa haukufungwa. Profaili za ujifunzaji wa awali hazikugawiwa kwa bahati nasibu, kwa hiyo nafasi yao ya kisababu inabaki haijulikani.
 
-Ufikiaji ni mwembamba mahali fulani. [[differential-effects-across-learner-groups|Athari Tofauti Kati ya Vikundi vya Wanafunzi]] inahesabu fasihi kwa idadi ya watu: wanafunzi wa lugha ya pili na [[multilingual-learning|lugha nyingi]], na [[inclusive-learning|wanafunzi wenye ulemavu]], ni nyuzi zilizo na kina zaidi; jinsia na [[neurodiversity|utofauti wa neva]] hufuata; wanafunzi wa kizazi cha kwanza wana tafiti mbili (tofauti moja ya matumizi na makadirio moja ya athari) na wanafunzi wa kimataifa utafiti mmoja katika fasihi hii; wanafunzi wenye vipaji na wanaofanikiwa sana hawajasomwa kwa maana yoyote; na wakimbizi, wahamiaji na wanafunzi waliohamishwa hawaonekani kabisa. Msingi wa ushahidi wenye umbo hilo hauwezi kujibu swali la usawa kwa kuunganisha.
+Ufikiaji ni mwembamba mahali fulani. [[differential-effects-across-learner-groups|Athari Tofauti Kati ya Vikundi vya Wanafunzi]] inahesabu fasihi kwa idadi ya watu: wanafunzi wa lugha ya pili na [[multilingual-learning|lugha nyingi]], na [[special-education|wanafunzi wenye ulemavu]], ni nyuzi zilizo na kina zaidi; jinsia na [[neurodiversity|utofauti wa neva]] hufuata; wanafunzi wa kizazi cha kwanza wana tafiti mbili (tofauti moja ya matumizi na makadirio moja ya athari) na wanafunzi wa kimataifa utafiti mmoja katika fasihi hii; wanafunzi wenye vipaji na wanaofanikiwa sana hawajasomwa kwa maana yoyote; na wakimbizi, wahamiaji na wanafunzi waliohamishwa hawaonekani kabisa. Msingi wa ushahidi wenye umbo hilo hauwezi kujibu swali la usawa kwa kuunganisha.
 
 Uwezo hutofautiana ndani ya mfumo mmoja wa kitaifa pia. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye na wenzake (2026)]] walipima ujumuishaji wa AI katika vyuo vikuu 45 vya Nigeria na wakapata upokeaji wa wastani wa kati (M = 4.79, masafa 1.83-7.83 kwenye kipimo cha pointi 10), huku aina ya taasisi ikishindwa kutabiri ujumuishaji baada ya kudhibiti umri na jiografia (umri β = 0.43; eneo la Kusini-Magharibi β = 0.31). Uwezo wa ndani ulihusiana kwa r = 0.79-0.80 na ushirikiano wa kimataifa na ubia wa sekta kwa r = 0.74, kwa hiyo taasisi zilizoungana hukusanya faida zinazojiongeza. Ni miundo ipi ya kujenga uwezo inayobadilisha matokeo katika taasisi mpya na zisizoungana vizuri, hilo halijajaribiwa.
 

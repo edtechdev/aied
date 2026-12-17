@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T15:43:08-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ W tej bazie wiedzy nie ma badania zakazów opartych na wieku. Nic tutaj nie rozs
 
 ## Dokąd dalej
 
-[[how-ai-impacts-students|Jak SI wpływa na uczniów]] obejmuje to, co narzędzia robią z uczeniem się, a [[incorporating-ai-literacy|Włączanie kompetencji w zakresie SI]] wraz z [[ai-literacy|kompetencjami w zakresie SI]] obejmuje to, czego nauczać. [[parents-and-families|Rodzice i rodziny]] oraz [[early-childhood-elementary-ai-education|Edukacja z zakresu SI we wczesnym dzieciństwie i szkole podstawowej]] zawierają bazę badawczą tej strony, a [[equity-ethics-pedagogical-safety-research|równość, etyka, prywatność i bezpieczeństwo]] to miejsce, w którym argument o prywatności i bezpieczeństwie jest kontynuowany. Jeśli pytanie dotyczy strony oceniania starszych uczniów, [[should-we-use-ai-detectors|Czy używać detektorów SI]] i [[reduce-ai-cheating|Ograniczanie oszukiwania z SI]] prowadzą dalej.
+[[how-ai-impacts-students|Jak SI wpływa na uczniów]] obejmuje to, co narzędzia robią z uczeniem się, a [[incorporating-ai-literacy|Włączanie kompetencji w zakresie SI]] wraz z [[ai-literacy|kompetencjami w zakresie SI]] obejmuje to, czego nauczać. Aby uzyskać podział rozwojowy według wieku, [Wskazówki Compass Collaborative dotyczące AI według wieku](https://compass.gse.harvard.edu/explore/) pokazują, co rozwija się w każdym przedziale, a ich mapa [Poznaj dowody](https://compass.gse.harvard.edu/explore-the-evidence/) pokazuje, jak niewiele z tego zakresu wieku zostało zbadane. [[parents-and-families|Rodzice i rodziny]] oraz [[early-childhood-elementary-ai-education|Edukacja z zakresu SI we wczesnym dzieciństwie i szkole podstawowej]] zawierają bazę badawczą tej strony, a [[equity-ethics-pedagogical-safety-research|równość, etyka, prywatność i bezpieczeństwo]] to miejsce, w którym argument o prywatności i bezpieczeństwie jest kontynuowany. Jeśli pytanie dotyczy strony oceniania starszych uczniów, [[should-we-use-ai-detectors|Czy używać detektorów SI]] i [[reduce-ai-cheating|Ograniczanie oszukiwania z SI]] prowadzą dalej.

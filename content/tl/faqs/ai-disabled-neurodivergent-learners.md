@@ -1,7 +1,7 @@
 ---
 title: "Paano Matutulungan ng AI ang mga Mag-aaral na May Kapansanan at Neurodivergent sa Aking Kurso?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
 type: faq
@@ -20,8 +20,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -57,7 +61,7 @@ Ganito rin ang pag-iingat sa mga estadistika ng grupo. Itinuturo ng [[differenti
 
 Ang pinakamalakas na [[quantitative-research|kuantitatibong]] resulta ang pinakapangkalahatan din, at may kasama itong mga limitasyong dapat mong dalhin sa desisyon sa pagbili.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu at Peng (2024)]] ay nagsintesis ng 29 (quasi-)eksperimental na pag-aaral ng mga interbensyong batay sa AI para sa [[inclusive-learning|mga mag-aaral na may kapansanan]]: 239 effect size mula sa 41 independiyenteng sample, isang makabuluhan sa estadistika at katamtamang pangkalahatang epekto sa mga learning outcome na Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), at mataas na heterogeneity sa pagitan ng mga pag-aaral. Ang academic performance ang pinakamalaking subgroup ng outcome (k = 80, g = 0.929) at ang social-emotional skills ang pinakamaliit (k = 144, g = 0.382). Malakas ang performance ng computer software, ibig sabihin ang [[speech-and-voice-technologies|speech recognition]], expert systems at [[intelligent-tutoring|intelligent tutoring systems]] (k = 74, g = 0.959) at katamtaman ang sa [[educational-robotics|mga robot]] (k = 144, g = 0.509), samantalang hindi makabuluhan ang intelligent VR (g = 0.528). May publication bias (Egger's β = 2.837, p < .001); nabawasan ng trim-and-fill ang estimate sa g = 0.269, makabuluhan pa rin.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu at Peng (2024)]] ay nagsintesis ng 29 (quasi-)eksperimental na pag-aaral ng mga interbensyong batay sa AI para sa [[special-education|mga mag-aaral na may kapansanan]]: 239 effect size mula sa 41 independiyenteng sample, isang makabuluhan sa estadistika at katamtamang pangkalahatang epekto sa mga learning outcome na Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01), at mataas na heterogeneity sa pagitan ng mga pag-aaral. Ang academic performance ang pinakamalaking subgroup ng outcome (k = 80, g = 0.929) at ang social-emotional skills ang pinakamaliit (k = 144, g = 0.382). Malakas ang performance ng computer software, ibig sabihin ang [[speech-and-voice-technologies|speech recognition]], expert systems at [[intelligent-tutoring|intelligent tutoring systems]] (k = 74, g = 0.959) at katamtaman ang sa [[educational-robotics|mga robot]] (k = 144, g = 0.509), samantalang hindi makabuluhan ang intelligent VR (g = 0.528). May publication bias (Egger's β = 2.837, p < .001); nabawasan ng trim-and-fill ang estimate sa g = 0.269, makabuluhan pa rin.
 
 PK-12 ang lahat ng pag-aaral. Gumamit ang 96.6% ng step-based instruction sa mga setting ng espesyal na edukasyon o klinikal, at karamihan ay gumamit ng mas lumang rule-based na AI kaysa sa [[generative-ai|generative AI]]. Sinusuportahan nito ang maingat na pag-adap ng structured instructional software. Hindi ito nalilipat sa isang general-purpose chatbot, at ang ituring na nalilipat ito ang pinakamahal na pagkakamaling posible.
 

@@ -3,7 +3,7 @@ title: "Ta Yaya Zan Koya wa Ɗalibai Tabbatar da Fitowar AI?"
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-04T15:50:00-05:00"
 translation_of: "faqs/verify-ai-output"
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65

@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T15:11:34-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ To designimplikasjoner følger. Rett innsatsen mot nyere institusjoner og underb
 
 ## Sett funksjonshemmede lærende inn i designrommet
 
-Inkluder [[inclusive-learning|lærende med funksjonsnedsettelser]] i design og evaluering, test faktiske grensesnitt mot tilgjengelighetskrav, og tilby likeverdige veier til å delta og til å vise læring. Teknisk samsvar og [[inclusive-learning|inkluderende undervisning]] er separate tester, og [[accessibility|tilgjengelighet]] dekker begge.
+Inkluder [[special-education|lærende med funksjonsnedsettelser]] i design og evaluering, test faktiske grensesnitt mot tilgjengelighetskrav, og tilby likeverdige veier til å delta og til å vise læring. Teknisk samsvar og [[inclusive-learning|inkluderende undervisning]] er separate tester, og [[accessibility|tilgjengelighet]] dekker begge.
 
 En [[ko-hughes-vsd-student-centered-its-2026|verdisensitiv designstudie]] med studenter, undervisere og utviklere ved en community college viser arbeidet i praksis. Den produserte 16 verdijusterte funksjoner fordelt på [[explainable-ai|forklarbarhet]] (E1-E5), [[human-in-the-loop-ai|menneske-i-loopen]]-kontroll (H1-H9) og [[privacy|personvern]] (P1-P4), og brakte fram spenninger snarere enn ryddige svar: åpenhet mot fortolkbarhet, personvern mot undervisningsinnsikt, studentens [[agency|handlekraft]] mot systemstyrt [[scaffolding|støtte]]. Forvent å måtte avgjøre dem, og registrer hvilken vei du gikk.
 

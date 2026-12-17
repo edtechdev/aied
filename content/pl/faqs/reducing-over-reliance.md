@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Rozróżnienie jednego od drugiego we własnym kursie wymaga porównania, a nie 
 
 Większość tego, co da się tu zmierzyć, to [[self-report-measures|dane samoopisowe]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] przebadał 666 uczestników w Wielkiej Brytanii, przeprowadzając 50 wywiadów, i stwierdził ujemną korelację korzystania z SI z [[critical-thinking|myśleniem krytycznym]] (r = -0,68), przy częściowym pośredniczeniu odciążania (efekt całkowity b = -0,42; pośredni b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun i Khan (2026)]] wykorzystali trzykrotne, opóźnione w czasie dane ankietowe od 623 chińskich studentów oraz wywiady z nauczycielami i stwierdzili, że skuteczne korzystanie z SI podnosi jednocześnie trwałe wyniki uczenia się i nadmierne poleganie. Oba projekty są korelacyjne i oba to przyznają.
 
-Narzędzia behawioralne są skromniejsze. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] to samokontrola działająca wyłącznie w przeglądarce, bez dowodów rzetelności i trafności, a autorzy sami ostrzegają przed trafnością pozycji. Pozycje odnotowują, kiedy i jak często SI wchodzi w tok pracy, a nie tego, czy własne rozumowanie studenta pozostaje zaangażowane, więc student, który świadomie używa SI jako rusztowania na wczesnym etapie, uczciwie wypadnie jako osoba odciążająca. PAUSE cytuje też Offloading Score Padmakumara i in. (2026), który szacuje udział wysiłku przenoszonego na zewnątrz na podstawie logów behawioralnych (n = 40 programistów). To, co warto wiedzieć, to co student potrafi bez wsparcia.
+Narzędzia behawioralne są skromniejsze. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] to samokontrola działająca wyłącznie w przeglądarce, bez dowodów rzetelności i trafności, a autorzy sami ostrzegają przed trafnością pozycji. Pozycje odnotowują, kiedy i jak często SI wchodzi w tok pracy, a nie tego, czy własne rozumowanie studenta pozostaje zaangażowane, więc student, który świadomie używa SI jako rusztowania na wczesnym etapie, uczciwie wypadnie jako osoba odciążająca. PAUSE cytuje też Offloading Score Padmakumara i in. (2026), który szacuje udział wysiłku przenoszonego na zewnątrz na podstawie logów behawioralnych (n = 40 programistów). To, co warto wiedzieć, to co student potrafi bez wsparcia. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] zbudował taki wskaźnik na podstawie pięciu lat logów projektów z podyplomowych studiów informatycznych (2 783 studentów), łącząc zależność od SI, efektywność promptowania i dane o pracy w adaptacyjny wskaźnik odciążania. Wolumen użycia był tylko słabo powiązany z odciążaniem, a umiarkowane odciążanie wiązało się z najlepszymi wynikami projektów; dowody mają charakter korelacyjny i pochodzą z jednej instytucji.
 
 ## Postawić próbę studenta przed narzędziem
 
@@ -143,6 +147,8 @@ Wersja tej rutyny dla studentów jest w [[study-with-ai]].
 Wiek i nawyki współwystępują z tym samym wzorcem. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] stwierdził, że uczestnicy w wieku 17-25 lat wykazywali większe uzależnienie od SI i większe odciążanie oraz słabsze myślenie krytyczne niż osoby w wieku 46 lat i starsze, a także że poziom osiągnięć przewidywał lepsze myślenie krytyczne niezależnie od korzystania z SI (r = +0,34), przy istotnej interakcji wskazującej, że osiągnięcia łagodzą efekt negatywny. [[genai-over-reliance-learning-2026|Gao, Sun i Khan (2026)]] stwierdzili, że polichroniczność, skłonność do wykonywania wielu zadań naraz, moderuje tę ścieżkę, a studenci o wysokiej polichroniczności są w większym ryzyku.
 
 Dla zespołu prowadzącego oznacza to, że najbliżej trzeba obserwować osoby z najsłabszym przygotowaniem i sprawdzać, czy własne zadanie nie stworzyło warunków, w których sprawdzanie ustaje. Wymagające zadanie w parze z mocnym modelem to kombinacja, którą model Biswasa wskazuje jako obarczoną największym żalem decyzyjnym, a łatwo ją stworzyć przypadkiem.
+
+Niepokój jest powszechny nawet tam, gdzie dowody są cienkie. W badaniu Handa i in. (2026) wśród użytkowników Claude 215 038 osób poruszyło nadmierne poleganie; z nich 62% powiedziało, że to widziało (30% tylko u siebie, 22% tylko u innych, 10% u obu), a 38% obawiało się, że to się stanie ([[handa-half-million-people-want-ai-2026|Handa i in. (2026)]]). Udział osób wspominających „utratę umiejętności lub mniejsze myślenie” wzrósł z 16% do 29% między grudniem 2025 a październikiem 2026, choć późniejsze pytania prowokowały obawy bardziej bezpośrednio, a próby nie są bezpośrednio porównywalne. To są samoopisy użytkowników Claude, więc ustalają, że wzorzec jest szeroko zauważany, a nie jak powszechny jest w klasie.
 
 Kontekst liczy się tyle samo co osoba, a kurs kontroluje część kontekstu. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] pokazuje, że trudność zadania i jakość SI wyznaczają punkt wyjścia: nadmierne poleganie rośnie z około 0,02 do 0,38 wraz z trudnością, a w trudnych zadaniach wynosi 0,38 przy słabej SI wobec 0,16 przy dobrej. Największy żal decyzyjny pojawia się przy wysokiej jakości SI w trudnych zadaniach (0,441), ponieważ działające podmioty nadmiernie polegają na narzędziu i rzadko na sobie. Dowód społeczny to pogłębia: gdy widoczne korzystanie rośnie od 0 do 0,6, weryfikacja załamuje się z 0,29 do 0,002. Sprawdzanie ustaje dokładnie tam, gdzie model jest najmocniejszy, a zadanie najtrudniejsze, czyli rzadko tam, gdzie nauczyciel akademicki patrzy najpierw.
 

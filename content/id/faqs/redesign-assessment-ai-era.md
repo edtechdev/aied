@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Tujuannya sama pentingnya dengan mekaniknya. [[ai-agents-joyful-assessment-third
 
 **“Akreditasi dan persetujuan program tidak akan bergerak secepat itu.”** Studi di atas menyebut tenggat waktu yang panjang dan kendala akreditasi kohort besar sebagai gesekan utamanya. Satu mata kuliah dapat mengubah apa yang terjadi di dalam penilaian yang sudah ada tanpa mengubah namanya, bobotnya, atau capaian pembelajarannya, dan itu biasanya cukup untuk memulai.
 
-**“Ini merugikan siswa yang cemas dan [[inclusive-learning|siswa dengan disabilitas]].”** Bisa jadi. Komponen lisan langsung memerlukan akomodasi yang direncanakan lebih awal, pilihan format di tempat konstruknya memungkinkan, serta perhatian pada perbedaan linguistik dan bias penilai. Verifikasi kemampuannya, bukan kondisi penampilannya.
+**“Ini merugikan siswa yang cemas dan [[special-education|siswa dengan disabilitas]].”** Bisa jadi. Komponen lisan langsung memerlukan akomodasi yang direncanakan lebih awal, pilihan format di tempat konstruknya memungkinkan, serta perhatian pada perbedaan linguistik dan bias penilai. Verifikasi kemampuannya, bukan kondisi penampilannya.
 
 **“Kita sebaiknya membeli detektor saja.”** Hasil daya beda berargumen menentangnya sebagai tulang punggung desain: jika positif palsu naik lebih cepat daripada positif benar, pemantauan yang lebih kuat membuat penyembunyian relatif lebih menarik. Deteksi mungkin punya tempat dalam respons yang juga mendesain ulang tugas, dan [[should-we-use-ai-detectors|apakah kita harus menggunakan detektor AI]] mencakup argumen itu.
 

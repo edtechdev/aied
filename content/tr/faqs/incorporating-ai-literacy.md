@@ -1,7 +1,7 @@
 ---
 title: "YZ Okuryazarlığını Kursuma Nasıl Dâhil Edebilirim?"
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -12,7 +12,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-21"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -68,7 +72,7 @@ Süreç ürünlerini zorunlu kılmak ucuz çözümdür. Diyalog geçmişi, bir y
 
 ## Eleştiriye puan verin
 
-Öğrenciler bir YZ yanıtını olgusal hatalar, desteklenmemiş iddialar, yanlılık, eksik bakış açıları, uygunsuz güven ya da zayıf disipliner akıl yürütme açısından işaretleyebilir. Onu okumalara, ampirik kanıta, mesleki standartlara ya da dersin [[assessment|rubriğine]] karşı tutabilirler.
+Öğrenciler bir YZ yanıtını olgusal hatalar, desteklenmemiş iddialar, yanlılık, eksik bakış açıları, uygunsuz güven ya da zayıf disipliner akıl yürütme açısından işaretleyebilir. Onu okumalara, ampirik kanıta, mesleki standartlara ya da dersin [[rubrics|rubriğine]] karşı tutabilirler.
 
 Bir görev inşa etmeye değer örüntü, akla yatkın ama kusurlu çıktı ile eleştirmen ya da editör koltuğundaki öğrencidir. Hataları bulmak, kalibrasyona ve [[critical-thinking|üst düzey düşünmeye]] giden daha güvenilir yollardan biridir.
 

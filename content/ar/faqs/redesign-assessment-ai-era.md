@@ -1,7 +1,7 @@
 ---
 title: "كيف أعيد تصميم التقويم حتى تخبرني الدرجة بشيء يمكن الدفاع عنه عمّا يعرفه الطالب أو يستطيع فعله؟"
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -97,7 +101,7 @@ ai_assist:
 
 **«الاعتماد وموافقة البرنامج لن يتحركا بهذه السرعة.»** الدراسة أعلاه تسمّي مدد التنفيذ الطويلة وقيود الاعتماد في الأفواج الكبيرة احتكاكًا مركزيًا. ومقرر واحد يستطيع أن يغيّر ما يحدث داخل تقويم قائم دون تغيير اسمه أو وزنه أو مخرجاته التعليمية، وهذا يكفي عادةً للبدء.
 
-**«هذا يعاقب الطلاب القلقين و[[inclusive-learning|الطلاب ذوي الإعاقة]].»** قد يفعل. فالعناصر الشفهية الحيّة تحتاج ترتيبات تيسيرية مخطّطة مسبقًا، واختيارًا للصيغة حيث يسمح البناء، وانتباهًا إلى الفرق اللغوي وانحياز المقيّم. تحقّق من القدرة، لا من ظروف الأداء.
+**«هذا يعاقب الطلاب القلقين و[[special-education|الطلاب ذوي الإعاقة]].»** قد يفعل. فالعناصر الشفهية الحيّة تحتاج ترتيبات تيسيرية مخطّطة مسبقًا، واختيارًا للصيغة حيث يسمح البناء، وانتباهًا إلى الفرق اللغوي وانحياز المقيّم. تحقّق من القدرة، لا من ظروف الأداء.
 
 **«علينا أن نشتري كاشفًا فحسب.»** نتيجة التمييز تعارض ذلك كعمود فقري للتصميم: فإن ارتفعت الإيجابيات الكاذبة أسرع من الصحيحة، جعلت المراقبة الأشدّ الإخفاءَ أكثر جذبًا نسبيًا. وقد يكون للكشف مكان في استجابة تعيد تصميم المهمة أيضًا، و[[should-we-use-ai-detectors|هل يجب أن نستخدم كواشف الذكاء الاصطناعي؟]] يغطي تلك الحجة.
 

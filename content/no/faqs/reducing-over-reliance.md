@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Kognitiv avlasting er overføring av et kognitivt krav til et eksternt verktøy,
 
 Mesteparten av det du kan måle her, er [[self-report-measures|selvrapportering]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] undersøkte 666 deltakere i Storbritannia med 50 intervjuer og fant at AI-bruk var negativt korrelert med [[critical-thinking|kritisk tenkning]] (r = -0,68), med avlasting som delvis medierende faktor (total effekt b = -0,42; indirekte b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun og Khan (2026)]] brukte tidsforskjøvede spørredata i tre bølger fra 623 kinesiske studenter pluss intervjuer med undervisere, og fant at effektiv AI-bruk hever bærekraftig læringsprestasjon og overavhengighet samtidig. Begge designene er korrelasjonelle, og begge sier det selv.
 
-Atferdsinstrumenter er tynnere. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] er en egenkontroll som bare finnes i nettleseren, uten evidens for reliabilitet eller validitet, og forfatterne advarer selv om elementvaliditeten. Elementene registrerer når og hvor ofte AI kommer inn i en arbeidsflyt, ikke om studentens egen resonnering forble engasjert, så en student som bevisst støtter seg på AI tidlig, vil ærlig skåre som en avlaster. PAUSE viser også til Padmakumar et al.s (2026) Offloading Score, som anslår andelen innsats som avlastes ut fra atferdslogger (n = 40 utviklere). Det du vil vite, er hva studenten kan gjøre uten hjelp.
+Atferdsinstrumenter er tynnere. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] er en egenkontroll som bare finnes i nettleseren, uten evidens for reliabilitet eller validitet, og forfatterne advarer selv om elementvaliditeten. Elementene registrerer når og hvor ofte AI kommer inn i en arbeidsflyt, ikke om studentens egen resonnering forble engasjert, så en student som bevisst støtter seg på AI tidlig, vil ærlig skåre som en avlaster. PAUSE viser også til Padmakumar et al.s (2026) Offloading Score, som anslår andelen innsats som avlastes ut fra atferdslogger (n = 40 utviklere). Det du vil vite, er hva studenten kan gjøre uten hjelp. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] bygde en slik indeks fra fem års prosjektlogger fra masterstudier i IT (2 783 studenter), som kombinerte AI-avhengighet, ledeteksteffektivitet og arbeidsdata til en adaptiv avlastningsskåre. Bruksvolum var bare svakt knyttet til avlastning, og moderat avlastning fulgte de beste prosjektresultatene; belegget er korrelasjonelt og kommer fra én institusjon.
 
 ## Sett studentens forsøk foran verktøyet
 
@@ -143,6 +147,8 @@ Den studentrettede versjonen av den rutinen finnes i [[study-with-ai]].
 Alder og vane korrelerer med samme mønster. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] fant at deltakere i alderen 17 til 25 viste høyere AI-avhengighet og avlasting og lavere kritisk tenkning enn de som var 46 og eldre, og at utdanningsnivå forutsa bedre kritisk tenkning uavhengig av AI-bruk (r = +0,34), med en signifikant interaksjon som indikerer at utdanningsnivå demper den negative effekten. [[genai-over-reliance-learning-2026|Gao, Sun og Khan (2026)]] fant at polykronisitet, en tilbøyelighet til å gjøre flere ting samtidig, modererer banen, med høyere risiko for studenter med høy polykronisitet.
 
 For en seksjon taler det for å følge de studentene med svakest forberedelse tettest, og for å sjekke om din egen oppgave har skapt forholdene der kontrollen stopper. En krevende oppgave kombinert med en dyktig modell er kombinasjonen Biswas' modell flagger for mest anger, og den er lett å skape ved et uhell.
+
+Bekymringen er utbredt selv der belegget er tynt. I Handa et al.s (2026) undersøkelse av Claude-brukere tok 215 038 personer opp overavhengighet; av dem sa 62 % at de hadde sett det (30 % bare hos seg selv, 22 % bare hos andre, 10 % hos begge), og 38 % bekymret seg for at det ville skje ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Andelen som nevnte «å miste ferdigheter eller tenke mindre» steg fra 16 % til 29 % mellom desember 2025 og oktober 2026, selv om de senere spørsmålene ba om bekymringer mer direkte og utvalgene ikke er direkte sammenlignbare. Dette er selvrapporter fra Claude-brukere, så de etablerer at mønsteret er bredt lagt merke til, ikke hvor vanlig det er i et klasserom.
 
 Kontekst betyr like mye som person, og emnet ditt kontrollerer en del av konteksten. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] viser at oppgavens vanskelighetsgrad og AI-kvaliteten setter grunnlinjen: overavhengigheten stiger fra omtrent 0,02 til 0,38 med vanskelighetsgrad, og på vanskelige oppgaver ligger den på 0,38 med dårlig AI mot 0,16 med god AI. Den høyeste angeren kommer fra AI av høy kvalitet på vanskelige oppgaver (0,441), fordi agenter avviker for mye og sjelden stoler på seg selv. Sosialt bevis forsterker det: når synlig bruk stiger fra 0 til 0,6, kollapser verifiseringen fra 0,29 til 0,002. Kontrollen stopper akkurat der modellen er sterkest og oppgaven er vanskeligst, som sjelden er der en underviser ser først.
 

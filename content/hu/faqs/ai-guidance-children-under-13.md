@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:18:18-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Nincs tanulmány az életkor szerinti tiltásokról. A rendelkezésre álló biz
 
 ## Hová tovább
 
-A [[how-ai-impacts-students|hogyan hatnak a MI-eszközök a diákokra]] oldal azt fedi, mit tesznek az eszközök a tanulással, az [[incorporating-ai-literacy|MI-írástudás beépítése]] és az [[ai-literacy|MI-írástudás]] pedig azt, mit kell tanítani. A [[parents-and-families|szülők és családok]] és a [[early-childhood-elementary-ai-education|kisgyermekkori és általános iskolai MI-oktatás]] oldal adja e lap kutatási alapját, az [[equity-ethics-pedagogical-safety-research|méltányossági, etikai, pedagógiai biztonsági kutatás]] oldalon pedig folytatódik az adatvédelmi és biztonsági érvelés. Ha a kérdése az idősebb diákok értékelési oldala, a [[should-we-use-ai-detectors|használjunk-e MI-detektorokat]] és a [[reduce-ai-cheating|MI-csalások csökkentése]] viszi tovább.
+A [[how-ai-impacts-students|hogyan hatnak a MI-eszközök a diákokra]] oldal azt fedi, mit tesznek az eszközök a tanulással, az [[incorporating-ai-literacy|MI-írástudás beépítése]] és az [[ai-literacy|MI-írástudás]] pedig azt, mit kell tanítani. A fejlődés életkor szerinti bontásához a Compass Collaborative [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) oldala megmutatja, mi fejlődik az egyes életkori sávokban, az [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) térkép pedig azt, milyen keveset vizsgáltak ebből az életkori tartományból. A [[parents-and-families|szülők és családok]] és a [[early-childhood-elementary-ai-education|kisgyermekkori és általános iskolai MI-oktatás]] oldal adja e lap kutatási alapját, az [[equity-ethics-pedagogical-safety-research|méltányossági, etikai, pedagógiai biztonsági kutatás]] oldalon pedig folytatódik az adatvédelmi és biztonsági érvelés. Ha a kérdése az idősebb diákok értékelési oldala, a [[should-we-use-ai-detectors|használjunk-e MI-detektorokat]] és a [[reduce-ai-cheating|MI-csalások csökkentése]] viszi tovább.

@@ -1,9 +1,9 @@
 ---
 title: "Apakah Amalan Terbaik untuk Melaporkan dan Mentafsir AI dalam Penyelidikan Pendidikan?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/reporting-interpreting-aied-research"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Kemudian diskaun tajuk utama anda sendiri. [[bartos-ai-learning-meta-meta-analys
 ## Nyatakan sejauh mana dakwaan itu bergerak
 
 Keadilan dan skop gagal dengan cara yang sama: kesan besar yang bermakna kurang daripada yang kelihatan. Sebelas daripada 14 meta-analisis yang diaudit tidak menetapkan sempadan populasi, jadi "pelajar" merangkumi kanak-kanak hingga pelatih perubatan. Satu kursus, institusi, disiplin atau negara tidak membenarkan dakwaan umum, dan hasil untuk satu alat jarang berpindah kepada yang lain.
+
+Skop juga mempunyai kecondongan umur. Peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) Compass Collaborative bagi 1,965 kertas akses terbuka (2022 hingga Disember 2026) mendapati 80% menyertakan mereka yang berumur 18 hingga 25 tahun dan hanya 8.5% menyertakan kanak-kanak di bawah 12 tahun. Maka dakwaan tentang "pelajar" biasanya bergantung pada sampel umur universiti.
 
 Tiga penjelasan merangkumi kebanyakan kesan besar, dan setiap satunya boleh dilaporkan. Kebaharuan ialah satu. Masa tambahan pada tugas ialah satu lagi. Yang ketiga ialah keadaan perbandingan yang menerima arahan lazim dan bukannya kawalan aktif. Laporkan apa yang sebenarnya dilakukan oleh kawalan itu, berapa banyak masa yang dihabiskan setiap cabang, dan betapa baharunya alat itu. Nyatakan juga sempadan populasi, kerana kesan berbeza merentas kumpulan pelajar dan sempadan yang tidak dinyatakan itulah yang membolehkan satu nombor terkumpul mewakili kesemuanya; [[differential-effects-across-learner-groups|Kesan Berbeza Merentas Kumpulan Pelajar]] menyatakan variasi itu.
 

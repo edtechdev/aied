@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: faqs/how-can-ai-assist-with-educational-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ---
 

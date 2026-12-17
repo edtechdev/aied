@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:26:07-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Nu există niciun studiu al interdicțiilor bazate pe vârstă. Nimic de aici nu
 
 ## Încotro mai departe
 
-[[how-ai-impacts-students|Impactul IA asupra studenților]] acoperă ce fac instrumentele cu învățarea, iar [[incorporating-ai-literacy|Cum să integrezi alfabetizarea în IA]], împreună cu [[ai-literacy|alfabetizarea în IA]], acoperă ce să predai. [[parents-and-families|Părinți și familii]] și [[early-childhood-elementary-ai-education|IA în educația timpurie și primară]] conțin baza de cercetare pentru această pagină, iar [[equity-ethics-pedagogical-safety-research|echitate, etică, siguranță pedagogică și cercetare]] este locul unde continuă argumentul despre confidențialitate și siguranță. Dacă întrebarea ta este partea de evaluare pentru elevii mai mari, [[should-we-use-ai-detectors|Ar trebui să folosim detectoare de IA?]] și [[reduce-ai-cheating|Cum să reduci copierea cu IA]] merg mai departe.
+[[how-ai-impacts-students|Impactul IA asupra studenților]] acoperă ce fac instrumentele cu învățarea, iar [[incorporating-ai-literacy|Cum să integrezi alfabetizarea în IA]], împreună cu [[ai-literacy|alfabetizarea în IA]], acoperă ce să predai. Pentru o defalcare a dezvoltării pe vârste, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) de la Compass Collaborative arată ce se dezvoltă în fiecare bandă, iar harta sa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) arată cât de puțin a fost studiat din acel interval de vârstă. [[parents-and-families|Părinți și familii]] și [[early-childhood-elementary-ai-education|IA în educația timpurie și primară]] conțin baza de cercetare pentru această pagină, iar [[equity-ethics-pedagogical-safety-research|echitate, etică, siguranță pedagogică și cercetare]] este locul unde continuă argumentul despre confidențialitate și siguranță. Dacă întrebarea ta este partea de evaluare pentru elevii mai mari, [[should-we-use-ai-detectors|Ar trebui să folosim detectoare de IA?]] și [[reduce-ai-cheating|Cum să reduci copierea cu IA]] merg mai departe.

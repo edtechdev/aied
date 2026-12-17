@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ A lămuri asta cere evaluare bazată pe performanță, combinată cu observarea 
 
 Constatările dintr-un curs, o instituție, o limbă sau o [[learners|populație de învățăcei]] rareori autorizează decizii în altă parte, o problemă pe care sinteza [[limitations-in-aied-research|Limitările cercetării în IA educațională]] o tratează ca recurentă. Cum variază efectele între stadiul de dezvoltare, disciplină, cunoaștere prealabilă, dizabilitate, limbă și condiții de resurse rămâne în mare parte nemăsurat.
 
+O parte din golul de acoperire ține de vârstă și rol, nu doar de subgrupul studiat. Harta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de la Compass Collaborative, cu 1.965 de lucrări cu acces liber (2022 până în decembrie 2026), arată că 80% includ tineri de 18-25 de ani și doar 8,5% includ copii sub 12 ani. Doar circa 2% studiază învățarea la locul de muncă în alte profesii, lăsând învățarea la locul de muncă aproape de marginea hărții.
+
 Cercetarea despre echitate trebuie să separe și ea accesul, competențele și rezultatele. Sinteza despre [[digital-divide|decalajul digital]] spune clar că dispozitivele și accesul la instrumente nu stabilesc o capacitate egală de a beneficia. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] a urmărit 752 de elevi din învățământul secundar inferior din Hong Kong: decalajele de pregătire psihologică s-au îngustat, în timp ce diferențele la un test obiectiv de alfabetizare în IA au persistat. Fiecare grup s-a îmbunătățit, iar inegalitatea nu s-a închis. Profilele de învățare prealabilă nu au fost repartizate aleatoriu, așa că rolul lor cauzal rămâne necunoscut.
 
-Acoperirea este subțire în locuri specifice. [[differential-effects-across-learner-groups|Efectele diferențiale între grupurile de învățăcei]] numără literatura după populație: învățăceii de limbă a doua și [[multilingual-learning|multilingvi]], împreună cu [[inclusive-learning|studenții cu dizabilități]], sunt firele cele mai adânci, genul și [[neurodiversity|neurodiversitatea]] urmează, studenții de prima generație au două studii (o diferență de utilizare și o estimare a efectului), iar studenții internaționali unul, studenții supradotați și cu performanțe înalte sunt practic necercetați, iar învățăceii refugiați, imigranți și strămutați nu apar în niciunul. O bază de dovezi cu această formă nu poate răspunde la o întrebare de echitate prin agregare.
+Acoperirea este subțire în locuri specifice. [[differential-effects-across-learner-groups|Efectele diferențiale între grupurile de învățăcei]] numără literatura după populație: învățăceii de limbă a doua și [[multilingual-learning|multilingvi]], împreună cu [[special-education|studenții cu dizabilități]], sunt firele cele mai adânci, genul și [[neurodiversity|neurodiversitatea]] urmează, studenții de prima generație au două studii (o diferență de utilizare și o estimare a efectului), iar studenții internaționali unul, studenții supradotați și cu performanțe înalte sunt practic necercetați, iar învățăceii refugiați, imigranți și strămutați nu apar în niciunul. O bază de dovezi cu această formă nu poate răspunde la o întrebare de echitate prin agregare.
 
 Capacitatea variază și în interiorul unui singur sistem național. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] au evaluat integrarea IA în 45 de universități nigeriene și au găsit o adoptare generală moderată (M = 4,79, interval 1,83-7,83 pe o scală de 10 puncte), tipul instituției nereușind să prezică integrarea odată ce vârsta și geografia au fost controlate (vârsta β = 0,43; localizarea în sud-vest β = 0,31). Capacitățile interne s-au corelat între ele la r = 0,79-0,80, iar colaborările internaționale cu parteneriatele industriale la r = 0,74, așa că instituțiile conectate acumulează avantaje cumulative. Ce designuri de construire a capacității schimbă rezultatele în instituțiile mai noi și mai puțin conectate nu a fost testat.
 

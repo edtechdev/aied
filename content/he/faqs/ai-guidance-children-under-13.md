@@ -12,9 +12,9 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T15:57:05-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## לאן ללכת הלאה
 
-[[how-ai-impacts-students|כיצד בינה מלאכותית משפיעה על תלמידים?]] מכסה מה הכלים עושים ללמידה, ו[[incorporating-ai-literacy|כיצד ישלב אוריינות AI בקורס שלי?]] עם [[ai-literacy|אוריינות AI]] מכסים מה ללמד. [[parents-and-families|הורים ומשפחות]] ו[[early-childhood-elementary-ai-education|חינוך לגיל הרך]] מחזיקים את בסיס המחקר, ו[[equity-ethics-pedagogical-safety-research|the equity, ethics, privacy and safety synthesis]] הוא המקום שבו הטיעון על פרטיות ובטיחות ממשיך. אם השאלה שלכם היא הצד של הערכה אצל תלמידים מבוגרים יותר, [[should-we-use-ai-detectors|האם עלינו להשתמש במזהי בינה מלאכותית?]] ו[[reduce-ai-cheating|כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?]] לוקחים את זה הלאה.
+[[how-ai-impacts-students|כיצד בינה מלאכותית משפיעה על תלמידים?]] מכסה מה הכלים עושים ללמידה, ו[[incorporating-ai-literacy|כיצד ישלב אוריינות AI בקורס שלי?]] עם [[ai-literacy|אוריינות AI]] מכסים מה ללמד. לפירוט התפתחותי לפי גיל, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) של Compass Collaborative מראה מה מתפתח בכל טווח גילאים, והמפה [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) שלו מראה כמה מעט מטווח הגילאים הזה נחקר. [[parents-and-families|הורים ומשפחות]] ו[[early-childhood-elementary-ai-education|חינוך לגיל הרך]] מחזיקים את בסיס המחקר, ו[[equity-ethics-pedagogical-safety-research|the equity, ethics, privacy and safety synthesis]] הוא המקום שבו הטיעון על פרטיות ובטיחות ממשיך. אם השאלה שלכם היא הצד של הערכה אצל תלמידים מבוגרים יותר, [[should-we-use-ai-detectors|האם עלינו להשתמש במזהי בינה מלאכותית?]] ו[[reduce-ai-cheating|כיצד אוכל לצמצם רמאות בבינה מלאכותית בקורס שלי?]] לוקחים את זה הלאה.

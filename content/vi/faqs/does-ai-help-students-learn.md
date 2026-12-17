@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-12T18:25:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,8 @@ Bằng chứng chống đỡ hai khẳng định cùng lúc, và giữ được 
 
 Những nghiên cứu hữu ích hơn là những nghiên cứu thay đổi chính thiết kế bên trong một thí nghiệm. [[genai-feedback-design-multisite-experiment|Một nghiên cứu ngẫu nhiên đa điểm]] với 1,176 sinh viên năm thứ nhất so sánh [[peer-assessment|phản hồi từ bạn học]], phản hồi AI trực tiếp, [[self-assessment|tự đánh giá]] rồi đến phản hồi AI, và một trình tự hỗn hợp gồm tự đánh giá, phản hồi từ bạn học và phê bình của AI. Các điều kiện phản tư và hỗn hợp tạo ra [[transfer-of-learning|khả năng chuyển giao trễ khi không có AI]] mạnh hơn phản hồi AI trực tiếp: sinh viên làm tốt hơn ở một nhiệm vụ lập luận khoa học mới, không chỉ ở bài luận họ đang sửa. Những điều kiện ấy cũng đòi hỏi nhiều việc đánh giá hơn và có lẽ nhiều thời gian hơn, nên nghiên cứu chống đỡ cho toàn bộ thiết kế phản hồi chứ không phải một thành phần trong đó.
 
+**Một khoản mua sắm của học khu là một đối tượng khác với một tài khoản đăng nhập của sinh viên, và bằng chứng quốc gia tách bạch hai điều đó.** [[campos-teacher-facing-genai-district-achievement-2026|Campos và cộng sự (2026)]] theo dõi 353 học khu đã mua nền tảng AI sinh tạo hướng tới giáo viên và thấy thành tích cao hơn 0.066 độ lệch chuẩn sau hai năm, tăng lên 0.136 ở trung học cơ sở. Kênh được báo cáo là việc phân hóa tài liệu chứ không phải thời gian được giải phóng, và chi phí giấy phép trung vị là \$3.8 mỗi học sinh. Đọc cùng các kết quả hướng tới sinh viên ở trên, sự tách biệt nằm ở chỗ công cụ tác động lên ai: những khoản mua sắm làm thay đổi thứ giáo viên chuẩn bị có thể nâng thành tích đo được ngay cả khi quyền truy cập của sinh viên vào một gia sư không rào chắn lại làm giảm nó.
+
 ## Kiểm tra xem lợi ích có sống sót khi lấy công cụ đi không
 
 Đây là phép kiểm tra nhiều thông tin nhất mà bạn có, và cũng là thứ dễ bị bỏ sót nhất trong một dự án thí điểm.
@@ -70,7 +76,7 @@ Việc dùng không có hướng dẫn cũng có thể để thành tích không
 
 Rồi có câu hỏi liệu sinh viên có dùng phần trợ giúp hay không. Một thí nghiệm trường học ngẫu nhiên kéo dài hai năm trên 18 trường trung học cơ sở, [[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]], tìm thấy mức tăng thành tích [[math-education|toán học]] khiêm tốn, và học sinh hiếm khi tham gia vào những cuộc trò chuyện gia sư có nội dung thực chất. Các tác giả lưu ý rằng mức tăng ấy giống mức tăng được báo cáo cho việc luyện tập có cấu trúc mà không có AI, và thiết kế kết hợp luyện tập cá nhân hóa với [[intelligent-tutoring|gia sư AI]], nên nó không cô lập được đóng góp của thành phần AI. Có một gia sư giỏi là một sự kiện khác với việc sinh viên dùng nó một cách hiệu quả.
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] bổ sung một bài học sắc hơn từ hơn 6,000 [[k-12|học sinh trung học cơ sở]] dùng NUMI. Hỗ trợ AI cải thiện việc phục hồi sau sai sót và làm chậm tiến độ qua các câu hỏi. Một quy tắc thành thạo “ba câu đúng liên tiếp” làm tăng mức thành công do nền tảng định nghĩa mà tự nó không cải thiện việc học sau một tuần. Tín hiệu mạnh nhất về việc học trễ xuất hiện khi AI được nhúng vào quy trình thành thạo, và những lợi ích ấy có ý nghĩa thống kê ở mức biên và tập trung vào một số tài liệu đã luyện cụ thể. Đó là bằng chứng gợi ý cho một cách tiếp cận có cấu trúc, không phải một công thức đã được chứng minh.
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]] bổ sung một bài học sắc hơn từ hơn 6,000 [[secondary-education|học sinh trung học cơ sở]] dùng NUMI. Hỗ trợ AI cải thiện việc phục hồi sau sai sót và làm chậm tiến độ qua các câu hỏi. Một quy tắc thành thạo “ba câu đúng liên tiếp” làm tăng mức thành công do nền tảng định nghĩa mà tự nó không cải thiện việc học sau một tuần. Tín hiệu mạnh nhất về việc học trễ xuất hiện khi AI được nhúng vào quy trình thành thạo, và những lợi ích ấy có ý nghĩa thống kê ở mức biên và tập trung vào một số tài liệu đã luyện cụ thể. Đó là bằng chứng gợi ý cho một cách tiếp cận có cấu trúc, không phải một công thức đã được chứng minh.
 
 ## Xây hoạt động để chính sinh viên làm phần tư duy quan trọng
 
@@ -117,6 +123,8 @@ Cũng hãy xem xét phản hồi mà sinh viên thực sự nhận được. M�
 Các chỉ số của nền tảng là bằng chứng dễ mang vào một quyết định mua sắm nhất, và cũng dễ bị đọc quá mức nhất. Trong [[zhang-platform-scores-miss-ai-teaching-agents-2026|một đánh giá tám tác nhân giảng dạy AI]] trong [[medical-education|giáo dục y khoa]], thứ hạng theo điểm của chính nền tảng lệch khỏi một rubric chất lượng giảng dạy đã được chuyên gia kiểm định. Tác nhân được nền tảng xếp thứ ba lại xếp cuối về chất lượng theo rubric, vì điểm của nền tảng theo dõi hiệu suất của sinh viên trong lúc tương tác chứ không theo dõi hành vi giảng dạy của tác nhân. Một chỉ số có sẵn là một giả thuyết cần kiểm định.
 
 Sự hoài nghi tương tự áp dụng cho bằng chứng bạn tự tạo ra. Một khảo sát hài lòng đo sự hài lòng, và cảm nhận về việc học là một [[self-report-measures|thước đo tự báo cáo]] mà cơ sở tài liệu ghi nhận là trôi rất xa khỏi việc học được đo. Điểm bài tập đo chính bài tập. Không thứ nào cho bạn biết một sinh viên có thể làm gì sau ba tuần với công cụ đã đóng, và [[evaluating-ai-interventions-methods|đánh giá các can thiệp AI]] trình bày những thiết kế so sánh đưa bạn đến gần hơn.
+
+Nhận thức về sự giúp đỡ cũng phụ thuộc vào người đang đánh giá. Trong khảo sát của Handa và cộng sự (2026) với người dùng Claude, 74% tài khoản sinh viên nói AI giúp ích cho việc sử dụng của chính họ, nhưng chỉ 14% tài khoản giáo viên nói nó giúp ích cho sinh viên; phụ huynh ở 62% và sinh viên khi nói về bạn học ở 34% nằm ở giữa ([[handa-half-million-people-want-ai-2026|Handa và cộng sự (2026)]]). Do đó, một thước đo sự hài lòng hay cảm nhận việc học ghi lại một góc nhìn nhiều ngang với một kết quả học tập, và không góc nhìn nào trong khảo sát đó là một bài kiểm tra không có hỗ trợ.
 
 ## Giảng viên hiểu sai gì về điều này
 

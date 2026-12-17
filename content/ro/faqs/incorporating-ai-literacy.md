@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-12-12T19:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Cererea de artefacte de proces este soluția ieftină. Istoricul dialogului, o n
 
 ## Pune puncte pe critică
 
-Studenții pot adnota un răspuns IA pentru erori factuale, afirmații nesprijinite, părtinire, perspective lipsă, încredere nepotrivită sau raționament disciplinar slab. Îl pot confrunta cu lecturile, cu dovezile empirice, cu standardele profesionale sau cu [[assessment|grila]] cursului.
+Studenții pot adnota un răspuns IA pentru erori factuale, afirmații nesprijinite, părtinire, perspective lipsă, încredere nepotrivită sau raționament disciplinar slab. Îl pot confrunta cu lecturile, cu dovezile empirice, cu standardele profesionale sau cu [[rubrics|grila]] cursului.
 
 Tiparul în jurul căruia merită construită o sarcină este un rezultat plauzibil, dar imperfect, plus un student în scaunul criticului sau al editorului. Găsirea greșelilor este una dintre rutele mai fiabile spre calibrare și [[critical-thinking|gândirea de ordin superior]].
 

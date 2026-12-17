@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T14:13:23-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Siitä seuraa kaksi suunnitteluvaikutusta. Kohdista uudempiin instituutioihin ja
 
 ## Ota vammaiset oppijat suunnitteluhuoneeseen
 
-Sisällytä [[inclusive-learning|vammaiset oppijat]] suunnitteluun ja arviointiin, testaa varsinaisia käyttöliittymiä saavutettavuusvaatimuksia vasten ja tarjoa vastaavat reitit osallistua ja osoittaa oppimista. Tekninen vaatimustenmukaisuus ja [[inclusive-learning|inklusiivinen opetus]] ovat erillisiä testejä, ja [[accessibility|Saavutettavuus]] kattaa molemmat.
+Sisällytä [[special-education|vammaiset oppijat]] suunnitteluun ja arviointiin, testaa varsinaisia käyttöliittymiä saavutettavuusvaatimuksia vasten ja tarjoa vastaavat reitit osallistua ja osoittaa oppimista. Tekninen vaatimustenmukaisuus ja [[inclusive-learning|inklusiivinen opetus]] ovat erillisiä testejä, ja [[accessibility|Saavutettavuus]] kattaa molemmat.
 
 [[ko-hughes-vsd-student-centered-its-2026|Arvoherkkä suunnittelututkimus]], johon osallistui yhteisöopiston opiskelijoita, opettajia ja kehittäjiä, näyttää työn käytännössä. Se tuotti 16 arvojen mukaista ominaisuutta [[explainable-ai|selitettävyyden]] (E1-E5), [[human-in-the-loop-ai|ihmisen valvonnan]] (H1-H9) ja [[privacy|yksityisyyden]] (P1-P4) osalta, ja nosti esiin jännitteitä siistien vastausten sijaan: läpinäkyvyys tulkitsevuutta vastaan, yksityisyys opetuksellista oivallusta vastaan, oppijan [[agency|toimijuus]] järjestelmän ohjaamaa [[scaffolding|tukemista]] vastaan. Odota, että joudut ratkaisemaan ne, ja kirjaa, kumpaan suuntaan menit.
 

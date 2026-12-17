@@ -1,7 +1,7 @@
 ---
 title: "在人工智能教育研究中，报告与解读研究结果的最佳实践是什么？"
 created: "2026-09-22T19:49:15-04:00"
-updated: "2026-11-15T15:45:12-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 65
 type: faq
 foundations: [limitations-in-aied-research, interpreting-and-applying-aied-research]
@@ -12,7 +12,7 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -28,6 +28,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ RAISE 从教育合理性一路排到 API 层面的规格、[[student-ai-interact
 ## 说明这项主张能走多远
 
 公平性与适用范围以同样的方式失效：一个大效应，含义却比它看起来更小。14 项受审查的元分析中有 11 项没有设定人群边界，于是“学生”从儿童一直覆盖到医学受训者。单一课程、单一院校、单一学科或单一国家都不能支撑一个普遍主张，而某个工具的结果很少能迁移到另一个工具。
+
+范围也有年龄偏斜。Compass Collaborative 的 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地图涵盖 1,965 篇开放获取论文（2022 年至 2026 年 12 月），发现 80% 包含 18 至 25 岁的人，只有 8.5% 包含 12 岁以下的儿童。因此，关于“学习者”的主张通常建立在大学年龄的样本上。
 
 三种解释涵盖了多数大效应，而每一种都可报告。新颖性是一种。额外的任务用时是另一种。第三种是对照条件接受的是照常教学，而不是主动对照。报告对照组实际做了什么、每个臂花了多少时间、以及这个工具有多新。也要写明人群边界，因为效应在不同学习者群体之间不同，而一个未写明的边界正是让一个合并数字代表他们所有人的原因；[[differential-effects-across-learner-groups|不同学习者群体间的差异效应]]列出了这种差异。
 

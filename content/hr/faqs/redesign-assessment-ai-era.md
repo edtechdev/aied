@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Svrha je jednako važna kao mehanika. [[ai-agents-joyful-assessment-third-space-
 
 **„Akreditacija i odobrenje programa neće se kretati tako brzo.“** Gore navedena studija imenuje duge pripremne rokove i ograničenja akreditacije za velike generacije kao središnje trenje. Pojedini kolegij može promijeniti ono što se događa unutar postojećeg vrednovanja, a da ne mijenja njegov naziv, težinu ni ishode učenja, i to je obično dovoljno za početak.
 
-**„Ovo kažnjava anksiozne studente i [[inclusive-learning|studente s invaliditetom]].“** Može. Usmene komponente uživo traže prilagodbe planirane unaprijed, izbor formata gdje konstrukt to dopušta i pozornost na jezične razlike i pristranost procjenjivača. Provjerite sposobnost, a ne uvjete izvedbe.
+**„Ovo kažnjava anksiozne studente i [[special-education|studente s invaliditetom]].“** Može. Usmene komponente uživo traže prilagodbe planirane unaprijed, izbor formata gdje konstrukt to dopušta i pozornost na jezične razlike i pristranost procjenjivača. Provjerite sposobnost, a ne uvjete izvedbe.
 
 **„Trebamo jednostavno kupiti detektor.“** Rezultat o razlučivanju govori protiv toga da bude okosnica dizajna: ako lažno pozitivni rastu brže od stvarno pozitivnih, jači nadzor čini prikrivanje relativno privlačnijim. Otkrivanje može imati mjesto u odgovoru koji ujedno redizajnira zadatak, a [[should-we-use-ai-detectors|trebamo li rabiti detektore umjetne inteligencije]] pokriva taj argument.
 

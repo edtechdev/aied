@@ -1,7 +1,7 @@
 ---
 title: "Yükseköğretimde YZ Okuryazarlığı Müdahalelerine İlişkin Kanıtlar Nedir?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 weight: 50
@@ -11,7 +11,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -82,6 +86,8 @@ Bunu bir dersin vaat edebileceklerinin sınırı olarak okuyun. Okuryazarlık e�
 Şan ve Orhan Karsak, 436 Türk lisans öğrencisiyle (1.376 kodlanmış yanıt, değerlendiriciler arası κ = 0,87) psikodilbilimsel bir Sözcük Çağrışım Testi kullanarak öğrencilerin YZ'yi nasıl temsil ettiğini haritaladı. Çağrışımlar araçsal yarar etrafında kümelendi; kolaylık (f = 145) ve hız (f = 110) baskındı. Algoritmik şeffaflık, mahremiyet ve [[governance|yönetişim]] kavramları seyrekti ve yapısal olarak bu yarar kümesinden yalıtılmıştı (Kendall τ = -0,819). Savları şöyle devam ediyor: kendisini karşılayacak şeması olmayan bir bilişsel yapıya verilen bir etik modülü büyük olasılıkla başarısız olur. İzlencelerin gündelik araç bilgisinden etik ve yönetişim çerçevelerine açık köprüler kurması ve mikro-yeterlilik belgelerinin öğrencilerin zaten bildiklerini yinelemek yerine bu boşluğu kapatacak biçimde sıralanması gerekiyor ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 [[situated-learning|Durumsal]] bir anlatım Dai ve Chan'ın 28 lisansüstü araştırmacıyla yaptığı yedi odak grubundan geliyor; araştırmacılar YZ'yi araştırma iş akışı boyunca dengesiz kullandı. Kullanım biçimlendirme, çeviri ve açıklama gibi düşük riskli usul işlerinde daha ağırdı ve bilimsel katkının söz konusu olduğu yerlerde belirgin biçimde daha temkinliydi. Katılımcılar akıl yürütmelerine yardım etmek ile onun yerine geçmek arasındaki sınırları kendileri çizdi. Yazarlar [[ai-literacy|YZ okuryazarlığını]] statik bir yeterlik listesi değil durumsal bir kapasite olarak ele alıyor ve ikili kurallar uygulamak yerine her boyutun gerçek görevler boyunca [[scaffolding|iskelelenmesini]] öneriyor ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Öğrencilerin başlangıç noktası çoğu zaman sınıfın dışındadır. Kaliforniya Eyalet Üniversitesi sistemi genelinde öğretim elemanları ve öğrencilerle yapılan görüşmelerde MacDougall ve Ruediger (2026), öğrencilerin YZ bilgisini çoğunlukla sosyal medyadan edindiğini ve kütüphane ya da kampüs kaynaklarını nadiren kullandığını buldu. Her iki grup da LLM'lerin çıktıları nasıl ürettiği, neden hata yaptığı ve bunların nasıl doğrulanacağı konusunda aynı temeli istiyordu ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall ve Ruediger (2026)]]). YZ okuryazarlığı teriminin kendisi tartışmalıdır: bazıları onu benimsemeyi varsayan bir terim olarak okuyor, yazarlar ise YZ'yi kullanmama yönündeki bilinçli seçimi de içermesi gerektiğini savunuyor.
 
 ## Vermeden önce belgeyi denetleyin
 

@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Isti oprez vrijedi za grupne statistike. [[differential-effects-across-learner-g
 
 Najsnažniji [[quantitative-research|kvantitativni]] rezultat ujedno je i najopćenitiji, a dolazi s ograničenjima koja trebate ponijeti u odluku o kupnji.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu i Peng (2024)]] sintetizirali su 29 (kvazi)eksperimentalnih studija intervencija utemeljenih na umjetnoj inteligenciji za [[inclusive-learning|studente s invaliditetom]]: 239 veličina učinka iz 41 neovisnog uzorka, statistički značajan srednji ukupni učinak na ishode učenja od Hedgesova g = 0,588 (95% CI [0,349; 0,826], p < 0,01) i visoku heterogenost među studijama. Akademska izvedba bila je najveća podskupina ishoda (k = 80, g = 0,929), a socijalno-emocionalne vještine najmanja (k = 144, g = 0,382). Računalni softver, što znači [[speech-and-voice-technologies|prepoznavanje govora]], ekspertne sustave i [[intelligent-tutoring|inteligentne sustave podučavanja]], postigao je snažan učinak (k = 74, g = 0,959), a [[educational-robotics|roboti]] umjeren (k = 144, g = 0,509), dok inteligentna virtualna stvarnost (g = 0,528) nije bila značajna. Pristranost objavljivanja bila je prisutna (Eggerov β = 2,837, p < 0,001); trim-and-fill smanjio je procjenu na g = 0,269, koja je i dalje značajna.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu i Peng (2024)]] sintetizirali su 29 (kvazi)eksperimentalnih studija intervencija utemeljenih na umjetnoj inteligenciji za [[special-education|studente s invaliditetom]]: 239 veličina učinka iz 41 neovisnog uzorka, statistički značajan srednji ukupni učinak na ishode učenja od Hedgesova g = 0,588 (95% CI [0,349; 0,826], p < 0,01) i visoku heterogenost među studijama. Akademska izvedba bila je najveća podskupina ishoda (k = 80, g = 0,929), a socijalno-emocionalne vještine najmanja (k = 144, g = 0,382). Računalni softver, što znači [[speech-and-voice-technologies|prepoznavanje govora]], ekspertne sustave i [[intelligent-tutoring|inteligentne sustave podučavanja]], postigao je snažan učinak (k = 74, g = 0,959), a [[educational-robotics|roboti]] umjeren (k = 144, g = 0,509), dok inteligentna virtualna stvarnost (g = 0,528) nije bila značajna. Pristranost objavljivanja bila je prisutna (Eggerov β = 2,837, p < 0,001); trim-and-fill smanjio je procjenu na g = 0,269, koja je i dalje značajna.
 
 Svaka je studija bila iz raspona od predškole do 12. razreda. Njih 96,6% rabilo je nastavu utemeljenu na koracima u specijalnoobrazovnim ili kliničkim okruženjima, a većina je rabila stariju umjetnu inteligenciju zasnovanu na pravilima, a ne [[generative-ai|generativnu umjetnu inteligenciju]]. To podupire oprezno usvajanje strukturiranog nastavnog softvera. To se ne prenosi na chatbot opće namjene, a postupati kao da se prenosi najskuplja je pogreška dostupna.
 

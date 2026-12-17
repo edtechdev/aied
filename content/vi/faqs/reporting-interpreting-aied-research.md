@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:03:42-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Rồi hãy chiết khấu con số nổi bật của chính bạn. [[bartos-ai-l
 ## Nói tuyên bố đi được bao xa
 
 Công bằng và phạm vi thất bại theo cùng cách: một hiệu ứng lớn nhưng mang nghĩa ít hơn vẻ ngoài. Mười một trong 14 phân tích tổng hợp được kiểm toán không đặt ranh giới dân số, nên “sinh viên” trải từ trẻ em đến học viên y khoa. Một môn học, một cơ sở, một ngành hay một quốc gia không cho phép một tuyên bố tổng quát, và kết quả cho một công cụ hiếm khi chuyển sang công cụ khác.
+
+Phạm vi cũng bị lệch theo độ tuổi. Bản đồ [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) của Compass Collaborative về 1,965 bài báo truy cập mở (2022 đến tháng 12 năm 2026) cho thấy 80% bao gồm người từ 18 đến 25 tuổi và chỉ 8.5% bao gồm trẻ em dưới 12 tuổi. Vì vậy, một tuyên bố về “người học” thường dựa trên các mẫu ở độ tuổi đại học.
 
 Ba cách giải thích chiếm phần lớn các hiệu ứng lớn, và mỗi cách đều có thể báo cáo. Tính mới là một. Thêm thời gian làm bài là cách khác. Cách thứ ba là điều kiện so sánh nhận được cách dạy như cũ thay vì một đối chứng chủ động. Hãy báo cáo nhóm đối chứng thực sự đã làm gì, mỗi nhánh dành bao nhiêu thời gian, và công cụ mới đến đâu. Cũng nêu ranh giới dân số, vì hiệu ứng khác nhau giữa các nhóm người học và một ranh giới không được nêu là thứ để một con số gộp đứng thay cho tất cả; [[differential-effects-across-learner-groups|Hiệu ứng khác biệt giữa các nhóm người học]] trình bày sự biến thiên đó.
 

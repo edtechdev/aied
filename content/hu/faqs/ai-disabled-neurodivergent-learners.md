@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ Ugyanez az óvatosság érvényes a csoportstatisztikákra. A [[differential-eff
 
 A legerősebb [[quantitative-research|mennyiségi]] eredmény egyben a legáltalánosabb, és olyan korlátokkal jár, amelyeket érdemes magával vinni a beszerzési döntésbe.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu és Peng (2024)]] 29 (kvázi)kísérleti kutatást szintetizáltak [[inclusive-learning|fogyatékossággal élő diákoknak]] szóló MI-alapú beavatkozásokról: 239 hatásméretet 41 független mintából, statisztikailag szignifikáns, közepes nagyságú összhatást a tanulási kimenetekre (Hedges-féle g = 0,588, 95%-os CI [0,349, 0,826], p < 0,01), és magas vizsgálatok közötti heterogenitást. A tanulmányi teljesítmény volt a legnagyobb kimeneti alcsoport (k = 80, g = 0,929), a társas-érzelmi készségek a legkisebb (k = 144, g = 0,382). A számítógépes szoftver, azaz a [[speech-and-voice-technologies|beszédfelismerés]], a szakértői rendszerek és az [[intelligent-tutoring|intelligens tutorrendszerek]] erősen teljesítettek (k = 74, g = 0,959), a [[educational-robotics|robotok]] közepesen (k = 144, g = 0,509), míg az intelligens VR (g = 0,528) nem volt szignifikáns. Publikációs torzítás volt jelen (Egger-féle β = 2,837, p < 0,001); a trim-and-fill eljárás g = 0,269-re csökkentette a becslést, ami még mindig szignifikáns.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu és Peng (2024)]] 29 (kvázi)kísérleti kutatást szintetizáltak [[special-education|fogyatékossággal élő diákoknak]] szóló MI-alapú beavatkozásokról: 239 hatásméretet 41 független mintából, statisztikailag szignifikáns, közepes nagyságú összhatást a tanulási kimenetekre (Hedges-féle g = 0,588, 95%-os CI [0,349, 0,826], p < 0,01), és magas vizsgálatok közötti heterogenitást. A tanulmányi teljesítmény volt a legnagyobb kimeneti alcsoport (k = 80, g = 0,929), a társas-érzelmi készségek a legkisebb (k = 144, g = 0,382). A számítógépes szoftver, azaz a [[speech-and-voice-technologies|beszédfelismerés]], a szakértői rendszerek és az [[intelligent-tutoring|intelligens tutorrendszerek]] erősen teljesítettek (k = 74, g = 0,959), a [[educational-robotics|robotok]] közepesen (k = 144, g = 0,509), míg az intelligens VR (g = 0,528) nem volt szignifikáns. Publikációs torzítás volt jelen (Egger-féle β = 2,837, p < 0,001); a trim-and-fill eljárás g = 0,269-re csökkentette a becslést, ami még mindig szignifikáns.
 
 Minden kutatás PK-12-es volt. 96,6%-uk lépésalapú oktatást használt speciális oktatási vagy klinikai környezetben, és a többség régebbi, szabályalapú MI-t alkalmazott [[generative-ai|generatív MI]] helyett. Ez a strukturált oktatószoftver óvatos bevezetését támasztja alá. Nem vihető át egy általános célú chatbotra, és ha úgy kezeljük, mintha átvihető lenne, a legdrágább hiba, amelyet elkövethet.
 

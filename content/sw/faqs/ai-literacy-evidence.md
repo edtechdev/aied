@@ -9,7 +9,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 ---
 
@@ -82,6 +86,8 @@ Soma hilo kama mpaka wa kile kozi inaweza kuahidi. Elimu ya ujuzi haiwezi kubeba
 Şan na Orhan Karsak walitumia Jaribio la Uhusiano wa Maneno la kisaikolojia ya lugha na wanafunzi 436 wa shahada ya kwanza wa Uturuki (majibu 1,376 yaliyowekwa msimbo, κ ya wakadiriaji = 0.87) kuchora jinsi wanafunzi wanavyowakilisha AI. Uhusiano ulijikita kuzunguka manufaa ya zana, huku urahisi (f = 145) na kasi (f = 110) vikitawala. Uwazi wa algoriti, faragha na dhana za [[governance|utawala]] zilikuwa nadra, na zimetengwa kimuundo kutoka kundi hilo la manufaa (τ ya Kendall = -0.819). Hoja yao inafuata: moduli ya maadili inayowasilishwa katika muundo wa kiakili usio na skema ya kuipokea ina uwezekano mkubwa wa kushindwa. Mitaala inahitaji madaraja ya wazi kutoka maarifa ya kila siku ya zana hadi mifumo ya maadili na utawala, na ithibati ndogo zinapaswa kupanga maudhui kuziba pengo hilo badala ya kurudia kile wanafunzi wanachojua tayari ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Maelezo ya [[situated-learning|kukaa katika mazingira]] yanatoka kwenye vikao saba vya majadiliano ya makundi ya Dai na Chan na watafiti 28 wa shahada ya uzamili na zaidi, waliotumia AI kwa kutofautiana katika mtiririko wa kazi ya utafiti. Matumizi yalikuwa mazito zaidi katika kazi za kiutaratibu zisizo na hatari kubwa kama kupanga, kutafsiri na kueleza, na ya tahadhari zaidi kwa dhahiri pale mchango wa kitaaluma ulipokuwa hatarini. Washiriki waliweka mipaka yao wenyewe kati ya kusaidia na kuchukua nafasi ya hoja zao. Waandishi wanachukulia [[ai-literacy|ujuzi wa AI]] kama uwezo unaokaa katika mazingira badala ya orodha tuli ya umahiri, na wanapendekeza [[scaffolding|ngazi za msaada]] kwa kila kipimo katika kazi halisi badala ya kutekeleza kanuni za ama-ama ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Sehemu ya kuanzia ya wanafunzi mara nyingi iko nje ya darasa. Katika mahojiano na waalimu na wanafunzi kote katika mfumo wa California State University, MacDougall na Ruediger (2026) waligundua kwamba wanafunzi walipata maarifa ya AI zaidi kutoka kwenye mitandao ya kijamii na mara chache walitumia rasilimali za maktaba au chuo. Makundi yote mawili yalitaka msingi ule ule wa jinsi LLM zinavyozalisha matokeo, kwa nini zinakosea na jinsi ya kuzithibitisha ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall na Ruediger (2026)]]). Neno lenyewe ujuzi wa AI liko katika mzozo: wengine huliona kama linachukulia upokeaji, na waandishi wanahoji kwamba linapaswa kujumuisha chaguo lenye ufahamu la kutotumia AI.
 
 ## Kagua ithibati kabla ya kuipatia
 

@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Wymaganie artefaktów procesu jest tanią poprawką. Historia dialogu, notatka r
 
 ## Przyznać punkty za krytykę
 
-Studenci mogą opatrzyć odpowiedź SI adnotacjami: błędy faktyczne, twierdzenia bez wsparcia, stronniczość, brakujące perspektywy, nieodpowiednia pewność siebie albo słabe rozumowanie dziedzinowe. Mogą zderzyć ją z lekturami, dowodami empirycznymi, standardami zawodowymi lub [[assessment|rubryką]] kursu.
+Studenci mogą opatrzyć odpowiedź SI adnotacjami: błędy faktyczne, twierdzenia bez wsparcia, stronniczość, brakujące perspektywy, nieodpowiednia pewność siebie albo słabe rozumowanie dziedzinowe. Mogą zderzyć ją z lekturami, dowodami empirycznymi, standardami zawodowymi lub [[rubrics|rubryką]] kursu.
 
 Wzorzec, wokół którego warto budować zadanie, to wynik wiarygodny, ale niedoskonały, plus student w roli krytyka lub redaktora. Znajdowanie błędów jest jedną z bardziej niezawodnych dróg do kalibracji i [[critical-thinking|myślenia wyższego rzędu]].
 

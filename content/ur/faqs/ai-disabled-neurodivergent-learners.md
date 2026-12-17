@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ ai_assist:
 
 سب سے مضبوط [[quantitative-research|مقداری]] نتیجہ سب سے عام بھی ہے، اور اس کے ساتھ وہ حدود آتی ہیں جو آپ کو خریداری کے فیصلے میں ساتھ لے جانا چاہیے۔
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu اور Peng (2024)]] نے [[inclusive-learning|معذور طلبہ]] کے لیے AI پر مبنی مداخلتوں کے 29 (نیم) تجرباتی مطالعات کو یکجا کیا: 41 آزاد نمونوں سے 239 اثر کے حجم، سیکھنے کے نتائج پر Hedges' g = 0.588 کا شماریاتی طور پر نمایاں درمیانہ مجموعی اثر (95% CI [0.349, 0.826]، p < .01)، اور مطالعات کے درمیان شدید ناہمواری۔ تعلیمی کارکردگی نتیجے کا سب سے بڑا ذیلی گروپ تھا (k = 80، g = 0.929) اور سماجی جذباتی مہارتیں سب سے چھوٹا (k = 144، g = 0.382)۔ کمپیوٹر سافٹ ویئر، یعنی [[speech-and-voice-technologies|تقریر کی شناخت]]، ماہر نظام اور [[intelligent-tutoring|ذہین ٹیوٹرنگ نظام]]، مضبوط رہا (k = 74، g = 0.959) اور [[educational-robotics|روبوٹ]] درمیانہ (k = 144، g = 0.509)، جبکہ ذہین VR (g = 0.528) نمایاں نہیں تھا۔ اشاعتی تعصب موجود تھا (Egger's β = 2.837، p < .001)؛ trim-and-fill نے تخمینہ گھٹا کر g = 0.269 کیا، جو پھر بھی نمایاں ہے۔
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu اور Peng (2024)]] نے [[special-education|معذور طلبہ]] کے لیے AI پر مبنی مداخلتوں کے 29 (نیم) تجرباتی مطالعات کو یکجا کیا: 41 آزاد نمونوں سے 239 اثر کے حجم، سیکھنے کے نتائج پر Hedges' g = 0.588 کا شماریاتی طور پر نمایاں درمیانہ مجموعی اثر (95% CI [0.349, 0.826]، p < .01)، اور مطالعات کے درمیان شدید ناہمواری۔ تعلیمی کارکردگی نتیجے کا سب سے بڑا ذیلی گروپ تھا (k = 80، g = 0.929) اور سماجی جذباتی مہارتیں سب سے چھوٹا (k = 144، g = 0.382)۔ کمپیوٹر سافٹ ویئر، یعنی [[speech-and-voice-technologies|تقریر کی شناخت]]، ماہر نظام اور [[intelligent-tutoring|ذہین ٹیوٹرنگ نظام]]، مضبوط رہا (k = 74، g = 0.959) اور [[educational-robotics|روبوٹ]] درمیانہ (k = 144، g = 0.509)، جبکہ ذہین VR (g = 0.528) نمایاں نہیں تھا۔ اشاعتی تعصب موجود تھا (Egger's β = 2.837، p < .001)؛ trim-and-fill نے تخمینہ گھٹا کر g = 0.269 کیا، جو پھر بھی نمایاں ہے۔
 
 ہر مطالعہ PK-12 کا تھا۔ 96.6% نے خصوصی تعلیم یا کلینیکل ماحول میں قدم بہ قدم ہدایت استعمال کی، اور زیادہ تر نے پرانے قاعدے پر مبنی AI کا استعمال کیا، [[generative-ai|جنریٹو AI]] کا نہیں۔ یہ ڈھانچہ والے تدریسی سافٹ ویئر کو احتیاط سے اپنانے کی تائید کرتا ہے۔ یہ عمومی مقصد کے چیٹ بوٹ پر منتقل نہیں ہوتا، اور اسے منتقل ہونے والا سمجھنا سب سے مہنگی غلطی ہے۔
 

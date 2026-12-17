@@ -1,7 +1,7 @@
 ---
 title: "كيف ينبغي للآباء والمعلّمين التعامل مع الذكاء الاصطناعي مع الأطفال دون سنّ الثالثة عشرة؟"
 created: "2026-10-12T18:20:00-04:00"
-updated: "2026-11-15T16:08:18-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ ai_assist:
 
 ## إلى أين تذهب بعد ذلك
 
-تغطي [[how-ai-impacts-students|كيف يؤثر الذكاء الاصطناعي في الطلاب؟]] ما تفعله الأدوات بالتعلّم، وتغطي [[incorporating-ai-literacy|كيف أُدمج ثقافة الذكاء الاصطناعي في مقرري؟]] مع [[ai-literacy|ثقافة الذكاء الاصطناعي]] ما ينبغي تعليمه. وتضمّ [[parents-and-families|الآباء والأسر]] و[[early-childhood-elementary-ai-education|تعليم الطفولة المبكرة والمرحلة الابتدائية]] القاعدة البحثية، و[[equity-ethics-pedagogical-safety-research|كيف ينبغي لبحث الذكاء الاصطناعي في التعليم أن يُدمج الإنصاف وإمكانية الوصول والخصوصية والأخلاقيات والسلامة البيداغوجية؟]] حيث تستمر حجة الخصوصية والسلامة. وإن كان سؤالك هو الجانب التقييمي للطلاب الأكبر سنًا، فتتقدّم بك [[should-we-use-ai-detectors|هل يجب أن نستخدم كواشف الذكاء الاصطناعي؟]] و[[reduce-ai-cheating|كيف أُقلّل الغشّ بالذكاء الاصطناعي في مقرري الدراسي؟]] أكثر.
+تغطي [[how-ai-impacts-students|كيف يؤثر الذكاء الاصطناعي في الطلاب؟]] ما تفعله الأدوات بالتعلّم، وتغطي [[incorporating-ai-literacy|كيف أُدمج ثقافة الذكاء الاصطناعي في مقرري؟]] مع [[ai-literacy|ثقافة الذكاء الاصطناعي]] ما ينبغي تعليمه. للاطّلاع على تفصيل نمائي حسب العمر، تُبيّن [إرشادات الذكاء الاصطناعي حسب العمر](https://compass.gse.harvard.edu/explore/) من Compass Collaborative ما الذي يتطوّر في كل فئة عمرية، وتُظهر خريطة [استكشف الأدلة](https://compass.gse.harvard.edu/explore-the-evidence/) مدى قِلّة ما دُرِس من تلك الفئة العمرية. وتضمّ [[parents-and-families|الآباء والأسر]] و[[early-childhood-elementary-ai-education|تعليم الطفولة المبكرة والمرحلة الابتدائية]] القاعدة البحثية، و[[equity-ethics-pedagogical-safety-research|كيف ينبغي لبحث الذكاء الاصطناعي في التعليم أن يُدمج الإنصاف وإمكانية الوصول والخصوصية والأخلاقيات والسلامة البيداغوجية؟]] حيث تستمر حجة الخصوصية والسلامة. وإن كان سؤالك هو الجانب التقييمي للطلاب الأكبر سنًا، فتتقدّم بك [[should-we-use-ai-detectors|هل يجب أن نستخدم كواشف الذكاء الاصطناعي؟]] و[[reduce-ai-cheating|كيف أُقلّل الغشّ بالذكاء الاصطناعي في مقرري الدراسي؟]] أكثر.

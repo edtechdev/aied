@@ -1,7 +1,7 @@
 ---
 title: "Wie halte ich Studierende davon ab, übermäßig von KI abhängig zu werden?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -14,7 +14,7 @@ research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Beides in Ihrem eigenen Kurs zu unterscheiden, verlangt einen Vergleich statt ei
 
 Das meiste, was Sie hier messen können, ist [[self-report-measures|Selbstauskunft]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] befragte 666 Teilnehmende in Großbritannien mit 50 Interviews und fand KI-Nutzung negativ korreliert mit [[critical-thinking|kritischem Denken]] (r = -0.68), wobei Auslagerung partiell mediierte (Gesamteffekt b = -0.42; indirekt b = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun und Khan (2026)]] nutzten dreiwellige, zeitversetzte Befragungsdaten von 623 chinesischen Studierenden plus Interviews mit Lehrkräften und fanden, dass wirksame KI-Nutzung nachhaltige Lernleistung und Überabhängigkeit zugleich erhöht. Beide Designs sind korrelational, und beide sagen das auch.
 
-Verhaltensinstrumente sind dünner. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ist eine reine Browser-Selbstprüfung ohne Belege für Reliabilität oder Validität, und ihre Autorinnen und Autoren warnen vor der Itemvalidität. Die Items halten fest, wann und wie oft KI einen Workflow betritt, nicht ob die eigene Argumentation der Studierenden engagiert blieb; eine Studierende, die absichtsvoll früh mit KI scaffoldet, punktet also ehrlich als auslagernd. PAUSE zitiert außerdem Padmakumar et al.s (2026) Offloading Score, der den Anteil der aus Verhaltensprotokollen ausgelagerten Anstrengung schätzt (n = 40 Entwickelnde). Was Sie wissen wollen, ist, was die Studierende ohne Hilfe kann.
+Verhaltensinstrumente sind dünner. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ist eine reine Browser-Selbstprüfung ohne Belege für Reliabilität oder Validität, und ihre Autorinnen und Autoren warnen vor der Itemvalidität. Die Items halten fest, wann und wie oft KI einen Workflow betritt, nicht ob die eigene Argumentation der Studierenden engagiert blieb; eine Studierende, die absichtsvoll früh mit KI scaffoldet, punktet also ehrlich als auslagernd. PAUSE zitiert außerdem Padmakumar et al.s (2026) Offloading Score, der den Anteil der aus Verhaltensprotokollen ausgelagerten Anstrengung schätzt (n = 40 Entwickelnde). Was Sie wissen wollen, ist, was die Studierende ohne Hilfe kann. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] baute einen solchen Index aus fünf Jahren Projektprotokollen von Postgraduierten in der IT (2.783 Studierende), der KI-Abhängigkeit, Prompt-Effizienz und Arbeitsdaten zu einem adaptiven Auslagerungs-Score kombinierte. Nutzungsvolumen war nur schwach mit Auslagerung verbunden, und moderate Auslagerung ging mit den besten Projektergebnissen einher; die Evidenz ist korrelational und stammt von einer Institution.
 
 ## Setzen Sie den Versuch der Studierenden vor das Werkzeug
 
@@ -147,6 +151,8 @@ Die an Studierende gerichtete Version dieser Routine steht in [[study-with-ai]].
 Alter und Gewohnheit korrelieren mit demselben Muster. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] fand, dass Teilnehmende im Alter von 17–25 höhere KI-Abhängigkeit und Auslagerung sowie niedrigeres kritisches Denken zeigten als jene im Alter von 46 und darüber, und dass der Bildungsabschluss besseres kritisches Denken unabhängig von der KI-Nutzung vorhersagte (r = +0.34), mit einer signifikanten Interaktion, die zeigt, dass der Abschluss den negativen Effekt abmildert. [[genai-over-reliance-learning-2026|Gao, Sun und Khan (2026)]] fanden, dass Polychronizität, eine Neigung zum Multitasking, den Pfad moderiert, wobei Studierende mit hoher Polychronizität stärker gefährdet sind.
 
 Für eine Lehrveranstaltung spricht das dafür, die Studierenden mit der schwächsten Vorbereitung am genauesten zu beobachten und zu prüfen, ob Ihre eigene Aufgabe die Bedingungen geschaffen hat, unter denen das Prüfen aufhört. Eine anspruchsvolle Aufgabe gepaart mit einem fähigen Modell ist die Kombination, die Biswass Modell mit der größten Reue markiert, und sie entsteht leicht versehentlich.
+
+Die Sorge ist weit verbreitet, selbst dort, wo die Evidenz dünn ist. In Handas et al. (2026) Umfrage unter Claude-Nutzenden nannten 215.038 Personen Überabhängigkeit; von ihnen sagten 62%, sie hätten sie gesehen (30% nur an sich selbst, 22% nur an anderen, 10% an beiden), und 38% sorgten sich, dass sie eintreten würde ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Der Anteil, der „Fähigkeiten zu verlieren oder weniger zu denken" erwähnte, stieg zwischen Dezember 2025 und Oktober 2026 von 16% auf 29%, obwohl die späteren Fragen Sorgen direkter ansprachen und die Stichproben nicht direkt vergleichbar sind. Das sind Selbstauskünfte von Claude-Nutzenden; sie belegen also, dass das Muster weit bemerkt wird, nicht, wie verbreitet es in einem Klassenzimmer ist.
 
 Kontext zählt so viel wie Person, und Ihr Kurs steuert einen Teil des Kontexts. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] zeigt, dass Aufgabenschwierigkeit und KI-Qualität die Ausgangslage setzen: Überabhängigkeit steigt mit der Schwierigkeit von etwa 0.02 auf 0.38, und bei harten Aufgaben liegt sie bei 0.38 mit schlechter KI gegenüber 0.16 mit guter KI. Die höchste Reue entsteht durch hochwertige KI bei harten Aufgaben (0.441), weil Agenten sich übermäßig fügen und selten auf sich selbst verlassen. Sozialer Beweis verstärkt das: Während die sichtbare Nutzung von 0 auf 0.6 steigt, bricht die Verifikation von 0.29 auf 0.002 zusammen. Das Prüfen hört genau dort auf, wo das Modell am stärksten und die Aufgabe am härtesten ist – selten dort, wo eine Lehrkraft zuerst hinsieht.
 

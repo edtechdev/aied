@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Formålet betyder lige så meget som mekanikken. [[ai-agents-joyful-assessment-t
 
 **»Akkreditering og programgodkendelse flytter sig ikke så hurtigt.«** Undersøgelsen ovenfor nævner lange ledetider og akkrediteringsbegrænsninger ved store hold som den centrale friktion. Et enkelt kursus kan ændre, hvad der sker inde i en eksisterende bedømmelse, uden at ændre dens navn, dens vægt eller dens læringsmål, og det er som regel nok til at begynde.
 
-**»Det her straffer ængstelige studerende og [[inclusive-learning|studerende med handicap]].«** Det kan det. Mundtlige komponenter live kræver tilpasninger planlagt på forhånd, et valg af format hvor konstruktet tillader det, og opmærksomhed på sproglig forskel og bedømmerbias. Verificér kompetencen, ikke præstationsbetingelserne.
+**»Det her straffer ængstelige studerende og [[special-education|studerende med handicap]].«** Det kan det. Mundtlige komponenter live kræver tilpasninger planlagt på forhånd, et valg af format hvor konstruktet tillader det, og opmærksomhed på sproglig forskel og bedømmerbias. Verificér kompetencen, ikke præstationsbetingelserne.
 
 **»Vi skal bare købe en detektor.«** Resultatet om diskriminationsevne taler imod det som designerens rygrad: hvis falske positiver stiger hurtigere end sande positiver, gør stærkere overvågning skjul relativt mere attraktivt. Detektion kan have en plads i et svar, der også redesignede opgaven, og [[should-we-use-ai-detectors|skal vi bruge AI-detektorer?]] dækker det argument.
 

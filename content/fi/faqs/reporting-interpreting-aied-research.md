@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:27:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Alenna sitten oma otsikkolukusi. [[bartos-ai-learning-meta-meta-analysis-2026|Ba
 ## Sano, miten kauas väite kantaa
 
 Oikeudenmukaisuus ja ulottuvuus pettävät samalla tavalla: suuri vaikutus, joka merkitsee vähemmän kuin näyttää. Yksitoista 14 tarkastetusta meta-analyysista ei asettanut väestörajaa, joten ”opiskelijat” ulottui lapsista lääketieteen erikoistujiin. Yksi kurssi, oppilaitos, oppiaine tai maa ei anna lupaa yleiselle väitteelle, ja yhden työkalun tulokset siirtyvät harvoin toiseen.
+
+Myös ulottuvuus on vinoutunut iän suhteen. Compass Collaborativen [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) kartoittaa 1 965 avoimesti saatavilla olevaa artikkelia (2022–joulukuu 2026) ja osoittaa, että 80 % niistä käsittää 18-25-vuotiaita ja vain 8,5 % alle 12-vuotiaita. Väite ”oppijoista” nojaa siis yleensä yliopistoikäisiin näytteisiin.
 
 Kolme selitystä kattaa suurimman osan suurista vaikutuksista, ja jokainen niistä on raportoitavissa. Uutuus on yksi. Ylimääräinen tehtävään käytetty aika on toinen. Kolmas on vertailuehto, joka sai tavanomaista opetusta aktiivisen verrokin sijaan. Raportoi, mitä verrokki tosiasiassa teki, kuinka paljon aikaa kumpikin haara käytti ja miten uusi työkalu oli. Sano myös väestöraja, koska vaikutukset eroavat oppijaryhmien välillä ja nimenomaan ilmoittamaton raja antaa yhden yhdistetyn luvun edustaa niitä kaikkia; [[differential-effects-across-learner-groups|Vaikutusten erot oppijaryhmien välillä]] esittää sen vaihtelun.
 

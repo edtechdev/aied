@@ -15,7 +15,7 @@ level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 updated: "2026-12-12T19:44:48-05:00"
 translation_of: faqs/study-with-ai
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:

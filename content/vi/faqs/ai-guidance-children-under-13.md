@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:00:08-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Không có nghiên cứu nào về lệnh cấm theo độ tuổi. Không gì �
 
 ## Đi tiếp từ đây
 
-[[how-ai-impacts-students|AI tác động đến người học thế nào]] bao quát những gì công cụ làm với việc học, còn [[incorporating-ai-literacy|tích hợp năng lực AI]] cùng [[ai-literacy|năng lực AI]] bao quát những gì cần dạy. [[parents-and-families|phụ huynh và gia đình]] và [[early-childhood-elementary-ai-education|giáo dục AI mầm non và tiểu học]] giữ cơ sở nghiên cứu cho trang này, và [[equity-ethics-pedagogical-safety-research|nghiên cứu về công bằng, đạo đức và an toàn sư phạm]] là nơi lập luận về quyền riêng tư và an toàn tiếp tục. Nếu câu hỏi của bạn là phía đánh giá cho người học lớn tuổi hơn, [[should-we-use-ai-detectors|có nên dùng trình phát hiện AI]] và [[reduce-ai-cheating|giảm gian lận bằng AI]] đi xa hơn.
+[[how-ai-impacts-students|AI tác động đến người học thế nào]] bao quát những gì công cụ làm với việc học, còn [[incorporating-ai-literacy|tích hợp năng lực AI]] cùng [[ai-literacy|năng lực AI]] bao quát những gì cần dạy. Để có bản phân tích phát triển theo độ tuổi, [Compass Collaborative's AI Guidance by Age](https://compass.gse.harvard.edu/explore/) cho thấy điều gì đang phát triển ở từng nhóm tuổi, và bản đồ [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) của tổ chức này cho thấy khoảng độ tuổi đó còn ít được nghiên cứu đến mức nào. [[parents-and-families|phụ huynh và gia đình]] và [[early-childhood-elementary-ai-education|giáo dục AI mầm non và tiểu học]] giữ cơ sở nghiên cứu cho trang này, và [[equity-ethics-pedagogical-safety-research|nghiên cứu về công bằng, đạo đức và an toàn sư phạm]] là nơi lập luận về quyền riêng tư và an toàn tiếp tục. Nếu câu hỏi của bạn là phía đánh giá cho người học lớn tuổi hơn, [[should-we-use-ai-detectors|có nên dùng trình phát hiện AI]] và [[reduce-ai-cheating|giảm gian lận bằng AI]] đi xa hơn.

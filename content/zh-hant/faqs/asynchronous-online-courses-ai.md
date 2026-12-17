@@ -3,7 +3,7 @@ title: "當 AI 也能做出成果時，我們該如何設計與帶領非同步�
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "faqs/asynchronous-online-courses-ai"
-source_updated: "2026-11-06T03:00:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]

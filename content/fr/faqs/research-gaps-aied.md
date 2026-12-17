@@ -1,7 +1,7 @@
 ---
 title: "Quelles lacunes notables existe-t-il dans la littérature de recherche sur l'IA en éducation ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-13T20:20:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/research-gaps-aied
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 ---
@@ -115,9 +119,11 @@ Trancher cela exige une évaluation fondée sur la performance combinée à l'ob
 
 Les résultats issus d'un cours, d'un établissement, d'une langue ou d'une [[learners|population d'apprenants]] autorisent rarement des décisions ailleurs, un problème que la synthèse [[limitations-in-aied-research|Limitations de la recherche en IAED]] traite comme récurrent. La manière dont les effets varient selon le stade de développement, la discipline, les connaissances préalables, le handicap, la langue et les conditions de ressources reste largement non mesurée.
 
+Une partie de l'écart de couverture tient à l'âge et au rôle, pas seulement au sous-groupe étudié. La carte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) de Compass Collaborative portant sur 1.965 articles en accès libre (2022 à décembre 2026) constate que 80% incluent des 18-25 ans et seulement 8.5% des enfants de moins de 12 ans. Seuls environ 2% étudient l'apprentissage en cours d'emploi dans d'autres professions, ce qui laisse l'apprentissage en milieu de travail près du bord de la carte.
+
 La recherche sur l'équité doit aussi séparer accès, compétences et résultats. La synthèse [[digital-divide|Fracture numérique]] est claire : les appareils et l'accès aux outils n'établissent pas une capacité égale d'en bénéficier. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] a suivi 752 élèves du secondaire inférieur à Hong Kong : les écarts de préparation psychologique se sont réduits tandis que les différences à un test objectif de littératie en IA persistaient. Tous les groupes se sont améliorés, et les inégalités ne se sont pas refermées. Les profils d'apprentissage antérieur n'étaient pas assignés au hasard, si bien que leur rôle causal reste inconnu.
 
-La couverture est mince à des endroits précis. [[differential-effects-across-learner-groups|Effets différenciés entre groupes d'apprenants]] compte la littérature par population : les [[multilingual-learning|apprenants de langue seconde et multilingues]] et les [[inclusive-learning|étudiants en situation de handicap]] constituent les filons les plus profonds, le genre et la [[neurodiversity|neurodiversité]] viennent ensuite, les étudiants de première génération ont deux études — une sur la différence d'usage et une sur l'estimation de l'effet — et les étudiants internationaux une, les étudiants doués et à haut rendement sont pratiquement non étudiés, et les apprenants réfugiés, immigrés et déplacés n'apparaissent dans aucune. Une base de preuves de cette forme ne peut pas répondre à une question d'équité par agrégation.
+La couverture est mince à des endroits précis. [[differential-effects-across-learner-groups|Effets différenciés entre groupes d'apprenants]] compte la littérature par population : les [[multilingual-learning|apprenants de langue seconde et multilingues]] et les [[special-education|étudiants en situation de handicap]] constituent les filons les plus profonds, le genre et la [[neurodiversity|neurodiversité]] viennent ensuite, les étudiants de première génération ont deux études — une sur la différence d'usage et une sur l'estimation de l'effet — et les étudiants internationaux une, les étudiants doués et à haut rendement sont pratiquement non étudiés, et les apprenants réfugiés, immigrés et déplacés n'apparaissent dans aucune. Une base de preuves de cette forme ne peut pas répondre à une question d'équité par agrégation.
 
 La capacité varie aussi à l'intérieur d'un même système national. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] ont noté l'intégration de l'IA dans 45 universités nigérianes et trouvé une adoption globale modérée (M = 4.79, étendue 1.83-7.83 sur une échelle de 10 points), le type d'établissement ne prédisant pas l'intégration une fois l'âge et la géographie contrôlés (âge β = 0.43 ; localisation au Sud-Ouest β = 0.31). Les capacités internes étaient corrélées entre elles à r = 0.79-0.80 et les collaborations internationales avec les partenariats industriels à r = 0.74, si bien que les établissements connectés accumulent des avantages cumulatifs. Quelles conceptions de renforcement des capacités changent les résultats dans des établissements plus récents et moins connectés n'a pas été testé.
 

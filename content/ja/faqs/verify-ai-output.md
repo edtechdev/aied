@@ -2,7 +2,7 @@
 title: "学生にAIの出力を検証する方法をどう教えればよいでしょうか？"
 created: "2026-10-10T23:07:06-04:00"
 updated: "2026-11-29T01:10:00-05:00"
-source_updated: "2026-11-29T01:05:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq

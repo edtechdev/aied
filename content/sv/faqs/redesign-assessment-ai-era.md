@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ Syftet betyder lika mycket som mekaniken. [[ai-agents-joyful-assessment-third-sp
 
 **”Ackreditering och programgodkännande kommer inte att röra sig så fort.”** Studien ovan namnger långa ledtider och ackrediteringsbegränsningar för stora kullar som den centrala friktionen. En enskild kurs kan ändra vad som händer inom en befintlig bedömning utan att ändra dess namn, dess vikt eller dess lärandemål, och det räcker oftast för att börja.
 
-**”Det här missgynnar ängsliga studenter och [[inclusive-learning|studenter med funktionsnedsättning]].”** Det kan det göra. Muntliga komponenter i realtid behöver anpassningar planerade i förväg, ett val av format där konstruktet tillåter det, och uppmärksamhet på språklig skillnad och bedömarpartiskhet. Verifiera förmågan, inte förutsättningarna för prestationen.
+**”Det här missgynnar ängsliga studenter och [[special-education|studenter med funktionsnedsättning]].”** Det kan det göra. Muntliga komponenter i realtid behöver anpassningar planerade i förväg, ett val av format där konstruktet tillåter det, och uppmärksamhet på språklig skillnad och bedömarpartiskhet. Verifiera förmågan, inte förutsättningarna för prestationen.
 
 **”Vi borde bara köpa en detektor.”** Diskriminationsresultatet talar emot det som designens ryggrad: om falska positiva ökar snabbare än sanna positiva gör starkare övervakning döljandet relativt sett mer attraktivt. Detektion kan ha en plats i ett svar som också gör om uppgiften, och [[should-we-use-ai-detectors|Bör vi använda AI-detektorer?]] täcker det argumentet.
 

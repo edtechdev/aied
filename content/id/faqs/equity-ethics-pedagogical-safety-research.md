@@ -6,16 +6,20 @@ weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-updated: "2026-10-29T14:48:08-04:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ Dua implikasi desain mengikutinya. Sasaran institusi yang lebih baru dan wilayah
 
 ## Tempatkan pembelajar penyandang disabilitas di ruang desain
 
-Sertakan [[inclusive-learning|pembelajar penyandang disabilitas]] dalam desain dan evaluasi, uji antarmuka yang sebenarnya terhadap persyaratan aksesibilitas, dan sediakan jalur setara untuk berpartisipasi dan menunjukkan pembelajaran. Kepatuhan teknis dan [[inclusive-learning|pengajaran inklusif]] adalah dua uji yang terpisah, dan [[accessibility|Aksesibilitas]] membahas keduanya.
+Sertakan [[special-education|pembelajar penyandang disabilitas]] dalam desain dan evaluasi, uji antarmuka yang sebenarnya terhadap persyaratan aksesibilitas, dan sediakan jalur setara untuk berpartisipasi dan menunjukkan pembelajaran. Kepatuhan teknis dan [[inclusive-learning|pengajaran inklusif]] adalah dua uji yang terpisah, dan [[accessibility|Aksesibilitas]] membahas keduanya.
 
 [[ko-hughes-vsd-student-centered-its-2026|Studi desain sensitif nilai]] dengan mahasiswa community college, dosen, dan pengembang menunjukkan pekerjaannya dalam praktik. Studi itu menghasilkan 16 fitur selaras nilai di seluruh [[explainable-ai|keterjelasan]] (E1-E5), kendali [[human-in-the-loop-ai|manusia dalam lingkar]] (H1-H9), dan [[privacy|privasi]] (P1-P4), dan memunculkan ketegangan alih-alih jawaban yang rapi: transparansi berhadapan dengan keterinterpretasian, privasi berhadapan dengan wawasan instruksional, [[agency|agensi]] pembelajar berhadapan dengan [[scaffolding|perancah]] yang dipandu sistem. Bersiaplah memutuskan hal-hal itu, dan catat ke arah mana Anda mengambil keputusan.
 

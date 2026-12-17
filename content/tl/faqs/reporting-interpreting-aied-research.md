@@ -1,7 +1,7 @@
 ---
 title: "Ano ang Pinakamahusay na Kasanayan sa Pag-uulat at Pagbibigay-kahulugan sa Pananaliksik Tungkol sa AI sa Edukasyon?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -18,8 +18,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/reporting-interpreting-aied-research"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -74,6 +78,8 @@ Pagkatapos, bawasan ang sarili mong headline. Pinagsama ni [[bartos-ai-learning-
 ## Sabihin kung gaano kalayo umaabot ang claim
 
 Nabibigo ang patas at saklaw sa parehong paraan: malaking epekto na mas mababa ang ibig sabihin kaysa sa hitsura nito. Walang itinakdang hangganan ng populasyon ang labing-isa sa 14 na na-audit na meta-analysis, kaya sinaklaw ng "mga mag-aaral" ang mga bata hanggang sa mga medikal na trainee. Hindi lisensyado ng isang kurso, institusyon, disiplina o bansa ang pangkalahatang claim, at bihirang mailipat ang resulta ng isang kasangkapan sa iba.
+
+May skew din ang saklaw ayon sa edad. Natuklasan ng mapa ng [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) ng Compass Collaborative sa 1,965 open-access na papel (2022 hanggang Disyembre 2026) na 80% ay may kasamang 18 hanggang 25 taong gulang at 8.5% lamang ang may kasamang mga batang wala pang 12 taong gulang. Kaya ang isang claim tungkol sa "mga mag-aaral" ay karaniwang nakabatay sa mga sample na nasa edad unibersidad.
 
 Tatlong paliwanag ang sumasaklaw sa karamihan ng malalaking epekto, at naiuulat ang bawat isa. Isa ang novelty. Isa pa ang dagdag na oras sa gawain. Ang pangatlo ay kondisyon ng paghahambing na nakatanggap ng business-as-usual na pagtuturo sa halip na aktibong kontrol. Iulat kung ano talaga ang ginawa ng kontrol, gaano karaming oras ang ginugol ng bawat arm, at gaano ka-novel ang kasangkapan. Sabihin din ang hangganan ng populasyon, dahil nag-iiba ang epekto sa mga grupo ng mag-aaral at ang hindi binabanggit na hangganan ang nagpapahintulot sa isang pinagsamang numero na tumayo para sa lahat ng iyon; inilalahad ng [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] ang pagkakaiba-iba.
 

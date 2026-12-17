@@ -1,9 +1,9 @@
 ---
 title: "高等教育におけるAIリテラシー介入の証拠は何を示していますか？"
 created: "2026-10-10T22:55:14-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 audience: [instructors, researchers, administrators]
 weight: 50
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -84,6 +88,8 @@ Burrissらは、何を数えるのかを鋭くします。AI倫理について�
 ŞanとOrhan Karsakは、トルコの学部生436人を対象に心理言語学的な単語連想テストを用い（コード化した回答1,376件、評定者間 κ = 0.87）、学生がAIをどう表象しているかを描き出しました。連想は道具的な有用性のまわりに集まり、利便性（f = 145）と速さ（f = 110）が支配的でした。アルゴリズムの透明性、プライバシー、[[governance|ガバナンス]]の概念はまれで、その有用性のクラスターから構造的に切り離されていました（Kendallの τ = -0.819）。彼らの論はこう続きます。受け取るスキーマのない認知構造に届けられる倫理モジュールは、おそらく失敗します。カリキュラムには、日常的なツールの知識から倫理とガバナンスの枠組みへの明示的な橋が要り、マイクロクレデンシャルは、学生がすでに知っていることを繰り返すのではなく、その溝を埋めるよう内容を配列すべきです（[[san-orhan-karsak-ai-cognition-micro-credentials-2026]]）。
 
 [[situated-learning|状況的]]な説明は、DaiとChanによる大学院研究者28人との7つのフォーカスグループから来ます。彼らは研究のワークフローの中でAIを不均等に使っていました。書式設定、翻訳、説明といった低リスクの手続き的な作業では利用が多く、学問的貢献がかかる場面では著しく慎重でした。参加者は、自分の推論を支援することと代替することの間に自分なりの境界を引いていました。著者たちは[[ai-literacy|AIリテラシー]]を静的なコンピテンシーの一覧ではなく状況的な能力として扱い、二項的な規則を強制するのではなく、実際の課題にわたって各次元に[[scaffolding|足場]]をかけることを勧めます（[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]]）。
+
+学生の出発点は教室の外にあることがよくあります。カリフォルニア州立大学システム全体の教員と学生へのインタビューで、MacDougallとRuediger (2026)は、学生がAIの知識を主にソーシャルメディアから得ており、図書館やキャンパスの資源をめったに使っていないことを見出しました。両グループとも、LLMがどのように出力を生成し、なぜ誤るのか、それをどう検証するかという同じ基礎を求めていました（[[macdougall-negotiating-ai-literacy-csu-2026|MacDougall and Ruediger (2026)]]）。AIリテラシーという用語自体は争われています。採用を前提としていると読む人もおり、著者たちはAIを使わないという情報に基づく選択を含むべきだと論じます。
 
 ## 授与する前に資格を確かめる
 

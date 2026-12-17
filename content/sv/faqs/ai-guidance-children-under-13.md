@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Det finns ingen studie av åldersbaserade förbud. Inget här kan avgöra om de 
 
 ## Vart du går härnäst
 
-[[how-ai-impacts-students|Hur AI påverkar studenter]] täcker vad verktygen gör med lärandet, och [[incorporating-ai-literacy|Att integrera AI-kompetens]] med [[ai-literacy|AI-kompetens]] täcker vad man ska undervisa. [[parents-and-families|Föräldrar och familjer]] och [[early-childhood-elementary-ai-education|AI i förskola och lågstadium]] håller forskningsbasen, och [[equity-ethics-pedagogical-safety-research|Rättvisa, etik och pedagogisk säkerhet i AI-forskning]] är där integritets- och säkerhetsargumentet fortsätter. Om din fråga gäller bedömningssidan för äldre elever tar [[should-we-use-ai-detectors|Bör vi använda AI-detektorer?]] och [[reduce-ai-cheating|Att minska AI-fusk]] det vidare.
+[[how-ai-impacts-students|Hur AI påverkar studenter]] täcker vad verktygen gör med lärandet, och [[incorporating-ai-literacy|Att integrera AI-kompetens]] med [[ai-literacy|AI-kompetens]] täcker vad man ska undervisa. För en utvecklingsmässig uppdelning efter ålder visar [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) från Compass Collaborative vad som utvecklas i varje åldersband, och dess karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) visar hur lite av det åldersspannet som har studerats. [[parents-and-families|Föräldrar och familjer]] och [[early-childhood-elementary-ai-education|AI i förskola och lågstadium]] håller forskningsbasen, och [[equity-ethics-pedagogical-safety-research|Rättvisa, etik och pedagogisk säkerhet i AI-forskning]] är där integritets- och säkerhetsargumentet fortsätter. Om din fråga gäller bedömningssidan för äldre elever tar [[should-we-use-ai-detectors|Bör vi använda AI-detektorer?]] och [[reduce-ai-cheating|Att minska AI-fusk]] det vidare.

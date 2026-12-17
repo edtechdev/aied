@@ -3,7 +3,7 @@ title: "AI 該怎麼被設計進學習經驗裡？"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/designing-ai-into-learning"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]

@@ -1,9 +1,9 @@
 ---
 title: "Bagaimana Saya Patut Menerapkan Literasi AI dalam Kursus Saya?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/incorporating-ai-literacy"
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Mewajibkan artifak proses ialah pembaikan yang murah. Sejarah dialog, nota refle
 
 ## Beri markah pada kritik itu
 
-Pelajar boleh membuat anotasi pada respons AI untuk kesilapan fakta, dakwaan yang tidak disokong, bias, perspektif yang hilang, keyakinan yang tidak wajar atau penaakulan disiplin yang lemah. Mereka boleh mengujinya terhadap bacaan, bukti empirikal, piawaian profesional atau [[assessment|rubrik]] kursus.
+Pelajar boleh membuat anotasi pada respons AI untuk kesilapan fakta, dakwaan yang tidak disokong, bias, perspektif yang hilang, keyakinan yang tidak wajar atau penaakulan disiplin yang lemah. Mereka boleh mengujinya terhadap bacaan, bukti empirikal, piawaian profesional atau [[rubrics|rubrik]] kursus.
 
 Corak yang wajar dijadikan asas tugasan ialah output yang munasabah tetapi tidak sempurna berserta pelajar di kerusi pengkritik atau editor. Menemui kesilapan itu ialah salah satu laluan yang lebih boleh dipercayai ke arah kalibrasi dan [[critical-thinking|pemikiran aras tinggi]].
 
@@ -88,7 +92,7 @@ Biologi mengintegrasikan aktiviti itu ke dalam pembelajaran disiplin dan bukanny
 
 Satu peringatan datang bersama satu angka. Kursus pengenalan fizik zarah yang direka semula membenarkan AI generatif sebagai rakan kongsi eksplisit pada masalah berbentuk penyelidikan, dan satu peperiksaan bertulis tanpa bantuan mengembalikan purata 20.6 daripada 80, dengan hanya dua pelajar mencapai 40 ([[ai-particle-physics-education-redesign-2026|AI in particle physics education]]). Prestasi berbantukan dan pengetahuan yang boleh diambil semula secara bebas ialah pencapaian yang berbeza. Penulis berhujah untuk mengajar literasi AI, termasuk pengesahan dan menganggap AI sebagai [[teacher-role|guru]] dan bukannya mesin penyalin, lebih awal, berserta latihan tanpa bantuan yang khusus. [[physics-education|Pendidikan fizik]] mempunyai kes yang lebih lengkap.
 
-Terdapat juga versi di mana pelajar menghasilkan sesuatu untuk audiens sebenar. Burriss et al. meminta 22 pelajar gred sebelas mengarang pengumuman perkhidmatan awam berbentuk video tentang isu [[ethics|etika]] AI yang mereka hidupi: pengawasan sekolah, "pas keluar" elektronik, dan tuduhan [[academic-integrity|plagiarisme]] algoritma. Unit itu menarik pada Critical Posthumanist Literacy dan [[multimodal|komposisi multimodal]]. Pelajar menggambarkan kemudaratan sebagai timbul daripada tanggungjawab manusia-mesin yang berselirat dan bukannya alat jahat, membalikkan naratif meniru ke arah kebergantungan berlebihan orang dewasa pada AI yang cacat, dan menutup pada [[agency|ejen]] ("penyelesaiannya dalam jangkauan kita"). Penulis meletakkan [[storytelling-in-education|penceritaan]] dan penerbitan kolaboratif di tengah-tengah [[critical-pedagogy|pedagogi literasi AI kritis]], dan berhujah bahawa mengarang *tentang* AI untuk audiens sebenar mengembangkan kompetensi kritis yang tidak dapat dilihat oleh skala kompetensi ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Dakwaan itu ialah hujah daripada satu unit dengan 22 pelajar, jadi bacalah sebagai idea reka bentuk dan bukannya saiz kesan.
+Terdapat juga versi di mana pelajar menghasilkan sesuatu untuk audiens sebenar. Burriss et al. meminta 22 pelajar gred sebelas mengarang pengumuman perkhidmatan awam berbentuk video tentang isu [[ethics|etika]] AI yang mereka hidupi: pengawasan sekolah, "pas keluar" elektronik, dan tuduhan [[academic-integrity|plagiarisme]] algoritma. Unit itu menarik pada Critical Posthumanist Literacy dan [[multimodal|komposisi multimodal]]. Pelajar menggambarkan kemudaratan sebagai timbul daripada tanggungjawab manusia-mesin yang berselirat dan bukannya alat jahat, membalikkan naratif meniru ke arah kebergantungan berlebihan orang dewasa pada AI yang cacat, dan menutup pada [[agency|ejen]] ("penyelesaiannya dalam jangkauan kita"). Penulis meletakkan [[storytelling-in-education|penceritaan]] dan penerbitan kolaboratif di tengah-tengah [[critical-ai-literacy|pedagogi literasi AI kritis]], dan berhujah bahawa mengarang *tentang* AI untuk audiens sebenar mengembangkan kompetensi kritis yang tidak dapat dilihat oleh skala kompetensi ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Dakwaan itu ialah hujah daripada satu unit dengan 22 pelajar, jadi bacalah sebagai idea reka bentuk dan bukannya saiz kesan.
 
 ## Kekalkan ia bersifat sosial di tempat yang murah
 

@@ -2,7 +2,7 @@
 title: "AIはどうすれば大規模により良いフィードバックを与える助けになりますか？"
 created: "2026-10-10T22:55:14-04:00"
 updated: "2026-12-15T20:30:00-05:00"
-source_updated: "2026-12-02T10:36:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

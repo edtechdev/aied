@@ -1,7 +1,7 @@
 ---
 title: "כיצד מחקר בינה מלאכותית בחינוך צריך לשלב שוויון, נגישות, פרטיות, אתיקה, ובטיחות פדגוגית?"
 created: "2026-10-12T20:20:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 audience: [researchers, instructors, instructional designers]
@@ -10,7 +10,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -54,7 +58,7 @@ ai_assist:
 
 ## הכניסו לומדים עם מוגבלות לחדר העיצוב
 
-כללו [[inclusive-learning|לומדים עם מוגבלויות]] בעיצוב ובהערכה, בדקו ממשקים ממשיים מול דרישות נגישות, וספקו מסלולים שוויוניים להשתתפות ולהדגמת למידה. תאימות טכנית ו[[inclusive-learning|הוראה כוללנית]] הן שני מבחנים נפרדים, ו[[accessibility|נגישות]] מכסה את שניהם.
+כללו [[special-education|לומדים עם מוגבלויות]] בעיצוב ובהערכה, בדקו ממשקים ממשיים מול דרישות נגישות, וספקו מסלולים שוויוניים להשתתפות ולהדגמת למידה. תאימות טכנית ו[[inclusive-learning|הוראה כוללנית]] הן שני מבחנים נפרדים, ו[[accessibility|נגישות]] מכסה את שניהם.
 
 [[ko-hughes-vsd-student-centered-its-2026|מחקר עיצוב רגיש-ערכים]] עם סטודנטים מקולג' קהילתי, מרצים ומפתחים מראה את העבודה בפועל. הוא הפיק 16 תכונות מיושרות-ערכים על פני [[explainable-ai|יכולת הסבר]] (E1-E5), שליטת [[human-in-the-loop-ai|אדם בלולאה]] (H1-H9) ו[[privacy|פרטיות]] (P1-P4), והעלה מתחים במקום תשובות מסודרות: שקיפות מול יכולת פרשנות, פרטיות מול תובנה הורית, [[agency|סוכנות]] של הלומד מול [[scaffolding|פיגום]] מונחה-מערכת. צפו להכריע ביניהם, ותעדו לאן הלכתם.
 

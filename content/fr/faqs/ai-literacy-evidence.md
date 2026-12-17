@@ -1,7 +1,7 @@
 ---
 title: "Que disent les données probantes sur les interventions de littératie en IA dans l'enseignement supérieur ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 50
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_of: faqs/ai-literacy-evidence
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -29,6 +29,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 ---
@@ -90,6 +94,8 @@ Lisez cela comme une limite de ce qu'un cours peut promettre. L'éducation à la
 Şan et Orhan Karsak ont utilisé un test d'association de mots psycholinguistique auprès de 436 étudiants turcs de premier cycle (1.376 réponses codées, κ inter-juges = 0.87) pour cartographier la représentation que les étudiants se font de l'IA. Les associations se regroupaient autour de l'utilité instrumentale, la commodité (f = 145) et la rapidité (f = 110) dominant. La transparence algorithmique, la vie privée et les concepts de [[governance|gouvernance]] étaient rares, et structurellement isolés de ce regroupement utilitaire (τ de Kendall = -0.819). Leur argument suit : un module d'éthique livré dans une structure cognitive qui n'a pas de schéma pour le recevoir échouera probablement. Les programmes ont besoin de ponts explicites entre la connaissance quotidienne des outils et les cadres éthiques et de gouvernance, et les micro-certifications devraient séquencer les contenus pour combler cet écart au lieu de répéter ce que les étudiants savent déjà ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 Un récit [[situated-learning|situé]] vient des sept groupes de discussion de Dai et Chan avec 28 chercheurs de troisième cycle, qui utilisaient l'IA de façon inégale dans le flux de recherche. L'usage était plus dense dans le travail procédural à faible enjeu comme la mise en forme, la traduction et l'explication, et nettement plus prudent là où la contribution savante était en jeu. Les participants traçaient eux-mêmes leurs frontières entre assister et substituer leur raisonnement. Les auteurs traitent la [[ai-literacy|littératie en IA]] comme une capacité située plutôt qu'une liste statique de compétences, et recommandent d'[[scaffolding|étayer]] chaque dimension dans des tâches réelles au lieu d'appliquer des règles binaires ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Le point de départ des étudiants se situe souvent hors de la salle de classe. Dans des entretiens avec des enseignants et des étudiants de tout le système de la California State University, MacDougall et Ruediger (2026) ont trouvé que les étudiants acquéraient leurs connaissances sur l'IA surtout par les réseaux sociaux et utilisaient rarement les ressources de la bibliothèque ou du campus. Les deux groupes voulaient les mêmes fondements : comment les LLM produisent des sorties, pourquoi ils se trompent et comment vérifier leurs réponses ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall et Ruediger (2026)]]). Le terme de littératie en IA est lui-même contesté : certains y lisent une supposition d'adoption, et les auteurs soutiennent qu'il devrait inclure le choix éclairé de ne pas utiliser l'IA.
 
 ## Vérifiez le certificat avant de le décerner
 

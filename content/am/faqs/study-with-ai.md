@@ -3,7 +3,7 @@ title: "AIን በብቃት ለመማርና ለማጥናት እንዴት መጠ�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-13T22:03:13-05:00"
 translation_of: "faqs/study-with-ai"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: faq
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]

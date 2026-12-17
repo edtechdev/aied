@@ -1,9 +1,9 @@
 ---
 title: "教育 AI 研究該如何納入公平、無障礙、隱私、倫理與教學安全？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -47,7 +51,7 @@ ai_assist:
 
 ## 把身心障礙學習者放進設計室
 
-在設計與評估中納入[[inclusive-learning|身心障礙學習者]]，拿實際介面去對照無障礙要求，並提供參與和展現學習的等效途徑。技術合規與[[inclusive-learning|融合教學]]是兩項不同的測試，而[[accessibility|無障礙]]兩者都談。
+在設計與評估中納入[[special-education|身心障礙學習者]]，拿實際介面去對照無障礙要求，並提供參與和展現學習的等效途徑。技術合規與[[inclusive-learning|融合教學]]是兩項不同的測試，而[[accessibility|無障礙]]兩者都談。
 
 一項與社區大學學生、講師及開發者進行的[[ko-hughes-vsd-student-centered-its-2026|價值敏感設計研究]]，展示了這件事在實務上的樣子。它產出 16 項價值對齊的功能，分布在[[explainable-ai|可解釋性]]（E1-E5）、[[human-in-the-loop-ai|人在迴路]]控制（H1-H9）與[[privacy|隱私]]（P1-P4），並浮現出張力，而不是乾淨的答案：透明對比可解釋、隱私對比教學洞見、學習者[[agency|能動性]]對比系統引導的[[scaffolding|鷹架]]。預期你得裁決這些張力，並記錄你選了哪一邊。
 

@@ -8,16 +8,20 @@ assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
 audience: [instructors, researchers, administrators]
-updated: "2026-11-15T16:23:56-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Vytrénovat studenty v lepším promptování nebo používání AI z nich nedě
 Şan a Orhan Karsak použili psycholingvistický test slovních asociací u 436 tureckých studentů bakalářského studia (1 376 kódovaných odpovědí, mezihodnotitelská κ = 0,87) k zmapování toho, jak studenti AI reprezentují. Asociace se shlukovaly kolem instrumentální užitečnosti, dominovalo pohodlí (f = 145) a rychlost (f = 110). Koncepty algoritmické průhlednosti, soukromí a [[governance|správy]] byly vzácné a strukturálně izolované od toho shluku užitečnosti (Kendallovo τ = -0,819). Jejich argument zní: modul o etice dodaný do kognitivní struktury, která nemá schéma, jež by ho přijalo, pravděpodobně selže. Kurikula potřebují explicitní mosty od každodenní znalosti nástrojů k etickým rámcům a rámcům správy a mikroosvědčení by měla řadit obsah tak, aby tu mezeru zavřela, místo aby opakovala, co studenti už vědí ([[san-orhan-karsak-ai-cognition-micro-credentials-2026]]).
 
 [[situated-learning|Situované]] pojetí přinášejí Dai a Chan ze sedmi ohniskových skupin s 28 výzkumníky v postgraduálním studiu, kteří používali AI v průběhu výzkumného procesu nerovnoměrně. Používání bylo silnější u procedurální práce s nízkými sázky, jako je formátování, překlad a vysvětlování, a výrazně opatrnější tam, kde šlo o badatelský přínos. Účastníci si sami kreslili hranice mezi podporou a nahrazením vlastního uvažování. Autoři berou [[ai-literacy|gramotnost v oblasti AI]] jako situovanou kapacitu, ne jako statický seznam kompetencí, a doporučují [[scaffolding|scaffolding]] každé dimenze napříč skutečnými úkoly místo vymáhání binárních pravidel ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan, 2026]]).
+
+Výchozí bod studujících bývá často mimo učebnu. V rozhovorech s pedagogy a studenty napříč systémem California State University zjistili MacDougall a Ruediger (2026), že studenti získávali znalosti o AI hlavně ze sociálních sítí a knihovnu nebo kampusové zdroje využívali jen zřídka. Obě skupiny chtěly stejný základ: jak LLM generují výstupy, proč chybují a jak je ověřovat ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall a Ruediger (2026)]]). Samotný pojem gramotnost v oblasti AI je sporný: někteří ho čtou jako předpoklad přijetí a autoři argumentují, že by měl zahrnovat i informované rozhodnutí AI nepoužívat.
 
 ## Zkontrolujte osvědčení, než ho udělíte
 

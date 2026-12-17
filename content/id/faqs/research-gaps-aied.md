@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Menyelesaikannya membutuhkan penilaian berbasis kinerja yang digabungkan dengan 
 
 Temuan dari satu kursus, institusi, bahasa, atau [[learners|populasi pembelajar]] jarang dapat menjadi dasar keputusan di tempat lain, sebuah masalah yang diperlakukan sintesis [[limitations-in-aied-research|Keterbatasan dalam Penelitian AIEd]] sebagai hal yang berulang. Bagaimana efek bervariasi menurut tahap perkembangan, disiplin, pengetahuan awal, disabilitas, bahasa, dan kondisi sumber daya sebagian besar masih belum terukur.
 
+Sebagian dari kesenjangan cakupan adalah soal usia dan peran, bukan hanya tentang subkelompok mana yang diteliti. Peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) dari Compass Collaborative atas 1.965 makalah akses terbuka (2022 hingga Desember 2026) menemukan bahwa 80% mencakup usia 18 sampai 25 tahun dan hanya 8,5% mencakup anak di bawah 12 tahun. Hanya sekitar 2% yang meneliti pembelajaran di tempat kerja pada profesi lain, sehingga pembelajaran di tempat kerja berada di dekat tepi peta.
+
 Penelitian ekuitas juga harus memisahkan akses, keterampilan, dan hasil. Sintesis [[digital-divide|Kesenjangan Digital]] jelas bahwa perangkat dan akses alat tidak menetapkan kapasitas yang setara untuk memperoleh manfaat. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] mengikuti 752 siswa sekolah menengah pertama di Hong Kong: kesenjangan kesiapan psikologis menyempit sementara perbedaan pada tes literasi AI yang objektif tetap ada. Setiap kelompok membaik, dan ketidaksetaraan tidak menutup. Profil pembelajaran sebelumnya tidak ditetapkan secara acak, sehingga peran kausalnya tetap tidak diketahui.
 
-Cakupannya tipis di tempat-tempat tertentu. [[differential-effects-across-learner-groups|Efek Diferensial Lintas Kelompok Pembelajar]] menghitung literatur menurut populasi: pembelajar bahasa kedua dan [[multilingual-learning|multibahasa]] serta [[inclusive-learning|siswa dengan disabilitas]] adalah untaian terdalam, gender dan [[neurodiversity|neurodiversitas]] menyusul, siswa generasi pertama memiliki dua studi, satu tentang perbedaan penggunaan dan satu tentang estimasi efek, sedangkan siswa internasional satu, siswa berbakat dan berprestasi tinggi secara efektif belum diteliti, dan pembelajar pengungsi, imigran, serta yang terlantar tidak muncul sama sekali. Basis bukti dengan bentuk seperti itu tidak dapat menjawab pertanyaan ekuitas melalui agregasi.
+Cakupannya tipis di tempat-tempat tertentu. [[differential-effects-across-learner-groups|Efek Diferensial Lintas Kelompok Pembelajar]] menghitung literatur menurut populasi: pembelajar bahasa kedua dan [[multilingual-learning|multibahasa]] serta [[special-education|siswa dengan disabilitas]] adalah untaian terdalam, gender dan [[neurodiversity|neurodiversitas]] menyusul, siswa generasi pertama memiliki dua studi, satu tentang perbedaan penggunaan dan satu tentang estimasi efek, sedangkan siswa internasional satu, siswa berbakat dan berprestasi tinggi secara efektif belum diteliti, dan pembelajar pengungsi, imigran, serta yang terlantar tidak muncul sama sekali. Basis bukti dengan bentuk seperti itu tidak dapat menjawab pertanyaan ekuitas melalui agregasi.
 
 Kapasitas juga bervariasi di dalam satu sistem nasional. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] menilai integrasi AI di 45 universitas Nigeria dan menemukan adopsi keseluruhan yang moderat (M = 4,79, rentang 1,83-7,83 pada skala 10 poin), sementara jenis institusi tidak memprediksi integrasi setelah usia dan geografi dikendalikan (usia β = 0,43; lokasi South-West β = 0,31). Kapabilitas internal saling berkorelasi pada r = 0,79-0,80 dan kolaborasi internasional dengan kemitraan industri pada r = 0,74, sehingga institusi yang terhubung mengakumulasi keuntungan yang berlipat. Rancangan pembangunan kapasitas mana yang mengubah hasil di institusi yang lebih baru dan kurang terhubung belum diuji.
 

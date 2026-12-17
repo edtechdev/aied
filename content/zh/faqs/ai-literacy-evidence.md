@@ -1,7 +1,7 @@
 ---
 title: "关于高等教育中的人工智能素养干预，有哪些证据？"
 created: "2026-09-22T19:41:47-04:00"
-updated: "2026-11-15T15:43:33-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 50
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ assessment: [educational-measurement]
 research_method: [literature review]
 audience: [instructors, researchers, administrators]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_of: faqs/ai-literacy-evidence
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -86,6 +90,8 @@ Burriss 等人把“算什么”说得更清楚。他们对 22 名十一年级�
 Şan 与 Orhan Karsak 用心理语言学式的词语联想法调查了 436 名土耳其本科生（1,376 条编码反应，评分者间 κ = 0.87），以此摸清学生如何表征 AI。联想聚集在工具性效用周围，便利（f = 145）和速度（f = 110）占主导。算法透明、隐私和[[governance|治理]]概念很少出现，并且在结构上与那个效用簇相隔离（Kendall's τ = -0.819）。他们的论证随之而来：把一门伦理模块投进一个没有接收图式的认知结构里，很可能失败。课程需要从日常工具知识通向伦理与治理框架的明确桥梁，微证书则应当据此编排内容顺序，去补这个缺口，而不是重复学生已经知道的东西（[[san-orhan-karsak-ai-cognition-micro-credentials-2026]]）。
 
 一份[[situated-learning|情境化]]的叙述来自 Dai 与 Chan 对 28 名研究生研究者的七场焦点小组，他们在研究工作流中不均衡地使用 AI。在格式整理、翻译、解释这类低风险的流程性工作上使用更重，在涉及学术贡献的地方明显更谨慎。参与者自己在“协助推理”与“替代推理”之间划了界限。作者把[[ai-literacy|AI 素养]]当作一种情境化的能力，而不是静态的能力清单，并建议在真实任务中[[scaffolding|脚手架]]式地支撑每一个维度，而不是执行二分的规则（[[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]]）。
+
+学生的起点往往在课堂之外。在对加利福尼亚州立大学系统教师和学生的访谈中，MacDougall 与 Ruediger（2026）发现，学生的 AI 知识多半来自社交媒体，很少使用图书馆或校园资源。两个群体都希望在 LLM 如何生成输出、为何会出错以及如何核查它们上打同样的基础（[[macdougall-negotiating-ai-literacy-csu-2026|MacDougall 与 Ruediger（2026）]]）。“AI 素养”这个词本身就有争议：一些人把它读作默认采用，而作者认为它应当包括经过知情后选择不用 AI 的权利。
 
 ## 发证之前先查这张证
 

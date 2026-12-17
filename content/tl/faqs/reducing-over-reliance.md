@@ -1,7 +1,7 @@
 ---
 title: "Paano Ko Pipigilan ang mga Mag-aaral sa Labis na Pag-asa sa AI?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -19,8 +19,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 translation_of: "faqs/reducing-over-reliance"
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -56,7 +60,7 @@ Ang paghihiwalay sa kanila sa sarili mong kurso ay nangangailangan ng paghahambi
 
 Karamihan ng masusukat mo rito ay [[self-report-measures|sariling-ulat]]. Sinurbey ni [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ang 666 kalahok sa UK na may 50 interbyu at natuklasang negatibong nakaugnay ang paggamit ng AI sa [[critical-thinking|kritikal na pag-iisip]] (r = -0.68), kung saan bahagyang namamagitan ang offloading (kabuuang epekto b = -0.42; di-tuwirang b = -0.25). Gumamit sina [[genai-over-reliance-learning-2026|Gao, Sun at Khan (2026)]] ng tatlong-wave na time-lagged survey data mula sa 623 mag-aaral sa China at mga interbyu sa edukador at natuklasang itinataas ng epektibong paggamit ng AI ang sustainable learning performance at ang labis na pag-asa nang sabay. Korasyonal ang parehong disenyo, at sinasabi nila ito.
 
-Mas manipis ang mga behavioral instrument. Ang [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ay browser-only na self-check na walang ebidensya ng reliability o validity, at bumabala ang mga may-akda nito tungkol sa validity ng item. Itinatala ng mga item kung kailan at gaano kadalas pumapasok ang AI sa isang workflow, hindi kung nanatiling nakikisangkot ang sariling pangangatwiran ng mag-aaral, kaya ang mag-aaral na sadyang nag-scaffold gamit ang AI nang maaga ay matapat na makakakuha ng marka bilang offloader. Binabanggit din ng PAUSE ang Offloading Score nina Padmakumar et al. (2026), na tinatantya ang bahagi ng pagsisikap na inilipat mula sa behavioral log (n = 40 developer). Ang gusto mong malaman ay ang kaya ng mag-aaral nang walang tulong.
+Mas manipis ang mga behavioral instrument. Ang [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] ay browser-only na self-check na walang ebidensya ng reliability o validity, at bumabala ang mga may-akda nito tungkol sa validity ng item. Itinatala ng mga item kung kailan at gaano kadalas pumapasok ang AI sa isang workflow, hindi kung nanatiling nakikisangkot ang sariling pangangatwiran ng mag-aaral, kaya ang mag-aaral na sadyang nag-scaffold gamit ang AI nang maaga ay matapat na makakakuha ng marka bilang offloader. Binabanggit din ng PAUSE ang Offloading Score nina Padmakumar et al. (2026), na tinatantya ang bahagi ng pagsisikap na inilipat mula sa behavioral log (n = 40 developer). Ang gusto mong malaman ay ang kaya ng mag-aaral nang walang tulong. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] ay bumuo ng ganoong index mula sa limang taon ng postgraduate IT project log (2,783 mag-aaral), na pinagsama ang pag-asa sa AI, kahusayan sa prompt at datos ng trabaho tungo sa isang adaptive na offloading score. Mahina lamang ang kaugnayan ng dami ng paggamit sa offloading, at ang katamtamang offloading ang may pinakamagandang kinalabasan sa proyekto; ang ebidensya ay correlational at mula sa isang institusyon.
 
 ## Ilagay ang pagtatangka ng mag-aaral sa harap ng kasangkapan
 
@@ -143,6 +147,8 @@ Inilalagay nina [[lodge-loble-cognitive-offloading-2026|Lodge at Loble (2026)]] 
 Nakaugnay ang edad at gawi sa parehong pattern. Natuklasan ni [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] na ang mga kalahok na 17-25 taong gulang ay nagpakita ng mas mataas na dependensya sa AI at offloading at mas mababang kritikal na pag-iisip kaysa sa mga 46 pataas, at ang attainment ay humula ng mas mahusay na kritikal na pag-iisip anuman ang paggamit ng AI (r = +0.34), na may makabuluhang interaksyon na nagpapahiwatig na pinapagaan ng attainment ang negatibong epekto. Natuklasan nina [[genai-over-reliance-learning-2026|Gao, Sun at Khan (2026)]] na ang polychronicity, ang hilig sa multitasking, ay namamagitan sa landas, kung saan mas malaki ang panganib ng mga mag-aaral na mataas ang polychronicity.
 
 Para sa isang seksyon, nangangatwiran iyon para sa pinakamalapit na pagmamanman sa mga mag-aaral na pinakamahina ang paghahanda, at para sa pagsuri kung nilikha ng sarili mong gawain ang mga kondisyon kung saan humihinto ang pagsuri. Ang demanding na gawain na kasama ng mahusay na modelo ang kombinasyong itinatakda ng modelo ni Biswas para sa pinakamalaking pagsisisi, at madaling malikha ito nang aksidente.
+
+Lagana ang pag-aalala kahit manipis ang ebidensya. Sa survey nina Handa et al. (2026) sa mga gumagamit ng Claude, 215,038 katao ang nagbanggit ng over-reliance; sa kanila, 62% ang nagsabing nakita na nila ito (30% sa sarili lamang, 22% sa iba lamang, 10% sa dalawa), at 38% ang nag-alala na mangyayari ito ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Tumaas mula 16% tungo sa 29% ang bahaging nagbanggit ng "pagkawala ng kasanayan o mas kaunting pag-iisip" sa pagitan ng Disyembre 2025 at Oktubre 2026, kahit mas direktang nag-uudyok ng pag-aalala ang mga tanong sa huli at hindi direktang maihahambing ang mga sample. Mga self-report ito mula sa mga gumagamit ng Claude, kaya pinatutunayan ng mga ito na malawak na napapansin ang pattern, hindi kung gaano ito karaniwan sa isang silid-aralan.
 
 Mahalaga ang konteksto gaya ng tao, at kontrolado ng kurso mo ang bahagi ng konteksto. Ipinapakita ni [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] na itinatakda ng kahirapan ng gawain at kalidad ng AI ang baseline: tumataas ang labis na pag-asa mula sa humigit-kumulang 0.02 tungo sa 0.38 kasabay ng kahirapan, at sa mahihirap na gawain umaabot ito sa 0.38 sa mahinang AI laban sa 0.16 sa mahusay na AI. Ang pinakamalaking pagsisisi ay nagmumula sa de-kalidad na AI sa mahihirap na gawain (0.441), dahil sobrang nagpapasakop ang mga ahente at bihirang umasa sa sarili. Pinapalala ito ng social proof: habang tumataas ang nakikitang paggamit mula 0 hanggang 0.6, bumabagsak ang beripikasyon mula 0.29 hanggang 0.002. Humihinto ang pagsuri nang eksakto kung saan pinakamalakas ang modelo at pinakamahirap ang gawain, na bihirang ang lugar na unang tinitingnan ng isang guro.
 

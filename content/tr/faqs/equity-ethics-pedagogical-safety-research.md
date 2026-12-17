@@ -9,7 +9,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -53,7 +57,7 @@ Bundan iki tasarım çıkarımı doğuyor. Daha yeni kurumları ve yeterince hiz
 
 ## Engelli öğrenenleri tasarım odasına koyun
 
-[[inclusive-learning|Engelli öğrenenleri]] tasarıma ve değerlendirmeye katın, gerçek arayüzleri erişilebilirlik gerekliliklerine karşı test edin ve katılmak ile öğrenmeyi göstermek için eşdeğer yollar sağlayın. Teknik uyum ve [[inclusive-learning|kapsayıcı öğretim]] ayrı testlerdir ve [[accessibility|Erişilebilirlik]] ikisini de kapsıyor.
+[[special-education|Engelli öğrenenleri]] tasarıma ve değerlendirmeye katın, gerçek arayüzleri erişilebilirlik gerekliliklerine karşı test edin ve katılmak ile öğrenmeyi göstermek için eşdeğer yollar sağlayın. Teknik uyum ve [[inclusive-learning|kapsayıcı öğretim]] ayrı testlerdir ve [[accessibility|Erişilebilirlik]] ikisini de kapsıyor.
 
 [[ko-hughes-vsd-student-centered-its-2026|Topluluk koleji öğrencileri, öğretim elemanları ve geliştiricilerle yapılan değer duyarlı bir tasarım çalışması]] işi pratikte gösteriyor. [[explainable-ai|açıklanabilirlik]] (E1-E5), [[human-in-the-loop-ai|insan döngüde]] kontrol (H1-H9) ve [[privacy|gizlilik]] (P1-P4) boyunca 16 değere hizalı özellik üretti ve düzenli yanıtlar yerine gerilimleri ortaya çıkardı: şeffaflığa karşı yorumlanabilirlik, gizliliğe karşı öğretimsel içgörü, öğrenen [[agency|özerkliğine]] karşı sistem güdümlü [[scaffolding|iskeleleme]]. Bunları karara bağlamayı bekleyin ve hangi yöne gittiğinizi kaydedin.
 

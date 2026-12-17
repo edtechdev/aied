@@ -9,16 +9,20 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 audience: [instructors, instructional designers]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -60,7 +64,7 @@ Procesartefacten verplichten is de goedkope oplossing. De gespreksgeschiedenis, 
 
 ## Zet punten op de kritiek
 
-Studenten kunnen een AI-antwoord annoteren op feitelijke fouten, ongestaafde claims, bias, ontbrekende perspectieven, ongepaste zekerheid of zwakke disciplinaire redenering. Ze kunnen het leggen naast de literatuur, het empirische bewijs, professionele standaarden of de [[assessment|rubriek]] van de cursus.
+Studenten kunnen een AI-antwoord annoteren op feitelijke fouten, ongestaafde claims, bias, ontbrekende perspectieven, ongepaste zekerheid of zwakke disciplinaire redenering. Ze kunnen het leggen naast de literatuur, het empirische bewijs, professionele standaarden of de [[rubrics|rubriek]] van de cursus.
 
 Het patroon waar u een taak omheen bouwt, is plausibele maar onvolmaakte output plus een student in de stoel van criticus of redacteur. De fouten vinden is een van de betrouwbaardere routes naar kalibratie en [[critical-thinking|hoger-orde denken]].
 
@@ -88,7 +92,7 @@ Biologie integreert de activiteiten in disciplinair leren in plaats van een apar
 
 Eén waarschuwing komt met een getal. Een herontworpen inleidende cursus deeltjesfysica stond generatieve AI toe als expliciete partner bij onderzoekvormige problemen, en een onondersteund schriftelijk tentamen leverde een gemiddelde op van 20,6 van de 80, waarbij slechts twee studenten 40 haalden ([[ai-particle-physics-education-redesign-2026|AI in het deeltjesfysicaonderwijs]]). Ondersteunde prestatie en zelfstandig oproepbare kennis zijn verschillende prestaties. De auteurs pleiten voor het vroeg onderwijzen van AI-geletterdheid, inclusief verificatie en het behandelen van AI als [[teacher-role|leraar]] in plaats van als kopieerapparaat, naast toegewijde onondersteunde oefening. [[physics-education|Natuurkundeonderwijs]] heeft het vollediger dossier.
 
-Er is ook een versie waarin studenten iets maken voor een echt publiek. Burriss et al. lieten 22 leerlingen uit het elfde leerjaar videopublieksvoorlichtingen maken over de AI-[[ethics]]kwesties die zij meemaakten: schooltoezicht, elektronische „pasjes” en beschuldigingen van algoritmisch [[academic-integrity|plagiaat]]. De eenheid putte uit Critical Posthumanist Literacy en [[multimodal|multimodale compositie]]. Studenten portretteerden schade als voortkomend uit verstrengelde mens-machineverantwoordelijkheid in plaats van uit een schurkachtige tool, keerden het fraudeverhaal om richting het overmatige vertrouwen van volwassenen op foutieve AI, en sloten af op [[agency|agency van de leerling]] („de oplossing is binnen ons bereik”). De auteurs plaatsen [[storytelling-in-education|storytelling]] en collaboratieve productie in het centrum van [[critical-pedagogy|kritische AI-geletterdheidspedagogiek]], en betogen dat het componeren *over* AI voor een echt publiek kritische bekwaamheid ontwikkelt die competentieschalen niet kunnen zien ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Die claim is een argument uit één eenheid met 22 studenten, dus lees haar als ontwerpidee in plaats van als effectschatting.
+Er is ook een versie waarin studenten iets maken voor een echt publiek. Burriss et al. lieten 22 leerlingen uit het elfde leerjaar videopublieksvoorlichtingen maken over de AI-[[ethics]]kwesties die zij meemaakten: schooltoezicht, elektronische „pasjes” en beschuldigingen van algoritmisch [[academic-integrity|plagiaat]]. De eenheid putte uit Critical Posthumanist Literacy en [[multimodal|multimodale compositie]]. Studenten portretteerden schade als voortkomend uit verstrengelde mens-machineverantwoordelijkheid in plaats van uit een schurkachtige tool, keerden het fraudeverhaal om richting het overmatige vertrouwen van volwassenen op foutieve AI, en sloten af op [[agency|agency van de leerling]] („de oplossing is binnen ons bereik”). De auteurs plaatsen [[storytelling-in-education|storytelling]] en collaboratieve productie in het centrum van [[critical-ai-literacy|kritische AI-geletterdheidspedagogiek]], en betogen dat het componeren *over* AI voor een echt publiek kritische bekwaamheid ontwikkelt die competentieschalen niet kunnen zien ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). Die claim is een argument uit één eenheid met 22 studenten, dus lees haar als ontwerpidee in plaats van als effectschatting.
 
 ## Houd het sociaal waar het goedkoop is
 

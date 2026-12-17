@@ -1,7 +1,7 @@
 ---
 title: "教育分野のAIの研究を報告し解釈する上でのベストプラクティスは何でしょうか。"
 created: "2026-10-10T23:07:06-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -13,7 +13,7 @@ audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ O'Neillによる無作為に選んだ一次研究46件の証拠監査では、28
 ## その主張がどこまで届くかを述べる
 
 公平性と範囲は同じ仕方で失敗します。すなわち、見かけより意味の小さい大きな効果です。監査した14件のメタアナリシスのうち11件は集団の境界を設定しておらず、「学生」は子どもから医療研修生まで及びました。1つのコース、機関、分野、国は一般的な主張を許しませんし、あるツールの結果が別のツールに移ることはまれです。
+
+範囲には年齢の偏りもあります。Compass Collaborativeの[Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/)マップは、オープンアクセスの論文1,965本（2022年から2026年12月）を対象に、80%が18〜25歳を含み、12歳未満の子どもを含むのは8.5%だけであることを見出しています。「学習者」についての主張は、したがって通常は大学年齢のサンプルに基づいています。
 
 大きな効果の大半は3つの説明で片付き、いずれも報告できます。1つは目新しさ。もう1つは課題にかける時間の増加。3つ目は、能動的な統制ではなく従来どおりの授業を受けた比較条件です。統制が実際に何をしたのか、各群がどれだけの時間を費やしたのか、ツールがどれほど目新しかったのかを報告してください。集団の境界も明記します。効果は学習者群によって異なり、境界を述べないことが、1つの統合された数値をそれらすべての代わりに立たせてしまうからです。そのばらつきは[[differential-effects-across-learner-groups|学習者群をまたぐ効果の差異]]に整理されています。
 

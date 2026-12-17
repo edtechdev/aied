@@ -1,9 +1,9 @@
 ---
 title: "Yaya Bincike kan AI a Ilimi Zai Haɗa Daidaito, Samun Dama, Sirri, Ɗabiʼa, da Amincin Koyarwa?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 *Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna.*
@@ -47,7 +51,7 @@ Abubuwa biyu na ƙira suka biyo baya. Yi niyya ga sabbin cibiyoyi da yankunan da
 
 ## Saka ɗalibai naƙasassu cikin ɗakin ƙira
 
-Hada [[inclusive-learning|ɗalibai masu naƙasa]] cikin ƙira da kimantawa, gwada ainihin fuskar mai amfani da buƙatun samun dama, kuma samar da hanyoyi daidai don shiga da nuna koyo. Bin kaʼida na fasaha da [[inclusive-learning|koyarwa mai haɗa kowa]] gwaje-gwaje ne daban, kuma [[accessibility|Samun dama]] ya ƙunshi duka biyu.
+Hada [[special-education|ɗalibai masu naƙasa]] cikin ƙira da kimantawa, gwada ainihin fuskar mai amfani da buƙatun samun dama, kuma samar da hanyoyi daidai don shiga da nuna koyo. Bin kaʼida na fasaha da [[inclusive-learning|koyarwa mai haɗa kowa]] gwaje-gwaje ne daban, kuma [[accessibility|Samun dama]] ya ƙunshi duka biyu.
 
 Wani [[ko-hughes-vsd-student-centered-its-2026|binciken ƙira mai kula da ƙima]] tare da ɗalibai, malamai, da masu ƙirƙira na kwalejin alʼumma ya nuna aikin a aikace. Ya samar da fasaloli 16 masu jituwa da ƙima a cikin [[explainable-ai|bayyana AI]] (E1-E5), sarrafawa na [[human-in-the-loop-ai|mutum cikin zagayowar]] (H1-H9), da [[privacy|sirri]] (P1-P4), kuma ya bayyana rikice-rikice maimakon amsoshi masu tsabta: bayyana a fili da fassarar maʼana, sirri da hangen nesa na koyarwa, [[agency|ikon kai]] na ɗalibi da [[scaffolding|tallafin koyo]] da tsarin ke jagoranta. Yi tsammanin za ka yanke hukunci kan waɗannan, kuma rubuta hanyar da ka bi.
 

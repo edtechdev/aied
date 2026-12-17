@@ -11,15 +11,19 @@ research_method: [literature review]
 audience: [researchers]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark, meta-analysis-systematic-review, research-methods-aied]
-updated: "2026-11-15T16:05:39-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reporting-interpreting-aied-research
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Kemudian diskonlah angka utama Anda sendiri. [[bartos-ai-learning-meta-meta-anal
 ## Katakan sejauh mana klaim itu berlaku
 
 Keadilan dan cakupan gagal dengan cara yang sama: efek besar yang maknanya lebih kecil daripada penampaknya. Sebelas dari 14 meta-analisis yang diaudit tidak menetapkan batas populasi, sehingga “siswa” merentang dari anak-anak hingga peserta pelatihan medis. Satu mata kuliah, institusi, disiplin, atau negara tidak membenarkan klaim umum, dan hasil untuk satu alat jarang bertransfer ke alat lain.
+
+Cakupan juga memiliki kemiringan usia. Peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) dari Compass Collaborative atas 1.965 makalah akses terbuka (2022 hingga Desember 2026) menemukan bahwa 80% mencakup usia 18 sampai 25 tahun dan hanya 8,5% mencakup anak di bawah 12 tahun. Klaim tentang “pembelajar” karena itu biasanya bertumpu pada sampel usia universitas.
 
 Tiga penjelasan mencakup sebagian besar efek besar, dan masing-masing dapat dilaporkan. Kebaruan adalah satu. Tambahan waktu pengerjaan tugas adalah yang lain. Yang ketiga adalah kondisi pembanding yang menerima pengajaran seperti biasa dan bukan kontrol aktif. Laporkan apa yang sebenarnya dilakukan kontrol, berapa banyak waktu yang dihabiskan setiap lengan, dan seberapa baru alat itu. Nyatakan juga batas populasinya, karena efek berbeda di antara kelompok pembelajar dan batas yang tidak dinyatakan itulah yang memungkinkan satu angka gabungan mewakili semuanya; [[differential-effects-across-learner-groups|Efek Diferensial di Antara Kelompok Pembelajar]] menguraikan variasinya.
 

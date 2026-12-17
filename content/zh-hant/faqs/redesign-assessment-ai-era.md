@@ -1,9 +1,9 @@
 ---
 title: "我該怎麼重新設計評量，讓分數仍然能對學生會什麼、能做什麼給出站得住腳的說明？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/redesign-assessment-ai-era"
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ ai_assist:
 
 **「認證與學程審核不會動得那麼快。」** 上面的研究把漫長的前置時間與大班級認證限制列為核心摩擦。單一課程可以改變既有評量內部發生的事，而不改它的名稱、權重或學習成果，而那通常就足以起步。
 
-**「這會懲罰焦慮的學生與[[inclusive-learning|身心障礙學生]]。」** 會。現場口頭成分需要事先規劃的調整措施、在構念允許時提供格式選擇，並注意語言差異與評量者的偏誤。驗證的是能力，不是表演的條件。
+**「這會懲罰焦慮的學生與[[special-education|身心障礙學生]]。」** 會。現場口頭成分需要事先規劃的調整措施、在構念允許時提供格式選擇，並注意語言差異與評量者的偏誤。驗證的是能力，不是表演的條件。
 
 **「我們就買一台偵測器。」** 區辨力的結果反對把它當成設計的主幹：如果偽陽性上升得比真陽性快，更強的監控反而讓隱藏相對更有吸引力。偵測在一個同時重新設計任務的回應裡或許有一席之地，[[should-we-use-ai-detectors]] 談的就是那個論證。
 

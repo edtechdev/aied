@@ -1,9 +1,9 @@
 ---
 title: "पालक आणि शिक्षकांनी 13 वर्षांखालील मुलांसोबत AI कडे कसे पाहावे?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-guidance-children-under-13"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 *हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही.*
@@ -171,4 +175,4 @@ ai_assist:
 
 ## पुढे कुठे जावे
 
-[[how-ai-impacts-students]] मध्ये साधने अध्ययनावर काय परिणाम करतात हे आहे, आणि [[incorporating-ai-literacy]] सोबत [[ai-literacy|AI साक्षरता]] मध्ये काय शिकवावे हे आहे. [[parents-and-families|पालक व कुटुंबे]] आणि [[early-childhood-elementary-ai-education|पूर्व-बाल्यावस्थेतील शिक्षण]] यांच्याकडे संशोधन-आधार आहे, आणि गोपनीयता व सुरक्षिततेचा युक्तिवाद [[equity-ethics-pedagogical-safety-research]] मध्ये पुढे चालतो. जर तुमचा प्रश्न मोठ्या विद्यार्थ्यांच्या मूल्यांकनाबद्दल असेल, तर [[should-we-use-ai-detectors]] आणि [[reduce-ai-cheating]] तो पुढे नेतात.
+[[how-ai-impacts-students]] मध्ये साधने अध्ययनावर काय परिणाम करतात हे आहे, आणि [[incorporating-ai-literacy]] सोबत [[ai-literacy|AI साक्षरता]] मध्ये काय शिकवावे हे आहे. वयानुसार विकासाच्या विभाजनासाठी, Compass Collaborative चे [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) प्रत्येक वयोगटात काय विकसित होत आहे ते दाखवते, आणि त्यांचा [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) नकाशा दाखवतो की त्या वयोगटातील किती थोडा भाग अभ्यासला गेला आहे. [[parents-and-families|पालक व कुटुंबे]] आणि [[early-childhood-elementary-ai-education|पूर्व-बाल्यावस्थेतील शिक्षण]] यांच्याकडे संशोधन-आधार आहे, आणि गोपनीयता व सुरक्षिततेचा युक्तिवाद [[equity-ethics-pedagogical-safety-research]] मध्ये पुढे चालतो. जर तुमचा प्रश्न मोठ्या विद्यार्थ्यांच्या मूल्यांकनाबद्दल असेल, तर [[should-we-use-ai-detectors]] आणि [[reduce-ai-cheating]] तो पुढे नेतात.

@@ -9,9 +9,9 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ ai_assist:
 
 התוצאה ה[[quantitative-research|כמותית]] החזקה ביותר היא גם הכללית ביותר, והיא מגיעה עם מגבלות שכדאי לקחת אתכם אל החלטת הרכש.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu and Peng (2024)]] סינתזו 29 מחקרים (כמו-)ניסויים של התערבויות מבוססות בינה מלאכותית ל[[inclusive-learning|סטודנטים עם מוגבלויות]]: 239 גדלי אפקט מ-41 מדגמים בלתי-תלויים, אפקט כולל בינוני ומובהק סטטיסטית על תוצאות למידה של Hedges' g = 0.588 (רווח סמך של 95% [0.349, 0.826], p < .01), והטרוגניות גבוהה בין מחקרים. ביצועים אקדמיים היו תת-קבוצת התוצאה הגדולה ביותר (k = 80, g = 0.929) ומיומנויות חברתיות-רגשיות הקטנה ביותר (k = 144, g = 0.382). תוכנת מחשב, כלומר [[speech-and-voice-technologies|זיהוי דיבור]], מערכות מומחה ו[[intelligent-tutoring|מערכות הוראה חכמות]], הניבה ביצועים חזקים (k = 74, g = 0.959) ו[[educational-robotics|רובוטים]] באופן מתון (k = 144, g = 0.509), בעוד שמציאות מדומה חכמה (g = 0.528) לא הייתה מובהקת. הטיית פרסום הייתה נוכחת (Egger's β = 2.837, p < .001); שיטת trim-and-fill הפחיתה את האומדן ל-g = 0.269, שעדיין מובהק.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu and Peng (2024)]] סינתזו 29 מחקרים (כמו-)ניסויים של התערבויות מבוססות בינה מלאכותית ל[[special-education|סטודנטים עם מוגבלויות]]: 239 גדלי אפקט מ-41 מדגמים בלתי-תלויים, אפקט כולל בינוני ומובהק סטטיסטית על תוצאות למידה של Hedges' g = 0.588 (רווח סמך של 95% [0.349, 0.826], p < .01), והטרוגניות גבוהה בין מחקרים. ביצועים אקדמיים היו תת-קבוצת התוצאה הגדולה ביותר (k = 80, g = 0.929) ומיומנויות חברתיות-רגשיות הקטנה ביותר (k = 144, g = 0.382). תוכנת מחשב, כלומר [[speech-and-voice-technologies|זיהוי דיבור]], מערכות מומחה ו[[intelligent-tutoring|מערכות הוראה חכמות]], הניבה ביצועים חזקים (k = 74, g = 0.959) ו[[educational-robotics|רובוטים]] באופן מתון (k = 144, g = 0.509), בעוד שמציאות מדומה חכמה (g = 0.528) לא הייתה מובהקת. הטיית פרסום הייתה נוכחת (Egger's β = 2.837, p < .001); שיטת trim-and-fill הפחיתה את האומדן ל-g = 0.269, שעדיין מובהק.
 
 כל מחקר היה בגילאי PK-12. 96.6% השתמשו בהוראה מבוססת-שלבים בהגדרות חינוך מיוחד או קליניות, ורובם השתמשו בבינה מלאכותית ישנה מבוססת-כללים ולא ב[[generative-ai|בינה מלאכותית יוצרת]]. זה תומך באימוץ זהיר של תוכנה הוראית מובנית. זה לא עובר לצ'אטבוט לשימוש כללי, וההתייחסות אליו כאילו כן היא הטעות היקרה ביותר הזמינה.
 

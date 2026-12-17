@@ -1,7 +1,7 @@
 ---
 title: "Wie sollten Eltern und Pädagogische Fachkräfte mit Kindern unter 13 Jahren an KI herangehen?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-11-15T15:43:57-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ Es gibt keine Studie zu altersbasierten Verboten. Nichts hier kann klären, ob d
 
 ## Wohin als Nächstes
 
-[[how-ai-impacts-students|Wie beeinflusst KI Studierende?]] deckt ab, was die Werkzeuge mit dem Lernen machen, und [[incorporating-ai-literacy|Wie soll ich KI-Kompetenz in meinen Kurs einbringen?]] zusammen mit [[ai-literacy|KI-Kompetenz]] deckt ab, was zu unterrichten ist. [[parents-and-families|Eltern]] und [[early-childhood-elementary-ai-education|Frühkindliche Bildung]] halten die Forschungsbasis für diese Seite, und [[equity-ethics-pedagogical-safety-research|Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik]] ist der Ort, an dem das Argument zu Datenschutz und Sicherheit weitergeht. Wenn Ihre Frage die Bewertungsseite für ältere Lernende betrifft, führen [[should-we-use-ai-detectors|Sollten wir KI-Detektoren nutzen?]] und [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]] weiter.
+[[how-ai-impacts-students|Wie beeinflusst KI Studierende?]] deckt ab, was die Werkzeuge mit dem Lernen machen, und [[incorporating-ai-literacy|Wie soll ich KI-Kompetenz in meinen Kurs einbringen?]] zusammen mit [[ai-literacy|KI-Kompetenz]] deckt ab, was zu unterrichten ist. Für eine entwicklungsbezogene Aufschlüsselung nach Alter zeigt [Compass Collaboratives AI Guidance by Age](https://compass.gse.harvard.edu/explore/), was sich in jedem Band entwickelt, und ihre Karte [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) zeigt, wie wenig von dieser Altersspanne untersucht worden ist. [[parents-and-families|Eltern]] und [[early-childhood-elementary-ai-education|Frühkindliche Bildung]] halten die Forschungsbasis für diese Seite, und [[equity-ethics-pedagogical-safety-research|Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik]] ist der Ort, an dem das Argument zu Datenschutz und Sicherheit weitergeht. Wenn Ihre Frage die Bewertungsseite für ältere Lernende betrifft, führen [[should-we-use-ai-detectors|Sollten wir KI-Detektoren nutzen?]] und [[reduce-ai-cheating|Wie kann ich KI-Betrug in meinem Kurs reduzieren?]] weiter.

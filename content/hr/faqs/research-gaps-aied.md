@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:26:54-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Rješavanje toga traži ocjenjivanje utemeljeno na izvedbi u kombinaciji s proma
 
 Nalazi iz jednog kolegija, ustanove, jezika ili [[learners|populacije učenika]] rijetko daju pravo na odluke drugdje, problem koji sinteza [[limitations-in-aied-research|Ograničenja u istraživanju UI u obrazovanju]] tretira kao ponavljajući. Kako se učinci razlikuju prema razvojnoj fazi, disciplini, prethodnom znanju, invaliditetu, jeziku i uvjetima resursa, ostaje uglavnom nemjereno.
 
+Dio je jaza u pokrivenosti pitanje dobi i uloge, a ne samo to koja se podskupina proučava. Karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) inicijative Compass Collaborative, koja obuhvaća 1.965 radova otvorenog pristupa (od 2022. do prosinca 2026.), nalazi da 80% njih uključuje osobe od 18 do 25 godina, a samo 8,5% djecu mlađu od 12 godina. Samo oko 2% proučava učenje na radnom mjestu u drugim profesijama, ostavljajući učenje na radnom mjestu blizu ruba karte.
+
 Istraživanje pravednosti također mora razdvojiti pristup, vještine i ishode. Sinteza [[digital-divide|Digitalni jaz]] jasno kaže da uređaji i pristup alatima ne uspostavljaju jednaku sposobnost za korist. [[school-ai-education-readiness-gaps-agency-2026|Smanjuje li školsko obrazovanje o umjetnoj inteligenciji jazove u pripremljenosti?]] pratilo je 752 učenika nižih razreda srednje škole u Hong Kongu: jazovi u psihološkoj pripremljenosti su se smanjili, dok su razlike na objektivnom testu pismenosti u području umjetne inteligencije ostale. Svaka skupina je napredovala, a nejednakost se nije zatvorila. Profili prethodnog učenja nisu bili slučajno dodijeljeni, pa njihova kauzalna uloga ostaje nepoznata.
 
-Pokrivenost je tanka na određenim mjestima. [[differential-effects-across-learner-groups|Različiti učinci među skupinama učenika]] broji literaturu po populaciji: učenici drugog jezika i [[multilingual-learning|višejezični učenici]] te [[inclusive-learning|učenici s invaliditetom]] najdublji su nizovi, slijede rod i [[neurodiversity|neurodivergentnost]], učenici prve generacije imaju dvije studije — jednu o razlikama u upotrebi i jednu o procjeni učinka — a međunarodni studenti jednu, daroviti i visokopostignući učenici praktički su neistraženi, a izbjeglice, imigranti i raseljeni učenici ne pojavljuju se ni u jednoj. Baza dokaza takvog oblika ne može odgovoriti na pitanje pravednosti zbrajanjem.
+Pokrivenost je tanka na određenim mjestima. [[differential-effects-across-learner-groups|Različiti učinci među skupinama učenika]] broji literaturu po populaciji: učenici drugog jezika i [[multilingual-learning|višejezični učenici]] te [[special-education|učenici s invaliditetom]] najdublji su nizovi, slijede rod i [[neurodiversity|neurodivergentnost]], učenici prve generacije imaju dvije studije — jednu o razlikama u upotrebi i jednu o procjeni učinka — a međunarodni studenti jednu, daroviti i visokopostignući učenici praktički su neistraženi, a izbjeglice, imigranti i raseljeni učenici ne pojavljuju se ni u jednoj. Baza dokaza takvog oblika ne može odgovoriti na pitanje pravednosti zbrajanjem.
 
 Kapacitet se razlikuje i unutar jednog nacionalnog sustava. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye i sur. (2026)]] ocijenili su integraciju umjetne inteligencije na 45 nigerijskih sveučilišta i našli umjerenu ukupnu usvojenost (M = 4,79, raspon 1,83-7,83 na ljestvici od 10 bodova), pri čemu tip ustanove nije predviđao integraciju kada su starost i zemljopis kontrolirani (starost β = 0,43; lokacija jugozapad β = 0,31). Unutarnje sposobnosti međusobno su korelirale pri r = 0,79-0,80, a međunarodne suradnje s partnerstvima s industrijom pri r = 0,74, pa povezane ustanove akumuliraju složene prednosti. Koji dizajni izgradnje kapaciteta mijenjaju ishode u novijim, slabije povezanim ustanovama, nije testirano.
 

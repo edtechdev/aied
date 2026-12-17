@@ -1,9 +1,9 @@
 ---
 title: "コースにAIリテラシーをどう組み込むべきでしょうか？"
 created: "2026-10-10T23:04:28-04:00"
-updated: "2026-12-13T02:10:16-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
 connected_podcasts: [friction-is-your-friend]
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -66,7 +70,7 @@ ai_assist:
 
 ## 批判に点を付ける
 
-学生はAIの応答に、事実誤認、裏づけのない主張、偏り、欠けた視点、不適切な自信、弱い学問的推論の注釈を付けられます。読み物、実証的証拠、職業基準、あるいはコースの[[assessment|ルーブリック]]と突き合わせることもできます。
+学生はAIの応答に、事実誤認、裏づけのない主張、偏り、欠けた視点、不適切な自信、弱い学問的推論の注釈を付けられます。読み物、実証的証拠、職業基準、あるいはコースの[[rubrics|ルーブリック]]と突き合わせることもできます。
 
 課題を組む価値のあるパターンは、もっともらしいが不完全な出力と、批評家あるいは編集者の椅子に座った学生です。誤りを見つけることは、較正と[[critical-thinking|高次思考]]へのより確実な道の一つです。
 

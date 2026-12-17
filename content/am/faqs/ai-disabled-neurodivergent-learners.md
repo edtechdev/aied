@@ -1,9 +1,9 @@
 ---
 title: "AI በትምህርት ክፍሌ ውስጥ ያሉ የአካል ጉዳተኛና ኒውሮዳይቨርጀንት ተማሪዎችን እንዴት ሊደግፍ ይችላል?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-disabled-neurodivergent-learners"
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -57,7 +61,7 @@ ai_assist:
 
 በጣም ጠንካራው [[quantitative-research|መጠናዊ]] ውጤት በጣም አጠቃላይም ነው፤ የግዥ ውሳኔውን ሲያደርጉ አብረው ሊወስዷቸው የሚገቡ ገደቦችም አሉት።
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu እና Peng (2024)]] ስለ አካል ጉዳተኛ [[inclusive-learning|ተማሪዎች]] በAI ላይ የተመሠረቱ ጣልቃገብነቶች 29 (ከግማሽ-)ሙከራ ጥናቶችን አጠቃሏል፦ ከ41 ነፃ ናሙናዎች 239 የውጤት መጠኖች፣ በመማር ውጤቶች ላይ በስታቲስቲክስ ትርጉም ያለው መካከለኛ አጠቃላይ ውጤት Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01)፣ እና ከፍተኛ በጥናቶች መካከል ያለ የተለያየት። የትምህርት አፈጻጸም ትልቁ የውጤት ንዑስ ቡድን (k = 80, g = 0.929) ሲሆን ማህበራዊ-ስሜታዊ ክህሎቶች ትንሹ (k = 144, g = 0.382) ናቸው። የኮምፒውተር ሶፍትዌር፣ ማለትም [[speech-and-voice-technologies|የንግግር እውቅና]]፣ የባለሙያ ሥርዓቶችና [[intelligent-tutoring|ብልህ የማስተማሪያ ሥርዓቶች]]፣ በጠንካራ ሁኔታ አፈጻጸሙን አሳይቷል (k = 74, g = 0.959)፤ [[educational-robotics|ሮቦቶች]] መካከለኛ (k = 144, g = 0.509)፣ ብልህ VR ግን (g = 0.528) ትርጉም ያለው አልነበረም። የሕትመት አድልዎ ነበር (Egger's β = 2.837, p < .001)፤ trim-and-fill ግምቱን ወደ g = 0.269 ቀንሶታል፣ አሁንም ትርጉም ያለው ነው።
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu እና Peng (2024)]] ስለ አካል ጉዳተኛ [[special-education|ተማሪዎች]] በAI ላይ የተመሠረቱ ጣልቃገብነቶች 29 (ከግማሽ-)ሙከራ ጥናቶችን አጠቃሏል፦ ከ41 ነፃ ናሙናዎች 239 የውጤት መጠኖች፣ በመማር ውጤቶች ላይ በስታቲስቲክስ ትርጉም ያለው መካከለኛ አጠቃላይ ውጤት Hedges' g = 0.588 (95% CI [0.349, 0.826], p < .01)፣ እና ከፍተኛ በጥናቶች መካከል ያለ የተለያየት። የትምህርት አፈጻጸም ትልቁ የውጤት ንዑስ ቡድን (k = 80, g = 0.929) ሲሆን ማህበራዊ-ስሜታዊ ክህሎቶች ትንሹ (k = 144, g = 0.382) ናቸው። የኮምፒውተር ሶፍትዌር፣ ማለትም [[speech-and-voice-technologies|የንግግር እውቅና]]፣ የባለሙያ ሥርዓቶችና [[intelligent-tutoring|ብልህ የማስተማሪያ ሥርዓቶች]]፣ በጠንካራ ሁኔታ አፈጻጸሙን አሳይቷል (k = 74, g = 0.959)፤ [[educational-robotics|ሮቦቶች]] መካከለኛ (k = 144, g = 0.509)፣ ብልህ VR ግን (g = 0.528) ትርጉም ያለው አልነበረም። የሕትመት አድልዎ ነበር (Egger's β = 2.837, p < .001)፤ trim-and-fill ግምቱን ወደ g = 0.269 ቀንሶታል፣ አሁንም ትርጉም ያለው ነው።
 
 ሁሉም ጥናት PK-12 ነበር። 96.6% በልዩ ትምህርት ወይም በክሊኒካዊ ሁኔታዎች ውስጥ በደረጃ ላይ የተመሠረተ ማስተማርን ተጠቅሟል፤ አብዛኛውም ከ[[generative-ai|አመንጪ AI]] ይልቅ በደንብ ላይ የተመሠረቱ አሮጌ AIዎችን ተጠቅሟል። ይህ የተዋቀረ የማስተማሪያ ሶፍትዌርን በጥንቃቄ መቀበልን ይደግፋል። ወደ አጠቃላይ ዓላማ ቻትቦት አይተላለፍም፤ እንደሚተላለፍ አድርጎ ማየት ደግሞ ካሉ ስህተቶች በጣም ውድ የሆነው ነው።
 

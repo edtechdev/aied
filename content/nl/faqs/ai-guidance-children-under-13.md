@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ In deze kennisbank bestaat geen onderzoek naar verboden op basis van leeftijd. N
 
 ## Waar u verder kunt gaan
 
-[[how-ai-impacts-students|Wat de hulpmiddelen met leren doen]] behandelt de invloed van de hulpmiddelen op leren, en [[incorporating-ai-literacy|AI-geletterdheid invoeren]] samen met [[ai-literacy|AI-geletterdheid]] behandelt wat u moet onderwijzen. [[parents-and-families|Ouders en gezinnen]] en [[early-childhood-elementary-ai-education|AI-onderwijs in de vroege kinderjaren en het basisonderwijs]] bevatten de onderzoeksbasis voor deze pagina, en [[equity-ethics-pedagogical-safety-research|rechtvaardigheid, ethiek, pedagogische veiligheid en onderzoek]] is waar het privacy- en veiligheidsbetoog verdergaat. Gaat uw vraag over de beoordelingskant voor oudere leerlingen, dan gaan [[should-we-use-ai-detectors|AI-detectors gebruiken of niet]] en [[reduce-ai-cheating|AI-fraude verminderen]] verder.
+[[how-ai-impacts-students|Wat de hulpmiddelen met leren doen]] behandelt de invloed van de hulpmiddelen op leren, en [[incorporating-ai-literacy|AI-geletterdheid invoeren]] samen met [[ai-literacy|AI-geletterdheid]] behandelt wat u moet onderwijzen. Voor een ontwikkelingsoverzicht per leeftijd toont [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) van Compass Collaborative wat zich in elke leeftijdsband ontwikkelt, en de kaart [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) laat zien hoe weinig er over dat leeftijdsbereik is onderzocht. [[parents-and-families|Ouders en gezinnen]] en [[early-childhood-elementary-ai-education|AI-onderwijs in de vroege kinderjaren en het basisonderwijs]] bevatten de onderzoeksbasis voor deze pagina, en [[equity-ethics-pedagogical-safety-research|rechtvaardigheid, ethiek, pedagogische veiligheid en onderzoek]] is waar het privacy- en veiligheidsbetoog verdergaat. Gaat uw vraag over de beoordelingskant voor oudere leerlingen, dan gaan [[should-we-use-ai-detectors|AI-detectors gebruiken of niet]] en [[reduce-ai-cheating|AI-fraude verminderen]] verder.

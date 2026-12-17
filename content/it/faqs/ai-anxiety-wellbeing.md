@@ -11,7 +11,7 @@ audience: [instructors, administrators]
 level: [higher ed, secondary, k 12]
 updated: "2026-11-15T15:40:11-05:00"
 translation_of: faqs/ai-anxiety-wellbeing
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:

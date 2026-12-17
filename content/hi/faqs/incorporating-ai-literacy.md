@@ -1,7 +1,7 @@
 ---
 title: "मैं अपने पाठ्यक्रम में AI साक्षरता को कैसे शामिल करूँ?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_resources: [ai-ready-learning-pathways, teaching-ai, georgia-tech-academic-ai-playbook]
@@ -12,7 +12,7 @@ foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
 translation_of: faqs/incorporating-ai-literacy
-source_updated: "2026-11-20T07:39:42-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -66,7 +70,7 @@ ai_assist:
 
 ## समालोचना पर अंक दें
 
-छात्र किसी AI उत्तर पर तथ्यात्मक गलतियों, असमर्थित दावों, पक्षपात, छूटे दृष्टिकोणों, अनुपयुक्त आत्मविश्वास या कमज़ोर विषय-तर्क के लिए एनोटेशन कर सकते हैं। वे उसे पाठ्य-सामग्री, अनुभवजन्य प्रमाण, पेशेवर मानकों या पाठ्यक्रम के [[assessment|रूब्रिक]] के सामने रख सकते हैं।
+छात्र किसी AI उत्तर पर तथ्यात्मक गलतियों, असमर्थित दावों, पक्षपात, छूटे दृष्टिकोणों, अनुपयुक्त आत्मविश्वास या कमज़ोर विषय-तर्क के लिए एनोटेशन कर सकते हैं। वे उसे पाठ्य-सामग्री, अनुभवजन्य प्रमाण, पेशेवर मानकों या पाठ्यक्रम के [[rubrics|रूब्रिक]] के सामने रख सकते हैं।
 
 जिस पैटर्न के इर्द-गिर्द कार्य बनाना चाहिए वह है: विश्वसनीय-लगता पर अपूर्ण आउटपुट, और समालोचक या संपादक की कुर्सी पर बैठा छात्र। गलतियाँ खोजना अंशांकन और [[critical-thinking|उच्च-क्रम चिंतन]] तक पहुँचने के अधिक भरोसेमंद रास्तों में से एक है।
 

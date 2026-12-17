@@ -3,7 +3,7 @@ title: "የትምህርት ክፍል የAI ፖሊሲ እንዴት ጽፌ ለተ�
 created: "2026-12-04T15:50:00-05:00"
 updated: "2026-12-03T01:45:00-05:00"
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
 connected_resources: [teaching-ai, georgia-tech-academic-ai-playbook]

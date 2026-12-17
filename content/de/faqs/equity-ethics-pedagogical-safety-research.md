@@ -1,7 +1,7 @@
 ---
 title: "Wie sollte Forschung zu KI in der Bildung Gerechtigkeit, Barrierefreiheit, Datenschutz, Ethik und pädagogische Sicherheit einbeziehen?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-07T20:28:28-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 weight: 60
@@ -10,7 +10,7 @@ audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,6 +21,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -52,7 +56,7 @@ Zwei Designimplikationen folgen daraus. Zielen Sie auf neuere Institutionen und 
 
 ## Holen Sie behinderte Lernende in den Designraum
 
-Beziehen Sie [[inclusive-learning|Lernende mit Behinderungen]] in Design und Evaluation ein, testen Sie tatsächliche Oberflächen gegen Barrierefreiheitsanforderungen und bieten Sie gleichwertige Wege, teilzunehmen und Gelerntes zu zeigen. Technische Konformität und [[inclusive-learning|inklusive Lehre]] sind getrennte Prüfungen, und [[accessibility|Barrierefreiheit]] deckt beide ab.
+Beziehen Sie [[special-education|Lernende mit Behinderungen]] in Design und Evaluation ein, testen Sie tatsächliche Oberflächen gegen Barrierefreiheitsanforderungen und bieten Sie gleichwertige Wege, teilzunehmen und Gelerntes zu zeigen. Technische Konformität und [[inclusive-learning|inklusive Lehre]] sind getrennte Prüfungen, und [[accessibility|Barrierefreiheit]] deckt beide ab.
 
 Eine [[ko-hughes-vsd-student-centered-its-2026|werteorientierte Designstudie]] mit Community-College-Studierenden, Lehrkräften und Entwickelnden zeigt die Arbeit in der Praxis. Sie erzeugte 16 wertausgerichtete Merkmale über [[explainable-ai|Erklärbarkeit]] (E1-E5), [[human-in-the-loop-ai|Human-in-the-Loop]]-Kontrolle (H1-H9) und [[privacy|Datenschutz]] (P1-P4) und brachte Spannungen ans Licht statt ordentlicher Antworten: Transparenz gegen Interpretierbarkeit, Datenschutz gegen didaktische Einsicht, [[agency|Handlungsfähigkeit]] der Lernenden gegen systemgeführte [[scaffolding|Scaffolds]]. Rechnen Sie damit, diese abwägen zu müssen, und halten Sie fest, wie Sie entschieden haben.
 

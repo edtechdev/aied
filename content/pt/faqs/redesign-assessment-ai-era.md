@@ -1,7 +1,7 @@
 ---
 title: "Como redesenho a avaliação para que uma nota ainda me diga algo defensável sobre o que o estudante sabe ou consegue fazer?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
 connected_resources: [georgia-tech-academic-ai-playbook]
@@ -11,7 +11,7 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -97,7 +101,7 @@ O propósito importa tanto quanto a mecânica. [[ai-agents-joyful-assessment-thi
 
 **"O credenciamento e a aprovação do programa não vão se mover tão rápido."** O estudo acima nomeia prazos longos e restrições de credenciamento de turmas grandes como o atrito central. Um único curso pode mudar o que acontece dentro de uma avaliação existente sem mudar seu nome, seu peso ou seus resultados de aprendizagem, e isso normalmente basta para começar.
 
-**"Isso penaliza estudantes ansiosos e [[inclusive-learning|estudantes com deficiência]]."** Pode penalizar. Componentes orais ao vivo exigem adaptações planejadas com antecedência, uma escolha de formato onde o construto permitir, e atenção à diferença linguística e ao viés do avaliador. Verifique a capacidade, não as condições de desempenho.
+**"Isso penaliza estudantes ansiosos e [[special-education|estudantes com deficiência]]."** Pode penalizar. Componentes orais ao vivo exigem adaptações planejadas com antecedência, uma escolha de formato onde o construto permitir, e atenção à diferença linguística e ao viés do avaliador. Verifique a capacidade, não as condições de desempenho.
 
 **"Deveríamos simplesmente comprar um detector."** O resultado sobre discriminação argumenta contra isso como espinha dorsal do desenho: se os falsos positivos crescem mais rápido que os verdadeiros, um monitoramento mais forte torna o encobrimento relativamente mais atraente. A detecção pode ter um lugar em uma resposta que também reformula a tarefa, e [[should-we-use-ai-detectors|devemos usar detectores de IA?]] cobre esse argumento.
 

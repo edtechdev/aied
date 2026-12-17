@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T15:57:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Tidak ada studi tentang larangan berbasis usia. Tidak ada di sini yang dapat men
 
 ## Ke mana selanjutnya
 
-[[how-ai-impacts-students|Bagaimana AI memengaruhi siswa]] membahas apa yang dilakukan alat ini terhadap pembelajaran, dan [[incorporating-ai-literacy|Memasukkan literasi AI]] bersama [[ai-literacy|literasi AI]] membahas apa yang harus diajarkan. [[parents-and-families|Orang tua dan keluarga]] dan [[early-childhood-elementary-ai-education|Pendidikan AI anak usia dini dan sekolah dasar]] memuat dasar penelitian, dan [[equity-ethics-pedagogical-safety-research|ekuitas, etika, keselamatan pedagogis, dan penelitian]] adalah tempat argumen privasi dan keselamatan berlanjut. Jika pertanyaan Anda adalah sisi penilaian untuk siswa yang lebih tua, [[should-we-use-ai-detectors|apakah kita harus menggunakan detektor AI]] dan [[reduce-ai-cheating|mengurangi kecurangan AI]] membahasnya lebih jauh.
+[[how-ai-impacts-students|Bagaimana AI memengaruhi siswa]] membahas apa yang dilakukan alat ini terhadap pembelajaran, dan [[incorporating-ai-literacy|Memasukkan literasi AI]] bersama [[ai-literacy|literasi AI]] membahas apa yang harus diajarkan. Untuk rincian perkembangan menurut usia, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) dari Compass Collaborative menunjukkan apa yang sedang berkembang pada setiap rentang usia, dan peta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) menunjukkan betapa sedikitnya rentang usia itu yang telah diteliti. [[parents-and-families|Orang tua dan keluarga]] dan [[early-childhood-elementary-ai-education|Pendidikan AI anak usia dini dan sekolah dasar]] memuat dasar penelitian, dan [[equity-ethics-pedagogical-safety-research|ekuitas, etika, keselamatan pedagogis, dan penelitian]] adalah tempat argumen privasi dan keselamatan berlanjut. Jika pertanyaan Anda adalah sisi penilaian untuk siswa yang lebih tua, [[should-we-use-ai-detectors|apakah kita harus menggunakan detektor AI]] dan [[reduce-ai-cheating|mengurangi kecurangan AI]] membahasnya lebih jauh.

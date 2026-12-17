@@ -1,9 +1,9 @@
 ---
 title: "在教育研究中報告與詮釋 AI 的最佳實務是什麼？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/reporting-interpreting-aied-research"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T08:12:36-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ RAISE 涵蓋從教育正當性、API 層級的規格、[[student-ai-interaction|
 ## 說明這項主張能走多遠
 
 公平與範圍以同樣的方式失敗：一個看起來很大、實際意義卻比表面少的效果。14 份受稽核的統合分析中有 11 份未設定族群界線，所以「學生」從兒童一路涵蓋到醫學受訓者。單一課程、機構、學科或國家不足以支撐一般性主張，而某個工具的結果很少能轉移到另一個工具。
+
+範圍也有年齡偏斜。Compass Collaborative 的 [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) 地圖涵蓋 1,965 篇開放取用論文（2022 年至 2026 年 12 月），發現 80% 包含 18 至 25 歲的人，只有 8.5% 包含 12 歲以下的兒童。因此，關於「學習者」的主張通常建立在大學年齡的樣本上。
 
 三種解釋說明了大多數的大效果，而每一種都可報告。新奇感是其一。額外的任務時間是其二。第三個是對照條件接受的是照常教學，而非主動對照。報告對照組實際做了什麼、各組花了多少時間，以及工具有多新。也要說出族群界線，因為效果在不同學習者群體間有差異，而未被說明的界線正是讓單一合併數字代表所有人的原因；[[differential-effects-across-learner-groups|學習者群體間的差異效果]]列出了這些變異。
 

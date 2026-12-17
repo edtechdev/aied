@@ -1,7 +1,7 @@
 ---
 title: "Comment éviter que les étudiants ne dépendent excessivement de l'IA ?"
 created: "2026-09-22T19:14:32-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 weight: 80
 type: faq
 foundations: [cognitive-offloading, reducing-ai-misuse]
@@ -11,7 +11,7 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_of: faqs/reducing-over-reliance
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -31,6 +31,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
@@ -68,7 +72,7 @@ Les distinguer dans votre propre cours demande une comparaison plutôt qu'un chi
 
 L'essentiel de ce que vous pouvez mesurer ici relève de l'[[self-report-measures|auto-déclaration]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] a interrogé 666 participants britanniques avec 50 entretiens et a trouvé l'usage de l'IA corrélé négativement à l'[[critical-thinking|esprit critique]] (r = -0.68), la décharge jouant un rôle médiateur partiel (effet total b = -0.42 ; b indirect = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun et Khan (2026)]] ont utilisé des données d'enquête décalées en trois vagues auprès de 623 étudiants chinois, complétées par des entretiens d'enseignants, et ont constaté qu'un usage efficace de l'IA augmente en même temps la performance d'apprentissage durable et la dépendance excessive. Les deux dispositifs sont corrélationnels, et tous deux le disent.
 
-Les instruments comportementaux sont plus minces. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] est une auto-vérification purement navigateur, sans preuve de fiabilité ni de validité, et ses auteurs alertent sur la validité des items. Les items enregistrent quand et à quelle fréquence l'IA entre dans un flux de travail, non si le raisonnement propre de l'étudiant est resté engagé ; un étudiant qui étaye délibérément avec l'IA tôt dans le travail sera donc honnêtement noté comme déchargeur. PAUSE cite aussi l'Offloading Score de Padmakumar et al. (2026), qui estime la fraction d'effort déchargée à partir de journaux comportementaux (n = 40 développeurs). Ce que vous voulez savoir, c'est ce que l'étudiant sait faire sans aide.
+Les instruments comportementaux sont plus minces. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] est une auto-vérification purement navigateur, sans preuve de fiabilité ni de validité, et ses auteurs alertent sur la validité des items. Les items enregistrent quand et à quelle fréquence l'IA entre dans un flux de travail, non si le raisonnement propre de l'étudiant est resté engagé ; un étudiant qui étaye délibérément avec l'IA tôt dans le travail sera donc honnêtement noté comme déchargeur. PAUSE cite aussi l'Offloading Score de Padmakumar et al. (2026), qui estime la fraction d'effort déchargée à partir de journaux comportementaux (n = 40 développeurs). Ce que vous voulez savoir, c'est ce que l'étudiant sait faire sans aide. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] a construit un tel indice à partir de cinq ans de journaux de projets de TI d'étudiants de cycles supérieurs (2.783 étudiants), combinant dépendance à l'IA, efficacité des invites et données de travail en un score adaptatif de décharge. Le volume d'usage n'était que faiblement lié à la décharge, et une décharge modérée correspondait aux meilleurs résultats de projet ; les preuves sont corrélationnelles et viennent d'un seul établissement.
 
 ## Placer la tentative de l'étudiant avant l'outil
 
@@ -155,6 +159,8 @@ La version destinée aux étudiants de cette routine se trouve dans [[study-with
 L'âge et l'habitude vont dans le même sens. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] a trouvé que les participants de 17 à 25 ans montraient une dépendance à l'IA et une décharge plus élevées et un esprit critique plus faible que ceux de 46 ans et plus, et que le niveau d'études prédisait un meilleur esprit critique quel que soit l'usage de l'IA (r = +0.34), avec une interaction significative indiquant que le niveau d'études atténue l'effet négatif. [[genai-over-reliance-learning-2026|Gao, Sun et Khan (2026)]] ont trouvé que la polychronicité, tendance au multitâche, modère le chemin, les étudiants très polychrones étant plus à risque.
 
 Pour une section, cela plaide pour surveiller de plus près les étudiants les moins bien préparés, et pour vérifier si votre propre tâche a créé les conditions où la vérification s'arrête. Une tâche exigeante associée à un modèle performant est la combinaison que le modèle de Biswas signale comme la plus génératrice de regret, et il est facile de la créer par accident.
+
+L'inquiétude est répandue même là où les preuves sont minces. Dans l'enquête de Handa et al. (2026) auprès d'utilisateurs de Claude, 215.038 personnes ont soulevé la dépendance excessive ; parmi elles, 62% disaient l'avoir constatée (30% seulement chez elles-mêmes, 22% seulement chez les autres, 10% chez les deux), et 38% craignaient qu'elle survienne ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). La part mentionnant « perdre des compétences ou penser moins » est passée de 16% à 29% entre décembre 2025 et octobre 2026, bien que les questions ultérieures aient suscité les inquiétudes plus directement et que les échantillons ne soient pas directement comparables. Ce sont des auto-déclarations d'utilisateurs de Claude, si bien qu'elles établissent que le phénomène est largement remarqué, non sa fréquence dans une salle de classe.
 
 Le contexte compte autant que la personne, et votre cours en contrôle une partie. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] montre que la difficulté de la tâche et la qualité de l'IA fixent la ligne de base : la dépendance excessive passe d'environ 0.02 à 0.38 avec la difficulté, et sur les tâches difficiles elle atteint 0.38 avec une IA médiocre contre 0.16 avec une bonne IA. Le regret maximal vient d'une IA de haute qualité sur des tâches difficiles (0.441), parce que les agents surdéfèrent et s'appuient rarement sur eux-mêmes. La preuve sociale aggrave le tout : quand l'usage visible passe de 0 à 0.6, la vérification s'effondre de 0.29 à 0.002. La vérification s'arrête exactement là où le modèle est le plus fort et la tâche la plus difficile, ce qui est rarement là où un enseignant regarde en premier.
 

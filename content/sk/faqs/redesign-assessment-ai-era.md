@@ -8,16 +8,20 @@ connected_podcasts: [photo-at-the-finish-line]
 weight: 84
 audience: [instructors, assessment designers]
 assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 translation_of: faqs/redesign-assessment-ai-era
-source_updated: "2026-12-02T10:35:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -93,7 +97,7 @@ V [[qualitative-research|kvalitatívnej]] štúdii 12 akademikov a 17 študentov
 
 **„Akreditácia a schvaľovanie programu sa tak rýchlo nepohnú.“** Štúdia vyššie uvádza dlhé dodacie lehoty a akreditačné obmedzenia veľkých ročníkov ako ústredné trenie. Jeden kurz môže zmeniť to, čo sa deje v existujúcom hodnotení, bez zmeny jeho názvu, jeho váhy alebo výstupov učenia, a to zvyčajne stačí na začiatok.
 
-**„Toto znevýhodňuje úzkostlivých študentov a [[inclusive-learning|študentov so zdravotným postihnutím]].“** Môže. Živé ústne zložky potrebujú úpravy podmienok naplánované vopred, výber formátu tam, kde to konštrukt dovoľuje, a pozornosť voči jazykovej odlišnosti a skresleniu hodnotiteľa. Overujte schopnosť, nie podmienky výkonu.
+**„Toto znevýhodňuje úzkostlivých študentov a [[special-education|študentov so zdravotným postihnutím]].“** Môže. Živé ústne zložky potrebujú úpravy podmienok naplánované vopred, výber formátu tam, kde to konštrukt dovoľuje, a pozornosť voči jazykovej odlišnosti a skresleniu hodnotiteľa. Overujte schopnosť, nie podmienky výkonu.
 
 **„Mali by sme si jednoducho kúpiť detektor.“** Výsledok o rozlišovacej schopnosti hovorí proti tomu, aby bol chrbtovou kosťou dizajnu: ak falošné pozitíva rastú rýchlejšie než skutočné, silnejšie monitorovanie robí zatajovanie relatívne atraktívnejším. Detekcia môže mať miesto v odpovedi, ktorá zároveň prestavuje úlohu, a [[should-we-use-ai-detectors|mali by sme používať detektory AI?]] pokrýva ten argument.
 

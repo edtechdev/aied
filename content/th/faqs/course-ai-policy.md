@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: "faqs/course-ai-policy"
-source_updated: "2026-12-03T01:45:00-05:00"
+source_updated: "2026-12-16T11:29:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 ---
 

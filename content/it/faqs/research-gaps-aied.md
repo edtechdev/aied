@@ -13,9 +13,9 @@ research_method: [literature review]
 level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -113,9 +117,11 @@ Per chiuderlo serve una valutazione basata sulla prestazione combinata con l'oss
 
 I risultati di un corso, un'istituzione, una lingua o una [[learners|popolazione di studenti]] raramente autorizzano decisioni altrove, un problema che la sintesi su [[limitations-in-aied-research|Limiti nella ricerca sull'AIEd]] tratta come ricorrente. Come gli effetti varino per stadio di sviluppo, disciplina, conoscenza pregressa, disabilità, lingua e condizioni di risorse resta in gran parte non misurato.
 
+Parte del divario di copertura riguarda l'età e il ruolo, non solo quale sottogruppo viene studiato. La mappa [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) di Compass Collaborative su 1.965 articoli ad accesso aperto (dal 2022 a dicembre 2026) rileva che l'80% include persone tra i 18 e i 25 anni e solo l'8,5% include bambini sotto i 12 anni. Solo circa il 2% studia l'apprendimento sul posto di lavoro in altre professioni, lasciando quest'area vicino al margine della mappa.
+
 Anche la ricerca sull'equità deve separare accesso, abilità ed esiti. La sintesi sul [[digital-divide|Divario digitale]] è chiara sul fatto che dispositivi e accesso agli strumenti non stabiliscono una capacità uguale di trarre beneficio. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] ha seguito 752 studenti di scuola secondaria inferiore di Hong Kong: i divari di prontezza psicologica si sono ridotti mentre le differenze a un test oggettivo di alfabetizzazione all'IA persistevano. Ogni gruppo è migliorato, e la disuguaglianza non si è chiusa. I profili di apprendimento pregresso non erano assegnati casualmente, quindi il loro ruolo causale resta ignoto.
 
-La copertura è sottile in luoghi specifici. [[differential-effects-across-learner-groups|Effetti differenziali tra gruppi di studenti]] conta la letteratura per popolazione: studenti di seconda lingua e [[multilingual-learning|multilingui]] e [[inclusive-learning|studenti con disabilità]] sono i filoni più profondi, genere e [[neurodiversity|neurodiversità]] vengono subito dopo, studenti di prima generazione hanno due studi — uno sulla differenza d'uso e uno sulla stima dell'effetto — e gli studenti internazionali uno, studenti dotati e ad alto rendimento sono di fatto non studiati, e studenti rifugiati, immigrati e sfollati non compaiono in nessuno studio. Una base di evidenza con questa forma non può rispondere a una domanda di equità per aggregazione.
+La copertura è sottile in luoghi specifici. [[differential-effects-across-learner-groups|Effetti differenziali tra gruppi di studenti]] conta la letteratura per popolazione: studenti di seconda lingua e [[multilingual-learning|multilingui]] e [[special-education|studenti con disabilità]] sono i filoni più profondi, genere e [[neurodiversity|neurodiversità]] vengono subito dopo, studenti di prima generazione hanno due studi — uno sulla differenza d'uso e uno sulla stima dell'effetto — e gli studenti internazionali uno, studenti dotati e ad alto rendimento sono di fatto non studiati, e studenti rifugiati, immigrati e sfollati non compaiono in nessuno studio. Una base di evidenza con questa forma non può rispondere a una domanda di equità per aggregazione.
 
 Anche la capacità varia dentro un singolo sistema nazionale. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] hanno misurato l'integrazione dell'IA in 45 università nigeriane e hanno trovato un'adozione complessiva moderata (M = 4,79, intervallo 1,83-7,83 su una scala a 10 punti), con il tipo di istituzione che non prediceva l'integrazione una volta controllati età e geografia (età β = 0,43; localizzazione nel Sud-Ovest β = 0,31). Le capacità interne correlavano tra loro a r = 0,79-0,80 e le collaborazioni internazionali con le partnership industriali a r = 0,74, quindi le istituzioni ben connesse accumulano vantaggi che si compongono. Quali design di sviluppo delle capacità cambino gli esiti nelle istituzioni più giovani e meno connesse non è stato testato.
 

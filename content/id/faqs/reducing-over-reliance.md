@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T15:58:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Membedakan keduanya dalam mata kuliah Anda menuntut perbandingan, bukan angka. C
 
 Sebagian besar yang dapat Anda ukur di sini adalah [[self-report-measures|laporan diri]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] menyurvei 666 partisipan di Inggris dengan 50 wawancara dan menemukan penggunaan AI berkorelasi negatif dengan [[critical-thinking|berpikir kritis]] (r = -0,68), dengan offloading memediasi sebagian (efek total b = -0,42; b tidak langsung = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun dan Khan (2026)]] menggunakan data survei dengan jeda waktu tiga gelombang dari 623 mahasiswa Tiongkok ditambah wawancara pendidik, dan menemukan bahwa penggunaan AI yang efektif menaikkan kinerja pembelajaran berkelanjutan dan ketergantungan berlebih pada saat yang sama. Kedua desain bersifat korelasional, dan keduanya menyatakan hal itu.
 
-Instrumen perilaku lebih tipis. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] adalah pemeriksaan diri khusus peramban tanpa bukti reliabilitas atau validitas, dan penulisnya memperingatkan soal validitas butir. Butir-butirnya mencatat kapan dan seberapa sering AI masuk ke sebuah alur kerja, bukan apakah penalaran mahasiswa sendiri tetap terlibat, sehingga mahasiswa yang dengan sengaja memakai AI sebagai [[scaffolding|perancah]] sejak awal akan dengan jujur mendapat skor sebagai peng-offload. PAUSE juga mengutip Offloading Score dari Padmakumar dkk. (2026), yang memperkirakan fraksi usaha yang di-offload dari log perilaku (n = 40 pengembang). Yang ingin Anda ketahui adalah apa yang dapat dilakukan mahasiswa tanpa bantuan.
+Instrumen perilaku lebih tipis. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] adalah pemeriksaan diri khusus peramban tanpa bukti reliabilitas atau validitas, dan penulisnya memperingatkan soal validitas butir. Butir-butirnya mencatat kapan dan seberapa sering AI masuk ke sebuah alur kerja, bukan apakah penalaran mahasiswa sendiri tetap terlibat, sehingga mahasiswa yang dengan sengaja memakai AI sebagai [[scaffolding|perancah]] sejak awal akan dengan jujur mendapat skor sebagai peng-offload. PAUSE juga mengutip Offloading Score dari Padmakumar dkk. (2026), yang memperkirakan fraksi usaha yang di-offload dari log perilaku (n = 40 pengembang). Yang ingin Anda ketahui adalah apa yang dapat dilakukan mahasiswa tanpa bantuan. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] membangun indeks semacam itu dari log proyek TI pascasarjana selama lima tahun (2.783 mahasiswa), menggabungkan ketergantungan AI, efisiensi prompt, dan data pekerjaan menjadi skor offloading adaptif. Volume penggunaan hanya terkait lemah dengan offloading, dan offloading moderat berkaitan dengan hasil proyek terbaik; buktinya korelasional dan berasal dari satu institusi.
 
 ## Letakkan upaya mahasiswa di depan alat
 
@@ -143,6 +147,8 @@ Versi rutinitas itu yang dihadapkan kepada siswa ada di [[study-with-ai]].
 Usia dan kebiasaan berkorelasi dengan pola yang sama. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] menemukan partisipan berusia 17-25 tahun menunjukkan ketergantungan dan offloading AI yang lebih tinggi serta berpikir kritis yang lebih rendah daripada mereka yang berusia 46 tahun ke atas, dan bahwa capaian pendidikan memprediksi berpikir kritis yang lebih baik terlepas dari penggunaan AI (r = +0,34), dengan interaksi yang signifikan yang menunjukkan bahwa capaian pendidikan memitigasi efek negatifnya. [[genai-over-reliance-learning-2026|Gao, Sun dan Khan (2026)]] menemukan bahwa polikronisitas, kecenderungan melakukan banyak tugas sekaligus, memoderasi jalur tersebut, dengan mahasiswa berpolikronisitas tinggi berada pada risiko lebih besar.
 
 Bagi sebuah program studi, itu menjadi alasan untuk mengawasi paling dekat mahasiswa dengan persiapan paling lemah, dan untuk memeriksa apakah tugas Anda sendiri telah menciptakan kondisi yang menghentikan pemeriksaan. Tugas yang menuntut dipasangkan dengan model yang cakap adalah kombinasi yang ditandai model Biswas sebagai paling banyak menimbulkan penyesalan, dan itu mudah tercipta secara tidak sengaja.
+
+Kekhawatiran itu luas bahkan di tempat buktinya tipis. Dalam survei Handa dkk. (2026) atas pengguna Claude, 215.038 orang mengangkat ketergantungan berlebih; dari mereka, 62% mengatakan pernah melihatnya (30% hanya pada diri sendiri, 22% hanya pada orang lain, 10% pada keduanya), dan 38% khawatir hal itu akan terjadi ([[handa-half-million-people-want-ai-2026|Handa dkk. (2026)]]). Porsi yang menyebut “kehilangan keterampilan atau berpikir lebih sedikit” naik dari 16% menjadi 29% antara Desember 2025 dan Oktober 2026, meskipun pertanyaan kemudian mendorong kekhawatiran lebih langsung dan sampelnya tidak dapat dibandingkan secara langsung. Ini adalah laporan diri dari pengguna Claude, jadi ini menetapkan bahwa polanya banyak diperhatikan, bukan seberapa umum hal itu di kelas.
 
 Konteks sama pentingnya dengan orangnya, dan mata kuliah Anda mengendalikan sebagian konteks itu. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] menunjukkan bahwa kesulitan tugas dan kualitas AI menetapkan garis dasarnya: ketergantungan berlebih naik dari sekitar 0,02 menjadi 0,38 seiring kesulitan, dan pada tugas sulit angkanya 0,38 dengan AI yang buruk berbanding 0,16 dengan AI yang baik. Penyesalan tertinggi berasal dari AI berkualitas tinggi pada tugas sulit (0,441), karena agen terlalu sering menyerahkan dan jarang bersandar pada dirinya sendiri. Bukti sosial memperkuatnya: ketika penggunaan yang terlihat naik dari 0 menjadi 0,6, verifikasi runtuh dari 0,29 menjadi 0,002. Pemeriksaan berhenti tepat di tempat model paling kuat dan tugas paling sulit, yang jarang merupakan tempat pertama yang dilihat pengajar.
 

@@ -1,9 +1,9 @@
 ---
 title: "Apakah Bukti tentang Intervensi Literasi AI dalam Pendidikan Tinggi?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: "faqs/ai-literacy-evidence"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T10:02:30-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ Bacalah itu sebagai sempadan kepada apa yang boleh dijanjikan oleh sesuatu kursu
 Şan dan Orhan Karsak menggunakan Ujian Persatuan Kata psikolinguistik dengan 436 pelajar sarjana muda Turki (1,376 respons yang dikodkan, kesepakatan antara penilai κ = 0.87) untuk memetakan cara pelajar mewakili AI. Persatuan mengelompok di sekitar kegunaan instrumental, dengan kemudahan (f = 145) dan kelajuan (f = 110) mendominasi. Konsep ketelusan algoritma, privasi dan [[governance|tadbir urus]] jarang muncul, dan terpisah secara struktur daripada kelompok kegunaan itu (τ Kendall = -0.819). Hujah mereka menyusul: modul etika yang disampaikan ke dalam struktur kognitif yang tiada skema untuk menerimanya berkemungkinan besar akan gagal. Kurikulum memerlukan jambatan eksplisit daripada pengetahuan alat harian kepada kerangka etika dan tadbir urus, dan mikrokredensial harus menyusun kandungan untuk menutup jurang itu dan bukan mengulang apa yang sudah diketahui oleh pelajar ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan et al., 2026]]).
 
 Satu akaun [[situated-learning|situasi]] datang daripada tujuh kumpulan fokus Dai dan Chan dengan 28 penyelidik pascasiswazah, yang menggunakan AI secara tidak sekata merentas aliran kerja penyelidikan. Penggunaan lebih banyak dalam kerja prosedur berisiko rendah seperti pemformatan, terjemahan dan penjelasan, dan jauh lebih berhati-hati apabila sumbangan ilmiah menjadi pertaruhan. Peserta menarik sempadan mereka sendiri antara membantu dan menggantikan penaakulan mereka. Penulis menganggap [[ai-literacy|literasi AI]] sebagai keupayaan situasi dan bukan senarai kompetensi statik, dan mengesyorkan [[scaffolding|perancah]] bagi setiap dimensi merentas tugasan sebenar dan bukan menguatkuasakan peraturan binari ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai et al., 2026]]).
+
+Titik permulaan pelajar selalunya di luar bilik darjah. Dalam temu bual dengan pensyarah dan pelajar di seluruh sistem California State University, MacDougall dan Ruediger (2026) mendapati pelajar memperoleh pengetahuan AI kebanyakannya daripada media sosial dan jarang menggunakan perpustakaan atau sumber kampus. Kedua-dua kumpulan mahukan asas yang sama tentang cara LLM menghasilkan output, mengapa ia tersilap dan cara mengesahkannya ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall dan Ruediger (2026)]]). Istilah literasi AI itu sendiri dipertikaikan: sesetengah membacanya sebagai mengandaikan penggunaan, dan penulis berhujah ia harus merangkumi pilihan termaklum untuk tidak menggunakan AI.
 
 ## Semak kelayakan sebelum anda menganugerahkannya
 

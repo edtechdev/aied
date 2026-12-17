@@ -9,7 +9,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -53,7 +57,7 @@ Maana mbili za ubunifu zinafuata. Lenga taasisi mpya na kanda zisizohudumiwa vya
 
 ## Weka wanafunzi wenye ulemavu kwenye chumba cha ubunifu
 
-Jumuisha [[inclusive-learning|wanafunzi wenye ulemavu]] katika ubunifu na tathmini, jaribu violesura halisi dhidi ya mahitaji ya upatikanaji, na toa njia sawa za kushiriki na za kuonyesha kujifunza. Utiifu wa kiufundi na [[inclusive-learning|ufundishaji unaojumuisha]] ni majaribio tofauti, na [[accessibility|Upatikanaji]] unashughulikia yote mawili.
+Jumuisha [[special-education|wanafunzi wenye ulemavu]] katika ubunifu na tathmini, jaribu violesura halisi dhidi ya mahitaji ya upatikanaji, na toa njia sawa za kushiriki na za kuonyesha kujifunza. Utiifu wa kiufundi na [[inclusive-learning|ufundishaji unaojumuisha]] ni majaribio tofauti, na [[accessibility|Upatikanaji]] unashughulikia yote mawili.
 
 [[ko-hughes-vsd-student-centered-its-2026|Utafiti wa ubunifu unaozingatia thamani]] na wanafunzi wa chuo cha jamii, waalimu na waendelezaji unaonyesha kazi hiyo kivitendo. Ulizalisha sifa 16 zinazolingana na thamani katika [[explainable-ai|uwezo wa kuelezeka]] (E1-E5), udhibiti wa [[human-in-the-loop-ai|mtu ndani ya mzunguko]] (H1-H9), na [[privacy|faragha]] (P1-P4), na ukajitokeza mivutano badala ya majibu safi: uwazi dhidi ya ufafanuzi, faragha dhidi ya utambuzi wa kufundisha, [[agency|uwakala]] wa mwanafunzi dhidi ya [[scaffolding|ngazi za msaada]] unaoongozwa na mfumo. Tarajia kuamua hayo, na rekodi ulikwenda upande gani.
 

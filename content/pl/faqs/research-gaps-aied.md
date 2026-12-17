@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T15:49:44-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Rozstrzygnięcie tego wymaga oceniania opartego na wykonaniu, połączonego z ob
 
 Wyniki z jednego kursu, instytucji, języka lub [[learners|populacji uczących się]] rzadko uprawniają decyzje gdzie indziej, a synteza [[limitations-in-aied-research|Ograniczenia w badaniach nad SI w edukacji]] traktuje ten problem jako powracający. To, jak efekty różnią się w zależności od etapu rozwoju, dziedziny, wcześniejszej wiedzy, niepełnosprawności, języka i warunków zasobowych, pozostaje w dużej mierze niezmierzone.
 
+Część luki w pokryciu dotyczy wieku i roli, nie tylko tego, która podgrupa jest badana. Mapa [Poznaj dowody](https://compass.gse.harvard.edu/explore-the-evidence/) Compass Collaborative obejmująca 1 965 otwartych artykułów (od 2022 do grudnia 2026) wskazuje, że 80% obejmuje osoby w wieku 18–25 lat, a tylko 8,5% obejmuje dzieci poniżej 12 lat. Tylko około 2% bada uczenie się w pracy w innych zawodach, przez co uczenie się w miejscu pracy znajduje się blisko krawędzi mapy.
+
 Badania nad równością muszą też oddzielić dostęp, umiejętności i wyniki. Synteza [[digital-divide|Przepaść cyfrowa]] jasno mówi, że urządzenia i dostęp do narzędzi nie dają równej zdolności czerpania korzyści. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] objęło 752 uczniów szkół średnich I stopnia w Hongkongu: luki w gotowości psychologicznej zmniejszyły się, a różnice w obiektywnym teście kompetencji w SI utrzymały się. Każda grupa się poprawiła, a nierówność nie zniknęła. Profile wcześniejszego uczenia się nie były przydzielane losowo, więc ich rola przyczynowa pozostaje nieznana.
 
-Pokrycie jest cienkie w konkretnych miejscach. [[differential-effects-across-learner-groups|Zróżnicowane efekty między grupami uczących się]] liczy literaturę według populacji: najgłębsze wątki dotyczą uczących się drugiego języka i [[multilingual-learning|uczących się wielojęzycznych]] oraz [[inclusive-learning|studentów z niepełnosprawnościami]], następnie płci i [[neurodiversity|neuroróżnorodności]], studenci pierwszego pokolenia mają dwa badania (jedną różnicę w korzystaniu i jedno oszacowanie efektu), a studenci zagraniczni jedno, uczniowie zdolni i osiągający wysokie wyniki są praktycznie niezbadani, a uczący się będący uchodźcami, imigrantami i osobami wysiedlonymi nie pojawiają się w żadnym badaniu. Baza dowodów o takim kształcie nie może odpowiedzieć na pytanie o równość przez agregację.
+Pokrycie jest cienkie w konkretnych miejscach. [[differential-effects-across-learner-groups|Zróżnicowane efekty między grupami uczących się]] liczy literaturę według populacji: najgłębsze wątki dotyczą uczących się drugiego języka i [[multilingual-learning|uczących się wielojęzycznych]] oraz [[special-education|studentów z niepełnosprawnościami]], następnie płci i [[neurodiversity|neuroróżnorodności]], studenci pierwszego pokolenia mają dwa badania (jedną różnicę w korzystaniu i jedno oszacowanie efektu), a studenci zagraniczni jedno, uczniowie zdolni i osiągający wysokie wyniki są praktycznie niezbadani, a uczący się będący uchodźcami, imigrantami i osobami wysiedlonymi nie pojawiają się w żadnym badaniu. Baza dowodów o takim kształcie nie może odpowiedzieć na pytanie o równość przez agregację.
 
 Zdolności różnią się także wewnątrz jednego systemu krajowego. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye i wsp. (2026)]] ocenili integrację SI na 45 uniwersytetach nigeryjskich i stwierdzili umiarkowane ogólne przyjęcie (M = 4,79, zakres od 1,83 do 7,83 w skali 10-punktowej), przy czym typ instytucji nie przewidywał integracji po kontroli wieku i położenia geograficznego (wiek β = 0,43; położenie na południowym zachodzie β = 0,31). Zdolności wewnętrzne korelowały ze sobą na poziomie r = 0,79-0,80, a współprace międzynarodowe z partnerstwami z przemysłem na poziomie r = 0,74, więc instytucje dobrze skomunikowane kumulują narastające przewagi. To, jakie projekty budowania zdolności zmieniają wyniki w instytucjach nowszych i słabiej skomunikowanych, pozostaje nieprzetestowane.
 

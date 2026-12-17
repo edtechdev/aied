@@ -3,7 +3,7 @@ title: "Ebeveynler ve Öğretmenler 13 Yaş Altı Çocuklarla YZ’ye Nasıl Yak
 created: "2026-10-14T22:45:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 foundations: [ai-literacy]
 pedagogy: [social-emotional-learning]
@@ -14,7 +14,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -176,4 +180,4 @@ Yaşa dayalı yasaklara ilişkin hiçbir çalışma yok. Buradaki hiçbir şey, 
 
 ## Bundan sonra nereye bakmalı
 
-[[how-ai-impacts-students|YZ öğrencileri nasıl etkiliyor?]] araçların öğrenmeye ne yaptığını, [[incorporating-ai-literacy|YZ okuryazarlığını kursuma nasıl dâhil edebilirim?]] ile [[ai-literacy|YZ okuryazarlığı]] ne öğretileceğini kapsıyor. [[parents-and-families|Ebeveynler ve aileler]] ile [[early-childhood-elementary-ai-education|erken çocukluk eğitimi]] araştırma temelini tutuyor ve [[equity-ethics-pedagogical-safety-research|eğitimde yapay zeka araştırmaları eşitliği, erişilebilirliği, gizliliği, etiği]] gizlilik ile güvenlik tartışmasının devam ettiği yerdir. Sorunuz daha büyük öğrenciler için değerlendirme tarafıysa, [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] ve [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]] konuyu ileri taşıyor.
+[[how-ai-impacts-students|YZ öğrencileri nasıl etkiliyor?]] araçların öğrenmeye ne yaptığını, [[incorporating-ai-literacy|YZ okuryazarlığını kursuma nasıl dâhil edebilirim?]] ile [[ai-literacy|YZ okuryazarlığı]] ne öğretileceğini kapsıyor. Yaşa göre gelişimsel bir döküm için Compass Collaborative'ın [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) rehberi her katmanda neyin geliştiğini gösteriyor, [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) haritası ise bu yaş aralığının ne kadar azının incelendiğini ortaya koyuyor. [[parents-and-families|Ebeveynler ve aileler]] ile [[early-childhood-elementary-ai-education|erken çocukluk eğitimi]] araştırma temelini tutuyor ve [[equity-ethics-pedagogical-safety-research|eğitimde yapay zeka araştırmaları eşitliği, erişilebilirliği, gizliliği, etiği]] gizlilik ile güvenlik tartışmasının devam ettiği yerdir. Sorunuz daha büyük öğrenciler için değerlendirme tarafıysa, [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]] ve [[reduce-ai-cheating|kursumda YZ ile aldatmayı nasıl azaltabilirim?]] konuyu ileri taşıyor.

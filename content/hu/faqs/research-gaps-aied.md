@@ -13,15 +13,19 @@ level: [higher ed]
 audience: [researchers, instructors]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T16:26:28-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/research-gaps-aied
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -107,9 +111,11 @@ Ennek eldöntéséhez teljesítményalapú értékelés kell, a tényleges dönt
 
 Egy kurzus, intézmény, nyelv vagy [[learners|tanulói populáció]] eredményei ritkán jogosítanak döntésekre máshol, amit a [[limitations-in-aied-research|Korlátok az AIED-kutatásban]] szintézis visszatérő problémaként kezel. Hogy a hatások hogyan változnak fejlődési szakasz, tudományterület, előzetes tudás, fogyatékosság, nyelv és erőforrás-feltételek mentén, nagyrészt méretlen marad.
 
+A lefedettségi hiány egy része az életkorról és a szerepről szól, nem csak arról, melyik alcsoportot vizsgálják. A Compass Collaborative [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) térképe 1 965 nyílt hozzáférésű tanulmány (2022-től 2026 decemberéig) alapján azt találja, hogy 80%-uk kiterjed a 18 és 25 év közöttiekre, és csak 8,5%-uk a 12 év alatti gyerekekre. Csak mintegy 2%-uk vizsgál tanulást munka közben más szakmákban, így a munkahelyi tanulás a térkép szélén marad.
+
 A méltányossági kutatásnak szét kell választania a hozzáférést, a készségeket és az eredményeket. A [[digital-divide|Digitális szakadék]] szintézis egyértelmű abban, hogy az eszközök és az eszközhozzáférés nem állapít meg egyenlő haszonképességet. A [[school-ai-education-readiness-gaps-agency-2026|Az iskolai MI-oktatás szűkíti a felkészültségi szakadékokat?]] 752 hongkongi alsó középiskolás diákot követett: a pszichológiai felkészültségi szakadékok szűkültek, míg az objektív MI-írástudás-teszten mutatott különbségek fennmaradtak. Minden csoport javult, és az egyenlőtlenség nem zárult be. Az előzetes tanulási profilokat nem randomizáltan osztották ki, így kauzális szerepük ismeretlen marad.
 
-A lefedettség bizonyos helyeken vékony. A [[differential-effects-across-learner-groups|Különböző hatások a tanulói csoportok között]] populáció szerint számolja a szakirodalmat: a második nyelvi és [[multilingual-learning|többnyelvű tanulók]], valamint a [[inclusive-learning|fogyatékossággal élő diákok]] a legmélyebb szálak, ezután a nem és a [[neurodiversity|neurodiverzitás]] következik, az első generációs diákoknak két vizsgálatuk van (az egyik a használatbeli különbségről, a másik a hatásbecslésről szól), a nemzetközi diákoknak pedig egy, a tehetséges és kiemelkedően teljesítő diákok gyakorlatilag kutatatlanok, a menekült, bevándorló és kitelepített tanulók pedig egyikben sem jelennek meg. Egy ilyen alakú bizonyítékbázis nem tud méltányossági kérdést megválaszolni összesítéssel.
+A lefedettség bizonyos helyeken vékony. A [[differential-effects-across-learner-groups|Különböző hatások a tanulói csoportok között]] populáció szerint számolja a szakirodalmat: a második nyelvi és [[multilingual-learning|többnyelvű tanulók]], valamint a [[special-education|fogyatékossággal élő diákok]] a legmélyebb szálak, ezután a nem és a [[neurodiversity|neurodiverzitás]] következik, az első generációs diákoknak két vizsgálatuk van (az egyik a használatbeli különbségről, a másik a hatásbecslésről szól), a nemzetközi diákoknak pedig egy, a tehetséges és kiemelkedően teljesítő diákok gyakorlatilag kutatatlanok, a menekült, bevándorló és kitelepített tanulók pedig egyikben sem jelennek meg. Egy ilyen alakú bizonyítékbázis nem tud méltányossági kérdést megválaszolni összesítéssel.
 
 A kapacitás egyetlen nemzeti rendszeren belül is változik. [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye és mtsai (2026)]] 45 nigériai egyetemen pontozták a MI-integrációt, és mérsékelt összesített bevezetést találtak (M = 4,79, tartomány 1,83-7,83 egy 10 pontos skálán), az intézménytípus pedig nem jelezte előre az integrációt, ha az életkort és a földrajzi elhelyezkedést kontrollálták (életkor β = 0,43; délnyugati elhelyezkedés β = 0,31). A belső képességek r = 0,79-0,80 között korreláltak egymással, a nemzetközi együttműködések pedig az ipari partnerségekkel r = 0,74 mellett, így az összekapcsolt intézmények halmozódó előnyöket gyűjtenek. Hogy mely kapacitásépítési tervezések változtatnak az eredményeken az újabb, kevésbé összekapcsolt intézményekben, tesztelés nélkül marad.
 

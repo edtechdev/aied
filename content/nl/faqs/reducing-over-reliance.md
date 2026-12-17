@@ -12,15 +12,19 @@ ethics: [trust-calibration]
 research_method: [literature review, experiment]
 audience: [instructors, instructional designers]
 level: [higher ed, secondary, k 12]
-updated: "2026-11-29T16:05:23-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/reducing-over-reliance
-source_updated: "2026-11-27T18:15:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -56,7 +60,7 @@ Die twee uit elkaar houden in uw eigen vak vraagt om een vergelijking, niet om e
 
 Het meeste wat u hier kunt meten is [[self-report-measures|zelfrapportage]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] ondervroeg 666 deelnemers in het Verenigd Koninkrijk met 50 interviews en vond dat AI-gebruik negatief samenhangt met [[critical-thinking|kritisch denken]] (r = -0,68), waarbij offloading gedeeltelijk medieert (totaaleffect b = -0,42; indirect b = -0,25). [[genai-over-reliance-learning-2026|Gao, Sun en Khan (2026)]] gebruikten surveydata in drie golven met tijdsvertraging van 623 Chinese studenten plus interviews met onderwijsgevenden en vonden dat effectief AI-gebruik de duurzame leerprestatie én de overmatige afhankelijkheid tegelijk verhoogt. Beide ontwerpen zijn correlationeel, en beide zeggen dat ook.
 
-Gedragsinstrumenten zijn dunner gezaaid. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] is een zelfcheck die alleen in de browser werkt, zonder bewijs voor betrouwbaarheid of validiteit, en de auteurs waarschuwen zelf voor de validiteit van de items. De items registreren wanneer en hoe vaak AI een werkstroom binnenkomt, niet of het eigen redeneren van de student betrokken bleef, dus een student die vroeg en doelbewust met AI scaffoldt, scoort eerlijk als offloader. PAUSE citeert ook de Offloading Score van Padmakumar et al. (2026), die het aandeel uitgebesteedde inspanning schat uit gedragslogboeken (n = 40 ontwikkelaars). Wat u wilt weten is wat de student zonder hulp kan.
+Gedragsinstrumenten zijn dunner gezaaid. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] is een zelfcheck die alleen in de browser werkt, zonder bewijs voor betrouwbaarheid of validiteit, en de auteurs waarschuwen zelf voor de validiteit van de items. De items registreren wanneer en hoe vaak AI een werkstroom binnenkomt, niet of het eigen redeneren van de student betrokken bleef, dus een student die vroeg en doelbewust met AI scaffoldt, scoort eerlijk als offloader. PAUSE citeert ook de Offloading Score van Padmakumar et al. (2026), die het aandeel uitgebesteedde inspanning schat uit gedragslogboeken (n = 40 ontwikkelaars). Wat u wilt weten is wat de student zonder hulp kan. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] bouwde zo'n index uit vijf jaar logboeken van IT-projecten van postgraduatestudenten (2.783 studenten), met AI-afhankelijkheid, prompt-efficiëntie en werkgegevens gecombineerd tot een adaptieve offloadingscore. Gebruiksvolume was slechts zwak gekoppeld aan offloading, en matige offloading ging samen met de beste projectuitkomsten; het bewijs is correlationeel en komt uit één instelling.
 
 ## Zet de poging van de student vóór de tool
 
@@ -143,6 +147,8 @@ De studentgerichte versie van die routine staat in [[study-with-ai|studeren met 
 Leeftijd en gewoonte hangen met hetzelfde patroon samen. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] vond dat deelnemers van 17 tot 25 jaar meer AI-afhankelijkheid en offloading en minder kritisch denken lieten zien dan deelnemers van 46 jaar en ouder, en dat opleidingsniveau een betere voorspeller was van kritisch denken, ongeacht AI-gebruik (r = +0,34), met een significante interactie die erop wijst dat opleidingsniveau het negatieve effect verzacht. [[genai-over-reliance-learning-2026|Gao, Sun en Khan (2026)]] vonden dat polychroniciteit, de neiging tot multitasken, het pad modereert, waarbij studenten met hoge polychroniciteit een groter risico lopen.
 
 Voor een sectie pleit dat ervoor om de studenten met de zwakste voorbereiding het nauwst in het oog te houden, en om na te gaan of uw eigen taak de omstandigheden heeft geschapen waarin het controleren ophoudt. Een veeleisende taak naast een bekwaam model is de combinatie die het model van Biswas als de meeste spijt markeert, en zij is gemakkelijk per ongeluk te maken.
+
+De zorg is wijdverbreid, zelfs waar het bewijs dun is. In de survey van Handa et al. (2026) onder Claude-gebruikers noemden 215.038 mensen overmatige afhankelijkheid; van hen zei 62% het te hebben gezien (30% alleen bij zichzelf, 22% alleen bij anderen, 10% bij beide), en 38% maakte zich zorgen dat het zou gebeuren ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). Het aandeel dat "vaardigheden verliezen of minder denken" noemde, steeg van 16% naar 29% tussen december 2025 en oktober 2026, hoewel de latere vragen zorgen directer uitlokten en de steekproeven niet direct vergelijkbaar zijn. Dit zijn zelfrapportages van Claude-gebruikers, dus ze tonen aan dat het patroon breed wordt opgemerkt, niet hoe vaak het in een klaslokaal voorkomt.
 
 Context telt even zwaar als persoon, en uw vak bepaalt een deel van de context. [[ai-overreliance-complex-adaptive-system-2026|Biswas (2026)]] laat zien dat taakmoeilijkheid en AI-kwaliteit de basislijn bepalen: overmatige afhankelijkheid stijgt van ongeveer 0,02 naar 0,38 met de moeilijkheid, en bij moeilijke taken loopt zij op 0,38 bij zwakke AI tegen 0,16 bij goede AI. De meeste spijt komt van hoogwaardige AI bij moeilijke taken (0,441), omdat agenten te veel uitstellen en zichzelf zelden vertrouwen. Sociaal bewijs versterkt dat: naarmate zichtbaar gebruik stijgt van 0 naar 0,6, stort verificatie in van 0,29 naar 0,002. Het controleren houdt precies op waar het model het sterkst is en de taak het moeilijkst, wat zelden is waar een docent het eerst kijkt.
 

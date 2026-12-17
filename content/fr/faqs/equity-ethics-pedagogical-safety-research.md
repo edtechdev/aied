@@ -1,13 +1,13 @@
 ---
 title: "Comment la recherche sur l'IA en éducation doit-elle intégrer l'équité, l'accessibilité, la confidentialité, l'éthique et la sécurité pédagogique ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-11-05T18:53:37-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 weight: 60
 audience: [researchers, instructors, instructional designers]
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -23,6 +23,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
 ---
@@ -55,7 +59,7 @@ Deux implications de conception en découlent. Ciblez les établissements plus r
 
 ## Mettre les apprenants handicapés dans la salle de conception
 
-Incluez les [[inclusive-learning|apprenants handicapés]] dans la conception et l'évaluation, testez les interfaces réelles contre les exigences d'accessibilité, et offrez des voies équivalentes pour participer et pour démontrer ses apprentissages. La conformité technique et l'[[inclusive-learning|enseignement inclusif]] sont deux tests distincts, et [[accessibility|Accessibilité]] couvre les deux.
+Incluez les [[special-education|apprenants handicapés]] dans la conception et l'évaluation, testez les interfaces réelles contre les exigences d'accessibilité, et offrez des voies équivalentes pour participer et pour démontrer ses apprentissages. La conformité technique et l'[[inclusive-learning|enseignement inclusif]] sont deux tests distincts, et [[accessibility|Accessibilité]] couvre les deux.
 
 Une [[ko-hughes-vsd-student-centered-its-2026|étude de conception sensible aux valeurs]] menée avec des étudiants de community college, des enseignants et des développeurs montre le travail en pratique. Elle a produit 16 fonctionnalités alignées sur des valeurs réparties entre l'[[explainable-ai|explicabilité]] (E1-E5), le contrôle [[human-in-the-loop-ai|humain dans la boucle]] (H1-H9) et la [[privacy|confidentialité]] (P1-P4), et a fait apparaître des tensions plutôt que des réponses nettes : la transparence contre l'interprétabilité, la confidentialité contre la connaissance pédagogique, l'[[agency|autonomie]] de l'apprenant contre l'[[scaffolding|étayage]] guidé par le système. Attendez-vous à devoir arbitrer ces tensions, et notez dans quel sens vous avez tranché.
 

@@ -9,7 +9,7 @@ weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
 translation_of: "faqs/equity-ethics-pedagogical-safety-research"
-source_updated: "2026-10-28T11:47:13-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 
 ---
@@ -53,7 +57,7 @@ Ne seguono due implicazioni di progetto. Punta sulle istituzioni più recenti e 
 
 ## Metti nell'aula di progettazione gli studenti con disabilità
 
-Includi gli [[inclusive-learning|studenti con disabilità]] nella progettazione e nella valutazione, testa le interfacce reali contro i requisiti di accessibilità, e fornisci vie equivalenti per partecipare e per dimostrare l'apprendimento. La conformità tecnica e l'[[inclusive-learning|insegnamento inclusivo]] sono due test separati, e [[accessibility|Accessibilità]] copre entrambi.
+Includi gli [[special-education|studenti con disabilità]] nella progettazione e nella valutazione, testa le interfacce reali contro i requisiti di accessibilità, e fornisci vie equivalenti per partecipare e per dimostrare l'apprendimento. La conformità tecnica e l'[[inclusive-learning|insegnamento inclusivo]] sono due test separati, e [[accessibility|Accessibilità]] copre entrambi.
 
 Uno [[ko-hughes-vsd-student-centered-its-2026|studio di progettazione sensibile ai valori]] con studenti, docenti e sviluppatori di community college mostra il lavoro nella pratica. Ha prodotto 16 funzionalità allineate ai valori tra [[explainable-ai|spiegabilità]] (E1-E5), controllo [[human-in-the-loop-ai|human-in-the-loop]] (H1-H9) e [[privacy]] (P1-P4), e ha portato in superficie tensioni invece che risposte ordinate: trasparenza contro interpretabilità, privacy contro intuizione didattica, [[agency|agentività]] dello studente contro lo [[scaffolding]] guidato dal sistema. Aspettati di doverle dirimere, e annota da che parte sei andato.
 

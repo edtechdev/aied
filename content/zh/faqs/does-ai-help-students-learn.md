@@ -1,7 +1,7 @@
 ---
 title: "使用人工智能真的能帮助我的学生学习吗？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-12-12T12:20:57-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -13,7 +13,7 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: faqs/does-ai-help-students-learn
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -33,6 +33,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -64,6 +68,8 @@ ai_assist:
 
 更有用的研究是在同一项实验内部改变设计的那种。[[genai-feedback-design-multisite-experiment|一项多点随机研究]]涉及 1,176 名一年级本科生，比较了[[peer-assessment|同伴反馈]]、直接的 AI 反馈、先[[self-assessment|自评]]再给 AI 反馈，以及自评、同伴反馈、AI 批评的混合序列。反思式与混合式条件产生的[[transfer-of-learning|延迟的无 AI 迁移]]强于直接的 AI 反馈：学生在一项新的科学论证任务上表现更好，而不只是在他们正修改的那篇文章上。那些条件也要求更多评价性工作，很可能也更耗时，所以这项研究支持的是完整的反馈设计，而不是其中某一个成分。
 
+**学区采购是与学生登录不同的对象，全国性证据把两者区分开来。** [[campos-teacher-facing-genai-district-achievement-2026|Campos 等人（2026）]]追踪了 353 个购买了面向教师的生成式 AI 平台的学区，发现两年后成绩高出 0.066 个标准差，在初中升至 0.136。所报告的渠道是材料的差异化，而不是节省出来的时间，许可证费用的中位数为每名学生 \$3.8。与上面面向学生的结果并读，这一分歧在于工具作用于谁：改变教师准备内容的采购可以提高测得的成绩，即便学生使用不受限制的导师会降低它。
+
 ## 检查这个收益能否在工具被拿走之后留存
 
 这是你能做的最有信息量的检查，而它恰恰最容易被试点漏掉。
@@ -78,7 +84,7 @@ ai_assist:
 
 接下来是学生到底用不用这份帮助的问题。一项横跨 18 所初中的为期两年的随机学校实验[[one-click-away-khanmigo-two-year-school-experiment-2026|One Click Away]]发现了温和的[[math-education|数学]]成绩提升，而学生很少进行有实质内容的辅导对话。作者指出，这些提升与没有 AI 的结构化练习所报告的提升相似，而该设计把个性化练习与[[intelligent-tutoring|AI 辅导]]组合在一起，因此没有分离出 AI 成分的贡献。有一个能力不错的辅导老师可用，与学生富有成效地使用它，是两件不同的事实。
 
-[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]]从 6,000 多名使用 NUMI 的[[k-12|初中生]]那里给出了更尖锐的一课。AI 支持改善了出错之后的恢复，同时让闯过问题的速度变慢。连续三次答对的掌握规则提高了平台定义的“成功”，但它本身并没有改善一周之后的学习。最强的延迟学习信号出现在 AI 被嵌入掌握学习流程时，而那些收益只是边际显著，并且集中在特定的练过的材料上。这是对一种结构化做法的提示性证据，不是已被证明的配方。
+[[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]]从 6,000 多名使用 NUMI 的[[secondary-education|初中生]]那里给出了更尖锐的一课。AI 支持改善了出错之后的恢复，同时让闯过问题的速度变慢。连续三次答对的掌握规则提高了平台定义的“成功”，但它本身并没有改善一周之后的学习。最强的延迟学习信号出现在 AI 被嵌入掌握学习流程时，而那些收益只是边际显著，并且集中在特定的练过的材料上。这是对一种结构化做法的提示性证据，不是已被证明的配方。
 
 ## 把活动设计成让学生做那份重要的思考
 
@@ -125,6 +131,8 @@ ai_assist:
 平台指标是最容易被带进采购决定的证据，也最容易被过度解读。在[[zhang-platform-scores-miss-ai-teaching-agents-2026|对八个 AI 教学智能体的评估]]中，[[medical-education|医学教育]]领域按平台自评分得出的排名，与经过专家验证的教学质量量规并不一致。按平台排名第三的智能体在量规质量上排最后，因为平台分数追踪的是互动期间的学生表现，而不是智能体的教学行为。内置指标是一个有待验证的假设。
 
 同样的怀疑也适用于你自己生成的证据。满意度问卷测量的是满意度，而感知到的学习是一种[[self-report-measures|自我报告]]，它与实测学习之间可以偏出很远。作业分数测量的是那份作业。两者都不能告诉你，三周之后工具关掉时学生能做什么，而[[evaluating-ai-interventions-methods|教师可以用哪些测量工具与研究方法去评价与人工智能相关的干预？]]给出了能让你更接近答案的对照设计。
+
+对帮助的感知还取决于由谁评判。在 Handa 等人（2026）对 Claude 用户的调查中，74% 的学生账户说 AI 帮助了他们自己的使用，但只有 14% 的教师账户说它帮助了学生；家长的 62% 和学生在谈论同学时的 34% 落在两者之间（[[handa-half-million-people-want-ai-2026|Handa 等人（2026）]]）。因此，满意度或感知学习的测量记录的既是一个学习结果，也是一个视角，而该调查中没有任何一个视角是无辅助测验。
 
 ## 教师容易搞错的地方
 

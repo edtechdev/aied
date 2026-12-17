@@ -3,7 +3,7 @@ title: "Kursumda Engelli ve Nöroçeşitli Öğrenenleri YZ Nasıl Destekleyebil
 created: "2026-10-14T22:15:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
 weight: 65
-updated: "2026-12-04T18:40:00-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 type: faq
 methods: [meta-analysis-systematic-review]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
@@ -11,7 +11,7 @@ research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
 translation_of: faqs/ai-disabled-neurodivergent-learners
-source_updated: "2026-12-04T18:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -61,7 +65,7 @@ Aynı uyarı grup istatistikleri için de geçerli. [[differential-effects-acros
 
 En güçlü [[quantitative-research|nicel]] sonuç aynı zamanda en genel olanı ve satın alma kararınıza taşımanız gereken sınırlarla birlikte geliyor.
 
-[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu ve Peng (2024)]], [[inclusive-learning|engelli öğrencilere]] yönelik YZ temelli müdahalelere ilişkin 29 (yarı)deneysel çalışmayı sentezledi: 41 bağımsız örneklemden 239 etki büyüklüğü, öğrenme çıktıları üzerinde istatistiksel olarak anlamlı orta düzeyde bir genel etki (Hedges' g = 0,588; %95 GA [0,349, 0,826]; p < .01) ve çalışmalar arası yüksek heterojenlik. Akademik performans en büyük çıktı alt grubuydu (k = 80, g = 0,929), sosyal-duygusal beceriler en küçüğü (k = 144, g = 0,382). [[speech-and-voice-technologies|Konuşma tanıma]], uzman sistemler ve [[intelligent-tutoring|akıllı özel ders sistemleri]] anlamına gelen bilgisayar yazılımı güçlü (k = 74, g = 0,959), [[educational-robotics|robotlar]] orta düzeyde (k = 144, g = 0,509) performans gösterdi; akıllı VR (g = 0,528) ise anlamlı değildi. Yayın yanlılığı mevcuttu (Egger β = 2,837, p < .001); kırp-ve-doldur yöntemi tahmini g = 0,269'a indirdi, yine de anlamlıydı.
+[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang, Carter, Liu ve Peng (2024)]], [[special-education|engelli öğrencilere]] yönelik YZ temelli müdahalelere ilişkin 29 (yarı)deneysel çalışmayı sentezledi: 41 bağımsız örneklemden 239 etki büyüklüğü, öğrenme çıktıları üzerinde istatistiksel olarak anlamlı orta düzeyde bir genel etki (Hedges' g = 0,588; %95 GA [0,349, 0,826]; p < .01) ve çalışmalar arası yüksek heterojenlik. Akademik performans en büyük çıktı alt grubuydu (k = 80, g = 0,929), sosyal-duygusal beceriler en küçüğü (k = 144, g = 0,382). [[speech-and-voice-technologies|Konuşma tanıma]], uzman sistemler ve [[intelligent-tutoring|akıllı özel ders sistemleri]] anlamına gelen bilgisayar yazılımı güçlü (k = 74, g = 0,959), [[educational-robotics|robotlar]] orta düzeyde (k = 144, g = 0,509) performans gösterdi; akıllı VR (g = 0,528) ise anlamlı değildi. Yayın yanlılığı mevcuttu (Egger β = 2,837, p < .001); kırp-ve-doldur yöntemi tahmini g = 0,269'a indirdi, yine de anlamlıydı.
 
 Her çalışma PK-12 düzeyindeydi. %96,6'sı özel eğitim veya klinik ortamlarda adım temelli öğretim kullandı ve çoğu [[generative-ai|üretici YZ]] yerine daha eski kural tabanlı YZ kullandı. Bu, yapılandırılmış öğretim yazılımının temkinli biçimde benimsenmesini destekler. Genel amaçlı bir sohbet robotuna aktarılamaz ve aktarıldığını varsaymak mevcut en pahalı hatadır.
 

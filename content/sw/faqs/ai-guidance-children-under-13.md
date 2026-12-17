@@ -13,7 +13,7 @@ audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,11 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
+updated: "2026-12-16T21:11:41-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -176,4 +180,4 @@ Hakuna utafiti wa marufuku yanayotegemea umri. Hakuna chochote hapa kinachoweza 
 
 ## Wapi kwenda baadaye
 
-[[how-ai-impacts-students|AI inaathiri wanafunzi vipi?]] inashughulikia kile zana zinachofanya kwa kujifunza, na [[incorporating-ai-literacy|nitafanya jinsi gani ili kujumuisha ujuzi wa AI katika kozi yangu?]] pamoja na [[ai-literacy|ufahamu wa AI]] vinashughulikia kile cha kufundisha. [[parents-and-families|Wazazi]] na [[early-childhood-elementary-ai-education|elimu ya watoto wadogo]] vinashikilia msingi wa utafiti, na [[equity-ethics-pedagogical-safety-research|utafiti wa AI katika elimu unapaswa kujumuisha usawa, upatikanaji, faragha, maadili,]] ni pale hoja ya faragha na usalama inaendelea. Ikiwa swali lako ni upande wa tathmini kwa wanafunzi wakubwa, [[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]] na [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] zinaendeleza zaidi.
+[[how-ai-impacts-students|AI inaathiri wanafunzi vipi?]] inashughulikia kile zana zinachofanya kwa kujifunza, na [[incorporating-ai-literacy|nitafanya jinsi gani ili kujumuisha ujuzi wa AI katika kozi yangu?]] pamoja na [[ai-literacy|ufahamu wa AI]] vinashughulikia kile cha kufundisha. Kwa mchanganuo wa ukuaji kwa umri, [Mwongozo wa AI kwa Umri](https://compass.gse.harvard.edu/explore/) wa Compass Collaborative unaonyesha kinachostawi katika kila bendi ya umri, na ramani yake ya [Chunguza Ushahidi](https://compass.gse.harvard.edu/explore-the-evidence/) inaonyesha ni kiasi gani kidogo cha anuwai hiyo ya umri ambacho kimesomwa. [[parents-and-families|Wazazi]] na [[early-childhood-elementary-ai-education|elimu ya watoto wadogo]] vinashikilia msingi wa utafiti, na [[equity-ethics-pedagogical-safety-research|utafiti wa AI katika elimu unapaswa kujumuisha usawa, upatikanaji, faragha, maadili,]] ni pale hoja ya faragha na usalama inaendelea. Ikiwa swali lako ni upande wa tathmini kwa wanafunzi wakubwa, [[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]] na [[reduce-ai-cheating|nitawezaje kupunguza udanganyifu wa AI katika kozi yangu?]] zinaendeleza zaidi.

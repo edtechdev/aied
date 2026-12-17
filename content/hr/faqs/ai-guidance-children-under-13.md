@@ -12,15 +12,19 @@ research_method: [literature review, experiment]
 audience: [instructors, administrators, policymakers, parents and families]
 level: [preschool, primary education, k 12]
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-11-15T16:25:20-05:00"
+updated: "2026-12-16T21:11:41-05:00"
 translation_of: faqs/ai-guidance-children-under-13
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
     agent: hermes-agent
 ---
 
@@ -172,4 +176,4 @@ Nema istraživanja o zabranama prema dobi. Ništa ovdje ne može riješiti pitan
 
 ## Kamo dalje
 
-[[how-ai-impacts-students|Kako umjetna inteligencija utječe na učenike]] pokriva što alati čine učenju, a [[incorporating-ai-literacy|Uključivanje pismenosti u području umjetne inteligencije]] zajedno s [[ai-literacy|pismenošću u području umjetne inteligencije]] pokriva što poučavati. [[parents-and-families|Roditelji i obitelji]] i [[early-childhood-elementary-ai-education|Umjetna inteligencija u ranom i osnovnoškolskom obrazovanju]] drže istraživačku osnovu ove stranice, a [[equity-ethics-pedagogical-safety-research|Pravičnost, etika, pedagoška sigurnost i istraživanje]] mjesto je gdje se argument o privatnosti i sigurnosti nastavlja. Ako je vaše pitanje ocjenjivačka strana za starije učenike, [[should-we-use-ai-detectors|Treba li rabiti detektore umjetne inteligencije]] i [[reduce-ai-cheating|Smanjite varanje uz umjetnu inteligenciju]] idu dalje.
+[[how-ai-impacts-students|Kako umjetna inteligencija utječe na učenike]] pokriva što alati čine učenju, a [[incorporating-ai-literacy|Uključivanje pismenosti u području umjetne inteligencije]] zajedno s [[ai-literacy|pismenošću u području umjetne inteligencije]] pokriva što poučavati. Za razvojni pregled po dobi, [AI Guidance by Age](https://compass.gse.harvard.edu/explore/) iz inicijative Compass Collaborative pokazuje što se razvija u svakom dobnom rasponu, a karta [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) pokazuje koliko je malo tog dobnog raspona istraženo. [[parents-and-families|Roditelji i obitelji]] i [[early-childhood-elementary-ai-education|Umjetna inteligencija u ranom i osnovnoškolskom obrazovanju]] drže istraživačku osnovu ove stranice, a [[equity-ethics-pedagogical-safety-research|Pravičnost, etika, pedagoška sigurnost i istraživanje]] mjesto je gdje se argument o privatnosti i sigurnosti nastavlja. Ako je vaše pitanje ocjenjivačka strana za starije učenike, [[should-we-use-ai-detectors|Treba li rabiti detektore umjetne inteligencije]] i [[reduce-ai-cheating|Smanjite varanje uz umjetnu inteligenciju]] idu dalje.
