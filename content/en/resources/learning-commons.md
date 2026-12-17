@@ -1,17 +1,17 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T17:37:01-05:00"
-updated: "2026-11-05T02:05:00-05:00"
+updated: "2026-12-17T13:51:04-05:00"
 type: resource
 summary: "Open AI infrastructure for education products: a knowledge graph of standards and curricula, evaluators for scoring LLM output, model-agnostic agent skills for teacher workflows, and Curriculum Sync for loading curricula into a learning management system."
 url: https://learningcommons.org/
 source_code: https://github.com/learning-commons-org
 author: "Learning Commons"
 author_url: https://learningcommons.org/about-us/
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -34,7 +38,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Score generated output before students see it.** The **Evaluators** measure attributes of [[llm|LLM output]] — text complexity, [[feedback|feedback]], standards alignment and durable skills — and ship as Python and TypeScript SDKs on npm and PyPI. In practice they work as a regression check when a prompt or model changes, as a comparison across candidate models, or as a filter on generated items and explanations.
 
-**Package a teacher workflow.** **Agent Skills** bundle instructions, references and [[guardrails]] in an open, model-agnostic format: a check for understanding, tiered lesson differentiation, a standards-aligned lesson plan, and lesson preparation. They can be dropped into an agent framework or read as worked templates for how much structure a reliable classroom workflow needs.
+**Package a teacher workflow with Agent Skills.** Learning Commons publishes [Agent Skills](https://github.com/learning-commons-org/agent-skills), open, model-agnostic skills that help AI assistants produce standards-aligned K-12 teaching materials by bundling instructions, references, and [[guardrails]] for a specific teacher workflow. The current set covers five jobs: generating a short math check for understanding, auditing and fixing an existing lesson plan against the standards it cites, differentiating a lesson into below/at/above proficiency tiers, creating a standards-aligned lesson plan, and preparing a teacher to anticipate student difficulties in an existing lesson. The skills use the open Agent Skills format — installable with `npx skills add learning-commons-org/agent-skills` and usable in Claude Code, Cursor, or Codex — and can draw on the Knowledge Graph through an optional MCP server. The repository includes evaluation rubrics in `evals/`, and the [documentation](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) explains the skills and use cases; the initial skills and rubrics were co-developed with Anthropic.
 
 **Move a curriculum into a learning management system.** Curriculum Sync is the platform step that turns a standards map into something a course can actually use in the LMS.
 

@@ -11,7 +11,7 @@ url: https://learningcommons.org/
 source_code: https://github.com/learning-commons-org
 author: "Learning Commons"
 author_url: https://learningcommons.org/about-us/
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
 last_verified: "2026-11-04"
