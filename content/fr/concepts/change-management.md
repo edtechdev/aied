@@ -1,7 +1,7 @@
 ---
 title: "Conduite du changement"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -9,8 +9,10 @@ level: [higher ed]
 confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
+connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
+connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
 translation_of: concepts/change-management
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,8 +28,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
-connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -68,9 +72,9 @@ L'appropriation est le mécanisme que le paragraphe ci-dessus nomme sans le mesu
 
 Un atelier sur les pratiques d'évaluation réunissant 73 éducateurs en informatique fournit la contrepartie du côté de la classe. Presque chaque changement décrit par les participants avait été opéré par un enseignant individuel dans un seul cours, sans coordination institutionnelle — des collègues d'un même département adoptant des positions opposées sans rien pour les concilier — et la réponse curriculaire que préconise le rapport ne se conclura pas à temps pour aider les étudiants actuellement inscrits ; on a aussi observé que la difficulté des devoirs se périme sur un cycle d'environ un semestre, ce qui fait du calibrage par rapport à la capacité actuelle des modèles un atout institutionnel périssable plutôt qu'une décision ponctuelle ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
-**Le même usage d'un outil peut innover ou épuiser, et l'établissement décide lequel.** [[ding-genai-colleague-teacher-depletion-2026|Ding et coll. (2026)]] ont interrogé 436 enseignants en design à l'université et trouvé deux trajectoires significatives issues de l'usage de l'IA générative. L'une passe par l'[[self-efficacy|auto-efficacité]] pédagogique (β = 0.322) et le bien-être (β = 0.300) vers un travail plus innovant et moins de retrait ; l'autre passe par l'anxiété liée à l'IA (β = 0.268) et le stress professionnel (β = 0.262) vers l'inverse. Le soutien organisationnel perçu renforçait les liens habilitants (b = 0.153 et b = 0.176), tandis que la rupture du contrat psychologique renforçait les liens épuisants (b = 0.171 et b = 0.194). Le soutien n'est pas un supplément de moral : il aide à décider quelle trajectoire emprunte un déploiement.
+**Le même usage d'un outil peut innover ou épuiser, et l'établissement décide lequel.** [[ding-genai-colleague-teacher-depletion-2026|Ding et coll. (2026)]] ont interrogé 436 enseignants en design à l'université et trouvé deux trajectoires significatives issues de l'usage de l'IA générative. L'une passe par l'[[self-efficacy|auto-efficacité]] pédagogique (β = 0.322) et le [[well-being|bien-être]] (β = 0.300) vers un travail plus innovant et moins de retrait ; l'autre passe par l'[[anxiety-and-stress|anxiété liée à l'IA]] (β = 0.268) et le stress professionnel (β = 0.262) vers l'inverse. Le soutien organisationnel perçu renforçait les liens habilitants (b = 0.153 et b = 0.176), tandis que la rupture du contrat psychologique renforçait les liens épuisants (b = 0.171 et b = 0.194). Le soutien n'est pas un supplément de moral : il aide à décider quelle trajectoire emprunte un déploiement.
 
-## Implications
+## Implications pour la pratique
 
 La conduite du changement dans l'IA en éducation porte des implications à la fois positives et négatives. **Positivement**, des cadres structurés donnent aux établissements un chemin pour passer d'une gestion réactive des crises à une gouvernance proactive et participative ; le [[crompton-governing-genai-higher-ed-delphi-2026|consensus Delphi]] et la [[baroudi-anticipatory-governance-ai-higher-ed-2026|gouvernance anticipatrice]] soutiennent tous deux le traitement de l'[[ai-literacy|littératie en IA]] et de l'[[ethics|éthique]] comme des capacités institutionnelles transversales plutôt que comme des règles isolées. **Négativement**, une adoption fragmentée élargit les écarts existants : l'[[adarkwah-genai-unesco-policy-2026|analyse du cadre UNESCO]] menée sur 30 universités de premier plan constate que les principes éthiques et de [[governance|gouvernance]] fondamentaux sont largement adoptés, mais que l'[[inclusive-learning|inclusion]], l'équité et la [[sustainability|durabilité]] (accès à internet, parité entre les genres, impact environnemental) sont souvent négligées — et que les classements nationaux de préparation à l'IA ne prédisent pas une politique institutionnelle robuste. Le [[league-ethical-governance-student-data-2026|cadre LEAGUE]] étend cette préoccupation à l'[[learning-analytics|analytique de l'apprentissage]], soutenant que la gouvernance doit aller au-delà de la conformité (FERPA/GDPR) vers la légalité, l'équité, l'[[agency|autonomie]], l'utilité et l'éthique par la conception, en examinant de façon transparente et éducative les pratiques relatives aux données des étudiants.
 
@@ -78,7 +82,7 @@ Dans les établissements où la stratégie devance les infrastructures, le trava
 
 **Pour les [[administrator|administrateurs]] et les [[educational-policy-ai|décideurs publics]]**, les données probantes plaident en faveur d'une gouvernance participative, d'un investissement dans les infrastructures et du renforcement des capacités plutôt que de documents de stratégie aspirationnels, en traduisant la politique nationale en un soutien concret aux enseignants plutôt qu'en injonctions descendantes. **Pour les enseignants**, la conduite du changement signifie passer du statut d'adoptant à celui d'expérimentateur guidé par l'enquête, en engageant les [[pedagogical-partnerships|étudiants comme partenaires]] et en ancrant la réforme dans des principes pédagogiques durables plutôt que dans des outils susceptibles d'être obsolètes en quelques mois — avec la réserve que le développement professionnel doit viser un cycle de conception complet (analyse des besoins, rétroaction) et non le seul usage des outils, comme le montre l'[[dot-framework-survey-2026|enquête sur le cadre DOT]].
 
-Une étude de cas institutionnelle retrace un arc de diffusion de dix ans en mathématiques de premier cycle, allant de l'initiative individuelle et des ateliers entre pairs à l'acquisition conjointe de licences par le corps enseignant et au financement central ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+Une étude de cas institutionnelle retrace un arc de diffusion de dix ans en [[math-education|mathématiques]] de premier cycle, allant de l'initiative individuelle et des ateliers entre pairs à l'acquisition conjointe de licences par le corps enseignant et au financement central ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
 
 Les [[learning-environments-as-systems|environnements d'apprentissage comme systèmes]] fournissent l'instrument d'analyse : un effort de changement visant un niveau produit des effets aux autres, si bien qu'un programme de développement pédagogique qui n'atteint jamais la charge de travail, les marchés publics ou la politique modifie les conditions qui décident si la nouvelle pratique survit.
 

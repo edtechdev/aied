@@ -1,13 +1,13 @@
 ---
 title: L'apprentissage expérientiel
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,17 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'apprentissage expérientiel (Experiential learning)** — l'apprentissage par l'expérience directe, la réflexion et l'application des connaissances dans des contextes authentiques ou concrets (« apprendre en faisant »). S'appuyant sur le cycle d'apprentissage expérientiel de Kolb (expérience concrète, observation réfléchie, conceptualisation abstraite, expérimentation active), les approches expérientielles soulignent que les apprenants apprennent le plus profondément lorsqu'ils agissent, observent les résultats et réfléchissent. Dans l'[[ai-education|IA en éducation]], l'apprentissage expérientiel recouvre les travaux pratiques, le travail par projet, la [[educational-robotics|robotique]], les [[simulation|simulations]] et la [[problem-solving|résolution de problèmes]] réels.
+> **L'apprentissage expérientiel (Experiential learning)** — l'apprentissage par l'expérience directe, la [[reflection|réflexion]] et l'application des connaissances dans des contextes authentiques ou concrets (« apprendre en faisant »). S'appuyant sur le cycle d'apprentissage expérientiel de Kolb (expérience concrète, observation réfléchie, conceptualisation abstraite, expérimentation active), les approches expérientielles soulignent que les [[learners|apprenants]] apprennent le plus profondément lorsqu'ils agissent, observent les résultats et réfléchissent. Dans l'[[ai-education|IA en éducation]], l'apprentissage expérientiel recouvre les travaux pratiques, le travail par projet, la [[educational-robotics|robotique]], les [[simulation|simulations]] et la [[problem-solving|résolution de problèmes]] réels.
 
 ## Questions à examiner
 
@@ -57,9 +61,9 @@ L'apprentissage expérientiel est étroitement lié à l'[[active-learning|appre
 
 ## Deux formes d'apprentissage concret dans un curriculum soutenu par l'IA
 
-Une revue thématique de 32 études évaluées par les pairs portant sur l'apprentissage concret dans la formation au [[design-education|design]] soutenue par l'IA ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) soutient que l'IA réorganise plutôt qu'elle ne remplace l'apprentissage expérientiel, et établit une distinction que les autres sources tendent à gommer : *Embodied Hands-on* (concret incarné), qui dépend de l'action corporelle, des outils et des matériaux, et *Cognitive Hands-on* (concret cognitif), qui se développe par l'opération continue, le jugement et l'ajustement des productions générées par l'IA. Les deux suivent le même cycle action–rétroaction–réflexion–affinage, mais ils tirent leur rétroaction de sources différentes — la résistance matérielle du monde réel dans le premier cas, les résultats langagiers et visuels dans le second — aussi ne doivent-ils pas être traités comme équivalents ni comme substituables. La mise en garde de la revue est que l'efficacité de la génération peut comprimer la phase exploratoire : plusieurs études incluses rapportent une réduction de l'esquisse exploratoire et de l'essai-erreur progressif, si bien qu'un plus grand nombre d'itérations rendues possibles par l'IA ne signifie pas nécessairement une plus grande profondeur itérative, et les étudiants peuvent manquer les rencontres avec l'échec et les contraintes matérielles qui rendent le travail concret formateur. Conformément à cela, le [[prompt-engineering|incitation]] seul n'a pas accru la [[creativity|créativité]] dans les travaux examinés, tandis que les opérations en plusieurs étapes (générer, modifier, sélectionner) l'ont fait — situant à nouveau l'apprentissage dans le jugement de l'apprenant plutôt que dans la génération.
+Une revue thématique de 32 études évaluées par les pairs portant sur l'apprentissage concret dans la formation au [[design-education|design]] soutenue par l'IA ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) soutient que l'IA réorganise plutôt qu'elle ne remplace l'apprentissage expérientiel, et établit une distinction que les autres sources tendent à gommer : *Embodied Hands-on* (concret incarné), qui dépend de l'action corporelle, des outils et des matériaux, et *Cognitive Hands-on* (concret cognitif), qui se développe par l'opération continue, le jugement et l'ajustement des productions générées par l'IA. Les deux suivent le même cycle action–[[feedback|rétroaction]]–réflexion–affinage, mais ils tirent leur rétroaction de sources différentes — la résistance matérielle du monde réel dans le premier cas, les résultats langagiers et visuels dans le second — aussi ne doivent-ils pas être traités comme équivalents ni comme substituables. La mise en garde de la revue est que l'efficacité de la génération peut comprimer la phase exploratoire : plusieurs études incluses rapportent une réduction de l'esquisse exploratoire et de l'essai-erreur progressif, si bien qu'un plus grand nombre d'itérations rendues possibles par l'IA ne signifie pas nécessairement une plus grande profondeur itérative, et les étudiants peuvent manquer les rencontres avec l'échec et les contraintes matérielles qui rendent le travail concret formateur. Conformément à cela, le [[prompt-engineering|incitation]] seul n'a pas accru la [[creativity|créativité]] dans les travaux examinés, tandis que les opérations en plusieurs étapes (générer, modifier, sélectionner) l'ont fait — situant à nouveau l'apprentissage dans le jugement de l'apprenant plutôt que dans la génération.
 
-Cet ordre se vérifie lorsque le construit est l'empathie : sur trois manières de l'enseigner à des étudiants de master, le jeu de rôle réel avec des fauteuils roulants et des combinaisons de vieillissement a produit le plus grand gain pré–post, la réalité virtuelle venait ensuite, et un exercice de persona ChatGPT purement dialogique arrivait en dernier ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Le temps d'exposition baissait dans le même ordre, ce que les auteurs concèdent laisser la comparaison confondue.
+Cet ordre se vérifie lorsque le construit est l'[[empathy|empathie]] : sur trois manières de l'enseigner à des étudiants de master, le jeu de rôle réel avec des fauteuils roulants et des combinaisons de vieillissement a produit le plus grand gain pré–post, la réalité virtuelle venait ensuite, et un exercice de persona ChatGPT purement dialogique arrivait en dernier ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Le temps d'exposition baissait dans le même ordre, ce que les auteurs concèdent laisser la comparaison confondue.
 
 L'apprentissage expérientiel se rattache à l'[[active-learning|apprentissage actif]], à l'[[project-based-learning|apprentissage par projet]], à l'[[embodied-learning|apprentissage incarné]], à la [[simulation|simulation]], à l'[[educational-robotics|robotique éducative]] et à la préparation professionnelle dans l'[[higher-ed|enseignement supérieur]].
 
@@ -72,7 +76,7 @@ Sur 26 études d'engagement communautaire, l'IA se concentrait dans la préparat
 **Pour les enseignants**
 
 - Structurez le cycle plutôt que l'activité : faire, puis réfléchir, puis conceptualiser, puis tester dans une situation nouvelle. Une séance qui s'arrête après le faire a produit de la familiarité, non de l'apprentissage.
-- Ajoutez le volet pratique là où le concept est abstrait et retirez-le là où le pratique est devenu tout le cours. Le concret est un moyen avec un coût en temps et un bénéfice en transfert, et le dosage est une décision de conception.
+- Ajoutez le volet pratique là où le concept est abstrait et retirez-le là où le pratique est devenu tout le cours. Le concret est un moyen avec un coût en temps et un bénéfice en [[transfer-of-learning|transfert]], et le dosage est une décision de conception.
 - Réservez l'IA à l'étape de réflexion, lorsque l'apprenant donne sens à ce qui s'est produit.
 
 **Pour les développeurs**

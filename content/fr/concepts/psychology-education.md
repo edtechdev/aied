@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la psychologie"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -10,9 +10,7 @@ assessment: [assessment-validity]
 level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
-translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+connected_resources: [integrating-generative-ai-in-psychology-courses]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,9 +21,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026]
-connected_resources: [integrating-generative-ai-in-psychology-courses]
+translation_of: concepts/psychology-education
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-15T17:05:00-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -34,7 +38,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## Questions à examiner
 
-- Les étudiants en psychologie sont l'échantillon le plus facile à recruter dans l'enseignement supérieur, si bien que la plupart des études sur « les étudiants et l'IA » sont en réalité des études d'étudiants en psychologie. Que peut vous apprendre un résultat issu d'une banque de participants sur votre propre cours, et que ne peut-il pas vous apprendre ?
+- Les étudiants en psychologie sont l'échantillon le plus facile à recruter dans l'enseignement supérieur, si bien que la plupart des études sur « les [[student-ai-interaction|étudiants et l'IA]] » sont en réalité des études d'étudiants en psychologie. Que peut vous apprendre un résultat issu d'une banque de participants sur votre propre cours, et que ne peut-il pas vous apprendre ?
 - Une banque d'items générée peut être fiable selon des standards acceptables tout en ne testant quasiment rien au-delà du rappel. Qu'est-ce qui compte le plus pour la note que vos étudiants obtiennent : que les marques soient cohérentes, ou que les items mesurent ce que le diplôme prétend ?
 - L'étude R-Tutor amène un modèle à guider plutôt qu'à répondre au sein d'un cours de statistique. Si le tuteur retient la réponse, qu'enseigne-t-il qu'un [[conversational-ai|agent conversationnel]] qui répond n'enseigne pas ?
 - Des stagiaires en counseling se sont entraînés avec un client simulé complaisant, émotionnellement plat et culturellement neutre. De ces trois traits, lequel vous inquiéterait le plus lors de la première séance réelle d'un stagiaire, et pourquoi ?
@@ -48,7 +52,7 @@ Séparer les deux représente tout le problème de l'IA pour la discipline. Ce q
 
 ## Pourquoi la psychologie domine la littérature
 
-Trois conditions expliquent le volume. Les départements de psychologie tiennent des banques de participants, si bien que recruter quelques centaines d'[[undergraduate-education|étudiants de premier cycle]] pour un sondage ne coûte presque rien. La scholarship of teaching and learning est bien établie dans la discipline, ce qui offre aux enseignants une voie pour publier des travaux au niveau du cours que la médecine et le droit canalisent surtout par l'agrément. Et les construits que le champ étudie — motivation, auto-efficacité, rétroaction, [[critical-thinking|pensée critique]] — sont les mêmes que la littérature sur l'IA veut mesurer, ce qui fait de la psychologie le lieu naturel pour développer et valider des instruments.
+Trois conditions expliquent le volume. Les départements de psychologie tiennent des banques de participants, si bien que recruter quelques centaines d'[[undergraduate-education|étudiants de premier cycle]] pour un sondage ne coûte presque rien. La scholarship of teaching and learning est bien établie dans la discipline, ce qui offre aux [[teacher-role|enseignants]] une voie pour publier des travaux au niveau du cours que la médecine et le droit canalisent surtout par l'agrément. Et les construits que le champ étudie — motivation, auto-efficacité, rétroaction, [[critical-thinking|pensée critique]] — sont les mêmes que la littérature sur l'IA veut mesurer, ce qui fait de la psychologie le lieu naturel pour développer et valider des instruments.
 
 Le résultat est une littérature où la discipline est le décor plutôt que le sujet. Une enquête menée auprès de 991 étudiants de premier cycle de cinq universités, dont 300 en psychologie, vous dit comment les étudiants en général utilisent l'IA ; elle ne vous dit pas si un diplôme de psychologie devrait exiger un cours de statistique dans lequel l'outil est interdit. Ces deux questions méritent d'être posées, et c'est à la seconde que sert la distinction.
 
@@ -60,6 +64,8 @@ La génération d'évaluations est le second filon. [[baudin-ai-generated-mcq-ps
 
 La statistique est le troisième, et l'intervention la mieux étayée. [[ai-tutor-statistical-programming-adoption-2026|Préau et coll.]] ont déployé un « R-Tutor » construit à cet effet dans un cours de programmation R d'un semestre pour des étudiants de premier cycle en psychologie à Tübingen, dans une [[longitudinal-research|conception longitudinale]] préenregistrée, avec un tuteur invité à guider plutôt qu'à répondre.
 
+**Une refonte axée sur la vérification dans un cours de premier cycle.** Toffolo, Vaassens et Hargis (2026) ont remanié deux devoirs d'un cours de psychologie de troisième année pour que les étudiants produisent un texte savant, vérifient ses sources par rapport aux lectures du cours et réfléchissent à leur usage. Parmi 51 étudiants, la littératie en IA générative auto-déclarée est passée de 79,88 à 93,76 et l'évaluation critique de 19,27 à 23,45, avec des gains totaux plus importants pour les utilisateurs moins expérimentés ; le dispositif pré-post non contrôlé ne peut montrer d'effets causaux ou durables ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et coll. (2026)]]).
+
 Un volume dirigé aborde la même question cours par cours plutôt que étude par étude. [[integrating-generative-ai-in-psychology-courses|Intégrer l'IA générative dans les cours de psychologie]] rassemble vingt et un récits de la Society for the Teaching of Psychology, organisés selon le cours qu'un enseignant s'apprête à donner : fondamentaux et transversaux, cliniques et de counseling, et les [[research-methods-aied|méthodes de recherche]] avec statistiques. Ses chapitres sont des comptes rendus de praticiens plutôt que des études, et leur niveau de preuve est inégal. Ils fournissent néanmoins ce que la littérature expérimentale d'ici ne peut pas, à savoir des dispositifs qui ont fonctionné dans des classes particulières. Trois engagements reviennent à travers eux. L'accès est étalé pour que les étudiants aient de quoi juger l'outil. La vérification est exigée et rendue visible. Et le jugement de l'enseignant sur les moments où l'outil ne doit pas être utilisé est considéré comme le résultat visé.
 
 ## Formation clinique et counseling
@@ -70,13 +76,15 @@ La psychologie clinique est le lieu où l'IA intervient comme une question profe
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] a modélisé 286 étudiants en psychologie et stagiaires en psychothérapie sur six domaines et trouvé trois à quatre classes latentes dans chacun. Il n'y a pas de stagiaire moyen : scepticisme, anxiété d'apprentissage, anxiété d'emploi et préoccupation du risque forment des profils distincts, et les profils diffèrent selon que l'outil sert d'aide à la rétroaction ou de recommandateur de traitement.
 
-Une seconde étude de client simulé passe de l'anxiété à l'évaluation. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez et González-Martín (2026)]] ont fait interroger un patient LLM par 21 étudiants de dernière année et noter le dépistage de Columbia : la confiance a augmenté, mais 38,1 % ont classé le patient sous la catégorie à haut risque, et le codage des transcriptions répartissait les erreurs entre des questions jamais posées et des révélations ensuite rétractées.
+Une seconde étude de client simulé passe de l'anxiété à l'évaluation. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez et González-Martín (2026)]] ont fait interroger un patient [[llm|LLM]] par 21 étudiants de dernière année et noter le dépistage de Columbia : la confiance a augmenté, mais 38,1 % ont classé le patient sous la catégorie à haut risque, et le codage des transcriptions répartissait les erreurs entre des questions jamais posées et des révélations ensuite rétractées.
+
+**La rétroaction des superviseurs peut être passée à l'échelle avec un modèle ouvert affiné.** Li, Xie et Lan (2026) ont entraîné un superviseur de rétroaction sensible à la résistance sur des réponses de conseillers annotées par des experts et l'ont testé dans un essai randomisé à trois groupes auprès de conseillers en exercice ; une rétroaction structurée complète a amélioré les quatre dimensions de pratique évaluées par le superviseur, tandis qu'un score seul ne l'a pas fait ([[li-resistance-feedback-counselor-training-2026|Li et coll. (2026)]]). L'essai porte sur la formation professionnelle continue plutôt que sur un cours initial, et ses résultats sont des notations par les superviseurs de réponses écrites plutôt que des résultats clients.
 
 ## Ce que les étudiants en psychologie savent, croient et font
 
 Les preuves côté étudiant représentent la plus grande part de la littérature et la moins spécifique à la discipline.
 
-Connaissance et jugement : [[mental-health-literacy-students-llms-2026|Richter et coll.]] ont demandé à 150 étudiants en psychologie de classer 30 énoncés de santé mentale et les ont comparés à quatre LLM sur 80 exécutions chacun ; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed et coll.]] ont testé si la [[ai-literacy|littératie en IA]] prédit le jugement éthique appliqué chez 531 étudiants de premier cycle avec six vignettes.
+Connaissance et jugement : [[mental-health-literacy-students-llms-2026|Richter et coll.]] ont demandé à 150 étudiants en psychologie de classer 30 énoncés de santé mentale et les ont comparés à quatre LLM sur 80 exécutions chacun ; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed et coll.]] ont testé si la [[ai-literacy|littératie en IA]] prédit le jugement [[ethics|éthique]] appliqué chez 531 étudiants de premier cycle avec six vignettes.
 
 Dispositions : [[critical-genai-use-predictors|Hefter, Paaßen et Berthold]] ont constaté que l'usage critique de GenAI est prédit par la connaissance mesurée à la fois par [[self-report-measures|auto-déclaration]] et par test objectif. L'orientation épistémique et les valeurs intellectuelles portaient le reste ; [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]] a trouvé l'usage continu médié par la [[trust|confiance]] et l'[[self-efficacy|auto-efficacité]] académique, l'[[anxiety-and-stress|anxiété liée à l'IA]] affaiblissant le premier maillon ; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et coll.]] ont trouvé la littératie de la rétroaction seul prédicteur significatif de la note de dissertation (β = 0,46) dans une tâche d'écriture assistée par IA simulée.
 
@@ -98,7 +106,7 @@ Deux limites méritent d'être dites. La théorie est habituellement importée c
 
 Lorsqu'un article dit « étayage » ou « pensée critique », demandez-vous quelle version de quelle théorie il entend : le mot accomplit un travail différent dans chacune.
 
-## Implications pour les enseignants de psychologie
+## Implications pour la pratique
 
 - **Décidez d'abord ce qu'est censé faire le diplôme, avant de décider ce que l'IA peut faire.** Un diplômé de psychologie doit évaluer des preuves, concevoir une étude et interpréter une statistique. Si tels sont les résultats, la question de l'évaluation est de savoir quelles tâches peuvent encore fournir leur preuve.
 - **Faites du cours de statistique le cas d'épreuve.** Il possède les preuves d'intervention les plus solides de la discipline (R-Tutor) et la tentation la plus claire de recourir à l'IA comme calculette plutôt que comme tuteur.

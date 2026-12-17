@@ -1,7 +1,7 @@
 ---
 title: "Administrateurs"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 institutions: [educational-policy-ai]
 translation_of: concepts/administrator
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [educational-policy-ai, governance, regulation, higher-ed, edtech-platform, learning-analytics, privacy, llm, generative-ai, student-experience, stakeholders, educational-development, teacher-role, ai-literacy, student-support-and-success]
 connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-anticipatory-governance-ai-higher-ed-2026, alrahmi-org-drivers-ai-adoption-he-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, genai-policies-higher-ed-computing, institutional-change-framework-ai, edtech-privacy-deferral-2026, students-at-stake-ai-deployment-risks-2026]
@@ -39,7 +43,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - La recherche constate un écart récurrent entre l'ambition politique de haut niveau et la mise en œuvre au quotidien. Où avez-vous vu une politique d'IA bien intentionnée échouer à atteindre la classe, et pourquoi pensez-vous qu'elle est restée en deçà ?
 - Les administrateurs doivent équilibrer l'opportunité [[pedagogy|pédagogique]] face au risque, à l'équité et à l'allocation des ressources. Si vous deviez choisir entre financer une nouvelle initiative d'IA et renforcer la gouvernance des données et la formation des enseignants, que choisiriez-vous, et pourquoi ?
 - Les décisions d'approvisionnement prises au niveau de l'établissement peuvent permettre ou contraindre ce que les enseignants et les étudiants peuvent réellement faire. Quelles questions voudriez-vous voir résolues avant que votre établissement ne signe un contrat pour une plateforme edtech d'IA ?
-- Les établissements traduisent la capacité de l'IA en cadres d'usage acceptable et en normes de données. Comment pesez-vous la promesse de l'innovation face aux implications pour la vie privée et l'équité des données que ces outils collectent ?
+- Les établissements traduisent la capacité de l'IA en cadres d'usage acceptable et en normes de données. Comment pesez-vous la promesse de l'innovation face aux implications pour la [[privacy|vie privée]] et l'équité des données que ces outils collectent ?
 - Les choix des administrateurs en matière d'outils de [[well-being|bien-être]] fondés sur l'IA façonnent directement l'expérience étudiante. Quelles données probantes voudriez-vous voir avant de déployer un outil d'IA destiné à soutenir — plutôt qu'à surveiller — les étudiants ?
 
 ## Introduction
@@ -56,13 +60,14 @@ L'adoption de l'IA dans l'éducation n'est pas purement une décision de classe 
 
 - **Les structures de direction accusent un retard sur l'intention stratégique.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] a constaté que seuls 7% des établissements avaient créé des postes de direction supérieure dédiés à l'IA, alors que 49% traitaient l'IA comme une priorité stratégique, les styles de direction responsabilisants et distributifs étant associés à un engagement plus fort des enseignants, et l'écart entre théorie et mise en œuvre étant le plus large là où la politique et l'infrastructure sont faibles.
 - **Bien-être et expérience étudiante :** les [[ai-campus-wellbeing-tools|outils de bien-être sur le campus fondés sur l'IA]] examinent comment les établissements déploient l'IA pour le [[student-support-and-success|soutien aux étudiants]], reliant les choix des administrateurs aux résultats en matière d'[[student-experience|expérience étudiante]].
-- **Gouvernance et réglementation :** les décisions des administrateurs interagissent avec la [[educational-policy-ai|politique éducative et l'IA]], la [[governance|gouvernance]] et la [[regulation|réglementation]] — les établissements traduisent la capacité de l'IA en cadres d'usage acceptable, en règles d'évaluation et en normes de gouvernance des données (voir l'[[genai-policies-higher-ed-computing|analyse des politiques institutionnelles sur GenAI]]).
+- **Gouvernance et réglementation :** les décisions des administrateurs interagissent avec la [[educational-policy-ai|politique éducative et l'IA]], la [[governance|gouvernance]] et la [[regulation|réglementation]] — les établissements traduisent la capacité de l'IA en cadres d'usage acceptable, en règles d'[[assessment|évaluation]] et en normes de gouvernance des données (voir l'[[genai-policies-higher-ed-computing|analyse des politiques institutionnelles sur GenAI]]).
 
 ## Connexions
 
 La perspective de l'administrateur est liée à la [[educational-policy-ai|politique éducative et l'IA]] (élaboration des politiques), à la [[governance|gouvernance]] et à la [[regulation|réglementation]] (gouvernance), aux [[edtech-platform|plateformes éducatives]] (approvisionnement et infrastructure), à l'[[learning-analytics|analytique de l'apprentissage]] (données institutionnelles) et à l'[[higher-ed|enseignement supérieur]]. Les décisions des administrateurs permettent ou contraignent le travail d'[[educational-development|développement pédagogique]], sur le [[teacher-role|rôle de l'enseignant]] et sur l'[[ai-literacy|IA et la littératie]] qui en dépendent.
 
 ## Implications pour la pratique
+
 **Pour les administrateurs**
 
 - Budgétez le poste de direction, pas seulement le document de stratégie. Quand 49 % déclarent l'IA prioritaire et 7 % créent des postes de direction, la contrainte déterminante est l'allocation et non la conviction.

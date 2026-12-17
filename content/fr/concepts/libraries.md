@@ -1,6 +1,7 @@
 ---
 title: "Bibliothèques"
 created: "2026-11-05T03:45:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -12,10 +13,6 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-12-08T16:37:24-05:00"
-translation_of: "concepts/libraries"
-source_updated: "2026-11-30T07:52:09-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -26,8 +23,15 @@ ai_assist:
     role: translation
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
+translation_of: "concepts/libraries"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-15T07:57:47-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -39,7 +43,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 - Un bureau de référence répondait autrefois à la question factuelle. Quand un [[conversational-ai|chatbot]] y répond en quelques secondes, à quoi sert le service — et que devrait faire le personnel qui le gérait à la place ?
 - Les revues systématiques constatent que l'adoption de l'IA se concentre sur la référence et le catalogage tandis que le financement est la barrière la plus citée. La contrainte déterminante est-elle l'argent, les compétences du personnel, ou l'absence d'une décision sur ce à quoi sert la bibliothèque ?
 - Les systèmes de bibliothèque voient toute la population qu'un outil de niveau cours ne voit jamais : les emprunteurs, les non-emprunteurs, les membres de la communauté. Cela fait-il de la bibliothèque le bon endroit pour héberger l'accès public à l'IA, ou le mauvais endroit pour concentrer la surveillance ?
-- La [[ai-literacy|littératie en IA]] et la littératie informationnelle sont toutes deux enseignées par les bibliothécaires et toutes deux manquent d'une évaluation stabilisée. Une bibliothèque doit-elle les fusionner en un seul programme, ou garder les cadres distincts ?
+- La [[ai-literacy|littératie en IA]] et la littératie informationnelle sont toutes deux enseignées par les bibliothécaires et toutes deux manquent d'une [[assessment|évaluation]] stabilisée. Une bibliothèque doit-elle les fusionner en un seul programme, ou garder les cadres distincts ?
 
 ## Introduction
 
@@ -51,13 +55,13 @@ Le sujet se distingue délibérément de [[librarians|la page sur les bibliothé
 
 Une [[meta-analysis-systematic-review|revue systématique]] de 29 études publiées entre 2020 et 2024 organise l'adoption de l'IA en six dimensions — services techniques, services de référence et d'information, services administratifs et circulation, développement des collections, littératie informationnelle et éducation des usagers, et [[educational-development|développement professionnel]] et collaboration — et situe le centre de gravité dans la référence : l'IA pour répondre aux questions directionnelles et de référence immédiate apparaît dans 34.48 % des études examinées, le catalogage et la référence transcrite par chat arrivant ensuite à 27.58 % chacun ([[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde, Ebiefung et Oladokun, 2026]]). La même revue enregistre ce que la littérature sur l'adoption adoucit habituellement : le financement est nommé comme barrière critique dans 48.28 % des études, les lacunes de compétences techniques et la mauvaise qualité des données dans 58.62 %, et la peur de la perte d'emploi dans 13.79 %.
 
-La répartition importe parce qu'elle décrit une bibliothèque qui automatise les parties de son travail déjà transactionnelles — la question directionnelle, la notice de catalogue, la transcription de chat — tandis que le travail exigeant du jugement reste humain. Cela concorde avec les preuves pédagogiques : une bibliothécaire intégrée consultée lorsqu'un système de recommandation était le moins confiant traitait surtout des questions d'évaluation des sources, et non des questions de recherche documentaire ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+La répartition importe parce qu'elle décrit une bibliothèque qui automatise les parties de son travail déjà transactionnelles — la question directionnelle, la notice de catalogue, la transcription de chat — tandis que le travail exigeant du jugement reste humain. Cela concorde avec les preuves pédagogiques : une bibliothécaire intégrée consultée lorsqu'un [[recommender-systems-and-learning-paths|système de recommandation]] était le moins confiant traitait surtout des questions d'évaluation des sources, et non des questions de recherche documentaire ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
 Une revue intégrative portant sur une décennie de publications en libre accès retrace ce mouvement comme un passage de l'automatisation de tâches précises à l'assistance conversationnelle et à des services redevables. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] relève cinq tendances : un éventail d'applications qui s'élargit, des attentes croissantes d'aide conversationnelle, une demande plus forte de littératie en IA chez le personnel et les usagers, un accès inégal selon les régions et les institutions, et un examen de plus en plus attentif de la fiabilité. Les données probantes sur les résultats derrière ces tendances sont minces — elles reposent surtout sur une poignée de petites évaluations de services — et la revue est intégrative, ne revendiquant ni nouvel export de base de données ni réseau de citations.
 
 ## La couche de recherche se déplace
 
-Le système de découverte de la bibliothèque n'est plus la seule route vers le registre. Dans une enquête auprès de 236 étudiants universitaires américains, les moteurs de recherche restaient dominants pour la recherche académique, mais l'IA générative était devenue une source significative, les étudiants plus jeunes et internationaux étant plus susceptibles de l'utiliser et les gros utilisateurs plus satisfaits des réponses ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Les données comportementales compliquent l'[[self-report-measures|auto-déclaration]] : dans une université chinoise, neuf ans d'historique de prêts couvrant 3.2 millions de transactions n'ont montré aucun changement de niveau ni de tendance au point de rupture de janvier 2023 avec l'IA générative, même si une enquête parallèle auprès de 368 étudiants a trouvé une utilisation substitutive de l'IA faiblement associée à une intention réduite de continuer à utiliser le papier ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). La lecture honnête est que le déplacement est réel dans la préférence déclarée et inégal dans le comportement, ce qui est exactement le type d'écart qu'une bibliothèque est en mesure de mesurer et qu'un cours ne l'est pas.
+Le système de découverte de la bibliothèque n'est plus la seule route vers le registre. Dans une enquête auprès de 236 étudiants [[higher-ed|universitaires]] américains, les moteurs de recherche restaient dominants pour la recherche académique, mais l'IA générative était devenue une source significative, les étudiants plus jeunes et internationaux étant plus susceptibles de l'utiliser et les gros utilisateurs plus satisfaits des réponses ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Les données comportementales compliquent l'[[self-report-measures|auto-déclaration]] : dans une université chinoise, neuf ans d'historique de prêts couvrant 3.2 millions de transactions n'ont montré aucun changement de niveau ni de tendance au point de rupture de janvier 2023 avec l'IA générative, même si une enquête parallèle auprès de 368 étudiants a trouvé une utilisation substitutive de l'IA faiblement associée à une intention réduite de continuer à utiliser le papier ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). La lecture honnête est que le déplacement est réel dans la préférence déclarée et inégal dans le comportement, ce qui est exactement le type d'écart qu'une bibliothèque est en mesure de mesurer et qu'un cours ne l'est pas.
 
 ## Enseignement, dotation en personnel et base de recherche
 
@@ -67,7 +71,7 @@ La capacité du personnel est la contrainte récurrente dans les travaux d'enqu�
 
 C'est sur la dotation en personnel que les revues s'écartent du récit du remplacement. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole et Osuagwu (2026)]] ont mené une recherche PRISMA qui a ramené 1 684 enregistrements à 42 études et ont trouvé une transformation des rôles plutôt qu'un remplacement : des postes dédiés de bibliothécaire IA, des tâches d'IA absorbées dans le travail de référence, d'enseignement, de métadonnées et de gestion, et cinq grappes de compétences récurrentes menées par l'IA et la [[statistics-and-data-science-education|littératie des données]] et l'[[critical-thinking|évaluation critique]] des sorties machines. Leur constat sur la formation est le plus pratique : la littérature attend une [[professional-training|reconversion]] tout en rapportant peu de soutien structuré pour elle.
 
-Cette littérature compte la reconversion comme disponible ou absente ; un commentaire portant sur un seul établissement demande qui se trouve à l'intérieur. Murph soutient que les programmes destinés au personnel des bibliothèques désignent les administrateurs et les [[librarians|bibliothécaires]], tandis que le personnel de soutien et les étudiants salariés en travail-études qui assurent une grande part du travail que les outils atteignent désormais restent à l'extérieur — des étudiants qui sont des salariés au titre du Fair Labor Standards Act de 1938 tel qu'amendé, et sur les heures faiblement rémunérées desquels la bibliothèque repose. Les superviseurs qui demandent à ceux qui sont le moins en mesure de refuser d'essayer un outil d'IA transforment l'adoption en un essai mené sur les personnes les moins bien établies, ce qui fait de la lacune de formation une question de qui compte comme personnel avant d'être une question d'heures ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
+Cette littérature compte la reconversion comme disponible ou absente ; un commentaire portant sur un seul établissement demande qui se trouve à l'intérieur. Murph soutient que les programmes destinés au personnel des bibliothèques désignent les [[administrator|administrateurs]] et les [[librarians|bibliothécaires]], tandis que le personnel de soutien et les étudiants salariés en travail-études qui assurent une grande part du travail que les outils atteignent désormais restent à l'extérieur — des étudiants qui sont des salariés au titre du Fair Labor Standards Act de 1938 tel qu'amendé, et sur les heures faiblement rémunérées desquels la bibliothèque repose. Les superviseurs qui demandent à ceux qui sont le moins en mesure de refuser d'essayer un outil d'IA transforment l'adoption en un essai mené sur les personnes les moins bien établies, ce qui fait de la lacune de formation une question de qui compte comme personnel avant d'être une question d'heures ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## L'accès public comme question d'IA
 

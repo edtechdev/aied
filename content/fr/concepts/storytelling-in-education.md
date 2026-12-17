@@ -1,7 +1,7 @@
 ---
 title: "Le récit en éducation"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -21,13 +21,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Le récit en éducation (Storytelling in education)** — l'usage du récit comme outil [[pedagogy|pédagogique]] pour engager les apprenants, transmettre du sens et soutenir la construction des connaissances, la créativité et le lien émotionnel. Le récit est une manière naturelle et motivante pour les apprenants de donner un sens au monde, et il est de plus en plus combiné à la technologie — y compris l'IA et les [[educational-robotics|robots sociaux]] — pour créer des expériences narratives interactives et adaptatives. Le récit numérique et médié par les robots peut ajouter de l'interactivité, de la [[personalized-learning|personnalisation]] et une incarnation corporelle que le récit conventionnel (sur papier ou sur diapositives) ne possède pas.
+> **Le récit en éducation (Storytelling in education)** — l'usage du récit comme outil [[pedagogy|pédagogique]] pour engager les [[learners|apprenants]], transmettre du sens et soutenir la construction des connaissances, la créativité et le lien émotionnel. Le récit est une manière naturelle et motivante pour les apprenants de donner un sens au monde, et il est de plus en plus combiné à la technologie — y compris l'IA et les [[educational-robotics|robots sociaux]] — pour créer des expériences narratives interactives et adaptatives. Le récit numérique et médié par les robots peut ajouter de l'interactivité, de la [[personalized-learning|personnalisation]] et une incarnation corporelle que le récit conventionnel (sur papier ou sur diapositives) ne possède pas.
 
 ## Questions à examiner
 
@@ -43,7 +47,7 @@ Le récit prend appui sur la [[motivation|motivation]], l'[[student-engagement|e
 
 ## Comment le récit apparaît dans la recherche
 
-- **Le récit médié par les robots :** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] utilise un robot de récit numérique interactif d'apparence humaine et constate des gains significatifs d'engagement comportemental et cognitif par rapport aux méthodes sur papier et sur PowerPoint ; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] permet aux enseignants de créer, à partir de contenus de [[curriculum-design|programme]], des activités de récit scénarisées propulsées par des LLM.
+- **Le récit médié par les robots :** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] utilise un robot de récit numérique interactif d'apparence humaine et constate des gains significatifs d'engagement comportemental et cognitif par rapport aux méthodes sur papier et sur PowerPoint ; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] permet aux [[teacher-role|enseignants]] de créer, à partir de contenus de [[curriculum-design|programme]], des activités de récit scénarisées propulsées par des LLM.
 - **Les gains d'engagement ont une taille, et la motivation ne suivait pas.** MotiBo a devancé de 27,06% et 30,00% les méthodes sur papier et sur PowerPoint pour l'engagement comportemental et cognitif (p < .05 dans les deux cas), tandis que la motivation intrinsèque augmentait de 20,21% sans atteindre la signification (p = .07). L'engagement a bougé, la motivation n'a pas franchi son seuil, et la quasi-expérience de cinq jours n'a mesuré aucune issue d'apprentissage ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 - **La co-création narrative en interaction homme-robot :** [[icub-humanoid-storytelling-llm-hri-2025|l'étude narrative iCub]] explore la co-création d'histoires entre l'humain et le robot, en intégrant des modèles génératifs pour une interaction contextuellement appropriée.
 - **Le récit et la créativité :** le récit soutient la [[creativity|créativité]] et le développement de la [[language-learning|langue]], et sert à renforcer la motivation et l'engagement dans les contextes de [[k-12|primaire et secondaire]].
@@ -54,6 +58,15 @@ Le récit prend appui sur la [[motivation|motivation]], l'[[student-engagement|e
 - **Le récit est le cadre évaluatif, et pas seulement la destination de la production.** Dans une école maternelle turque, 22 enfants ont construit des albums illustrés avec une enseignante qui rédigeait chaque invite d'image. Leurs jugements sur les images générées portaient sur leur adéquation au récit — laquelle des quatre candidates la classe garderait, si un objet supplémentaire « comme un pilote » y avait sa place, si une image était laide parce qu'une fleur demandée manquait — et s'accompagnaient de jugements de plausibilité tels que « un papillon avec des lunettes, ça ne peut pas être » ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). La narration a donné à la classe une raison d'inspecter les productions trait par trait, ce qui est précisément ce qui a rendu visible leur raisonnement sur l'outil.
 
 Le récit est en lien avec l'[[student-engagement|engagement des étudiants]], la [[motivation|motivation]], la [[creativity|créativité]], la [[educational-robotics|robotique éducative]], l'[[language-learning|apprentissage des langues]], l'[[social-emotional-learning|apprentissage socioémotionnel]] et les [[educational-robotics|robots éducatifs]].
+
+## Implications pour la pratique
+
+- Les enseignants peuvent laisser un outil de suggestion fournir des détails tout en gardant le choix de la séquence et de l'accent chez l'étudiant, car la qualité d'auteur au niveau de la phrase a survécu à la co-création, mais pas la structure narrative.
+- Les concepteurs pédagogiques peuvent vérifier la structure et la cohérence des histoires générées plutôt que leur poli ou leur longueur, là où la fiction générée obtenait les scores les plus faibles.
+- Les concepteurs de curriculum peuvent faire de l'histoire elle-même le test, en demandant aux apprenants de juger si une image ou un rebondissement convient au récit, ce qui leur donne une raison d'inspecter une production de près.
+- Les développeurs de corps enseignant peuvent montrer aux enseignants les voies qui préservent la qualité d'auteur — narration orale, dessin et dictée — avant de recourir par défaut au texte généré pour les étudiants qui ont du mal à écrire.
+- Les administrateurs peuvent demander une mesure d'apprentissage au-delà de l'engagement avant d'acheter un robot conteur, car les gains d'engagement rapportés jusqu'ici sont venus sans elle.
+- Les chercheurs peuvent rapporter la narrativité et la compréhension à côté de l'engagement, et traiter un résultat de motivation non significatif comme une partie du constat.
 
 ## Idées fausses courantes
 

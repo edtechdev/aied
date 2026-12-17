@@ -2,14 +2,14 @@
 title: "Apprentissage multilingue"
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-13T21:12:07-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
 connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026]
@@ -63,23 +67,23 @@ L'apprentissage multilingue est une dimension d'équité centrale de l'[[ai-educ
 
 L'IA multilingue doit aller au-delà de la traduction pour refléter la [[culturally-relevant-pedagogy|pédagogie culturellement pertinente]] — en générant un contenu linguistiquement et contextuellement approprié. Des études sur la [[llm-cultural-relevance-k12|pertinence culturelle des grands modèles de langue dans le primaire et le secondaire]] et sur l'[[scaffolding-critical-engagement-genai-minority-students|engagement critique envers l'IA générative chez les étudiants issus de minorités]] montrent que l'alignement linguistique et culturel détermine si les étudiants en bénéficient réellement. Non traité, le biais monolingue dans l'IA creuse la [[digital-divide|fracture numérique]] et sape l'[[equity-in-ai-education|équité]] dans les pays du [[global-south|Sud global]].
 
-Un audit des principes d'IA liés à l'éducation de 28 universités australiennes a constaté qu'aucune des 28 n'aborde la situation des étudiants issus de milieux non anglophones. Les seules mentions de la langue étaient un usage autorisé à Edith Cowan et une interdiction de la traduction par IA à Bond, ce qui renvoie la question aux cours individuels plutôt qu'aux principes institutionnels ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
+Un audit des principes d'IA liés à l'éducation de 28 [[higher-ed|universités]] australiennes a constaté qu'aucune des 28 n'aborde la situation des étudiants issus de milieux non anglophones. Les seules mentions de la langue étaient un usage autorisé à Edith Cowan et une interdiction de la traduction par IA à Bond, ce qui renvoie la question aux cours individuels plutôt qu'aux principes institutionnels ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
-Le translanguaging est une affordance que les [[conversational-ai|agents conversationnels]] génératifs ajoutent et que les outils linguistiques antérieurs n'offraient pas. Dans une [[meta-analysis-systematic-review|revue systématique]] de 24 études, les apprenants demandaient des expressions contextualisées et des explications dans leur propre langue comme passerelle vers la langue cible, un usage que les auteurs de la revue classent comme une nouvelle sous-affordance plutôt que comme un simple réagencement de l'existant ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
+Le translanguaging est une affordance que les [[conversational-ai|agents conversationnels]] génératifs ajoutent et que les outils linguistiques antérieurs n'offraient pas. Dans une [[meta-analysis-systematic-review|revue systématique]] de 24 études, les apprenants demandaient des expressions contextualisées et des explications dans leur propre langue comme passerelle vers la [[language-learning|langue cible]], un usage que les auteurs de la revue classent comme une nouvelle sous-affordance plutôt que comme un simple réagencement de l'existant ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
-Le coût linguistique de l'entrée en formation aux outils est mesurable : [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] ont constaté que les apprenants de l'anglais passaient significativement plus de temps sur un tutoriel guidé de construction d'agents que les locuteurs natifs, tandis que la tâche de conception ouverte ne montrait aucune différence.
+Le coût linguistique de l'entrée en formation aux outils est mesurable : [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] ont constaté que les apprenants de l'anglais passaient significativement plus de temps sur un tutoriel guidé de construction d'[[agentic-ai|agents]] que les locuteurs natifs, tandis que la tâche de conception ouverte ne montrait aucune différence.
 
 L'anglais domine même là où quatre langues sont d'usage quotidien. Parmi 42 étudiants de Curaçao et d'Aruba, deux tiers ont désigné l'anglais comme leur langue préférée pour l'IA, et seules les sessions GPT basculaient vers le papiamentu lorsque la conversation devenait locale ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
 
-**Les langues non prises en charge sont un mur structurel, et non un problème d'invite.** Dans des entretiens avec 30 enseignants du primaire et du secondaire en Afrique du Sud, à Taïwan et aux États-Unis, huit ne parvenaient pas à obtenir une production utilisable en sepedi, sesotho ou afrikaans, et un enseignant taïwanais n'obtenait aucune des deux langues locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Les auteurs nomment **distance culturelle** l'écart entre le répertoire culturel par défaut d'un modèle et les exigences d'une classe, et le gradent selon l'effort dépensé par l'enseignant et selon que cet effort produit une sortie utilisable. Des modifications mineures marquent une faible distance, une réinvitation soutenue une distance moyenne, et les langues absentes, les savoirs non numérisés et les filtres de contenu une distance élevée, que nul effort d'enseignant ne comble. La distance s'attache à une tâche plutôt qu'à un outil ou à une culture, si bien que le même enseignant se situait à plusieurs niveaux.
+**Les langues non prises en charge sont un mur structurel, et non un problème d'invite.** Dans des entretiens avec 30 [[teacher-role|enseignants]] de la [[k-12|maternelle au lycée]] en Afrique du Sud, à Taïwan et aux États-Unis, huit ne parvenaient pas à obtenir une production utilisable en sepedi, sesotho ou afrikaans, et un enseignant taïwanais n'obtenait aucune des deux langues locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Les auteurs nomment **distance culturelle** l'écart entre le répertoire culturel par défaut d'un modèle et les exigences d'une classe, et le gradent selon l'effort dépensé par l'enseignant et selon que cet effort produit une sortie utilisable. Des modifications mineures marquent une faible distance, une réinvitation soutenue une distance moyenne, et les langues absentes, les savoirs non numérisés et les filtres de contenu une distance élevée, que nul effort d'enseignant ne comble. La distance s'attache à une tâche plutôt qu'à un outil ou à une culture, si bien que le même enseignant se situait à plusieurs niveaux.
 
 ## Biais d'évaluation
 
 Les préoccupations multilingues affectent aussi l'[[automated-assessment|évaluation automatisée]] : [[ai-scoring-language-bias-physics|la notation par IA peut présenter un biais linguistique]] (par exemple, en [[physics-education|physique]]), pénalisant les locuteurs non natifs. Garantir que les outils d'évaluation sont équitables entre les langues fait partie de l'[[assessment-validity|évaluation de la validité]].
 
-Le jugement comparatif fondé sur les grands modèles de langue est un cas où le biais suivait la référence humaine plutôt que le modèle : les scores pour les écrits informationnels des niveaux 3 à 6 convergeaient avec les [[rubrics|barèmes]] des chercheurs (r = ,59–,73) et montraient des profils de biais prédictif pour les apprenants multilingues similaires à ceux de la notation humaine, sans aucune preuve qu'une plus grande capacité ou un coût plus élevé du modèle améliorait la validité ([[llm-comparative-judgment-writing-screening-2026|Mercer et Reed (2026)]]).
+Le jugement comparatif fondé sur les grands modèles de langue est un cas où le biais suivait la référence humaine plutôt que le modèle : les scores pour les [[writing-education|écrits]] informationnels des niveaux 3 à 6 convergeaient avec les [[rubrics|barèmes]] des chercheurs (r = ,59–,73) et montraient des profils de biais prédictif pour les apprenants multilingues similaires à ceux de la notation humaine, sans aucune preuve qu'une plus grande capacité ou un coût plus élevé du modèle améliorait la validité ([[llm-comparative-judgment-writing-screening-2026|Mercer et Reed (2026)]]).
 
-## Implications pour les enseignants en contextes multilingues
+## Implications pour la pratique
 
 - **Étendez l'IA aux langues des apprenants, et pas seulement à l'anglais.** Ajustez finement ou configurez des modèles pour des langues à faibles ressources et non dominantes ([[multilingual-adaptive-learning-nigeria-2026|plateforme de pidgin nigérian]]) plutôt que d'imposer des outils uniquement anglophones ; associez l'IA à la [[rag|RAG (génération augmentée par récupération)]] et à des corpus locaux lorsque c'est possible.
 - **Protégez l'évaluation du biais linguistique.** [[ai-scoring-language-bias-physics|La notation par IA]] peut pénaliser les locuteurs non natifs — utilisez une évaluation sensible à la langue ou modérée par un humain pour protéger l'[[assessment-validity|évaluation de la validité]] et l'[[equity-in-ai-education|équité]].

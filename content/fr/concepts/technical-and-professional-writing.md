@@ -1,7 +1,7 @@
 ---
 title: "L'écriture technique et professionnelle"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers]
 confidence: high
 translation_of: concepts/technical-and-professional-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [writing-education, engineering-education, assessment, feedback, academic-integrity, ai-literacy, scaffolding, prompt-engineering, generative-ai]
 connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026, chatgpt-software-documentation-audience-2025]
@@ -80,13 +84,13 @@ L'incertitude tient à la conception des preuves. Six de ces neuf études sont d
 ## Implications pour la pratique
 
 - **Les enseignants de laboratoire.** Pondérer les références, l'incertitude et l'interprétation des données au-dessus de la mise en forme dans le barème du rapport. Ce sont les sections que l'IA ne peut pas remplir, et relever leur poids est ce qui restaure la note comme preuve.
-- **Les coordinateurs de cours.** Exiger un brouillon humain avant l'exposition à l'IA, comme le fait Cavanaugh, et recueillir la comparaison. C'est dans la réflexion que les étudiants montrent s'ils savent dire quelles décisions étaient les leurs.
+- **Les coordinateurs de cours.** Exiger un brouillon humain avant l'exposition à l'IA, comme le fait Cavanaugh, et recueillir la comparaison. C'est dans la [[reflection|réflexion]] que les étudiants montrent s'ils savent dire quelles décisions étaient les leurs.
 - **Les directeurs de programme.** Auditer les genres que votre curriculum envoie vers l'industrie. Les notes de service, les modes d'emploi et les spécifications sont ceux que les employeurs lisent, et ceux pour lesquels les brouillons d'IA sont les moins adéquats.
 - **Les centres d'écriture et le personnel de [[feedback|rétroaction]].** Demander l'invite avant le brouillon. La spécificité des invites séparait les utilisateurs solides des faibles dans la classe de Das plus que le choix du modèle.
 
 ## Limites des preuves
 
-Aucune étude ici n'a noté la qualité des rapports en aveugle, et aucune n'a suivi les étudiants dans la pratique professionnelle. Les enquêtes d'adoption mesurent ce que les étudiants disent faire, non ce que montrent leurs documents. La littérature de communication professionnelle qui porterait le versant rhétorique — la théorie du public, la rédaction technique, la conception des modes d'emploi — est citée dans les revues du domaine mais n'a pas été ingérée ici.
+Aucune étude ici n'a noté la qualité des rapports en aveugle, et aucune n'a suivi les étudiants dans la pratique professionnelle. Les [[self-report-measures|enquêtes d'adoption]] mesurent ce que les étudiants disent faire, non ce que montrent leurs documents. La littérature de communication professionnelle qui porterait le versant rhétorique — la théorie du public, la rédaction technique, la conception des modes d'emploi — est citée dans les revues du domaine mais n'a pas été ingérée ici.
 
 ## Idées fausses courantes
 

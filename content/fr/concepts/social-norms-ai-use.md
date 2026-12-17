@@ -1,7 +1,7 @@
 ---
 title: Normes sociales de l'usage de l'IA
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,13 +25,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Les normes sociales de l'usage de l'IA** — les règles informelles, appliquées localement, qui décident du moment où les apprenants et les enseignants peuvent utiliser l'IA générative, de l'ouverture avec laquelle ils peuvent l'admettre, et de ce qui compte comme [[academic-integrity|triche]] dans la pratique plutôt que dans la politique. La recherche est mince sur les normes comme sujet et épaisse sur les mécanismes qui les produisent. Les apprenants ne peuvent pas inférer de manière fiable l'usage de l'IA des uns et des autres : la corrélation médiane entre les estimations d'un observateur et son propre profil d'usage [[self-report-measures|auto-déclaré]] était de r = 0,73 aux deux vagues, et l'exactitude du classement pour le *type* d'usage de l'IA était de r = 0,34 à la seconde vague. [[shame-guilt-ai-regulation-computing-education|La honte et la culpabilité régulent la visibilité plutôt que l'usage]], produisant dissimulation et divulgation sélective au lieu d'un changement de comportement. Les normes disciplinaires divergent fortement : des devoirs intégrant l'IA sont apparus dans 27% des syllabus de gestion et 5% des syllabus d'humanités sur 31 000 cours. Et la littérature formelle d'[[ethics|éthique]] achemine aux utilisateurs finaux les normes les moins nombreuses et les moins actionnables, ce qui signifie que les personnes soumises aux normes de la classe sont largement absentes des documents qui les discutent.
+> **Les normes sociales de l'usage de l'IA** — les règles informelles, appliquées localement, qui décident du moment où les [[learners|apprenants]] et les [[teacher-role|enseignants]] peuvent utiliser l'IA générative, de l'ouverture avec laquelle ils peuvent l'admettre, et de ce qui compte comme [[academic-integrity|triche]] dans la pratique plutôt que dans la politique. La recherche est mince sur les normes comme sujet et épaisse sur les mécanismes qui les produisent. Les apprenants ne peuvent pas inférer de manière fiable l'usage de l'IA des uns et des autres : la corrélation médiane entre les estimations d'un observateur et son propre profil d'usage [[self-report-measures|auto-déclaré]] était de r = 0,73 aux deux vagues, et l'exactitude du classement pour le *type* d'usage de l'IA était de r = 0,34 à la seconde vague. [[shame-guilt-ai-regulation-computing-education|La honte et la culpabilité régulent la visibilité plutôt que l'usage]], produisant dissimulation et divulgation sélective au lieu d'un changement de comportement. Les normes disciplinaires divergent fortement : des devoirs intégrant l'IA sont apparus dans 27% des syllabus de gestion et 5% des syllabus d'[[humanities-education|humanités]] sur 31 000 cours. Et la littérature formelle d'[[ethics|éthique]] achemine aux utilisateurs finaux les normes les moins nombreuses et les moins actionnables, ce qui signifie que les personnes soumises aux normes de la classe sont largement absentes des documents qui les discutent.
 
 ## Questions à examiner
 
@@ -45,7 +49,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## Introduction
 
-La [[regulation|réglementation]] formelle de l'[[ai-education|IA en éducation]] arrive sous forme de politique : déclarations d'usage acceptable, clauses de syllabus, procédures d'[[ai-detection|détection]], systèmes de [[remote-proctoring|surveillance]], codes d'honneur. Tout ce que les étudiants éprouvent réellement, cependant, se situe sous cette couche. Un camarade de classe qui ne mentionne jamais utiliser ChatGPT, un enseignant qui dit « je me moque de la manière dont vous l'écrivez » puis l'interdit dans le syllabus, un groupe d'étude qui s'est discrètement mis d'accord sur ce qui est juste, un département où tout le suppose que la courbe de notation a déjà changé. Ce sont des normes : des attentes partagées quant au comportement acceptable, appliquées par l'approbation, la désapprobation et le risque d'être vu.
+La [[regulation|réglementation]] formelle de l'[[ai-education|IA en éducation]] arrive sous forme d'[[educational-policy-ai|politique]] : déclarations d'usage acceptable, clauses de syllabus, procédures d'[[ai-detection|détection]], systèmes de [[remote-proctoring|surveillance]], codes d'honneur. Tout ce que les étudiants éprouvent réellement, cependant, se situe sous cette couche. Un camarade de classe qui ne mentionne jamais utiliser ChatGPT, un enseignant qui dit « je me moque de la manière dont vous l'écrivez » puis l'interdit dans le syllabus, un groupe d'étude qui s'est discrètement mis d'accord sur ce qui est juste, un département où tout le suppose que la courbe de notation a déjà changé. Ce sont des normes : des attentes partagées quant au comportement acceptable, appliquées par l'approbation, la désapprobation et le risque d'être vu.
 
 La base de preuves a beaucoup à dire sur cette couche. Il convient de bien distinguer celle-ci, parce que l'expression « [[curriculum-design|curriculum]] caché » est souvent utilisée de manière relâchée pour désigner tout ce qui est officieux. Ici, le sujet est plus étroit : les règles opératoires sur l'usage de l'IA, la manière dont elles se forment, dont elles sont appliquées, et la faiblesse du lien qui les unit aux règles écrites. Presque aucune étude ne mesure directement les normes, ce qui est en soi un constat. Ce dont elle dispose, ce sont des preuves répétées sur les mécanismes : l'inférence, la divulgation, l'émotion, et la variation disciplinaire qui façonne ce que toute norme locale peut devenir.
 
@@ -79,7 +83,7 @@ Le [[group-work|travail de groupe]] est le lieu où les normes informelles font 
 
 ## Éthique formelle, normes vécues
 
-La littérature professionnelle sur l'éthique de l'IA et la norme de classe qu'elle est censée atteindre s'éloignent l'une de l'autre, et l'écart est documenté. [[agarwal-ethical-values-norms-aied-2026|Une revue systématique des valeurs et normes éthiques]] a extrait les normes de 15 articles et les a projetées sur quatre ensembles de parties prenantes issus de Smuha (2022). Les développeurs ont reçu le plus de normes, suivis des instituts éducatifs et des régulateurs. Les utilisateurs finaux ont reçu les normes les moins nombreuses et les moins actionnables, aucune norme ne traitant directement les étudiants sur la non-discrimination, la gestion des données ou l'adéquation éducative, et les voix étudiantes étant essentiellement absentes du matériau.
+La littérature professionnelle sur l'éthique de l'IA et la norme de classe qu'elle est censée atteindre s'éloignent l'une de l'autre, et l'écart est documenté. [[agarwal-ethical-values-norms-aied-2026|Une revue systématique des valeurs et normes éthiques]] a extrait les normes de 15 articles et les a projetées sur quatre ensembles de [[stakeholders|parties prenantes]] issus de Smuha (2022). Les développeurs ont reçu le plus de normes, suivis des instituts éducatifs et des régulateurs. Les utilisateurs finaux ont reçu les normes les moins nombreuses et les moins actionnables, aucune norme ne traitant directement les étudiants sur la non-discrimination, la gestion des données ou l'adéquation éducative, et les voix étudiantes étant essentiellement absentes du matériau.
 
 Le résultat est une littérature qui spécifie des obligations pour les gens qui construisent et achètent l'IA, et laisse les gens qui vivent avec elle dans la classe élaborer leurs propres règles. C'est une explication plausible de la raison pour laquelle les normes que décrivent les étudiants, comme dans l'étude sur la honte et la culpabilité, portent si souvent sur la visibilité et la réputation plutôt que sur les valeurs que nomment les documents d'éthique. Les deux systèmes régulent des choses différentes.
 
@@ -94,7 +98,7 @@ Deux autres études expliquent pourquoi la surveillance est un mauvais outil pou
 Le coût de cette substitution apparaît là où le corps professoral et les étudiants parlent réellement. Sur 253 222 enregistrements liés à l'IA provenant de 26 sous-forums Reddit sur l'éducation, un tiers de tous les fils de discussion entre corps professoral et étudiants portaient sur des différends de détection ou d'application, les étudiants en ouvraient 68,4%, et la négativité prédisait l'engagement (ρ = −0,72) — le conflit adversatif, et non la délibération, est la forme de contact entre rôles la plus volumineuse au sujet de l'[[generative-ai|IA générative]] ([[reddit-genai-education-discourse-analysis-2026|Yüce et coll. (2026)]]).
 
 ## Implications pour la pratique
-- **Rendre l'usage visible au lieu de l'inférer.** Les étudiants ne peuvent pas se juger les uns les autres avec exactitude, et la collaboration répétée n'y remédie pas. Des enregistrements partagés légers du travail appuyé par l'IA, des annotations ou des historiques de prompts donnent à un groupe quelque chose de factuel sur quoi raisonner.
+- **Rendre l'usage visible au lieu de l'inférer.** Les étudiants ne peuvent pas se juger les uns les autres avec exactitude, et la [[collaborative-learning|collaboration]] répétée n'y remédie pas. Des enregistrements partagés légers du travail appuyé par l'IA, des annotations ou des historiques de prompts donnent à un groupe quelque chose de factuel sur quoi raisonner.
 - **Vous attendre à ce que la norme parlée batte la norme écrite.** Si ce qui se dit en classe contredit le syllabus, les étudiants suivront la classe. L'alignement entre les deux vaut plus qu'une clause plus stricte.
 - **Traiter la divulgation comme un problème de conception, non comme un problème de vertu.** La divulgation devient probable lorsque le fait de rendre compte est plus sûr ou plus précieux que la dissimulation. Cela signifie rendre l'usage divulgué lisible dans l'évaluation elle-même, plutôt que de réclamer l'honnêteté comme un trait de caractère.
 - **Respecter la variation disciplinaire.** Un écart de 27% à 5% entre départements n'est pas une incohérence à normaliser, ce sont des jugements différents sur ce que le titre certifie. Les injonctions à l'échelle de l'institution tendent à être rédigées pour une discipline qui n'existe pas.

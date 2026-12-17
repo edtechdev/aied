@@ -1,7 +1,7 @@
 ---
 title: Apprentissage par renforcement
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-15T11:55:51-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -11,7 +11,7 @@ level: [special education, k 12, higher ed]
 confidence: medium
 
 translation_of: concepts/reinforcement-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -23,13 +23,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [intelligent-tutoring, student-experience, stem-education, self-regulated-learning, scaffolding, active-learning, edtech-platform, higher-ed, learning-analytics, open-source, pedagogical-safety, llm-training-and-fine-tuning, ai-technologies]
 connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teaching, singh-eduqwen-pedagogical-rl-2026, residencyrl-clinical-rl-training-2026, learnlm-improving-gemini-learning, adaptive-scaffolding-cognitive-engagement-its, riedmann-reinforcement-learning-education-review-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'apprentissage par renforcement** entraîne des tuteurs et des agents d'IA par des signaux de récompense : [[special-r1-rl-special-education|Lee (2026)]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] et [[ai-coaching-rl-skill-development|Wang (2026)]] alignent l'apprentissage par renforcement sur des [[pedagogy|objectifs pédagogiques]], y compris la sécurité et le transfert de compétences ([[intelligent-tutoring|tutorat intelligent]], [[agentic-ai|IA agentique]]).
+> **L'apprentissage par renforcement** entraîne des tuteurs et des agents d'IA par des signaux de récompense : [[special-r1-rl-special-education|Lee et al., 2026]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa et al. (2026)]] et [[ai-coaching-rl-skill-development|Wang et al. (2026)]] alignent l'apprentissage par renforcement sur des [[pedagogy|objectifs pédagogiques]], y compris la sécurité et le [[transfer-of-learning|transfert de compétences]] ([[intelligent-tutoring|tutorat intelligent]], [[agentic-ai|IA agentique]]).
 
 ## Questions à examiner
 
@@ -47,10 +51,10 @@ L'apprentissage par renforcement (RL) entraîne un agent en récompensant le com
 
 ## Applications documentées
 
-- **Apprentissage par renforcement aligné sur la pédagogie.** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] utilise une chaîne RL-SFT-RL pour entraîner un modèle qui *guide* plutôt qu'il ne répond, en alignant la récompense sur des objectifs pédagogiques ; [[special-r1-rl-special-education|Lee (2026)]] applique l'apprentissage par renforcement à la conception de tuteurs pour l'[[special-education|éducation spécialisée]].
+- **Apprentissage par renforcement aligné sur la pédagogie.** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] utilise une chaîne RL-SFT-RL pour entraîner un modèle qui *guide* plutôt qu'il ne répond, en alignant la récompense sur des objectifs pédagogiques ; [[special-r1-rl-special-education|Lee et al., 2026]] applique l'apprentissage par renforcement à la conception de tuteurs pour l'[[special-education|éducation spécialisée]].
 - **L'apprentissage par renforcement bat l'affinage supervisé pour le respect des consignes pédagogiques.** L'entraînement de LearnLM a montré que l'apprentissage par renforcement fondé sur les préférences était significativement plus efficace que le SFT seul, parce que les jugements de préférence captent des distinctions dépendantes du contexte sur de longues conversations, que des données supervisées étiquetées par consignes ne traitent que partiellement ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
-- **Sécurité et transfert de compétences.** [[pedagogical-safety-rl|Olukolaa and Rahimi (2026)]] intègre des contraintes de sécurité à l'apprentissage par renforcement appliqué au tutorat, de sorte que l'optimisation de la récompense ne se fasse pas au détriment du bien-être de l'apprenant ; [[ai-coaching-rl-skill-development|Wang (2026)]] montre un accompagnement mené par apprentissage par renforcement qui soutient un authentique développement de compétences et leur transfert.
-- **Ce qu'une récompense omet détermine qui en bénéficie.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et coll. (2026)]] ont constaté qu'un tuteur par apprentissage par renforcement profond récompensé sur le score au test et l'efficacité temporelle égalait une heuristique BKT au post-test (A = 0,58 pour chacun, contre 65,7) mais n'affectait que 4% des problèmes d'entraînement à la réparation constructive d'exemples erronés et favorisait les étudiants à hautes [[prior-knowledge|connaissances antérieures]].
+- **Sécurité et transfert de compétences.** [[pedagogical-safety-rl|Olukolaa et al. (2026)]] intègre des contraintes de sécurité à l'apprentissage par renforcement appliqué au tutorat, de sorte que l'optimisation de la récompense ne se fasse pas au détriment du bien-être de l'apprenant ; [[ai-coaching-rl-skill-development|Wang et al. (2026)]] montre un accompagnement mené par apprentissage par renforcement qui soutient un authentique développement de compétences et leur transfert.
+- **Ce qu'une récompense omet détermine qui en bénéficie.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] ont constaté qu'un tuteur par apprentissage par renforcement profond récompensé sur le score au test et l'efficacité temporelle égalait une heuristique BKT au post-test (A = 0,58 pour chacun, contre 65,7) mais n'affectait que 4% des problèmes d'entraînement à la réparation constructive d'exemples erronés et favorisait les étudiants à hautes [[prior-knowledge|connaissances antérieures]].
 - **Simulation et pratique.** [[history-aware-student-simulation|Duan et al. (2026)]] et [[q-learning-lab-rl-teaching|Jueng (2026)]] utilisent l'apprentissage par renforcement et des [[simulating-students|apprenants simulés]] pour entraîner et évaluer des [[pedagogical-agent|agents pédagogiques]], reliant l'apprentissage par renforcement à la [[student-modeling|modélisation de l'étudiant]] et à l'[[learning-analytics|analytique de l'apprentissage]].
 
 - **Apprentissage par renforcement à long horizon pondéré par la sécurité.** [[residencyrl-clinical-rl-training-2026|ResidencyRL (Liévin et coll., 2026)]] optimise des rencontres cliniques entières de 60 tours de parole — bien au-delà des horizons de ≤12 tours des [[conversational-ai|systèmes de dialogue]] contemporains — et l'entraînement contre des patients simulés adversariaux, avec une récompense alignée sur la sécurité, a élevé de 7,0% la précision du diagnostic et réduit d'environ un tiers les taux de signaux d'alerte manqués.
@@ -62,6 +66,20 @@ Une revue systématique [[meta-analysis-systematic-review|aux normes PRISMA]] [[
 ## Lien avec la conception en AIED
 
 L'apprentissage par renforcement sous-tend une grande partie de la conception moderne d'[[agentic-ai|IA agentique]] et d'[[intelligent-tutoring|tutorat intelligent]], là où l'agent doit optimiser l'apprentissage à long terme plutôt qu'une seule réponse correcte. Il se relie à l'[[llm-training-and-fine-tuning|entraînement et à l'affinage des LLM]] (l'apprentissage par renforcement comme méthode d'entraînement), à l'[[scaffolding|étayage]] (une conception de la récompense qui préserve la lutte productive) et à l'[[self-regulated-learning|apprentissage autorégulé]] (des agents qui aident les apprenants à réguler leur propre stratégie). Parce que la conception de la récompense encode des valeurs éducatives, la recherche sur l'apprentissage par renforcement en AIED est étroitement liée à la [[pedagogical-safety|sécurité pédagogique]] et aux considérations d'équité d'un comportement de tuteur [[equity-in-ai-education|équitable]].
+
+## Implications pour la pratique
+
+Les responsables de programme peuvent demander à un fournisseur ou à une équipe de développement quels comportements la récompense d'un tuteur note, car la récompense énonce ce que la conception valorise et ce qu'elle ignore.
+
+Les concepteurs pédagogiques peuvent ancrer l'objectif dans le gain d'apprentissage plutôt que dans l'achèvement ou l'efficience temporelle, et nommer l'activité constructive que la politique devrait préserver.
+
+Les responsables de programme peuvent vérifier les effets d'affectation selon les connaissances antérieures, car une politique récompensée sur le score et la vitesse peut diriger le soutien vers les étudiants qui réussissent déjà.
+
+Les enseignants peuvent inscrire la contrainte de sécurité parmi les termes pour lesquels le tuteur est payé, afin que les gains d'engagement ne puissent l'emporter sur le bien-être de l'apprenant.
+
+Les concepteurs pédagogiques peuvent évaluer la politique sur toute la séquence de son entraînement, car un objectif peut être mal spécifié sur un long horizon même lorsque les scores par tour court semblent justes.
+
+Les chercheurs peuvent exiger qu'une étude déclare ses termes de récompense et les teste, car la revue du domaine a constaté que de nombreuses études ont omis les tests statistiques.
 
 ## Idées fausses courantes
 

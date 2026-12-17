@@ -1,7 +1,7 @@
 ---
 title: "Avatars IA et instructeurs synthétiques"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -12,9 +12,6 @@ discipline: [medical education, teacher education]
 level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
-translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,8 +22,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
+translation_of: concepts/ai-avatars-and-synthetic-instructors
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-15T07:57:47-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -45,17 +49,17 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 Un avatar IA est une représentation humaine rendue ou animée par un modèle ; un instructeur synthétique est cette représentation placée dans un rôle d'enseignement. Les deux ne se confondent pas avec un agent. [[theelen-classroom-simulations-four-layer-framework-2026|Theelen et coll. (2026)]] séparent la représentation de l'[[agency|agentivité]] : l'avatar est ce qu'un participant voit, tandis que l'acteur derrière lui peut être un pair, un spécialiste de la simulation, un script, un système à règles ou un [[llm|LLM]]. Deux étudiants virtuels identiques peuvent donc offrir des rencontres entièrement différentes.
 
-Le propos est organisé par rôle : quel rôle l'humain synthétique occupe, quelles preuves existent pour lui, et ce que la surface fait à la relation de l'apprenant avec le système. La littérature ci-dessous couvre la vidéo de cours, le tutorat, la simulation clinique, la répétition d'enseignement, le jeu de rôle et l'évaluation.
+Le propos est organisé par rôle : quel rôle l'humain synthétique occupe, quelles preuves existent pour lui, et ce que la surface fait à la relation de l'apprenant avec le système. La littérature ci-dessous couvre la vidéo de cours, le tutorat, la [[medical-education|simulation clinique]], la répétition d'enseignement, le jeu de rôle et l'[[assessment|évaluation]].
 
 ## Six rôles qu'un humain synthétique peut occuper
 
 **Enseignant à l'écran.** Un présentateur cloné délivre une vidéo enregistrée. Dans un grand [[undergraduate-education|cours de premier cycle]] en ligne, [[personalized-ai-generated-videos-preference-2026|Tomlinson et coll. (2026)]] ont produit trois variantes adaptées au domaine de chaque sujet avec un avatar HeyGen cloné à partir de l'enseignant, relues avant publication et poussées vers le LMS.
 
-**Tuteur ou agent pédagogique.** [[elevate-genai-virtual-tutors|ELEVATE]] construit un tuteur avatar en 3D qui tourne entièrement sur du matériel local, avec une couche destinée à l'enseignant contrôlant la persona, la voix, la posture et le rythme. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] décrit le même rôle dans les médias immersifs : un agent qui guide, questionne et explique.
+**Tuteur ou agent pédagogique.** [[elevate-genai-virtual-tutors|ELEVATE]] construit un tuteur avatar en 3D qui tourne entièrement sur du matériel local, avec une couche destinée à l'enseignant contrôlant la persona, la voix, la posture et le rythme. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] décrit le même rôle dans les [[virtual-and-augmented-reality|médias immersifs]] : un agent qui guide, questionne et explique.
 
 **Patient ou client simulé.** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0]] propose 24 scénarios cliniques dans le navigateur avec un patient avatar parlant. [[ai-psychotherapy-training-avatars|Riachi et coll. (2026)]] appliquent le schéma à la thérapie d'acceptation et d'engagement, en notant la fidélité du stagiaire tour de parole par tour de parole.
 
-**Étudiant simulé.** [[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et coll. (2026)]] ont donné à 21 [[teacher-education|enseignants en formation]] une conversation vocale de dix minutes avec « Marco », un élève du secondaire inférieur qui fait une remarque désobligeante sur les immigrés.
+**Étudiant simulé.** [[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et coll. (2026)]] ont donné à 21 [[teacher-education|enseignants en formation]] une conversation vocale de dix minutes avec « Marco », un élève du [[secondary-education|secondaire inférieur]] qui fait une remarque désobligeante sur les immigrés.
 
 **Partenaire de jeu de rôle.** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] fait manipuler par des enfants un avatar robotique pour répéter l'intervention du témoin. ACLIME appelle cela le second mode d'interaction : un agent tenant un rôle défini pour un dialogue [[situated-learning|situé]].
 
@@ -65,7 +69,7 @@ Le propos est organisé par rôle : quel rôle l'humain synthétique occupe, que
 
 Les preuves sont les plus solides là où l'humain synthétique est un *partenaire de pratique* et les plus faibles là où il est un *substitut à l'apprentissage*.
 
-Pour l'enseignement enregistré, le résultat mesuré est la préférence, non la réussite. Sur deux sessions et 493 répondants, les vidéos personnalisées générées par IA ont été mieux classées que les vidéos non personnalisées enregistrées par un humain (rang moyen 2.26 contre 2.69, p < .001). La condition la mieux classée, la vidéo personnalisée enregistrée par un humain, n'a jamais existé, si bien que ce classement mêle expérience et imagination. Les auteurs annoncent des résultats d'apprentissage objectifs comme à venir.([[personalized-ai-generated-videos-preference-2026|Tomlinson, 2026]])
+Pour l'enseignement enregistré, le résultat mesuré est la préférence, non la [[learning-gains|réussite]]. Sur deux sessions et 493 répondants, les vidéos personnalisées générées par IA ont été mieux classées que les vidéos non personnalisées enregistrées par un humain (rang moyen 2.26 contre 2.69, p < .001). La condition la mieux classée, la vidéo personnalisée enregistrée par un humain, n'a jamais existé, si bien que ce classement mêle expérience et imagination. Les auteurs annoncent des résultats d'apprentissage objectifs comme à venir.([[personalized-ai-generated-videos-preference-2026|Tomlinson, 2026]])
 
 Pour le tutorat, les preuves concernent la faisabilité technique. ELEVATE atteint environ cinq à six secondes avant le premier son sur du matériel grand public en diffusant la parole en flux, ce qui masquait l'essentiel de la latence perçue. Aucune étude utilisateur contrôlée n'a été menée, si bien que les effets sur l'apprentissage et la [[help-seeking|recherche d'aide]] restent ouverts.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
 
@@ -87,11 +91,11 @@ Deux détails font de cela un problème de conception. Le domaine modérait l'ef
 
 L'autorité arrive aussi par le corps. Les concepteurs d'ELEVATE avertissent que le corps et la voix amplifient l'autorité d'un tuteur. Ils recommandent que l'avatar signale l'incertitude et invite à vérifier dans les notes ou les manuels.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]]) SOPHIE ajoute une complication : derrière le même avatar, un modèle auparavant jugé plus humain a perdu cet avantage, et la performance de communication était identique entre les backends (0.437 contre 0.438). La ressemblance humaine appartenait à l'interaction — voix, latence, tours de parole — non au modèle.([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]])
 
-La contre-preuve est que l'on peut apprendre aux étudiants à retenir le cadre humain même lorsqu'une consigne le fournit. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et coll. (2026)]] ont demandé à 654 étudiants en écriture si le [[conversational-ai|chatbot]] ressemblait à un tuteur, à un collaborateur ou à autre chose, et seulement environ la moitié (51.7 %) ont choisi l'une des options anthropomorphiques. Les étudiants le nommaient outil ou programme, le comparaient à un robot ou à un ordinateur, ou inventaient des [[metaphors-and-analogies|métaphores]] comme un distributeur de rétroaction qui délivre du texte contre des données. Les auteurs traitent ce refus du cadre humain comme le résultat de littératie, ce qui date l'effet à l'enseignement plutôt qu'à l'interface.
+La contre-preuve est que l'on peut apprendre aux étudiants à retenir le cadre humain même lorsqu'une consigne le fournit. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et coll. (2026)]] ont demandé à 654 [[writing-education|étudiants en écriture]] si le [[conversational-ai|chatbot]] ressemblait à un tuteur, à un collaborateur ou à autre chose, et seulement environ la moitié (51.7 %) ont choisi l'une des options anthropomorphiques. Les étudiants le nommaient outil ou programme, le comparaient à un robot ou à un ordinateur, ou inventaient des [[metaphors-and-analogies|métaphores]] comme un distributeur de [[feedback|rétroaction]] qui délivre du texte contre des données. Les auteurs traitent ce refus du cadre humain comme le résultat de littératie, ce qui date l'effet à l'enseignement plutôt qu'à l'interface.
 
 ## Présence, réalisme et étrangeté
 
-Le réalisme n'est pas une échelle. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] traite le réalisme comportemental comme le prédicteur décisif de la [[community-of-inquiry|présence sociale]] et avertit qu'une fidélité visuelle plus élevée risque la vallée de l'étrange, où un agent presque humain déclenche un rejet soudain. Il chiffre aussi le compromis : l'immersion et le réalisme de l'agent augmentent la charge cognitive extrane, tandis que l'interaction peut réduire la charge intrinsèque par la mémoire de travail collective. Sa mise en garde principale est brutale — environ 42 % des utilisateurs de casques VR rapportent un cybermalaise, et les effets secondaires vont d'une dizaine de minutes à plusieurs heures.([[aclime-pedagogical-agents-extended-reality-2026|Ross and Kaspar, 2026]])
+Le réalisme n'est pas une échelle. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] traite le réalisme comportemental comme le prédicteur décisif de la [[community-of-inquiry|présence sociale]] et avertit qu'une fidélité visuelle plus élevée risque la vallée de l'étrange, où un agent presque humain déclenche un rejet soudain. Il chiffre aussi le compromis : l'immersion et le réalisme de l'agent augmentent la [[cognitive-load-theory|charge cognitive]] extrane, tandis que l'interaction peut réduire la charge intrinsèque par la mémoire de travail collective. Sa mise en garde principale est brutale — environ 42 % des utilisateurs de casques VR rapportent un cybermalaise, et les effets secondaires vont d'une dizaine de minutes à plusieurs heures.([[aclime-pedagogical-agents-extended-reality-2026|Ross and Kaspar, 2026]])
 
 Les études de pratique soutiennent surtout la version modeste de cette affirmation. Les auteurs de Hauk lisent l'authenticité modérée comme une fidélité ajustée à la fonction. Une répétition dyadique et purement vocale stabilise les routines des novices, et la dynamique entre pairs et les indices non verbaux peuvent être ajoutés plus tard.([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk, 2026]]) Dans SOPHIE, 47 % des participants trouvaient encore difficile d'éprouver une [[empathy|empathie]] réelle envers un patient IA, même si 66 % trouvaient qu'il était moins stressant de parler à un tel patient qu'à une personne.([[sophie-clinical-communication-ai-assessment-2026|Hasan, 2026]])
 
@@ -106,6 +110,15 @@ La question plus difficile est de savoir si simuler une personne est en soi une 
 La [[ai-use-disclosure|divulgation]] a aussi un versant de production. Le pipeline de Tomlinson a cloné la ressemblance et la voix de l'enseignant. Une partie des étudiants a soulevé des objections de principe à l'IA générative — coût environnemental, travail, automatisation, intégrité — auxquelles un meilleur rendu ne répondrait pas.([[personalized-ai-generated-videos-preference-2026|Tomlinson, 2026]]) Le consentement d'un enseignant à être cloné est une question distincte du consentement d'un étudiant à être enseigné par le clone, et aucune étude ici ne mesure l'un ou l'autre.
 
 La littératie des deepfakes est la face inverse de la même capacité. Dans un échantillon secondaire australien de 199 étudiants, les garçons étaient significativement plus susceptibles d'avoir créé ou partagé du contenu deepfake (23.2 % contre 10.0 %). Les auteurs plaident pour une éducation à la sécurité qui leur soit explicitement destinée.([[gender-differences-ai-literacy-deepfake|Renzella et al., 2026]]) Dès qu'une institution peut générer un enseignant convaincant, un patient convaincant ou un étudiant convaincant, la vérification de qui parle devient une question d'[[academic-integrity|intégrité académique]] autant que de littératie. Les soutenances orales et les preuves de processus, que les auteurs d'ELEVATE recommandent dès qu'un tutorat à la demande est disponible, traitent le même problème de fond.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
+
+## Implications pour la pratique
+
+- Les enseignants peuvent divulguer avant une rencontre quelles parties de la simulation sont contrôlées par des personnes, des scripts ou l'IA, et offrir une option d'arrêt, une surveillance continue et un débriefing structuré.
+- Les concepteurs pédagogiques peuvent faire tourner des avatars divers et stylisés d'une tâche à l'autre et évaluer si les apprenants agissent sur les conseils plutôt que s'ils ont jugé l'avatar crédible ou sympathique.
+- Les administrateurs peuvent exiger un consentement distinct de l'enseignant avant de cloner sa ressemblance et sa voix, et informer les étudiants lorsqu'un présentateur cloné dispense l'enseignement.
+- Les concepteurs de programmes peuvent traiter chaque rôle comme un cas de preuve distinct, en utilisant les avatars comme partenaires de répétition plutôt que comme substituts à la pratique supervisée.
+- Les formateurs d'enseignants peuvent associer la répétition par avatar à un jeu de rôle en direct entre pairs, fixer des attentes d'authenticité modérée plutôt que de photoréalisme, et configurer l'affichage de l'avatar pour les apprenants sensibles sur le plan sensoriel.
+- Les chercheurs peuvent comparer l'apprentissage dirigé par avatar à une condition enseignée par un humain et rapporter l'adoption effective et la réussite, car la fluidité et un sentiment de présence ne sont pas des preuves de validité.
 
 ## L'état honnête des preuves
 

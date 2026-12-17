@@ -1,7 +1,7 @@
 ---
 title: "L'IA en éducation"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -21,12 +21,16 @@ connected_notebooks:
 
 contributors: [editor]
 translation_of: concepts/ai-education
-source_updated: "2026-12-11T21:48:23-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -40,7 +44,7 @@ ai_assist:
 - L'histoire du domaine est présentée comme une tension récurrente entre le contrôle et l'autonomie de l'apprenant. En observant l'adoption des outils d'IA, où retrouvez-vous cette même tension aujourd'hui ?
 - L'IA en éducation se situe à l'intersection de la technologie, des sciences de l'apprentissage, des politiques publiques, de l'éthique et de l'équité. Lesquelles de ces perspectives appliquez-vous naturellement pour évaluer un outil d'IA, et lesquelles oubliez-vous le plus facilement ?
 - Le domaine se divise en fils conducteurs : pédagogie, théories de l'apprentissage, technologies, disciplines, évaluation, rétroaction, acteurs et gouvernance. Si vous cartographiiez votre propre usage de l'IA, dans quel fil vous situeriez-vous ?
-- L'AIED inclut l'enseignement d'un usage critique de l'IA comme objectif en soi. Dans votre contexte, l'IA est-elle davantage une matière à enseigner ou un outil à utiliser, et cet équilibre reflète-t-il ce dont les apprenants ont réellement besoin ?
+- L'AIED inclut l'enseignement d'un usage critique de l'IA comme objectif en soi. Dans votre contexte, l'IA est-elle davantage une matière à enseigner ou un outil à utiliser, et cet équilibre reflète-t-il ce dont les [[learners|apprenants]] ont réellement besoin ?
 - Les étudiants peuvent acquérir la littératie en IA en utilisant l'IA de façon critique, et pas seulement en apprenant des choses à son sujet. Comment un usage critique et concret peut-il construire une compréhension qu'un enseignement passif ne permet pas d'atteindre ?
 
 ## Introduction
@@ -149,7 +153,7 @@ L'IA en éducation modifie le rôle de chaque acteur. La page [[stakeholders|Les
 
 ## Institutions et politiques
 
-La couche institutionnelle est le lieu où les décisions en matière d'IA sont réellement prises et défendues : les [[administrator|administrateurs]] et les responsables d'établissement, la [[educational-policy-ai|politique d'IA en éducation]], la [[governance|gouvernance de l'IA]], la [[change-management|conduite du changement]] comme le travail qui fait tenir une adoption, la [[regulation|réglementation de l'IA]], et les questions d'approvisionnement et de plateformes qui découlent de l'[[technology-acceptance-model|adoption technologique]], de l'[[open-source|open source]] et des [[edtech-platform|plateformes éducatives]], aux côtés de l'[[lifelong-learning|apprentissage professionnel et tout au long de la vie]] et de la [[professional-training|formation professionnelle]].
+La couche institutionnelle est le lieu où les décisions en matière d'IA sont réellement prises et défendues. Elle couvre les [[administrator|administrateurs]] et les responsables d'établissement, la [[educational-policy-ai|politique d'IA en éducation]], la [[governance|gouvernance de l'IA]], la [[change-management|conduite du changement]] comme le travail qui fait tenir une adoption, la [[regulation|réglementation de l'IA]], et les questions d'approvisionnement et de plateformes qui découlent de l'[[technology-acceptance-model|adoption technologique]], de l'[[open-source|open source]] et des [[edtech-platform|plateformes éducatives]], aux côtés de l'[[lifelong-learning|apprentissage professionnel et tout au long de la vie]] et de la [[professional-training|formation professionnelle]].
 
 ## Équité, éthique et usage responsable
 
@@ -179,6 +183,20 @@ Le domaine est en évolution rapide : des premiers systèmes de tutorat intellig
 ## Connexions
 
 L'IA en éducation est liée à tous les autres concepts du champ, puisque chacun d'eux en décrit une partie. C'est un point de départ utile pour parcourir l'ensemble des concepts.
+
+## Implications pour la pratique
+
+- Les concepteurs de programmes peuvent séquencer l'usage de l'IA par niveau, en gardant l'enseignant entre les élèves du secondaire et l'outil, tout en offrant aux apprenants de deuxième et troisième cycles un partenaire humain responsable et un encadrement de superviseur.
+
+- Les enseignants peuvent concevoir des tâches dans lesquelles les étudiants comparent la production de l'IA à leur propre raisonnement, car les gains s'effacent lorsque l'outil fait le travail à leur place.
+
+- Les administrateurs peuvent juger un outil à sa capacité à faire progresser la persévérance et l'achèvement, et pas seulement l'achèvement des tâches, et demander à quel programme et à quel niveau un résultat fait référence.
+
+- Les décideurs publics peuvent exiger des preuves issues de la discipline et du niveau pertinents avant de généraliser un outil, car les résultats d'un fil ne se transfèrent pas d'un niveau ou d'une matière à l'autre.
+
+- Les développeurs pédagogiques peuvent renforcer la capacité des enseignants à expliquer les recommandations de l'IA dans le langage des programmes, car les explications guidées par le domaine suscitent plus de confiance que les sorties d'importance des variables.
+
+- Les formateurs d'enseignants peuvent associer un usage critique et concret à un enseignement sur l'IA, car les deux dimensions du champ s'enrichissent mutuellement.
 
 ## Idées fausses courantes
 

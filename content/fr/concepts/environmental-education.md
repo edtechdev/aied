@@ -1,7 +1,7 @@
 ---
 title: "Éducation à l'environnement"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 ---
@@ -38,13 +42,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## Questions à examiner
 
 - « L'IA et l'éducation à l'environnement » peut recouvrir deux choses très différentes : utiliser l'IA pour enseigner *au sujet du* climat et du développement durable, et réduire le coût environnemental de *l'usage de* l'IA dans les salles de classe. Laquelle entendez-vous dans votre établissement — et laquelle dispose d'une ligne budgétaire ?
-- Si une université enseigne les sciences du climat avec un [[llm|grand modèle de langue]] énergivore sur l'ordinateur portable de chaque étudiant, a-t-elle fait progresser l'éducation à l'environnement ou l'a-t-elle sapée ? Que faudrait-il pour que la réponse soit « les deux » ?
+- Si une [[higher-ed|université]] enseigne les sciences du climat avec un [[llm|grand modèle de langue]] énergivore sur l'ordinateur portable de chaque étudiant, a-t-elle fait progresser l'éducation à l'environnement ou l'a-t-elle sapée ? Que faudrait-il pour que la réponse soit « les deux » ?
 - [[ai-assisted-inquiry-ssi-climate|Une expérience]] a montré que l'enquête assistée par IA améliorait la prise de décision en matière de climat par rapport à l'enquête seule, les gains se concentrant sur les étapes les plus faibles. Feriez-vous confiance à une séquence sur le climat assistée par IA dans votre classe, et que voudriez-vous constater au préalable ?
 - Presque aucun article d'[[ai-education|AIED]] ne rend compte de son empreinte de calcul ou de carbone. Un impact [[sustainability|de durabilité]] non déclaré est-il un problème de recherche, d'approvisionnement, d'enseignement, ou aucun des trois ?
 
 ## Introduction
 
-L'**éducation à l'environnement** développe la compréhension qu'ont les apprenants des systèmes écologiques, du climat et de l'interdépendance entre l'humain et son environnement, ainsi que les dispositions et les compétences pour agir en conséquence. Elle est souvent désignée institutionnellement comme l'éducation au développement durable (EDD) ou l'« éducation verte ». Dans un contexte d'IA en éducation, le terme porte une tension qui traverse le domaine sans toujours être nommée. La tension oppose **l'IA comme outil pour l'éducation à l'environnement** (enseigner les contenus sur le climat et le développement durable au moyen d'outils génératifs) à **l'empreinte environnementale de l'IA elle-même** (le coût en carbone, en eau et en énergie des modèles que les établissements déploient). Ce sont des questions distinctes, avec des données probantes, des acteurs et des remèdes différents ; les confondre — comme le font plusieurs articles et la plupart des documents stratégiques — rend impossible de dire qui est responsable de quoi.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
+L'**éducation à l'environnement** développe la compréhension qu'ont les [[learners|apprenants]] des systèmes écologiques, du climat et de l'interdépendance entre l'humain et son environnement, ainsi que les dispositions et les compétences pour agir en conséquence. Elle est souvent désignée institutionnellement comme l'éducation au développement durable (EDD) ou l'« éducation verte ». Dans un contexte d'IA en éducation, le terme porte une tension qui traverse le domaine sans toujours être nommée. La tension oppose **l'IA comme outil pour l'éducation à l'environnement** (enseigner les contenus sur le climat et le développement durable au moyen d'outils [[generative-ai|génératifs]]) à **l'empreinte environnementale de l'IA elle-même** (le coût en carbone, en eau et en énergie des modèles que les établissements déploient). Ce sont des questions distinctes, avec des données probantes, des acteurs et des remèdes différents ; les confondre — comme le font plusieurs articles et la plupart des documents stratégiques — rend impossible de dire qui est responsable de quoi.([[daniel-ai-sustainability-scoping-review-2026|Daniel, 2026]])([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
 ## Deux choses appelées « éducation à l'environnement avec l'IA »
 
@@ -80,12 +84,12 @@ La [[meta-analysis-systematic-review|revue de cadrage]] qui organise cette litt�
 ## Ce que les données probantes n'établissent pas encore
 
 - **Aucune donnée probante sur l'empreinte propre à l'éducation à l'environnement.** Les chiffres du carbone et de l'énergie proviennent d'études générales sur les grands modèles de langue et d'un repère de référence en contexte informatique ; rien ne mesure le coût environnemental d'un programme sur le climat ou d'EDD assisté par IA.
-- **Aucune donnée probante sur les gains d'apprentissage liés aux interventions sur l'empreinte.** La rétroaction écologique a changé les choix dans une étude de type laboratoire ; rien ne montre qu'elle change les habitudes, les résultats d'évaluation ou l'approvisionnement.
+- **Aucune donnée probante sur les gains d'apprentissage liés aux interventions sur l'empreinte.** La rétroaction écologique a changé les choix dans une étude de type laboratoire ; rien ne montre qu'elle change les habitudes, les résultats d'[[assessment|évaluation]] ou l'approvisionnement.
 - **Aucune donnée probante causale pour les cadres de programme.** AI-SEE est une étude de cas auto-déclarée sur un seul site et E3-HOT un schéma de conception sans étude de mise en œuvre ; le résultat de conception de leçon en SDP n'a pas de groupe témoin.
 - **Aucune donnée probante à grande échelle ou intercontextes.** Chaque résultat empirique présenté ici provient d'un seul site, et les études sur les enseignants reposent sur de petits échantillons raisonnés avec des instruments faibles.
 - **Les deux moitiés sont rarement étudiées ensemble**, bien que toutes deux concernent la même salle de classe.
 
-## Implications pour l'IA en éducation
+## Implications pour la pratique
 
 1. **Nommez la question à laquelle vous répondez.** Les stratégies qui emploient le mot « durabilité » à la fois pour l'IA au service de l'enseignement du climat et pour l'empreinte propre de l'IA masquent le déficit de responsabilité que relèvent [[daniel-ai-sustainability-scoping-review-2026|Daniel et coll. (2026)]] ; gardez les agendas séparés, avec des responsables distincts.
 2. **Traitez la déclaration d'empreinte comme une infrastructure de champ.** Déclarer le calcul et le carbone aux côtés de la précision — avec un énoncé de durabilité même lorsque la mesure est imparfaite — est la seule issue au problème des métriques incompatibles.

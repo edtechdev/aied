@@ -1,14 +1,14 @@
 ---
 title: Connaissances antérieures
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving]
 connected_faqs: [ai-diagnosing-student-misconceptions]
@@ -44,14 +48,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 ## Introduction
 
-L'activation des connaissances antérieures est l'un des résultats les plus robustes des [[learning-sciences|sciences de l'apprentissage]] : les apprenants n'absorbent pas la matière nouvelle dans le vide, ils la projettent sur des schémas existants, et la qualité de cette projection détermine la rétention et le [[transfer-of-learning|transfert]]. Le concept sous-tend les organisateurs avancés d'Ausubel, l'activation des connaissances antérieures avant tout nouvel enseignement, la pratique de récupération comme forme d'activation et de renforcement de ce qui est connu, et l'[[assessment|évaluation diagnostique]] de ce que les apprenants savent déjà. À l'ère de l'IA, les connaissances antérieures ont gagné en urgence parce que l'[[generative-ai|IA générative]] peut soit *soutenir* l'activation (en [[prompt-engineering|invitant]] les apprenants à se rappeler et à relier ce qu'ils savent), soit la *contourner* entièrement (en fournissant instantanément une réponse ou un contenu pré-récupéré que l'apprenant n'a jamais eu à récupérer ni à intégrer).
+L'activation des connaissances antérieures est l'un des résultats les plus robustes des [[learning-sciences|sciences de l'apprentissage]] : les [[learners|apprenants]] n'absorbent pas la matière nouvelle dans le vide, ils la projettent sur des schémas existants, et la qualité de cette projection détermine la rétention et le [[transfer-of-learning|transfert]]. Le concept sous-tend les organisateurs avancés d'Ausubel, l'activation des connaissances antérieures avant tout nouvel enseignement, la pratique de récupération comme forme d'activation et de renforcement de ce qui est connu, et l'[[assessment|évaluation diagnostique]] de ce que les apprenants savent déjà. À l'ère de l'IA, les connaissances antérieures ont gagné en urgence parce que l'[[generative-ai|IA générative]] peut soit *soutenir* l'activation (en [[prompt-engineering|invitant]] les apprenants à se rappeler et à relier ce qu'ils savent), soit la *contourner* entièrement (en fournissant instantanément une réponse ou un contenu pré-récupéré que l'apprenant n'a jamais eu à récupérer ni à intégrer).
 
 ## Le rôle des connaissances antérieures
 
 - **C'est le prédicteur le plus puissant de l'apprentissage.** Des décennies de [[research-methods-aied|recherche]] montrent que ce qu'un apprenant sait déjà est corrélé aux [[learning-gains|résultats d'apprentissage]] plus fortement que presque tout autre facteur, parce que l'information nouvelle est encodée relativement aux modèles mentaux existants. Les systèmes d'IA qui s'adaptent à l'état de connaissances antérieures de chaque apprenant recèlent donc une promesse particulière d'efficience et de [[transfer-of-learning|transfert]].
-- **De combien plus fort, dans une comparaison randomisée.** Deux tuteurs de mathématiques de deuxième année autrement identiques, ne différant que par le fait que la sélection des tâches suivait ou non une estimation de maîtrise par traçage bayésien des connaissances, n'ont produit aucune différence aux scores post-test. Les connaissances antérieures prédisaient ces scores à η²p = .63 (F(1, 124) = 206.99, p < .001) tandis que la séquence adaptative en rendait compte à η²p = .00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner et Schmalfeldt (2026)]]). L'adaptation réorganise l'ordre de la pratique ; ce que l'apprenant y apportait portait encore le résultat.
+- **De combien plus fort, dans une comparaison randomisée.** Deux [[intelligent-tutoring|tuteurs intelligents]] de [[math-education|mathématiques]] de deuxième année autrement identiques, ne différant que par le fait que la sélection des tâches suivait ou non une estimation de maîtrise par traçage bayésien des connaissances, n'ont produit aucune différence aux scores post-test. Les connaissances antérieures prédisaient ces scores à η²p = .63 (F(1, 124) = 206.99, p < .001) tandis que la séquence adaptative en rendait compte à η²p = .00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner et Schmalfeldt (2026)]]). L'adaptation réorganise l'ordre de la pratique ; ce que l'apprenant y apportait portait encore le résultat.
 - **L'activation importe, pas seulement la possession.** Avoir des connaissances antérieures ne suffit pas — elles doivent être activement récupérées et reliées à la matière nouvelle. C'est pourquoi « activer les connaissances antérieures » est un geste [[pedagogy|pédagogique]] standard, et pourquoi la pratique de récupération (se rappeler ce que l'on sait avant d'y ajouter) améliore l'apprentissage au-delà d'une simple ré-exposition.
-- **Elles ne prédisent pas toujours qui accomplit le travail qui produit l'apprentissage.** Dans une étude de cinq jours sur l'[[learning-by-teaching|apprentissage par l'enseignement]] auprès de 23 tuteurs de collège, les scores aux tests antérieurs n'ont pas prédit la part de réponses de construction de connaissances qu'un tuteur produisait, et les tuteurs à faibles connaissances antérieures qui construisaient des connaissances ont fini statistiquement au niveau de leurs pairs à fortes connaissances antérieures ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **Elles ne prédisent pas toujours qui accomplit le travail qui produit l'apprentissage.** Dans une étude de cinq jours sur l'[[learning-by-teaching|apprentissage par l'enseignement]] auprès de 23 tuteurs de [[k-12|collège]], les scores aux tests antérieurs n'ont pas prédit la part de réponses de construction de connaissances qu'un tuteur produisait, et les tuteurs à faibles connaissances antérieures qui construisaient des connaissances ont fini statistiquement au niveau de leurs pairs à fortes connaissances antérieures ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 - **Elles façonnent l'interprétation.** Les apprenants interprètent l'information nouvelle à travers ce qu'ils croient déjà. Lorsque ces croyances sont fausses ([[misconceptions|idées fausses]]), les connaissances antérieures peuvent *interférer* avec l'apprentissage, ce qui explique pourquoi l'enseignement doit faire émerger et traiter les idées fausses plutôt que de présupposer un point de départ neutre.
 - **Elles animent la modélisation de l'étudiant.** Pour personnaliser, un système d'IA doit estimer l'état de connaissances antérieures de l'apprenant — le fondement du [[knowledge-tracing|traçage des connaissances]], de la modélisation de l'étudiant et du [[scaffolding|étayage]] adaptatif. La qualité de ces estimations détermine si l'adaptation est véritablement utile ou trompeuse.
 - **Le contenu de connaissance détermine quel processus la pratique recrute.** Le fait que l'apprentissage repose sur la mémoire ou sur l'induction est fixé par la structure de connaissances antérieures de la cible : [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger et Carvalho (2025)]] suivent le cadre KLI pour distinguer les composants de connaissance à conditions et réponses constantes (les faits, acquis par la mémoire et la pratique de récupération) de ceux à conditions et réponses variables (les compétences, acquises par l'induction et la généralisation à des entrées nouvelles) — ce qui explique pourquoi le dosage optimal d'[[worked-examples|exemples résolus]] et de pratique diffère entre contenu factuel et contenu de compétence.
@@ -69,7 +73,7 @@ L'IA générative a fait des connaissances antérieures une considération centr
 - **Les connaissances antérieures étaient la seule caractéristique de l'apprenant à modérer le soutien adaptatif.** Les apprenants qui connaissaient déjà le contenu ont davantage progressé (g = 0,74, IC à 95 % [0,42, 1,05]) que ceux qui ne le connaissaient pas (g = 0,63 [0,46, 0,80]), et les deux groupes en ont bénéficié, ce qui correspond à une [[adaptive-learning|adaptativité]] qui retire l'aide redondante plutôt qu'à un renversement d'expertise ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **Un cadre qui part de l'écart.** [[bridging-instructional-design-framework-math|Un cadre de conception pédagogique de raccordement]] pour les mathématiques traite les critères pédagogiques manquants, et non les outils manquants, comme le problème, et séquence les ressources numériques en fonction des connaissances antérieures que chacune est censée bâtir.
 
-## Implications pour la conception de l'IA en éducation
+## Implications pour la pratique
 
 1. **Activer avant de fournir.** Concevoir les interactions avec l'IA de manière à inviter les apprenants à récupérer et à formuler ce qu'ils savent déjà avant de fournir un contenu ou des réponses nouveaux — préservant la pratique de récupération plutôt qu'en la contournant.
 2. **Modéliser l'état de connaissances antérieures de l'apprenant.** Bâtir la modélisation de l'étudiant et l'adaptation sur les connaissances antérieures estimées (et leurs idées fausses), et non sur une uniformité présupposée, afin de rendre la personnalisation véritablement réactive.

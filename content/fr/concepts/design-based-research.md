@@ -1,13 +1,13 @@
 ---
 title: "La recherche par conception"
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
@@ -47,7 +51,7 @@ La DBR est une tradition de *conception*, non une tradition de données : elle n
 
 La DBR n'est pas une conception unique mais une boucle itérative, comprenant typiquement :
 
-1. **L'analyse des besoins** — comprendre le problème, le contexte et les apprenants dans des situations authentiques.
+1. **L'analyse des besoins** — comprendre le problème, le contexte et les [[learners|apprenants]] dans des situations authentiques.
 2. **La conception** — articuler une intervention et sa justification théorique sous-jacente.
 3. **L'implémentation** — déployer l'intervention dans une classe ou un programme réel.
 4. **L'affinage** — analyser les données, réviser la conception et itérer (souvent sur plusieurs cycles).
@@ -62,10 +66,10 @@ L'exemple canonique en AIEd est l'[[ai-assisted-collaborative-learning-model-dbr
 - **Concevoir des standards [[governance|institutionnels]].** [[crompton-faculty-technology-integration-standards-2026|Crompton et al.]] utilisent la DBR sur deux macro-cycles itératifs et 114 participants pour développer six standards d'intégration technologique pour les enseignants.
 - **L'implémentation itérative d'un système.** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Rienties et al.]] décrivent six études DBR itératives (18 mois, 498 participants) mettant en œuvre l'assistant IA AIDA de l'Open University selon une approche par systèmes embarqués.
 - **Le [[scaffolding|l'étayage]] et la conception d'intervention.** L'[[critical-thinking-genai-scaffolding|étayage de la pensée critique par l'IA générative]] et d'autres études de développement d'intervention utilisent la DBR pour concevoir et affiner des étayages fondés sur l'IA.
-- **La [[curriculum-design|conception de programme]] guidée par les jeunes et les experts.** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] utilisent un processus DBR de deux ans avec un conseil consultatif de jeunes et d'experts en IA pour concevoir un programme de littératie en [[ai-literacy|IA]] / apprentissage automatique intégré aux sciences pour le lycée, en affinant la conception d'une cohorte à l'autre et en mesurant les gains de connaissances en apprentissage automatique — un exemple de DBR comme co-conception participative intégrant la voix des jeunes au cycle de conception.
-- **Le co-affinage itératif d'une [[rubrics|grille]] comme DBR.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] illustrent le caractère d'affinage itératif de la DBR appliqué à l'instrument d'évaluation lui-même : ils ont traité la grille comme un artéfact de conception révisable et ont traversé un co-affinage avec un [[llm|LLM]] — en clarifiant les descripteurs de performance et en acceptant explicitement des indicateurs implicites d'apprentissage — ce qui a élevé l'accord LLM-humain sur 80 affiches de conception d'étudiants de 54.75 % à 81.25 % (alpha de Cronbach 0.393 → 0.798). L'étude positionne la grille comme une interface médiatrice entre l'intention pédagogique humaine et l'inférence machine, et son [[prompt-engineering|incitation]] sensible aux rôles (enseignant, évaluateur par les pairs, évaluateur de subvention) montre comment les choix de conception façonnent la production évaluative — une démonstration de type DBR que l'instrument d'évaluation, et pas seulement l'intervention, est un objet de conception.
-- **Co-concevoir la littératie en IA dès la petite enfance.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] utilise la DBR pour co-concevoir, tester et affiner le programme Play With AI (PL-AI) sur des cycles itératifs avec deux enseignants de maternelle et deux enseignants de [[early-childhood-elementary-ai-education|jardin d'enfants]], en s'appuyant sur des enquêtes d'enseignants, 32 heures de vidéo de classe, des notes de terrain et des transcriptions de réunions de conception. L'étude documente comment la DBR soutient l'affinage itératif d'activités de littératie en IA adaptées au développement et produit des principes de conception transférables (jeu [[embodied-learning|incarné]], codage tangible, dialogue guidé, co-conception avec les enseignants).
-- **La revue par des experts comme preuve d'affinage — et une déclaration de portée honnête.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] soumettent leur programme de robotique initial en quatre volets à cinq experts qui l'évaluent sur huit dimensions, puis révisent en réponse : l'implémentation indépendante de PPO est déplacée vers une extension et un prérequis Python est ajouté après que quatre des cinq experts ont signalé la charge cognitive. La dispersion motive les révisions autant que les moyennes — le contexte motivant atteignait en moyenne 4.00 avec un écart-type de 1.73 et une note isolée de 1/5 — et les auteurs énoncent clairement que le cadre révisé reste non évalué en attente de données d'étudiants.
+- **La [[curriculum-design|conception de programme]] guidée par les jeunes et les experts.** [[science-integrated-ai-literacy-curriculum-dbr-2026|Moore et al. (2026)]] utilisent un processus DBR de deux ans avec un conseil consultatif de jeunes et d'experts en IA pour concevoir un programme de littératie en [[ai-literacy|IA]] / apprentissage automatique intégré aux sciences pour le [[secondary-education|lycée]], en affinant la conception d'une cohorte à l'autre et en mesurant les gains de connaissances en apprentissage automatique — un exemple de DBR comme co-conception participative intégrant la voix des jeunes au cycle de conception.
+- **Le co-affinage itératif d'une [[rubrics|grille]] comme DBR.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] illustrent le caractère d'affinage itératif de la DBR appliqué à l'instrument d'[[assessment|évaluation]] lui-même : ils ont traité la grille comme un artéfact de conception révisable et ont traversé un co-affinage avec un [[llm|LLM]] — en clarifiant les descripteurs de performance et en acceptant explicitement des indicateurs implicites d'apprentissage — ce qui a élevé l'accord LLM-humain sur 80 affiches de conception d'étudiants de 54.75 % à 81.25 % (alpha de Cronbach 0.393 → 0.798). L'étude positionne la grille comme une interface médiatrice entre l'intention pédagogique humaine et l'inférence machine, et son [[prompt-engineering|incitation]] sensible aux rôles (enseignant, évaluateur par les pairs, évaluateur de subvention) montre comment les choix de conception façonnent la production évaluative — une démonstration de type DBR que l'instrument d'évaluation, et pas seulement l'intervention, est un objet de conception.
+- **Co-concevoir la littératie en IA dès la petite enfance.** [[play-ai-pre-k-kindergarten-ai-literacy-2026|Lee (2026)]] utilise la DBR pour co-concevoir, tester et affiner le programme Play With AI (PL-AI) sur des cycles itératifs avec deux enseignants de maternelle et deux enseignants de [[early-childhood-elementary-ai-education|jardin d'enfants]], en s'appuyant sur des [[self-report-measures|enquêtes]] d'enseignants, 32 heures de vidéo de classe, des notes de terrain et des transcriptions de réunions de conception. L'étude documente comment la DBR soutient l'affinage itératif d'activités de littératie en IA adaptées au développement et produit des principes de conception transférables (jeu [[embodied-learning|incarné]], codage tangible, dialogue guidé, co-conception avec les enseignants).
+- **La revue par des experts comme preuve d'affinage — et une déclaration de portée honnête.** [[teaching-rl-humanoid-robotics-high-school-2026|Dong et al. (2026)]] soumettent leur programme de [[educational-robotics|robotique]] initial en quatre volets à cinq experts qui l'évaluent sur huit dimensions, puis révisent en réponse : l'implémentation indépendante de PPO est déplacée vers une extension et un prérequis Python est ajouté après que quatre des cinq experts ont signalé la [[cognitive-load-theory|charge cognitive]]. La dispersion motive les révisions autant que les moyennes — le contexte motivant atteignait en moyenne 4.00 avec un écart-type de 1.73 et une note isolée de 1/5 — et les auteurs énoncent clairement que le cadre révisé reste non évalué en attente de données d'étudiants.
 - **La triangulation, et la limite qu'elle ne peut franchir.** [[kenzhebayeva-ai-role-rotation-pedagogical-model-2026|Kenzhebayeva et al. (2026)]] font passer un modèle de rotation des rôles par cinq phases de DBR — analyse du problème, conception pédagogique, implémentation, évaluation, affinage — sur huit semaines avec 62 participants, en triangulant journaux [[reflection|réflexifs]], entretiens, notes d'observation et productions d'étudiants avec vérification par les participants. La leçon de conception tient à ce que les auteurs revendiquent pour elle : sans mesure de compétence pré/post et sans groupe de comparaison, ils présentent les preuves comme un engagement pendant l'intervention plutôt que comme des gains de compétence démontrés, ce qui est exactement la frontière qu'une conception DBR multi-sources peut et ne peut pas franchir.
 
 ## Forces et limites
@@ -78,6 +82,20 @@ La DBR échange le contrôle causal des [[rct|expériences]] contre l'authentici
 ## Relation aux autres méthodes
 
 La DBR est la méthode emblématique des [[learning-sciences|sciences de l'apprentissage]] — le champ interdisciplinaire qui étudie l'apprentissage et la conception des environnements d'apprentissage, et qui traite la construction d'une intervention et son étude comme une seule activité plutôt que deux. Elle est complémentaire, et non rivale, des autres méthodes de recherche (voir [[research-methods-aied|les méthodes de recherche en AIED]] pour l'ensemble du paysage). Là où les [[rct|expériences]] établissent la causalité et où les enquêtes [[quantitative-research|quantitatives]] établissent l'ampleur, la DBR établit la *faisabilité et le savoir de conception* — si une intervention peut être construite pour fonctionner dans une pratique authentique, et quels principes de conception la soutiennent. Elle s'associe fréquemment à l'[[usability-research|évaluation de l'utilisabilité]] (pour affiner l'interface) et aux [[qualitative-research|méthodes qualitatives]] (pour comprendre comment les apprenants vivent l'intervention). Un programme DBR abouti culmine typiquement dans un [[rct|essai d'efficacité]] ou une étude d'[[educational-measurement|mesure]] qui teste les effets causaux de l'intervention développée à grande échelle. Ses cycles sont aussi l'instrument naturel des [[learning-environments-as-systems|environnements d'apprentissage considérés comme des systèmes]], où une intervention introduite à un niveau doit être réétudiée aux autres.
+
+## Implications pour la pratique
+
+- Les chercheurs peuvent indiquer quelle révision d'une conception a produit quel résultat, car une étude multi-cycles formulerait sinon des affirmations sur plusieurs interventions différentes.
+
+- Les chercheurs peuvent intégrer une mesure de résultat sans outil ou différée dans le cycle final avant de revendiquer des gains d'apprentissage, car la performance assistée peut s'élever tandis que la capacité sans aide reste inchangée.
+
+- Les responsables de programme peuvent commander un travail de recherche par conception pour établir la faisabilité et des principes de conception dans un contexte, puis financer un essai distinct lorsque des affirmations causales sont nécessaires.
+
+- Les enseignants peuvent associer les enseignants et les étudiants qui soutiendront une innovation à ses cycles de conception et conserver un relevé des adaptations faites pour leur contexte.
+
+- Les responsables du développement professionnel du corps enseignant peuvent traiter les instruments d'évaluation comme des artefacts révisables, en faisant évoluer les descripteurs avec les données probantes jusqu'à ce que les jugements humains et ceux du modèle convergent.
+
+- Les administrateurs peuvent demander l'historique des révisions et les conditions de contexte derrière une conception avant de l'adopter ailleurs, car la viabilité locale n'est pas une garantie transférable.
 
 ## Idées fausses courantes
 

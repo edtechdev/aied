@@ -1,14 +1,14 @@
 ---
 title: "L'apprentissage tout au long de la vie"
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,19 +24,23 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [self-directed-learning, adult-learning, professional-training, personalized-learning, adaptive-learning, self-regulated-learning, metacognition, equity-in-ai-education, higher-ed, educational-development, scaffolding, intelligent-tutoring, cognitive-offloading]
 connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-audiovideo-2026, learnity-graphs-lifelong-learning-framework-2026, andragogy-cognitive-delegation-genai-2026, ai-lifelong-learning-policy, community-centered-ai-education-adults, cognitive-commons-ai-expertise-regeneration, kim-ai-andragogy-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'apprentissage tout au long de la vie et l'IA** — comment l'IA soutient l'éducation continue et le développement des compétences au-delà de la scolarité formelle, et comment elle reconfigure l'apprentissage des adultes et l'apprentissage en milieu de travail. L'IA peut personnaliser, étayer et rendre plus accessible l'apprentissage à la demande pour les adultes, tout en soulevant des questions sur l'autonomie, l'autodirection et sur qui contrôle le processus d'apprentissage dans des environnements médiatisés par l'IA.
+> **L'apprentissage tout au long de la vie et l'IA** — comment l'IA soutient l'éducation continue et le développement des compétences au-delà de la scolarité formelle, et comment elle reconfigure l'apprentissage des adultes et l'apprentissage en milieu de travail. L'IA peut personnaliser, [[scaffolding|étayer]] et rendre plus accessible l'apprentissage à la demande pour les adultes, tout en soulevant des questions sur l'[[agency|autonomie]], l'autodirection et sur qui contrôle le processus d'apprentissage dans des environnements médiatisés par l'IA.
 
 ## Questions à examiner
 
 - Songez à la dernière compétence nouvelle que vous avez acquise en dehors de la scolarité formelle — au travail, en ligne ou en autodidacte. Qui a décidé quoi apprendre, comment l'apprendre, et quand vous étiez « arrivé au bout » ? Comment l'IA changerait-elle ce tableau ?
 - Une question centrale est celle de l'autonomie : à mesure que l'IA participe à l'identification de vos besoins d'apprentissage, à la fixation de vos objectifs et même à la production de contenus, que reste-t-il de réellement [[self-directed-learning|autodirigé]] dans votre propre apprentissage ?
-- L'éducation formelle traite le temps comme fixe et les cursus comme séquentiels. Une conception proposée, les « graphes Learnity », offre des unités de connaissances interconnectées que les apprenants parcourent librement tout au long de leur vie. Que gagnez-vous, et que risquez-vous de perdre, à libérer l'apprentissage d'une séquence fixée ?
+- L'éducation formelle traite le temps comme fixe et les cursus comme séquentiels. Une conception proposée, les « graphes Learnity », offre des unités de connaissances interconnectées que les [[learners|apprenants]] parcourent librement tout au long de leur vie. Que gagnez-vous, et que risquez-vous de perdre, à libérer l'apprentissage d'une séquence fixée ?
 - L'IA peut à la fois soutenir les apprenants adultes et changer les compétences que les adultes doivent continuellement actualiser. Si l'IA ne cesse de reconfigurer votre domaine, dans quelles capacités investiriez-vous qu'aucun outil ne peut simplement vous donner ?
 - L'apprentissage tout au long de la vie est souvent présenté comme une responsabilité individuelle. Mais l'accès sur l'ensemble de la vie est aussi une question d'équité. Qui dispose du temps, des ressources et du soutien nécessaires pour continuer d'apprendre à l'âge adulte — et comment l'IA pourrait-elle élargir ou réduire cet écart ?
 
@@ -50,7 +54,7 @@ La question de savoir si les adultes retiennent ce qu'ils apprennent est celle d
 
 - **Des lignes directrices de conception pour l'apprentissage des adultes :** les recherches issues de [[ai-adult-learning-guidelines-dis2026|l'institut AI-ALOE]] synthétisent des lignes directrices de conception empiriquement fondées pour les technologies d'apprentissage des adultes assistées par l'IA, en insistant sur un soutien pratique et sensible au contexte.
 - **L'acquisition de compétences guidée par l'IA :** [[ai-guided-learning-audiovideo-2026|l'apprentissage audio/vidéo guidé par l'IA]] montre comment l'IA peut étayer les étapes consommer–comprendre–imiter de l'acquisition de compétences, en adaptant les médias à l'apprenant.
-- **Des cursus figés aux structures adaptatives :** les [[learnity-graphs-lifelong-learning-framework-2026|graphes Learnity]] proposent de repenser les cursus figés de l'enseignement supérieur comme des unités de connaissances interconnectées que les apprenants peuvent parcourir librement tout au long de leur vie.
+- **Des cursus figés aux structures adaptatives :** les [[learnity-graphs-lifelong-learning-framework-2026|graphes Learnity]] proposent de repenser les cursus figés de l'[[higher-ed|enseignement supérieur]] comme des unités de connaissances interconnectées que les apprenants peuvent parcourir librement tout au long de leur vie.
 - **Autonomie et autodirection :** l'[[andragogy-cognitive-delegation-genai-2026|andragogie et la délégation cognitive]] revisitent la [[learning-theories|théorie de l'apprentissage]] des adultes sous l'angle de la délégation cognitive médiatisée par l'IA, en interrogeant ce qui reste autodirigé lorsque l'IA participe à l'identification des besoins, à la fixation des objectifs et à la production de contenus.
 - **Ce que les adultes attendent de cette délégation.** Lors d'entretiens avec 20 apprenants adultes retenus sur 60 présélectionnés dans trois universités américaines, les apprenants ont décrit l'IA comme un [[collaborative-learning|agent d'apprentissage collaboratif]] dont ils apprennent et avec lequel ils apprennent, et non comme un oracle qui donne les réponses. Ils ont dit ne pas vouloir un système parfait et sans erreur, mais plutôt un système qui reste dans la boucle et s'adapte à eux ([[kim-ai-andragogy-2026|Kim et al., 2026]]). L'autodirection, selon ces données, est quelque chose que les adultes entendent garder à l'intérieur de l'interaction plutôt que de le lui céder, ce qui est la cible de conception dont la question de l'autonomie a besoin.
 - **Politique et communauté :** [[ai-lifelong-learning-policy|l'IA dans les politiques d'apprentissage tout au long de la vie]] et l'[[community-centered-ai-education-adults|éducation à l'IA centrée sur la communauté]] traitent les dimensions institutionnelles et d'équité de l'apprentissage adulte assisté par l'IA.
@@ -58,14 +62,14 @@ La question de savoir si les adultes retiennent ce qu'ils apprennent est celle d
 
 ## Connexions
 
-L'apprentissage tout au long de la vie se rattache à l'[[adult-learning|apprenants adultes]] et à la [[professional-training|apprentissage en milieu professionnel]] (ses contextes primordiaux), à l'[[personalized-learning|apprentissage personnalisé]] et à l'[[adaptive-learning|apprentissage adaptatif]] (les mécanismes d'IA qui le soutiennent), à l'[[self-regulated-learning|apprentissage autorégulé]] et à la [[metacognition|la métacognition]] (les processus de l'apprenant concernés), et à l'[[equity-in-ai-education|l'équité]] (l'accès sur l'ensemble de la vie). Il croise également l'[[educational-development|le développement éducatif]] lorsque les éducateurs sont eux-mêmes des apprenants tout au long de la vie.
+L'apprentissage tout au long de la vie se rattache à l'[[adult-learning|apprenants adultes]] et à la [[professional-training|apprentissage en milieu professionnel]] (ses contextes primordiaux), à l'[[personalized-learning|apprentissage personnalisé]] et à l'[[adaptive-learning|apprentissage adaptatif]] (les mécanismes d'IA qui le soutiennent), à l'[[self-regulated-learning|apprentissage autorégulé]] et à la [[metacognition|la métacognition]] (les processus de l'apprenant concernés), et à l'[[equity-in-ai-education|l'équité]] (l'accès sur l'ensemble de la vie). Il croise également l'[[educational-development|le développement éducatif]] lorsque les [[teacher-role|éducateurs]] sont eux-mêmes des apprenants tout au long de la vie.
 
 ## Implications pour la pratique
 
 **Pour les employeurs et les concepteurs de formation**
 
 - Protégez le travail formateur qui construit l'expertise, et pas seulement les tâches qui produisent des résultats. Si le travail de premier niveau est supprimé, les praticiens chevronnés de dans dix ans n'ont pas été recrutés.
-- Intégrez une pratique structurée avec rétroaction au développement continu, puisque la régénération des compétences dépend de la réalisation de la version difficile du travail sous supervision, et non de l'achèvement d'un cours.
+- Intégrez une pratique structurée avec [[feedback|rétroaction]] au développement continu, puisque la régénération des compétences dépend de la réalisation de la version difficile du travail sous supervision, et non de l'achèvement d'un cours.
 - Suivez la progression par cohorte, et pas seulement par effectif. Une main-d'œuvre peut croître globalement alors que son pipeline d'entrée se rétrécit.
 
 **Pour les éducateurs et les concepteurs de cours**
@@ -84,4 +88,4 @@ L'apprentissage tout au long de la vie se rattache à l'[[adult-learning|apprena
 
 **« L'apprentissage tout au long de la vie signifie que les adultes suivent plus de cours. »** Suivre des cours n'est qu'une forme de mise en œuvre d'une exigence plus large : maintenir et reconstruire la compétence à mesure que les tâches changent. Une main-d'œuvre qui a besoin de se régénérer continuellement ne manque pas d'offres de cours ; elle manque d'occasions de pratique où une compétence nouvelle se forme réellement.
 
-**« L'apprentissage tout au long de la vie est une responsabilité personnelle, donc la conception institutionnelle est secondaire. »** Le problème de la régénération est structurel — il concerne l'existence même d'un travail formateur — et les individus ne peuvent pas créer le travail que leur propre développement exige. Le présenter comme une question de motivation n'explique rien de la baisse de 16% concentrée au bas de la distribution des âges.
+**« L'apprentissage tout au long de la vie est une responsabilité personnelle, donc la conception institutionnelle est secondaire. »** Le problème de la régénération est structurel — il concerne l'existence même d'un travail formateur — et les individus ne peuvent pas créer le travail que leur propre développement exige. Le présenter comme une question de [[motivation|motivation]] n'explique rien de la baisse de 16% concentrée au bas de la distribution des âges.

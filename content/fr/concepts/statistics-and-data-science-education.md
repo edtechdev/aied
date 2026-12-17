@@ -1,5 +1,7 @@
 ---
 title: "Enseignement de la statistique et de la science des données"
+created: "2026-10-27T03:54:43-04:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -7,10 +9,10 @@ technology: [generative-ai, llm, intelligent-tutoring, simulation]
 assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
-created: "2026-10-27T03:54:43-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
+connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026]
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -30,13 +32,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
-connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, lund-socially-accountable-data-science-xai-2026]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'enseignement de la statistique et de la [[science-education|science des données]]** — apprendre aux apprenants à raisonner sur les données : formuler une question, planifier une étude, collecter et inspecter des données, les analyser, et communiquer ce que les preuves permettront ou non d'affirmer. Dans l'[[ai-education|IA en éducation]], il partage avec l'[[math-education|enseignement des mathématiques]] l'accent mis sur le raisonnement à réponses justes ou fausses, mais sa pédagogie signature repose sur le **matériau** : le jeu de données, le graphique, le code. C'est pourquoi la question propre à l'IA y est rarement « le modèle peut-il expliquer un concept » et plus souvent « peut-il produire ou étayer l'artefact sur lequel repose la leçon ». Ces artefacts sont un jeu de données synthétique à la structure connaissable, un graphique tactile qu'un étudiant aveugle peut lire, une question d'entraînement dont la difficulté annoncée est honnête, un tuteur R qui retient la réponse. Parce que l'artefact peut désormais être généré, le risque central de la discipline est que les artefacts générés portent des affirmations que personne n'a validées.
+> **L'enseignement de la statistique et de la [[science-education|science des données]]** — apprendre aux [[learners|apprenants]] à raisonner sur les données : formuler une question, planifier une étude, collecter et inspecter des données, les analyser, et communiquer ce que les preuves permettront ou non d'affirmer. Dans l'[[ai-education|IA en éducation]], il partage avec l'[[math-education|enseignement des mathématiques]] l'accent mis sur le raisonnement à réponses justes ou fausses, mais sa pédagogie signature repose sur le **matériau** : le jeu de données, le graphique, le code. C'est pourquoi la question propre à l'IA y est rarement « le modèle peut-il expliquer un concept » et plus souvent « peut-il produire ou étayer l'artefact sur lequel repose la leçon ». Ces artefacts sont un jeu de données synthétique à la structure connaissable, un graphique tactile qu'un étudiant aveugle peut lire, une question d'entraînement dont la difficulté annoncée est honnête, un tuteur R qui retient la réponse. Parce que l'artefact peut désormais être généré, le risque central de la discipline est que les artefacts générés portent des affirmations que personne n'a validées.
 
 ## Questions à examiner
 
@@ -67,7 +71,7 @@ La preuve la plus tranchante de ce rameau est un audit de validité de construit
 
 Zou, Oliveira et Chee ajoutent un filtre automatisé plutôt qu'une étiquette : sur 1 260 distracteurs écrits par un LLM pour 315 problèmes de Parsons en science des données, 750 (59,52 %) ont passé toutes les vérifications, et 90,78 % de ceux qui compilaient modifiaient aussi la sortie du programme ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Quatre exemplaires validés ont augmenté la compilabilité de 10,91 % en relatif, mais le gain n'a atteint le ciblage sémantique que pour les distracteurs fondés sur la logique ; les substitutions fondées sur les méthodes ont échoué, si bien que la vérification doit prendre le type d'erreur comme paramètre.
 
-Un second rameau demande ce qu'il advient des données elles-mêmes. La génération de données synthétiques est présentée comme une voie vers la [[personalized-learning|personnalisation]] : accorder un jeu de données aux intérêts d'un étudiant, à l'objectif d'apprentissage et à son niveau de compétence est une contrainte à trois termes que les jeux de données réels satisfont rarement. La conception qui en découle consiste à faire spécifier par des agents fondés sur des modèles de langue un mécanisme générateur de données explicite — variables, graphe orienté acyclique, distributions, formules avec coefficients — qu'un programme exécute ensuite, de sorte que le processus soit inspectable et reproductible plutôt qu'un générateur opaque. La limite est énoncée par les auteurs eux-mêmes : les données synthétiques ne peuvent pas étayer de conclusions sur le monde ni enseigner la collecte de données, la mesure et le [[research-methods-aied|plan d'étude]], si bien que l'approche complète les données réelles plutôt qu'elle ne les remplace. Cette limite n'est pas accessoire en enseignement de la statistique : c'est la partie du cycle que le PPDAC place en premier et en deuxième.
+Un second rameau demande ce qu'il advient des données elles-mêmes. La génération de données synthétiques est présentée comme une voie vers la [[personalized-learning|personnalisation]] : accorder un jeu de données aux intérêts d'un étudiant, à l'objectif d'apprentissage et à son niveau de compétence est une contrainte à trois termes que les jeux de données réels satisfont rarement. La conception qui en découle consiste à faire spécifier par des [[agentic-ai|agents fondés sur des modèles de langue]] un mécanisme générateur de données explicite — variables, graphe orienté acyclique, distributions, formules avec coefficients — qu'un programme exécute ensuite, de sorte que le processus soit inspectable et reproductible plutôt qu'un générateur opaque. La limite est énoncée par les auteurs eux-mêmes : les données synthétiques ne peuvent pas étayer de conclusions sur le monde ni enseigner la collecte de données, la mesure et le [[research-methods-aied|plan d'étude]], si bien que l'approche complète les données réelles plutôt qu'elle ne les remplace. Cette limite n'est pas accessoire en enseignement de la statistique : c'est la partie du cycle que le PPDAC place en premier et en deuxième.
 
 ## Étayer les outils de la discipline
 
@@ -77,7 +81,7 @@ La qualité de l'étayage compte indépendamment de l'accès. Une comparaison ex
 
 - **Une rétroaction par IA en quatre phases a déplacé la pensée critique.** Dans un cours d'analyse de premier cycle, un cycle structuré d'élicitation, d'enquête, de recadrage et de consolidation a produit un avantage ajusté de 5.64 points sur les commentaires de l'enseignant, la déduction formelle restant inchangée ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
 
-**L'examen oral est le format qu'un chatbot ne peut pas passer à votre place.** Un examinateur conversationnel à deux modèles, ancré dans les PDF du cours, a été déployé dans un cours de licence de statistique, et onze étudiants sur dix-neuf l'ont utilisé pour une pratique formative la semaine précédant l'examen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et coll. (2026)]]). Les six qui sont aussi revenus pour une session sommative sans enjeu ont obtenu en moyenne 42.57 sur 46 à l'examen du cours, contre 39.2 pour les treize qui ne l'ont pas fait, tandis que leurs notes sommatives attribuées par le bot ne suivaient presque pas du tout les notes d'examen. Les deux volets pointent en sens opposé : comme entraînement, le dialogue mérite d'être planifié ; comme note, ce n'est pas encore une mesure. Cette distinction est l'argument propre à la discipline pour maintenir l'examen oral là où le construit est le raisonnement sous questionnement.
+**L'examen oral est le format qu'un chatbot ne peut pas passer à votre place.** Un [[conversational-ai|examinateur conversationnel]] à deux modèles, ancré dans les PDF du cours, a été déployé dans un cours de licence de statistique, et onze étudiants sur dix-neuf l'ont utilisé pour une pratique formative la semaine précédant l'examen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et coll. (2026)]]). Les six qui sont aussi revenus pour une session sommative sans enjeu ont obtenu en moyenne 42.57 sur 46 à l'examen du cours, contre 39.2 pour les treize qui ne l'ont pas fait, tandis que leurs notes sommatives attribuées par le bot ne suivaient presque pas du tout les notes d'examen. Les deux volets pointent en sens opposé : comme entraînement, le dialogue mérite d'être planifié ; comme note, ce n'est pas encore une mesure. Cette distinction est l'argument propre à la discipline pour maintenir l'examen oral là où le construit est le raisonnement sous questionnement.
 
 ## Ce que les preuves n'établissent pas encore
 
@@ -85,10 +89,10 @@ La qualité de l'étayage compte indépendamment de l'accès. Une comparaison ex
 - **Aucune métadonnée validée de difficulté ou de qualité.** Le seul audit a trouvé des étiquettes générées non corrélées à la performance, de sorte que le domaine dispose d'une démonstration de l'échec plutôt que d'une méthode de calibrage opérationnelle.
 - **L'adoption n'est pas l'apprentissage.** Les preuves du tuteur R sont des données d'usage, d'autodéclaration et de prédiction, issues de 49 répondants au prétest et 34 au post-test dans un cours d'une université.
 - **La plupart des étayages sont mono-site et non répliqués**, et le cadre curriculaire de science des données responsable est décrit par ses auteurs comme conceptuel et non testé.
-- **Aucune étude ne teste le transfert vers la pratique sur données réelles**, qui est pourtant le résultat auquel la discipline tient vraiment : savoir si un étudiant formé sur du matériau généré peut investiguer de vraies données.
-- **Au niveau scolaire, la répartition des rôles s'inverse.** Sur douze études retenues parmi 490 enregistrements, huit codent l'IA comme la matière que les élèves devaient comprendre, trois comme un outil et une comme le contexte des probabilités, et aucune ne compare l'apprentissage avec et sans IA. Le cycle enseigné s'arrête lui aussi tôt : l'analyse de données apparaît dans les 11 études qui décrivent des activités d'apprentissage et l'interprétation des résultats dans dix, mais la collecte ou la prise en compte des données dans huit et la formulation de questions d'investigation dans deux seulement. La seule taille d'effet, d = 0.21 sur 94 étudiants appariés, provient d'une évaluation des [[machine-learning|concepts d'apprentissage automatique]] qui ne couvrait pas l'interprétation des données ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
+- **Aucune étude ne teste le [[transfer-of-learning|transfert]] vers la pratique sur données réelles**, qui est pourtant le résultat auquel la discipline tient vraiment : savoir si un étudiant formé sur du matériau généré peut investiguer de vraies données.
+- **Au [[k-12|niveau scolaire]], la répartition des rôles s'inverse.** Sur douze études retenues parmi 490 enregistrements, huit codent l'IA comme la matière que les élèves devaient comprendre, trois comme un outil et une comme le contexte des probabilités, et aucune ne compare l'apprentissage avec et sans IA. Le cycle enseigné s'arrête lui aussi tôt : l'analyse de données apparaît dans les 11 études qui décrivent des activités d'apprentissage et l'interprétation des résultats dans dix, mais la collecte ou la prise en compte des données dans huit et la formulation de questions d'investigation dans deux seulement. La seule taille d'effet, d = 0.21 sur 94 étudiants appariés, provient d'une [[assessment|évaluation]] des [[machine-learning|concepts d'apprentissage automatique]] qui ne couvrait pas l'interprétation des données ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
-## Implications pour l'IA en éducation
+## Implications pour la pratique
 
 1. **Calibrer les métadonnées des items générés contre les données de réponse avant de leur faire confiance**, car des étiquettes d'apparence cohérente peuvent être produites par le même modèle qui a écrit les questions et ne portent aucune information sur la difficulté.
 2. **Garder les artefacts générés inspectables.** Là où un mécanisme peut être spécifié — un DAG, une distribution, une formule —, le spécifier vaut mieux que d'échantillonner depuis une boîte noire, tant sur le plan pédagogique que pour la capacité de l'enseignant à vérifier ce que les étudiants trouveront.

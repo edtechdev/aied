@@ -1,14 +1,14 @@
 ---
 title: "Parties prenantes"
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -20,13 +20,17 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Parties prenantes (Stakeholders)** — l'ensemble des acteurs humains impliqués dans l'[[ai-education|IA en éducation]], concernés par elle et responsables à son égard, ainsi que le concept parapluie pour la question « qui sont les acteurs ? ». L'[[ai-education|IA en éducation]] est un champ multi-acteurs : les apprenants qui utilisent l'IA, les [[teacher-role|enseignants]] et les [[educational-development|personnels académiques]] qui l'intègrent, les [[administrator|administrateurs]] qui la gouvernent, les concepteurs pédagogiques qui construisent autour d'elle des expériences d'apprentissage, et les décideurs publics qui la régulent. Chaque public a des besoins, des compétences, des rôles et des perspectives distincts, et ces publics constituent le contexte humain dans lequel les outils d'IA sont conçus, déployés et évalués.
+> **Parties prenantes (Stakeholders)** — l'ensemble des acteurs humains impliqués dans l'[[ai-education|IA en éducation]], concernés par elle et responsables à son égard, ainsi que le concept parapluie pour la question « qui sont les acteurs ? ». L'[[ai-education|IA en éducation]] est un champ multi-acteurs : les [[learners|apprenants]] qui utilisent l'IA, les [[teacher-role|enseignants]] et les [[educational-development|personnels académiques]] qui l'intègrent, les [[administrator|administrateurs]] qui la gouvernent, les concepteurs pédagogiques qui construisent autour d'elle des expériences d'apprentissage, et les décideurs publics qui la régulent. Chaque public a des besoins, des compétences, des rôles et des perspectives distincts, et ces publics constituent le contexte humain dans lequel les outils d'IA sont conçus, déployés et évalués.
 
 ## Questions à examiner
 
@@ -67,7 +71,7 @@ Un fil commun traverse ces parties prenantes : l'**identité** — le sentiment 
 
 L'identité est l'ancre humaine du paysage des parties prenantes : c'est ce que l'IA doit soutenir (et non éroder) pour chaque public, et c'est la construction qui relie entre elles des pages de rôles par ailleurs séparées — notamment [[learner-identity|identité de l'apprenant]], [[agency|autonomie]] et [[teacher-role|rôle enseignant]]. Là où l'autonomie concerne le *contrôle* et l'identité concerne le *soi*, la conception de l'IA doit préserver les deux : le contrôle sur son propre apprentissage et un sens robuste, d'auteur, de qui l'on est dans le domaine.
 
-## Implications pour l'IA en éducation
+## Implications pour la pratique
 
 - **Concevoir pour l'ensemble des parties prenantes :** une [[ai-education|IA en éducation]] efficace doit servir les apprenants, soutenir les enseignants, informer les administrateurs et s'aligner sur la politique — et pas seulement optimiser un seul public.
 - **Construire des compétences spécifiques aux rôles :** enseignants, étudiants, concepteurs et dirigeants ont chacun besoin d'une littératie en IA et d'un accompagnement sur mesure (voir [[ai-literacy|littératie en IA]], [[teacher-ai-competency|compétence IA des enseignants]], [[educational-development|développement pédagogique]]).
@@ -76,7 +80,7 @@ L'identité est l'ancre humaine du paysage des parties prenantes : c'est ce que 
 
 ## Idées fausses courantes
 
-**« Les parties prenantes de l'IA en éducation partagent un intérêt pour le même résultat. »** Leurs intérêts sont fréquemment en tension directe, et la même fonctionnalité se lit différemment selon le rôle : le « soutien personnalisé » d'un étudiant peut être simultanément un « risque d'intégrité » pour un enseignant. Les processus de conception qui postulent un objectif commun résoudront cette tension par accident, au profit de qui parle le plus fort.
+**« Les parties prenantes de l'IA en éducation partagent un intérêt pour le même résultat. »** Leurs intérêts sont fréquemment en tension directe, et la même fonctionnalité se lit différemment selon le rôle. Le « soutien personnalisé » d'un étudiant peut être simultanément un « risque d'intégrité » pour un enseignant. Les processus de conception qui postulent un objectif commun résoudront cette tension par accident, au profit de qui parle le plus fort.
 
 **« Donner une voix à chaque groupe de parties prenantes résout le conflit. »** La consultation n'est pas une pondération. La question de conception est de savoir comment donner à chaque préoccupation **un poids réel plutôt que de laisser la voix la plus forte l'emporter**, ce qui est un problème de procédure : qui décide, avec quelles preuves et avec quel recours, et non un problème de communication.
 

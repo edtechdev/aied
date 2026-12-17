@@ -1,7 +1,7 @@
 ---
 title: "Théorie de l'activité"
 created: "2026-08-26T08:20:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,7 +10,7 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [sociocultural-learning, learning-theories, distributed-cognition, situated-learning, agency, teacher-role, learning-analytics, generative-ai, technology-acceptance-model]
 connected_articles: [jiang-genai-activity-theory-disciplines-2026, genai-runaway-object-math-higher-ed, raffaghelli-situated-ai-ethics-2026, activity-theory-teachers-adoption-ai-sem-2026, lee-anson-k12-teachers-ai-activity-theory, ai-disruption-engineering-education-chat-2026, activity-theory-teacher-pd-ai-agent-design-2026, chat-anchored-learning-analytics-ai-literacy-2026, llm-family-education-activity-theory-2026, generative-ai-mediational-agent-sociocultural-2026]
@@ -93,7 +97,7 @@ Pour les concepteurs et les éducateurs, la théorie de l'activité conseille de
 
 ## Idées fausses courantes
 
-**« L'adoption de l'IA par un enseignant est une question d'attitude individuelle. »** La théorie de l'activité la recadre comme une propriété du système d'activité tout entier — sujet, outils, règles, communauté et division du travail — de sorte que la résistance est fréquemment une réponse rationnelle à un système qui n'a pas changé. Un enseignant qui décline un outil qui ajoute du travail, redistribue mal son attention ou contredit les normes de son département lit correctement le système ; les enquêtes d'attitude enregistreront cela comme une disposition et manqueront la cause.
+**« L'adoption de l'IA par un enseignant est une question d'attitude individuelle. »** La théorie de l'activité la recadre comme une propriété du système d'activité tout entier — sujet, outils, règles, communauté et division du travail — de sorte que la résistance est fréquemment une réponse rationnelle à un système qui n'a pas changé. Un enseignant qui décline un outil qui ajoute du travail, redistribue mal son attention ou contredit les normes de son département lit correctement le système ; les [[self-report-measures|enquêtes]] d'attitude enregistreront cela comme une disposition et manqueront la cause.
 
 **« Si l'on change les croyances de l'enseignant, la pratique suivra. »** L'unité du changement est plus grande que la personne. Les interventions qui modifient les normes, la répartition de la charge de travail et les règles partagées changent la pratique plus fiablement que celles qui visent la conviction individuelle, parce que l'objet de l'activité se produit collectivement. Cela explique aussi pourquoi les adoptants individuellement enthousiastes reviennent en arrière lorsque leur département ne bouge pas avec eux.
 

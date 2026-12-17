@@ -1,7 +1,7 @@
 ---
 title: "Analyse par capteurs et suivi du regard"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -11,9 +11,6 @@ methods: [ai-ed-evaluation]
 ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
-translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-12-04T11:30:18-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,30 +21,37 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026, bodonhelyi-mind-wandering-observability-2026]
+translation_of: concepts/sensor-and-gaze-analytics
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-16T10:25:44-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Analyse par capteurs et suivi du regard** — l'usage de l'oculométrie, de l'électroencéphalographie, de l'activité électrodermale, de la variabilité de la fréquence cardiaque et de la posture dérivée d'une caméra pour inférer des états de l'apprenant tels que l'attention, l'engagement, la charge cognitive et l'affect. En [[ai-education|IA en éducation]], ces signaux promettent une vue continue et non verbale de l'apprentissage que les quiz et les auto-déclarations ne peuvent fournir. Ils se situent aussi au centre du problème d'inférence le plus difficile du domaine : un capteur enregistre un corps, pas un esprit, et toute affirmation sur ce qu'un apprenant pense ou ressent est une interprétation superposée à cet enregistrement ([[kim-ai-embodied-learning-review-2026|Kim et Han, 2026]]).
+> **Analyse par capteurs et suivi du regard** — l'usage de l'oculométrie, de l'électroencéphalographie, de l'activité électrodermale, de la variabilité de la fréquence cardiaque et de la posture dérivée d'une caméra pour inférer des états de l'apprenant tels que l'[[cognitive-psychology|attention]], l'[[student-engagement|engagement]], la [[cognitive-load-theory|charge cognitive]] et l'affect. En [[ai-education|IA en éducation]], ces signaux promettent une vue continue et non verbale de l'apprentissage que les quiz et les auto-déclarations ne peuvent fournir. Ils se situent aussi au centre du problème d'inférence le plus difficile du domaine : un capteur enregistre un corps, pas un esprit, et toute affirmation sur ce qu'un apprenant pense ou ressent est une interprétation superposée à cet enregistrement ([[kim-ai-embodied-learning-review-2026|Kim et Han, 2026]]).
 
 ## Questions à examiner
 
 - Une webcam peut montrer que vos yeux sont restés dans le lecteur vidéo pendant tout un cours. Cela signifie-t-il que vous étiez attentif ?
 - Si un tuteur pouvait estimer votre charge cognitive en temps réel, devrait-il agir sur cette estimation sans vous demander d'abord ?
 - Le regard d'un étudiant peut quitter l'écran à cause d'un tic, d'une déficience visuelle ou d'une norme culturelle. Que signifie un signalement « faible attention » pour cet étudiant ?
-- Une université devrait-elle être autorisée à collecter des données cérébrales et cardiaques pour améliorer ses cours, et que demanderait un consentement réel ?
+- Une [[higher-ed|université]] devrait-elle être autorisée à collecter des données cérébrales et cardiaques pour améliorer ses cours, et que demanderait un consentement réel ?
 - Un chiffre comme « 75 % d'exactitude sur l'engagement » semble précis. Quelle couche de l'engagement le capteur a-t-il réellement atteinte, et laquelle a-t-il manquée ?
 - La surveillance lit désormais la posture et les mouvements de tête. Où passe la ligne entre détecter une fraude et juger un corps ?
 
 ## Introduction
 
-L'analyse par capteurs et le suivi du regard désignent une famille de méthodes qui transforment des mesures physiques d'un apprenant en inférences éducatives. Les mesures incluent où les yeux se posent et pour combien de temps, l'activité électrique du cuir chevelu, les réponses sudoripares, la variation battement à battement du rythme cardiaque, et la position et le mouvement de la tête et du tronc. Les inférences comprennent l'attention, l'engagement, la charge cognitive, la confusion, le stress et, dans les contextes d'évaluation, le soupçon. L'accent porte sur cette couche de mesure : pour le programme plus large et ses prétentions, voir [[affective-computing|informatique affective]] ; pour la manière dont un tuteur devrait agir sur une inférence une fois qu'il en dispose, voir [[affective-tutoring|tutorat affectif]].
+L'analyse par capteurs et le suivi du regard désignent une famille de méthodes qui transforment des mesures physiques d'un apprenant en inférences éducatives. Les mesures incluent où les yeux se posent et pour combien de temps, l'activité électrique du cuir chevelu, les réponses sudoripares, la variation battement à battement du rythme cardiaque, et la position et le mouvement de la tête et du tronc. Les inférences comprennent l'attention, l'engagement, la charge cognitive, la confusion, le stress et, dans les contextes d'[[assessment|évaluation]], le soupçon. L'accent porte sur cette couche de mesure : pour le programme plus large et ses prétentions, voir [[affective-computing|informatique affective]] ; pour la manière dont un tuteur devrait agir sur une inférence une fois qu'il en dispose, voir [[affective-tutoring|tutorat affectif]].
 
 L'attrait est simple. Les [[self-report-measures|auto-déclarations]] sont rétrospectives et grossières, et les quiz échantillonnent l'apprentissage à quelques moments. Les capteurs fonctionnent en continu et coûtent peu d'effort conscient à l'apprenant. Cette combinaison a rendu la captation centrale pour l'[[learning-analytics|analytique de l'apprentissage]] et la [[student-modeling|modélisation de l'étudiant]], et produit une vaste littérature où la captation est techniquement impressionnante et l'interprétation mince.
 
-Une [[meta-analysis-systematic-review|revue systématique]] de 23 études associant l'IA à l'[[embodied-learning|apprentissage incarné]] rend ce déséquilibre concret : l'analyse et l'évaluation représentaient 40.0 % des rôles d'IA codés, la reconnaissance et la détection 22.5 %, la rétroaction et l'accompagnement 15.0 %. Les rôles de captation constituaient 62.5 % des étiquettes de rôle contre 35.0 % pour les rôles participatifs ([[kim-ai-embodied-learning-review-2026|Kim et Han, 2026]]). Le domaine est meilleur pour observer les apprenants que pour changer ce qui arrive ensuite.
+Une [[meta-analysis-systematic-review|revue systématique]] de 23 études associant l'IA à l'[[embodied-learning|apprentissage incarné]] rend ce déséquilibre concret : l'analyse et l'évaluation représentaient 40.0 % des rôles d'IA codés, la reconnaissance et la détection 22.5 %, la rétroaction et l'accompagnement 15.0 %. Les rôles de captation constituaient 62.5 % des étiquettes de rôle contre 35.0 % pour les rôles participatifs ([[kim-ai-embodied-learning-review-2026|Kim et Han, 2026]]). Le domaine est meilleur pour observer les [[learners|apprenants]] que pour changer ce qui arrive ensuite.
 
 ## Ce que chaque signal mesure réellement
 
@@ -89,6 +93,8 @@ La [[assessment-validity|validation]] peut gonfler le modèle. Un banc d'essai d
 
 **L'inflation est systématique, et non l'erreur d'un seul laboratoire.** En réexécutant 14 jeux de données sous un protocole unique indépendant de la personne, on a ramené la précision rapportée par le champ vers le hasard. Sur le jeu de données EEG chinois, une AUC de 87,6 % issue de l'évaluation d'origine dépendante de l'utilisateur est devenue 59,1 % une fois les apprenants de test inédits, et aucune modalité — EEG, vidéo faciale, oculométrie ou signaux physiologiques — ne dépassait nettement le hasard ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et coll., 2027]]). Des classificateurs plus simples égalisaient ou battaient les modèles profonds et fédérés, ce à quoi ressemble un signal ténu. La rêverie est le cas de test ; le protocole est l'argument, car toute affirmation selon laquelle un capteur lit un état mental est une affirmation sur la généralisation à un apprenant que le modèle n'a jamais vu.
 
+**Un détecteur de rêverie peut atteindre sa métrique sans rien détecter.** Bodonhelyi et al. (2026) montrent que le F1 de la classe minoritaire a un plancher lorsque les seuils sont réglés sur des données déséquilibrées : étiqueter chaque clip comme rêverie donne F1 = 2p/(1+p). Un pipeline webcam large franchissait ce plancher sur deux jeux de données d'engagement, atteignant 91.2 AUROC, mais aucune configuration ne le dépassait significativement sur trois benchmarks de rêverie, et deux évaluateurs humains aveugles aux étiquettes étaient au niveau du hasard. Ils concluent que la vidéo ne peut voir que les épisodes de découplage attentionnel qui se manifestent dans le comportement ([[bodonhelyi-mind-wandering-observability-2026|Bodonhelyi et al., 2026]]).
+
 Un corrélat neuronal n'est pas une note. Des images reconstruites à partir de l'EEG corrélaient avec la performance au test à R² = 0.79 sur 55 observations participant-vidéo. Les items correctement répondus montraient aussi une similarité sémantique plus élevée que les items incorrects. Pourtant, un participant a produit des reconstructions de haute qualité et répondu incorrectement, si bien que la qualité de reconstruction ne peut être lue comme une exactitude ([[seeing-cognitive-representations-eeg-reconstruction|Su et coll., 2026]]).
 
 L'attention n'est pas l'apprentissage. Dans TutorLoop, l'attention corrélait avec l'apprentissage à r = 0.017, tandis que la charge de travail corrélait négativement à r = -0.168 ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Un système qui maximiserait le signal d'attention aurait optimisé du bruit.
@@ -109,11 +115,20 @@ Enfin, collecter n'est pas intégrer. Kim et Han ont trouvé que la plupart des 
 
 **La dérive fonctionnelle est la trajectoire normale.** La surveillance du bien-être devient un signalement de risque, et le signalement de risque devient une preuve de notation. Corbin et ses collègues montrent la version évaluative de cette dérive : quand l'exclusion physique échoue, l'inspection passe des artefacts aux corps, et les étudiants doivent prouver que leurs lunettes sont correctrices et leurs appareils thérapeutiques ([[corbin-ai-glasses-wearable-ai-assessment-2026|Corbin et coll., 2026]]).
 
-**Les défaillances d'[[equity-in-ai-education|équité]] se concentrent sur les corps qui diffèrent.** L'estimation de l'attention par le visage dépend du teint de peau, des lunettes et de l'éclairage. L'attention fondée sur le regard pénalise les apprenants qui évitent le contact visuel, dont certains étudiants autistes et [[neurodiversity|neurodivergents]]. La surveillance fondée sur la pose signale les tics, l'autostimulation et les normes culturelles de mouvement. L'étude de surveillance ne teste pas si une posture signalée correspond à une fraude, ni si le détecteur traite équitablement les [[inclusive-learning|étudiants en situation de handicap]] ou les différences culturelles de regard ([[arif-automated-online-proctoring-yolov11-2026|Arif et coll., 2026]]). La réglementation n'est pas un remède ici ; c'est une manière de blanchir l'erreur en règle.
+**Les défaillances d'équité se concentrent sur les corps qui diffèrent.** L'estimation de l'attention par le visage dépend du teint de peau, des lunettes et de l'éclairage. L'attention fondée sur le regard pénalise les apprenants qui évitent le contact visuel, dont certains étudiants autistes et [[neurodiversity|neurodivergents]]. La surveillance fondée sur la pose signale les tics, l'autostimulation et les normes culturelles de mouvement. L'étude de surveillance ne teste pas si une posture signalée correspond à une fraude, ni si le détecteur traite équitablement les [[special-education|étudiants en situation de handicap]] ou les différences culturelles de regard ([[arif-automated-online-proctoring-yolov11-2026|Arif et coll., 2026]]). La [[regulation|réglementation]] n'est pas un remède ici ; c'est une manière de blanchir l'erreur en règle.
 
-**Les affirmations d'équité exigent des preuves au niveau des sujets.** Un régularisateur ciblant le genre a réduit l'écart de MAE de validation de 0.02 à 0.005, puis a augmenté l'écart et l'erreur du groupe le plus mal servi sur des sujets tenus à l'écart ([[student-attention-estimation-fairness-2026|Fragkiadakis et coll., 2026]]). Rapporter une seule découpe comme preuve d'équité est une défaillance de conception avec un coût d'équité.
+**Les affirmations d'équité exigent des preuves au niveau des sujets.** Un régularisateur ciblant le genre a réduit l'écart de MAE de validation de 0.02 à 0.005, puis a augmenté l'écart et l'erreur du groupe le plus mal servi sur des sujets tenus à l'écart ([[student-attention-estimation-fairness-2026|Fragkiadakis et coll., 2026]]). Rapporter une seule découpe comme preuve d'[[bias-mitigation|équité]] est une défaillance de conception avec un coût d'[[equity-in-ai-education|équité]].
 
 **La vie privée peut être intégrée dès la conception.** TutorLoop a fait tourner WebGazer côté client, si bien que le regard brut ne quittait jamais le navigateur ([[tutorloop-sensor-cognitive-feedback-2026|TutorLoop, 2026]]). Ce choix montre qu'une partie du coût est architecturale plutôt qu'inhérente. La question plus difficile est de savoir si l'inférence devrait exister du tout.
+
+## Implications pour la pratique
+
+- Les enseignants peuvent cesser de traiter un signalement du regard, de la posture ou du visage comme une preuve d'attention ou de faute, parce que le signal enregistre un corps plutôt qu'un état mental.
+- Les concepteurs d'évaluation peuvent exiger une validation sur des apprenants que le modèle n'a jamais vus avant de laisser un détecteur fondé sur des capteurs influencer une note.
+- Les administrateurs peuvent refuser de faire de la captation biométrique une exigence de cours lorsqu'un étudiant ne peut la refuser sans pénalité académique, et empêcher que la surveillance du bien-être devienne une voie vers des preuves de notation.
+- Les chercheurs peuvent rapporter la source des étiquettes, la découpe tenue à l'écart et une référence de hasard ou de modèle plus simple à côté de chaque chiffre d'exactitude qu'ils publient.
+- Les développeurs pédagogiques peuvent informer les équipes enseignantes des signaux qui classifient mal les apprenants autistes, handicapés ou culturellement différents, afin qu'un signalement ne soit jamais lu comme un verdict.
+- Les concepteurs pédagogiques peuvent garder les données brutes des capteurs sur l'appareil lorsque l'inférence le permet, et se demander d'abord si l'inférence devrait exister du tout.
 
 ## Idées fausses courantes
 

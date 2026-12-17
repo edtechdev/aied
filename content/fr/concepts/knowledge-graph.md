@@ -1,14 +1,14 @@
 ---
 title: "Graphe de connaissances"
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-17T13:44:20-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 confidence: high
 translation_of: concepts/knowledge-graph
 connected_resources: [context-aideatext]
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-16T17:44:59-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026, segarra-student-misalignment-chatbot-2026]
 ---
@@ -36,9 +40,9 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 - Un graphe de connaissances ne capte pas seulement des concepts, mais aussi leurs relations — prérequis, similarité, hiérarchie. Pourquoi savoir comment les concepts sont liés pourrait-il être plus utile à un système adaptatif qu'une liste plate de compétences ?
 - À quoi ressemblent les relations de prérequis dans un domaine comme le vôtre ? Pouvez-vous penser à un sujet pour lequel les étudiants butent régulièrement parce qu'il leur manque un concept fondamental que le graphe révélerait ?
-- Les graphes de connaissances servent à détecter les lacunes de connaissances — les cas où les apprenants n'ont pas acquis les concepts fondamentaux. Comment la mise en évidence d'une telle lacune pourrait-elle changer ce qu'un tuteur d'IA décide d'enseigner ensuite ?
+- Les graphes de connaissances servent à détecter les lacunes de connaissances — les cas où les [[learners|apprenants]] n'ont pas acquis les concepts fondamentaux. Comment la mise en évidence d'une telle lacune pourrait-elle changer ce qu'un tuteur d'IA décide d'enseigner ensuite ?
 - Les graphes de connaissances peuvent être construits manuellement ou automatiquement par des LLM à partir de textes éducatifs. Quels sont les risques de laisser une IA construire la structure conceptuelle sur laquelle un tuteur raisonnera ensuite ?
-- Si les graphes de connaissances fournissent la structure de domaine sur laquelle les agents d'IA raisonnent, qu'advient-il de la confiance et de l'exactitude lorsque le graphe lui-même contient une erreur ou une relation biaisée ?
+- Si les graphes de connaissances fournissent la structure de domaine sur laquelle les agents d'IA raisonnent, qu'advient-il de la [[trust|confiance]] et de l'exactitude lorsque le graphe lui-même contient une erreur ou une relation biaisée ?
 - Un graphe de connaissances est présenté comme l'ossature structurelle qui rend possible un diagnostic fin et des parcours personnalisés. Dans votre propre [[teacher-role|enseignement]] ou votre propre conception, que faudrait-il qu'un graphe de connaissances de votre discipline capte — et que laisserait-il de côté ?
 
 ## Introduction
@@ -59,11 +63,12 @@ Les graphes de connaissances constituent un mécanisme structurel récurrent dan
 - **Apprentissage des relations de prérequis :** [[proprl-prerequisite-relation-learning|ProPrL]] apprend les [[recommender-systems-and-learning-paths|relations de prérequis]] entre concepts, formalisant les arêtes que les graphes de connaissances encodent.
 - **La découverte de prérequis par apprentissage remplace les a priori d’experts.** [[xu-graph-knowledge-tracing-survey-2026|Xu et coll. (2026)]] constatent que les traceurs à graphes peuvent apprendre les prérequis à partir des données de réponse. GKT paramètre une matrice d’adjacence apprenable de bout en bout, SKT-L apprend les prérequis en s’entraînant, PKT applique une régularisation L1 pour retrouver des graphes de prérequis parcimonieux, évalués contre des structures de vérité de terrain via des scores F1, et le cadre bayésien variationnel de PSI-KT infère des graphes de prérequis dirigés mieux alignés sur les prérequis annotés par des humains que les modèles de référence.
 - **Détection des lacunes de connaissances :** [[knowledge-gap-detection-ai-tas|la détection des lacunes de connaissances]] utilise un raisonnement fondé sur les graphes dans les assistants pédagogiques à base d'IA afin d'identifier les points où les apprenants n'ont pas les concepts fondamentaux.
+- **Des graphes rédigés par les enseignants peuvent signaler un désalignement entre questions et activités.** Dans une unité d'ingénierie de quatrième année, Segarra Montesinos et Smits (2026) ont associé les questions de chatbot de 61 étudiants à des composantes de connaissances et les ont comparées à celles que le matériel actuel était censé enseigner ([[segarra-student-misalignment-chatbot-2026|Segarra Montesinos & Smits, 2026]]). Le détecteur fondé sur le graphe atteignait un F1 de 0,8583 à 0,035 seconde par requête, et son score signé désignait des prérequis manquants ou un contenu ultérieur prématuré pour un suivi par l'enseignant.
 - **Raisonnement [[multimodal|multimodal]] et explicable :** les [[multimodal-knowledge-graph-educational-reasoning|graphes de connaissances multimodaux]] étendent la structure de graphe à travers les modalités de contenu ; les [[fair-explainable-edu-recommendations|recommandations équitables et explicables]] combinent des plongements issus de graphes de connaissances avec une modélisation séquentielle (un cadre hybride HKG-GRU).
 - **Graphes structurés pédagogiquement pour la recommandation de ressources :** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun & Song (2026)]] décomposent chaque entité de ressource pédagogique en quatre dimensions pédagogiques (contexte d'enseignement, niveau cognitif, caractéristique technologique, adaptabilité culturelle), calculent une similarité sémantique dépendant de l'utilisateur sur ces dimensions, et la fusionnent avec le filtrage collaboratif via un coefficient sensible à la compétence et à la progression — encodant la [[pedagogy|structure pédagogique]] directement dans le signal de recommandation plutôt qu'en traitant les ressources comme de simples articles de consommation.
 - **Bases de connaissances à base d'ontologies :** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] propose une architecture de base de connaissances hybride et stratifiée fondée sur la logique de descriptions, qui remplace les modèles classiques d'ITS à ontologie unique par des **systèmes d'ontologies mises en correspondance** — en y ajoutant des connaissances implicites procédurales (à base de règles), probabilistes/floues et extraites par apprentissage automatique — ainsi qu'un cadre de métadonnées pour décrire, découvrir et réutiliser les ontologies éducatives.
 - **[[scaffolding|Étayage]] et écriture :** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]] et le [[visual-query-tracer-declarative-logic-learning|traçage visuel de requêtes]] appliquent une structure fondée sur les graphes à la rédaction narrative et à l'apprentissage de la logique déclarative.
-- **Graphes littéraires curatés par des humains, et ce qu'un audit expose :** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] met en graphe des prémisses littéraires — 1,455 enregistrements d'axiomes, 1,464 correspondances vers 149 œuvres, et 472 relations typées — avec des [[llm|modèles de langue]] proposant des formulations candidates que des curateurs humains ont sélectionnées et fondées. Son audit recalculé est aussi instructif que sa structure : chaque point d'ancrage se résout et aucun doublon ni auto-lien ne subsiste, et pourtant 1,448 des 1,455 axiomes correspondent à exactement une œuvre (la réutilisation entre œuvres est donc rare), la taxonomie de contextes ne parvient pas à séparer ses deux types de contextes, et aucun enregistrement de provenance ne survit, ce qui laisse l'instantané incapable de reconstruire son propre pipeline. La validité structurelle n'est pas la qualité interprétative, et un graphe curaté sans provenance ne peut être ni audité ni rafraîchi.
+- **Graphes littéraires curatés par des humains, et ce qu'un audit expose :** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] met en graphe des prémisses littéraires — 1,455 enregistrements d'axiomes, 1,464 correspondances vers 149 œuvres, et 472 relations typées — avec des [[llm|modèles de langue]] proposant des formulations candidates que des curateurs humains ont sélectionnées et fondées. Son audit recalculé est aussi instructif que sa structure. Chaque point d'ancrage se résout et aucun doublon ni auto-lien ne subsiste, et pourtant 1,448 des 1,455 axiomes correspondent à exactement une œuvre (la réutilisation entre œuvres est donc rare), la taxonomie de contextes ne parvient pas à séparer ses deux types de contextes, et aucun enregistrement de provenance ne survit, ce qui laisse l'instantané incapable de reconstruire son propre pipeline. La validité structurelle n'est pas la qualité interprétative, et un graphe curaté sans provenance ne peut être ni audité ni rafraîchi.
 
 ## Construction de graphes de connaissances pilotée par les LLM
 

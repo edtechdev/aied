@@ -1,16 +1,16 @@
 ---
 title: Philosophie de l'IA en éducation
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-08T16:20:12-05:00"
+updated: "2026-12-17T13:44:20-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
-translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
+connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -24,15 +24,18 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
-connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
-connected_podcasts: [learnification-trap]
-connected_videos: [critiques-of-ai-in-education]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+translation_of: concepts/philosophy-of-ai-in-education
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+source_updated: "2026-12-16T03:20:22-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **Philosophie de l'IA en éducation** — la branche de la philosophie de l'éducation qui examine les questions conceptuelles fondamentales soulevées par l'intelligence artificielle dans l'[[teacher-role|enseignement]] et l'apprentissage : Quelle est la nature de la connaissance et de la pensée lorsque des machines y participent ? Qu'est-ce que l'apprenant lorsque la cognition est distribuée entre des systèmes humains et artificiels ? Quelles formes d'[[agency|l'agence de l'apprenant]], de responsabilité et de personnalité s'appliquent à l'IA, et que doit l'éducation aux apprenants dans un monde médiatisé par l'IA ? Distincte de (mais liée à) [[learning-theories|théories de l'apprentissage]], qui recense les théories de *la manière dont l'apprentissage se produit*, la philosophie de l'IA en éducation pose les questions plus profondes de ce que *l'apprentissage, l'esprit et l'apprenant sont fondamentalement* dans des conditions médiatisées par l'IA.
+> **Philosophie de l'IA en éducation** — la branche de la philosophie de l'éducation qui examine les questions conceptuelles fondamentales soulevées par l'intelligence artificielle dans l'[[teacher-role|enseignement]] et l'apprentissage : Quelle est la nature de la connaissance et de la pensée lorsque des machines y participent ? Qu'est-ce que l'apprenant lorsque la cognition est distribuée entre des systèmes humains et artificiels ? Quelles formes d'[[agency|l'agence de l'apprenant]], de responsabilité et de personnalité s'appliquent à l'IA, et que doit l'éducation aux [[learners|apprenants]] dans un monde médiatisé par l'IA ? Distincte de (mais liée à) [[learning-theories|théories de l'apprentissage]], qui recense les théories de *la manière dont l'apprentissage se produit*, la philosophie de l'IA en éducation pose les questions plus profondes de ce que *l'apprentissage, l'esprit et l'apprenant sont fondamentalement* dans des conditions médiatisées par l'IA.
 
 ## Questions à examiner
 
@@ -45,7 +48,7 @@ connected_videos: [critiques-of-ai-in-education]
 
 ## Introduction
 
-Ceci est une page de concept portant sur les fondements philosophiques et théoriques de l'[[ai-education|IA en éducation]]. Alors que les [[learning-theories|théories de l'apprentissage]] documentent les théories empiriques et orientées vers la conception (le [[behaviorism|behaviorisme]], le [[constructivist|constructivisme]], la [[cognitive-offloading|charge cognitive]], l'[[self-regulated-learning|apprentissage autorégulé]], etc.), le volet philosophique engage les questions ontologiques, épistémologiques et éthiques que ces théories présupposent. Les deux sont étroitement liés : les positions philosophiques façonnent les théories de l'apprentissage qui semblent plausibles et les buts éducatifs qui méritent d'être poursuivis. Le volet normatif de ce travail, les arguments sur ce que l'IA en éducation est en train de transformer l'éducation, est rassemblé sous les [[critiques-of-ai-in-education|Critiques de l'IA en éducation]].
+Ceci est une page de concept portant sur les fondements philosophiques et théoriques de l'[[ai-education|IA en éducation]]. Alors que les [[learning-theories|théories de l'apprentissage]] documentent les théories empiriques et orientées vers la conception (le [[behaviorism|behaviorisme]], le [[constructivist|constructivisme]], la [[cognitive-load-theory|charge cognitive]], l'[[self-regulated-learning|apprentissage autorégulé]], etc.), le volet philosophique engage les questions ontologiques, épistémologiques et éthiques que ces théories présupposent. Les deux sont étroitement liés : les positions philosophiques façonnent les théories de l'apprentissage qui semblent plausibles et les buts éducatifs qui méritent d'être poursuivis. Le volet normatif de ce travail, les arguments sur ce que l'IA en éducation est en train de transformer l'éducation, est rassemblé sous les [[critiques-of-ai-in-education|Critiques de l'IA en éducation]].
 
 ## Questions philosophiques clés
 
@@ -62,7 +65,7 @@ Ceci est une page de concept portant sur les fondements philosophiques et théor
 - **« Centré sur l'humain » comme discours anthropocentrique, et non comme éthique neutre.** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang et Jin (2026)]] lisent les documents de l'UNESCO, de l'OCDE et de la Déclaration de Montréal pour soutenir que l'IAEd centrée sur l'humain hérite des exclusions de l'humanisme des Lumières, que le transhumanisme les préserve, et que cette étiquette peut légitimer une infrastructure commerciale.
 
 - **Fondement épistémologique de la manière dont les gens s'engagent avec l'IA.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]] dérive sept paradigmes d'engagement humain avec l'IA générative des cinq dimensions de la croyance épistémologique personnelle de Schommer (source, certitude, organisation, contrôle et rapidité de la connaissance) et soutient qu'ils sont enactés plutôt que possédés — si bien que changer la manière dont les apprenants s'engagent avec l'IA requiert de modifier l'environnement sociotechnique, et non leurs croyances.
-- **La philosophie de qui ? Le pluralisme dans les fondements conceptuels du domaine.** Xie (2026) soutient que le débat philosophique du domaine est surdéterminé par une unique architecture occidentale — l'[[agency|agence épistémique]] comme propriété de sujets discrets, la connaissance pensée de manière représentationnelle et calculatoire, et la relation humain–IA située dans un dualisme sujet–objet — si bien que ses limites deviennent les limites de l'imagination collective du domaine. Comme contrepoids comparatif, il reconstruit des concepts daoïstes — la « nature du Dao » (道性), la culture de soi (修道) et le « Zhenren » (真人) — non comme des « contenus orientaux » ajoutés à un cadre inchangé, mais comme des ressources qui remodèlent les fondements conceptuels à travers lesquels l'IA elle-même est comprise, en les appliquant à la connaissance (monoculture épistémique et désinformation synthétique), au connaître (le délestage qui dégrade la [[critical-thinking|pensée critique]]) et à l'impact (coûts environnementaux et asymétries entre Nord et Sud globaux). ([[daoism-ai-education-philosophy-2026|Xie, 2026]])
+- **La philosophie de qui ? Le pluralisme dans les fondements conceptuels du domaine.** Xie (2026) soutient que le débat philosophique du domaine est surdéterminé par une unique architecture occidentale — l'[[agency|agence épistémique]] comme propriété de sujets discrets, la connaissance pensée de manière représentationnelle et calculatoire, et la relation humain–IA située dans un dualisme sujet–objet — si bien que ses limites deviennent les limites de l'imagination collective du domaine. Comme contrepoids comparatif, il reconstruit des concepts daoïstes — la « nature du Dao » (道性), la culture de soi (修道) et le « Zhenren » (真人) — non comme des « contenus orientaux » ajoutés à un cadre inchangé, mais comme des ressources qui remodèlent les fondements conceptuels à travers lesquels l'IA elle-même est comprise. Il les applique à la connaissance (monoculture épistémique et désinformation synthétique), au connaître (le délestage qui dégrade la [[critical-thinking|pensée critique]]) et à l'impact (coûts environnementaux et asymétries entre Nord et Sud globaux). ([[daoism-ai-education-philosophy-2026|Xie, 2026]])
 
 - **Une agence sans responsabilité de répondre.** Une analyse de discours de 366 résumés d'articles sur l'enseignement supérieur et l'IA générative constate que l'[[generative-ai|IA]] est nommée 2 050 fois et entre dans 447 associations strictes acteur–prédicat — l'acteur le plus fréquent du domaine — et pourtant les prédicats d'action les dominent (78,7 %) et aucune phrase ne rend un système responsable : sur 166 expressions d'obligation, aucune n'attribue de responsabilité à un système, et la seule proposition liant l'IA à la reddition de comptes dit que l'IA n'est pas comptable. [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal (2026)]] y lit une agence fonctionnelle reconnue dans le langage, sans la responsabilité relationnelle qui l'attacherait à quiconque.
 **Ni outil ni collaborateur : l'agent médiationnel.** [[generative-ai-mediational-agent-sociocultural-2026|Warschauer, Tate et Ritchie (2026)]] soutiennent que qualifier l'IA générative de simple outil sous-estime son influence interactionnelle, tandis que la qualifier de collaboratrice lui accorde à tort une intentionnalité et une responsabilité, et proposent l'*agent médiationnel* — un système réactif et non comptable, dont la nouveauté est la participation plutôt que l'intelligence.
@@ -79,7 +82,7 @@ La philosophie de l'IA en éducation et le [[theory-development-aied|développem
 
 **Pour les enseignants**
 
-- Décidez, avant d'adopter un outil, ce que vous êtes prêt à compter comme l'accomplissement propre de l'étudiant. Si un travail poli produit par le système satisferait votre évaluation, vous avez répondu « rien » — et aucun changement ultérieur de [[rubrics|grille]] ne récupère la question.
+- Décidez, avant d'adopter un outil, ce que vous êtes prêt à compter comme l'[[learning-gains|accomplissement]] propre de l'étudiant. Si un travail poli produit par le système satisferait votre évaluation, vous avez répondu « rien » — et aucun changement ultérieur de [[rubrics|grille]] ne récupère la question.
 - Prenez au sérieux l'argument de l'empêchement lorsque vous concevez des tâches : si l'IA générative qui fournit le travail empêche la pensée plutôt qu'elle ne la déleste simplement, alors « utilisez-la de manière responsable » n'est pas une sauvegarde suffisante, parce que le champ environnant récompense la production. Concevez des tâches dont les preuves de pensée sont produites avant que l'outil ne soit disponible.
 - Demandez quelle conception de l'apprentissage votre cours encode. Adopter un cadre sans esprit critique importe ses présupposés sur ce qu'est un apprenant, et ces présupposés sont contestables.
 
