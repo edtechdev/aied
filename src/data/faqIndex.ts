@@ -43,6 +43,7 @@ export const faqIndex: FaqSection[] = [
       'adopting-ai-options-and-issues',
       'course-ai-policy',
       'institutional-ai-policy',
+      'ai-monitoring-student-data',
       'faculty-ai-competencies',
       'faculty-development-ai',
     ],

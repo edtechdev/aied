@@ -3,7 +3,7 @@ connected_resources: [splatworks]
 title: Faragha
 updated: "2026-12-14T00:14:00-05:00"
 created: "2026-10-13T06:08:00-04:00"
-connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
+connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data]
 type: concept
 technology: [learning-analytics, personalized-learning]
 ethics: [equity-in-ai-education, ethics]
