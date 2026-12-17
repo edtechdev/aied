@@ -110,17 +110,37 @@ const groups = GROUP_ORDER.map((type, index) => ({
           spellcheck="false"
         />
       </div>
-      <div class="resource-field">
-        <label for="resource-category">{s.listUi.browseCategory}</label>
-        <select id="resource-category">
-          <option value="">{s.listUi.all} ({resources.length})</option>
-          {categories.map((category) => (
-            <option value={category.type}>
-              {s.groupLabels[category.type] || category.type} ({category.count})
-            </option>
+      <fieldset class="resource-field resource-category-field">
+        <legend>{s.listUi.browseCategory}</legend>
+        <div class="resource-category-pills">
+          <input
+            type="radio"
+            name="resource-category"
+            id="resource-category-all"
+            value=""
+            checked
+            class="resource-pill-input"
+          />
+          <label for="resource-category-all" class="resource-pill">
+            {s.listUi.all} <span class="resource-pill-count">({resources.length})</span>
+          </label>
+          {categories.map((category, index) => (
+            <>
+              <input
+                type="radio"
+                name="resource-category"
+                id={`resource-category-${index}`}
+                value={category.type}
+                class="resource-pill-input"
+              />
+              <label for={`resource-category-${index}`} class="resource-pill">
+                {s.groupLabels[category.type] || category.type}{' '}
+                <span class="resource-pill-count">({category.count})</span>
+              </label>
+            </>
           ))}
-        </select>
-      </div>
+        </div>
+      </fieldset>
       <div class="resource-field">
         <label for="resource-cost">{s.listUi.cost}</label>
         <select id="resource-cost">
@@ -225,14 +245,14 @@ const groups = GROUP_ORDER.map((type, index) => ({
     const groupsRoot = app.querySelector('#resource-groups');
     const grid = app.querySelector('#resource-grid');
     const toolbar = app.querySelector('#resource-toolbar');
-    const categorySelect = app.querySelector('#resource-category');
+    const categoryInputs = Array.from(app.querySelectorAll('input[name="resource-category"]'));
     const searchInput = app.querySelector('#resource-search');
     const costSelect = app.querySelector('#resource-cost');
     const openSelect = app.querySelector('#resource-open');
     const sortSelect = app.querySelector('#resource-sort');
     const clearButton = app.querySelector('#resource-clear');
     const status = app.querySelector('#resource-status');
-    if (!groupsRoot || !grid || !toolbar || !categorySelect || !searchInput || !costSelect || !openSelect || !sortSelect || !clearButton || !status) return;
+    if (!groupsRoot || !grid || !toolbar || categoryInputs.length === 0 || !searchInput || !costSelect || !openSelect || !sortSelect || !clearButton || !status) return;
 
     const cards = Array.from(app.querySelectorAll('#resource-groups .resource-card'));
     if (cards.length === 0) return;
@@ -274,7 +294,9 @@ const groups = GROUP_ORDER.map((type, index) => ({
     let selectedType = '';
     function setCategory(value) {
       selectedType = value || '';
-      categorySelect.value = selectedType;
+      categoryInputs.forEach((input) => {
+        input.checked = input.value === selectedType;
+      });
     }
     setCategory('');
     if (!sortSelect.value) sortSelect.value = 'added';
@@ -327,9 +349,13 @@ const groups = GROUP_ORDER.map((type, index) => ({
     }
 
     searchInput.addEventListener('input', update);
-    categorySelect.addEventListener('change', () => {
-      setCategory(categorySelect.value);
-      update();
+    categoryInputs.forEach((input) => {
+      input.addEventListener('change', () => {
+        if (input.checked) {
+          setCategory(input.value);
+          update();
+        }
+      });
     });
     costSelect.addEventListener('change', update);
     openSelect.addEventListener('change', update);
@@ -353,7 +379,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
       const value = tag.getAttribute('data-filter-value') || '';
       if (!value) return;
       if (kind === 'type') {
-        if (!Array.from(categorySelect.options).some((option) => option.value === value)) return;
+        if (!categoryInputs.some((input) => input.value === value)) return;
       } else if (!selects[kind]) return;
       tag.setAttribute('role', 'button');
       tag.setAttribute('tabindex', '0');
@@ -432,12 +458,17 @@ const groups = GROUP_ORDER.map((type, index) => ({
   .resource-field {
     min-width: 0;
   }
-  .resource-field label {
+  .resource-field > label,
+  .resource-field legend {
     display: block;
     font-size: 0.82rem;
     font-weight: 600;
     color: var(--muted-color);
     margin-bottom: 0.25rem;
+  }
+  .resource-field legend {
+    padding: 0;
+    margin-bottom: 0.35rem;
   }
   .resource-field input,
   .resource-field select {
@@ -445,6 +476,71 @@ const groups = GROUP_ORDER.map((type, index) => ({
     margin: 0;
     font-size: 0.95rem;
     min-height: 2.75rem;
+  }
+  .resource-category-field {
+    grid-column: 1 / -1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .resource-category-pills {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+  .resource-pill-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .resource-pill {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    min-width: 0;
+    max-width: 100%;
+    padding: 0.4rem 0.7rem;
+    border: 1px solid var(--muted-border-color);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--primary) 4%, var(--card-background-color));
+    color: var(--color);
+    font-size: 0.86rem;
+    line-height: 1.3;
+    font-weight: 500;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    user-select: none;
+  }
+  .resource-pill:hover {
+    background: color-mix(in srgb, var(--primary) 8%, transparent);
+    border-color: color-mix(in srgb, var(--primary) 45%, var(--card-border-color));
+  }
+  .resource-pill-input:checked + .resource-pill {
+    background: color-mix(in srgb, var(--primary) 14%, transparent);
+    border-color: var(--primary);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .resource-pill-input:focus-visible + .resource-pill {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+  .resource-pill-count {
+    color: var(--muted-color);
+    font-size: 0.8em;
+    font-weight: 500;
   }
   .resource-clear {
     width: auto;
@@ -548,6 +644,13 @@ const groups = GROUP_ORDER.map((type, index) => ({
     }
     .resource-field:first-child {
       grid-column: 1 / -1;
+    }
+    .resource-category-field {
+      grid-column: 1 / -1;
+    }
+    .resource-pill {
+      padding: 0.38rem 0.65rem;
+      font-size: 0.82rem;
     }
     .resource-clear {
       grid-column: 1 / -1;
