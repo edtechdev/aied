@@ -6,7 +6,7 @@ type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
 assessment: [assessment-validity, item-response-theory, psychometrically-aware-ai]
-connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
+connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works]
 confidence: medium
 contributors: [editor]
 ai_assist:

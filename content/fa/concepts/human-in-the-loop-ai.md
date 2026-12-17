@@ -5,7 +5,7 @@ updated: "2026-12-10T18:04:40-05:00"
 translation_of: "concepts/human-in-the-loop-ai"
 source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
-connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 type: concept

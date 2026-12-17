@@ -11,7 +11,7 @@ type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
 assessment: [formative-assessment]
-connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai]
+connected_faqs: [reducing-over-reliance, study-with-ai, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
 audience: [learners]

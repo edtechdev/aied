@@ -1,12 +1,12 @@
 ---
 title: Educational Measurement
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-17T09:34:06-05:00"
+updated: "2026-12-17T11:19:28-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
 assessment: [assessment-validity, item-response-theory, psychometrically-aware-ai]
-connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
+connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works]
 confidence: medium
 reviewed_by: [editor]
 ai_assist:

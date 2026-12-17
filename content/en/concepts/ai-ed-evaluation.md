@@ -1,14 +1,14 @@
 ---
 title: AI Ed Evaluation
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-16T12:10:57-05:00"
+updated: "2026-12-17T11:19:28-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
 assessment: [assessment, assessment-validity, educational-measurement, formative-assessment]
 audience: [researchers, instructors, administrators]
 level: [higher ed]
-connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research]
+connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research, choosing-and-testing-educational-ai-models, checking-whether-educational-ai-works]
 confidence: high
 methods: [benchmark]
 reviewed_by: [editor]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 
 ---

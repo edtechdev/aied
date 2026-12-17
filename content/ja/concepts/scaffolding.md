@@ -3,7 +3,7 @@ connected_resources: [onmicro-ai]
 title: 足場かけ
 created: "2026-10-10T22:53:44-04:00"
 updated: "2026-12-13T21:22:00-05:00"
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

@@ -2,7 +2,7 @@
 title: "طالب علم کی ماڈلنگ اور انطباقی تدریس"
 created: "2026-08-09T07:47:05-04:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-diagnosing-student-misconceptions, ai-tutor-memory, developing-ai-tutor]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 updated: "2026-12-13T23:26:07-05:00"

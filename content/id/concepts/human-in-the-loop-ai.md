@@ -1,7 +1,7 @@
 ---
 title: "Human-in-the-Loop"
 created: "2026-05-07T10:44:35-04:00"
-connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 type: concept

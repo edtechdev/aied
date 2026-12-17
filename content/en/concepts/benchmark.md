@@ -1,11 +1,11 @@
 ---
 title: Benchmark
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-16T16:20:00-05:00"
+updated: "2026-12-17T11:19:28-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
-connected_faqs: [reporting-interpreting-aied-research, checking-whether-educational-ai-works]
+connected_faqs: [reporting-interpreting-aied-research, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models, making-simulated-students-behave-like-learners]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 

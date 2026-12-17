@@ -2,7 +2,7 @@
 title: "IA con intervento umano (HITL)"
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T19:16:54-05:00"
-connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
 type: concept

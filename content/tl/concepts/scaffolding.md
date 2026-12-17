@@ -4,7 +4,7 @@ title: "Iskapolda (Scaffolding)"
 created: "2026-12-14T06:26:39-05:00"
 updated: "2026-12-14T06:26:39-05:00"
 source_updated: "2026-12-13T11:40:00-05:00"
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

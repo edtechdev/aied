@@ -2,7 +2,7 @@
 title: "Humain dans la boucle"
 created: "2026-05-07T10:44:35-04:00"
 updated: "2026-12-08T16:28:35-05:00"
-connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

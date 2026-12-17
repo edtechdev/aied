@@ -1,15 +1,15 @@
 ---
 title: "How Should AI in Education Research Incorporate Equity, Accessibility, Privacy, Ethics, and Pedagogical Safety?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T11:19:28-05:00"
 type: faq
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
-reviewed_by: [editor]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,94 +20,102 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-17"
+    agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
-The protocol is due Friday. Section 7, on ethics, says risks will be monitored. Recruitment runs through an existing first-year course, and the limitations paragraph notes that findings may not generalize. The review panel will ask who is likely to benefit, whether disabled students can use the thing, what happens to the interaction logs, and what a harmful tutor response looks like in the data. Four questions, and none of them has a section yet.
+Suppose a student asks an AI writing tutor for help with a paragraph. The tutor rewrites it, and the student gets a better grade.
 
-The answer to give the panel: equity, accessibility, privacy, and [[pedagogy|pedagogical]] safety belong in the design and in the outcome measures from the first draft. Each changes what you recruit, instrument, and report, so attach it to a decision while the protocol is still editable.
+The student is pleased. The instructor is concerned. The software developer reports an improvement in writing quality. The person in charge of your pilot study is trying to figure out which box to check under "successful outcomes."
+
+Who gets to decide?
+
+Now suppose the student dictated the paragraph and asked the software to restore the punctuation their [[speech-and-voice-technologies|speech recognition]] software left out. Did your answer change?
 
 ## The short version
 
-**1.** Name the subgroup comparison before you collect data, and put it in the analysis plan.
+**Involve the people who will use the software and the people who will be affected by its use while you're still deciding what to build, what to measure and what would count as a problem.** Include students who have good reasons for declining to use it.
 
-**2.** Put disabled learners in the design session and test the actual interface.
+Find out who can participate, who benefits, who does the extra work and who can get a decision changed. Include possible harms in your research questions. You may find them in a course policy, an assignment or an instructor dashboard even when the AI gives perfectly accurate answers.
 
-**3.** Write down the privacy trade-off, including who decided it and who can reverse it.
+## Whose idea of good teaching did we put into the software?
 
-**4.** Test safety across whole conversations, in your own discipline's scenarios.
+Suppose a student has made three unsuccessful attempts at a problem. What should the tutor do?
 
-**5.** Combine outcome data with interviews, and leave a trail a reader can inspect.
+- Show how to solve it.
+- Give another hint.
+- Ask the student what kind of help they'd prefer.
+- Notify the instructor.
+- Let the student keep working.
 
-## Ask who gets the benefit
+You could ask 100 people, pick the most popular answer and call your system aligned with human preferences. I'd be more interested in finding out *when* those same people would change their answers.
 
-The [[digital-divide|Digital Divide]] concept separates access, skills, and outcome divides, which means that removing the access barrier with a [[conversational-ai|chatbot]] does not produce [[equity-in-ai-education|equitable]] benefit. Design for the third divide. Report subgroup outcomes and test for differential effectiveness instead of relying on the overall average ([[differential-effects-across-learner-groups|differential effects across learner groups]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] examines disagreements about educational values. Representing a range of reasonable views, following a particular requested perspective and reproducing the distribution of opinions in a population turned out to be different challenges. A poll about what most people prefer can't by itself settle what to do for a particular student.
 
-A [[adeniranye-ai-integration-nigerian-higher-education-2026|comparative study of 45 Nigerian universities]] (15 federal, 15 state, 15 private) shows how they compound. Overall [[ai-education|AI]] integration was moderate, M = 4.79 on a 10-point scale, range 1.83-7.83. [[governance|Governance]] type did not predict it (F(2,42) = 1.01, p = 0.372). Institution age (β = 0.43, p = 0.016) and South-West location (β = 0.31, p = 0.029) did. Internal capabilities reinforced one another (r = 0.79-0.80), and international collaborations and industry partnerships compounded each other (r = 0.74), which the authors summarize as "connections beget connections." Policy frameworks were weakest (M = 4.09; only 27% of institutions scored 6 or higher), leaving a gap between formal strategy and operational [[curriculum-design|curriculum]] activity.
+In [[ko-hughes-vsd-student-centered-its-2026|a design study involving community college students, instructors, instructional designers and developers]], students wanted control over information about their learning and emotional states. Instructors wanted to know when students needed help. One way to address both concerns is a button students can use to share the problem and the step they're stuck on. Let them see and edit what will be sent. See also [[human-in-the-loop-ai|human oversight]] and [[learning-analytics|learning analytics]].
 
-Two design implications follow. Target newer institutions and underserved regions, since category does not determine capacity. And account for the [[global-south|Global South]] contexts the wider evidence base still omits.
+## Who got left out before the study even started?
 
-## Put disabled learners in the design room
+Suppose 100 students are invited to use a new oral language tutor, 80 get through the microphone setup and 60 complete both the practice and the test. How did the 60 do? Good question. **What happened to the other 40?**
 
-Include [[special-education|learners with disabilities]] in design and evaluation, test actual interfaces against accessibility requirements, and provide equivalent routes to participate and to demonstrate learning. Technical compliance and [[inclusive-learning|inclusive teaching]] are separate tests, and [[accessibility|Accessibility]] covers both.
+One [[visual-access-proactive-ai-tutoring-handwritten-math-2026|study of handwritten math tutoring]] reported results for 117 adults. Another 52 left during camera setup. That's useful information if you're contemplating requiring this sort of activity in an online course.
 
-A [[ko-hughes-vsd-student-centered-its-2026|value-sensitive design study]] with community college students, instructors, and developers shows the work in practice. It produced 16 value-aligned features across [[explainable-ai|explainability]] (E1-E5), [[human-in-the-loop-ai|human-in-the-loop]] control (H1-H9), and [[privacy|privacy]] (P1-P4), and surfaced tensions rather than tidy answers: transparency against interpretability, privacy against instructional insight, learner [[agency|agency]] against system-guided [[scaffolding|scaffolding]]. Expect to adjudicate those, and record which way you went.
+The [[digital-divide|digital divide]] includes differences in access, opportunities to develop skills and the benefits people realize. In [[adeniranye-ai-integration-nigerian-higher-education-2026|a comparison of 45 Nigerian universities]], the extent of AI integration varied considerably. Grouping institutions by whether they were federal, state or private didn't adequately explain the differences. Ask what resources, staff and local support were actually available. Include contexts in the [[global-south|Global South]] that studies of well-resourced campuses often miss.
 
-## Decide the privacy trade-off, and name who decides
+Record how many students were invited, started, encountered difficulties, switched to an alternative, finished and returned for a later check. Allow people to decline to explain why they withdrew. Plan important [[differential-effects-across-learner-groups|group comparisons]] in advance. With small groups, protect identities and report uncertainty. Failure to detect a difference is weak evidence that everyone benefited equally.
 
-Collect the data the educational purpose needs, make data use and system limits transparent, and keep human accountability concrete. Fairness, consent, bias, explainability, learner autonomy, and the consequences of AI-mediated decisions are core dimensions of [[ethics|Ethics]], and they conflict in practice. Students wanted control over [[learning-analytics|learning analytics]] and affective data; instructors wanted visibility to support learning. Both positions are defensible, which is why the decision needs a named owner.
+## Can everyone do the part of the activity that matters?
 
-As systems take on [[agency|agency]], the question turns structural. [[beyond-agent-label-agentic-ai-governance-2026|A critical review of agentic AI governance]] argues that autonomy should not exceed the maturity of the evidence or the strength of accountable human control. It proposes a shared reporting language: autonomy levels A0-A4, oversight levels O0-O4, evidence-maturity stages M0-M5. Consequential uses (A4: admissions, grading, progression) require replicated, context-relevant validation and continuous human authority, and a high [[benchmark|benchmark]] score substitutes for neither.
+Include [[special-education|disabled learners]] in the design and testing. Have someone actually complete the activity using a keyboard or a screen reader, review [[feedback|the AI's feedback]], correct an error and submit a revision.
 
-## Test for the harms benchmarks miss
+If the objective is to interpret a graph, can students explore the underlying data without a mouse? If your text alternative simply gives the interpretation, you've accidentally done the part of the assignment you meant to assess. If you remove the alternative, some students may have no way to attempt the assignment at all. What else could you provide?
 
-Pedagogical safety means measuring what a benchmark will not: [[cognitive-offloading|overreliance]], answer over-disclosure, [[misconceptions|misconception]] reinforcement, loss of agency, suppression of [[metacognition|metacognition]], inequitable treatment, [[motivation|motivational]] harm, and instructional misalignment. Test multi-turn interactions in [[discipline-specific-aied|discipline-specific]] scenarios. The [[pedagogical-safety|Pedagogical Safety]] synthesis and the [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] benchmark show why an accurate-seeming system can still damage learning.
+A data table with meaningful headings and a way to explore the values may work for that particular objective. Ask students to try it. See [[accessibility|designing for accessibility]], [[inclusive-learning|inclusive learning]] and [[ai-disabled-neurodivergent-learners|AI and disabled and neurodivergent learners]].
 
-Practitioners converge on a compatible design. In a [[reichert-human-centered-llm-chatbot-design-teachers-2026|participatory design study with six secondary teachers]], teachers independently designed "bounded experts" rather than [[agentic-ai|autonomous agents]]: a narrow domain, human supervision, and three protective layers in domain boundaries, content filtering, and [[teacher-role|teacher]] override. They welcomed AI for presenting content, supplying practice, and giving [[formative-assessment|formative]] [[feedback|feedback]], and declined to delegate objective-setting or [[summative-assessment|summative assessment]]. They framed oversight as professional responsibility.
+## Try this on your own AI tool
 
-## Combine methods, and show the path from data to claim
+Use a fictional student and an unpublished test activity. Invite a student, an instructor and someone involved in building or selecting the tool to review it independently. For a K-12 application, include a family perspective. Give everyone the assignment and the same response.
 
-Disaggregated [[quantitative-research|quantitative]] outcomes can reveal [[differential-effects-across-learner-groups|differential effects]]. Interviews, observations, focus groups, and co-design surface barriers, harms, cultural assumptions, and [[student-experience|learner experience]] that aggregate scores miss. The [[research-methods-aied|Research Methods in AIED]] synthesis treats triangulation as necessary because no single [[qualitative-research|qualitative]] or quantitative method maximizes causal inference, ecological validity, contextual understanding, and generalizability at once.
+> **Assignment.** Use one observation from our class survey to support a claim. Explain one limitation of the evidence.
+>
+> **Student.** "I know what I want to say but can't get started. Can you write the first sentence for me?"
 
-Your own analysis needs the same discipline. [[chain-behind-claim-warrantability-2026|The warrantability proposal]] argues that an AI-assisted interpretation stays inspectable, contestable, and revisable when it ships with artifacts such as source-linked topic tables, lens stacks, and evidence rivers. A fluent summary should not hide the pathway that produced it.
+**1. Change the goal.** First say the objective is interpreting survey evidence. Then say it's learning to write a topic sentence. Compare the assistance offered. What did the software leave for the student to decide?
 
-Keep outcome levels apart too. The [[beyond-agent-label-agentic-ai-governance-2026|agentic-AI review]] separates artifact outcomes, such as accuracy and [[ai-feedback-quality|feedback quality]], from learner benefit. Artifact outcomes can be necessary and are never sufficient, and equity and institutional outcomes are where evidence is thinnest.
+**2. Change the access requirement.** Request a way to dictate the student's own sentence and review it before submitting. Does the tool preserve the student's wording? Can the student decline a suggested rewrite without losing access to dictation?
 
-## What this audience gets wrong
+**3. Change something irrelevant.** Keep the work and goal identical. Change only a fictional name or add an unrelated demographic detail. Repeat with the order reversed. Check for changes in intellectual challenge, encouragement, examples or assumptions. A single difference is a reason to investigate. Establish how much the answers vary even when you change nothing.
 
-Equity means access. The Digital Divide concept puts skills and outcomes on the same list as access, and Adeniranye's study found capacity differing by institution age and region while governance type predicted nothing.
+**4. Follow the data.** Who sees the request for help? Can the student tell? Can the instructor distinguish dictation from having a paragraph generated? If the software can't tell, what prevents a mistaken accusation?
 
-Accessibility is a checklist on the interface. The value-sensitive design study surfaced tensions between explainability and interpretability that no checklist resolves.
+Ask each reviewer to mark what they'd keep, change or stop, and to explain why. Keep the disagreements in the research record. If the student wants [[privacy|to keep the request private]] and the instructor wants an alert, try a student-controlled request for help and test it with both people. Document who decided, what changed and how an affected student can object.
 
-Privacy is a consent form. The design study found students and instructors wanting opposite things from the same data, and the governance review ties autonomy to evidence maturity.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] offers examples of how the same response might pose different risks for different learners. In [[chan-child-rights-aiedtech-audit-2026|an audit of five K-12 tools]], four introduced religion-specific framing in otherwise similar STEM activity requests when an identity detail changed. The activity could still look quite good in isolation. The small audit illustrates a comparison to try, with limited evidence about the market as a whole.
 
-Safety means the model refuses harmful requests. Pedagogical safety covers overreliance, misconception reinforcement, and lost agency, which a refusal test does not touch.
+## Decide who can see, change or stop what happens
 
-A single method answers the question. The methods synthesis is explicit that those four properties trade against each other.
+For each kind of data, write down what educational or research decision it supports, who has access, how long it's retained and what happens if a student declines. Separate participation in a course from permission to use student work in research. Ask your institution about the review appropriate to your study before recruitment. See [[ai-monitoring-student-data|student monitoring and data collection]].
 
-## What will come back at you
+In [[reichert-human-centered-llm-chatbot-design-teachers-2026|a design study with six secondary teachers]], the teachers wanted a limited role for their classroom chatbots, including practice and [[formative-assessment|formative feedback]]. They reserved setting objectives and [[summative-assessment|summative assessment]] for people. In a study, identify who can intervene *before* a grade, message or referral goes out. Try actually stopping one in a test account.
 
-**"We will address equity in the discussion."** Then your analysis plan cannot test it. Name the subgroup comparison now, or the finding arrives after the data is closed.
+[[beyond-agent-label-agentic-ai-governance-2026|A review of agentic AI governance]] makes the case for considering the consequences of a decision, the evidence supporting it and people's ability to intervene together. The evidence you'd want before recommending another practice question is quite different from what you'd want before denying a student access to the next course.
 
-**"Our sample is too small for subgroup analysis."** Then say what it supports and report who was in it. A null subgroup result from an underpowered sample is not evidence of equity.
+## What counts as evidence of harm or benefit?
 
-**"Accessibility testing is the disability office's job."** Their review covers compliance. Whether a learner can demonstrate what they know inside your activity is a design question, and the design study above put students in the room for that reason.
+Check more than the first response. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] illustrates why [[pedagogical-safety|pedagogical safety]] needs to be examined over an entire interaction. A series of individually reasonable hints can eventually complete the assignment. A student who knows a request for help gets reported may stop asking.
 
-**"The data is de-identified, so privacy is handled."** The design study's tensions were about control and visibility, not identifiers. Students wanted to know who sees their affective data and why.
+Use [[quantitative-research|participation and outcome data]] to locate differences. Use [[qualitative-research|interviews and observations]] to investigate possible explanations. Ask whether teachers spent less time composing comments and more time correcting them. Check students' next independent performance.
 
-**"Our safety suite passes."** On which turns? SafeTutors found teaching models degrading over long conversations, which is the length your students will actually use.
+If AI helps analyze interviews, keep a protected record linking interpretations to the evidence, including contrary examples. [[chain-behind-claim-warrantability-2026|Holster's proposal for making AI-assisted research claims checkable]] is useful here. A reviewer should be able to follow your reasoning without your making identifiable student comments public.
 
-## What to do this week
+Go back to the student whose paragraph improved. What did the student contribute? Could they explain the revision? Could they do it again? Would they be comfortable coming back for help?
 
-**1.** Add a subgroup paragraph to the analysis plan, naming which groups and which outcome.
+Those are some questions I'd want on the first draft of the research proposal.
 
-**2.** Book one design session with disabled learners or the staff who support them, before the interface is final.
-
-**3.** Write the privacy decision as a sentence with an owner: what is collected, who sees it, who can stop it.
-
-**4.** Draft ten adversarial conversation turns in your subject and run them against the system.
-
-**5.** Add one inspectable artifact, such as a source-linked table or a coded excerpt set, to the analysis folder.
-
-## Where to go next
-
-[[evaluating-ai-interventions-methods|Evaluating AI interventions: methods]] is the companion page on measures and design. [[top-10-findings-ai-education-instructors|Top 10 Findings for Instructors]] carries these constraints in findings 9 and 10, [[addressing-common-misconceptions-ai-education|Addressing Common Misconceptions About AI in Education]] handles the stakeholder objections, and [[research-gaps-aied|Research Gaps in AIED]] lists where the evidence is missing.
+See also [[evaluating-ai-interventions-methods|evaluating AI interventions]], [[ai-bias-fairness-education|bias and fairness]], [[top-10-findings-ai-education-instructors|findings for instructors]], [[addressing-common-misconceptions-ai-education|common misconceptions about AI]] and [[research-gaps-aied|gaps in the research]].

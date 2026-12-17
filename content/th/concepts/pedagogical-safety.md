@@ -1,7 +1,7 @@
 ---
 title: ความปลอดภัยทางการสอนและความปลอดภัยทางจิตใจ (Pedagogical and Psychological Safety)
 type: concept
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, developing-ai-tutor, ai-guidance-children-under-13, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, choosing-and-testing-educational-ai-models]
 foundations: [cognitive-offloading]
 technology: [llm, rag]
 ethics: [ethics, hallucination-risk]

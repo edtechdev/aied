@@ -3,7 +3,7 @@ connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-a
 title: Интеллектуальное тьюторство
 created: "2026-10-13T20:19:00-04:00"
 updated: "2026-12-12T18:37:38-05:00"
-connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
+connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, when-should-an-ai-tutor-help, ai-tutor-memory]
 type: concept
 pedagogy: [scaffolding]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, student-modeling]

@@ -5,7 +5,7 @@ type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
-connected_faqs: [group-work-ai]
+connected_faqs: [group-work-ai, ai-tutor-memory]
 audience: [learners]
 confidence: high
 updated: "2026-12-15T20:30:00-05:00"

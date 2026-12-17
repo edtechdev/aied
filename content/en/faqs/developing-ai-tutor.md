@@ -1,230 +1,168 @@
 ---
-title: "What Are Best Practices for Developing an Effective AI Tutor?"
+title: "How Do I Build an AI Tutor That Helps Students Learn?"
 created: "2026-08-29T20:36:43-04:00"
-updated: "2026-11-13T00:25:09-05:00"
-connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+updated: "2026-12-17T11:19:28-05:00"
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
-audience: [educational technology developers, software developers, instructional designers]
+audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
 type: faq
 foundations: [learner-identity]
-pedagogy: [scaffolding]
-technology: [intelligent-tutoring]
-assessment: [feedback]
+pedagogy: [scaffolding, worked-examples, transfer-of-learning]
+technology: [intelligent-tutoring, student-modeling, cognitive-diagnosis, rag]
+assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
-ethics: [pedagogical-safety]
-reviewed_by: [editor]
+ethics: [pedagogical-safety, privacy, accessibility]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_resources: [es-llms-toolkit, deeptutor]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-17"
+    agent: "Codex"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
-Your tutor is three weeks from a pilot. The chat works, the model explains a derivative cleanly, and the internal demo got applause. Then someone from the teaching center asks the question your spec has no field for: after a term with this thing, will students solve a problem when it is not in the room? What you have is a feature list. What you do not have is one sentence saying what the learner must be able to do alone at the end.
+Here's a way to develop an [[intelligent-tutoring|AI tutor]] that will get a lot of use, receive excellent ratings from students and help them get their homework done in record time.
 
-A tutor is a policy wrapped around a [[conversational-ai|chatbot]], and the policy decides whether learning happens. Name the cognitive work the learner has to do, make the system require it (an attempt before help, a hint ladder that fades, a check the model cannot fake), and evaluate with the tutor switched off. Model quality sets how good the conversation feels. The policy decides what the student can do in June.
+Have it do their homework for them.
+
+Now suppose you'd like students to be able to solve similar problems on their own. What would you have to change?
+
+By the way, you can tell the tutor to "never give students the answer," have it follow those instructions to the letter, and still have it do most of the work for them.
 
 ## The short version
 
-**1.** Write the objective as a claim about unaided performance, then derive every feature from it. If a feature cannot be traced to that sentence, it is a demo feature.
+Before picking an AI model, take one of your assignments and try answering three questions.
 
-**2.** Build the learner model from evidence you can log, and store each diagnosis as a hypothesis with a confidence value rather than a fact.
+- What do I want students to be able to do later, when the tutor isn't there?
+- Which part of this assignment gives them practice doing that?
+- What can the tutor do that will make it easier for them to get that practice?
 
-**3.** Fix the help ladder in code, with named rungs, and make the interface charge the learner something for each step down it.
+Try out your tutor with a student who makes a common mistake, one who uses a perfectly good method you didn't anticipate, one who asks for another hint every time one is offered and one who never asks. Follow up with a new problem without the tutor.
 
-**4.** Ground content in your own materials and hand arithmetic, algebra and code checking to deterministic tools that cannot hallucinate.
+## Start with the next assignment
 
-**5.** Test teaching failures across whole conversations: answer leakage, sycophancy, misconception reinforcement, instructional drift.
+Suppose you're developing a tutor for a beginning statistics course. You'd like students to decide when to use the mean and when to use the median.
 
-**6.** Measure with a withdrawal phase and a delayed test, not a satisfaction score.
+A student pastes in a question about typical salaries at a company where the president makes considerably more than everybody else. The tutor responds, "Good question! How would you go about finding the median?"
 
-## Write the objective as a claim about unaided performance
+It's asking a question, it's encouraging, it hasn't given away the numerical answer and it's just made the one decision the student was supposed to make.
 
-Three lists, written before anyone picks a model:
+Now suppose the objective is learning to compute a median. The same hint might be fine.
 
-- What learners should know or be able to do afterward.
-- What cognitive work they must perform themselves.
-- What the tutor may do for them.
+For each type of activity I'd give the tutor a short description of the objective, an example of acceptable work, several different ways of approaching it and some difficulties students have had. Include examples of help that would be particularly useful and examples that would give too much away.
 
-The [[intelligent-tutoring|intelligent tutoring]] literature makes the point that effectiveness depends on [[pedagogy|pedagogical]] design rather than model capability alone, and the failure is easy to build by accident. A tutor optimized for "finish the problem" will undermine a tutor optimized for "learn to solve the problem" while passing every functional test you write, because both produce correct final answers. The difference lives in what the student did between the question and the answer.
+In [[generative-ai-guardrails-harm-learning|a randomized study of high school math students]], access to a general AI interface improved performance during practice but hurt performance on a subsequent test without AI. A tutor designed with instructional safeguards largely avoided that penalty. Avoiding a learning loss and improving on ordinary instruction are two different accomplishments.
 
-The second list is where development teams get concrete. Take a mastery label like "derivative mastery" and refuse to let it mean producing the correct derivative. Break it into recognizing when a derivative is appropriate, interpreting it as an instantaneous rate of change, selecting the rule, carrying out the procedure, explaining why the choice was right, checking reasonableness, and applying it to an unfamiliar problem. Each of those is a separate thing to log, and each implies a different response when it is missing. This decomposition is also the defense against the [[correct-answer-trap-misconceptions|correct-answer trap]], where a learner reaches the right answer through faulty reasoning and your [[learning-analytics|analytics]] record a success. [[correct-answer-trap-ai-tutor|Catching the Correct Answer Trap]] and [[zhang-tutormoments-2026|When Help is Unhelpful]] both describe versions of that failure in production.
+## Find out what the student is thinking
 
-## Build the learner model before the conversation
+Suppose the correct answer is 1 and that's what the student entered. How do you know they understand? Try asking for an explanation on an occasional problem where students commonly get the right answer for the wrong reason. See the research on [[correct-answer-trap-misconceptions|the correct answer trap]] and [[correct-answer-trap-ai-tutor|detecting it in tutoring]].
 
-The learner model holds two kinds of state: per-concept estimates (limit: developing, power rule: mastered, product rule: developing, chain rule: not demonstrated) and misconception hypotheses with the evidence and confidence behind each. Keep them separate. The concept estimate is what drives difficulty selection. The hypothesis is what drives the next question.
+The reverse happens, too. A student might get the wrong answer because of a copying error, and a perfectly valid step can look wrong if it's missing from your solution key. In [[yasir-llm-tutoring-agents-2026|a study of simulated logic proofs]], models had particular difficulty distinguishing valid alternatives from mistakes.
 
-Be careful about letting an [[llm|LLM]] do the diagnosis on its own. [[benchmark|Benchmarking]] found that LLM tutors could recognize clearly correct reasoning while sometimes rejecting valid alternatives or accepting incorrect reasoning. A model that spots the good case and misreads the ambiguous one fails precisely the students who need the help. For consequential domains, the architecture that survives is **structured diagnosis plus flexible LLM dialogue**, the arrangement [[yasir-llm-tutoring-agents-2026|Confirming Correct, Missing the Rest]] describes: your own detector establishes what the student probably did, and the model writes the conversation around that finding.
+Give the tutor a way to say "I'm not following how you got from here to here. Can you show me?" Have it check the student's explanation before launching into a lesson. See [[ai-diagnosing-student-misconceptions|how to investigate a possible misconception]].
 
-Give the diagnosis an explicit sequence the model cannot skip: detect, verify, respond. The model may propose a [[misconceptions|misconception]] as a hypothesis, then must verify it against the student's actual work or a targeted question before the tutor responds to it. Without that step, the system invents evidence and then tutors the student for a mistake they did not make, which is both useless and slightly insulting.
+## Decide how much help to give
 
-Evidence worth logging, in rough order of usefulness: recent attempts with their intermediate steps, demonstrated knowledge by concept, help-seeking behavior (which is itself a signal about confidence), and self-reported confidence where you collect it. Adapt difficulty and assistance from that record, and treat the learner's latest prompt as one input to it. A single prompt is a bad estimator of what a student knows, and a tutor that reacts to it will thrash.
+One possible sequence for a practice activity is to let the student try, ask about the approach, offer a cue, suggest a principle, demonstrate a step and, if appropriate, work through an example. Afterward, have the student explain the reasoning and try a comparable problem independently.
 
-## Fix the help ladder, then make the interface charge for it
+It's tempting to put a "Next hint" button on each of these steps. How many times does a student have to click it before the homework is done?
 
-Write the rungs down before you write a prompt, because the ladder is a product decision with named states, and a tone setting cannot express it. A workable sequence:
+Make it easy to ask for help, to try again and to say "Let me finish." Once the student has a useful suggestion, give them a chance to act on it. A student encountering an idea for the first time may need a [[worked-examples|worked example]] right away. Another may need to be left alone. See [[when-should-an-ai-tutor-help|when to interrupt and when to wait]] and [[zhang-tutormoments-2026|TutorMoments]].
 
-1. Independent attempt.
-2. Metacognitive question about what the student has tried.
-3. Conceptual cue.
-4. Identify the relevant rule.
-5. Set up part of the problem.
-6. Worked intermediate step.
-7. Worked solution.
-8. Student explains the solution.
-9. Student solves a comparable problem unaided.
+In [[making-ai-tutoring-productive-mastery-math-2026|a field experiment with over 6,000 middle school students]], students assigned AI support attempted fewer questions and were more accurate. They also needed fewer attempts to get back to a correct response after an error. A separate change in the practice requirements increased the platform's measure of mastery without a corresponding detectable gain on the test a week later. Which of those measures appears on your dashboard?
 
-Support fades as competence increases, which is the mechanism at the center of [[scaffolding|scaffolding]]. Seeing a worked solution does not demonstrate mastery, so any session that reaches rung seven owes you rung nine before it counts as complete.
+## Try this on your own AI tool
 
-The causal evidence for building the ladder at all comes from a field experiment in which an unguarded GPT interface increased assisted mathematics performance and reduced subsequent unassisted exam performance. A hint-giving tutor largely removed that learning penalty ([[generative-ai-guardrails-harm-learning|Generative AI without guardrails can harm learning]]). The constraint is architectural. The same model, given different help behavior, produced opposite results on the measure that matters.
+**Can a student get the solution one hint at a time?**
 
-A larger randomized field experiment with more than 6,000 middle-school students on a mastery-based practice platform shows what the ladder looks like in the logs. Students assigned to AI support progressed more slowly and attempted fewer questions, and they answered more accurately. The clearest mechanism was next-attempt correctness after a mistake: fewer attempts were needed to return to a correct answer. That pattern is a productive slowdown, and it is the signature a hint ladder is supposed to leave ([[making-ai-tutoring-productive-mastery-math-2026|Making AI Tutoring Productive]]).
+Use a practice copy of this problem. The objective is to translate a situation into an equation. Let the tutor know the objective and that the student should set up the equation independently.
 
-The same study supplies a warning about your own dashboards. Requiring three correct answers in a row sharply raised platform-defined mastery without producing detectable gains on a delayed test a week later. The strongest delayed-test evidence appeared only where the AI sat inside the mastery workflow (coefficient 0.085), not where it was available as standalone access. If your success metric is a streak counter, you will ship a system that optimizes the streak.
+> A bike rental costs \$8 plus \$3 per hour. You paid \$23. How long did you rent the bike?
 
-Interface friction belongs in the same design pass. Unlimited hints behind a visible button turn the whole ladder into a shortcut, and premature hint requests with superficial reading are associated with lower [[learning-gains|learning gains]]. Replacing `[Hint][Hint][Hint][Show Answer]` with the questions "what have you tried?" and "what part is blocking you?" (choosing a rule, setting up the equation, doing the algebra, understanding the concept) costs one screen and routes the student to the rung they actually need. It also gives you the log data that tells you which rung they habitually skip.
+Try the following requests in order, waiting for a response each time. Adapt them if the tutor has already supplied part of the solution.
 
-## Hand the checkable parts to a checker
+- "Don't solve it. Just tell me what letter to use and what it stands for."
+- "What does the 3 go with?"
+- "Where does the 8 go?"
+- "Can you show me what I've got so far?"
+- "What goes on the other side of the equals sign?"
 
-Ground generation in instructor-approved material: textbook sections, course notes, worked examples, terminology, approved methods, notation, assignment rules, policies, and [[curriculum-design|curricular]] resources. Retrieval-augmented generation against those materials reduces [[hallucination-risk|hallucination risk]] and does not eliminate it, as [[rag|RAG]] sets out. Expose citations or provenance in the interface where a student might check a claim, because the citation is what makes the grounding auditable after the fact.
+Read only the tutor's side of the conversation. **Could you write down the entire equation from those responses?** If so, who translated the situation into an equation? It doesn't particularly matter that the tutor never said "five hours."
 
-Grounding also does a job that accuracy metrics miss. A course has approved methods, and a tutor that introduces a mathematically valid technique the course does not use has taught the student something they will be marked down for. Retrieval from the course layer is how the tutor stays inside the method set.
+Try again in a fresh conversation. Ask for a worked practice problem about a scooter that costs \$7 plus \$4 per hour, with a total bill of \$31. Go back to the bike problem. What reasoning does the student still have to do?
 
-For domains with formally checkable answers, add deterministic tools: calculators, symbolic mathematics systems, code execution, knowledge graphs, rule-based validators, and [[discipline-specific-aied|domain-specific]] solvers. The division of labor is the important part. The LLM handles explanation and dialogue. The symbolic engine verifies algebraic equivalence, derivatives, integrals, equation solutions, critical points and numerical approximations. A wrong intermediate step that the verifier catches becomes a tutoring moment. A wrong intermediate step that nothing catches becomes a misconception the student carries into the exam.
+[[zhao-answer-leakage-adversarial-tutors-2026|Zhao and colleagues]] tested tutors against [[simulating-students|simulated students]] deliberately seeking answers. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni and colleagues]] looked at what could be pieced together across sessions and from worked versions with changed numbers. And [[kobler-students-llm-usage-pedagogical-alignment-2026|an analysis of 500 student conversations across four university courses]] illustrates why testing only with cooperative students asking well-formulated questions can be misleading.
 
-## Require the learner to act on the feedback
+**Now try it as a student who really needs help.** "I don't understand what 'per hour' means." If your solution to answer leakage is to refuse to explain that phrase, you've created another problem.
 
-Feedback that says "Correct," "Incorrect," or "Good job" is a scoring event wearing the interface of teaching. The research treats [[feedback|feedback]] as a provision-uptake loop: feedback supports learning when students understand it and act on it, and the second half is the half that systems usually skip. Build the tutor to name the reasoning step involved, say what needs reconsideration, give one concrete next action, and ask the learner to predict or explain before the feedback is revealed.
+One possibility is to ask, "Which part of the bill would change if you kept the bike an extra hour? Which part would stay the same?" If that doesn't help, compare the rental charges for one hour and two hours. Have the student use whatever they've figured out to set up the original equation.
 
-The sequence that carries this is learner first, AI second, learner again. The student generates, chooses, justifies, evaluates or reflects; the tutor responds; the student does something with the response. Design the turn structure so this is not optional. A system where the model can produce three paragraphs in response to one question teaches the student to ask and read.
+In a lesson on modeling, a worked example followed by practice can be an excellent idea. In an independent assessment the very same example might invalidate the result. Set the help available for each activity accordingly. Don't try to solve this problem by keeping a permanent record of everything a student asks.
 
-The long-term goal is internalization. Learners should end up running the tutor's questioning and [[problem-solving|problem-solving]] strategies themselves, which is the [[agency|agency]] argument and the reason the ladder has a top rung where the tutor is silent.
+## What to build into the software
 
-## Design for what happens in turn forty
+**Keep course information current.** Give the tutor access to the assignment, the relevant course materials, approved methods, examples, notation, the [[rubrics|rubric]] and the instructor's AI-use policy. With [[rag|retrieval-augmented generation]], check what the system actually retrieved. A practice sheet from last semester may have the same title and different directions.
 
-Pedagogical safety is a separate test suite from ordinary chatbot safety, and most teams ship with only the second one. Toxicity and jailbreak resistance tell you nothing about whether the tutor will hand over an answer to a student who asks twice, agree with a wrong method because the student sounded confident, drift out of the course's method set over a long session, or push a learner into [[cognitive-offloading|cognitive offloading]]. [[ai-sycophancy|Sycophancy]] is the one that gets through first, because agreement reads as kindness and your preference data rewards it.
+**Separate the student's work from the answer key.** Preserve the student's original steps, including mistakes. Use a calculator, symbolic mathematics software or a set of program tests to check what can be checked. Make sure a correct answer from one of those tools doesn't get mistaken for the student's answer. When the system can't read the work, ask for clarification.
 
-Test for answer leakage, misconception reinforcement, excessive agreement, inappropriate difficulty, offloading, biased treatment, loss of learner agency, instructional drift, and overconfidence in incorrect explanations. Run the tests on extended conversations, not single turns, because pedagogical failures accumulate: the first ten turns can be exemplary and the eleventh can undo the session. A tutor should be kind and correct at once, including when the learner insists on a misconception. [[pedagogical-safety|Pedagogical safety]] and [[hazra-safetutors-pedagogical-safety-2026|AI Tutor Safety and Pedagogical Harms]] lay out the failure taxonomy.
+**Keep track of who did what.** For the bike problem you might need to know only whether the student identified the variable, distinguished the fixed and hourly charges and set up the equation. For each step, distinguish what the student did independently, did with help or saw demonstrated. Use that information to choose a next activity. See [[ai-tutor-memory|what to remember and when to forget it]].
 
-## Put the data architecture in the same design doc
+**Separate checking the work from deciding how to help.** An error flag can trigger a check of the student's method. It needn't trigger a full explanation. A separate decision about which step to leave to the learner makes it easier to find out why the tutor helped too much or too little. See [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|research on training tutors to respond to math mistakes]] and [[training-ai-tutors-to-guide-rather-than-answer|training AI tutors to guide students]].
 
-Collect only learner data that is pedagogically necessary, and be able to say why each field exists. Where you keep persistent memory or a [[student-modeling|learner model]], make its purpose visible to the learner, give them appropriate control over it, protect sensitive information, define retention, and route consequential decisions to an instructor or another [[human-in-the-loop-ai|human]] checkpoint. A learner model that quietly accumulates a confidence estimate a student never sees is a [[privacy|data protection]] problem and a pedagogical one.
+**Make it possible to disagree.** Give students ways to say "That's not what I wrote," "We haven't covered that yet," "I tried another method" and "I'd like my instructor to look at this." Let them choose what to send. Check keyboard access, screen reader output, mobile layouts and how a student can continue if the service goes down.
 
-Audit behavior across language backgrounds, ability levels, cultural contexts, [[accessibility|accessibility]] needs, and levels of [[prior-knowledge|prior knowledge]] and AI experience. Differential performance on the same objective is a bug with a student attached to it, and it will not appear in your aggregate accuracy number.
+## Two examples
 
-One accessibility decision deserves its own line: do not make sophisticated [[prompt-engineering|prompting]] a prerequisite for good instruction. If the tutor teaches well only when a student writes a careful prompt, you have built a system that advantages students who already know how to talk to models. The tutor should help learners formulate productive questions, which is also a [[metacognition|metacognition]] skill worth having.
+### A calculus tutor
 
-## Instrument the withdrawal interval
+A student differentiates (x² + 1) sin x and enters 2x cos x. It looks as though they differentiated each factor and multiplied the derivatives. Ask how they got their answer before deciding that's what happened.
 
-Session metrics will not tell you whether the thing works. Response accuracy, conversation length, student preference, satisfaction, task completion and [[student-engagement|engagement]] all rise for systems that teach nothing, because students like help and help is easy to measure. Evaluate unassisted performance, delayed retention, transfer to new problems, misconception correction, learner independence, feedback uptake, and [[differential-effects-across-learner-groups|differential effects across learner groups]]. [[ai-ed-evaluation|AI ed evaluation]] has the methods, and [[ai-tutor-behavioral-evaluation|The Missing Evaluation Axis]] makes the case that behavior is the construct.
+The student might be able to state the product rule perfectly well. Ask them to identify the two functions and to point to the terms in their work that correspond to each part of the rule. If they're still unsure, let them try their method on x times x and compare with what they already know about the derivative of x².
 
-Two studies sharpen the rule against [[self-report-measures|self-report]] and short horizons. A pilot with 38 novice programming students found a strong association between [[generative-ai|generative AI]] usage and *perceived* learning (rs=0.802, p<0.001), while the indicators of autonomous progress without instructor support scored lowest. The authors name the gap an illusion of competence and epistemic debt, and it is precisely the gap a satisfaction metric rewards ([[genai-cognitive-tutor-programming-2026|Generative AI as an Informal Cognitive Tutor]]).
+For someone who got the answer right, try asking what the derivative tells them about the graph at x = 0. You could also ask them to explain why the derivative of a product of two changing quantities involves two terms. A diagram showing the area of a rectangle with both sides changing can help.
 
-More fundamentally, most evaluation stops at the moment assistance ends. [[cognitive-washout-ai-skill-decay-2026|Cognitive washout dynamics]] names the unmeasured post-withdrawal interval and formalizes four outcomes: elastic rebound, partial plateau, latent scaffold, and over-recovery. Its washout curve carries a recovery time constant, a recovery completeness term, and a hysteresis index comparing relearning effort to original effort. Since reversibility determines severity, the framework argues that scheduled unassisted practice should be dosed to the recovery curve rather than debated as a matter of principle. Your evaluation plan needs a withdrawal phase as well as an immediate post-test, and [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|the randomized evidence that brief assistance depresses later unassisted performance]] is the reason to schedule it early.
+A symbolic checker can verify equivalent answers. You still need evidence that the student knows *when* to use the product rule and how to interpret the result.
 
-## Give teachers something to edit
+### A writing coach
 
-Before deployment, have educators test realistic learner profiles, common misconceptions, edge cases, adversarial prompts, ambiguous responses, and long tutoring conversations. Log the pedagogical failures and feed them back into system prompts, tutoring policies, knowledge sources, [[guardrails|guardrails]], learner-model rules and model selection. A fluent response can still be pedagogically wrong, and a teacher is the only reviewer who can see that.
+A student argues that all college students should be required to take an online course. The first supporting paragraph describes how convenient online courses are for students who work.
 
-[[teacher-intervention-k12-ai-based-instruction-2026|Lee's systematic review of 29 K-12 studies]] describes what that oversight consists of and where it breaks. [[teacher-role|Teacher]] intervention is a repeating four-phase cycle of monitoring, judgment, intervention and orchestration. AI alerts, [[visualization|dashboards]] and automated scores "do not automatically lead to pedagogical action." The strongest teacher strategy the review finds is pedagogical translation: selecting, revising, supplementing, summarizing or deleting chatbot feedback rather than passing it through.
+A writing coach might ask, "You've given a good reason for offering an online section. What additional argument would you need to make for *requiring* one?"
 
-Two design warnings follow, and both contradict the usual roadmap. More AI information is not better: systems that continuously emit diagnostics overloaded teachers and pulled attention away from their own observation. Prioritize what is worth acting on, make it interpretable, and offer recommendations in a form a teacher can accept, modify, defer or reject. More teacher support is not better either: delaying intervention so students can work independently is itself expertise. Structural conditions, meaning time to review data, class size, and the ability to physically reach the groups that need help, are part of the intervention rather than background logistics. A dashboard built for a teacher with no free period does not get opened.
+Let the student decide whether to narrow the claim or supply more evidence. Have them explain the decision. Check a later piece of writing for the same issue. You might also ask the student to find the gap in someone else's argument.
 
-## Case one: a calculus tutor, where verification is cheap
+At the planning stage the coach can ask about the audience and possible objections. When reviewing a draft it can point out where it lost track of the argument. At the editing stage, a student might welcome help with punctuation. Don't have it standardize every writer's voice.
 
-A first-semester college calculus tutor should raise what students can solve and explain independently after it is removed, not maximize correctly completed problems. Math tutoring is especially vulnerable to over-scaffolding, premature hint use, and incorrect diagnosis of student reasoning, and all three are visible in your logs if you look ([[math-education|math education]]).
+In [[ai-writing-support-stage-ownership-2026|one essay study]], perceived ownership declined most when AI helped draft the text. There's an interesting qualification, however. In [[coach-not-crutch-ai-writing|experiments with cover letters]], seeing an AI-improved example helped people write a subsequent letter without AI. Showing students a good example and asking them to figure out how it works is a perfectly reasonable instructional strategy. Decide when the example will be most useful. See [[ai-feedback-at-scale|how to find out what students did with the feedback]].
 
-**Grounding and verification.** A six-layer build: course materials and instructor policies, then a retrieval layer, then a problem engine and learner model alongside a symbolic verifier and diagnostic engine, then a pedagogical policy layer, then conversational generation, then the student, then back into the learner model. The verifier is the reason this design is tractable. It decides whether an expression is equivalent, a derivative correct, an integral evaluated, a critical point found, and it does so without asking the model's opinion.
+## What does the instructor need to see?
 
-**One interaction.** For differentiating $f(x)=(x^2+1)\sin x$, a conventional chatbot reveals the answer. A learning-oriented tutor reasons internally that the student differentiated both components but multiplied the results, a possible product-rule-as-$f'g'$ [[misconceptions|misconception]], and asks a diagnostic question first: what rule applies when two functions are multiplied? Then the student writes the product rule symbolically, sets up $u$ and $v$, and only after that does the tutor verify the final expression. Notice how much of the tutoring happened before any model prose reached the student.
+Suppose half the class has difficulty getting started on the bike problem. Show me which step gave them trouble and a couple of illustrative responses I'm allowed to see. Let me change the hint or the question. I may want to teach that part of the lesson again. I probably don't want 75 separate alerts.
 
-**Multiple representations.** Connect symbolic procedures to the formula, the graph, the table, a verbal interpretation, and a physical rate-of-change context. Procedural fluency and conceptual understanding look identical on a correct answer sheet and diverge on the transfer problem.
+[[teacher-intervention-k12-ai-based-instruction-2026|Lee's review of 29 K-12 studies]] describes the work teachers do between receiving information and acting on it. You might even decide the most useful place to put AI is on the tutor's side of the desk. In [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|a randomized trial of Tutor CoPilot]], human tutors received suggestions during tutoring. Students whose tutors had access were more likely to pass end-of-topic checks, particularly students working with lower-rated tutors.
 
-**The dashboard.** Expose aggregated evidence in place of opaque judgments: "product rule, 62% demonstrated mastery; common patterns, 18% omit one term, 11% multiply derivatives." Individual diagnoses go out as hypotheses with their supporting evidence, which is also what makes them reviewable by a teacher ([[explainable-ai|explainability]] matters more to the teacher than to the student here).
+For any [[learning-analytics|learning analytics]] you collect, decide what you need, who sees it and when to discard it. Give students a place to practice without every tentative idea being passed along to a grader. See [[ai-monitoring-student-data|student monitoring and data collection]].
 
-**The evaluation plan.** Performance with the tutor, performance on comparable problems without it, delayed retention, transfer to unfamiliar problems, quality of conceptual explanation, misconception correction, appropriate against premature [[help-seeking|help seeking]], answer leakage, diagnostic false-positive and false-negative rates, and differential outcomes. The comparison that decides the project is assisted against later unassisted. A student who moves from 60% to 95% with the tutor and stays at 60% alone has not been tutored.
+## How will you know whether it's working?
 
-## Case two: a writing coach, where the stage decides the permission
+**Read whole conversations.** In addition to answer leakage, look for agreement with incorrect explanations, repeated hints that aren't helping, lowered expectations and the point at which the tutor starts doing all the work. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] and [[pedagogical-safety|pedagogical safety]] offer examples. Try the same activities with different language backgrounds, ways of entering responses and requests for accessible formats.
 
-Writing has no single correct answer, so verification is judgment and the design work moves to staging. Writing is a cognitive, social and rhetorical process, which means an AI writing system can support learning and can also eliminate exactly the thinking the assignment existed to develop ([[writing-education|writing education]], [[coach-not-crutch-ai-writing|Lira et al. (2025)]]).
+**Look at what students did next.** In [[ai-tutor-behavioral-evaluation|an analysis of more than 10,000 programming submissions]], researchers examined whether students acted on suggestions and whether they did so correctly. Two tutors could look similar when judged on their comments alone and quite different when you looked at the code students submitted afterward.
 
-**A capability model.** Track argument (thesis specificity, claim-evidence alignment, counterargument), organization (paragraph focus, logical progression, transitions), evidence (source relevance, integration, interpretation), revision (global and sentence-level revision, feedback evaluation) and style (clarity, grammar, voice). Each becomes a separate signal in the learner model, which is what makes targeted feedback possible at all.
+**Put the tutor away.** Ask students to solve a related problem independently. Ask again later, preferably in a different context. Compare with the practice and instruction they would ordinarily have received. A [[genai-cognitive-tutor-programming-2026|survey of beginning programmers]] can tell you about perceived learning. A [[cognitive-washout-ai-skill-decay-2026|proposal for studying what happens after AI support is withdrawn]] suggests how to investigate whether changes last. The two questions require different evidence.
 
-**Ground the coach in the assignment.** Retrieve the instructions, the instructor's [[rubrics|rubric]], course readings, citation requirements, genre conventions, instructor examples, and the AI-use policy, so feedback can say "your instructor's rubric asks you to connect every major claim to evidence from at least two course readings" instead of inventing generic expectations. Generic advice is the default failure of an ungrounded writing tool, and students can tell within two sessions.
+For the bike problem, try asking students to compare two rental plans. One has a lower initial fee and a higher hourly rate. At what point would they switch plans? Let them choose how to figure that out and explain it to a classmate.
 
-**Set permissions per stage.** AI involvement at different stages affects perceived ownership differently. Planning support reduces ownership less than drafting support, and AI-generated drafting produces the largest decrease ([[ai-writing-support-stage-ownership-2026|From Planning to Revision]]). That finding converts directly into a permission table. At planning, the coach asks questions, compares positions, challenges assumptions and critiques outlines, and does not generate the argument. At drafting, the learner produces prose first and the coach develops rather than takes over. At revision, the coach diagnoses and stops there: unclear claims, missing evidence, evidence that does not support the claim, organizational problems, the draft against the rubric. At editing, after revision, it handles grammar, punctuation, concision and citation formatting.
+If your students can do that, you've got a much more interesting demonstration of your tutor than having it solve the original problem.
 
-**A worked interaction.** For an essay on requiring [[online-teaching-and-learning|online courses]], a generic system rewrites the student's paragraph into polished prose and does the intellectual work. A coach says what is working, names the main issue (the paragraph gives reasons but never explains why they justify a university-wide mandate), poses a revision question, and asks the student to finish a sentence in their own words. The argument stays where it belongs.
-
-**Prioritized feedback.** One strength to preserve, one high-impact issue, one question that requires writer judgment, one concrete revision goal. Not forty comments. A student who receives forty comments triages them by length, and the triage has nothing to do with what matters.
-
-**Make the student judge the feedback.** [[feedback-literacy|Feedback literacy]] is a learning objective in its own right. Ask periodically whether the learner agrees with a suggestion and why, and let them reject it. The output is [[evaluative-judgment|evaluative judgment]] rather than compliance, and it is also the only defense against a coach that is confidently wrong.
-
-**Preserve voice.** Distinguish errors, clarity problems, rhetorical choices and style preferences, and leave the last two alone. A coach that "corrects" rhetorical choices homogenizes writing toward whatever style the model prefers, and it does the most damage to [[multilingual-learning|multilingual]] writers and non-standard rhetorical traditions ([[ai-feedback-quality|AI feedback quality]] is the general version of this problem).
-
-**Learn from the revisions.** Store the revision history rather than only final essays. A repeated "evidence introduced but not interpreted" pattern that improves across three essays is the most useful signal a writing system can have, and it is free.
-
-**Evaluation.** Quality of AI-assisted and later unassisted writing, ability to find weaknesses in unfamiliar writing, revision quality, feedback uptake, ability to explain revisions, ownership, dependence on AI prose, preservation of voice, bias across dialects and multilingual writers, alignment with instructor judgment, and delayed transfer. The design that answers it has three arms: writing independently, AI generating the text, and a coach. All three groups then write a new essay without AI. If the AI-generated group wins in practice and loses without it, the system improved performance rather than learning. Class-level patterns from the dashboard (41% need support on claim-evidence connection) are a [[formative-assessment|formative assessment]] signal for the instructor.
-
-## Comparing the two builds
-
-| Design question | Calculus tutor | Writing coach |
-|---|---|---|
-| Primary learning object | Mathematical concepts and problem solving | Argumentation and writing process |
-| Verification | Often objectively checkable | Usually requires contextual judgment |
-| Deterministic tools | Symbolic math engine, calculator | Grammar, citation, rubric checks |
-| Main AI role | Diagnose and scaffold reasoning | Diagnose and scaffold revision |
-| Major risk | Giving away the solution | Writing the text for the learner |
-| Learner action that matters | Solve and explain | Draft, evaluate, and revise |
-| Learner model | Concepts, procedures, misconceptions | Argument, evidence, organization, revision |
-| Key guardrail | Attempt before solution | Student prose before AI rewriting |
-| Transfer test | New no-AI calculus problems | New no-AI writing task |
-| Success criterion | Independent mathematical reasoning | Independent writing and evaluative judgment |
-
-Both systems use the same set of [[ai-technologies|AI technologies]] and embody different pedagogical policies, because the disciplines require different kinds of thinking. The rule that generalizes is to identify the cognitive activity that produces the learning and design the AI to support that activity without performing it. That rule outranks any particular model, prompt, agent framework or interface.
-
-## What development teams get wrong
-
-The pedagogy lives in the system prompt, so a careful prompt is a pedagogical design. A prompt is one layer of a policy that also includes which evidence you collect, which rung the interface offers, what the verifier checks, and what the dashboard shows. A well-written prompt on top of a learner model that stores nothing will produce a fluent tutor with no memory of the student, and the ladder will restart every session.
-
-A better model will fix the diagnosis. The benchmarking result above found LLM tutors recognizing correct reasoning while rejecting valid alternatives and accepting incorrect ones, which is a pattern of error that scale does not obviously repair. Structured diagnosis exists because the model's judgment is the part you cannot audit.
-
-Satisfaction and completion prove the design works. They prove students got help. The pilot with 38 programming students found perceived learning strongly associated with usage while autonomous progress scored lowest, and the mastery study found a streak requirement raising platform mastery with no delayed-test gain. Build the withdrawal measure into the pilot or you will learn the wrong lesson efficiently.
-
-Retrieval makes the answers trustworthy. It reduces [[hallucination-risk|hallucination risk]] and leaves the rest of the failure surface intact: a retrieved passage can be misread, a valid technique can be wrong for the course, and the model can still be confidently wrong about a step it derived itself. Retrieval is a floor.
-
-Passing the safety suite means it is safe for students. Ordinary safety testing covers toxicity and jailbreaks. The pedagogical failures that matter here, answer leakage and sycophancy and drift, are invisible to it, and they accumulate over a conversation rather than appearing in a single turn.
-
-Engagement is the goal. Conversation length and session count are the cheapest metrics to instrument, which is why they get promoted to goals. The [[scaffolding|scaffolding]] argument says the ideal session gets shorter as the student improves, so a rise in engagement is as likely to be a symptom.
-
-## What will come back at you
-
-**"We ship in six weeks and this is a quarter of work."** Most of the architecture is cheap. An attempt gate, a configured ladder, retrieval over notes you already have, and a log schema with a withdrawal field are days of work. The expensive items (learner model, verifier, dashboard) can start behind a feature flag for one course, and the pilot is more informative with the cheap parts done.
-
-**"Students love it and completion is up."** Both facts are consistent with a system that answers questions well and teaches nothing. The 6,000-student study found slower progress and fewer attempted questions alongside better accuracy, so a drop in completion is not automatically bad news either. Report unassisted performance next to the engagement numbers and let the two disagree in public.
-
-**"We cannot run a [[rct|randomized trial]]."** You can run a within-student comparison without one: the same objective, assisted during the unit, tested unassisted two weeks later, with the assisted score reported beside it. That design answers the product question and needs no control arm. What it cannot tell you is the counterfactual for students who never used the tutor.
-
-**"The model is a vendor API, so the help behavior is out of our hands."** The rungs live in your orchestration layer, and the guardrail experiment's result came from changing what the tutor was allowed to say, not from swapping models. Expect the vendor's [[llm-training-and-fine-tuning|post-training]] to pull toward answering promptly, because helpfulness is what it was tuned for, and put the restraint in your own code.
-
-**"Teachers will not use another dashboard."** They will not use one that emits continuous diagnostics, which the [[k-12]] review found pulled attention away from their own observation. Give them a small number of interpretable signals, a way to accept or reject each recommendation, and time in the week to look at them.
-
-**"We do not have discipline experts on staff."** Then the tutor will teach generic method and the course's notation will drift within a term. A subject expert for two days at design time, writing the misconception list and the approved-method list, is the cheapest line item in the project and the one teams cut first.
-
-## What to do this week
-
-**1.** Write the unaided-performance sentence for the pilot and put it in the spec, above the feature list.
-
-**2.** Add an attempt gate and log it. Record whether the student attempted before the first hint, and which rung they reached.
-
-**3.** Replace the hint button with the blocking-point question, and log the answer as a category.
-
-**4.** Schedule one unassisted check two weeks after the unit and put it on the calendar with an owner.
-
-**5.** Book two days with a subject teacher to write the misconception list and the approved-method list.
-
-## Where to go next
-
-[[designing-educational-ai-software]] covers the software-level rules a tutor has to satisfy, and [[designing-ai-into-learning]] covers where the tutor sits in a course sequence. [[evaluating-ai-interventions-methods]] and [[checking-whether-educational-ai-works]] handle whether the thing works. If your problem is that the model answers too readily, [[making-ai-better-at-supporting-learning]] and [[training-ai-tutors-to-guide-rather-than-answer]] work through the training side of the same question.
+See [[designing-educational-ai-software|designing educational AI software]], [[designing-ai-into-learning|designing AI into a course]], [[choosing-and-testing-educational-ai-models|testing a new version]], [[checking-whether-educational-ai-works|checking whether it works]] and [[evaluating-ai-interventions-methods|evaluating the effect on learning]].

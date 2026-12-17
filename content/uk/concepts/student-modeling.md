@@ -3,7 +3,7 @@ title: Моделювання здобувача та адаптивне нав�
 created: "2026-10-13T22:45:00-04:00"
 updated: "2026-12-13T23:45:00-05:00"
 type: concept
-connected_faqs: [making-simulated-students-behave-like-learners]
+connected_faqs: [making-simulated-students-behave-like-learners, ai-diagnosing-student-misconceptions, ai-tutor-memory, developing-ai-tutor]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling

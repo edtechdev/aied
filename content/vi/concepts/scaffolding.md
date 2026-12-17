@@ -3,7 +3,7 @@ connected_resources: [onmicro-ai]
 title: "Giàn giáo (Scaffolding)"
 created: "2026-11-30T10:04:33-05:00"
 updated: "2026-12-13T23:38:08-05:00"
-connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
+connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai, when-should-an-ai-tutor-help]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, sociocultural-learning, socratic-method]

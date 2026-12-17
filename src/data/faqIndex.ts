@@ -146,11 +146,15 @@ export const faqIndex: FaqEntry[] = [
   { slug: 'ai-literacy-evidence', categories: ['careers-literacy', 'research'] },
 
   { slug: 'developing-ai-tutor', categories: ['build-evaluate'] },
+  { slug: 'when-should-an-ai-tutor-help', categories: ['build-evaluate', 'student-learning'] },
+  { slug: 'ai-diagnosing-student-misconceptions', categories: ['build-evaluate', 'assessment', 'student-learning'] },
+  { slug: 'ai-tutor-memory', categories: ['build-evaluate', 'student-learning'] },
   { slug: 'designing-educational-ai-software', categories: ['build-evaluate', 'course-design'] },
   { slug: 'training-ai-tutors-to-guide-rather-than-answer', categories: ['build-evaluate'] },
   { slug: 'making-simulated-students-behave-like-learners', categories: ['build-evaluate', 'research'] },
   { slug: 'making-ai-better-at-supporting-learning', categories: ['build-evaluate'] },
   { slug: 'checking-whether-educational-ai-works', categories: ['build-evaluate', 'research'] },
+  { slug: 'choosing-and-testing-educational-ai-models', categories: ['build-evaluate', 'research', 'assessment'] },
   { slug: 'evaluating-ai-interventions-methods', categories: ['build-evaluate', 'research'] },
 
   { slug: 'how-can-ai-assist-with-educational-research', categories: ['research'] },

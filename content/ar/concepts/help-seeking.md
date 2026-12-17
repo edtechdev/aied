@@ -5,7 +5,7 @@ type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring, llm]
-connected_faqs: [reducing-over-reliance, study-with-ai]
+connected_faqs: [reducing-over-reliance, study-with-ai, when-should-an-ai-tutor-help]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
