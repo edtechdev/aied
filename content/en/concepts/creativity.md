@@ -1,7 +1,7 @@
 ---
 title: Creativity
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T09:30:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -11,7 +11,7 @@ confidence: high
 discipline: [cs education, math education, writing education]
 reviewed_by: [editor]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025, tan-llm-homogenization-teaching-2026]
+connected_articles: [kong-genai-collaborative-music-composition-2026, malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025, tan-llm-homogenization-teaching-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -89,6 +93,7 @@ Reported creative behavior can rise without anyone judging the products. In [[oc
 
 Creativity is not a single monolithic faculty — it is realized differently in writing, visual art, [[math-education|mathematics]], and computing, and generative AI interacts with each domain's creative process in distinct ways. Understanding those differences matters for designing AI-assisted learning that protects rather than bypasses each domain's core creative act.
 
+- **Music — technical polish can trade against cultural engagement.** In an eight-week study of 62 music undergraduates, expert raters scored works from the AI-supported class higher on craftsmanship and aesthetic appeal but lower on integrating Fujian musical traditions, with no difference in total quality ([[kong-genai-collaborative-music-composition-2026|Kong (2026)]]). Students in that class reported larger ideational gains, while group-chat analysis put cultural criteria apart from prompting and output evaluation.
 - **Visual art and design — the competence paradox.** Text-to-image (T2I) tools compress the distance from idea to artifact, but ease does not simply liberate creativity. In a study of art and design students (417 surveyed), creative competence strongly predicted *intention* to use T2I tools — yet also predicted more *restrained, selective actual use*, as students negotiated authorship, originality, and skill preservation against efficiency ([[t2i-competence-paradox-2026|Liu et al., 2026]]). Ease and ready availability enable quick output generation rather than sustained [[student-engagement|engagement]], so the tool can quietly become a shortcut that erodes the iterative studio workflow it was meant to accelerate.
 - **Mathematics — creativity without transfer.** An AI-supported [[inquiry-based-learning|inquiry-based learning]] intervention in [[secondary-education|secondary]] mathematics (students averaging 12.79 years) significantly raised *creative mathematical performance* and attitudes toward math — but did **not** significantly improve critical [[problem-solving|problem-solving]] ([[mujib-ai-ibl-creative-math-2026|Mujib et al., 2026]]). Creativity and convergent problem-solving are separable outcomes; AI-assisted inquiry can grow creative production while transferable analytical skills lag, reinforcing the wider [[cognitive-offloading|performance-learning gap]].
 - **Mathematics — teacher creativity moves with content and pedagogical knowledge.** In an embedded case study of eight in-service teachers from rural and under-resourced districts, a generative-AI-guided program of ten interactive modules built on Rhodes' 4P framework engaged teachers with mathematical creativity (MC), content knowledge (CK), and pedagogical content knowledge (PCK) as interconnected forms of reasoning rather than separate domains ([[bicer-genai-pd-math-creativity-2026|Bicer et al., 2026]]). The contribution the measurement discussion needs is the authors' claim that MC does not develop independently of teachers' mathematical knowledge and their knowledge of how to make ideas accessible — and that it was the AI's nonjudgmental, non-evaluative tone that made productive struggle feel safe enough to attempt.

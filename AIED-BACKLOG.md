@@ -6,8 +6,8 @@
 >
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
-**Last updated:** 2026-12-16
-**Total backlog:** 8 articles awaiting a full text · 36 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Last updated:** 2026-12-17
+**Total backlog:** 9 articles awaiting a full text · 36 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -34,6 +34,10 @@ One item from the 2026-12-11 run was screened in scope and remains abstract-only
 One item from the 2026-12-16 scan was screened in scope but is abstract-only; its PDF endpoints returned 404:
 
 - [Expert consensus on artificial intelligence proficiency for medical educators (2025 edition)](https://doi.org/10.1186/s12909-026-10925-0) — DOI: 10.1186/s12909-026-10925-0 (Springer Nature Link serves the abstract only; BMC/Springer PDF endpoints returned 404)
+
+One item from the 2026-12-17 scan was screened in scope but the publisher served only a bot-check page:
+
+- [Large language models approach human expert performance in coding self-regulated learning strategies](https://doi.org/10.1016/j.compedu.2026.105822) — DOI: 10.1016/j.compedu.2026.105822 (Computers & Education, published 2026-12-14; ScienceDirect returned a challenge page with no article text and the record carries no open-access PDF link)
 
 Nothing else was awaiting a full text as of 2026-12-11. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
