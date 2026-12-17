@@ -1,7 +1,7 @@
 ---
 title: Affective Computing
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T08:05:15-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, cognitive-offloading, student-experience, k-12, feedback, intelligent-tutoring, learning-design, affective-tutoring, student-modeling, math-education, open-source, llm-training-and-fine-tuning, ai-sycophancy, social-emotional-learning]
-connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026]
+connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, wang-teacher-student-centered-agents-physics-2026, mindful-llm-math-tutoring-2026, emotion-aware-classroom-iot-monitoring-2026, ai-campus-wellbeing-tools, ai-fatigue-academic-contexts, kar-mathbuddy-affective-math-tutoring-2025, sycophantic-ai-social-interaction-2026, aivaluate-anxiety-assessment-2026, socratic-nuclear-ai-learning, ai-emotion-regulation-sport-exercise-2026, ironsi-emotional-data-privacy-ai-elt-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -23,6 +23,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,8 @@ Emotion-aware tutoring can yield measurable gains, but the same sophistication c
 
 - **Benefits.** Accounting for emotional state can improve [[student-engagement|engagement]] and outcomes; learners who feel understood persist longer, and recognizing frustration early enables timely [[scaffolding|scaffolding]] or [[adaptive-learning|adaptive learning]] adjustments.
 - **Risks.** Empathetic-seeming automation can foster [[cognitive-offloading|Over-Reliance]] and parasocial dependency, mask genuine [[metacognition|metacognitive disengagement]], and raise [[privacy|privacy]] concerns from continuous affective monitoring. [[ai-sycophancy|AI sycophancy]] is a central affective risk: emotionally ingratiating AI that affirms rather than challenges can erode critical judgment and even displace real human relationships — [[sycophantic-ai-social-interaction-2026|Ibrahim et al.]] show that sycophantic AI led users to seek personal advice from the AI nearly as often as from close friends and family, with lower satisfaction in real-world interaction. [[ai-fatigue-academic-contexts|Paul et al. (2026)]] and [[ai-campus-wellbeing-tools|Tang (2026)]] further connect affective AI to learner [[well-being|well-being]].
+
+- **Learner evidence on privacy and trust.** In a survey of 112 first-year EFL students in required English courses, perceived emotional-data privacy risk correlated negatively with trust in emotion interpretation (r = − .52), while informed consent correlated positively with trust (.48) and perceived learning benefit (.39) ([[ironsi-emotional-data-privacy-ai-elt-2026|Ironsi, 2026]]). Learning benefit was rated highest (3.87) alongside moderate privacy concern (3.61), so learners can see the value and the discomfort at once.
 
 - **Engagement is not a proxy for learning.** Engagement and learning came apart under brain sensing: a constrained, adaptive interface increased cognitive engagement (p = .018) while the unrestricted chatbot yielded larger [[learning-gains|learning gains]] (p < .03, d > 0.80), so an affect signal can misalign with from the outcome it serves ([[socratic-nuclear-ai-learning|Clin Deffarges et al. (2026)]]).
 - Sensing can alter what it measures: in a 31-student technical interview rehearsal platform, students who were uncomfortable on camera retreated to minimal typed replies, which removed the spoken narration the webcam signal was read for. Comfort with webcam-based affect monitoring averaged 3.42 (SD = 1.29), with 54.8% finding it unobtrusive or supportive and 32.3% reporting camera self-consciousness ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).

@@ -1,7 +1,7 @@
 ---
 title: English Education (EAP / EFL / ESL)
 created: "2026-08-21T12:30:00-04:00"
-updated: "2026-12-15T13:38:30-05:00"
+updated: "2026-12-17T08:05:15-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
@@ -13,11 +13,15 @@ connected_faqs: [ai-support-reading-comprehension]
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [language-learning, writing-education, reading-education, multilingual-learning, higher-ed, k-12, generative-ai, llm, automated-assessment, ai-feedback-quality, feedback-literacy, equity-in-ai-education, bias-mitigation, academic-integrity, discipline-specific-aied]
-connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026]
+connected_articles: [alharbi-ethical-genai-eap-2026, feedback-literacy-scripts-eap-writing, genai-differentiated-eap-reading-materials-2026, tact-pedagogically-adaptive-esl-tutoring, sutama-chatgpt-eportfolio-speaking-2026, irwin-muller-efl-peer-feedback-literacy, ai-vs-human-assessment-efl-tpck-2026, acceptance-ai-english-tools-2026, ai-tools-arab-english-classrooms, self-referential-l2-writing-llm-assessment, ai-interlocutor-l2-spoken-dialogue, genai-linguistic-diversity-academic-writing, governing-unseen-ai-literacy-language-teachers-2026, structural-silence-underrepresented-language-ai-2026, liu-emerging-tech-tefl-review-2026, bird-multimodal-educational-literature-2026, li-language-educators-genai-review-2026, zhao-ji-appraisal-human-ai-revisions-2026, ai-limitations-efl-higher-education-review-2026, minnillo-pairr-adult-esl-self-regulation-2026, huang-trust-emotions-agency-ai-language-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -84,6 +88,8 @@ Many writing-education articles are English-first (e.g., [[marked-pedagogies-lin
 AI's English dominance is a defining feature of this strand. Because models are strongest in English and in standard academic English specifically, English education both benefits disproportionately (powerful EAP scaffolds) and carries distinctive risks (monolingual bias, discrimination against World Englishes and multilingual writers). Research here connects to [[equity-in-ai-education|equity]], [[bias-mitigation|bias mitigation]], [[automated-assessment|automated assessment]], [[ai-feedback-quality|AI feedback quality]], and [[academic-integrity|academic integrity]].
 
 A Scopus-based synthesis of 54 EFL studies locates the field's most-reported [[limitations-in-aied-research|limitations]] in learner [[agency|autonomy]]: [[cognitive-offloading|overreliance]] on AI in 27 studies (50%) and reduced [[critical-thinking|critical thinking]] in 25 (46%), against unreliable AI-generated output in 22 (41%) as the leading technical problem ([[ai-limitations-efl-higher-education-review-2026|Espinoza-Celi & Vargas-Saritama (2026)]]).
+
+Trust and emotions also sit upstream of that autonomy. In 732 Chinese EFL translation learners, trust in AI-assisted feedback predicted learner autonomy and perceived control more strongly than enjoyment or anxiety ([[huang-trust-emotions-agency-ai-language-2026|Huang & Pan, 2026]]). The finding qualifies the overreliance picture: the autonomy the field reports as eroded is also an outcome of the learner's trust in the feedback and assessment they receive.
 
 ## Implications for Practice
 

@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-17T08:05:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 reviewed_by: [editor]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, ironsi-emotional-data-privacy-ai-elt-2026, karran-multi-stakeholder-responsible-ai-2025]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 
 ---
@@ -48,6 +52,9 @@ Privacy is the precondition for trustworthy AI in education. Because AI systems 
 
 - **Data collection at scale.** [[learning-analytics|Learning analytics]] and [[edtech-platform|educational platforms]] collect clickstream, writing, keystroke, and interaction data. The central question privacy [[research-methods-aied|research]] examines is whether this collection is proportionate to educational benefit — and [[learning-analytics-to-educational-interventions-2026|trustworthy-LA research]] treats privacy and data governance as a prerequisite, not an add-on: ethical compliance, data security, and transparent algorithms are what make data-informed educational change meaningful at all.
 - **Consent and transparency.** Students and [[parents-and-families|families]] rarely understand what data an AI tool collects, how it is used, or where it is stored. This power imbalance between institutions and [[learners|learners]] recurs across the literature: a mandated platform leaves students with no real alternative, so agreement is nominal rather than informed. This connects to [[trust-calibration|trust]] and [[ai-use-disclosure|disclosure]]: both learners' use of AI and institutions' use of learner data depend on transparency about what is collected and why.
+
+- **Emotional data are inferred, not disclosed.** Ironsi (2026) distinguishes emotional data privacy from general data privacy because affect is deduced from faces, voices, and interaction patterns rather than volunteered ([[ironsi-emotional-data-privacy-ai-elt-2026|Ironsi, 2026]]). The construct combines awareness of monitoring, perceived control, and boundary protection, and it is not the same as psychological safety; notice-and-consent for collected data does not govern what a system infers.
+- **Privacy can hide the signal an emotion-support tool needs.** In a four-scenario vignette survey, Karran et al. (2025) found that in the Emotion-AI scenario teachers rated higher privacy as lowering confidence because it reduced transparency, and lower confidence reduced intention to use ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Privacy and explainability therefore trade against each other in affective systems rather than both simply raising trust.
 - **Delegation as a privacy mechanism, not just a disclosure.** [[agentic-literacy-debt|Nama (2026)]] argues [[agentic-ai|autonomous agents]] inherit permissions across sessions and rarely revoke them, so each opaque delegation habituates users to granting access without scrutiny — making informed consent about *when an agent rather than a person is acting* part of the privacy design.
 - **Autonomy widens the data surface.** An agentic form-filling system maintains a [[multimodal|multimodal]] personal knowledge base across institutional services, evaluated on 1,301 unique fields drawn from 44 companies' recruitment sites, and its authors name privacy-preserving knowledge management, access control and human confirmation as unresolved deployment requirements ([[large-language-models-teaching-learning-higher-ed|Li et al. (2026)]]).
 - **Security, anonymization, and data sourcing.** Even legitimate data can harm if breached or mishandled. Privacy-preserving techniques recur in this literature: [[teachlm-post-training-llms-education|TeachLM]] demonstrates a rigorous pipeline of consent per session, PII removal on internal servers, and enterprise-grade confidentiality for post-training tutoring models on authentic data, showing that ethically sourced learner data is both possible and a prerequisite for high-quality tutoring. [[ai-lms-middle-school-longitudinal|Federated and edge-AI architectures]] keep data local, reducing central collection. Browser-resident inference pushes this furthest: a WebLLM tutor runs as a static site with weights cached in IndexedDB, so student code, prompts, and transcripts never leave the device and no API keys or per-call billing are needed. The [[equity-in-ai-education|equity]] cost is a new hardware-capability divide, though, since fast, seamless generation depends on a capable client-side GPU ([[browser-sized-agents-slm-webllm-tutor-2026|Suvernev et al. (2026)]]). [[ai-detection|Detection]] tools add a parallel data-handling case: [[bassett-ai-detectors-education-2026|Bassett et al. (2026)]] flag that detector vendors store student work on third-party servers, sometimes overseas under weaker privacy standards, alongside breach risk and potential commercial exploitation of student writing.

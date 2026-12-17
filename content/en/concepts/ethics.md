@@ -1,7 +1,7 @@
 ---
 title: Ethics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-17T08:05:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 reviewed_by: [editor]
 connected_concepts: [business-education, equity-in-ai-education, privacy, bias-mitigation, regulation, pedagogical-safety, academic-integrity, ai-use-disclosure, governance, ai-literacy, cognitive-offloading, teacher-role, teacher-education, chemistry-education, biology-education, civic-and-political-education]
-connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026]
+connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-norms-aied-2026, ai-ethics-bibliometric-2026, ai-ethics-education-public-discourse, alharbi-ethical-genai-eap-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, ayanwale-ethical-engagement-ai-growth-modeling-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, cost-of-ethics-crisis-cs-ethics-education, daoism-ai-education-philosophy-2026, ethical-ai-higher-ed-game-theory, ethical-conditions-llm-exam-preparation-2026, ethical-use-ai-engineering-education-review-2026, ethically-mediated-ai-tpack-china-2026, ethics-education-meta-analysis-moral-outcomes-2026, fekete-ethical-ai-literacy-gaps-2026, genai-higher-ed-agency-responsibility-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, gonsalves-student-non-compliance-ai-declarations-2025, hazra-safetutors-pedagogical-safety-2026, learning-analytics-to-educational-interventions-2026, licardo-students-ethical-challenges-genai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, luo-eaton-ai-student-feedback-ethics-2026, mu-ai-competence-ethical-awareness-anxiety-2026, pal-ethically-aware-learning-ai-classroom-2026, qi-information-ethics-ai-judgment-2026, raffaghelli-situated-ai-ethics-2026, vetter-hidden-cost-disclosure-genai-2026, tettegah-lived-affective-ethical-ai-2026, tettegah-beets-responsible-ai-2026]
 connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 
@@ -87,6 +91,8 @@ The research increasingly locates ethics in institutions and structures, not jus
 
 - **Responsibility named without a relationship.** An analysis of 366 GenAI higher-education abstracts shows the field's responsibility vocabulary is largely adjectival: "responsible AI/GenAI" occurs 83 times across 59 documents and "responsible use" 66 times across 44, while "AI responsibility" and "student responsibility" never appear as exact phrases. Grammatical removal is routine: 800 passive constructions, 780 of them without any agent reference, alongside 1,152 responsibility-related nominalizations. [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal (2026)]] finds no clause attaching a consequence to a system, so responsibility is recognized as a word without the relational agency that would turn it into action.
 
+- **Five dimensions, not one umbrella.** Tettegah's BEETS framework treats bias as structural risk, equity as the normative goal, ethics as the governance layer that operationalizes accountability, security as protective infrastructure, and trust as the relational outcome ([[tettegah-beets-responsible-ai-2026|Tettegah, 2026]]). Ethics therefore does not contain the other four; it is one function in a coordinated system. The framework was developed through literature synthesis and course reflection, not an outcome trial.
+
 Civic framing asks a different question from integrity. [[civic-and-political-education|Civic and political education]] treats the collective and democratic consequences of AI-mediated public argument, where the harm is a misinformed public rather than a misattributed essay.
 
 ## Toward situated and ecological AI ethics
@@ -98,6 +104,8 @@ A major theoretical shift is the critique of universalist, principle-based "chec
 - **Partnership ethics.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] draw on environmental ethicist Carolyn Merchant to propose partnership ethics — mutual interdependence, respect for diversity, inclusiveness, accountability and long-term sustainability — as a dialogue-based alternative, and report Swedish survey and focus-group data in which 31% of participants raised ethics unprompted.
 - **A cultural-historical account of responsibility.** This reframing connects ethics to [[learning-theories|learning theories]] and [[teacher-ai-competency|teacher AI competency]]: responsible AI use is treated as context-sensitive, collective, and transformative agency rather than individual compliance with checklists. A survey of 454 university teachers supports that framing: AI-ethical knowledge mediated the path from technical AI knowledge to integrated teaching competence (β = 0.186) and channeled it onward through pedagogical and content knowledge ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).
 - **An ontological reframing of ethical obligation.** Xie (2026) pushes the situated-ethics critique further by relocating it in ontology: where much scholarship treats equity, power asymmetries and environmental costs as externalities to be managed, a Daoist relational self makes them internal to who we are, so that "being left behind" becomes ontologically untenable rather than merely unfair. The ethical task is then not detached optimization but Wuwei (无为) — non-forced action aligned with naturalness — set against the Youwei (有为) of algorithmic monoculture, cognitive offloading and extractive infrastructure. It is applied across three domains: knowledge (epistemic monoculture and synthetic misinformation), knowing (offloading that degrades [[critical-thinking|critical thought]]) and impact (environmental costs and Global North–South asymmetries).([[daoism-ai-education-philosophy-2026|Xie, 2026]])
+
+- **Affect as substrate, not residue.** Tettegah argues that procedural frameworks have no category for affective harm because they treat emotion as secondary to fairness, accountability, transparency, and safety ([[tettegah-lived-affective-ethical-ai-2026|Tettegah, 2026]]). Affect is the medium through which bias is felt, trust is broken, and exclusion is lived; a culturally specific expression can be misread as deficit. Ethics therefore needs experience-centered evaluation alongside system-centered compliance, and must ask whose expressive norms define an emotion.
 
 ## Implications for Practice
 
