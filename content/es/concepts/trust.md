@@ -1,7 +1,7 @@
 ---
 title: Confianza
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026, huang-trust-emotions-agency-ai-language-2026]
 translation_of: concepts/trust
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Cuán explicable es un sistema, y en qué términos, también moldea si el profe
 La confianza en la IA se comporta como una vía que va de la valoración a la dependencia, y no como una actitud única: el empoderamiento percibido y la amenaza percibida de la IA eran casi independientes (r = 0,030) pero movían la confianza en direcciones opuestas (β = 0,576 y β = −0,328), y la confianza mantenía asociaciones indirectas significativas con la dependencia de la IA generativa en ambas direcciones ([[ai-empowerment-threat-genai-dependence-2026|Zhu et al. (2026)]]).
 
 Un modelo estructural somete ese papel de puente a una prueba empírica. En la encuesta de [[trust-calibration-genai-collaborative-regulation-2026|Bu y Li (2026)]] a 642 estudiantes universitarios, el apoyo contextual predecía la calibración de la confianza (β = 0,56), la calibración de la confianza predecía la [[collaborative-learning|regulación]] [[regulation|colaborativa]] (β = 0,49) y las ganancias percibidas de [[transfer-of-learning|transferencia]] (β = 0,22), y la vía directa del apoyo contextual a las ganancias no era significativa.
+
+**La confianza llega a la agencia, no solo a la adopción.** Entre 732 estudiantes chinos de traducción de inglés como lengua extranjera, Huang y Pan (2026) encontraron que la confianza en la retroalimentación asistida por IA era el predictor directo más fuerte de la autonomía de quien aprende (β = 0,38) y del control percibido (β = 0,41), por delante del disfrute y de la ansiedad ([[huang-trust-emotions-agency-ai-language-2026|Huang y Pan, 2026]]). El modelo explicaba el 58% de la autonomía y el 62% del control percibido, lo que amplía el conjunto de resultados de la confianza más allá de la adopción y la continuidad hasta cómo regulan su estudio los estudiantes.
 
 **La confianza por delante de todas las vías clásicas de aceptación.** [[zhu-creative-agency-trust-genai-art-2026|Zhu (2026)]] añadió la confianza al UTAUT en una encuesta a 450 estudiantes de arte y diseño de Zhejiang y encontró que era el predictor directo más fuerte de la intención de usar [[generative-ai|IA generativa]] (β = 0,425). Le siguieron la influencia social (0,155), el control metacognitivo (0,146) y la expectativa de desempeño (0,128). La influencia social también concentró la vía más grande hacia la confianza (β = 0,262), y el 42,1% de su asociación total con la intención pasaba por la confianza.
 

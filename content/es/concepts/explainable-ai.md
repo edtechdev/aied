@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -42,7 +42,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -76,6 +76,8 @@ La distinción importa porque sirven a partes interesadas distintas y con propó
 
 - **Estudiantes:** necesitan explicaciones que apoyen su propio aprendizaje y su autorregulación: por qué se dio una pista, por qué su respuesta se marcó como incorrecta, por qué se recomienda este recurso (apoyando el [[self-regulated-learning|aprendizaje autorregulado]]). La [[student-perspectives-ai-writing-grading-2026|evidencia sobre la perspectiva del estudiantado]] muestra que los estudiantes trazan una línea nítida entre aceptar la *retroalimentación* de la IA (útil para revisar) y ceder la *autoridad de calificación* (reservada al docente humano), una postura calibrada y ajustada a la función que se activa con la transparencia sobre la participación de la IA. El [[ko-hughes-vsd-student-centered-its-2026|trabajo de diseño sensible a los valores con estudiantes de colegios comunitarios]] afina el punto: los estudiantes preferían explicaciones *colaborativas y humanizadas* (por ejemplo, "la IA puede estar insegura aquí, así que vamos a comprobarlo juntos") a la confianza bruta del modelo o a la transparencia técnica, porque la transparencia por sí sola tiene poco valor si no apoya directamente su aprendizaje. El estudio sacó a la superficie una tensión entre transparencia e interpretabilidad que empuja el diseño de explicaciones hacia una semántica dirigida al estudiante y no hacia la salida de importancia de características.
 - **Docentes:** necesitan explicaciones que informen la intervención: qué estudiantes están en riesgo y *por qué*, con qué evidencia. [[xai-teachers-trust-edtech-recommendations-2026|Los estudios sobre explicabilidad con docentes]] muestran que las explicaciones [[discipline-specific-aied|específicas del dominio]], en lenguaje [[curriculum-design|curricular]], construyen aceptación y [[trust|confianza]] calibrada con más eficacia que las genéricas de importancia de características; aun así, los docentes quieren experiencia real de aula antes de confiar del todo, y la explicación por sí sola no confiere [[trust-calibration|calibración]].
+
+- **La explicabilidad funciona a través del beneficio percibido, y solo en algunos escenarios.** En la encuesta de viñetas de cuatro escenarios de Karran et al. (2025), la explicabilidad no predijo directamente la intención de uso en los modelos de mediación ([[karran-multi-stakeholder-responsible-ai-2025|Karran et al., 2025]]). Elevó la utilidad global percibida y la utilidad para el profesorado en la calificación y para el estudiantado en el apoyo emocional, y no tuvo efecto en el escenario del tutor, de modo que la audiencia y la aplicación de la explicación importan más que su disponibilidad.
 - **Desarrolladores e investigadores:** necesitan explicaciones para depurar el comportamiento del modelo y detectar [[bias-mitigation|sesgo]], sacando a la superficie qué características impulsan las predicciones.
 - **Administradores y responsables de políticas:** necesitan explicaciones para la rendición de cuentas, el cumplimiento de [[privacy|privacidad]] y [[regulation|normativa]] (por ejemplo, el derecho a la explicación), y para auditar si las decisiones impulsadas por IA son justas y [[equity-in-ai-education|equitativas]].
 

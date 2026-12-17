@@ -1,7 +1,7 @@
 ---
 title: Alfabetización en retroalimentación
 created: "2026-09-28T19:12:31-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T09:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,8 @@ La alfabetización en retroalimentación se enmarca ampliamente como un conjunto
 - **La alfabetización en retroalimentación es la vía de la retroalimentación con IA a la autorregulación.** En un estudio de dos olas con 520 estudiantes universitarios chinos, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] encontró que la alfabetización en retroalimentación cargó con el 32,4 % de la asociación entre el uso de retroalimentación generada por IA y la autorregulación posterior de la escritura, frente al 9,1 % a través de una menor ansiedad ante la escritura.
 
 - **Sondear es una capacidad por derecho propio, no solo buscar más.** Una escala de comportamiento de alfabetización en retroalimentación de 26 ítems validada con 489 estudiantes chinos de grado separa la búsqueda de información del *sondeo y la interacción*: pedir razones, cuestionar una recomendación y presentar evidencia en contra ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma y Tu (2026)]]). Su red de ítems situó el juicio de credibilidad y la interacción crítica en un mismo conglomerado denso, con juzgar si el consejo encaja con la propia necesidad y aplicarlo a la tarea actual como los puentes más fuertes hacia las otras dimensiones.
+
+- **Comprometerse con un juicio antes del consejo cambia la adopción.** En un experimento aleatorizado con 520 estudiantes de grado, quienes eligieron una revisión antes de ver una recomendación de GPT-4o revisaron mejor cuando esta los contradecía (8,22 frente a 4,98 puntos en una rúbrica de ensayo de 100 puntos), adoptando menos sugerencias e integrando más de ellas ([[yu-ai-recommendation-disagreement-revision-2026|Yu (2026)]]).
 
 ## Por qué la alfabetización en retroalimentación importa para la IA en la educación
 

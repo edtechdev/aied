@@ -1,7 +1,7 @@
 ---
 title: Diseño universal para el aprendizaje
 created: "2026-09-28T21:16:52-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
 connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-17T09:52:30-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Una herramienta puede servir a los tres principios del DUA y aun así estrechar 
 La IA aparece también en esta literatura como obstáculo para el DUA y no como instrumento suyo. En el estudio de [[mixed-methods-research|métodos mixtos]] de [[faculty-accessible-course-design-ai-2026|Sidhu, Atif y Newland (2026)]] con 69 profesores y profesoras de una universidad de Ontario, uno de los cuatro temas clave es que la [[generative-ai|IA generativa]] está revirtiendo los avances en el diseño accesible de cursos; la cita del título, «la IA está reduciendo las opciones que yo usaba», proviene de sus entrevistas, porque las tareas para llevar a casa y basadas en borradores que habían hecho trabajo de inclusión son precisamente las que ahora una IA puede completar de principio a fin. Sus hallazgos a nivel de profesorado muestran por qué ese retroceso recae sobre una base ya de por sí frágil: el 90% de las personas encuestadas creía crear un entorno de aprendizaje accesible y el 87% decía considerar activamente la accesibilidad. Pero menos de la mitad (46%) pensaba que la universidad ofrecía recursos suficientes para ello, y alrededor de una quinta parte nunca había oído hablar de técnicas tan básicas como los PDF legibles por OCR o los enlaces que no dependen del color. La demanda supera la oferta — las matrículas en las universidades de Ontario crecieron un 17% de 2013 a 2022, mientras que las inscripciones en servicios de accesibilidad aumentaron un 126% —, así que el caso que plantea el estudio es que el apoyo al DUA debe dotarse de recursos para compensar las opciones de evaluación que la IA eliminó.
 
 - **Un diseño de plataforma DUA más IA empieza por el acceso, no por la adaptación.** [[jamil-inclusia-ai-inclusive-education-2026|Jamil y Muallif (2026)]] proponen INCLUSIA.ID para la educación inclusiva en la ciudad de Malang: un diagnóstico de necesidades de apoyo, contenido [[multimodal|multimodal]] y modos de respuesta flexibles, con el profesorado decidiendo y la IA solo asesorando. El artículo es una síntesis conceptual sin prototipo probado.
+
+Una pequeña prueba cualitativa de una herramienta de retroalimentación con IA construida sobre un marco de diseño inclusivo de aprendizaje complica la promesa del marco. En el estudio de Pieterson et al. (2026) con 18 estudiantes de grado, el estudiantado encontró intuitiva una aplicación de retroalimentación de presentaciones con IA, pero ambos grupos querían explicaciones más claras de lo que detectaba, y el estudiantado neurodivergente pidió con más frecuencia calidez humana y opciones visuales personalizables ([[pieterson-inclusive-ai-neurodivergent-neurotypical-2026|Pieterson et al., 2026]]). Los autores leen esto como una señal de que las herramientas de IA basadas en el DUA todavía necesitan pruebas participativas y de que la «variabilidad de quien aprende» puede ocultar diferencias dentro de las poblaciones neurodivergentes.
 
 ### Conexiones
 

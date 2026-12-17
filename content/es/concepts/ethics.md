@@ -1,7 +1,7 @@
 ---
 title: Ética
 created: "2026-09-25T03:54:01-04:00"
-updated: "2026-12-17T04:24:11-05:00"
+updated: "2026-12-17T11:55:55-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -48,7 +48,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/ethics
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T08:05:15-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -112,6 +112,8 @@ La investigación sitúa cada vez más la ética en las instituciones y las estr
 
 - **Responsabilidad nombrada sin relación.** Un análisis de 366 resúmenes sobre IA generativa en educación superior muestra que el vocabulario de responsabilidad del campo es en gran medida adjetival: «IA generativa responsable» aparece 83 veces en 59 documentos y «uso responsable» 66 veces en 44, mientras que «responsabilidad de la IA» y «responsabilidad del estudiantado» nunca aparecen como frases exactas. La eliminación gramatical es habitual: 800 construcciones pasivas, 780 de ellas sin ninguna referencia a un agente, junto con 1.152 nominalizaciones relacionadas con la responsabilidad. [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal (2026)]] no encuentra ninguna cláusula que atribuya una consecuencia a un sistema, de modo que la responsabilidad se reconoce como palabra sin la agencia relacional que la convertiría en acción.
 
+- **Cinco dimensiones, no un paraguas único.** El marco BEETS de Tettegah trata el sesgo como riesgo estructural, la equidad como el objetivo normativo, la ética como la capa de gobernanza que operacionaliza la rendición de cuentas, la seguridad como infraestructura protectora y la confianza como el resultado relacional ([[tettegah-beets-responsible-ai-2026|Tettegah, 2026]]). La ética, por tanto, no contiene a las otras cuatro; es una función dentro de un sistema coordinado. El marco se desarrolló mediante síntesis de literatura y reflexión sobre cursos, no mediante un ensayo de resultados.
+
 El encuadre cívico plantea una pregunta distinta de la de la integridad. La [[civic-and-political-education|educación cívica y política]] aborda las consecuencias colectivas y democráticas de la argumentación pública mediada por IA, donde el daño es un público mal informado y no un ensayo mal atribuido.
 
 ## Hacia una ética de la IA situada y ecológica
@@ -123,6 +125,8 @@ Un cambio teórico importante es la crítica de la ética universalista de «lis
 - **La ética de la colaboración.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] se apoyan en la eticista ambiental Carolyn Merchant para proponer una ética de la colaboración —interdependencia mutua, respeto a la diversidad, inclusividad, rendición de cuentas y sostenibilidad a largo plazo— como alternativa basada en el diálogo, e informan de datos suecos de encuesta y de grupos de discusión en los que el 31% de las personas participantes planteó la ética de forma espontánea.
 - **Una explicación histórico-cultural de la responsabilidad.** Este replanteamiento conecta la ética con las [[learning-theories|teorías del aprendizaje]] y la [[teacher-ai-competency|competencia del profesorado en IA]]: el uso responsable de la IA se trata como una agencia sensible al contexto, colectiva y transformadora, y no como un cumplimiento individual de listas de verificación. Una encuesta a 454 docentes universitarios respalda ese planteamiento: el conocimiento ético sobre la IA medió la vía que va del conocimiento técnico de la IA a la competencia docente integrada (β = 0,186) y la canalizó hacia delante a través del conocimiento pedagógico y de contenido ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).
 - **Un replanteamiento ontológico de la obligación ética.** Xie (2026) lleva más lejos la crítica de la ética situada al reubicarla en la ontología: donde gran parte de la bibliografía trata la equidad, las asimetrías de poder y los costes ambientales como externalidades que hay que gestionar, un yo relacional daoísta las vuelve internas a lo que somos, de modo que «quedarse atrás» se vuelve ontológicamente insostenible y no solo injusto. La tarea ética no es entonces una optimización desapegada, sino el Wuwei (无为), la acción no forzada alineada con la naturalidad, frente al Youwei (有为) del monocultivo algorítmico, la descarga cognitiva y la infraestructura extractiva, aplicado en tres dominios: el conocimiento (monocultivo epistémico y desinformación sintética), el conocer (una descarga que degrada el [[critical-thinking|pensamiento crítico]]) y el impacto (costes ambientales y asimetrías entre el Norte y el Sur globales).([[daoism-ai-education-philosophy-2026|Xie, 2026]])
+
+- **El afecto como sustrato, no como residuo.** Tettegah sostiene que los marcos procedimentales carecen de una categoría para el daño afectivo porque tratan la emoción como secundaria frente a la equidad, la rendición de cuentas, la transparencia y la seguridad ([[tettegah-lived-affective-ethical-ai-2026|Tettegah, 2026]]). El afecto es el medio por el que se siente el sesgo, se rompe la confianza y se vive la exclusión; una expresión culturalmente específica puede malinterpretarse como déficit. La ética necesita, por tanto, una evaluación centrada en la experiencia junto a un cumplimiento centrado en el sistema, y debe preguntar qué normas expresivas definen una emoción.
 
 ## La ética en la práctica
 
