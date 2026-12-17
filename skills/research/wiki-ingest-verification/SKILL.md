@@ -29,6 +29,13 @@ concept, even when a later occurrence is already linked. This is the class the u
 a page about usability with "usability" plain in the opening paragraph while a later sentence has
 `[[usability-research|usability]]`.
 
+**Run the first-mention gate with explicit article slugs after a parallel draft.** A child's
+`--changed` report is not page-scoped when sibling drafts sit in the same tree; it can print a clean
+result while the child's own synthesis names a declared concept before its link. Pass every new
+article slug to `check-concept-first-mentions.py`. Typical misses are ordinary synonyms mapped to a
+facet: "equity" for `equity-in-ai-education`, "scoping review" for
+`meta-analysis-systematic-review`, or a plain "benchmark" before the first link.
+
 ## 2. `verify-number-grounding.py` takes a SLUG, not a file path
 
 The script resolves `raw/papers/<slug>.md` itself. Passing
@@ -93,6 +100,11 @@ own commit fails `check-created-dates.py` even when the clock was close.
 `p` notation belong in the body; `check-summary-plain-language.py` rejects them in the reader-
 facing summary.
 
+**Do not call an LLM-compiled study corpus "the wiki" in weave prose.** `check-self-reference.py`
+reserves `the wiki` for this site, so a bullet label such as "the wiki advantage" fails even when
+the wiki is the paper's object. Write `the compiled wiki`, `a compiled wiki`, or the paper's own
+term; the gate only runs after the weave exists.
+
 ## 6. Commit with AI-use trailers
 
 Use the wrapper, not bare `git commit`:
@@ -111,7 +123,7 @@ pages or `AI_MODEL` and refuses rather than inventing one.
 python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since <date>
 python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-self-reference.py --changed
-python3 tooling/scripts/check-concept-first-mentions.py --changed
+python3 tooling/scripts/check-concept-first-mentions.py <new-article-slugs>
 python3 tooling/scripts/check-concept-screen.py --changed
 python3 tooling/scripts/check-evidence-context.py
 python3 tooling/scripts/check-created-dates.py <new article paths>

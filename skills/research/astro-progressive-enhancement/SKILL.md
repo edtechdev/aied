@@ -22,6 +22,15 @@ and complete when the script does not run, which is the acceptance test these fe
 - **The static page is the product; the script is an enhancement.** Never let JavaScript be the only
   source of content. Build the widget from nodes that already exist in the HTML, hide only after the
   enhancement has installed itself, and check the page with scripting disabled before shipping.
+- **Keep anchors another renderer consumes in the static HTML.** A server-rendered grouped index can
+  also be source data for an exporter or another build pass; replacing its headings with a JS-built
+  flat list silently drops those labels and anchors. Render the complete static structure with the
+  expected heading IDs, move the existing nodes into the enhanced container on init, and hide the
+  source sections only afterward. Drop TOC links to any sections the script hides.
+- **Gate the enhancement on every node it needs.** Render toolbar/status controls with `hidden`, query
+  every control first, and return before moving nodes or hiding the fallback if any is missing. Only
+  then unhide the controls and install listeners; a markup drift should leave the static page intact,
+  not hide it behind a half-initialized widget.
 - **Ship the script from the component template, scoped to the page that needs it.** A frontmatter
   `import '../lib/x'` runs at build time on Node and silently does nothing in the browser; the client
   bundle comes from `<script>import '../lib/x';</script>` in the template. Mount the component only on
@@ -75,6 +84,11 @@ cdp("Page.setDownloadBehavior", behavior="allow", downloadPath=dir)
 
 ## Pitfalls
 
+- **A `change` listener must update the state your renderer reads, not just call it.** If `update()`
+  reads a module-level variable while the control changes only its own `.value`, binding `change`
+  directly to `update` renders the old state with no error. Assign the control's value through the
+  same setter the other controls use, then test by setting `.value`, dispatching `change`, and
+  asserting a filtered result count — not just that the listener was attached.
 - **The enhancement can hide the controls it adds.** If a reveal widget hides a wrapper, everything
   inserted into that wrapper disappears with it; verify the control's parent after the DOM settles.
 - **A one-time `DOMContentLoaded` anchor fix is not enough.** The browser's own fragment scroll can run

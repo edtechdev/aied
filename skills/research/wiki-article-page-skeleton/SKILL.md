@@ -77,7 +77,9 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   `https://doi.org/` prefix, placed after `source_url:` / `venue:` / `published:` when those exist.
   It must match the DOI in the `## Citation` link exactly. Dedupe and re-ingest checks read this
   field, so a page without it is invisible to them; omit the field only when the source prints no
-  DOI (arXiv preprint, agency report) rather than when you did not look.
+  DOI (some preprints and agency reports). arXiv abstract pages usually print a DataCite DOI
+  (`10.48550/arXiv.<id>`), which belongs in frontmatter and the citation; do not assume "arXiv"
+  means "no DOI."
 
 - **A topical heading is not a substitute for a fixed one.** `audit-article-sections.py` matches the
   string, so `## What the sequence adds, and what it does not` in place of `## What this means for
@@ -88,6 +90,11 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   the canonical `## What this means for practice` is also present. Title prose sections by their topic
   (`The educational picture for secondary schools and families`, `What the design can and cannot tell
   us`) and reserve `What this means for` for the canonical practice section.
+- **Do not title a prose section `Limits and scope` or `Limitations and future work`.** The same
+  auditor treats a heading beginning with `Limits`/`Limitation` as an older limits-type heading and
+  emits a cleanup note even when the canonical `## Limitations` also exists. Title the discussion by
+  its topic (`What the evaluation does not settle`, `Scope and what remains open`) and keep the exact
+  `## Limitations` section separate.
 - No H1 in the body (the title lives in frontmatter), no wikilinks inside headings, one blank line
   between bullet items and around blockquotes.
 - Body budget is 750-2,000 words, frontmatter end to `## Citation`; the breakdown lives in
@@ -113,6 +120,11 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
 - A concept slug belongs to exactly one facet SECTION (`pedagogy`, `technology`, `methods`,
   `foundations`, `ethics`); check which section owns it rather than filing by intuition, and never
   list one slug in two fields. The per-slug field table is in `wiki-batch-ingestion-qa`.
+- **Commonly misfiled slugs.** `learning-analytics` is `technology`, not `methods`; `feedback`,
+  `peer-assessment`, and `educational-measurement` are `assessment`; `misconceptions` is
+  `foundations`; `personalized-learning` and `student-modeling` are `technology`. Grep
+  `src/data/facetVocab.ts` for the slug under the section header before drafting; `validate-facets.py`
+  rejects a slug placed in the wrong section.
 - **A declared facet whose slug is a concept page is a concept-screen candidate.**
   `research_method: [survey]` makes `quantitative-research` a candidate the screen must record, so a
   finished TOPICAL screen still fails `check-concept-screen.py` on `1 concept candidate(s) with no

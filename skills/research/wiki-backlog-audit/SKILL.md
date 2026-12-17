@@ -7,9 +7,11 @@ category: research
 # Wiki Backlog Audit
 
 Use when the maintainer asks whether pending work in the ingestion backlog (`AIED-BACKLOG.md`) is
-real: "some of these are already on the site", "check what's actually missing", "what's left?". Owns
-reconciling the backlog file against `content/en/articles/` and keeping the file's own counts honest.
-Full-text recovery for entries that *are* genuinely missing lives in `wiki-source-acquisition`.
+real: "some of these are already on the site", "check what's actually missing", "what's left?", or
+"ingest more of the articles put in the backlog". Owns reconciling the backlog file against
+`content/en/articles/`, classifying which entries are actionable now, and keeping the file's own
+counts honest. Full-text recovery for entries that *are* genuinely missing lives in
+`wiki-source-acquisition`.
 
 ## Why the file drifts
 
@@ -20,9 +22,21 @@ counts drift the same way. Audit programmatically — never eyeball a corpus of 
 
 ## Procedure
 
-1. **Parse only the section that means "not ingested"** — the new-articles list. The truncated-source
-   section and the "no further text available" section list pages that are on-site *by design*;
-   excluding them is part of the answer, so state that explicitly in the report.
+1. **Classify the sections before counting anything.** The file is a queue with different blockers,
+   not one list:
+   - `## Awaiting full text` holds screened entrants whose publisher blocked retrieval; they need a
+     supplied PDF, not another search.
+   - `## Ranked for a later run — <date>` holds open-access candidates deferred only by the per-run
+     cap. "Full texts are retrievable" is the screening claim, not a guarantee: verify each item before
+     drafting. If a ranked item's PDF endpoints return 404 and its landing page carries only the
+     abstract, move that bullet to `## Awaiting full text` with the failure route and update BOTH
+     header counts (ranked down, awaiting up) rather than deleting it. When asked to "ingest more from
+     the backlog", work the newest ranked section first, then earlier ranked sections in order if
+     more are wanted. Do not confuse these with the blocked entries in `Awaiting full text`.
+   - `## Backlog cleared — <date>` and resolved-note prose are history, not live entries.
+   - The truncated-source section and the "awaiting a full text before practice and limitations"
+     section list pages already on-site that need enrichment, not new article candidates. Exclude
+     them from the new-article count and say so in the report.
 2. **Index every `content/en/articles/*.md`**: harvest DOIs with `10\.\d{4,9}/[^\s"')]+` from the **whole page**,
    not just frontmatter — the bottom-of-page citation block is where the DOI usually lives — plus the
    frontmatter `title` and `source_url`.
@@ -44,6 +58,9 @@ counts drift the same way. Audit programmatically — never eyeball a corpus of 
    file; never trust prose totals.
 8. **Verify after editing**: re-run the overlap check and require zero hits, assert the number of
    removed lines equals the number of duplicates found, then commit locally with a neutral message.
+   When an entry is ingested from a `Ranked for a later run` section, delete its bullet and reduce
+   the ranked count in the header; when an entry is genuinely duplicate, remove it from the live list
+   and update both the section and the header count.
 
 `dist/` is a stale build: absence there proves nothing and presence there does not prove a page is
 live. `content/en/articles/*.md` is the source of truth; use `dist/` only as a weak second signal.

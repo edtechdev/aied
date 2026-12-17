@@ -41,6 +41,32 @@ Use when the user asks to **delete an article page** in the AI-ed research wiki 
 
 9. **Build, commit, push, verify live.** Regen llms files + `npm run build` (must be green) → commit (mention "audit N→M") → push → wait ~55s → `gh run list` BOTH workflows green → curl the deleted article URL for **404** (and touched pages for 200). A green build does NOT mean the deletion is live — verify the 404.
 
+## Batch deletion by publication year
+
+Use when the user asks to delete "all articles from before YYYY" (or a set spanning many locales).
+
+1. **Read the source year, not the ingest date.** Use frontmatter `published:` when present, else the
+   first `(YYYY)` in `## Citation`; never use `created:`/`updated:`. Check both fields for disagreement
+   before deleting; report the exact slug list so the user can spot a wrong year.
+2. **Snapshot the raw source path before touching links**, then delete each article page and its
+   `sources:` file. Do not run a cross-corpus slug replace before this step: the replace can rewrite a
+   page's `sources:` path to another page's raw filename.
+3. **Sweep every locale and collection `.md`** (skip `log.md` and `raw/`):
+   - remove the slug from `connected_articles: [...]` frontmatter arrays in place;
+   - drop whole bullet lines containing the slug;
+   - convert remaining `[[slug|display]]` links to plain `display` text and assert no `[[slug` remains
+     (the corpus normally uses piped links, so check for bare `[[slug]]` explicitly);
+   - collapse blank runs introduced by dropped bullets (`\n{3,}` -> `\n\n`).
+   Keeping the prose while removing the link is fine when the concept still carries the construct as
+   literature; reserve whole-sentence removal for a withdrawn claim, not a routine year-based cleanup.
+4. **Bump `updated` on every touched page in every locale** (and append `ai_assist` revision on
+   articles). Stage all edits and run `run-gates.py --changed --cold`; because the same delink is
+   applied in every locale, translation parity can stay green rather than drifting.
+5. **Leave `concept-screen.yaml` records alone unless a gate names them** — records for removed
+   slugs do not fail the changed-page screen gate. Year-based deletions get no redirect (their URLs
+   should 404); only merged duplicate slugs get `articleRedirects.ts` entries. State that the offline
+   EPUB/PDF were not rebuilt and offer the rebuild.
+
 ## Withdrawal of a page whose claim is retired (distinct from a paywall deletion)
 
 When the reason is not "can't be sourced" but "the claim no longer holds" — the study's tool

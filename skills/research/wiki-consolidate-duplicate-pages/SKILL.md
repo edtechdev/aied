@@ -22,7 +22,10 @@ plain deletion (`wiki-article-deletion`), where back-links are **stripped**; her
    title match. Shared authors and a shared topic are not a duplicate: an essay and a trial from one
    lab are two works. When you ingest a distinct paper into a crowded area, say so in the report
    ("different paper: DOI X vs existing DOI Y") or the pair will read as duplicate ingestion. Grep the
-   title and DOI once more to confirm there is no third page.
+   title and DOI once more to confirm there is no third page. Exact identifier scans miss preprint-vs-published
+   pairs when the preprint has no DOI and the title differs only by spelling or casing (for example
+   `Prioritise` vs `Prioritize`): normalize titles (lowercase, strip punctuation, normalize known spelling
+   variants) and compare same-year token sets for Jaccard ≥0.85, then confirm by author, year and source URL.
 2. **Survivor = the real article title**, the richer body, the most inbound links, and the page that
    can carry the better citation. If one page cites the published venue and the other a preprint, keep
    the published citation — after confirming the venue exists (proceedings page or a resolving DOI).
@@ -40,6 +43,10 @@ plain deletion (`wiki-article-deletion`), where back-links are **stripped**; her
 - Merge facets rather than keeping the survivor's narrower set; `personalized-learning`,
   `learning-analytics`, `learning-gains` and an `instructors` audience are typical losers' extras.
 - Bump `updated` to a fresh quoted full timestamp with the real UTC offset.
+- **Capture raw source paths before any slug replace.** A global slug replace also rewrites the
+  retired page's `sources:` line to the survivor's raw filename; if you then delete the paths listed
+  on the retired page, you delete the survivor's raw. Snapshot and delete each page's own raw file
+  first, then repoint content, or compute deletions from the pre-replace file.
 - Delete the duplicate page and add `'<retired>': '<survivor>'` to `src/data/articleRedirects.ts`.
 - Repoint every back-link across every locale and collection (a global slug replace is semantically
   correct because both pages were one work), skip `.git`, `dist`, `raw`, `node_modules` and `log.md`.
@@ -52,6 +59,9 @@ plain deletion (`wiki-article-deletion`), where back-links are **stripped**; her
   `check-concept-screen.py --changed` demands an entry for it: `integrated: []` with a `reason:`, and
   every facet or inline-link candidate listed under `no_change`. If you do integrate, the reason needs
   the literal `was missing`; a dismissed `discipline:` or `level:` page needs `('keyword' N)`.
+  Unioning the loser's facets creates new candidates: append them to the survivor's existing
+  `no_change` list and add the required `slug ('keyword' N)` evidence to its existing reason; never
+  append a second screen record for the same slug.
 - `verify-number-grounding.py --changed` prints `[no raw source found - cannot verify]` for the deleted
   slug. That is benign and exits 0 — do not resurrect a page to silence it.
 - A repo-wide gate may already be red for defects the merge did not cause (unescaped `$` in old

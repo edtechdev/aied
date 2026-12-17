@@ -28,6 +28,14 @@ the rendered pages the exporter reads. Pointing it at a fresh `.artifacts/.../wo
 the directory exists but holds no built pages. The correct sequence is: content edits → `npm run build`
 (green, page count checked) → `build-epub.py` → `generate-llms-files.py [--locale]`.
 
+**For an English-only release, build only English pages before the book:**
+`PATH="$HOME/.hermes/tools/node-26.12.1-linux-x64/bin:$PATH" bash tooling/scripts/build-locales.sh`
+keeps `content/en` plus locale landing pages, skips the search index (`SKIP_INDEX=1`), and finishes in
+about 90 seconds. Direct `build-locales.sh` has no Node preamble, so prepend the Node 26 bin; otherwise
+Astro refuses the system Node 22. Run `build-epub.py --output-dir .artifacts/offline/en-<id>` without
+`--locale`, then `generate-llms-files.py --locale en`; publishing `--locales en` stages all nine
+English catalog formats.
+
 Run the exporter alone. `astro build` clears `dist/`, including the intermediate `aied-export.md` the
 builder writes between EPUB and PDF, so a concurrent site build kills the PDF step after the EPUB has
 already been replaced. Do not edit content while the exporter runs either: it reads the corpus at start.
@@ -74,6 +82,7 @@ aied.<loc>.epub --dir <tmp>`), then compare new against old:
 - **Titles in the wrong language.** Concurrent builds let one edition inherit another's text: an English
   edition once shipped 80 Spanish nav titles while its body stayed English, with every gate green. Count
   titles matching another locale's morphology (`ción`, `Aprendizaje`, `del `) or script; must be 0.
+- **Run link checks with the repo interpreter and the PDF flag.** `check-edition-links.py <aied.epub> --locale <loc>` checks the EPUB; for a PDF pass `--pdf <aied.pdf>` and invoke `<PYTHON>` (the interpreter carrying `pikepdf`). Plain `python3` reports `pdf skipped: pikepdf is not installed`, and omitting `--pdf` makes the script treat the PDF as a ZIP and raise `BadZipFile`.
 - **Duplicate nav titles** must stay 0, and `/Lang` must match the edition (`en-US`, `es`, `fr`, …) —
   read it with `pikepdf`, since `pdfinfo` does not print it.
 - **Connected-section counts** come from the source corpus, not a remembered number, and are localized in
@@ -175,7 +184,9 @@ publish-offline-editions.py --locales <loc[,loc]> --assets-dir <staged> --publis
   `published and verified N asset(s)` line reports its own upload step, not the served file.
 - **Prune leftovers.** The publisher promotes by renaming the old canonical to a run-scoped backup; list
   the release for `.backup-*` / `.staging-*` assets, confirm each has a live canonical twin, then delete
-  by asset id (`gh api -X DELETE repos/<owner>/<repo>/releases/assets/<id>`).
+  by asset id (`gh api -X DELETE repos/<owner>/<repo>/releases/assets/<id>`). A successful publish can
+  still leave `offline-editions.json.backup-*` behind, so do not assume auto-pruning cleared the release;
+  after deleting, re-list and require zero backup/staging names plus every canonical present.
 - **`gh release view --json assets` gives NODE ids (`RA_kw…`), and the DELETE endpoint 404s on them.**
   `databaseId` is `null` for release assets, so the only id `gh` shows you is not the id the API wants.
   Read the numeric ids from the release instead: `gh api repos/<owner>/<repo>/releases/tags/<tag>

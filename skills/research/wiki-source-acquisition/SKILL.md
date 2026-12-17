@@ -33,7 +33,14 @@ findings into concept narratives, and page-format rules live in their own skills
    publisher domain, so the request is actionable; keep non-actionable entries out of the count.
 
 A 403 with an HTML body is bot protection, not a paywall — the same URL usually loads normally in
-a real browser session, so step 3 is the fix rather than retrying the download.
+  a real browser session, so step 3 is the fix rather than retrying the download.
+
+**Check the language and version of the retrieved PDF before filing it.** A DOI or OpenAlex
+`oa_url` can resolve to a translated journal version while the linked OSF/EdArXiv preprint is the
+English full text named by the backlog. Read the first page: if its title or body is in another
+language, fetch the English preprint matching the backlog title (for OSF, use the preprint record's
+file) and record which version supplied the text. Never ingest a translated PDF as if it were the
+English paper.
 
 ## Always-on rules
 
@@ -176,3 +183,8 @@ When asked what can be ingested without the user supplying documents, do not sto
 ScienceDirect links are the two that most reliably return an HTML bot page or a 403 while still
 looking open. Report the verified-PDF set separately from the blocked set, and name a route for
 each blocked one (browser, institutional access, or a copy from the user).
+
+A Springer/BMC landing page that returns HTTP 200 but carries only the abstract, while its
+`content/pdf/<doi>.pdf` and BMC counter-PDF routes return 404, is not a JavaScript-rendering problem
+to keep retrying with URL variants: treat it as abstract-only, move the bullet to `Awaiting full
+ text` in the backlog with the DOI and article link, and send the link to the user for a PDF.

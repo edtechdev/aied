@@ -80,6 +80,11 @@ cluster page.
 
 ## Pitfalls
 
+- **Check whether a level or discipline label is already an alias before creating a page.** Level
+  metadata is routed through `src/data/metadataLinks.ts`; `middle school` and `secondary` both point
+  to `secondary-education`, whose scope covers ages 11–18 and already carries the middle-school
+  evidence. Creating a separate `middle-school` page would split that band and leave both thin;
+  verify the registry aliases and the umbrella page before proposing a split.
 - **Absence claims age fast.** "Sociology has nothing" was true of the page and false of the corpus.
   Re-run the scan before repeating an absence claim, and when you were wrong, say which claim was wrong
   and what the scan showed.

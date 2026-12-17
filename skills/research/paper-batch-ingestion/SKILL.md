@@ -20,6 +20,73 @@ set `evidence_context: non_educational` or `mixed`, separate the measured result
 bridge, and state what remains untested. Tier 2 cites the original publication directly in a concept
 and never invents an internal article slug. Tier 3 stays in the private backlog.
 
+## Author-search batches
+
+- **Enumerate, filter by the intended window, then screen by topic.** For an author search URL, collect every
+  hit with its submission date and authors before fetching; apply the user's publication window (for a
+  rolling "past year", 12 months back from today) to submission dates, and keep only papers that actually
+  concern the requested domain. An arXiv author query mixes namesakes — the same surname and initial can be
+  different researchers — so a topic match is the filter, not the query alone.
+- **Dedupe every passing hit by arXiv ID, DOI, and normalized title across `content/en/articles/` and
+  `raw/papers/`.** A preprint can already live as its published-DOI page under an unrelated slug, so one
+  lookup returning zero is not proof it is new. Report which hits were already ingested and name any older
+  un-ingested in-domain paper just outside the window instead of silently including it or dropping it.
+
+## Venue-archive search (ACL Anthology)
+
+- **Search by venue pages and site queries, then read the paper page's Month and Year fields.** A
+  `site:aclanthology.org 2026 …` query plus the event or volume page finds candidates; the year in a
+  volume ID is not enough for a rolling window because venues spread across a year. Filter on each
+  paper's Month/Year and exclude a whole venue whose month falls outside the window (for example
+  March events when the window starts in June).
+- **Take ACL Anthology metadata from the landing page, not only the PDF header.** The landing page
+  carries the complete author list, venue string, page range and DOI; a two-column page-1 extraction
+  can drop a middle author or flatten the header. Use the landing page for frontmatter and
+  `## Citation`, and use the extracted PDF body for results.
+- **Dedupe by anthology ID/URL as well as normalized title before calling a candidate new.** Education
+  papers from ACL/EMNLP/BEA/AIME are often already in the wiki under different slugs; check both
+  `content/en/articles/` frontmatter `source_url` and `raw/papers/`. Search for an arXiv/preprint
+  version too: an older page may use the preprint's working title and slug while the archival paper
+  uses a different published title, so a new-title lookup misses it. Confirm same-study identity by
+  author list plus distinctive printed statistics; if it matches, skip the new page and report where
+  the existing page lives. Report the duplicates and keep the shortlist to un-ingested items.
+- **A broad education search is a candidate list, not authorization to ingest every hit.** ACL 2026
+  and EMNLP 2026 each contain thousands of papers; education-adjacent items are dozens to hundreds.
+  Return a shortlist grouped by venue/theme with links and one-line topics, verify the links resolve,
+  say it is not exhaustive, and let the user choose the batch instead of silently creating a large
+  number of pages.
+- **When the user asks to ingest the relevant papers, treat that as authorization for a bounded batch,
+  not another search.** Apply their stated bar exactly, cap new pages at about six per run, and report
+  which candidates were excluded and why; do not ask for a second confirmation or dump dozens of pages.
+- **The inclusion bar is request-specific and must be restated.** For a "real papers only" request,
+  accept full archival papers with actual non-self-report evidence; exclude posters, WIP/demo
+  submissions, opinion or position pieces, no-data proposals, and studies whose only evidence is
+  self-reported. A prior permission for a no-data useful tool/model/benchmark whose artifact is shared
+  online is an exception, not a standing rule: do not carry it into a stricter request. Confirm the
+  full PDF is a real paper with results/tables or behavioral data before drafting.
+- **Treat a conference and workshop version of the same study as one source.** When a candidate appears
+  on ACL Anthology and OpenReview with the same authors and printed statistics (same sample, rates,
+  and result counts), the second is a version, not a new page; keep the archival paper page and add no
+  duplicate. Verify two or three figures from the two PDFs before deduping.
+- **OpenReview PDF endpoints may challenge scripted fetches.** If `curl` returns 403/HTML for
+  `/pdf?id=<note>`, load the forum page in the browser, wait until `document.title` leaves the
+  "Verifying your browser" state, then fetch `/pdf?id=<note>` with `credentials:'include'` and write
+  the returned base64 from the Python wrapper; `browser-mediated-download` has the full transfer
+  recipe. `web_extract` on the PDF URL is a read-only fallback for text when you do not need the raw bytes.
+- **NeurIPS / OpenReview candidates need three lookups before a PDF.** Confirm the paper on
+  `neurips.cc/virtual/2026/` (poster pages carry the full author list, track, and abstract), search
+  the wiki for an arXiv version already ingested under another slug, and check the GitHub project page
+  for a camera-ready PDF when arXiv has none. If `curl` is blocked, `api2.openreview.net/notes/search?term=<title>`
+  still returns the forum id for the browser download.
+
+## Reading-list and digest PDFs
+
+A PDF that lists papers (an open-access reading list, weekly digest, or conference program) is a candidate index, not a source to ingest. Do not archive it as `raw/papers/<slug>.md` and do not draft a page for the list itself; reconcile its entries first.
+
+- **Extract link targets from the PDF annotations, not the printed text.** Google-Docs/Word exports print `Download PDF (arXiv)` or `PDF from landing page` while the URL lives only in the link annotation, so `pdftotext` loses every target. Run `pdftohtml -xml -stdout list.pdf > list.xml`, parse `<a href="...">...</a>` in document order, ignore repo/portal header links, and pair each link with its numbered entry. Keep both the landing-page and direct-PDF URLs when both are supplied; prefer the direct PDF for acquisition.
+- **Triage every entry before fetching or drafting.** Sort each into duplicate (name the existing page), ingestible (in scope, real empirical data, full text accessible), not-ingestible (conceptual/editorial/no-data or out of scope, one-line reason), or relevant-but-inaccessible (send the user the link — this is the class that belongs in the reply instead of a draft). Do not silently drop entries, and do not let the list's own Priority 1 / Adjacent headings decide scope.
+- **A printed direct-PDF link can still return a landing page or bot challenge.** Check `content-type` and the `%PDF-` magic bytes, then use the browser-mediated download path when curl gets HTML; `web_extract` may give readable full text, but archive the real PDF for number grounding whenever the publisher serves one.
+
 ## Order of operations
 
 1. **Identify before archiving.** For each PDF: `pdfinfo` for page count, then `pdftotext` page 1 for title,
@@ -47,7 +114,10 @@ authors, journal and DOI. Do not start work from the filename.
    included — for BOTH `title:` and the Citation link text; the same response settles author initials,
    volume, page range (`page` / `article-number`), and whether the piece is online-first, which is cited as
    `Advance online publication.` after the venue instead of a volume. A 403 from `doi.org` on that curl is a
-   publisher bot block, not a dead DOI — Crossref still answers.
+   publisher bot block, not a dead DOI — Crossref still answers. Crossref also rate-limits bursts with HTTP
+   429; pace DOI lookups or retry with backoff, and when the PDF's own citation block already prints authors,
+   journal, volume, article number and date (Frontiers papers do), use that record instead of blocking the batch
+   on Crossref.
 
    **DOI and year fields for reports and accepted manuscripts.** A report PDF can omit its DOI while the
    publisher's landing page carries one; check the publication page before declaring "no DOI", and cite
@@ -56,6 +126,12 @@ authors, journal and DOI. Do not start work from the filename.
    source link, which is preferable to inventing one. A journal PDF footer may print an issue year that
    differs from the online-first date; take `published` and the citation year from the online publication
    record and keep the volume/article number as Crossref reports them.
+
+   **A journal-template PDF is not proof of a journal venue.** A manuscript typeset for a Springer journal
+   can be an OSF preprint: query Crossref by title or DOI and read `type` and `publisher`;
+   `posted-content` from Center for Open Science means cite `OSF Preprints.` with the version DOI, set
+   `venue: "OSF Preprints"`, and say plainly in the report that the piece is not peer-reviewed. Pull the
+   posted date and author list from the OSF preprint API, not from the template filename.
 
 2. **Dedupe with the repo's own checker**, not an ad-hoc grep:
 
@@ -126,9 +202,18 @@ declarations, so a record written from frontmatter alone comes back short.
   it has not been reviewed.
 - **Conceptual, or a design proposal:** add the italic no-data notice and present every figure it cites about
   other studies as an attributed claim, not as its finding. Say in the page (and the report) why you called
-  it conceptual, ideally quoting the authors' own description of their contribution.
+  it conceptual, ideally quoting the authors' own description of their contribution. When a conceptual or
+  framework paper also analyzes existing public records or reports a simulation, keep the notice but name
+  that basis in it (for example, "human-only comparison is secondary analysis of existing public revision
+  logs; human-AI results are simulation only"), so "no new data" does not contradict the page.
 - **Proof-of-concept evidence deferred elsewhere** ("detailed in manuscripts under review") is not a result.
   Treat such a paper as conceptual.
+- **Exploratory preprints and course projects:** if the authors describe the work as an exploratory
+  course project, a preprint under review, or say sample counts, model configurations, or prompts were
+  not preserved, still ingest it when the user asks, but set `confidence: low`, cite `arXiv preprint.`
+  with the DataCite DOI `10.48550/arXiv.<id>` when printed, state the preliminary status and missing
+  reporting in the synthesis and Limitations, and record no concept weave where the result is too
+  provisional to change a page's claim. Do not present it as a peer-reviewed benchmark.
 
 ## Keep a scan batch inside the turn budget
 
@@ -144,6 +229,8 @@ that works is: children write ONLY the article page (raw text path, slug, verbat
 key order, the section contract, and the gates to run), while the parent does the concept screen, the
 weaves, the twin sync and the commit. Screening and weaving is where judgment lives and where a wrong
 call costs a page's argument; page drafting is transcription against a contract.
+
+**Keep the screen separate from the edits: never dispatch one "screen and edit" child per concept page.** A child asked to judge a single candidate article–concept pair reads insertion as its job and accepts nearly every pair, so acceptance balloons. Run the significance screen as a read-only verdict pass first: batch many pairs per reviewer, require `keep` or `remove` with a one-line reason and no file edits, and have the parent apply only `keep` verdicts. State the expected skip rate in the brief: a single empirical paper usually changes 1–3 concept pages, a single conceptual paper 0–2, and a broad multi-strand report 3–6 (acceptance near 10%).
 
 - **Pre-write one spec per paper before dispatching.** Put the raw path, target path, exact frontmatter
   block with facet sections pre-assigned, key facts with exact figures, and a proposed synthesis angle in
@@ -199,7 +286,13 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
   facets alone (foundations, pedagogy, technology, ethics, institutions) comes back with
   `N concept candidate(s) with no recorded decision` after everything obvious is settled. Write the entry,
   run `check-concept-screen.py`, and expect to patch the record once for the methods slug — that failure is
-  a bookkeeping miss, not evidence of a weave you should add.
+  a bookkeeping miss, not evidence of a weave you should add. Enumerate the set in one pass with
+  `python3 scripts/enumerate_concept_candidates.py <slug> ...` (in this skill), which reads typed facets,
+  slugifies `discipline`/`level`, collects body wikilinks, and reports dangling concept links.
+- **Resolve dangling links before the first-mention gate.** Never pipe a generic word (`framework`,
+  `secondary analysis`) to an invented slug. If `enumerate_concept_candidates.py` reports a dangling
+  link, replace it with plain text or the real concept slug, then rerun the enumeration because the
+  candidate set changes.
 - **Append the record through `yaml.safe_dump` and back it up first.** Reason strings carry apostrophes and quotes (`students' own`, `'keyword' 12`), so a hand-built single-quoted YAML block breaks parsing; load the list, append dictionaries, dump with `sort_keys=False`,  re-parse with a count assertion, and keep a backup because the file is gitignored.
 - **Name the discipline page from the study setting, not just from the written frontmatter.** The
   gate can only see `discipline:` values and inline links, so an omitted field hides the page from
@@ -223,8 +316,8 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
 - **A conceptual paper qualifies through the framing it changes and only there.** It cannot qualify where the
   page's claim is empirical: with no results the honest sentence is a proposal, which weakens a page built on
   measured findings.
-- Every `no_change` verdict carries grep evidence from THAT page (`'unnatural attentiveness' -> 1 hit`). A
-  dismissal without a matching line is a claim nobody checked.
+- Every `no_change` verdict carries grep evidence from THAT page (`'unnatural attentiveness' -> 1 hit`), using the concept page's own subject and the source's claimed axis — never one article keyword repeated across every candidate. A dismissal without a matching line is a claim nobody checked. Read broad hub pages (`benchmark`, `assessment`, `learning-analytics`, `educational-measurement`) before dismissing them: they are long and look saturated, but the source's missing axis (profile-contingent safety, rubric-structure shift, annotation-reference reliability) is the claim to check; if the page lacks it, weave it and name that gap in the record.
+- **If the user challenges an all-no-change screen, treat the screen as unverified until re-read.** Re-open each candidate hub page's actual claims, amend the existing `concept-screen.yaml` record (move the qualifying slug from `no_change` to `integrated` with a `was missing ...` gap), apply only the surviving weaves, sync the locale twins, and commit the correction. Do not defend a count-only dismissal; a page-side keyword count can be zero because the page uses different vocabulary for the same claim.
 - **A declared discipline or level is a candidate on the same standard, never a "setting".**
   When `discipline:` or `level:` names a concept page, the finding may belong on that page.
   `teacher-education` was dismissed from a study of 52 pre-service teachers as "a population",
@@ -265,6 +358,49 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
 - **A page that would only gain an example, an analogy, or a name is a no_change.** A naming parallel
   (writing borrowed from coding), a second taxonomy in a field that counts its taxonomies, or a
   corroborating case beside a claim the page already makes with better evidence all fail the test.
+- **Judge contribution to the concept page, not novelty of the article.** The article's own result can be
+  important and still add nothing to a page that already makes the claim with stronger evidence; that pair
+  is a `no_change`.
+- **A kept weave must be woven into the argument, not tacked onto the section.** After applying, locate the
+  enclosing heading and check that the new sentence extends a claim already made there in that section's
+  local style. A standalone "also this study" bullet appended to the end of a list or a structural section
+  is not a weave: rewrite it as an extension of that argument or drop it. `check-concept-integration` passes
+  either way, so this is a parent-side judgment.
+
+### Auditing and pruning a batch that was over-woven
+
+When the weave count is challenged, or a batch exceeds the acceptance benchmark, treat it as a remediation
+job. Audit **every pair from the day's commits**, not only the latest batch:
+
+1. **Build the pair list from the range.** List article pages added since the pre-ingest baseline
+   (`git diff --name-status <base>..HEAD -- content/en/articles`) and concept pages changed in the same
+   range. Read the `integrated` lists in `concept-screen.yaml`, and include earlier batches from the same
+   day. Any concept-diff pair missing from the record still needs a verdict.
+2. **Audit read-only in batches.** Give each reviewer the article page, the current concept page, and the
+   pre-ingest page (`git show <base>:content/en/concepts/<slug>.md`). Require `keep` or `remove` per pair,
+   no edits, with `remove` the default when the text is another example, corroborates a claim the page
+   already makes with stronger evidence, is an untested design proposal, or is a weak single study. Send
+   several pairs per reviewer, never one candidate per child; a cross-sectional survey replicated onto
+   four concept pages does not keep four pages.
+3. **Apply verdicts in one script.** For a concept page with no kept pairs, restore the English page and
+   every locale twin to `<base>` with `git checkout <base> -- <all /concepts/<slug>.md paths>` — but only
+   if no resource weave or other non-article edit landed on that page; list resource-changed pages from
+   their commits and skip them. For a page with kept and rejected pairs, delete the rejected
+   bullet/paragraph lines (the line containing `[[<article-slug>|`), remove the slug from
+   `connected_articles`, and run `facet_copy.py` for the twins. Then rewrite kept weaves that read as
+   appended blocks into the surrounding argument; a lone bullet dropped between two paragraphs is the
+   clearest case.
+4. **Rebuild the screen record from the verdicts.** Move rejected slugs from `integrated` to `no_change`;
+   recompute the page-side counts from the pre-ingest baseline, not `HEAD` or the working copy, and rebuild
+   the entry so only kept pairs carry a `was missing` clause. A rejected slug left with a `was missing`
+   sentence is false evidence.
+5. **Gate the cleanup with explicit slugs.** Once only concept pages differ from `HEAD`,
+   `check-concept-screen.py --changed` and `check-concept-integration.py --changed` both print "no changed
+   article pages" and pass without checking; pass all article slugs explicitly. Because
+   `check-concept-updated-bump.py --changed` compares narrative against `HEAD`, bump `updated` on every
+   concept page whose prose changed or was rewritten, even if an earlier weave already carried today's
+   date. Run `check-concept-prose.py --changed` and US-English checks on the rewritten pages, stage the
+   restored, partial and twin files, then run the full `run-gates.py --changed --cold` suite.
 
 ## The FAQ screen is a separate pass
 
@@ -357,7 +493,10 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   `check-concept-first-mentions.py <slugs>` (CI gate 7) reads the synthesis line by line; a page can link
   `[[assessment|assessment]]` in the body three paragraphs later and still fail, because the first naming is
   in the synthesis. Fix with a piped link at that first mention rather than a bare one, so the sentence
-  case survives. This gate is invisible locally on a clean tree (its `--changed` set comes from CI's push
+  case survives. The gate also matches a concept's ordinary synonyms, not only its slug: if the
+  synthesis says "language models" before a later `[[llm|LLM]]`, or names "benchmark" before linking
+  it, add the piped link at the first phrase (`[[llm|language models]]`, `[[benchmark|benchmark]]`).
+  This gate is invisible locally on a clean tree (its `--changed` set comes from CI's push
   base), so pass it the range's article slugs explicitly before pushing — and only article slugs: hand it
   the concept slugs instead and it scans nothing and prints `OK - N page(s)`, the same green a real pass
   prints, while the article that fails is never opened.
@@ -370,9 +509,16 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   no DOI, rather than shipping a URL a reader cannot open.
 
 - `audit-article-sections.py` requires its canonical practice heading (e.g. `What this means for practice`);
-  a heading invented as "What this means for teachers" fails even when the section is correct.
+  a heading invented as "What this means for teachers" fails even when the section is correct. **`## Limitations`
+  is required after the practice section**: `## Scope and open questions` is an additional section, not a
+  replacement, and placing Limitations before practice fails with `practice section sits after limitations`.
 - `validate-facets.py` is the arbiter of which field a slug belongs in, and `level: teacher education` is
-  valid while a hyphenated `teacher-education` is not.
+  valid while a hyphenated `teacher-education` is not. Keep `research_method` distinct from `methods`:
+  values such as `quantitative-research` and `benchmark` belong in `methods`, not `research_method`; `page_kind`
+  accepts `evaluation` but not `benchmark`.
+- **`check-article-style.py` takes the bare slug, like `verify-number-grounding.py`.** Passing a file path
+  sends it down the not-found branch — it prints `page does not exist` and exits 0, leaving the check
+  ambiguous; brief children to pass `<slug>` and require 0 warnings.
 - US English must be run on the WOVEN CONCEPT PAGES and the revised FAQ, not only the article: a weave is new
   prose that `check-us-english.py <article>` never reads.
 - **`--changed` skips untracked files, so a brand-new page passes by not being seen.** A drafted page is
@@ -388,7 +534,9 @@ python3 skills/research/wiki-inline-links/scripts/check_list_formatting.py . --a
   and the only figures anyone read are the ones the drafter chose to mention.
 - **`check-concept-prose.py` caps an ADDED sentence at 55 words.** A weave bullet that carries four
   percentages in one sentence fails even though the content is right; split it at a sentence boundary
-  (numbers in the first, the consequence in the second) rather than dropping a figure.
+  (numbers in the first, the consequence in the second) rather than dropping a figure. A contiguous
+  run of added bullets counts as one added paragraph and trips the 150-word paragraph warning; put a
+  blank line around each added bullet block.
 - **Run `date -Iseconds` before stamping anything.** A batch stamped its pages to 13:00 against a machine
   clock reading 07:38, and gate 18 rejected every one of them as a future date. The clock is a tool call,
   never an assumption about what time it feels like.

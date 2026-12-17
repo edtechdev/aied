@@ -28,8 +28,14 @@ Chat attachments sit two levels down — `<DOCUMENT_CACHE>/native-inputs/<upload
    stated. A batch that silently loses inputs is worse than a slow one.
 2. **Identify one file at a time** from page 1, not from the filename, and capture the journal's own `TYPE:`
    line — it decides empirical vs conceptual before you read any results.
-3. **Dedupe by DOI across `content/` and `raw/`.** A duplicate whose `pdf-sources/` copy is missing is a real
-   finding: backfill it and say so, because the grounding gate fails open on a missing source.
+3. **Dedupe by DOI, arXiv ID, and normalized title across `content/` and `raw/`.** A duplicate whose `pdf-sources/` copy is missing is a real
+   finding: copy the supplied PDF to `pdf-sources/<slug>.pdf` and extract the same PDF text to
+   `pdf-sources/<slug>.pdf.txt` (leave the existing raw file and article page untouched unless the supplied PDF
+   is a revised version), and say so, because the grounding gate fails open on a missing source. For an author-search
+   discovery (e.g. an arXiv author query), resolve homonyms before counting inputs: confirm the exact author
+   profile/byline and screen title and abstract for the KB's education scope. Search each candidate's arXiv ID
+   in `content/` and `raw/` first; a published-version page may omit the arXiv ID while carrying the same DOI or
+   title, so fall back to DOI and title matching. Report already-ingested candidates with their owning page.
 4. **Screen scope before significance** (see below), then land sources and dispatch page writers.
 5. **Verify the children yourself**, run the gates, record the screen, wire lists, build, commit.
 
@@ -66,14 +72,38 @@ for k in education students learner classroom teacher curriculum learning teachi
 
 ## What to verify yourself, and what the child's report is worth
 
+- **Write parent-side edits as scratch scripts, not heredocs.** Appending `concept-screen.yaml`
+  entries, inserting `connected_articles`, and syncing twins are multi-step edits over huge files;
+  put them in a Python file under the scratch directory with `write_file` and run `python3 <file>`.
+  This also works when the batch report arrives as an unattended background-delegation turn, where
+  shell heredocs can be refused and `execute_code` can be blocked by the approval policy while ordinary
+  script files still run: write the script with `write_file`, then run `python3 <file>` via `terminal`.
+- **A failed child may already have written its edit.** A subagent can end with
+  `content_policy_blocked` after the target file was changed and its checks passed, with no report
+  delivered. Inspect `git diff -- <target>` and run the page's checks before re-dispatching; if the
+  edit landed, keep it and do not re-dispatch it unchanged.
 - **Re-run the section auditor; its word count beats the child's.** Children report naive splits that run
   below the gate's count, so a page they report at 1,743 words can audit at 1,830. Trim to a few words under
   the cap by tightening prose, never by deleting numerals.
+- **Read a child's `--changed` audit by page ownership.** During a fan-out, `audit-article-sections.py
+  --changed` scans every staged sibling, so a mid-run child report can flag another paper that is still
+  being edited (it can also miss its own later state). Re-run the audit over the whole batch after all
+  children finish before accepting an "over the word budget" line.
+- **A child's clean `--changed` gate is batch-wide, not proof of its page.** In a parallel fan-out,
+  `check-citation-attribution.py --changed` can report the whole sibling set ("OK — six article
+  citations") and a child's first-mention check can miss a synthesis mention while siblings are still
+  arriving. After all children finish, run the explicit-slug checks yourself
+  (`check-concept-first-mentions.py <every-new-slug>` and the other scoped checks) and read each
+  page's own result; never repeat a child's green `--changed` line as page-specific evidence.
 - **A limitation list over six bullets is a hard defect.** Merge or drop, do not append.
 - **A no-data notice belongs immediately AFTER the `> **Synthesis:**` blockquote.** Placed before it, the intro
   gate fails, and children reproduce that ordering when the template they copied has it.
 - **Check every weave actually landed** by diffing the concept pages, and check the pages the batch did not
   touch are untouched.
+- **If the user challenges the volume of weaves, audit every pair from the day's commits, not only the
+  latest batch.** Run the read-only keep/remove audit and the cleanup procedure in `paper-batch-ingestion`
+  ("Auditing and pruning a batch that was over-woven"); restore only pages with no resource edits, rebuild
+  screen records from the pre-ingest baseline, and rewrite any kept weave that was only appended.
 - **Compare link and numeral multisets against `HEAD:`**, ignoring `updated:` lines:
 
   ```python

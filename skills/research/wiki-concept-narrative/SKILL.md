@@ -35,7 +35,7 @@ Check prior coverage before writing, not after. Grep the page's current text for
 3. **If the findings are NOT in the narrative**, add them: a sentence or two synthesizing the finding into the concept's existing story — usually as a new themed bullet or an extension of an existing paragraph (e.g. a "Key research themes" bullet, or a new paragraph under the relevant subsection). Integrate the *contribution* (what the finding adds to the concept), not just a mention.
 4. **Bump the concept's `updated:` timestamp** to a full ISO `-04:00` value in the same edit (concept-page edits that leave `updated:` stale hide the page from "Recently Updated" / RSS).
 4b. **Propagate the `connected_articles` facet to every locale twin.** Add the article slug to the English list, then run `python3 tooling/scripts/facet_copy.py <concept-slug> "$(grep '^connected_articles:' content/en/concepts/<concept-slug>.md)" --replace` and confirm `python3 tooling/scripts/check-translation-parity.py --page <concept-slug>` prints 0 failing. The twin prose now shows as stale warnings — that is queued translation work; never edit twin bodies in a weave pass.
-5. **Re-run the check for ALL articles added that day**, not just the most recent one. The user explicitly wants the whole day's batch rechecked (articles ingested earlier the same day may have been back-linked but never narrative-integrated).
+5. **Re-run the check for ALL articles added that day**, not just the most recent one. The user explicitly wants the whole day's batch rechecked (articles ingested earlier the same day may have been back-linked but never narrative-integrated). To audit weaves made today, list today's added article pages with `git diff --name-only <day-start-commit>..HEAD -- content/en/articles`, take each article's `integrated` list from `concept-screen.yaml`, and compare the current concept paragraph against `git show <day-start-commit>:content/en/concepts/<slug>.md`; this covers earlier ingest commits as well as the last batch.
 6. **Run the HARD GATE** on every touched page before build: `skills/research/wiki-inline-links/scripts/inline_link_scan.py <WIKI> <slugs>` and `skills/research/wiki-inline-links/scripts/check_list_formatting.py <WIKI> <slugs>` (both live in the wiki-inline-links skill, NOT in `tooling/scripts/`, and both are page-scoped: pass slugs, never `--all`). Note that the inline-link scan only PROPOSES links for text it finds unlinked; its proposals on a page you touched may predate your edit, so apply only what your own insertion warrants, or leave it to the gate suite. Original: `inline_link_scan.py <WIKI> <slugs> --apply` and `check_list_formatting.py <WIKI> <slugs>` (verify concept slugs exist first; do NOT regenerate the llms dumps, they are explicit-request-only), then `npm run build`, commit+push, and verify deploy with `gh run list` + curl HTTP 200.
 
    **The US-English gate must run on the CONCEPT pages you wove into, not only on the article page.** A weave is new prose on the concept page, and `check-us-english.py <article-page>` never reads it: the miss passes every per-article check and every `--changed` pass whose commit is already in, surfacing only in a full-site run. On 2026-10-04 a weave wrote `judgement` into `teacher-ai-competency.md` and it rode through two commits before gate 11 caught it. Run `python3 tooling/scripts/check-us-english.py <each touched page>` — the article *and* every concept page in the weave — before committing, or run the full-site gate before any push.
@@ -95,6 +95,11 @@ work fans out to subagents. The shape that worked, and the reasons for each part
    each returning `{article, concept, verdict, reason, insert_after, text}`. Nine children editing
    the same concept pages concurrently would collide; a single applier applying verdicts in
    sequence cannot. Put "do NOT edit any file" in the brief and in the task prompt.
+   **Do not replace this with one "screen and edit" child per concept page.** A child asked to
+   judge a single candidate pair usually inserts it because insertion reads as the task; acceptance
+   balloons and the parent has to audit the whole day again. Keep the screen read-only, give each
+   reviewer many pairs, and state the cap (single empirical paper 1–3 concept pages, conceptual 0–2,
+   broad report 3–6; acceptance near 10%).
 2. **The brief carries the bar and an expected skip rate.** State the significance test, the
    delete test, the length limits and the audience. Children will insert for every listed pair
    unless told the expected outcome is often "drop".
@@ -131,13 +136,19 @@ work fans out to subagents. The shape that worked, and the reasons for each part
    one wave short of done, and the integration check — not the tooling — is what showed it
    (298 pairs still bare, exactly the size of the unapplied wave).
 
-### Tell the children the two rules that keep getting violated
+### Tell the children the rules that keep getting violated
 
 Both defects recurred across waves until they were written into the task prompt:
 
 - **Every woven sentence must contain the inline `[[article-slug|Author (Year)]]` link.** A child
   that gives the attribution as plain prose recreates the bare-listing pattern the weave exists
   to remove, and the applier rejects it.
+- **Hyperlink an existing author-year mention instead of appending a second citation.** When the
+  sentence already begins `Grechkosei (2027) argues...`, make that first mention
+  `[[slug|Grechkosei (2027)]]` and omit a trailing `([[slug|Grechkosei (2027)]])`; the latter renders
+  with nested/double parentheses and repeats the attribution. If a parenthetical citation is
+  genuinely needed, its label is `Author, Year` — `([[slug|Author, Year]])`, never
+  `([[slug|Author (Year)]])`.
 - **Never insert a blank line between items of an existing numbered list.** A weave that adds a
   numbered design principle to a list must join it to the list. A blank line splits the list,
   and `check_list_formatting.py` catches it after the fact.
@@ -172,8 +183,8 @@ working around it:
 - **Achievement-goal / goal-setting theory** is a sub-theory of motivation — keep it folded into the `motivation` / `student-engagement` / `learning-theories` narratives unless a dedicated page becomes warranted by volume.
 - **A green integration gate is not evidence of real integration (2026-10-01).** `check-concept-integration.py` classifies a pair as `integrated` when the concept page's *narrative links the article anywhere*. An orphan bullet appended to the end of an unrelated section satisfies that test while being exactly the "tacked on" defect. Run the integration gate to catch bare listings — do NOT read its OK as a significance or placement verdict. In the 2026-10-01 cron audit, the gate reported 0 listed-only defects while **15 of 16 added claims sat as the last bare line of their section** (against 55% across the previous eight cron runs), 4 were duplicates or marginal and were removed, and 11 needed relocation or a bold lead-in.
 - **Test significance against the page's existing classes, not just against the article.** The question is not "is this a real finding?" but "does this page already carry this claim, this mechanism, or this class of evidence — in qualitative form or with stronger designs?" A measured estimate of a class the page documents qualitatively can still be worth adding *if* it quantifies a gap ("the page asserts X; this measures X"); a correlational instance of a class the page already demonstrates causally is not. Four of sixteen additions failed on this test.
-- **Test placement after weaving (2026-10-01).** A claim belongs inside the section where the argument it qualifies is actually made — tied to that argument, in that section's local style (bold lead-in where the section uses them). Two hard failure signatures: the sentence is the last bare line of a list whose topic is unrelated, and the sentence sits after a *structural* section (`## Connected Concepts`, `## Connected Articles`, `### Connections to related concepts`) rather than a content one. Check both mechanically: locate each added sentence, print its enclosing heading, and diff that heading against the article's topic.
-- **Removing a weave must also remove its Connected Articles entry.** The house rule is that a concept→article link exists only when the findings are woven in, so a removal that leaves the link behind recreates the very defect (a bare listing) being fixed. Pair every removal with the list edit.
+- **Test placement after weaving (2026-10-01).** A claim belongs inside the section where the argument it qualifies is actually made — tied to that argument, in that section's local style (bold lead-in where the section uses them). Two hard failure signatures: the sentence is the last bare line of a list whose topic is unrelated, and the sentence sits after a *structural* section (`## Connected Concepts`, `## Connected Articles`, `### Connections to related concepts`) rather than a content one. Check both mechanically: locate each added sentence, print its enclosing heading, and diff that heading against the article's topic. A kept weave that fails this test is rewritten as an extension of that section's claim in its local style; if it cannot be tied to a claim already made there, drop it rather than leaving a standalone "also this study" paragraph.
+- **Removing a weave must also remove its Connected Articles entry.** The house rule is that a concept→article link exists only when the findings are woven in, so a removal that leaves the link behind recreates the very defect (a bare listing) being fixed. Pair every removal with the list edit, move the slug from `integrated` to `no_change` in `concept-screen.yaml` with the required page-side count, and re-run `facet_copy.py` for `connected_articles` so locale twins drop it too; then rerun `check-concept-screen.py` and `check-concept-integration.py`.
 
 ## Relationship to other wiki skills
 
