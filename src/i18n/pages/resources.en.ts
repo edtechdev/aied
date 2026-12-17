@@ -48,7 +48,7 @@ const en: ResourcesStrings = {
   groupLabels: {
     application: 'Applications',
     'ai tutor': 'AI tutors',
-    'custom app builder': 'AI app and learning-material builders (with RAG)',
+    'custom app builder': 'AI app and resource builders',
     'agent skill': 'Agent skills',
     'developer tool': 'Developer and server tools',
     'prompt or gem library': 'Prompt libraries',
