@@ -1,7 +1,7 @@
 ---
 title: "Escritura creativa"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,6 +14,10 @@ connected_concepts: [writing-education, composition, technical-and-professional-
 connected_articles: [chatgpt-authorship-creative-writing-2024, creative-ai-writing-japanese-fiction-2026, online-poetry-writing-secondary-2024, handwritten-diary-ai-companions-2026]
 confidence: medium
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-11"
@@ -23,7 +27,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/creative-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -41,11 +45,11 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 ## Introducción
 
-La escritura creativa es la enseñanza del oficio: la ficción, la poesía y el taller que responde a ambas, y una rama de la [[writing-education|enseñanza de la escritura]] cuya evaluación se apoya en evidencia distinta de la del resto. Su evaluación difiere de la de la [[composition|composición]] de un modo que aquí importa. Un ensayo argumentativo se juzga por si el razonamiento se sostiene; un poema se juzga por si las elecciones son de quien escribe y si funcionan. Ambos juicios los hace un lector, pero solo el segundo se desmorona cuando el lector no puede saber de quién son las elecciones que está leyendo.
+La escritura creativa es la enseñanza del oficio: la ficción, la poesía y el taller que responde a ambas, y una rama de la [[writing-education|enseñanza de la escritura]] cuya [[assessment|evaluación]] se apoya en evidencia distinta de la del resto. Su evaluación difiere de la de la [[composition|composición]] de un modo que aquí importa. Un ensayo argumentativo se juzga por si el razonamiento se sostiene; un poema se juzga por si las elecciones son de quien escribe y si funcionan. Ambos juicios los hace un lector, pero solo el segundo se desmorona cuando el lector no puede saber de quién son las elecciones que está leyendo.
 
 El oficio es también la parte de la [[creativity|creatividad]] que un curso puede enseñar, y por eso una herramienta que lo suministra desestabiliza este género más que los otros. Esa es la línea de falla que la evidencia siguiente encuentra una y otra vez. La [[generative-ai|IA generativa]] es muy buena en la superficie convencional de un género —el registro de un cuento, la forma de una lírica—, que es exactamente la capa con la que batallan quienes escriben con menos experiencia en un taller y exactamente la capa que menos distingue a una persona que escribe de otra. El resultado es un género en el que la IA eleva la calidad juzgada mientras aplana la variación que hacía que la escritura valiera la pena leerse.
 
-Tres de los cuatro estudios que siguen involucran a escritores en edad escolar y no a talleres universitarios. Es un límite de la evidencia, no una elección de encuadre, y se declara con claridad al final.
+Tres de los cuatro estudios que siguen involucran a escritores en edad escolar y no a talleres [[higher-ed|universitarios]]. Es un límite de la evidencia, no una elección de encuadre, y se declara con claridad al final.
 
 ## Qué muestra la evidencia
 

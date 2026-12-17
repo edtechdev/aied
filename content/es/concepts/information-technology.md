@@ -1,7 +1,7 @@
 ---
 title: "Educación en tecnología de la información"
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -15,10 +15,14 @@ assessment: [academic-integrity]
 connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
 connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
 translation_of: concepts/information-technology
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -38,7 +42,7 @@ ai_assist:
 - Si la IA comprime los ciclos de construir-fallar-depurar que históricamente producían la pericia en TI, ¿qué competencias fundamentales debería proteger deliberadamente un [[curriculum-design|currículo]], y cuáles pueden delegarse en la herramienta?
 - El estudiantado conoce las normas de su institución y aun así no puede decir si su propio uso las cumple. ¿Es un fallo de comunicación, o es un instrumento basado en reglas la palanca equivocada para una práctica que ocurre en privado y en cuentas personales?
 - La educación en TI se sitúa entre la informática, la empresa y la formación profesional. ¿Quién debería ser responsable de la competencia en gobernanza de la IA: una asignatura, un hilo curricular o un resultado de programa?
-- Si un clasificador transformer separa las preguntas de orden superior del estudiantado con una precisión de en torno al 79%, ¿deberían los programas de TI automatizar la retroalimentación formativa sobre el preguntar?
+- Si un clasificador transformer separa las preguntas de orden superior del estudiantado con una precisión de en torno al 79%, ¿deberían los programas de TI automatizar la [[formative-assessment|retroalimentación formativa]] sobre el preguntar?
 - La mayoría de los modelos mentales del estudiantado sobre la IA generativa son declarativos y superficiales. ¿Predice eso el [[ai-misuse-learning-harm|mal uso]], o solo una incapacidad de explicar decisiones que en realidad están tomando correctamente?
 
 ## Introducción
@@ -52,8 +56,8 @@ Lo que es distintivo de la IA en este campo es que la misma tecnología es a la 
 ## Cómo aparece la IA en la educación en tecnología de la información
 
 - **[[game-based-learning|Formación gamificada]] en ciberseguridad.** Li y sus colegas construyeron varios juegos breves y aptos para móvil que abarcan desde la seguridad de contraseñas hasta el reconocimiento de estafas por texto y teléfono, combinando diseños basados en cuestionarios, en narrativa y en [[simulation|simulación]] con formatos interactivos como los minijuegos de TikTok, motivados por la baja implicación y la eficacia limitada de la formación convencional en vídeo ([[ai-gamification-security-education-2026|Li et al., 2026]]). Su evaluación de dos niveles con 59 estudiantes universitarios (9 expertos técnicos y 50 usuarios generales) informa de potencial para mejorar la implicación y la atención a la ciberseguridad, más que de [[learning-gains|ganancias de aprendizaje]] demostradas.
-- **La IA generativa como andamiaje o atajo en el [[self-regulated-learning|aprendizaje autorregulado]].** Un estudio de [[mixed-methods-research|métodos mixtos]] con 267 estudiantes de posgrado de TI en Australia distingue la [[cognitive-offloading|descarga cognitiva]] andamiada (quien aprende clarifica metas, genera ideas, obtiene [[feedback|retroalimentación]] que después critica y adapta, de modo que la [[agency|agencia]] permanece en él) de la descarga sustitutiva (resultados aceptados con una verificación mínima, con el control desplazándose hacia la herramienta) ([[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif and Dickson-Deane, 2026]]). La confianza dio forma a la orientación: el estudiantado con más confianza ejercía autonomía al fijar metas y monitorear, mientras que sus pares con menos confianza leían la IA generativa como un atajo o como [[academic-integrity|falta de integridad académica]]. La cohorte era diferenciada, no homogéneamente alfabetizada en IA; los autores recomiendan exigir al estudiantado justificar o adaptar los resultados de la IA como una decisión explícita de [[learning-design|diseño del aprendizaje]].
-- **Trayectorias de pericia comprimidas en la práctica profesional.** Catorce entrevistas semiestructuradas con profesionales de TI encontraron que la IA generativa actuaba a la vez como tutor tipo mentor y como herramienta que acorta la escalera en la resolución de problemas, el scripting y la verificación de sistemas ([[genai-expertise-pathways-sysadmin|Assal and Matrawy, 2026]]). El rendimiento acelerado en dominios desconocidos reduce la exposición a los ciclos de construir-fallar-depurar que históricamente construían pericia; la velocidad asistida por IA también reajusta las expectativas del equipo y las propias, lo que produce una cultura de dos velocidades y culpa por la productividad. El estudio traslada al aula preocupaciones sobre el coste [[metacognition|metacognitivo]] y el deterioro de habilidades hacia la [[professional-training|formación profesional]] y el aprendizaje en el lugar de trabajo.
+- **La IA generativa como andamiaje o atajo en el [[self-regulated-learning|aprendizaje autorregulado]].** Un estudio de [[mixed-methods-research|métodos mixtos]] con 267 estudiantes de [[graduate-education|posgrado]] de TI en Australia distingue la [[cognitive-offloading|descarga cognitiva]] andamiada ([[learners|quien aprende]] clarifica metas, genera ideas, obtiene [[feedback|retroalimentación]] que después critica y adapta, de modo que la [[agency|agencia]] permanece en él) de la descarga sustitutiva (resultados aceptados con una verificación mínima, con el control desplazándose hacia la herramienta) ([[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif and Dickson-Deane, 2026]]). La confianza dio forma a la orientación: el estudiantado con más confianza ejercía autonomía al fijar metas y monitorear, mientras que sus pares con menos confianza leían la IA generativa como un atajo o como [[academic-integrity|falta de integridad académica]]. La cohorte era diferenciada, no homogéneamente alfabetizada en IA; los autores recomiendan exigir al estudiantado justificar o adaptar los resultados de la IA como una decisión explícita de [[learning-design|diseño del aprendizaje]].
+- **Trayectorias de pericia comprimidas en la práctica profesional.** Catorce entrevistas semiestructuradas con profesionales de TI encontraron que la IA generativa actuaba a la vez como tutor tipo mentor y como herramienta que acorta la escalera en la resolución de problemas, el scripting y la verificación de sistemas ([[genai-expertise-pathways-sysadmin|Assal and Matrawy, 2026]]). El rendimiento acelerado en dominios desconocidos reduce la exposición a los ciclos de construir-fallar-depurar que históricamente construían pericia; la velocidad asistida por IA también reajusta las expectativas del equipo y las propias, lo que produce una cultura de dos velocidades y culpa por la productividad. El estudio traslada al aula preocupaciones sobre el coste [[metacognition|metacognitivo]] y [[deskilling|el deterioro de habilidades]] hacia la [[professional-training|formación profesional]] y el aprendizaje en el lugar de trabajo.
 
 ## La evaluación y el lado de quien aprende en el uso de IA en TI
 
@@ -63,8 +67,8 @@ Lo que es distintivo de la IA en este campo es que la misma tecnología es a la 
 
 ## Política institucional y la brecha de gobernanza
 
-- **Orientación, no política.** Un barrido del entorno de los 48 programas de máster acreditados en informática de la salud y gestión de información sanitaria encontró 40 (83%) con al menos un documento sobre IA disponible públicamente, pero el artefacto modal era orientación consultiva (21, 53%) y no política formal (7, 18%) ([[institutional-ai-policy-health-informatics-2026|Eldredge, 2026]]). La integridad académica dominaba el vocabulario (n = 139), por delante de las citas (n = 59) y la [[assessment|evaluación]] (n = 50), mientras que HIPAA (n = 5), FERPA (n = 11), el acceso equitativo (n = 2) y los requisitos de divulgación (n = 1) estaban casi ausentes, y los registros electrónicos de salud no se mencionaban en absoluto. La asignación latente de Dirichlet produjo cuatro temas en torno a la integridad, el uso de IA generativa por parte del estudiantado, las herramientas de investigación universitarias y la interacción con ChatGPT. Como solo se analizaron documentos públicos, los autores tratan la ausencia de lenguaje sobre privacidad y equidad como un hallazgo sobre la orientación publicada, y no sobre la práctica institucional.
-- **El punto ciego de la equidad.** La inclusión (n = 9), la accesibilidad (n = 9), las adaptaciones (n = 4) y el acceso equitativo (n = 2) aparecen a tasas que no pueden sostener ninguna afirmación de que se haya abordado la [[equity-in-ai-education|equidad en la educación con IA]], aunque varios programas exigen el uso de IA en las asignaturas. Junto con el tratamiento escaso de la competencia [[governance|profesional en gobernanza]], esta es la tarea de diseño más clara que el conjunto deja abierta: conectar las normas de integridad con las disposiciones de acceso, privacidad y gobernanza de datos que esos egresados serán responsables de hacer cumplir.
+- **Orientación, no política.** Un barrido del entorno de los 48 programas de máster acreditados en informática de la salud y gestión de información sanitaria encontró 40 (83%) con al menos un documento sobre IA disponible públicamente, pero el artefacto modal era orientación consultiva (21, 53%) y no política formal (7, 18%) ([[institutional-ai-policy-health-informatics-2026|Eldredge, 2026]]). La integridad académica dominaba el vocabulario (n = 139), por delante de las citas (n = 59) y la [[assessment|evaluación]] (n = 50), mientras que HIPAA (n = 5), FERPA (n = 11), el acceso equitativo (n = 2) y los requisitos de divulgación (n = 1) estaban casi ausentes, y los registros electrónicos de salud no se mencionaban en absoluto. La asignación latente de Dirichlet produjo cuatro temas en torno a la integridad, el uso de IA generativa por parte del estudiantado, las herramientas de investigación universitarias y la interacción con ChatGPT. Como solo se analizaron documentos públicos, los autores tratan la ausencia de lenguaje sobre [[privacy|privacidad]] y equidad como un hallazgo sobre la orientación publicada, y no sobre la práctica institucional.
+- **El punto ciego de la equidad.** La inclusión (n = 9), la [[accessibility|accesibilidad]] (n = 9), las adaptaciones (n = 4) y el acceso equitativo (n = 2) aparecen a tasas que no pueden sostener ninguna afirmación de que se haya abordado la [[equity-in-ai-education|equidad en la educación con IA]], aunque varios programas exigen el uso de IA en las asignaturas. Junto con el tratamiento escaso de la competencia [[governance|profesional en gobernanza]], esta es la tarea de diseño más clara que el conjunto deja abierta: conectar las normas de integridad con las disposiciones de acceso, privacidad y gobernanza de datos que esos egresados serán responsables de hacer cumplir.
 
 ## Implicaciones para la práctica
 
@@ -76,7 +80,7 @@ Lo que es distintivo de la IA en este campo es que la misma tecnología es a la 
 
 **Para quienes desarrollan**
 
-- Publique matrices de confusión por categoría de quien aprende; un modelo fuerte en preguntas factuales y débil en contribuciones de compañero de aprendizaje perderá sistemáticamente los casos colaborativos.
+- Publique matrices de confusión por categoría de quien aprende; un modelo fuerte en preguntas factuales y débil en contribuciones de compañero de aprendizaje perderá sistemáticamente los casos [[collaborative-learning|colaborativos]].
 - No presente un clasificador de enrutamiento como sustituto de un facilitador. Con una precisión del 74-79% es una ayuda de triaje.
 
 **Para quienes diseñan programas**

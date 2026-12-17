@@ -1,7 +1,7 @@
 ---
 title: Investigación cualitativa
 created: "2026-09-28T21:14:31-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
@@ -9,10 +9,14 @@ methods: [qualitative-research, research-methods-aied]
 connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
 connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
 translation_of: concepts/qualitative-research
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -54,16 +58,16 @@ El análisis temático identifica, codifica e interpreta patrones («temas») en
 
 La fiabilidad de la codificación puede convertirse en un procedimiento continuo en lugar de una comprobación puntual. [[preservice-teachers-noticing-ai-simulations-2026|Galiç et al. (2026)]] codifican 304 enunciados de observación con un α de Krippendorff de 0,803, monitorizan el acuerdo en cinco casos solapados (κ agrupada = 0,937) y recodifican los enunciados disputados siempre que el acuerdo caía por debajo de un umbral de recalibración de 0,85 antes de reanudar; los enunciados codificados pasan entonces a un [[network-analysis|análisis de redes epistémicas]] que modela qué dimensiones coocurren en lugar de una lista plana de temas.
 
-[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] demuestran una variante híbrida en la que el modelado de temas sirve de andamiaje al análisis temático y las etiquetas generadas por LLM alimentan el refinamiento del libro de códigos. En seis grupos focales con 13 docentes, la canalización dirigida por personas pasó de un libro de códigos Versión 1 con seis temas preliminares de teoría fundamentada a una Versión 2 refinada que añadió una nueva categoría de «enseñanza», separó la priorización de habilidades completas de la de subhabilidades e hizo explícitas las dimensiones sociales y contextuales. Dos implementaciones de GPT-4, ChatGPT-4o y Copilot, etiquetaron los temas derivados de los datos con solo diferencias menores: etiquetas idénticas en el 33,3% (7 de 21) de los conglomerados H de comunicación y en el 43,8% (7 de 16) de los de alfabetización digital, y la revisión humana no encontró alucinaciones.
+[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] demuestran una variante híbrida en la que el modelado de temas sirve de andamiaje al análisis temático y las etiquetas generadas por LLM alimentan el refinamiento del libro de códigos. En seis grupos focales con 13 docentes, la canalización dirigida por personas pasó de un libro de códigos Versión 1 con seis temas preliminares de teoría fundamentada a una Versión 2 refinada que añadió una nueva categoría de «enseñanza», separó la priorización de habilidades completas de la de subhabilidades e hizo explícitas las dimensiones sociales y contextuales. Dos implementaciones de GPT-4, ChatGPT-4o y Copilot, etiquetaron los temas derivados de los datos con solo diferencias menores: etiquetas idénticas en el 33,3% (7 de 21) de los conglomerados H de comunicación y en el 43,8% (7 de 16) de los de alfabetización digital, y la revisión humana no encontró [[hallucination-risk|alucinaciones]].
 
 ### Teoría fundamentada
-La teoría fundamentada construye una teoría *a partir de los datos* en lugar de poner a prueba un marco a priori, mediante una codificación iterativa (abierta → axial → selectiva) hasta la saturación teórica. Es idónea para construir teoría nueva sobre fenómenos emergentes de la IA en la educación. [[liu-tool-tutor-crutch-programming-2026|Liu et al.]] desarrollan una teoría fundamentada de *herramienta, tutor o muleta* — una tipología de tres modos de cómo el estudiantado [[scaffolding|andamia]] o descarga cognitivamente en la IA en la [[cs-education|enseñanza de la programación]] — que teoriza directamente el [[cognitive-offloading|desplazamiento cognitivo]]. [[favero-critical-ai-tutors-empower-enslave-2025|Un estudio de teoría fundamentada sobre tutores críticos de IA]] examina si esos tutores empoderan o esclavizan a quienes aprenden. [[genai-feedback-design-multisite-experiment|El diseño de retroalimentación con IA generativa centrado en las personas]] usa un análisis fundamentado en un estudio multisitio. Véase también [[theory-development-aied|desarrollo de teoría en IA y educación]] para saber cómo esas teorías fundamentadas alimentan la construcción teórica del campo.
+La teoría fundamentada construye una teoría *a partir de los datos* en lugar de poner a prueba un marco a priori, mediante una codificación iterativa (abierta → axial → selectiva) hasta la saturación teórica. Es idónea para construir teoría nueva sobre fenómenos emergentes de la IA en la educación. [[liu-tool-tutor-crutch-programming-2026|Liu et al.]] desarrollan una teoría fundamentada de *herramienta, tutor o muleta* — una tipología de tres modos de cómo el estudiantado [[scaffolding|andamia]] o descarga cognitivamente en la IA en la [[cs-education|enseñanza de la programación]] — que teoriza directamente el [[cognitive-offloading|desplazamiento cognitivo]]. [[favero-critical-ai-tutors-empower-enslave-2025|Un estudio de teoría fundamentada sobre tutores críticos de IA]] examina si esos tutores empoderan o esclavizan a [[learners|quienes aprenden]]. [[genai-feedback-design-multisite-experiment|El diseño de retroalimentación con IA generativa centrado en las personas]] usa un análisis fundamentado en un estudio multisitio. Véase también [[theory-development-aied|desarrollo de teoría en IA y educación]] para saber cómo esas teorías fundamentadas alimentan la construcción teórica del campo.
 
 ### Fenomenología y fenomenografía
 Los enfoques fenomenológicos estudian la *experiencia vivida* de un fenómeno — cómo es aprender con IA —, mientras que la fenomenografía estudia las *formas cualitativamente distintas* en que las personas experimentan y comprenden un fenómeno (produciendo «categorías de descripción»). [[absent-cognitive-baseline-2026|La línea base cognitiva ausente]] se apoya en las experiencias vividas del estudiantado con la [[self-assessment|autoevaluación]] bajo IA para teorizar una brecha estructural; [[metacognitively-discordant-completion-genai-2026|un estudio fenomenológico]] captura la experiencia de completar un trabajo con IA sin entenderlo a sabiendas; y [[genai-runaway-object-math-higher-ed|un estudio sociocultural e interpretativo]] analiza cómo la IA generativa se convierte en un «objeto desbocado» en la práctica académica de las [[math-education|matemáticas]].
 
 ### Análisis del discurso
-El análisis del discurso examina cómo el lenguaje en uso construye significado, identidades y poder. En esta literatura se aplica a dos materiales distintos. El primero es el texto institucional. [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lee la política de evaluación de cinco universidades británicas a través de las tres dimensiones de Fairclough y encuentra la eficiencia, la vigilancia, la estandarización y el poder pastoral haciendo el encuadre; [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] leen de la misma manera 14 documentos de orientación sobre alineación constructiva.
+El análisis del discurso examina cómo el lenguaje en uso construye significado, identidades y poder. En esta literatura se aplica a dos materiales distintos. El primero es el texto institucional. [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] lee la política de [[assessment|evaluación]] de cinco [[higher-ed|universidades]] británicas a través de las tres dimensiones de Fairclough y encuentra la eficiencia, la vigilancia, la estandarización y el poder pastoral haciendo el encuadre; [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] leen de la misma manera 14 documentos de orientación sobre alineación constructiva.
 
 El segundo es el habla. [[dewitt-conflicted-student-generative-ai-2026|Dewitt et al. (2026)]] documentan al estudiantado trabajando retóricamente para conservar un sentido de autoría mientras usa las herramientas, y [[mills-genai-misconceptions-middle-school-2026|Mills y Morrison (2026)]] emparejan el análisis temático reflexivo con una lectura faircloughiana de cómo habla el estudiantado sobre lo que la IA generativa puede hacer.
 
@@ -106,7 +110,21 @@ Un desarrollo reciente distintivo es el uso de [[llm|LLM]] para asistir la codif
 
 Un clasificador BERT ajustado se convirtió en el primer codificador automatizado en alcanzar la fiabilidad entre codificadores humanos: [[ye-fine-tuned-bert-coding-comparison-gpt4-2026|Ye et al. (2026)]] informan de un kappa de Cohen de 0,85 frente a codificadores humanos en el conjunto de datos de doble codificación fuera de muestra (N = 134), frente a 0,83 entre los dos codificadores humanos. BERT también alcanzó una exactitud de 0,93, una precisión de 0,92, una sensibilidad de 0,98 y una F1 de 0,95, y generalizó a ensayos de otro equipo de investigación con un kappa de 0,86 (n = 150). Los autores acompañan el resultado con un flujo de trabajo de entrenar, validar, aplicar y reentrenar que mantiene una muestra humana de doble codificación como comprobación de fiabilidad permanente.
 
-[[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] muestran que GPT-4o puede generar libros de códigos fundamentados en la teoría a partir de su propio conocimiento preentrenado, cubriendo las tres fases cíclicas de Zimmerman y tres de las cuatro etapas de Winne y Hadwin. El refinamiento humano siguió decidiendo la utilidad: dos codificadores humanos fusionaron propuestas solapadas como Planificación frente a Establecimiento de metas y Monitoreo frente a Evaluación, y el libro de códigos final de aprendizaje autorregulado quedó en 11 constructos sin ejemplos inventados. El flujo de trabajo es colaboración y no delegación, con el modelo proponiendo y las personas fusionando y renombrando.
+[[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] muestran que GPT-4o puede generar libros de códigos fundamentados en la teoría a partir de su propio conocimiento preentrenado, cubriendo las tres fases cíclicas de Zimmerman y tres de las cuatro etapas de Winne y Hadwin. El refinamiento humano siguió decidiendo la utilidad: dos codificadores humanos fusionaron propuestas solapadas como Planificación frente a Establecimiento de metas y Monitoreo frente a Evaluación, y el libro de códigos final de [[self-regulated-learning|aprendizaje autorregulado]] quedó en 11 constructos sin ejemplos inventados. El flujo de trabajo es colaboración y no delegación, con el modelo proponiendo y las personas fusionando y renombrando.
+
+## Implicaciones para la práctica
+
+Quienes investigan pueden fijar un umbral de recalibración antes de empezar a codificar y recodificar los ítems disputados cuando el acuerdo cae por debajo de él, lo que convierte la fiabilidad en un procedimiento continuo y no en una cifra final.
+
+Quienes investigan pueden adjudicar la codificación de la IA frente a una referencia codificada por humanos en lugar de aceptar el acuerdo entre modelos, ya que dos codificadores de IA pueden coincidir por encima de los umbrales convencionales y estar ambos equivocados.
+
+Quienes investigan pueden reservar un subconjunto humano de doble codificación como comprobación de referencia con la que revalidar el clasificador tras su despliegue.
+
+Quienes investigan pueden publicar tablas de temas vinculadas a las fuentes y una pila de lentes junto con la afirmación, porque la salida fluida de la IA oculta la ruta analítica y quien lee no puede contestar lo que no puede retrazar.
+
+Quienes investigan pueden usar un LLM para proponer etiquetas candidatas del libro de códigos y conservar a codificadores humanos para fusionarlas y renombrarlas, ya que la utilidad del libro de códigos final la decidió ese refinamiento y no el modelo por sí solo.
+
+Quienes investigan pueden informar de dónde dejaron los datos nuevos de producir códigos nuevos en lugar de citar recuentos de participantes como prueba de adecuación, ya que la saturación es una propiedad del análisis.
 
 ## Fortalezas y limitaciones
 

@@ -1,7 +1,7 @@
 ---
 title: Mal uso de la IA y daño al aprendizaje
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [cognitive-offloading]
@@ -12,10 +12,14 @@ confidence: high
 connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
 connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -39,13 +43,13 @@ ai_assist:
 - Un estudiante puede rendir mejor en el momento y aprender menos a lo largo del tiempo: la IA puede elevar el desempeño asistido mientras degrada el logro posterior sin asistencia. ¿Cuándo ha sentido que había «aprendido» algo que se desvaneció en el instante en que desapareció la herramienta?
 - El hallazgo central es una brecha entre desempeño y aprendizaje: el estudiantado que usó un [[intelligent-tutoring|tutor de IA]] sin restricciones puntuó un 48% más en la práctica, pero un 17% menos en los exámenes a libro cerrado. ¿Cómo cambia eso su interpretación de una buena calificación obtenida con ayuda de la IA?
 - El mal uso tiene que ver con la sustitución —delegar la redacción, el recuerdo o el análisis que construyen una comprensión duradera— y no con usar la IA como complemento. ¿Dónde trazaría la línea entre que la IA le ayude a aprender y que la IA aprenda por usted?
-- El estudiantado del grupo perjudicado no percibió haber aprendido menos. Si quienes aprenden no pueden darse cuenta de que están siendo perjudicados, ¿qué debería vigilar el profesorado en lugar de confiar en los autoinformes del estudiantado?
+- El estudiantado del grupo perjudicado no percibió haber aprendido menos. Si [[learners|quienes aprenden]] no pueden darse cuenta de que están siendo perjudicados, ¿qué debería vigilar el profesorado en lugar de confiar en los autoinformes del estudiantado?
 - El daño es selectivo según el tipo de evaluación: aparece en las medidas vigiladas y a libro cerrado, pero puede quedar oculto cuando el trabajo del curso no puede distinguir el trabajo asistido por IA del trabajo independiente. ¿Qué tipo de evaluación revelaría realmente si el estudiantado ha aprendido?
 - Una IA con restricciones de tipo «pista y no respuesta» eliminó el daño preservando el beneficio. ¿Qué haría falta para diseñar una ayuda de IA que apoye el aprendizaje sin convertirse en una muleta?
 
 ## Introducción
 
-El mal uso de la IA se distingue del uso de la IA. El uso describe emplear la IA como complemento del aprendizaje —[[feedback|retroalimentación]], lluvia de ideas o ayuda con la revisión— que mantiene el trabajo cognitivo de quien aprende dentro del proceso. El mal uso describe la sustitución: delegar en la IA los propios procesos mentales (redacción, recuerdo, análisis, revisión) que construyen una comprensión duradera. El daño documentado no es que el mal uso deje de ayudar; es que el mal uso degrada activamente el logro posterior sin asistencia.
+El mal uso de la IA se distingue del uso de la IA. El uso describe emplear la IA como complemento del aprendizaje —[[feedback|retroalimentación]], lluvia de ideas o ayuda con la revisión— que mantiene el trabajo cognitivo de quien aprende dentro del proceso. El mal uso describe la sustitución: delegar en la IA los propios procesos mentales (redacción, recuerdo, análisis, revisión) que construyen una comprensión duradera. El daño documentado no es que el mal uso deje de ayudar; es que el mal uso degrada activamente el [[learning-gains|logro]] posterior sin asistencia.
 
 El daño anticipado está documentado en sí mismo: en datos suecos de encuesta y de grupos focales, [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] informan del mismo temor desde datos suecos: el 51% de los participantes (n = 106) pensaba que el uso de IA generativa podía atrofiar el desarrollo individual, señalando la erosión del [[critical-thinking|pensamiento crítico]], la [[creativity|creatividad]] y la autonomía y no las infracciones de normas.
 
@@ -57,14 +61,14 @@ El concepto central, articulado en [[genai-performance-vs-learning|Yan et al. (2
 
 - **[[cognitive-surrender|Rendición cognitiva]]** — el término que los investigadores emplean para el estudiantado que delega el pensamiento en la IA como una dependencia pasiva y poco reflexiva, por oposición a la forma deliberada y estratégica del [[cognitive-offloading|descarga cognitiva]]. Produce un declive medible, a nivel poblacional, del conocimiento duradero.
 - **Copiar respuestas como muleta** — el mal uso está impulsado menos por los errores de la IA que inducen a error al estudiantado que por el hecho de que el estudiantado copia respuestas en lugar de aprender. Cuando el análisis de la [[student-engagement|implicación estudiantil]] muestra que el estudiantado sobre todo «pide la respuesta», el daño al aprendizaje se sigue de ello.
-- **Erosión de la motivación** — la disponibilidad percibida de un atajo de IA sin esfuerzo reduce la motivación autónoma y la persistencia, según la [[self-determination-theory|teoría de la autodeterminación]]. Como la persistencia es lo que produce el aprendizaje profundo, su erosión agrava el daño directo.
+- **Erosión de la motivación** — la disponibilidad percibida de un atajo de IA sin esfuerzo reduce la [[motivation|motivación]] autónoma y la persistencia, según la [[self-determination-theory|teoría de la autodeterminación]]. Como la persistencia es lo que produce el aprendizaje profundo, su erosión agrava el daño directo.
 - **Desplazamiento del aprendizaje** — la sustitución de la salida de la IA por los procesos esforzados (elaboración, recuerdo, autoexplicación) que consolidan el conocimiento, en coherencia con la [[cognitive-offloading|dependencia excesiva]].
 - **La confusión leída como intención.** Cuando el profesorado no explicita el papel previsto de la IA en una tarea, el estudiantado lo define por lo que es más fácil, y el profesorado interpreta el desajuste resultante como trampa en lugar de como un límite que nunca se enunció ([[this-is-how-we-ai-teaching-guide-2026|Hanshaw et al., 2026]]).
 
 ## La base de evidencia
 
 - **ECA causal de campo (unos 1.000 estudiantes de matemáticas de secundaria):** un tutor de estilo ChatGPT sin restricciones elevó el desempeño asistido en la práctica un **+48%**, pero redujo las puntuaciones en el [[summative-assessment|examen a libro cerrado]] sin asistencia un **−17%**: el estudiantado que nunca tuvo acceso a la IA superó a quien sí lo tuvo. Un tutor con restricciones de tipo «pista y no respuesta» eliminó el daño. Notablemente, el estudiantado del grupo perjudicado no percibió que hubiera aprendido menos.
-- **Datos conductuales a escala poblacional (3,2 millones de interacciones en ALEKS):** el tiempo de estudio sobre problemas susceptibles a la IA cayó un **−26,9%** de forma acumulada entre los estudiantes universitarios (secundaria: −31,3%) tras el lanzamiento de ChatGPT, con un **descenso del 25% en las probabilidades de una respuesta correcta en los ítems de retención vigilados**. El efecto desapareció por completo bajo vigilancia, lo que lo atribuye al uso de IA fuera de la plataforma.
+- **Datos conductuales a escala poblacional (3,2 millones de interacciones en ALEKS):** el tiempo de estudio sobre problemas susceptibles a la IA cayó un **−26,9%** de forma acumulada entre los [[higher-ed|estudiantes universitarios]] ([[secondary-education|secundaria]]: −31,3%) tras el lanzamiento de ChatGPT, con un **descenso del 25% en las probabilidades de una respuesta correcta en los ítems de retención vigilados**. El efecto desapareció por completo bajo vigilancia, lo que lo atribuye al uso de IA fuera de la plataforma.
 - **Un resultado nulo de gran escala:** al explotar la caída estacional del uso de ChatGPT durante el verano se observó **ningún cambio neto en las medias de las pruebas estandarizadas de secundaria** —probablemente porque el daño del mal uso se compensa en conjunto con el uso productivo de la IA. Esto no contradice el daño causal para el aprendizaje duradero, pero advierte contra generalizar en exceso a partir de las puntuaciones agregadas de las pruebas.
 
 ## La dependencia como vía hacia el agotamiento
@@ -113,6 +117,6 @@ La literatura sobre el gaming the system (abuso de pistas, adivinación sistemá
 
 **«El riesgo es cuánta IA usa un estudiante.»** El riesgo es para qué se sustituye la IA. Aquí el mal uso significa delegar la redacción, el recuerdo o el análisis que construyen una comprensión duradera: sustitución en lugar de complemento, y un estudiante puede sustituir mucho en una tarea y complementar de forma productiva en la siguiente. El volumen de uso es la variable equivocada; la división del trabajo cognitivo es la correcta.
 
-**«Si el desempeño en la práctica mejora, la herramienta funciona.»** En el ECA de campo causal con cerca de 1.000 estudiantes de secundaria de matemáticas, un tutor estilo ChatGPT sin salvaguardas elevó el desempeño en la práctica asistida un **+48%** mientras *reducía* las puntuaciones en el examen [[summative-assessment|a libro cerrado]] sin asistencia un **17%**. Las direcciones son opuestas, así que cualquier evaluación que lea la cifra de práctica como el resultado certificará exactamente el daño que pretende detectar.
+**«Si el desempeño en la práctica mejora, la herramienta funciona.»** En el ECA de campo causal con cerca de 1.000 estudiantes de secundaria de [[math-education|matemáticas]], un tutor estilo ChatGPT sin salvaguardas elevó el desempeño en la práctica asistida un **+48%** mientras *reducía* las puntuaciones en el examen [[summative-assessment|a libro cerrado]] sin asistencia un **17%**. Las direcciones son opuestas, así que cualquier evaluación que lea la cifra de práctica como el resultado certificará exactamente el daño que pretende detectar.
 
 **«Quienes aprenden con IA se preocupan sobre todo por que los pillen.»** Sus preocupaciones declaradas son de desarrollo. En un estudio, el **51% de los participantes (n = 106)** temía que el uso de IA generativa pudiera dificultar el desarrollo individual, nombrando pérdidas en [[critical-thinking|pensamiento crítico]], creatividad y autonomía en lugar de infracciones de normas. El encuadre de [[academic-integrity|integridad]] que domina el discurso institucional no es el que el propio estudiantado adopta.

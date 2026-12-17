@@ -1,7 +1,7 @@
 ---
 title: Filosofía de la IA en la educación
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-02T10:20:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -12,10 +12,14 @@ confidence: high
 connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
 connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -28,7 +32,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **La filosofía de la IA en la educación** — la rama de la filosofía de la educación que examina las cuestiones conceptuales fundamentales que plantea la inteligencia artificial en la [[teacher-role|enseñanza]] y el aprendizaje: ¿cuál es la naturaleza del conocimiento y del pensamiento cuando las máquinas participan en ellos? ¿Qué es quien aprende cuando la cognición se distribuye entre sistemas humanos y artificiales? ¿Qué formas de [[agency|agencia]], responsabilidad y condición de persona se aplican a la IA, y qué le debe la educación a quienes aprenden en un mundo mediado por la IA? Distinta de [[learning-theories|teorías del aprendizaje]] —que cataloga teorías sobre *cómo ocurre el aprendizaje*—, pero conectada con ella, la filosofía de la IA en la educación plantea las preguntas más profundas sobre *qué son fundamentalmente el aprendizaje, la mente y quien aprende* en condiciones mediadas por la IA.
+> **La filosofía de la IA en la educación** — la rama de la filosofía de la educación que examina las cuestiones conceptuales fundamentales que plantea la inteligencia artificial en la [[teacher-role|enseñanza]] y el aprendizaje: ¿cuál es la naturaleza del conocimiento y del pensamiento cuando las máquinas participan en ellos? ¿Qué es quien aprende cuando la cognición se distribuye entre sistemas humanos y artificiales? ¿Qué formas de [[agency|agencia]], responsabilidad y condición de persona se aplican a la IA, y qué le debe la educación a [[learners|quienes aprenden]] en un mundo mediado por la IA? Distinta de [[learning-theories|teorías del aprendizaje]] —que cataloga teorías sobre *cómo ocurre el aprendizaje*—, pero conectada con ella, la filosofía de la IA en la educación plantea las preguntas más profundas sobre *qué son fundamentalmente el aprendizaje, la mente y quien aprende* en condiciones mediadas por la IA.
 
 ## Preguntas para reflexionar
 
@@ -41,7 +45,7 @@ ai_assist:
 
 ## Introducción
 
-Esta es una página de concepto sobre los fundamentos filosóficos y teóricos de la [[ai-education|IA en la educación]]. Mientras que [[learning-theories|teorías del aprendizaje]] documenta las teorías empíricas y orientadas al diseño ([[behaviorism|conductismo]], [[constructivist|constructivismo]], [[cognitive-offloading|carga cognitiva]], [[self-regulated-learning|aprendizaje autorregulado]], etc.), la línea filosófica aborda las cuestiones ontológicas, epistemológicas y éticas que esas teorías presuponen. Las dos están estrechamente conectadas: las posiciones filosóficas determinan qué teorías del aprendizaje parecen plausibles y qué objetivos educativos merece la pena perseguir. La vertiente normativa de ese trabajo, los argumentos sobre en qué está convirtiendo la IA a la educación, se recoge bajo [[critiques-of-ai-in-education|Críticas a la IA en la educación]].
+Esta es una página de concepto sobre los fundamentos filosóficos y teóricos de la [[ai-education|IA en la educación]]. Mientras que [[learning-theories|teorías del aprendizaje]] documenta las teorías empíricas y orientadas al diseño ([[behaviorism|conductismo]], [[constructivist|constructivismo]], [[cognitive-load-theory|carga cognitiva]], [[self-regulated-learning|aprendizaje autorregulado]], etc.), la línea filosófica aborda las cuestiones ontológicas, epistemológicas y éticas que esas teorías presuponen. Las dos están estrechamente conectadas: las posiciones filosóficas determinan qué teorías del aprendizaje parecen plausibles y qué objetivos educativos merece la pena perseguir. La vertiente normativa de ese trabajo, los argumentos sobre en qué está convirtiendo la IA a la educación, se recoge bajo [[critiques-of-ai-in-education|Críticas a la IA en la educación]].
 
 ## Preguntas filosóficas clave
 
@@ -72,7 +76,7 @@ La filosofía de la IA en la educación y el [[theory-development-aied|desarroll
 
 **Para el profesorado**
 
-- Decida, antes de adoptar una herramienta, qué está dispuesto a contar como logro propio del estudiantado. Si una entrega pulida producida por el sistema satisfaría su evaluación, ha respondido «nada», y ningún cambio posterior de [[rubrics|rúbrica]] recupera la pregunta.
+- Decida, antes de adoptar una herramienta, qué está dispuesto a contar como [[learning-gains|logro propio del estudiantado]]. Si una entrega pulida producida por el sistema satisfaría su evaluación, ha respondido «nada», y ningún cambio posterior de [[rubrics|rúbrica]] recupera la pregunta.
 - Tome en serio el argumento de la clausura al diseñar tareas: si la IA generativa que suministra el trabajo clausura el pensamiento en lugar de solo descargarlo, entonces «úsala de forma responsable» no es una salvaguarda suficiente, porque el campo que la rodea premia la salida. Diseñe tareas cuya evidencia de pensamiento se produzca antes de que la herramienta esté disponible.
 - Pregunte qué concepción del aprendizaje codifica su curso. Adoptar un marco importa sin crítica sus supuestos sobre qué es quien aprende, y esos supuestos son discutibles.
 

@@ -1,17 +1,21 @@
 ---
 title: Conocimiento previo
 created: "2026-09-28T21:12:05-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -39,14 +43,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 ## Introducción
 
-La activación del conocimiento previo es uno de los hallazgos más sólidos de [[learning-sciences|las ciencias del aprendizaje]]: quien aprende no absorbe el material nuevo en el vacío, sino que lo proyecta sobre esquemas existentes, y la calidad de esa proyección determina la retención y la [[transfer-of-learning|transferencia]]. El concepto sustenta los organizadores previos de Ausubel, la activación del conocimiento previo antes de una enseñanza nueva, la práctica de recuperación como forma de activar y reforzar lo que se sabe y la [[assessment|evaluación]] diagnóstica de lo que el estudiantado ya sabe. En la era de la IA, el conocimiento previo ha cobrado nueva urgencia porque la [[generative-ai|IA generativa]] puede *apoyar* la activación ([[prompt-engineering|incitar]] a quien aprende a recordar y conectar lo que sabe) o *saltársela* por completo (suministrando al instante una respuesta o un contenido precargado que la persona nunca tuvo que recuperar ni integrar).
+La activación del conocimiento previo es uno de los hallazgos más sólidos de [[learning-sciences|las ciencias del aprendizaje]]: [[learners|quien aprende]] no absorbe el material nuevo en el vacío, sino que lo proyecta sobre esquemas existentes, y la calidad de esa proyección determina la retención y la [[transfer-of-learning|transferencia]]. El concepto sustenta los organizadores previos de Ausubel, la activación del conocimiento previo antes de una enseñanza nueva, la práctica de recuperación como forma de activar y reforzar lo que se sabe y la [[assessment|evaluación]] diagnóstica de lo que el estudiantado ya sabe. En la era de la IA, el conocimiento previo ha cobrado nueva urgencia porque la [[generative-ai|IA generativa]] puede *apoyar* la activación ([[prompt-engineering|incitar]] a quien aprende a recordar y conectar lo que sabe) o *saltársela* por completo (suministrando al instante una respuesta o un contenido precargado que la persona nunca tuvo que recuperar ni integrar).
 
 ## El papel del conocimiento previo
 
 - **Es el predictor más potente del aprendizaje.** Décadas de [[research-methods-aied|investigación]] muestran que lo que quien aprende ya sabe se correlaciona con los [[learning-gains|resultados de aprendizaje]] con más fuerza que casi cualquier otro factor, porque la información nueva se codifica en relación con los modelos mentales existentes. Los sistemas de IA que se adaptan al estado de conocimiento previo de cada persona encierran por tanto una promesa particular de eficiencia y de [[transfer-of-learning|transferencia]].
-- **Cuánto más fuerte, en una comparación aleatorizada.** Dos tutores de matemáticas de segundo grado por lo demás idénticos, que solo diferían en si la selección de tareas seguía una estimación de dominio basada en el rastreo bayesiano del conocimiento, no produjeron ninguna diferencia en las puntuaciones del postest. El conocimiento previo predijo esas puntuaciones con η²p = 0,63 (F(1, 124) = 206,99, p < 0,001), mientras que la secuencia adaptativa explicó η²p = 0,00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner y Schmalfeldt (2026)]]). La adaptación reorganiza el orden de la práctica; lo que quien aprende aportaba a ella siguió determinando el resultado.
+- **Cuánto más fuerte, en una comparación aleatorizada.** Dos [[intelligent-tutoring|tutores]] de [[math-education|matemáticas]] de segundo grado por lo demás idénticos, que solo diferían en si la selección de tareas seguía una estimación de dominio basada en el rastreo bayesiano del conocimiento, no produjeron ninguna diferencia en las puntuaciones del postest. El conocimiento previo predijo esas puntuaciones con η²p = 0,63 (F(1, 124) = 206,99, p < 0,001), mientras que la secuencia adaptativa explicó η²p = 0,00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner y Schmalfeldt (2026)]]). La adaptación reorganiza el orden de la práctica; lo que quien aprende aportaba a ella siguió determinando el resultado.
 - **Importa la activación, no solo la posesión.** Tener conocimiento previo no es suficiente: hay que recuperarlo y conectarlo activamente con el material nuevo. Por eso «activar el conocimiento previo» es un movimiento [[pedagogy|didáctico]] estándar, y por eso la práctica de recuperación (recordar lo que se sabe antes de añadir algo) mejora el aprendizaje más allá de la simple reexposición.
-- **No siempre predice quién hace el trabajo que impulsa el aprendizaje.** En un estudio de cinco días sobre [[learning-by-teaching|aprender enseñando]] con 23 tutores de secundaria, las puntuaciones previas de las pruebas no predijeron la proporción de respuestas de construcción de conocimiento que produjo cada tutor, y los tutores con conocimiento previo bajo que construyeron conocimiento terminaron estadísticamente a la par de sus pares con conocimiento previo alto ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **No siempre predice quién hace el trabajo que impulsa el aprendizaje.** En un estudio de cinco días sobre [[learning-by-teaching|aprender enseñando]] con 23 [[k-12|tutores de secundaria]], las puntuaciones previas de las pruebas no predijeron la proporción de respuestas de construcción de conocimiento que produjo cada tutor, y los tutores con conocimiento previo bajo que construyeron conocimiento terminaron estadísticamente a la par de sus pares con conocimiento previo alto ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 - **Configura la interpretación.** Quien aprende interpreta la información nueva a través de lo que ya cree. Cuando esas creencias son erróneas ([[misconceptions|ideas erróneas]]), el conocimiento previo puede *interferir* con el aprendizaje, y por eso la enseñanza debe sacar a la luz y abordar las ideas erróneas en lugar de dar por supuesto un punto de partida neutro.
 - **Impulsa el modelado del estudiante.** Para personalizar, un sistema de IA debe estimar el estado de conocimiento previo de quien aprende: la base del [[knowledge-tracing|rastreo del conocimiento]], del modelado del estudiante y del [[scaffolding|andamiaje]] adaptativo. La calidad de esas estimaciones determina si la adaptación es genuinamente útil o engañosa.
 - **El contenido del conocimiento determina qué proceso recluta la práctica.** Que el aprendizaje dependa de la memoria o de la inducción lo fija la estructura de conocimiento previo del objetivo: [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger y Carvalho (2025)]] siguen el marco KLI al distinguir los componentes de conocimiento con condiciones y respuestas constantes (hechos, adquiridos mediante la memoria y la práctica de recuperación) de los que tienen condiciones y respuestas variables (habilidades, adquiridas mediante la inducción y la generalización a entradas nuevas), y por eso la mezcla óptima de [[worked-examples|ejemplos resueltos]] y práctica difiere entre el contenido de hechos y el de habilidades.
@@ -64,7 +68,7 @@ La IA generativa ha convertido el conocimiento previo en una consideración de d
 - **El conocimiento previo fue la única característica de quien aprende que moderó el apoyo adaptativo.** Quienes ya dominaban el contenido ganaron más (g = 0,74; IC del 95 % [0,42; 1,05]) que quienes no lo dominaban (g = 0,63 [0,46; 0,80]), y ambos se beneficiaron, lo que encaja con una [[adaptive-learning|adaptación]] que retira la ayuda redundante más que con una inversión de la pericia ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **Un marco que parte de la brecha.** [[bridging-instructional-design-framework-math|Un marco de diseño instruccional puente]] para matemáticas trata los criterios pedagógicos ausentes, y no las herramientas ausentes, como el problema, y secuencia los recursos digitales en función del conocimiento previo que cada uno debe construir.
 
-## Implicaciones para diseñar IA en la educación
+## Implicaciones para la práctica
 
 1. **Active antes de suministrar.** Diseñe las interacciones con IA para que inciten a quien aprende a recuperar y articular lo que ya sabe antes de ofrecer contenido nuevo o respuestas, preservando la práctica de recuperación en lugar de saltársela.
 2. **Modele el estado de conocimiento previo.** Construya el modelado del estudiante y la adaptación sobre el conocimiento previo estimado (y sus ideas erróneas), y no sobre una uniformidad supuesta, para que la personalización responda de verdad.

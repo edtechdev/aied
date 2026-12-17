@@ -10,12 +10,16 @@ confidence: high
 connected_concepts: [scaffolding, desirable-difficulties, prior-knowledge, cognitive-psychology, problem-solving, productive-failure, intelligent-tutoring, feedback, learning-design, transfer-of-learning]
 connected_articles: [hahn-ai-worked-examples-physics-undergraduate-2026, rachatasumrit-example-problem-ratio-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, adaptive-scaffolding-cognitive-engagement-its, llm-adaptive-programming-error-explanations-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-particle-physics-education-redesign-2026, helpcoach-ai-help-seeking-scaffolding-2026, zhang-perceptual-scaffolding-desirable-difficulties-math-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 translation_of: concepts/worked-examples
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -24,7 +28,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Ejemplos resueltos** — problemas resueltos total o parcialmente que un estudiante estudia antes de intentar otros similares sin ayuda. La afirmación instruccional es que los novatos gastan memoria de trabajo traduciendo un enunciado en una ruta de solución, y un ejemplo muestra esa ruta para que el esfuerzo se dedique a entenderla y no a buscarla. La afirmación se sostiene sobre todo en quienes aprenden sin el [[prior-knowledge|conocimiento previo]] pertinente y sobre todo en habilidades y no en hechos, y por eso los ejemplos resueltos funcionan mejor como andamiaje programado que como mobiliario por defecto de la enseñanza.
+> **Ejemplos resueltos** — problemas resueltos total o parcialmente que un [[learners|estudiante]] estudia antes de intentar otros similares sin ayuda. La afirmación instruccional es que los novatos gastan memoria de trabajo traduciendo un enunciado en una ruta de solución, y un ejemplo muestra esa ruta para que el esfuerzo se dedique a entenderla y no a buscarla. La afirmación se sostiene sobre todo en quienes aprenden sin el [[prior-knowledge|conocimiento previo]] pertinente y sobre todo en habilidades y no en hechos, y por eso los ejemplos resueltos funcionan mejor como andamiaje programado que como mobiliario por defecto de la enseñanza.
 
 ## Preguntas para reflexionar
 
@@ -42,7 +46,7 @@ La distinción importa más en la enseñanza apoyada por IA de lo que importaba 
 
 ## Por qué funcionan y para quién
 
-El mecanismo tiene que ver con la atención. Cuando alguien aprende sin conocimiento previo pertinente, un enunciado más una página en blanco consumen atención en seleccionar el procedimiento, y queda poco para entender la estructura. Un ejemplo aporta la estructura, de modo que la misma atención puede dedicarse a por qué se sigue cada paso.
+El mecanismo tiene que ver con la [[cognitive-psychology|atención]]. Cuando alguien aprende sin conocimiento previo pertinente, un enunciado más una página en blanco consumen atención en seleccionar el procedimiento, y queda poco para entender la estructura. Un ejemplo aporta la estructura, de modo que la misma atención puede dedicarse a por qué se sigue cada paso.
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Los experimentos de Yusuf con apoyo de IA generativa]] muestran el límite con claridad. El apoyo redujo la carga extrínseca y elevó el rendimiento sin apoyo sobre todo en quienes tenían menos experiencia, y una guía detallada les ayudó. En quienes tenían más experiencia, esa misma guía elevada aumentó la carga extrínseca y bajó las puntuaciones, porque la guía se había convertido en material que procesar y no en estructura que tomar prestada. Es el efecto de inversión por experiencia, y es la advertencia más importante para quien se sienta tentado de estandarizar los ejemplos en una cohorte.
 
@@ -66,11 +70,11 @@ El riesgo práctico en un curso apoyado por IA es que el ejemplo se convierta en
 
 De los estudios anteriores se derivan dos reglas de diseño. Primera, ate el ejemplo al conocimiento que se está aprendiendo: ejemplos para las habilidades, práctica y recuperación para los hechos. Segunda, haga de la retirada una regla visible y no un juicio discrecional, para que un estudiante que ya no necesita el ejemplo no siga recibiéndolo.
 
-La regla más difícil tiene que ver con el momento. Un estudiante que todavía no lo ha intentado no sabe qué buscar en un ejemplo, y uno que ha luchado de forma productiva está listo para ver la estructura. Colocar el ejemplo después de un intento —incluso de uno fallido— preserva el [[productive-failure|esfuerzo productivo]] que el ejemplo está llamado a informar.
+La regla más difícil tiene que ver con el momento. Un estudiante que todavía no lo ha intentado no sabe qué buscar en un ejemplo, y uno que ha luchado de forma productiva está listo para ver la estructura. Colocar el ejemplo después de un intento —incluso de uno fallido— preserva el [[desirable-difficulties|esfuerzo productivo]] que el ejemplo está llamado a informar.
 
-El acceso a un solucionador generativo es un problema de diseño distinto del de presentar un ejemplo estático. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González y Dans Álvarez de Sotomayor (2026)]] proponen la *latencia cognitiva productiva*: el intervalo regulado en el que una operación formativamente valiosa todavía debe realizarla quien aprende antes de que el sistema la resuelva. La paradoja que nombran es la misma asimetría que gobierna el uso de ejemplos: quien sabe más puede evaluar mejor la asistencia, de modo que un acceso sin regular amplía la brecha que pretende cerrar. Su regla es que el intervalo se diseña en lugar de dejarse a un retardo fijo.
+El acceso a un [[generative-ai|solucionador generativo]] es un problema de diseño distinto del de presentar un ejemplo estático. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González y Dans Álvarez de Sotomayor (2026)]] proponen la *latencia cognitiva productiva*: el intervalo regulado en el que una operación formativamente valiosa todavía debe realizarla quien aprende antes de que el sistema la resuelva. La paradoja que nombran es la misma asimetría que gobierna el uso de ejemplos: quien sabe más puede evaluar mejor la asistencia, de modo que un acceso sin regular amplía la brecha que pretende cerrar. Su regla es que el intervalo se diseña en lugar de dejarse a un retardo fijo.
 
-## Orientaciones prácticas
+## Implicaciones para la práctica
 
 - **Coloque los ejemplos antes de la práctica, no en su lugar.** Estudie un caso resuelto, intente después uno similar sin ayuda y compare. En la comparación se consolida el aprendizaje.
 - **Ajuste el ejemplo al conocimiento previo.** Quien tiene los antecedentes pertinentes gana menos y puede perder terreno; deje que lo intente primero y consulte el ejemplo como referencia.

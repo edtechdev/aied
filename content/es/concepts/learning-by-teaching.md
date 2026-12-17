@@ -1,7 +1,7 @@
 ---
 title: Aprender enseñando
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-08T15:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,10 +9,14 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-08"
@@ -27,7 +31,7 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Aprender enseñando (LbT, por learning by teaching)** — el marco instruccional, fundamentado en el efecto protégé, en el que el estudiantado profundiza su comprensión explicando el material a un par, a una persona tutorada o a un agente. Décadas de trabajo en LbT y tutoría entre pares muestran que explicar conceptos, anticipar malentendidos y responder a preguntas consolida la comprensión y favorece la transferencia. En la era de la IA, los **agentes enseñables** —y cada vez más los **LLM configurados como personas tutoradas novatas**— operacionalizan el LbT a escala, situando al estudiantado como instructor que debe explicar, corregir y rellenar lagunas.
+> **Aprender enseñando (LbT, por learning by teaching)** — el marco instruccional, fundamentado en el efecto protégé, en el que el estudiantado profundiza su comprensión explicando el material a un par, a una persona tutorada o a un agente. Décadas de trabajo en LbT y tutoría entre pares muestran que explicar conceptos, anticipar malentendidos y responder a preguntas consolida la comprensión y favorece la [[transfer-of-learning|transferencia]]. En la era de la IA, los **agentes enseñables** —y cada vez más los **LLM configurados como personas tutoradas novatas**— operacionalizan el LbT a escala, situando al estudiantado como instructor que debe explicar, corregir y rellenar lagunas.
 
 ## Preguntas para reflexionar
 
@@ -73,17 +77,17 @@ Un reto central de diseño para los agentes enseñables basados en LLM es que lo
 Dos prestaciones más se repiten en toda la evidencia:
 
 - **Las preguntas identifican lagunas de conocimiento.** Los sistemas de LbT usan preguntas generadas por quien aprende para exponer lagunas y reforzar la comprensión, y [[teaching-ai-vocabulary-lbt-llms-2026|las preguntas generadas por LLM]] sustituyen a los generadores rígidos basados en plantillas.
-- **La explicación inversa saca a la luz lo que la aclaración pasa por alto.** En un sistema de repaso posterior a la clase con 22 participantes, la explicación inversa reflexiva de un agente par expuso de forma consistente las brechas entre lo que quienes aprendían creían entender y lo que podían articular, algo que la aclaración anclada en la clase por sí sola no había revelado ([[knowloop-confusion-to-consolidation-2026|Fang y Reidsma (2026)]]).
+- **La explicación inversa saca a la luz lo que la aclaración pasa por alto.** En un sistema de repaso posterior a la clase con 22 participantes, la explicación inversa reflexiva de un agente par expuso de forma consistente las brechas entre lo que [[learners|quienes aprendían]] creían entender y lo que podían articular, algo que la aclaración anclada en la clase por sí sola no había revelado ([[knowloop-confusion-to-consolidation-2026|Fang y Reidsma (2026)]]).
 - **El LbT ofrece [[scaffolding|andamiaje]] para la autor[[regulation|regulación]].** Enseñar a un [[conversational-ai|agente conversacional]] fomenta la [[self-efficacy|autoeficacia]] y la puesta en práctica de estrategias de aprendizaje autorregulado, y conecta el LbT con las [[desirable-difficulties|dificultades deseables]]: el acto esforzado de explicar y corregir es en sí mismo una lucha productiva que la eliminación de fricción de la IA borraría de otro modo.
-- **Lo que predice el aprendizaje de quien tutoriza es la construcción de conocimiento, no el [[prior-knowledge|conocimiento previo]].** En 23 tutorizadores de secundaria, la proporción de respuestas que construían conocimiento en lugar de repetirlo predijo las puntuaciones del postest conceptual (β = 0,138, p < 0,05), mientras que las puntuaciones previas no predijeron quién las producía, y los tutorizadores con conocimientos previos bajos que construían conocimiento terminaron a la par que sus pares con conocimientos previos altos ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **Lo que predice el aprendizaje de quien tutoriza es la construcción de conocimiento, no el [[prior-knowledge|conocimiento previo]].** En 23 tutorizadores de [[k-12|secundaria]], la proporción de respuestas que construían conocimiento en lugar de repetirlo predijo las puntuaciones del postest conceptual (β = 0,138, p < 0,05), mientras que las puntuaciones previas no predijeron quién las producía, y los tutorizadores con conocimientos previos bajos que construían conocimiento terminaron a la par que sus pares con conocimientos previos altos ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 
 ## Por qué importa en la educación con IA
 
 Aprender enseñando es la contraparte constructiva y de [[active-learning|aprendizaje activo]] del patrón dominante del LLM como tutor. Donde un tutor da respuestas (y arriesga una [[cognitive-offloading|dependencia excesiva]]), una configuración de LbT convierte al estudiante en docente, forzando la explicación, la detección de lagunas y la construcción de conocimiento. Esto sitúa el LbT como una estrategia clave para convertir la [[generative-ai|IA generativa]] de una muleta en una herramienta para un aprendizaje más profundo, y lo conecta con las [[desirable-difficulties|dificultades deseables]], el [[active-learning|aprendizaje activo]] y la [[pedagogy|pedagogía]] [[constructivist|constructivista]].
 
-**La persona tutorada no tiene que estar en una pantalla.** Un pequeño estudio encontró que adultos jóvenes neurodivergentes con discapacidad intelectual y del desarrollo enseñaban a un perro robot impulsado por LLM probando sus capacidades y dividiendo las órdenes en pasos ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). También señalaban claves del entorno; los participantes neurotípicos daban sobre todo órdenes directas sobre el objetivo. El entorno era un hogar simulado, no un aula, así que el resultado es una hipótesis de diseño para agentes enseñables corporizados, no evidencia de ganancias de aprendizaje.
+**La persona tutorada no tiene que estar en una pantalla.** Un pequeño estudio encontró que adultos jóvenes [[neurodiversity|neurodivergentes]] con discapacidad intelectual y del desarrollo enseñaban a un [[educational-robotics|perro robot]] impulsado por LLM probando sus capacidades y dividiendo las órdenes en pasos ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). También señalaban claves del entorno; los participantes neurotípicos daban sobre todo órdenes directas sobre el objetivo. El entorno era un hogar simulado, no un aula, así que el resultado es una hipótesis de diseño para agentes enseñables [[embodied-learning|corporizados]], no evidencia de [[learning-gains|ganancias de aprendizaje]].
 
-## Poner en práctica el aprender enseñando
+## Implicaciones para la práctica
 
 ### Patrones de diseño para una persona tutorada de IA
 

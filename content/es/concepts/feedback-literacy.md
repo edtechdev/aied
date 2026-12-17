@@ -1,7 +1,7 @@
 ---
 title: Alfabetización en retroalimentación
 created: "2026-09-28T19:12:31-04:00"
-updated: "2026-12-15T20:30:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -14,10 +14,14 @@ confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-13T08:05:00-05:00"
+source_updated: "2026-12-15T20:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -68,7 +72,7 @@ La alfabetización en retroalimentación se enmarca ampliamente como un conjunto
 
 - **La alfabetización en retroalimentación como moderadora del valor de la retroalimentación con IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] muestran que la alfabetización en retroalimentación modera el vínculo entre la aceptación de ChatGPT y el [[self-regulated-learning|aprendizaje autorregulado]]: el estudiantado con mayor alfabetización percibe un mayor beneficio de autorregulación en la retroalimentación con IA, mientras que quienes tienen menos alfabetización muestran efectos mínimos o incluso negativos ([[cognitive-offloading|dependencia excesiva]]). La alfabetización en retroalimentación es una condición límite para que el estudiantado pueda «dar sentido» a la retroalimentación con IA.
 
-- **La comparación entre IA y persona puede invertirse según la alfabetización.** Frente a una línea base humana fija, quienes tenían menor alfabetización obtuvieron más beneficio de la retroalimentación de IA que de los comentarios escritos por docentes, mientras que las condiciones fueron equivalentes con una alfabetización media ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Ambas interacciones con la alfabetización fueron negativas: B = -2.72, SE = 1.09, p = .013 para la respuesta inmediata con explicación y B = -2.10, SE = 0.96, p = .029 para la estratificación con pista primero. Eso va en sentido contrario a [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], que hallan que una alfabetización más fuerte predice un mayor beneficio de la IA. Ambos resultados son compatibles en cuanto se nombra la comparación: Mendoza mide el beneficio de la IA sola, Cao mide la IA frente a una alternativa humana. La fiabilidad fue modesta (11 ítems, α = .62), así que las interacciones son indicativas.
+- **La comparación entre IA y persona puede invertirse según la alfabetización.** Frente a una línea base humana fija, el [[learners|estudiantado]] con menor alfabetización obtuvo más beneficio de la retroalimentación de IA que de los comentarios escritos por docentes, mientras que las condiciones fueron equivalentes con una alfabetización media ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Ambas interacciones con la alfabetización fueron negativas: B = -2.72, SE = 1.09, p = .013 para la respuesta inmediata con explicación y B = -2.10, SE = 0.96, p = .029 para la estratificación con pista primero. Eso va en sentido contrario a [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], que hallan que una alfabetización más fuerte predice un mayor beneficio de la IA. Ambos resultados son compatibles en cuanto se nombra la comparación: Mendoza mide el beneficio de la IA sola, Cao mide la IA frente a una alternativa humana. La fiabilidad fue modesta (11 ítems, α = .62), así que las interacciones son indicativas.
 
 - **La alfabetización en retroalimentación como vía del uso de IA generativa al pensamiento crítico:** en 421 [[undergraduate-education|estudiantes de grado]] chinos, la asociación entre el uso de IA generativa y el pensamiento crítico [[self-report-measures|autoinformado]] pasó casi por completo por la alfabetización en retroalimentación con IA generativa (β=0,185, 71,98% del efecto total), y esa vía se fortaleció a medida que aumentaba el pensamiento reflexivo (índice de mediación moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
@@ -105,13 +109,27 @@ La IA cambia la retroalimentación en dos direcciones que elevan a la vez lo que
 
 ## Conexiones con conceptos relacionados
 
-La alfabetización en retroalimentación se conecta con la [[ai-feedback-quality|calidad de la retroalimentación con IA]] y el [[feedback|bucle de retroalimentación]] (el lado de la provisión que complementa), con la [[formative-assessment|evaluación formativa]] (el ciclo de evaluación al que alimenta) y con el [[self-regulated-learning|aprendizaje autorregulado]] (la [[self-assessment|autoevaluación]] y la adaptación que sostiene). Es un subconjunto de la [[ai-literacy|alfabetización en IA]] cuando se aplica a la retroalimentación generada por IA, se cruza con la [[peer-assessment|evaluación entre pares]] en contextos colaborativos y resulta especialmente consecuente para la [[writing-education|enseñanza de la escritura]]. También se conecta con la [[metacognition|metacognición]] y la [[trust-calibration|calibración de la confianza]], la capacidad de juzgar si una retroalimentación es digna de confianza.
+La alfabetización en retroalimentación se conecta con la [[ai-feedback-quality|calidad de la retroalimentación con IA]] y el [[feedback|bucle de retroalimentación]] (el lado de la provisión que complementa), con la [[formative-assessment|evaluación formativa]] (el ciclo de evaluación al que alimenta) y con el [[self-regulated-learning|aprendizaje autorregulado]] (la [[self-assessment|autoevaluación]] y la adaptación que sostiene). Es un subconjunto de la [[ai-literacy|alfabetización en IA]] cuando se aplica a la retroalimentación generada por IA, se cruza con la [[peer-assessment|evaluación entre pares]] en contextos [[collaborative-learning|colaborativos]] y resulta especialmente consecuente para la [[writing-education|enseñanza de la escritura]]. También se conecta con la [[metacognition|metacognición]] y la [[trust-calibration|calibración de la confianza]], la capacidad de juzgar si una retroalimentación es digna de confianza.
 
-Actuar sobre la retroalimentación no es lo mismo que mejorar el artefacto. Entre 22 docentes de matemáticas en formación, la aceptación selectiva de la retroalimentación de la IA y de los pares fue la norma (32 de 44 episodios), pero solo cinco mejoraron la calidad de sus tareas diseñadas: una brecha de traducción que los autores atribuyen al [[evaluative-judgment|juicio evaluativo]] más que a la adopción ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+Actuar sobre la retroalimentación no es lo mismo que mejorar el artefacto. Entre 22 docentes de [[math-education|matemáticas]] en formación, la aceptación selectiva de la retroalimentación de la IA y de los pares fue la norma (32 de 44 episodios), pero solo cinco mejoraron la calidad de sus tareas diseñadas: una brecha de traducción que los autores atribuyen al [[evaluative-judgment|juicio evaluativo]] más que a la adopción ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang y Guo (2026)]] tratan la alfabetización en retroalimentación como algo que se desarrolla con la práctica: quienes revisaban entre pares en inglés como lengua extranjera y trabajaron dialógicamente con IA generativa para generar comentarios mejoraron su propia capacidad de juzgar y usar la retroalimentación, y no solo los comentarios que entregaron.
 
-**La alfabetización en retroalimentación tiene que abarcar tanto una fuente máquina como una humana.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman y sus colegas (2026)]] piden al estudiantado que evalúe la retroalimentación de sus pares y la de un chatbot sobre el mismo borrador en una misma reflexión, lo que convierte la comparación misma en la tarea de aprendizaje. Los estudiantes de su estudio rebajaron la autoridad del chatbot frente a la de un docente, y los autores leen esa rebaja como alfabetización y no como reticencia.
+**La alfabetización en retroalimentación tiene que abarcar tanto una fuente máquina como una humana.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman y sus colegas (2026)]] piden al estudiantado que evalúe la retroalimentación de sus pares y la de un [[conversational-ai|chatbot]] sobre el mismo borrador en una misma [[reflection|reflexión]], lo que convierte la comparación misma en la tarea de aprendizaje. Los estudiantes de su estudio rebajaron la autoridad del chatbot frente a la de un docente, y los autores leen esa rebaja como alfabetización y no como reticencia.
+
+## Implicaciones para la práctica
+
+El profesorado puede distribuir una breve hoja de interpretación antes de que el estudiantado revise por su cuenta, para que analice los comentarios antes de intentar actuar sobre ellos.
+
+Quienes diseñan la evaluación pueden crear una tarea en la que el estudiantado critique muestras de trabajo generadas por IA contra una rúbrica a lo largo de un espectro de calidad, de modo que evaluar los comentarios de la IA forme parte de la tarea evaluada y no de una lección aparte.
+
+Quienes diseñan el currículo pueden enseñar el sondeo como una habilidad distinta, pidiendo al estudiantado que solicite razones, cuestione una recomendación y presente contraevidencia.
+
+Quienes forman al profesorado pueden fijar una expectativa de plazo de respuesta para los comentarios del personal, ya que los comentarios silenciosos o vagos empujan al estudiantado hacia fuentes no verificadas en busca de orientación.
+
+Quienes investigan pueden tratar la alfabetización en retroalimentación como un resultado en desarrollo y no como una característica fija de entrada, ya que predice la implicación posterior y la vía inversa tiene una fuerza similar.
+
+El profesorado puede pedir a quienes revisan entre pares que comparen los comentarios de un chatbot y de un par sobre el mismo borrador, haciendo de la comparación misma el objeto de reflexión.
 
 ## Concepciones erróneas
 

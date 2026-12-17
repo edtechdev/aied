@@ -1,7 +1,7 @@
 ---
 title: Diseño universal para el aprendizaje
 created: "2026-09-28T21:16:52-04:00"
-updated: "2026-12-10T17:53:46-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -12,10 +12,14 @@ confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
 connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -31,7 +35,7 @@ ai_assist:
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **El diseño universal para el aprendizaje (DUA)** — un marco educativo que diseña la enseñanza para que sea accesible y eficaz para la gama más amplia de estudiantes, incorporando de forma proactiva medios flexibles de [[student-engagement|implicación]], representación y acción/expresión, en lugar de adaptar a posteriori ajustes para personas concretas.
+> **El diseño universal para el aprendizaje (DUA)** — un marco educativo que diseña la enseñanza para que sea accesible y eficaz para la gama más amplia de [[learners|estudiantes]], incorporando de forma proactiva medios flexibles de [[student-engagement|implicación]], representación y acción/expresión, en lugar de adaptar a posteriori ajustes para personas concretas.
 
 ## Preguntas para reflexionar
 
@@ -52,24 +56,26 @@ El DUA se apoya en la idea de que la variabilidad del estudiantado es la norma y
 - **Múltiples medios de representación** — el «qué» del aprendizaje: presentar la información en formatos variados (texto, audio, visual, interactivo) para que todo el estudiantado pueda percibirla y comprenderla.
 - **Múltiples medios de acción y expresión** — el «cómo» del aprendizaje: ofrecer formas variadas para que quienes aprenden demuestren lo que saben (escribir, hablar, construir, interpretar).
 
-- **Los tres medios no se realizan al mismo ritmo, y el menos realizado es el más difícil de juzgar.** Seis evaluadores puntuaron un programa postsecundario de dos años para estudiantes con discapacidad intelectual contra 26 indicadores adaptados de las Pautas del DUA. La representación promedió 4,50 de 5 indicadores plenamente cumplidos (90,0 por ciento), frente a 6,50 de 11 en acción y expresión (59,1 por ciento), donde el 19,7 por ciento de las valoraciones quedó marcado y la concordancia corregida por azar cayó a ,38 desde ,78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). Los indicadores peor valorados fueron el establecimiento de metas por parte del estudiantado, el automonitoreo del progreso y el retiro gradual del apoyo. Esas valoraciones miden alineación y no efecto, y los seis evaluadores eran personas internas al programa, tres de ellas coautoras.
+- **Los tres medios no se realizan al mismo ritmo, y el menos realizado es el más difícil de juzgar.** Seis evaluadores puntuaron un programa [[higher-ed|postsecundario]] de dos años para estudiantes con discapacidad intelectual contra 26 indicadores adaptados de las Pautas del DUA. La representación promedió 4,50 de 5 indicadores plenamente cumplidos (90,0 por ciento), frente a 6,50 de 11 en acción y expresión (59,1 por ciento), donde el 19,7 por ciento de las valoraciones quedó marcado y la concordancia corregida por azar cayó a ,38 desde ,78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). Los indicadores peor valorados fueron el establecimiento de metas por parte del estudiantado, el automonitoreo del progreso y el retiro gradual del apoyo. Esas valoraciones miden alineación y no efecto, y los seis evaluadores eran personas internas al programa, tres de ellas coautoras.
 
 ### El DUA en la era de la IA
 
 La [[generative-ai|IA generativa]] crea nuevas oportunidades y nuevos riesgos para el DUA. La IA puede personalizar la representación y ofrecer caminos alternativos, apoyando el [[personalized-learning|aprendizaje personalizado]] y la accesibilidad. Pero también puede codificar sesgos, dar por supuestos estilos de comunicación dominantes y — si reduce la agencia de quien aprende — socavar el principio de implicación. La [[research-methods-aied|investigación]] sobre el [[ai-misuse-learning-harm|mal uso de la IA y el daño al aprendizaje]] y sobre la equidad muestra que las herramientas de IA deben diseñarse con principios inclusivos o reproducen las brechas de [[equity-in-ai-education|equidad en la educación con IA]]. El DUA informa por tanto tanto de cómo se despliega la IA como de cómo se diseñan la alfabetización en IA y la evaluación para que sean justas ante la variabilidad del estudiantado.
 
-**El momento es una propiedad de accesibilidad, no un detalle de entrega.** Cuatro docentes en formación pusieron agentes Gemini en un [[educational-robotics|robot Raspberry Pi 5]] para practicar inglés con estudiantes de aprendizaje lento y encuentran que el ritmo decide la participación antes que el contenido: una respuesta demasiado rápida, o una pregunta de seguimiento lanzada de inmediato, termina el intercambio. También aplican el DUA dentro de un marco provisto en lugar de inventarlo, trabajando a partir de una referencia de prompt de sistema orientada al DUA que cubre vocabulario sencillo, respuestas cortas, repetición, retroalimentación alentadora y opciones de voz, lo que respalda una afirmación de adaptación contextual y no de diseño independiente ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee y Kim, 2026]]).
+**El momento es una propiedad de accesibilidad, no un detalle de entrega.** Cuatro [[teacher-role|docentes]] en formación pusieron agentes Gemini en un [[educational-robotics|robot Raspberry Pi 5]] para practicar [[language-learning|inglés]] con estudiantes de aprendizaje lento y encuentran que el ritmo decide la participación antes que el contenido: una respuesta demasiado rápida, o una pregunta de seguimiento lanzada de inmediato, termina el intercambio. También aplican el DUA dentro de un marco provisto en lugar de inventarlo, trabajando a partir de una referencia de prompt de sistema orientada al DUA que cubre vocabulario sencillo, respuestas cortas, repetición, [[feedback|retroalimentación]] alentadora y opciones de voz, lo que respalda una afirmación de adaptación contextual y no de diseño independiente ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee y Kim, 2026]]).
 
 La equidad por diseño es una forma concreta de operacionalizar esta postura. Wenzel, Geiger y Liening (2026) fundamentan su marco CAIS-GBL para [[conversational-ai|agentes conversacionales]] de IA en juegos de [[simulation|simulación]] empresarial en un enfoque explícito de **equidad por diseño** alineado con el diseño universal para el aprendizaje, del que derivan metarrequisitos que abarcan la implicación cognitiva, [[motivation|motivacional]], [[affective-computing|afectiva]] y [[sociocultural-learning|sociocultural]]. Sus principios y características de diseño pretenden atender las diferencias individuales de fortalezas, dificultades e intereses: una aplicación concreta de los principios del DUA al diseño del [[game-based-learning|aprendizaje basado en juegos]] adaptativo y apoyado por IA.
 Una herramienta puede servir a los tres principios del DUA y aun así estrechar lo que decide el profesorado. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] sostiene que, por esa razón, vincular una herramienta a un principio del DUA es necesario pero no suficiente, y propone entre sus comprobaciones una auditoría anual de desprofesionalización y un registro de dependencia de proveedores.
 
 La IA aparece también en esta literatura como obstáculo para el DUA y no como instrumento suyo. En el estudio de [[mixed-methods-research|métodos mixtos]] de [[faculty-accessible-course-design-ai-2026|Sidhu, Atif y Newland (2026)]] con 69 profesores y profesoras de una universidad de Ontario, uno de los cuatro temas clave es que la [[generative-ai|IA generativa]] está revirtiendo los avances en el diseño accesible de cursos; la cita del título, «la IA está reduciendo las opciones que yo usaba», proviene de sus entrevistas, porque las tareas para llevar a casa y basadas en borradores que habían hecho trabajo de inclusión son precisamente las que ahora una IA puede completar de principio a fin. Sus hallazgos a nivel de profesorado muestran por qué ese retroceso recae sobre una base ya de por sí frágil: el 90% de las personas encuestadas creía crear un entorno de aprendizaje accesible y el 87% decía considerar activamente la accesibilidad. Pero menos de la mitad (46%) pensaba que la universidad ofrecía recursos suficientes para ello, y alrededor de una quinta parte nunca había oído hablar de técnicas tan básicas como los PDF legibles por OCR o los enlaces que no dependen del color. La demanda supera la oferta — las matrículas en las universidades de Ontario crecieron un 17% de 2013 a 2022, mientras que las inscripciones en servicios de accesibilidad aumentaron un 126% —, así que el caso que plantea el estudio es que el apoyo al DUA debe dotarse de recursos para compensar las opciones de evaluación que la IA eliminó.
 
+- **Un diseño de plataforma DUA más IA empieza por el acceso, no por la adaptación.** [[jamil-inclusia-ai-inclusive-education-2026|Jamil y Muallif (2026)]] proponen INCLUSIA.ID para la educación inclusiva en la ciudad de Malang: un diagnóstico de necesidades de apoyo, contenido [[multimodal|multimodal]] y modos de respuesta flexibles, con el profesorado decidiendo y la IA solo asesorando. El artículo es una síntesis conceptual sin prototipo probado.
+
 ### Conexiones
 
 El DUA conecta con el [[inclusive-learning|aprendizaje inclusivo]], la [[equity-in-ai-education|equidad en la educación con IA]], la [[special-education|educación especial]], el [[learning-design|diseño del aprendizaje]] y la [[culturally-relevant-pedagogy|pedagogía culturalmente relevante]]. En la evaluación, se cruza con el énfasis de la [[authentic-assessment|evaluación auténtica]] en la [[bias-mitigation|equidad]] representacional y con [[reducing-ai-misuse|reducir el mal uso de la IA]] como salvaguarda frente a herramientas que penalizan estilos de comunicación concretos. Como el DUA es el marco que más se invoca en contextos de discapacidad en educación superior (donde «educación especial» es un término de [[k-12|K-12]]), suele ser la página adecuada a la que enlazar para la investigación sobre estudiantado con discapacidad en la universidad.
 
-## Implicaciones y ejemplos para el profesorado y el diseño instruccional
+## Implicaciones para la práctica
 
 El DUA convierte «arreglar al estudiante» en «arreglar el diseño». Para el profesorado y quienes diseñan con IA, los tres principios se traducen en movimientos concretos:
 
@@ -94,14 +100,14 @@ La elección solo incluye cuando las opciones parecen igual de creíbles. El est
 **Diseñar para la alfabetización en IA y la agencia.**
 
 - Enseñe al estudiantado cómo y cuándo usar la IA, y cree puntos de control que mantengan la responsabilidad en quien aprende (y no en la herramienta): véanse [[ai-literacy|alfabetización en IA]] y [[reducing-ai-misuse|reducir el mal uso de la IA]].
-- *Ejemplo:* una tarea alineada con el DUA permite usar la IA para redactar un borrador pero exige una reflexión [[metacognition|metacognitiva]] sobre la propia contribución, preservando los principios de implicación y agencia.
+- *Ejemplo:* una tarea alineada con el DUA permite usar la IA para redactar un borrador pero exige una [[reflection|reflexión]] [[metacognition|metacognitiva]] sobre la propia contribución, preservando los principios de implicación y agencia.
 
 **Usar la IA para eliminar barreras, no para añadirlas.**
 
 - Despliegue la IA para cerrar brechas de desempeño (por ejemplo, los vídeos segmentados con pausas de IA ayudaron al estudiantado con TDAH) y para abaratar los formatos accesibles.
 - Protéjase de la IA que da por supuesto un único estilo de comunicación o penaliza la expresión neurodivergente: conecte con la [[accessibility|accesibilidad]], la [[equity-in-ai-education|equidad en la educación con IA]] y la [[neurodiversity|neurodiversidad]].
 
-- **Apunten a las barreras funcionales, no a los diagnósticos.** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]] encontraron que el corpus de 40 estudios sobre tecnologías de asistencia para estudiantado neurodivergente se organiza en torno a ajustes y herramientas condicionadas al diagnóstico, y sostienen que diseñar atendiendo a las barreras transversales que el estudiantado realmente afronta es lo que hace que una herramienta sea plausiblemente universal.
+- **Apunten a las barreras funcionales, no a los diagnósticos.** [[assistive-tech-neurodivergent-higher-ed-review-2026|Rempel et al. (2026)]] encontraron que el corpus de 40 estudios sobre [[assistive-technology|tecnologías de asistencia]] para estudiantado neurodivergente se organiza en torno a ajustes y herramientas condicionadas al diagnóstico, y sostienen que diseñar atendiendo a las barreras transversales que el estudiantado realmente afronta es lo que hace que una herramienta sea plausiblemente universal.
 
 **Equivalencia sin uniformidad.** [[bubnys-sustainable-ai-reflective-learning-2026|Bubnys et al. (2026)]] extienden el menú del DUA al trabajo reflexivo apoyado por IA: el estudiantado debería tener vías comparables —reflexión escrita o en audio, ruta asistida por IA o sin IA, apoyo humano síncrono, criterios transparentes que no premien la fluidez técnica ajena al objetivo— y, sobre todo, los derechos aplicables, una elección significativa de quien aprende y la accesibilidad esencial son requisitos no compensatorios y no puntuaciones que un buen desempeño en otro ámbito pueda compensar. El principio es «equivalencia sin uniformidad»: pueden usarse medios o niveles de automatización distintos, pero tienen que ofrecer una oportunidad comparable de alcanzar el mismo resultado, y la inclusión tiene que diseñarse desde el principio y no tratarse como un ajuste a posteriori.
 

@@ -1,7 +1,7 @@
 ---
 title: "Educación abierta"
 created: "2026-10-28T20:30:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -13,10 +13,14 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/open-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -51,9 +55,9 @@ La literatura de la era de la IA trata de tres cosas a la vez: el recurso, la pr
 
 ## Qué cubre realmente la apertura
 
-Un recurso educativo abierto (REA) es contenido publicado bajo una licencia que permite la reutilización, la revisión, la remezcla y la redistribución. Todo lo demás en el campo es aguas abajo de ese permiso y de la obligación de atribución. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] muestra esa obligación en un proyecto pequeño: once participantes que trabajaron en línea dos semanas produjeron un sitio de seis páginas, un [[conversational-ai|chatbot]], un manual y cinco videotutoriales, publicados bajo CC BY-NC-SA, y el paquete obtuvo una puntuación alta en transparencia y solo media en licenciamiento, replicabilidad, adaptabilidad y accesibilidad. Abierto de nombre, parcialmente abierto en el uso.
+Un recurso educativo abierto (REA) es contenido publicado bajo una licencia que permite la reutilización, la revisión, la remezcla y la redistribución. Todo lo demás en el campo es aguas abajo de ese permiso y de la obligación de atribución. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] muestra esa obligación en un proyecto pequeño: once participantes que trabajaron en línea dos semanas produjeron un sitio de seis páginas, un [[conversational-ai|chatbot]], un manual y cinco videotutoriales, publicados bajo CC BY-NC-SA, y el paquete obtuvo una puntuación alta en transparencia y solo media en licenciamiento, replicabilidad, adaptabilidad y [[accessibility|accesibilidad]]. Abierto de nombre, parcialmente abierto en el uso.
 
-La literatura sobre licencias es granular porque los fallos son granulares. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] construye una [[rubrics|rúbrica]] de siete principios para revisar material de alfabetización en IA con licencia abierta, a partir de una muestra intencionada de dieciséis artículos centrales, diecisiete adicionales y treinta y seis referencias específicas. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello y Havemann (2026)]] sostienen que la unidad de gobernanza debería pasar del recurso a la infraestructura que lo aloja, pues un procomún de archivos sueltos sin plataforma mantenida es un problema de fragmentación, no un procomún.
+La literatura sobre licencias es granular porque los fallos son granulares. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] construye una [[rubrics|rúbrica]] de siete principios para revisar material de alfabetización en IA con licencia abierta, a partir de una muestra intencionada de dieciséis artículos centrales, diecisiete adicionales y treinta y seis referencias específicas. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello y Havemann (2026)]] sostienen que la unidad de [[governance|gobernanza]] debería pasar del recurso a la infraestructura que lo aloja, pues un procomún de archivos sueltos sin plataforma mantenida es un problema de fragmentación, no un procomún.
 
 ## El colapso de la generación y el giro hacia los bienes públicos digitales
 
@@ -61,7 +65,7 @@ La producción de cursos es donde el cambio ya se mide: [[mooc-to-maic|MAIC]] si
 
 [[tlili-double-edged-sword-oer-generative-ai-2026|Tlili, Farrow, Bozkurt, Amiel, Wiley y Downes (2026)]] organizan ese giro en torno a cinco preguntas de encuadre y llegan a una lectura jurídica incómoda. Como la Oficina de Derechos de Autor de Estados Unidos estima que las indicaciones no bastan por sí solas para la autoría, un recurso puramente generado por IA puede recalar en el dominio público y, en lectura estricta, contar como abierto por defecto. Su término para el fallo contrario es *openwashing*: un artefacto presentado como abierto mientras no lo están sus datos de entrenamiento, su cadena de procesamiento o su licencia. La cuestión de la autoría es también una cuestión jurídica antes que de licencias, y [[legal-issues-and-risks|el lado legal y de derechos de autor]] atraviesa tanto las malas prácticas como la titularidad.
 
-La respuesta política de esta literatura es reclasificar. Atenas y sus colegas proponen tratar los REA como bienes públicos digitales, lo que traslada el remedio de producir más contenido a construir infraestructura pública, gobernada y no comercial. La miden con los principios ROAM-X y los estándares FAIR, y describen un panorama que ya alberga más de dos mil millones de obras con licencia abierta y 303 indicadores de universalidad de Internet. Es una reorientación defendible para un movimiento que pasó dos décadas en la producción de contenidos.
+La respuesta [[educational-policy-ai|política]] de esta literatura es reclasificar. Atenas y sus colegas proponen tratar los REA como bienes públicos digitales, lo que traslada el remedio de producir más contenido a construir infraestructura pública, gobernada y no comercial. La miden con los principios ROAM-X y los estándares FAIR, y describen un panorama que ya alberga más de dos mil millones de obras con licencia abierta y 303 indicadores de universalidad de Internet. Es una reorientación defendible para un movimiento que pasó dos décadas en la producción de contenidos.
 
 El argumento institucional a favor de la apertura es también un argumento de autonomía. [[panda-editorial-digital-transformation-open-education-2026|Panda (2026)]] sostiene en un editorial que la transformación digital en el aprendizaje abierto y flexible es una transformación pedagógica y no una adopción tecnológica, y que una tecnología solo cobra credibilidad cuando se alinea con una pedagogía adecuada en un contexto local. [[rodes-paragarino-oer-generative-ai-framework-2026|Rodés-Paragarino y Atenas (2026)]] lo convierten en un marco de siete pilares para la integración responsable de los REA y la IA generativa, a partir de un análisis documental, una validación de personas expertas y un taller con 81 participantes en Bilbao en diciembre de 2025.
 
@@ -88,6 +92,10 @@ La dimensión del [[global-south|Sur global]] es donde la evidencia se adelgaza 
 Dos artículos de este lote tratan de sistemas de producción y no de política. [[peng-personalized-recommendation-oer-2026|Peng (2026)]] desarrolla un recomendador híbrido profundo para REA e informa de una precisión del 93,6 por ciento, una exactitud del 92,5 por ciento, una exhaustividad del 91,0 por ciento y un valor F1 de 90,2 sobre 2.400 registros de interacción. Su propia tabla comparativa muestra una línea base BERT4Rec con un F1 de 90,8 y la misma exhaustividad, y la sección del conjunto de datos deja usuarios, ítems y dispersión como marcadores de posición. La afirmación de modelado es modesta; el patrón es conocido: la mejora sobre una línea base sólida es menor que el titular.
 
 El segundo recuerda que un sistema generativo puede ser abierto y su contenido cerrado. OATutor combina una base de código del MIT con textos de álgebra de OpenStax bajo CC BY, lo que significa que las licencias del código y del contenido tienen que mantenerse compatibles por diseño. Esa única obligación técnica es la forma práctica más clara de la relación entre código abierto y educación abierta: objetos distintos, la misma maquinaria legal y una restricción de compatibilidad que recae en quien ensambla ambos.
+
+## Implicaciones para la práctica
+
+El profesorado puede separar la capa licenciada de la generada por el modelo al construir un recurso con IA, ya que el texto generado puede no llevar la autoría que una licencia necesita para adherirse. Quienes dirigen programas pueden mantener un asistente entrenado dentro del curso, fundamentado en un libro de texto abierto y sus documentos, para que la herramienta amplíe el recurso en lugar de reemplazarlo. Quienes diseñan políticas pueden financiar infraestructura pública mantenida en lugar de más contenido, tratando los recursos abiertos como bienes públicos digitales que necesitan un gobernante y no otro archivo financiado con subvenciones. Quienes administran pueden informar de la adaptación y la reutilización junto con la finalización y la satisfacción al reclamar un beneficio de la apertura, ya que la adaptación es lo que la licencia añade y lo que la evidencia rara vez pone a prueba. Quienes investigan pueden probar si una segunda institución puede revisar, traducir o localizar un recurso, porque las afirmaciones de que la apertura redistribuye la capacidad se afirman más a menudo de lo que se muestran. Quienes diseñan instrucción pueden acordar quién posee el trabajo publicado de un estudiante y quién consiente su publicación antes de que comience la tarea, y registrar ambos.
 
 ## Concepciones erróneas
 

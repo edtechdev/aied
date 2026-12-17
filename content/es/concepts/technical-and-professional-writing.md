@@ -1,7 +1,7 @@
 ---
 title: "Escritura técnica y profesional"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,6 +14,10 @@ connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-wr
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-11"
@@ -23,7 +27,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/technical-and-professional-writing
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -80,13 +84,13 @@ La incertidumbre está en el diseño de la evidencia. Seis de estos nueve estudi
 ## Implicaciones para la práctica
 
 - **Profesorado de laboratorio.** Ponderen las referencias, la incertidumbre y la interpretación de datos por encima del formato en la rúbrica del informe. Son las secciones que la IA no puede llenar, y elevar su peso es lo que restaura la calificación como evidencia.
-- **Coordinación de cursos.** Exija un borrador humano antes de la exposición a la IA, como hace Cavanaugh, y recoja la comparación. La reflexión es donde el estudiantado muestra si puede distinguir qué decisiones fueron suyas.
+- **Coordinación de cursos.** Exija un borrador humano antes de la exposición a la IA, como hace Cavanaugh, y recoja la comparación. La [[reflection|reflexión]] es donde el estudiantado muestra si puede distinguir qué decisiones fueron suyas.
 - **Dirección de programas.** Audite qué géneros envía su currículo a la industria. Los memos, las instrucciones y las especificaciones son los que leen los empleadores, y son aquellos en los que los borradores de IA son menos adecuados.
 - **Personal de centros de escritura y [[feedback|retroalimentación]].** Pida el prompt antes del borrador. La especificidad del prompt separó a los usuarios fuertes de los débiles en la clase de Das más que la elección del modelo.
 
 ## Dónde la evidencia es escasa
 
-Ningún estudio de aquí puntuó a ciegas la calidad de los informes, y ninguno siguió al estudiantado hasta la práctica profesional. Las encuestas de adopción miden lo que el estudiantado dice hacer, no lo que muestran sus documentos. La literatura de comunicación profesional que aportaría el lado retórico —la teoría de la audiencia, la edición técnica, el diseño de instrucciones— se cita en las revistas del campo, pero no se ha ingerido aquí.
+Ningún estudio de aquí puntuó a ciegas la calidad de los informes, y ninguno siguió al estudiantado hasta la práctica profesional. Las [[self-report-measures|encuestas de adopción]] miden lo que el estudiantado dice hacer, no lo que muestran sus documentos. La literatura de comunicación profesional que aportaría el lado retórico —la teoría de la audiencia, la edición técnica, el diseño de instrucciones— se cita en las revistas del campo, pero no se ha ingerido aquí.
 
 ## Concepciones erróneas
 

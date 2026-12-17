@@ -1,17 +1,21 @@
 ---
 title: Grafo de conocimiento
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, student-modeling]
 connected_resources: [context-aideatext]
 confidence: high
 translation_of: concepts/knowledge-graph
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-16T17:44:59-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -36,9 +40,9 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 - Un grafo de conocimiento captura no solo los conceptos, sino también sus relaciones: prerrequisitos, similitud, jerarquía. ¿Por qué podría ser más útil para un sistema adaptativo saber cómo se relacionan los conceptos que una lista plana de habilidades?
 - ¿Cómo son las relaciones de prerrequisito en un dominio como el suyo? ¿Se le ocurre algún tema en el que el estudiantado tropiece habitualmente por carecer de un concepto fundacional que el grafo revelaría?
-- Los grafos de conocimiento se usan para detectar lagunas de conocimiento, allí donde a quien aprende le faltan conceptos fundacionales. ¿Cómo podría cambiar lo que un tutor de IA decide enseñar a continuación el hecho de sacar a la luz esa laguna?
+- Los grafos de conocimiento se usan para detectar lagunas de conocimiento, allí donde a [[learners|quien aprende]] le faltan conceptos fundacionales. ¿Cómo podría cambiar lo que un tutor de IA decide enseñar a continuación el hecho de sacar a la luz esa laguna?
 - Los grafos de conocimiento pueden construirse a mano o automáticamente por LLM a partir de texto educativo. ¿Cuáles son los riesgos de dejar que una IA construya la estructura conceptual sobre la que luego razonará un tutor?
-- Si los grafos de conocimiento aportan la estructura de dominio sobre la que razonan los agentes de IA, ¿qué ocurre con la confianza y la precisión cuando el propio grafo contiene un error o una relación sesgada?
+- Si los grafos de conocimiento aportan la estructura de dominio sobre la que razonan los agentes de IA, ¿qué ocurre con la [[trust|confianza]] y la precisión cuando el propio grafo contiene un error o una relación sesgada?
 - Se describe el grafo de conocimiento como la columna vertebral estructural que habilita el diagnóstico fino y los itinerarios personalizados. En su propia [[teacher-role|docencia]] o diseño, ¿qué necesitaría que capturara un grafo de conocimiento de su materia, y qué dejaría fuera?
 
 ## Introducción
@@ -59,6 +63,7 @@ Los grafos de conocimiento son un mecanismo estructural recurrente en la [[resea
 - **Aprendizaje de relaciones de prerrequisito:** [[proprl-prerequisite-relation-learning|ProPrL]] aprende [[recommender-systems-and-learning-paths|relaciones de prerrequisito]] entre conceptos, formalizando las aristas que codifican los grafos de conocimiento.
 - **El descubrimiento aprendible de prerrequisitos sustituye a las estructuras previas de los expertos.** Una síntesis de [[xu-graph-knowledge-tracing-survey-2026|Xu et al. (2026)]] halla que los rastreadores basados en grafos pueden aprender la estructura de prerrequisitos a partir de los datos de respuesta durante el entrenamiento, sustituyendo las estructuras previas elaboradas por expertos. GKT parametriza una matriz de adyacencia aprendible de extremo a extremo, SKT-L aprende los prerrequisitos mientras entrena, PKT aplica regularización L1 para recuperar grafos de prerrequisitos dispersos evaluados frente a estructuras de referencia con puntuaciones F1, y el marco bayesiano variacional de PSI-KT infiere grafos de prerrequisitos dirigidos que se alinean con los prerrequisitos anotados por personas mejor que los modelos de referencia.
 - **Detección de lagunas de conocimiento:** [[knowledge-gap-detection-ai-tas|la detección de lagunas de conocimiento]] usa razonamiento basado en grafos en asistentes docentes de IA para identificar dónde carece quien aprende de conceptos fundacionales.
+- **Los grafos creados por docentes pueden señalar el desajuste entre preguntas y actividades.** En una unidad de ingeniería de cuarto año, Segarra Montesinos y Smits (2026) mapearon las preguntas de chatbot de 61 estudiantes a componentes de conocimiento y las compararon con las que el material actual pretendía enseñar ([[segarra-student-misalignment-chatbot-2026|Segarra Montesinos y Smits, 2026]]). El detector basado en grafos alcanzó una F1 de 0,8583 a 0,035 segundos por consulta, y su puntuación con signo nombró prerrequisitos ausentes o contenido posterior prematuro para el seguimiento del profesorado.
 - **Razonamiento [[multimodal|multimodal]] y explicable:** los [[multimodal-knowledge-graph-educational-reasoning|grafos de conocimiento multimodales]] extienden la estructura de grafo a través de las modalidades de contenido; las [[fair-explainable-edu-recommendations|recomendaciones justas y explicables]] combinan incrustaciones de grafos de conocimiento con modelado secuencial (un marco híbrido HKG-GRU).
 - **Grafos con estructura instruccional para la recomendación de recursos:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun y Song (2026)]] descomponen cada entidad de recurso didáctico en cuatro dimensiones instruccionales (contexto de enseñanza, nivel cognitivo, característica tecnológica, adaptabilidad cultural), calculan sobre esas dimensiones una similitud semántica dependiente de la persona usuaria y la fusionan con el filtrado colaborativo mediante un coeficiente sensible a la capacidad y al progreso, codificando la estructura [[pedagogy|pedagógica]] directamente en la señal de recomendación en lugar de tratar los recursos como artículos de consumo.
 - **Bases de conocimiento basadas en ontologías:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] propone una arquitectura de base de conocimiento híbrida y por capas, fundamentada en la lógica de descripción, que sustituye los modelos clásicos de ontología única de los STI por **sistemas de ontologías mapeadas**, añadiendo conocimiento procedimental (basado en reglas), probabilístico/difuso y conocimiento implícito extraído por aprendizaje automático, además de un marco de metadatos para describir, descubrir y reutilizar ontologías educativas.

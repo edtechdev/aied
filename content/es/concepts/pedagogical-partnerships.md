@@ -1,7 +1,7 @@
 ---
 title: "Alianzas pedagógicas"
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -12,10 +12,14 @@ confidence: high
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -41,7 +45,7 @@ ai_assist:
 ## Preguntas para reflexionar
 
 - Cuando usted diseña un curso, una tarea o una política, ¿quién toma normalmente las decisiones y qué perspectiva queda fuera? ¿Qué cambiaría si las personas más afectadas por esas decisiones fueran colaboradoras genuinas y no destinatarias?
-- Un supuesto frecuente es que al estudiantado le falta la experiencia necesaria para contribuir al diseño de la enseñanza. Sin embargo, la [[research-methods-aied|investigación]] sobre alianzas sostiene que el estudiantado es experto en su propia experiencia como aprendiz. ¿Dónde queda la línea entre la experiencia vivencial legítima de un estudiante y la experiencia disciplinar de un miembro del profesorado?
+- Un supuesto frecuente es que al estudiantado le falta la experiencia necesaria para contribuir al diseño de la enseñanza. Sin embargo, la [[research-methods-aied|investigación]] sobre alianzas sostiene que el estudiantado es experto en su propia experiencia como [[learners|aprendiz]]. ¿Dónde queda la línea entre la experiencia vivencial legítima de un estudiante y la experiencia disciplinar de un miembro del profesorado?
 - La palabra "alianza" puede tapar diferencias de poder reales: un estudiante al que se le pide "codiseñar" un curso sigue dependiendo del docente para las calificaciones y las cartas de recomendación. ¿Qué condiciones hacen que una alianza sea genuina y no meramente escénica?
 - En la era de la IA generativa, al estudiantado se le enmarca a menudo como tramposo o como víctima. ¿Cómo podría cambiar el replantearlo como socio en el diseño del uso y de las políticas de IA, tanto en las herramientas que se construyen como en las conversaciones que el profesorado mantiene con el estudiantado?
 - La alianza puede abarcar clases enteras, grupos pequeños o personas individuales. ¿Qué forma es más equitativa y qué restricciones prácticas y de recursos limitan una participación más amplia?
@@ -88,7 +92,7 @@ Estos hilos comparten una afirmación central: las personas que vivirán con la 
 La alianza pedagógica se relaciona con varios conceptos vecinos, pero se distingue de ellos:
 
 - **[[agency|La agencia de quien aprende]] y el [[self-directed-learning|aprendizaje autodirigido]]:** la alianza apoya la agencia de quien aprende al darle voz sobre qué aprende y cómo, y se solapa con el aprendizaje autodirigido. Sin embargo, la alianza es fundamentalmente *relacional*: la agencia y la dirección emergen de la relación entre docente y estudiante y no de forma aislada. Algunos marcos lo conceptualizan como una "agencia compartida" que existe en la relación entre estudiante y docente, no dentro de ninguna de las partes por separado.
-- Anastasia (2026) nombra las ocho condiciones que requiere esa alianza (presencia del docente, confianza, seguridad psicológica, diálogo, voz y elección, retroalimentación significativa, reflexión y responsabilidad compartida) y sostiene que la elección por sí sola no crea autonomía: puede darse al estudiantado un abanico de opciones mientras carece de la información, la confianza o la seguridad psicológica necesarias para ejercerlas ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
+- Anastasia (2026) nombra las ocho condiciones que requiere esa alianza (presencia del docente, confianza, seguridad psicológica, diálogo, voz y elección, [[feedback|retroalimentación]] significativa, [[reflection|reflexión]] y responsabilidad compartida) y sostiene que la elección por sí sola no crea autonomía: puede darse al estudiantado un abanico de opciones mientras carece de la información, la confianza o la seguridad psicológica necesarias para ejercerlas ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **[[collaborative-learning|El aprendizaje colaborativo]]:** ambos implican trabajar juntos, pero el aprendizaje colaborativo se refiere normalmente a que el estudiantado aprenda *con sus iguales* dentro de una actividad diseñada, mientras que la alianza pedagógica sitúa a estudiantes y personal colaborando en el *diseño* de la educación misma.
 - **[[student-engagement|La implicación estudiantil]]:** la alianza es una forma profunda de implicación, pero la implicación describe la participación de un estudiante en el aprendizaje, mientras que la alianza describe una relación de poder transformada en la que el estudiantado comparte la responsabilidad de dar forma a ese aprendizaje.
 - **[[teacher-role|El papel docente]]:** la alianza redefine el papel del docente, que pasa de ser autoridad única y guardián del conocimiento a codesñador y guía intelectual, sin que ello disminuya su experiencia disciplinar.
@@ -106,7 +110,7 @@ La alianza pedagógica se relaciona con varios conceptos vecinos, pero se distin
 - Cómo se relaciona la alianza con las pedagogías descolonizadoras, críticas y [[critical-pedagogy|críticas]] que cuestionan las jerarquías tradicionales y sitúan en el centro múltiples formas de conocer.
 - **La mentoría puede ir en ambas direcciones.** En un programa de 20 becarios y 15 pasantes en 14 departamentos de Columbia, el personal pasante enseñaba herramientas de IA al profesorado mientras que el profesorado enseñaba estándares disciplinares, y la mayoría de las parejas acabó asentándose en un modelo de Traductor ([[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]).
 
-## Implicaciones prácticas
+## Implicaciones para la práctica
 
 Para el profesorado y las instituciones que quieran adoptar la alianza pedagógica, la investigación sugiere lo siguiente:
 

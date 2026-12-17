@@ -9,12 +9,16 @@ confidence: medium
 connected_concepts: [learner-identity, student-engagement, well-being, motivation, collaborative-learning, group-work, equity-in-ai-education, student-support-and-success, human-ai-collaboration, anxiety-and-stress]
 connected_articles: [genai-student-belonging-mathematics-2026, xu-ses-ai-schoolwork-adolescents-2026, nixon-social-cost-ai-teammate-2026, studente-chatbot-design-international-students-2026, ampt-math-personalization-genai-2026, vu-perceived-tutor-identity-ai-human-2026, kondrashev-educator-ai-agent-communication-2026, liu-genai-sel-mapping-review-2026, folk-dunn-chatbot-companionship-loneliness-2026, ai-chatbot-collective-efficacy-collaborative-learning]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 translation_of: concepts/belonging
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
@@ -71,9 +75,9 @@ La segunda es si la conversación del grupo sigue siendo recíproca. [[nixon-soc
 
 La tercera es el momento. [[studente-chatbot-design-international-students-2026|Las entrevistas de Studente]] sitúan la formación de comunidad en las primeras semanas, antes de que la presión académica llegue a su punto máximo. Una intervención de pertenencia programada para mitad de semestre apunta al mes equivocado.
 
-## Orientaciones prácticas
+## Implicaciones para la práctica
 
-- **Presupueste el contacto humano.** Trate el trabajo relacional —las conversaciones de retroalimentación, el seguimiento de los grupos pequeños, el llamar a cada estudiante por su nombre— como la parte del curso que la IA no debe absorber, y dígalo explícitamente cuando decida qué automatizar.
+- **Presupueste el contacto humano.** Trate el trabajo relacional —las conversaciones de [[feedback|retroalimentación]], el seguimiento de los grupos pequeños, el llamar a cada estudiante por su nombre— como la parte del curso que la IA no debe absorber, y dígalo explícitamente cuando decida qué automatizar.
 - **Represente al estudiantado en el material.** Los contextos de problemas personalizados y los ejemplos tomados de la vida del propio estudiantado hacen un trabajo de pertenencia que el elogio genérico no hace.
 - **Proteja la reciprocidad en el trabajo en grupo.** Si un modelo se incorpora a un grupo, dele un papel acotado y compruebe si el estudiantado sigue apoyándose en sus compañeros, y no solo produciendo.
 - **Vigile el primer mes.** Dirija el esfuerzo a la formación temprana de comunidad, sobre todo para el estudiantado internacional y el que se desplaza a diario, en lugar de esperar a ver señales de aislamiento.

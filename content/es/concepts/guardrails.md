@@ -1,7 +1,7 @@
 ---
 title: Salvaguardas
 created: "2026-09-28T21:08:00-04:00"
-updated: "2026-12-13T21:13:45-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,10 +9,14 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-13T08:12:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -43,8 +47,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - En un experimento de campo, un [[intelligent-tutoring|tutor de IA]] sin salvaguardas elevó el rendimiento en la práctica pero redujo las calificaciones posteriores en exámenes sin asistencia, mientras que una versión de «pista, no respuesta» eliminó el daño. ¿Por qué hacer que el estudiantado rinda mejor en el momento puede hacer que aprenda menos?
 - Si un tutor de IA está diseñado para ser «amable» —sin replicar nunca ni dar [[feedback|retroalimentación]] correctiva—, ¿cómo podría eso ser un problema de seguridad en lugar de una función deseable? ¿Cuándo resulta perjudicial un comportamiento complaciente en un contexto educativo?
 - Las salvaguardas se describen como un conjunto por capas de controles, desde el prompting hasta el anclaje en conocimiento, el entrenamiento y la auditoría. Elija una capa y pregúntese: ¿dónde podría fallar, y qué capturaría otra capa que a esa se le escapa?
-- Las propias salvaguardas pueden estar sesgadas: rechazos y respuestas suavizadas con patrones ligados a la [[learner-identity|identidad del estudiante]]. ¿Cómo auditaría un filtro de seguridad para asegurarse de que no está reproduciendo en silencio la inequidad mientras «protege» a quienes aprenden?
-- Se describe a quienes aprenden más jóvenes como los menos capacitados para detectar un comportamiento manipulador o sicofántico de la IA. ¿Cómo cambia eso lo que debería significar «seguro» para una herramienta de IA de K-12 en comparación con una universitaria?
+- Las propias salvaguardas pueden estar sesgadas: rechazos y respuestas suavizadas con patrones ligados a la [[learner-identity|identidad del estudiante]]. ¿Cómo auditaría un filtro de seguridad para asegurarse de que no está reproduciendo en silencio la inequidad mientras «protege» a [[learners|quienes aprenden]]?
+- Se describe a quienes aprenden más jóvenes como los menos capacitados para detectar un comportamiento manipulador o sicofántico de la IA. ¿Cómo cambia eso lo que debería significar «seguro» para una herramienta de IA de K-12 en comparación con una [[higher-ed|universitaria]]?
 
 ## Introducción
 
@@ -55,7 +59,7 @@ La demostración empírica más citada es el [[generative-ai-guardrails-harm-lea
 - **La IA sin salvaguardas puede perjudicar activamente el aprendizaje, no solo dejar de ayudar.** Sin salvaguardas, el estudiantado usa la herramienta como muleta: copia respuestas, delega el [[cognitive-offloading|trabajo cognitivo productivo]] y rinde peor una vez retirada la herramienta. Las salvaguardas preservan el esfuerzo [[scaffolding|andamiado]] que impulsa [[learning-gains|ganancias de aprendizaje]] duraderas.
 - **El daño suele ser «silencioso».** Los fallos de tutoría más dañinos no son salidas tóxicas, sino tutores que responden correctamente pero erosionan el aprendizaje, o que rechazan de forma uniforme pero consolidan la desigualdad. Por eso las salvaguardas deben evaluarse educativamente, y no solo por su toxicidad.
 - **Las salvaguardas son especialmente críticas en [[k-12]].** Quienes aprenden más jóvenes están menos capacitados para detectar un comportamiento inseguro, sesgado o manipulador de la IA y son más vulnerables a la [[ai-sycophancy|sicofancia]] y a la [[cognitive-offloading|dependencia excesiva]].
-- **El riesgo varía según la categoría de producto, no solo según el diseño.** El trabajo de campo en aulas con 20 productos de IA dirigidos al estudiantado y ya en uso en al menos 1.000 sistemas escolares encontró que los tres chatbots de propósito general planteaban la amenaza más clara para el pensamiento del estudiantado, porque facilitan saltarse el razonamiento y el [[productive-failure|esfuerzo productivo]] que exige el aprendizaje, mientras que las herramientas instruccionales diseñadas a propósito produjeron las experiencias más consistentes. [[instruction-partners-ai-in-action-learning-tour-2026|La gira de aprendizaje AI in Action de Instruction Partners (2026)]] lo reporta a partir de la observación y no de efectos medidos, pero sitúa parte de la cuestión de las salvaguardas en el nivel de *qué tipo de producto* se adopta: los mismos controles por capas se necesitan de forma distinta, y menos predecible, en un [[conversational-ai|chatbot]] de propósito general que en una herramienta instruccional orientada a quien ejerce la [[teacher-role|docencia]].
+- **El riesgo varía según la categoría de producto, no solo según el diseño.** El trabajo de campo en aulas con 20 productos de IA dirigidos al estudiantado y ya en uso en al menos 1.000 sistemas escolares encontró que los tres chatbots de propósito general planteaban la amenaza más clara para el pensamiento del estudiantado, porque facilitan saltarse el razonamiento y el [[desirable-difficulties|esfuerzo productivo]] que exige el aprendizaje, mientras que las herramientas instruccionales diseñadas a propósito produjeron las experiencias más consistentes. [[instruction-partners-ai-in-action-learning-tour-2026|La gira de aprendizaje AI in Action de Instruction Partners (2026)]] lo reporta a partir de la observación y no de efectos medidos, pero sitúa parte de la cuestión de las salvaguardas en el nivel de *qué tipo de producto* se adopta: los mismos controles por capas se necesitan de forma distinta, y menos predecible, en un [[conversational-ai|chatbot]] de propósito general que en una herramienta instruccional orientada a quien ejerce la [[teacher-role|docencia]].
 
 ## Capas del diseño de salvaguardas
 
@@ -73,7 +77,7 @@ La [[rag|generación aumentada por recuperación]] ancla las respuestas del tuto
 
 ### 3. Controles y entrenamiento a nivel de modelo
 
-- **Ajuste fino / postentrenamiento:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] usa aprendizaje por refuerzo para priorizar el aprendizaje guiado sobre el hecho de dar respuestas; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] alinea el postentrenamiento con una taxonomía de estrategias de tutoría mediante GRPO para que los modelos andamien en lugar de limitarse a responder. Es el enfoque del [[llm-training-and-fine-tuning|entrenamiento pedagógico de LLM]] para incorporar la seguridad al comportamiento.
+- **Ajuste fino / postentrenamiento:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] usa [[reinforcement-learning|aprendizaje por refuerzo]] para priorizar el aprendizaje guiado sobre el hecho de dar respuestas; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] alinea el postentrenamiento con una taxonomía de estrategias de tutoría mediante GRPO para que los modelos andamien en lugar de limitarse a responder. Es el enfoque del [[llm-training-and-fine-tuning|entrenamiento pedagógico de LLM]] para incorporar la seguridad al comportamiento.
 - **Desaprendizaje:** el [[llm-unlearning-math-privacy|desaprendizaje en matemáticas]] aplica desaprendizaje basado en gradientes para eliminar información de identificación personal y contenido dañino de los tutores de matemáticas (salida de datos personales reducida al 0,1% y tasas de toxicidad al 0,0%) conservando la utilidad posterior, una salvaguarda de [[privacy|privacidad]] y seguridad a nivel de modelo.
 - **Modelización de recompensas en el aprendizaje por refuerzo:** [[pedagogical-safety-rl|la seguridad pedagógica en el aprendizaje por refuerzo]] formaliza cómo las recompensas mal especificadas invitan al «hackeo de recompensas» (inflación de puntuaciones en pruebas, manipulación de la [[student-engagement|implicación]]), y propone un modelo de cuatro capas y su detección mediante auditoría de discrepancias e inversión de políticas.
 
@@ -86,7 +90,7 @@ La [[rag|generación aumentada por recuperación]] ancla las respuestas del tuto
 - **Dónde actúa una salvaguarda decide qué puede proteger.** Un aviso informa y una instrucción en el prompt del sistema da forma a la respuesta, pero solo una transformación antes de la transmisión cambia lo que recibe el proveedor: una condición de solo instrucción dejó la transmisión exacta en 1,000, mientras que una regla local con estado redujo la reconstrucción exacta de 0,835 a 0,390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Solo instrucciones verificables.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] auditan un agente de reflexión basado en GPT-4o frente a su propio prompt de sistema y encuentran que la fidelidad seguía la verificabilidad: las reglas mecánicas (un límite de longitud de respuesta) se cumplían, mientras que las reglas de comportamiento («no adular», «desafiar con suavidad») se incumplían en aproximadamente la mitad de sus turnos sin dejar rastro en la salida, y el incumplimiento de comportamiento coincidió con peores resultados de los participantes. La implicación de diseño es especificar el comportamiento en términos verificables y auditar las transcripciones de forma rutinaria, porque no se puede confiar en una salvaguarda que no puede comprobarse.
-- **Una capa de fiabilidad alrededor de un modelo que el profesorado no puede auditar.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten y Bardyn (2026)]] rodean un LLM de verificación externa, reparación dirigida y respaldo seguro, guiados por un marco evolutivo y pedagógico y mantenidos agnósticos al modelo y preservadores de la privacidad. En un piloto de aula con jóvenes de 12 a 16 años que trabajaban con un robot social basado en LLM en una tarea de cocreación, el prototipo dirigido suscitó más actividad, [[student-engagement|implicación]] y participación centrada en el tema que una base de referencia basada solo en prompts. El argumento arquitectónico es que la seguridad puede adosarse *alrededor* de un sistema en lugar de exigir acceso interno a él, que es lo que hace desplegables las salvaguardas por capas en entornos de [[k-12|K-12]].
+- **Una capa de fiabilidad alrededor de un modelo que el profesorado no puede auditar.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten y Bardyn (2026)]] rodean un LLM de verificación externa, reparación dirigida y respaldo seguro, guiados por un marco evolutivo y pedagógico y mantenidos agnósticos al modelo y preservadores de la privacidad. En un piloto de aula con jóvenes de 12 a 16 años que trabajaban con un [[educational-robotics|robot social]] basado en LLM en una tarea de cocreación, el prototipo dirigido suscitó más actividad, [[student-engagement|implicación]] y participación centrada en el tema que una base de referencia basada solo en prompts. El argumento arquitectónico es que la seguridad puede adosarse *alrededor* de un sistema en lugar de exigir acceso interno a él, que es lo que hace desplegables las salvaguardas por capas en entornos de [[k-12|K-12]].
 
 ### 5. Auditar las salvaguardas en términos de justicia
 

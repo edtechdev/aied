@@ -1,7 +1,7 @@
 ---
 title: Aprendizaje basado en casos
 created: "2026-11-07T13:00:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -11,6 +11,10 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-07"
@@ -26,11 +30,13 @@ ai_assist:
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
 translation_of: concepts/case-based-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
+
+> **Aprendizaje basado en casos** — un enfoque instruccional en el que el estudiantado examina una situación concreta, como un caso clínico o una disputa jurídica, y construye comprensión analizando sus hechos, restricciones y posibles decisiones. El docente da forma a la discusión en torno al caso.
 
 > **Síntesis**: El aprendizaje basado en casos enseña a través de casos particulares: una presentación clínica, una disputa jurídica, una decisión empresarial, un episodio de aula o un par de ejemplos contrastantes. El caso aporta el contexto, los hechos y la ambigüedad; el docente diseña las preguntas y la discusión que lo convierten en aprendizaje. El enfoque es una [[pedagogy|pedagogía]] emblemática de la educación jurídica y empresarial, donde el método de casos y el [[socratic-method|interrogatorio socrático]] han organizado durante mucho tiempo el aula, y de la [[medical-education|educación de las profesiones de la salud]], donde los casos clínicos y los pacientes simulados ofrecen práctica controlada. Su mecanismo de aprendizaje se solapa con el [[problem-based-learning|aprendizaje basado en problemas]] y el [[productive-failure|fracaso productivo]], pero no es lo mismo: los casos suelen ser narrativas acotadas con un espacio de problema diseñado, mientras que el aprendizaje basado en problemas parte de un problema mal estructurado que el estudiantado investiga. La nueva evidencia sobre IA es prometedora pero limitada. Un estudio de viabilidad perioperatorio de cinco casos encontró que un [[llm|LLM]] fundamentado respondió adecuadamente al 99,3% (543/547) de las preguntas de las personas en formación y no produjo contenido fabricado. Un estudio de viabilidad en enfermería encontró que [[generative-ai|ChatGPT]] redujo el tiempo de creación de casos de 106 a 71 minutos sin un cambio medible en la calidad de la discusión. Un [[meta-analysis-systematic-review|metaanálisis]] de seis ensayos aleatorizados encontró que el aprendizaje basado en problemas y en casos apoyado por IA mejoró el conocimiento y la satisfacción, pero solo dos ensayos evaluaron el aprendizaje basado en casos y la revisión nunca analizó los formatos por separado. La literatura sigue careciendo de un estudio que aísle la calidad del caso, la facilitación de la discusión y los resultados de aprendizaje en un mismo diseño.
 
@@ -45,7 +51,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 ## Introducción
 
-Un caso es un particular acotado. Ofrece a quienes aprenden una situación con actores, hechos, restricciones y, por lo general, una decisión o un diagnóstico al que llegar. El caso no lleva su propia lección. La lección proviene de las preguntas que formula el docente, las comparaciones que hacen quienes aprenden y el razonamiento que exteriorizan en la discusión. Por eso la enseñanza basada en casos es una práctica de diseño, y no solo un género de material de lectura.
+Un caso es un particular acotado. Ofrece a [[learners|quienes aprenden]] una situación con actores, hechos, restricciones y, por lo general, una decisión o un diagnóstico al que llegar. El caso no lleva su propia lección. La lección proviene de las preguntas que formula el docente, las comparaciones que hacen quienes aprenden y el razonamiento que exteriorizan en la discusión. Por eso la enseñanza basada en casos es una práctica de diseño, y no solo un género de material de lectura.
 
 El término abarca una familia de técnicas. El **aprendizaje basado en casos** suele referirse a casos estructurados que se usan para aplicar conocimientos y desarrollar razonamiento clínico o profesional. El **método de casos** es la tradición jurídica y empresarial de enseñar mediante sentencias judiciales o situaciones de gestión, a menudo con interrogatorio socrático. Los **estudios de caso** pueden significar casos de enseñanza, pero la misma expresión también nombra un [[research-methods-aied|diseño de investigación]]; un estudio de caso de una escuela no es una lección basada en casos. Los **casos contrastantes** agudizan la percepción al pedir a quienes aprenden que comparen dos o más ejemplos que difieren en un rasgo que el docente quiere que noten. La **discusión de casos** es la capa de facilitación que convierte un caso escrito en razonamiento colectivo.
 
@@ -57,7 +63,7 @@ La primera distinción es con el aprendizaje basado en problemas. El ABP parte d
 
 La segunda distinción es con el estudio de caso como investigación. Un estudio de caso [[qualitative-research|cualitativo]] es un método para estudiar un sistema acotado. Un caso de enseñanza es un artefacto diseñado. La misma palabra aparece en ambos, y muchos estudios usan el estudio de caso como método de investigación sin enseñar mediante casos. Una página de concepto tiene que mantener separado el sentido de enseñanza, o el recuento de evidencia se infla.
 
-La tercera distinción es entre formatos de caso. Un caso narrativo completo puede ocupar varias páginas y exigir una preparación sustancial. Una viñeta breve puede caber en una sola clase o en una evaluación. Un conjunto de casos contrastantes empareja deliberadamente ejemplos que difieren en un rasgo objetivo. Un caso simulado puede ser interactivo, con un paciente estandarizado, un [[conversational-ai|chatbot]] o un [[virtual-and-augmented-reality|entorno virtual]] que responde a quien aprende. El formato cambia el trabajo cognitivo: los casos largos exigen síntesis y priorización, las viñetas ponen a prueba el reconocimiento, los casos contrastantes favorecen la discriminación y las simulaciones añaden toma de decisiones en tiempo real.
+La tercera distinción es entre formatos de caso. Un caso narrativo completo puede ocupar varias páginas y exigir una preparación sustancial. Una viñeta breve puede caber en una sola clase o en una [[assessment|evaluación]]. Un conjunto de casos contrastantes empareja deliberadamente ejemplos que difieren en un rasgo objetivo. Un caso simulado puede ser interactivo, con un paciente estandarizado, un [[conversational-ai|chatbot]] o un [[virtual-and-augmented-reality|entorno virtual]] que responde a quien aprende. El formato cambia el trabajo cognitivo: los casos largos exigen síntesis y priorización, las viñetas ponen a prueba el reconocimiento, los casos contrastantes favorecen la discriminación y las simulaciones añaden toma de decisiones en tiempo real.
 
 ## Por qué funcionan los casos
 
@@ -89,11 +95,25 @@ Las revisiones que rodean el tema añaden contexto sin añadir una estimación l
 - **Evalúe el razonamiento, no el recuerdo del caso.** Pida una justificación, un diagnóstico diferencial, una comparación o un memorando de decisión. Un cuestionario sobre los hechos del caso puede aprobarse mientras el razonamiento subyacente sigue ausente.
 - **Trate la facilitación del docente como parte del diseño.** La secuencia de preguntas, el momento de la explicación y el manejo de un giro equivocado no son decoración. Determinan si el caso se convierte en un fracaso productivo o en uno confuso.
 
+## Implicaciones para la práctica
+
+- El profesorado puede partir del razonamiento que quiere que el estudiantado defienda y dejar que ese objetivo determine qué hechos aporta el caso, qué hechos oculta y dónde se sitúa la ambigüedad en el caso.
+
+- Los diseñadores de evaluación pueden exigir una defensa del juicio frente a alternativas rivales en lugar del reconocimiento de detalles del caso, de modo que un cuestionario no pueda aprobarse solo con recordar.
+
+- Los responsables de programa pueden contar la facilitación de casos y el diseño de preguntas como carga docente, porque el manejo de un giro equivocado decide si el caso enseña o confunde.
+
+- Los diseñadores instruccionales pueden configurar un asistente dentro del caso para ofrecer indicaciones y pistas, pero nunca el diagnóstico o la conclusión jurídica.
+
+- Quienes desarrollan al profesorado pueden entrenar al profesorado para dejar sin resolver la tensión de un caso, de modo que el estudiantado deba elegir entre lecturas en lugar de confirmar una.
+
+- Quienes investigan pueden variar de forma independiente la calidad del caso y la facilitación en el mismo estudio, de modo que un efecto pueda atribuirse a un factor y no a ambos.
+
 ## Límites y lagunas de evidencia
 
 La evidencia es escasa de una manera específica. El estudio perioperatorio evalúa si un modelo fundamentado puede responder preguntas sobre cinco casos, no si la enseñanza basada en casos mejora el aprendizaje. El estudio de enfermería evalúa el tiempo de creación de casos y la calidad de la discusión con nueve estudiantes. El metaanálisis agrupa seis ensayos, solo dos de los cuales evaluaron el aprendizaje basado en casos, y su resultado de conocimientos mezcla ABP y aprendizaje basado en casos. Las revisiones jurídica y empresarial describen usos y contextos institucionales; no aíslan los efectos del método de casos. El estudio sobre casos contrastantes es una evaluación de curso, no una comparación controlada de formatos de caso.
 
-También hay un riesgo conceptual. Un caso puede ser memorable porque es vívido, no porque haya producido comprensión. Una discusión puede parecer productiva porque el estudiantado habló, no porque razonara. El campo necesita diseños que separen el caso de la facilitación, el formato de la materia y la implicación inmediata de la transferencia diferida. Hasta entonces, la afirmación honesta es que los casos son una pedagogía profesional bien establecida con un apoyo plausible de la IA, no que los casos apoyados por IA tengan una ventaja de aprendizaje demostrada.
+También hay un riesgo conceptual. Un caso puede ser memorable porque es vívido, no porque haya producido comprensión. Una discusión puede parecer productiva porque el estudiantado habló, no porque razonara. El campo necesita diseños que separen el caso de la facilitación, el formato de la materia y la implicación inmediata de la [[transfer-of-learning|transferencia]] diferida. Hasta entonces, la afirmación honesta es que los casos son una pedagogía profesional bien establecida con un apoyo plausible de la IA, no que los casos apoyados por IA tengan una ventaja de aprendizaje demostrada.
 
 ## Concepciones erróneas
 

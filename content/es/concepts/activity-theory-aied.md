@@ -1,7 +1,7 @@
 ---
 title: Teoría de la actividad
 created: "2026-09-28T19:11:29-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [teacher-role]
 pedagogy: [activity-theory-aied, learning-theories, sociocultural-learning]
@@ -10,10 +10,14 @@ audience: [instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/activity-theory-aied
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -89,7 +93,7 @@ Para diseñadores y educadores, la teoría de la actividad aconseja mirar más a
 
 ## Concepciones erróneas
 
-**«Que el profesorado adopte la IA es una cuestión de actitud individual.»** La teoría de la actividad lo replantea como una propiedad de todo el sistema de actividad —sujeto, herramientas, reglas, comunidad y división del trabajo—, de modo que la resistencia es con frecuencia una respuesta racional a un sistema que no ha cambiado. El profesorado que rechaza una herramienta que añade trabajo, redistribuye mal su atención o entra en conflicto con las normas del departamento está leyendo el sistema correctamente; las encuestas de actitud lo registrarán como una disposición y se perderán la causa.
+**«Que el profesorado adopte la IA es una cuestión de actitud individual.»** La teoría de la actividad lo replantea como una propiedad de todo el sistema de actividad —sujeto, herramientas, reglas, comunidad y división del trabajo—, de modo que la resistencia es con frecuencia una respuesta racional a un sistema que no ha cambiado. El profesorado que rechaza una herramienta que añade trabajo, redistribuye mal su atención o entra en conflicto con las normas del departamento está leyendo el sistema correctamente; las [[self-report-measures|encuestas]] de actitud lo registrarán como una disposición y se perderán la causa.
 
 **«Si cambias las creencias del profesorado, la práctica seguirá.»** La unidad de cambio es más grande que la persona. Las intervenciones que alteran las normas, la distribución de la carga de trabajo y las reglas compartidas cambian la práctica con más fiabilidad que las dirigidas a la convicción individual, porque el objeto de la actividad se produce colectivamente. Esto explica también por qué quienes adoptan con entusiasmo a título individual vuelven atrás cuando su departamento no se mueve con ellos.
 

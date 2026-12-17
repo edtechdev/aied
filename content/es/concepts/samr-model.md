@@ -1,7 +1,7 @@
 ---
 title: Modelo SAMR
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-15T10:32:41-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,10 +10,14 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -57,8 +61,8 @@ SAMR se empareja con frecuencia con el [[icap-framework|marco ICAP]] porque ambo
 - **SAMR y TPACK anclan los estándares de integración tecnológica del profesorado.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] sitúan sus seis estándares de tecnología para el profesorado frente a marcos existentes —[[tpack|TPACK]], RAT, SAMR, SETI— y estándares (ISTE, UNESCO, DigCompEdu), la mayoría de los cuales se dirigen al profesorado de [[k-12|K-12]] o solo a la parte de [[teacher-role|docencia]] del papel del profesorado, dejando una laguna en el desarrollo del profesorado de educación superior.
 - **SAMR es objeto de la crítica poshumanista.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] critica TPACK, SAMR y los modelos de [[ai-literacy|alfabetización en IA]] por compartir una ontología humanista que presupone a quien aprende como un sujeto acotado cuya cognición no cambia fundamentalmente por la mediación tecnológica, y sostiene que estos marcos instrumentalistas no pueden abordar el papel constitutivo de la IA en la cognición.
 - **Un marco para la integración, no un marco para el poder.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]] evalúa SAMR junto con TPACK y otros marcos de integración y encuentra que ninguno aborda el poder equitativo, la propiedad de los datos o la rendición de cuentas, lo que motiva un marco alternativo de coagenciación ecológica.
-- **El uso del estudiantado también se proyecta sobre SAMR, y la retroalimentación abarca todos los niveles.**
-- **La profundidad y la inclusión son ejes separados.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita y Omoniyi (2026)]] emparejan SAMR con la [[universal-design-for-learning|UDL]] a lo largo de 38 fuentes y sostienen que las tareas de nivel de Redefinición pueden seguir excluyendo a estudiantes cuyo idioma, dispositivo o conectividad no encajan con el diseño. Al codificar las declaraciones de uso de IA generativa de 31–36 estudiantes en una unidad de [[physics-education|física]], el aprendizaje se situó en sustitución–aumento, el formato en sustitución y la realización de tareas en modificación–redefinición, mientras que la retroalimentación —comprobar, aclarar, verificar— aparecía en los cuatro niveles ([[genai-use-changing-institutional-policy-physics-2026|Quince y Faulconer, 2026]]).
+- **El uso del estudiantado también se proyecta sobre SAMR, y la retroalimentación abarca todos los niveles.** Al codificar las declaraciones de uso de IA generativa de 31–36 estudiantes en una unidad de [[physics-education|física]], el aprendizaje se situó en sustitución–aumento, el formato en sustitución y la realización de tareas en modificación–redefinición, mientras que la [[feedback|retroalimentación]] —comprobar, aclarar, verificar— aparecía en los cuatro niveles ([[genai-use-changing-institutional-policy-physics-2026|Quince y Faulconer, 2026]]).
+- **La profundidad y la inclusión son ejes separados.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita y Omoniyi (2026)]] emparejan SAMR con la [[universal-design-for-learning|UDL]] a lo largo de 38 fuentes y sostienen que las tareas de nivel de Redefinición pueden seguir excluyendo a estudiantes cuyo idioma, dispositivo o conectividad no encajan con el diseño.
 
 ## SAMR, TPACK y la adopción tecnológica: en qué se diferencian
 
@@ -68,7 +72,7 @@ Tres marcos se confunden con frecuencia, pero responden a preguntas distintas:
 - **[[tpack|TPACK]]** describe el *conocimiento* que necesita el profesorado para integrar la tecnología con eficacia: la interacción entre conocimiento tecnológico, pedagógico y de contenido, ampliada en la era de la IA a AI-TPACK/GenAI-TPACK.
 - **SAMR** clasifica *con qué profundidad* una tecnología transforma una tarea de aprendizaje, de la mejora a la redefinición.
 
-SAMR se entiende mejor como una lente de profundidad de integración usada en la planificación y la evaluación, que complementa a la teoría de la adopción (que explica la incorporación) y a TPACK (que explica la capacidad del profesorado). En la era de la IA, se usa de forma más productiva para preguntar si la IA generativa se está aplicando para mejorar tareas existentes o para habilitar tareas genuinamente nuevas: una distinción que recorre toda la investigación sobre evaluación y currículo.
+SAMR se entiende mejor como una lente de profundidad de integración usada en la planificación y la evaluación, que complementa a la teoría de la adopción (que explica la incorporación) y a TPACK (que explica la capacidad del profesorado). En la era de la IA, se usa de forma más productiva para preguntar si la IA generativa se está aplicando para mejorar tareas existentes o para habilitar tareas genuinamente nuevas: una distinción que recorre toda la investigación sobre [[assessment|evaluación]] y currículo.
 
 ## Implicaciones para la práctica
 

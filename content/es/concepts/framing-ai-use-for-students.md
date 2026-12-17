@@ -1,7 +1,7 @@
 ---
 title: Enmarcar el uso de la IA para el estudiantado
 created: "2026-09-28T20:16:26-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -16,10 +16,14 @@ assessment: [academic-integrity]
 connected_concepts: [reducing-ai-misuse, ai-literacy, student-experience, technology-acceptance-model, educational-policy-ai, academic-integrity, motivation, self-determination-theory, agency, trust-calibration, student-engagement, misconceptions]
 connected_articles: [genai-support-threaten-learning-k20-expert-consensus-2026, mccorkle-aligned-genai-course-policy-2025, moral-panic-genai-classroom, student-rationalization-ai-writing, student-regulatory-awareness-genai, ai-anxiety-strategic-regulation-writing-2026, chatgpt-inoculation-training-verification-2026, ai-fallibility-warning-help-seeking, shame-guilt-ai-regulation-computing-education, access-not-enough-ai-tutoring-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, youtube-frames-chatgpt-education, ai-ethics-education-public-discourse, ithaka-sr-ai-skills-college-graduates-2026, ssaho-ai-academic-integrity-review-2025]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -36,7 +40,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Enmarcar el uso de la IA para el estudiantado** — el oficio persuasivo y comunicativo de moldear cómo el estudiantado entiende el valor, el propósito y los límites de las herramientas y las políticas de IA, de modo que adopte un uso productivo y [[ethics|ético]] en lugar de rechazarlo, evitarlo o burlarlo. Es la palanca de «compromiso» de la que dependen las intervenciones educativas de [[reducing-ai-misuse|reducir el mal uso de la IA]]: las [[guardrails|barandillas]] estructurales cambian el entorno, pero el [[scaffolding|andamiaje]], la formación en alfabetización y las políticas de uso de IA solo arraigan cuando el estudiantado está de verdad convencido de su sentido.
+> **Enmarcar el uso de la IA para el estudiantado** — el oficio persuasivo y comunicativo de moldear cómo [[learners|el estudiantado]] entiende el valor, el propósito y los límites de las herramientas y las políticas de IA, de modo que adopte un uso productivo y [[ethics|ético]] en lugar de rechazarlo, evitarlo o burlarlo. Es la palanca de «compromiso» de la que dependen las intervenciones educativas de [[reducing-ai-misuse|reducir el mal uso de la IA]]: las [[guardrails|barandillas]] estructurales cambian el entorno, pero el [[scaffolding|andamiaje]], la formación en alfabetización y las políticas de uso de IA solo arraigan cuando el estudiantado está de verdad convencido de su sentido.
 
 ## Preguntas para reflexionar
 
@@ -52,9 +56,9 @@ El concepto se sitúa entre otros dos más familiares. Donde el [[technology-acc
 
 ## Por qué importa el encuadre
 
-El encuadre importa porque **las políticas y las reglas no cambian la conducta por sí solas de forma fiable**. La [[research-methods-aied|investigación]] con encuestas sobre la conciencia [[regulation|regulatoria]] encuentra que el conocimiento que tiene el estudiantado de las normas institucionales sobre IA generativa muestra solo asociaciones débiles o moderadas con lo que hace en realidad ([[student-regulatory-awareness-genai|Bischof, 2026]]) Conocer las reglas es necesario pero no suficiente; el mensaje tiene que *persuadir*, no solo informar.
+El encuadre importa porque **las políticas y las reglas no cambian la conducta por sí solas de forma fiable**. La [[research-methods-aied|investigación]] con encuestas sobre la conciencia [[regulation|regulatoria]] encuentra que el conocimiento que tiene el estudiantado de las normas [[governance|institucionales]] sobre IA generativa muestra solo asociaciones débiles o moderadas con lo que hace en realidad ([[student-regulatory-awareness-genai|Bischof, 2026]]) Conocer las reglas es necesario pero no suficiente; el mensaje tiene que *persuadir*, no solo informar.
 
-El encuadre diferenciado puede originarse dentro de una misma política y no solo entre sitios: un [[affective-computing|análisis de sentimiento]] de 36 políticas universitarias encontró que las declaraciones sobre docencia estaban enmarcadas de forma positiva mientras que las declaraciones sobre IA generativa y ética lo estaban de forma negativa, de modo que el estudiantado encontraba en un mismo documento tanto un estímulo como una contención ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
+El encuadre diferenciado puede originarse dentro de una misma política y no solo entre sitios: un [[affective-computing|análisis de sentimiento]] de 36 políticas [[higher-ed|universitarias]] encontró que las declaraciones sobre docencia estaban enmarcadas de forma positiva mientras que las declaraciones sobre IA generativa y ética lo estaban de forma negativa, de modo que el estudiantado encontraba en un mismo documento tanto un estímulo como una contención ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 
 El encuadre también determina si el estudiantado vive la IA como una **amenaza que hay que evitar o esquivar** o como un **recurso que hay que usar de forma deliberada**. Cuando las instituciones responden a la IA con miedo y condena —lo que una línea de trabajo llama un «pánico moral» recurrente— empujan al estudiantado a ocultar o racionalizar su uso en lugar de aprender a usarla bien.([[moral-panic-genai-classroom|Krebsbach and Cross, 2026]]) Reencuadrar la ansiedad y la condena como una oportunidad estructurada cambia toda la dinámica de la [[student-engagement|implicación del estudiantado]] con la IA.
 
@@ -82,7 +86,7 @@ Un estudio de [[mixed-methods-research|métodos mixtos]] sobre la [[writing-educ
 
 Los mensajes pequeños y bien diseñados pueden cambiar la conducta. Un **mensaje de inoculación** sobre la falibilidad de ChatGPT aumentó la intención del estudiantado de verificar la información que le da la IA y su conducta real de verificación.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Del mismo modo, el simple hecho de advertir al estudiantado sobre la falibilidad de la IA aumentó la [[help-seeking|búsqueda de ayuda]] en un sistema de [[intelligent-tutoring|tutoría inteligente]], un encuadre de *cautela calibrada* en lugar de desconfianza generalizada.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Esto apunta a un principio general: enmarque honestamente los límites de la herramienta y el estudiantado calibrará su conducta en consecuencia en lugar de confiar en exceso o de rechazarla.
 
-Un recordatorio de dos frases basta para cambiar lo que el estudiantado pide, y el cambio sobrevive al curso. En un ensayo aleatorizado de un semestre con 1.024 estudiantes de primer año de programación, leer solo que la IA generativa debía actuar como tutora y no como fuente de respuestas (sin práctica, sin retroalimentación y sin sesión de refuerzo) elevó el prompting orientado al aprendizaje en 8 puntos porcentuales de inmediato y en 6 en el examen de fin de semestre, seis semanas después. La ganancia se situó exactamente en los componentes que nombra el mensaje: los guardarraíles subieron 21,7 puntos y el protocolo de tutoría 22,3, mientras que los otros cuatro componentes apenas se movieron ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+Un recordatorio de dos frases basta para cambiar lo que el estudiantado pide, y el cambio sobrevive al curso. En un [[rct|ensayo aleatorizado]] de un semestre con 1.024 estudiantes de primer año de [[cs-education|programación]], leer solo que la IA generativa debía actuar como tutora y no como fuente de respuestas (sin práctica, sin retroalimentación y sin sesión de refuerzo) elevó el prompting orientado al aprendizaje en 8 puntos porcentuales de inmediato y en 6 en el [[summative-assessment|examen]] de fin de semestre, seis semanas después. La ganancia se situó exactamente en los componentes que nombra el mensaje: los guardarraíles subieron 21,7 puntos y el protocolo de tutoría 22,3, mientras que los otros cuatro componentes apenas se movieron ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
 
 El estudio también acota la afirmación. Enseñar explícitamente los seis componentes aportó de 39 a 51 puntos, y ninguna de las cuatro condiciones difirió en las puntuaciones del examen final, así que un mensaje de encuadre es un suelo duradero para cómo el estudiantado consulta la herramienta y no una vía al rendimiento. Lo que cambia es la interpretación por defecto, la herramienta como fuente de respuestas o como tutora, y por eso la versión más pequeña del mensaje sigue funcionando.
 
@@ -100,12 +104,12 @@ El estudiantado también queda enmarcado por los medios y el discurso público e
 
 El encuadre también pone precio a la credencial más adelante: con unos 1.750 profesionales de contratación estadounidenses, describir el uso estudiantil de la IA como sustitución y no como asistencia redujo la probabilidad de entrevista y la disposición a negociar el salario, de forma más acusada en quienes tenían un GPA alto ([[boyd-swan-employer-responses-genai-2026|Boyd-Swan y Reynolds, 2026]]).
 
-## Orientaciones prácticas
+## Implicaciones para la práctica
 
 - **Posicionar la IA como un recurso productivo** enseñando explícitamente *cuándo* y *cómo* usarla, en lugar de prohibirla o ignorarla: el encuadre integrado supera tanto a la condena como al laissez-faire.
 - **Comunicar las expectativas de forma reiterada y desde cada «sitio»**: el programa, los enunciados de las tareas, la [[feedback|retroalimentación]] y las normas de los pares deberían contar una historia coherente para que el estudiantado no invente sus propias racionalizaciones.
 - **Canalizar la ansiedad hacia la evaluación.** Enmarque la incertidumbre sobre la exactitud como una razón para verificar y revisar, no como una razón para evitarla o hacer trampas.
-- **Usar mensajes honestos y específicos** (por ejemplo, inoculación y advertencias de falibilidad) que construyan una cautela calibrada en lugar de confianza o desconfianza generalizadas.
+- **Usar mensajes honestos y específicos** (por ejemplo, inoculación y advertencias de falibilidad) que construyan una cautela calibrada en lugar de [[trust|confianza]] o desconfianza generalizadas.
 - **Vender el propósito.** Conecte el uso de la IA con el aprendizaje duradero y con la [[agency|agencia]] de quien aprende, y acompañe los mensajes con el apoyo que convierte la intención en adopción.
 - **Hacer del propio orden el encuadre.** Situar la autorización en el paso 1 de una guía de 16 pasos enmarca el uso de la IA como algo que el estudiantado pide permiso para hacer antes de empezar, y no como una [[ai-use-disclosure|declaración]] hecha en el momento de entregar, y emparejar cada oportunidad con su riesgo dentro de un único documento de seis secciones evita que cualquiera de las dos listas se convierta en el mensaje. La secuencia se revisó a partir de la confusión del estudiantado en lugar de redactarse de una vez: los documentos de un minuto que informaban de incertidumbre sobre cuánta verificación de la salida se exigía produjeron los pasos de verificación y de consideración ética, y 22 asistentes a una conferencia que pedían algo rápido que consultar en mitad de una tarea produjeron una infografía que condensa los pasos 1 a 8 y 9 a 16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 - **Secuencia la herramienta según la fase de aprendizaje.** La afirmación práctica central del informe de consenso de 30 personas expertas es un orden: adquirir las ideas primero sin IA generativa, luego usarla para reforzar y consolidar lo aprendido, y después priorizar el pensamiento propio al aplicar esas ideas en contextos nuevos ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Su consejo al estudiantado es más directo: las ganancias de rendimiento a corto plazo toman atajos que sacrifican el aprendizaje necesario para el éxito a largo plazo.

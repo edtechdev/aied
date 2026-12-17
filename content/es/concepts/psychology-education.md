@@ -1,7 +1,7 @@
 ---
 title: Educación en psicología
 created: "2026-11-17T15:00:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -13,6 +13,10 @@ audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -28,7 +32,7 @@ ai_assist:
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026]
 translation_of: concepts/psychology-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -38,7 +42,7 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 
 ## Preguntas para reflexionar
 
-- El estudiantado de psicología es la muestra más fácil de reclutar en la educación superior, así que la mayoría de los estudios sobre «estudiantes e IA» son en realidad estudios sobre estudiantes de psicología. ¿Qué podría decirle un hallazgo de un banco de participantes sobre su propio curso, y qué no podría decirle?
+- El estudiantado de psicología es la muestra más fácil de reclutar en la educación superior, así que la mayoría de los estudios sobre «[[student-ai-interaction|estudiantes e IA]]» son en realidad estudios sobre estudiantes de psicología. ¿Qué podría decirle un hallazgo de un banco de participantes sobre su propio curso, y qué no podría decirle?
 - Un banco de ítems generado puede ser fiable según estándares aceptables mientras evalúa casi nada por encima del recuerdo. ¿Qué importa más para la nota que obtiene su estudiantado: que las calificaciones sean consistentes o que los ítems midan lo que el título afirma?
 - El estudio del R-Tutor induce al modelo a guiar en lugar de responder dentro de un curso de estadística. Si el tutor retiene la respuesta, ¿qué está enseñando que un [[conversational-ai|chatbot]] que responde no enseña?
 - Las personas en formación de consejería practicaron con un cliente simulado que era complaciente, emocionalmente plano y culturalmente neutro. ¿Cuál de esos tres rasgos le preocuparía más en la primera sesión real de una persona en formación, y por qué?
@@ -52,7 +56,7 @@ Separar ambas cosas es todo el problema de IA de la disciplina. Lo que se sabe s
 
 ## Por qué la psicología domina la literatura
 
-Tres condiciones explican el volumen. Los departamentos de psicología gestionan bancos de participantes, así que reclutar a unos cientos de [[undergraduate-education|estudiantes de grado]] para responder una encuesta casi no cuesta nada. La investigación sobre docencia y aprendizaje está bien establecida en la disciplina, lo que da al profesorado una vía para publicar trabajo a nivel de curso que medicina y derecho canalizan principalmente a través de la acreditación. Y los constructos que el campo estudia —motivación, autoeficacia, retroalimentación, [[critical-thinking|pensamiento crítico]]— son los mismos que la literatura sobre IA quiere medir, lo que convierte a la psicología en el lugar natural para desarrollar y validar instrumentos.
+Tres condiciones explican el volumen. Los departamentos de psicología gestionan bancos de participantes, así que reclutar a unos cientos de [[undergraduate-education|estudiantes de grado]] para responder una encuesta casi no cuesta nada. La investigación sobre docencia y aprendizaje está bien establecida en la disciplina, lo que da al [[teacher-role|profesorado]] una vía para publicar trabajo a nivel de curso que medicina y derecho canalizan principalmente a través de la acreditación. Y los constructos que el campo estudia —motivación, autoeficacia, retroalimentación, [[critical-thinking|pensamiento crítico]]— son los mismos que la literatura sobre IA quiere medir, lo que convierte a la psicología en el lugar natural para desarrollar y validar instrumentos.
 
 El resultado es una literatura en la que la disciplina es el escenario y no el tema. Una encuesta a 991 estudiantes de grado de cinco universidades, 300 de ellos con especialidad en psicología, le dice cómo usa la IA el estudiantado en general; no le dice si un título de psicología debería exigir un curso de estadística en el que la herramienta esté prohibida. Vale la pena hacer ambas preguntas, y la segunda es aquella para la que sirve la distinción.
 
@@ -64,6 +68,8 @@ La generación de evaluaciones es la segunda línea. [[baudin-ai-generated-mcq-p
 
 La estadística es la tercera línea, y la intervención mejor evidenciada. [[ai-tutor-statistical-programming-adoption-2026|Préau y colaboradores]] desplegaron un «R-Tutor» hecho a propósito dentro de un curso semestral de programación en R para estudiantes de grado de psicología en Tubinga, en un [[longitudinal-research|diseño longitudinal]] preregistrado, con el tutor inducido a guiar en lugar de responder.
 
+**Un rediseño centrado en la verificación en un curso de grado.** Toffolo, Vaassens y Hargis (2026) rediseñaron dos tareas de un curso de psicología de tercer año para que el estudiantado generara un texto académico, comprobara sus fuentes frente a las lecturas del curso y reflexionara sobre su uso. Entre 51 estudiantes, la alfabetización autodeclarada en IA generativa subió de 79,88 a 93,76 y la evaluación crítica de 19,27 a 23,45, con ganancias totales mayores para quienes tenían menos experiencia; el diseño pre-post sin control no puede mostrar efectos causales ni duraderos ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
+
 Un volumen editado aborda la misma pregunta curso a curso, y no estudio a estudio. [[integrating-generative-ai-in-psychology-courses|Integrar la IA generativa en los cursos de psicología]] reúne veintiún relatos de la Society for the Teaching of Psychology, organizados según el curso que un docente está a punto de impartir. Cubre cursos fundamentales y transversales, clínicos y de consejería, y [[research-methods-aied|métodos de investigación]] con estadística. Sus capítulos son informes de profesionales y no estudios, y su evidencia es desigual. Aun así, aportan lo que la literatura experimental de aquí no puede, a saber, diseños que se pusieron en marcha en aulas concretas. Tres compromisos se repiten en ellos. El acceso se dosifica para que los estudiantes tengan con qué juzgar la herramienta. Se exige verificación y se hace visible. Y el juicio del docente sobre cuándo no usar la herramienta se trata como el resultado previsto.
 
 ## Formación clínica y de consejería
@@ -74,13 +80,15 @@ La psicología clínica es donde la IA entra como pregunta profesional y no como
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeló a 286 estudiantes de psicología y personas en formación de psicoterapia en seis dominios y encontró de tres a cuatro clases latentes en cada uno. No existe la persona en formación media: el escepticismo, la ansiedad de aprendizaje, la ansiedad laboral y la preocupación por el riesgo forman perfiles separados, y los perfiles difieren según si la herramienta es una ayuda de retroalimentación o un recomendador de tratamiento.
 
-Un segundo estudio de cliente simulado pasa de la ansiedad a la evaluación. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez y González-Martín (2026)]] hicieron que 21 estudiantes de último año entrevistaran a un paciente simulado con LLM y puntuaran el cribado de Columbia: la confianza subió, pero el 38,1% situó al paciente por debajo de la categoría de alto riesgo, y la codificación de las transcripciones repartió los errores entre preguntas que nunca se hicieron y revelaciones que después se retractaron.
+Un segundo estudio de cliente simulado pasa de la ansiedad a la evaluación. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez y González-Martín (2026)]] hicieron que 21 estudiantes de último año entrevistaran a un paciente simulado con [[llm|LLM]] y puntuaran el cribado de Columbia: la confianza subió, pero el 38,1% situó al paciente por debajo de la categoría de alto riesgo, y la codificación de las transcripciones repartió los errores entre preguntas que nunca se hicieron y revelaciones que después se retractaron.
+
+**La retroalimentación de supervisión puede escalarse con un modelo abierto ajustado.** Li, Xie y Lan (2026) entrenaron un supervisor de retroalimentación consciente de la resistencia sobre respuestas de consejeros anotadas por expertos y lo probaron en un ensayo aleatorizado de tres grupos con consejeros en ejercicio; la retroalimentación estructurada completa mejoró las cuatro dimensiones de práctica calificadas por el supervisor, mientras que una puntuación por sí sola no lo hizo ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). El ensayo evalúa formación profesional continua y no cursos de pregrado, y sus resultados son calificaciones del supervisor sobre respuestas escritas y no resultados de los clientes.
 
 ## Qué saben, creen y hacen los estudiantes de psicología
 
 La evidencia del lado del estudiantado es la parte más grande de la literatura y la menos específica de la disciplina.
 
-Conocimiento y juicio: [[mental-health-literacy-students-llms-2026|Richter y colaboradores]] hicieron que 150 estudiantes de psicología clasificaran 30 afirmaciones sobre salud mental y las compararon con cuatro LLM en 80 ejecuciones cada uno; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed y colaboradores]] probaron si la [[ai-literacy|alfabetización en IA]] predice el juicio ético aplicado en 531 estudiantes de grado con seis viñetas.
+Conocimiento y juicio: [[mental-health-literacy-students-llms-2026|Richter y colaboradores]] hicieron que 150 estudiantes de psicología clasificaran 30 afirmaciones sobre salud mental y las compararon con cuatro LLM en 80 ejecuciones cada uno; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed y colaboradores]] probaron si la [[ai-literacy|alfabetización en IA]] predice el juicio [[ethics|ético]] aplicado en 531 estudiantes de grado con seis viñetas.
 
 Disposiciones: [[critical-genai-use-predictors|Hefter, Paaßen y Berthold]] encontraron que el uso crítico de IA generativa se predice por el conocimiento medido tanto por [[self-report-measures|autoinforme]] como por prueba objetiva. La orientación epistémica y los valores intelectuales explican el resto; [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]] encontró que el uso continuado está mediado por la [[trust|confianza]] y la [[self-efficacy|autoeficacia]] académica, con la [[anxiety-and-stress|ansiedad ante la IA]] debilitando el primer vínculo; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins y colaboradores]] encontraron que la alfabetización en retroalimentación era el único predictor significativo de la nota del ensayo (β = 0,46) en una tarea simulada de escritura asistida por IA.
 

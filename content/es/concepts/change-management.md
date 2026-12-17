@@ -1,7 +1,7 @@
 ---
 title: Gestión del cambio
 created: "2026-09-28T20:10:55-04:00"
-updated: "2026-11-30T08:20:44-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -9,6 +9,10 @@ level: [higher ed]
 confidence: medium
 institutions: [change-management]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -29,7 +33,7 @@ connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
 connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
 translation_of: concepts/change-management
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -72,9 +76,9 @@ Los **estudios de caso de transformación institucional** muestran cómo se plas
 
 Un taller sobre prácticas de evaluación con 73 educadores de informática aporta la contraparte desde el lado del aula. Casi todos los cambios que describieron los participantes los había hecho un docente individual en un solo curso sin coordinación institucional —colegas dentro de un mismo departamento adoptando posiciones opuestas sin nada que las reconciliara—, y la respuesta curricular que el informe defiende no concluirá a tiempo para ayudar al estudiantado ya matriculado; también se observó que la dificultad de las tareas caduca aproximadamente al ritmo de un semestre, lo que convierte la calibración frente a la capacidad actual de los modelos en un activo institucional perecedero y no en una decisión única ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 
-**El mismo uso de la herramienta puede innovar o agotar, y la institución decide cuál.** [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] encuestaron a 436 docentes universitarios de diseño y encontraron dos trayectorias significativas del uso de la IA generativa. Una pasa por la [[self-efficacy|autoeficacia]] docente (β = 0,322) y el bienestar (β = 0,300) hacia un trabajo más innovador y menos retirada; la otra pasa por la ansiedad ante la IA (β = 0,268) y el estrés laboral (β = 0,262) hacia lo contrario. El apoyo organizacional percibido reforzó los vínculos facilitadores (b = 0,153 y b = 0,176), mientras que la ruptura del contrato psicológico reforzó los agotadores (b = 0,171 y b = 0,194). El apoyo no es un extra de moral: ayuda a decidir qué trayectoria toma un despliegue.
+**El mismo uso de la herramienta puede innovar o agotar, y la institución decide cuál.** [[ding-genai-colleague-teacher-depletion-2026|Ding et al. (2026)]] encuestaron a 436 docentes universitarios de diseño y encontraron dos trayectorias significativas del uso de la IA generativa. Una pasa por la [[self-efficacy|autoeficacia]] docente (β = 0,322) y el [[well-being|bienestar]] (β = 0,300) hacia un trabajo más innovador y menos retirada; la otra pasa por la [[anxiety-and-stress|ansiedad ante la IA]] (β = 0,268) y el estrés laboral (β = 0,262) hacia lo contrario. El apoyo organizacional percibido reforzó los vínculos facilitadores (b = 0,153 y b = 0,176), mientras que la ruptura del contrato psicológico reforzó los agotadores (b = 0,171 y b = 0,194). El apoyo no es un extra de moral: ayuda a decidir qué trayectoria toma un despliegue.
 
-## Implicaciones
+## Implicaciones para la práctica
 
 La gestión del cambio en la educación con IA conlleva implicaciones tanto positivas como negativas. **En positivo**, los marcos estructurados ofrecen a las instituciones un camino desde la gestión reactiva de crisis hacia una gobernanza proactiva y participativa; el [[crompton-governing-genai-higher-ed-delphi-2026|consenso Delphi]] y la [[baroudi-anticipatory-governance-ai-higher-ed-2026|gobernanza anticipatoria]] respaldan tratar la [[ai-literacy|alfabetización en IA]] y la [[ethics|ética]] como capacidades institucionales transversales y no como reglas aisladas. **En negativo**, una adopción fragmentada amplía las brechas existentes: el [[adarkwah-genai-unesco-policy-2026|análisis del marco de la UNESCO]] sobre 30 universidades líderes encuentra que los principios éticos centrales y de [[governance|gobernanza]] se adoptan ampliamente, pero la [[inclusive-learning|inclusión]], la equidad y la [[sustainability|sostenibilidad]] (acceso a internet, paridad de género, impacto ambiental) suelen pasarse por alto, y las clasificaciones nacionales de preparación para la IA no predicen una política institucional sólida. El [[league-ethical-governance-student-data-2026|marco LEAGUE]] extiende esta preocupación a la [[learning-analytics|analítica del aprendizaje]] y sostiene que la gobernanza debe ir más allá del cumplimiento (FERPA/RGPD) hacia la legalidad, la equidad, la [[agency|agencia]], la utilidad y la ética desde el diseño, revisando las prácticas con datos del estudiantado de forma transparente y educativa.
 
@@ -82,7 +86,7 @@ En las instituciones donde la estrategia va por delante de la infraestructura, e
 
 **Para quienes [[administrator|administran]] y para los [[educational-policy-ai|responsables de política educativa]]**, la evidencia aboga por una gobernanza participativa, la inversión en infraestructura y el desarrollo de capacidades por encima de los documentos estratégicos aspiracionales, traduciendo la política nacional en un apoyo concreto al profesorado en lugar de emitir mandatos de arriba abajo. **Para el profesorado**, la gestión del cambio significa pasar de adoptante a experimentador guiado por la indagación, implicar al [[pedagogical-partnerships|estudiantado como socio]] y anclar la reforma en principios pedagógicos duraderos en lugar de en herramientas que pueden quedar obsoletas en meses, con la advertencia de que el desarrollo profesional debe apuntar a un ciclo de diseño completo (evaluación de necesidades, retroalimentación) y no solo al uso de herramientas, como demuestra la [[dot-framework-survey-2026|encuesta sobre el marco DOT]].
 
-Un estudio de caso institucional traza un arco de difusión de una década en matemáticas de grado, que pasa de la iniciativa individual y los talleres entre pares a la licencia conjunta del profesorado y la financiación central ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
+Un estudio de caso institucional traza un arco de difusión de una década en [[math-education|matemáticas]] de grado, que pasa de la iniciativa individual y los talleres entre pares a la licencia conjunta del profesorado y la financiación central ([[flipped-classroom-ai-assessment-math-2026|Law, 2026]]).
 
 [[learning-environments-as-systems|Los entornos de aprendizaje como sistemas]] aportan el análisis para esto: un esfuerzo de cambio orientado a un nivel produce efectos en los demás, de modo que un programa de desarrollo del profesorado que nunca llega a la carga de trabajo, la contratación o la política cambia las condiciones que deciden si la nueva práctica sobrevive.
 

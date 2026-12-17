@@ -1,7 +1,7 @@
 ---
 title: Partes interesadas
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
@@ -10,10 +10,14 @@ confidence: high
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 translation_of: concepts/stakeholders
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-13"
@@ -26,7 +30,7 @@ ai_assist:
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Partes interesadas** — el conjunto de actores humanos implicados en la [[ai-education|IA en la educación]], afectados por ella y responsables de ella, y el concepto paraguas de quiénes son los actores. La [[ai-education|IA en la educación]] es un campo con múltiples partes interesadas: quienes aprenden y usan la IA, el [[teacher-role|profesorado]] y los [[educational-development|docentes universitarios]] que la integran, los [[administrator|responsables de gestión]] que la gobiernan, los diseñadores instruccionales que construyen experiencias de aprendizaje en torno a ella y los responsables de política que la regulan. Cada audiencia tiene necesidades, competencias, roles y perspectivas distintas, y se las trata como el contexto humano en el que se diseñan, despliegan y evalúan las herramientas de IA.
+> **Partes interesadas** — el conjunto de actores humanos implicados en la [[ai-education|IA en la educación]], afectados por ella y responsables de ella, y el concepto paraguas de quiénes son los actores. La [[ai-education|IA en la educación]] es un campo con múltiples partes interesadas: [[learners|quienes aprenden]] y usan la IA, el [[teacher-role|profesorado]] y los [[educational-development|docentes universitarios]] que la integran, los [[administrator|responsables de gestión]] que la gobiernan, los diseñadores instruccionales que construyen experiencias de aprendizaje en torno a ella y los responsables de política que la regulan. Cada audiencia tiene necesidades, competencias, roles y perspectivas distintas, y se las trata como el contexto humano en el que se diseñan, despliegan y evalúan las herramientas de IA.
 
 ## Preguntas para reflexionar
 
@@ -67,7 +71,7 @@ Un hilo común entre estas partes interesadas es la **identidad**: el sentido de
 
 La identidad es el ancla humana del panorama de partes interesadas: es lo que la IA debe sostener (y no erosionar) en cada audiencia, y es el constructo que conecta páginas de roles que por lo demás están separadas, en particular la [[learner-identity|identidad de quien aprende]], la [[agency|agencia]] y el [[teacher-role|rol docente]]. Donde la agencia tiene que ver con el *control* y la identidad con el *yo*, el diseño de la IA debe preservar ambas cosas: el control sobre el propio aprendizaje y un sentido robusto y autoral de quién es uno en el dominio.
 
-## Implicaciones para la IA en la educación
+## Implicaciones para la práctica
 
 - **Diseñar para todo el conjunto de partes interesadas:** una [[ai-education|IA en la educación]] eficaz debe servir a quien aprende, apoyar al profesorado, informar a la administración y alinearse con la política, y no limitarse a optimizar una sola audiencia.
 - **Construir competencias específicas por rol:** el profesorado, el estudiantado, los diseñadores y los líderes necesitan cada uno una alfabetización en IA y un apoyo a medida (véanse [[ai-literacy|alfabetización en IA]], [[teacher-ai-competency|competencia del profesorado en IA]], [[educational-development|desarrollo profesional]]).

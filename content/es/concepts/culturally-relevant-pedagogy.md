@@ -1,7 +1,7 @@
 ---
 title: Pedagogía culturalmente relevante
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/culturally-relevant-pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -35,7 +39,7 @@ connected_articles: [zhai-science-literacy-generative-ai-coherence-2026, llm-cul
 - La pedagogía culturalmente relevante se apoya en el éxito académico, la competencia cultural y la conciencia sociopolítica. ¿Cuál de estos pilares es más difícil de lograr con herramientas de IA, y por qué?
 - Un estudio encontró que el 94% de los planes de clase generados por IA no contenían contenido multicultural discernible, y que casi ninguno alcanzaba el nivel de transformación o de acción social. Si la IA produce por defecto resultados monoculturales, ¿de quién es la responsabilidad de introducir las perspectivas que faltan?
 - Los datos de entrenamiento de la IA son predominantemente occidentales y anglófonos. ¿Qué significa que un sistema «margina activamente» formas de conocer, y en qué se diferencia eso de simplemente carecer de acceso?
-- El aprendizaje con IA basado en la comunidad propone que las epistemologías vividas del propio estudiantado sean el estándar para evaluar la salida de la IA, y que el rechazo y el no uso se traten como respuestas válidas. ¿Cómo centrarías el conocimiento de la comunidad como juez de la relevancia y el daño de una IA?
+- El aprendizaje con IA basado en la comunidad propone que las epistemologías vividas del propio [[learners|estudiantado]] sean el estándar para evaluar la salida de la IA, y que el rechazo y el no uso se traten como respuestas válidas. ¿Cómo centrarías el conocimiento de la comunidad como juez de la relevancia y el daño de una IA?
 - Los datos culturalmente fundamentados pueden mejorar drásticamente la relevancia de una IA: un conjunto de datos de conocimiento indio llevó a un modelo pequeño de estar cerca de cero a rivalizar con uno de propósito general mucho mayor. Si la solución son mejores datos, ¿quién debería construirlos y poseerlos?
 - Un estudio transcultural encontró que comportamientos idénticos de uso de la IA se juzgaban [[ethics|éticos]] en un país y no éticos en otro, independientemente de la política escrita. ¿Qué te dice eso sobre intentar gobernar el uso de la IA con reglas uniformes?
 
@@ -53,8 +57,8 @@ La IA puede ayudar al profesorado a hacer la enseñanza culturalmente sensible, 
 
 Más allá de la generación de clases, la PCR conecta con una crítica más profunda: los datos de entrenamiento y los procesos de diseño de la IA codifican marcos epistémicos occidentales y anglófonos que marginan otras formas de conocer.
 
-- **Colonialidad epistémica:** Tali-Otmani (2026) sostiene que los sistemas de IA generativa no son epistémicamente neutros: unos datos de entrenamiento predominantemente occidentales **marginan activamente los conocimientos minorizados**, lo que produce una «doble marginación» para el [[inclusive-learning|estudiantado con discapacidad]], cuyas epistemologías están a la vez infrarrepresentadas en los datos de entrenamiento y excluidas del diseño. Esto extiende la conversación sobre [[equity-in-ai-education|equidad]] del *acceso* a *qué conocimiento se valida*.
-- **Redistribuir la autoridad epistémica:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles y Peppler (2026)]] proponen el **aprendizaje con IA basado en la comunidad**, un marco que reposiciona las epistemologías vividas y comunitarias de quien aprende como estándar evaluativo frente a las salidas de la IA. Sus tres compromisos —el **[[llm-training-and-fine-tuning|ajuste fino]] epistémico**, la **redistribución de la autoridad** y el discernimiento [[situated-learning|situado]]— calibran la confianza frente a las historias locales y la pericia de la comunidad, y tratan el rechazo y el no uso estratégico como respuestas válidas de la PCR ante la IA.
+- **Colonialidad epistémica:** Tali-Otmani (2026) sostiene que los sistemas de IA generativa no son epistémicamente neutros: unos datos de entrenamiento predominantemente occidentales **marginan activamente los conocimientos minorizados**, lo que produce una «doble marginación» para el [[special-education|estudiantado con discapacidad]], cuyas epistemologías están a la vez infrarrepresentadas en los datos de entrenamiento y excluidas del diseño. Esto extiende la conversación sobre [[equity-in-ai-education|equidad]] del *acceso* a *qué conocimiento se valida*.
+- **Redistribuir la autoridad epistémica:** [[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, Gyles y Peppler (2026)]] proponen el **aprendizaje con IA basado en la comunidad**, un marco que reposiciona las epistemologías vividas y comunitarias de quien aprende como estándar evaluativo frente a las salidas de la IA. Sus tres compromisos —el **[[llm-training-and-fine-tuning|ajuste fino]] epistémico**, la **redistribución de la autoridad** y el discernimiento [[situated-learning|situado]]— calibran la [[trust|confianza]] frente a las historias locales y la pericia de la comunidad, y tratan el rechazo y el no uso estratégico como respuestas válidas de la PCR ante la IA.
 
 ## Datos y evaluación culturalmente fundamentados
 

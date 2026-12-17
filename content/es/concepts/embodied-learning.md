@@ -1,17 +1,21 @@
 ---
 title: Aprendizaje encarnado
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/embodied-learning
-source_updated: "2026-11-21T13:30:00-05:00"
+source_updated: "2026-12-15T17:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
@@ -31,7 +35,7 @@ connected_articles: [fonteles-embodied-learning-human-in-the-loop-multimodal-202
 ## Preguntas para reflexionar
 
 - Solemos pensar en el aprendizaje como algo que ocurre «en la cabeza», con el cuerpo limitándose a llevar el cerebro de un sitio a otro. ¿Y si el aprendizaje estuviera realmente fundamentado en la experiencia corporal y en la interacción con el entorno? ¿Qué materia aprendió que parecía exigir su cuerpo, y podría haberla aprendido de forma puramente abstracta?
-- Los enfoques encarnados sostienen que un agente físico y manipulable ayuda a quien aprende a conectar ideas abstractas con resultados concretos —ver, por ejemplo, cómo un programa hace moverse a un robot—. ¿Cuándo ha notado que hacer algo físico hizo que un concepto abstracto por fin «encajara»?
+- Los enfoques encarnados sostienen que un agente físico y manipulable ayuda a [[learners|quien aprende]] a conectar ideas abstractas con resultados concretos —ver, por ejemplo, cómo un programa hace moverse a un robot—. ¿Cuándo ha notado que hacer algo físico hizo que un concepto abstracto por fin «encajara»?
 - Algunos [[research-methods-aied|investigadores]] tratan el gesto como evidencia de comprensión: rastrean los movimientos de las manos del estudiantado junto con su habla para evaluar su dominio conceptual. Si las manos de un estudiante «conocen» el concepto antes que sus palabras, ¿qué implicaría eso sobre cómo deberíamos evaluar el aprendizaje?
 - Una crítica emergente cuestiona la IA «desencarnada» que opera con símbolos abstractos y sostiene que la IA debería diseñarse en torno a una inteligencia encarnada para sostener el pensamiento de quien aprende en lugar de externalizarlo. ¿Cree que una IA que nunca ha tenido cuerpo puede apoyar plenamente el aprendizaje encarnado?
 
@@ -65,6 +69,20 @@ El aprendizaje encarnado se conecta con [[educational-robotics|robots en la educ
 - **La IA sobre todo observa el cuerpo en lugar de unirse a él.** En una revisión PRISMA de 23 estudios sobre IA para el aprendizaje encarnado, los 40 roles de IA codificados estuvieron dominados por la detección: análisis y evaluación 40,0% y reconocimiento y detección 22,5%, frente al 35,0% de roles que actúan dentro de la actividad (retroalimentación y acompañamiento 15,0%, interacción 12,5%, creación de contenidos 7,5%). Al descartar los tres artículos con calificación Baja y los cuatro no evaluables, la interacción cae al 6,7% y la creación de contenidos al 3,3%, de modo que la evidencia de que la IA se une al bucle encarnado descansa en los artículos más débiles ([[kim-ai-embodied-learning-review-2026|Kim y Han (2026)]]).
 
 - **La literatura más corporal es la que menos mide el cuerpo.** De 32 etiquetas de resultado, las cognitivas ocuparon el 43,8%, las afectivas el 34,4% y las psicomotoras el 21,9%, un orden que se mantuvo entre los 16 artículos mejor valorados (24,0% de 25 etiquetas). Los autores lo atribuyen a la dificultad de seleccionar medidas psicomotoras y a la costumbre de priorizar las ganancias cognitivas, no a un efecto débil sobre la habilidad corporal. Ninguno de los sistemas revisados se diseñó para que quienes aprenden actuaran juntos; la colaboración que aparece es la cooperación entre [[teacher-role|docente]] y IA ([[kim-ai-embodied-learning-review-2026|Kim y Han (2026)]]).
+
+## Implicaciones para la práctica
+
+El profesorado puede pedir al estudiantado que construya un modelo físico antes de que se incorpore un facilitador de IA solo lingüístico, y luego usar el facilitador para aplicar ese modelo a un fenómeno nuevo.
+
+Quienes diseñan el currículo pueden organizar una lección encarnada en torno a la actividad y su agrupamiento, ya que las características del robot no moderaron el aprendizaje y los formatos grupales superaron a las disposiciones individuales.
+
+Quienes diseñan la evaluación pueden recoger evidencia de gestos o movimiento junto con el habla al juzgar la comprensión conceptual, y pueden validar el esquema de codificación antes de usarlo para decisiones con consecuencias.
+
+Quienes diseñan la instrucción pueden especificar un rol de la IA que participe en la actividad en lugar de solo detectar o evaluar a quienes aprenden, porque los roles de observador dominan los sistemas revisados.
+
+Los investigadores pueden añadir medidas de resultado psicomotoras y diseños en los que quienes aprenden actúen juntos, ya que los resultados cognitivos copan la mayoría de las etiquetas y la colaboración entre pares está casi ausente.
+
+Quienes forman docentes pueden preparar al profesorado para notar cuándo un facilitador fluido inventa valores no medidos o completa un ciclo físico sin el cuerpo, y para mantener primero la indagación práctica.
 
 ## Concepciones erróneas
 

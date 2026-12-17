@@ -1,7 +1,7 @@
 ---
 title: Investigación cuantitativa
 created: "2026-09-28T19:11:02-04:00"
-updated: "2026-12-02T19:05:00-05:00"
+updated: "2026-12-17T04:24:11-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -10,10 +10,14 @@ methods: [quantitative-research, research-methods-aied]
 connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
 connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026]
 translation_of: concepts/quantitative-research
-source_updated: "2026-12-02T19:05:00-05:00"
+source_updated: "2026-12-15T07:57:47-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-28"
@@ -32,7 +36,7 @@ ai_assist:
 - «El estudiantado que usa un [[intelligent-tutoring|tutor de IA]] obtiene mejores notas»: antes de seguir leyendo, ¿es una afirmación sobre causalidad o sobre correlación, y qué única evidencia convertiría una en la otra?
 - Una encuesta transversal puede poner a prueba un modelo mediacional complejo y aun así no establecer nunca causalidad. ¿Por qué podrían estar correlacionadas dos variables en una encuesta aunque ninguna cause a la otra? ¿Se le ocurre alguna forma de dejarse engañar de verdad por esa correlación en educación?
 - Los instrumentos cuantitativos valen tanto como aquello que miden, y los instrumentos pueden medir el constructo equivocado. Cuando usted rellena una encuesta de autoinforme sobre la «confianza» o la «implicación», ¿qué podría estar capturando en realidad, y cómo lo averiguaría?
-- Un ensayo controlado aleatorizado asigna aleatoriamente a quienes aprenden a distintas condiciones para estimar un efecto causal. ¿Qué hace poderosa a la asignación aleatoria, y qué problemas prácticos y éticos surgen cuando el «tratamiento» es una herramienta de IA posiblemente útil que se niega a parte del estudiantado?
+- Un ensayo controlado aleatorizado asigna aleatoriamente a [[learners|quienes aprenden]] a distintas condiciones para estimar un efecto causal. ¿Qué hace poderosa a la asignación aleatoria, y qué problemas prácticos y [[ethics|éticos]] surgen cuando el «tratamiento» es una herramienta de IA posiblemente útil que se niega a parte del estudiantado?
 - Los diseños longitudinales siguen a las mismas personas que aprenden a lo largo del tiempo, algo esencial para distinguir el rendimiento inflado por la IA del aprendizaje duradero. ¿Por qué una única instantánea de puntuaciones altas no revelaría si el aprendizaje se produjo de verdad?
 - El trabajo cuantitativo aporta amplitud y potencia causal; el cualitativo, profundidad y significado. Antes de leer el emparejamiento, ¿dónde cree que los números por sí solos le han llevado más probablemente a error sobre una afirmación de aprendizaje, y qué método añadiría para comprobarlo?
 
@@ -58,7 +62,7 @@ Las encuestas transversales miden actitudes, percepciones, motivación, [[self-e
 ### Investigación experimental y cuasiexperimental
 Los experimentos asignan aleatoriamente a quienes aprenden a distintas condiciones (por ejemplo, tutor de IA frente a tutor humano, o con andamiaje de IA frente a sin asistencia) para estimar efectos causales sobre los resultados. Los **ensayos controlados aleatorizados ([[rct|ECA]]s)** son el patrón de referencia para la validez interna. [[access-not-enough-ai-tutoring-2026|Un estudio de campo aleatorizado sobre el apoyo humano más la tutoría con IA]] y [[genai-can-harm-teaching-rct-2026|un ECA sobre la IA generativa en la enseñanza]] usan la asignación para aislar efectos causales. Los diseños **cuasiexperimentales** (pre/post, grupos emparejados sin aleatorización) son más viables en aulas intactas, pero más débiles para las afirmaciones causales.
 
-[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al. (2025)]] adoptan en cambio un diseño cruzado intra-sujeto: cada estudiante se enfrenta al mismo contenido de física dos veces, una en una lección de [[active-learning|aprendizaje activo]] en clase y otra mediante el propio tutor de IA del curso, con prepruebas y pospruebas alrededor de cada una, de modo que cada persona sirve como su propio control y las diferencias entre individuos se cancelan.
+[[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al. (2025)]] adoptan en cambio un diseño cruzado intra-sujeto: cada estudiante se enfrenta al mismo contenido de [[physics-education|física]] dos veces, una en una lección de [[active-learning|aprendizaje activo]] en clase y otra mediante el propio tutor de IA del curso, con prepruebas y pospruebas alrededor de cada una, de modo que cada persona sirve como su propio control y las diferencias entre individuos se cancelan.
 
 - **Fortalezas:** la inferencia causal más sólida; medición limpia de los resultados; permite estimar tamaños del efecto y sostener afirmaciones de eficacia.
 - **Limitaciones:** costosa y lenta; las condiciones artificiales reducen la validez ecológica; las herramientas de IA que cambian rápido dejan obsoletos los experimentos enseguida; las muestras pequeñas tienen poca potencia para detectar efectos; restricciones éticas a la hora de retener herramientas útiles.
@@ -81,16 +85,30 @@ El análisis bibliométrico es otra familia cuantitativa: [[sriram-ethical-ai-me
 - **Preregistro y replicación.** [[chatbot-outreach-course-performance-2026|Meyer et al. (2026)]] declaran sus hipótesis y su plan de análisis antes del ensayo y agrupan la comparación aleatorizada a lo largo de dos semestres y dos cursos asíncronos grandes, de modo que la estimación se apoya en un plan fijo y una replicación en lugar de en una única muestra.
 - **Modelado de mecanismos.** El SEM/PLS-SEM prueba mediadores y moderadores de la adopción de la IA y del aprendizaje ([[tian-genai-learning-adoption-pathways-2026|Tian et al. (2026)]], [[acceptance-ai-english-tools-2026|Wu et al. (2026)]], [[teacher-education-ai-literacy-sdt-2026|Chiu et al. (2026)]]).
 
-- **Modelos de panel que separan los efectos intrapersonales de los interpersonales.** [[genai-reliance-human-agency-collaborative-learning-2026|Wu y Lu (2026)]] estiman un modelo de panel con intercepto aleatorio y retardo cruzado sobre tres oleadas de datos de escritura colaborativa, que separa las diferencias estables entre estudiantes del orden temporal intrapersonal: la distinción que autoriza a leer una mayor dependencia como algo que precede a una caída en la agencia percibida y no que simplemente la acompaña.
+- **Modelos de panel que separan los efectos intrapersonales de los interpersonales.** [[genai-reliance-human-agency-collaborative-learning-2026|Wu y Lu (2026)]] estiman un modelo de panel con intercepto aleatorio y retardo cruzado sobre tres oleadas de datos de escritura colaborativa, que separa las diferencias estables entre estudiantes del orden temporal intrapersonal: la distinción que autoriza a leer una mayor dependencia como algo que precede a una caída en la [[agency|agencia]] percibida y no que simplemente la acompaña.
 - **Medición y desarrollo de escalas.** El desarrollo y la validación de instrumentos cuantitativos están bien documentados ([[jin-glat-genai-literacy-assessment|GLAT]], [[educational-measurement|medición educativa]]).
 
 - **Rendimiento frente a aprendizaje duradero.** [[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui (2025)]] aleatoriza a 120 estudiantes a un estudio asistido por IA o tradicional y mide la retención con una prueba sorpresa de 20 preguntas 45 días después de la intervención, de modo que el resultado es lo que sobrevivió al retraso y no lo que apareció al final de la sesión.
+
+## Implicaciones para la práctica
+
+Quienes investigan pueden registrar el resultado principal y el efecto más pequeño que el diseño puede detectar antes del reclutamiento, porque ese compromiso decide cuál de varios resultados correlacionados se cree.
+
+Quienes investigan pueden informar de cuántas personas asignadas llegaron a usar la herramienta junto a una estimación por intención de tratar, para que una oferta de acceso no se lea como el efecto del uso.
+
+Quienes investigan pueden evaluar el aprendizaje tras un retraso en lugar de solo al final de la sesión, ya que los diseños que lo hicieron separaron el rendimiento de la retención duradera.
+
+Quienes investigan pueden preferir un diseño con línea base medida u orden aleatorizado a un modelo de covarianza de una sola oleada, porque un modelo totalmente parametrizado reproduce sus datos por construcción.
+
+Los responsables de política pueden preguntar por el número de conglomerados y la tasa de adopción cuando un estudio de varios miles de estudiantes se describe como grande, ya que la asignación por docente puede dejar la muestra efectiva en unas pocas decenas.
+
+Quienes investigan pueden fijar un punto de trabajo antes de comparar conjuntos de datos, porque analizar cada uno en su propio umbral invertía un contraste que se mantenía en un punto compartido.
 
 ## Fortalezas y limitaciones
 
 - **Fortalezas:** precisión y potencia estadística; generalizabilidad a poblaciones definidas; inferencia causal (con diseños experimentales); cobertura eficiente de muestras grandes; acumulativa y comparable entre estudios.
 - **Limitaciones:** captura lo que es medible y a menudo se pierde el proceso, el significado y el contexto (véase [[qualitative-research|investigación cualitativa]]); sesgo de autoinforme; los instrumentos pueden medir el constructo equivocado (véase [[educational-measurement|problemas de medición]]); correlación sin causalidad; puede ser artificial y lenta en relación con el ritmo de cambio de la IA.
-- **El agrupamiento puede fallar a escala de revisión.** Una revisión PRISMA de 103 estudios sobre IA generativa en la educación superior no realizó metaanálisis porque los diseños, los comparadores y las medidas eran demasiado heterogéneos, e informó en su lugar de una concordancia de tipología de resultados de κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi y Samaha (2026)]]).
+- **El agrupamiento puede fallar a escala de revisión.** Una revisión PRISMA de 103 estudios sobre [[generative-ai|IA generativa]] en la [[higher-ed|educación superior]] no realizó [[meta-analysis-systematic-review|metaanálisis]] porque los diseños, los comparadores y las medidas eran demasiado heterogéneos, e informó en su lugar de una concordancia de tipología de resultados de κ = 0,781 ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi y Samaha (2026)]]).
 
 Los métodos cuantitativos y los [[qualitative-research|cualitativos]] son complementarios: el trabajo cuantitativo aporta amplitud y potencia causal, y el cualitativo, profundidad y significado. Los [[mixed-methods-research|diseños de métodos mixtos]] los combinan. Véase [[research-methods-aied|métodos de investigación]] para la comparación completa de métodos y los contrastes entre diseños experimentales, de encuesta, cualitativos y otros.
 
