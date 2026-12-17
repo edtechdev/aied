@@ -10,7 +10,7 @@ research_method: [quasi-experiment, survey]
 audience: [instructors, instructional designers, administrators, researchers, learners]
 page_kind: [evaluation, synthesis]
 confidence: medium
-connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
+connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education, ai-inclusive-equitable-teaching]
 translation_of: concepts/differential-effects-across-learner-groups
 updated: "2026-12-12T21:50:41-05:00"
 source_updated: "2026-12-12T18:25:00-05:00"

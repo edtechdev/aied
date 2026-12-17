@@ -2,11 +2,11 @@
 connected_resources: [mglearn]
 title: Inclusive Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-17T09:52:30-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
-connected_faqs: [ai-disabled-neurodivergent-learners]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 level: [special education, higher ed]
 confidence: high
 reviewed_by: [editor]
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-17"
     agent: hermes-agent
 ---
 

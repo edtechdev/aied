@@ -91,6 +91,7 @@ export const faqIndex: FaqSection[] = [
     heading: 'Particular learners, access and wellbeing',
     blurb: 'For instructors and support staff adapting the design to who is actually in the room, and for administrators thinking about who is not.',
     items: [
+      'ai-inclusive-equitable-teaching',
       'ai-multilingual-learners',
       'ai-disabled-neurodivergent-learners',
       'ai-anxiety-wellbeing',

@@ -3,7 +3,7 @@ connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, 
 updated: "2026-12-10T21:46:00-05:00"
 title: Доступность
 created: "2026-10-13T21:20:00-04:00"
-connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
+connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 type: concept
 foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]

@@ -6,7 +6,7 @@ updated: "2026-11-30T10:16:17-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
-connected_faqs: [ai-disabled-neurodivergent-learners]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 level: [special education, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, accessibility, assistive-technology, special-education, learning-design, universal-design-for-learning, neurodiversity, student-experience, ai-literacy, higher-ed, k-12, cs-education, assessment, academic-integrity, privacy, generative-ai, ai-education, educational-robotics, educational-nlp, sociocultural-learning, adaptive-learning, speech-and-voice-technologies]

@@ -6,7 +6,7 @@ updated: "2026-12-05T12:00:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]
-connected_faqs: [ai-disabled-neurodivergent-learners]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 level: [special education, higher ed]
 confidence: high
 translation_of: "concepts/inclusive-learning"

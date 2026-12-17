@@ -4,7 +4,7 @@ created: "2026-08-12T21:20:35-04:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
-connected_faqs: [ai-disabled-neurodivergent-learners]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 audience: [learners]
 level: [special education]
 confidence: high
