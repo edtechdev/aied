@@ -1144,16 +1144,31 @@ FAQ_INDEX_TS = os.path.join(WIKI, 'src', 'data', 'faqIndex.ts')
 
 
 def _faq_index_sections():
-    """[(heading, blurb, [slugs])] from src/data/faqIndex.ts, order preserved."""
+    """[(heading, legacy_heading, blurb, [slugs])] from src/data/faqIndex.ts."""
     src = open(FAQ_INDEX_TS, encoding='utf-8').read()
-    out = []
+    categories = []
     for m in re.finditer(
-            r"\{\s*heading:\s*'((?:[^'\\]|\\.)*)',\s*"
-            r"blurb:\s*'((?:[^'\\]|\\.)*)',\s*items:\s*\[(.*?)\]",
+            r"\{\s*key:\s*'([^']+)',\s*"
+            r"label:\s*'((?:[^'\\]|\\.)*)',\s*"
+            r"(?:heading:\s*'((?:[^'\\]|\\.)*)',\s*)?"
+            r"(?:blurb:\s*'((?:[^'\\]|\\.)*)',\s*)?"
+            r"legacyHeading:\s*'((?:[^'\\]|\\.)*)',\s*\}",
             src, re.S):
-        heading = m.group(1).replace("\\'", "'")
-        blurb = m.group(2).replace("\\'", "'")
-        out.append((heading, blurb, re.findall(r"'([^']+)'", m.group(3))))
+        key, label, heading, blurb, legacy = m.groups()
+        categories.append({
+            'key': key,
+            'heading': heading or label,
+            'blurb': blurb or '',
+            'legacy': legacy,
+        })
+    entries = re.findall(
+        r"\{\s*slug:\s*'([^']+)',\s*categories:\s*\[([^\]]*)\]\s*\}",
+        src, re.S)
+    out = []
+    for category in categories:
+        items = [slug for slug, cats in entries
+                 if (re.findall(r"'([^']+)'", cats) or [''])[0] == category['key']]
+        out.append((category['heading'], category['legacy'], category['blurb'], items))
     return out
 
 
@@ -1182,24 +1197,24 @@ _FAQ_SECTION_HEADINGS = _faq_section_strings('sectionHeadings')
 _FAQ_SECTION_BLURBS = _faq_section_strings('sectionBlurbs')
 
 
-def _faq_section_heading(heading):
-    """The locale's section label, with an explicit anchor derived from the English
-    text so links into the book survive the translation."""
-    translated = _FAQ_SECTION_HEADINGS.get(heading) or heading
-    if translated == heading:
+def _faq_section_heading(legacy, heading):
+    """The locale's section label, with an explicit anchor derived from the legacy
+    English key so links into the book survive the translation."""
+    translated = _FAQ_SECTION_HEADINGS.get(legacy)
+    if not translated or translated == heading:
         return heading
-    anchor = re.sub(r'[^a-z0-9]+', '-', heading.lower()).strip('-')
+    anchor = re.sub(r'[^a-z0-9]+', '-', legacy.lower()).strip('-')
     return f'{translated} {{#{anchor}}}'
 
 
 _faq_by_slug = {os.path.basename(p)[:-3]: p for p in glob.glob(os.path.join(FAQS_DIR, '*.md'))}
 _filed = set()
-for _heading, _blurb, _items in _faq_index_sections():
+for _heading, _legacy, _blurb, _items in _faq_index_sections():
     _present = [s for s in _items if s in _faq_by_slug]
     if not _present:
         continue
-    parts.append(f"\n## {_faq_section_heading(_heading)}\n")
-    _text = _FAQ_SECTION_BLURBS.get(_heading) or _blurb
+    parts.append(f"\n## {_faq_section_heading(_legacy, _heading)}\n")
+    _text = _FAQ_SECTION_BLURBS.get(_legacy) or _blurb
     if _text:
         parts.append(f"\n{_text}\n")
     for slug in _present:

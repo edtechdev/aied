@@ -13,6 +13,20 @@ export interface FaqStrings {
   assistantHtml: string;
   /** Shown when the collection is empty. */
   empty: string;
+  /** Labels for the searchable, filterable FAQ index. Other locales fall back to shared chrome strings. */
+  listUi?: {
+    search: string;
+    browseCategory: string;
+    all: string;
+    sort: string;
+    sortImportance: string;
+    sortAudience: string;
+    sortTitle: string;
+    showing: string;
+    noResults: string;
+    clear: string;
+    moreQuestions: string;
+  };
   /**
    * Optional localized labels for the FAQ index sections, keyed by the English
    * heading from src/data/faqIndex.ts. A locale without an entry falls back to the
@@ -31,6 +45,19 @@ const en: FaqStrings = {
   assistantHtml:
     'Have a question not answered here? Ask your own AI assistant using the <a href="/aied/ai">Use This Knowledge Base with Your Own AI Assistant</a> page, which shows how to point an agent at the full catalog for grounded, cited answers.',
   empty: 'No FAQs yet.',
+  listUi: {
+    search: 'Search questions',
+    browseCategory: 'Filter by category',
+    all: 'All',
+    sort: 'Sort by',
+    sortImportance: 'Importance',
+    sortAudience: 'Audience',
+    sortTitle: 'Title (A–Z)',
+    showing: 'Showing {shown} of {total}',
+    noResults: 'No questions found.',
+    clear: 'Clear filters',
+    moreQuestions: 'More questions',
+  },
 };
 
 export default en;
