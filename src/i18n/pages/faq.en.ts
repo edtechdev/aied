@@ -22,6 +22,7 @@ export interface FaqStrings {
     sortImportance: string;
     sortAudience: string;
     sortTitle: string;
+    sortRecent: string;
     showing: string;
     noResults: string;
     clear: string;
@@ -53,6 +54,7 @@ const en: FaqStrings = {
     sortImportance: 'Importance',
     sortAudience: 'Audience',
     sortTitle: 'Title (A–Z)',
+    sortRecent: 'Recently added',
     showing: 'Showing {shown} of {total}',
     noResults: 'No questions found.',
     clear: 'Clear filters',
