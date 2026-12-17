@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials-க்கான திறந்த மூல wallet, SDK மற்றும் network — பதக்கங்களை வழங்குவதற்கான CLI மற்றும் agent skill, மேலும் Claude அல்லது ChatGPT ஒரு கற்பவரின் சான்றுகளைப் படித்து, அமர்வுச் சுருக்கங்களைச் சரிபார்க்கக்கூடிய பதிவுகளாகத் திரும்பச் சேமிக்க உதவும் MCP connector."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை.*
 
-**LearnCard** என்பது Learning Economy Foundation-இன் திறந்த மூல முயற்சி: நிறுவனம் அல்ல, கற்பவரே வைத்திருக்கும் [[learner-identity|வாழ்நாள் கற்றல் பதிவு]] — web, iOS மற்றும் Android-இல் ஒரு wallet செயலி, மேலும் W3C Verifiable Credentials (பொதுவாக Open Badges 3.0) வழங்குவதற்கான SDK மற்றும் network. இதனால் ஒரு அமைப்பில் பெறப்பட்ட பதக்கத்தை, வழங்கியவரை அழைக்காமலேயே இன்னொரு அமைப்பில் சரிபார்க்கலாம்.
+**LearnCard** என்பது Learning Economy Foundation-இன் திறந்த மூல முயற்சி: நிறுவனம் அல்ல, கற்பவரே வைத்திருக்கும் [[learner-identity|வாழ்நாள் கற்றல் பதிவு]] — [[lifelong-learning|வாழ்நாள் கற்றலை]] ஆதரிக்கும் — web, iOS மற்றும் Android-இல் ஒரு wallet செயலி, மேலும் W3C Verifiable Credentials (பொதுவாக Open Badges 3.0) வழங்குவதற்கான SDK மற்றும் network. இதனால் ஒரு அமைப்பில் பெறப்பட்ட பதக்கத்தை, வழங்கியவரை அழைக்காமலேயே இன்னொரு அமைப்பில் சரிபார்க்கலாம்.
 
 ## இதைக் கொண்டு நீங்கள் என்ன செய்யலாம்
 

@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-09-23"
     agent: hermes-agent
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 
@@ -46,7 +46,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## وكيل التعليم لبناء المقررات
 
-ينشر المشروع أيضًا **[teaching agent](https://github.com/LiaScript/teaching-agent)** لتأليف مقررات LiaScript، مرخّصًا بموجب رخصة Boost Software 1.0. ويعمل أربعة وكلاء للتعليم والتصميم البصري ومراجعة المتعلّم والنشر حول ملف مشروع واحد يحمل حالة المقرر، بسير عمل التحديد أولًا: تُحسم الأهداف والجمهور المستهدف والديداكتيك قبل كتابة أي مادة، وتتبعها بوابات تحقق. ويمكن مراجعة مسوّدة من شخصية متعلّم مسمّاة للتحقق من [[cognitive-offloading|الحِمل المعرفي]] والمعرفة السابقة المفترضة. والوكيل مستقل عن المحرّر، مولّدًا تهيئات لـClaude Code وCopilot وCodex وCursor أو محادثة ويب من تحديد واحد، والمستودع يعمل كمثال مطبَّق أيضًا، حاملًا مقررًا من ست وحدات عن توجيه NIS2 الأوروبي ومستندًا يصف كيف أُنتج.
+ينشر المشروع أيضًا **[teaching agent](https://github.com/LiaScript/teaching-agent)** لتأليف مقررات LiaScript، مرخّصًا بموجب رخصة Boost Software 1.0. ويعمل أربعة وكلاء للتعليم والتصميم البصري ومراجعة المتعلّم والنشر حول ملف مشروع واحد يحمل حالة المقرر، بسير عمل التحديد أولًا: تُحسم الأهداف والجمهور المستهدف والديداكتيك قبل كتابة أي مادة، وتتبعها بوابات تحقق. ويمكن مراجعة مسوّدة من شخصية متعلّم مسمّاة للتحقق من [[cognitive-load-theory|الحِمل المعرفي]] والمعرفة السابقة المفترضة. والوكيل مستقل عن المحرّر، مولّدًا تهيئات لـClaude Code وCopilot وCodex وCursor أو محادثة ويب من تحديد واحد، والمستودع يعمل كمثال مطبَّق أيضًا، حاملًا مقررًا من ست وحدات عن توجيه NIS2 الأوروبي ومستندًا يصف كيف أُنتج.
 
 ## ملاحظات وتحفّظات
 

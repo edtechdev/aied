@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Відкритий гаманець, SDK і мережа для W3C Verifiable Credentials, з CLI та навичкою для агентів, щоб видавати значки, і MCP-конектор, який дає Claude чи ChatGPT змогу читати облікові дані учня й зберігати підсумки сесій назад як верифіковані записи."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
-**LearnCard** — це відкрита спроба Learning Economy Foundation створити [[learner-identity|запис навчання впродовж життя]], який тримає сам учень, а не заклад: застосунок-гаманець у вебі, на iOS та Android, а також SDK і мережа для видачі W3C Verifiable Credentials, зазвичай Open Badges 3.0, тож значок, отриманий в одній системі, можна перевірити в іншій, не звертаючись до видавця.
+**LearnCard** — це відкрита спроба Learning Economy Foundation створити [[learner-identity|запис учня]], який підтримує [[lifelong-learning|навчання впродовж життя]] і який тримає сам учень, а не заклад: застосунок-гаманець у вебі, на iOS та Android, а також SDK і мережа для видачі W3C Verifiable Credentials, зазвичай Open Badges 3.0, тож значок, отриманий в одній системі, можна перевірити в іншій, не звертаючись до видавця.
 
 ## Що з цим можна робити
 

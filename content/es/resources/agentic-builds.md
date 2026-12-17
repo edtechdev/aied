@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Seis itinerarios organizan la colección. Las aplicaciones de aprendizaje autón
 
 ## Para quién es
 
-Profesorado y [[learning-design|diseñadores instruccionales]] que quieren un ejemplo desarrollado de una aplicación pequeña ligada a un problema de enseñanza, y formadores de profesorado que buscan modelos que dar a sus colegas. Cada creación es un sitio estático [[vibe-coding|hecho por vibe-coding]] y no una plataforma: cualquier lector puede abrirlo en un navegador, y un departamento puede ver cómo es un estante cuando cada proyecto es lo bastante pequeño para terminarlo.
+Profesorado y [[stakeholders|diseñadores instruccionales]] que quieren un ejemplo desarrollado de una aplicación pequeña ligada a un problema de enseñanza, y formadores de profesorado que buscan modelos que dar a sus colegas. Cada creación es un sitio estático [[vibe-coding|hecho por vibe-coding]] y no una plataforma: cualquier lector puede abrirlo en un navegador, y un departamento puede ver cómo es un estante cuando cada proyecto es lo bastante pequeño para terminarlo.
 
 ## Notas y advertencias
 

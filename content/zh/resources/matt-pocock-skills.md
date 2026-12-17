@@ -21,7 +21,7 @@ confidence: high
 connected_resources: [clarity, education-agent-skills]
 contributors: [editor]
 translation_of: resources/matt-pocock-skills
-source_updated: "2026-11-12T16:55:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -39,7 +39,7 @@ connected_concepts: [socratic-method, self-directed-learning, metacognition, pro
 
 **Skills for Real Engineers** 是 Matt Pocock 公开发布的 Agent Skill 目录：一套小型、可组合的指令文件，可装入 Claude Code、Codex 或其他代理，其设计初衷是供人改写而非整套照搬。合集里大多数 Skill 服务于软件开发，但也有若干是教育工具，是为教学与提问而非为写代码而造的。
 
-最清晰的例子是 `teach`，它跨多个会话运行，把工作目录当作一个有状态的教学工作区，因此学习者的进度和悬而未决的问题会在对话之间保留，而不是每次都从头开始。`grill-me` 及其底层原语 `grilling` 就一份计划对用户穷追不舍地追问，直到每个分支都得到解答——这是把 [[socratic-method|苏格拉底式提问]]（Socratic questioning）变成可复用的流程，而非一种对话氛围。`wait-what` 在一条消息没被理解的那一刻就介入，用平实语言补上缺失的语境重新讲一遍——任何见过"第一次讲解没讲明白"的教师都认得这一招。`writing-for-agents` 讲的是如何撰写 [[prompt-engineering|代理]]（agent）能遵循的文档，这在今天就是为 [[pedagogical-agent|AI]]（AI）课程材料撰写使用说明的实际形态。`to-questionnaire` 把一个决策转化为给能回答它的人的问卷，`handoff` 把一段对话压缩成另一个代理可以接着干下去的文档，`wizard` 则为只有人能执行的步骤生成交互式演练。如果你想要的只是这套辅导循环本身，而不是一份需要改写的目录，Jane Street 发布了一个单一用途的 [`socratic-tutor` Skill](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md)：它先做一次诊断，把每项子技能标在 0-5 级上，安排间隔复习，最后以一次评估收尾，不带工程化的框架，并且避免对一个只想快速得到答案的学习者反复提问。
+最清晰的例子是 `teach`，它跨多个会话运行，把工作目录当作一个有状态的教学工作区，因此学习者的进度和悬而未决的问题会在对话之间保留，而不是每次都从头开始。`grill-me` 及其底层原语 `grilling` 就一份计划对用户穷追不舍地追问，直到每个分支都得到解答——这是把 [[socratic-method|苏格拉底式提问]]（Socratic questioning）变成可复用的流程，而非一种对话氛围。`wait-what` 在一条消息没被理解的那一刻就介入，用平实语言补上缺失的语境重新讲一遍——任何见过"第一次讲解没讲明白"的教师都认得这一招。`writing-for-agents` 讲的是如何撰写 [[agentic-ai|代理]]（agent）能遵循的文档，这在今天就是为 [[pedagogical-agent|AI]]（AI）课程材料撰写使用说明的实际形态。`to-questionnaire` 把一个决策转化为给能回答它的人的问卷，`handoff` 把一段对话压缩成另一个代理可以接着干下去的文档，`wizard` 则为只有人能执行的步骤生成交互式演练。如果你想要的只是这套辅导循环本身，而不是一份需要改写的目录，Jane Street 发布了一个单一用途的 [`socratic-tutor` Skill](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md)：它先做一次诊断，把每项子技能标在 0-5 级上，安排间隔复习，最后以一次评估收尾，不带工程化的框架，并且避免对一个只想快速得到答案的学习者反复提问。
 
 ## 采用之前需要了解什么
 

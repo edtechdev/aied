@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-12"
     agent: hermes-agent
 translation_of: resources/gemini-notebook
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 verified: [links]
 connected_concepts: [rag, ai-literacy, self-directed-learning, retrieval-spacing-interleaving, generative-ai, multimodal, video-education, hallucination-risk]

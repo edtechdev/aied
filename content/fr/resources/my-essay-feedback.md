@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-MyEssayFeedback place l'enseignant entre l'étudiant et le modèle. Plutôt que de remettre aux étudiants un [[conversational-ai|chatbot]] généraliste, un enseignant fixe un devoir, choisit les types de retour que l'IA peut donner, puis lit à la fois les brouillons et les réflexions écrites des étudiants sur ce que l'IA a dit. La conception parie que la valeur du [[feedback|retour par IA]] réside dans la conversation de révision qu'il déclenche, non dans le volume de commentaires qu'il produit.
+MyEssayFeedback place l'enseignant entre l'étudiant et le modèle. Plutôt que de remettre aux étudiants un [[conversational-ai|chatbot]] généraliste, un enseignant fixe un devoir, choisit les types de retour que l'IA peut donner, puis lit à la fois les brouillons et les réflexions écrites des étudiants sur ce que l'IA a dit. La conception parie que la valeur du [[ai-feedback-quality|retour par IA]] réside dans la conversation de révision qu'il déclenche, non dans le volume de commentaires qu'il produit.
 
 ## Ce que vous pouvez en faire
 

@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Kolekciu organizuje šesť ciest. Samostatné učebné aplikácie sú jedna sús
 
 ## Pre koho je určený
 
-Učitelia a [[learning-design|inštrukční dizajnéri]], ktorí chcú rozpracovaný príklad malej aplikácie naviazanej na jeden učebný problém, a rozvojoví pracovníci pre fakulty, ktorí hľadajú vzory na odovzdanie kolegom. Každý build je statická stránka vytvorená [[vibe-coding|vibe codingom]], nie platforma: čitateľ ju otvorí v prehliadači a katedra vidí, ako vyzerá polica, keď je každý projekt dosť malý na to, aby sa dokončil.
+Učitelia a [[stakeholders|inštrukční dizajnéri]], ktorí chcú rozpracovaný príklad malej aplikácie naviazanej na jeden učebný problém, a rozvojoví pracovníci pre fakulty, ktorí hľadajú vzory na odovzdanie kolegom. Každý build je statická stránka vytvorená [[vibe-coding|vibe codingom]], nie platforma: čitateľ ju otvorí v prehliadači a katedra vidí, ako vyzerá polica, keď je každý projekt dosť malý na to, aby sa dokončil.
 
 ## Poznámky a upozornenia
 

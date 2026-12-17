@@ -3,7 +3,7 @@ title: "GradeBench"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/gradebench"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一個公開排行榜，檢驗前沿模型能否依教師實際勾選的評分項，為真實的大學 STEM 手寫答案評分。"

@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Zbirku organizira šest putova. Samostalne aplikacije za učenje jedna su usredo
 
 ## Za koga je
 
-Nastavnici i [[learning-design|dizajneri nastave]] koji žele razrađen primjer male aplikacije vezane uz jedan nastavni problem, te edukatori nastavnika koji traže modele koje mogu predati kolegama. Svaki je rad [[vibe-coding|vibe kodirana]] statična stranica, a ne platforma: čitatelj je može otvoriti u pregledniku, a odjel može vidjeti kako izgleda polica kad je svaki projekt dovoljno malen da se dovrši.
+Nastavnici i [[stakeholders|dizajneri nastave]] koji žele razrađen primjer male aplikacije vezane uz jedan nastavni problem, te edukatori nastavnika koji traže modele koje mogu predati kolegama. Svaki je rad [[vibe-coding|vibe kodirana]] statična stranica, a ne platforma: čitatelj je može otvoriti u pregledniku, a odjel može vidjeti kako izgleda polica kad je svaki projekt dovoljno malen da se dovrši.
 
 ## Napomene i upozorenja
 

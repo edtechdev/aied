@@ -21,7 +21,7 @@ confidence: high
 connected_resources: [education-agent-skills]
 translation_of: resources/claw-ed
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

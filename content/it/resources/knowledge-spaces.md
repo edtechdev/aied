@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Quattro fasi organizzano le skill. L'analisi di dominio estrae gli elementi e sc
 
 ## A chi è rivolto
 
-Docenti che vogliono vedere la struttura di prerequisiti dietro un corso, [[learning-design|progettisti didattici]] che costruiscono percorsi [[adaptive-learning|adattivi]] e sviluppatori che hanno bisogno di un modello fondato anziché di un'etichettatura improvvisata. I ricercatori possono usare la pipeline per generare strutture da studiare, ma dovrebbero trattare i grafi risultanti come ipotesi e non come modelli di dominio validati.
+Docenti che vogliono vedere la struttura di prerequisiti dietro un corso, [[stakeholders|progettisti didattici]] che costruiscono percorsi [[adaptive-learning|adattivi]] e sviluppatori che hanno bisogno di un modello fondato anziché di un'etichettatura improvvisata. I ricercatori possono usare la pipeline per generare strutture da studiare, ma dovrebbero trattare i grafi risultanti come ipotesi e non come modelli di dominio validati.
 
 ## Note e avvertenze
 

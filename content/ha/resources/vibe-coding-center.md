@@ -3,7 +3,7 @@ title: "Vibe-Coding Center"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/vibe-coding-center"
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Jagorar fili ta malami don gina shafin ilimi na tsaye tare da mataimakin rubuta lamba na AI: fayilolin umarni na Markdown huɗu don ƙira, tsaro, sirrin ɗalibi da gyara, tare da ɗakin karatu na ƙwarewar da suka shirya wa wakili da ƙullin da za a sauke."
@@ -43,7 +43,7 @@ Shafin [misalan EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) d
 
 ## Waɗanda aka yi wa aikin
 
-Malamai da [[learning-design|masu ƙirar koyarwa]] a [[k-12]] da [[higher-ed|manyan makarantu]] waɗanda za su iya bayyana kayan aikin da suke so kuma suna shirye su duba abin da mataimakin ya samar. Haka kuma ya dace da sashen da ke son jerin dubawa ɗaya da aka raba kafin kowa ya wallafa kayan aiki da ke fuskantar ɗalibi, da malamai da ke koyar da [[ai-literacy|ilimin AI]] ta hanyar ginawa maimakon suka.
+Malamai da [[stakeholders|masu ƙirar koyarwa]] a [[k-12]] da [[higher-ed|manyan makarantu]] waɗanda za su iya bayyana kayan aikin da suke so kuma suna shirye su duba abin da mataimakin ya samar. Haka kuma ya dace da sashen da ke son jerin dubawa ɗaya da aka raba kafin kowa ya wallafa kayan aiki da ke fuskantar ɗalibi, da malamai da ke koyar da [[ai-literacy|ilimin AI]] ta hanyar ginawa maimakon suka.
 
 ## Bayanai da gargadi
 

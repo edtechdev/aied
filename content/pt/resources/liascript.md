@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Os questionários vêm nos formatos que um professor espera, incluindo múltipla
 
 ## O agente de ensino para construir cursos
 
-O projeto também publica um **[teaching agent](https://github.com/LiaScript/teaching-agent)** para autoria de cursos em LiaScript, licenciado sob a Boost Software License 1.0. Quatro agentes — de ensino, design visual, revisão pelo estudante e publicação — trabalham em torno de um único arquivo de projeto que guarda o estado do curso, com um fluxo define-first: objetivos, público e didática são definidos antes de qualquer material ser escrito, e portões de validação vêm em seguida. Um rascunho pode ser revisado a partir de uma persona de estudante nomeada para verificar [[cognitive-offloading|carga cognitiva]] e conhecimentos prévios presumidos. O agente é agnóstico de editor, gerando configurações para Claude Code, Copilot, Codex, Cursor ou um bate-papo web a partir de uma única especificação, e o repositório serve também como exemplo prático, abrigando um curso de seis unidades sobre a Diretiva NIS2 da União Europeia e um documento que descreve como ele foi produzido.
+O projeto também publica um **[teaching agent](https://github.com/LiaScript/teaching-agent)** para autoria de cursos em LiaScript, licenciado sob a Boost Software License 1.0. Quatro agentes — de ensino, design visual, revisão pelo estudante e publicação — trabalham em torno de um único arquivo de projeto que guarda o estado do curso, com um fluxo define-first: objetivos, público e didática são definidos antes de qualquer material ser escrito, e portões de validação vêm em seguida. Um rascunho pode ser revisado a partir de uma persona de estudante nomeada para verificar [[cognitive-load-theory|carga cognitiva]] e conhecimentos prévios presumidos. O agente é agnóstico de editor, gerando configurações para Claude Code, Copilot, Codex, Cursor ou um bate-papo web a partir de uma única especificação, e o repositório serve também como exemplo prático, abrigando um curso de seis unidades sobre a Diretiva NIS2 da União Europeia e um documento que descreve como ele foi produzido.
 
 ## Observações e ressalvas
 

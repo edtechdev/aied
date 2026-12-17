@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 translation_of: resources/context-aideatext
-source_updated: "2026-11-13T12:50:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
 

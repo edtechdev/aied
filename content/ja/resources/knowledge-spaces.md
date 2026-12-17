@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ ai_assist:
 
 ## 対象となる人
 
-コースの背後にある前提構造を見たい教員、[[learning-design|インストラクショナルデザイナー]] として [[adaptive-learning|適応的]] な学習経路を組む人、場当たり的なタグ付けではなく原理に基づくモデルを必要とする開発者です。研究者はこのパイプラインで研究用の構造を生成できますが、得られたグラフは検証済みの領域モデルではなく仮説として扱うべきです。
+コースの背後にある前提構造を見たい教員、[[stakeholders|インストラクショナルデザイナー]] として [[adaptive-learning|適応的]] な学習経路を組む人、場当たり的なタグ付けではなく原理に基づくモデルを必要とする開発者です。研究者はこのパイプラインで研究用の構造を生成できますが、得られたグラフは検証済みの領域モデルではなく仮説として扱うべきです。
 
 ## 注記と注意点
 

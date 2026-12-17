@@ -3,7 +3,7 @@ title: "conText"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/context-aideatext"
-source_updated: "2026-11-13T12:50:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Tutor pelayar percuma yang membaca foto buku nota, PDF atau teks, kemudian membimbing pelajar melaluinya secara Sokratik dalam bahasa Inggeris atau Sepanyol sambil melukis graf hidup bagi idea yang mereka hubungkan semasa bercakap."

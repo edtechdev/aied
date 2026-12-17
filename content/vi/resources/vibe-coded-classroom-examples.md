@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Nửa sau là một quy trình dựng. Prompt đầu tiên của Bowen xin năm 
 
 ## Dành cho ai
 
-Giảng viên ở bất kỳ ngành nào muốn có một ví dụ đã làm xong về đúng loại công cụ của mình trước khi tự dựng một cái, và [[learning-design|nhà thiết kế học tập]] đang quyết định công cụ nên bắt sinh viên làm gì thay vì nên hiển thị gì. Chuyên gia phát triển giảng viên chạy workshop có sẵn một bộ ví dụ và prompt, còn các khóa dạy [[ai-literacy|năng lực AI]] qua việc xây dựng có được cả sản phẩm lẫn lời cảnh báo đi kèm.
+Giảng viên ở bất kỳ ngành nào muốn có một ví dụ đã làm xong về đúng loại công cụ của mình trước khi tự dựng một cái, và [[stakeholders|nhà thiết kế học tập]] đang quyết định công cụ nên bắt sinh viên làm gì thay vì nên hiển thị gì. Chuyên gia phát triển giảng viên chạy workshop có sẵn một bộ ví dụ và prompt, còn các khóa dạy [[ai-literacy|năng lực AI]] qua việc xây dựng có được cả sản phẩm lẫn lời cảnh báo đi kèm.
 
 ## Ghi chú và lưu ý
 

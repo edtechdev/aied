@@ -19,7 +19,7 @@ level: [k 12, higher ed]
 confidence: high
 updated: "2026-10-31T11:14:02-04:00"
 translation_of: resources/learning-design-wiki
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

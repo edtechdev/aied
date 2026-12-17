@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## למי זה מיועד
 
-מורים בכל דיסציפלינה שרוצים דוגמה עבדה לסוג הכלי שלהם לפני שהם בונים אחד, ו[[learning-design|מעצבי הוראה]] שמחליטים מה הכלי צריך לגרום לסטודנט/ית לעשות ולא מה הוא צריך להציג. מפתחי סגל שמעבירים סדנאות מקבלים סט מוכן של דוגמאות והנחיות, וקורסים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה מקבלים גם את התוצרים וגם את הזהירות שמלווה אותם.
+מורים בכל דיסציפלינה שרוצים דוגמה עבדה לסוג הכלי שלהם לפני שהם בונים אחד, ו[[stakeholders|מעצבי הוראה]] שמחליטים מה הכלי צריך לגרום לסטודנט/ית לעשות ולא מה הוא צריך להציג. מפתחי סגל שמעבירים סדנאות מקבלים סט מוכן של דוגמאות והנחיות, וקורסים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה מקבלים גם את התוצרים וגם את הזהירות שמלווה אותם.
 
 ## הערות ואזהרות
 

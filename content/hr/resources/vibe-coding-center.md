@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Popratna stranica [primjera EduSynth Huba](https://mguhlin.github.io/funquiz/exa
 
 ## Za koga je
 
-Nastavnici i [[learning-design|dizajneri nastave]] u [[k-12|K-12]] i [[higher-ed|visokom obrazovanju]] koji mogu opisati alat koji žele i voljni su provjeriti što je pomoćnik proizveo. Odgovara i odjelu koji želi jedan zajednički kontrolni popis prije nego bilo tko objavi alat namijenjen studentima, te nastavnicima koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu, a ne kroz kritiku.
+Nastavnici i [[stakeholders|dizajneri nastave]] u [[k-12|K-12]] i [[higher-ed|visokom obrazovanju]] koji mogu opisati alat koji žele i voljni su provjeriti što je pomoćnik proizveo. Odgovara i odjelu koji želi jedan zajednički kontrolni popis prije nego bilo tko objavi alat namijenjen studentima, te nastavnicima koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu, a ne kroz kritiku.
 
 ## Napomene i upozorenja
 

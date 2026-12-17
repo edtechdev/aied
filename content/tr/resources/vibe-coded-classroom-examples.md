@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Altı grubu gözden geçirin: fen ve mühendislik, sağlık ve tıp, sosyal ve d
 
 ## Kimler için
 
-Kendi türünden bir aracın işlenmiş bir örneğini, bir tane üretmeden önce görmek isteyen her disiplinden öğretim elemanları ve bir aracın ne göstermesi gerektiğinden çok öğrenciye ne yaptırması gerektiğine karar veren [[learning-design|öğretim tasarımcıları]]. Atölye yürüten öğretim geliştiricileri hazır bir örnek ve istem seti edinir; [[ai-literacy|YZ okuryazarlığını]] inşa ederek öğreten dersler ise hem ürünleri hem de onlarla birlikte gelen uyarıyı alır.
+Kendi türünden bir aracın işlenmiş bir örneğini, bir tane üretmeden önce görmek isteyen her disiplinden öğretim elemanları ve bir aracın ne göstermesi gerektiğinden çok öğrenciye ne yaptırması gerektiğine karar veren [[stakeholders|öğretim tasarımcıları]]. Atölye yürüten öğretim geliştiricileri hazır bir örnek ve istem seti edinir; [[ai-literacy|YZ okuryazarlığını]] inşa ederek öğreten dersler ise hem ürünleri hem de onlarla birlikte gelen uyarıyı alır.
 
 ## Notlar ve uyarılar
 

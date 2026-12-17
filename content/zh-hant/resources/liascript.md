@@ -3,7 +3,7 @@ title: "LiaScript"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/liascript"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一種開放的 Markdown 方言，能把純文字檔變成瀏覽器中的互動課程，附有測驗與可執行的程式碼，另有一個用來建課的多代理助理。"
@@ -41,7 +41,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## 用來建課的教學代理
 
-專案也發布一個用來撰寫 LiaScript 課程的**[教學代理](https://github.com/LiaScript/teaching-agent)**，採 Boost Software License 1.0 授權。四個代理分別負責教學、視覺設計、學習者審閱與發布，圍繞單一專案檔運作，該檔案保存課程狀態；流程採「先定義」：目標、對象與教學法都在動筆之前定案，之後才過驗證關卡。草稿可以由指定的學習者人物誌來審閱，檢查[[cognitive-offloading|認知負荷]]與假設的先備知識。這個代理不綁定編輯器，能從同一份規格生成 Claude Code、Copilot、Codex、Cursor 或網頁聊天的設定；儲存庫本身也是現成的範例，內含一門關於歐盟 NIS2 指令的六單元課程，以及一份說明它如何產生的文件。
+專案也發布一個用來撰寫 LiaScript 課程的**[教學代理](https://github.com/LiaScript/teaching-agent)**，採 Boost Software License 1.0 授權。四個代理分別負責教學、視覺設計、學習者審閱與發布，圍繞單一專案檔運作，該檔案保存課程狀態；流程採「先定義」：目標、對象與教學法都在動筆之前定案，之後才過驗證關卡。草稿可以由指定的學習者人物誌來審閱，檢查[[cognitive-load-theory|認知負荷]]與假設的先備知識。這個代理不綁定編輯器，能從同一份規格生成 Claude Code、Copilot、Codex、Cursor 或網頁聊天的設定；儲存庫本身也是現成的範例，內含一門關於歐盟 NIS2 指令的六單元課程，以及一份說明它如何產生的文件。
 
 ## 說明與注意事項
 

@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Fire faser organiserer færdighederne. Domæneanalyse udtrækker elementer og ne
 
 ## Hvem det er til
 
-Undervisere, der vil se den forudsætningsstruktur, der ligger bag et kursus, [[learning-design|læringsdesignere]], der bygger [[adaptive-learning|adaptive]] forløb, og udviklere, der har brug for en principfast model i stedet for ad hoc-tagging. Forskere kan bruge pipelinen til at generere strukturer til undersøgelse, men bør behandle de resulterende grafer som hypoteser snarere end validerede domænemodeller.
+Undervisere, der vil se den forudsætningsstruktur, der ligger bag et kursus, [[stakeholders|læringsdesignere]], der bygger [[adaptive-learning|adaptive]] forløb, og udviklere, der har brug for en principfast model i stedet for ad hoc-tagging. Forskere kan bruge pipelinen til at generere strukturer til undersøgelse, men bør behandle de resulterende grafer som hypoteser snarere end validerede domænemodeller.
 
 ## Noter og forbehold
 

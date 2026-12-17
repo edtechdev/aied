@@ -3,7 +3,7 @@ title: "Kit Penyelidikan ES-LLMs"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Kit kebolehulangan berlesen MIT untuk seni bina tutoran ES-LLMs: peraturan pedagogi, penanda aras keselamatan 24 senario, simulator pelajar sintetik, rubrik penilaian dan hakim pelbagai LLM."

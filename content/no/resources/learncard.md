@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "En åpen kildekode-lommebok, SDK og nettverk for W3C Verifiable Credentials, med en CLI og en agentferdighet for å utstede merker og en MCP-kobling som lar Claude eller ChatGPT lese en elevs bevis og lagre øktsammendrag tilbake som verifiserbare poster."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-**LearnCard** er Learning Economy Foundations åpen kildekode-forsøk på en [[learner-identity|livslang læringsjournal]] som eleven eier i stedet for institusjonen: en lommebokapp på web, iOS og Android pluss et SDK og et nettverk for å utstede W3C Verifiable Credentials, vanligvis Open Badges 3.0, slik at et merke som er hentet i ett system kan verifiseres i et annet uten å kontakte utstederen.
+**LearnCard** er Learning Economy Foundations åpen kildekode-forsøk på en [[learner-identity|livslang læringsjournal]] som støtter [[lifelong-learning|livslang læring]] og som eleven eier i stedet for institusjonen: en lommebokapp på web, iOS og Android pluss et SDK og et nettverk for å utstede W3C Verifiable Credentials, vanligvis Open Badges 3.0, slik at et merke som er hentet i ett system kan verifiseres i et annet uten å kontakte utstederen.
 
 ## Hva du kan gjøre med den
 

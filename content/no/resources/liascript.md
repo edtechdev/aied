@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Quizer kommer i de formene en lærer forventer, blant annet flervalg, matrisesp�
 
 ## Undervisningsagenten for å bygge kurs
 
-Prosjektet publiserer også en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** for å forfatte LiaScript-kurs, lisensiert under Boost Software License 1.0. Fire agenter for undervisning, visuelt design, lærer gjennomgang og publisering arbeider rundt én prosjektfil som holder kursets tilstand, med en arbeidsflyt som definerer først: mål, målgruppe og didaktikk fastsettes før noe materiale skrives, og valideringsporter følger. Et utkast kan gjennomgås fra en navngitt lærerpersona for å sjekke [[cognitive-offloading|kognitiv belastning]] og forutsatt forkunnskap. Agenten er redigeringsuavhengig og genererer konfigurasjoner for Claude Code, Copilot, Codex, Cursor eller en nettsamtale fra én spesifikasjon, og repoet fungerer samtidig som et gjennomarbeidet eksempel, med et kurs i seks enheter om EUs NIS2-direktiv og et dokument som beskriver hvordan det ble laget.
+Prosjektet publiserer også en **[undervisningsagent](https://github.com/LiaScript/teaching-agent)** for å forfatte LiaScript-kurs, lisensiert under Boost Software License 1.0. Fire agenter for undervisning, visuelt design, lærer gjennomgang og publisering arbeider rundt én prosjektfil som holder kursets tilstand, med en arbeidsflyt som definerer først: mål, målgruppe og didaktikk fastsettes før noe materiale skrives, og valideringsporter følger. Et utkast kan gjennomgås fra en navngitt lærerpersona for å sjekke [[cognitive-load-theory|kognitiv belastning]] og forutsatt forkunnskap. Agenten er redigeringsuavhengig og genererer konfigurasjoner for Claude Code, Copilot, Codex, Cursor eller en nettsamtale fra én spesifikasjon, og repoet fungerer samtidig som et gjennomarbeidet eksempel, med et kurs i seks enheter om EUs NIS2-direktiv og et dokument som beskriver hvordan det ble laget.
 
 ## Merknader og forbehold
 

@@ -3,7 +3,7 @@ title: "Kimantawar Rubutu da Murya ke Kan Gaba"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/vfwa"
-source_updated: "2026-11-13T12:50:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Tsarin kimantawa mai matakai biyu da jagorar aiwatarwa: ɗaukar hujjar tunanin ɗalibi a kan tambayar da bai taɓa gani ba a lokacin da ake sa ido, ba tare da ba da maki ba, sannan a bi shi da rubutaccen aikin da ake ba da maki a gida tare da barin kayan aikin AI ba tare da ƙuntatawa ba, wanda aka haɗa da matakin farko ta hanyar shariʼar shaida, tare da viva na sharadi a lokuta da wannan haɗin bai bayyana ba."

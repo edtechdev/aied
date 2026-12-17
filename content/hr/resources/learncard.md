@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Novčanik, SDK i mreža otvorenog koda za W3C Verifiable Credentials, s CLI-jem i vještinom za agente za izdavanje znački te MCP konektorom koji Claudeu ili ChatGPT-u omogućuje čitanje učeničkih vjerodajnica i spremanje sažetaka sesija natrag kao provjerljivih zapisa."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**LearnCard** je pokušaj Learning Economy Foundation da otvorenim kodom izgradi [[learner-identity|zapis o cjeloživotnom učenju]] koji drži učenik, a ne ustanova: novčanik na webu, iOS-u i Androidu te SDK i mreža za izdavanje W3C Verifiable Credentials, obično Open Badges 3.0, tako da se značka preuzeta u jednom sustavu može provjeriti u drugom bez pozivanja izdavatelja.
+**LearnCard** je pokušaj Learning Economy Foundation da otvorenim kodom izgradi [[learner-identity|zapis]] o [[lifelong-learning|cjeloživotnom učenju]] koji drži učenik, a ne ustanova: novčanik na webu, iOS-u i Androidu te SDK i mreža za izdavanje W3C Verifiable Credentials, obično Open Badges 3.0, tako da se značka preuzeta u jednom sustavu može provjeriti u drugom bez pozivanja izdavatelja.
 
 ## Što možete raditi s tim
 

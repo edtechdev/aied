@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Doprovodná stránka [příkladů EduSynth Hub](https://mguhlin.github.io/funqui
 
 ## Pro koho je určen
 
-Učitelé a [[learning-design|návrháři výuky]] v [[k-12|K–12]] a [[higher-ed|vysokém školství]], kteří umějí popsat nástroj, který chtějí, a jsou ochotni zkontrolovat, co asistent vytvořil. Sedí také katedře, která chce jeden sdílený kontrolní seznam, než kdokoli publikuje nástroj pro studenty, a vyučujícím, kteří učí [[ai-literacy|gramotnost v oblasti AI]] stavěním, nikoli kritikou.
+Učitelé a [[stakeholders|návrháři výuky]] v [[k-12|K–12]] a [[higher-ed|vysokém školství]], kteří umějí popsat nástroj, který chtějí, a jsou ochotni zkontrolovat, co asistent vytvořil. Sedí také katedře, která chce jeden sdílený kontrolní seznam, než kdokoli publikuje nástroj pro studenty, a vyučujícím, kteří učí [[ai-literacy|gramotnost v oblasti AI]] stavěním, nikoli kritikou.
 
 ## Poznámky a upozornění
 

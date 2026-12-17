@@ -20,7 +20,7 @@ connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, a
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-11-28T18:30:00-05:00"
 translation_of: resources/es-llms-toolkit
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

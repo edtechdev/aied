@@ -3,7 +3,7 @@ title: "Fab AI"
 created: "2026-11-19T04:10:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
-summary: "A model leaderboard for education benchmarks aimed at low- and middle-income countries, covering pedagogy, foundational literacy, SEND, visual maths and multilingual performance, with price and open-weight columns."
+summary: "低・中所得国向けの教育ベンチマークにおけるモデルのリーダーボード。教授法、基礎的な読み書き、SEND、視覚的数学、多言語での性能を扱い、価格とオープンウェイトの列も備えています。"
 url: https://www.fab-ai.org/benchmarks
 author: "Fab AI"
 resource_type: [research collection, dataset or benchmark]
@@ -13,7 +13,7 @@ technology: [generative-ai]
 level: [primary education, secondary]
 audience: [policymakers, researchers, educational technology developers]
 translation_of: resources/fab-ai-benchmark-leaderboard
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

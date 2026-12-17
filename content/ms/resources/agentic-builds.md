@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: "resources/agentic-builds"
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ Enam laluan menyusun koleksi ini. Aplikasi pembelajaran kendiri ialah satu aktiv
 
 ## Untuk siapa
 
-Pensyarah dan [[learning-design|pereka pengajaran]] yang mahukan contoh siap bagi aplikasi kecil yang terikat pada satu masalah pengajaran, serta pemaju fakulti yang mencari model untuk diserahkan kepada rakan sekerja. Setiap binaan ialah laman statik yang [[vibe-coding|dibina secara vibe coding]] dan bukan platform: pembaca boleh membukanya dalam pelayar, dan sesebuah jabatan dapat melihat rupa sebuah rak apabila setiap projek cukup kecil untuk disiapkan.
+Pensyarah dan [[stakeholders|pereka pengajaran]] yang mahukan contoh siap bagi aplikasi kecil yang terikat pada satu masalah pengajaran, serta pemaju fakulti yang mencari model untuk diserahkan kepada rakan sekerja. Setiap binaan ialah laman statik yang [[vibe-coding|dibina secara vibe coding]] dan bukan platform: pembaca boleh membukanya dalam pelayar, dan sesebuah jabatan dapat melihat rupa sebuah rak apabila setiap projek cukup kecil untuk disiapkan.
 
 ## Nota dan kaveat
 

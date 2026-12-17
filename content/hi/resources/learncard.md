@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:40:00-05:00"
-updated: "2026-12-13T14:40:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "W3C Verifiable Credentials के लिए एक ओपन-सोर्स वॉलेट, SDK और नेटवर्क, साथ में बैज जारी करने के लिए CLI और एजेंट स्किल, और एक MCP कनेक्टर जो Claude या ChatGPT को शिक्षार्थी के क्रेडेंशियल पढ़ने और सत्र-सारांश को सत्यापन-योग्य रिकॉर्ड के रूप में वापस सहेजने देता है।"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
-**LearnCard** Learning Economy Foundation का [[learner-identity|आजीवन अधिगम रिकॉर्ड]] बनाने का ओपन-सोर्स प्रयास है, जिसे संस्था के बजाय शिक्षार्थी स्वयं रखता है: वेब, iOS और Android पर एक वॉलेट ऐप, साथ में W3C Verifiable Credentials जारी करने के लिए एक SDK और नेटवर्क, आम तौर पर Open Badges 3.0, ताकि एक सिस्टम में दावा किया गया बैज जारीकर्ता को कॉल किए बिना दूसरे में सत्यापित हो सके।
+**LearnCard** Learning Economy Foundation का [[learner-identity|आजीवन अधिगम रिकॉर्ड]] बनाने का ओपन-सोर्स प्रयास है, जिसे संस्था के बजाय शिक्षार्थी स्वयं रखता है और जो [[lifelong-learning|आजीवन अधिगम]] को सक्षम करता है: वेब, iOS और Android पर एक वॉलेट ऐप, साथ में W3C Verifiable Credentials जारी करने के लिए एक SDK और नेटवर्क, आम तौर पर Open Badges 3.0, ताकि एक सिस्टम में दावा किया गया बैज जारीकर्ता को कॉल किए बिना दूसरे में सत्यापित हो सके।
 
 ## इसके साथ आप क्या कर सकते हैं
 

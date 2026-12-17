@@ -3,7 +3,7 @@ title: "Gemini Notebook"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/gemini-notebook"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "በምንጮች ላይ የተመሠረተ የGoogle የማስታወሻ ደብተር ረዳት (እስከ ጁላይ 2026 ድረስ NotebookLM)፦ የሰነዶች ስብስብ ጫንና ጥያቄዎችን ጠይቅ፣ የጥናት አጋዥዎችን ፍጠር፣ እንዲሁም በእነዚያ ምንጮች ላይ የተመሠረቱ የድምጽ፣ የቪዲዮና የስላይድ ውጤቶችን አዘጋጅ።"

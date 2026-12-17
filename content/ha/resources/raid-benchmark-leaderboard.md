@@ -3,7 +3,7 @@ title: "Jerin matsayi na RAID Benchmark"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/raid-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Jerin matsayi na jamaʼa na masu gano rubutun da AI ya ƙirƙira, wanda aka auna a kan RAID, maʼaunin awo da aka gina don gwada juriya ga model ɗin, fannoni, saitunan ƙaddamarwa da hare-haren ƙeta."

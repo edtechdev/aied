@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-MyEssayFeedback stellt die Lehrkraft zwischen Studierende und Modell. Statt Studierenden einen allgemeinen [[conversational-ai|Chatbot]] in die Hand zu geben, legt eine Lehrkraft eine Aufgabe fest, wählt aus, welche Arten von Feedback die KI geben darf, und liest dann sowohl die Entwürfe als auch die schriftlichen Reflexionen der Studierenden darüber, was die KI gesagt hat. Das Design wettet darauf, dass der Wert von [[feedback|KI-Feedback]] im Überarbeitungsgespräch liegt, das es auslöst, nicht in der Menge der Kommentare, die es erzeugt.
+MyEssayFeedback stellt die Lehrkraft zwischen Studierende und Modell. Statt Studierenden einen allgemeinen [[conversational-ai|Chatbot]] in die Hand zu geben, legt eine Lehrkraft eine Aufgabe fest, wählt aus, welche Arten von Feedback die KI geben darf, und liest dann sowohl die Entwürfe als auch die schriftlichen Reflexionen der Studierenden darüber, was die KI gesagt hat. Das Design wettet darauf, dass der Wert von [[ai-feedback-quality|KI-Feedback]] im Überarbeitungsgespräch liegt, das es auslöst, nicht in der Menge der Kommentare, die es erzeugt.
 
 ## Was man damit tun kann
 

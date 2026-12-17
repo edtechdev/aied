@@ -17,7 +17,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-MyEssayFeedback pune instructorul între student și model. În loc să le dea studenților un [[conversational-ai|chatbot]] general, un instructor stabilește o temă, alege ce tipuri de feedback poate da IA și apoi citește atât ciornele, cât și reflecțiile scrise ale studenților despre ce a spus IA. Designul pariază că valoarea [[feedback|feedbackului cu IA]] stă în conversația de revizuire pe care o pornește, nu în volumul de comentarii pe care le produce.
+MyEssayFeedback pune instructorul între student și model. În loc să le dea studenților un [[conversational-ai|chatbot]] general, un instructor stabilește o temă, alege ce tipuri de feedback poate da IA și apoi citește atât ciornele, cât și reflecțiile scrise ale studenților despre ce a spus IA. Designul pariază că valoarea [[ai-feedback-quality|feedbackului cu IA]] stă în conversația de revizuire pe care o pornește, nu în volumul de comentarii pe care le produce.
 
 ## Ce poți face cu ea
 

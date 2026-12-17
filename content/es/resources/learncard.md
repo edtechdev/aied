@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Un monedero, un SDK y una red de código abierto para W3C Verifiable Credentials, con una CLI y una skill para agentes con la que emitir insignias, y un conector MCP que permite a Claude o ChatGPT leer las credenciales de un estudiante y guardar resúmenes de sesión como registros verificables."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-**LearnCard** es el intento de código abierto de la Learning Economy Foundation por un [[learner-identity|registro de aprendizaje permanente]] que guarda quien aprende y no la institución: una aplicación de monedero para web, iOS y Android, además de un SDK y una red para emitir W3C Verifiable Credentials, normalmente Open Badges 3.0, de modo que una insignia obtenida en un sistema pueda verificarse en otro sin llamar al emisor.
+**LearnCard** es el intento de código abierto de la Learning Economy Foundation por un [[learner-identity|registro de aprendizaje permanente]] que apoya el [[lifelong-learning|aprendizaje a lo largo de la vida]], que guarda quien aprende y no la institución: una aplicación de monedero para web, iOS y Android, además de un SDK y una red para emitir W3C Verifiable Credentials, normalmente Open Badges 3.0, de modo que una insignia obtenida en un sistema pueda verificarse en otro sin llamar al emisor.
 
 ## Qué puede hacer con ella
 

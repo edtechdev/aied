@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Un portofel open-source, un SDK și o rețea pentru W3C Verifiable Credentials, cu un CLI și o abilitate de agent pentru emiterea de insigne, plus un conector MCP care îi permite lui Claude sau ChatGPT să citească credențialele unui cursant și să salveze rezumatele sesiunilor înapoi ca înregistrări verificabile."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-**LearnCard** este încercarea open-source a Learning Economy Foundation de a crea o [[learner-identity|evidență a învățării pe tot parcursul vieții]] pe care o deține cursantul, nu instituția: o aplicație de tip portofel pe web, iOS și Android, plus un SDK și o rețea pentru emiterea de W3C Verifiable Credentials, de obicei Open Badges 3.0, astfel încât o insignă revendicată într-un sistem să poată fi verificată în altul fără a apela emitentul.
+**LearnCard** este încercarea open-source a Learning Economy Foundation de a crea o [[learner-identity|evidență a învățării]] care sprijină [[lifelong-learning|învățarea pe tot parcursul vieții]], una pe care o deține cursantul, nu instituția: o aplicație de tip portofel pe web, iOS și Android, plus un SDK și o rețea pentru emiterea de W3C Verifiable Credentials, de obicei Open Badges 3.0, astfel încât o insignă revendicată într-un sistem să poată fi verificată în altul fără a apela emitentul.
 
 ## Ce poți face cu el
 

@@ -3,7 +3,7 @@ title: "Knowledge Spaces"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Jerin ƙwarewar wakilai goma na Claude Code kyauta ne kuma mai lasisin MIT wanda ke mayar da kayan kwas zuwa taswirar ilimi ta Knowledge Space Theory, kimantawa masu daidaitawa da tsare-tsaren koyarwa na musamman."
@@ -38,7 +38,7 @@ Matakai huɗu ne ke tsara ƙwarewar. Nazarin fage yana fitar da abubuwa kuma yan
 
 ## Ga wa aka yi shi
 
-Ga malamai waɗanda suke son ganin tsarin abubuwan da ake buƙata kafin kowane abu a bayan kwas, [[learning-design|masu ƙirar koyarwa]] da ke gina hanyoyi [[adaptive-learning|masu daidaitawa]], da masu ƙirƙira waɗanda suke buƙatar tsari mai bin ƙaʼida maimakon yi wa abubuwa alama yadda ya zo. Masu bincike na iya amfani da tsarin don samar da tsare-tsare na nazari, amma ya kamata su ɗauki jadawalin da aka samu a matsayin hasashe maimakon tsarin fage da aka tabbatar.
+Ga malamai waɗanda suke son ganin tsarin abubuwan da ake buƙata kafin kowane abu a bayan kwas, [[stakeholders|masu ƙirar koyarwa]] da ke gina hanyoyi [[adaptive-learning|masu daidaitawa]], da masu ƙirƙira waɗanda suke buƙatar tsari mai bin ƙaʼida maimakon yi wa abubuwa alama yadda ya zo. Masu bincike na iya amfani da tsarin don samar da tsare-tsare na nazari, amma ya kamata su ɗauki jadawalin da aka samu a matsayin hasashe maimakon tsarin fage da aka tabbatar.
 
 ## Bayanai da lura
 

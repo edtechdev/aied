@@ -19,7 +19,7 @@ confidence: high
 created: "2026-10-26T21:38:51-04:00"
 updated: "2026-11-05T16:18:46-05:00"
 translation_of: resources/learning-design-wiki
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

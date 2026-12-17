@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "ለW3C Verifiable Credentials ክፍት ምንጭ የኪስ ቦርሳ፣ SDK እና ኔትወርክ፣ ባጅ ለማውጣት CLI እና የagent ክህሎት፣ እንዲሁም Claude ወይም ChatGPT የተማሪን ምስክርነቶች እንዲያነብና የክፍለ ጊዜ ማጠቃለያዎችን እንደ ተረጋገጡ መዝገቦች እንዲመልስ የሚያስችል MCP አያያዥ።"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።*
 
-**LearnCard** የLearning Economy Foundation ክፍት ምንጭ ሙከራ ነው፦ ተቋሙ ሳይሆን ተማሪው የሚይዘው [[learner-identity|የዕድሜ ልክ የትምህርት መዝገብ]]፤ በድር፣ iOSና Android ላይ የኪስ ቦርሳ መተግበሪያ እንዲሁም W3C Verifiable Credentials — በተለምዶ Open Badges 3.0 — ለማውጣት SDK እና ኔትወርክ፣ ስለዚህ በአንድ ሥርዓት የተጠየቀ ባጅ አውጪውን ሳይደውል በሌላ ሥርዓት ሊረጋገጥ ይችላል።
+**LearnCard** የLearning Economy Foundation ክፍት ምንጭ ሙከራ ነው፦ ተቋሙ ሳይሆን ተማሪው የሚይዘው፣ ለ[[lifelong-learning|የዕድሜ ልክ ትምህርት]] ድጋፍ የሚሰጥ [[learner-identity|የዕድሜ ልክ የትምህርት መዝገብ]]፤ በድር፣ iOSና Android ላይ የኪስ ቦርሳ መተግበሪያ እንዲሁም W3C Verifiable Credentials — በተለምዶ Open Badges 3.0 — ለማውጣት SDK እና ኔትወርክ፣ ስለዚህ በአንድ ሥርዓት የተጠየቀ ባጅ አውጪውን ሳይደውል በሌላ ሥርዓት ሊረጋገጥ ይችላል።
 
 ## በእሱ ምን ማድረግ ይቻላል
 

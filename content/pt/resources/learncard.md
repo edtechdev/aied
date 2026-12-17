@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Uma carteira, SDK e rede de código aberto para W3C Verifiable Credentials, com uma CLI e uma skill de agente para emitir badges e um conector MCP que permite ao Claude ou ao ChatGPT ler as credenciais de um estudante e salvar resumos de sessão de volta como registros verificáveis."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-**LearnCard** é a tentativa da Learning Economy Foundation de criar, em código aberto, um [[learner-identity|registro de aprendizagem ao longo da vida]] que fica com o estudante e não com a instituição: um aplicativo de carteira na web, no iOS e no Android, além de um SDK e uma rede para emitir W3C Verifiable Credentials, normalmente Open Badges 3.0, de modo que um badge resgatado em um sistema possa ser verificado em outro sem consultar o emissor.
+**LearnCard** é a tentativa da Learning Economy Foundation de criar, em código aberto, um [[learner-identity|registro de aprendizagem]] que apoia a [[lifelong-learning|aprendizagem ao longo da vida]] e fica com o estudante e não com a instituição: um aplicativo de carteira na web, no iOS e no Android, além de um SDK e uma rede para emitir W3C Verifiable Credentials, normalmente Open Badges 3.0, de modo que um badge resgatado em um sistema possa ser verificado em outro sem consultar o emissor.
 
 ## O que você pode fazer com ele
 

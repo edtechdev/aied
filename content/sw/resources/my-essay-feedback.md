@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-MyEssayFeedback humweka mwalimu kati ya mwanafunzi na modeli. Badala ya kumpa mwanafunzi [[conversational-ai|chatbot]] ya jumla, mwalimu huweka kazi, huchagua aina za maoni ambazo AI inaweza kutoa, kisha husoma rasimu na tafakari zilizoandikwa na wanafunzi kuhusu kile AI ilichosema. Muundo unaweka dau kwamba thamani ya [[feedback|maoni ya AI]] iko katika mazungumzo ya marekebisho inayoanzisha, si katika wingi wa maoni inayozalisha.
+MyEssayFeedback humweka mwalimu kati ya mwanafunzi na modeli. Badala ya kumpa mwanafunzi [[conversational-ai|chatbot]] ya jumla, mwalimu huweka kazi, huchagua aina za maoni ambazo AI inaweza kutoa, kisha husoma rasimu na tafakari zilizoandikwa na wanafunzi kuhusu kile AI ilichosema. Muundo unaweka dau kwamba thamani ya [[ai-feedback-quality|maoni ya AI]] iko katika mazungumzo ya marekebisho inayoanzisha, si katika wingi wa maoni inayozalisha.
 
 ## Unachoweza kufanya nacho
 

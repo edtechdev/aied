@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "یک کیف پول، SDK و شبکهٔ متن‌باز برای W3C Verifiable Credentials، با یک CLI و مهارت عامل برای صدور نشان و یک کانکتور MCP که به Claude یا ChatGPT اجازه می‌دهد اعتبارنامه‌های یک یادگیرنده را بخوانند و خلاصهٔ جلسه را به‌عنوان پرونده‌های قابل راستی‌آزمایی ذخیره کنند."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
-**LearnCard** تلاش متن‌باز بنیاد Learning Economy برای یک [[learner-identity|پروندهٔ یادگیری مادام‌العمر]] است که خود یادگیرنده نگه دارد نه مؤسسه: یک برنامهٔ کیف پول روی وب، iOS و Android به‌همراه یک SDK و شبکه برای صدور W3C Verifiable Credentials، معمولاً Open Badges 3.0، تا نشانی که در یک سامانه دریافت شده در سامانهٔ دیگر بدون تماس با صادرکننده قابل راستی‌آزمایی باشد.
+**LearnCard** تلاش متن‌باز بنیاد Learning Economy برای یک [[learner-identity|پروندهٔ یادگیری مادام‌العمر]] (با پشتیبانی از [[lifelong-learning|یادگیری مادام‌العمر]]) است که خود یادگیرنده نگه دارد نه مؤسسه: یک برنامهٔ کیف پول روی وب، iOS و Android به‌همراه یک SDK و شبکه برای صدور W3C Verifiable Credentials، معمولاً Open Badges 3.0، تا نشانی که در یک سامانه دریافت شده در سامانهٔ دیگر بدون تماس با صادرکننده قابل راستی‌آزمایی باشد.
 
 ## با آن چه می‌توان کرد
 

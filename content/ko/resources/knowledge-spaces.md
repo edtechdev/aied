@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ ai_assist:
 
 ## 누구를 위한 것인가
 
-과목 뒤의 선수 구조를 보고 싶은 교수자, [[learning-design|교수 설계자]]로서 [[adaptive-learning|적응형]] 경로를 만드는 사람, 임시방편적 태깅이 아닌 원리에 기반한 모델이 필요한 개발자입니다. 연구자는 이 파이프라인으로 연구용 구조를 생성할 수 있지만, 나온 그래프는 검증된 영역 모델이 아니라 가설로 다루어야 합니다.
+과목 뒤의 선수 구조를 보고 싶은 교수자, [[stakeholders|교수 설계자]]로서 [[adaptive-learning|적응형]] 경로를 만드는 사람, 임시방편적 태깅이 아닌 원리에 기반한 모델이 필요한 개발자입니다. 연구자는 이 파이프라인으로 연구용 구조를 생성할 수 있지만, 나온 그래프는 검증된 영역 모델이 아니라 가설로 다루어야 합니다.
 
 ## 참고사항과 유의점
 

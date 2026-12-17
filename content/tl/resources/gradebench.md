@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [automated-assessment, assessment-validity, benchmark]
 translation_of: "resources/gradebench"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 

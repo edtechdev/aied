@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Kvízy prichádzajú vo formách, ktoré učiteľ očakáva, vrátane výberu z 
 
 ## Učiaci agent na tvorbu kurzov
 
-Projekt zverejňuje aj **[učiaceho agenta](https://github.com/LiaScript/teaching-agent)** na tvorbu kurzov LiaScript, licencovaného pod Boost Software License 1.0. Štyria agenti pre výučbu, vizuálny dizajn, recenziu zo strany študenta a publikovanie pracujú okolo jedného projektového súboru, ktorý drží stav kurzu, s postupom najprv definovať: ciele, publikum a didaktika sa vyriešia predtým, než sa napíše akýkoľvek materiál, a nasledujú validačné brány. Koncept sa dá recenzovať z pohľadu pomenovanej persony študenta na kontrolu [[cognitive-offloading|kognitívnej záťaže]] a predpokladaných predchádzajúcich vedomostí. Agent nie je viazaný na editor a z jednej špecifikácie generuje konfigurácie pre Claude Code, Copilot, Codex, Cursor alebo webový chat, pričom repozitár slúži aj ako rozpracovaný príklad — drží šesťjednotkový kurz o smernici EÚ NIS2 a dokument opisujúci, ako vznikol.
+Projekt zverejňuje aj **[učiaceho agenta](https://github.com/LiaScript/teaching-agent)** na tvorbu kurzov LiaScript, licencovaného pod Boost Software License 1.0. Štyria agenti pre výučbu, vizuálny dizajn, recenziu zo strany študenta a publikovanie pracujú okolo jedného projektového súboru, ktorý drží stav kurzu, s postupom najprv definovať: ciele, publikum a didaktika sa vyriešia predtým, než sa napíše akýkoľvek materiál, a nasledujú validačné brány. Koncept sa dá recenzovať z pohľadu pomenovanej persony študenta na kontrolu [[cognitive-load-theory|kognitívnej záťaže]] a predpokladaných predchádzajúcich vedomostí. Agent nie je viazaný na editor a z jednej špecifikácie generuje konfigurácie pre Claude Code, Copilot, Codex, Cursor alebo webový chat, pričom repozitár slúži aj ako rozpracovaný príklad — drží šesťjednotkový kurz o smernici EÚ NIS2 a dokument opisujúci, ako vznikol.
 
 ## Poznámky a výhrady
 

@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "En öppen källkodsplånbok, SDK och ett nätverk för W3C Verifiable Credentials, med ett CLI och en agentskill för att utfärda badges och en MCP-anslutning som låter Claude eller ChatGPT läsa en elevs meriter och spara sessionssammanfattningar tillbaka som verifierbara poster."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-**LearnCard** är Learning Economy Foundations öppen källkods-försök till en [[learner-identity|livslång lärandepost]] som eleven äger i stället för institutionen: en plånboksapp på webb, iOS och Android plus ett SDK och ett nätverk för att utfärda W3C Verifiable Credentials, vanligen Open Badges 3.0, så att en badge som hämtats i ett system kan verifieras i ett annat utan att fråga utfärdaren.
+**LearnCard** är Learning Economy Foundations öppen källkods-försök till en [[learner-identity|livslång lärandepost]] som stöder [[lifelong-learning|livslångt lärande]] och som eleven äger i stället för institutionen: en plånboksapp på webb, iOS och Android plus ett SDK och ett nätverk för att utfärda W3C Verifiable Credentials, vanligen Open Badges 3.0, så att en badge som hämtats i ett system kan verifieras i ett annat utan att fråga utfärdaren.
 
 ## Vad du kan göra med den
 

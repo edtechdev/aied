@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Den ledsagende [EduSynth Hub-eksempelside](https://mguhlin.github.io/funquiz/exa
 
 ## Hvem den er for
 
-Lærere og [[learning-design|undervisningsdesignere]] i [[k-12|K-12]] og [[higher-ed|videregående uddannelse]], der kan beskrive det værktøj, de vil have, og er villige til at tjekke, hvad assistenten producerede. Den passer også til en afdeling, der vil have én fælles tjekliste, før nogen publicerer et elevvendt værktøj, og til undervisere, der underviser i [[ai-literacy|AI-kompetence]] gennem byggeri frem for gennem kritik.
+Lærere og [[stakeholders|undervisningsdesignere]] i [[k-12|K-12]] og [[higher-ed|videregående uddannelse]], der kan beskrive det værktøj, de vil have, og er villige til at tjekke, hvad assistenten producerede. Den passer også til en afdeling, der vil have én fælles tjekliste, før nogen publicerer et elevvendt værktøj, og til undervisere, der underviser i [[ai-literacy|AI-kompetence]] gennem byggeri frem for gennem kritik.
 
 ## Noter og forbehold
 

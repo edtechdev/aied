@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ A segunda metade é um procedimento de construção. O primeiro prompt de Bowen 
 
 ## Para quem é
 
-Professores de qualquer disciplina que querem um exemplo trabalhado do seu próprio tipo de ferramenta antes de construir uma, e [[learning-design|designers instrucionais]] decidindo o que uma ferramenta deve fazer o estudante fazer, e não o que ela deve exibir. Desenvolvedores de corpo docente que conduzem oficinas ganham um conjunto pronto de exemplos e prompts, e cursos que ensinam [[ai-literacy|letramento em IA]] por meio da construção ganham tanto os artefatos quanto a cautela que vem com eles.
+Professores de qualquer disciplina que querem um exemplo trabalhado do seu próprio tipo de ferramenta antes de construir uma, e [[stakeholders|designers instrucionais]] decidindo o que uma ferramenta deve fazer o estudante fazer, e não o que ela deve exibir. Desenvolvedores de corpo docente que conduzem oficinas ganham um conjunto pronto de exemplos e prompts, e cursos que ensinam [[ai-literacy|letramento em IA]] por meio da construção ganham tanto os artefatos quanto a cautela que vem com eles.
 
 ## Observações e ressalvas
 

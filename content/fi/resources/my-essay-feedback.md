@@ -15,7 +15,7 @@ assessment: [ai-feedback-quality, feedback-literacy, formative-assessment]
 ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: resources/my-essay-feedback
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-MyEssayFeedback asettaa opettajan opiskelijan ja mallin väliin. Sen sijaan että opiskelijalle annettaisiin yleinen [[conversational-ai|chatbotti]], opettaja asettaa tehtävän, valitsee, millaista palautetta tekoäly saa antaa, ja lukee sitten sekä luonnokset että opiskelijoiden kirjalliset refleksiot siitä, mitä tekoäly sanoi. Suunnittelu lyö vetoa siitä, että [[feedback|tekoälypalautteen]] arvo on muokkauskeskustelussa, jonka se aloittaa, ei sen tuottamien kommenttien määrässä.
+MyEssayFeedback asettaa opettajan opiskelijan ja mallin väliin. Sen sijaan että opiskelijalle annettaisiin yleinen [[conversational-ai|chatbotti]], opettaja asettaa tehtävän, valitsee, millaista palautetta tekoäly saa antaa, ja lukee sitten sekä luonnokset että opiskelijoiden kirjalliset refleksiot siitä, mitä tekoäly sanoi. Suunnittelu lyö vetoa siitä, että [[ai-feedback-quality|tekoälypalautteen]] arvo on muokkauskeskustelussa, jonka se aloittaa, ei sen tuottamien kommenttien määrässä.
 
 ## Mitä sillä voi tehdä
 

@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Eşlik eden [EduSynth Hub örnekleri](https://mguhlin.github.io/funquiz/examples
 
 ## Kimler için
 
-İstedikleri aracı tarif edebilen ve asistanın ürettiğini denetlemeye istekli [[k-12|K-12]] ve [[higher-ed|yükseköğretim]] öğretmenleri ile [[learning-design|öğretim tasarımcıları]]. Herkes öğrenciye dönük bir araç yayımlamadan önce tek bir ortak kontrol listesi isteyen bir bölüme de uyar; [[ai-literacy|YZ okuryazarlığını]] eleştiri yoluyla değil inşa ederek öğreten öğretim elemanlarına da.
+İstedikleri aracı tarif edebilen ve asistanın ürettiğini denetlemeye istekli [[k-12|K-12]] ve [[higher-ed|yükseköğretim]] öğretmenleri ile [[stakeholders|öğretim tasarımcıları]]. Herkes öğrenciye dönük bir araç yayımlamadan önce tek bir ortak kontrol listesi isteyen bir bölüme de uyar; [[ai-literacy|YZ okuryazarlığını]] eleştiri yoluyla değil inşa ederek öğreten öğretim elemanlarına da.
 
 ## Notlar ve uyarılar
 

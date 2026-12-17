@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Sisarsivu [EduSynth Hub examples](https://mguhlin.github.io/funquiz/examples.htm
 
 ## Kenelle se on tarkoitettu
 
-Opettajille ja [[learning-design|opetussuunnittelijoille]] [[k-12|K–12:ssa]] ja [[higher-ed|korkeakoulutuksessa]], jotka osaavat kuvata haluamansa työkalun ja ovat valmiita tarkistamaan, mitä avustaja tuotti. Se sopii myös osastolle, joka haluaa yhden jaetun tarkistuslistan ennen kuin kukaan julkaisee opiskelijoille suunnatun työkalun, ja opettajille, jotka opettavat [[ai-literacy|tekoälylukutaitoa]] rakentamisen eikä kritiikin kautta.
+Opettajille ja [[stakeholders|opetussuunnittelijoille]] [[k-12|K–12:ssa]] ja [[higher-ed|korkeakoulutuksessa]], jotka osaavat kuvata haluamansa työkalun ja ovat valmiita tarkistamaan, mitä avustaja tuotti. Se sopii myös osastolle, joka haluaa yhden jaetun tarkistuslistan ennen kuin kukaan julkaisee opiskelijoille suunnatun työkalun, ja opettajille, jotka opettavat [[ai-literacy|tekoälylukutaitoa]] rakentamisen eikä kritiikin kautta.
 
 ## Huomioita ja varauksia
 

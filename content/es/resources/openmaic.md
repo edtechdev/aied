@@ -21,7 +21,7 @@ connected_resources: [deeptutor, lesson-md]
 connected_videos: [openmaic-one-click-classroom]
 translation_of: resources/openmaic
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

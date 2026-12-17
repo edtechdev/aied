@@ -18,7 +18,7 @@ assessment: [assessment]
 audience: [instructors, instructional designers, educational technology developers, researchers]
 level: [higher ed]
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Cuatro fases organizan las habilidades. El análisis de dominio extrae ítems y 
 
 ## Para quién es
 
-Profesorado que quiere ver la estructura de prerrequisitos que hay detrás de un curso, [[learning-design|diseñadores instruccionales]] que construyen itinerarios [[adaptive-learning|adaptativos]] y desarrolladores que necesitan un modelo con fundamento en lugar de un etiquetado ad hoc. El personal investigador puede usar el pipeline para generar estructuras de estudio, pero debería tratar los grafos resultantes como hipótesis y no como modelos de dominio validados.
+Profesorado que quiere ver la estructura de prerrequisitos que hay detrás de un curso, [[stakeholders|diseñadores instruccionales]] que construyen itinerarios [[adaptive-learning|adaptativos]] y desarrolladores que necesitan un modelo con fundamento en lugar de un etiquetado ad hoc. El personal investigador puede usar el pipeline para generar estructuras de estudio, pero debería tratar los grafos resultantes como hipótesis y no como modelos de dominio validados.
 
 ## Notas y advertencias
 

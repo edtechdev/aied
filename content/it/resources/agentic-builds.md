@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Sei percorsi organizzano la raccolta. Le app di apprendimento autonome sono una 
 
 ## A chi si rivolge
 
-Docenti e [[learning-design|progettisti didattici]] che vogliono un esempio concreto di una piccola app legata a un problema didattico, e formatori di facoltà in cerca di modelli da passare ai colleghi. Ogni costruzione è un sito statico [[vibe-coding|vibe-coded]] anziché una piattaforma: un lettore può aprirlo nel browser, e un dipartimento può vedere che aspetto ha uno scaffale quando ogni progetto è abbastanza piccolo da essere finito.
+Docenti e [[stakeholders|progettisti didattici]] che vogliono un esempio concreto di una piccola app legata a un problema didattico, e formatori di facoltà in cerca di modelli da passare ai colleghi. Ogni costruzione è un sito statico [[vibe-coding|vibe-coded]] anziché una piattaforma: un lettore può aprirlo nel browser, e un dipartimento può vedere che aspetto ha uno scaffale quando ogni progetto è abbastanza piccolo da essere finito.
 
 ## Note e avvertenze
 

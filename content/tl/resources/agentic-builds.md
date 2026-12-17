@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
 translation_of: "resources/agentic-builds"
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 
 ---
@@ -41,7 +41,7 @@ Anim na landas ang nag-aayos ng koleksiyon. Ang mga stand-alone na app sa pagkat
 
 ## Para kanino ito
 
-Para sa mga instruktor at [[learning-design|tagadisenyo ng pagkatuto]] na gusto ng isang natapos nang halimbawa ng maliit na app na nakatali sa isang suliranin sa pagtuturo, at sa mga tagapagpaunlad ng fakulti na naghahanap ng modelong maibibigay sa mga kasamahan. Ang bawat build ay isang static na site na [[vibe-coding|vibe-coded]] kaysa isang plataporma: mabubuksan ito ng mambabasa sa isang browser, at makikita ng isang departamento kung ano ang hitsura ng isang istante kapag ang bawat proyekto ay sapat na maliit upang matapos.
+Para sa mga instruktor at [[stakeholders|tagadisenyo ng pagkatuto]] na gusto ng isang natapos nang halimbawa ng maliit na app na nakatali sa isang suliranin sa pagtuturo, at sa mga tagapagpaunlad ng fakulti na naghahanap ng modelong maibibigay sa mga kasamahan. Ang bawat build ay isang static na site na [[vibe-coding|vibe-coded]] kaysa isang plataporma: mabubuksan ito ng mambabasa sa isang browser, at makikita ng isang departamento kung ano ang hitsura ng isang istante kapag ang bawat proyekto ay sapat na maliit upang matapos.
 
 ## Mga Tala at Paalala
 

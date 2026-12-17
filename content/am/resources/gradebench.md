@@ -3,7 +3,7 @@ title: "GradeBench"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/gradebench"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "ከፍተኛ አቅም ያላቸው ሞዴሎች በእጅ የተጻፉ እውነተኛ የዩኒቨርሲቲ STEM መልሶችን አስተማሪው ከመረጣቸው የመስፈርት ንጥሎች ጋር እንዴት እንደሚያጣጥሙ የሚያሳይ ለሕዝብ ክፍት የደረጃ ሰንጠረዥ።"

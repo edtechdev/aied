@@ -19,7 +19,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-11-28T18:30:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ ai_assist:
 
 ## 它面向谁
 
-想看到一门课程背后先修结构的教师、构建[[adaptive-learning|自适应]]路径的[[learning-design|教学设计者]]，以及需要原则化模型而非临时打标签的开发者。研究者可以用这套流程为研究生成结构，但应把得到的图谱当作假设，而不是经验证的领域模型。
+想看到一门课程背后先修结构的教师、构建[[adaptive-learning|自适应]]路径的[[stakeholders|教学设计者]]，以及需要原则化模型而非临时打标签的开发者。研究者可以用这套流程为研究生成结构，但应把得到的图谱当作假设，而不是经验证的领域模型。
 
 ## 备注与注意事项
 

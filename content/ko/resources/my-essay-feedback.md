@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-MyEssayFeedback은 학생과 모델 사이에 교수자를 둡니다. 학생에게 일반 [[conversational-ai|챗봇]]을 건네는 대신, 교수자가 과제를 정하고, AI가 어떤 종류의 피드백을 줄 수 있는지 고르고, 초안과 AI가 한 말에 대한 학생의 서면 성찰을 함께 읽습니다. 이 설계는 [[feedback|AI 피드백]]의 가치가 만들어 내는 논평의 양이 아니라 그것이 시작하는 수정 대화에 있다고 봅니다.
+MyEssayFeedback은 학생과 모델 사이에 교수자를 둡니다. 학생에게 일반 [[conversational-ai|챗봇]]을 건네는 대신, 교수자가 과제를 정하고, AI가 어떤 종류의 피드백을 줄 수 있는지 고르고, 초안과 AI가 한 말에 대한 학생의 서면 성찰을 함께 읽습니다. 이 설계는 [[ai-feedback-quality|AI 피드백]]의 가치가 만들어 내는 논평의 양이 아니라 그것이 시작하는 수정 대화에 있다고 봅니다.
 
 ## 이것으로 할 수 있는 것
 

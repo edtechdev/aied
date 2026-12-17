@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Sechs Pfade ordnen die Sammlung. Eigenständige Lern-Apps sind eine fokussierte 
 
 ## Für wen es gedacht ist
 
-Lehrende und [[learning-design|Instructional Designer]], die ein ausgearbeitetes Beispiel für eine kleine App zu einem einzigen Lehrproblem suchen, sowie Faculty Developer, die Modelle suchen, die sie an Kolleginnen und Kollegen weitergeben können. Jeder Build ist eine mit [[vibe-coding|Vibe Coding]] gebaute statische Website statt einer Plattform: Eine Leserin kann sie im Browser öffnen, und ein Fachbereich sieht, wie ein Regal aussieht, wenn jedes Projekt klein genug ist, um fertig zu werden.
+Lehrende und [[stakeholders|Instructional Designer]], die ein ausgearbeitetes Beispiel für eine kleine App zu einem einzigen Lehrproblem suchen, sowie Faculty Developer, die Modelle suchen, die sie an Kolleginnen und Kollegen weitergeben können. Jeder Build ist eine mit [[vibe-coding|Vibe Coding]] gebaute statische Website statt einer Plattform: Eine Leserin kann sie im Browser öffnen, und ein Fachbereich sieht, wie ein Regal aussieht, wenn jedes Projekt klein genug ist, um fertig zu werden.
 
 ## Anmerkungen und Vorbehalte
 

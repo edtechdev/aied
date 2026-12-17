@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## 누구를 위한 것인가
 
-하나의 교수 문제에 묶인 작은 앱의 실제 사례를 원하는 교수자와 [[learning-design|교수 설계자]], 동료에게 건넬 모델을 찾는 교수진 개발자입니다. 각 빌드는 플랫폼이 아니라 [[vibe-coding|바이브 코딩으로 만든]] 정적 사이트입니다. 독자는 브라우저에서 바로 열 수 있고, 학과는 모든 프로젝트가 끝낼 수 있을 만큼 작을 때 선반이 어떤 모습인지 볼 수 있습니다.
+하나의 교수 문제에 묶인 작은 앱의 실제 사례를 원하는 교수자와 [[stakeholders|교수 설계자]], 동료에게 건넬 모델을 찾는 교수진 개발자입니다. 각 빌드는 플랫폼이 아니라 [[vibe-coding|바이브 코딩으로 만든]] 정적 사이트입니다. 독자는 브라우저에서 바로 열 수 있고, 학과는 모든 프로젝트가 끝낼 수 있을 만큼 작을 때 선반이 어떤 모습인지 볼 수 있습니다.
 
 ## 참고사항과 유의점
 

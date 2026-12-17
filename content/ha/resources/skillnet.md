@@ -3,7 +3,7 @@ title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-04T10:43:15-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Buɗaɗɗen mai gina kwas wanda kai ke ɗaukar nauyinsa, wanda ke mai da wani batu ko takardun da ka loda su zama darussa, ayyukan motsa jiki, malami mai tushe, da fuskokin muʼamala da ake ƙirƙira kai tsaye da OpenUI."

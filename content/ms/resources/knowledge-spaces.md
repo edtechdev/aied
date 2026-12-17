@@ -3,7 +3,7 @@ title: "Knowledge Spaces"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/knowledge-spaces"
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Suite percuma berlesen MIT yang mengandungi sepuluh Claude Code Agent Skill dan menukar bahan kursus menjadi graf pengetahuan Teori Ruang Pengetahuan, pentaksiran adaptif dan pelan pengajaran yang diperibadikan."
@@ -39,7 +39,7 @@ Empat fasa menyusun kemahiran ini. Analisis domain mengekstrak item dan mengurai
 
 ## Untuk siapa ia
 
-Pengajar yang ingin melihat struktur prasyarat di sebalik sesuatu kursus, [[learning-design|pereka pengajaran]] yang membina laluan [[adaptive-learning|adaptif]], dan pembangun yang memerlukan model berprinsip dan bukannya penandaan secara ad hoc. Penyelidik boleh menggunakan saluran paip ini untuk menjana struktur bagi tujuan kajian, tetapi harus menganggap graf yang terhasil sebagai hipotesis dan bukannya model domain yang sudah disahkan.
+Pengajar yang ingin melihat struktur prasyarat di sebalik sesuatu kursus, [[stakeholders|pereka pengajaran]] yang membina laluan [[adaptive-learning|adaptif]], dan pembangun yang memerlukan model berprinsip dan bukannya penandaan secara ad hoc. Penyelidik boleh menggunakan saluran paip ini untuk menjana struktur bagi tujuan kajian, tetapi harus menganggap graf yang terhasil sebagai hipotesis dan bukannya model domain yang sudah disahkan.
 
 ## Nota dan kaveat
 

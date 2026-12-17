@@ -15,7 +15,7 @@ audience: [instructors, assessment professionals, researchers]
 level: [higher ed]
 contributors: [editor]
 translation_of: resources/gradebench
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 ai_assist:
   - model: qwen/qwen4-max:free

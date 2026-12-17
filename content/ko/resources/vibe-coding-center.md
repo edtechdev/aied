@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ updated: "2026-12-09T22:45:00-05:00"
 
 ## 누구를 위한 것인가
 
-원하는 도구를 말로 설명할 수 있고 어시스턴트가 만들어 낸 것을 확인할 의향이 있는 [[k-12|K-12]] 및 [[higher-ed|고등교육]]의 교사와 [[learning-design|교수 설계자]]입니다. 누구든 학생용 도구를 공개하기 전에 하나의 공유 점검표를 두고 싶은 학과, 그리고 비판이 아니라 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 교수자에게도 맞습니다.
+원하는 도구를 말로 설명할 수 있고 어시스턴트가 만들어 낸 것을 확인할 의향이 있는 [[k-12|K-12]] 및 [[higher-ed|고등교육]]의 교사와 [[stakeholders|교수 설계자]]입니다. 누구든 학생용 도구를 공개하기 전에 하나의 공유 점검표를 두고 싶은 학과, 그리고 비판이 아니라 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 교수자에게도 맞습니다.
 
 ## 참고사항과 유의점
 

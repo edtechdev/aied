@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:30:00-05:00"
-updated: "2026-12-13T14:30:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Ένα πορτοφόλι, SDK και δίκτυο ανοιχτού κώδικα για W3C Verifiable Credentials, με CLI και skill για agents για την έκδοση σημάτων, και connector MCP που επιτρέπει στο Claude ή στο ChatGPT να διαβάζει τα διαπιστευτήρια ενός εκπαιδευόμενου και να αποθηκεύει συνόψεις συνεδρίας ως επαληθεύσιμα αρχεία."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
 
-Το **LearnCard** είναι η προσπάθεια ανοιχτού κώδικα του Learning Economy Foundation για ένα [[learner-identity|μαθησιακό αρχείο διά βίου]] που το κρατά ο εκπαιδευόμενος και όχι το ίδρυμα: μια εφαρμογή πορτοφολιού σε web, iOS και Android μαζί με SDK και δίκτυο για την έκδοση W3C Verifiable Credentials, συνήθως Open Badges 3.0, ώστε ένα σήμα που αποκτήθηκε σε ένα σύστημα να επαληθεύεται σε άλλο χωρίς κλήση στον εκδότη.
+Το **LearnCard** είναι η προσπάθεια ανοιχτού κώδικα του Learning Economy Foundation για ένα [[learner-identity|μαθησιακό αρχείο διά βίου]] που στηρίζει τη [[lifelong-learning|διά βίου μάθηση]] και που το κρατά ο εκπαιδευόμενος και όχι το ίδρυμα: μια εφαρμογή πορτοφολιού σε web, iOS και Android μαζί με SDK και δίκτυο για την έκδοση W3C Verifiable Credentials, συνήθως Open Badges 3.0, ώστε ένα σήμα που αποκτήθηκε σε ένα σύστημα να επαληθεύεται σε άλλο χωρίς κλήση στον εκδότη.
 
 ## Τι μπορείτε να κάνετε με αυτό
 

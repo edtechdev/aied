@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Open-source peňaženka, SDK a sieť pre W3C Verifiable Credentials, s CLI a zručnosťou agenta na vydávanie odznakov a MCP konektorom, ktorý umožňuje Claude alebo ChatGPT čítať preukazy študenta a ukladať zhrnutia relácií späť ako overiteľné záznamy."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-**LearnCard** je open-source pokus Learning Economy Foundation o [[learner-identity|záznam o celoživotnom učení]], ktorý drží študent, nie inštitúcia: peňaženková aplikácia na webe, iOS a Androide plus SDK a sieť na vydávanie W3C Verifiable Credentials, zvyčajne Open Badges 3.0, takže odznak uplatnený v jednom systéme sa dá overiť v inom bez volania vydavateľa.
+**LearnCard** je open-source pokus Learning Economy Foundation o [[learner-identity|záznam]] o [[lifelong-learning|celoživotnom učení]], ktorý drží študent, nie inštitúcia: peňaženková aplikácia na webe, iOS a Androide plus SDK a sieť na vydávanie W3C Verifiable Credentials, zvyčajne Open Badges 3.0, takže odznak uplatnený v jednom systéme sa dá overiť v inom bez volania vydavateľa.
 
 ## Čo s tým môžete robiť
 

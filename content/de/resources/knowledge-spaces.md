@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-11-28T18:30:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Vier Phasen ordnen die Skills. Die Domänenanalyse extrahiert Einheiten und zerl
 
 ## Für wen es gedacht ist
 
-Lehrende, die die Voraussetzungsstruktur hinter einem Kurs sehen wollen, [[learning-design|Instructional Designer]], die [[adaptive-learning|adaptive]] Lernwege bauen, und Entwickelnde, die ein begründetes Modell statt Ad-hoc-Tagging brauchen. Forschende können die Pipeline nutzen, um Strukturen für Studien zu erzeugen, sollten die entstehenden Graphen aber als Hypothesen behandeln und nicht als validierte Domänenmodelle.
+Lehrende, die die Voraussetzungsstruktur hinter einem Kurs sehen wollen, [[stakeholders|Instructional Designer]], die [[adaptive-learning|adaptive]] Lernwege bauen, und Entwickelnde, die ein begründetes Modell statt Ad-hoc-Tagging brauchen. Forschende können die Pipeline nutzen, um Strukturen für Studien zu erzeugen, sollten die entstehenden Graphen aber als Hypothesen behandeln und nicht als validierte Domänenmodelle.
 
 ## Hinweise und Einschränkungen
 

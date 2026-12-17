@@ -3,7 +3,7 @@ title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-04T10:43:15-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 type: resource
 summary: "Selbst gehosteter Open-Source-Kursbaukasten, der ein Thema oder hochgeladene Dokumente in Lektionen, Übungen, einen quellenbasierten Tutor und mit OpenUI spontan erzeugte Oberflächen verwandelt."

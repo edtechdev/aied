@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Andra halvan är en byggprocedur. Bowens första prompt ber om fem idéer, var o
 
 ## Vem den är för
 
-Lärare i alla ämnen som vill se ett genomarbetat exempel på sin egen sorts verktyg innan de bygger ett, och [[learning-design|instruktionsdesigners]] som avgör vad ett verktyg ska få en student att göra i stället för vad det ska visa. Fakultetsutvecklare som håller workshops får en färdig uppsättning exempel och prompter, och kurser som lär ut [[ai-literacy|AI-kompetens]] genom att bygga får både artefakterna och den försiktighet som hör till.
+Lärare i alla ämnen som vill se ett genomarbetat exempel på sin egen sorts verktyg innan de bygger ett, och [[stakeholders|instruktionsdesigners]] som avgör vad ett verktyg ska få en student att göra i stället för vad det ska visa. Fakultetsutvecklare som håller workshops får en färdig uppsättning exempel och prompter, och kurser som lär ut [[ai-literacy|AI-kompetens]] genom att bygga får både artefakterna och den försiktighet som hör till.
 
 ## Anteckningar och förbehåll
 

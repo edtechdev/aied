@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 verified: [citation]
 translation_of: "resources/vfwa"
-source_updated: "2026-11-13T12:50:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "*Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*"
 connected_concepts: [process-oriented-assessment, assessment-validity, oral-assessment, evaluative-judgment, accessibility]
 ---

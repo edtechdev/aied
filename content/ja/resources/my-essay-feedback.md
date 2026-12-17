@@ -15,7 +15,7 @@ assessment: [ai-feedback-quality, feedback-literacy, formative-assessment]
 ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_of: resources/my-essay-feedback
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-MyEssayFeedback は、学生とモデルの間に教員を置きます。汎用[[conversational-ai|チャットボット]]を学生に渡すのではなく、教員が課題を設定し、AI がどの種類のフィードバックを与えてよいかを選び、草稿と、AI が言ったことについて学生が書いた省察の両方を読みます。この設計は、[[feedback|AI フィードバック]]の価値が、それが始める修正の対話にあり、生み出すコメントの量にはないという賭けです。
+MyEssayFeedback は、学生とモデルの間に教員を置きます。汎用[[conversational-ai|チャットボット]]を学生に渡すのではなく、教員が課題を設定し、AI がどの種類のフィードバックを与えてよいかを選び、草稿と、AI が言ったことについて学生が書いた省察の両方を読みます。この設計は、[[ai-feedback-quality|AI フィードバック]]の価値が、それが始める修正の対話にあり、生み出すコメントの量にはないという賭けです。
 
 ## できること
 

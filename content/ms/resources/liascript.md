@@ -3,7 +3,7 @@ title: "LiaScript"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/liascript"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Dialek Markdown terbuka yang menukar fail teks biasa menjadi kursus interaktif dalam pelayar, dengan kuiz dan kod yang boleh dijalankan, bersama pembantu berbilang agen untuk membina kursus dengannya."
@@ -41,7 +41,7 @@ Kuiz datang dalam bentuk yang dijangka oleh guru, termasuk aneka pilihan, soalan
 
 ## Agen pengajaran untuk membina kursus
 
-Projek ini juga menerbitkan **[agen pengajaran](https://github.com/LiaScript/teaching-agent)** untuk mengarang kursus LiaScript, berlesen Boost Software License 1.0. Empat agen untuk pengajaran, reka bentuk visual, semakan pelajar dan penerbitan bekerja mengelilingi satu fail projek yang menyimpan keadaan kursus, dengan aliran kerja yang mengutamakan takrifan: objektif, khalayak dan didaktik diselesaikan sebelum apa-apa bahan ditulis, dan gerbang pengesahan menyusul. Draf boleh disemak daripada persona pelajar yang dinamakan untuk memeriksa [[cognitive-offloading|beban kognitif]] dan pengetahuan sedia ada yang diandaikan. Agen ini tidak terikat pada satu editor, menjana konfigurasi untuk Claude Code, Copilot, Codex, Cursor atau sembang web daripada satu spesifikasi, dan repositori itu sekali gus berfungsi sebagai contoh kerja, kerana ia menyimpan kursus enam unit tentang Arahan NIS2 EU dan dokumen yang menerangkan cara ia dihasilkan.
+Projek ini juga menerbitkan **[agen pengajaran](https://github.com/LiaScript/teaching-agent)** untuk mengarang kursus LiaScript, berlesen Boost Software License 1.0. Empat agen untuk pengajaran, reka bentuk visual, semakan pelajar dan penerbitan bekerja mengelilingi satu fail projek yang menyimpan keadaan kursus, dengan aliran kerja yang mengutamakan takrifan: objektif, khalayak dan didaktik diselesaikan sebelum apa-apa bahan ditulis, dan gerbang pengesahan menyusul. Draf boleh disemak daripada persona pelajar yang dinamakan untuk memeriksa [[cognitive-load-theory|beban kognitif]] dan pengetahuan sedia ada yang diandaikan. Agen ini tidak terikat pada satu editor, menjana konfigurasi untuk Claude Code, Copilot, Codex, Cursor atau sembang web daripada satu spesifikasi, dan repositori itu sekali gus berfungsi sebagai contoh kerja, kerana ia menyimpan kursus enam unit tentang Arahan NIS2 EU dan dokumen yang menerangkan cara ia dihasilkan.
 
 ## Nota dan kaveat
 

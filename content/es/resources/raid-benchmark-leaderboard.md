@@ -12,7 +12,7 @@ last_verified: "2026-11-17"
 assessment: [ai-detection, academic-integrity]
 audience: [researchers, administrators, instructors]
 level: [higher ed]
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_of: resources/raid-benchmark-leaderboard
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]

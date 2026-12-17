@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ A második fele építési eljárás. Bowen első promptja öt ötletet kér, mi
 
 ## Kinek szól
 
-Olyan tanároknak, bármilyen szakterületen, akik a saját eszközfajtájukra szeretnének kidolgozott példát látni, mielőtt építenek egyet, és olyan [[learning-design|oktatástervezőknek]], akik eldöntik, mit végezzen el egy eszköz a diákkal, nem pedig azt, mit jelenítsen meg. A műhelymunkákat tartó oktatásfejlesztők kész példa- és promptkészletet kapnak, az [[ai-literacy|MI-írástudást]] építésen keresztül tanító kurzusok pedig magukat az artefaktumokat és a velük járó óvatosságot.
+Olyan tanároknak, bármilyen szakterületen, akik a saját eszközfajtájukra szeretnének kidolgozott példát látni, mielőtt építenek egyet, és olyan [[stakeholders|oktatástervezőknek]], akik eldöntik, mit végezzen el egy eszköz a diákkal, nem pedig azt, mit jelenítsen meg. A műhelymunkákat tartó oktatásfejlesztők kész példa- és promptkészletet kapnak, az [[ai-literacy|MI-írástudást]] építésen keresztül tanító kurzusok pedig magukat az artefaktumokat és a velük járó óvatosságot.
 
 ## Megjegyzések és fenntartások
 

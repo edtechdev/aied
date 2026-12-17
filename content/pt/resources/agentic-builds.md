@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Seis percursos organizam a coleção. Aplicativos de aprendizagem autônomos sã
 
 ## Para quem é
 
-Professores e [[learning-design|designers instrucionais]] que querem um exemplo trabalhado de um aplicativo pequeno ligado a um único problema de ensino, e desenvolvedores de corpo docente em busca de modelos para entregar a colegas. Cada build é um site estático [[vibe-coding|criado por vibe coding]], e não uma plataforma: qualquer leitor pode abri-lo no navegador, e um departamento consegue ver como é uma prateleira quando todo projeto é pequeno o bastante para ser terminado.
+Professores e [[stakeholders|designers instrucionais]] que querem um exemplo trabalhado de um aplicativo pequeno ligado a um único problema de ensino, e desenvolvedores de corpo docente em busca de modelos para entregar a colegas. Cada build é um site estático [[vibe-coding|criado por vibe coding]], e não uma plataforma: qualquer leitor pode abri-lo no navegador, e um departamento consegue ver como é uma prateleira quando todo projeto é pequeno o bastante para ser terminado.
 
 ## Observações e ressalvas
 

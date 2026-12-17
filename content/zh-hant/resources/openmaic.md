@@ -3,7 +3,7 @@ title: "OpenMAIC"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/openmaic"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "MAIC 的開源釋出版本：一套多代理教室，能把一個主題或文件變成投影片、測驗、互動式模擬與專題式活動，並由 AI 教師與 AI 同學實際授課。"

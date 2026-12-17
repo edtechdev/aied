@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Fyra faser organiserar skillsen. Domänanalys extraherar element och delar upp l
 
 ## Vem den är för
 
-Lärare som vill se förkunskapsstrukturen bakom en kurs, [[learning-design|lärandedesigners]] som bygger [[adaptive-learning|adaptiva]] vägar och utvecklare som behöver en principiell modell i stället för ad hoc-taggning. Forskare kan använda pipelinen för att generera strukturer för studier, men bör behandla de resulterande graferna som hypoteser snarare än validerade domänmodeller.
+Lärare som vill se förkunskapsstrukturen bakom en kurs, [[stakeholders|lärandedesigners]] som bygger [[adaptive-learning|adaptiva]] vägar och utvecklare som behöver en principiell modell i stället för ad hoc-taggning. Forskare kan använda pipelinen för att generera strukturer för studier, men bör behandla de resulterande graferna som hypoteser snarare än validerade domänmodeller.
 
 ## Anteckningar och förbehåll
 

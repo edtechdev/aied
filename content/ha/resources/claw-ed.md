@@ -3,7 +3,7 @@ title: "Claw-ED"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/claw-ed"
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Mataimakin koyarwa na AI da ke aiki da farko a naʼurar mai amfani, wanda ke mai da manhajarka zuwa rubutattun darussa da za a iya gyara, kayan ɗalibai, da faifan zane ta amfani da ƙirar da ka zaɓa."

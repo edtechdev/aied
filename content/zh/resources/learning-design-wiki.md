@@ -18,7 +18,7 @@ methods: [ai-assisted-educational-research]
 audience: [instructional designers, instructors, researchers]
 level: [k 12, higher ed]
 confidence: high
-source_updated: "2026-10-24T10:26:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_of: resources/learning-design-wiki
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]

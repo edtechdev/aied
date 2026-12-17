@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ A kvízek a tanár által várt formákban jelennek meg, beleértve a feleletvá
 
 ## A tanító ügynök kurzusok építéséhez
 
-A projekt egy **[tanító ügynököt](https://github.com/LiaScript/teaching-agent)** is közzétesz LiaScript-kurzusok szerzőségéhez, a Boost Software License 1.0 alatt. Négy ügynök – tanítás, vizuális tervezés, tanulói bírálat és publikálás – dolgozik egyetlen, a kurzus állapotát tartó projektfájl körül, először-meghatározó munkafolyamattal: a célok, a közönség és a didaktika eldől, mielőtt bármilyen anyag íródna, majd validációs kapuk következnek. Egy vázlat megnevezett tanulói perszónából is átnézhető a [[cognitive-offloading|kognitív terhelés]] és a feltételezett előzetes tudás ellenőrzéséhez. Az ügynök szerkesztőfüggetlen: egyetlen specifikációból generál konfigurációkat a Claude Code-hoz, a Copilothoz, a Codexhez, a Cursorhoz vagy egy webes csevegéshez, a repó pedig kidolgozott példaként is szolgál: tartalmaz egy hat egységből álló kurzust az EU NIS2 irányelvéről és egy dokumentumot arról, hogyan készült.
+A projekt egy **[tanító ügynököt](https://github.com/LiaScript/teaching-agent)** is közzétesz LiaScript-kurzusok szerzőségéhez, a Boost Software License 1.0 alatt. Négy ügynök – tanítás, vizuális tervezés, tanulói bírálat és publikálás – dolgozik egyetlen, a kurzus állapotát tartó projektfájl körül, először-meghatározó munkafolyamattal: a célok, a közönség és a didaktika eldől, mielőtt bármilyen anyag íródna, majd validációs kapuk következnek. Egy vázlat megnevezett tanulói perszónából is átnézhető a [[cognitive-load-theory|kognitív terhelés]] és a feltételezett előzetes tudás ellenőrzéséhez. Az ügynök szerkesztőfüggetlen: egyetlen specifikációból generál konfigurációkat a Claude Code-hoz, a Copilothoz, a Codexhez, a Cursorhoz vagy egy webes csevegéshez, a repó pedig kidolgozott példaként is szolgál: tartalmaz egy hat egységből álló kurzust az EU NIS2 irányelvéről és egy dokumentumot arról, hogyan készült.
 
 ## Megjegyzések és fenntartások
 

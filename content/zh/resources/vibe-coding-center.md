@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ updated: "2026-11-29T11:25:55-05:00"
 
 ## 适用对象
 
-能够描述自己想要什么工具、并愿意检查助手产出的 [[k-12|K-12]] 与[[higher-ed|高等教育]]教师和[[learning-design|教学设计者]]。它也适合这样的院系：希望在任何人发布面向学生的工具之前有一份共同的检查清单；也适合通过动手构建而不是通过批判来教授[[ai-literacy|AI 素养]]的教师。
+能够描述自己想要什么工具、并愿意检查助手产出的 [[k-12|K-12]] 与[[higher-ed|高等教育]]教师和[[stakeholders|教学设计者]]。它也适合这样的院系：希望在任何人发布面向学生的工具之前有一份共同的检查清单；也适合通过动手构建而不是通过批判来教授[[ai-literacy|AI 素养]]的教师。
 
 ## 说明与注意事项
 

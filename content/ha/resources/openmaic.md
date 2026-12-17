@@ -3,7 +3,7 @@ title: "OpenMAIC"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/openmaic"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Sakin buɗaɗɗen tushen MAIC: aji mai wakilai da yawa wanda ke juya wani batu ko daftarin aiki zuwa faifai, tambayoyi, kwaikwayo masu muʼamala da ayyukan da suka dogara kan aiki, wanda malamai na AI da abokan karatu ke gabatarwa."

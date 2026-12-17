@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Paruh kedua adalah prosedur pembangunan. Prompt pertama Bowen meminta lima ide, 
 
 ## Untuk siapa
 
-Dosen di disiplin apa pun yang menginginkan contoh jadi dari jenis alat mereka sendiri sebelum membangunnya, dan [[learning-design|perancang pembelajaran]] yang memutuskan apa yang harus dilakukan seorang siswa dengan sebuah alat alih-alih apa yang harus ditampilkannya. Pengembang fakultas yang menjalankan lokakarya mendapatkan kumpulan contoh dan prompt yang siap pakai, dan mata kuliah yang mengajarkan [[ai-literacy|literasi AI]] melalui pembangunan mendapatkan artefaknya sekaligus kehati-hatian yang menyertainya.
+Dosen di disiplin apa pun yang menginginkan contoh jadi dari jenis alat mereka sendiri sebelum membangunnya, dan [[stakeholders|perancang pembelajaran]] yang memutuskan apa yang harus dilakukan seorang siswa dengan sebuah alat alih-alih apa yang harus ditampilkannya. Pengembang fakultas yang menjalankan lokakarya mendapatkan kumpulan contoh dan prompt yang siap pakai, dan mata kuliah yang mengajarkan [[ai-literacy|literasi AI]] melalui pembangunan mendapatkan artefaknya sekaligus kehati-hatian yang menyertainya.
 
 ## Catatan dan peringatan
 

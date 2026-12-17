@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Sześć ścieżek porządkuje kolekcję. Samodzielne aplikacje do nauki to jedna
 
 ## Dla kogo jest przeznaczone
 
-Prowadzący i [[learning-design|projektanci nauczania]], którzy chcą wypracowanego przykładu małej aplikacji powiązanej z jednym problemem dydaktycznym, oraz specjaliści ds. rozwoju kadry szukający modeli do przekazania kolegom. Każda aplikacja to statyczna strona zbudowana w trybie [[vibe-coding|vibe codingu]], a nie platforma: czytelnik może otworzyć ją w przeglądarce, a wydział widzi, jak wygląda półka, gdy każdy projekt jest dość mały, by go dokończyć.
+Prowadzący i [[stakeholders|projektanci nauczania]], którzy chcą wypracowanego przykładu małej aplikacji powiązanej z jednym problemem dydaktycznym, oraz specjaliści ds. rozwoju kadry szukający modeli do przekazania kolegom. Każda aplikacja to statyczna strona zbudowana w trybie [[vibe-coding|vibe codingu]], a nie platforma: czytelnik może otworzyć ją w przeglądarce, a wydział widzi, jak wygląda półka, gdy każdy projekt jest dość mały, by go dokończyć.
 
 ## Uwagi i zastrzeżenia
 

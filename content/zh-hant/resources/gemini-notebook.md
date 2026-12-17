@@ -3,7 +3,7 @@ title: "Gemini Notebook"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/gemini-notebook"
-source_updated: "2026-09-22T04:10:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "Google 以來源為根據的筆記本助手（2026 年 7 月前名為 NotebookLM）：上傳一組文件後即可提問、產生學習輔助材料，並產出以這些來源為根據的音訊、影片與投影片。"

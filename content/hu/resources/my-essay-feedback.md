@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A MyEssayFeedback az oktatót teszi a diák és a modell közé. Ahelyett hogy a diákok kezébe általános [[conversational-ai|chatbotot]] adna, az oktató feladatot állít be, kiválasztja, milyen visszajelzést adhat az MI, majd elolvassa a vázlatokat és a diákok írásos reflexióit arról, amit az MI mondott. A terv arra fogad, hogy az [[feedback|MI-visszajelzés]] értéke az általa indított átdolgozási beszélgetésben rejlik, nem a termelt megjegyzések mennyiségében.
+A MyEssayFeedback az oktatót teszi a diák és a modell közé. Ahelyett hogy a diákok kezébe általános [[conversational-ai|chatbotot]] adna, az oktató feladatot állít be, kiválasztja, milyen visszajelzést adhat az MI, majd elolvassa a vázlatokat és a diákok írásos reflexióit arról, amit az MI mondott. A terv arra fogad, hogy az [[ai-feedback-quality|MI-visszajelzés]] értéke az általa indított átdolgozási beszélgetésben rejlik, nem a termelt megjegyzések mennyiségében.
 
 ## Mire használható
 

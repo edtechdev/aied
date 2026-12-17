@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## کورس بنانے کے لیے تدریسی ایجنٹ
 
-منصوبہ LiaScript کورس لکھنے کے لیے ایک **[teaching agent](https://github.com/LiaScript/teaching-agent)** بھی شائع کرتا ہے، جو Boost Software License 1.0 کے تحت لائسنس یافتہ ہے۔ تدریس، بصری ڈیزائن، سیکھنے والے کے جائزے اور اشاعت کے لیے چار ایجنٹ ایک ہی پروجیکٹ فائل کے گرد کام کرتے ہیں جس میں کورس کی حالت ہوتی ہے، اور بہاؤ define-first ہے: اہداف، حلقہ اور didactics کوئی بھی مواد لکھنے سے پہلے طے ہوتے ہیں، اور اس کے بعد تصدیق کے گیٹ آتے ہیں۔ مسودے کا جائزہ کسی نامزد سیکھنے والے persona سے لیا جا سکتا ہے تاکہ [[cognitive-offloading|علمی بوجھ]] اور فرض کیے گئے پیشگی علم کی جانچ ہو۔ ایجنٹ ایڈیٹر سے آزاد ہے، اور ایک ہی تفصیل سے Claude Code، Copilot، Codex، Cursor یا ویب چیٹ کے لیے ترتیبات بناتا ہے، اور ریپوزٹری خود ایک تیار مثال بھی ہے، جس میں EU NIS2 Directive پر چھ اکائیوں کا کورس اور ایک دستاویز ہے جو بتاتی ہے کہ وہ کیسے بنا۔
+منصوبہ LiaScript کورس لکھنے کے لیے ایک **[teaching agent](https://github.com/LiaScript/teaching-agent)** بھی شائع کرتا ہے، جو Boost Software License 1.0 کے تحت لائسنس یافتہ ہے۔ تدریس، بصری ڈیزائن، سیکھنے والے کے جائزے اور اشاعت کے لیے چار ایجنٹ ایک ہی پروجیکٹ فائل کے گرد کام کرتے ہیں جس میں کورس کی حالت ہوتی ہے، اور بہاؤ define-first ہے: اہداف، حلقہ اور didactics کوئی بھی مواد لکھنے سے پہلے طے ہوتے ہیں، اور اس کے بعد تصدیق کے گیٹ آتے ہیں۔ مسودے کا جائزہ کسی نامزد سیکھنے والے persona سے لیا جا سکتا ہے تاکہ [[cognitive-load-theory|علمی بوجھ]] اور فرض کیے گئے پیشگی علم کی جانچ ہو۔ ایجنٹ ایڈیٹر سے آزاد ہے، اور ایک ہی تفصیل سے Claude Code، Copilot، Codex، Cursor یا ویب چیٹ کے لیے ترتیبات بناتا ہے، اور ریپوزٹری خود ایک تیار مثال بھی ہے، جس میں EU NIS2 Directive پر چھ اکائیوں کا کورس اور ایک دستاویز ہے جو بتاتی ہے کہ وہ کیسے بنا۔
 
 ## نوٹس اور احتیاطیں
 

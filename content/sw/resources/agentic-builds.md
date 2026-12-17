@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Njia sita hupanga mkusanyiko. Programu za kujifunza zinazojitegemea ni shughuli 
 
 ## Ni kwa nani
 
-Waalimu na [[learning-design|wabunifu wa mafunzo]] wanaotaka mfano uliofanyiwa kazi wa programu ndogo iliyofungamanishwa na tatizo moja la kufundisha, na waendelezaji wa kitivo wanaotafuta mifano ya kuwapa wenzao. Kila muundo ni tovuti tuli [[vibe-coding|iliyoundwa kwa vibe coding]] badala ya jukwaa: msomaji anaweza kuifungua kwenye kivinjari, na idara inaweza kuona rafu inaonekanaje wakati kila mradi ni mdogo vya kutosha kukamilika.
+Waalimu na [[stakeholders|wabunifu wa mafunzo]] wanaotaka mfano uliofanyiwa kazi wa programu ndogo iliyofungamanishwa na tatizo moja la kufundisha, na waendelezaji wa kitivo wanaotafuta mifano ya kuwapa wenzao. Kila muundo ni tovuti tuli [[vibe-coding|iliyoundwa kwa vibe coding]] badala ya jukwaa: msomaji anaweza kuifungua kwenye kivinjari, na idara inaweza kuona rafu inaonekanaje wakati kila mradi ni mdogo vya kutosha kukamilika.
 
 ## Vidokezo na tahadhari
 

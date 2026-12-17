@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ La segunda mitad es un procedimiento de construcción. El primer mensaje de Bowe
 
 ## Para quién es
 
-Docentes de cualquier disciplina que quieran un ejemplo desarrollado de su propio tipo de herramienta antes de construir una, y [[learning-design|diseñadores instruccionales]] que deciden qué acción debe provocar una herramienta en el estudiantado en lugar de qué debe mostrar. Quien forma al profesorado y dirige talleres obtiene un conjunto listo de ejemplos y mensajes, y los cursos que enseñan [[ai-literacy|alfabetización en IA]] construyendo obtienen tanto los artefactos como la cautela que los acompaña.
+Docentes de cualquier disciplina que quieran un ejemplo desarrollado de su propio tipo de herramienta antes de construir una, y [[stakeholders|diseñadores instruccionales]] que deciden qué acción debe provocar una herramienta en el estudiantado en lugar de qué debe mostrar. Quien forma al profesorado y dirige talleres obtiene un conjunto listo de ejemplos y mensajes, y los cursos que enseñan [[ai-literacy|alfabetización en IA]] construyendo obtienen tanto los artefactos como la cautela que los acompaña.
 
 ## Notas y advertencias
 

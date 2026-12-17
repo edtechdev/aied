@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 
@@ -46,7 +46,7 @@ Maswali ya majibebio huja katika namna anazozitarajia mwalimu, ikijumuisha chagu
 
 ## Wakala wa kufundisha wa kuunda kozi
 
-Mradi huo pia huchapisha **[wakala wa kufundisha](https://github.com/LiaScript/teaching-agent)** kwa kuunda kozi za LiaScript, chini ya Leseni ya Programu ya Boost 1.0. Mawakala wanne kwa kufundisha, kubuni kuona, uhakiki wa mwanafunzi, na uchapishaji hufanya kazi kuzunguka faili moja ya mradi inayoshikilia hali ya kozi, na mtiririko wa kazi wa kubainisha-kwanza: malengo, hadhira, na didaktiki huelekezwa kabla ya nyenzo yoyote kuandikwa, na vizuwazi vya uthibitisho hufuatia. Rasimu inaweza kuhakikiwa kutoka kwa persona ya mwanafunzi aliye na jina ili kukagua [[cognitive-offloading|mzigo wa kiakili]] na maarifa ya awali yanayodhaniwa. Wakala hayazingati mhariri, akizalisha usanidi kwa Claude Code, Copilot, Codex, Cursor, au gumzo la wavuti kutoka kwa mpango mmoja, na hazina inaonekana kama mfano uliofanywa kazi, ikishikilia kozi ya vitengo sita kwenye Amri ya NIS2 ya EU na hati inayoeleza jinsi ilivyozalishwa.
+Mradi huo pia huchapisha **[wakala wa kufundisha](https://github.com/LiaScript/teaching-agent)** kwa kuunda kozi za LiaScript, chini ya Leseni ya Programu ya Boost 1.0. Mawakala wanne kwa kufundisha, kubuni kuona, uhakiki wa mwanafunzi, na uchapishaji hufanya kazi kuzunguka faili moja ya mradi inayoshikilia hali ya kozi, na mtiririko wa kazi wa kubainisha-kwanza: malengo, hadhira, na didaktiki huelekezwa kabla ya nyenzo yoyote kuandikwa, na vizuwazi vya uthibitisho hufuatia. Rasimu inaweza kuhakikiwa kutoka kwa persona ya mwanafunzi aliye na jina ili kukagua [[cognitive-load-theory|mzigo wa kiakili]] na maarifa ya awali yanayodhaniwa. Wakala hayazingati mhariri, akizalisha usanidi kwa Claude Code, Copilot, Codex, Cursor, au gumzo la wavuti kutoka kwa mpango mmoja, na hazina inaonekana kama mfano uliofanywa kazi, ikishikilia kozi ya vitengo sita kwenye Amri ya NIS2 ya EU na hati inayoeleza jinsi ilivyozalishwa.
 
 ## Vidokezo na mazoezi
 

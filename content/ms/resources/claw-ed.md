@@ -3,7 +3,7 @@ title: "Claw-ED"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/claw-ed"
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Pembantu pengajaran AI local-first yang menukar kurikulum anda sendiri menjadi draf pelajaran, bahan pelajar dan slaid yang boleh diedit, menggunakan model pilihan anda."

@@ -18,7 +18,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Pentru cine este
 
-Instructori și [[learning-design|designeri instrucționali]] care vor un exemplu lucrat de aplicație mică legată de o singură problemă de predare, și formatori ai cadrelor didactice care caută modele de dat colegilor. Fiecare construcție este un site static [[vibe-coding|vibe-codat]], nu o platformă: un cititor îl poate deschide într-un browser, iar un departament poate vedea cum arată un raft atunci când fiecare proiect este suficient de mic ca să fie dus la capăt.
+Instructori și [[stakeholders|designeri instrucționali]] care vor un exemplu lucrat de aplicație mică legată de o singură problemă de predare, și formatori ai cadrelor didactice care caută modele de dat colegilor. Fiecare construcție este un site static [[vibe-coding|vibe-codat]], nu o platformă: un cititor îl poate deschide într-un browser, iar un departament poate vedea cum arată un raft atunci când fiecare proiect este suficient de mic ca să fie dus la capăt.
 
 ## Note și precauții
 

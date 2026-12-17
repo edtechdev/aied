@@ -19,7 +19,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Kvízy mají podoby, které učitel očekává, včetně výběru z možností, 
 
 ## Výukový agent pro tvorbu kurzů
 
-Projekt také zveřejňuje **[výukového agenta](https://github.com/LiaScript/teaching-agent)** pro psaní kurzů LiaScript, licencovaného pod Boost Software License 1.0. Čtyři agenti pro výuku, vizuální design, recenzi ze strany studenta a publikování pracují kolem jediného projektového souboru s stavem kurzu, s postupem nejprve definovat: cíle, publikum a didaktika se vyjasní dřív, než se napíše jakýkoli materiál, a následují validační brány. Koncept lze recenzovat z pohledu pojmenované persony studenta, aby se zkontrolovala [[cognitive-offloading|kognitivní zátěž]] a předpokládané předchozí znalosti. Agent je nezávislý na editoru a z jedné specifikace generuje konfigurace pro Claude Code, Copilot, Codex, Cursor nebo webový chat; repozitář zároveň slouží jako zpracovaný příklad, obsahuje šestidílný kurz o směrnici EU NIS2 a dokument popisující, jak vznikl.
+Projekt také zveřejňuje **[výukového agenta](https://github.com/LiaScript/teaching-agent)** pro psaní kurzů LiaScript, licencovaného pod Boost Software License 1.0. Čtyři agenti pro výuku, vizuální design, recenzi ze strany studenta a publikování pracují kolem jediného projektového souboru s stavem kurzu, s postupem nejprve definovat: cíle, publikum a didaktika se vyjasní dřív, než se napíše jakýkoli materiál, a následují validační brány. Koncept lze recenzovat z pohledu pojmenované persony studenta, aby se zkontrolovala [[cognitive-load-theory|kognitivní zátěž]] a předpokládané předchozí znalosti. Agent je nezávislý na editoru a z jedné specifikace generuje konfigurace pro Claude Code, Copilot, Codex, Cursor nebo webový chat; repozitář zároveň slouží jako zpracovaný příklad, obsahuje šestidílný kurz o směrnici EU NIS2 a dokument popisující, jak vznikl.
 
 ## Poznámky a upozornění
 

@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Bốn giai đoạn tổ chức các skill. Phân tích miền trích xuất các
 
 ## Dành cho ai
 
-Giảng viên muốn thấy cấu trúc tiên quyết đằng sau một học phần, [[learning-design|nhà thiết kế giảng dạy]] xây các lộ trình [[adaptive-learning|thích ứng]], và lập trình viên cần một mô hình có nguyên tắc thay vì gắn thẻ tùy tiện. Nhà nghiên cứu có thể dùng quy trình này để tạo cấu trúc phục vụ nghiên cứu, nhưng nên coi các đồ thị thu được là giả thuyết chứ không phải mô hình miền đã được kiểm chứng.
+Giảng viên muốn thấy cấu trúc tiên quyết đằng sau một học phần, [[stakeholders|nhà thiết kế giảng dạy]] xây các lộ trình [[adaptive-learning|thích ứng]], và lập trình viên cần một mô hình có nguyên tắc thay vì gắn thẻ tùy tiện. Nhà nghiên cứu có thể dùng quy trình này để tạo cấu trúc phục vụ nghiên cứu, nhưng nên coi các đồ thị thu được là giả thuyết chứ không phải mô hình miền đã được kiểm chứng.
 
 ## Ghi chú và lưu ý
 

@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Druga polovica je postupak izgradnje. Bowenov prvi upit traži pet ideja, svaku 
 
 ## Za koga je
 
-Nastavnici u svakoj disciplini koji žele razrađen primjer alata svoje vrste prije nego što ga izgrade, te [[learning-design|dizajneri nastave]] koji odlučuju što alat treba natjerati studenta da radi, a ne što treba prikazivati. Edukatori nastavnika koji vode radionice dobivaju gotov skup primjera i upita, a kolegiji koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu dobivaju i artefakte i oprez koji uz njih ide.
+Nastavnici u svakoj disciplini koji žele razrađen primjer alata svoje vrste prije nego što ga izgrade, te [[stakeholders|dizajneri nastave]] koji odlučuju što alat treba natjerati studenta da radi, a ne što treba prikazivati. Edukatori nastavnika koji vode radionice dobivaju gotov skup primjera i upita, a kolegiji koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu dobivaju i artefakte i oprez koji uz njih ide.
 
 ## Napomene i upozorenja
 

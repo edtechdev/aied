@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ A kísérő [EduSynth Hub példák](https://mguhlin.github.io/funquiz/examples.h
 
 ## Kinek szól
 
-Tanároknak és [[learning-design|oktatástervezőknek]] a [[k-12|K–12]]-ben és a [[higher-ed|felsőoktatásban]], akik meg tudják fogalmazni, milyen eszközt akarnak, és hajlandók ellenőrizni, mit termelt az asszisztens. Egy tanszéknek is megfelel, amely egy közös ellenőrzőlistát akar, mielőtt bárki diákoknak szóló eszközt tesz közzé, valamint oktatóknak, akik [[ai-literacy|MI-írástudást]] építésen, nem kritikán keresztül tanítanak.
+Tanároknak és [[stakeholders|oktatástervezőknek]] a [[k-12|K–12]]-ben és a [[higher-ed|felsőoktatásban]], akik meg tudják fogalmazni, milyen eszközt akarnak, és hajlandók ellenőrizni, mit termelt az asszisztens. Egy tanszéknek is megfelel, amely egy közös ellenőrzőlistát akar, mielőtt bárki diákoknak szóló eszközt tesz közzé, valamint oktatóknak, akik [[ai-literacy|MI-írástudást]] építésen, nem kritikán keresztül tanítanak.
 
 ## Megjegyzések és fenntartások
 

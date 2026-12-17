@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
 translation_of: "resources/vibe-coding-center"
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 
 ---
@@ -45,7 +45,7 @@ Ipinapakita ng kasamang pahina ng [EduSynth Hub examples](https://mguhlin.github
 
 ## Para kanino ito
 
-Para sa mga guro at [[learning-design|tagadisenyo ng pagkatuto]] sa [[k-12|K-12]] at [[higher-ed|mas mataas na edukasyon]] na kayang ilarawan ang kasangkapan na gusto nila at handang suriin ang ginawa ng assistant. Angkop din ito sa isang departamentong gusto ng isang pinagsasaluhang checklist bago maglathala ang sinuman ng kasangkapan para sa mag-aaral, at sa mga instruktor na nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo, hindi ng kritisismo.
+Para sa mga guro at [[stakeholders|tagadisenyo ng pagkatuto]] sa [[k-12|K-12]] at [[higher-ed|mas mataas na edukasyon]] na kayang ilarawan ang kasangkapan na gusto nila at handang suriin ang ginawa ng assistant. Angkop din ito sa isang departamentong gusto ng isang pinagsasaluhang checklist bago maglathala ang sinuman ng kasangkapan para sa mag-aaral, at sa mga instruktor na nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo, hindi ng kritisismo.
 
 ## Mga Tala at Paalala
 

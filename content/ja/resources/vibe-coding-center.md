@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ updated: "2026-12-09T22:45:00-05:00"
 
 ## 対象となる人
 
-欲しいツールを説明でき、アシスタントが作ったものを点検する意欲のある、[[k-12|K-12]] と[[higher-ed|高等教育]]の教員および [[learning-design|インストラクショナルデザイナー]]です。学生向けのツールを誰かが公開する前に共有のチェックリストを 1 つ持ちたい部門や、批判ではなく制作を通じて [[ai-literacy|AI リテラシー]]を教える教員にも向いています。
+欲しいツールを説明でき、アシスタントが作ったものを点検する意欲のある、[[k-12|K-12]] と[[higher-ed|高等教育]]の教員および [[stakeholders|インストラクショナルデザイナー]]です。学生向けのツールを誰かが公開する前に共有のチェックリストを 1 つ持ちたい部門や、批判ではなく制作を通じて [[ai-literacy|AI リテラシー]]を教える教員にも向いています。
 
 ## 注記と注意点
 

@@ -3,7 +3,7 @@ title: "Pusat Vibe-Coding"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/vibe-coding-center"
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Panduan lapangan pendidik untuk membina laman web pendidikan statik dengan pembantu pengekodan AI: empat fail arahan Markdown untuk reka bentuk, keselamatan, privasi pelajar dan pembaikan, serta pustaka kemahiran sedia agen dan satu berkas boleh dimuat turun."
@@ -43,7 +43,7 @@ Halaman [contoh EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) p
 
 ## Untuk siapa ia
 
-Guru dan [[learning-design|pereka pengajaran]] dalam [[k-12|K-12]] dan [[higher-ed|pendidikan tinggi]] yang boleh menerangkan alat yang mereka mahu dan sanggup menyemak apa yang dihasilkan pembantu itu. Ia juga sesuai untuk jabatan yang mahukan satu senarai semak bersama sebelum sesiapa menerbitkan alat untuk pelajar, dan untuk pensyarah yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan dan bukannya melalui kritikan.
+Guru dan [[stakeholders|pereka pengajaran]] dalam [[k-12|K-12]] dan [[higher-ed|pendidikan tinggi]] yang boleh menerangkan alat yang mereka mahu dan sanggup menyemak apa yang dihasilkan pembantu itu. Ia juga sesuai untuk jabatan yang mahukan satu senarai semak bersama sebelum sesiapa menerbitkan alat untuk pelajar, dan untuk pensyarah yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan dan bukannya melalui kritikan.
 
 ## Nota dan kaveat
 

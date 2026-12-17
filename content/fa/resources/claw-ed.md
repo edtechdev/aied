@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
 translation_of: "resources/claw-ed"
-source_updated: "2026-09-23T21:05:00-04:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 ---
 

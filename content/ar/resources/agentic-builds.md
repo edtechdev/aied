@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## لمن هي
 
-المعلّمون و[[learning-design|مصمّمو التعليم]] الذين يريدون مثالًا منجَزًا لتطبيق صغير مرتبط بمشكلة تعليمية واحدة، ومطوّرو هيئة التدريس الباحثون عن نماذج يقدّمونها لزملائهم. كل بناء موقع ثابت [[vibe-coding|مبرمَج بالحدس]] لا منصة: يستطيع القارئ فتحه في متصفّح، وتستطيع دائرة أن ترى شكل رفّ حين يكون كل مشروع صغيرًا بما يكفي لإنجازه.
+المعلّمون و[[stakeholders|مصمّمو التعليم]] الذين يريدون مثالًا منجَزًا لتطبيق صغير مرتبط بمشكلة تعليمية واحدة، ومطوّرو هيئة التدريس الباحثون عن نماذج يقدّمونها لزملائهم. كل بناء موقع ثابت [[vibe-coding|مبرمَج بالحدس]] لا منصة: يستطيع القارئ فتحه في متصفّح، وتستطيع دائرة أن ترى شكل رفّ حين يكون كل مشروع صغيرًا بما يكفي لإنجازه.
 
 ## ملاحظات وتحفظات
 

@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
 translation_of: "resources/my-essay-feedback"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 
 ---
@@ -31,7 +31,7 @@ translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi 
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-Inilalagay ng MyEssayFeedback ang instruktor sa pagitan ng mag-aaral at ng modelo. Sa halip na ibigay sa mga mag-aaral ang isang pangkalahatang [[conversational-ai|chatbot]], nagtatakda ang instruktor ng takdang-aralin, pumipili kung anong uri ng feedback ang maaaring ibigay ng AI, at pagkatapos ay binabasa ang mga draft at ang nakasulat na pagninilay ng mga mag-aaral tungkol sa sinabi ng AI. Ang taya ng disenyo ay nakasalalay sa halaga ng [[feedback|AI feedback]] sa usapan sa rebisyon na sinisimulan nito, hindi sa dami ng komentong nalilikha nito.
+Inilalagay ng MyEssayFeedback ang instruktor sa pagitan ng mag-aaral at ng modelo. Sa halip na ibigay sa mga mag-aaral ang isang pangkalahatang [[conversational-ai|chatbot]], nagtatakda ang instruktor ng takdang-aralin, pumipili kung anong uri ng feedback ang maaaring ibigay ng AI, at pagkatapos ay binabasa ang mga draft at ang nakasulat na pagninilay ng mga mag-aaral tungkol sa sinabi ng AI. Ang taya ng disenyo ay nakasalalay sa halaga ng [[ai-feedback-quality|AI feedback]] sa usapan sa rebisyon na sinisimulan nito, hindi sa dami ng komentong nalilikha nito.
 
 ## Ano ang magagawa mo rito
 

@@ -20,7 +20,7 @@ confidence: high
 connected_resources: [lesson-md]
 connected_videos: [liascript-hello]
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Quiz kommen in den Formen, die eine Lehrkraft erwartet, darunter Multiple Choice
 
 ## Der Lehr-Agent zum Bauen von Kursen
 
-Das Projekt veröffentlicht außerdem einen **[Lehr-Agenten](https://github.com/LiaScript/teaching-agent)** zum Verfassen von LiaScript-Kursen, lizenziert unter der Boost Software License 1.0. Vier Agenten für Lehren, visuelles Design, Lernenden-Rückmeldung und Veröffentlichung arbeiten um eine einzige Projektdatei herum, die den Kurszustand hält, mit einem Define-first-Arbeitsablauf: Ziele, Zielgruppe und Didaktik werden festgelegt, bevor irgendein Material geschrieben wird, und es folgen Validierungstore. Ein Entwurf kann aus der Perspektive einer benannten Lernenden-Persona geprüft werden, um [[cognitive-offloading|kognitive Belastung]] und angenommenes Vorwissen zu kontrollieren. Der Agent ist editor-agnostisch und erzeugt aus einer einzigen Spezifikation Konfigurationen für Claude Code, Copilot, Codex, Cursor oder einen Web-Chat, und das Repository dient zugleich als ausgearbeitetes Beispiel, da es einen Kurs mit sechs Einheiten zur EU-NIS2-Richtlinie und ein Dokument enthält, das beschreibt, wie er entstand.
+Das Projekt veröffentlicht außerdem einen **[Lehr-Agenten](https://github.com/LiaScript/teaching-agent)** zum Verfassen von LiaScript-Kursen, lizenziert unter der Boost Software License 1.0. Vier Agenten für Lehren, visuelles Design, Lernenden-Rückmeldung und Veröffentlichung arbeiten um eine einzige Projektdatei herum, die den Kurszustand hält, mit einem Define-first-Arbeitsablauf: Ziele, Zielgruppe und Didaktik werden festgelegt, bevor irgendein Material geschrieben wird, und es folgen Validierungstore. Ein Entwurf kann aus der Perspektive einer benannten Lernenden-Persona geprüft werden, um [[cognitive-load-theory|kognitive Belastung]] und angenommenes Vorwissen zu kontrollieren. Der Agent ist editor-agnostisch und erzeugt aus einer einzigen Spezifikation Konfigurationen für Claude Code, Copilot, Codex, Cursor oder einen Web-Chat, und das Repository dient zugleich als ausgearbeitetes Beispiel, da es einen Kurs mit sechs Einheiten zur EU-NIS2-Richtlinie und ein Dokument enthält, das beschreibt, wie er entstand.
 
 ## Anmerkungen und Vorbehalte
 

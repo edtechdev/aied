@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-12"
     agent: hermes-agent
 translation_of: resources/liascript
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
 
@@ -46,7 +46,7 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 
 ## סוכן ההוראה לבניית קורסים
 
-הפרויקט מפרסם גם **[סוכן הוראה](https://github.com/LiaScript/teaching-agent)** לכתיבת קורסי LiaScript, ברישיון Boost Software License 1.0. ארבעה סוכנים להוראה, עיצוב חזותי, סקירת לומד ופרסום עובדים סביב קובץ פרויקט יחיד המחזיק את מצב הקורס, עם זרימת עבודה של הגדרה-תחילה: מטרות, קהל ודידקטיקה נקבעים לפני שנכתב כל חומר, ושערי אימות עוקבים. טיוטה יכולה להיסקר מפרסונת לומד בעלת-שם כדי לבדוק עומס [[cognitive-offloading|קוגניטיבי]] וידע קודם הנחה. הסוכן הוא אגנוסטי-עורך, ומייצר תצורות ל-Claude Code, Copilot, Codex, Cursor או צ'אט רשת ממפרט אחד, והמאגר משמש גם כדוגמה מעובדת, ומחזיק קורס בן שש יחידות על נחיית NIS2 של האיחוד האירופי ומסמך המתאר כיצד הוא הופק.
+הפרויקט מפרסם גם **[סוכן הוראה](https://github.com/LiaScript/teaching-agent)** לכתיבת קורסי LiaScript, ברישיון Boost Software License 1.0. ארבעה סוכנים להוראה, עיצוב חזותי, סקירת לומד ופרסום עובדים סביב קובץ פרויקט יחיד המחזיק את מצב הקורס, עם זרימת עבודה של הגדרה-תחילה: מטרות, קהל ודידקטיקה נקבעים לפני שנכתב כל חומר, ושערי אימות עוקבים. טיוטה יכולה להיסקר מפרסונת לומד בעלת-שם כדי לבדוק עומס [[cognitive-load-theory|קוגניטיבי]] וידע קודם הנחה. הסוכן הוא אגנוסטי-עורך, ומייצר תצורות ל-Claude Code, Copilot, Codex, Cursor או צ'אט רשת ממפרט אחד, והמאגר משמש גם כדוגמה מעובדת, ומחזיק קורס בן שש יחידות על נחיית NIS2 של האיחוד האירופי ומסמך המתאר כיצד הוא הופק.
 
 ## הערות ואזהרות
 

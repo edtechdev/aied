@@ -3,7 +3,7 @@ title: "SkillNet"
 created: "2026-12-04T10:43:15-05:00"
 updated: "2026-12-04T10:43:15-05:00"
 translation_of: "resources/skillnet"
-source_updated: "2026-12-04T10:43:15-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 type: resource
 summary: "Samostatně hostovaný tvůrce kurzů s otevřeným zdrojem, který z tématu nebo nahraných dokumentů sestaví lekce, cvičení, tutora opřeného o zdroje a rozhraní generovaná za běhu pomocí OpenUI."

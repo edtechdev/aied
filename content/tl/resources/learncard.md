@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T14:50:00-05:00"
-updated: "2026-12-13T14:50:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "Isang open-source na wallet, SDK at network para sa W3C Verifiable Credentials, may CLI at agent skill para sa pag-isyu ng badge at isang MCP connector na nagpapahintulot sa Claude o ChatGPT na basahin ang credential ng mag-aaral at i-save ang session summary pabalik bilang verifiable record."
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-**LearnCard** ang open-source na pagtatangka ng Learning Economy Foundation sa isang [[learner-identity|lifelong learning record]] na hawak ng mag-aaral kaysa ng institusyon: isang wallet app sa web, iOS at Android kasama ang isang SDK at network para sa pag-isyu ng W3C Verifiable Credentials, kadalasan Open Badges 3.0, kaya ang badge na nakuha sa isang sistema ay maaaring ma-verify sa iba nang hindi tumatawag sa issuer.
+**LearnCard** ang open-source na pagtatangka ng Learning Economy Foundation sa isang [[learner-identity|lifelong learning record]] na sumusuporta sa [[lifelong-learning|panghabambuhay na pagkatuto]] na hawak ng mag-aaral kaysa ng institusyon: isang wallet app sa web, iOS at Android kasama ang isang SDK at network para sa pag-isyu ng W3C Verifiable Credentials, kadalasan Open Badges 3.0, kaya ang badge na nakuha sa isang sistema ay maaaring ma-verify sa iba nang hindi tumatawag sa issuer.
 
 ## Ano ang magagawa mo rito
 

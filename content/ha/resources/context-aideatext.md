@@ -3,7 +3,7 @@ title: "conText"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/context-aideatext"
-source_updated: "2026-11-13T12:50:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Malamin burauza mai kyauta wanda ke karanta hoton littafin rubutu, PDF ko rubutu, sannan ya tattauna da ɗalibin ta hanyar tambaya ta Socratic cikin Turanci ko Sipaniyanci yayin da yake zana jadawali mai rai na raʼayoyin da suke haɗawa yayin da suke magana."

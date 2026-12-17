@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
 translation_of: resources/vibe-coding-center
-source_updated: "2026-11-24T09:45:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ updated: "2026-12-09T22:45:00-05:00"
 
 ## למי זה מיועד
 
-מורים ו[[learning-design|מעצבי הוראה]] ב-[[k-12|K-12]] וב[[higher-ed|השכלה גבוהה]] שיכולים לתאר את הכלי שהם רוצים ומוכנים לבדוק מה העוזר הפיק. הוא מתאים גם למחלקה שרוצה רשימת בדיקה משותפת אחת לפני שמישהו מפרסם כלי לסטודנטים, ולמרצים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה ולא דרך ביקורת.
+מורים ו[[stakeholders|מעצבי הוראה]] ב-[[k-12|K-12]] וב[[higher-ed|השכלה גבוהה]] שיכולים לתאר את הכלי שהם רוצים ומוכנים לבדוק מה העוזר הפיק. הוא מתאים גם למחלקה שרוצה רשימת בדיקה משותפת אחת לפני שמישהו מפרסם כלי לסטודנטים, ולמרצים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה ולא דרך ביקורת.
 
 ## הערות ואזהרות
 

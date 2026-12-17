@@ -3,7 +3,7 @@ title: "ES-LLMs 研究工具包"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/es-llms-toolkit"
-source_updated: "2026-11-28T05:20:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "ES-LLMs 個別指導架構的 MIT 授權可重現工具包：教學規則、一套 24 個情境的安全基準、合成學生模擬器、評分規準，以及一個多 LLM 評審。"

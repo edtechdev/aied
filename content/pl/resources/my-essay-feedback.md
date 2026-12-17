@@ -16,7 +16,7 @@ ethics: [ai-use-disclosure]
 audience: [instructors, learners, faculty developers]
 level: [higher ed]
 translation_of: resources/my-essay-feedback
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessmen
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-MyEssayFeedback stawia prowadzącego między studentem a modelem. Zamiast dawać studentom [[conversational-ai|ogólnego chatbota]], prowadzący ustala zadanie, wybiera, jakiego rodzaju informacji zwrotnej AI może udzielać, a potem czyta zarówno szkice, jak i pisemne refleksje studentów nad tym, co powiedziała AI. Projekt zakłada, że wartość [[feedback|informacji zwrotnej AI]] leży w rozmowie o rewizji, którą rozpoczyna, a nie w liczbie komentarzy, które produkuje.
+MyEssayFeedback stawia prowadzącego między studentem a modelem. Zamiast dawać studentom [[conversational-ai|ogólnego chatbota]], prowadzący ustala zadanie, wybiera, jakiego rodzaju informacji zwrotnej AI może udzielać, a potem czyta zarówno szkice, jak i pisemne refleksje studentów nad tym, co powiedziała AI. Projekt zakłada, że wartość [[ai-feedback-quality|informacji zwrotnej AI]] leży w rozmowie o rewizji, którą rozpoczyna, a nie w liczbie komentarzy, które produkuje.
 
 ## Co można z nim zrobić
 

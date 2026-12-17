@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Zes onderwijspaden ordenen de verzameling. Losstaande leerapps zijn één gerich
 
 ## Voor wie het is
 
-Docenten en [[learning-design|onderwijsontwerpers]] die een uitgewerkt voorbeeld willen van een kleine app die aan één onderwijsprobleem vastzit, en docentontwikkelaars die modellen zoeken om aan collega's te geven. Elk bouwsel is een [[vibe-coding|met vibe coding gemaakte]] statische site in plaats van een platform: een lezer kan hem in een browser openen, en een vakgroep kan zien hoe een plank eruitziet wanneer elk project klein genoeg is om af te maken.
+Docenten en [[stakeholders|onderwijsontwerpers]] die een uitgewerkt voorbeeld willen van een kleine app die aan één onderwijsprobleem vastzit, en docentontwikkelaars die modellen zoeken om aan collega's te geven. Elk bouwsel is een [[vibe-coding|met vibe coding gemaakte]] statische site in plaats van een platform: een lezer kan hem in een browser openen, en een vakgroep kan zien hoe een plank eruitziet wanneer elk project klein genoeg is om af te maken.
 
 ## Opmerkingen en kanttekeningen
 

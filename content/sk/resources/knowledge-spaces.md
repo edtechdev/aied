@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ ai_assist:
 
 ## Pre koho je určený
 
-Učitelia, ktorí chcú vidieť prerekvizitnú štruktúru za kurzom, [[learning-design|dizajnéri učenia]] budujúci [[adaptive-learning|adaptívne]] cesty a vývojári, ktorí potrebujú podložený model namiesto ad hoc označovania. Výskumníci môžu pipeline použiť na generovanie štruktúr na štúdium, ale výsledné grafy by mali brať ako hypotézy, nie ako validované doménové modely.
+Učitelia, ktorí chcú vidieť prerekvizitnú štruktúru za kurzom, [[stakeholders|dizajnéri učenia]] budujúci [[adaptive-learning|adaptívne]] cesty a vývojári, ktorí potrebujú podložený model namiesto ad hoc označovania. Výskumníci môžu pipeline použiť na generovanie štruktúr na štúdium, ale výsledné grafy by mali brať ako hypotézy, nie ako validované doménové modely.
 
 ## Poznámky a upozornenia
 

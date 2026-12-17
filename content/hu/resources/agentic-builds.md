@@ -17,7 +17,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center]
 translation_of: resources/agentic-builds
-source_updated: "2026-11-13T12:40:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ Hat útvonal rendezi a gyűjteményt. Az önálló tanulóalkalmazások egyetlen
 
 ## Kinek szól
 
-Oktatóknak és [[learning-design|oktatástervezőknek]], akik kidolgozott példát akarnak egyetlen tanítási problémához kötött kis alkalmazásra, valamint oktatásfejlesztőknek, akik kollégáiknak adható mintákat keresnek. Minden építés [[vibe-coding|vibe-kódolt]] statikus oldal, nem platform: az olvasó megnyithatja a böngészőben, egy tanszék pedig láthatja, milyen egy olyan polc, ahol minden projekt elég kicsi ahhoz, hogy be lehessen fejezni.
+Oktatóknak és [[stakeholders|oktatástervezőknek]], akik kidolgozott példát akarnak egyetlen tanítási problémához kötött kis alkalmazásra, valamint oktatásfejlesztőknek, akik kollégáiknak adható mintákat keresnek. Minden építés [[vibe-coding|vibe-kódolt]] statikus oldal, nem platform: az olvasó megnyithatja a böngészőben, egy tanszék pedig láthatja, milyen egy olyan polc, ahol minden projekt elég kicsi ahhoz, hogy be lehessen fejezni.
 
 ## Megjegyzések és fenntartások
 

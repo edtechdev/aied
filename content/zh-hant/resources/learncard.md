@@ -1,7 +1,7 @@
 ---
 title: "LearnCard"
 created: "2026-12-13T15:00:00-05:00"
-updated: "2026-12-13T15:00:00-05:00"
+updated: "2026-12-16T20:53:48-05:00"
 type: resource
 summary: "一套面向 W3C Verifiable Credentials 的開源錢包、SDK 與網路，配有用於核發徽章的 CLI 和代理技能，以及一個 MCP 連接器，可讓 Claude 或 ChatGPT 讀取學習者的憑證，並把工作階段摘要存回為可驗證紀錄。"
 url: https://learncard.com/
@@ -19,19 +19,23 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: resources/learncard
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
-source_updated: "2026-12-13T09:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-16"
+    agent: hermes-agent
 connected_concepts: [learner-identity, open-source, edtech-platform]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-**LearnCard** 是 Learning Economy Foundation 的一次開源嘗試，要做一種由學習者而非機構持有的[[learner-identity|終身學習紀錄]]：一個涵蓋 Web、iOS 和 Android 的錢包應用程式，外加一套用於核發 W3C Verifiable Credentials（通常是 Open Badges 3.0）的 SDK 和網路，使在一個系統中領取的徽章能在另一個系統中驗證，而無需聯絡核發方。
+**LearnCard** 是 Learning Economy Foundation 的一次開源嘗試，要做一種由學習者而非機構持有、並支持[[lifelong-learning|終身學習]]的[[learner-identity|終身學習紀錄]]：一個涵蓋 Web、iOS 和 Android 的錢包應用程式，外加一套用於核發 W3C Verifiable Credentials（通常是 Open Badges 3.0）的 SDK 和網路，使在一個系統中領取的徽章能在另一個系統中驗證，而無需聯絡核發方。
 
 ## 你可以用它做什麼
 

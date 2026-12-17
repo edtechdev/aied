@@ -3,7 +3,7 @@ title: "Fab AI 基準測試排行榜"
 created: "2026-12-02T21:30:00-05:00"
 updated: "2026-12-02T21:30:00-05:00"
 translation_of: "resources/fab-ai-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: resource
 summary: "一份以中低收入國家教育基準為對象的模型排行榜，涵蓋教學法、基礎讀寫、SEND、視覺數學與多語言表現，並附上價格與開放權重欄位。"

@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Becerileri dört aşama düzenler. Alan analizi öğeleri çıkarır ve öğrenm
 
 ## Kimler için
 
-[[learning-design|Öğretim tasarımcıları]] ve [[adaptive-learning|uyarlanabilir]] yollar kuranlar, bir dersin arkasındaki önkoşul yapısını görmek isteyen öğretim elemanları ve doğaçlama etiketleme yerine ilkeli bir model gerektiren geliştiriciler. Araştırmacılar hattı çalışma amaçlı yapılar üretmek için kullanabilir, ancak ortaya çıkan grafikleri doğrulanmış alan modelleri değil hipotezler olarak görmelidir.
+[[stakeholders|Öğretim tasarımcıları]] ve [[adaptive-learning|uyarlanabilir]] yollar kuranlar, bir dersin arkasındaki önkoşul yapısını görmek isteyen öğretim elemanları ve doğaçlama etiketleme yerine ilkeli bir model gerektiren geliştiriciler. Araştırmacılar hattı çalışma amaçlı yapılar üretmek için kullanabilir, ancak ortaya çıkan grafikleri doğrulanmış alan modelleri değil hipotezler olarak görmelidir.
 
 ## Notlar ve uyarılar
 

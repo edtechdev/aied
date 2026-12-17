@@ -3,7 +3,7 @@ title: "RAID Benchmark ሰንጠረዥ"
 created: "2026-12-04T16:30:00-05:00"
 updated: "2026-12-04T16:30:00-05:00"
 translation_of: "resources/raid-benchmark-leaderboard"
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "የAI ጽሑፍ መለያዎች በRAID ላይ የተመዘኑበት ሕዝባዊ ሰንጠረዥ፤ RAID በሞዴሎች፣ በመስኮች፣ በመፍታት ቅንብሮችና በሆን ተብሎ በሚደረግ ጥቃት ላይ ያለውን ጽናት ለመፈተሽ የተሠራ መለኪያ ነው።"

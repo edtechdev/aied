@@ -14,7 +14,7 @@ audience: [researchers, administrators, instructors]
 level: [higher ed]
 contributors: [editor]
 translation_of: resources/raid-benchmark-leaderboard
-source_updated: "2026-11-17T13:05:00-05:00"
+source_updated: "2026-12-16T14:34:11-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 ai_assist:
   - model: qwen/qwen4-max:free

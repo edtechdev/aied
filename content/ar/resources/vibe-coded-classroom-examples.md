@@ -15,7 +15,7 @@ audience: [instructors, instructional designers, faculty developers]
 level: [higher ed]
 connected_resources: [vibe-coding-center, agentic-builds]
 translation_of: resources/vibe-coded-classroom-examples
-source_updated: "2026-11-16T20:05:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learni
 
 ## لمن هي
 
-المعلّمون في أي تخصص ممن يريدون مثالًا منجَزًا لأداتهم قبل أن يبنوها، و[[learning-design|مصمّمو التعليم]] الذين يقرّرون ما ينبغي أن تجعل الأداة الطالب يفعله لا ما ينبغي أن تعرضه. ويحصل مطوّرو هيئة التدريس الذين يديرون ورش عمل على مجموعة جاهزة من الأمثلة والتلقينات، وتحصل المقررات التي تعلّم [[ai-literacy|ثقافة الذكاء الاصطناعي]] بالبناء على المُخرَجات والتحفّظ الذي يأتي معها.
+المعلّمون في أي تخصص ممن يريدون مثالًا منجَزًا لأداتهم قبل أن يبنوها، و[[stakeholders|مصمّمو التعليم]] الذين يقرّرون ما ينبغي أن تجعل الأداة الطالب يفعله لا ما ينبغي أن تعرضه. ويحصل مطوّرو هيئة التدريس الذين يديرون ورش عمل على مجموعة جاهزة من الأمثلة والتلقينات، وتحصل المقررات التي تعلّم [[ai-literacy|ثقافة الذكاء الاصطناعي]] بالبناء على المُخرَجات والتحفّظ الذي يأتي معها.
 
 ## ملاحظات وتحفظات
 

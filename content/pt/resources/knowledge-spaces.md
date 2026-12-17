@@ -18,7 +18,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 created: "2026-11-28T18:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
-source_updated: "2026-11-27T14:35:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ Quatro fases organizam as skills. A análise de domínio extrai itens e decompõ
 
 ## Para quem é
 
-Docentes que querem ver a estrutura de pré-requisitos por trás de um curso, [[learning-design|designers instrucionais]] construindo caminhos [[adaptive-learning|adaptativos]] e desenvolvedores que precisam de um modelo fundamentado em vez de marcação ad hoc. Pesquisadores podem usar o pipeline para gerar estruturas para estudo, mas devem tratar os grafos resultantes como hipóteses, e não como modelos de domínio validados.
+Docentes que querem ver a estrutura de pré-requisitos por trás de um curso, [[stakeholders|designers instrucionais]] construindo caminhos [[adaptive-learning|adaptativos]] e desenvolvedores que precisam de um modelo fundamentado em vez de marcação ad hoc. Pesquisadores podem usar o pipeline para gerar estruturas para estudo, mas devem tratar os grafos resultantes como hipóteses, e não como modelos de domínio validados.
 
 ## Observações e ressalvas
 

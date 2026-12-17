@@ -19,7 +19,7 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [clarity, education-agent-skills]
 translation_of: resources/matt-pocock-skills
-source_updated: "2026-11-12T16:55:00-05:00"
+source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ yaitu [[socratic-method|pertanyaan Sokratik]] sebagai prosedur yang dapat dipaka
 percakapan. `wait-what` merespons begitu sebuah pesan gagal mendarat dengan menyampaikannya ulang dalam
 bahasa sederhana beserta konteks yang hilang, gerakan yang dikenali setiap pengajar dari menyaksikan
 penjelasan yang meleset pertama kali. `writing-for-agents` membahas cara menulis dokumen yang dapat
-diikuti [[prompt-engineering|agen]], yang kini menjadi bentuk praktis dari menulis instruksi untuk materi
+diikuti [[agentic-ai|agen]], yang kini menjadi bentuk praktis dari menulis instruksi untuk materi
 mata kuliah [[pedagogical-agent|AI]]. `to-questionnaire` mengubah sebuah keputusan menjadi kuesioner bagi
 siapa pun yang dapat menjawabnya, `handoff` memadatkan percakapan menjadi dokumen yang dapat dilanjutkan
 agen lain, dan `wizard` menghasilkan panduan interaktif untuk langkah yang hanya dapat dilakukan orang. Jika
