@@ -1,7 +1,7 @@
 ---
 title: "A Landscape Review of Artificial Intelligence (AI)-Enabled Teacher Professional Development at Scale"
 created: "2026-12-16T17:38:38-05:00"
-updated: "2026-12-16T17:38:38-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Chen Huang", "Cher Ping Lim"]
 venue: "AI in Education"
@@ -30,6 +30,10 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -46,7 +50,7 @@ verified: [citation, numbers]
 
 ## How the evidence was assembled
 
-The review is a structured [[meta-analysis-systematic-review|landscape review]]: a qualitative synthesis, not a statistical meta-analysis, organized around the World Bank's Access–Engage–Apply sequence for technology-enabled professional development. The authors targeted in-service [[k-12|K–12]] teachers and searched ten databases and repositories plus gray literature for English-language records published between January 2020 and June 2025. From 576 records, 504 remained after duplicates were removed; 34 articles met all inclusion criteria, and 59 partially aligned reports were retained only as background and not used to support outcome claims. Peer-reviewed studies carried the most weight, policy reports less, and blogs or news the least. The review deliberately separates AI-enabled professional development, where AI serves the training, from training that builds [[teacher-ai-competency|AI literacy]] as its content.
+The review is a structured [[meta-analysis-systematic-review|landscape review]]: a qualitative synthesis, not a statistical meta-analysis, organized around the World Bank's Access–Engage–Apply sequence for technology-enabled professional development. The authors targeted in-service [[k-12|K–12]] teachers and searched ten databases and repositories plus gray literature for English-language records published between January 2020 and June 2025. From 576 records, 504 remained after duplicates were removed; 34 articles met all inclusion criteria, and 59 partially aligned reports were retained only as background and not used to support outcome claims. Peer-reviewed studies carried the most weight, policy reports less, and blogs or news the least. The review deliberately separates AI-enabled professional development, where AI serves the training, from training that builds [[ai-literacy|AI literacy]] as its content.
 
 ## Three roles for AI in at-scale professional development
 

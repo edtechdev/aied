@@ -1,7 +1,7 @@
 ---
 title: "Integrating Artificial Intelligence in Primary Science Education: A Conceptual Framework"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["P Suganthii Pachapan", "Saravanan Supramaniam"]
 venue: "International Journal of Education, Research, and Innovation Perspectives"
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Pachapan and Supramaniam (2026) propose the AI-Integrated Primary Science Education (AI-PSE) Framework to address a gap: scholarship and policy on AI in science education have concentrated on secondary and higher education, leaving the primary science classroom conceptually under-theorized. Drawing on an integrative review of peer-reviewed literature, international guidance, and national policy documents, they synthesize a four-layer model grounded in [[constructivist|social constructivism]], inquiry-based science learning, [[tpack|Intelligent-TPACK]], and human-centered AI. The framework sets out four core dimensions—[[inquiry-based-learning|AI-enhanced inquiry learning]]; [[adaptive-learning|adaptive instruction]] and [[formative-assessment|formative assessment]]; [[ai-literacy|AI literacy]] through science; and [[teacher-role|teacher agency]] and professional competence—delivered through a teacher-mediated, human-in-the-loop mechanism mapped onto the 5E inquiry cycle, and surrounded by enabling conditions for child safety, infrastructure and access, policy and leadership, and home–school partnership. Its central argument is that AI should amplify, rather than replace, children's first-hand scientific inquiry and teachers' professional judgment. Five propositions are advanced for empirical testing, with particular reference to Malaysia's national digital education agenda.
+> **Synthesis:** Pachapan and Supramaniam (2026) propose the AI-Integrated Primary [[science-education|Science Education]] (AI-PSE) Framework to address a gap: scholarship and policy on AI in science education have concentrated on secondary and higher education, leaving the primary science classroom conceptually under-theorized. Drawing on an integrative review of peer-reviewed literature, international guidance, and national policy documents, they synthesize a four-layer model grounded in [[constructivist|social constructivism]], inquiry-based science learning, [[tpack|Intelligent-TPACK]], and human-centered AI. The framework sets out four core dimensions—[[inquiry-based-learning|AI-enhanced inquiry learning]]; [[adaptive-learning|adaptive instruction]] and [[formative-assessment|formative assessment]]; [[ai-literacy|AI literacy]] through science; and [[teacher-role|teacher agency]] and professional competence—delivered through a teacher-mediated, human-in-the-loop mechanism mapped onto the 5E inquiry cycle, and surrounded by enabling conditions for child safety, infrastructure and access, policy and leadership, and home–school partnership. Its central argument is that AI should amplify, rather than replace, children's first-hand scientific inquiry and teachers' professional judgment. Five propositions are advanced for empirical testing, with particular reference to Malaysia's national digital education agenda.
 
 *This page summarizes a conceptual framework paper built from an integrative review of literature and policy documents; it reports no new empirical data, and its propositions remain untested.*
 

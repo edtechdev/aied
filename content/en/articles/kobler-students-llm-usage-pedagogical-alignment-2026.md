@@ -1,7 +1,7 @@
 ---
 title: "Your Students Don’t Use LLMs Like You Wish They Did"
 created: "2026-12-16T15:39:00-05:00"
-updated: "2026-12-16T15:39:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Sebastian Kobler", "Matthew Clemson", "Angela Sun", "Jonathan K. Kummerfeld"]
 venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -38,7 +42,7 @@ verified: [citation, numbers]
 3. **Deployment context matters most.** When AI tools were optional, 59% of semester interactions occurred during one exam week; when integrated into course structure, students asked for solutions to verbatim assignment questions.
 4. **Turn-level evaluation exposes what whole-dialogue scores miss.** A conversation can look productive overall while containing repeated direct-answer requests at key moments.
 5. **Six metrics make the pattern visible.** Conversational engagement, learning orientation, scaffolding resistance, assignment dependency, crisis mode, and usage concentration capture different behaviors.
-6. **The evidence base is narrow and partly unavailable.** The study analyzes four STEM courses, and only a fifth of the conversations are public because of privacy and platform restrictions.
+6. **The evidence base is narrow and partly unavailable.** The study analyzes four [[stem-education|STEM]] courses, and only a fifth of the conversations are public because of privacy and platform restrictions.
 
 ## What the study measures
 

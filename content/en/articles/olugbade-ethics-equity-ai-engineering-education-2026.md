@@ -1,7 +1,7 @@
 ---
 title: "Ethics and equity in artificial intelligence adoption in engineering education"
 created: "2026-12-16T10:16:27-05:00"
-updated: "2026-12-16T10:16:27-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 published: "2026-12-15"
 authors: ["Olugbade, D.", "Ayanwale, M. A.", "Nurhayati, S.", "Chiu, T. K. F."]
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Olugbade et al. (2026) surveyed 125 academic staff in one Nigerian university's engineering faculty about artificial intelligence use, ethical concern, and fair access, pairing a questionnaire with open-ended responses. Staff recognized AI-enabled learning management systems and [[generative-ai|generative AI]] far more widely than the specialized tools that simulate engineering practice or predict learning. Professors rated AI's pedagogical value higher than senior lecturers and graduate assistants did, a difference the authors call an AI pedagogical readiness gap between ranks: staff can know a tool without seeing a use for it. Respondents reporting no institutional [[educational-policy-ai|AI policy]] also reported more ethical concern, though ethics training and policy absence were too entwined to separate. Perceptions of equitable access and engagement tracked departmental advocacy and training more closely than platform access alone. Working from TPACK and critical pedagogy, the authors argue that adoption depends on governance, support, and locally distributed access rather than on supplying tools.
+> **Synthesis:** Olugbade et al. (2026) surveyed 125 academic staff in one Nigerian university's [[engineering-education|engineering]] faculty about artificial intelligence use, ethical concern, and fair access, pairing a questionnaire with open-ended responses. Staff recognized AI-enabled learning management systems and [[generative-ai|generative AI]] far more widely than the specialized tools that simulate engineering practice or predict learning. Professors rated AI's pedagogical value higher than senior lecturers and graduate assistants did, a difference the authors call an AI pedagogical readiness gap between ranks: staff can know a tool without seeing a use for it. Respondents reporting no institutional [[educational-policy-ai|AI policy]] also reported more ethical concern, though ethics training and policy absence were too entwined to separate. Perceptions of equitable access and engagement tracked departmental advocacy and training more closely than platform access alone. Working from TPACK and critical pedagogy, the authors argue that adoption depends on governance, support, and locally distributed access rather than on supplying tools.
 
 ## Key Findings
 

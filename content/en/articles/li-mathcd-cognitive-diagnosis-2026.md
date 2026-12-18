@@ -1,7 +1,7 @@
 ---
 title: "MathCD: A Benchmark Dataset for Cognitive Diagnosis with Semantic Information"
 created: "2026-12-16T16:18:00-05:00"
-updated: "2026-12-16T16:18:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Xueyi Li", "Youheng Bai", "Tengteng Cheng", "Mingliang Hou", "Teng Guo", "Jiaqi Zheng", "Yongdong Wu", "Zitao Liu"]
 venue: "NeurIPS 2026"
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li et al. (2026) release MathCD, a school-mathematics [[student-modeling|cognitive diagnosis]] dataset that adds natural-language meaning to ordinary student–exercise interaction logs across elementary and middle-school grades. The dataset provides exercise text, knowledge-concept text, answers, selected responses, and difficulty ratings. The authors evaluate conventional cognitive-diagnosis models and foundation [[llm|LLMs]]: semantic information improves several diagnostic models, while LLMs show emerging but unstable response prediction and only coarse difficulty discrimination. MathCD is useful because it makes the text-rich side of [[learning-analytics|learning analytics]] available to models that previously saw only integer IDs.
+> **Synthesis:** Li et al. (2026) release MathCD, a [[math-education|school-mathematics]] [[cognitive-diagnosis|cognitive diagnosis]] dataset that adds natural-language meaning to ordinary student–exercise interaction logs across elementary and middle-school grades. The dataset provides exercise text, knowledge-concept text, answers, selected responses, and difficulty ratings. The authors evaluate conventional cognitive-diagnosis models and foundation [[llm|LLMs]]: semantic information improves several diagnostic models, while LLMs show emerging but unstable response prediction and only coarse difficulty discrimination. MathCD is useful because it makes the text-rich side of [[learning-analytics|learning analytics]] available to models that previously saw only integer IDs.
 
 ## Key Findings
 

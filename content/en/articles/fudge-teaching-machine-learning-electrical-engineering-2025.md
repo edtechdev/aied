@@ -1,7 +1,7 @@
 ---
 title: "Teaching Machine Learning to Undergraduate Electrical Engineering Students"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Gerald Fudge", "Anika Rimu", "William Zorn", "July Ringle", "Cody Barnett"]
 venue: "Computers"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Fudge et al. (2025) present a multi-year design case on rebuilding an undergraduate electrical engineering curriculum at East Texas A&M University so that students learn [[machine-learning|machine learning]] and its computational math foundations, framed through a human factors lens. It asks what sophomores need for internships and careers, and which teaching strategies work for a student body in which over 50% are underrepresented minorities, many first-generation, low-income, or commuting. The authors argue that proficiency rests on probability, linear algebra, transforms, and coding, and that instruction must manage cognitive load without removing productive difficulty. They describe successful and unsuccessful strategies—interleaved hands-on activities, physical demonstrations of histograms and convolution, correction and resubmission policies, oral midterm corrections, and templates for reports and code—and argue that [[generative-ai|generative AI]] should be taught as a tool whose output must be verified, not avoided. Normalized final exam scores rose after the course launched in 2021 even as class sizes grew, though most evidence is anecdotal. It serves as an implementation guide for [[curriculum-design|curriculum design]] in a resource-limited program.
+> **Synthesis:** Fudge et al. (2025) present a multi-year design case on rebuilding an undergraduate electrical [[engineering-education|engineering]] curriculum at East Texas A&M University so that students learn [[machine-learning|machine learning]] and its computational math foundations, framed through a human factors lens. It asks what sophomores need for internships and careers, and which teaching strategies work for a student body in which over 50% are underrepresented minorities, many first-generation, low-income, or commuting. The authors argue that proficiency rests on probability, linear algebra, transforms, and coding, and that instruction must manage cognitive load without removing productive difficulty. They describe successful and unsuccessful strategies—interleaved hands-on activities, physical demonstrations of histograms and convolution, correction and resubmission policies, oral midterm corrections, and templates for reports and code—and argue that [[generative-ai|generative AI]] should be taught as a tool whose output must be verified, not avoided. Normalized final exam scores rose after the course launched in 2021 even as class sizes grew, though most evidence is anecdotal. It serves as an implementation guide for [[curriculum-design|curriculum design]] in a resource-limited program.
 
 ## Key Findings
 

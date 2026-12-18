@@ -1,7 +1,7 @@
 ---
 title: "Encouragement as Pedagogy: Using AI-Mediated Mathematical Participation to Address Math Anxiety in Education and Outreach"
 created: "2026-12-16T15:07:00-05:00"
-updated: "2026-12-16T15:07:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Soumya Banerjee"]
 venue: "NeurIPS 2026 Workshop on Mathematical Reasoning and AI (MATH-AI)"
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -33,7 +37,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Math anxiety is an avoidance problem.** It consumes working-memory resources and drives learners away from mathematics coursework and careers; timed and graded settings can reinforce that avoidance.
+1. **Math anxiety is an avoidance problem.** It consumes working-memory resources and drives learners away from [[math-education|mathematics]] coursework and careers; timed and graded settings can reinforce that avoidance.
 2. **Encouragement can be a designed role.** In AI-assisted mathematics research, a non-mathematician sustained a collaboration through framing and encouragement while the AI carried the technical execution.
 3. **Lower the entry cost first.** Anxious learners can ask questions, say they are stuck or request another attempt before having to produce a correct answer.
 4. **AI carries technical load; humans keep pacing, tone and accuracy.** The cited supervised tutoring trial found AI-supported sessions at least as effective as human tutoring, with human tutors intervening on pacing and social-emotional nuance.

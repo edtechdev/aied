@@ -1,7 +1,7 @@
 ---
 title: "Planning-Guided Tutoring with Assessment-Driven Memory for Pedagogical LLM Tutors"
 created: "2026-12-16T15:16:00-05:00"
-updated: "2026-12-16T15:16:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Zechen Li", "Qiannan Zhu", "Mei Wang", "Jia Li", "Hua Huang"]
 venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li et al. (2026) present ScaffoldLM, a tutoring framework for [[llm|LLM]] dialogue that keeps an explicit pedagogical plan in memory while a separate assessment loop infers what a learner currently understands. The plan is generated from the problem's solution steps and supplies a stepwise [[scaffolding|scaffolding]] backbone; the assessment step compares the learner's reply with the current step target, updates a memory of progress and inferred states, and selects the next tutoring action. The framework is trained on synthetic multi-turn math dialogues and evaluated on held-out problems against general models and specialized math tutors. In the reported experiments, ScaffoldLM-7B is strongest on most pedagogical metrics and especially improves responses to incorrect learner answers, while keeping direct-answer leakage much lower than an RL-aligned tutor. The paper is a system-development study: its evidence comes from simulated learner interactions, an automated judge, and a static human-verified set, so it shows better judged tutoring behavior rather than better student learning.
+> **Synthesis:** Li et al. (2026) present ScaffoldLM, a tutoring framework for [[llm|LLM]] dialogue that keeps an explicit pedagogical plan in memory while a separate assessment loop infers what a learner currently understands. The plan is generated from the problem's solution steps and supplies a stepwise [[scaffolding|scaffolding]] backbone; the assessment step compares the learner's reply with the current step target, updates a memory of progress and inferred states, and selects the next tutoring action. The framework is trained on synthetic multi-turn [[math-education|math]] dialogues and evaluated on held-out problems against general models and specialized math tutors. In the reported experiments, ScaffoldLM-7B is strongest on most pedagogical metrics and especially improves responses to incorrect learner answers, while keeping direct-answer leakage much lower than an RL-aligned tutor. The paper is a system-development study: its evidence comes from simulated learner interactions, an automated judge, and a static human-verified set, so it shows better judged tutoring behavior rather than better student learning.
 
 ## Key Findings
 

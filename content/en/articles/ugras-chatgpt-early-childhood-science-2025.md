@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT in Early Childhood Science Education: Can It Offer Innovative Effective Solutions to Overcome Challenges?"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Mustafa Uğraş", "Zehra Çakır", "Georgios Zacharis", "Michail Kalogiannakis"]
 venue: "Computers"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Uğraş, Çakır, Zacharis, and Kalogiannakis (2025) asked 33 early childhood education teachers in Türkiye how [[generative-ai|ChatGPT]] might address the recurring challenges of early childhood science education: scarce materials, children's individual differences, and weak activity planning. In a [[qualitative-research|qualitative case study]], teachers completed a blended training program on ChatGPT (free version, GPT-3.5) before taking part in semi-structured interviews analyzed with MAXQDA 24. Teachers described the tool as a partial solution: it suggested low-cost alternatives for missing materials, proposed activities matched to developmental levels, helped with planning and time management, and offered ways to involve families. They also worried that overreliance could weaken teachers' own pedagogical thinking, reduce direct [[teacher-role|teacher]]–child interaction, and put children's data at risk, and questioned the accuracy of its answers. The authors conclude that ChatGPT belongs in early childhood science education as a supplementary tool, not a substitute for teachers, and that teachers need [[ai-literacy|AI literacy]], training, and institutional guidance to use it responsibly.
+> **Synthesis:** Uğraş, Çakır, Zacharis, and Kalogiannakis (2025) asked 33 early childhood education teachers in Türkiye how [[generative-ai|ChatGPT]] might address the recurring challenges of early childhood [[science-education|science education]]: scarce materials, children's individual differences, and weak activity planning. In a [[qualitative-research|qualitative case study]], teachers completed a blended training program on ChatGPT (free version, GPT-3.5) before taking part in semi-structured interviews analyzed with MAXQDA 24. Teachers described the tool as a partial solution: it suggested low-cost alternatives for missing materials, proposed activities matched to developmental levels, helped with planning and time management, and offered ways to involve families. They also worried that overreliance could weaken teachers' own pedagogical thinking, reduce direct [[teacher-role|teacher]]–child interaction, and put children's data at risk, and questioned the accuracy of its answers. The authors conclude that ChatGPT belongs in early childhood science education as a supplementary tool, not a substitute for teachers, and that teachers need [[ai-literacy|AI literacy]], training, and institutional guidance to use it responsibly.
 
 ## Key Findings
 

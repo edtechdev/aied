@@ -1,7 +1,7 @@
 ---
 title: "Cognitive offloading via large language models: Implications for human problem-solving development"
 created: "2026-12-15T13:08:18-05:00"
-updated: "2026-12-15T16:52:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 published: "2027"
 type: article
 evidence_context: non_educational
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -65,7 +69,7 @@ The scenarios also bring in cognitive surrender as a possible downstream pattern
 
 ## The educational stake
 
-For [[secondary-education|schools]] and [[higher-ed|higher education]], the paper's value is the distinction it draws rather than a verdict on whether LLMs harm cognition. It gives teachers and designers a way to ask whether a task allows replacement use or requires scaffolding use, and it names the judgments students need in order to offload selectively: deciding when help is worth the learning cost, what to keep internal, when to verify, and when to work unaided. It also warns against treating a current tool pattern as a permanent change in human cognitive architecture. The speculative 2030 scenarios and the provisional neurological claims should not be used as evidence that a particular policy will protect or damage students' brains; they identify measurements — longitudinal cognitive testing, interaction logs, direct neural measures and comparisons of use modes — that the field still lacks.
+For [[k-12|schools]] and [[higher-ed|higher education]], the paper's value is the distinction it draws rather than a verdict on whether LLMs harm cognition. It gives teachers and designers a way to ask whether a task allows replacement use or requires scaffolding use, and it names the judgments students need in order to offload selectively: deciding when help is worth the learning cost, what to keep internal, when to verify, and when to work unaided. It also warns against treating a current tool pattern as a permanent change in human cognitive architecture. The speculative 2030 scenarios and the provisional neurological claims should not be used as evidence that a particular policy will protect or damage students' brains; they identify measurements — longitudinal cognitive testing, interaction logs, direct neural measures and comparisons of use modes — that the field still lacks.
 
 The paper's argument about the extended mind adds a further caution. If an external resource can become part of a cognitive process, the relevant question is not whether students use an external tool but whether the coupling still leaves room for the user's own judgment. That question connects the offloading literature to [[distributed-cognition|distributed cognition]] and [[problem-solving|problem solving]]: the unit of analysis becomes the person-plus-tool arrangement, and the outcome depends on whether the arrangement keeps the learner generating, checking and revising the work. The paper does not settle that question empirically; it makes it precise enough to test.
 

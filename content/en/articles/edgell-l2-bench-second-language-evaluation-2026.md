@@ -1,7 +1,7 @@
 ---
 title: "L2-Bench: An Evaluation Benchmark for Measuring LLM Capabilities in Second Language Education"
 created: "2026-12-16T16:18:00-05:00"
-updated: "2026-12-16T16:18:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["James Edgell", "Wm. Matthew Kennedy", "Ben Knight", "Danielle Carvalho", "Martin Ku", "Isaac Pattis"]
 venue: "NeurIPS 2026"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Edgell et al. (2026) introduce L2-Bench, an open [[benchmark|benchmark]] of more than 1,000 task–response pairs for evaluating [[llm|LLM]] capabilities in second-language learning experience design. The benchmark is organized around a validated taxonomy of 12 competencies and 31 subcompetencies and scores model responses with task-specific rubrics rather than factual-answer accuracy. In the authors' initial evaluation, Claude Opus 4.7 led overall at 85.5%, but all models performed worse on open-ended teaching tasks such as giving feedback and communicating with learners, and all violated at least some universal pedagogical or safety criteria. The work is important for [[assessment-validity|assessment validity]]: it measures whether a model can act like a language-learning designer in context, not whether it knows what good language teaching is called.
+> **Synthesis:** Edgell et al. (2026) introduce L2-Bench, an open [[benchmark|benchmark]] of more than 1,000 task–response pairs for evaluating [[llm|LLM]] capabilities in [[language-learning|second-language learning]] experience design. The benchmark is organized around a validated taxonomy of 12 competencies and 31 subcompetencies and scores model responses with task-specific rubrics rather than factual-answer accuracy. In the authors' initial evaluation, Claude Opus 4.7 led overall at 85.5%, but all models performed worse on open-ended teaching tasks such as giving feedback and communicating with learners, and all violated at least some universal pedagogical or safety criteria. The work is important for [[assessment-validity|assessment validity]]: it measures whether a model can act like a language-learning designer in context, not whether it knows what good language teaching is called.
 
 ## Key Findings
 

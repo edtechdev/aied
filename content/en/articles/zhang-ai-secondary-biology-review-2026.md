@@ -1,7 +1,7 @@
 ---
 title: "Integrating Artificial Intelligence into Secondary School Biology Instruction: A Review of Educational Applications and Learning Impacts"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Lidan Zhang"]
 venue: "Journal of Language, Culture and Education"
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang (2026) reviews how artificial intelligence is being used in secondary school [[biology-education|biology education]] and argues that its value depends less on the tool than on how it is folded into teaching. The review sorts applications into four families: intelligent image recognition for morphology and histology, immersive simulations of biological processes, AI teaching assistants and adaptive assessment for large classes, and [[project-based-learning|project-based learning]] that pairs [[generative-ai|generative AI]] with inquiry. Across these cases the author reports positive effects on concept learning, interest, and inquiry, including a [[learning-gains|learning gain]] from a meta-analysis of 32 middle school STEM experiments. Yet the same cases expose bottlenecks: designs that favor recall over hypothesis generation, unequal hardware and connectivity, thin teacher training in AI-integrated pedagogical content knowledge, and unresolved concerns about hallucination and data privacy. Zhang concludes that AI should enable rather than replace life-science teaching, and proposes low-cost open tools, local content, immersive teacher development, and human–AI collaborative assessment as the path forward.
+> **Synthesis:** Zhang (2026) reviews how artificial intelligence is being used in secondary school [[biology-education|biology education]] and argues that its value depends less on the tool than on how it is folded into teaching. The review sorts applications into four families: intelligent image recognition for morphology and histology, immersive simulations of biological processes, AI teaching assistants and adaptive assessment for large classes, and [[project-based-learning|project-based learning]] that pairs [[generative-ai|generative AI]] with inquiry. Across these cases the author reports positive effects on concept learning, interest, and inquiry, including a [[learning-gains|learning gain]] from a meta-analysis of 32 middle school STEM experiments. Yet the same cases expose bottlenecks: designs that favor recall over hypothesis generation, unequal hardware and connectivity, thin teacher training in AI-integrated pedagogical content knowledge, and unresolved concerns about hallucination and data privacy. Zhang concludes that AI should enable rather than replace life-[[science-education|science]] teaching, and proposes low-cost open tools, local content, immersive teacher development, and human–AI collaborative assessment as the path forward.
 
 *This page summarizes a thematic synthesis and narrative review that analyzes published cases; it reports no new primary data.*
 

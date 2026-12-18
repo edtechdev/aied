@@ -1,7 +1,7 @@
 ---
 title: "Exploring inclusive AI in education: perceptions of neurodivergent and neurotypical students"
 created: "2026-12-17T08:59:00-05:00"
-updated: "2026-12-17T08:59:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Berber Pieterson", "Bo Sichterman", "Supraja Sankaran", "Robert-Jan Korteland", "Bart Wagemakers", "Stan Van Ginkel"]
 venue: "Frontiers in Computer Science"
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
     date: "2026-12-17"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 verified: [citation, numbers]
 ---
@@ -53,7 +57,7 @@ The strongest pattern concerned the source of feedback. Neurodivergent students 
 
 The representation findings echoed the neurodiversity literature. Neurodivergent students more often reflected on visual features, critiqued the current format, and asked for customizable interface options and multiple ways to understand the feedback. Both groups liked the calm, visually minimal design, which they said supported concentration. The traffic-light system was generally helpful, but students wanted symbols and text alongside color, and some wondered why certain colors disappeared when a behavior was not detected. They also asked for explanations of how the AI reached its conclusion, including a structured introduction page and scientific justification for the posture and gesture criteria.
 
-Action and expression findings were more practical. Students found navigation fast and intuitive, but wanted explanations between steps and a clearer ending. Many struggled to reflect meaningfully on the feedback without more structured prompts. Some suggested that the tool works better as a complement to teacher feedback than as a replacement, a conclusion that fits the mixed evidence on [[feedback|AI feedback]] and [[human-ai-collaboration|human-AI collaboration]]. The study also points toward a broader lesson for [[inclusive-learning|inclusive learning]]: a tool can be usable and still fail to be inclusive if its feedback feels cold, its visual design assumes a particular attention profile, or its explanation is opaque.
+Action and expression findings were more practical. Students found navigation fast and intuitive, but wanted explanations between steps and a clearer ending. Many struggled to reflect meaningfully on the feedback without more structured prompts. Some suggested that the tool works better as a complement to teacher feedback than as a replacement, a conclusion that fits the mixed evidence on [[ai-feedback-quality|AI feedback]] and [[human-ai-collaboration|human-AI collaboration]]. The study also points toward a broader lesson for [[inclusive-learning|inclusive learning]]: a tool can be usable and still fail to be inclusive if its feedback feels cold, its visual design assumes a particular attention profile, or its explanation is opaque.
 
 ## What this means for practice
 

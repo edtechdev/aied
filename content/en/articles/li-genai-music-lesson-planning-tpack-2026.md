@@ -1,7 +1,7 @@
 ---
 title: "GenAI-supported music lesson planning in teacher education: perceived GenAI-TPACK change, group artifacts, and planning-stage professional reflection"
 created: "2026-12-17T09:18:13-05:00"
-updated: "2026-12-17T09:41:09-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Chongzheng Li"]
 venue: "Frontiers in Psychology, 17, 1941445"
@@ -13,7 +13,7 @@ confidence: medium
 evidence_context: educational
 page_kind: [evaluation]
 research_method: [survey, interviews]
-discipline: [arts education]
+discipline: [music education]
 level: [higher ed]
 audience: [faculty developers, instructors, researchers]
 pedagogy: [reflection, tpack]
@@ -31,11 +31,15 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li (2026) examined a six-week GenAI-supported lesson-planning intervention for 59 pre-service music teachers at one Chinese university. Survey responses showed gains across all four self-reported GenAI-TPACK dimensions, with the largest standardized change in AI-based pedagogical content knowledge. Twelve group lesson plans scored strongest for 5E instructional coherence and weakest for responsible AI-use safeguards. In interviews, participants described treating GenAI as a planning scaffold while insisting on teacher-led verification, music-specific judgment, and embodied demonstration. The author frames the evidence as a change in perceived competence, planning-product quality, and planning-stage [[reflection]], not as a demonstration of enacted classroom teaching: no lesson was taught to school pupils and the single-group design has no comparison condition.
+> **Synthesis:** Li (2026) examined a six-week GenAI-supported [[music-education|music education]] lesson-planning intervention for 59 pre-service music teachers at one Chinese university. Survey responses showed gains across all four self-reported GenAI-TPACK dimensions, with the largest standardized change in AI-based pedagogical content knowledge. Twelve group lesson plans scored strongest for 5E instructional coherence and weakest for responsible AI-use safeguards. In interviews, participants described treating GenAI as a planning scaffold while insisting on teacher-led verification, music-specific judgment, and embodied demonstration. The author frames the evidence as a change in perceived competence, planning-product quality, and planning-stage [[reflection]], not as a demonstration of enacted classroom teaching: no lesson was taught to school pupils and the single-group design has no comparison condition.
 
 ## Key Findings
 1. **All four self-reported GenAI-TPACK dimensions rose.** Pre-service music teachers reported higher GenAI knowledge, AI-based content knowledge, pedagogical knowledge, and pedagogical content knowledge after the intervention.

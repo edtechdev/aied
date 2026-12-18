@@ -1,7 +1,7 @@
 ---
 title: "MMTutorBench: The First Multimodal Benchmark for AI Math Tutoring"
 created: "2026-12-16T15:16:00-05:00"
-updated: "2026-12-16T15:16:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Tengchao Yang", "Sichen Guo", "Mengzhao Jia", "Jiaming Su", "Yuanyang Liu", "Zhihan Zhang", "Meng Jiang"]
 venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yang et al. (2026) introduce MMTutorBench, a [[benchmark|benchmark]] for whether [[multimodal|multimodal]] language models can tutor mathematics, not merely solve problems. The benchmark builds hundreds of problems from instructional mathematics videos, each organized around pedagogically significant key steps and paired with a problem-specific rubric spanning six dimensions. It organizes tutoring into Insight Discovery, Operation Formulation, and Operation Execution, so a model must diagnose what a learner is missing and guide the next step rather than state an answer. Evaluating leading [[llm|MLLMs]], the authors find a substantial gap between proprietary and open-source systems and a larger gap from human expert tutors. Input variations matter too: OCR pipelines degrade tutoring quality, few-shot examples help only marginally, and multi-turn interactions expose weak scope control. The contribution is an evaluation instrument and diagnostic evidence about [[intelligent-tutoring|AI tutoring]], not a classroom learning trial.
+> **Synthesis:** Yang et al. (2026) introduce MMTutorBench, a [[benchmark|benchmark]] for whether [[multimodal|multimodal]] language models can tutor [[math-education|mathematics]], not merely solve problems. The benchmark builds hundreds of problems from instructional mathematics videos, each organized around pedagogically significant key steps and paired with a problem-specific rubric spanning six dimensions. It organizes tutoring into Insight Discovery, Operation Formulation, and Operation Execution, so a model must diagnose what a learner is missing and guide the next step rather than state an answer. Evaluating leading [[llm|MLLMs]], the authors find a substantial gap between proprietary and open-source systems and a larger gap from human expert tutors. Input variations matter too: OCR pipelines degrade tutoring quality, few-shot examples help only marginally, and multi-turn interactions expose weak scope control. The contribution is an evaluation instrument and diagnostic evidence about [[intelligent-tutoring|AI tutoring]], not a classroom learning trial.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in collaborative music composition: product quality, self-reported ideational behavior, and cultural engagement in a quasi-experimental study"
 created: "2026-12-17T09:18:00-05:00"
-updated: "2026-12-17T09:18:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Defang Kong"]
 venue: "Frontiers in Psychology, 17, 2052895"
@@ -13,7 +13,7 @@ confidence: medium
 evidence_context: educational
 page_kind: [evaluation]
 research_method: [quasi-experiment]
-discipline: [arts education]
+discipline: [music education]
 level: [higher ed]
 audience: [instructors, curriculum designers, researchers]
 pedagogy: [creativity, collaborative-learning]
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kong (2026) compared collaborative music composition with and without a text-to-music generator in two intact classes of 62 Chinese music undergraduates over eight weeks. Groups in the AI-supported class could use Suno without limits; the other class used conventional tools. Expert raters scored the AI-supported works higher for musical craftsmanship and aesthetic appeal, but lower for integrating Fujian musical traditions, with no significant difference in total quality or originality. Students in the AI class reported a larger gain in ideational behavior, and the AI groups' chat centered on coordination, revision, decisions, and evaluating outputs, with cultural criteria less frequent and only weakly tied to prompting. The authors read the pattern as evidence that technical polish and perceived [[creativity|creativity]] can diverge from cultural engagement, while one class per condition limits causal claims.
+> **Synthesis:** Kong (2026) compared collaborative music composition with and without a text-to-music generator in two intact classes of 62 Chinese [[music-education|music]] undergraduates over eight weeks. Groups in the AI-supported class could use Suno without limits; the other class used conventional tools. Expert raters scored the AI-supported works higher for musical craftsmanship and aesthetic appeal, but lower for integrating Fujian musical traditions, with no significant difference in total quality or originality. Students in the AI class reported a larger gain in ideational behavior, and the AI groups' chat centered on coordination, revision, decisions, and evaluating outputs, with cultural criteria less frequent and only weakly tied to prompting. The authors read the pattern as evidence that technical polish and perceived [[creativity|creativity]] can diverge from cultural engagement, while one class per condition limits causal claims.
 
 ## Key Findings
 1. **AI-supported works rated higher on craft and aesthetics.** Expert raters gave AI-supported compositions higher musical craftsmanship and aesthetic appeal scores than human-only works.
@@ -42,7 +46,7 @@ verified: [citation, numbers]
 
 ## Two classes, one tradition, different toolkits
 
-The study took place in a required course at a university in Fujian Province, China. Both intact classes — 31 second- and third-year music majors each — attended a workshop on Fujian music (Nanyin, Minnan folk songs, and Gaojia opera) and learned notation software and a digital audio workstation. The [[generative-ai|AI-supported]] class also received a 60-minute Suno tutorial; the human-only class received an equivalent guided practice session. Groups of three or four were asked to compose an original work incorporating at least two Fujian musical elements, submitting a rendered audio file and a short creative statement. Of 20 groups, 18 submitted complete works (nine per condition); two groups, one per condition, did not submit because of ownership and copyright concerns. Three experts rated the works blind to condition and group identity, using a 0–25 rubric for originality, craftsmanship, aesthetic appeal, and cultural integration (ICC 0.79–0.91).
+The study took place in a required [[music-education|music education]] course at a university in Fujian Province, China. Both intact classes — 31 second- and third-year music majors each — attended a workshop on Fujian music (Nanyin, Minnan folk songs, and Gaojia opera) and learned notation software and a digital audio workstation. The [[generative-ai|AI-supported]] class also received a 60-minute Suno tutorial; the human-only class received an equivalent guided practice session. Groups of three or four were asked to compose an original work incorporating at least two Fujian musical elements, submitting a rendered audio file and a short creative statement. Of 20 groups, 18 submitted complete works (nine per condition); two groups, one per condition, did not submit because of ownership and copyright concerns. Three experts rated the works blind to condition and group identity, using a 0–25 rubric for originality, craftsmanship, aesthetic appeal, and cultural integration (ICC 0.79–0.91).
 
 ## Craft, aesthetics, and cultural integration
 

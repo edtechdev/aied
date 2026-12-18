@@ -1,7 +1,7 @@
 ---
 title: "Strategic GenAI Use and Dependency Risk: Mapping Learner–AI Configurations in Higher Education"
 created: "2026-12-16T10:16:27-05:00"
-updated: "2026-12-16T10:16:27-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 published: "2026-12-15"
 authors: ["Salinas-Navarro, D. E.", "Palma-Mendoza, J. A."]
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Salinas-Navarro and Palma-Mendoza (2026) map how undergraduate engineering students combine strategic [[generative-ai|generative AI]] use with dependency risk. Crossing low, moderate, and high levels of the two dimensions yields nine theoretical configurations; [[agency|learner agency]], [[self-regulated-learning|self-regulated learning]], and feedforward interpret those configurations rather than define them. In an exploratory [[mixed-methods-research|mixed-methods]] case study, 49 students across three modules at one private university in Mexico completed a [[self-report-measures|questionnaire]], and eight of the nine configurations were occupied. High strategic use coexisted with low, moderate, and high dependency. Within high-strategy configurations, students reported descriptively stronger regulatory scores at lower dependency, while feedforward scores were similar. Most students kept their configuration when thresholds changed. Open-ended accounts describe independent judgment, critique, and revision alongside worries about [[cognitive-offloading|overreliance]], including among students classified as low dependency. The framework offers a reflective, analytic tool for examining who directs and evaluates learning with GenAI; it is not a diagnostic or causal model.
+> **Synthesis:** Salinas-Navarro and Palma-Mendoza (2026) map how undergraduate [[engineering-education|engineering]] students combine strategic [[generative-ai|generative AI]] use with dependency risk. Crossing low, moderate, and high levels of the two dimensions yields nine theoretical configurations; [[agency|learner agency]], [[self-regulated-learning|self-regulated learning]], and feedforward interpret those configurations rather than define them. In an exploratory [[mixed-methods-research|mixed-methods]] case study, 49 students across three modules at one private university in Mexico completed a [[self-report-measures|questionnaire]], and eight of the nine configurations were occupied. High strategic use coexisted with low, moderate, and high dependency. Within high-strategy configurations, students reported descriptively stronger regulatory scores at lower dependency, while feedforward scores were similar. Most students kept their configuration when thresholds changed. Open-ended accounts describe independent judgment, critique, and revision alongside worries about [[cognitive-offloading|overreliance]], including among students classified as low dependency. The framework offers a reflective, analytic tool for examining who directs and evaluates learning with GenAI; it is not a diagnostic or causal model.
 
 ## Key Findings
 

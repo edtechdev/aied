@@ -1,7 +1,7 @@
 ---
 title: "University student agency in genre-sensitive writing: a longitudinal mixed-methods multi-case study of teacher and GenAI feedback"
 created: "2026-12-16T11:55:00-05:00"
-updated: "2026-12-16T11:55:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 published: "2026-07-10"
 authors: ["Huo, H.", "Zhang, L. J.", "Zhang, D."]
@@ -30,10 +30,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Huo et al. (2026) followed ten university EFL learners through a 12-week writing program to see how they coordinated teacher and [[feedback|feedback]] from [[generative-ai|generative AI]] across three genres. Their [[longitudinal-research|longitudinal]], [[mixed-methods-research|mixed-methods]] multiple-case study mapped actionable feedback points across argumentative essays, analytical reports, and research proposals, then read the revision data beside prompt-response logs, reflective journals, and interviews. Learners adopted 55.6% of feedback overall, took up teacher-only suggestions more often than GenAI-only ones, and acted most readily when both sources converged (82.4%). Revision depth tracked the genre rather than growing steadily: the analytical report attracted the most surface-level editing, while the argumentative essay and research proposal drew proportionally more meaning-level revision. The cases show [[agency|learner agency]] as [[evaluative-judgment|evaluative judgment]] in action, with learners evaluating, adapting, rejecting, or sequencing suggestions according to epistemic risk. The authors conclude that teacher and GenAI feedback worked as complementary epistemic resources. The design is small and single-site, so the patterns are suggestive rather than generalizable.
+> **Synthesis:** Huo et al. (2026) followed ten university EFL learners through a 12-week [[writing-education|writing]] program to see how they coordinated teacher and [[feedback|feedback]] from [[generative-ai|generative AI]] across three genres. Their [[longitudinal-research|longitudinal]], [[mixed-methods-research|mixed-methods]] multiple-case study mapped actionable feedback points across argumentative essays, analytical reports, and research proposals, then read the revision data beside prompt-response logs, reflective journals, and interviews. Learners adopted 55.6% of feedback overall, took up teacher-only suggestions more often than GenAI-only ones, and acted most readily when both sources converged (82.4%). Revision depth tracked the genre rather than growing steadily: the analytical report attracted the most surface-level editing, while the argumentative essay and research proposal drew proportionally more meaning-level revision. The cases show [[agency|learner agency]] as [[evaluative-judgment|evaluative judgment]] in action, with learners evaluating, adapting, rejecting, or sequencing suggestions according to epistemic risk. The authors conclude that teacher and GenAI feedback worked as complementary epistemic resources. The design is small and single-site, so the patterns are suggestive rather than generalizable.
 
 ## Key Findings
 
@@ -47,7 +51,7 @@ verified: [citation, numbers]
 
 ## How the study traced feedback use
 
-Ten EFL learners, aged 21 to 35, were purposively recruited from a 12-week international online academic English program at a New Zealand university. Most reported none or minimal prior experience with GenAI-supported writing, and none had received formal instruction in critical GenAI engagement, so their use reflected untrained classroom practice. Each participant completed three genre-sequenced tasks in a fixed order: an argumentative essay (AE), an analytical report (AR), and a research proposal (RP). Each task ran four weeks and moved from a first draft through instructor feedback and a ChatGPT-3.5 consultation to a second and then a final draft. The corpus comprised 90 drafts, 30 instructor-annotated feedback files, 78 GenAI prompt-response logs, 30 reflective journals, and 5 interviews. Two coders aligned edits to actionable feedback points using a decision-tree protocol, and the authors integrated uptake data with learners' reflective explanations.
+Ten EFL learners, aged 21 to 35, were purposively recruited from a 12-week international online [[language-learning|academic English program]] at a New Zealand university. Most reported none or minimal prior experience with GenAI-supported writing, and none had received formal instruction in critical GenAI engagement, so their use reflected untrained classroom practice. Each participant completed three genre-sequenced tasks in a fixed order: an argumentative essay (AE), an analytical report (AR), and a research proposal (RP). Each task ran four weeks and moved from a first draft through instructor feedback and a ChatGPT-3.5 consultation to a second and then a final draft. The corpus comprised 90 drafts, 30 instructor-annotated feedback files, 78 GenAI prompt-response logs, 30 reflective journals, and 5 interviews. Two coders aligned edits to actionable feedback points using a decision-tree protocol, and the authors integrated uptake data with learners' reflective explanations.
 
 ## Uptake and revision depth by source and genre
 
