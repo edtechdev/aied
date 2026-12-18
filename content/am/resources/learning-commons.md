@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: "resources/learning-commons"
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "ለትምህርት ምርቶች ክፍት የAI መሠረተ ልማት፦ የመስፈርቶችና የሥርዓተ ትምህርቶች የእውቀት ግራፍ፣ የLLM ውጤትን ለመመዘን ገምጋሚዎች፣ ከሞዴል ነፃ የሆኑ ለአስተማሪ የሥራ ሂደቶች የኤጀንት ስኪሎች፣ እንዲሁም ሥርዓተ ትምህርቶችን ወደ የመማር አስተዳደር ስርዓት ለመጫን Curriculum Sync።"
@@ -14,7 +14,7 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **የተመነጨ ውጤት ተማሪዎች ከማዩት በፊት ይመዝኑት።** **ገምጋሚዎቹ** የ[[llm|LLM ውጤት]] ባህሪያትን — የጽሑፍ ውስብስብነት፣ [[feedback|ግብረመልስ]]፣ ከመስፈርት ጋር መስማማትና ዘላቂ ክህሎቶችን — ይለካሉ፤ በnpmና በPyPI ላይም እንደ Pythonና TypeScript SDKዎች ይሰጣሉ። በተግባር ፕሮምፕት ወይም ሞዴል ሲቀየር እንደ ድግግሞሽ ማረጋገጫ፣ በእጩ ሞዴሎች መካከል እንደ ንጽጽር፣ ወይም በተመነጩ ንጥሎችና ማብራሪያዎች ላይ እንደ ማጣሪያ ይሠራሉ።
 
-**የአስተማሪ የሥራ ሂደትን ማሸግ።** **የኤጀንት ስኪሎች** መመሪያዎችን፣ ማጣቀሻዎችንና [[guardrails|ጠባወራዎችን]] በክፍትና ከሞዴል ነፃ በሆነ ቅርጸት ያሸጣጥፋሉ፦ የመረዳት ማረጋገጫ፣ ደረጃ የተከፈለ የትምህርት ልዩነት፣ ከመስፈርት ጋር የተስማማ የትምህርት ዕቅድና የትምህርት ዝግጅት። ወደ ኤጀንት ማዕቀፍ ውስጥ ሊከተቱ ወይም አስተማማኝ የክፍል የሥራ ሂደት ምን ያህል መዋቅር እንደሚፈልግ እንደ ዝግጁ አብነቶች ሊነበቡ ይችላሉ።
+**የአስተማሪ የሥራ ሂደትን በኤጀንት ስኪሎች ማሸግ።** Learning Commons [የኤጀንት ስኪሎችን](https://github.com/learning-commons-org/agent-skills) ያትማል፤ እነዚህ ለተወሰነ የአስተማሪ የሥራ ሂደት መመሪያዎችን፣ ማጣቀሻዎችንና [[guardrails]] በአንድ ላይ በማሰባሰብ AI ረዳቶች ከመስፈርት ጋር የተስማሙ የK-12 ማስተማሪያ ቁሳቁሶችን እንዲያዘጋጁ የሚረዱ ክፍት፣ ከሞዴል ነፃ የሆኑ ስኪሎች ናቸው። የአሁኑ ስብስብ አምስት ሥራዎችን ይሸፍናል፦ አጭር የሂሳብ የመረዳት ማረጋገጫ ማመንጨት፣ ነባር የትምህርት ዕቅድ በሚጠቅሳቸው መስፈርቶች ላይ ማወዳደርና ማስተካከል፣ የትምህርት ዕቅድን ወደ ከመስፈርት በታች/በመስፈርት/ከመስፈርት በላይ የብቃት ደረጃዎች መለየት፣ ከመስፈርት ጋር የተስማማ የትምህርት ዕቅድ መፍጠር፣ እና አንድ አስተማሪ በነባር ትምህርት ውስጥ የተማሪ ችግሮችን እንዲጠብቅ ማዘጋጀት። ስኪሎቹ ክፍት የሆነውን የኤጀንት ስኪል ቅርጸት ይጠቀማሉ — በ`npx skills add learning-commons-org/agent-skills` መጫን የሚቻሉና በClaude Code፣ Cursor ወይም Codex ውስጥ ሊያገለግሉ የሚችሉ — እንዲሁም አማራጭ የMCP አገልጋይ በኩል በእውቀት ግራፉ ላይ ሊመሠረቱ ይችላሉ። ማከማቻው በ`evals/` ውስጥ የግምገማ መስፈርቶችን ያካትታል፣ [ሰነዱ](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) ስኪሎቹንና የአጠቃቀም ጉዳዮችን ያብራራል፤ የመጀመሪያዎቹ ስኪሎችና መስፈርቶች ከAnthropic ጋር በጋራ ተዘጋጅተዋል።
 
 **ሥርዓተ ትምህርትን ወደ የመማር አስተዳደር ስርዓት ማዛወር።** Curriculum Sync የመስፈርት ካርታን አንድ የትምህርት ክፍል በLMS ውስጥ በተግባር ሊጠቀምበት የሚችል ነገር የሚያደርግ የመድረኩ ደረጃ ነው።
 

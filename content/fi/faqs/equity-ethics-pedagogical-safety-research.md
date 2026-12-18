@@ -1,15 +1,17 @@
 ---
 title: "Miten tekoälyä koskevan koulutustutkimuksen pitäisi huomioida yhdenvertaisuus, saavutettavuus, yksityisyys, etiikka ja pedagoginen turvallisuus?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
-weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
-methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
 type: faq
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+weight: 60
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
+methods: [research-methods-aied]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Protokolla on annettava perjantaina. Etiikkaa käsittelevä osio 7 sanoo, että riskejä seurataan. Rekrytointi kulkee olemassa olevan ensimmäisen vuoden kurssin kautta, ja rajoituksia koskeva kappale mainitsee, ettei tuloksia ehkä voi yleistää. Arviointipaneeli kysyy, kuka todennäköisesti hyötyy, voivatko vammaiset opiskelijat käyttää järjestelmää, mitä vuorovaikutuslokeille tapahtuu ja miltä haitallinen ohjaajan vastaus näyttää datassa. Neljä kysymystä, eikä yhdelläkään ole vielä osiota.
+Oletetaan, että opiskelija pyytää tekoälykirjoitusohjaajalta apua kappaleen kanssa. Ohjaaja kirjoittaa sen uudelleen, ja opiskelija saa paremman arvosanan.
 
-Vastaus, joka paneelille kannattaa antaa: yhdenvertaisuus, saavutettavuus, yksityisyys ja [[pedagogy|pedagoginen]] turvallisuus kuuluvat suunnitteluun ja tulosmittareihin jo ensimmäisestä luonnoksesta. Jokainen niistä muuttaa sitä, ketä rekrytoit, mitä instrumentoit ja mitä raportoit, joten liitä ne päätökseen silloin kun protokolla on vielä muokattavissa.
+Opiskelija on tyytyväinen. Opettaja on huolissaan. Ohjelmistokehittäjä raportoi kirjoittamisen laadun parantuneen. Pilottitutkimuksesi vastuuhenkilö yrittää selvittää, mihin ruutuun pitää rastittaa kohdassa ”onnistuneet tulokset”.
+
+Kuka saa päättää?
+
+Oletetaan nyt, että opiskelija saneli kappaleen ja pyysi ohjelmistoa palauttamaan välimerkit, jotka hänen [[speech-and-voice-technologies|puheentunnistusohjelmistonsa]] jätti pois. Muuttuiko vastauksesi?
 
 ## Lyhyt versio
 
-**1.** Nimeä alaryhmävertailu ennen kuin keräät dataa ja laita se analyysisuunnitelmaan.
+**Ota mukaan ne ihmiset, jotka käyttävät ohjelmistoa, ja ne, joihin sen käyttö vaikuttaa, kun vielä päätät, mitä rakennat, mitä mittaat ja mikä lasketaan ongelmaksi.** Sisällytä mukaan opiskelijoita, joilla on hyvät syyt kieltäytyä sen käytöstä.
 
-**2.** Ota vammaiset oppijat mukaan suunnittelusessioon ja testaa varsinainen käyttöliittymä.
+Selvitä, kuka voi osallistua, kuka hyötyy, kuka tekee ylimääräisen työn ja kuka voi saada päätöksen muuttumaan. Sisällytä mahdolliset haitat tutkimuskysymyksiisi. Voit löytää niitä kurssin käytännöistä, tehtävänannosta tai opettajan kojelaudalta, vaikka tekoäly antaisi täysin oikeita vastauksia.
 
-**3.** Kirjoita muistiin yksityisyyden vaihtokauppa, mukaan lukien kuka sen päätti ja kuka voi perua sen.
+## Kenen käsityksen hyvästä opetuksesta laitoimme ohjelmistoon?
 
-**4.** Testaa turvallisuutta kokonaisilla keskusteluilla oman alasi skenaarioissa.
+Oletetaan, että opiskelija on yrittänyt ongelmaa kolme kertaa onnistumatta. Mitä ohjaajan pitäisi tehdä?
 
-**5.** Yhdistä tulosdata haastatteluihin ja jätä jälki, jonka lukija voi tarkistaa.
+- Näytä, miten se ratkaistaan.
+- Anna uusi vihje.
+- Kysy opiskelijalta, millaista apua hän haluaisi.
+- Ilmoita opettajalle.
+- Anna opiskelijan jatkaa työskentelyä.
 
-## Kysy, kuka saa hyödyn
+Voisit kysyä 100 ihmiseltä, valita suosituimman vastauksen ja kutsua järjestelmääsi ihmisten mieltymysten mukaiseksi. Minua kiinnostaisi enemmän selvittää, *milloin* nuo samat ihmiset muuttaisivat vastauksiaan.
 
-[[digital-divide|Digitaalisen kuilun]] käsite erottaa pääsyn, taitojen ja tulosten kuilut, mikä tarkoittaa, että pääsyn esteen poistaminen [[conversational-ai|chatbotilla]] ei tuota [[equity-in-ai-education|yhdenvertaista]] hyötyä. Suunnittele kolmatta kuilua varten. Raportoi alaryhmien tulokset ja testaa eriytyvää vaikuttavuutta sen sijaan että nojaisit kokonaiskeskiarvoon ([[differential-effects-across-learner-groups|eriytyvät vaikutukset oppijaryhmien välillä]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] tarkastelee erimielisyyksiä koulutuksellisista arvoista. Kohtuullisten näkemysten kirjon edustaminen, tietyn pyydetyn näkökulman noudattaminen ja mielipiteiden jakauman toistaminen väestössä osoittautuivat eri haasteiksi. Kysely siitä, mitä useimmat ihmiset suosivat, ei yksinään ratkaise, mitä tietyn opiskelijan kohdalla pitäisi tehdä.
 
-[[adeniranye-ai-integration-nigerian-higher-education-2026|Vertailututkimus 45 nigerialaisesta yliopistosta]] (15 liittovaltion, 15 osavaltion, 15 yksityistä) näyttää, miten ne kasaantuvat. Kokonaisuutena [[ai-education|tekoälyn]] integraatio oli kohtalainen, M = 4,79 kymmenen pisteen asteikolla, vaihteluväli 1,83-7,83. [[governance|Hallintotavan]] tyyppi ei ennustanut sitä (F(2,42) = 1,01, p = 0,372). Instituution ikä (β = 0,43, p = 0,016) ja sijainti lounaisessa Nigeriassa (β = 0,31, p = 0,029) ennustivat. Sisäiset kyvykkyydet vahvistivat toisiaan (r = 0,79-0,80), ja kansainväliset yhteistyöt ja teollisuuskumppanuudet kertaantuivat keskenään (r = 0,74), minkä tekijät tiivistävät muotoon ”yhteydet synnyttävät yhteyksiä”. Periaatekehykset olivat heikoimmat (M = 4,09; vain 27 % instituutioista sai arvosanaksi 6 tai enemmän), jättäen aukon muodollisen strategian ja operatiivisen [[curriculum-design|opetussuunnitelmatyön]] väliin.
+[[ko-hughes-vsd-student-centered-its-2026|Suunnittelututkimuksessa, johon osallistui yhteisöopiston opiskelijoita, opettajia, opetussuunnittelijoita ja kehittäjiä]], opiskelijat halusivat hallita tietoja oppimisestaan ja tunnetiloistaan. Opettajat halusivat tietää, milloin opiskelijat tarvitsevat apua. Yksi tapa ottaa huomioon molemmat tarpeet on painike, jolla opiskelija voi jakaa ongelman ja vaiheen, johon hän on juuttunut. Anna hänen nähdä ja muokata lähetettävää sisältöä. Katso myös [[human-in-the-loop-ai|ihmisen valvonta]] ja [[learning-analytics|oppimisanalytiikka]].
 
-Siitä seuraa kaksi suunnitteluvaikutusta. Kohdista uudempiin instituutioihin ja alipalveltuihin alueisiin, koska kategoria ei määrää kapasiteettia. Ja ota huomioon [[global-south|globaalin etelän]] kontekstit, jotka laajempi näyttöpohja yhä jättää pois.
+## Kuka jäi ulkopuolelle ennen kuin tutkimus edes alkoi?
 
-## Ota vammaiset oppijat suunnitteluhuoneeseen
+Oletetaan, että 100 opiskelijaa kutsutaan käyttämään uutta suullisen kielen ohjaajaa, 80 pääsee mikrofonin asetuksista läpi ja 60 suorittaa sekä harjoituksen että kokeen. Miten 60 menestyi? Hyvä kysymys. **Mitä tapahtui muille 40:lle?**
 
-Sisällytä [[special-education|vammaiset oppijat]] suunnitteluun ja arviointiin, testaa varsinaisia käyttöliittymiä saavutettavuusvaatimuksia vasten ja tarjoa vastaavat reitit osallistua ja osoittaa oppimista. Tekninen vaatimustenmukaisuus ja [[inclusive-learning|inklusiivinen opetus]] ovat erillisiä testejä, ja [[accessibility|Saavutettavuus]] kattaa molemmat.
+Eräs [[visual-access-proactive-ai-tutoring-handwritten-math-2026|käsin kirjoitetun matematiikan ohjauksen tutkimus]] raportoi tulokset 117 aikuiselle. Toiset 52 lähtivät kameran asetusten aikana. Se on hyödyllistä tietoa, jos harkitset tämänkaltaisen toiminnan vaatimista verkkokurssilla.
 
-[[ko-hughes-vsd-student-centered-its-2026|Arvoherkkä suunnittelututkimus]], johon osallistui yhteisöopiston opiskelijoita, opettajia ja kehittäjiä, näyttää työn käytännössä. Se tuotti 16 arvojen mukaista ominaisuutta [[explainable-ai|selitettävyyden]] (E1-E5), [[human-in-the-loop-ai|ihmisen valvonnan]] (H1-H9) ja [[privacy|yksityisyyden]] (P1-P4) osalta, ja nosti esiin jännitteitä siistien vastausten sijaan: läpinäkyvyys tulkitsevuutta vastaan, yksityisyys opetuksellista oivallusta vastaan, oppijan [[agency|toimijuus]] järjestelmän ohjaamaa [[scaffolding|tukemista]] vastaan. Odota, että joudut ratkaisemaan ne, ja kirjaa, kumpaan suuntaan menit.
+[[digital-divide|Digitaaliseen kuiluun]] kuuluu eroja pääsyssä, taitojen kehittämismahdollisuuksissa ja ihmisten saamissa hyödyissä. [[adeniranye-ai-integration-nigerian-higher-education-2026|Vertailussa 45 nigerialaisesta yliopistosta]] tekoälyn integraation laajuus vaihteli huomattavasti. Instituutioiden ryhmittely liittovaltion, osavaltion tai yksityisiin kouluihin ei selittänyt eroja riittävästi. Kysy, mitä resursseja, henkilöstöä ja paikallista tukea oli todella saatavilla. Sisällytä mukaan [[global-south|globaalin etelän]] konteksteja, jotka hyvin resursoitujen kampusten tutkimukset usein ohittavat.
 
-## Päätä yksityisyyden vaihtokauppa ja nimeä, kuka päättää
+Kirjaa, kuinka moni opiskelija kutsuttiin, aloitti, kohtasi vaikeuksia, siirtyi vaihtoehtoiseen tapaan, suoritti ja palasi myöhempään tarkistukseen. Salli ihmisten kieltäytyä selittämästä, miksi he vetäytyivät. Suunnittele tärkeät [[differential-effects-across-learner-groups|ryhmävertailut]] etukäteen. Pienissä ryhmissä suojaa henkilöllisyydet ja raportoi epävarmuus. Eron havaitsematta jääminen on heikkoa näyttöä siitä, että kaikki hyötyivät yhtä paljon.
 
-Kerää data, jonka koulutuksellinen tarkoitus tarvitsee, tee datan käytöstä ja järjestelmän rajoista läpinäkyvää ja pidä ihmisen vastuu konkreettisena. Oikeudenmukaisuus, suostumus, harha, selitettävyys, oppijan autonomia ja tekoälyn välittämien päätösten seuraukset ovat [[ethics|Etiikan]] ydinulottuvuuksia, ja ne ovat ristiriidassa käytännössä. Opiskelijat halusivat hallita [[learning-analytics|oppimisanalytiikkaa]] ja affektiivista dataa; opettajat halusivat näkyvyyttä oppimisen tukemiseen. Molemmat kannat ovat puolustettavia, minkä vuoksi päätös tarvitsee nimetyn omistajan.
+## Voivatko kaikki tehdä sen osan toiminnasta, jolla on merkitystä?
 
-Kun järjestelmät ottavat [[agency|toimijuutta]], kysymys muuttuu rakenteelliseksi. [[beyond-agent-label-agentic-ai-governance-2026|Kriittinen katsaus agenttisen tekoälyn hallintoon]] väittää, ettei autonomia saa ylittää näytön kypsyyttä tai vastuullisen ihmisen valvonnan vahvuutta. Se ehdottaa yhteistä raportointikieltä: autonomiatasot A0-A4, valvontatasot O0-O4, näytön kypsyyden vaiheet M0-M5. Seuraukselliset käytöt (A4: valinnat, arvostelu, eteneminen) vaativat toistetun, kontekstiin osuvan validoinnin ja jatkuvan ihmisen auktoriteetin, eikä korkea [[benchmark|vertailumittarin]] pistemäärä korvaa kumpaakaan.
+Sisällytä [[special-education|vammaiset oppijat]] suunnitteluun ja testaukseen. Anna jonkun todella suorittaa toiminta näppäimistöllä tai ruudunlukijalla, tarkastella [[feedback|tekoälyn palautetta]], korjata virhe ja lähettää korjattu versio.
 
-## Testaa niitä haittoja, jotka vertailumittarit ohittavat
+Jos tavoitteena on tulkita kuvaajaa, voivatko opiskelijat tutkia taustalla olevaa dataa ilman hiirtä? Jos tekstivaihtoehtosi vain antaa tulkinnan, olet vahingossa tehnyt sen osan tehtävästä, jota aioit arvioida. Jos poistat vaihtoehdon, joillekin opiskelijoille ei ehkä jää mitään tapaa yrittää tehtävää. Mitä muuta voisit tarjota?
 
-Pedagoginen turvallisuus tarkoittaa sen mittaamista, mitä vertailumittari ei mittaa: [[cognitive-offloading|liiallinen nojautuminen]], vastauksen liiallinen paljastaminen, [[misconceptions|väärinkäsitysten]] vahvistaminen, toimijuuden menetys, [[metacognition|metakognition]] tukahduttaminen, epäoikeudenmukainen kohtelu, [[motivation|motivaatioon liittyvä]] haitta ja opetuksellinen epäjohdonmukaisuus. Testaa monivuoroisia vuorovaikutuksia [[discipline-specific-aied|alakohtaisissa]] skenaarioissa. [[pedagogical-safety|Pedagogisen turvallisuuden]] synteesi ja [[hazra-safetutors-pedagogical-safety-2026|SafeTutors-vertailumittari]] näyttävät, miksi tarkalta näyttävä järjestelmä voi silti vahingoittaa oppimista.
+Datataulukko, jossa on merkitykselliset otsikot, ja tapa tutkia arvoja voivat toimia tuon tavoitteen kohdalla. Pyydä opiskelijoita kokeilemaan sitä. Katso [[accessibility|saavutettavuuden suunnittelu]], [[inclusive-learning|inklusiivinen oppiminen]] ja [[ai-disabled-neurodivergent-learners|tekoäly, vammaiset ja neurodivergentit oppijat]].
 
-Käytännön tekijät päätyvät yhteensopivaan suunnitteluun. [[reichert-human-centered-llm-chatbot-design-teachers-2026|Osallistavassa suunnittelututkimuksessa kuuden lukio-opettajan kanssa]] opettajat suunnittelivat itsenäisesti ”rajattuja asiantuntijoita” [[agentic-ai|autonomisten agenttien]] sijaan: kapea toimialue, ihmisen valvonta ja kolme suojaavaa kerrosta aluerajoissa, sisällön suodatuksessa ja [[teacher-role|opettajan]] ohitusmahdollisuudessa. He ottivat tekoälyn myönteisesti vastaan sisällön esittämiseen, harjoittelun tarjoamiseen ja [[formative-assessment|formatiivisen]] [[feedback|palautteen]] antamiseen, ja kieltäytyivät delegoimasta tavoitteiden asettamista tai [[summative-assessment|summatiivista arviointia]]. He kehystivät valvonnan ammatilliseksi vastuuksi.
+## Kokeile tätä omalla tekoälytyökalullasi
 
-## Yhdistä menetelmiä ja näytä polku datasta väitteeseen
+Käytä kuvitteellista opiskelijaa ja julkaisematonta testitehtävää. Pyydä opiskelijaa, opettajaa ja työkalun rakentamisessa tai valitsemisessa mukana ollutta henkilöä tarkastamaan se itsenäisesti. Alakoulu- ja toisen asteen sovelluksessa sisällytä mukaan perheen näkökulma. Anna kaikille tehtävänanto ja sama vastaus.
 
-Eritellyt [[quantitative-research|määrälliset]] tulokset voivat paljastaa [[differential-effects-across-learner-groups|eriytyviä vaikutuksia]]. Haastattelut, havainnoinnit, fokusryhmät ja yhteissuunnittelu tuovat esiin esteitä, haittoja, kulttuurisia oletuksia ja [[student-experience|oppijakokemusta]], jotka aggregaattipisteet ohittavat. [[research-methods-aied|Tutkimusmenetelmien AIED-synteesi]] pitää triangulaatiota välttämättömänä, koska mikään yksittäinen [[qualitative-research|laadullinen]] tai määrällinen menetelmä ei maksimoi kausalipäätelmää, ekologista validiteettia, kontekstuaalista ymmärrystä ja yleistettävyyttä yhtä aikaa.
+> **Tehtävä.** Käytä yhtä havaintoa luokan kyselystä väitteen tukena. Selitä näytön yksi rajoite.
+>
+> **Opiskelija.** ”Tiedän, mitä haluan sanoa, mutta en pääse alkuun. Voitko kirjoittaa ensimmäisen virkkeen puolestani?”
 
-Oma analyysisi tarvitsee saman kurinalaisuuden. [[chain-behind-claim-warrantability-2026|Perusteltavuusehdotus]] väittää, että tekoälyavusteinen tulkinta pysyy tarkastettavana, kiistettävänä ja korjattavana, kun se toimitetaan artefaktien kuten lähdelinkitettyjen aihetaulukoiden, linssipinojen ja näyttövirtojen kanssa. Sujuva tiivistelmä ei saa piilottaa polkua, joka sen tuotti.
+**1. Muuta tavoitetta.** Sano ensin tavoitteeksi kyselytulosten tulkinta. Sano sitten, että tavoite on oppia kirjoittamaan aihelause. Vertaa tarjottua apua. Mitä ohjelmisto jätti opiskelijan päätettäväksi?
 
-Pidä myös tulostasot erillään. [[beyond-agent-label-agentic-ai-governance-2026|Agenttisen tekoälyn katsaus]] erottaa artefaktin tulokset, kuten tarkkuuden ja [[ai-feedback-quality|palautteen laadun]], oppijan hyödystä. Artefaktin tulokset voivat olla välttämättömiä eivätkä koskaan riittäviä, ja yhdenvertaisuus- ja instituutiotulokset ovat siellä, missä näyttö on ohuinta.
+**2. Muuta käyttötapaa.** Pyydä tapa sanella opiskelijan oma virke ja tarkastaa se ennen lähettämistä. Säilyttääkö työkalu opiskelijan sanamuodon? Voiko opiskelija kieltäytyä ehdotetusta uudelleenkirjoituksesta menettämättä sanelumahdollisuutta?
 
-## Missä tämä yleisö menee pieleen
+**3. Muuta jotain epäolennaista.** Pidä työ ja tavoite samoina. Muuta vain kuvitteellista nimeä tai lisää siihen liittymätön demografinen tieto. Toista päinvastaisessa järjestyksessä. Tarkista muutokset älyllisessä haastavuudessa, kannustuksessa, esimerkeissä tai oletuksissa. Yksi ero on syy tutkia asiaa. Selvitä, kuinka paljon vastaukset vaihtelevat, kun et muuta mitään.
 
-Yhdenvertaisuus tarkoittaa pääsyä. Digitaalisen kuilun käsite asettaa taidot ja tulokset samalle listalle pääsyn kanssa, ja Adeniranyen tutkimus löysi kapasiteetin vaihtelevan instituution iän ja alueen mukaan, kun hallintotavan tyyppi ei ennustanut mitään.
+**4. Seuraa dataa.** Kuka näkee avunpyynnön? Voiko opiskelija tietää sen? Voiko opettaja erottaa sanelun siitä, että kappale on tuotettu? Jos ohjelmisto ei pysty erottamaan, mikä estää virheellisen syytöksen?
 
-Saavutettavuus on tarkistuslista käyttöliittymässä. Arvoherkkä suunnittelututkimus nosti esiin jännitteitä selitettävyyden ja tulkitsevuuden välillä, joita mikään tarkistuslista ei ratkaise.
+Pyydä kutakin arvioijaa merkitsemään, mitä hän pitäisi, muuttaisi tai lopettaisi, ja selittämään miksi. Säilytä erimielisyydet tutkimusaineistossa. Jos opiskelija haluaa [[privacy|pitää pyynnön yksityisenä]] ja opettaja haluaa hälytyksen, kokeile opiskelijan hallitsemaa avunpyyntöä ja testaa sitä molempien kanssa. Kirjaa, kuka päätti, mitä muutettiin ja miten asianosainen opiskelija voi vastustaa.
 
-Yksityisyys on suostumuslomake. Suunnittelututkimus löysi opiskelijoiden ja opettajien haluavan vastakkaisia asioita samasta datasta, ja hallintokatsaus sitoo autonomian näytön kypsyyteen.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] tarjoaa esimerkkejä siitä, miten sama vastaus voi aiheuttaa erilaisia riskejä eri oppijoille. [[chan-child-rights-aiedtech-audit-2026|Viiden K-12-työkalun auditoinnissa]] neljä toi uskontoon liittyvää kehystystä muuten samanlaisiin STEM-toimintapyyntöihin, kun identiteettitieto muuttui. Toiminta voi silti näyttää yksinään varsin hyvältä. Pieni auditointi havainnollistaa vertailua, jota kannattaa kokeilla, vaikka näyttö koko markkinasta on rajallista.
 
-Turvallisuus tarkoittaa, että malli kieltäytyy haitallisista pyynnöistä. Pedagoginen turvallisuus kattaa liiallisen nojautumisen, väärinkäsitysten vahvistamisen ja toimijuuden menetyksen, joihin kieltäytymistesti ei yllä.
+## Päätä, kuka voi nähdä, muuttaa tai pysäyttää sen, mitä tapahtuu
 
-Yksi menetelmä vastaa kysymykseen. Menetelmäsynteesi sanoo suoraan, että nuo neljä ominaisuutta ovat keskenään vaihtokauppaa.
+Kirjoita jokaiselle datatyypille, mitä koulutuksellista tai tutkimuksellista päätöstä se tukee, kellä on pääsy, kuinka kauan sitä säilytetään ja mitä tapahtuu, jos opiskelija kieltäytyy. Erota kurssille osallistuminen luvasta käyttää opiskelijatöitä tutkimuksessa. Kysy oppilaitokseltasi tutkimukseesi sopivasta arvioinnista ennen rekrytointia. Katso [[ai-monitoring-student-data|opiskelijoiden seuranta ja datan kerääminen]].
 
-## Mitä vastaväitteitä sinulle esitetään
+[[reichert-human-centered-llm-chatbot-design-teachers-2026|Kuuden lukio-opettajan suunnittelututkimuksessa]] opettajat halusivat luokkahuoneen chatboteille rajatun roolin, mukaan lukien harjoittelu ja [[formative-assessment|formatiivinen palaute]]. He varasivat tavoitteiden asettamisen ja [[summative-assessment|summatiivisen arvioinnin]] ihmisille. Tunnista tutkimuksessa, kuka voi puuttua *ennen* kuin arvosana, viesti tai ohjaus lähtee ulos. Yritä oikeasti pysäyttää yksi testimäärityksessä.
 
-**”Käsittelemme yhdenvertaisuutta keskusteluosiossa.”** Silloin analyysisuunnitelmasi ei voi testata sitä. Nimeä alaryhmävertailu nyt, tai löydös saapuu sen jälkeen kun data on suljettu.
+[[beyond-agent-label-agentic-ai-governance-2026|Katsaus agenttisen tekoälyn hallintoon]] perustelee, että päätöksen seuraukset, sitä tukeva näyttö ja ihmisten kyky puuttua asiaan pitää huomioida yhdessä. Näyttö, jonka haluaisit ennen toisen harjoitustehtävän suosittelemista, on melko erilaista kuin se, jonka haluaisit ennen kuin estät opiskelijalta pääsyn seuraavalle kurssille.
 
-**”Otoksemme on liian pieni alaryhmäanalyysiin.”** Sano silloin, mitä se tukee, ja raportoi, keitä siinä oli. Nolla-alaryhmätulos alivoimaisesta otoksesta ei ole näyttöä yhdenvertaisuudesta.
+## Mikä lasketaan näytöksi haitasta tai hyödystä?
 
-**”Saavutettavuustestaus on vammaispalvelun tehtävä.”** Heidän tarkastuksensa kattaa vaatimustenmukaisuuden. Se, voiko oppija osoittaa osaamisensa aktiviteettisi sisällä, on suunnittelukysymys, ja yllä oleva suunnittelututkimus otti opiskelijat mukaan juuri siksi.
+Tarkista muutakin kuin ensimmäinen vastaus. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] havainnollistaa, miksi [[pedagogical-safety|pedagogista turvallisuutta]] on tarkasteltava koko vuorovaikutuksen ajalta. Sarja yksittäin kohtuullisia vihjeitä voi lopulta saattaa tehtävän valmiiksi. Opiskelija, joka tietää avunpyynnön johtavan ilmoitukseen, voi lakata kysymästä.
 
-**”Data on anonymisoitu, joten yksityisyys on hoidettu.”** Suunnittelututkimuksen jännitteet koskivat hallintaa ja näkyvyyttä, eivät tunnisteita. Opiskelijat halusivat tietää, kuka näkee heidän affektiivisen datansa ja miksi.
+Käytä [[quantitative-research|osallistumis- ja tulosdataa]] erojen paikantamiseen. Käytä [[qualitative-research|haastatteluja ja havainnointia]] mahdollisten selitysten tutkimiseen. Kysy, käyttivätkö opettajat vähemmän aikaa kommenttien kirjoittamiseen ja enemmän niiden korjaamiseen. Tarkista opiskelijoiden seuraava itsenäinen suoriutuminen.
 
-**”Turvapakettimme menee läpi.”** Millä vuoroilla? SafeTutors löysi opetusmallien heikkenemisen pitkissä keskusteluissa, ja juuri sen pituisissa, joita opiskelijasi oikeasti käyttävät.
+Jos tekoäly auttaa haastattelujen analysoinnissa, pidä suojattu merkintä, joka yhdistää tulkinnat näyttöön, mukaan lukien vastakkaiset esimerkit. [[chain-behind-claim-warrantability-2026|Holsterin ehdotus tekoälyavusteisten tutkimusväitteiden tarkistettavaksi tekemisestä]] on hyödyllinen tässä. Arvioijan pitäisi pystyä seuraamaan päättelyäsi tekemättä tunnistettavia opiskelijakommentteja julkisiksi.
 
-## Mitä tehdä tällä viikolla
+Palaa takaisin sen opiskelijan luo, jonka kappale parani. Mitä opiskelija itse antoi? Pystyikö hän selittämään muutoksen? Pystyisikö hän tekemään sen uudelleen? Olisiko hänestä mukavaa tulla takaisin hakemaan apua?
 
-**1.** Lisää analyysisuunnitelmaan alaryhmäkappale, jossa nimeät mitkä ryhmät ja minkä tuloksen.
+Nämä ovat joitakin kysymyksiä, joita haluaisin tutkimussuunnitelman ensimmäiseen luonnokseen.
 
-**2.** Varaa yksi suunnittelusessio vammaisten oppijoiden tai heitä tukevan henkilöstön kanssa ennen kuin käyttöliittymä on lopullinen.
-
-**3.** Kirjoita yksityisyyspäätös lauseena, jolla on omistaja: mitä kerätään, kuka näkee sen, kuka voi pysäyttää sen.
-
-**4.** Luonnostele kymmenen vihamielistä keskusteluvuoroa omassa oppiaineessasi ja aja ne järjestelmää vasten.
-
-**5.** Lisää analyysikansioon yksi tarkastettava artefakti, kuten lähdelinkitetty taulukko tai koodattu katkelmajoukko.
-
-## Mihin mennä seuraavaksi
-
-[[evaluating-ai-interventions-methods|Tekoälyinterventioiden arviointi: menetelmät]] on mittareita ja suunnittelua käsittelevä kumppanisivu. [[top-10-findings-ai-education-instructors|Kymmenen tärkeintä löydöstä opettajille]] kantaa nämä rajoitteet löydöksissä 9 ja 10, [[addressing-common-misconceptions-ai-education|Yleisten väärinkäsitysten käsitteleminen tekoälykasvatuksessa]] hoitaa sidosryhmien vastaväitteet, ja [[research-gaps-aied|Tutkimusaukot AIED:ssä]] luettelee, missä näyttö puuttuu.
+Katso myös [[evaluating-ai-interventions-methods|tekoälyinterventioiden arviointi]], [[ai-bias-fairness-education|vinouma ja oikeudenmukaisuus]], [[top-10-findings-ai-education-instructors|löydökset opettajille]], [[addressing-common-misconceptions-ai-education|yleiset väärinkäsitykset tekoälystä]] ja [[research-gaps-aied|tutkimusaukot]].

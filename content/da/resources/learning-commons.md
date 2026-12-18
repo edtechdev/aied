@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Åben AI-infrastruktur til uddannelsesprodukter: en vidensgraf over standarder og undervisningsplaner, evaluatorer til at score LLM-output, modeluafhængige agent skills til lærerarbejdsgange og Curriculum Sync til at indlæse undervisningsplaner i et learning management system."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Vurdér genereret output, før eleverne ser det.** **Evaluators** måler egenskaber ved [[llm|LLM-output]] — tekstkompleksitet, [[feedback]], standardoverensstemmelse og varige kompetencer — og leveres som Python- og TypeScript-SDK'er på npm og PyPI. I praksis fungerer de som en regressionskontrol, når en prompt eller model ændres, som en sammenligning på tværs af kandidatmodeller eller som et filter på genererede elementer og forklaringer.
 
-**Pak en lærerarbejdsgang.** **Agent Skills** samler instruktioner, referencer og [[guardrails|guardrails]] i et åbent format, der er uafhængigt af modellen: en forståelseskontrol, niveaudelt undervisningsdifferentiering, en standardtilpasset lektionsplan og lektionsforberedelse. De kan lægges ind i et agentframework eller læses som gennemarbejdede skabeloner for, hvor meget struktur en pålidelig klasseværelsesarbejdsgang kræver.
+**Pak en lærerarbejdsgang med Agent Skills.** Learning Commons udgiver [Agent Skills](https://github.com/learning-commons-org/agent-skills), åbne, modeluafhængige skills, der hjælper AI-assistenter med at producere standardtilpassede K-12-undervisningsmaterialer ved at samle instruktioner, referencer og [[guardrails]] for en bestemt lærerarbejdsgang. Det nuværende sæt dækker fem opgaver: at generere en kort matematisk forståelseskontrol, at gennemgå og rette en eksisterende lektionsplan ud fra de standarder, den henviser til, at differentiere en lektion i niveauerne under/ved/over kompetenceniveau, at lave en standardtilpasset lektionsplan og at forberede en lærer på at forudse de studerendes vanskeligheder i en eksisterende lektion. Skillerne bruger det åbne Agent Skills-format — kan installeres med `npx skills add learning-commons-org/agent-skills` og bruges i Claude Code, Cursor eller Codex — og kan trække på Vidensgrafen via en valgfri MCP-server. Repositoriet indeholder evalueringsrubrikker i `evals/`, og [dokumentationen](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) forklarer skillerne og anvendelsesmulighederne; de første skills og rubrikker blev udviklet sammen med Anthropic.
 
 **Flyt en undervisningsplan ind i et learning management system.** Curriculum Sync er platformstrinnet, der gør et standardkort til noget, et kursus faktisk kan bruge i LMS'et.
 

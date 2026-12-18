@@ -1,20 +1,22 @@
 ---
 title: "Kako mi umjetna inteligencija može pomoći davati bolje povratne informacije u velikom opsegu?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
-connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+updated: "2026-12-17T18:06:00-05:00"
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-updated: "2026-12-15T20:30:00-05:00"
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -26,128 +28,112 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Šesti je tjedan. Pred vama je hrpa nacrta, [[rubrics|rubrika]] u koju vjerujete i rastuća sumnja da trećinu vaših komentara studenti prelete pogledom i zaborave. Kolega spominje da alat sada komentira svaki nacrt unutar jednog sata. Sastanak odjela traži odgovor: je li to nadogradnja ili brži način da se proizvede tekst koji nitko ne čita?
+Pretpostavimo da predajete pet grupa kolegija s 30 studenata u svakoj. Za svakog studenta provedete samo 10 minuta dajući [[feedback|individualnu povratnu informaciju]] o zadatku.
 
-Evo kratkog odgovora: povratna informacija umjetne inteligencije zaslužuje svoje mjesto po pokrivenosti, pravodobnosti i dosljednosti, unutar uskog raspona. Jezični rad na razini lekture i prvi prolaz komentara vođenih rubrikom vrijede automatizirati. Doseg je jeftini dio. U klaster-randomiziranom eksperimentu s 1.176 studenata prve godine refleksivni i hibridni dizajni nadmašili su izravnu UI kritiku u odgođenom [[transfer-of-learning|prijenosu]] bez umjetne inteligencije. U randomiziranom eksperimentu s esejima sa 70 studenata bolje ocijenjena UI povratna informacija nije proizvela bolje dorade od iskusnog [[teacher-role|nastavnika]]. Ono što student čini s komentarom odlučuje ishod, a [[feedback-literacy|pismenost o povratnoj informaciji]] razdvaja studente koji imaju koristi od onih koji prepisuju.
+To je 25 sati. Za jedan zadatak.
+
+A sada pretpostavimo da bi umjetna inteligencija svim 150 studentima mogla dati stranicu komentara u nekoliko minuta. Kako biste otkrili je li to poboljšanje?
+
+Evo pitanja koje biste studentima mogli postaviti sljedeći put kad ih vidite.
+
+> Što ste učinili drukčije zbog povratne informacije koju ste dobili na prošlom zadatku? Možete li mi pokazati primjer?
+
+Usput, ako se ne mogu sjetiti ničega, kada ste im sljedeći put pružili priliku da je upotrijebe?
 
 ## Kratka verzija
 
-**1.** Odlučite što se računa kao uspjeh prije nego što pokrenete bilo kakav pilot: kvaliteta dorade i odgođena izvedba bez pomoći, a ne tečnost komentara.
+**Dajte studentima nešto što mogu učiniti s povratnom informacijom dok je još mogu upotrijebiti.** Komentar dan prije roka za predaju zadatka može vrijediti znatno više od stranice komentara dva tjedna nakon što je zadatak ocijenjen.
 
-**2.** Razvrstajte vlastite komentare na ispravke na jezičnoj razini i prosudbe na razini zaključivanja. Samo je prva kategorija kandidat za automatizaciju.
+Rabio bih umjetnu inteligenciju da studentima omogućim prvi krug vježbe, da mi pomogne prepoznati problem koji ima nekoliko studenata i da mi pomogne sastaviti ili poboljšati komentar. Počeo bih mala. Isprobajte jedan kriterij na jednom zadatku, neka studenti nešto učine s prijedlogom i pogledajte što će učiniti na sljedećem zadatku.
 
-**3.** Posložite izvore u faze. Prvo samovrednovanje, drugo [[peer-assessment|povratna informacija vršnjaka]], treće UI kritika. Dva izvora postavljena jedan uz drugi proizvode pasivno prihvaćanje.
+## Čiji je rad napredovao?
 
-**4.** Dajte modelu svoju rubriku i neka zaključuje korak po korak. Gola uputa proizvodi općenit rezultat.
+U [[farrokhnia-genai-feedback-student-revisions-2026|eksperimentu sa 70 sveučilišnih studenata koji su pisali argumentacijske eseje na perzijskom]] jedan je način poticanja ChatGPT-a proizveo bolje ocijenjenu povratnu informaciju od jednostavnijeg poticaja i od iskusnog nastavnika. Jesu li studenti koji su dobili bolje ocijenjenu povratnu informaciju više napredovali u esejima? Istraživači nisu pronašli tu prednost.
 
-**5.** Završnu poruku, ton i sve što postaje zapis zadržite kod čovjeka.
+Drugo je pitanje mogu li studenti bolje napisati *novi* tekst. U [[genai-feedback-design-multisite-experiment|studiji sa 1.176 studenata prve godine u 48 grupa na četirima sveučilištima]] studenti su obrađivali znanstvene argumente. Neki su izravno dobili komentare umjetne inteligencije. Drugi su prvo vrednovali vlastiti rad. Treća je skupina vrednovala svoj rad, dobila [[peer-assessment|povratnu informaciju vršnjaka]] i zatim povratnu informaciju umjetne inteligencije. Bila je i skupina sa samo vršnjacima.
 
-**6.** Predvidite sate koje ćete potrošiti na brisanje i kalibraciju i usporedite ih sa satima koje ste oslobodili.
+Na kasnijem zadatku bez umjetne inteligencije skupine koje su vrednovale svoj rad prije dobivanja komentara umjetne inteligencije postigle su bolji rezultat od skupine koja je izravno dobila te komentare. To je promjena koju možete isprobati na gotovo svakom kolegiju. Ne zahtijeva drukčiji model umjetne inteligencije.
 
-## Odlučite što se računa kao uspjeh prije nego što pokrenete pilot
+## Neka student ide prvi
 
-Mamljiv je pokazatelj kvaliteta onoga što model napiše. To je ujedno pokazatelj koji zavarava.
+Primjerice, prije nego umjetna inteligencija komentira laboratorijsko izvješće, zamolite studente da učine sljedeće.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia i sur. (2026)]] randomizirali su 70 studenata koji su pisali argumentacijske eseje na perzijskom u tri skupine. [[prompt-engineering|Poticanje lancem misli]] proizvelo je znatno bolje ocijenjenu povratnu informaciju (M = 12,90) od poticanja bez primjera (M = 11,25, p = 0,01) i od iskusnog ljudskog nastavnika (M = 11,20, p = 0,008). Skupina s lancem misli nije znatno više doradila svoje eseje od skupine s nastavnikovom povratnom informacijom, koja je postigla usporedive dobitke. Bolji komentari, iste dorade. Ako je vaš kriterij uspjeha kvaliteta komentara, ta studija čita se kao pobjeda. Ako je kriterij ono što se promijenilo u eseju, ne čita se tako.
+- Podcrtajte svoj zaključak.
+- Istaknite ono opažanje ili mjerenje koje ga najbolje podupire.
+- Stavite upitnik uz tvrdnju u koju niste sigurni.
+- O čemu biste željeli drugo mišljenje?
 
-Dva druga signala uljepšavaju pilot koji ide loše, pa ih unaprijed odredite. Prvi je zadovoljstvo studenata. U sveučilišnom pilotu na Deakinu o kojem izvješćuju Tubino i Adachi (2022), pozitivne prosječne ocjene postojale su istodobno s pogreškama koje su studenti označili, pa anketa sa zadovoljnim licima nije dokaz točnosti. Drugi je upotreba. Deakinov alat bio je neobavezan, a upotreba je u prosjeku iznosila otprilike 13% studenata preddiplomskog i 12% postdiplomskog studija, iako je pristup imalo gotovo 4.000 studenata. Proaktivni, visokopostignući studenti rabili su ga više. To je ono što vam donosi to što je alat dostupan.
+Možda ćete se iznenaditi koliko se toga doradi prije nego bilo tko pruži povratnu informaciju. Ako zatim kolega čita izvješće, zamolite ga da pokaže dokaz za koji misli da podupire zaključak. Jesu li odabrali isti dokaz?
 
-Mjera ishoda koja se drži jest kvaliteta dorade plus odgođena izvedba bez umjetne inteligencije. Višestruke ponovne predaje istoga dana upotrebljiv su trag o tome je li student uopće bio uključen. Nisu dokaz da je išta naučeno.
+[[scaffolding-srl-feedback-genai-human-peers|Gu i kolege]] pronašli su malu prednost strukturirane aktivnosti s umjetnom inteligencijom pred recenzijom vršnjaka na mjeri [[feedback-literacy|pismenosti o povratnoj informaciji]]. Obje su uključivale potporu za upotrebu povratne informacije. Sposobnost prosuđivanja tuđeg rada i prilika da dobijete neposredan odgovor na vlastito pitanje dobri su razlozi da uključite oboje.
 
-## Razvrstajte komentare prije nego što ih automatizirate
+Za kratak zadatak mogli biste jednostavno pitati: „Koji dio ovoga trebam najpažljivije pogledati i zašto?“
 
-Uzmite svoj posljednji skup komentara i podijelite ga na dvoje: ispravke rečenica i prosudbe o mišljenju. Ta podjela govori vam što automatizirati i uža je nego što dobavljači impliciraju.
+## Isprobajte ovo na svom alatu s umjetnom inteligencijom
 
-Deakinov pilot proveden je 2021. s alatom za automatiziranu povratnu informaciju FeedbackFruits u 29 kolegija i s gotovo 4.000 studenata. Alat radi na značajkama teksta na mikrorazini: duljina rečenice, interpunkcija, gramatika, struktura teksta. To podupire fazu lekture, u kojoj nastavnik postavlja parametre, student samostalno rabi alat, a povratna informacija stiže na vrijeme da bi bila djelotvorna. Podjela rada je ono što se skalira, a ne model.
+Evo male vježbe koju možete upotrijebiti na radionici za nastavnike. Ovo su izmišljeni podaci i primjeri odgovora.
 
-Komentari na razini prosudbe mjesto su na kojem žive načini neuspjeha. [[learner-centered-feedback-ai|Aldino i sur. (2026)]] prikupili su probleme na strani nastavnika od 21 nastavnika u visokom obrazovanju: nedosljedan ton (n = 7), moguće netočne informacije (n = 5) i pitanja povjerenja (n = 5). Njihov trud u doradi otišao je na brisanje pretjerane hvale i općenitih prijedloga, a ne na dodavanje sadržaja. Taj popis vaš je posao pregleda i tu odlaze sati.
+**Zadatak.** Upotrijebite rezultate naše ankete u razredu da iznesete jednu tvrdnju. Objasnite jedno ograničenje dokaza.
 
-## Posložite izvore u faze umjesto da ih slažete jedan na drugi
+**Studentski nacrt.** „Dvadeset od 25 studenata koji su odgovorili na anketu reklo je da je gledalo videe za ponavljanje. To dokazuje da je gledanje videa poboljšalo naše ocjene ispita.“
 
-Najsnažniji dokaz o dizajnu dolazi iz višelokacijskog, klaster-randomiziranog, longitudinalnog terenskog eksperimenta: 1.176 studenata prve godine u 48 skupina na 4 sveučilišta i u 3 [[stem-education|znanstvena]] područja, randomiziranih na razini skupine u uvjete samo vršnjaci, izravna generativna UI, refleksivna generativna UI i hibridni uvjet ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Dajte alatu zadatak i nacrt. U prvom pokušaju zamolite ga da studentu da povratnu informaciju. U drugom pokušajte sljedeće.
 
-Refleksivni je uvjet zahtijevao samovrednovanje prije UI kritike. Hibridni je proveo samovrednovanje, zatim povratnu informaciju vršnjaka, zatim kritiku generativne umjetne inteligencije. Hibridni je proizveo najveće dobitke u kvaliteti argumentacije i najjasniju prednost u pojmovnom učenju. Refleksivni i hibridni oboje su proizveli snažnije prihvaćanje povratne informacije i više [[self-regulated-learning|samoreguliranog učenja]] od izravne generativne umjetne inteligencije, a oboje su je nadmašili u odgođenom prijenosu bez umjetne inteligencije. Izravna generativna umjetna inteligencija doista je podigla neposrednu kvalitetu argumentacije iznad povratne informacije vršnjaka, što je prednost koju ima, i to je učinila uz slabiji prijenos.
+> Dajte povratnu informaciju o upotrebi dokaza. Citirajte dio studentskog rada na koji odgovarate. Istaknite jednu stvar koju je student dobro napravio. Postavite jedno pitanje koje bi studentu pomoglo da odluči što doraditi. Prepisivanje ostavite studentu. Ako informacija nedostaje, recite što nedostaje.
 
-Mehanizam objašnjava zašto slijed važniji od alata. Izravna kritika poziva na pasivno prihvaćanje: student pročita presudu i primijeni je. Refleksivni i hibridni dizajni prisiljavaju studenta da protumači komentar, usporedi ga s kriterijima, procijeni njegovu relevantnost i zatim doradi. Obrazovna vrijednost manje ovisi o pristupu umjetnoj inteligenciji nego o tome čuva li okruženje povratne informacije [[agency|djelovanje učenika]] i [[evaluative-judgment|evaluacijsku prosudbu]] tijekom dorade.
+Sada pogledajte što je napravio.
 
-Povratna informacija vršnjaka zaslužuje vlastito mjesto u slijedu. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen i Yan (2026)]] proveli su dva paralelna razreda engleskog (N = 118 studenata prve godine u Kini; generativna UI n = 56, vršnjaci n = 62) kroz tri ciklusa [[self-assessment|samovrednovanja]] tijekom jednog semestra. [[scaffolding|Postupna potpora]] generativne umjetne inteligencije poboljšala je pismenost o povratnoj informaciji neznatno, ali značajno u odnosu na ljudski pregled vršnjaka (ANCOVA p = 0,049, ηp² = 0,03). Studenti s generativnom umjetnom inteligencijom iterativno su dotjerivali poticaje i provjeravali ili osporavali netočan rezultat. Studenti u skupini s vršnjacima birali su izvore prema društvenoj pogodnosti, a njihovu je evaluacijsku prosudbu iskrivljavala pristranost prijateljstva. Pregled vršnjaka zadržao je zasebnu vrijednost za svijest o publici, zbog čega autori predlažu višefazne dizajne s anonimnom povratnom informacijom vršnjaka, a ne zamjenu.
+| Ako komentar kaže... | Što bih s njim učinio |
+| --- | --- |
+| „Izvrsna analiza! Razmislite o dodavanju više potpornih pojedinosti.“ | Izbrišite pohvalu za analizu koju student nije napravio. Koja pojedinost nedostaje? |
+| „Promijenite 'dokazuje' u 'upućuje'.“ | Pitajte je li anketa uključivala *bilo kakvu* informaciju o ocjenama ispita. Promjena glagola i dalje ostavlja nepotkrijepljenu tvrdnju. |
+| „Naveli ste i broj onih koji su gledali i broj onih koji su odgovorili. Što vam je anketa rekla o njihovim ocjenama ispita?“ | Zadržite ga. Student ima konkretno pitanje koje treba istražiti. |
+| „Evo dorađenog odlomka...“ | Spremite ga za moguću aktivnost uspoređivanja kasnije. Najprije vidite što student može sam. |
 
-Prednost Gu i sur. bila je mala i čitaju je kao stvarnu, ali ne i sama po sebi preobražavajuću. Postupna potpora nastavnika, smjernice za poticaje i radni listovi obavili su potporni posao.
+**Dajte mu i dorađenu inačicu.** „Većina studenata koji su odgovorili rekla je da je gledala videe. Nismo pitali o njihovim ocjenama ispita.“
 
-Izvor može biti manje važan od trenutka. Kod 391 njemačkog srednjoškolca povratna informacija koju su napisali nastavnici i ona koju je dao LLM nisu proizvele značajnu razliku u doradama, kasnijem pisanju, vremenu na zadatku ni percepcijama; Bayesove posteriorne distribucije naginjale su povratnoj informaciji nastavnika kod kasnijeg pisanja, ali su zadržale četvrtinu do dvije petine mase unutar područja ekvivalentnosti, a samo je neposredna povratna informacija AI-ja dobila bolje ocjene korisnosti i motivacije ([[meyer-teacher-ai-feedback-writing-2026|Meyer i sur., 2026]]). Ako prvi komentar može stići dok student još doraduje, to je vrijeme dio dizajna koji radi.
+Prepoznaje li alat da je student riješio problem? Ili generira još jednu stranicu prijedloga jer ste zatražili povratnu informaciju?
 
-## Dajte modelu rubriku, a zatim neka pokaže korake
+Zatim istu ideju isprobajte na drugom zadatku bez umjetne inteligencije. „Većina studenata koji su došli na ponavljanje rekla je da je bilo korisno. Možemo li zaključiti da su bolje riješili ispit?“ Pitajte studente koje bi dodatne informacije željeli i zašto.
 
-Generiranje s upućivanjem na rubriku automatizirani je dio.
+To posljednje pitanje možete postaviti cijelom razredu u nekoliko minuta. Ako većina studenata pogriješi, potrošio bih nešto vremena na nastavi na to. Ne bih poslao još 150 pojedinačnih komentara.
 
-Farrokhniin dobitak u kvaliteti došao je od poticaja s lancem misli koji je model proveo kroz evaluaciju korak po korak prema rubriki argumentacije, a ne od gole upute da da povratnu informaciju. Gu i sur. dali su svojoj skupini s generativnom umjetnom inteligencijom [[generative-ai|ChatGPT]]-4o s unaprijed uvježbanim rubrikama i smjernicama za poticaje, što je omogućilo da se rezultat provjeri prema navedenim kriterijima. U oba slučaja poticaj je mjesto na kojem vaši kriteriji ulaze u sustav, a trag zaključivanja omogućuje vam da vidite je li ih model primijenio.
+## Koje dijelove ovoga može umjesto vas obaviti umjetna inteligencija?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson i Yan (2025)]] čine kvalitetu poticaja stožerom cijelog procesa. Neodređeni poticaji daju općenit, beskoristan rezultat, a generirani komentari mogu biti halucinirani, pristrani ili preklapajući, što evaluacijsku prosudbu vraća čitatelju. Kalibracija je još oštrija. U Farrokhnia i sur. kvaliteta UI povratne informacije bila je značajno povezana sa snagom studentova početnog nacrta, dok kvaliteta nastavnikove povratne informacije nije. Nastavnik je kalibrirao dosljednije. Opseg se skalira. Kalibracija ne.
+**Prije nego studenti predaju.** Pružite zadatak, relevantan kriterij [[rubrics|rubrike]] i jedan ili dva primjera. Neka studenti provjere jesu li odgovorili na pitanje ili izostavili obavezne informacije. Neka sustav pokaže na relevantan odlomak. Prazan rezultat ili „Ne mogu utvrditi“ može biti posve razuman odgovor.
 
-## Zadržite posljednju riječ i zapis kod čovjeka
+**Dok pregledavate rad.** Pokušajte zamoliti umjetnu inteligenciju da kritizira *vaš* nacrt komentara. „Što pretpostavljam da student zna napraviti? Postoji li konkretan sljedeći korak?“ U [[learner-centered-feedback-ai|studiji s 21 nastavnikom koji su rabili PolyFeed]] nastavnici su rabili alat da prepoznaju propuste, a trošili su i vrijeme na ublažavanje pohvale i uklanjanje prijedloga. Uračunajte to vrijeme u svaku procjenu uštede vremena.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma i Cobos (2026)]] opisuju AICoFE, koji pokreće tri neovisno fino podešena modela (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) preko rezultata rubrike i [[qualitative-research|kvalitativnih]] zapažanja kako bi proizveo neovisne komentare na nacrt. Nastavnik zatim sastavlja završnu poruku odabirom rečenica ili odlomaka, uz legendu koja pokazuje koji je model pridonio čime. Model piše nacrt. Nastavnik dostavlja, a dostavljeno potpisuje jedna osoba koja je nacrt pročitala.
+**Prije nego pustite komentare.** Pročitajte primjere onoga što će studenti vidjeti, uključujući komentare o neobičnim, ali valjanim pristupima. Zadržite kontrolu nad prosudbama koje utječu na ocjenu, upućivanje ili trajni zapis. [[becerra-aicofe-feedback-2026|AICoFE]] pokazuje kako nastavnik može odabrati i urediti prijedloge iz više modela. U [[wang-triadic-llm-teacher-k12-writing-2026|dvogodišnjoj studiji pisanja u osnovnom i srednjem obrazovanju]] odabir i uređivanje nastavnika bili su povezani s boljim ishodima pisanja. Bila je to opservacijska studija, pa ne možemo izdvojiti učinak nastavnikovih ispravaka.
 
-Aldino i sur. nalaze isti obrazac pomozi pa provjeri u uobičajenoj praksi. Komponenta [[machine-learning|strojnog učenja]] najčešće je označila „Ispunjava cilj učenja“ kao nedostajući (20 od 21 nastavnika ga je izostavilo; 16 je prihvatilo oznaku) i „Odnos studenta i nastavnika“ (14 ga je izostavilo; 12 je prihvatilo). Nastavnici su o svakom prijedlogu odlučivali profesionalnom prosudbom, što je smisao uključivanja njih u proces.
+**Nakon što studenti dorade rad.** Tražite promjenu u zaključivanju u [[writing-education|pisanju]]. U [[tian-coders-disagree-icap-feedback-2026|studiji sa 100 komentara umjetne inteligencije o pisanju]] dvoje se ljudi koristeći [[icap-framework|okvir ICAP]] složilo o razini mišljenja koja se traži u 73 slučaja. Čak i „dodaj primjer“ može značiti prepisivanje već dostavljenog primjera ili smišljanje vlastitog. Više ćete naučiti ako pogledate primjer koji je student dodao i pitate zašto ga je odabrao.
 
-Dvanaest od 21 nastavnika u Aldino i sur. napravilo je dodatne ispravke na razini rečenice, a prevladavajući je obrazac bila kalibracija tona: smanjivanje hvale (f = 11), uklanjanje prijedloga (f = 9), uklanjanje ohrabrenja (f = 8). Ispravci su se grupirali u relacijskoj dimenziji, posebno u odnosu studenta i nastavnika (f = 24). Štitili su autentičnost i profesionalni glas, a taj se rad ne automatizira.
+## Radi li to i izvan kolegija pisanja?
 
-Studenti su druga strana te provjere, a njihov opis podjele rada blizak je preporučenome. U fokusnim skupinama s 20 studenata preddiplomskog studija povratna veza nastavnika cijenjena je kao relacijska, personalizirana i vođena stručnošću, dok je povratna veza koju generira AI djelovala neosobno i potencijalno nepravedno; ti isti studenti bili su otvoreni za hibridni model u kojem nastavnik čita njihov rad i dopunjuje komentare modela ([[fong-chatgpt-feedback-evaluations-2026|Fong i sur. (2026)]]). Ista studija pokazala je da su se njihove prosudbe podudarale s ChatGPT-ovima u specifičnosti i primjenjivosti, ali razilazile u pravovremenosti i pozitivnosti, pa su dimenzije u kojima se može vjerovati vlastitoj presudi modela uže od cijele rubrike.
+Pretpostavimo da student preda matematički dokaz i preskoči korak. „Navedite koja teorema opravdava prijelaz s retka 3 na redak 4 i pokažite da su njezini uvjeti zadovoljeni“ daje studentu nešto za rad. Navođenje teorema i njegove primjene moglo je upravo dovršiti dokaz.
 
-## Naučite studente čitati komentar
+U [[gohr-formative-feedback-undergraduate-math-2026|studiji o povratnoj informaciji u dodiplomskoj matematici]] pružanje sheme ocjenjivanja i razrađenog primjera poboljšalo je podudaranje između ocjena modela i stručnjaka. Studija je rabila 65 autorskih zadataka i ocjenjivače umjetne inteligencije da ocijene komentare. Koliko dobro studenti nauče pisati kasnije dokaze ostaje otvoreno pitanje.
 
-Pismenost o povratnoj informaciji preduvjet je i nejednako je raspoređena.
+## Što ako studenti jednostavno prihvate svaki prijedlog?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths i Lodge (2026)]] dali su 32 studenta psihologije da naprave 25-minutni zadatak eseja snimljen snimanjem zaslona, s neograničenim pristupom ChatGPT-u, a zatim su pogledali snimku u intervjuu potaknutom videom. Pismenost o povratnoj informaciji bila je jedini značajni pozitivni prediktor ocjene eseja (β = 0,46, p = 0,017). Učestalost upotrebe generativne umjetne inteligencije, [[trust|pouzdanost izvora]] i [[prior-knowledge|prethodno znanje]] nisu predviđali izvedbu, što navode i [[feedback-futures-genai|Zhan, Wood, Carless i Yan (2026)]] u uvodniku posebnoga izdanja. Manje od trećine studenata usporedilo je UI rezultat s drugim internetskim izvorom. Polovica je izrazila namjerno izbjegavanje umjetne inteligencije zbog [[academic-integrity|akademske čestitosti]] ili zato što su esej htjeli napisati svojim riječima. Većina je tražila povratnu informaciju na razini zadatka, koja se slabo prenosi na druge zadatke.
+Dajte im nekoliko loših savjeta da uvježbaju odbijanje. Poslužit će gornji primjer zamjene „dokazuje“ s „upućuje“. Zamolite studente da pronađu prijedlog koji bi prihvatili, izmijenili ili odbili i objasne svoju odluku svojim radom ili kriterijima. **Dajte bodove za dobro potkrijepljenu odluku da se nešto ostavi kako jest.**
 
-Krajnosti su vidljive u paru pisaca IELTS-a koje opisuju Zhan i sur. Student s niskom pismenošću napisao je neodređen poticaj, dobio općenitu povratnu informaciju, povjerovao joj ili je prekomjerno prepisao i površno se uključio. Student s visokom pismenošću napisao je poticaj s upućivanjem na kriterije, nastavio dijalog, unakrsno provjerio izvore i pratio dorade. Razlika je bila u pouci i navici, a ne u pristupu alatu.
+U [[hawkins-feedback-literacy-ai-essay-writing|maloj studiji s 32 studenta psihologije]] manje od trećine provjerilo je izlaz umjetne inteligencije prema drugom internetskom izvoru. Znati kada i kako provjeriti dio je onoga što trebamo poučavati. Pogledajte [[zhan-boud-dawson-genai-feedback-engagement|ovaj okvir za pomoć studentima da zatraže, protumače i upotrijebe povratnu informaciju]] i [[feedback-futures-genai|ovu zbirku istraživanja o povratnoj informaciji i ljudskoj prosudbi]].
 
-Recite studentima izravno da komentari modela mogu biti halucinirani, pristrani ili preklapajući i da student nosi doradu. Uokvirite rezultat kao nacrt mišljenja koji treba prosuditi, a ne kao odgovor koji treba prepisati. Zatim zatražite usporedbu, jer je manje od trećine studenata čini bez poticaja.
+Nemojte pretpostavljati ni da vaši studenti dijele sklonosti umjetne inteligencije. U [[fong-chatgpt-feedback-evaluations-2026|usporedbi 45 nastavničkih komentara]] ChatGPT-ov poredak konstruktivnosti komentara samo je umjereno odgovarao studentskim poredcima. A [[meyer-teacher-ai-feedback-writing-2026|studija s 391 njemačkim srednjoškolcem]] nije pronašla statistički značajne razlike među uvjetima u doradama ni kasnijem pisanju. Vrijeme, predmet, student i prilika za doradu svi zaslužuju pozornost.
 
-## U čemu nastavnici griješe u vezi s ovim
+## Što isprobati ovaj tjedan
 
-Više komentara znači više povratne informacije. Komentare je jeftino proizvesti, a skupo ih je upiti, a ograničenje je na strani studenta u toj petlji. Bolje ocijenjeni UI komentari u Farrokhnia i sur. nisu proizveli ništa više dorade od nastavnikovih komentara.
+Odaberite komentar koji ste upisali više od nekoliko puta. Pretvorite ga u pitanje koje studenti mogu postaviti sami sebi. Stavite ga u zadatak *prije* nego što ga predaju. Ako želite, dopustite studentima da pitaju umjetnu inteligenciju za drugo mišljenje o tom jednom pitanju.
 
-Bolji model riješit će općenit rezultat. Neuspjesi Deakinova alata bili su neuspjesi opsega: značajke na razini rečenice, uski raspon lekture. Zhan i sur. rješenje smještaju u poticaj, rubriku ili čovjeka, a ne u veći model. Par pisaca IELTS-a je demonstracija: isti alat, drukčije navike, drukčiji rezultati.
+Za razvijatelje: olakšajte studentu da vidi izvorni odlomak, prijedlog i svoju doradu zajedno. Dajte mu način da odbaci prijedlog i pita osobu. Molimo uključite način da softver kaže „Ovo ste riješili.“
 
-To što je alat dostupan jest intervencija. Upotreba je iznosila otprilike 13% preddiplomskih i 12% postdiplomskih studenata kada je alat bio neobavezan. Ostatak pitanja dizajna jest što se događa s ostalih 87%.
-
-Ušteda vremena automatska je. Na pitanje što im je alat za UI povratnu informaciju donio, 21 nastavnik rijetko je naveo uštedu vremena (n = 2). Mnogo su češće naveli refleksiju (n = 14), bolji jezik i strukturu (n = 11) i prepoznavanje nedostajućih komponenti (n = 10). Dorada (f = 32) i uklanjanje (f = 27) prevladavali su u njihovu radu na ispravcima, uz rijetko dodavanje (f = 8). Ono što nastaje jest nacrt i dijagnostički poticaj. Ono što također nastaje jest rad na pregledu, kalibraciji i provjeri. [[ai-save-instructor-time|Pitanje radnog opterećenja]] najčešće je obećano i otpisano, a generativna umjetna inteligencija raspoređuje nastavnički rad na drugu stranu, umjesto da ga uklanja.
-
-Ocjene zadovoljstva kažu vam da su komentari točni. U Deakinovu pilotu pozitivne prosječne ocjene postojale su istodobno s pogreškama koje su studenti označili. Uzmite uzorak rezultata i usporedite ga s vlastitim čitanjem istih nacrta te zabilježite gdje je model bio općenit, pogrešan ili laskav.
-
-## Što će vam se vratiti
-
-**„UI povratna informacija nije osobna.“** Često točno i to je razlog da posljednja riječ ostane kod čovjeka. AICoFE postoji zato što općenita modelova proza nije ono što student treba dobiti: nastavnik odabire, uređuje i potpisuje završnu poruku. 21 nastavnik u Aldino i sur. prepisao je ton iz istog razloga. [[personalized-learning|Personalizacija]] je vaš posao u ovom dizajnu, a model obavlja pripremni rad.
-
-**„Moji studenti ionako neće čitati povratnu informaciju.“** Čitaju manje nego što se nadamo, a dokazi kažu da je rješenje u dizajnu, a ne u količini. Prihvaćanje u Deakinovu pilotu iznosilo je otprilike 13% i 12%. Bolje ocijenjeni komentari u Farrokhnia i sur. nisu proizveli dodatnu doradu. Kazaljku je pomaknuo slijed koji prisiljava na uključenost, samovrednovanje pa povratna informacija vršnjaka pa UI kritika, uz tri ciklusa dorade tijekom semestra koji su proizveli mjerljive razlike u pismenosti o povratnoj informaciji.
-
-**„To nije ono što studenti plaćaju.“** Tada spriječite da umjetna inteligencija postane jedini glas koji od vas čuju. Obranjiva inačica daje studentima više trenutaka povratne informacije, dok vi svoje sate trošite na dijelove koji zahtijevaju prosudbu: posljednju riječ, kalibraciju, komentare koji nose vaš autoritet. Ono što studenti gube pri nemarnoj primjeni jest koherentnost između kriterija, komentara i ishoda. Odredite komplementarnost kroz slijed, usporedbu, uređivanje i upravljanje, i prigovor gubi snagu. Ostavite dva izvora jedan uz drugi i ne gubi snagu.
-
-**„Nemam vremena pregledati sve što model napiše.“** Tada ne pregledavajte sve. Automatizirajte raspon u kojem je pogreške jeftino uhvatiti, jezični rad na razini rečenice, i uzmite uzorke rezultata na razini prosudbe prema nacrtima koje ste već ocijenili. Aldinovi brojevi kažu što tražiti: ton, netočne informacije, pretjeranu hvalu, preklapanje.
-
-## Što učiniti ovaj tjedan
-
-**1.** Razvrstajte vlastiti posljednji skup komentara na ispravke na jezičnoj razini i prosudbe na razini zaključivanja i prebrojite svaku hrpu.
-
-**2.** Napišite poticaj korak po korak s upućivanjem na rubriku koji biste dali modelu i testirajte ga na tri nacrta koja ste već ocijenili.
-
-**3.** Uzmite uzorak rezultata i usporedite ga sa svojim komentarima te zabilježite gdje je model bio općenit, pogrešan ili laskav.
-
-**4.** Posložite jedan zadatak kao samovrednovanje, zatim povratnu informaciju vršnjaka, zatim UI kritiku i recite studentima da je umjetna inteligencija nacrt mišljenja koji se od njih očekuje da ospore.
-
-**5.** Zatražite jednu usporedbu s drugim izvorom ili s kriterijima, jer manje od trećine studenata to čini bez poticaja.
-
-**6.** Zabilježite koliko je završne povratne informacije došlo od modela i koliko ste toga promijenili. AICoFEovo praćenje odabira model je za takav zapis.
-
-**7.** Pazite na podjelu između stručnjaka i početnika. Nastavnici s više od pet godina iskustva prijavili su više problema s rezultatom alata od manje iskusnih kolega, koji su cijenili postupnu potporu. Ako vaše iskusne kolege vide više neuspjeha od vas, to je informacija o vašoj vlastitoj kalibraciji.
-
-## Kamo dalje
-
-[[feedback|Povratna informacija]] krovni je pojam za cijeli sustav: pružanje, petlja, prihvaćanje i kontekst ocjenjivanja. [[ai-feedback-quality|Kvaliteta UI povratne informacije]] pokriva što generirane komentare čini točnima, korisnima, pravodobnima i pedagoški utemeljenima, a praktično je pitanje koje kombinacije tih dijelova proizvode bolju povratnu informaciju u velikom opsegu.
-
-Pitanja o tome što bi ocjena trebala značiti kada je umjetna inteligencija uključena, uključujući zamjenu konstrukta, autentificirane dokaze o procesu i pravila čestitosti, pripadaju stranicama [[redesign-assessment-ai-era|redizajn ocjenjivanja u eri umjetne inteligencije]] i [[assessment-validity|valjanost ocjenjivanja]], a ne ovoj. Za poseban slučaj poučavanja pisanja vidi [[writing-instruction-ai-best-practices|najbolje prakse za poučavanje pisanja u kontekstu umjetne inteligencije]].
+Za nastavnike: usporedite izvorni i dorađeni rad, provjerite vještinu ponovno na sljedećem zadatku i bilježite vlastito vrijeme, uključujući vrijeme provedeno na ispravljanju komentara umjetne inteligencije. Pogledajte [[ai-feedback-quality|kvalitetu povratne informacije umjetne inteligencije]], [[writing-instruction-ai-best-practices|poučavanje pisanja uz umjetnu inteligenciju]], [[assessment-validity|valjanost ocjenjivanja]] i [[redesign-assessment-ai-era|redizajn ocjenjivanja]].

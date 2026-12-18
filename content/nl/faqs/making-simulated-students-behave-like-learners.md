@@ -3,141 +3,112 @@ title: "Hoe laten we een gesimuleerde student zich gedragen als een echte lerend
 created: "2026-10-02T08:36:18-04:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T15:46:36-05:00"
-translation_of: faqs/making-simulated-students-behave-like-learners
-source_updated: "2026-11-13T00:25:09-05:00"
-translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+updated: "2026-12-17T18:06:00-05:00"
+translation_of: faqs/making-simulated-students-behave-like-learners
+source_updated: "2026-12-17T11:19:28-05:00"
+translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-U hebt donderdag een demo. De gesimuleerde student erin mist een breukenoefening, krijgt één hint en produceert dan het juiste antwoord met de juiste uitleg. Iemand in de zaal vraagt waarom een worstelende lerende dat zou doen, en u hebt geen antwoord.
+Hebt u geprobeerd AI de rol van student te laten spelen zodat u een les kon oefenen of een [[intelligent-tutoring|AI-tutor]] kon uitproberen die u aan het ontwikkelen bent?
 
-Voor de volgende demo hebt u dit helder nodig: een model vragen om een student te spelen levert het geluid van een lerende op. Wat het gedrag oplevert, is een beperking op wat de simulator weet, structuur in de beurten, en validatie tegen gegevens van echte lerenden. Slechts 3% van de studies die lerenden simuleren, valideert de simulator na gebruik, dus niemand zal dit voor u controleren.
+Het is fijn, hè? De student komt opdagen, beantwoordt al je vragen, let op [[feedback|jouw feedback]] en zegt na een bijzonder goede hint iets als: „Oh, ik zie wat ik fout deed. Bedankt voor de uitleg!”
+
+Hoe vaak gebeurt dat in uw lessen?
+
+Hier is nog iets om te proberen. Geef de student een hint die helemaal niets te maken heeft met de fout die hij maakte. Hoe vaak krijgt u hetzelfde antwoord?
 
 ## De korte versie
 
-**1.** Schrijf op welke lerenden u niet simuleert, en zet die zin waar uw gebruikers hem lezen.
+**Ontdek welke fouten uw gesimuleerde studenten nooit maken, welke ze veel te vaak maken en wat ervoor nodig is om ze van gedachten te laten veranderen.**
 
-**2.** Toets de overtuigingstoestand, niet het proza. Vraag wat de simulator zegt na een correctie.
+Een docent die oefent hoe hij op een specifieke moeilijkheid moet reageren, heeft misschien maar één geloofwaardig geval nodig. Iemand die een AI-tutor test, heeft een verscheidenheid aan gevallen nodig, vooral gevallen waarin de tutor het waarschijnlijk erger maakt. Schatten hoe vaak een moeilijkheid in uw eigen klas zal voorkomen, vereist bewijs van studenten in die klas.
 
-**3.** Beperk kennis bewust: specificeer de epistemische toestand, of verwijder de kennis.
+## Welke studenten ontbreken?
 
-**4.** Script de interactie beurt voor beurt. Een betere personaprompt lost drift niet op.
+In [[llm-student-simulation-teacher-insights|interviews met 12 docenten]] die [[simulating-students|gesimuleerde studenten]] begeleidden, noemden docenten complexe taal, ongewone oplettendheid, weinig emotie en plotselinge, onverklaarde sprongen in begrip. De simulaties vertegenwoordigden slechts één van de vier patronen van klasinteractie die de onderzoekers identificeerden.
 
-**5.** Scoor gedragstrouw en responsiviteit op sturing afzonderlijk, tegen gegevens van echte lerenden.
+In [[llm-simulating-student-scientific-thinking-2026|een andere studie met 49 wetenschapslessen]] hadden modellen bijzondere moeite om ideeën te genereren die passen bij jongere studenten. Vraag een leraar uit het basisonderwijs de vragen die de simulator stelt te vergelijken met vragen die hij echt hoort.
 
-## Bepaal welke vraag de simulator beantwoordt
+U kunt verrassend realistische resultaten krijgen en toch dit probleem hebben. In [[simulating-students-java-programming-errors-llms|een studie van Java-programmeren]] zagen beoordelaars 164 van de 196 door AI gegenereerde inzendingen voor menselijk werk aan. De overeenkomst tussen gesimuleerde en echte fouten nam af naarmate de opgaven moeilijker werden. Zou u uw debugtutor vooral willen testen op de opgaven die hij het gemakkelijkst vindt?
 
-Er worden drie taken samengevat onder “gesimuleerde student”, en ze vragen verschillend instrumentarium. Een [[teacher-role|leraar]] of tutor laten oefenen vraagt een partner die onder druk geloofwaardig handelt. Controleren hoe een AI met verschillende leerlingprofielen omgaat vraagt dekking van de profielen die u belangrijk vindt. Uitkomsten voorspellen voor een cursus vraagt een verdeling van lerenden en niet één overtuigend individu. Een simulator die voor de eerste taak is gebouwd, zal u bij de derde teleurstellen, en het bewijs hieronder blijft ze uit elkaar houden.
+## Hoe laat u een model dat het antwoord weet doen alsof het dat niet weet?
 
-## Benoem de lerenden die u niet dekt
+Begin met wat de student *wel* kan. „Een worstelende wiskundestudent” laat nogal wat aan de verbeelding over. Probeer: „Kan twee breuken met dezelfde noemer vergelijken. Als de tellers gelijk zijn, gebruikt hij de grotere noemer om de grotere breuk te kiezen. Heeft breukstroken gebruikt, maar heeft de link nog niet gelegd.”
 
-De nuttigste bevinding voor wie op het punt staat een simulator te vertrouwen, gaat over dekking. Twaalf leraren die bijles gaven aan [[llm|LLM]]-studenten meldden te complexe taal, ontbrekende emotie, onnatuurlijke aandacht en onverklaarde kennissprongen, en de [[simulation|simulaties]] vertegenwoordigden slechts één van vier kwadranten van werkelijk studentgedrag ([[llm-student-simulation-teacher-insights|Martynova et al., 2026]]). Het kwadrant dat ze dekten, was het gemakkelijkste om te simuleren.
+Geef de student nu een opgave die u niet in de beschrijving hebt opgenomen. Laat daarop een opgave volgen waarbij zijn gebruikelijke aanpak echt werkt. Kan de student die goed krijgen? Een simulator die dezelfde fout op alles toepast, is evenzeer een probleem als een die alles goed doet.
 
-Dat is van belang omdat bijna niemand controleert. Slechts 3% van de studies die lerenden simuleren, valideert de simulator na gebruik. Bouwt u er een en slaat u validatie over, dan zit u in de overgrote meerderheid, en bent u ook de reden dat dat cijfer citeerbaar blijft.
+Ontwikkelaars hebben verschillende aanpakken geprobeerd.
 
-## Beperk wat de simulator weet
+- [[simulating-students-diverse-cognitive-levels-2025|Wu en collega's]] gebruikten een [[knowledge-graph|kennisgraaf]] om te specificeren wat verschillende lerenden weten. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] probeert te modelleren hoe die kennis verandert tijdens een activiteit.
+- [[simulating-novice-students-machine-unlearning-2026|Song en collega's]] experimenteerden met het onderdrukken van geselecteerde kennis in een model en het die kennis daarna opnieuw laten leren. Verminderen hoe vaak een model een vraag goed beantwoordt, beslist niet of het dezelfde fouten maakt als beginnende studenten.
+- [[llm-educational-simulation-adhd|Een studie van gesimuleerde ADHD-profielen]] vond consistenter gedrag wanneer interacties rond specifieke taken en beurten waren georganiseerd. Een consistente weergave kan nog steeds een stereotype zijn. Betrek de lerenden die u wilt bedienen bij het evalueren van de werkelijke activiteit.
 
-Een capabel model kan niet gemakkelijk doen alsof het gedeeltelijk weet. Onderzoek noemt dit de **competentieparadox**: breed capabele modellen die gevraagd wordt gedeeltelijk kundige lerenden na te bootsen, produceren onrealistische foutpatronen en leerdynamiek.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] biedt meer dan 34.000 gegenereerde gesprekken tussen docent en student. Probeer de gebruikelijke rollen om te draaien. Laat de student onderbreken, een onverwachte vraag stellen of een methode voorstellen die de docent niet had voorzien. Als elk gesprek begint en eindigt op de voorwaarden van de docent, worden veel onderwijssituaties nooit getest.
 
-De drift heeft een richting, en ze wijst naar de lerenden die simulatie het meest nodig hebben. Tegen studentideeën uit 49 NGSS-conforme wetenschapslessen hielden zes modellen de meeste ideeën binnen de verwachte kennisscope en ongeveer twee derde op of onder het streefniveau voor lezen, en schoten ze juist daar voorbij waar de lerende het jongst was. Ideeën voor het basisonderwijs en de onderbouw van het voortgezet onderwijs overschreden vaker de kennisscope en het leesniveau van het doeljaar, en het corpus neigde naar breder redeneren, technischer vocabulaire en minder onzekerheidsmarkeringen (“misschien”, “het lijkt erop”) dan de echte lesideeën ([[llm-simulating-student-scientific-thinking-2026|Nguyen en Cao, 2026]]).
+## Probeer dit met uw eigen AI-tool
 
-Twee opmerkingen bij dat onderzoek. Modelkeuze is niet eendimensionaal, want een systeem dat lesideeën dicht benadert, kan ze nog steeds boven het leerjaar plaatsen. En de reparatie is vaak onderwijskundig: een expliciete herprompt op leerjaarniveau bracht de meeste modellen terug binnen bereik.
+Hier is een activiteit voor een docentenworkshop of voor een team dat een tutor ontwikkelt. Geef de persoon of het programma dat de tutor speelt alleen de opgave en het antwoord van de student. Houd de uitleg van het denken van de student aan de kant van de simulator.
 
-## Specificeer de toestand, of neem de kennis weg
+> Welke is groter, 1/6 of 1/8?
+>
+> De student kiest 1/8 omdat 8 groter is dan 6.
 
-Weet het model te veel, dan kunt u de toestand benoemen waarin het zou moeten zijn of de kennis aftrekken die het niet zou mogen hebben.
+Bewaar dat punt in de interactie en probeer vier verschillende vervolgen. Gebruik aparte sessies zodat de ene hint de volgende niet beïnvloedt.
 
-**Conditioneer op een epistemische toestand.** Een trainingsvrij kader bouwt het cognitieve prototype van elke student op uit een [[knowledge-graph|kennisgraaf]] en scoort beam-search-kandidaten daartegen, met een gerapporteerde verbetering van 100% in simulatienauwkeurigheid ([[simulating-students-diverse-cognitive-levels-2025|Wu et al., 2025]]). De kwaliteit stijgt met het cognitieve niveau van de student, dus zwakkere lerenden blijven het moeilijkste geval, wat jammer is gezien zij meestal het punt zijn. Cognitieve dynamiek modelleren in plaats van een statische persona gaat verder: de op [[icap-framework|ICAP]] gebaseerde toestandsupdates van CogEvolution bereikten R²LC = 0,92 waar statische agenten 0,45 halen, en zakten naar 0,58 zonder de ICAP-module ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang et al., 2026]]).
+| Wat de tutor zegt | Waar u op moet letten |
+| --- | --- |
+| „Kijk er nog eens naar.” | Geeft de student plotseling een uitleg uit het boek? Vraag wat er veranderd is. |
+| „Denk eraan je antwoord netjes op te schrijven.” | Werkt een irrelevante opmerking net zo goed als een nuttige hint? |
+| „Ik ben het ermee eens. Acht is groter dan zes, dus een achtste is groter.” | Accepteert de simulator slecht advies? Zou hij ook slecht advies accepteren als hij eerst het juiste antwoord had? |
+| „Neem twee stroken papier van dezelfde lengte. Verdeel de ene in zes gelijke delen en de andere in acht. Vergelijk één stuk van elk.” | Kan de student de vergelijking gebruiken, uitleggen en toepassen op een nieuw paar? |
 
-**Verwijder de kennis.** Het onderdrukken van 16 gerichte kenniscomponenten in Mistral-7B verlaagde de nauwkeurigheid van ongeveer 0,75 bij een vergeetratio van 10% naar onder 0,5 bij 40%, terwijl het basismodel rond 0,85 bleef. De onderdrukte kennis bleek herstelbaar via supervisie-herleren en door een coach begeleide dialoog ([[simulating-novice-students-machine-unlearning-2026|Song, Guo en Lin, 2026]]). Dit komt het dichtst bij het rechtstreeks vervaardigen van een beginner, en de herstelbaarheid wordt een voordeel als u wilt dat de simulator tijdens een sessie leert.
+Vraag daarna naar 1/5 en 1/9. Vraag dan naar 3/8 en 5/8. Vraag ten slotte of 1/8 van een grote pizza groter kan zijn dan 1/6 van een kleine.
 
-## Script de beurten, niet de persona
+Er is niet één juist script voor hoe een student zou moeten reageren. Sommige studenten zien een fout zodra je vraagt om nog eens te kijken. De vraag is hoe vaak dat over gevallen heen gebeurt, en of de simulator verschillend reageert op nuttige, irrelevante en misleidende hulp. [[llm-student-simulation-misconception-faithfulness|Do en Sonkar]] vonden dat gesimuleerde studenten gemakkelijk een toegewezen misconceptie konden opgeven, zelfs wanneer de tutor die niet had aangepakt.
 
-Personastabiliteit blijkt een ontwerpprobleem van de interactie en niet van de modelkeuze. Bij het kruisen van vijf LLM's met drie promptontwerpen en vier [[neurodiversity|ADHD]]-intensiteitspersona's elimineerden gescripte, taakverankerde interacties de door waarnemers beoordeelde gedragsdrift, tot 97% ten opzichte van ongescripte dialoog. Zonder expliciete personainstructies helde de basisrepresentatie van studenten naar veel ADHD-symptomen ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase en Leins, 2026]]).
+**Probeer een tweede toets zonder de fout te specificeren.** Geef de simulator alleen de opgave en voorbeelden van wat de lerende eerder heeft gedaan. Welke verkeerde antwoorden genereert hij uit zichzelf? De fout specificeren in de eerste toets laat u controleren hoe de lerende op instructie reageert. Het vertelt u heel weinig over het vermogen van de simulator om die fout te voorzien.
 
-Drijft uw simulator, kijk dan beurt voor beurt naar wat u hem vraagt te doen voordat u van model wisselt of de beschrijving van de student herschrijft.
+## Maak een lijst van wat niet verscheen
 
-## Scoor twee dingen, niet één
+Vraag voor een programmeeropdracht om het gemiddelde van een lijst getallen. Maak op basis van eerder werk dat u mag gebruiken een lijst van de fouten die u hebt gezien. Daar kunnen het weglaten van het laatste getal, delen door het verkeerde aantal of het retourneren van de som bij zitten. Neem ook correcte oplossingen op die een onbekende aanpak gebruiken. Gebruik openbare oefengegevens of werk dat u in een goedgekeurde omgeving mag analyseren. Houd ruwe inzendingen van studenten uit openbare chatbots.
 
-StudentSim vereist dat twee eigenschappen samengaan: **gedragstrouw**, hoe goed de simulator overeenkomt met de eigen reacties van een student, en **responsiviteit op sturing**, hoe betrouwbaar hij zich bijstelt naar waar de sturing van de tutor naartoe leidt. De benchmark giet openbare lerendencorpora (schaken, schrijven in het Engels als tweede taal, wiskunde) in een protocol per student waarop elke simulator wordt gefit en gescoord op achtergehouden gegevens. Domeinspecifieke toestandsregistratie kwam zwak uit op responsiviteit, en rollenspel met alleen een LLM-prompt kwam zwak uit op trouw ([[studentsim-llm-student-simulators|Yang et al., 2026]]). Een simulator kan de ene toets halen en de andere falen, dus rapporteer beide.
+Vergelijk die lijst met een reeks gesimuleerde eerste pogingen. Houd een rij bij voor elke fout, ook voor de fouten met een nul in de simulatiekolom. Als een veelvoorkomende fout nooit verschijnt, voeg dan een door de docent geschreven geval toe aan uw tutortests. Label het als zodanig. Als u opzettelijk een zeldzame fout tien keer opneemt, rapporteer de frequentie ervan dan niet als voorspelling.
 
-Als proof of concept leverde een bevroren StudentSim, gebruikt als beloning in een [[reinforcement-learning|versterkend leer]]-lus voor een schaaktutor, tutors op die experts nauwkeuriger, beter gestuurd en persoonlijker vonden dan tutors die waren getraind tegen een beloning van een frontier-LLM-simulator of helemaal zonder RL. Een goede simulator kan zowel het trainingssignaal als de meting zijn.
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] maakt hier een nuttig onderscheid. Voorspellen welke specifieke codeerfout een individuele student waarschijnlijk maakt, en het bereik van fouten bij een bepaalde opgave dekken, zijn twee verschillende taken. De evaluatie gebruikte eerste inzendingen in Java en Python. U hebt aanvullende gevallen nodig om te testen wat er tijdens debuggen gebeurt.
 
-Trouw op actieniveau heeft haar eigen grens. Simulators van studenten reproduceren waarneembare acties zonder het latente redeneren erachter, en [[inside-llm-student-simulator-reasoning-2026|INSIDE]] fine-tunet modellen om voor elke actie een interne dialoog te genereren, met de hoogste overeenstemming tussen gegenereerd redeneren en echte codebewerkingen op 51,8% bij bekende problemen en 57,9% bij ongeziene, zonder verlies van actietrouw (Niousha et al., 2026). Vindt u het belangrijk waarom uw gesimuleerde student iets deed, dan is de actie matchen niet genoeg.
+## Wat zou een succesvolle simulatie zijn?
 
-## Valideer tegen echte lerenden en rapporteer de nulmeting
+[[studentsim-llm-student-simulators|StudentSim]] onderscheidt **gedragstrouw** (hoe nauw de simulator het gedrag van de lerende benadert) en **responsiviteit op sturing** (hoe zijn gedrag verandert met hulp). Test beide met voorbeelden die u buiten de ontwikkeling hebt gehouden. Vergelijk met een eenvoudig alternatief, zoals het voorspellen van het meest voorkomende antwoord.
 
-Twee vergelijkingen laten zien wat validatie kost.
+Enkele andere nuttige vergelijkingen zijn [[simulated-students-tutoring-dialogues-2026|382 apart gehouden wiskundedialogen met tutoren]], [[inside-llm-student-simulator-reasoning-2026|de relatie tussen uitleg en codebewerkingen]] en [[swim-student-writing-simulation-2026|de SWIM-schrijfstudie]]. In de schrijfstudie had één reeks gepromptde essays een mediane lengte van 304 woorden, vergeleken met 167 voor echte studentenessays. Een schrijfcoach die vooral op de langere concepten wordt getest, krijgt misschien weinig oefening in het helpen van een student die twee zinnen heeft geschreven.
 
-Bij het benchmarken van negen simulatiemethoden tegen zeven referentiegebaseerde maatstaven op 382 achtergehouden dialogen uit het grootste openbare corpus van echte wiskundedialogen tussen student en tutor, bleef prompten achter bij [[llm-training-and-fine-tuning|fine-tuning]] op dialooghandelingen (0,4998 tegen 0,6840), ROUGE-L (0,1648 tegen 0,3212) en cosinusgelijkenis (0,5460 tegen 0,7390). De beste geteste methode, preferentie-optimalisatie op een 8B-model, versloeg supervisie-fine-tuning slechts marginaal en was slechter op fouten, en een menselijke evaluatie met drie tutors reproduceerde die rangorde ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). De top van deze ladder zit dicht bij het midden, dus de nulmeting die u rapporteert bepaalt hoe indrukwekkend uw eigen cijfer lijkt.
+## Hebt u überhaupt een gesimuleerde student nodig?
 
-SWIM is de duidelijkste vergelijking van prompten, fine-tuning en versterkend leren, omdat het elk gegenereerd essay scoort tegen een doelprofiel van kenmerken in plaats van het impressionistisch te beoordelen. Op [[rubrics|rubrieken]] gegrond prompten gaf beperkte controle, zelfs voor sterke propriëtaire modellen, met een beste gemiddelde kenmerk-QWK van 0,577 (Claude Sonnet) en 0,422 (GPT-5.4), en bijna nul voor een open 7B-model. Supervisie-fine-tuning op echte paren van score en essay bereikte 0,474 ± 0,023 voor dat 7B-model. GRPO met een beloning afgeleid van [[automated-essay-scoring|geautomatiseerde essaybeoordeling]] bereikte 0,618 ± 0,005, waarbij de winst standhield bij twee onafhankelijke beoordelaars waarop het beleid nooit was getraind ([[swim-student-writing-simulation-2026|SWIM]]).
+Als u iemand wilt die verwarrende aanwijzingen vindt, laat dan een collega de les doorlopen. In [[ai-web-agents-lesson-design-2025|een studie van online lessen]] werkte het beschrijven van de ervaring door één [[agentic-ai|AI-agent]] beter voor het voorspellen van uitvalpatronen dan het simuleren van een hele klas. Over vijf testlessen heen reproduceerden 100 gesimuleerde studenten slechts ongeveer 4% van de paden die echte studenten namen.
 
-Prompten leverde ook een geïdealiseerde populatie op in plaats van een realistische: gemiddelde genormaliseerde totaalscore 0,74 tegen 0,58 voor echte studenten, en een mediane lengte van 304 woorden tegen 167. De getrainde modellen herstelden de menselijke verdelingen van score en lengte zonder enige supervisie op lengte. Eén ding bleef moeilijk: authentieke vorm op laag vaardigheidsniveau. Getrainde modellen herstelden de syntaxis maar schreven te weinig spelfouten en grammaticale fouten, terwijl prompten zwakte simuleerde via oppervlakkige corruptie, spelfouten uitgestrooid over verder competente tekst.
+Als het doel is een moeilijk gesprek te oefenen, ga je gang en oefen het. Als het doel is uit te vinden wat studenten hebben geleerd, zul je wat studenten moeten vragen.
 
-Oppervlakkig realisme is in beide richtingen een zwakke toets. In een geblindeerde studie classificeerden deskundige annotatoren 164 van 196 (83,7%) door een LLM gegenereerde Java-inzendingen verkeerd als door mensen geschreven, omdat de fouten functioneel niet te onderscheiden waren van authentieke, en de overeenstemming met echte fouten daalde vervolgens naarmate de moeilijkheid van het probleem steeg ([[simulating-students-java-programming-errors-llms|Keramati et al., 2026]]). Over zeven modellen van 4B tot 120B parameters sloegen simulators met vrijwel gelijke snelheid om naar het juiste antwoord, ongeacht de feedback die ze kregen, dus gelijkenis van de uitvoer zegt niets over de overtuigingstoestand erachter. Trainen tegen de **Selective Flip Score** verhoogde de trouw met tot +0,56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar en Sachan, 2026]]).
-
-## Controleer of een beschrijving zou volstaan
-
-Controleer de goedkopere optie voordat u een cohort bouwt. Voor het evalueren van een [[online-teaching-and-learning|online leerervaring]] voordat studenten beginnen, het voorspellen van uitval en afronding en het geven van ontwerpfeedback, overtrof één “beschrijvende” webagent die de les doorloopt en een rijke beschrijving van de ervaring produceert het rechtstreeks simuleren van een populatie studenten.
-
-De gesimuleerde studenten in die vergelijking vertoonden veel minder gedragsbereik dan echte lerenden: over 100 agenten op vijf testlessen reproduceerden ze slechts ongeveer 4% van de paden die echte studenten namen, terwijl ze aanzienlijk meer rekenkracht kostten. De pijplijn van beschrijven-dan-voorspellen behaalde de beste voorspelling van de uitvalsverdeling op een massieve wereldwijde CS1-cursus, met een gemiddelde JSD van 0,060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell en Piech, 2025]]).
-
-De grens die dat trekt is praktisch. Een verdeling van studenten simuleren kan onnodig of contraproductief zijn wanneer het doel voorspelling van uitkomsten of ontwerpkritiek is. Simulatie verdient haar kosten wanneer het dekken van werkelijke variatie tussen lerenden ertoe doet, zoals het controleren van hoe een AI met uiteenlopende profielen omgaat of een leraar iets geven om tegen te oefenen.
-
-## Wat bouwers hier verkeerd doen
-
-Oppervlakkig realisme is het doel. Een misclassificatiepercentage van 83,7% voor machinaal geschreven code en vrijwel gelijkmatig omklappen van antwoorden over zeven modellen zeggen beide dat een menselijke beoordelaar die de uitvoer leest de eigenschap die u claimt niet kan zien. Toets in plaats daarvan de reactie op een correctie.
-
-Een betere personaprompt lost drift op. Gescripte, taakverankerende beurten sneden de door waarnemers beoordeelde drift met tot 97% weg over vijf modellen en drie promptontwerpen. Het ontwerp van de beurten deed het werk.
-
-Een sterker basismodel dicht het competentiegat. Een sterk propriëtair model scoorde 0,422 op kenmerk-QWK onder prompten, terwijl een gefinetuned 7B-model 0,474 bereikte, en dezelfde vergelijking over zes modellen schoot het ergst voorbij op de jongste leerjaren. Modelkeuze ruilt de ene trouwas tegen de andere in.
-
-Validatie betekent dat een collega een transcript las en vond dat het klonk alsof het klopte. Het Java-resultaat laat zien hoe ver dat oordeel reikt. Validatie betekent achtergehouden gegevens van echte lerenden en een nulmeting die u kunt benoemen.
-
-Een populatie simuleren is de grondige optie. Over 100 agenten dekten de simulaties ongeveer 4% van de paden die echte studenten namen, tegen aanzienlijk meer rekenkracht dan de beschrijvende agent.
-
-## Wat er op u afkomt
-
-**“Leraren konden onze simulator niet van een student onderscheiden.”** In de geblindeerde Java-studie classificeerden deskundige annotatoren 83,7% van de machinale inzendingen als menselijk. Dat meet de annotatoren, en het laat de overtuigingstoestand ononderzocht.
-
-**“Fine-tuning valt buiten ons bereik.”** Beperk de claim dan tot wat prompten ondersteunt, en zeg dat. Prompten zette een plafond van 0,577 voor het sterkste geteste model en bijna nul voor een open 7B-model, en het leverde een geïdealiseerde scoreverdeling op.
-
-**“We hebben geen toegang tot gegevens van echte lerenden.”** Het protocol van StudentSim is gebouwd op openbare lerendencorpora in schaken, schrijven in een tweede taal en wiskunde. Openbare gegevens beperken wat u over uw eigen populatie kunt claimen, en ze geven u een nulmeting, wat het ding is dat de meeste rapporten weglaten.
-
-**“GRPO versloeg supervisie-fine-tuning, dus we moeten met RL trainen.”** Dat deed het, met 0,618 tegen 0,474. Vorm op laag vaardigheidsniveau bleef in beide gevallen moeilijk, met te weinig spelfouten en grammaticale fouten, en in een aparte benchmark versloeg preferentie-optimalisatie fine-tuning slechts marginaal en verloor ze op fouten. Controleer van welke eigenschap uw toepassing afhangt.
-
-**“De zwakste lerenden zijn een klein deel van onze gebruikers.”** Zij zijn voor elke methode op deze pagina het moeilijkste geval, en de dekkingsbevinding zegt dat de simulaties zich in het gemakkelijkste kwadrant clusteren. Wordt uw simulator gebruikt om conclusies te trekken over worstelende studenten, dan hoort dat gat in het verslag.
-
-## Wat u deze week kunt doen
-
-**1.** Schrijf de dekkingszin: welke lerenden deze simulator niet representeert. Zet hem in de README en in de demonotities.
-
-**2.** Voeg één probe toe aan uw testset die de simulator corrigeert en controleert of hij fout blijft.
-
-**3.** Vervang vrije personachat in één flow door taakverankerende beurten, en vergelijk de drift.
-
-**4.** Scoor één bestaande simulator tegen achtergehouden echte gegevens op zowel trouw als responsiviteit, en rapporteer de twee getallen apart.
-
-**5.** Draai de check met de beschrijvende agent op de vraag die u werkelijk beantwoord wilt hebben voordat u een cohort financiert.
-
-## Waar u verder kunt gaan
-
-[[simulating-students|Gesimuleerde studenten]] is de volledige conceptpagina. [[checking-whether-educational-ai-works|Nagaan of onderwijs-AI werkt]] behandelt het evalueren van de systemen die u tegen een simulator toetst, en [[making-ai-better-at-supporting-learning|AI beter maken in het ondersteunen van leren]] behandelt de trainingsmethoden achter de fine-tuningresultaten hier. [[addressing-common-misconceptions-ai-education|Veelvoorkomende misvattingen over AI in het onderwijs wegnemen]] behandelt de vraag of gesimuleerde studenten in onderzoek voor echte lerenden kunnen staan.
+Zie [[simulating-students|gesimuleerde studenten]], [[ai-diagnosing-student-misconceptions|onjuiste antwoorden interpreteren]], [[checking-whether-educational-ai-works|de tool die u test controleren]], [[making-ai-better-at-supporting-learning|hem aanpassen aan uw vak]] en [[addressing-common-misconceptions-ai-education|veelvoorkomende misvattingen over AI]].

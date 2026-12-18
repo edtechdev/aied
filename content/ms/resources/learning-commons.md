@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: "resources/learning-commons"
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: resource
 summary: "Infrastruktur AI terbuka untuk produk pendidikan: graf pengetahuan bagi standard dan kurikulum, penilai untuk menilai output LLM, kemahiran agen yang tidak terikat pada satu model untuk aliran kerja guru, dan Curriculum Sync untuk memuatkan kurikulum ke dalam sistem pengurusan pembelajaran."
@@ -14,7 +14,7 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Nilaikan output yang dijana sebelum pelajar melihatnya.** **Penilai** mengukur atribut [[llm|output LLM]] — kerumitan teks, [[feedback|maklum balas]], penjajaran dengan standard dan kemahiran tahan lama — dan diedarkan sebagai SDK Python dan TypeScript di npm dan PyPI. Dalam amalan ia berfungsi sebagai semakan regresi apabila prompt atau model berubah, sebagai perbandingan merentas model calon, atau sebagai penapis pada item dan penerangan yang dijana.
 
-**Bungkus aliran kerja guru.** **Kemahiran Agen** mengumpulkan arahan, rujukan dan [[guardrails|pagar keselamatan]] dalam format terbuka yang tidak terikat pada satu model: semakan kefahaman, pembezaan pelajaran berlapis, rancangan pelajaran yang sejajar dengan standard, dan persediaan pelajaran. Ia boleh dimasukkan ke dalam rangka kerja agen atau dibaca sebagai templat kerja tentang berapa banyak struktur yang diperlukan oleh aliran kerja bilik darjah yang boleh diharap.
+**Bungkus aliran kerja guru dengan Kemahiran Agen.** Learning Commons menerbitkan [Agent Skills](https://github.com/learning-commons-org/agent-skills), kemahiran terbuka yang tidak terikat pada satu model yang membantu pembantu AI menghasilkan bahan pengajaran K-12 yang sejajar dengan standard dengan membungkus arahan, rujukan dan [[guardrails|pagar keselamatan]] untuk aliran kerja guru tertentu. Set semasa merangkumi lima tugas: menjana semakan kefahaman matematik yang pendek, mengaudit dan membaiki rancangan pelajaran sedia ada terhadap standard yang dipetiknya, membezakan pelajaran kepada lapisan kecekapan bawah/sederhana/atas, mencipta rancangan pelajaran yang sejajar dengan standard, dan menyediakan guru untuk menjangka kesukaran pelajar dalam pelajaran sedia ada. Kemahiran ini menggunakan format Agent Skills terbuka — boleh dipasang dengan `npx skills add learning-commons-org/agent-skills` dan boleh digunakan dalam Claude Code, Cursor, atau Codex — dan boleh merujuk Graf Pengetahuan melalui pelayan MCP pilihan. Repositori ini mengandungi rubrik penilaian dalam `evals/`, dan [dokumentasi](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) menerangkan kemahiran dan kes penggunaan; kemahiran dan rubrik awal dibangunkan bersama Anthropic.
 
 **Pindahkan kurikulum ke dalam sistem pengurusan pembelajaran.** Curriculum Sync ialah langkah platform yang menukar peta standard menjadi sesuatu yang benar-benar boleh digunakan oleh sesuatu kursus dalam LMS.
 

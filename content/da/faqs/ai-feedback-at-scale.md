@@ -1,20 +1,22 @@
 ---
 title: "Hvordan kan AI hjælpe mig med at give bedre feedback i stor skala?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
-connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+updated: "2026-12-17T18:06:00-05:00"
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-updated: "2026-12-15T20:30:00-05:00"
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -26,128 +28,112 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Det er sjette uge. Du har en stak udkast, en [[rubrics|rubrik]] du tror på, og en voksende mistanke om, at en tredjedel af dine kommentarer bliver skimmet og glemt. En kollega nævner, at et værktøj nu kommenterer hvert udkast inden for en time. Afdelingsmødet har brug for et svar: er det her en opgradering, eller en hurtigere måde at producere tekst, som ingen læser?
+Antag, at du underviser i fem sektioner af et kursus med 30 studerende i hver. Du bruger kun 10 minutter på at give hver studerende [[feedback|individuel feedback]] på en opgave.
 
-Det korte svar til en kollega: AI-feedback gør sig fortjent til sin plads på dækning, rettidighed og konsistens, inden for et snævert bånd. Sprogarbejde på korrekturlæsningsniveau og rubrikstyrede førstegangskommentarer er værd at automatisere. Rækkevidde er den billige del. I et klyngerandomiseret eksperiment med 1.176 førsteårsstuderende på bacheloruddannelser slog reflekterende og hybride design direkte AI-kritik på forsinket, AI-fri [[transfer-of-learning|transfer]]. I et randomiseret essayeksperiment med 70 studerende gav bedre bedømt AI-feedback ikke bedre revisioner end en erfaren [[teacher-role|undervisers]]. Det, en studerende gør med en kommentar, afgør udfaldet, og [[feedback-literacy|feedbackkompetence]] adskiller de studerende, der får noget ud af det, fra dem, der kopierer.
+Det er 25 timer. For én opgave.
+
+Antag nu, at AI kunne give alle 150 studerende en side kommentarer på få minutter. Hvordan ville du finde ud af, om det var en forbedring?
+
+Her er et spørgsmål, du måske kunne stille de studerende, næste gang du ser dem.
+
+> Hvad gjorde du anderledes som følge af den feedback, du fik på den sidste opgave? Kan du vise mig et eksempel?
+
+Påfaldende nok: hvis de ikke kan komme i tanke om noget, hvornår var den næste mulighed, du gav dem for at bruge den?
 
 ## Den korte version
 
-**1.** Afgør, hvad der tæller som en sejr, før du piloterer noget: revisionskvalitet og forsinket ustøttet præstation, ikke kommentarernes flyden.
+**Giv de studerende noget at gøre med feedbacken, mens de stadig kan bruge den.** En kommentar dagen før en opgave skal afleveres, kan være langt mere værd end en side kommentarer to uger efter, den er bedømt.
 
-**2.** Sortér dine egne kommentarer i rettelser på sprogniveau og vurderinger på dømmekraftsniveau. Kun den første kategori er kandidat til automatisering.
+Jeg ville bruge AI til at hjælpe de studerende med at få en første runde øvelse, hjælpe mig med at identificere et problem, som flere studerende har, og hjælpe mig med at udkaste eller forbedre en kommentar. Jeg ville starte småt. Prøv ét kriterium på én opgave, lad de studerende gøre noget med forslaget, og se, hvad de gør på den næste opgave.
 
-**3.** Sæt kilderne i rækkefølge. Selvevaluering først, [[peer-assessment|peer-feedback]] som nummer to, AI-kritik som nummer tre. To kilder sat side om side giver passiv optagelse.
+## Hvis arbejde blev bedre?
 
-**4.** Giv modellen din rubrik, og lad den ræsonnere skridt for skridt. En bar instruktion giver generisk output.
+I [[farrokhnia-genai-feedback-student-revisions-2026|et eksperiment med 70 universitetsstuderende, der skrev argumenterende essays på persisk]], gav én måde at prompte ChatGPT på feedback med højere bedømmelse end både en enklere prompt og en erfaren underviser. Fik de studerende, der fik den højere bedømte feedback, større forbedringer i deres essays? Det fandt forskerne ikke den fordel.
 
-**5.** Behold den endelige besked, tonen og alt, der bliver en journal, hos et menneske.
+Et andet spørgsmål er, om de studerende kan gøre en bedre indsats på et *nyt* skriftstykke. I [[genai-feedback-design-multisite-experiment|et studie af 1.176 førsteårsstuderende i 48 sektioner på fire universiteter]] arbejdede de studerende med videnskabelige argumenter. Nogle modtog AI-kommentarer direkte. Andre vurderede deres eget arbejde først. En tredje gruppe vurderede deres arbejde, fik [[peer-assessment|peer-feedback]] og derefter AI-feedback. Der var også en gruppe, der kun fik peer-feedback.
 
-**6.** Budgetlæg de timer, du vil bruge på sletning og kalibrering, og sammenlign dem med de timer, du frigjorde.
+På en senere opgave uden AI klarede de grupper, der havde vurderet deres arbejde, før de fik AI-kommentarer, sig bedre end gruppen, der modtog AI-kommentarer direkte. Det er en ændring, du kan prøve i stort set ethvert kursus. Det kræver ikke en anden AI-model.
 
-## Afgør, hvad der tæller som en sejr, før du piloterer noget
+## Lad den studerende komme først
 
-Den fristende metrik er kvaliteten af det, modellen skriver. Det er også den metrik, der vildleder.
+Det kan du for eksempel gøre, før AI kommenterer en laboratorierapport.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomiserede 70 studerende, der skrev argumenterende essays på persisk, i tre grupper. Chain-of-thought-[[prompt-engineering|prompting]] gav signifikant højere bedømt feedback (M = 12,90) end zero-shot-prompting (M = 11,25, p = 0,01) og end en erfaren menneskelig underviser (M = 11,20, p = 0,008). Chain-of-thought-gruppen reviderede ikke sine essays signifikant mere end gruppen med underviserfeedback, som opnåede sammenlignelige gevinster. Bedre kommentarer, de samme revisioner. Hvis dit succeskriterium er kommentarkvalitet, læses den undersøgelse som en sejr. Hvis det er, hvad der ændrede sig i essayet, gør den ikke.
+- Understreg din konklusion.
+- Markér den konkrete observation eller måling, der bedst understøtter den.
+- Sæt et spørgsmålstegn ved en påstand, du er usikker på.
+- Hvad vil du gerne have en andens vurdering af?
 
-To andre signaler smigrer for et pilotprojekt, der går dårligt, så fastlæg dem på forhånd. Studerendes tilfredshed er det ene. I det universitetsdækkende Deakin-pilotprojekt, som Tubino og Adachi (2022) rapporterer om, eksisterede positive gennemsnitsvurderinger side om side med fejl, som studerende gjorde opmærksom på, så en smiley-undersøgelse er ikke evidens for nøjagtighed. Brug er det andet. Deakin-værktøjet var valgfrit, og brugen lå i gennemsnit på cirka 13 % af de studerende på bacheloruddannelser og 12 % af de studerende på kandidatuddannelser, selv om næsten 4.000 studerende havde adgang. Proaktive, højtpræsterende studerende brugte det mere. Det er, hvad man får for at gøre et værktøj tilgængeligt.
+Du bliver måske overrasket over, hvor meget der bliver revideret, før nogen giver feedback. Hvis en medstuderende læser rapporten bagefter, så bed vedkommende pege på den evidens, de mener understøtter konklusionen. Valgte de den samme evidens?
 
-Det udfaldsmål, der holder, er revisionskvalitet plus forsinket præstation uden AI. Flere genafleveringer samme dag er et brugbart spor af, om en studerende overhovedet engagerede sig. De er ikke evidens for, at noget blev lært.
+[[scaffolding-srl-feedback-genai-human-peers|Gu og kolleger]] fandt en lille fordel for en struktureret AI-aktivitet frem for peer-review på et mål for [[feedback-literacy|feedbackkompetence]]. Begge involverede støtte til at bruge feedback. Evnen til at bedømme en andens arbejde og muligheden for at få et øjeblikkeligt svar på sit eget spørgsmål giver gode grunde til at inkludere begge.
 
-## Sortér dine kommentarer, før du automatiserer dem
+Til en kort opgave kan du måske bare spørge: »Hvilken del af dette skal jeg kigge mest på, og hvorfor?«
 
-Tag dit sidste sæt kommentarer og del det i to: rettelser til sætninger og vurderinger af tænkning. Opdelingen fortæller dig, hvad du skal automatisere, og den er smallere, end leverandører antyder.
+## Prøv dette på dit eget AI-værktøj
 
-Deakin-pilotprojektet kørte i 2021 med FeedbackFruits' AI-værktøj til automatisk feedback på tværs af 29 moduler og næsten 4.000 studerende. Det arbejder på teksttræk på mikroniveau: sætningslængde, tegnsætning, grammatik, tekststruktur. Det understøtter korrekturlæsningsfasen, hvor underviseren sætter parametrene, den studerende bruger værktøjet selvstændigt, og feedbacken ankommer i tide til at være handlingsanvisende. Det er arbejdsdelingen, der skalerer, ikke modellen.
+Her er en lille øvelse, du kan bruge på et fakultetsværksted. Det er opdigtede data og eksempelsvar.
 
-Kommentarer på dømmekraftsniveau er der, hvor fejltilstandene bor. [[learner-centered-feedback-ai|Aldino et al. (2026)]] indsamlede underviserproblemer fra 21 undervisere i videregående uddannelse: inkonsistent tone (n = 7), potentiel misinformation (n = 5) og tillidsproblemer (n = 5). Deres revisionsindsats gik til at slette overdreven ros og generiske forslag frem for at tilføje indhold. Den liste er dit gennemgangsarbejde, og det er der, timerne går.
+**Opgaven.** Brug resultaterne af vores klasseundersøgelse til at fremføre én påstand. Forklar én begrænsning ved evidensen.
 
-## Sæt kilderne i rækkefølge i stedet for at stable dem
+**Den studerendes udkast.** »20 af de 25 studerende, der besvarede undersøgelsen, sagde, at de så gennemgangsvideoerne. Det beviser, at det at se videoerne forbedrede vores prøvekarakterer.«
 
-Den stærkeste designevidens kommer fra et multisite, klyngerandomiseret, longitudinelt felteksperiment: 1.176 førsteårsstuderende på bacheloruddannelser i 48 sektioner på 4 universiteter og 3 [[stem-education|naturvidenskabelige]] domæner, randomiseret på sektionsniveau i betingelserne kun-peer, direkte GenAI, reflekterende GenAI og hybrid ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Giv værktøjet opgaven og udkastet. Bed det i første forsøg om at give den studerende feedback. Prøv i andet forsøg følgende.
 
-Den reflekterende betingelse krævede selvevaluering før AI-kritik. Den hybride kørte selvevaluering, derefter peer-feedback, derefter GenAI-kritik. Hybrid gav de højeste gevinster i argumentkvalitet og den klareste fordel i begrebsmæssig læring. Reflekterende og hybrid gav begge stærkere optagelse af feedback og mere [[self-regulated-learning|selvreguleret læring]] end direkte GenAI, og begge klarede sig bedre end den på forsinket, AI-fri transfer. Direkte GenAI hævede den umiddelbare argumentkvalitet over peer-feedback, hvilket er den fordel, den har, og den gjorde det med svagere transfer.
+> Giv feedback på brugen af evidens. Citér den del af den studerendes arbejde, du reagerer på. Identificér én ting, den studerende gjorde godt. Stil ét spørgsmål, der ville hjælpe den studerende med at beslutte, hvad de skal revidere. Lad omskrivningen være op til den studerende. Hvis information mangler, så sig hvad der mangler.
 
-Mekanismen forklarer, hvorfor rækkefølgen betyder mere end værktøjet. Direkte kritik indbyder til passiv optagelse: den studerende læser en dom og anvender den. Reflekterende og hybride design tvinger den studerende til at fortolke kommentaren, sammenligne den med kriterier, bedømme dens relevans og derefter revidere. Den uddannelsesmæssige værdi afhænger mindre af AI-adgang end af, om feedbackmiljøet bevarer [[agency|den lærendes agens]] og [[evaluative-judgment|evaluativ dømmekraft]] under revisionen.
+Se nu på, hvad det gjorde.
 
-Peer-feedback gør sig fortjent til sin egen plads i sekvensen. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen og Yan (2026)]] kørte to parallelle engelske klasser (N = 118 førsteårsstuderende i Kina; GenAI n = 56, peer n = 62) gennem tre [[self-assessment|selvvurderingscyklusser]] over et semester. GenAI-[[scaffolding|stilladsning]] forbedrede feedbackkompetencen en smule, men signifikant, i forhold til menneskelig peer-review (ANCOVA p = 0,049, ηp² = 0,03). GenAI-studerende finpudsede prompts iterativt og verificerede eller udfordrede unøjagtigt output. Studerende i peergruppen valgte kilder efter social bekvemmelighed og fik deres evaluative dømmekraft forvansket af venskabsbias. Peer-review bevarede en særskilt værdi for bevidsthed om modtageren, hvilket er grunden til, at forfatterne foreslår flertrinsdesign med anonym peer-feedback frem for en erstatning.
+| Hvis kommentaren siger... | Hvad jeg ville gøre med den |
+| --- | --- |
+| »Fremragende analyse! Overvej at tilføje flere understøttende detaljer.« | Slet rosen for en analyse, den studerende ikke har udført. Hvilken detalje mangler? |
+| »Ret ›beviser‹ til ›tyder på‹.« | Spørg, om undersøgelsen indeholdt *nogen* information om prøvekarakterer. At ændre verbet efterlader stadig en uunderstøttet påstand. |
+| »Du rapporterede både antallet, der så videoerne, og antallet, der svarede. Hvad fortalte undersøgelsen dig om deres prøvekarakterer?« | Behold den. Den studerende har et konkret spørgsmål at undersøge. |
+| »Her er et revideret afsnit...« | Gem det til en mulig sammenligningsaktivitet senere. Se, hvad den studerende kan gøre først. |
 
-Gu et al.s fordel var lille, og de læser den som reel, men ikke transformerende i sig selv. Lærerstøtte, promptvejledninger og arbejdsark gjorde det understøttende arbejde.
+**Giv den også en revision.** »De fleste af de studerende, der svarede, sagde, at de så videoerne. Vi spurgte ikke om deres prøvekarakterer.«
 
-Kilden betyder måske mindre end tidspunktet. Hos 391 tyske gymnasieelever gav lærer-skrevet og LLM-feedback ingen signifikant forskel i revisioner, senere skrivning, tid på opgaven eller oplevelser; bayesianske posteriorer hældede mod lærerfeedback for senere skrivning, men beholdt en fjerdedel til to femtedele af massen inde i ækvivalensregionen, og kun øjeblikkelig AI-feedback trak bedre vurderinger af anvendelighed og motivation ([[meyer-teacher-ai-feedback-writing-2026|Meyer et al., 2026]]). Hvis en førstegangskommentar kan nå frem, mens den studerende stadig reviderer, er den timing en del af det design, der gør arbejdet.
+Genkender værktøjet, at den studerende har adresseret problemet? Eller genererer det endnu en side forslag, fordi du bad om feedback?
 
-## Giv modellen en rubrik, og lad den derefter vise sine skridt
+Prøv derefter den samme idé på en anden opgave uden AI. »De fleste studerende, der kom til gennemgangsseancen, sagde, at den var nyttig. Kan vi konkludere, at de klarede sig bedre til eksamen?« Spørg de studerende, hvilken yderligere information de ville ønske, og hvorfor.
 
-Rubrikrefereret generering er den automatisérbare del.
+Det sidste spørgsmål kan du bruge med hele klassen på et par minutter. Hvis de fleste studerende overser det, ville jeg bruge noget undervisningstid på det. Jeg ville ikke sende 150 flere individuelle kommentarer.
 
-Farrokhnia et al.s kvalitetsgevinst kom fra en chain-of-thought-prompt, der guidede modellen gennem en skridtvis evaluering mod en argumentationsrubrik, ikke fra en bar instruktion om at give feedback. Gu et al. gav deres [[generative-ai|GenAI]]-gruppe ChatGPT-4o med forudtrænede rubrikker og promptvejledninger, hvilket er det, der gjorde outputtet kontrollerbart mod oplyste kriterier. I begge tilfælde er prompten der, hvor dine kriterier kommer ind i systemet, og ræsonnementssporet er det, der lader dig se, om modellen anvendte dem.
+## Hvilke dele af dette kan AI gøre for dig?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson og Yan (2025)]] gør promptkvalitet til hele processens hængsel. Vage prompts giver generisk, ubrugeligt output, og genererede kommentarer kan være hallucinerede, biaserede eller overlappende, hvilket skubber den evaluative dømmekraft tilbage til læseren. Kalibrering er endnu skarpere. Hos Farrokhnia et al. var GenAI-feedbackkvaliteten signifikant forbundet med styrken af den studerendes indledende udkast, mens underviserfeedbackens kvalitet ikke var. Underviseren kalibrerede mere konsekvent. Volumen skalerer. Kalibrering gør ikke.
+**Før de studerende afleverer.** Giv opgaven, det relevante [[rubrics|rubrikkriterium]] og et par eksempler. Lad de studerende kontrollere, om de har besvaret spørgsmålet eller udeladt påkrævet information. Lad systemet pege på det relevante afsnit. Et tomt resultat eller »Jeg kan ikke se det« kan være et fuldt ud rimeligt svar.
 
-## Behold det sidste ord og journalen hos et menneske
+**Mens du gennemgår arbejde.** Prøv at bede AI om at kritisere *dit* udkast til kommentar. »Hvad antager jeg, at den studerende ved, hvordan man gør? Er der et konkret næste skridt?« I [[learner-centered-feedback-ai|et studie af 21 undervisere, der bruger PolyFeed]], brugte lærerne værktøjet til at identificere udeladelser og brugte også tid på at dæmpe ros og fjerne forslag. Medtag den tid i ethvert skøn over sparet tid.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma og Cobos (2026)]] beskriver AICoFE, som kører tre uafhængigt finjusterede modeller (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) over rubrikscorer og [[qualitative-research|kvalitative]] observationer for at producere uafhængige udkastkommentarer. Underviseren sammensætter derefter den endelige besked ved at vælge sætninger eller afsnit, med en forklaring der viser, hvilken model der bidrog med hvad. Modellen skriver udkast. Underviseren leverer, og det leverede er underskrevet af én person, der læste udkastet.
+**Før kommentarerne frigives.** Læs eksempler på, hvad de studerende vil se, inklusive kommentarer til usædvanlige men gyldige tilgange. Behold kontrollen over vurderinger, der påvirker en karakter, en henvisning eller en permanent journal. [[becerra-aicofe-feedback-2026|AICoFE]] illustrerer, hvordan en lærer kan vælge og redigere forslag fra flere modeller. I [[wang-triadic-llm-teacher-k12-writing-2026|et toårigt K-12-skrivestudie]] var lærerens valg og redigering forbundet med stærkere skriveudfald. Det var et observationsstudie, så vi kan ikke isolere effekten af lærerens redigeringer.
 
-Aldino et al. finder samme mønster med assistance og derefter verifikation i almindelig praksis. [[machine-learning|Maskinlæringskomponenten]] markerede oftest »Meeting Learning Objective« som manglende (20 af 21 undervisere havde udeladt det; 16 accepterede markeringen) og »Student-Teacher Relationship« (14 udeladt; 12 accepterede). Underviserne afgjorde hvert forslag på fagligt skøn, hvilket er pointen med at sætte dem i loopet.
+**Efter de studerende har revideret.** Se efter en ændring i ræsonnementet i [[writing-education|skrivning]]. I [[tian-coders-disagree-icap-feedback-2026|et studie af 100 AI-kommentarer om skrivning]] var to personer, der brugte [[icap-framework|ICAP-rammeværket]], enige om niveauet for den tænkning, der blev bedt om, i 73 tilfælde. Selv »tilføj et eksempel« kan betyde at kopiere et eksempel, der allerede er givet, eller selv at finde på et. Du kan lære mere ved at se på det eksempel, den studerende tilføjede, og spørge, hvorfor de valgte det.
 
-Tolv af Aldino et al.s 21 undervisere lavede yderligere revisioner på sætningsniveau, og det dominerende mønster var at kalibrere tone: at skrue ros ned (f = 11), fjerne forslag (f = 9), fjerne opmuntring (f = 8). Revisionerne klyngede sig i den relationelle dimension, især Student-Teacher Relationship (f = 24). De beskyttede autenticitet og faglig stemme, og det arbejde automatiseres ikke.
+## Virker dette uden for skrivekurser?
 
-Studerende er den anden side af den verifikation, og deres beskrivelse af arbejdsdelingen ligger tæt på den anbefalede. I fokusgrupper med 20 bachelorstuderende blev underviserens feedback værdsat for at være relationel, personlig og ekspertdrevet, mens AI-genereret feedback fremstod upersonlig og potentielt uretfærdig; de samme studerende var åbne over for en hybrid model, hvor underviseren læser deres arbejde og supplerer modellens kommentarer ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Samme undersøgelse fandt, at deres vurderinger var i overensstemmelse med ChatGPT's om specificitet og anvendelighed, men afveg om rettidighed og positivitet, så de dimensioner, hvor man kan stole på modellens egen dom, er smallere end hele rubrikken.
+Antag, at en studerende afleverer et matematisk bevis og springer et trin over. »Angiv, hvilken sætning der retfærdiggør overgangen fra linje 3 til linje 4, og vis, at dens betingelser er opfyldt« giver den studerende noget at gøre. At levere sætningen og dens anvendelse har måske lige færdiggjort beviset.
 
-## Lær studerende at læse kommentaren
+I [[gohr-formative-feedback-undergraduate-math-2026|et studie af formativ feedback i matematik på bacheloruddannelser]] forbedrede en bedømmelsesvejledning og et gennemregnet eksempel overensstemmelsen mellem modelkarakterer og ekspertkarakterer. Studiet brugte 65 forfatterskrevne øvelser og AI-evaluatorer til at bedømme kommentarer. Hvor godt de studerende lærer at skrive efterfølgende beviser, er stadig et åbent spørgsmål.
 
-Feedbackkompetence er en forudsætning, og den er ulige fordelt.
+## Hvad hvis de studerende bare accepterer hvert forslag?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths og Lodge (2026)]] lod 32 psykologistuderende løse en skærmoptaget essayopgave på 25 minutter med ubegrænset adgang til ChatGPT og derefter se optagelsen igen i et videostimuleret interview. Feedbackkompetence var den eneste signifikante positive prædiktor for essaykarakteren (β = 0,46, p = 0,017). Hyppighed af GenAI-brug, [[trust|kildens troværdighed]] og [[prior-knowledge|forudgående viden]] forudsagde ikke præstationen, et punkt som [[feedback-futures-genai|Zhan, Wood, Carless og Yan (2026)]] også fremfører i deres leder til temanummeret. Færre end en tredjedel af de studerende sammenlignede AI-output med en anden internetkilde. Halvdelen udtrykte bevidst AI-undgåelse af hensyn til [[academic-integrity|akademisk integritet]] eller fordi de ville have essayet i deres egne ord. De fleste bad om feedback på opgaveniveau, som overføres dårligt til andre opgaver.
+Giv dem noget dårlig rådgivning at øve sig i at afvise. Eksemplet med at ændre »beviser« til »tyder på« ovenfor duer. Bed de studerende finde et forslag, de ville acceptere, ændre eller afvise, og forklare deres beslutning ved hjælp af deres arbejde eller kriterierne. **Giv point for en velfunderet beslutning om at lade noget være.**
 
-Yderpunkterne er synlige i det par IELTS-skrivere, som Zhan et al. beskriver. En studerende med lav kompetence skrev en vag prompt, fik generisk feedback, stolede på den eller kopierede den for meget og engagerede sig overfladisk. En studerende med høj kompetence skrev en kriterierefereret prompt, fulgte op, krydstjekkede kilder og overvågede revisionerne. Forskellen var undervisning og vane, ikke værktøjsadgang.
+I [[hawkins-feedback-literacy-ai-essay-writing|et lille studie med 32 psykologistuderende]] kontrollerede færre end en tredjedel AI-output mod en anden internetkilde. At vide, hvornår og hvordan man kontrollerer, er en del af det, vi skal lære dem. Se [[zhan-boud-dawson-genai-feedback-engagement|dette rammeværk til at hjælpe studerende med at bede om, fortolke og bruge feedback]] og [[feedback-futures-genai|denne samling af forskning om feedback og menneskelig dømmekraft]].
 
-Fortæl de studerende direkte, at modelkommentarer kan være hallucinerede, biaserede eller overlappende, og at den studerende ejer revisionen. Indram outputtet som en udkastmening, der skal bedømmes, frem for et svar, der skal kopieres. Bed derefter om sammenligningen, for færre end en tredjedel af de studerende laver den af sig selv.
+Antag heller ikke, at dine studerende deler AI'ens præferencer. I [[fong-chatgpt-feedback-evaluations-2026|en sammenligning af 45 underviserkommentarer]] svarede ChatGPT's rangordning af, hvor konstruktive kommentarerne var, kun svagt til de studerendes rangordning. Og [[meyer-teacher-ai-feedback-writing-2026|et studie med 391 tyske gymnasieelever]] fandt ingen statistisk signifikante forskelle mellem betingelserne på revisioner eller senere skrivning. Timing, fag, studerende og muligheden for at revidere fortjener alle opmærksomhed.
 
-## Hvad undervisere tager fejl af her
+## Hvad du kan prøve i denne uge
 
-Flere kommentarer betyder mere feedback. Kommentarer er billige at producere og dyre at optage, og flaskehalsen sidder på den studerendes side af loopet. Farrokhnia et al.s højere bedømte AI-kommentarer gav ikke mere revision end underviserkommentarer.
+Vælg en kommentar, du har skrevet mere end et par gange. Lav den om til et spørgsmål, de studerende kan stille sig selv. Sæt den i opgaven *før* de afleverer. Hvis du vil, så lad de studerende bede AI om en anden vurdering af netop det spørgsmål.
 
-En bedre model vil løse det generiske output. Deakin-værktøjets svigt var omfangssvigt: træk på sætningsniveau, et snævert korrekturlæsningsbånd. Zhan et al. placerer rettelsen i prompten, rubrikken eller mennesket, ikke i en større model. Parret af IELTS-skrivere er demonstrationen: samme værktøj, forskellige vaner, forskellige resultater.
+Til udviklere: gør det nemt for en studerende at se det oprindelige afsnit, forslaget og deres revision sammen. Giv dem en måde at afvise et forslag og spørge en person. Medtag venligst en måde, hvorpå softwaren kan sige »Du har adresseret dette.«
 
-At gøre værktøjet tilgængeligt er interventionen. Brugen lå på cirka 13 % af de studerende på bacheloruddannelser og 12 % af de studerende på kandidatuddannelser, da værktøjet var valgfrit. Resten af designspørgsmålet er, hvad der sker for de andre 87 %.
-
-Tidsbesparelsen er automatisk. Adspurgt om, hvad AI-feedbackværktøjet gav dem, nævnte de 21 undervisere kun sjældent tidsbesparelse (n = 2). De nævnte refleksion (n = 14), forbedret sprog og struktur (n = 11) og identifikation af manglende komponenter (n = 10) langt oftere. Redigering (f = 32) og fjernelse (f = 27) dominerede deres revisionsarbejde, med tilføjelse sjælden (f = 8). Det, der dukker op, er et udkast og en diagnostisk prompt. Det, der også dukker op, er gennemgangs-, kalibrerings- og verifikationsarbejde. [[ai-save-instructor-time|Arbejdsbyrdespørgsmålet]] er det, der oftest loves væk, og GenAI omfordeler underviserarbejdet frem for at fjerne det.
-
-Tilfredshedsvurderinger fortæller dig, at kommentarerne er nøjagtige. I Deakin-pilotprojektet eksisterede positive gennemsnitsvurderinger side om side med fejl, som studerende gjorde opmærksom på. Udtag stikprøver af outputtet og sammenlign med din egen læsning af de samme udkast, og registrér, hvor modellen var generisk, forkert eller smigrende.
-
-## Hvad der vil komme tilbage til dig
-
-**»AI-feedback er ikke personlig.«** Ofte sandt, og det er grunden til at beholde det sidste ord hos et menneske. AICoFE findes, fordi generisk modelprosa ikke er det, en studerende bør modtage: underviseren vælger, redigerer og underskriver den endelige besked. De 21 undervisere hos Aldino et al. omskrev tone af samme grund. [[personalized-learning|Personalisering]] er din opgave i dette design, og modellen laver forarbejdet.
-
-**»Mine studerende læser alligevel ikke feedback.«** De læser mindre, end vi håber, og evidensen siger, at rettelsen er design frem for volumen. Optagelsen i Deakin-pilotprojektet lå på cirka 13 % og 12 %. Farrokhnia et al.s højere bedømte kommentarer gav ingen ekstra revision. Det, der flyttede noget, var en rækkefølge, der tvinger engagement, selvevaluering, derefter peer-feedback, derefter AI-kritik, plus tre revisionscyklusser over et semester, som gav målbare forskelle i feedbackkompetence.
-
-**»Det er ikke det, studerende betaler for.«** Så lad ikke AI'en blive den eneste stemme, de hører fra dig. Den forsvarlige version giver studerende flere feedbackøjeblikke, mens du bruger dine timer på de dømmekraftstunge dele: det sidste ord, kalibreringen, de kommentarer der bærer din autoritet. Det, studerende mister ved uagtsom udrulning, er sammenhængen mellem kriterier, kommentarer og udfald. Specificér komplementariteten gennem rækkefølge, sammenligning, redigering og styring, og indvendingen mister sin kraft. Lad to kilder stå side om side, og den gør ikke.
-
-**»Jeg har ikke tid til at gennemgå alt, hvad modellen skriver.«** Så gennemgå ikke alt. Automatisér det bånd, hvor fejl er billige at fange, sprogarbejde på sætningsniveau, og udtag stikprøver af outputtet på dømmekraftsniveau mod udkast, du allerede har bedømt. Aldino-tallene fortæller dig, hvad du skal lede efter: tone, misinformation, overdreven ros, overlap.
-
-## Hvad du kan gøre i denne uge
-
-**1.** Sortér dit eget sidste sæt kommentarer i rettelser på sprogniveau og vurderinger på dømmekraftsniveau, og tæl hver bunke.
-
-**2.** Skriv den rubrikrefererede, skridtvise prompt, du ville give en model, og test den mod tre udkast, du allerede har bedømt.
-
-**3.** Udtag stikprøver af outputtet mod dine egne kommentarer, og registrér, hvor modellen var generisk, forkert eller smigrende.
-
-**4.** Sæt én opgave op som selvevaluering, derefter peer-feedback, derefter AI-kritik, og fortæl de studerende, at AI'en er en udkastmening, de forventes at udfordre.
-
-**5.** Bed om én sammenligning mod en anden kilde eller mod kriterierne, for færre end en tredjedel af de studerende gør dette af sig selv.
-
-**6.** Registrér, hvor meget af den endelige feedback der kom fra modellen, og hvor meget du ændrede. AICoFEs sporing af kuratering er modellen for den journal.
-
-**7.** Hold øje med kløften mellem erfarne og uerfarne. Undervisere med mere end fem års erfaring rapporterede flere problemer med værktøjets output end mindre erfarne kolleger, som værdsatte stilladsningen. Hvis dine erfarne kolleger ser flere fejl end dig, er det information om din egen kalibrering.
-
-## Hvor du kan gå videre hen
-
-[[feedback|Feedback]] er paraplybegrebet for hele systemet: levering, loop, optagelse og bedømmelseskontekst. [[ai-feedback-quality|AI-feedbackkvalitet]] dækker, hvad der gør genererede kommentarer nøjagtige, brugbare, rettidige og pædagogisk forsvarlige, og det praktiske spørgsmål er, hvilke kombinationer af de dele der giver bedre feedback i stor skala.
-
-Spørgsmål om, hvad en karakter bør betyde, når AI er involveret, herunder konstruktsubstitution, autentificeret procesevidens og integritetsregler, hører til [[redesign-assessment-ai-era|at gentænke bedømmelse i AI-tidsalderen]] og [[assessment-validity|bedømmelsesvaliditet]] frem for her. Det særlige tilfælde med skriveundervisning findes i [[writing-instruction-ai-best-practices|bedste praksis for skriveundervisning i en AI-kontekst]].
+Til undervisere: sammenlign det oprindelige og reviderede arbejde, tjek færdigheden igen på den næste opgave, og hold styr på din egen tid, inklusive tid brugt på at rette AI-kommentarer. Se [[ai-feedback-quality|AI-feedbackkvalitet]], [[writing-instruction-ai-best-practices|at undervise i skrivning med AI]], [[assessment-validity|bedømmelsesvaliditet]] og [[redesign-assessment-ai-era|at gentænke bedømmelser]].

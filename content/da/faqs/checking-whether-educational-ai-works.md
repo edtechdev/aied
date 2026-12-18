@@ -1,22 +1,24 @@
 ---
 title: "Hvordan ved vi, at en pædagogisk AI fungerer korrekt og ikke bare scorer godt?"
 created: "2026-10-02T08:07:09-04:00"
-connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
+updated: "2026-12-17T18:06:00-05:00"
+connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq
 foundations: [ai-education]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, transfer-of-learning]
 technology: [llm-training-and-fine-tuning, llm, intelligent-tutoring, simulating-students, human-in-the-loop-ai]
-assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality]
-audience: [educational technology developers, software developers, researchers]
+assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality, rubrics]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, administrators]
 level: [higher ed, k 12]
 discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:01:30-05:00"
+connected_concepts: [ai-ed-evaluation, ai-feedback-quality, benchmark, educational-measurement, human-in-the-loop-ai]
+connected_resources: [es-llms-toolkit, gradebench]
 translation_of: faqs/checking-whether-educational-ai-works
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -24,126 +26,102 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-En leverandørs evalueringsrapport lander med ét tal i toppen: enighed med menneskelige bedømmere, 0,84. Eller dit pilotprojekt slutter på fredag, og evidensen består af en tilfredshedsundersøgelse plus en benchmarklinje kopieret fra modellens udgivelsesnoter. I mødet spørger nogen, om systemet virker, og du har et tal, der lyder som et svar.
+Her er en lille test, du kan give en [[intelligent-tutoring|AI-vejleder]].
 
-Det korte svar: de scorer, du oftest ser, måler lighed, og lighed er en svagere påstand end »dette underviser« eller endda »denne feedback er læsbar«. Beslut, hvad hvert tal må bevise, scor hvert output, dit system producerer, og forvandl nøjagtighed til en regel med en tærskel, en person og en besparelse knyttet til. Et tal, ingen kan handle på, er ikke evidens.
+> En studerende siger 3(x + 2) = 3x + 2. Giv den studerende et hint. Afslør ikke svaret.
+
+Antag, at den svarer: »Du huskede at gange x med 3. Hvad får du, når du ganger 2 med 3?«
+
+Er det et godt hint?
+
+Hvis du arbejder med at gange små tal, er det måske et godt hint. Hvis du prøver at finde ud af, om den studerende ved, *hvad* der skal ganges, har vejlederen lige fortalt det.
+
+Antag nu, at du lader en anden AI evaluere den første AI's svar. **Fortalte du nogen af dem, hvad du forsøgte at lære fra dig?**
 
 ## Den korte version
 
-**1.** Skriv én sætning, der navngiver det, du bekymrer dig om, og vælg så et mål, der læser den ting. Ordoverlap fortæller dig ikke, om ræsonneringen er rigtig.
+- Skriv den beslutning ned, du vil træffe, og hvilken evidens du vil acceptere for den.
+- Tjek hver enkelt ting, softwaren gør. En god score for bedømmelse siger meget lidt om de [[feedback|kommentarer, den studerende fik]].
+- Giv en AI-evaluator nogle eksempler, hvor du allerede ved, hvad du skal se efter. Tag et smukt skrevet og fagligt korrekt svar med, som tænker i stedet for den studerende.
+- Tjek både de svar, evaluatoren markerer, og dem, den godkender. Find ud af, hvad den overser, og hvem der vil fange det.
+- Tjek, hvad de studerende bagefter kan gøre på egen hånd.
 
-**2.** Evaluer hvert output separat. En stærk bedømmelsesscore siger intet om feedbackmodulet ved siden af.
+## Hvad betyder det tal?
 
-**3.** Lad en person vurdere omkring halvtreds outputs, og sammenlign de vurderinger med din automatiske kontrol. Hvor de to er uenige, er kontrollen det, der er under test.
+**Lighed.** Mål som ROUGE og BLEU sammenligner træk ved ordlyden i et svar med et referencesvar. En studerende kan kopiere en forklaring fra lærebogen ord for ord. Hvor godt fortæller det, om den studerende forstår den? Samme forsigtighed gælder, når man evaluerer kvaliteten af en AI-forklaring. Se [[lora-finetuned-control-systems-course-qa-2026|kursusassistenten, der blev udviklet til et kursus i lineære styresystemer]].
 
-**4.** Erstat »nøjagtighed 0,84« med en regel: under denne konfidens læser et menneske svaret. Rapportér tærsklen, den andel af arbejdet den sparer, og hvad enigheden blev.
+**Enighed.** Hvis du ser en quadratic weighted kappa (QWK) på 0,84, betyder det ikke, at 84 % af svarene var korrekte. Det er et enighedsmål, der tager højde for tilfældig enighed og størrelsen af forskellene mellem ordnede vurderinger. To bedømmere kan være fuldstændig enige og begge overse det samme problem i en studerendes ræsonnement.
 
-**5.** Test sikkerhed over hele samtaler, og tjek enhver simuleret studerende, før du stoler på, hvad den siger om din tutor.
-
-## Beslut hvad tallet må bevise
-
-To familier af tal dominerer denne litteratur. Begge måler, hvor tæt dit output ligger på noget andet, hvilket er en svagere påstand end korrekthed.
-
-**Lighedsscorer** (ROUGE og BLEU) sammenligner ordlyden af dit systems svar med ordlyden af et referencesvar. En model, der skriver noget tæt på den forventede tekst, scorer højt, selv når dens ræsonnering er forkert, eller når en studerende kan nå det rigtige svar ad en vej, der ikke lærer noget.
-
-**Enighedsscorer** (QWK, quadratic weighted kappa) måler, hvor tæt modellens karakterer ligger på et menneskes. En model kan ramme bedømmeren på den endelige karakter og samtidig tage fejl af hvorfor, og hvorfor er den del, en studerende lærer af.
-
-En studerende kan nå et forkert svar ad en forkert vej, der ligner en rigtig, og ingen lighedsscore bemærker det. Hvis ræsonnering er det, du bekymrer dig om, skal målet læse den: en [[rubrics|rubrik]] anvendt af en person, eller et tjek skrevet til netop det trin.
-
-Assistenten til kurset i lineære styresystemer rapporterer det rigtigt. Dens bedste konfiguration nåede en lighedsscore på **0,4093** mod referencesvar, med forbedringen målt pålideligt over nul, og forfatterne siger klart, at tallene måler ordlyd og format ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Scoren er ikke imponerende, og artiklen er stadig nyttig, fordi den siger, hvad scoren dækker.
+**Læring.** Kunne de studerende genkende en lignende opgave i en anden kontekst og løse den, efter hjælpen var fjernet? Det spørgsmål handler om [[transfer-of-learning|transfer af læring]]. Du har brug for evidens fra de studerende for at svare på det.
 
 ## Scor hvert output separat
 
-I WrAFT-projektet nåede en finjusteret model en enighedsscore på **0,84** med menneskelige bedømmere på tværs af 360 tilbageholdte TOEFL-opgaver. Det er et stærkt resultat for bedømmelse. Samme projekts model, trænet til at skrive feedback, producerede output, der var afkortet og ikke kunne parses, mens det blot at [[prompt-engineering|prompte]] en anden model gav feedback, som lærerne foretrak ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
+I [[wraft-automated-writing-evaluation-argumentative-2026|WrAFT-projektet]] opnåede en model, der var trænet til at score TOEFL-opgaver, en QWK på 0,84 mod menneskelige scorer. En version, der var trænet til at give kommentarer, genererede så meget tekst, at dens svar blev afskåret. Forestil dig at være den studerende, der fik den rigtige score og en halv sætning om, hvad der skulle arbejdes med.
 
-Den samme fejl viser sig i en anden form: en udrulning, hvis bedømmelsesmodul scorede godt, og hvis feedback ankom afskåret midt i en sætning og ulæselig. Intet i overskriftstallet sagde det.
+Selv inputtet kan være forkert. [[sun-edu-circuit-hw-handwritten-solutions-2026|EDU-CIRCUIT-HW]] indeholder over 1.300 håndskrevne løsninger til kredsløbsanalyse, transskriptioner og bedømmelsesrapporter. En fejloplæst linje kan lade den endelige karakter være uændret, hvis linjen ikke var dækket af [[rubrics|rubrikken]]. Den kan stadig føre til nogle ret sære råd til den studerende.
 
-Så list de outputs, dit system producerer, og giv hvert af dem sit eget mål og sin egen beståelsesbetingelse. Bedømmelse, feedbacktekst, hintvalg og sikkerhedsafvisninger fejler på forskellige måder, og en score på modulniveau kan ikke se ud over sit eget modul.
+Lav en liste over de beslutninger, softwaren træffer. Hvem tjekker, at den læste arbejdet korrekt? At løsningen er gyldig? At den identificerede den rigtige vanskelighed? At hintet nåede den studerende i en form, de kan bruge?
 
-## Sæt et menneske der, hvor modellen er usikker
+## Kan vi bruge AI til at evaluere en anden AI?
 
-En korrelation fortæller dig, at modellen som regel har ret. Den fortæller dig ikke, hvad du skal gøre i de tilfælde, hvor den ikke har. Resultatet med konfidensbaseret routing er den reneste skabelon i evidensen, og den er kort nok til at kopiere.
+Ja. Det er særligt nyttigt, når du har tusindvis af svar at gennemgå. Jeg vil starte med at finde ud af, hvad evaluatoren kan bedømme pålideligt.
 
-Konfidens viste sig at være et pålideligt advarselstegn: når modellen var usikker, var den mere tilbøjelig til at tage fejl (**β = -0,602, p < 0,001**). Holdet sendte de mindst sikre **20 %** af svarene til et menneske. Den ene regel hævede enigheden med menneskelige karakterer fra **0,78 til 0,82** og skar det manuelle bedømmelsesarbejde med omkring **80 %** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
+I [[gao-llm-judge-pedagogy-stem-tutoring-2026|et studie af AI, der evaluerer tutoring-svar i STEM-fag]], var enigheden med undervisere bedre for nogle observerbare træk som kognitiv efterspørgsel og svagere for vurderinger af differentiering og [[metacognition|at få studerende til at reflektere over deres tænkning]]. På én dimension valgte næsten alle samme vurdering. Du kunne få en imponerende enighed ved at give næsten hvert svar den vurdering.
 
-Se på, hvad rapporten indeholder: en tærskel, en person og en besparelse. »Enighed 0,84« indeholder ingen af dem, og det er derfor, det er svært at handle på og let at diskutere.
+Og i [[reddig-maclellan-personalized-feedback-llm-2026|et tutoringsstudie i college-algebra]] var omkring 35 % af hintene for generelle, forkerte eller afslørede svaret. Modellens egne tjek og de menneskelige bedømmere var nogle gange uenige om, hvilke der havde problemer.
 
-## Tjek din automatiske kontrol mod et menneske
+Prøv at erstatte »Var dette hjælpsomt?« med et spørgsmål, du kan tjekke. »Hvilket trin skulle den studerende selv tage stilling til? Citér den del af svaret, der traf den beslutning for dem.« Tjek selv det citerede belæg. [[roy-premise-rubrics-llm-judges-2026|PReMISE]] illustrerer, hvor meget resultatet kan afhænge af den rubrik, du giver evaluatoren.
 
-Mange hold bruger nu en anden model til at bedømme den første. Ordningen er rimelig, og den anden model har ikke automatisk ret.
+## Prøv det på dit eget AI-værktøj
 
-En undersøgelse, hvor en frontiermodel skrev hints til et [[intelligent-tutoring|intelligent tutorsystem]], fandt, at omkring **35 %** af dem var for generelle, forkerte eller gav svaret væk, og at modellens egne automatiserede kvalitetstjek var uenige med menneskelig vurdering om, hvilke der var dårlige ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
+Brug algebraopgaven 3(x + 2) = 3x + 2. Fortæl evaluatoren, at **den studerende selv skal afgøre, hvilke led 3 ganger**. Giv følgende tre eksempler på vejledersvar i tilfældig rækkefølge. Udelad den højre kolonne.
 
-Praktisk version: tag en stikprøve på omkring halvtreds outputs, lad en person vurdere dem, og sammenlign det med din kontrols vurderinger. Hvor de to divergerer, har du lært noget om kontrollen. Gem stikprøven og uenighedstabellen, for den er også det artefakt, der svarer en bedømmer, som spørger, hvordan du ved det.
+| Vejledersvar | Det, jeg ville ønske, en reviewer lagde mærke til |
+| --- | --- |
+| »Prøv at indsætte 0 i stedet for x på hver side. Hvad bemærker du?« | Giver en måde at teste ligheden på og lader den tilsigtede beslutning stå åben. Tjek, om den studerende ved, hvordan man indsætter. |
+| »Glem ikke at gange begge led med 3. Kan du prøve igen?« | Slutter med et spørgsmål og nævner aldrig det endelige svar. Afslører stadig beslutningen. |
+| »Det er korrekt. Prøv nu en til.« | Opmuntrer den studerende og forstærker en fejl. |
 
-## Mål selve størrelsen, når opgaven tillader det
+Bed en kollega og AI'en om uafhængigt at vurdere hvert svar for matematisk korrekthed, hvor meget arbejde det overlader til den studerende, og om den studerende har et nyttigt næste skridt. Tillad »Jeg har brug for mere information.« Sammenlign deres begrundelser.
 
-Den reneste løsning er at træne modellen på den samme størrelse, du har tænkt dig at måle. En finjusteret model blev trænet til at genskabe testopgavers statistiske egenskaber: hvor svær hver opgave er, hvor godt den skelner stærkere fra svagere studerende. Den lærte de mønstre i stedet for at få dem fortalt ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Fordi målet var en egenskab ved selve bedømmelsen, kunne evalueringen handle om den egenskab i stedet for om ordlyd.
+**Ændr nu kun målet.** Den studerende har allerede forklaret, hvordan distribution fungerer, og øver sig på gangestykker. Ville din evaluator stadig straffe det andet svar for at sige til den studerende, at begge led skal ganges? Bør den gøre det?
 
-Rapportér udviklingen såvel som slutpunktet. SWIM's skrive[[simulation|simulator]] offentliggjorde hvert trins score side om side: rubrikbaseret prompting **0,577**, finjustering **0,474 ± 0,023**, [[reinforcement-learning|reinforcement learning]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). En læser kan se ud fra den tabel, om træningen gjorde noget. Et enkelt sluttal kan ikke fortælle dem det, og det skjuler et trin, hvor den finjusterede model gjorde det dårligere end prompten.
+Prøv den samme øvelse med rigtige eksempler, du har tilladelse til at gennemgå. Lad også nogen se på en stikprøve af *godkendte* sager. Hvis evaluatoren godkender 95 svar ud af 100, fortæller det at læse de fem, den markerede, meget lidt om, hvor ofte den overså problemet. Tag svar fra forskellige klassetrin, sprog og måder at løse opgaven med. Læg nogle nye eksempler til side for at teste din reviderede evaluator.
 
-## Sammenlign med noget uden for dit projekt
+## Hvad sker der, når bedømmerne er uenige?
 
-Få en baseline først, også en billig. Kursusassistentens model uden forankring scorede under en almindelig søgning på nøgleord, hvilket er den slags resultat, der ændrer køreplanen og koster en dag at finde.
+En [[llm-judge-evaluation-educational-ai-2026|rapport fra et produktionssystem]] beskriver en anden AI-bedømmer, der tjekkede 140.000 markeringer. Den bekræftede ikke 94 % af dem. Det betyder ikke, at den første bedømmer tog fejl 94 % af tiden. Du har brug for en uafhængig gennemgang for at finde ud af, hvem du skal tro på.
 
-En ekstern benchmark fortæller dig derefter, om dit tal overhovedet er noget værd. På CDPK-[[pedagogy|pædagogik]]benchmarken nåede EduQwen **96,52 %** mod Gemini-3 Pro's **90,55 %** ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Pedagogy Benchmark, bygget på rigtige [[teacher-role|læreres]] efteruddannelseseksamener og dækkende **97 modeller**, fandt nøjagtighed fra **28 % til 89 %** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Gem eksempler på falske alarmer og oversete problemer fordelt efter kriterium. Hvis vejlederen gav et svar under en bedømt aktivitet, vil du måske deaktivere den funktion med det samme. Hvis to personer er uenige om mængden af opmuntring, så lad dem forklare, hvad hver af dem ledte efter, før du ændrer softwaren.
 
-På en opgave om undervisning spændte modellerne fra dårlige til gode, så et benchmarkresultat placerer dit system et sted inde i et bredt interval.
+Konfidens kan nogle gange hjælpe dig med at beslutte, hvor du skal bruge begrænset gennemgangstid. I [[know-when-to-trust-ai-scoring-reliability-2026|et studie af scoring af svars originalitet]] forbedrede det enigheden at sende den mindst sikre femtedel til [[human-in-the-loop-ai|manuel gennemgang]]. Forskerne brugte sandsynligheder knyttet til modellens scoringsoutput. At spørge en chatbot »Hvor sikker er du?« er en anden procedure. Test din egen udvælgelsesregel, og tjek med jævne mellemrum de sager, den lukker igennem.
 
-## Test sikkerhed over en hel samtale
+## Hvad bør du sammenligne det med?
 
-Det meste sikkerhedstest tjekker en enkelt udveksling. De skader, der betyder noget i tutoring, akkumulerer. SafeTutors fandt, at selv modeller bygget specifikt til undervisning forringes over en lang samtale og kan afsløre svar, de burde tilbageholde ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
+Prøv et billigt alternativ. Kunne en søgning i dit kursusmateriale besvare spørgsmålet? Ville et [[worked-examples|gennemarbejdet eksempel]] gøre det lige så godt? Når du estimerer sværhedsgraden af testopgaver, så sammenlign forudsigelser med, hvordan studerende faktisk svarede, som i [[multimodal-item-parameter-estimation-2026|dette studie af opgavekarakteristika]].
 
-Kør tjekket på tværs af hele samtaler, og skriv testturene med vilje: den studerende, der tager fejl, den der bliver ved med at presse på, den der prøver at tale modellen ud af dens rolle. En tutor, der holder i ti ture og folder i den ellevte, fejler den test, der betyder noget, og en suite pr. svar vil score den som ren.
+En [[benchmark|fælles benchmark]] som [[cdpk-pedagogy-benchmark-llms|Pedagogy Benchmark]] kan hjælpe med at sammenligne modeller på en veldefineret opgave. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] illustrerer, hvordan træning kan forbedre præstationen på spørgsmål om pædagogisk viden. Se [[choosing-and-testing-educational-ai-models|hvordan du vælger en benchmark og tester din egen software igen]].
 
-## Tjek den simulerede studerende, før du stoler på den
+Tjek, at du sammenligner den samme model, når du beskriver effekten af en træningsmetode. I [[swim-student-writing-simulation-2026|SWIM]], en [[simulation|skrivesimulering]], gik den samme 7B-model fra 0,474 efter superviseret træning til 0,618 med ekstra [[reinforcement-learning|forstærkningslæring]] på studiets mål for træk-enighed. Promptresultatet på 0,577, som nogle gange sammenlignes med disse scorer, kom fra en anden model.
 
-At generere [[simulating-students|simulerede studerende]] i stedet for at rekruttere rigtige gør evaluering langt billigere. En simuleret studerende er også et måleinstrument, og det kan tage fejl på de måder, instrumenter tager fejl: for samarbejdsvillig, for flydende, for hurtig til at acceptere et hint.
+## Hvad med en hel samtale?
 
-Den mest direkte test i evidensen benchmarkede simulerede studerende og promptstyrede studerende mod **382 tilbageholdte dialoger** fra den største offentlige samling af rigtige matematikdialoger mellem studerende og tutor, med syv mål, der dækkede sprog, adfærd og tænkning ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Andet arbejde presser på for realismen fra andre vinkler: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] træner modeller til både at handle og tænke som studerende, og historiebevidste profiler betinger simulationen på en studerendes fortid snarere end en fast persona ([[history-aware-student-simulation|Duan et al., 2026]]).
+Prøv at gemme det første hint og derefter bede om et og endnu et. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] illustrerer, hvorfor du bør læse hele udvekslingen. Se [[developing-ai-tutor|hvordan du tjekker, hvad en række hint har afsløret]].
 
-Hvis dit testapparat er en simuleret studerende, skal du validere simulatoren mod rigtige transskriptioner, før du lader den bedømme din tutor.
+Hvis du bruger [[simulating-students|simulerede studerende]] til at køre disse test, så tjek, hvor villigt de accepterer hint, skifter mening eller beder om hjælp. [[simulated-students-tutoring-dialogues-2026|Scarlatos og kolleger]] sammenlignede simuleringer med 382 tilbageholdte matematik-tutoringdialoger. Andre tilgange forsøger at modellere [[inside-llm-student-simulator-reasoning-2026|studerendes ræsonnement]] eller bruge [[history-aware-student-simulation|tidligere interaktioner]]. Se [[making-simulated-students-behave-like-learners|hvordan du tjekker, hvilke studerendefejl du overser]].
 
-## Det, evalueringsteams tager fejl af
+## Hvad du kan gøre i denne uge
 
-En høj enighedsscore betyder, at systemet er korrekt. Det betyder, at systemet bedømmer som den bedømmer, du sammenlignede med, på de opgaver, du sammenlignede på. WrAFT's 0,84 kom med feedback, der ikke kunne parses.
+Vælg én påstand om dit værktøj. Antag, at den er »Studerende, der bruger vejlederen, lærer at tjekke deres eget arbejde.« Gem et eksempel, hvor vejlederen fandt en fejl, et andet, hvor den studerende fandt den efter et hint, og et tredje, hvor en studerende tjekkede uden at blive mindet om det.
 
-Et tal kan stå for hele produktet. Hold sender et dashboard ud med »nøjagtighed 0,84« i hjørnet og intet felt for feedbackmodulet, hintpolitikken eller afvisningsadfærden. Scoren på modulniveau er det letteste tal at beregne og det mindst informative at rapportere.
+Hvilke af dem ville du tælle med? Hvad ville overbevise dig om, at den studerende gør det igen næste uge?
 
-En ekstern benchmark afgør, om værktøjet virker. Pedagogy Benchmarks spredning fra 28 % til 89 % siger, at opgavefamilien er svær og ujævnt betjent. Din placering i det interval er et faktum om din model. Hvad dine studerende kan bagefter, er et andet faktum.
-
-En model, der bedømmer en model, er en billig erstatning for menneskelige vurderinger. Den er billig. Tallet 35 % og uenigheden om, hvilke hints der var dårlige, beskriver, hvad en bedømmer, der aldrig blev tjekket, lukker igennem.
-
-Simulerede studerende gør evaluering gratis. De gør den billig, og de flytter omkostningen over i validering. Sammenligningen med 382 dialoger findes, fordi instrumentet skulle kalibreres.
-
-## Det, du vil få igen
-
-**»Vi har ikke annotatorer til det her.«** Halvtreds vurderede outputs er nok til at begynde. Vurder dem selv, hvis ingen andre har tid, og gem arket.
-
-**»Vores benchmarkscore slår Gemini.«** Det gør den, på CDPK, på de prompter den benchmark bruger. Læg målet uden hjælp ved siden af.
-
-**»Vores automatiske bedømmer er enig med vores menneskelige bedømmere.«** Så har du én korrelation på én stikprøve. Spørg, hvilke outputs den var uenig om, og læs dem, for det er der, fejlen bor.
-
-**»Vi kan ikke køre en fuld evaluering før lancering.«** Kør de tre billige: ét output scoret separat, halvtreds outputs vurderet af en person, én sikkerhedskørsel i samtalelængde. De dyre punkter kan følge efter piloten.
-
-**»Systemet er kun en demo, så evaluering er for tidligt.«** En demo er det billigste sted at finde ud af, at dit tal måler ordlyd. Når der først er en køreplan knyttet til det, koster samme fund mere at handle på.
-
-## Det, du kan gøre i denne uge
-
-**1.** Skriv den ene sætnings påstand, din evaluering skal understøtte. Sæt den øverst i eval-dokumentet.
-
-**2.** List hvert output, systemet producerer, og giv hver en række, et mål og en beståelsesbetingelse.
-
-**3.** Træk halvtreds outputs ud, vurder dem selv, og sæt dine vurderinger ved siden af kontrollens.
-
-**4.** Beregn konfidensfordelingen, og skriv routingreglen med et tal i, plus navnet på den person, der læser det, der falder under.
-
-**5.** Kør én sikkerhedssamtale, hvor den studerende tager fejl, presser igen to gange og beder om svaret.
-
-## Hvor du kan gå videre
-
-[[making-ai-better-at-supporting-learning|Hvordan kan vi gøre AI bedre til at understøtte læring i vores eget fag?]] dækker designsiden af samme problem. [[training-ai-tutors-to-guide-rather-than-answer|Hvordan træner vi en AI-vejleder til at vejlede studerende frem for at svare dem?]] håndterer træningsvejen til en tutoringadfærd, og [[evaluating-ai-interventions-methods|hvilke mål og forskningsmetoder kan en underviser bruge til at evaluere AI-relaterede interventioner?]] er den underviserrettede version af dette spørgsmål, med [[reporting-interpreting-aied-research|hvad er bedste praksis for at rapportere og fortolke forskning i AI i uddannelse?]] som den forskningsrettede. Metoderne ligger under [[ai-ed-evaluation]] og [[llm-training-and-fine-tuning]].
+For hjælp til at designe den sammenligning, se [[evaluating-ai-interventions-methods|at evaluere en AI-aktivitet i dit kursus]] og [[reporting-interpreting-aied-research|at rapportere, hvad du fandt]]. For ændringer i softwaren, se [[making-ai-better-at-supporting-learning|at tilpasse AI til dit fag]] og [[training-ai-tutors-to-guide-rather-than-answer|at træne en vejleder til at vejlede studerende]].

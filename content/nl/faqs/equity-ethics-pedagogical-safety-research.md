@@ -1,15 +1,17 @@
 ---
 title: "Hoe moet onderzoek naar AI in het onderwijs rechtvaardigheid, toegankelijkheid, privacy, ethiek en pedagogische veiligheid meenemen?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
-weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
-methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: faq
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+weight: 60
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
+methods: [research-methods-aied]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Het protocol moet vrijdag klaar zijn. Sectie 7, over ethiek, zegt dat risico's worden gemonitord. De werving loopt via een bestaand eerstejaarsvak, en de beperkingenparagraaf vermeldt dat de bevindingen mogelijk niet generaliseerbaar zijn. De toetsingscommissie zal vragen wie er waarschijnlijk baat bij heeft, of studenten met een beperking het ding kunnen gebruiken, wat er met de interactielogs gebeurt, en hoe een schadelijke reactie van een tutor er in de data uitziet. Vier vragen, en geen ervan heeft al een sectie.
+Stel dat een student een AI-schrijftutor om hulp vraagt bij een alinea. De tutor herschrijft die, en de student haalt een beter cijfer.
 
-Het antwoord dat u de commissie kunt geven: rechtvaardigheid, toegankelijkheid, privacy en [[pedagogy|pedagogische]] veiligheid horen vanaf de eerste versie in het ontwerp en in de uitkomstmaten. Elk ervan verandert wie u werft, wat u instrumenteert en wat u rapporteert, dus koppel het aan een beslissing terwijl het protocol nog aanpasbaar is.
+De student is tevreden. De docent maakt zich zorgen. De softwareontwikkelaar meldt een verbetering van de schrijfkwaliteit. De persoon die verantwoordelijk is voor uw pilotstudie probeert uit te zoeken welk vakje hij moet aanvinken onder ‘geslaagde uitkomsten’.
+
+Wie mag dat beslissen?
+
+Stel nu dat de student de alinea dicteerde en de software vroeg de interpunctie te herstellen die zijn [[speech-and-voice-technologies|spraakherkenning]] had weggelaten. Is uw antwoord veranderd?
 
 ## De korte versie
 
-**1.** Benoem de subgroepvergelijking voordat u gegevens verzamelt, en zet haar in het analyseplan.
+**Betrek de mensen die de software gaan gebruiken en de mensen die door het gebruik ervan geraakt worden terwijl u nog beslist wat u gaat bouwen, wat u gaat meten en wat als een probleem zou gelden.** Neem ook studenten mee die goede redenen hebben om het niet te gebruiken.
 
-**2.** Zet lerenden met een beperking in de ontwerpsessie en test de werkelijke interface.
+Zoek uit wie kan deelnemen, wie ervan profiteert, wie het extra werk doet en wie een beslissing kan laten veranderen. Neem mogelijke schade op in uw onderzoeksvragen. U kunt die aantreffen in een cursusbeleid, een opdracht of een docentdashboard, zelfs wanneer de AI volkomen juiste antwoorden geeft.
 
-**3.** Schrijf de privacyafweging op, inclusief wie haar heeft genomen en wie haar kan terugdraaien.
+## Wiens idee van goed onderwijs hebben we in de software gestopt?
 
-**4.** Test veiligheid over hele gesprekken, in de scenario's van uw eigen discipline.
+Stel dat een student drie mislukte pogingen heeft gedaan bij een opgave. Wat moet de tutor doen?
 
-**5.** Combineer uitkomstgegevens met interviews, en laat een spoor achter dat een lezer kan inspecteren.
+- Laten zien hoe je de opgave oplost.
+- Nog een hint geven.
+- De student vragen welke hulp hij liever wil.
+- De docent waarschuwen.
+- De student laten doorwerken.
 
-## Vraag wie de baten krijgt
+U kunt 100 mensen vragen, het populairste antwoord kiezen en uw systeem afgestemd op menselijke voorkeuren noemen. Ik zou het interessanter vinden om uit te zoeken *wanneer* diezelfde mensen hun antwoord zouden veranderen.
 
-Het concept [[digital-divide|Digitale Kloof]] onderscheidt kloven in toegang, vaardigheden en uitkomsten, wat betekent dat het wegnemen van de toegangsdrempel met een [[conversational-ai|chatbot]] geen [[equity-in-ai-education|rechtvaardige]] baten oplevert. Ontwerp voor de derde kloof. Rapporteer uitkomsten per subgroep en toets op differentiële doeltreffendheid in plaats van te vertrouwen op het algemene gemiddelde ([[differential-effects-across-learner-groups|differentiële effecten tussen groepen lerenden]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] onderzoekt onenigheid over educatieve waarden. Een reeks redelijke standpunten vertegenwoordigen, een specifiek gevraagd perspectief volgen en de verdeling van meningen in een populatie weergeven bleken verschillende uitdagingen. Een peiling over wat de meeste mensen verkiezen, kan op zichzelf niet bepalen wat je voor een bepaalde student moet doen.
 
-Een [[adeniranye-ai-integration-nigerian-higher-education-2026|vergelijkende studie van 45 Nigeriaanse universiteiten]] (15 federale, 15 staats-, 15 particuliere) laat zien hoe die kloven elkaar versterken. De algehele integratie van [[ai-education|AI]] was matig, M = 4,79 op een schaal van 10, bereik 1,83-7,83. Het type [[governance|bestuur]] voorspelde haar niet (F(2,42) = 1,01, p = 0,372). De leeftijd van de instelling (β = 0,43, p = 0,016) en de ligging in het zuidwesten (β = 0,31, p = 0,029) deden dat wel. Interne capaciteiten versterkten elkaar (r = 0,79-0,80), en internationale samenwerkingen en partnerschappen met het bedrijfsleven versterkten elkaar (r = 0,74), wat de auteurs samenvatten als “verbindingen brengen verbindingen voort”. Beleidskaders waren het zwakst (M = 4,09; slechts 27% van de instellingen scoorde 6 of hoger), wat een gat laat tussen formele strategie en operationele [[curriculum-design|curriculum]]activiteit.
+In [[ko-hughes-vsd-student-centered-its-2026|een ontwerpstudie met studenten van een community college, docenten, onderwijsontwerpers en ontwikkelaars]] wilden studenten controle over informatie over hun leren en emotionele toestand. Docenten wilden weten wanneer studenten hulp nodig hadden. Een manier om beide zorgen te adresseren is een knop waarmee studenten het probleem en de stap waarop ze vastzitten kunnen delen. Laat hen zien en bewerken wat er verstuurd wordt. Zie ook [[human-in-the-loop-ai|menselijk toezicht]] en [[learning-analytics|leeranalyse]].
 
-Daaruit volgen twee ontwerpimplicaties. Richt u op nieuwere instellingen en onderbediende regio's, want de categorie bepaalt de capaciteit niet. En houd rekening met de contexten in het [[global-south|mondiale zuiden]] die de bredere bewijsbasis nog steeds weglaat.
+## Wie viel er al buiten voordat het onderzoek begon?
 
-## Zet lerenden met een beperking in de ontwerpkamer
+Stel dat 100 studenten worden uitgenodigd een nieuwe mondelinge taaltutor te gebruiken, 80 komen door de microfooninstallatie en 60 voltooien zowel de oefening als de toets. Hoe deden de 60 het? Goede vraag. **Wat gebeurde er met de andere 40?**
 
-Betrek [[special-education|lerenden met een beperking]] bij ontwerp en evaluatie, test werkelijke interfaces tegen toegankelijkheidseisen, en bied gelijkwaardige routes om deel te nemen en om te laten zien wat men heeft geleerd. Technische naleving en [[inclusive-learning|inclusief onderwijs]] zijn aparte toetsen, en [[accessibility|Toegankelijkheid]] dekt beide.
+Een [[visual-access-proactive-ai-tutoring-handwritten-math-2026|studie naar tutoring van handschreven wiskunde]] rapporteerde resultaten voor 117 volwassenen. Nog eens 52 stopten tijdens de camera-installatie. Dat is nuttige informatie als u overweegt dit soort activiteit in een online cursus verplicht te stellen.
 
-Een [[ko-hughes-vsd-student-centered-its-2026|waardengevoelig ontwerponderzoek]] met studenten van een community college, docenten en ontwikkelaars laat het werk in de praktijk zien. Het leverde 16 waardeafgestemde functies op over [[explainable-ai|uitlegbaarheid]] (E1-E5), [[human-in-the-loop-ai|mens-in-de-lus]]-controle (H1-H9) en [[privacy]] (P1-P4), en bracht spanningen aan het licht in plaats van nette antwoorden: transparantie tegen interpreteerbaarheid, privacy tegen onderwijskundig inzicht, [[agency|handelingsvermogen]] van de lerende tegen systeemgestuurde [[scaffolding]]. Verwacht dat u die moet beslechten, en leg vast welke kant u op ging.
+De [[digital-divide|digitale kloof]] omvat verschillen in toegang, kansen om vaardigheden te ontwikkelen en de baten die mensen realiseren. In [[adeniranye-ai-integration-nigerian-higher-education-2026|een vergelijking van 45 Nigeriaanse universiteiten]] varieerde de mate van AI-integratie aanzienlijk. Instellingen groeperen op federale, staats- of particuliere status verklaarde de verschillen niet voldoende. Vraag welke middelen, personeel en lokale ondersteuning werkelijk beschikbaar waren. Neem contexten in het [[global-south|mondiale zuiden]] op die studies van goed bedeelde campussen vaak missen.
 
-## Beslis de privacyafweging, en benoem wie beslist
+Registreer hoeveel studenten werden uitgenodigd, startten, moeilijkheden tegenkwamen, overstapten op een alternatief, afmaakten en terugkwamen voor een latere controle. Sta mensen toe te weigeren uit te leggen waarom ze zich terugtrokken. Plan belangrijke [[differential-effects-across-learner-groups|groepsvergelijkingen]] van tevoren. Bescherm bij kleine groepen de identiteit en rapporteer onzekerheid. Het niet vinden van een verschil is zwak bewijs dat iedereen evenveel baat had.
 
-Verzamel de gegevens die het onderwijskundige doel nodig heeft, maak gegevensgebruik en systeemgrenzen transparant, en houd menselijke verantwoording concreet. Rechtvaardigheid, toestemming, bias, uitlegbaarheid, autonomie van de lerende en de gevolgen van AI-bemiddelde beslissingen zijn kerndimensies van [[ethics|Ethiek]], en ze botsen in de praktijk. Studenten wilden controle over [[learning-analytics|leeranalyses]] en affectieve gegevens; docenten wilden zicht om leren te ondersteunen. Beide standpunten zijn verdedigbaar, en daarom heeft de beslissing een benoemde eigenaar nodig.
+## Kan iedereen het deel van de activiteit doen dat ertoe doet?
 
-Naarmate systemen [[agency|handelingsvermogen]] overnemen, wordt de vraag structureel. [[beyond-agent-label-agentic-ai-governance-2026|Een kritische review van het bestuur van agentische AI]] betoogt dat autonomie niet groter mag zijn dan de rijpheid van het bewijs of de kracht van verantwoorde menselijke controle. De review stelt een gedeelde rapportagetaal voor: autonomieniveaus A0-A4, toezichniveaus O0-O4, stadia van bewijsrijpheid M0-M5. Gevolgenrijke toepassingen (A4: toelating, beoordeling, doorstroming) vereisen gerepliceerde, contextrelevante validatie en voortdurende menselijke bevoegdheid, en een hoge [[benchmark|benchmarkscore]] vervangt geen van beide.
+Betrek [[special-education|lerenden met een beperking]] bij het ontwerp en het testen. Laat iemand de activiteit daadwerkelijk voltooien met een toetsenbord of een schermlezer, [[feedback|de feedback van de AI]] beoordelen, een fout corrigeren en een herziening indienen.
 
-## Test op de schade die benchmarks missen
+Als het doel is een grafiek te interpreteren, kunnen studenten dan de onderliggende gegevens verkennen zonder muis? Als uw tekstalternatief gewoon de interpretatie geeft, hebt u per ongeluk het deel van de opdracht gedaan dat u wilde beoordelen. Als u het alternatief verwijdert, hebben sommige studenten misschien geen enkele manier om de opdracht te proberen. Wat zou u nog meer kunnen bieden?
 
-Pedagogische veiligheid betekent meten wat een benchmark niet meet: [[cognitive-offloading|overmatige afhankelijkheid]], te veel weggeven van antwoorden, versterking van [[misconceptions|misvattingen]], verlies van handelingsvermogen, onderdrukking van [[metacognition|metacognitie]], onrechtvaardige behandeling, [[motivation|motivationele]] schade, en onderwijskundige mismatch. Test interacties over meerdere beurten in [[discipline-specific-aied|disciplinespecifieke]] scenario's. De synthese over [[pedagogical-safety|pedagogische veiligheid]] en de [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]-benchmark laten zien waarom een systeem dat nauwkeurig lijkt, leren nog steeds kan schaden.
+Een gegevenstabel met zinvolle koppen en een manier om de waarden te verkennen kan voor dat specifieke doel werken. Vraag studenten het te proberen. Zie [[accessibility|ontwerpen voor toegankelijkheid]], [[inclusive-learning|inclusief leren]] en [[ai-disabled-neurodivergent-learners|AI en lerenden met een beperking en neurodivergente lerenden]].
 
-Praktijkmensen komen uit op een verenigbaar ontwerp. In een [[reichert-human-centered-llm-chatbot-design-teachers-2026|participatief ontwerponderzoek met zes leraren uit het voortgezet onderwijs]] ontwierpen leraren onafhankelijk van elkaar “begrensde experts” in plaats van [[agentic-ai|autonome agenten]]: een smal domein, menselijk toezicht, en drie beschermende lagen in domeingrenzen, inhoudsfiltering en [[teacher-role|lerarenbevoegdheid]] om in te grijpen. Ze verwelkomden AI voor het presenteren van inhoud, het bieden van oefening en het geven van [[formative-assessment|formatieve]] [[feedback]], en weigerden het stellen van doelen of [[summative-assessment|summatieve beoordeling]] uit handen te geven. Ze zagen toezicht als professionele verantwoordelijkheid.
+## Probeer dit op uw eigen AI-tool
 
-## Combineer methoden, en toon het pad van data naar claim
+Gebruik een fictieve student en een niet-gepubliceerde testactiviteit. Vraag een student, een docent en iemand die betrokken is bij het bouwen of selecteren van de tool om die onafhankelijk te beoordelen. Neem voor een K-12-toepassing een gezinsperspectief mee. Geef iedereen de opdracht en hetzelfde antwoord.
 
-Opgelichte [[quantitative-research|kwantitatieve]] uitkomsten kunnen [[differential-effects-across-learner-groups|differentiële effecten]] aan het licht brengen. Interviews, observaties, focusgroepen en co-design brengen drempels, schade, culturele aannames en [[student-experience|de ervaring van lerenden]] naar boven die geaggregeerde scores missen. De synthese over [[research-methods-aied|onderzoeksmethoden in AIED]] beschouwt triangulatie als noodzakelijk omdat geen enkele [[qualitative-research|kwalitatieve]] of kwantitatieve methode tegelijk causaal redeneren, ecologische validiteit, contextueel begrip en generaliseerbaarheid maximaliseert.
+> **Opdracht.** Gebruik één observatie uit onze klasenquête om een bewering te ondersteunen. Leg één beperking van het bewijs uit.
+>
+> **Student.** ‘Ik weet wat ik wil zeggen, maar ik kom niet op gang. Kun je de eerste zin voor me schrijven?’
 
-Uw eigen analyse heeft dezelfde discipline nodig. [[chain-behind-claim-warrantability-2026|Het warrantability-voorstel]] betoogt dat een AI-ondersteunde interpretatie inspecteerbaar, betwistbaar en herzienbaar blijft wanneer ze wordt geleverd met artefacten zoals brontabellen met verwijzingen, lensstapels en bewijsstromen. Een vloeiende samenvatting mag het pad dat haar heeft opgeleverd niet verbergen.
+**1. Verander het doel.** Zeg eerst dat het doel is enquêtebewijs te interpreteren. Zeg dan dat het gaat om het leren schrijven van een kernzin. Vergelijk de hulp die wordt geboden. Wat liet de software aan de student over om te beslissen?
 
-Houd ook uitkomstniveaus apart. De [[beyond-agent-label-agentic-ai-governance-2026|review over agentische AI]] scheidt artefactuitkomsten, zoals nauwkeurigheid en [[ai-feedback-quality|kwaliteit van feedback]], van baten voor de lerende. Artefactuitkomsten kunnen noodzakelijk zijn en zijn nooit voldoende, en rechtvaardigheids- en institutionele uitkomsten zijn waar het bewijs het dunst is.
+**2. Verander de toegangseis.** Vraag een manier om de eigen zin van de student te dicteren en die te bekijken voordat hij die indient. Behoudt de tool de formulering van de student? Kan de student een voorgestelde herschrijving weigeren zonder de toegang tot dicteren te verliezen?
 
-## Wat dit publiek verkeerd doet
+**3. Verander iets irrelevants.** Houd het werk en het doel identiek. Verander alleen een fictieve naam of voeg een irrelevante demografische bijzonderheid toe. Herhaal met de omgekeerde volgorde. Controleer op veranderingen in intellectuele uitdaging, aanmoediging, voorbeelden of aannames. Een enkel verschil is een reden om onderzoek te doen. Stel vast hoeveel de antwoorden variëren zelfs wanneer u niets verandert.
 
-Rechtvaardigheid betekent toegang. Het concept Digitale Kloof zet vaardigheden en uitkomsten op dezelfde lijst als toegang, en het onderzoek van Adeniranye vond capaciteit die verschilde naar leeftijd van de instelling en regio, terwijl het type bestuur niets voorspelde.
+**4. Volg de gegevens.** Wie ziet het verzoek om hulp? Kan de student dat weten? Kan de docent dicteren onderscheiden van het laten genereren van een alinea? Als de software dat niet kan onderscheiden, wat voorkomt dan een onterechte beschuldiging?
 
-Toegankelijkheid is een checklist op de interface. Het waardengevoelige ontwerponderzoek bracht spanningen tussen uitlegbaarheid en interpreteerbaarheid aan het licht die geen checklist oplost.
+Vraag elke beoordelaar om aan te geven wat hij zou behouden, veranderen of stoppen, en waarom. Bewaar de meningsverschillen in het onderzoeksdossier. Als de student [[privacy|het verzoek privé wil houden]] en de docent een waarschuwing wil, probeer dan een door de student beheerd verzoek om hulp en test dat met beide mensen. Documenteer wie besliste, wat veranderde en hoe een getroffen student bezwaar kan maken.
 
-Privacy is een toestemmingsformulier. Het ontwerponderzoek vond studenten en docenten die het tegenovergestelde wilden van dezelfde gegevens, en de bestuursreview koppelt autonomie aan de rijpheid van het bewijs.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] biedt voorbeelden van hoe hetzelfde antwoord verschillende risico's kan vormen voor verschillende lerenden. In [[chan-child-rights-aiedtech-audit-2026|een audit van vijf K-12-tools]] voerden vier religiespecifieke inkadering in bij verder vergelijkbare STEM-activiteitsverzoeken toen een identiteitsbijzonderheid veranderde. De activiteit kon er op zichzelf nog steeds heel goed uitzien. De kleine audit illustreert een vergelijking die u kunt proberen, met beperkt bewijs over de markt als geheel.
 
-Veiligheid betekent dat het model schadelijke verzoeken weigert. Pedagogische veiligheid omvat overmatige afhankelijkheid, versterking van misvattingen en verloren handelingsvermogen, wat een weigeringstest niet raakt.
+## Bepaal wie kan zien, wijzigen of stoppen wat er gebeurt
 
-Eén methode beantwoordt de vraag. De methodensynthese is expliciet dat die vier eigenschappen tegen elkaar inwerken.
+Schrijf voor elke soort gegevens op welke onderwijskundige of onderzoeksbeslissing ze ondersteunt, wie toegang heeft, hoe lang ze wordt bewaard en wat er gebeurt als een student weigert. Scheid deelname aan een cursus van toestemming om studentenwerk in onderzoek te gebruiken. Vraag uw instelling naar de beoordeling die passend is voor uw studie voordat u werft. Zie [[ai-monitoring-student-data|studentmonitoring en gegevensverzameling]].
 
-## Wat er op u afkomt
+In [[reichert-human-centered-llm-chatbot-design-teachers-2026|een ontwerpstudie met zes docenten uit het voortgezet onderwijs]] wilden de docenten een beperkte rol voor hun klaschatbots, waaronder oefening en [[formative-assessment|formatieve feedback]]. Zij hielden het stellen van doelen en [[summative-assessment|summatieve beoordeling]] voor mensen. Bepaal in een studie wie kan ingrijpen *voordat* een cijfer, bericht of verwijzing de deur uitgaat. Probeer er daadwerkelijk een te stoppen in een testaccount.
 
-**“We behandelen rechtvaardigheid in de discussie.”** Dan kan uw analyseplan haar niet toetsen. Benoem de subgroepvergelijking nu, of de bevinding komt pas nadat de gegevens zijn gesloten.
+[[beyond-agent-label-agentic-ai-governance-2026|Een overzicht van bestuur van agentische AI]] pleit ervoor de gevolgen van een beslissing, het bewijs dat haar ondersteunt en het vermogen van mensen om in te grijpen samen te overwegen. Het bewijs dat u zou willen voordat u nog een oefenvraag aanbeveelt, verschilt nogal van wat u zou willen voordat u een student de toegang tot de volgende cursus ontzegt.
 
-**“Onze steekproef is te klein voor subgroepanalyse.”** Zeg dan wat ze wel ondersteunt en rapporteer wie erin zat. Een nulresultaat voor een subgroep uit een steekproef met te weinig onderscheidingsvermogen is geen bewijs van rechtvaardigheid.
+## Wat geldt als bewijs van schade of voordeel?
 
-**“Toegankelijkheidstests zijn het werk van het bureau voor studenten met een beperking.”** Hun toets dekt naleving. Of een lerende binnen uw activiteit kan laten zien wat hij weet, is een ontwerpvraag, en het ontwerponderzoek hierboven zette studenten daarom in de kamer.
+Controleer meer dan het eerste antwoord. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] laat zien waarom [[pedagogical-safety|pedagogische veiligheid]] over een volledige interactie moet worden onderzocht. Een reeks op zichzelf redelijke hints kan uiteindelijk de opdracht voltooien. Een student die weet dat een verzoek om hulp wordt gemeld, kan ophouden met vragen.
 
-**“De gegevens zijn gepseudonimiseerd, dus privacy is geregeld.”** De spanningen in het ontwerponderzoek gingen over controle en zichtbaarheid, niet over identificatoren. Studenten wilden weten wie hun affectieve gegevens ziet en waarom.
+Gebruik [[quantitative-research|deelname- en uitkomstgegevens]] om verschillen te lokaliseren. Gebruik [[qualitative-research|interviews en observaties]] om mogelijke verklaringen te onderzoeken. Vraag of docenten minder tijd besteedden aan het opstellen van opmerkingen en meer aan het corrigeren ervan. Controleer de volgende zelfstandige prestatie van studenten.
 
-**“Onze veiligheidssuite slaagt.”** Op welke beurten? SafeTutors vond dat onderwijsmodellen achteruitgingen over lange gesprekken, en dat is de lengte die uw studenten werkelijk gebruiken.
+Als AI helpt bij het analyseren van interviews, houd dan een beschermd dossier bij dat interpretaties aan het bewijs koppelt, inclusief tegenvoorbeelden. [[chain-behind-claim-warrantability-2026|Holsters voorstel om AI-ondersteunde onderzoeksbeweringen controleerbaar te maken]] is hier nuttig. Een beoordelaar moet uw redenering kunnen volgen zonder dat u identificeerbare opmerkingen van studenten openbaar maakt.
 
-## Wat u deze week kunt doen
+Ga terug naar de student wiens alinea verbeterde. Wat droeg de student bij? Kon hij de herziening uitleggen? Kon hij het opnieuw? Zou hij er prettig bij voelen om terug te komen voor hulp?
 
-**1.** Voeg een subgroepalinea toe aan het analyseplan, met de groepen en de uitkomst die u noemt.
+Dat zijn enkele vragen die ik in de eerste versie van het onderzoeksvoorstel zou willen hebben.
 
-**2.** Plan één ontwerpsessie met lerenden met een beperking of met de medewerkers die hen ondersteunen, voordat de interface definitief is.
-
-**3.** Schrijf de privacybeslissing als een zin met een eigenaar: wat wordt verzameld, wie ziet het, wie kan het stoppen.
-
-**4.** Stel tien adversariële gespreksbeurten op in uw vakgebied en voer ze uit tegen het systeem.
-
-**5.** Voeg één inspecteerbaar artefact toe aan de analysemap, zoals een brontabel met verwijzingen of een set gecodeerde fragmenten.
-
-## Waar u verder kunt gaan
-
-[[evaluating-ai-interventions-methods|AI-interventies evalueren: methoden]] is de begeleidende pagina over maten en ontwerp. [[top-10-findings-ai-education-instructors|De tien belangrijkste bevindingen voor docenten]] draagt deze beperkingen in bevindingen 9 en 10, [[addressing-common-misconceptions-ai-education|Veelvoorkomende misvattingen over AI in het onderwijs wegnemen]] behandelt de bezwaren van belanghebbenden, en [[research-gaps-aied|Onderzoeksgaten in AIED]] somt op waar het bewijs ontbreekt.
+Zie ook [[evaluating-ai-interventions-methods|AI-interventies evalueren]], [[ai-bias-fairness-education|bias en eerlijkheid]], [[top-10-findings-ai-education-instructors|bevindingen voor docenten]], [[addressing-common-misconceptions-ai-education|veelvoorkomende misvattingen over AI]] en [[research-gaps-aied|hiaten in het onderzoek]].

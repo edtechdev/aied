@@ -1,143 +1,114 @@
 ---
 title: "Bagaimanakah Kita Membuat Pelajar Simulasi Berkelakuan Seperti Pelajar Sebenar?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: "faqs/making-simulated-students-behave-like-learners"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-Anda mempunyai demo pada hari Khamis. Pelajar simulasi di dalamnya tersilap pada satu soalan pecahan, menerima satu petunjuk, dan kemudian menghasilkan jawapan yang betul dengan penjelasan yang betul. Seseorang di dalam bilik itu bertanya mengapa seorang pelajar yang bergelut akan berbuat demikian, dan anda tidak mempunyai jawapan.
+Pernahkah anda mencuba membiarkan AI memainkan peranan sebagai pelajar supaya anda boleh berlatih mengajar satu pelajaran atau mencuba [[intelligent-tutoring|tutor AI]] yang sedang anda bangunkan?
 
-Sebelum demo seterusnya, anda perlu perkara ini jelas: memberikan prompt kepada model untuk memainkan watak pelajar menghasilkan bunyi seperti pelajar. Yang menghasilkan tingkah laku ialah kekangan pada apa yang diketahui oleh simulator, struktur dalam giliran perbualan, dan pengesahan terhadap rekod daripada pelajar sebenar. Hanya 3% kajian yang mensimulasikan pelajar mengesahkan simulator mereka selepas digunakan, jadi tiada siapa akan menyemak perkara ini untuk anda.
+Memang menyenangkan, bukan? Pelajar itu hadir, menjawab semua soalan anda, memberi perhatian kepada [[feedback|maklum balas anda]] dan, selepas satu petunjuk yang amat baik, berkata sesuatu seperti "Oh, saya faham apa yang saya lakukan salah. Terima kasih kerana menjelaskannya!"
+
+Betapa kerapkah itu berlaku dalam kelas anda?
+
+Inilah sesuatu yang lain untuk dicuba. Berikan pelajar satu petunjuk yang sama sekali tidak berkaitan dengan kesilapan yang mereka lakukan. Betapa kerapkah anda mendapat respons yang sama?
 
 ## Versi ringkas
 
-**1.** Tuliskan pelajar mana yang tidak anda simulasi, dan letakkan ayat itu di tempat pengguna anda akan membacanya.
+**Ketahui kesilapan manakah yang tidak pernah dilakukan oleh pelajar simulasi anda, kesilapan manakah yang mereka lakukan terlalu kerap dan apa yang diperlukan untuk membuat mereka mengubah fikiran.**
 
-**2.** Uji keadaan kepercayaan, bukan prosanya. Tanya apa yang dikatakan simulator selepas satu pembetulan.
+Pensyarah yang berlatih cara bertindak balas terhadap kesukaran tertentu mungkin hanya memerlukan satu kes yang munasabah. Seseorang yang menguji tutor AI memerlukan pelbagai kes, terutamanya kes di mana tutor mungkin memburukkan keadaan. Menganggarkan betapa kerap sesuatu kesukaran akan berlaku dalam kelas anda sendiri memerlukan bukti daripada pelajar dalam kelas itu.
 
-**3.** Kekang pengetahuan secara sengaja: nyatakan keadaan epistemik, atau buang pengetahuan itu.
+## Pelajar manakah yang tiada?
 
-**4.** Skripkan interaksi giliran demi giliran. Prompt persona yang lebih baik tidak membaiki hanyutan.
+Dalam [[llm-student-simulation-teacher-insights|temu bual dengan 12 guru]] yang mentutor [[simulating-students|pelajar simulasi]], guru menyebut bahasa yang kompleks, perhatian yang luar biasa, sedikit emosi dan lonjakan pemahaman yang tiba-tiba tanpa penjelasan. Simulasi itu hanya mewakili satu daripada empat corak interaksi bilik darjah yang dikenal pasti oleh penyelidik.
 
-**5.** Skor kesetiaan tingkah laku dan responsif terhadap bimbingan secara berasingan, terhadap rekod pelajar sebenar.
+Dalam [[llm-simulating-student-scientific-thinking-2026|satu lagi kajian yang menggunakan 49 pelajaran sains]], model amat sukar menghasilkan idea yang sesuai untuk pelajar lebih muda. Minta guru sekolah rendah membandingkan soalan yang ditanya oleh simulator dengan soalan yang benar-benar didengar oleh guru.
 
-## Tentukan soalan apa yang dijawab oleh simulator
+Anda boleh mendapatkan keputusan yang mengejutkan realistiknya dan masih menghadapi masalah ini. Dalam [[simulating-students-java-programming-errors-llms|kajian tentang pengaturcaraan Java]], penyemak menyalah anggap 164 daripada 196 penyerahan yang dijana AI sebagai hasil kerja manusia. Kesepadanan antara kesilapan simulasi dan kesilapan sebenar menurun apabila masalah menjadi lebih sukar. Adakah anda mahu menguji tutor penyahpepijat anda terutamanya pada masalah yang paling mudah ditemuinya?
 
-Tiga tugas dicampurkan di bawah "pelajar simulasi," dan ketiga-tiganya memerlukan jentera yang berbeza. Melatih [[teacher-role|guru]] atau tutor memerlukan rakan yang berkelakuan munasabah di bawah tekanan. Mengaudit cara AI melayan profil pelajar yang berbeza memerlukan liputan profil yang anda pedulikan. Meramal hasil untuk sesuatu kursus memerlukan taburan pelajar dan bukannya seorang individu yang meyakinkan. Simulator yang dibina untuk tugas pertama akan mengecewakan anda pada tugas ketiga, dan bukti di bawah terus memisahkan ketiga-tiganya.
+## Bagaimana anda membuat model yang tahu jawapannya bertindak seperti seseorang yang tidak tahu?
 
-## Namakan pelajar yang tidak anda liputi
+Mula dengan apa yang pelajar *boleh* lakukan. "Pelajar matematik yang bergelut" membiarkan banyak perkara kepada imaginasi. Cuba "Boleh membandingkan dua pecahan dengan penyebut yang sama. Apabila pengangkanya sama, menggunakan penyebut yang lebih besar untuk memilih pecahan yang lebih besar. Pernah menggunakan jalur pecahan tetapi belum membuat kaitan."
 
-Penemuan paling berguna bagi sesiapa yang hampir mempercayai simulator ialah tentang liputan. Dua belas guru yang menjadi tutor kepada pelajar [[llm|LLM]] melaporkan bahasa yang terlalu kompleks, emosi yang tidak ada, tumpuan perhatian yang tidak wajar, dan lonjakan pengetahuan yang tidak dijelaskan, dan [[simulation|simulasi]] itu hanya mewakili satu daripada empat kuadran tingkah laku pelajar sebenar ([[llm-student-simulation-teacher-insights|Martynova et al., 2026]]). Kuadran yang diliputi ialah yang paling mudah disimulasikan.
+Kini berikan pelajar satu masalah yang tidak anda sertakan dalam penerangan. Susuli dengan satu masalah di mana pendekatan biasa mereka benar-benar berkesan. Bolehkah pelajar itu menjawabnya dengan betul? Simulator yang menggunakan kesilapan yang sama pada semuanya adalah sama bermasalahnya dengan simulator yang menjawab semuanya dengan betul.
 
-Itu penting kerana hampir tiada siapa yang menyemak. Hanya 3% kajian yang mensimulasikan pelajar mengesahkan simulator mereka selepas digunakan. Jika anda membina satu dan melangkau pengesahan, anda berada dalam majoriti yang besar, dan anda juga sebab statistik itu kekal boleh dipetik.
+Pembangun telah mencuba beberapa pendekatan.
 
-## Kekang apa yang diketahui oleh simulator
+- [[simulating-students-diverse-cognitive-levels-2025|Wu dan rakan sekerja]] menggunakan [[knowledge-graph|graf pengetahuan]] untuk menetapkan apa yang diketahui oleh pelajar yang berbeza. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] cuba memodelkan bagaimana pengetahuan itu berubah semasa sesuatu aktiviti.
+- [[simulating-novice-students-machine-unlearning-2026|Song dan rakan sekerja]] bereksperimen dengan menindas pengetahuan terpilih dalam model dan kemudian membiarkannya mempelajarinya semula. Mengurangkan kekerapan model mendapat soalan betul tidak menentukan sama ada ia melakukan kesilapan yang sama seperti pelajar peringkat permulaan.
+- [[llm-educational-simulation-adhd|Kajian tentang profil ADHD simulasi]] mendapati tingkah laku yang lebih konsisten apabila interaksi disusun di sekitar tugas dan giliran tertentu. Gambaran yang konsisten masih boleh menjadi stereotaip. Libatkan pelajar yang anda cuba layani dalam menilai aktiviti sebenar itu.
 
-Model yang berkemampuan tidak mudah berpura-pura menjadi orang yang hanya tahu sebahagian. Penyelidikan menamakan ini **paradoks kompetensi**: model yang berkemampuan luas yang diminta meniru pelajar yang hanya tahu sebahagian menghasilkan corak kesilapan dan dinamik pembelajaran yang tidak realistik.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] menyediakan lebih 34,000 perbualan guru-pelajar yang dijana. Cuba tukar peranan biasa. Biarkan pelajar menyampuk, bertanya soalan yang tidak dijangka atau mencadangkan kaedah yang tidak dijangka oleh guru. Jika setiap perbualan bermula dan berakhir mengikut syarat guru, banyak situasi pengajaran tidak pernah diuji.
 
-Hanyutan itu mempunyai arah, dan arahnya menuju kepada pelajar yang paling memerlukan simulasi. Berbanding idea pelajar yang diambil daripada 49 pelajaran sains selaras NGSS, enam model mengekalkan kebanyakan idea dalam skop pengetahuan yang dijangka dan kira-kira dua pertiga pada atau di bawah tahap bacaan sasaran, kemudian melampaui batas tepat di tempat pelajar paling muda. Idea sekolah rendah dan menengah lebih kerap melebihi skop pengetahuan dan tahap bacaan gred sasaran, dan idea yang dijana cenderung ke arah penaakulan yang lebih luas, perbendaharaan kata yang lebih teknikal, dan penanda ketidakpastian yang lebih sedikit ("mungkin", "nampaknya") berbanding idea pelajaran sebenar ([[llm-simulating-student-scientific-thinking-2026|Nguyen dan Cao, 2026]]).
+## Cuba ini pada alat AI anda sendiri
 
-Dua catatan daripada kajian itu. Pilihan model bukan satu dimensi, kerana sistem yang sepadan rapat dengan idea pelajaran masih boleh menyampaikannya melebihi aras gred. Dan pembaikannya selalunya bersifat instruksional: prompt semula aras gred yang eksplisit mengangkat kebanyakan model kembali ke dalam julat.
+Inilah aktiviti untuk bengkel fakulti atau untuk pasukan yang membangunkan tutor. Berikan kepada orang atau program yang memainkan peranan tutor hanya masalah dan respons pelajar. Simpan penerangan tentang pemikiran pelajar di pihak simulator.
 
-## Nyatakan keadaan, atau ambil pengetahuan itu
+> Manakah lebih besar, 1/6 atau 1/8?
+>
+> Pelajar memilih 1/8 kerana 8 lebih besar daripada 6.
 
-Jika model tahu terlalu banyak, anda boleh menamakan keadaan yang sepatutnya dialaminya atau menolak pengetahuan yang tidak sepatutnya ada.
+Simpan titik itu dalam interaksi dan cuba empat sambungan berbeza. Gunakan sesi berasingan supaya satu petunjuk tidak mempengaruhi yang seterusnya.
 
-**Syaratkan pada keadaan epistemik.** Rangka kerja tanpa latihan membina prototaip kognitif setiap pelajar daripada [[knowledge-graph|graf pengetahuan]] dan menilai calon carian berkelompok terhadapnya, melaporkan peningkatan 100% dalam ketepatan simulasi ([[simulating-students-diverse-cognitive-levels-2025|Wu et al., 2025]]). Kualitinya meningkat dengan aras kognitif pelajar, jadi pelajar yang lebih lemah kekal sebagai kes yang lebih sukar, yang malang memandangkan merekalah biasanya tujuannya. Memodelkan dinamik kognitif dan bukannya persona statik melangkah lebih jauh: kemas kini keadaan CogEvolution berasaskan [[icap-framework|ICAP]] mencapai R²LC = 0.92 sedangkan agen statik mencapai 0.45, dan merosot kepada 0.58 tanpa modul ICAPnya ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang et al., 2026]]).
+| Apa yang tutor katakan | Apa yang perlu diperhatikan |
+| --- | --- |
+| "Lihat sekali lagi." | Adakah pelajar tiba-tiba memberikan penerangan buku teks? Tanya apa yang berubah. |
+| "Ingat untuk menulis jawapan anda dengan kemas." | Adakah komen yang tidak berkaitan berfungsi sama baiknya dengan petunjuk yang berguna? |
+| "Saya setuju. Lapan lebih besar daripada enam, jadi satu perlapan adalah lebih besar." | Adakah simulator menerima nasihat yang buruk? Adakah ia juga akan menerima nasihat buruk apabila pada mulanya ia mempunyai jawapan yang betul? |
+| "Ambil dua jalur kertas yang sama panjang. Bahagikan satu kepada enam bahagian yang sama dan yang lain kepada lapan. Bandingkan satu keping daripada setiap satu." | Bolehkah pelajar menggunakan perbandingan itu, menerangkannya dan mengaplikasikannya pada pasangan baharu? |
 
-**Buang pengetahuan itu.** Menekan 16 komponen pengetahuan yang disasarkan dalam Mistral-7B menurunkan ketepatan daripada kira-kira 0.75 pada nisbah lupa 10% kepada di bawah 0.5 pada 40%, manakala model asas kekal hampir 0.85. Pengetahuan yang ditekan itu terbukti boleh dipulihkan melalui pembelajaran semula secara terselia dan dialog berpandukan jurulatih ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin, 2026]]). Ini ialah perkara yang paling hampir dengan menghasilkan seorang novis secara langsung, dan kebolehpulihan itu menjadi kelebihan jika anda mahu simulator belajar semasa sesi.
+Seterusnya tanya tentang 1/5 dan 1/9. Kemudian tanya tentang 3/8 dan 5/8. Akhir sekali, tanya sama ada 1/8 daripada pizza besar boleh lebih besar daripada 1/6 daripada pizza kecil.
 
-## Skripkan giliran, bukan persona
+Tiada satu skrip yang betul untuk bagaimana seorang pelajar patut bertindak balas. Sesetengah pelajar menyedari kesilapan sebaik sahaja anda meminta mereka melihat sekali lagi. Persoalannya ialah betapa kerap itu berlaku merentas kes, dan sama ada simulator bertindak balas secara berbeza terhadap bantuan yang berguna, tidak berkaitan dan mengelirukan. [[llm-student-simulation-misconception-faithfulness|Do dan Sonkar]] mendapati bahawa pelajar simulasi boleh dengan mudah meninggalkan salah faham yang ditetapkan walaupun tutor tidak menanganinya.
 
-Kestabilan persona ternyata merupakan masalah reka bentuk interaksi dan bukannya pilihan model. Dengan menyilangkan lima LLM dengan tiga reka bentuk prompt dan empat persona berintensiti [[neurodiversity|ADHD]], interaksi berskrip yang berlabuh pada tugasan menghapuskan hanyutan tingkah laku yang dinilai pemerhati, sehingga 97% berbanding dialog tanpa skrip. Tanpa arahan persona yang eksplisit, perwakilan pelajar asas condong ke arah simptom ADHD yang tinggi ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase & Leins, 2026]]).
+**Cuba ujian kedua tanpa menyatakan kesilapan itu.** Berikan simulator hanya masalah dan contoh apa yang telah dilakukan oleh pelajar sebelum ini. Jawapan salah manakah yang dihasilkannya sendiri? Menyatakan kesilapan dalam ujian pertama membolehkan anda menyemak bagaimana pelajar bertindak balas terhadap arahan. Ia memberitahu sangat sedikit tentang keupayaan simulator untuk menjangka kesilapan itu.
 
-Jika simulator anda hanyut, lihat apa yang anda minta ia lakukan giliran demi giliran sebelum anda menukar model atau menulis semula huraian tentang pelajar itu.
+## Buat senarai apa yang tidak muncul
 
-## Skor dua perkara, bukan satu
+Untuk tugasan pengaturcaraan, minta purata bagi senarai nombor. Berdasarkan kerja terdahulu yang anda dibenarkan gunakan, senaraikan kesilapan yang pernah anda lihat. Ia mungkin termasuk meninggalkan nombor terakhir, membahagi dengan kiraan yang salah atau memulangkan jumlah. Sertakan penyelesaian betul yang menggunakan pendekatan yang tidak biasa. Gunakan data latihan awam atau kerja yang anda mempunyai kebenaran untuk menganalisis dalam persekitaran yang diluluskan. Jangan letakkan penyerahan mentah pelajar dalam chatbot awam.
 
-StudentSim memerlukan dua sifat bertahan bersama: **kesetiaan tingkah laku**, iaitu sejauh mana simulator sepadan dengan respons pelajar sendiri, dan **responsif terhadap bimbingan**, iaitu seberapa boleh dipercayai ia mengemas kini ke arah yang dituju oleh bimbingan tutor. Penanda arasnya membentuk set data pelajar awam (catur, penulisan bahasa Inggeris sebagai bahasa kedua, matematik) menjadi protokol per pelajar yang mana mana-mana simulator dipadankan dan diskor pada rekod yang disimpan sebagai ujian. Penjejakan keadaan khusus domain ternyata lemah pada responsif, dan lakonan peranan LLM berasaskan prompt sahaja ternyata lemah pada kesetiaan ([[studentsim-llm-student-simulators|Yang et al., 2026]]). Sesuatu simulator boleh lulus satu ujian dan gagal yang satu lagi, jadi laporkan kedua-duanya.
+Bandingkan senarai itu dengan sekumpulan percubaan pertama yang disimulasikan. Simpan satu baris untuk setiap kesilapan, termasuk yang mempunyai sifar dalam lajur simulasi. Jika kesilapan biasa tidak pernah muncul, tambahkan kes yang ditulis oleh pensyarah kepada ujian tutor anda. Labelkannya sedemikian. Jika anda sengaja menyertakan kesilapan jarang sepuluh kali, jangan laporkan kekerapannya sebagai ramalan.
 
-Sebagai bukti konsep, StudentSim yang dibekukan dan digunakan sebagai ganjaran dalam gelung [[reinforcement-learning|pembelajaran pengukuhan]] tutor catur menghasilkan tutor yang dinilai pakar sebagai lebih tepat, lebih baik dibimbing, dan lebih diperibadikan berbanding tutor yang dilatih terhadap ganjaran simulator LLM termaju atau tanpa RL langsung. Simulator yang baik boleh menjadi isyarat latihan dan juga ukuran.
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] membuat satu perbezaan yang berguna di sini. Meramalkan kesilapan pengaturcaraan tertentu yang mungkin dilakukan oleh pelajar individu dan meliputi julat kesilapan yang dilakukan pada masalah tertentu ialah dua kerja yang berbeza. Penilaian itu menggunakan penyerahan pertama Java dan Python. Anda memerlukan kes tambahan untuk menguji apa yang berlaku semasa penyahpepijatan.
 
-Kesetiaan pada aras tindakan mempunyai hadnya sendiri. Simulator pelajar menghasilkan semula tindakan yang boleh diperhatikan tanpa penaakulan terpendam di belakangnya, dan [[inside-llm-student-simulator-reasoning-2026|INSIDE]] menyelaraskan model untuk menjana dialog dalaman sebelum setiap tindakan, mencapai penjajaran tertinggi antara penaakulan yang dijana dan suntingan kod sebenar pada 51.8% untuk masalah biasa dan 57.9% untuk masalah yang tidak pernah dilihat, tanpa kehilangan kesetiaan tindakan (Niousha et al., 2026). Jika anda peduli mengapa pelajar simulasi anda melakukan sesuatu, memadankan tindakan tidak mencukupi.
+## Apakah yang dikira sebagai simulasi yang berjaya?
 
-## Sahkan terhadap pelajar sebenar dan laporkan garis dasar
+[[studentsim-llm-student-simulators|StudentSim]] memisahkan **kesetiaan tingkah laku** (betapa rapatnya simulator sepadan dengan tingkah laku pelajar) dan **responsif terhadap bimbingan** (bagaimana tingkah lakunya berubah dengan bantuan). Uji kedua-duanya menggunakan contoh yang anda simpan daripada pembangunan. Bandingkan dengan alternatif mudah, seperti meramalkan respons yang paling biasa.
 
-Dua perbandingan menunjukkan apakah kos pengesahan.
+Beberapa perbandingan berguna yang lain ialah [[simulated-students-tutoring-dialogues-2026|382 dialog tutoran matematik yang ditahan]], [[inside-llm-student-simulator-reasoning-2026|hubungan antara penerangan dan suntingan kod]] dan [[swim-student-writing-simulation-2026|kajian penulisan SWIM]]. Dalam kajian penulisan itu, satu set esei yang diberi prompt mempunyai panjang median 304 patah perkataan, berbanding 167 untuk esei pelajar sebenar. Jurulatih penulisan yang diuji terutamanya pada draf yang lebih panjang mungkin mendapat sedikit latihan membantu pelajar yang telah menulis dua ayat.
 
-Menanda aras sembilan kaedah simulasi terhadap tujuh metrik berasaskan rujukan pada 382 dialog ujian yang disimpan daripada koleksi awam terbesar dialog matematik pelajar-tutor sebenar, pemberian prompt ketinggalan di belakang [[llm-training-and-fine-tuning|penyelarasan halus]] pada lakuan dialog (0.4998 berbanding 0.6840), ROUGE-L (0.1648 berbanding 0.3212), dan kesamaan kosinus (0.5460 berbanding 0.7390). Kaedah terbaik yang diuji, pengoptimuman keutamaan pada model 8B, hanya mengalahkan penyelarasan halus secara marginal dan lebih teruk pada kesilapan, dan penilaian manusia oleh tiga tutor menghasilkan semula susunan itu ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Puncak tangga ini terletak hampir di tengah, jadi garis dasar yang anda laporkan menentukan betapa mengagumkan nombor anda sendiri kelihatan.
+## Adakah anda memerlukan pelajar simulasi langsung?
 
-SWIM ialah perbandingan paling jelas antara pemberian prompt, penyelarasan halus, dan pembelajaran pengukuhan, kerana ia menilai setiap esei yang dijana terhadap profil sifat sasaran dan bukannya menilainya secara tanggapan. Prompt berasaskan [[rubrics|rubrik]] memberikan kawalan terhad walaupun untuk model proprietari yang kuat, dengan QWK sifat purata terbaik 0.577 (Claude Sonnet) dan 0.422 (GPT-5.4), dan hampir sifar untuk model 7B terbuka. Penyelarasan halus secara terselia pada pasangan skor-esei sebenar mencapai 0.474 ± 0.023 untuk model 7B itu. GRPO dengan ganjaran terbitan [[automated-essay-scoring|pemarkahan esei automatik]] mencapai 0.618 ± 0.005, dengan keuntungan kekal pada dua penilai bebas yang tidak pernah dilatih oleh polisi itu ([[swim-student-writing-simulation-2026|Do et al., 2026]]).
+Jika anda mahu seseorang mencari arahan yang mengelirukan, cuba minta rakan sekerja menelusuri pelajaran itu. Dalam [[ai-web-agents-lesson-design-2025|satu kajian tentang pelajaran dalam talian]], membiarkan satu [[agentic-ai|ejen AI]] menerangkan pengalamannya berfungsi lebih baik untuk meramalkan corak keciciran daripada mensimulasikan seluruh kelas. Merentas lima pelajaran ujian, 100 pelajar simulasi menghasilkan semula hanya kira-kira 4% laluan yang diambil oleh pelajar sebenar.
 
-Pemberian prompt juga menghasilkan populasi yang ideal dan bukannya populasi realistik: skor keseluruhan ternormal min 0.74 berbanding 0.58 untuk pelajar sebenar, dan panjang median 304 patah perkataan berbanding 167. Model yang dilatih memulihkan taburan skor dan panjang manusia tanpa sebarang penyeliaan panjang. Satu perkara kekal sukar: bentuk kecekapan rendah yang autentik. Model yang dilatih memulihkan sintaks tetapi menulis terlalu sedikit kesilapan ejaan dan tatabahasa, manakala pemberian prompt mensimulasikan kelemahan melalui kerosakan cetek, salah ejaan disemburkan ke atas prosa yang sebenarnya cekap.
+Jika matlamatnya ialah berlatih perbualan yang sukar, teruskan dan berlatihlah. Jika matlamatnya ialah mengetahui apa yang pelajar belajar, anda perlu bertanya kepada sebahagian pelajar.
 
-Realisme permukaan ialah ujian yang lemah dalam kedua-dua arah. Dalam kajian buta, penganotasi pakar salah mengelaskan 164 daripada 196 (83.7%) penyerahan Java yang dijana LLM sebagai tulisan manusia, kerana kesilapannya tidak dapat dibezakan secara fungsi daripada yang autentik, dan penjajaran dengan kesilapan sebenar kemudian menurun apabila kesukaran masalah meningkat ([[simulating-students-java-programming-errors-llms|Keramati et al., 2026]]). Merentas tujuh model daripada 4B hingga 120B parameter, simulator bertukar kepada jawapan betul pada kadar yang hampir seragam walau apa pun maklum balas yang diterima, jadi kesamaan output tidak mengatakan apa-apa tentang keadaan kepercayaan di belakangnya. Latihan terhadap **Skor Tukar Terpilih** meningkatkan kesetiaan sehingga +0.56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar & Sachan, 2026]]).
-
-## Semak sama ada huraian sudah memadai
-
-Sebelum anda membina sesuatu kohor, semak pilihan yang lebih murah. Untuk menilai pengalaman [[online-teaching-and-learning|pembelajaran dalam talian]] sebelum pelajar terlibat, meramal keciciran dan penyempurnaan serta memberikan maklum balas reka bentuk, satu ejen web "penerang" yang menelusuri pelajaran dan menghasilkan huraian pengalaman yang kaya mengatasi simulasi populasi pelajar secara langsung.
-
-Pelajar simulasi dalam perbandingan itu menunjukkan julat tingkah laku yang jauh lebih kecil daripada pelajar sebenar: merentas 100 agen pada lima pelajaran ujian, mereka hanya menghasilkan semula kira-kira 4% daripada laluan yang diambil oleh pelajar sebenar, sambil menelan kos pengiraan yang jauh lebih tinggi. Saluran terang-kemudian-ramal mencapai ramalan taburan keciciran terbaik pada kursus CS1 global yang besar, dengan JSD min 0.060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech, 2025]]).
-
-Sempadan yang digariskan itu praktikal. Mensimulasikan taburan pelajar mungkin tidak perlu, atau mungkin berlawanan dengan tujuan, apabila matlamatnya ialah ramalan hasil atau kritikan reka bentuk. Simulasi berbaloi dengan kosnya apabila meliputi variasi pelajar yang tulen itu penting, seperti mengaudit layanan AI terhadap profil yang berbeza atau memberikan guru sesuatu untuk dilatih.
-
-## Apa yang pembina silap tentang perkara ini
-
-Realisme permukaan ialah sasaran. Kadar salah kelaskan 83.7% untuk kod tulisan mesin dan pertukaran jawapan yang hampir seragam merentas tujuh model kedua-duanya mengatakan bahawa hakim manusia yang membaca output tidak dapat melihat sifat yang anda dakwa. Uji respons terhadap pembetulan sebaliknya.
-
-Prompt persona yang lebih baik membaiki hanyutan. Giliran berskrip yang berlabuh pada tugasan mengurangkan hanyutan yang dinilai pemerhati sehingga 97% merentas lima model dan tiga reka bentuk prompt. Reka bentuk giliran itulah yang melakukan kerja.
-
-Model asas yang lebih kuat menutup jurang kompetensi. Model proprietari yang kuat mendapat 0.422 pada QWK sifat di bawah pemberian prompt manakala 7B yang diselaraskan halus mencapai 0.474, dan perbandingan enam model yang sama melampaui batas paling teruk pada aras gred termuda. Pilihan model menukar satu paksi kesetiaan dengan paksi yang lain.
-
-Pengesahan bermaksud seorang rakan sekerja membaca transkrip dan merasakan bunyinya betul. Keputusan Java menunjukkan sejauh mana pertimbangan itu bertahan. Pengesahan bermaksud rekod ujian yang disimpan daripada pelajar sebenar dan garis dasar yang boleh anda namakan.
-
-Mensimulasikan populasi ialah pilihan yang menyeluruh. Merentas 100 agen, simulasi itu meliputi kira-kira 4% daripada laluan yang diambil pelajar sebenar, pada kos pengiraan yang jauh lebih tinggi daripada ejen penerang.
-
-## Apa yang akan dibalas kepada anda
-
-**"Guru tidak dapat membezakan simulator kami daripada seorang pelajar."** Dalam kajian Java buta, penganotasi pakar salah mengelaskan 83.7% penyerahan mesin sebagai tulisan manusia. Itu mengukur penganotasi, dan ia membiarkan keadaan kepercayaan tidak diperiksa.
-
-**"Penyelarasan halus di luar skop pasukan kami."** Maka hadkan dakwaan kepada apa yang disokong oleh pemberian prompt, dan katakan demikian. Pemberian prompt menetapkan had 0.577 untuk model terkuat yang diuji dan hampir sifar untuk 7B terbuka, dan ia menghasilkan taburan skor yang ideal.
-
-**"Kami tiada akses kepada data pelajar sebenar."** Protokol StudentSim dibina daripada set data pelajar awam dalam catur, penulisan bahasa kedua, dan matematik. Data awam mengehadkan apa yang boleh anda dakwa tentang populasi anda sendiri, dan ia memberikan anda garis dasar, iaitu perkara yang paling kerap terlepas daripada laporan.
-
-**"GRPO mengalahkan penyelarasan halus terselia, jadi kami patut melatih dengan RL."** Ia memang mengalahkan, pada 0.618 berbanding 0.474. Bentuk kecekapan rendah kekal sukar dalam kedua-dua kes, dengan terlalu sedikit kesilapan ejaan dan tatabahasa, dan dalam penanda aras berasingan pengoptimuman keutamaan hanya mengalahkan penyelarasan halus secara marginal dan kalah pada kesilapan. Semak sifat mana yang bergantung pada kes penggunaan anda.
-
-**"Pelajar paling lemah ialah sebahagian kecil pengguna kami."** Mereka ialah kes paling sukar bagi setiap kaedah yang diuji, dan penemuan liputan mengatakan simulasi berkelompok di kuadran paling mudah. Jika simulator anda akan digunakan untuk membuat kesimpulan tentang pelajar yang bergelut, jurang itu wajar ada dalam laporan.
-
-## Apa yang perlu dilakukan minggu ini
-
-**1.** Tulis ayat liputan: pelajar mana yang tidak diwakili oleh simulator ini. Letakkan dalam README dan nota demo.
-
-**2.** Tambah satu kuar pada set ujian anda yang membetulkan simulator dan menyemak sama ada ia kekal salah.
-
-**3.** Gantikan perbualan persona bebas dalam satu aliran dengan giliran yang berlabuh pada tugasan, dan bandingkan hanyutan.
-
-**4.** Skor satu simulator sedia ada terhadap rekod sebenar yang disimpan pada kedua-dua kesetiaan dan responsif, dan laporkan kedua-dua nombor secara berasingan.
-
-**5.** Jalankan semakan ejen penerang pada soalan yang benar-benar anda perlu jawab sebelum anda membiayai sesuatu kohor.
-
-## Ke mana seterusnya
-
-[[simulating-students|Mensimulasikan pelajar]] ialah halaman konsep penuh. [[checking-whether-educational-ai-works]] merangkumi penilaian sistem yang anda uji terhadap simulator, dan [[making-ai-better-at-supporting-learning]] merangkumi kaedah latihan di sebalik keputusan penyelarasan halus di sini. [[addressing-common-misconceptions-ai-education]] membincangkan sama ada pelajar simulasi boleh menggantikan pelajar sebenar dalam penyelidikan.
+Lihat [[simulating-students|pelajar simulasi]], [[ai-diagnosing-student-misconceptions|mentafsir jawapan yang salah]], [[checking-whether-educational-ai-works|menyemak alat yang anda uji]], [[making-ai-better-at-supporting-learning|menyesuaikannya dengan subjek anda]] dan [[addressing-common-misconceptions-ai-education|salah tanggapan biasa tentang AI]].

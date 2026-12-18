@@ -1,20 +1,22 @@
 ---
 title: "Miten tekoäly voi auttaa minua antamaan parempaa palautetta suuressa mittakaavassa?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-updated: "2026-12-15T20:30:00-05:00"
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -26,128 +28,112 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-On kuudes viikko. Sinulla on pino luonnoksia, [[rubrics|rubriikki]], johon uskot, ja kasvava epäilys siitä, että kolmannes kommenteistasi silmäillään ja unohdetaan. Kollega mainitsee, että työkalu kommentoi nyt jokaisen luonnoksen tunnin sisällä. Laitoksen kokous tarvitsee vastauksen: onko tämä parannus vai nopeampi tapa tuottaa tekstiä, jota kukaan ei lue?
+Oletetaan, että opetat kurssin viittä ryhmää, joissa jokaisessa on 30 opiskelijaa. Käytät vain 10 minuuttia kuhunkin opiskelijaan antaaksesi [[feedback|henkilökohtaista palautetta]] yhdestä tehtävästä.
 
-Lyhyt vastaus kollegalle: tekoälypalaute ansaitsee paikkansa kattavuudessa, oikea-aikaisuudessa ja johdonmukaisuudessa, kapealla kaistalla. Oikolukuluokan kielityö ja rubriikkiohjatut ensikommentit kannattaa automatisoida. Kattavuus on se halpa osa. Klusterisatunnaistetussa kokeessa, jossa oli 1 176 ensimmäisen vuoden opiskelijaa, reflektoivat ja hybridisuunnitelmat voittivat suoran tekoälykritiikin viivästetyssä, ilman tekoälyä tapahtuvassa [[transfer-of-learning|siirtämisessä]]. Satunnaistetussa esseekokeessa 70 opiskelijan kanssa paremmin arvioitu tekoälypalaute ei tuottanut parempia revisioita kuin kokeneen [[teacher-role|opettajan]] palaute. Se, mitä opiskelija tekee kommentilla, ratkaisee lopputuloksen, ja [[feedback-literacy|palautelukutaito]] erottaa ne opiskelijat, jotka hyötyvät, niistä, jotka kopioivat.
+Se on 25 tuntia. Yhdestä tehtävästä.
+
+Oletetaan nyt, että tekoäly voisi antaa kaikille 150 opiskelijalle sivun kommentteja muutamassa minuutissa. Miten selvittäisit, oliko se parannus?
+
+Tässä kysymys, jonka voisit esittää opiskelijoille seuraavan kerran kun näet heidät.
+
+> Mitä teit toisin viime tehtävästä saamasi palautteen perusteella? Voitko näyttää esimerkin?
+
+Muuten: jos he eivät keksi mitään, milloin tarjosit seuraavan tilaisuuden käyttää sitä?
 
 ## Lyhyt versio
 
-**1.** Päätä, mikä lasketaan voitoksi, ennen kuin pilotoit mitään: revisioiden laatu ja viivästetty suoriutuminen ilman apua, ei kommenttien sujuvuus.
+**Anna opiskelijoille jotain tehtävää palautteella, kun he voivat vielä käyttää sitä.** Kommentti päivää ennen tehtävän palautuspäivää voi olla huomattavasti arvokkaampi kuin sivu kommentteja kaksi viikkoa arvostelun jälkeen.
 
-**2.** Lajittele omat kommenttisi kielitason korjauksiin ja harkintatason kannanottoihin. Vain ensimmäinen luokka on automaation ehdokas.
+Käyttäisin tekoälyä auttamaan opiskelijoita ensimmäisellä harjoituskierroksella, auttamaan minua tunnistamaan ongelman, joka useilla opiskelijoilla on, ja auttamaan minua kommentin luonnostelemisessa tai parantamisessa. Aloittaisin pienestä. Kokeile yhtä kriteeriä yhdessä tehtävässä, anna opiskelijoiden tehdä jotain ehdotuksen kanssa ja katso, mitä he tekevät seuraavassa tehtävässä.
 
-**3.** Porrasta lähteet. Itsearviointi ensin, [[peer-assessment|vertaispalaute]] toiseksi, tekoälykritiikki kolmanneksi. Kaksi rinnakkain asetettua lähdettä tuottaa passiivisen omaksumisen.
+## Kenen työ parani?
 
-**4.** Anna mallille rubriikkisi ja pakota se päättelemään vaihe vaiheelta. Pelkkä kehote tuottaa yleistä tuotosta.
+[[farrokhnia-genai-feedback-student-revisions-2026|Kokeessa, jossa 70 yliopisto-opiskelijaa kirjoitti argumentoivia esseitä persiaksi]], yksi tapa kehottaa ChatGPT:tä tuotti korkeammalle arvioitua palautetta kuin joko yksinkertaisempi kehote tai kokenut opettaja. Tekivätkö korkeammalle arvioidun palautteen saaneet opiskelijat suurempia parannuksia esseisiinsä? Tutkijat eivät löytäneet tuota etua.
 
-**5.** Pidä lopullinen viesti, sävy ja kaikki tietueeksi jäävä ihmisellä.
+Toinen kysymys on, pystyvätkö opiskelijat tekemään parempaa työtä *uudessa* kirjoitelmassa. [[genai-feedback-design-multisite-experiment|Tutkimuksessa, jossa oli 1 176 ensimmäisen vuoden opiskelijaa 48 ryhmässä neljässä yliopistossa]], opiskelijat työstivät tieteellisiä argumentteja. Jotkut saivat tekoälykommentteja suoraan. Toiset arvioivat ensin omaa työtään. Eräs ryhmä arvioi työtään, sai [[peer-assessment|vertaispalautetta]] ja sai sitten tekoälypalautetta. Mukana oli myös pelkkä vertaisryhmä.
 
-**6.** Budjetoi tunnit, jotka käytät poistamiseen ja kalibrointiin, ja vertaa niitä tunteihin, jotka vapautit.
+Myöhemmässä ilman tekoälyä tehdyssä tehtävässä ryhmät, jotka olivat arvioineet työtään ennen tekoälykommentteja, pärjäsivät paremmin kuin ryhmä, joka sai tekoälykommentit suoraan. Se on muutos, jota voi kokeilla lähes millä tahansa kurssilla. Se ei vaadi erilaista tekoälymallia.
 
-## Päätä, mikä lasketaan voitoksi, ennen kuin pilotoit mitään
+## Anna opiskelijan mennä ensin
 
-Houkutteleva mittari on sen laatu, mitä malli kirjoittaa. Se on myös mittari, joka johtaa harhaan.
+Esimerkiksi ennen kuin annat tekoälyn kommentoida laboratorioraporttia, pyydä opiskelijoita tekemään seuraavaa.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] satunnaistivat 70 opiskelijaa, jotka kirjoittivat argumentoivia esseitä persiaksi, kolmeen ryhmään. Ketjuajatteluun perustuva [[prompt-engineering|kehote]] tuotti merkitsevästi korkeammalle arvioitua palautetta (M = 12,90) kuin zero-shot-kehote (M = 11,25, p = 0,01) ja kuin kokenut inhimillinen opettaja (M = 11,20, p = 0,008). Ketjuajatteluryhmä ei muokannut esseitään merkitsevästi enempää kuin opettajapalauteryhmä, joka saavutti vertailukelpoiset hyödyt. Paremmat kommentit, samat revisiot. Jos onnistumiskriteerisi on kommenttien laatu, tuo tutkimus näyttää voitolta. Jos se on se, mikä esseessä muuttui, se ei näytä.
+- Alleviivaa johtopäätöksesi.
+- Korosta se havainto tai mittaus, joka tukee sitä parhaiten.
+- Laita kysymysmerkki lauseen viereen, josta et ole varma.
+- Mistä haluaisit toisen mielipiteen?
 
-Kaksi muuta signaalia imartelevat pilottia, joka menee huonosti, joten korjaa ne etukäteen. Opiskelijoiden tyytyväisyys on yksi. Tubino ja Adachi (2022) raportoivat koko yliopiston Deakin-pilotin, jossa positiiviset keskiarvot olivat samaan aikaan opiskelijoiden merkitsemien virheiden kanssa, joten hymiökysely ei ole näyttöä tarkkuudesta. Käyttö on toinen. Deakinin työkalu oli valinnainen, ja käyttö oli keskimäärin noin 13 % kandidaateista ja 12 % jatko-opiskelijoista, vaikka lähes 4 000 opiskelijalla oli pääsy siihen. Oma-aloitteiset, hyvin suoriutuvat opiskelijat käyttivät sitä enemmän. Sen verran työkalun saataville asettaminen tuo.
+Saatat yllättyä siitä, kuinka paljon tulee korjatuksi ennen kuin kukaan antaa mitään palautetta. Jos luokkatoveri lukee raportin seuraavaksi, pyydä häntä osoittamaan näyttö, jonka hän uskoo tukevan johtopäätöstä. Valitsiko hän saman näytön?
 
-Kestävä tulosmittari on revisioiden laatu ja viivästetty suoriutuminen ilman tekoälyä. Useat saman päivän uudelleenpalautukset ovat käyttökelpoinen jälki siitä, sitoutuiko opiskelija lainkaan. Ne eivät ole näyttöä siitä, että jotain opittiin.
+[[scaffolding-srl-feedback-genai-human-peers|Gu ja kollegat]] havaitsivat pienen edun strukturoidulle tekoälytoiminnalle vertaisarviointiin verrattuna mitatulla [[feedback-literacy|palautelukutaidolla]]. Molempiin liittyi palautteen käyttämisen tuki. Kyky arvioida toisen työtä ja mahdollisuus saada välitön vastaus omaan kysymykseen antavat hyviä syitä sisällyttää molemmat.
 
-## Lajittele kommenttisi ennen kuin automatisoit ne
+Lyhyessä tehtävässä voit vain kysyä: ”Mihin osaan tästä kannattaisi katsoa tarkimmin, ja miksi?”
 
-Ota viimeisin kommenttisarjasi ja jaa se kahtia: lauseiden korjauksiin ja ajattelua koskeviin kannanottoihin. Jako kertoo, mitä automatisoida, ja se on kapeampi kuin myyjät antavat ymmärtää.
+## Kokeile tätä omalla tekoälytyökalullasi
 
-Deakinin pilotti toteutettiin vuonna 2021 FeedbackFruitsin tekoälypohjaisella automaattisen palautteen työkalulla 29 opintojaksolla ja lähes 4 000 opiskelijalla. Se toimii mikrotason tekstipiirteillä: virkkeen pituus, välimerkit, kielioppi, tekstin rakenne. Se tukee oikolukuvaihetta, jossa opettaja asettaa parametrit, opiskelija käyttää työkalua itsenäisesti ja palaute saapuu ajoissa, jotta siihen voi reagoida. Työnjako skaalautuu, ei malli.
+Tässä pieni harjoitus, jota voit käyttää opettajien työpajassa. Nämä ovat keksittyjä tietoja ja esimerkkivastauksia.
 
-Harkintatason kommenteissa ovat ne epäonnistumistavat. [[learner-centered-feedback-ai|Aldino et al. (2026)]] keräsivät opettajapuolen ongelmia 21 korkeakouluopettajalta: epäjohdonmukainen sävy (n = 7), mahdollinen virheellinen tieto (n = 5) ja luottamusongelmat (n = 5). Heidän revisiontinsa kohdistui liioitellun kehun ja yleisten ehdotusten poistamiseen sisällön lisäämisen sijaan. Tuo luettelo on sinun tarkastustyösi, ja sinne tunnit menevät.
+**Tehtävä.** Käytä luokan kyselytuloksia tehdäksesi yhden väitteen. Selitä yksi näytön rajoitus.
 
-## Porrasta lähteet sen sijaan, että pinoat ne
+**Opiskelijan luonnos.** ”Kaksikymmentä kyselyyn vastanneesta 25 opiskelijasta sanoi katsoneensa kertausvideot. Tämä todistaa, että videoiden katsominen paransi koetuloksiamme.”
 
-Vahvin suunnittelunäyttö tulee monipaikkaisesta, klusterisatunnaistetusta pitkittäisestä kenttäkokeesta: 1 176 ensimmäisen vuoden opiskelijaa 48 ryhmässä 4 yliopistossa ja 3 [[stem-education|STEM]]-alalla, satunnaistettuna ryhmätasolla vain vertais-, suoraan GenAI-, reflektoivaan GenAI- ja hybridiehtoon ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Anna työkalulle tehtävä ja luonnos. Ensimmäisellä yrittämällä pyydä sitä antamaan opiskelijalle palautetta. Toisella yrittämällä kokeile seuraavaa.
 
-Reflektoiva ehto vaati itsearvioinnin ennen tekoälykritiikkiä. Hybridi eteni itsearvioinnista vertaispalautteeseen ja sitten GenAI-kritiikkiin. Hybridi tuotti suurimmat argumentin laadun hyödyt ja selvimmän edun käsitteellisessä oppimisessa. Reflektoiva ja hybridi tuottivat molemmat vahvempaa palautteen omaksumista ja enemmän [[self-regulated-learning|itsesäätelyä]] kuin suora GenAI, ja molemmat päihittivät sen viivästetyssä siirtämisessä ilman tekoälyä. Suora GenAI nosti välitöntä argumentin laatua vertaispalautteen yläpuolelle, mikä on sen etu, ja se teki sen heikommalla siirtämisellä.
+> Anna palautetta näytön käytöstä. Lainaa se osa opiskelijan työstä, johon vastaat. Nimeä yksi asia, jonka opiskelija teki hyvin. Esitä yksi kysymys, joka auttaisi opiskelijaa päättämään, mitä korjata. Jätä uudelleenkirjoittaminen opiskelijalle. Jos tietoja puuttuu, kerro mitä puuttuu.
 
-Mekanismi selittää, miksi järjestyksellä on enemmän väliä kuin työkalulla. Suora kritiikki kutsuu passiiviseen omaksumiseen: opiskelija lukee tuomion ja soveltaa sitä. Reflektoivat ja hybridisuunnitelmat pakottavat opiskelijan tulkitsemaan kommentin, vertaamaan sitä kriteereihin, arvioimaan sen osuvuutta ja sitten muokkaamaan. Koulutuksellinen arvo riippuu vähemmän tekoälypääsystä kuin siitä, säilyttääkö palauteympäristö [[agency|oppijan toimijuuden]] ja [[evaluative-judgment|arvioivan harkinnan]] revisioinnin aikana.
+Katso nyt, mitä se teki.
 
-Vertaispalaute ansaitsee oman paikkansa sarjassa. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen ja Yan (2026)]] veivät kahta rinnakkaista englannin kurssia (N = 118 ensimmäisen vuoden opiskelijaa Kiinassa; GenAI n = 56, vertaiset n = 62) kolmen [[self-assessment|itsearviointikierroksen]] läpi yhden lukukauden aikana. GenAI:n [[scaffolding|tukeminen]] paransi palautelukutaitoa hieman mutta merkitsevästi inhimilliseen vertaisarviointiin verrattuna (ANCOVA p = 0,049, ηp² = 0,03). GenAI-opiskelijat hioivat kehotteita iteratiivisesti ja tarkistivat tai haastoivat epätarkan tuotoksen. Vertaisryhmän opiskelijat valitsivat lähteet sosiaalisen mukavuuden perusteella, ja heidän arvioivaa harkintaansa vääristi ystävyysharha. Vertaisarvioinnilla säilyi oma arvonsa yleisötietoisuudessa, minkä vuoksi kirjoittajat ehdottavat monivaiheisia suunnitelmia, joissa on anonyymi vertaispalaute, eivätkä korvaamista.
+| Jos kommentti sanoo... | Mitä tekisin sen kanssa |
+| --- | --- |
+| ”Erinomaista analyysia! Harkitse lisää tukevia yksityiskohtia.” | Poista kehu analyysista, jota opiskelija ei ole tehnyt. Mikä yksityiskohta puuttuu? |
+| ”Vaihda ’todistaa’ sanaksi ’viittaa’.” | Kysy, sisälsikö kysely *mitään* tietoa koetuloksista. Verbin vaihtaminen jättää silti tukemattoman väitteen. |
+| ”Raportoit sekä katsoneiden määrän että vastanneiden määrän. Mitä kysely kertoi heidän koetuloksistaan?” | Pidä se. Opiskelijalla on tietty kysymys tutkittavaksi. |
+| ”Tässä on korjattu kappale...” | Tallenna myöhempää mahdollista vertailutoimintoa varten. Katso, mitä opiskelija pystyy tekemään ensin. |
 
-Gun et al.:n etu oli pieni, ja he lukevat sen todelliseksi mutta eivät yksinään mullistavaksi. Opettajan tukeminen, kehoteohjeet ja työarkit tekivät tukityön.
+**Anna sille myös revisio.** ”Suurin osa vastanneista opiskelijoista sanoi katsoneensa videot. Emme kysyneet heidän koetuloksistaan.”
 
-Lähde saattaa merkitä vähemmän kuin kello. 391 saksalaisella toisen asteen opiskelijalla opettajan kirjoittama palaute ja LLM-palaute eivät tuottaneet merkitsevää eroa revisioissa, myöhemmässä kirjoittamisessa, tehtävään käytetyssä ajassa tai kokemuksissa; Bayesilaiset posteriorit kallistuivat opettajapalautteen puoleen myöhemmässä kirjoittamisessa mutta pitivät neljäsosasta kahteen viidesosaan massasta ekvivalenssialueen sisällä, ja vain välitön tekoälypalaute sai paremmat hyödyllisyys- ja motivaatioarviot ([[meyer-teacher-ai-feedback-writing-2026|Meyer ym., 2026]]). Jos ensimmäisen kierroksen kommentti voi saapua, kun opiskelija vielä muokkaa, se ajoitus on osa suunnittelua, joka tekee työn.
+Tunnistaako työkalu, että opiskelija tarttui ongelmaan? Vai tuottaako se toisen sivun ehdotuksia, koska pyysit palautetta?
 
-## Anna mallille rubriikki ja pakota se näyttämään vaiheensa
+Kokeile sitten samaa ajatusta eri tehtävässä ilman tekoälyä. ”Suurin osa kertausistunnossa käyneistä sanoi sen olleen hyödyllinen. Voimmeko päätellä, että he pärjäsivät kokeessa paremmin?” Kysy opiskelijoilta, mitä lisätietoja he haluaisivat ja miksi.
 
-Rubriikkiin viittaava tuottaminen on se automatisoitava osa.
+Voit käyttää tuota viimeistä kysymystä koko luokan kanssa parissa minuutissa. Jos useimmat opiskelijat eivät vastaa siihen, käyttäisin siihen jonkin verran luokka-aikaa. En lähettäisi 150 uutta henkilökohtaista kommenttia.
 
-Farrokhnia et al.:n laadun parannus tuli ketjuajattelukehotteesta, joka kuljetti mallia vaiheittaisen arvioinnin läpi argumentaation rubriikkia vastaan, eikä pelkästä pyynnöstä antaa palautetta. Gu et al. antoivat GenAI-ryhmälleen [[generative-ai|ChatGPT-4o:n]] esikoulutetuilla rubriikeilla ja kehoteohjeilla, mikä teki tuotoksesta tarkistettavan suhteessa esitettyihin kriteereihin. Molemmissa tapauksissa kehote on se, missä kriteerisi astuvat järjestelmään, ja päättelyjälki on se, mikä näyttää, sovelsiko malli niitä.
+## Mitkä osat tästä tekoäly voi tehdä puolestasi?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson ja Yan (2025)]] tekevät kehotteen laadusta koko prosessin saranan. Epämääräiset kehotteet tuottavat yleistä, hyödytöntä tuotosta, ja tuotetut kommentit voivat olla hallusinoituja, vinoutuneita tai päällekkäisiä, mikä työntää arvioivan harkinnan takaisin lukijalle. Kalibrointi on vielä terävämpää. Farrokhnia et al.:ssa GenAI-palautteen laatu oli merkitsevästi yhteydessä opiskelijan alkuperäisen luonnoksen vahvuuteen, kun taas opettajan palautteen laatu ei ollut. Opettaja kalibroi johdonmukaisemmin. Volyymi skaalautuu. Kalibrointi ei.
+**Ennen kuin opiskelijat palauttavat.** Anna tehtävä, olennainen [[rubrics|arviointikriteerin]] kohta ja esimerkki tai pari. Anna opiskelijoiden tarkistaa, ovatko he vastanneet kysymykseen vai jättäneet vaadittuja tietoja pois. Anna järjestelmän osoittaa olennainen kohta. Tyhjä tulos tai ”En osaa sanoa” voi olla täysin kohtuullinen vastaus.
 
-## Pidä viimeinen sana ja tietue ihmisellä
+**Kun arvioit työtä.** Kokeile pyytää tekoälyä arvostelemaan *omaa* luonnoskommenttiasi. ”Mitä oletan opiskelijan osaavan tehdä? Onko tässä tietty seuraava askel?” [[learner-centered-feedback-ai|Tutkimuksessa, jossa 21 opettajaa käytti PolyFeedia]], opettajat käyttivät työkalua puutteiden tunnistamiseen ja viettivät myös aikaa pehmentäen kehua ja poistaen ehdotuksia. Sisällytä tuo aika mihin tahansa aikasäästöarvioon.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma ja Cobos (2026)]] kuvaavat AICoFEn, joka ajaa kolmea itsenäisesti hienosäädettyä mallia (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) rubriikkipisteiden ja [[qualitative-research|kvalitatiivisten]] havaintojen yli itsenäisten luonnoskommenttien tuottamiseksi. Opettaja kokoaa sitten lopullisen viestin valitsemalla lauseita tai kappaleita, ja selite näyttää, mikä malli tuotti mitäkin. Malli luonnostelee. Opettaja toimittaa, ja toimituksen allekirjoittaa yksi henkilö, joka luki luonnoksen.
+**Ennen kuin julkaiset kommentit.** Lue esimerkkejä siitä, mitä opiskelijat näkevät, mukaan lukien kommentit epätavallisista mutta pätevistä lähestymistavoista. Pidä hallussasi arviot, jotka vaikuttavat arvosanaan, ohjaukseen tai pysyvään tietueeseen. [[becerra-aicofe-feedback-2026|AICoFE]] havainnollistaa, miten opettaja voi valita ja muokata useiden mallien ehdotuksia. [[wang-triadic-llm-teacher-k12-writing-2026|Kaksivuotisessa K-12-kirjoitustutkimuksessa]] opettajan valintaan ja muokkaamiseen yhdistyivät vahvemmat kirjoitustulokset. Se oli havainnointitutkimus, joten emme voi eristää opettajan muokkausten vaikutusta.
 
-Aldino et al. löytävät saman avusta ja sitten varmista -kaavan tavallisesta käytännöstä. [[machine-learning|Koneoppimiskomponentti]] merkitsi useimmin puuttuvaksi kohdan ”Meeting Learning Objective” (20 opettajaa 21:stä oli jättänyt sen pois; 16 hyväksyi merkinnän) ja kohdan ”Student-Teacher Relationship” (14 jätti pois; 12 hyväksyi). Opettajat päättivät jokaisesta ehdotuksesta ammatillisen harkinnan pohjalta, mikä on koko syy pitää heidät silmukassa.
+**Kun opiskelijat ovat korjanneet työtään.** Etsi ajattelun muutosta [[writing-education|kirjoittamisessa]]. [[tian-coders-disagree-icap-feedback-2026|Tutkimuksessa, jossa tarkasteltiin 100 tekoälykommenttia kirjoittamisesta]], kaksi [[icap-framework|ICAP-viitekehyksen]] käyttäjää olivat samaa mieltä pyydetyn ajattelun tasosta 73 tapauksessa. Jo ”lisää esimerkki” voi tarkoittaa jo annetun esimerkin kopioimista tai oman keksimistä. Voit oppia enemmän katsomalla opiskelijan lisäämää esimerkkiä ja kysymällä, miksi hän valitsi sen.
 
-Kaksitoista Aldino et al.:n 21 opettajasta teki lisää lausetason revisioita, ja hallitseva kaava oli sävyn kalibrointi: kehun pienentäminen (f = 11), ehdotusten poistaminen (f = 9), kannustuksen poistaminen (f = 8). Revisiot keskittyivät relationaaliseen ulottuvuuteen, erityisesti Student-Teacher Relationship -kohtaan (f = 24). He suojelivat autenttisuutta ja ammatillista ääntä, eikä se työ automatisoidu.
+## Toimiiko tämä muissakin kuin kirjoituskursseilla?
 
-Opiskelijat ovat tuon varmistuksen toinen puoli, ja heidän kuvauksensa työnjaosta on lähellä suositeltua. Kun 20 kandidaattiopiskelijaa kokoontui fokusryhmiin, opettajan palautetta arvostettiin sen relationaalisuudesta, henkilökohtaisuudesta ja asiantuntijuudesta, kun taas tekoälyn tuottama palaute vaikutti persoonattomalta ja mahdollisesti epäreilulta; samat opiskelijat olivat avoimia hybridille mallille, jossa opettaja lukee heidän työnsä ja täydentää mallin kommentteja ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Sama tutkimus havaitsi, että heidän arvionsa olivat yhteneviä ChatGPT:n kanssa täsmällisyydessä ja toteutettavuudessa mutta poikkesivat ajantasaisuudessa ja positiivisuudessa, joten ulottuvuudet, joilla mallin omaan tuomioon voi luottaa, ovat kapeammat kuin koko rubriikki.
+Oletetaan, että opiskelija palauttaa matematiikan todistuksen ja jättää vaiheen väliin. ”Kerro, mikä lause oikeuttaa siirtymisen riviltä 3 riville 4, ja osoita, että sen ehdot täyttyvät” antaa opiskelijalle jotain tehtävää. Lauseen ja sen sovelluksen antaminen olisi saattanut juuri täydentää todistuksen.
 
-## Opeta opiskelijat lukemaan kommentti
+[[gohr-formative-feedback-undergraduate-math-2026|Yliopistotason matematiikan palautetta koskevassa tutkimuksessa]] arviointikaavion ja valmiin esimerkin antaminen paransi mallin ja asiantuntijan arvosanojen vastaavuutta. Tutkimuksessa käytettiin 65 kirjoittajan laatimaa harjoitusta ja tekoälyarvioijia kommenttien arviointiin. Se, kuinka hyvin opiskelijat oppivat kirjoittamaan myöhempiä todistuksia, on yhä avoin kysymys.
 
-Palautelukutaito on edellytys, ja se on jakautunut epätasaisesti.
+## Entä jos opiskelijat hyväksyvät jokaisen ehdotuksen?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths ja Lodge (2026)]] antoivat 32 psykologian opiskelijan tehdä ruudun tallentaman 25 minuutin esseetehtävän rajoittamattomalla ChatGPT-pääsyllä ja katsoa sitten tallenteen läpi videostimuloidussa haastattelussa. Palautelukutaito oli esseen arvosanan ainoa merkitsevä positiivinen ennustaja (β = 0,46, p = 0,017). GenAI:n käytön tiheys, [[trust|lähteen luotettavuus]] ja [[prior-knowledge|aiempi tieto]] eivät ennustaneet suoriutumista, minkä huomion [[feedback-futures-genai|Zhan, Wood, Carless ja Yan (2026)]] toistavat teemanumeronsa pääkirjoituksessa. Alle kolmannes opiskelijoista vertasi tekoälyn tuotosta toiseen verkkolähteeseen. Puolet ilmaisi tarkoituksellista tekoälyn välttämistä [[academic-integrity|akateemisen rehellisyyden]] vuoksi tai siksi, että halusivat esseen omin sanoin. Useimmat pyysivät tehtävätason palautetta, joka siirtyy heikosti muihin tehtäviin.
+Anna heille huonoja neuvoja harjoitellakseen hylkäämistä. Yllä oleva esimerkki sanasta ”todistaa” sanaksi ”viittaa” kelpaa. Pyydä opiskelijoita löytämään ehdotus, jonka he hyväksyisivät, muuttaisivat tai hylkäisivät, ja perustelemaan päätöksensä työkseen tai kriteerien avulla. **Anna pisteet hyvin perustellusta päätöksestä jättää jotain tekemättä.**
 
-Ääripäät näkyvät siinä IELTS-kirjoittajien parissa, jonka Zhan et al. kuvaavat. Matalan lukutaidon opiskelija kirjoitti epämääräisen kehotteen, sai yleistä palautetta, luotti siihen tai kopioi sen liikaa ja sitoutui pinnallisesti. Korkean lukutaidon opiskelija kirjoitti kriteereihin viittaavan kehotteen, jatkoi vuoropuhelua, ristiintarkisti lähteet ja seurasi revisioita. Ero oli ohjauksessa ja tottumuksessa, ei työkalupääsyssä.
+[[hawkins-feedback-literacy-ai-essay-writing|Pienessä tutkimuksessa, jossa oli 32 psykologian opiskelijaa]], harvempi kuin kolmannes tarkisti tekoälyn tuotoksen toista verkkolähdettä vasten. Sen tietäminen, milloin ja miten tarkistaa, on osa sitä, mitä meidän täytyy opettaa. Katso [[zhan-boud-dawson-genai-feedback-engagement|tätä viitekehystä opiskelijoiden auttamiseen pyytämään, tulkitsemaan ja käyttämään palautetta]] ja [[feedback-futures-genai|tätä palautetta ja ihmisten harkintaa koskevaa tutkimuskokoelmaa]].
 
-Kerro opiskelijoille suoraan, että mallin kommentit voivat olla hallusinoituja, vinoutuneita tai päällekkäisiä, ja että revisio on opiskelijan vastuulla. Kehystä tuotos mielipideluonnokseksi, joka arvioidaan, eikä vastaukseksi, joka kopioidaan. Pyydä sitten vertailu, koska alle kolmannes opiskelijoista tekee sen oma-aloitteisesti.
+Älä oleta, että opiskelijasi jakavat tekoälyn mieltymykset. [[fong-chatgpt-feedback-evaluations-2026|Vertailussa, jossa oli 45 opettajan kommenttia]], ChatGPT:n ranking kommenttien rakentavuudesta vastasi vain kohtuullisesti opiskelijoiden rankingia. Ja [[meyer-teacher-ai-feedback-writing-2026|tutkimuksessa, jossa oli 391 saksalaista toisen asteen opiskelijaa]], ei löytynyt tilastollisesti merkitseviä eroja ehtojen välillä korjauksissa tai myöhemmässä kirjoittamisessa. Ajoitus, oppiaine, opiskelija ja mahdollisuus korjata ansaitsevat kaikki huomiota.
 
-## Mitä opettajat ymmärtävät tässä väärin
+## Mitä kokeilla tällä viikolla
 
-Enemmän kommentteja tarkoittaa enemmän palautetta. Kommentit ovat halpoja tuottaa ja kalliita omaksua, ja rajoite istuu silmukan opiskelijapuolella. Farrokhnia et al.:n korkeammalle arvioidut tekoälykommentit eivät tuottaneet enempää revisioita kuin opettajan kommentit.
+Valitse kommentti, jonka olet kirjoittanut useamman kerran. Muunna se kysymykseksi, jonka opiskelijat voivat esittää itselleen. Laita se tehtävään *ennen* kuin he palauttavat sen. Jos haluat, anna opiskelijoiden kysyä tekoälyltä toista mielipidettä tuosta yhdestä kysymyksestä.
 
-Parempi malli korjaa yleisen tuotoksen. Deakinin työkalun epäonnistumiset olivat laajuuden epäonnistumisia: lausetason piirteet, kapea oikolukukaista. Zhan et al. sijoittavat korjauksen kehotteeseen, rubriikkiin tai ihmiseen, eivät suurempaan malliin. IELTS-kirjoittajien pari on se näyttö: sama työkalu, eri tottumukset, eri tulokset.
+Kehittäjille: tee opiskelijalle helpoksi nähdä alkuperäinen kohta, ehdotus ja oma korjaus yhdessä. Anna hänelle tapa hylätä ehdotus ja kysyä ihmiseltä. Sisällytä tapa, jolla ohjelmisto voi sanoa: ”Olet käsitellyt tämän.”
 
-Työkalun saataville asettaminen on interventio. Käyttö oli noin 13 % kandidaateista ja 12 % jatko-opiskelijoista, kun työkalu oli valinnainen. Loppu suunnittelukysymyksestä on, mitä tapahtuu sille muulle 87 %:lle.
-
-Ajan säästö on automaattinen. Kun 21 opettajalta kysyttiin, mitä tekoälypalautetyökalu heille antoi, vain harva nimesi ajan säästämisen (n = 2). He nimesivät reflektoinnin (n = 14), parantuneen kielen ja rakenteen (n = 11) ja puuttuvien osien tunnistamisen (n = 10) paljon useammin. Muokkaaminen (f = 32) ja poistaminen (f = 27) hallitsivat heidän revisiotyötään, kun lisääminen oli harvinaista (f = 8). Näkyviin tulee luonnos ja diagnostinen kehote. Näkyviin tulee myös tarkastus-, kalibrointi- ja verifiointityötä. [[ai-save-instructor-time|Työmääräkysymys]] on se, joka useimmin luvataan pois, ja GenAI jakaa opettajantyön uudelleen sen sijaan että poistaisi sen.
-
-Tyytyväisyysarviot kertovat, että kommentit ovat tarkkoja. Deakinin pilotissa positiiviset keskiarvot olivat samaan aikaan opiskelijoiden merkitsemien virheiden kanssa. Ota näyte tuotoksesta oman luentasi rinnalle samoista luonnoksista ja kirjaa, missä malli oli yleinen, väärässä tai imarteleva.
-
-## Mitä sinulle tullaan sanomaan
-
-**”Tekoälypalaute ei ole henkilökohtaista.”** Usein totta, ja se on syy pitää viimeinen sana ihmisellä. AICoFE on olemassa, koska yleinen malliproosa ei ole sitä, mitä opiskelijan pitäisi saada: opettaja valitsee, muokkaa ja allekirjoittaa lopullisen viestin. Aldino et al.:n 21 opettajaa kirjoittivat sävyn uudelleen samasta syystä. [[personalized-learning|Personointi]] on sinun työsi tässä suunnitelmassa, ja malli tekee valmistelutyön.
-
-**”Opiskelijani eivät kuitenkaan lue palautetta.”** He lukevat vähemmän kuin toivomme, ja näyttö sanoo, että korjaus on suunnittelussa eikä volyymissa. Omaksuminen Deakinin pilotissa oli noin 13 % ja 12 %. Farrokhnia et al.:n korkeammalle arvioidut kommentit eivät tuottaneet lisärevisioita. Kehitystä sai aikaan järjestys, joka pakottaa sitoutumaan, itsearviointi, sitten vertaispalaute ja sitten tekoälykritiikki, sekä kolme revisiontikierrosta lukukauden aikana, jotka tuottivat mitattavia palautelukutaitoeroja.
-
-**”Tämä ei ole se, mistä opiskelijat maksavat.”** Estä silloin se, että tekoälystä tulee ainoa ääni, jonka he sinulta kuulevat. Puolustettava versio antaa opiskelijoille enemmän palautteen hetkiä, kun sinä käytät tuntisi harkintavaltaisiin osiin: viimeinen sana, kalibrointi, kommentit, jotka kantavat auktoriteettisi. Sen, mitä opiskelijat menettävät huolimattomassa käyttöönotossa, on kriteerien, kommenttien ja lopputuloksen välinen koherenssi. Määrittele täydentävyys järjestyksen, vertailun, muokkaamisen ja hallinnan kautta, niin vastalause menettää voimansa. Jätä kaksi lähdettä rinnakkain, niin se ei sitä menetä.
-
-**”Minulla ei ole aikaa tarkastaa kaikkea, mitä malli kirjoittaa.”** Älä silloin tarkasta kaikkea. Automatisoi kaista, jolla virheet ovat halpoja havaita, lausetason kielityö, ja ota näyte harkintatason tuotoksesta luonnoksista, jotka olet jo arvostellut. Aldinon luvut kertovat, mitä etsiä: sävy, virheellinen tieto, liioiteltu kehu, päällekkäisyys.
-
-## Mitä tehdä tällä viikolla
-
-**1.** Lajittele viimeisin kommenttisarjasi kielitason korjauksiin ja harkintatason kannanottoihin ja laske kumpikin pino.
-
-**2.** Kirjoita rubriikkiin viittaava, vaiheittainen kehote, jonka antaisit mallille, ja testaa se kolmella luonnoksella, jotka olet jo arvostellut.
-
-**3.** Ota näyte tuotoksesta omien kommenttiesi rinnalle ja kirjaa, missä malli oli yleinen, väärässä tai imarteleva.
-
-**4.** Porrasta yksi tehtävä itsearvioinniksi, sitten vertaispalautteeksi ja sitten tekoälykritiikiksi, ja kerro opiskelijoille, että tekoäly on mielipideluonnos, jonka heidän odotetaan haastavan.
-
-**5.** Pyydä yksi vertailu toiseen lähteeseen tai kriteereihin, koska alle kolmannes opiskelijoista tekee sen oma-aloitteisesti.
-
-**6.** Kirjaa, kuinka paljon lopullisesta palautteesta tuli mallilta ja kuinka paljon muutit sitä. AICoFEn kuratoinnin seuranta on malli tuolle tietueelle.
-
-**7.** Varo asiantuntija-noviiisi-jakoa. Yli viiden vuoden kokemuksen omaavat opettajat raportoivat työkalun tuotoksesta enemmän ongelmia kuin vähemmän kokeneet kollegat, jotka arvostivat tukemista. Jos kokeneemmat kollegasi näkevät enemmän epäonnistumisia kuin sinä, se on tietoa omasta kalibroinnistasi.
-
-## Minne seuraavaksi
-
-[[feedback|palaute]] on koko järjestelmän kattokäsite: tarjoaminen, silmukka, omaksuminen ja arviointikonteksti. [[ai-feedback-quality|Tekoälypalautteen laatu]] kattaa sen, mikä tekee tuotetuista kommenteista tarkkoja, hyödyllisiä, oikea-aikaisia ja pedagogisesti kestäviä, ja käytännön kysymys on, mitkä noiden osien yhdistelmät tuottavat parempaa palautetta suuressa mittakaavassa.
-
-Kysymykset siitä, mitä arvosanan pitäisi tarkoittaa, kun tekoäly on mukana, mukaan lukien konstruktin korvaaminen, todennettu prosessinäyttö ja rehellisyyssäännöt, kuuluvat sivuille [[redesign-assessment-ai-era|arvioinnin uudelleensuunnittelu tekoälyn aikakaudella]] ja [[assessment-validity|arvioinnin validiteetti]] eivätkä tänne. Kirjoittamisen opetuksen erikoistapauksesta katso [[writing-instruction-ai-best-practices|kirjoittamisen opetuksen parhaat käytännöt tekoälyn kontekstissa]].
+Opettajille: vertaa alkuperäistä ja korjattua työtä, tarkista taito uudelleen seuraavassa tehtävässä ja pidä kirjaa omasta ajastasi, mukaan lukien tekoälykommenttien korjaamiseen käytetty aika. Katso [[ai-feedback-quality|tekoälypalautteen laatu]], [[writing-instruction-ai-best-practices|kirjoittamisen opettaminen tekoälyn kanssa]], [[assessment-validity|arvioinnin validiteetti]] ja [[redesign-assessment-ai-era|arvioinnin uudelleensuunnittelu]].

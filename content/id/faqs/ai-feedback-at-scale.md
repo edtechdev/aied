@@ -1,20 +1,22 @@
 ---
 title: "Bagaimana AI Dapat Membantu Saya Memberikan Umpan Balik yang Lebih Baik dalam Skala Besar?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
-connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-updated: "2026-12-15T20:30:00-05:00"
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -26,128 +28,112 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-Ini minggu keenam. Anda punya setumpuk draf, [[rubrics|rubrik]] yang Anda yakini, dan kecurigaan yang tumbuh bahwa sepertiga komentar Anda hanya dibaca sekilas lalu dilupakan. Seorang kolega menyebutkan bahwa sebuah alat sekarang mengomentari setiap draf dalam waktu satu jam. Rapat departemen membutuhkan jawaban: apakah ini peningkatan, atau cara lebih cepat menghasilkan teks yang tidak dibaca siapa pun?
+Anggap Anda mengajar lima kelas dari satu mata kuliah dengan 30 siswa di setiap kelas. Anda menghabiskan hanya 10 menit memberi setiap siswa [[feedback|umpan balik individual]] pada satu tugas.
 
-Jawaban singkat untuk diberikan kepada kolega: umpan balik AI memperoleh tempatnya pada cakupan, ketepatan waktu, dan konsistensi, di dalam rentang yang sempit. Pekerjaan bahasa pada skala penyuntingan salinan dan komentar awal yang dipandu rubrik layak diotomasi. Jangkauan adalah bagian yang murah. Dalam eksperimen acak klaster dengan 1.176 mahasiswa tingkat pertama, rancangan reflektif dan hibrida mengalahkan kritik AI langsung pada [[transfer-of-learning|transfer]] tertunda tanpa AI. Dalam eksperimen esai acak dengan 70 siswa, umpan balik AI yang dinilai lebih baik tidak menghasilkan revisi yang lebih baik daripada umpan balik [[teacher-role|guru]] berpengalaman. Apa yang dilakukan siswa dengan sebuah komentar menentukan hasilnya, dan [[feedback-literacy|literasi umpan balik]] memisahkan siswa yang memperoleh manfaat dari mereka yang menyalin.
+Itu 25 jam. Untuk satu tugas.
+
+Sekarang anggap AI bisa memberi semua 150 siswa satu halaman komentar dalam beberapa menit. Bagaimana Anda mencari tahu apakah itu merupakan peningkatan?
+
+Berikut pertanyaan yang mungkin Anda tanyakan kepada siswa saat berikutnya bertemu mereka.
+
+> Apa yang Anda lakukan secara berbeda sebagai hasil dari umpan balik yang Anda terima pada tugas terakhir? Bisakah Anda menunjukkan contohnya?
+
+Ngomong-ngomong, jika mereka tidak dapat memikirkan apa pun, kapan kesempatan berikutnya yang Anda beri kepada mereka untuk menggunakannya?
 
 ## Versi singkat
 
-**1.** Putuskan apa yang dihitung sebagai kemenangan sebelum Anda menguji coba apa pun: kualitas revisi dan kinerja tertunda tanpa bantuan, bukan kelancaran komentarnya.
+**Beri siswa sesuatu untuk dilakukan dengan umpan balik itu selama mereka masih bisa memakainya.** Komentar sehari sebelum tugas dikumpulkan mungkin jauh lebih berharga daripada satu halaman komentar dua minggu setelah dinilai.
 
-**2.** Pilah komentar Anda sendiri menjadi perbaikan tingkat bahasa dan keputusan tingkat pertimbangan. Hanya kategori pertama yang merupakan calon otomasi.
+Saya akan memakai AI untuk membantu siswa mendapatkan putaran pertama latihan, membantu saya mengidentifikasi masalah yang dialami beberapa siswa, dan membantu saya menyusun atau memperbaiki komentar. Saya akan mulai kecil. Coba satu kriteria pada satu tugas, minta siswa melakukan sesuatu dengan saran itu, dan lihat apa yang mereka lakukan pada tugas berikutnya.
 
-**3.** Atur sumbernya secara bertahap. Evaluasi diri lebih dahulu, [[peer-assessment|umpan balik teman sebaya]] kedua, kritik AI ketiga. Dua sumber yang diletakkan berdampingan menghasilkan penerimaan pasif.
+## Pekerjaan siapa yang membaik?
 
-**4.** Berikan rubrik Anda kepada model dan minta ia bernalar langkah demi langkah. Instruksi telanjang menghasilkan keluaran generik.
+Dalam [[farrokhnia-genai-feedback-student-revisions-2026|eksperimen pada 70 mahasiswa universitas yang menulis esai argumentatif dalam bahasa Persia]], salah satu cara memberi prompt kepada ChatGPT menghasilkan umpan balik dengan penilaian lebih tinggi daripada prompt yang lebih sederhana atau dosen berpengalaman. Apakah siswa yang mendapat umpan balik berperingkat lebih tinggi membuat perbaikan lebih besar dalam esai mereka? Peneliti tidak menemukan keuntungan itu.
 
-**5.** Pertahankan pesan akhir, nada, dan apa pun yang menjadi catatan resmi pada manusia.
+Pertanyaan berbeda adalah apakah siswa dapat melakukan pekerjaan lebih baik pada tulisan yang *baru*. Dalam [[genai-feedback-design-multisite-experiment|studi pada 1.176 mahasiswa tingkat pertama di 48 kelas di empat universitas]], siswa mengerjakan argumen ilmiah. Sebagian menerima komentar AI secara langsung. Yang lain mengevaluasi pekerjaan mereka sendiri lebih dahulu. Kelompok lain mengevaluasi pekerjaan mereka, mendapat [[peer-assessment|umpan balik teman sebaya]], lalu mendapat umpan balik AI. Ada juga kelompok hanya teman sebaya.
 
-**6.** Anggarkan jam yang akan Anda habiskan untuk penghapusan dan kalibrasi, dan bandingkan dengan jam yang Anda bebaskan.
+Pada tugas berikutnya tanpa AI, kelompok yang mengevaluasi pekerjaan mereka sebelum mendapat komentar AI berbuat lebih baik daripada kelompok yang menerima komentar AI secara langsung. Itu perubahan yang bisa Anda coba di hampir semua mata kuliah. Ia tidak memerlukan model AI yang berbeda.
 
-## Putuskan apa yang dihitung sebagai kemenangan sebelum Anda menguji coba apa pun
+## Biarkan siswa lebih dahulu
 
-Metrik yang menggoda adalah kualitas tulisan model. Itu juga metrik yang menyesatkan.
+Misalnya, sebelum meminta AI mengomentari laporan laboratorium, minta siswa melakukan hal berikut.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] mengacak 70 siswa yang menulis esai argumentatif dalam bahasa Persia ke dalam tiga kelompok. [[prompt-engineering|Prompt]] rantai-pemikiran menghasilkan umpan balik yang dinilai secara signifikan lebih tinggi (M = 12,90) daripada prompt tanpa contoh (M = 11,25, p = 0,01) dan daripada guru manusia berpengalaman (M = 11,20, p = 0,008). Kelompok rantai-pemikiran tidak merevisi esainya secara signifikan lebih banyak daripada kelompok umpan balik guru, yang memperoleh perolehan sebanding. Komentar lebih baik, revisi sama. Jika kriteria keberhasilan Anda adalah kualitas komentar, studi itu terbaca sebagai kemenangan. Jika kriterianya adalah apa yang berubah dalam esai, tidak.
+- Garis bawahi kesimpulan Anda.
+- Soroti observasi atau pengukuran tertentu yang paling mendukungnya.
+- Tandai dengan tanda tanya pernyataan yang Anda ragukan.
+- Tentang apa Anda menginginkan pendapat kedua?
 
-Dua sinyal lain membuat uji coba yang berjalan buruk tampak lebih baik, jadi tetapkan keduanya lebih dahulu. Kepuasan siswa adalah salah satunya. Dalam uji coba Deakin di seluruh universitas yang dilaporkan Tubino dan Adachi (2022), penilaian rata-rata yang positif berjalan bersama kesalahan yang ditandai siswa, jadi survei wajah tersenyum bukan bukti ketepatan. Penggunaan adalah yang lain. Alat Deakin bersifat opsional, dan penggunaannya rata-rata sekitar 13% mahasiswa sarjana dan 12% mahasiswa pascasarjana meskipun hampir 4.000 siswa memiliki akses. Siswa proaktif dan berprestasi tinggi lebih banyak menggunakannya. Itulah yang Anda dapatkan dari menyediakan sebuah alat.
+Anda mungkin terkejut betapa banyak yang direvisi sebelum siapa pun memberikan umpan balik. Jika teman sekelas membaca laporan berikutnya, minta teman itu menunjuk bukti yang menurutnya mendukung kesimpulan. Apakah mereka memilih bukti yang sama?
 
-Ukuran hasil yang bertahan adalah kualitas revisi ditambah kinerja tertunda tanpa AI. Pengumpulan ulang berkali-kali pada hari yang sama adalah jejak yang dapat dipakai untuk melihat apakah siswa terlibat sama sekali. Itu bukan bukti bahwa ada yang dipelajari.
+[[scaffolding-srl-feedback-genai-human-peers|Gu dan rekan]] menemukan keuntungan kecil aktivitas AI terstruktur dibandingkan tinjauan teman sebaya pada ukuran [[feedback-literacy|literasi umpan balik]]. Keduanya melibatkan dukungan untuk memakai umpan balik. Kemampuan menilai pekerjaan orang lain dan kesempatan mendapat respons langsung atas pertanyaan Anda sendiri memberi alasan baik untuk memasukkan keduanya.
 
-## Pilah komentar Anda sebelum mengotomasinya
+Untuk tugas singkat, Anda mungkin hanya bertanya, "Bagian mana dari ini yang paling perlu saya periksa, dan mengapa?"
 
-Ambil set komentar terakhir Anda dan bagi menjadi dua: perbaikan pada kalimat, dan keputusan tentang pemikiran. Pembagian itu memberi tahu Anda apa yang harus diotomasi, dan cakupannya lebih sempit daripada yang disiratkan vendor.
+## Coba ini pada alat AI Anda sendiri
 
-Uji coba Deakin berjalan pada 2021 menggunakan alat umpan balik otomatis AI dari FeedbackFruits di 29 unit dan hampir 4.000 siswa. Alat itu bekerja pada fitur teks tingkat mikro: panjang kalimat, tanda baca, tata bahasa, struktur teks. Itu mendukung tahap penyuntingan salinan, ketika pengajar menetapkan parameternya, siswa menggunakan alat itu secara mandiri, dan umpan balik datang tepat waktu untuk dapat ditindaklanjuti. Pembagian kerja itulah yang berskala, bukan modelnya.
+Berikut latihan kecil yang bisa Anda pakai di lokakarya fakultas. Ini adalah data dan respons contoh yang dibuat-buat.
 
-Komentar tingkat pertimbangan adalah tempat mode kegagalan berada. [[learner-centered-feedback-ai|Aldino et al. (2026)]] mengumpulkan masalah dari sisi pengajar dari 21 guru pendidikan tinggi: nada yang tidak konsisten (n = 7), potensi misinformasi (n = 5), dan masalah kepercayaan (n = 5). Usaha revisi mereka habis untuk menghapus pujian yang berlebihan dan saran generik alih-alih menambahkan isi. Daftar itu adalah pekerjaan tinjauan Anda, dan di situlah jamnya habis.
+**Tugasnya.** Gunakan hasil survei kelas kami untuk membuat satu klaim. Jelaskan satu keterbatasan buktinya.
 
-## Atur sumbernya secara bertahap alih-alih menumpuknya
+**Draf siswa.** "Dua puluh dari 25 siswa yang menjawab survei mengatakan mereka menonton video tinjauan. Ini membuktikan bahwa menonton video meningkatkan nilai tes kami."
 
-Bukti rancangan terkuat datang dari eksperimen lapangan multisitus, acak klaster, dan longitudinal: 1.176 mahasiswa tingkat pertama di 48 kelas di 4 universitas dan 3 domain [[stem-education|sains]], diacak pada tingkat kelas ke kondisi hanya teman sebaya, GenAI langsung, GenAI reflektif, dan hibrida ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Beri alat itu tugas dan drafnya. Untuk percobaan pertama, minta ia memberi umpan balik kepada siswa. Untuk percobaan kedua, coba berikut.
 
-Kondisi reflektif menuntut evaluasi diri sebelum kritik AI. Kondisi hibrida menjalankan evaluasi diri, lalu umpan balik teman sebaya, lalu kritik GenAI. Hibrida menghasilkan perolehan kualitas argumen tertinggi dan keunggulan paling jelas pada pembelajaran konseptual. Reflektif dan hibrida sama-sama menghasilkan penerimaan umpan balik yang lebih kuat dan lebih banyak [[self-regulated-learning|pembelajaran yang diatur sendiri]] daripada GenAI langsung, dan keduanya mengunggulinya pada transfer tertunda tanpa AI. GenAI langsung memang menaikkan kualitas argumen segera di atas umpan balik teman sebaya, itulah keunggulannya, dan ia melakukannya dengan transfer yang lebih lemah.
+> Berikan umpan balik tentang penggunaan bukti. Kutip bagian pekerjaan siswa yang Anda tanggapi. Identifikasi satu hal yang dilakukan siswa dengan baik. Ajukan satu pertanyaan yang akan membantu siswa memutuskan apa yang harus direvisi. Serahkan penulisan ulang kepada siswa. Jika ada informasi yang hilang, sebutkan apa yang hilang.
 
-Mekanismenya menjelaskan mengapa pengurutan lebih penting daripada alatnya. Kritik langsung mengundang penerimaan pasif: siswa membaca putusan dan menerapkannya. Rancangan reflektif dan hibrida memaksa siswa menafsirkan komentar, membandingkannya dengan kriteria, menilai relevansinya, lalu merevisi. Nilai pendidikan lebih bergantung pada apakah lingkungan umpan balik mempertahankan [[agency|agensi pembelajar]] dan [[evaluative-judgment|pertimbangan evaluatif]] selama revisi daripada pada akses AI.
+Sekarang lihat apa yang ia lakukan.
 
-Umpan balik teman sebaya memperoleh tempatnya sendiri dalam urutan itu. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen dan Yan (2026)]] menjalankan dua kelas bahasa Inggris paralel (N = 118 mahasiswa tingkat pertama di Tiongkok; GenAI n = 56, teman sebaya n = 62) melalui tiga siklus [[self-assessment|penilaian diri]] selama satu semester. [[scaffolding|Perancah]] GenAI memperbaiki literasi umpan balik sedikit tetapi signifikan dibandingkan tinjauan teman sebaya manusia (ANCOVA p = 0,049, ηp² = 0,03). Siswa GenAI menyempurnakan prompt secara iteratif dan memverifikasi atau menantang keluaran yang tidak akurat. Siswa kelompok teman sebaya memilih sumber menurut kenyamanan sosial dan pertimbangan evaluatif mereka terdistorsi oleh bias pertemanan. Tinjauan teman sebaya mempertahankan nilai tersendiri bagi kesadaran audiens, dan itulah sebabnya para penulis mengusulkan rancangan bertahap dengan umpan balik teman sebaya anonim alih-alih penggantian.
+| Jika komentarnya berbunyi... | Apa yang akan saya lakukan dengannya |
+| --- | --- |
+| "Analisis yang luar biasa! Pertimbangkan menambahkan lebih banyak detail pendukung." | Hapus pujian untuk analisis yang belum dilakukan siswa. Detail mana yang hilang? |
+| "Ubah 'membuktikan' menjadi 'menyarankan'." | Tanyakan apakah survei memuat *informasi apa pun* tentang nilai tes. Mengubah kata kerja tetap menyisakan klaim yang tidak didukung. |
+| "Anda melaporkan baik jumlah yang menonton maupun jumlah yang menjawab. Apa yang survei katakan tentang nilai tes mereka?" | Simpan. Siswa punya pertanyaan spesifik untuk diselidiki. |
+| "Berikut paragraf yang direvisi..." | Simpan untuk kemungkinan aktivitas perbandingan nanti. Lihat apa yang bisa dilakukan siswa lebih dulu. |
 
-Keunggulan Gu et al. kecil, dan mereka membacanya sebagai nyata tetapi tidak transformatif dengan sendirinya. Perancah guru, pedoman prompt, dan lembar kerja melakukan kerja pendukungnya.
+**Beri juga versi revisinya.** "Sebagian besar siswa yang menjawab mengatakan mereka menonton video. Kami tidak menanyakan nilai tes mereka."
 
-Sumber umpan baliknya mungkin kurang penting daripada waktunya. Pada 391 siswa sekolah menengah Jerman, umpan balik yang ditulis guru dan umpan balik LLM tidak menghasilkan perbedaan signifikan dalam revisi, tulisan berikutnya, waktu mengerjakan tugas, atau persepsi; posterior Bayesian cenderung ke umpan balik guru pada tulisan berikutnya tetapi menyisakan seperempat hingga dua perlima massa di dalam wilayah ekuivalensi, dan hanya umpan balik AI yang segera yang memperoleh penilaian kegunaan dan motivasi yang lebih baik ([[meyer-teacher-ai-feedback-writing-2026|Meyer dkk., 2026]]). Jika komentar putaran pertama dapat tiba saat siswa masih merevisi, waktu itu adalah bagian dari rancangan yang melakukan kerjanya.
+Apakah alat itu mengenali bahwa siswa sudah menangani masalahnya? Atau ia menghasilkan satu halaman saran lagi karena Anda meminta umpan balik?
 
-## Berikan rubrik kepada model, lalu minta ia menunjukkan langkahnya
+Lalu coba ide yang sama pada tugas berbeda tanpa AI. "Sebagian besar siswa yang datang ke sesi tinjauan mengatakan itu membantu. Bisakah kita menyimpulkan mereka berbuat lebih baik pada ujian?" Tanyakan kepada siswa informasi tambahan apa yang mereka inginkan dan mengapa.
 
-Pembuatan yang merujuk rubrik adalah bagian yang dapat diotomasi.
+Anda bisa memakai pertanyaan terakhir itu dengan seluruh kelas dalam beberapa menit. Jika sebagian besar siswa melewatkannya, saya akan meluangkan beberapa menit kelas untuk itu. Saya tidak akan mengirim 150 komentar individual lagi.
 
-Perolehan kualitas Farrokhnia et al. berasal dari prompt rantai-pemikiran yang menuntun model melalui evaluasi langkah demi langkah terhadap rubrik argumentasi, bukan dari instruksi telanjang untuk memberi umpan balik. Gu et al. memberikan kepada kelompok GenAI mereka [[generative-ai|ChatGPT]]-4o dengan rubrik terlatih dan pedoman prompt, dan itulah yang membuat keluarannya dapat diperiksa terhadap kriteria yang dinyatakan. Dalam kedua kasus, prompt adalah tempat kriteria Anda masuk ke sistem, dan jejak penalaran adalah yang memungkinkan Anda melihat apakah model menerapkannya.
+## Bagian mana dari ini yang bisa dilakukan AI untuk Anda?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson dan Yan (2025)]] menjadikan kualitas prompt sebagai poros seluruh proses. Prompt yang kabur menghasilkan keluaran generik yang tidak berguna, dan komentar yang dihasilkan dapat berhalusinasi, bias, atau bertumpang tindih, yang mendorong pertimbangan evaluatif kembali kepada pembacanya. Kalibrasi bahkan lebih tajam. Dalam Farrokhnia et al., kualitas umpan balik GenAI secara signifikan berhubungan dengan kekuatan draf awal siswa, sementara kualitas umpan balik guru tidak. Guru mengalibrasi lebih konsisten. Volume berskala. Kalibrasi tidak.
+**Sebelum siswa mengumpulkan.** Sediakan tugas, kriteria [[rubrics|rubrik]] yang relevan, dan satu atau dua contoh. Biarkan siswa memeriksa apakah mereka sudah menjawab pertanyaannya atau melewatkan informasi wajib. Minta sistem menunjuk bagian yang relevan. Hasil kosong atau "Saya tidak bisa memastikan" bisa menjadi jawaban yang sangat masuk akal.
 
-## Pertahankan kata terakhir dan catatan resmi pada manusia
+**Saat Anda meninjau pekerjaan.** Coba minta AI mengkritik draf komentar *Anda*. "Apa yang saya anggap sudah bisa dilakukan siswa? Apakah ada langkah berikutnya yang spesifik?" Dalam [[learner-centered-feedback-ai|studi pada 21 dosen yang memakai PolyFeed]], guru memakai alat itu untuk mengidentifikasi kelalaian dan juga menghabiskan waktu menurunkan pujian dan menghapus saran. Sertakan waktu itu dalam perkiraan waktu yang dihemat.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma dan Cobos (2026)]] menjelaskan AICoFE, yang menjalankan tiga model yang disetel secara independen (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) atas skor rubrik dan observasi [[qualitative-research|kualitatif]] untuk menghasilkan komentar draf yang independen. Pengajar kemudian menyusun pesan akhir dengan memilih kalimat atau paragraf, dengan legenda yang menunjukkan model mana menyumbangkan apa. Model menyusun draf. Pengajar menyampaikan, dan hasil yang disampaikan ditandatangani oleh satu orang yang telah membaca draf itu.
+**Sebelum merilis komentar.** Baca contoh apa yang akan dilihat siswa, termasuk komentar tentang pendekatan tidak biasa tetapi valid. Pertahankan kendali atas penilaian yang memengaruhi nilai, rujukan, atau catatan permanen. [[becerra-aicofe-feedback-2026|AICoFE]] menggambarkan bagaimana guru dapat memilih dan menyunting saran dari beberapa model. Dalam [[wang-triadic-llm-teacher-k12-writing-2026|studi menulis K-12 selama dua tahun]], pemilihan dan penyuntingan oleh guru berasosiasi dengan hasil menulis yang lebih kuat. Itu studi observasional, jadi kita tidak dapat mengisolasi efek suntingan guru.
 
-Aldino et al. menemukan pola bantu-lalu-verifikasi yang sama dalam praktik biasa. Komponen [[machine-learning|pembelajaran mesin]] paling sering menandai "Meeting Learning Objective" sebagai hilang (20 dari 21 guru telah melewatkannya; 16 menerima tanda itu) dan "Student-Teacher Relationship" (14 melewatkannya; 12 menerima). Guru memutuskan setiap saran berdasarkan pertimbangan profesional, dan itulah inti dari menempatkan mereka dalam lingkar proses.
+**Setelah siswa merevisi.** Cari perubahan penalaran dalam [[writing-education|tulisan]]. Dalam [[tian-coders-disagree-icap-feedback-2026|studi tentang 100 komentar AI pada tulisan]], dua orang yang memakai [[icap-framework|kerangka ICAP]] sepakat tentang tingkat berpikir yang diminta dalam 73 kasus. Bahkan "tambahkan contoh" bisa berarti menyalin contoh yang sudah disediakan atau memikirkan sendiri. Anda dapat belajar lebih banyak dengan melihat contoh yang ditambahkan siswa dan bertanya mengapa mereka memilihnya.
 
-Dua belas dari 21 guru Aldino et al. membuat revisi tingkat kalimat lebih lanjut, dan pola dominannya adalah mengalibrasi nada: menurunkan pujian (f = 11), menghapus saran (f = 9), menghapus dorongan (f = 8). Revisi terpusat pada dimensi relasional, terutama Student-Teacher Relationship (f = 24). Mereka melindungi keaslian dan suara profesional, dan pekerjaan itu tidak dapat diotomasi.
+## Apakah ini berhasil di luar mata kuliah menulis?
 
-Siswa adalah sisi lain dari verifikasi itu, dan gambaran mereka tentang pembagian kerja mendekati yang disarankan. Dalam kelompok fokus 20 mahasiswa sarjana, umpan balik guru dihargai karena bersifat relasional, personal, dan digerakkan oleh keahlian, sedangkan umpan balik yang dihasilkan AI terasa impersonal dan berpotensi tidak adil; mahasiswa yang sama terbuka pada model hibrid di mana guru membaca karya mereka dan melengkapi komentar model ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Studi yang sama menemukan bahwa penilaian mereka sejalan dengan penilaian ChatGPT pada kekhususan dan keterlaksanaan tetapi berbeda pada ketepatan waktu dan positivitas, sehingga dimensi tempat putusan model itu sendiri dapat dipercaya lebih sempit daripada rubrik secara keseluruhan.
+Anggap seorang siswa mengirimkan bukti matematika dan melewatkan satu langkah. "Nyatakan teorema mana yang membenarkan perpindahan dari baris 3 ke baris 4, dan tunjukkan bahwa syaratnya terpenuhi" memberi siswa sesuatu untuk dilakukan. Menyediakan teorema dan penerapannya mungkin justru sudah melengkapi buktinya.
 
-## Ajari siswa membaca komentarnya
+Dalam [[gohr-formative-feedback-undergraduate-math-2026|studi tentang umpan balik matematika sarjana]], menyediakan skema penilaian dan contoh yang dikerjakan memperbaiki kesesuaian antara nilai model dan nilai pakar. Studi itu memakai 65 latihan yang ditulis penulis dan evaluator AI untuk menilai komentar. Seberapa baik siswa belajar menulis bukti berikutnya masih menjadi pertanyaan terbuka.
 
-Literasi umpan balik adalah prasyarat, dan distribusinya tidak merata.
+## Bagaimana jika siswa hanya menerima setiap saran?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths dan Lodge (2026)]] meminta 32 siswa psikologi mengerjakan tugas esai 25 menit yang direkam layarnya dengan akses tak terbatas ke ChatGPT, lalu menonton rekamannya kembali dalam wawancara dengan rangsangan video. Literasi umpan balik adalah satu-satunya prediktor positif yang signifikan bagi nilai esai (β = 0,46, p = 0,017). Frekuensi penggunaan GenAI, [[trust|keterpercayaan sumber]], dan [[prior-knowledge|pengetahuan awal]] tidak memprediksi kinerja, sebuah poin yang juga diajukan [[feedback-futures-genai|Zhan, Wood, Carless dan Yan (2026)]] dalam editorial edisi khusus mereka. Kurang dari sepertiga siswa membandingkan keluaran AI dengan sumber internet lain. Separuhnya menyatakan penghindaran AI secara sengaja demi [[academic-integrity|integritas akademik]] atau karena mereka menginginkan esai itu dalam kata-kata mereka sendiri. Sebagian besar meminta umpan balik tingkat tugas, yang bertransfer dengan buruk ke tugas lain.
+Beri mereka beberapa nasihat buruk untuk latihan menolaknya. Contoh "membuktikan" menjadi "menyarankan" di atas bisa dipakai. Minta siswa menemukan saran yang akan mereka terima, ubah, atau tolak, dan jelaskan keputusan mereka dengan pekerjaan atau kriterianya. **Beri kredit untuk keputusan yang didukung baik untuk membiarkan sesuatu apa adanya.**
 
-Ekstremnya terlihat pada pasangan penulis IELTS yang digambarkan Zhan et al. Seorang siswa berlitarasi rendah menulis prompt yang kabur, mendapat umpan balik generik, memercayai atau menyalinnya secara berlebihan, dan terlibat secara dangkal. Seorang siswa berlitarasi tinggi menulis prompt yang merujuk kriteria, menindaklanjuti, memeriksa silang sumber, dan memantau revisi. Perbedaannya adalah pengajaran dan kebiasaan, bukan akses alat.
+Dalam [[hawkins-feedback-literacy-ai-essay-writing|studi kecil yang melibatkan 32 mahasiswa psikologi]], kurang dari sepertiga memeriksa keluaran AI terhadap sumber internet lain. Mengetahui kapan dan bagaimana memeriksa adalah bagian dari apa yang perlu kita ajarkan. Lihat [[zhan-boud-dawson-genai-feedback-engagement|kerangka ini untuk membantu siswa meminta, menafsirkan, dan memakai umpan balik]] dan [[feedback-futures-genai|kumpulan penelitian ini tentang umpan balik dan pertimbangan manusia]].
 
-Katakan kepada siswa secara langsung bahwa komentar model dapat berhalusinasi, bias, atau bertumpang tindih, dan bahwa siswa pemilik revisinya. Bingkai keluarannya sebagai pendapat atas draf yang harus dinilai, bukan jawaban yang harus disalin. Lalu minta perbandingannya, karena kurang dari sepertiga siswa membuatnya tanpa diminta.
+Jangan menganggap siswa Anda berbagi preferensi AI juga. Dalam [[fong-chatgpt-feedback-evaluations-2026|perbandingan 45 komentar dosen]], peringkat ChatGPT tentang seberapa konstruktif komentar itu hanya berkorelasi moderat dengan peringkat siswa. Dan [[meyer-teacher-ai-feedback-writing-2026|studi pada 391 siswa sekolah menengah Jerman]] tidak menemukan perbedaan yang signifikan secara statistik antarkondisi pada revisi atau tulisan berikutnya. Waktu, mata pelajaran, siswa, dan kesempatan untuk merevisi semuanya perlu diperhatikan.
 
-## Apa yang salah dipahami pengajar tentang hal ini
+## Apa yang perlu dicoba pekan ini
 
-Lebih banyak komentar berarti lebih banyak umpan balik. Komentar murah dihasilkan dan mahal diserap, dan kendalanya berada di sisi siswa dalam lingkar itu. Komentar AI Farrokhnia et al. yang dinilai lebih tinggi tidak menghasilkan revisi lebih banyak daripada komentar guru.
+Pilih komentar yang sudah Anda ketik lebih dari beberapa kali. Ubah menjadi pertanyaan yang dapat ditanyakan siswa kepada diri mereka sendiri. Taruh di tugas itu *sebelum* mereka mengumpulkannya. Jika Anda mau, biarkan siswa meminta pendapat kedua dari AI tentang satu pertanyaan itu.
 
-Model yang lebih baik akan memperbaiki keluaran generik. Kegagalan alat Deakin adalah kegagalan cakupan: fitur tingkat kalimat, rentang penyuntingan salinan yang sempit. Zhan et al. menempatkan perbaikannya pada prompt, rubrik, atau manusia, bukan pada model yang lebih besar. Pasangan penulis IELTS adalah demonstrasinya; alat sama, kebiasaan berbeda, hasil berbeda.
+Untuk pengembang, buat mudah bagi siswa untuk melihat bagian asli, saran, dan revisi mereka bersama-sama. Beri mereka cara menolak saran dan bertanya kepada manusia. Harap sertakan cara bagi perangkat lunak untuk berkata "Anda sudah menangani ini."
 
-Menyediakan alatnya adalah intervensinya. Penggunaan berjalan pada sekitar 13% mahasiswa sarjana dan 12% mahasiswa pascasarjana ketika alat itu opsional. Sisa pertanyaan rancangannya adalah apa yang terjadi pada 87% lainnya.
-
-Penghematan waktu bersifat otomatis. Ketika ditanya apa yang diberikan alat umpan balik AI kepada mereka, 21 guru jarang menyebut penghematan waktu (n = 2). Mereka jauh lebih sering menyebut refleksi (n = 14), perbaikan bahasa dan struktur (n = 11), serta identifikasi komponen yang hilang (n = 10). Penyuntingan (f = 32) dan penghapusan (f = 27) mendominasi kerja revisi mereka, dengan penambahan jarang (f = 8). Yang muncul adalah draf dan prompt diagnostik. Yang juga muncul adalah kerja tinjauan, kalibrasi, dan verifikasi. [[ai-save-instructor-time|Pertanyaan beban kerja]] adalah yang paling sering dijanjikan akan hilang, dan GenAI mendistribusikan ulang kerja guru alih-alih menghapusnya.
-
-Penilaian kepuasan memberi tahu Anda bahwa komentarnya akurat. Dalam uji coba Deakin, penilaian rata-rata yang positif berjalan bersama kesalahan yang ditandai siswa. Ambil sampel keluarannya dan bandingkan dengan bacaan Anda sendiri atas draf yang sama, lalu catat di mana model bersifat generik, keliru, atau menyanjung.
-
-## Apa yang akan kembali kepada Anda
-
-**"Umpan balik AI tidak personal."** Sering kali benar, dan itulah alasan mempertahankan kata terakhir pada manusia. AICoFE ada karena prosa model yang generik bukanlah yang seharusnya diterima siswa: pengajar memilih, menyunting, dan menandatangani pesan akhirnya. Ke-21 guru dalam Aldino et al. menulis ulang nadanya karena alasan yang sama. [[personalized-learning|Personalisasi]] adalah tugas Anda dalam rancangan ini, dan model yang mengerjakan pekerjaan persiapannya.
-
-**"Siswa saya tidak akan membaca umpan baliknya, apa pun yang terjadi."** Mereka membaca lebih sedikit daripada yang kami harapkan, dan buktinya mengatakan perbaikannya adalah rancangan, bukan volume. Penerimaan dalam uji coba Deakin berjalan pada sekitar 13% dan 12%. Komentar Farrokhnia et al. yang dinilai lebih tinggi tidak menghasilkan revisi tambahan. Yang menggerakkan jarum adalah pengurutan yang memaksa keterlibatan, evaluasi diri lalu umpan balik teman sebaya lalu kritik AI, ditambah tiga siklus revisi sepanjang satu semester yang menghasilkan perbedaan literasi umpan balik yang terukur.
-
-**"Ini bukan yang dibayar siswa."** Kalau begitu jangan biarkan AI menjadi satu-satunya suara yang mereka dengar dari Anda. Versi yang dapat dipertahankan memberi siswa lebih banyak momen umpan balik sementara Anda menghabiskan jam Anda pada bagian yang padat pertimbangan: kata terakhir, kalibrasi, komentar yang membawa otoritas Anda. Yang hilang dari siswa di bawah penerapan yang sembarangan adalah koherensi antara kriteria, komentar, dan hasil. Nyatakan komplementaritasnya melalui pengurutan, perbandingan, penyuntingan, dan tata kelola, dan keberatan itu kehilangan kekuatannya. Biarkan dua sumber berdampingan, dan ia tidak kehilangan kekuatannya.
-
-**"Saya tidak punya waktu untuk meninjau semua yang ditulis model."** Kalau begitu jangan tinjau semuanya. Otomasikan rentang ketika kesalahan murah ditangkap, yaitu pekerjaan bahasa tingkat kalimat, dan ambil sampel keluaran tingkat pertimbangan dan bandingkan dengan draf yang sudah Anda nilai. Angka Aldino memberi tahu Anda apa yang harus dicari: nada, misinformasi, pujian berlebihan, tumpang tindih.
-
-## Yang perlu dilakukan pekan ini
-
-**1.** Pilah set komentar terakhir Anda menjadi perbaikan tingkat bahasa dan keputusan tingkat pertimbangan, lalu hitung tiap tumpukan.
-
-**2.** Tulis prompt langkah demi langkah yang merujuk rubrik yang akan Anda berikan kepada model, dan uji pada tiga draf yang sudah Anda nilai.
-
-**3.** Ambil sampel keluarannya dan bandingkan dengan komentar Anda sendiri, lalu catat di mana model bersifat generik, keliru, atau menyanjung.
-
-**4.** Atur satu tugas sebagai evaluasi diri, lalu umpan balik teman sebaya, lalu kritik AI, dan beri tahu siswa bahwa AI adalah pendapat draf yang diharapkan mereka tantang.
-
-**5.** Minta satu perbandingan terhadap sumber kedua atau terhadap kriterianya, karena kurang dari sepertiga siswa melakukan ini tanpa diminta.
-
-**6.** Catat berapa banyak umpan balik akhir yang berasal dari model dan berapa banyak yang Anda ubah. Pelacakan kurasi AICoFE adalah model bagi catatan itu.
-
-**7.** Perhatikan perpecahan ahli-novice. Pengajar dengan pengalaman lebih dari lima tahun melaporkan lebih banyak masalah dengan keluaran alat itu daripada rekan yang kurang berpengalaman, yang menghargai perancahnya. Jika rekan senior Anda melihat lebih banyak kegagalan daripada Anda, itu informasi tentang kalibrasi Anda sendiri.
-
-## Ke mana selanjutnya
-
-[[feedback|Umpan balik]] adalah konsep payung bagi seluruh sistem: penyediaan, lingkar, penerimaan, dan konteks penilaian. [[ai-feedback-quality|Kualitas umpan balik AI]] membahas apa yang membuat komentar yang dihasilkan akurat, berguna, tepat waktu, dan sehat secara pedagogis, dan pertanyaan praktisnya adalah kombinasi bagian-bagian itu mana yang menghasilkan umpan balik yang lebih baik dalam skala besar.
-
-Pertanyaan tentang apa arti sebuah nilai setelah AI terlibat, termasuk substitusi konstruk, bukti proses yang terautentikasi, dan aturan integritas, menjadi milik [[redesign-assessment-ai-era|merancang ulang penilaian di era AI]] dan [[assessment-validity|validitas penilaian]] alih-alih halaman ini. Untuk kasus khusus pengajaran menulis, lihat [[writing-instruction-ai-best-practices|praktik terbaik pengajaran menulis dalam konteks AI]].
+Untuk dosen, bandingkan pekerjaan asli dan revisi, periksa keterampilan itu lagi pada tugas berikutnya, dan lacak waktu Anda sendiri, termasuk waktu memperbaiki komentar AI. Lihat [[ai-feedback-quality|kualitas umpan balik AI]], [[writing-instruction-ai-best-practices|mengajar menulis dengan AI]], [[assessment-validity|validitas penilaian]], dan [[redesign-assessment-ai-era|merancang ulang penilaian]].

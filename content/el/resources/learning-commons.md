@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Ανοιχτή υποδομή ΤΝ για εκπαιδευτικά προϊόντα: ένας γράφος γνώσης προτύπων και προγραμμάτων σπουδών, evaluators για τη βαθμολόγηση της εξόδου LLM, δεξιότητες agent ανεξάρτητες από το μοντέλο για ροές εργασίας εκπαιδευτικών, και το Curriculum Sync για τη φόρτωση προγραμμάτων σπουδών σε σύστημα διαχείρισης μάθησης."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Βαθμολογήστε παραγόμενη έξοδο πριν τη δουν οι μαθητές.** Τα **Evaluators** μετρούν ιδιότητες της [[llm|εξόδου LLM]] — πολυπλοκότητα κειμένου, [[feedback]], ευθυγράμμιση με πρότυπα και διαρκείς δεξιότητες — και διατίθενται ως SDK για Python και TypeScript στο npm και στο PyPI. Στην πράξη λειτουργούν ως έλεγχος παλινδρόμησης όταν αλλάζει ένα prompt ή ένα μοντέλο, ως σύγκριση μεταξύ υποψήφιων μοντέλων, ή ως φίλτρο σε παραγόμενα στοιχεία και εξηγήσεις.
 
-**Συσκευάστε μια ροή εργασίας εκπαιδευτικού.** Τα **Agent Skills** ομαδοποιούν οδηγίες, αναφορές και [[guardrails|δικλείδες]] σε ανοιχτή, ανεξάρτητη από το μοντέλο μορφή: έναν έλεγχο κατανόησης, διαβαθμισμένη διαφοροποίηση μαθήματος, ένα σχέδιο μαθήματος ευθυγραμμισμένο με πρότυπα, και προετοιμασία μαθήματος. Μπορούν να ενσωματωθούν σε ένα πλαίσιο agent ή να διαβαστούν ως επεξεργασμένα υποδείγματα για το πόση δομή χρειάζεται μια αξιόπιστη ροή εργασίας στην τάξη.
+**Συσκευάστε μια ροή εργασίας εκπαιδευτικού με τα Agent Skills.** Το Learning Commons δημοσιεύει τα [Agent Skills](https://github.com/learning-commons-org/agent-skills), ανοιχτές δεξιότητες ανεξάρτητες από το μοντέλο που βοηθούν βοηθούς ΤΝ να παράγουν διδακτικό υλικό K-12 ευθυγραμμισμένο με πρότυπα, ομαδοποιώντας οδηγίες, αναφορές και [[guardrails|δικλείδες]] για μια συγκεκριμένη ροή εργασίας εκπαιδευτικού. Το τρέχον σύνολο καλύπτει πέντε δουλειές: τη δημιουργία ενός σύντομου ελέγχου κατανόησης στα μαθηματικά, τον έλεγχο και τη διόρθωση ενός υπάρχοντος σχεδίου μαθήματος απέναντι στα πρότυπα που αναφέρει, τη διαφοροποίηση ενός μαθήματος σε βαθμίδες κάτω/στο/πάνω από την επάρκεια, τη δημιουργία ενός σχεδίου μαθήματος ευθυγραμμισμένου με πρότυπα, και την προετοιμασία του εκπαιδευτικού να προβλέπει τις δυσκολίες μαθητών σε ένα υπάρχον μάθημα. Οι δεξιότητες χρησιμοποιούν την ανοιχτή μορφή Agent Skills — εγκαθίστανται με `npx skills add learning-commons-org/agent-skills` και λειτουργούν στο Claude Code, στο Cursor ή στο Codex — και μπορούν να αντλήσουν από τον Γράφο Γνώσης μέσω ενός προαιρετικού διακομιστή MCP. Το αποθετήριο περιλαμβάνει ρουμπρίκες αξιολόγησης στο `evals/`, και η [τεκμηρίωση](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) εξηγεί τις δεξιότητες και τις περιπτώσεις χρήσης· οι αρχικές δεξιότητες και ρουμπρίκες αναπτύχθηκαν από κοινού με την Anthropic.
 
 **Μεταφέρετε ένα πρόγραμμα σπουδών σε σύστημα διαχείρισης μάθησης.** Το Curriculum Sync είναι το βήμα της πλατφόρμας που μετατρέπει έναν χάρτη προτύπων σε κάτι που ένα μάθημα μπορεί πραγματικά να χρησιμοποιήσει στο LMS.
 

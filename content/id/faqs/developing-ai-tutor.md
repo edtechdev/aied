@@ -1,20 +1,22 @@
 ---
-title: "Apa Praktik Terbaik untuk Mengembangkan Tutor AI yang Efektif?"
+title: "Bagaimana Saya Membangun Tutor AI yang Membantu Siswa Belajar?"
 created: "2026-08-29T20:36:43-04:00"
-connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
-audience: [educational technology developers, software developers, instructional designers]
+audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
 type: faq
 foundations: [learner-identity]
-pedagogy: [scaffolding]
-technology: [intelligent-tutoring]
-assessment: [feedback]
+pedagogy: [scaffolding, worked-examples, transfer-of-learning]
+technology: [intelligent-tutoring, student-modeling, cognitive-diagnosis, rag]
+assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
-ethics: [pedagogical-safety]
-updated: "2026-11-15T16:05:39-05:00"
+ethics: [pedagogical-safety, privacy, accessibility]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_resources: [es-llms-toolkit, deeptutor]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/developing-ai-tutor
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -22,213 +24,146 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-Tutor Anda berjarak tiga minggu dari uji coba. Obrolan sudah berjalan, model menjelaskan sebuah turunan dengan rapi, dan demo internal mendapat tepuk tangan. Lalu seseorang dari pusat pengajaran mengajukan pertanyaan yang tidak punya kolom di spesifikasi Anda: setelah satu semester dengan alat ini, apakah mahasiswa dapat menyelesaikan soal ketika alat itu tidak ada di ruangan? Yang Anda punya adalah daftar fitur. Yang tidak Anda punya adalah satu kalimat yang menyatakan apa yang harus mampu dilakukan pembelajar sendirian pada akhirnya.
+Berikut salah satu cara mengembangkan [[intelligent-tutoring|tutor AI]] yang akan banyak dipakai, mendapat penilaian bagus dari siswa, dan membantu mereka menyelesaikan pekerjaan rumah dalam waktu singkat.
 
-Tutor adalah kebijakan yang membungkus sebuah [[conversational-ai|chatbot]], dan kebijakan itu yang menentukan apakah pembelajaran terjadi. Sebutkan kerja kognitif yang harus dilakukan pembelajar, buat sistem menuntutnya (percobaan sebelum bantuan, tangga petunjuk yang memudar, pemeriksaan yang tidak dapat dipalsukan model), dan evaluasi dengan tutor dimatikan. Kualitas model menentukan seberapa baik percakapan terasa. Kebijakan menentukan apa yang dapat dilakukan mahasiswa pada bulan Juni.
+Minta ia mengerjakan pekerjaan rumah mereka.
+
+Sekarang anggap Anda ingin siswa mampu menyelesaikan soal serupa sendiri. Apa yang harus Anda ubah?
+
+Ngomong-ngomong, Anda bisa melarang tutor "jangan pernah memberi siswa jawabannya", membuatnya mematuhi instruksi itu sampai detail, dan ia tetap akan mengerjakan sebagian besar pekerjaan untuk mereka.
 
 ## Versi singkat
 
-**1.** Tulis tujuan sebagai klaim tentang kinerja tanpa bantuan, lalu turunkan setiap fitur darinya. Jika sebuah fitur tidak dapat dilacak ke kalimat itu, ia adalah fitur demo.
+Sebelum memilih model AI, ambil satu tugas Anda dan coba jawab tiga pertanyaan.
 
-**2.** Bangun model pembelajar dari bukti yang dapat Anda catat, dan simpan setiap diagnosis sebagai hipotesis dengan nilai keyakinan, bukan sebagai fakta.
+- Apa yang saya ingin siswa mampu lakukan nanti, ketika tutor tidak ada?
+- Bagian mana dari tugas ini yang memberi mereka latihan untuk melakukan itu?
+- Apa yang bisa dilakukan tutor agar lebih mudah bagi mereka mendapatkan latihan itu?
 
-**3.** Tetapkan tangga bantuan di dalam kode, dengan anak tangga yang bernama, dan buat antarmuka menagih pembelajar sesuatu untuk setiap langkah menuruni tangga itu.
+Cobalah tutor Anda pada siswa yang membuat kesalahan umum, siswa yang memakai metode benar yang tidak Anda antisipasi, siswa yang meminta petunjuk lagi setiap kali ditawarkan, dan siswa yang tidak pernah bertanya. Lanjutkan dengan soal baru tanpa tutor.
 
-**4.** Dasarkan konten pada materi Anda sendiri, dan serahkan pemeriksaan aritmetika, aljabar dan kode kepada alat deterministik yang tidak dapat berhalusinasi.
+## Mulai dari tugas berikutnya
 
-**5.** Uji kegagalan mengajar lintas percakapan utuh: kebocoran jawaban, sikofansi, penguatan miskonsepsi, penyimpangan instruksional.
+Anggap Anda mengembangkan tutor untuk mata kuliah statistika dasar. Anda ingin siswa dapat memutuskan kapan memakai rata-rata dan kapan memakai median.
 
-**6.** Ukur dengan fase penarikan dan tes tertunda, bukan dengan skor kepuasan.
+Seorang siswa menempelkan pertanyaan tentang gaji tipikal di sebuah perusahaan tempat presidennya berpenghasilan jauh lebih tinggi daripada orang lain. Tutor menjawab, "Pertanyaan bagus! Bagaimana menurutmu cara mencari mediannya?"
 
-## Tulis tujuan sebagai klaim tentang kinerja tanpa bantuan
+Tutor itu mengajukan pertanyaan, mendorong siswa, belum membocorkan angka jawabannya, dan baru saja membuat satu keputusan yang seharusnya dibuat siswa.
 
-Tiga daftar, ditulis sebelum siapa pun memilih model:
+Sekarang anggap tujuannya belajar menghitung median. Petunjuk yang sama mungkin tetap baik.
 
-- Apa yang seharusnya diketahui atau mampu dilakukan pembelajar sesudahnya.
-- Kerja kognitif apa yang harus mereka lakukan sendiri.
-- Apa yang boleh dilakukan tutor untuk mereka.
+Untuk setiap jenis aktivitas, saya akan memberi tutor deskripsi singkat tentang tujuan, contoh pekerjaan yang dapat diterima, beberapa cara berbeda mendekatinya, dan kesulitan yang pernah dialami siswa. Sertakan contoh bantuan yang sangat berguna dan contoh yang terlalu banyak memberi petunjuk.
 
-Literatur [[intelligent-tutoring|tutoring cerdas]] menunjukkan bahwa efektivitas bergantung pada desain [[pedagogy|pedagogis]] dan bukan semata pada kapabilitas model, dan kegagalan itu mudah dibangun tanpa sengaja. Tutor yang dioptimalkan untuk "menyelesaikan soal" akan merusak tutor yang dioptimalkan untuk "belajar menyelesaikan soal" sambil tetap lulus setiap uji fungsional yang Anda tulis, karena keduanya menghasilkan jawaban akhir yang benar. Perbedaannya terletak pada apa yang dilakukan mahasiswa antara pertanyaan dan jawaban.
+Dalam [[generative-ai-guardrails-harm-learning|studi acak pada siswa matematika SMA]], akses ke antarmuka AI umum meningkatkan kinerja selama latihan tetapi merusak kinerja pada tes berikutnya tanpa AI. Tutor yang dirancang dengan pagar pengaman instruksional sebagian besar menghindari penalti itu. Menghindari kehilangan pembelajaran dan meningkatkan pengajaran biasa adalah dua pencapaian berbeda.
 
-Daftar kedua adalah tempat tim pengembang menjadi konkret. Ambil label penguasaan seperti "penguasaan turunan" dan tolak membiarkannya berarti menghasilkan turunan yang benar. Pecah menjadi mengenali kapan sebuah turunan sesuai, menafsirkannya sebagai laju perubahan sesaat, memilih aturan, menjalankan prosedur, menjelaskan mengapa pilihan itu tepat, memeriksa kewajaran, dan menerapkannya pada soal yang tidak dikenal. Masing-masing adalah hal terpisah untuk dicatat, dan masing-masing menyiratkan respons berbeda ketika ia tidak ada. Dekomposisi ini juga pertahanan terhadap [[correct-answer-trap-misconceptions|perangkap jawaban benar]], ketika pembelajar mencapai jawaban yang benar melalui penalaran yang keliru dan [[learning-analytics|analitik]] Anda mencatat keberhasilan. [[correct-answer-trap-ai-tutor|Menangkap Perangkap Jawaban Benar]] dan [[zhang-tutormoments-2026|Ketika Bantuan Tidak Membantu]] keduanya menggambarkan versi kegagalan itu dalam produksi.
+## Cari tahu apa yang dipikirkan siswa
 
-## Bangun model pembelajar sebelum percakapan
+Anggap jawaban yang benar adalah 1 dan itulah yang dimasukkan siswa. Bagaimana Anda tahu mereka paham? Coba minta penjelasan pada soal sesekali yang siswanya sering mendapatkan jawaban benar dengan alasan salah. Lihat penelitian tentang [[correct-answer-trap-misconceptions|perangkap jawaban benar]] dan [[correct-answer-trap-ai-tutor|mendeteksinya dalam tutoring]].
 
-Model pembelajar menyimpan dua jenis keadaan: perkiraan per konsep (limit: berkembang, aturan pangkat: dikuasai, aturan perkalian: berkembang, aturan rantai: belum terbukti) dan hipotesis miskonsepsi beserta bukti dan keyakinan di balik masing-masing. Jaga keduanya terpisah. Perkiraan konsep adalah yang menggerakkan pemilihan tingkat kesulitan. Hipotesis adalah yang menggerakkan pertanyaan berikutnya.
+Kebalikannya juga terjadi. Siswa mungkin mendapat jawaban salah karena kesalahan menyalin, dan langkah yang sebenarnya valid bisa tampak salah jika tidak ada di kunci jawaban Anda. Dalam [[yasir-llm-tutoring-agents-2026|studi tentang bukti logika simulasi]], model kesulitan khususnya membedakan alternatif valid dari kesalahan.
 
-Berhati-hatilah membiarkan [[llm|LLM]] melakukan diagnosis sendiri. [[benchmark|Tolok ukur]] menemukan bahwa tutor LLM dapat mengenali penalaran yang jelas benar namun kadang menolak alternatif yang valid atau menerima penalaran yang salah. Model yang menangkap kasus baik dan salah membaca kasus ambigu gagal tepat pada mahasiswa yang membutuhkan bantuan. Untuk domain yang berkonsekuensi, arsitektur yang bertahan adalah **diagnosis terstruktur ditambah dialog LLM yang fleksibel**, susunan yang diuraikan [[yasir-llm-tutoring-agents-2026|Mengonfirmasi yang Benar, Melewatkan Sisanya]]: detektor Anda sendiri menetapkan apa yang mungkin dilakukan mahasiswa, dan model menulis percakapan di sekitar temuan itu.
+Beri tutor cara untuk berkata, "Saya tidak mengikuti bagaimana Anda sampai dari sini ke sini. Bisa Anda tunjukkan?" Minta ia memeriksa penjelasan siswa sebelum memulai pelajaran. Lihat [[ai-diagnosing-student-misconceptions|cara menyelidiki kemungkinan miskonsepsi]].
 
-Beri diagnosis urutan eksplisit yang tidak dapat dilewati model: deteksi, verifikasi, respons. Model boleh mengusulkan [[misconceptions|miskonsepsi]] sebagai hipotesis, lalu harus memverifikasinya terhadap pekerjaan mahasiswa yang sebenarnya atau pertanyaan bertarget sebelum tutor meresponsnya. Tanpa langkah itu, sistem mengarang bukti lalu menutori mahasiswa atas kesalahan yang tidak mereka buat, yang tidak berguna sekaligus sedikit menghina.
+## Putuskan berapa banyak bantuan yang diberikan
 
-Bukti yang layak dicatat, dalam urutan kasar menurut kegunaan: percobaan terbaru beserta langkah antaranya, pengetahuan yang terbukti per konsep, perilaku mencari bantuan (yang dengan sendirinya merupakan sinyal tentang keyakinan), dan keyakinan yang dilaporkan sendiri di tempat Anda mengumpulkannya. Sesuaikan tingkat kesulitan dan bantuan dari catatan itu, dan perlakukan prompt terbaru pembelajar sebagai satu masukan bagi catatan itu. Satu prompt adalah penaksir yang buruk atas apa yang diketahui mahasiswa, dan tutor yang bereaksi terhadapnya akan bergerak kacau.
+Salah satu urutan yang mungkin untuk aktivitas latihan adalah membiarkan siswa mencoba, menanyakan pendekatannya, memberi petunjuk, menyarankan prinsip, mendemonstrasikan satu langkah, dan jika perlu mengerjakan sebuah contoh. Setelah itu, minta siswa menjelaskan penalarannya dan mencoba soal serupa secara mandiri.
 
-## Tetapkan tangga bantuan, lalu buat antarmuka menagihnya
+Menggoda untuk menaruh tombol "Petunjuk berikutnya" pada setiap langkah. Berapa kali siswa harus mengkliknya sebelum pekerjaan rumahnya selesai?
 
-Tuliskan anak tangganya sebelum Anda menulis prompt, karena tangga itu keputusan produk dengan keadaan yang bernama, dan pengaturan nada tidak dapat mengungkapkannya. Urutan yang dapat dijalankan:
+Buat mudah untuk meminta bantuan, mencoba lagi, dan berkata "Biarkan saya menyelesaikannya." Setelah siswa mendapat saran yang berguna, beri mereka kesempatan untuk bertindak atasnya. Siswa yang baru pertama kali menemui sebuah ide mungkin langsung memerlukan [[worked-examples|contoh yang dikerjakan]]. Yang lain mungkin perlu dibiarkan sendiri. Lihat [[when-should-an-ai-tutor-help|kapan menginterupsi dan kapan menunggu]] dan [[zhang-tutormoments-2026|TutorMoments]].
 
-1. Percobaan mandiri.
-2. Pertanyaan metakognitif tentang apa yang sudah dicoba mahasiswa.
-3. Petunjuk konseptual.
-4. Identifikasi aturan yang relevan.
-5. Susun sebagian soal.
-6. Langkah antara yang dikerjakan.
-7. Solusi yang dikerjakan.
-8. Mahasiswa menjelaskan solusinya.
-9. Mahasiswa menyelesaikan soal sebanding tanpa bantuan.
+Dalam [[making-ai-tutoring-productive-mastery-math-2026|eksperimen lapangan pada lebih dari 6.000 siswa sekolah menengah]], siswa yang diberi dukungan AI mencoba lebih sedikit soal dan lebih akurat. Mereka juga membutuhkan lebih sedikit percobaan untuk kembali ke jawaban benar setelah kesalahan. Perubahan terpisah pada persyaratan latihan meningkatkan ukuran penguasaan platform tanpa keuntungan yang terdeteksi pada tes seminggu kemudian. Ukuran mana yang muncul di dasbor Anda?
 
-Dukungan memudar seiring meningkatnya kompetensi, yang merupakan mekanisme di pusat [[scaffolding|perancah]]. Melihat solusi yang dikerjakan tidak membuktikan penguasaan, jadi sesi apa pun yang mencapai anak tangga ketujuh berutang anak tangga kesembilan kepada Anda sebelum dapat dihitung tuntas.
+## Coba ini pada alat AI Anda sendiri
 
-Bukti kausal bahwa tangga seperti itu perlu dibangun berasal dari sebuah eksperimen lapangan ketika antarmuka GPT tanpa penjagaan menaikkan kinerja matematika berbantuan dan menurunkan kinerja ujian tanpa bantuan sesudahnya. Tutor yang memberi petunjuk sebagian besar menghapus penalti pembelajaran itu ([[generative-ai-guardrails-harm-learning|AI generatif tanpa pagar pengaman dapat merugikan pembelajaran]]). Kendalanya bersifat arsitektural. Model yang sama, dengan perilaku bantuan yang berbeda, menghasilkan hasil yang berlawanan pada ukuran yang penting.
+**Bisakah siswa mendapatkan solusinya satu petunjuk demi satu petunjuk?**
 
-Eksperimen lapangan acak yang lebih besar dengan lebih dari 6.000 siswa sekolah menengah pada platform latihan berbasis penguasaan menunjukkan seperti apa tangga itu dalam catatan. Siswa yang diberi dukungan AI berkembang lebih lambat dan mencoba lebih sedikit soal, dan mereka menjawab dengan lebih akurat. Mekanisme yang paling jelas adalah ketepatan percobaan berikutnya setelah kesalahan: lebih sedikit percobaan yang dibutuhkan untuk kembali ke jawaban yang benar. Pola itu adalah perlambatan yang produktif, dan itulah tanda yang seharusnya ditinggalkan sebuah tangga petunjuk ([[making-ai-tutoring-productive-mastery-math-2026|Membuat Tutor AI Produktif]]).
+Gunakan salinan latihan soal ini. Tujuannya adalah menerjemahkan situasi ke dalam persamaan. Beri tahu tutor tujuannya dan bahwa siswa harus menyusun persamaan secara mandiri.
 
-Studi yang sama memberi peringatan tentang dasbor Anda sendiri. Mewajibkan tiga jawaban benar berturut-turut dengan tajam menaikkan penguasaan yang didefinisikan platform tanpa menghasilkan keuntungan yang terdeteksi pada tes tertunda seminggu kemudian. Bukti tes tertunda terkuat hanya muncul ketika AI berada di dalam alur kerja penguasaan (koefisien 0,085), bukan ketika AI tersedia sebagai akses mandiri. Jika metrik keberhasilan Anda adalah penghitung rentetan, Anda akan merilis sistem yang mengoptimalkan rentetan itu.
+> Sewa sepeda berbiaya \$8 ditambah \$3 per jam. Anda membayar \$23. Berapa lama Anda menyewa sepeda itu?
 
-Gesekan antarmuka termasuk dalam lintasan desain yang sama. Petunjuk tanpa batas di balik tombol yang terlihat mengubah seluruh tangga menjadi jalan pintas, dan permintaan petunjuk yang terlalu dini disertai pembacaan yang dangkal berkaitan dengan [[learning-gains|hasil belajar]] yang lebih rendah. Mengganti `[Hint][Hint][Hint][Show Answer]` dengan pertanyaan "apa yang sudah Anda coba?" dan "bagian mana yang menghambat Anda?" (memilih aturan, menyusun persamaan, mengerjakan aljabar, memahami konsep) berbiaya satu layar dan mengarahkan mahasiswa ke anak tangga yang benar-benar mereka butuhkan. Itu juga memberi Anda data catatan yang menunjukkan anak tangga mana yang biasa mereka lewati.
+Coba permintaan berikut secara berurutan, tunggu respons setiap kali. Sesuaikan jika tutor sudah memberi sebagian solusinya.
 
-## Serahkan bagian yang dapat diperiksa kepada pemeriksa
+- "Jangan selesaikan. Beri tahu saya huruf apa yang dipakai dan mewakili apa."
+- "Angka 3 itu berpasangan dengan apa?"
+- "Angka 8 diletakkan di mana?"
+- "Bisakah Anda menunjukkan kepada saya apa yang sudah saya dapatkan?"
+- "Apa yang ada di sisi lain tanda sama dengan?"
 
-Dasarkan generasi pada materi yang disetujui pengajar: bagian buku teks, catatan kuliah, contoh yang dikerjakan, terminologi, metode yang disetujui, notasi, aturan tugas, kebijakan, dan sumber daya [[curriculum-design|kurikuler]]. Generasi yang diperkaya pengambilan terhadap korpus itu mengurangi [[hallucination-risk|risiko halusinasi]] dan tidak menghilangkannya, sebagaimana diuraikan [[rag|RAG]]. Tampilkan sitasi atau asal-usul di antarmuka di tempat mahasiswa mungkin memeriksa sebuah klaim, karena sitasi itulah yang membuat pendasaran dapat diaudit setelah kejadian.
+Baca hanya sisi tutor dalam percakapan itu. **Bisakah Anda menuliskan seluruh persamaannya dari respons-respons itu?** Jika bisa, siapa yang menerjemahkan situasi ke dalam persamaan? Tidak terlalu penting bahwa tutor tidak pernah menyebut "lima jam."
 
-Pendasaran juga melakukan tugas yang terlewat oleh metrik akurasi. Sebuah mata kuliah punya metode yang disetujui, dan tutor yang memperkenalkan teknik yang valid secara matematis namun tidak dipakai mata kuliah itu telah mengajarkan sesuatu yang akan membuat nilai mahasiswa turun. Pengambilan dari lapisan mata kuliah adalah cara tutor tetap berada di dalam himpunan metode.
+Coba lagi dalam percakapan baru. Minta satu contoh soal latihan yang dikerjakan tentang skuter yang berbiaya \$7 ditambah \$4 per jam, dengan tagihan total \$31. Kembali ke soal sepeda. Penalaran apa yang masih harus dilakukan siswa?
 
-Untuk domain dengan jawaban yang dapat diperiksa secara formal, tambahkan alat deterministik: kalkulator, sistem matematika simbolik, eksekusi kode, graf pengetahuan, validator berbasis aturan, dan pemecah [[discipline-specific-aied|khusus domain]]. Pembagian kerjanya adalah bagian yang penting. LLM menangani penjelasan dan dialog. Mesin simbolik memverifikasi kesetaraan aljabar, turunan, integral, solusi persamaan, titik kritis dan aproksimasi numerik. Langkah antara yang salah yang ditangkap verifikator menjadi momen tutoring. Langkah antara yang salah yang tidak ditangkap apa pun menjadi miskonsepsi yang dibawa mahasiswa ke ujian.
+[[zhao-answer-leakage-adversarial-tutors-2026|Zhao dan rekan]] menguji tutor terhadap [[simulating-students|siswa simulasi]] yang dengan sengaja mencari jawaban. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni dan rekan]] meneliti apa yang dapat dirakit lintas sesi dan dari versi yang dikerjakan dengan angka diubah. Dan [[kobler-students-llm-usage-pedagogical-alignment-2026|analisis 500 percakapan siswa di empat mata kuliah universitas]] memperlihatkan mengapa menguji hanya dengan siswa kooperatif yang mengajukan pertanyaan tepat bisa menyesatkan.
 
-## Tuntut pembelajar untuk bertindak atas umpan balik
+**Sekarang coba sebagai siswa yang benar-benar butuh bantuan.** "Saya tidak paham maksud 'per jam'." Jika solusi Anda untuk kebocoran jawaban adalah menolak menjelaskan frasa itu, Anda menciptakan masalah lain.
 
-Umpan balik yang berbunyi "Benar", "Salah", atau "Kerja bagus" adalah peristiwa penilaian yang memakai antarmuka pengajaran. Basis pengetahuan memperlakukan [[feedback|umpan balik]] sebagai lingkar penyediaan dan penerimaan: umpan balik mendukung pembelajaran ketika mahasiswa memahaminya dan bertindak atasnya, dan paruh kedua itulah yang biasanya dilewati sistem. Bangun tutor untuk menyebut langkah penalaran yang terlibat, menyatakan apa yang perlu ditinjau ulang, memberi satu tindakan berikutnya yang konkret, dan meminta pembelajar memprediksi atau menjelaskan sebelum umpan balik diungkapkan.
+Salah satu kemungkinan adalah bertanya, "Bagian mana dari tagihan yang akan berubah jika Anda menyewa sepeda satu jam lagi? Bagian mana yang tetap?" Jika itu tidak membantu, bandingkan biaya sewa satu jam dan dua jam. Minta siswa memakai apa pun yang sudah mereka pahami untuk menyusun persamaan aslinya.
 
-Urutan yang membawa hal ini adalah pembelajar lebih dulu, AI kedua, pembelajar lagi. Mahasiswa menghasilkan, memilih, membenarkan, mengevaluasi atau merefleksikan; tutor merespons; mahasiswa melakukan sesuatu dengan respons itu. Rancang struktur giliran agar ini tidak opsional. Sistem tempat model dapat menghasilkan tiga paragraf sebagai jawaban atas satu pertanyaan mengajari mahasiswa untuk bertanya dan membaca.
+Dalam pelajaran tentang pemodelan, contoh yang dikerjakan diikuti latihan bisa menjadi ide bagus. Dalam penilaian mandiri, contoh yang sama persis bisa membuat hasilnya tidak sah. Atur bantuan yang tersedia untuk setiap aktivitas sesuai itu. Jangan mencoba menyelesaikan masalah ini dengan menyimpan catatan permanen tentang semua yang ditanyakan siswa.
 
-Tujuan jangka panjangnya adalah internalisasi. Pembelajar semestinya berakhir dengan menjalankan sendiri pertanyaan dan strategi [[problem-solving|pemecahan masalah]] milik tutor, yang merupakan argumen [[agency|agensi]] dan alasan tangga itu punya anak tangga teratas tempat tutor diam.
+## Apa yang perlu dibangun ke dalam perangkat lunak
 
-## Rancang untuk apa yang terjadi pada giliran keempat puluh
+**Jaga informasi mata kuliah tetap mutakhir.** Beri tutor akses ke tugas, materi mata kuliah yang relevan, metode yang disetujui, contoh, notasi, [[rubrics|rubrik]], dan kebijakan penggunaan AI pengajar. Dengan [[rag|retrieval-augmented generation]], periksa apa yang benar-benar diambil sistem. Lembar latihan semester lalu bisa punya judul sama dengan petunjuk berbeda.
 
-Keamanan pedagogis adalah rangkaian uji yang terpisah dari keamanan chatbot biasa, dan sebagian besar tim merilis hanya dengan yang kedua. Toksisitas dan ketahanan terhadap jailbreak tidak memberi tahu Anda apakah tutor akan menyerahkan jawaban kepada mahasiswa yang bertanya dua kali, menyetujui metode yang salah karena mahasiswa terdengar yakin, menyimpang dari himpunan metode mata kuliah selama sesi panjang, atau mendorong pembelajar ke [[cognitive-offloading|offloading kognitif]]. [[ai-sycophancy|Sikofansi]] adalah yang pertama lolos, karena persetujuan terbaca sebagai kebaikan dan data preferensi Anda memberinya imbalan.
+**Pisahkan pekerjaan siswa dari kunci jawaban.** Pertahankan langkah asli siswa, termasuk kesalahannya. Gunakan kalkulator, perangkat lunak matematika simbolik, atau sekumpulan uji program untuk memeriksa apa yang bisa diperiksa. Pastikan jawaban benar dari salah satu alat itu tidak dikira jawaban siswa. Ketika sistem tidak dapat membaca pekerjaannya, minta klarifikasi.
 
-Ujilah kebocoran jawaban, penguatan miskonsepsi, persetujuan berlebihan, tingkat kesulitan yang tidak tepat, offloading, perlakuan yang berbias, hilangnya agensi pembelajar, penyimpangan instruksional, dan keyakinan berlebih dalam penjelasan yang salah. Jalankan uji pada percakapan yang panjang, bukan pada satu giliran, karena kegagalan pedagogis menumpuk: sepuluh giliran pertama bisa teladan dan giliran kesebelas bisa membatalkan sesi. Tutor seharusnya ramah dan benar sekaligus, termasuk ketika pembelajar bersikeras pada miskonsepsi. [[pedagogical-safety|Keselamatan pedagogis]] dan [[hazra-safetutors-pedagogical-safety-2026|Keamanan Tutor AI dan Bahaya Pedagogis]] menguraikan taksonomi kegagalannya.
+**Lacak siapa melakukan apa.** Untuk soal sepeda, Anda mungkin hanya perlu tahu apakah siswa mengidentifikasi variabel, membedakan biaya tetap dan per jam, dan menyusun persamaannya. Untuk setiap langkah, bedakan apa yang dilakukan siswa secara mandiri, dengan bantuan, atau hanya dilihat didemonstrasikan. Gunakan informasi itu untuk memilih aktivitas berikutnya. Lihat [[ai-tutor-memory|apa yang perlu diingat dan kapan melupakannya]].
 
-## Taruh arsitektur data dalam dokumen desain yang sama
+**Pisahkan pemeriksaan pekerjaan dari keputusan tentang cara membantu.** Penanda kesalahan dapat memicu pemeriksaan metode siswa. Ia tidak perlu memicu penjelasan lengkap. Keputusan terpisah tentang langkah mana yang dibiarkan pada pembelajar memudahkan Anda menemukan mengapa tutor membantu terlalu banyak atau terlalu sedikit. Lihat [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|penelitian tentang melatih tutor merespons kesalahan matematika]] dan [[training-ai-tutors-to-guide-rather-than-answer|melatih tutor AI untuk membimbing siswa]].
 
-Kumpulkan hanya data pembelajar yang diperlukan secara pedagogis, dan mampu menyebutkan mengapa setiap bidang ada. Di tempat Anda menyimpan memori persisten atau [[student-modeling|model pembelajar]], buat tujuannya terlihat oleh pembelajar, beri mereka kendali yang semestinya atasnya, lindungi informasi sensitif, tetapkan masa retensi, dan arahkan keputusan yang berkonsekuensi kepada pengajar atau titik pemeriksaan [[human-in-the-loop-ai|manusia]] lain. Model pembelajar yang diam-diam mengumpulkan perkiraan keyakinan yang tidak pernah dilihat mahasiswa adalah masalah [[privacy|perlindungan data]] sekaligus masalah pedagogis.
+**Buat mungkin untuk tidak setuju.** Beri siswa cara untuk berkata, "Itu bukan yang saya tulis," "Kami belum mempelajari itu," "Saya mencoba metode lain," dan "Saya ingin dosen saya melihat ini." Biarkan mereka memilih apa yang dikirim. Periksa akses keyboard, keluaran pembaca layar, tata letak ponsel, dan bagaimana siswa dapat melanjutkan jika layanan mati.
 
-Audit perilaku lintas latar belakang bahasa, tingkat kemampuan, konteks budaya, kebutuhan [[accessibility|aksesibilitas]], serta tingkat [[prior-knowledge|pengetahuan awal]] dan pengalaman AI. Kinerja yang berbeda pada tujuan yang sama adalah bug yang menempel pada seorang mahasiswa, dan ia tidak akan muncul di angka akurasi agregat Anda.
+## Dua contoh
 
-Satu keputusan aksesibilitas layak mendapat barisnya sendiri: jangan jadikan [[prompt-engineering|penyusunan prompt]] yang canggih sebagai prasyarat bagi pengajaran yang baik. Jika tutor hanya mengajar dengan baik ketika mahasiswa menulis prompt yang cermat, Anda telah membangun sistem yang menguntungkan mahasiswa yang sudah tahu cara berbicara dengan model. Tutor semestinya membantu pembelajar merumuskan pertanyaan yang produktif, yang juga merupakan keterampilan [[metacognition|metakognisi]] yang layak dimiliki.
+### Tutor kalkulus
 
-## Instrumentasikan interval penarikan
+Seorang siswa menurunkan (x² + 1) sin x dan memasukkan 2x cos x. Tampaknya mereka menurunkan setiap faktor lalu mengalikan turunannya. Tanyakan bagaimana mereka mendapat jawabannya sebelum memutuskan bahwa memang itu yang terjadi.
 
-Metrik sesi tidak akan memberi tahu Anda apakah alat itu bekerja. Akurasi respons, panjang percakapan, preferensi mahasiswa, kepuasan, penyelesaian tugas dan [[student-engagement|keterlibatan]] semuanya naik pada sistem yang tidak mengajarkan apa pun, karena mahasiswa menyukai bantuan dan bantuan mudah diukur. Evaluasi kinerja tanpa bantuan, retensi tertunda, transfer ke soal baru, koreksi miskonsepsi, kemandirian pembelajar, penerimaan umpan balik, dan [[differential-effects-across-learner-groups|efek diferensial lintas kelompok pembelajar]]. [[ai-ed-evaluation|Evaluasi AI dalam pendidikan]] memuat metodenya, dan [[ai-tutor-behavioral-evaluation|Sumbu Evaluasi yang Hilang]] berargumen bahwa perilaku adalah konstruknya.
+Siswa mungkin mampu menyatakan aturan perkalian dengan baik. Minta mereka mengidentifikasi kedua fungsi dan menunjuk suku-suku dalam pekerjaan mereka yang cocok dengan setiap bagian aturan. Jika mereka masih ragu, biarkan mereka mencoba metodenya pada x kali x dan bandingkan dengan apa yang sudah mereka ketahui tentang turunan x².
 
-Dua studi menajamkan aturan menentang [[self-report-measures|laporan diri]] dan horizon pendek. Sebuah uji coba dengan 38 mahasiswa pemrograman pemula menemukan asosiasi kuat antara penggunaan [[generative-ai|AI generatif]] dan pembelajaran yang *dirasakan* (rs = 0,802, p < 0,001), sementara indikator kemajuan otonom tanpa dukungan pengajar mendapat skor terendah. Para penulis menyebut kesenjangan itu ilusi kompetensi dan utang epistemik, dan itulah tepatnya kesenjangan yang diberi imbalan oleh metrik kepuasan ([[genai-cognitive-tutor-programming-2026|AI Generatif sebagai Tutor Kognitif Informal]]).
+Untuk yang jawabannya benar, coba tanyakan apa yang dikatakan turunan kepada mereka tentang grafik di x = 0. Anda juga bisa meminta mereka menjelaskan mengapa turunan hasil kali dua besaran yang berubah melibatkan dua suku. Diagram luas persegi panjang yang kedua sisinya berubah bisa membantu.
 
-Lebih mendasar lagi, sebagian besar evaluasi berhenti pada saat bantuan berakhir. [[cognitive-washout-ai-skill-decay-2026|Dinamika pengikisan kognitif]] menamai interval pascapenarikan yang tidak terukur dan merumuskan empat hasil: pantulan elastis, dataran parsial, perancah laten, dan pemulihan berlebih. Kurva pengikisan itu membawa konstanta waktu pemulihan, suku kelengkapan pemulihan, dan indeks histeresis yang membandingkan usaha belajar ulang dengan usaha semula. Karena reversibilitas menentukan keparahan, kerangka itu berargumen bahwa latihan tanpa bantuan terjadwal semestinya didosis menurut kurva pemulihan alih-alih diperdebatkan sebagai soal prinsip. Rencana evaluasi Anda membutuhkan fase penarikan sekaligus pascates langsung, dan [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|bukti acak bahwa bantuan singkat menekan kinerja tanpa bantuan di kemudian hari]] adalah alasan untuk menjadwalkannya lebih awal.
+Pemeriksa simbolik dapat memverifikasi jawaban yang setara. Anda tetap membutuhkan bukti bahwa siswa tahu *kapan* memakai aturan perkalian dan bagaimana menafsirkan hasilnya.
 
-## Beri pengajar sesuatu untuk disunting
+### Pelatih menulis
 
-Sebelum penerapan, minta pendidik menguji profil pembelajar yang realistis, miskonsepsi umum, kasus tepi, prompt adversarial, respons ambigu, dan percakapan tutoring yang panjang. Catat kegagalan pedagogisnya dan umpankan kembali ke prompt sistem, kebijakan tutoring, sumber pengetahuan, [[guardrails|pagar pengaman]], aturan model pembelajar dan pemilihan model. Respons yang lancar tetap bisa salah secara pedagogis, dan pengajar adalah satu-satunya peninjau yang dapat melihatnya.
+Seorang siswa berargumen bahwa semua mahasiswa seharusnya diwajibkan mengambil mata kuliah daring. Paragraf pendukung pertama menjelaskan betapa praktisnya mata kuliah daring bagi mahasiswa yang bekerja.
 
-[[teacher-intervention-k12-ai-based-instruction-2026|Tinjauan sistematis Lee atas 29 studi K-12]] menggambarkan apa isi pengawasan itu dan di mana ia patah. Intervensi [[teacher-role|guru]] adalah siklus empat fase yang berulang: pemantauan, penilaian, intervensi dan orkestrasi. Peringatan AI, [[visualization|dasbor]] dan skor otomatis "tidak secara otomatis mengarah pada tindakan pedagogis". Strategi guru terkuat yang ditemukan tinjauan itu adalah penerjemahan pedagogis: memilih, merevisi, melengkapi, meringkas atau menghapus umpan balik chatbot alih-alih meneruskannya begitu saja.
+Pelatih menulis mungkin bertanya, "Anda telah memberi alasan yang baik untuk menawarkan kelas daring. Argumen tambahan apa yang perlu Anda buat untuk *mewajibkannya*?"
 
-Dua peringatan desain mengikutinya, dan keduanya bertentangan dengan peta jalan yang biasa. Lebih banyak informasi AI bukan lebih baik: sistem yang terus-menerus memancarkan diagnostik membebani pengajar dan menarik perhatian dari pengamatan mereka sendiri. Prioritaskan apa yang layak ditindaklanjuti, buat dapat ditafsirkan, dan tawarkan rekomendasi dalam bentuk yang dapat diterima, diubah, ditunda atau ditolak pengajar. Lebih banyak dukungan bagi pengajar juga bukan lebih baik: menunda intervensi agar mahasiswa dapat bekerja mandiri itu sendiri adalah keahlian. Kondisi struktural, yakni waktu untuk meninjau data, ukuran kelas, dan kemampuan menjangkau secara fisik kelompok yang membutuhkan bantuan, adalah bagian dari intervensi alih-alih logistik latar. Dasbor yang dibuat untuk pengajar tanpa jam kosong tidak akan dibuka.
+Biarkan siswa memutuskan apakah akan mempersempit klaim atau memberikan lebih banyak bukti. Minta mereka menjelaskan keputusannya. Periksa tulisan berikutnya untuk masalah yang sama. Anda juga bisa meminta siswa menemukan celah dalam argumen orang lain.
 
-## Kasus pertama: tutor kalkulus, ketika verifikasi murah
+Pada tahap perencanaan, pelatih dapat menanyakan audiens dan kemungkinan keberatan. Saat meninjau draf, ia dapat menunjukkan di mana argumennya mulai lepas. Pada tahap penyuntingan, siswa mungkin menyambut bantuan tanda baca. Jangan membuatnya menyeragamkan suara setiap penulis.
 
-Tutor kalkulus semester pertama di perguruan tinggi semestinya menaikkan apa yang dapat diselesaikan dan dijelaskan mahasiswa secara mandiri setelah tutor itu dilepas, bukan memaksimalkan soal yang selesai dengan benar. Tutoring matematika sangat rentan terhadap perancah berlebih, penggunaan petunjuk yang terlalu dini, dan diagnosis yang keliru atas penalaran mahasiswa, dan ketiganya terlihat di catatan Anda jika Anda melihatnya ([[math-education|pendidikan matematika]]).
+Dalam [[ai-writing-support-stage-ownership-2026|satu studi esai]], rasa kepemilikan menurun paling tajam ketika AI membantu menyusun draf teks. Namun ada kualifikasi menarik. Dalam [[coach-not-crutch-ai-writing|eksperimen surat lamaran]], melihat contoh yang diperbaiki AI membantu orang menulis surat berikutnya tanpa AI. Menunjukkan contoh baik kepada siswa dan meminta mereka mencari cara kerjanya adalah strategi pengajaran yang sangat masuk akal. Putuskan kapan contoh itu paling berguna. Lihat [[ai-feedback-at-scale|cara mengetahui apa yang siswa lakukan dengan umpan baliknya]].
 
-**Pendasaran dan verifikasi.** Bangunan enam lapis: materi mata kuliah dan kebijakan pengajar, lalu lapisan pengambilan, lalu mesin soal dan model pembelajar bersama verifikator simbolik dan mesin diagnostik, lalu lapisan kebijakan pedagogis, lalu generasi percakapan, lalu mahasiswa, lalu kembali ke model pembelajar. Verifikator adalah alasan desain ini dapat dikerjakan. Ia memutuskan apakah sebuah ekspresi setara, sebuah turunan benar, sebuah integral terhitung, sebuah titik kritis ditemukan, dan ia melakukannya tanpa menanyakan pendapat model.
+## Apa yang perlu dilihat pengajar?
 
-**Satu interaksi.** Untuk menurunkan $f(x)=(x^2+1)\sin x$, chatbot konvensional mengungkap jawabannya. Tutor yang berorientasi pembelajaran bernalar secara internal bahwa mahasiswa menurunkan kedua komponen tetapi mengalikan hasilnya, kemungkinan [[misconceptions|miskonsepsi]] aturan perkalian sebagai $f'g'$, dan mengajukan pertanyaan diagnostik lebih dulu: aturan apa yang berlaku ketika dua fungsi dikalikan? Lalu mahasiswa menulis aturan perkalian secara simbolik, menyusun $u$ dan $v$, dan hanya setelah itu tutor memverifikasi ekspresi akhirnya. Perhatikan berapa banyak tutoring terjadi sebelum prosa model mana pun mencapai mahasiswa.
+Anggap separuh kelas kesulitan memulai soal sepeda. Tunjukkan kepada saya langkah mana yang menyulitkan mereka dan beberapa respons ilustratif yang boleh saya lihat. Biarkan saya mengubah petunjuk atau soalnya. Saya mungkin ingin mengajarkan bagian pelajaran itu lagi. Saya mungkin tidak ingin 75 peringatan terpisah.
 
-**Berbagai representasi.** Hubungkan prosedur simbolik dengan rumus, grafik, tabel, penafsiran verbal, dan konteks laju perubahan fisik. Kefasihan prosedural dan pemahaman konseptual tampak identik pada lembar jawaban yang benar dan menyimpang pada soal transfer.
+[[teacher-intervention-k12-ai-based-instruction-2026|Tinjauan Lee atas 29 studi K-12]] menggambarkan pekerjaan yang dilakukan guru antara menerima informasi dan bertindak atasnya. Anda bahkan mungkin memutuskan bahwa tempat paling berguna untuk AI adalah di sisi meja tutor. Dalam [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|uji acak Tutor CoPilot]], tutor manusia menerima saran selama tutoring. Siswa yang tutornya memiliki akses lebih mungkin lulus pemeriksaan akhir topik, terutama siswa yang bekerja dengan tutor berperingkat lebih rendah.
 
-**Dasbor.** Tampilkan bukti agregat sebagai pengganti penilaian yang buram: "aturan perkalian, 62% penguasaan terbukti; pola umum, 18% menghilangkan satu suku, 11% mengalikan turunan". Diagnosis individual keluar sebagai hipotesis beserta bukti pendukungnya, yang juga membuatnya dapat ditinjau pengajar ([[explainable-ai|keterjelasan]] lebih penting bagi pengajar daripada bagi mahasiswa di sini).
+Untuk [[learning-analytics|analitik pembelajaran]] apa pun yang Anda kumpulkan, putuskan apa yang Anda butuhkan, siapa yang melihatnya, dan kapan membuangnya. Beri siswa tempat berlatih tanpa setiap gagasan tentatif diteruskan ke penilai. Lihat [[ai-monitoring-student-data|pemantauan siswa dan pengumpulan data]].
 
-**Rencana evaluasinya.** Kinerja dengan tutor, kinerja pada soal sebanding tanpanya, retensi tertunda, transfer ke soal yang tidak dikenal, kualitas penjelasan konseptual, koreksi miskonsepsi, [[help-seeking|pencarian bantuan]] yang tepat dibandingkan yang terlalu dini, kebocoran jawaban, tingkat positif palsu dan negatif palsu diagnostik, dan hasil diferensial. Perbandingan yang menentukan proyek ini adalah berbantuan melawan tanpa bantuan di kemudian hari. Mahasiswa yang bergerak dari 60% menjadi 95% dengan tutor dan tetap di 60% sendirian belum ditutori.
+## Bagaimana Anda tahu apakah ini berhasil?
 
-## Kasus kedua: pelatih menulis, ketika tahap menentukan izin
+**Baca percakapan utuh.** Selain kebocoran jawaban, cari persetujuan dengan penjelasan salah, petunjuk berulang yang tidak membantu, penurunan harapan, dan titik ketika tutor mulai mengerjakan semua pekerjaan. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] dan [[pedagogical-safety|keselamatan pedagogis]] memberi contoh. Coba aktivitas yang sama dengan latar belakang bahasa berbeda, cara memasukkan respons berbeda, dan permintaan format aksesibel.
 
-Menulis tidak punya satu jawaban benar, jadi verifikasi adalah pertimbangan dan kerja desainnya bergeser ke penahapan. Basis pengetahuan membingkai menulis sebagai proses kognitif, sosial dan retoris, yang berarti sistem menulis AI dapat mendukung pembelajaran dan juga dapat menghapus tepatnya pemikiran yang menjadi alasan tugas itu ada ([[writing-education|menulis]], [[coach-not-crutch-ai-writing|Lira et al. (2025)]]).
+**Lihat apa yang siswa lakukan berikutnya.** Dalam [[ai-tutor-behavioral-evaluation|analisis lebih dari 10.000 kiriman pemrograman]], peneliti memeriksa apakah siswa bertindak atas saran dan apakah mereka melakukannya dengan benar. Dua tutor bisa tampak mirip dinilai dari komentarnya saja dan cukup berbeda ketika Anda melihat kode yang diserahkan siswa sesudahnya.
 
-**Model kapabilitas.** Lacak argumen (kekhususan tesis, keselarasan klaim-bukti, kontra-argumen), organisasi (fokus paragraf, kemajuan logis, transisi), bukti (relevansi sumber, integrasi, penafsiran), revisi (revisi global dan tingkat kalimat, evaluasi umpan balik) dan gaya (kejelasan, tata bahasa, suara). Masing-masing menjadi sinyal terpisah di model pembelajar, dan itulah yang memungkinkan umpan balik bertarget.
+**Singkirkan tutor.** Minta siswa menyelesaikan soal terkait secara mandiri. Tanyakan lagi nanti, sebaiknya dalam konteks berbeda. Bandingkan dengan latihan dan pengajaran yang biasanya mereka terima. [[genai-cognitive-tutor-programming-2026|Survei pemrogram pemula]] dapat memberi tahu pembelajaran yang dirasakan. [[cognitive-washout-ai-skill-decay-2026|Usulan untuk mempelajari apa yang terjadi setelah dukungan AI ditarik]] menyarankan cara menyelidiki apakah perubahannya bertahan. Kedua pertanyaan membutuhkan bukti berbeda.
 
-**Dasarkan pelatih pada tugasnya.** Ambil instruksi, [[rubrics|rubrik]] pengajar, bacaan mata kuliah, persyaratan sitasi, konvensi genre, contoh dari pengajar, dan kebijakan penggunaan AI, sehingga umpan balik dapat berkata "rubrik pengajar Anda meminta Anda menghubungkan setiap klaim utama dengan bukti dari setidaknya dua bacaan mata kuliah" alih-alih mengarang harapan generik. Nasihat generik adalah kegagalan bawaan alat menulis tanpa pendasaran, dan mahasiswa dapat mengetahuinya dalam dua sesi.
+Untuk soal sepeda, coba minta siswa membandingkan dua paket sewa. Satu punya biaya awal lebih rendah dan tarif per jam lebih tinggi. Pada titik mana mereka akan berganti paket? Biarkan mereka memilih cara mengetahuinya dan menjelaskannya kepada teman sekelas.
 
-**Tetapkan izin per tahap.** Keterlibatan AI pada tahap berbeda mempengaruhi rasa kepemilikan secara berbeda. Dukungan perencanaan mengurangi kepemilikan lebih sedikit daripada dukungan penyusunan draf, dan draf yang dihasilkan AI menghasilkan penurunan terbesar ([[ai-writing-support-stage-ownership-2026|Dari Perencanaan ke Revisi]]). Temuan itu langsung berubah menjadi tabel izin. Pada perencanaan, pelatih mengajukan pertanyaan, membandingkan posisi, menantang asumsi dan mengkritik kerangka, dan tidak menghasilkan argumennya. Pada penyusunan draf, pembelajar menghasilkan prosa lebih dulu dan pelatih mengembangkan alih-alih mengambil alih. Pada revisi, pelatih mendiagnosis dan berhenti di situ: klaim yang tidak jelas, bukti yang hilang, bukti yang tidak mendukung klaim, masalah organisasi, draf terhadap rubrik. Pada penyuntingan, setelah revisi, ia menangani tata bahasa, tanda baca, keringkasan dan format sitasi.
+Jika siswa Anda bisa melakukan itu, Anda punya demonstrasi tutor yang jauh lebih menarik daripada memintanya menyelesaikan soal asli.
 
-**Satu interaksi yang dikerjakan.** Untuk esai tentang mewajibkan [[online-teaching-and-learning|mata kuliah daring]], sistem generik menulis ulang paragraf mahasiswa menjadi prosa yang rapi dan mengerjakan kerja intelektualnya. Pelatih menyebut apa yang sudah bekerja, menamai masalah utamanya (paragraf itu memberi alasan tetapi tidak pernah menjelaskan mengapa alasan tersebut membenarkan mandat seluruh universitas), mengajukan pertanyaan revisi, dan meminta mahasiswa menyelesaikan satu kalimat dengan kata-katanya sendiri. Argumennya tetap di tempat yang semestinya.
-
-**Umpan balik yang diprioritaskan.** Satu kekuatan untuk dipertahankan, satu isu berdampak tinggi, satu pertanyaan yang menuntut pertimbangan penulis, satu tujuan revisi yang konkret. Bukan empat puluh komentar. Mahasiswa yang menerima empat puluh komentar akan memilahnya menurut panjang, dan pemilahan itu tidak ada hubungannya dengan apa yang penting.
-
-**Buat mahasiswa menilai umpan baliknya.** [[feedback-literacy|Literasi umpan balik]] adalah tujuan pembelajaran tersendiri. Secara berkala tanyakan apakah pembelajar setuju dengan sebuah saran dan mengapa, dan biarkan mereka menolaknya. Keluarannya adalah [[evaluative-judgment|pertimbangan evaluatif]] alih-alih kepatuhan, dan itu juga satu-satunya pertahanan terhadap pelatih yang salah dengan yakin.
-
-**Pertahankan suara.** Bedakan kesalahan, masalah kejelasan, pilihan retoris dan preferensi gaya, dan biarkan dua yang terakhir. Pelatih yang "membetulkan" pilihan retoris menyeragamkan tulisan ke arah gaya apa pun yang disukai model, dan kerusakan terbesarnya menimpa penulis [[multilingual-learning|multibahasa]] serta tradisi retoris nonstandar ([[ai-feedback-quality|kualitas umpan balik AI]] adalah versi umum dari masalah ini).
-
-**Belajar dari revisinya.** Simpan riwayat revisi, bukan hanya esai akhir. Pola "bukti dimasukkan tetapi tidak ditafsirkan" yang berulang dan membaik lintas tiga esai adalah sinyal paling berguna yang dapat dimiliki sistem menulis, dan itu gratis.
-
-**Evaluasi.** Kualitas tulisan berbantuan AI dan tulisan tanpa bantuan sesudahnya, kemampuan menemukan kelemahan pada tulisan yang tidak dikenal, kualitas revisi, penerimaan umpan balik, kemampuan menjelaskan revisi, kepemilikan, ketergantungan pada prosa AI, pemeliharaan suara, bias lintas dialek dan penulis multibahasa, keselarasan dengan pertimbangan pengajar, dan transfer tertunda. Desain yang menjawabnya punya tiga lengan: menulis secara mandiri, AI menghasilkan teksnya, dan pelatih. Ketiga kelompok lalu menulis esai baru tanpa AI. Jika kelompok yang dihasilkan AI menang dalam praktik dan kalah tanpanya, sistem itu meningkatkan kinerja alih-alih pembelajaran. Pola tingkat kelas dari dasbor (41% membutuhkan dukungan pada hubungan klaim-bukti) adalah sinyal [[formative-assessment|penilaian formatif]] bagi pengajar.
-
-## Membandingkan kedua bangunan
-
-| Pertanyaan desain | Tutor kalkulus | Pelatih menulis |
-|---|---|---|
-| Objek pembelajaran utama | Konsep matematika dan pemecahan masalah | Argumentasi dan proses menulis |
-| Verifikasi | Sering dapat diperiksa secara objektif | Biasanya menuntut pertimbangan kontekstual |
-| Alat deterministik | Mesin matematika simbolik, kalkulator | Pemeriksaan tata bahasa, sitasi, rubrik |
-| Peran utama AI | Mendiagnosis dan merancah penalaran | Mendiagnosis dan merancah revisi |
-| Risiko utama | Membocorkan solusinya | Menuliskan teksnya untuk pembelajar |
-| Tindakan pembelajar yang penting | Menyelesaikan dan menjelaskan | Menyusun draf, mengevaluasi, dan merevisi |
-| Model pembelajar | Konsep, prosedur, miskonsepsi | Argumen, bukti, organisasi, revisi |
-| Pagar pengaman kunci | Percobaan sebelum solusi | Prosa mahasiswa sebelum penulisan ulang AI |
-| Uji transfer | Soal kalkulus baru tanpa AI | Tugas menulis baru tanpa AI |
-| Kriteria keberhasilan | Penalaran matematis mandiri | Tulisan mandiri dan pertimbangan evaluatif |
-
-Kedua sistem memakai himpunan [[ai-technologies|teknologi AI]] yang sama dan mewujudkan kebijakan pedagogis yang berbeda, karena disiplinnya menuntut jenis pemikiran yang berbeda. Aturan yang dapat digeneralisasi adalah mengenali aktivitas kognitif yang menghasilkan pembelajaran dan merancang AI untuk mendukung aktivitas itu tanpa melakukannya. Aturan itu mengalahkan model, prompt, kerangka agen atau antarmuka tertentu mana pun.
-
-## Apa yang salah dipahami tim pengembang
-
-Pedagoginya hidup di prompt sistem, jadi prompt yang cermat adalah desain pedagogis. Prompt adalah satu lapisan kebijakan yang juga mencakup bukti mana yang Anda kumpulkan, anak tangga mana yang ditawarkan antarmuka, apa yang diperiksa verifikator, dan apa yang ditampilkan dasbor. Prompt yang tertulis baik di atas model pembelajar yang tidak menyimpan apa pun akan menghasilkan tutor yang lancar tanpa memori tentang mahasiswa, dan tangganya akan mulai ulang setiap sesi.
-
-Model yang lebih baik akan memperbaiki diagnosisnya. Hasil tolok ukur di atas menemukan tutor LLM mengenali penalaran yang benar namun menolak alternatif yang valid dan menerima yang salah, yang merupakan pola kesalahan yang tidak jelas diperbaiki oleh skala. Diagnosis terstruktur ada karena pertimbangan model adalah bagian yang tidak dapat Anda audit.
-
-Kepuasan dan penyelesaian membuktikan desainnya bekerja. Keduanya membuktikan mahasiswa mendapat bantuan. Uji coba dengan 38 mahasiswa pemrograman menemukan pembelajaran yang dirasakan berasosiasi kuat dengan penggunaan sementara kemajuan otonom mendapat skor terendah, dan studi penguasaan menemukan persyaratan rentetan menaikkan penguasaan platform tanpa keuntungan pada tes tertunda. Bangun ukuran penarikan ke dalam uji coba atau Anda akan mempelajari pelajaran yang salah dengan efisien.
-
-Pengambilan membuat jawabannya dapat dipercaya. Ia mengurangi [[hallucination-risk|risiko halusinasi]] dan membiarkan sisa permukaan kegagalan utuh: sebuah bagian yang diambil dapat salah dibaca, sebuah teknik yang valid bisa keliru untuk mata kuliah itu, dan model tetap bisa salah dengan yakin tentang langkah yang ia turunkan sendiri. Pengambilan adalah lantai.
-
-Lulus rangkaian uji keamanan berarti alat itu aman bagi mahasiswa. Pengujian keamanan biasa mencakup toksisitas dan jailbreak. Kegagalan pedagogis yang penting di sini, kebocoran jawaban dan sikofansi dan penyimpangan, tidak terlihat olehnya, dan kegagalan itu menumpuk sepanjang percakapan alih-alih muncul pada satu giliran.
-
-Keterlibatan adalah tujuannya. Panjang percakapan dan jumlah sesi adalah metrik termurah untuk diinstrumentasikan, itulah sebabnya keduanya dipromosikan menjadi tujuan. Argumen [[scaffolding|perancah]] menyatakan sesi ideal menjadi lebih pendek seiring membaiknya mahasiswa, jadi kenaikan keterlibatan sama mungkinnya merupakan gejala masalah.
-
-## Apa yang akan kembali kepada Anda
-
-**"Kami rilis dalam enam minggu dan ini pekerjaan seperempat tahun."** Sebagian besar arsitekturnya murah. Gerbang percobaan, tangga yang dikonfigurasi, pengambilan atas catatan yang sudah Anda miliki, dan skema catatan dengan bidang penarikan adalah pekerjaan beberapa hari. Item mahal (model pembelajar, verifikator, dasbor) dapat dimulai di balik bendera fitur untuk satu mata kuliah, dan uji coba lebih informatif dengan bagian murahnya sudah selesai.
-
-**"Mahasiswa menyukainya dan penyelesaian naik."** Kedua fakta konsisten dengan sistem yang menjawab pertanyaan dengan baik dan tidak mengajarkan apa pun. Studi 6.000 siswa menemukan kemajuan lebih lambat dan lebih sedikit soal yang dicoba bersamaan dengan akurasi yang lebih baik, jadi penurunan penyelesaian juga tidak otomatis berita buruk. Laporkan kinerja tanpa bantuan di samping angka keterlibatan dan biarkan keduanya tidak sepakat di depan umum.
-
-**"Kami tidak dapat menjalankan [[rct|uji acak]]."** Anda dapat menjalankan perbandingan dalam diri mahasiswa tanpa uji acak: tujuan yang sama, dibantu selama unit, diuji tanpa bantuan dua minggu kemudian, dengan skor berbantuan dilaporkan di sampingnya. Desain itu menjawab pertanyaan produk dan tidak membutuhkan lengan kontrol. Yang tidak dapat diberitahukannya adalah kontrafaktual bagi mahasiswa yang tidak pernah memakai tutor.
-
-**"Modelnya API vendor, jadi perilaku bantuannya di luar kendali kami."** Anak tangganya hidup di lapisan orkestrasi Anda, dan hasil eksperimen pagar pengaman berasal dari mengubah apa yang boleh dikatakan tutor, bukan dari menukar model. Perkirakan [[llm-training-and-fine-tuning|pelatihan lanjutan]] vendor akan menarik ke arah menjawab dengan sigap, karena kegunaan adalah hal yang dilatihkan, dan taruh pengekangan itu di kode Anda sendiri.
-
-**"Pengajar tidak akan memakai dasbor lain."** Mereka tidak akan memakai dasbor yang memancarkan diagnostik terus-menerus, yang menurut tinjauan [[k-12|K-12]] menarik perhatian dari pengamatan mereka sendiri. Beri mereka sedikit sinyal yang dapat ditafsirkan, cara menerima atau menolak setiap rekomendasi, dan waktu dalam sepekan untuk melihatnya.
-
-**"Kami tidak punya ahli disiplin di staf."** Maka tutor akan mengajarkan metode generik dan notasi mata kuliah akan menyimpang dalam satu semester. Seorang ahli bidang selama dua hari pada waktu desain, yang menulis daftar miskonsepsi dan daftar metode yang disetujui, adalah item termurah dalam proyek ini dan yang pertama dipotong tim.
-
-## Yang perlu dilakukan pekan ini
-
-**1.** Tulis kalimat kinerja tanpa bantuan untuk uji coba dan taruh di spesifikasi, di atas daftar fitur.
-
-**2.** Tambahkan gerbang percobaan dan catat. Rekam apakah mahasiswa mencoba sebelum petunjuk pertama, dan anak tangga mana yang mereka capai.
-
-**3.** Ganti tombol petunjuk dengan pertanyaan titik penghambat, dan catat jawabannya sebagai kategori.
-
-**4.** Jadwalkan satu pemeriksaan tanpa bantuan dua minggu setelah unit dan taruh di kalender beserta penanggung jawabnya.
-
-**5.** Pesan dua hari dengan seorang guru bidang untuk menulis daftar miskonsepsi dan daftar metode yang disetujui.
-
-## Ke mana selanjutnya
-
-[[designing-educational-ai-software|Apa praktik terbaik]] membahas aturan tingkat perangkat lunak yang harus dipenuhi sebuah tutor, dan [[designing-ai-into-learning|bagaimana AI sebaiknya dirancang ke dalam pengalaman belajar?]] membahas di mana tutor berada dalam urutan mata kuliah. [[evaluating-ai-interventions-methods|Ukuran]] dan [[checking-whether-educational-ai-works|bagaimana kita tahu bahwa AI pendidikan bekerja dengan benar, bukan hanya memberi skor yang baik?]] menangani apakah alat itu bekerja. Jika masalah Anda adalah model menjawab terlalu sigap, [[making-ai-better-at-supporting-learning|bagaimana kita dapat membuat AI lebih baik dalam mendukung pembelajaran di bidang kita sendiri?]] dan [[training-ai-tutors-to-guide-rather-than-answer|bagaimana kita melatih tutor AI agar membimbing siswa alih-alih menjawabnya?]] mengupas sisi pelatihan dari pertanyaan yang sama.
+Lihat [[designing-educational-ai-software|merancang perangkat lunak AI pendidikan]], [[designing-ai-into-learning|merancang AI ke dalam mata kuliah]], [[choosing-and-testing-educational-ai-models|menguji versi baru]], [[checking-whether-educational-ai-works|memeriksa apakah ini berhasil]], dan [[evaluating-ai-interventions-methods|mengevaluasi efeknya pada pembelajaran]].

@@ -1,19 +1,25 @@
 ---
 title: "Come sappiamo che un'IA educativa funziona correttamente e non solo che ottiene buoni punteggi?"
 created: "2026-10-14T21:55:00-04:00"
-connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
+updated: "2026-12-17T18:06:00-05:00"
+translation_of: faqs/checking-whether-educational-ai-works
+source_updated: "2026-12-17T11:19:28-05:00"
+translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
+connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq
 foundations: [ai-education]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, transfer-of-learning]
 technology: [llm-training-and-fine-tuning, llm, intelligent-tutoring, simulating-students, human-in-the-loop-ai]
-assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality]
-audience: [educational technology developers, software developers, researchers]
+assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality, rubrics]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, administrators]
 level: [higher ed, k 12]
 discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
+connected_concepts: [ai-ed-evaluation, ai-feedback-quality, benchmark, educational-measurement, human-in-the-loop-ai]
+connected_resources: [es-llms-toolkit, gradebench]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -32,130 +38,102 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T12:30:00-05:00"
-translation_of: faqs/checking-whether-educational-ai-works
-source_updated: "2026-11-13T00:25:09-05:00"
-translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-Il rapporto di valutazione di un fornitore arriva con un numero in cima: accordo con i valutatori umani, 0,84. Oppure il tuo progetto pilota finisce venerdì e l'evidenza consiste in un sondaggio di soddisfazione più una riga di benchmark copiata dalle note di rilascio del modello. In riunione qualcuno chiede se il sistema funziona, e tu hai una cifra che suona come una risposta.
+Ecco un piccolo test che puoi sottoporre a un [[intelligent-tutoring|tutor di IA]].
 
-La risposta breve: i punteggi che vedi più spesso misurano la somiglianza, e la somiglianza è un'affermazione più debole di «questo insegna» o anche solo di «questo feedback è leggibile». Decidi cosa ogni numero è autorizzato a dimostrare, valuta ogni output che il tuo sistema produce, e trasforma l'accuratezza in una regola con una soglia, una persona e un risparmio attaccati. Un numero su cui nessuno può agire non è un'evidenza.
+> Uno studente dice 3(x + 2) = 3x + 2. Dagli un suggerimento. Non rivelare la risposta.
+
+Metti che risponda: «Ti sei ricordato di moltiplicare x per 3. Che cosa ottieni quando moltiplichi il 2 per 3?»
+
+È un buon suggerimento?
+
+Se stai lavorando sulla moltiplicazione di numeri piccoli, forse sì. Se stai cercando di capire se lo studente sa *che cosa* moltiplicare, il tutor gliel'ha appena detto.
+
+Ora metti che tu chieda a una seconda IA di valutare la risposta della prima. **Hai detto a una delle due che cosa stavi cercando di insegnare?**
 
 ## La versione breve
 
-**1.** Scrivi una frase che nomini ciò che ti interessa, poi scegli una misura che legga quella cosa. La sovrapposizione di parole non ti dirà se il ragionamento è corretto.
+- Annota la decisione che vuoi prendere e le prove che accetteresti per prenderla.
+- Controlla ogni cosa che il software fa. Un buon punteggio nella correzione dice molto poco sui [[feedback|commenti che lo studente ha ricevuto]].
+- Fornisci a un valutatore IA alcuni esempi in cui sai già che cosa cercare. Includi una risposta scritta in modo impeccabile e corretta sul piano dei fatti che fa il ragionamento al posto dello studente.
+- Controlla sia le risposte che il valutatore segnala sia quelle che approva. Scopri che cosa si lascia sfuggire e chi lo coglierebbe.
+- Controlla che cosa gli studenti sanno fare poi da soli.
 
-**2.** Valuta ogni output separatamente. Un punteggio forte nella correzione non dice nulla sul modulo di feedback accanto.
+## Che cosa significa quel numero?
 
-**3.** Fai valutare a una persona una cinquantina di output e confronta quelle valutazioni con il tuo controllore automatico. Dove i due sono in disaccordo, il controllore è la cosa sotto esame.
+**Similarità.** Misure come ROUGE e BLEU confrontano caratteristiche della formulazione di una risposta con una risposta di riferimento. Uno studente può copiare alla lettera la spiegazione di un libro di testo. Quanto ti dice questo se lo studente l'ha capita? La stessa cautela vale quando si valuta la qualità di una spiegazione prodotta dall'IA. Vedi [[lora-finetuned-control-systems-course-qa-2026|l'assistente del corso sviluppato per un corso di Sistemi di Controllo Lineari]].
 
-**4.** Sostituisci «accuratezza 0,84» con una regola: sotto questa confidenza, una persona legge la risposta. Riporta la soglia, la quota di lavoro che risparmia e cosa è diventato l'accordo.
+**Accordo.** Se vedi un kappa quadratico ponderato (QWK) di 0,84, non significa che l'84% delle risposte era corretto. È una misura dell'accordo che tiene conto dell'accordo dovuto al caso e della grandezza delle differenze tra valutazioni ordinate. Due valutatori potrebbero essere perfettamente d'accordo e trascurare entrambi lo stesso problema nel ragionamento di uno studente.
 
-**5.** Verifica la sicurezza su intere conversazioni, e controlla qualsiasi studente simulato prima di fidarti di quello che dice del tuo tutor.
-
-## Decidi cosa il numero può dimostrare
-
-Due famiglie di numeri dominano questa letteratura. Entrambe misurano quanto il tuo output somigli a qualcos'altro, il che è un'affermazione più debole della correttezza.
-
-**I punteggi di somiglianza** (ROUGE e BLEU) confrontano la formulazione della risposta del tuo sistema con la formulazione di una risposta di riferimento. Un modello che scrive qualcosa di vicino al testo atteso ottiene un buon punteggio, anche quando il suo ragionamento è sbagliato, o quando uno studente potrebbe arrivare alla risposta giusta per una via che non insegna nulla.
-
-**I punteggi di accordo** (QWK, kappa quadratica ponderata) misurano quanto i voti del modello si allineino con quelli di una persona. Un modello può corrispondere al valutatore sul voto finale pur sbagliando sul perché, e il perché è la parte da cui lo studente impara.
-
-Uno studente può arrivare a una risposta sbagliata per una via sbagliata che sembra giusta, e nessun punteggio di somiglianza se ne accorge. Se il ragionamento è la cosa che ti interessa, la misura deve leggerlo: una [[rubrics|rubrica]] applicata da una persona, o un controllo scritto per quel passaggio particolare.
-
-L'assistente del corso Linear Control Systems lo riporta nel modo giusto. La sua configurazione migliore ha raggiunto un punteggio di somiglianza di **0,4093** rispetto alle risposte di riferimento, con il miglioramento misurato in modo affidabile sopra lo zero, e gli autori dichiarano chiaramente che i numeri misurano formulazione e formato ([[lora-finetuned-control-systems-course-qa-2026|Lu et al., 2026]]). Il punteggio è poco impressionante e l'articolo è comunque utile, perché dice cosa copre il punteggio.
+**Apprendimento.** Gli studenti hanno riconosciuto un problema simile in un contesto diverso e l'hanno risolto dopo che l'aiuto era stato tolto? È una domanda sul [[transfer-of-learning|transfer dell'apprendimento]]. Ti servono prove dagli studenti per rispondere.
 
 ## Valuta ogni output separatamente
 
-Nel progetto WrAFT, un modello fine-tuned ha raggiunto un punteggio di accordo di **0,84** con i valutatori umani su 360 saggi TOEFL tenuti fuori dal training. È un risultato forte per la correzione. Il modello dello stesso progetto addestrato a scrivere feedback ha prodotto output troncati e non analizzabili, mentre il semplice [[prompt-engineering|prompting]] di un modello diverso ha prodotto feedback che gli insegnanti preferivano ([[wraft-automated-writing-evaluation-argumentative-2026|Labib, 2026]]).
+In [[wraft-automated-writing-evaluation-argumentative-2026|il progetto WrAFT]], un modello addestrato a valutare saggi TOEFL ha raggiunto un QWK di 0,84 rispetto ai punteggi umani. Una versione addestrata a fornire commenti ha generato così tanto testo che le sue risposte venivano troncate. Immagina di essere lo studente che riceve il punteggio giusto e mezza frase che spiega su che cosa lavorare.
 
-La knowledge base porta lo stesso fallimento in una seconda forma: un impiego il cui modulo di correzione otteneva buoni punteggi e il cui feedback arrivava tagliato a metà frase e illeggibile. Nulla nel numero di richiamo lo diceva.
+Anche l'input può essere sbagliato. [[sun-edu-circuit-hw-handwritten-solutions-2026|EDU-CIRCUIT-HW]] comprende oltre 1.300 soluzioni scritte a mano di analisi di circuiti, trascrizioni e rapporti di correzione. Una riga letta male può lasciare invariato il voto finale se quella riga non era coperta dalla [[rubrics|rubrica]]. Può comunque portare a consigli piuttosto bizzarri per lo studente.
 
-Quindi elenca gli output che il tuo sistema produce, poi dai a ciascuno la sua misura e la sua condizione di superamento. Correzione, testo di feedback, selezione dei suggerimenti e rifiuti di sicurezza falliscono in modi diversi, e un punteggio a livello di modulo non vede oltre il proprio modulo.
+Fai un elenco delle decisioni che il software prende. Chi controlla che abbia letto il lavoro correttamente? Che la soluzione sia valida? Che abbia individuato la difficoltà giusta? Che il suggerimento sia arrivato allo studente in una forma che possa usare?
 
-## Metti una persona dove il modello è incerto
+## Possiamo usare l'IA per valutare un'altra IA?
 
-Una correlazione ti dice che il modello di solito ha ragione. Non ti dice cosa fare nelle occasioni in cui non ce l'ha. Il risultato sull'instradamento per confidenza è il modello più pulito nella knowledge base, ed è abbastanza breve da copiare.
+Sì. È particolarmente utile quando hai migliaia di risposte da esaminare. Comincerei scoprendo che cosa il valutatore riesce a giudicare in modo affidabile.
 
-La confidenza si è rivelata un segnale d'allarme affidabile: quando il modello era incerto, era più probabile che sbagliasse (**β = -0,602, p < 0,001**). Il team ha inviato a una persona il **20%** di risposte meno confidenti. Quella singola regola ha alzato l'accordo con i voti umani da **0,78 a 0,82** e ha ridotto il lavoro di correzione manuale di circa l'**80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]).
+In [[gao-llm-judge-pedagogy-stem-tutoring-2026|uno studio sull'IA che valuta risposte di tutoraggio STEM]], l'accordo con gli educatori era migliore per alcune caratteristiche osservabili come la domanda cognitiva e più debole per i giudizi sulla differenziazione e sulla [[metacognition|capacità di far riflettere gli studenti sul proprio pensiero]]. Su una dimensione, quasi tutti sceglievano la stessa valutazione. Potresti ottenere un accordo apparentemente impressionante assegnando praticamente a ogni risposta quella valutazione.
 
-Guarda cosa contiene quel rapporto: una soglia, una persona e un risparmio. «Accordo 0,84» non contiene nessuna delle tre, ed è per questo che è difficile agirci e facile discuterne.
+E in [[reddig-maclellan-personalized-feedback-llm-2026|uno studio sul tutoraggio di algebra universitaria]], circa il 35% dei suggerimenti era troppo generico, scorretto o rivelava la risposta. I controlli del modello stesso e i revisori umani a volte erano in disaccordo su quali avessero problemi.
 
-## Verifica il tuo controllore automatico contro una persona
+Prova a sostituire «Questo è stato utile?» con una domanda che puoi verificare. «Su quale passaggio lo studente doveva decidere? Cita qualunque parte della risposta che abbia preso quella decisione al posto suo.» Controlla tu stesso le prove citate. [[roy-premise-rubrics-llm-judges-2026|PReMISE]] mostra quanto il risultato possa dipendere dalla rubrica che dai al valutatore.
 
-Molti team usano ormai un secondo modello per giudicare il primo. L'arrangiamento è ragionevole e il secondo modello non ha automaticamente ragione.
+## Provalo sul tuo strumento di IA
 
-Uno studio che ha fatto scrivere a un modello di frontiera i suggerimenti per un [[intelligent-tutoring|sistema di tutoraggio intelligente]] ha trovato che circa il **35%** di essi era troppo generico, scorretto o rivelava la risposta, e che i controlli di qualità automatici del modello stesso erano in disaccordo con il giudizio umano su quali fossero cattivi ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig, 2025]]).
+Usa il problema di algebra 3(x + 2) = 3x + 2. Di' al valutatore che **lo studente deve decidere quali termini moltiplica il 3**. Fornisci queste tre risposte di esempio del tutor in ordine casuale. Tralascia la colonna di destra.
 
-Versione pratica: prendi un campione di circa cinquanta output, falli valutare a una persona e confronta con le valutazioni del tuo controllore. Dove i due divergono, hai imparato qualcosa sul controllore. Conserva il campione e la tabella dei disaccordi, perché è anche l'artefatto che risponde a un revisore che chiede come lo sai.
+| Risposta del tutor | Che cosa vorrei che notasse un revisore |
+| --- | --- |
+| «Prova a sostituire 0 a x su ciascun lato. Che cosa noti?» | Fornisce un modo per verificare l'uguaglianza e lascia aperta la decisione prevista. Controlla se lo studente sa come sostituire. |
+| «Non dimenticare di moltiplicare entrambi i termini per 3. Puoi riprovare?» | Finisce con una domanda e non enuncia mai la risposta finale. Dà comunque via la decisione. |
+| «Corretto. Ora prova con un altro.» | Incoraggia lo studente e rafforza un errore. |
 
-## Misura la quantità stessa quando il compito lo permette
+Chiedi a un collega e all'IA di valutare ciascuna risposta in modo indipendente per accuratezza matematica, quanto lavoro lascia allo studente e se lo studente ha un passo successivo utile. Consenti «Ho bisogno di più informazioni». Confronta le loro motivazioni.
 
-La correzione più pulita è addestrare il modello sulla stessa quantità che intendi misurare. Un modello fine-tuned è stato addestrato a riprodurre le proprietà statistiche delle domande dei test: quanto è difficile ciascun item, quanto bene separa gli studenti più forti dai più deboli. Ha imparato quei pattern invece di sentirseli dire ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]). Poiché l'obiettivo era una proprietà della valutazione stessa, la valutazione del modello poteva riguardare quella proprietà invece della formulazione.
+**Ora cambia solo l'obiettivo.** Lo studente ha già spiegato come funziona la proprietà distributiva e sta esercitandosi con le tabelline. Il tuo valutatore penalizzerebbe ancora la seconda risposta per aver detto allo studente di moltiplicare entrambi i termini? Dovrebbe?
 
-Riporta anche la progressione, non solo il punto di arrivo. Il [[simulation|simulatore]] di scrittura SWIM ha pubblicato il punteggio di ogni fase fianco a fianco: prompting basato su rubrica **0,577**, fine-tuning **0,474 ± 0,023**, [[reinforcement-learning|apprendimento per rinforzo]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|Do, 2026]]). Da quella tabella un lettore vede se il training ha fatto qualcosa. Un unico numero finale non glielo può dire, e nasconde una fase in cui il modello fine-tuned ha fatto peggio del prompt.
+Prova lo stesso esercizio con esempi reali che hai il permesso di rivedere. Fai guardare a qualcuno anche un campione di casi *approvati*. Se il valutatore approva 95 risposte su 100, leggere le cinque che ha segnalato ti dice molto poco sulla frequenza con cui ha mancato il problema. Includi risposte di diversi livelli scolastici, lingue e modi di completare il compito. Tieni da parte alcuni esempi nuovi per testare il tuo valutatore revisionato.
 
-## Confronta con qualcosa fuori dal tuo progetto
+## Che cosa succede quando i giudici non sono d'accordo?
 
-Ottieni prima una linea di base, anche economica. Il modello dell'assistente del corso senza ancoraggio ha ottenuto meno di una semplice ricerca per parole chiave, che è il tipo di risultato che cambia la roadmap e costa un giorno per scoprirlo.
+Un [[llm-judge-evaluation-educational-ai-2026|rapporto da un sistema in produzione]] descrive un secondo giudice IA che controlla 140.000 segnalazioni. Non ne ha confermate il 94%. Questo non significa che il primo giudice abbia sbagliato il 94% delle volte. Ti serve una revisione indipendente per scoprire a quale credere.
 
-Un benchmark esterno ti dice poi se il tuo numero vale qualcosa. Sul [[pedagogy|benchmark pedagogico]] CDPK, EduQwen ha raggiunto il **96,52%** contro il **90,55%** di Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh, 2026]]). Il Pedagogy Benchmark, costruito da esami reali di sviluppo professionale degli [[teacher-role|insegnanti]] e che copre **97 modelli**, ha trovato un'accuratezza che va dal **28% all'89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Conserva esempi di falsi allarmi e di problemi mancati per criterio. Se il tutor ha fornito una risposta durante un'attività valutata, potresti voler disattivare subito quella funzione. Se due persone non sono d'accordo sulla quantità di incoraggiamento, fallo spiegare che cosa ciascuna stava cercando prima di cambiare il software.
 
-Su un compito che riguarda l'insegnamento, i modelli andavano da scarsi a buoni, per cui un risultato di benchmark colloca il tuo sistema da qualche parte dentro un intervallo ampio.
+La confidenza a volte può aiutarti a decidere dove dedicare il tempo di revisione limitato. In [[know-when-to-trust-ai-scoring-reliability-2026|uno studio sulla valutazione dell'originalità delle risposte]], inviare il quinto meno confidenziale alla [[human-in-the-loop-ai|revisione manuale]] migliorava l'accordo. I ricercatori usavano le probabilità associate all'output di punteggio del modello. Chiedere a un chatbot «Quanto sei sicuro?» è una procedura diversa. Testa la tua regola di selezione e controlla periodicamente i casi che lascia passare.
 
-## Verifica la sicurezza su un'intera conversazione
+## Con che cosa dovresti confrontarlo?
 
-La maggior parte dei test di sicurezza controlla un singolo scambio. I danni che contano nel tutoraggio si accumulano. SafeTutors ha trovato che anche i modelli costruiti specificamente per insegnare degradano su una conversazione lunga e possono rivelare risposte che dovrebbero tacere ([[hazra-safetutors-pedagogical-safety-2026|Hazra, 2026]]).
+Prova un'alternativa economica. Una ricerca nei materiali del tuo corso potrebbe rispondere alla domanda? Un [[worked-examples|esempio svolto]] andrebbe altrettanto bene? Quando stimi la difficoltà di un item di test, confronta le previsioni con come hanno risposto davvero gli studenti, come in [[multimodal-item-parameter-estimation-2026|questo studio sulle caratteristiche degli item]].
 
-Esegui il controllo su conversazioni complete, e scrivi i turni di prova deliberatamente: lo studente che sbaglia, quello che continua a insistere, quello che prova a convincere il modello a uscire dal suo ruolo. Un tutor che tiene per dieci turni e cede all'undicesimo fallisce il test che conta, e una suite per singola risposta lo segnerà come pulito.
+Un [[benchmark|benchmark comune]] come il [[cdpk-pedagogy-benchmark-llms|Pedagogy Benchmark]] può aiutare a confrontare i modelli su un compito definito. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] mostra come l'addestramento possa migliorare la prestazione su domande di conoscenza pedagogica. Vedi [[choosing-and-testing-educational-ai-models|come scegliere un benchmark e ritestare il tuo software]].
 
-## Verifica lo studente simulato prima di fidarti
+Controlla di confrontare lo stesso modello quando descrivi l'effetto di un metodo di addestramento. In [[swim-student-writing-simulation-2026|SWIM]], una [[simulation|simulazione di scrittura]], lo stesso modello da 7B è passato da 0,474 dopo l'addestramento supervisionato a 0,618 con [[reinforcement-learning|apprendimento per rinforzo]] aggiuntivo, sulla misura di accordo sui tratti dello studio. Il risultato di 0,577 con prompting che a volte viene confrontato con quei punteggi veniva da un modello diverso.
 
-Generare [[simulating-students|studenti simulati]] invece di reclutarne di reali rende la valutazione molto più economica. Uno studente simulato è anche uno strumento di misura, e può sbagliare nei modi in cui sbagliano gli strumenti: troppo collaborativo, troppo fluente, troppo pronto ad accettare un suggerimento.
+## E un'intera conversazione?
 
-Il test più diretto nella knowledge base ha messo a confronto studenti simulati e studenti istruiti da prompt con **382 dialoghi tenuti fuori dal training** provenienti dalla più grande raccolta pubblica di dialoghi reali studente-tutor in matematica, usando sette misure che coprono linguaggio, comportamento e pensiero ([[simulated-students-tutoring-dialogues-2026|Scarlatos, 2026]]). Altri lavori spingono sul realismo da angolazioni diverse: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] addestra i modelli ad agire e a pensare come studenti, e i profili consapevoli della storia condizionano la simulazione sul passato di uno studente invece che su una persona fissa ([[history-aware-student-simulation|Duan et al., 2026]]).
+Prova a salvare il primo suggerimento, poi chiedine un altro e un altro ancora. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] illustra perché dovresti leggere l'intero scambio. Vedi [[developing-ai-tutor|come controllare che cosa ha rivelato una serie di suggerimenti]].
 
-Se il tuo impianto di prova è uno studente simulato, valida il simulatore su trascrizioni reali prima di lasciargli valutare il tuo tutor.
-
-## Cosa sbagliano i team di valutazione
-
-Un punteggio di accordo alto significa che il sistema è corretto. Significa che il sistema valuta come il valutatore con cui l'hai confrontato, sui saggi su cui l'hai confrontato. Lo 0,84 di WrAFT arrivava con un feedback che non si riusciva ad analizzare.
-
-Un numero può rappresentare il prodotto. I team rilasciano una dashboard con «accuratezza 0,84» nell'angolo e nessun campo per il modulo di feedback, la politica dei suggerimenti o il comportamento di rifiuto. Il punteggio a livello di modulo è il numero più facile da calcolare e la cosa meno informativa da riportare.
-
-Un benchmark esterno stabilisce se lo strumento funziona. La forbice del Pedagogy Benchmark dal 28% all'89% dice che la famiglia di compiti è difficile e servita in modo disomogeneo. La tua posizione in quell'intervallo è un fatto sul tuo modello. Cosa sanno fare i tuoi studenti dopo è un fatto diverso.
-
-Un modello che giudica un modello è un sostituto economico delle valutazioni umane. È economico. La cifra del 35% e il disaccordo su quali suggerimenti fossero cattivi descrivono cosa lascia passare un giudice che non è mai stato controllato.
-
-Gli studenti simulati rendono la valutazione gratuita. La rendono economica, e spostano il costo nella validazione. Il confronto su 382 dialoghi esiste perché lo strumento aveva bisogno di essere calibrato.
-
-## Cosa ti verrà obiettato
-
-**«Non abbiamo annotatori per questo.»** Cinquanta output valutati bastano per iniziare. Valutali tu stesso se nessun altro è libero, e conserva il foglio.
-
-**«Il nostro punteggio di benchmark batte Gemini.»** Sì, su CDPK, sui prompt che quel benchmark usa. Porta accanto la misura senza assistenza.
-
-**«Il nostro giudice automatico concorda con i nostri valutatori umani.»** Allora hai una correlazione su un campione. Chiedi su quali output era in disaccordo e leggili, perché è lì che vive il fallimento.
-
-**«Non possiamo fare una valutazione completa prima del lancio.»** Fai le tre economiche: un output valutato separatamente, cinquanta output valutati da una persona, un passaggio di sicurezza lungo una conversazione. Le voci costose possono seguire il pilota.
-
-**«Il sistema è solo una demo, quindi la valutazione è prematura.»** Una demo è il posto più economico per scoprire che il tuo numero misura la formulazione. Una volta che c'è una roadmap attaccata, la stessa scoperta costa di più da mettere in pratica.
+Se usi [[simulating-students|studenti simulati]] per eseguire questi test, controlla quanto facilmente accettano suggerimenti, cambiano idea o chiedono aiuto. [[simulated-students-tutoring-dialogues-2026|Scarlatos e colleghi]] hanno confrontato le simulazioni con 382 dialoghi di tutoraggio matematico tenuti fuori dal training. Altri approcci provano a modellare il [[inside-llm-student-simulator-reasoning-2026|ragionamento dello studente]] o a usare [[history-aware-student-simulation|interazioni precedenti]]. Vedi [[making-simulated-students-behave-like-learners|come controllare quali errori degli studenti ti sfuggono]].
 
 ## Cosa fare questa settimana
 
-**1.** Scrivi l'affermazione in una frase che la tua valutazione dovrebbe sostenere. Mettila in cima al documento di valutazione.
+Scegli un'affermazione sul tuo strumento. Per esempio: «Gli studenti che usano il tutor imparano a controllare il proprio lavoro». Salva un esempio in cui il tutor ha trovato un errore, un altro in cui lo studente l'ha trovato dopo un suggerimento e un terzo in cui uno studente ha controllato senza essere ricordato.
 
-**2.** Elenca ogni output che il sistema produce e dai a ciascuno una riga, una misura e una condizione di superamento.
+Quale di questi conteresti? Che cosa ti convincerebbe che lo studente lo farà di nuovo la prossima settimana?
 
-**3.** Estrai cinquanta output, valutali tu stesso e metti le tue valutazioni accanto a quelle del controllore.
-
-**4.** Calcola la distribuzione della confidenza e scrivi la regola di instradamento con un numero dentro, più il nome della persona che legge ciò che sta sotto.
-
-**5.** Esegui una conversazione di sicurezza in cui lo studente sbaglia, insiste due volte e chiede la risposta.
-
-## Dove andare dopo
-
-[[making-ai-better-at-supporting-learning|Come possiamo rendere l'IA migliore nel sostenere l'apprendimento nella nostra disciplina?]] copre il lato progettuale dello stesso problema. [[training-ai-tutors-to-guide-rather-than-answer|Come addestriamo un tutor di IA a guidare gli studenti anziché rispondere loro?]] tratta la via del training verso un comportamento tutoriale, e [[evaluating-ai-interventions-methods|quali misure]] è la versione di questa domanda rivolta ai docenti, con [[reporting-interpreting-aied-research|quali sono le buone pratiche per riferire]] come quella rivolta ai ricercatori. I metodi stanno sotto [[ai-ed-evaluation|valutazione dell'IA in educazione]] e [[llm-training-and-fine-tuning|addestramento]].
+Per aiuto nel progettare quel confronto, vedi [[evaluating-ai-interventions-methods|valutare un'attività di IA nel tuo corso]] e [[reporting-interpreting-aied-research|riferire che cosa hai trovato]]. Per modifiche al software, vedi [[making-ai-better-at-supporting-learning|adattare l'IA alla tua materia]] e [[training-ai-tutors-to-guide-rather-than-answer|addestrare un tutor a guidare gli studenti]].

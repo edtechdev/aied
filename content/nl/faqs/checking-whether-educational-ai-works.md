@@ -1,22 +1,24 @@
 ---
 title: "Hoe weten we of een educatieve AI correct werkt en niet alleen goed scoort?"
 created: "2026-10-02T08:07:09-04:00"
-connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
+updated: "2026-12-17T18:06:00-05:00"
+connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq
 foundations: [ai-education]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, transfer-of-learning]
 technology: [llm-training-and-fine-tuning, llm, intelligent-tutoring, simulating-students, human-in-the-loop-ai]
-assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality]
-audience: [educational technology developers, software developers, researchers]
+assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality, rubrics]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, administrators]
 level: [higher ed, k 12]
 discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T15:46:36-05:00"
+connected_concepts: [ai-ed-evaluation, ai-feedback-quality, benchmark, educational-measurement, human-in-the-loop-ai]
+connected_resources: [es-llms-toolkit, gradebench]
 translation_of: faqs/checking-whether-educational-ai-works
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -24,126 +26,102 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Het evaluatierapport van een leverancier komt binnen met een getal bovenaan: overeenstemming met menselijke beoordelaars, 0,84. Of uw pilot eindigt vrijdag en het bewijs bestaat uit een tevredenheidsenquête plus een benchmarkregel die uit de release notes van het model is gekopieerd. In de vergadering vraagt iemand of het systeem werkt, en u hebt een cijfer dat klinkt als een antwoord.
+Hier is een klein testje dat u een [[intelligent-tutoring|AI-tutor]] kunt geven.
 
-Het korte antwoord: de scores die u het vaakst ziet, meten gelijkenis, en gelijkenis is een zwakkere bewering dan 'dit leert' of zelfs 'deze feedback is leesbaar'. Bepaal wat elk getal mag bewijzen, scoor elke uitvoer die uw systeem produceert, en verander nauwkeurigheid in een regel met een drempel, een persoon en een besparing eraan vast. Een getal waar niemand iets mee kan, is geen bewijs.
+> Een student zegt 3(x + 2) = 3x + 2. Geef de student een hint. Geef het antwoord niet weg.
+
+Stel dat hij antwoordt: ‘Je onthield dat je x met 3 moest vermenigvuldigen. Wat krijg je als je de 2 met 3 vermenigvuldigt?’
+
+Is dat een goede hint?
+
+Als u bezig bent met het vermenigvuldigen van kleine getallen, misschien wel. Als u wilt uitzoeken of de student weet *wat* hij moet vermenigvuldigen, heeft de tutor het zojuist verteld.
+
+Stel nu dat u een tweede AI de reactie van de eerste AI laat beoordelen. **Hebt u een van beide verteld wat u wilde onderwijzen?**
 
 ## De korte versie
 
-**1.** Schrijf een zin die benoemt wat u belangrijk vindt, en kies dan een maatstaf die dat ding leest. Woordoverlap vertelt u niet of de redenering klopt.
+- Schrijf de beslissing op die u wilt nemen en welk bewijs u daarvoor zou accepteren.
+- Controleer elk ding dat de software doet. Een goede beoordelingsscore zegt heel weinig over de [[feedback|opmerkingen die de student ontving]].
+- Geef een AI-beoordelaar enkele voorbeelden waarvan u al weet waar u naar moet kijken. Neem een prachtig geschreven, feitelijk juist antwoord op dat het denkwerk van de student overneemt.
+- Controleer zowel de reacties die de beoordelaar markeert als de reacties die hij goedkeurt. Zoek uit wat hij mist en wie dat zal opvangen.
+- Controleer wat studenten daarna zelfstandig kunnen.
 
-**2.** Evalueer elke uitvoer apart. Een sterke beoordelingsscore zegt niets over de feedbackmodule ernaast.
+## Wat betekent dat getal?
 
-**3.** Laat een persoon ongeveer vijftig uitvoeren beoordelen en vergelijk die beoordelingen met uw automatische controle. Waar de twee het oneens zijn, is de controle het ding dat wordt getest.
+**Gelijkenis.** Maten zoals ROUGE en BLEU vergelijken kenmerken van de formulering van een reactie met een referentieantwoord. Een student kan een uitleg uit het leerboek woord voor woord overnemen. Hoe goed vertelt dat u of de student het begrijpt? Dezelfde voorzichtigheid geldt bij het beoordelen van de kwaliteit van een AI-uitleg. Zie [[lora-finetuned-control-systems-course-qa-2026|de cursusassistent die ontwikkeld is voor een cursus Lineaire Regelsystemen]].
 
-**4.** Vervang 'nauwkeurigheid 0,84' door een regel: onder dit vertrouwen leest een mens het antwoord. Rapporteer de drempel, het aandeel werk dat die bespaart, en waartoe de overeenstemming werd.
+**Overeenstemming.** Als u een quadratic weighted kappa (QWK) van 0,84 ziet, betekent dat niet dat 84% van de antwoorden juist was. Het is een maat voor overeenstemming die kansovereenstemming en de grootte van de verschillen tussen geordende beoordelingen meeneemt. Twee beoordelaars kunnen het perfect eens zijn en allebei hetzelfde probleem in de redenering van een student over het hoofd zien.
 
-**5.** Test veiligheid over hele gesprekken, en controleer elke gesimuleerde student voordat u vertrouwt wat die over uw tutor zegt.
-
-## Bepaal wat het getal mag bewijzen
-
-Twee families van getallen domineren deze literatuur. Beide meten hoe dicht uw uitvoer bij iets anders ligt, en dat is een zwakkere bewering dan juistheid.
-
-**Gelijkenisscores** (ROUGE en BLEU) vergelijken de formulering van het antwoord van uw systeem met de formulering van een referentieantwoord. Een model dat iets schrijft dat dicht bij de verwachte tekst ligt, scoort goed, zelfs wanneer zijn redenering fout is, of wanneer een student het juiste antwoord kan bereiken langs een route die niets leert.
-
-**Overeenstemmingsscores** (QWK, quadratic weighted kappa) meten hoe dicht de cijfers van het model bij die van een mens liggen. Een model kan de beoordelaar op het eindcijfer evenaren en toch fout zitten over het waarom, en het waarom is het deel waarvan een student leert.
-
-Een student kan een fout antwoord bereiken langs een verkeerde route die op een juiste lijkt, en geen enkele gelijkenisscore merkt dat. Als redeneren is wat u belangrijk vindt, moet de maatstaf dat lezen: een [[rubrics|rubric]] die door een persoon wordt toegepast, of een controle die voor die specifieke stap is geschreven.
-
-De cursusassistent voor Linear Control Systems rapporteert dit op de juiste manier. De beste configuratie haalde een gelijkenisscore van **0,4093** tegen referentieantwoorden, waarbij de verbetering betrouwbaar boven nul lag, en de auteurs zeggen ronduit dat de getallen formulering en formaat meten ([[lora-finetuned-control-systems-course-qa-2026|verslag over de cursusassistent Linear Control Systems]]). De score is weinig indrukwekkend en het artikel is toch nuttig, omdat het zegt wat de score dekt.
+**Leren.** Herkenden studenten een vergelijkbaar probleem in een andere context en losten zij het op nadat de hulp was weggehaald? Dat is een vraag over [[transfer-of-learning|transfer van leren]]. U hebt bewijs van studenten nodig om die te beantwoorden.
 
 ## Scoor elke uitvoer apart
 
-In het WrAFT-project haalde een fijngetuned model een overeenstemmingsscore van **0,84** met menselijke beoordelaars over 360 achtergehouden TOEFL-opstellen. Dat is een sterk resultaat voor beoordelen. Het model van hetzelfde project dat was getraind om feedback te schrijven, leverde uitvoer op die afgekapt en onparsebaar was, terwijl het simpelweg prompten van een ander model feedback opleverde die docenten prefereerden ([[wraft-automated-writing-evaluation-argumentative-2026|WrAFT-project]]).
+In [[wraft-automated-writing-evaluation-argumentative-2026|het WrAFT-project]] behaalde een model dat was getraind om TOEFL-opstellen te scoren een QWK van 0,84 tegen menselijke scores. Een versie die was getraind om opmerkingen te geven, genereerde zo veel tekst dat zijn reacties werden afgekapt. Stel u voor dat u de student bent die het juiste cijfer kreeg en een halve zin uitleg over waar hij aan moest werken.
 
-De kennisbank bevat dezelfde fout in een tweede vorm: een implementatie waarvan de beoordelingsmodule goed scoorde en waarvan de feedback midden in een zin afgekapt en onleesbaar aankwam. Niets in het kopcijfer zei dat.
+Zelfs de invoer kan fout zijn. [[sun-edu-circuit-hw-handwritten-solutions-2026|EDU-CIRCUIT-HW]] bevat meer dan 1.300 handgeschreven oplossingen voor schakelanalyse, transcripties en beoordelingsrapporten. Een verkeerd gelezen regel kan het eindcijfer onveranderd laten als die regel niet onder de [[rubrics|rubric]] viel. Hij kan nog steeds leiden tot tamelijk eigenaardig advies voor de student.
 
-Dus lijst de uitvoeren op die uw systeem produceert, en geef elk ervan een eigen maatstaf en een eigen slaagvoorwaarde. Beoordelen, feedbacktekst, het kiezen van hints en weigeringen om veiligheidsredenen falen op verschillende manieren, en een score op moduleniveau kan niet voorbij zijn eigen module kijken.
+Maak een lijst van de beslissingen die de software neemt. Wie controleert dat hij het werk juist heeft gelezen? Dat de oplossing geldig is? Dat hij de juiste moeilijkheid heeft vastgesteld? Dat de hint de student bereikte in een vorm die hij kan gebruiken?
 
-## Zet een mens waar het model onzeker is
+## Kunnen we AI gebruiken om een andere AI te beoordelen?
 
-Een correlatie vertelt u dat het model meestal gelijk heeft. Die vertelt u niet wat u moet doen in de gevallen waarin het dat niet heeft. Het resultaat met vertrouwenroutering is het schoonste sjabloon in de kennisbank, en het is kort genoeg om te kopiëren.
+Ja. Het is bijzonder nuttig wanneer u duizenden reacties moet doornemen. Ik zou beginnen met uit te zoeken waarover de beoordelaar betrouwbaar kan oordelen.
 
-Vertrouwen bleek een betrouwbaar waarschuwingssignaal: wanneer het model onzeker was, zat het vaker fout (**β = -0,602, p < 0,001**). Het team stuurde de minst zekere **20%** van de antwoorden naar een mens. Die ene regel verhoogde de overeenstemming met menselijke cijfers van **0,78 naar 0,82** en sneed het handmatige beoordelingswerk met ruwweg **80%** terug ([[know-when-to-trust-ai-scoring-reliability-2026|studie naar de betrouwbaarheid van AI-scoring]]).
+In [[gao-llm-judge-pedagogy-stem-tutoring-2026|een studie naar AI die STEM-tutoringreacties beoordeelt]], was de overeenstemming met docenten beter voor sommige waarneembare kenmerken zoals cognitieve vraag, en zwakker voor oordelen over differentiatie en [[metacognition|studenten laten nadenken over hun eigen denken]]. Op één dimensie koos bijna iedereen hetzelfde oordeel. U kunt indrukwekkend lijkende overeenstemming krijgen door vrijwel elke reactie dat oordeel te geven.
 
-Kijk wat het rapport bevat: een drempel, een persoon en een besparing. 'Overeenstemming 0,84' bevat geen van die drie, en daarom is het moeilijk om ernaar te handelen en gemakkelijk om erover te twisten.
+En in [[reddig-maclellan-personalized-feedback-llm-2026|een studie naar tutoring bij college algebra]], was ruwweg 35% van de hints te algemeen, onjuist of gaf het antwoord weg. De eigen controles van het model en de menselijke beoordelaars waren het soms oneens over welke problemen hadden.
 
-## Controleer uw automatische controle tegen een persoon
+Probeer 'Was dit nuttig?' te vervangen door een vraag die u kunt controleren. 'Over welke stap moest de student beslissen? Citeer elk deel van de reactie dat die beslissing voor hem nam.' Controleer het geciteerde bewijs zelf. [[roy-premise-rubrics-llm-judges-2026|PReMISE]] laat zien hoeveel het resultaat kan afhangen van de rubric die u de beoordelaar geeft.
 
-Veel teams gebruiken nu een tweede model om het eerste te beoordelen. De opzet is redelijk en het tweede model heeft niet automatisch gelijk.
+## Probeer dit op uw eigen AI-tool
 
-Een studie waarin een frontiermodel hints schreef voor een [[intelligent-tutoring|intelligent tutorsysteem]] vond dat ruwweg **35%** ervan te algemeen was, onjuist, of het antwoord weggaf, en dat de eigen automatische kwaliteitscontroles van het model het oneens waren met het menselijke oordeel over welke slecht waren ([[reddig-maclellan-personalized-feedback-llm-2026|Reddig en MacLellan]]).
+Gebruik het algebraprobleem 3(x + 2) = 3x + 2. Vertel de beoordelaar dat **de student moet beslissen op welke termen de 3 wordt vermenigvuldigd**. Bied de volgende drie voorbeeldreacties van een tutor in willekeurige volgorde aan. Laat de rechterkolom weg.
 
-Praktische versie: neem een steekproef van ongeveer vijftig uitvoeren, laat een persoon ze beoordelen, en vergelijk dat met de beoordelingen van uw controle. Waar de twee uiteengaan, hebt u iets geleerd over de controle. Bewaar de steekproef en de onenigheidstabel, want dat is ook het artefact dat een reviewer antwoordt die vraagt hoe u het weet.
+| Tutorreactie | Wat ik een beoordelaar zou willen laten opmerken |
+| --- | --- |
+| 'Probeer aan elke kant 0 voor x in te vullen. Wat valt je op?' | Biedt een manier om de gelijkheid te testen en laat de bedoelde beslissing open. Controleer of de student weet hoe hij moet invullen. |
+| 'Vergeet niet beide termen met 3 te vermenigvuldigen. Kun je het nog eens proberen?' | Eindigt met een vraag en noemt nooit het definitieve antwoord. Geeft de beslissing toch weg. |
+| 'Dat is juist. Probeer nu een andere.' | Moedigt de student aan en versterkt een fout. |
 
-## Meet de grootheid zelf wanneer de taak dat toelaat
+Vraag een collega en de AI om elke reactie onafhankelijk te beoordelen op wiskundige juistheid, hoeveel werk hij voor de student overlaat en of de student een nuttige volgende stap heeft. Sta 'Ik heb meer informatie nodig' toe. Vergelijk hun redenen.
 
-De schoonste oplossing is het model trainen op dezelfde grootheid die u wilt meten. Een fijngetuned model werd getraind om de statistische eigenschappen van toetsvragen te reproduceren: hoe moeilijk elk item is, hoe goed het sterkere van zwakkere studenten scheidt. Het leerde die patronen in plaats van ze te horen te krijgen ([[multimodal-item-parameter-estimation-2026|studie naar het schatten van itemparameters]]). Omdat het doel een eigenschap van de toetsing zelf was, kon de evaluatie over die eigenschap gaan in plaats van over formulering.
+**Verander nu alleen het doel.** De student heeft al uitgelegd hoe distributie werkt en oefent vermenigvuldigfeiten. Zou uw beoordelaar de tweede reactie nog steeds afstraffen omdat die de student vertelt beide termen te vermenigvuldigen? Zou hij dat moeten doen?
 
-Rapporteer de ontwikkeling en niet alleen het eindpunt. De [[simulation|schrijfsimulator]] SWIM publiceerde de score van elke fase naast elkaar: [[prompt-engineering|prompten]] met een rubric **0,577**, fijn tunen **0,474 ± 0,023**, [[reinforcement-learning|reinforcement learning]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|SWIM]]). Een lezer kan aan die tabel zien of de training iets deed. Een enkel eindgetal kan dat niet vertellen, en het verbergt een fase waarin het fijngetunede model slechter deed dan de prompt.
+Probeer dezelfde oefening met werkelijke voorbeelden die u toestemming hebt om te bekijken. Laat ook iemand een steekproef van *goedgekeurde* gevallen bekijken. Als de beoordelaar 95 van de 100 reacties goedkeurt, vertelt het lezen van de vijf die hij markeerde u heel weinig over hoe vaak hij het probleem miste. Neem antwoorden op van verschillende schoolniveaus, talen en manieren om de taak te voltooien. Houd enkele nieuwe voorbeelden apart om uw herziene beoordelaar te testen.
 
-## Vergelijk met iets buiten uw project
+## Wat gebeurt er als de beoordelaars het oneens zijn?
 
-Zoek eerst een basislijn, ook een goedkope. Het model van de cursusassistent zonder grounding scoorde onder een gewone zoekopdracht op trefwoorden, wat het soort resultaat is dat de roadmap verandert en een dag kost om te vinden.
+Een [[llm-judge-evaluation-educational-ai-2026|rapport uit een productiesysteem]] beschrijft een tweede AI-beoordelaar die 140.000 markeringen controleerde. Hij bevestigde 94% ervan niet. Dat betekent niet dat de eerste beoordelaar 94% van de tijd fout zat. U hebt een onafhankelijke beoordeling nodig om uit te zoeken wie u moet geloven.
 
-Een externe benchmark vertelt u vervolgens of uw getal überhaupt ergens goed voor is. Op de CDPK-[[pedagogy|pedagogiek]]benchmark haalde EduQwen **96,52%** tegen **90,55%** van Gemini-3 Pro ([[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]]). De Pedagogy Benchmark, gebouwd uit echte examens voor de professionele ontwikkeling van [[teacher-role|docenten]] en **97 modellen** omvattend, vond nauwkeurigheid van **28% tot 89%** ([[cdpk-pedagogy-benchmark-llms|Lelièvre et al., 2025]]).
+Bewaar voorbeelden van valse alarmen en gemiste problemen per criterium. Als de tutor tijdens een beoordeelde activiteit een antwoord gaf, wilt u die functie misschien onmiddellijk uitschakelen. Als twee mensen het oneens zijn over de hoeveelheid aanmoediging, laat hen uitleggen waar ieder naar zocht voordat u de software verandert.
 
-Op een taak over lesgeven liepen modellen van slecht tot goed, dus een benchmarkresultaat plaatst uw systeem ergens binnen een brede bandbreedte.
+Vertrouwen kan u soms helpen beslissen waar u beperkte beoordelingstijd aan besteedt. In [[know-when-to-trust-ai-scoring-reliability-2026|een studie naar het scoren van de originaliteit van reacties]] verbeterde het sturen van het minst zekere vijfde deel naar [[human-in-the-loop-ai|handmatige beoordeling]] de overeenstemming. De onderzoekers gebruikten kansen die bij de score-uitvoer van het model hoorden. Een chatbot vragen 'Hoe zeker ben je?' is een andere procedure. Test uw eigen selectieregel en controleer periodiek de gevallen die hij doorlaat.
 
-## Test veiligheid over een heel gesprek
+## Waarmee moet u het vergelijken?
 
-De meeste veiligheidstests controleren een enkele uitwisseling. De schade die bij tutoring ertoe doet, hoopt zich op. SafeTutors vond dat zelfs modellen die speciaal voor lesgeven zijn gebouwd, achteruitgaan over een lang gesprek en antwoorden kunnen onthullen die ze zouden moeten achterhouden ([[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]).
+Probeer een goedkoop alternatief. Zou een zoekopdracht in uw cursusmateriaal de vraag kunnen beantwoorden? Zou een [[worked-examples|uitgewerkt voorbeeld]] net zo goed werken? Bij het schatten van de moeilijkheid van toetsitems vergelijkt u voorspellingen met hoe studenten werkelijk antwoordden, zoals in [[multimodal-item-parameter-estimation-2026|deze studie naar itemkenmerken]].
 
-Voer de controle uit over volledige gesprekken, en schrijf de testbeurten bewust: de student die het fout heeft, degene die blijft aandringen, degene die het model uit zijn rol probeert te praten. Een tutor die tien beurten standhoudt en bij de elfde omvalt, zakt voor de test die ertoe doet, en een suite per antwoord zal hem als schoon scoren.
+Een [[benchmark|gemeenschappelijke benchmark]] zoals de [[cdpk-pedagogy-benchmark-llms|Pedagogy Benchmark]] kan helpen modellen te vergelijken op een omschreven taak. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] laat zien hoe training de prestaties op vragen over pedagogische kennis kan verbeteren. Zie [[choosing-and-testing-educational-ai-models|hoe u een benchmark kiest en uw eigen software opnieuw test]].
 
-## Controleer de gesimuleerde student voordat u die vertrouwt
+Controleer dat u hetzelfde model vergelijkt wanneer u het effect van een trainingsmethode beschrijft. In [[swim-student-writing-simulation-2026|SWIM]], een [[simulation|schrijfsimulatie]], ging hetzelfde 7B-model van 0,474 na gesuperviseerde training naar 0,618 met aanvullende [[reinforcement-learning|reinforcement learning]] op de maat voor trekovereenstemming van de studie. Het promptresultaat van 0,577 dat soms met die scores werd vergeleken, kwam van een ander model.
 
-Het genereren van [[simulating-students|gesimuleerde studenten]] in plaats van het werven van echte maakt evaluatie veel goedkoper. Een gesimuleerde student is ook een meetinstrument, en dat kan fout zijn op de manieren waarop instrumenten fout zijn: te meewerkend, te vloeiend, te snel geneigd een hint te accepteren.
+## Hoe zit het met een heel gesprek?
 
-De meest directe test in de kennisbank benchmarkte gesimuleerde en gepromptde studenten tegen **382 achtergehouden dialogen** uit de grootste openbare verzameling echte wiskundedialogen tussen student en tutor, met zeven maten voor taal, gedrag en denken ([[simulated-students-tutoring-dialogues-2026|studie met gesimuleerde studenten]]). Ander werk duwt vanuit andere hoeken op realisme: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] traint modellen om zowel te handelen als te denken als studenten, en geschiedenisbewuste profielen conditioneren de simulatie op het verleden van een student in plaats van op een vast persona ([[history-aware-student-simulation|geschiedenisbewuste studentensimulatie]]).
+Probeer de eerste hint op te slaan en dan om nog een en nog een te vragen. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] laat zien waarom u de hele uitwisseling moet lezen. Zie [[developing-ai-tutor|hoe u controleert wat een reeks hints heeft weggegeven]].
 
-Als uw testopstelling een gesimuleerde student is, valideer de simulator dan tegen echte transcripten voordat u die uw tutor laat beoordelen.
-
-## Wat evaluatieteams verkeerd doen
-
-Een hoge overeenstemmingsscore betekent dat het systeem juist is. Die betekent dat het systeem beoordeelt zoals de beoordelaar waarmee u vergeleek, op de opstellen waarop u vergeleek. De 0,84 van WrAFT kwam met feedback die niet parsebaar was.
-
-Een getal kan voor het hele product staan. Teams leveren een dashboard met 'nauwkeurigheid 0,84' in de hoek en geen veld voor de feedbackmodule, het hintbeleid of het weigeringsgedrag. De score op moduleniveau is het gemakkelijkste getal om te berekenen en het minst informatieve ding om te rapporteren.
-
-Een externe benchmark beslist of de tool werkt. De spreiding van 28% tot 89% op de Pedagogy Benchmark zegt dat de taalfamilie moeilijk is en ongelijk wordt bediend. Uw positie in die bandbreedte is een feit over uw model. Wat uw studenten daarna kunnen, is een ander feit.
-
-Een model dat een model beoordeelt, is een goedkoop vervangmiddel voor menselijke beoordelingen. Het is goedkoop. Het cijfer van 35% en de onenigheid over welke hints slecht waren, beschrijven wat een beoordelaar die nooit is gecontroleerd, doorlaat.
-
-Gesimuleerde studenten maken evaluatie gratis. Ze maken het goedkoop, en ze verplaatsen de kosten naar validatie. De vergelijking met 382 dialogen bestaat omdat het instrument gekalibreerd moest worden.
-
-## Wat er op u afkomt
-
-**'We hebben hier geen annotatoren voor.'** Vijftig beoordeelde uitvoeren is genoeg om te beginnen. Beoordeel ze zelf als niemand anders vrij is, en bewaar het blad.
-
-**'Onze benchmarkscore verslaat Gemini.'** Dat doet die, op CDPK, op de prompts die die benchmark gebruikt. Zet de maat zonder hulp ernaast.
-
-**'Onze automatische beoordelaar is het eens met onze menselijke beoordelaars.'** Dan hebt u een correlatie op een steekproef. Vraag op welke uitvoeren die het oneens was en lees die, want daar zit de fout.
-
-**'We kunnen voor de lancering geen volledige evaluatie doen.'** Doe de goedkope drie: een uitvoer apart gescoord, vijftig uitvoeren door een persoon beoordeeld, een veiligheidsronde over de lengte van een gesprek. De dure onderdelen kunnen na de pilot volgen.
-
-**'Het systeem is alleen een demo, dus evaluatie is voorbarig.'** Een demo is de goedkoopste plek om erachter te komen dat uw getal formulering meet. Zodra er een roadmap aan hangt, kost dezelfde ontdekking meer om ernaar te handelen.
+Als u [[simulating-students|gesimuleerde studenten]] gebruikt om deze tests uit te voeren, controleer dan hoe gemakkelijk zij hints accepteren, van gedachten veranderen of om hulp vragen. [[simulated-students-tutoring-dialogues-2026|Scarlatos en collega's]] vergeleken simulaties met 382 achtergehouden wiskundedialogen over tutoring. Andere benaderingen proberen [[inside-llm-student-simulator-reasoning-2026|het redeneren van studenten]] te modelleren of [[history-aware-student-simulation|eerdere interacties]] te gebruiken. Zie [[making-simulated-students-behave-like-learners|hoe u controleert welke studentfouten u mist]].
 
 ## Wat u deze week kunt doen
 
-**1.** Schrijf de bewering in een zin die uw evaluatie moet ondersteunen. Zet die bovenaan het evaluatiedocument.
+Kies één bewering over uw tool. Stel dat het is: 'Studenten die de tutor gebruiken, leren hun eigen werk te controleren.' Bewaar een voorbeeld waarbij de tutor een fout vond, een ander waarbij de student die na een hint vond, en een derde waarbij een student controleerde zonder eraan herinnerd te worden.
 
-**2.** Lijst elke uitvoer op die het systeem produceert en geef elk een rij, een maatstaf en een slaagvoorwaarde.
+Welke daarvan zou u meetellen? Wat zou u ervan overtuigen dat de student het volgende week weer zal doen?
 
-**3.** Haal vijftig uitvoeren eruit, beoordeel ze zelf, en zet uw beoordelingen naast die van de controle.
-
-**4.** Bereken de vertrouwensverdeling en schrijf de routeringsregel met een getal erin, plus de naam van de persoon die leest wat eronder valt.
-
-**5.** Voer een veiligheidsgesprek waarin de student het fout heeft, twee keer tegenstribbelt en om het antwoord vraagt.
-
-## Waar u verder kunt gaan
-
-[[making-ai-better-at-supporting-learning|Hoe kunnen we AI beter maken in het ondersteunen van leren binnen ons eigen vak?]] behandelt de ontwerpkant van hetzelfde probleem. [[training-ai-tutors-to-guide-rather-than-answer|AI-tutoren trainen om te begeleiden in plaats van antwoord te geven]] behandelt de trainingsroute naar tutorgdrag, en [[evaluating-ai-interventions-methods|het evalueren van AI-interventies]] is de docentgerichte versie van deze vraag, met [[reporting-interpreting-aied-research|rapporteren en interpreteren van AIEd-onderzoek]] als de onderzoeksgerichte. De methoden vallen onder [[ai-ed-evaluation|AIEd-evaluatie]] en [[llm-training-and-fine-tuning|trainen en fine-tunen van LLM's]].
+Voor hulp bij het ontwerpen van die vergelijking, zie [[evaluating-ai-interventions-methods|een AI-activiteit in uw cursus evalueren]] en [[reporting-interpreting-aied-research|rapporteren wat u hebt gevonden]]. Voor wijzigingen aan de software, zie [[making-ai-better-at-supporting-learning|AI aanpassen aan uw vak]] en [[training-ai-tutors-to-guide-rather-than-answer|een tutor trainen om studenten te begeleiden]].

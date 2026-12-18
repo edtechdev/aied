@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Otwarta infrastruktura AI dla produktów edukacyjnych: graf wiedzy o standardach i programach nauczania, ewaluatory do oceniania danych wyjściowych LLM, niezależne od modelu umiejętności agentowe dla przepływów pracy nauczyciela oraz Curriculum Sync do wczytywania programów nauczania do systemu zarządzania uczeniem się."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Oceń wygenerowane dane wyjściowe, zanim zobaczą je uczniowie.** **Evaluators** mierzą atrybuty [[llm|danych wyjściowych LLM]] — złożoność tekstu, [[feedback]], zgodność ze standardami i trwałe umiejętności — i są dostarczane jako zestawy SDK dla Pythona i TypeScriptu w npm i PyPI. W praktyce działają jako kontrola regresji przy zmianie promptu lub modelu, jako porównanie kandydujących modeli albo jako filtr generowanych elementów i wyjaśnień.
 
-**Spakuj przepływ pracy nauczyciela.** **Agent Skills** łączą instrukcje, odniesienia i [[guardrails|zabezpieczenia]] w otwartym, niezależnym od modelu formacie: sprawdzenie zrozumienia, wielopoziomowe różnicowanie lekcji, plan lekcji zgodny ze standardami i przygotowanie lekcji. Można je wstawić do frameworka agentowego albo czytać jako opracowane szablony pokazujące, ile struktury potrzebuje niezawodny przepływ pracy w klasie.
+**Spakuj przepływ pracy nauczyciela za pomocą Agent Skills.** Learning Commons publikuje [Agent Skills](https://github.com/learning-commons-org/agent-skills) — otwarte, niezależne od modelu umiejętności, które pomagają asystentom SI tworzyć zgodne ze standardami materiały dydaktyczne dla klas K-12, łącząc instrukcje, odniesienia i [[guardrails|zabezpieczenia]] dla konkretnego przepływu pracy nauczyciela. Obecny zestaw obejmuje pięć zadań: generowanie krótkiego sprawdzianu z matematyki sprawdzającego zrozumienie, audyt i poprawę istniejącego planu lekcji pod kątem standardów, na które się powołuje, różnicowanie lekcji na poziomy biegłości poniżej/wymaganym/powyżej, tworzenie planu lekcji zgodnego ze standardami oraz przygotowanie nauczyciela do przewidzenia trudności uczniów w istniejącej lekcji. Umiejętności korzystają z otwartego formatu Agent Skills — można je zainstalować przez `npx skills add learning-commons-org/agent-skills` i używać w Claude Code, Cursor albo Codex — i mogą czerpać z Knowledge Graph przez opcjonalny serwer MCP. Repozytorium zawiera rubryki oceny w `evals/`, a [dokumentacja](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) objaśnia umiejętności i przypadki użycia; początkowe umiejętności i rubryki zostały opracowane wspólnie z Anthropic.
 
 **Przenieś program nauczania do systemu zarządzania uczeniem się.** Curriculum Sync to krok platformowy, który zamienia mapę standardów w coś, z czego kurs może faktycznie korzystać w LMS.
 

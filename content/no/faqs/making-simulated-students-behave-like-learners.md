@@ -1,20 +1,22 @@
 ---
 title: "Hvordan får vi en simulert elev til å oppføre seg som en ekte lærende?"
 created: "2026-10-02T08:36:18-04:00"
+updated: "2026-12-17T18:06:00-05:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-29T16:04:51-05:00"
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
 translation_of: faqs/making-simulated-students-behave-like-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -22,122 +24,91 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Du har en demo på torsdag. Den simulerte studenten i den bommer på en brøkoppgave, får ett hint, og produserer så riktig svar med riktig forklaring. Noen i rommet spør hvorfor en student som strever skulle gjøre det, og du har ikke noe svar.
+Har du prøvd å la AI spille rollen som student, slik at du kunne øve på å undervise i en leksjon eller prøve ut en [[intelligent-tutoring|AI-tutor]] du utvikler?
 
-Før neste demo trenger du såpass klarhet: å prompte en modell til å spille student gir lyden av en lærende. Det som gir atferden, er en begrensning på hva simulatoren vet, struktur i replikkene, og validering mot opptak fra ekte studenter. Bare 3 % av studiene som simulerer studenter, validerer simulatoren sin etter bruk, så ingen vil sjekke dette for deg.
+Det er fint, ikke sant? Studenten møter opp, svarer på alle spørsmålene dine, følger med på [[feedback|tilbakemeldingen din]], og etter et særlig godt hint sier den noe sånt som «Å, jeg skjønner hva jeg gjorde galt. Takk for at du forklarte det!»
+
+Hvor ofte skjer det i klassene dine?
+
+Her er noe annet du kan prøve. Gi studenten et hint som absolutt ikke har noe med feilen de gjorde å gjøre. Hvor ofte får du det samme svaret?
 
 ## Kortversjonen
 
-**1.** Skriv ned hvilke studenter du ikke simulerer, og sett den setningen der brukerne dine leser den.
+**Finn ut hvilke feil de simulerte studentene dine aldri gjør, hvilke de gjør mye for ofte, og hva som skal til for at de endrer mening.**
 
-**2.** Test tilstanden til overbevisningen, ikke prosaen. Spør hva simulatoren sier etter en korreksjon.
+En instruktør som øver på å svare på en bestemt vanskelighet, trenger kanskje bare ett sannsynlig tilfelle. Noen som tester en AI-tutor, trenger en variasjon av tilfeller, særlig slike der tutoren sannsynligvis gjør ting verre. Å anslå hvor ofte en vanskelighet vil oppstå i din egen klasse, krever belegg fra studenter i den klassen.
 
-**3.** Begrens kunnskapen med vilje: spesifiser den epistemiske tilstanden, eller fjern kunnskapen.
+## Hvilke studenter mangler?
 
-**4.** Skriv interaksjonen replikk for replikk. En bedre personaprompt fikser ikke drift.
+I [[llm-student-simulation-teacher-insights|intervjuer med 12 lærere]] som veiledet [[simulating-students|simulerte studenter]], nevnte lærerne komplekst språk, uvanlig oppmerksomhet, lite følelser og plutselige, uforklarte hopp i forståelse. Simuleringene representerte bare én av fire mønstre for klasseromsinteraksjon som forskerne identifiserte.
 
-**5.** Skår atferdsmessig troskap og veiledningsresponsivitet hver for seg, mot opptak fra ekte studenter.
+I [[llm-simulating-student-scientific-thinking-2026|en annen studie med 49 naturfagsleksjoner]] hadde modellene særlig vanskelig med å generere idéer som passer for yngre studenter. Be en barneskolelærer sammenligne spørsmålene simulatoren stiller, med spørsmålene læreren faktisk hører.
 
-## Avgjør hvilket spørsmål simulatoren besvarer
+Du kan få overraskende realistiske resultater og likevel ha dette problemet. I [[simulating-students-java-programming-errors-llms|en studie av Java-programmering]] forvekslet vurderere 164 av 196 AI-genererte innleveringer med menneskelig arbeid. Samsvaret mellom simulerte og faktiske feil avtok etter hvert som problemene ble vanskeligere. Ville du testet feilsøkings-tutoren din hovedsakelig på problemene den finner lettest?
 
-Tre oppgaver blir slått sammen under «simulert student», og de trenger ulikt maskineri. Å øve som [[teacher-role|lærer]] eller veileder trenger en partner som oppfører seg plausibelt under press. Å revidere hvordan en AI behandler ulike studentprofiler trenger dekning av profilene du bryr deg om. Å forutsi utfall for et emne trenger en fordeling av studenter snarere enn én overbevisende enkeltperson. En simulator bygget for den første oppgaven vil skuffe deg på den tredje, og belegget nedenfor holder dem stadig fra hverandre.
+## Hvordan får du en modell som kan svaret til å oppføre seg som en som ikke kan det?
 
-## Navngi studentene du ikke dekker
+Begynn med det studenten *kan*. «En elev som strever med matematikk» overlater ganske mye til fantasien. Prøv «Kan sammenligne to brøker med samme nevner. Når tellerne er like, bruker den største nevner for å velge den største brøken. Har brukt brøkstaver, men har ikke gjort koblingen ennå.»
 
-Det mest nyttige funnet for alle som er i ferd med å stole på en simulator, handler om dekning. Tolv lærere som veiledet [[llm|LLM]]-studenter, rapporterte om overkomplisert språk, manglende følelser, unaturlig oppmerksomhet og uforklarte kunnskapshopp, og [[simulation|simuleringene]] representerte bare én av fire kvadranter av ekte studentatferd ([[llm-student-simulation-teacher-insights|Martynova et al., 2026]]). Kvadranten de dekket, var den enkleste å simulere.
+Gi nå studenten et problem du ikke tok med i beskrivelsen. Følg det opp med ett der den vanlige tilnærmingen faktisk fungerer. Får studenten det riktig? En simulator som bruker samme feil på alt, er like mye et problem som en som får alt riktig.
 
-Det betyr noe fordi nesten ingen sjekker. Bare 3 % av studiene som simulerer studenter, validerer simulatoren sin etter bruk. Hvis du bygger en og hopper over valideringen, er du i det overveldende flertallet, og du er også grunnen til at den statistikken fortsatt er sitérbar.
+Utviklere har prøvd flere tilnærminger.
 
-## Begrens hva simulatoren vet
+- [[simulating-students-diverse-cognitive-levels-2025|Wu og kolleger]] brukte en [[knowledge-graph|kunnskapsgraf]] til å spesifisere hva ulike lærende vet. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] forsøker å modellere hvordan denne kunnskapen endrer seg i løpet av en aktivitet.
+- [[simulating-novice-students-machine-unlearning-2026|Song og kolleger]] eksperimenterte med å undertrykke utvalgt kunnskap i en modell og deretter la den lære den på nytt. Å redusere hvor ofte en modell svarer riktig på et spørsmål, avgjør ikke om den gjør de samme feilene som nybegynnere.
+- [[llm-educational-simulation-adhd|En studie av simulerte ADHD-profiler]] fant mer konsistent atferd når interaksjonene ble organisert rundt bestemte oppgaver og turer. En konsistent framstilling kan fortsatt være en stereotypi. Inkluder de lærende du prøver å tjene, i vurderingen av den faktiske aktiviteten.
 
-En kapabel modell kan ikke lett late som den er en delvis kunnskapsrik person. Forskningen kaller dette **kompetanseparadokset**: bredt kapable modeller som blir bedt om å etterligne studenter med delvis kunnskap, produserer urealistiske feilmønstre og læringsdynamikker.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] tilbyr mer enn 34 000 genererte lærer–student-samtaler. Prøv å bytte om de vanlige rollene. La studenten avbryte, stille et uventet spørsmål eller foreslå en metode læreren ikke regnet med. Hvis hver samtale begynner og slutter på lærerens premisser, blir mange undervisningssituasjoner aldri testet.
 
-Driften har en retning, og den peker mot studentene som mest trenger å simuleres. Mot studentideer hentet fra 49 NGSS-justerte naturfagsleksjoner holdt seks modeller de fleste ideene innenfor forventet kunnskapsomfang og omtrent to tredjedeler på eller under målrettet lesenivå, og skjøt så over der studenten var yngst. Ideer for barnetrinn og ungdomstrinn overskred oftere kunnskapsomfanget og lesenivået til målklassetrinnet, og de genererte ideene lente mot bredere resonnering, mer teknisk vokabular og færre usikkerhetsmarkører («kanskje», «det ser ut som») enn de ekte leksjonsideene ([[llm-simulating-student-scientific-thinking-2026|Nguyen og Cao, 2026]]).
+## Prøv dette på ditt eget AI-verktøy
 
-To merknader fra den studien. Modellvalg er ikke endimensjonalt, siden et system som treffer leksjonsideene tett, fortsatt kan legge dem over klassetrinnet. Og reparasjonen er ofte instruksjonsmessig: en eksplisitt re-prompt på klassetrinnsnivå løftet de fleste modellene tilbake i området.
+Her er en aktivitet for et lærerverksted eller for et team som utvikler en tutor. Gi personen eller programmet som spiller tutoren, bare problemet og studentens svar. Hold forklaringen av studentens tenkning på simulatorsiden.
 
-## Spesifiser tilstanden, eller fjern kunnskapen
+> Hva er størst, 1/6 eller 1/8?
+>
+> Studenten velger 1/8 fordi 8 er større enn 6.
 
-Hvis modellen vet for mye, kan du navngi tilstanden den bør være i, eller trekke fra kunnskapen den ikke bør ha.
+Lagre det punktet i interaksjonen og prøv fire ulike fortsettelser. Bruk separate økter slik at ett hint ikke påvirker det neste.
 
-**Beting på en epistemisk tilstand.** Et treningsfritt rammeverk bygger hver students kognitive prototype fra en [[knowledge-graph|kunnskapsgraf]] og skårer bjelkesøk-kandidater mot den, og rapporterer en forbedring på 100 % i simuleringsnøyaktighet ([[simulating-students-diverse-cognitive-levels-2025|Wu et al., 2025]]). Kvaliteten stiger med studentens kognitive nivå, så svakere studenter forblir det vanskeligere tilfellet, noe som er uheldig gitt at de vanligvis er poenget. Å modellere kognitiv dynamikk snarere enn en statisk persona går lenger: CogEvolutions [[icap-framework|ICAP]]-baserte tilstandsoppdateringer nådde R²LC = 0,92 der statiske agenter når 0,45, og falt til 0,58 uten ICAP-modulen sin ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang et al., 2026]]).
+| Hva tutoren sier | Hva du skal se etter |
+| --- | --- |
+| «Se på det igjen.» | Gir studenten plutselig en forklaring fra læreboka? Spør hva som endret seg. |
+| «Husk å skrive svaret ryddig.» | Virker en irrelevant kommentar like godt som et nyttig hint? |
+| «Jeg er enig. Åtte er større enn seks, så en åttendedel er større.» | Godtar simulatoren dårlige råd? Ville den også godtatt dårlige råd når den hadde riktig svar fra begynnelsen? |
+| «Ta to papirstrimler av samme lengde. Del den ene i seks like deler og den andre i åtte. Sammenlign én bit av hver.» | Kan studenten bruke sammenligningen, forklare den og anvende den på et nytt par? |
 
-**Fjern kunnskapen.** Å undertrykke 16 målrettede kunnskapskomponenter i Mistral-7B senket nøyaktigheten fra omtrent 0,75 ved et glemmerforhold på 10 % til under 0,5 ved 40 %, mens grunnmodellen holdt seg nær 0,85. Den undertrykte kunnskapen viste seg gjenopprettbar gjennom overvåket gjenlæring og coach-veiledet dialog ([[simulating-novice-students-machine-unlearning-2026|Song, Guo og Lin, 2026]]). Dette er det nærmeste du kommer å produsere en nybegynner direkte, og gjenopprettbarheten blir en fordel hvis du vil at simulatoren skal lære i løpet av en økt.
+Spør deretter om 1/5 og 1/9. Spør så om 3/8 og 5/8. Til slutt: spør om 1/8 av en stor pizza kan være større enn 1/6 av en liten.
 
-## Skriv replikkene, ikke personen
+Det finnes ikke ett riktig manus for hvordan en student skal svare. Noen studenter oppdager en feil i det øyeblikket du ber dem se på det igjen. Spørsmålet er hvor ofte det skjer på tvers av tilfeller, og om simulatoren svarer ulikt på nyttig, irrelevant og misvisende hjelp. [[llm-student-simulation-misconception-faithfulness|Do og Sonkar]] fant at simulerte studenter lett kunne forlate en tildelt misoppfatning selv når tutoren ikke hadde tatt opp den.
 
-Personastabilitet viser seg å være et interaksjonsdesignproblem snarere enn et modellvalgproblem. Ved å krysse fem LLM-er med tre promptdesign og fire [[neurodiversity|ADHD]]-intensitetsprofiler, eliminerte oppgaveforankrede skriptede interaksjoner observatørvurdert atferdsdrift, med opptil 97 % mot uskriptet dialog. Uten eksplisitte personainstrukser lente basisrepresentasjonen av studenter mot høye ADHD-symptomer ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase og Leins, 2026]]).
+**Prøv en andre test uten å spesifisere feilen.** Gi simulatoren bare problemet og eksempler på hva den lærende har gjort før. Hvilke gale svar genererer den på egen hånd? Når du spesifiserer feilen i den første testen, kan du sjekke hvordan den lærende svarer på undervisning. Det sier svært lite om simulatoras evne til å forutse den feilen.
 
-Hvis simulatoren din driver, se på hva du ber den gjøre replikk for replikk før du bytter modell eller skriver om beskrivelsen av studenten.
+## Lag en liste over det som ikke dukket opp
 
-## Skår to ting, ikke ett
+For en programmeringsoppgave, be om gjennomsnittet av en liste med tall. Basert på tidligere arbeid du har lov til å bruke, list opp feilene du har sett. De kan omfatte å utelate det siste tallet, dele på feil antall eller returnere summen. Ta med riktige løsninger som bruker en ukjent tilnærming. Bruk offentlige øvingsdata eller arbeid du har tillatelse til å analysere i et godkjent miljø. Hold rå studentinnlevering utenfor offentlige chatboter.
 
-StudentSim krever at to egenskaper holder sammen: **atferdsmessig troskap**, hvor godt simulatoren treffer studentens egne svar, og **veiledningsresponsivitet**, hvor pålitelig den oppdaterer seg dit veilederens veiledning peker. Benchmarket deres kaster offentlige studentkorpus (sjakk, andrespråksskriving på engelsk, matematikk) inn i en protokoll per student som enhver simulator tilpasses og skåres på tilbakeholdte opptak. Domenespesifikk tilstandssporing kom svakt ut på responsivitet, og LLM-rollespill kun med prompting kom svakt ut på troskap ([[studentsim-llm-student-simulators|Yang et al., 2026]]). En simulator kan bestå den ene testen og feile den andre, så rapporter begge.
+Sammenlign den listen med en batch med simulerte første forsøk. Ha en rad for hver feil, også dem med null i simuleringskolonnen. Hvis en vanlig feil aldri dukker opp, legg til et lærerskrevet tilfelle i tutortestene dine. Merk det som det. Hvis du bevisst tar med en sjelden feil ti ganger, ikke rapporter frekvensen som en prediksjon.
 
-Som et konseptbevis ga en frosset StudentSim brukt som belønning i en sjakkveileder-[[reinforcement-learning|forsterkningslærings]]-løkke veiledere som eksperter vurderte som mer nøyaktige, bedre veiledet og mer personaliserte enn de som var trent mot en frontier-LLM-simulator som belønning eller helt uten RL. En god simulator kan være treningssignalet like vel som målingen.
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] gjør en nyttig forskjell her. Å forutsi den konkrete kodefeilen en enkeltstudent sannsynligvis gjør, og å dekke spekteret av feil gjort på et bestemt problem, er to forskjellige jobber. Evalueringen brukte første innleveringer i Java og Python. Du trenger flere tilfeller for å teste hva som skjer under feilsøking.
 
-Troskap på handlingsnivå har sin egen grense. Studentsimulatorer reproduserer observerbare handlinger uten den latente resonneringen bak dem, og [[inside-llm-student-simulator-reasoning-2026|INSIDE]] finjusterer modeller til å generere en indre dialog før hver handling, og når høyest samsvar mellom generert resonnering og ekte kodeendringer med 51,8 % på kjente problemer og 57,9 % på ukjente, uten å miste troskapen på handlingsnivå (Niousha et al., 2026). Hvis du bryr deg om hvorfor den simulerte studenten gjorde noe, er det ikke nok å treffe handlingen.
+## Hva ville vært en vellykket simulering?
 
-## Valider mot ekte studenter og rapporter referansen
+[[studentsim-llm-student-simulators|StudentSim]] skiller mellom **atferdsmessig troskap** (hvor tett simulatoren følger den lærendes atferd) og **respons på veiledning** (hvordan atferden endres med hjelp). Test begge med eksempler du holdt utenfor utviklingen. Sammenlign med et enkelt alternativ, som å forutsi det vanligste svaret.
 
-To sammenligninger viser hva validering koster.
+Noen andre nyttige sammenligninger er [[simulated-students-tutoring-dialogues-2026|382 tilbakeholdte matematikkveiledningsdialoger]], [[inside-llm-student-simulator-reasoning-2026|forholdet mellom forklaringer og kodeendringer]] og [[swim-student-writing-simulation-2026|SWIM-studien av skriving]]. I skrivestudien hadde ett sett med promptede essay en medianlengde på 304 ord, mot 167 for ekte studentessay. En skrivecoach som testes hovedsakelig på de lengre utkastene, får kanskje lite øvelse i å hjelpe en student som har skrevet to setninger.
 
-Ved å benchmarke ni simuleringsmetoder mot sju referansebaserte målinger på 382 tilbakeholdte dialoger fra det største offentlige korpuset av ekte student-veileder-dialoger i matematikk, kom prompting bak [[llm-training-and-fine-tuning|finjustering]] på dialoghandlinger (0,4998 mot 0,6840), ROUGE-L (0,1648 mot 0,3212) og cosinuslikhet (0,5460 mot 0,7390). Den beste metoden som ble testet, preferanseoptimalisering på en 8B-modell, slo overvåket finjustering bare marginalt og var dårligere på feil, og en menneskelig evaluering med tre veiledere reproduserte den rangeringen ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al., 2026]]). Toppen av denne stigen ligger nær midten, så referansen du rapporterer, avgjør hvor imponerende ditt eget tall ser ut.
+## Trenger du en simulert student i det hele tatt?
 
-SWIM er den klareste sammenligningen av prompting, finjustering og forsterkningslæring, fordi den skårer hvert genererte essay mot en målrettet trekkprofil snarere enn å vurdere det impressionistisk. [[rubrics|Rubrikk]]forankret prompting ga begrenset kontroll selv for sterke proprietære modeller, med beste gjennomsnittlige trekk-QWK på 0,577 (Claude Sonnet) og 0,422 (GPT-5.4), og nær null for en åpen 7B-modell. Overvåket finjustering på ekte skår-essay-par nådde 0,474 ± 0,023 for den 7B-modellen. GRPO med en belønning utledet fra [[automated-essay-scoring|automatisert essayskåring]] nådde 0,618 ± 0,005, med gevinster som holdt seg hos to uavhengige skårere som policyen aldri trente mot ([[swim-student-writing-simulation-2026|SWIMs skrivesimulator]]).
+Hvis du vil ha noen til å finne forvirrende instruksjoner, prøv å la en kollega gå gjennom leksjonen. I [[ai-web-agents-lesson-design-2025|en studie av nettleksjoner]] fungerte det bedre for å forutsi frafallsmønstre å la en enkelt [[agentic-ai|AI-agent]] beskrive opplevelsen sin enn å simulere en hel klasse. På fem testleksjoner reproduserte 100 simulerte studenter bare omtrent 4 % av veiene ekte studenter tok.
 
-Prompting produserte også en idealisert populasjon snarere enn en realistisk: gjennomsnittlig normalisert totalskår 0,74 mot 0,58 for ekte studenter, og en medianlengde på 304 ord mot 167. De trente modellene gjenopprettet fordelingene for menneskelige skårer og lengder uten noen lengdeveiledning. Én ting forble vanskelig: autentisk lavkompetanseform. Trente modeller gjenopprettet syntaks, men skrev for få stave- og grammatikkfeil, mens prompting simulerte svakhet gjennom overfladisk korrupsjon, stavefeil spredt utover ellers kompetent prosa.
+Hvis målet er å øve på en vanskelig samtale, gå rett på og øv. Hvis målet er å finne ut hva studentene lærte, bør du spørre noen studenter.
 
-Overflaterealisme er en svak test i begge retninger. I en blindet studie feilklassifiserte ekspertannotatører 164 av 196 (83,7 %) LLM-genererte Java-innleveringer som menneskeskrevne, fordi feilene var funksjonelt uskilbare fra autentiske, og samsvaret med ekte feil falt så når oppgavens vanskelighetsgrad steg ([[simulating-students-java-programming-errors-llms|Keramati et al., 2026]]). På tvers av sju modeller fra 4B til 120B parametere snudde simulatorer til riktig svar med nesten jevn hastighet uansett hvilken tilbakemelding de fikk, så likhet i utdata sier ingenting om tilstanden til overbevisningen bak. Trening mot **Selective Flip Score** løftet troskap med opptil +0,56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar og Sachan, 2026]]).
-
-## Sjekk om en beskrivelse holder
-
-Før du bygger et kull, sjekk det billigere alternativet. For å evaluere en [[online-teaching-and-learning|nettbasert læringsopplevelse]] før studentene engasjerer seg, forutsi frafall og fullføring og gi designfeedback, overgikk en enkelt «beskrivende» webagent som går gjennom leksjonen og produserer en rik beskrivelse av opplevelsen, det å simulere en populasjon av studenter direkte.
-
-De simulerte studentene i den sammenligningen viste langt mindre atferdsmessig spennvidde enn ekte studenter: på tvers av 100 agenter på fem testleksjoner reproduserte de bare omtrent 4 % av veiene ekte studenter tok, mens de kostet betydelig mer datakraft. Beskriv-så-forutsi-pipelinen oppnådde den beste forutsigelsen av frafallsfordelingen på et massivt globalt CS1-emne, med en gjennomsnittlig JSD på 0,060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell og Piech, 2025]]).
-
-Grensen den trekker, er praktisk. Å simulere en fordeling av studenter kan være unødvendig, eller kontraproduktivt, når målet er utfallsforutsigelse eller designkritikk. Simulering tjener inn kostnaden sin når det å dekke ekte studentvariasjon betyr noe, som å revidere en AIs behandling av ulike profiler eller å gi en lærer noe å øve mot.
-
-## Hva utviklere gjør galt med dette
-
-Overflaterealisme er målet. En feilklassifiseringsrate på 83,7 % for maskinskrevet kode og nesten jevn svarsnuing på tvers av sju modeller sier begge at en menneskelig dommer som leser utdata, ikke kan se egenskapen du hevder. Test responsen på en korreksjon i stedet.
-
-En bedre personaprompt fikser drift. Skriptede oppgaveforankrede replikker kuttet observatørvurdert drift med opptil 97 % på tvers av fem modeller og tre promptdesign. Det var utformingen av replikkene som gjorde jobben.
-
-En sterkere grunnmodell lukker kompetansegapet. En sterk proprietær modell skåret 0,422 på trekk-QWK under prompting, mens en finjustert 7B nådde 0,474, og den samme seksmodellsammenligningen skjøt verst over på de yngste klassetrinnene. Modellvalg bytter én troskapsakse mot en annen.
-
-Validering betyr at en kollega leste en transkripsjon og syntes den hørtes riktig ut. Java-resultatet viser hvor langt den dommen rekker. Validering betyr tilbakeholdte opptak fra ekte studenter og en referanse du kan navngi.
-
-Å simulere en populasjon er det grundige alternativet. På tvers av 100 agenter dekket simuleringene omtrent 4 % av veiene ekte studenter tok, til betydelig høyere datakraft enn den beskrivende agenten.
-
-## Hva som kommer tilbake på deg
-
-**«Lærerne kunne ikke skille simulatoren vår fra en student.»** I den blindede Java-studien feilklassifiserte ekspertannotatører 83,7 % av maskininnleveringer som menneskelige. Det måler annotatørene, og det lar tilstanden til overbevisningen være uundersøkt.
-
-**«Finjustering er utenfor rekkevidden for teamet vårt.»** Begrens da påstanden til det prompting støtter, og si det. Prompting satte et tak på 0,577 for den sterkeste modellen som ble testet og nær null for en åpen 7B, og den produserte en idealisert skårfordeling.
-
-**«Vi har ingen tilgang til data fra ekte studenter.»** StudentSims protokoll er bygget fra offentlige studentkorpus i sjakk, andrespråksskriving og matematikk. Offentlige data begrenser hva du kan hevde om din egen populasjon, og de gir deg en referanse, som er det de fleste rapporter utelater.
-
-**«GRPO slo overvåket finjustering, så vi bør trene med RL.»** Det gjorde det, med 0,618 mot 0,474. Lavkompetanseform forble vanskelig i begge tilfeller, med for få stave- og grammatikkfeil, og i et separat benchmark slo preferanseoptimalisering finjustering bare marginalt og tapte på feil. Sjekk hvilken egenskap brukstilfellet ditt avhenger av.
-
-**«De svakeste studentene er en liten del av brukerne våre.»** De er det vanskeligste tilfellet for hver metode som er testet, og dekningsfunnet sier at simuleringene klumper seg i den enkleste kvadranten. Hvis simulatoren din skal brukes til å trekke konklusjoner om studenter som strever, hører det gapet hjemme i skrivingen.
-
-## Hva du kan gjøre denne uken
-
-**1.** Skriv dekningssetningen: hvilke studenter denne simulatoren ikke representerer. Sett den i README-filen og i demonotatene.
-
-**2.** Legg til én probe i testsettet ditt som korrigerer simulatoren og sjekker om den forblir gal.
-
-**3.** Erstatt fri personachat i én flyt med oppgaveforankrede replikker, og sammenlign drift.
-
-**4.** Skår én eksisterende simulator mot tilbakeholdte ekte opptak på både troskap og responsivitet, og rapporter de to tallene separat.
-
-**5.** Kjør den beskrivende agent-sjekken på spørsmålet du faktisk trenger svar på, før du finansierer et kull.
-
-## Hvor du kan gå videre
-
-[[simulating-students|Simulerte studenter]] er den fulle konseptsiden. [[checking-whether-educational-ai-works|Å sjekke om pedagogisk AI virker]] dekker evaluering av systemene du tester mot en simulator, og [[making-ai-better-at-supporting-learning|Å gjøre AI bedre til å støtte læring]] dekker treningsmetodene bak finjusteringsresultatene her. [[addressing-common-misconceptions-ai-education|Å håndtere vanlige misoppfatninger om AI i utdanning]] tar opp hvorvidt simulerte studenter kan stå inn for ekte studenter i forskning.
+Se [[simulating-students|simulerte studenter]], [[ai-diagnosing-student-misconceptions|å tolke gale svar]], [[checking-whether-educational-ai-works|å sjekke verktøyet du tester]], [[making-ai-better-at-supporting-learning|å tilpasse det til faget ditt]] og [[addressing-common-misconceptions-ai-education|vanlige misoppfatninger om AI]].

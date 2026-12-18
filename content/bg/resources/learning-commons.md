@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Отворена AI инфраструктура за образователни продукти: граф на знанията за стандарти и учебни програми, оценители за преценка на изхода на LLM, независими от модела агентски умения за учителски работни процеси и Curriculum Sync за зареждане на учебни програми в система за управление на обучението."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Оценете генерирания изход, преди учениците да го видят.** **Evaluators** измерват характеристики на [[llm|изхода на LLM]] — сложност на текста, [[feedback]], съответствие със стандарти и трайни умения — и се доставят като Python и TypeScript SDK в npm и PyPI. На практика работят като проверка за регресия при промяна на подсказка или модел, като сравнение между кандидат-модели или като филтър за генерирани елементи и обяснения.
 
-**Опаковайте учителски работен процес.** **Agent Skills** обединяват инструкции, препратки и [[guardrails|предпазни рамки]] в отворен, независим от модела формат: проверка за разбиране, диференциация на урока по нива, съобразен със стандартите план на урок и подготовка на урок. Могат да бъдат поставени в агентска рамка или прочетени като готови шаблони за това колко структура изисква надежден работен процес в класната стая.
+**Опаковайте учителски работен процес с Agent Skills.** Learning Commons публикува [Agent Skills](https://github.com/learning-commons-org/agent-skills) — отворени, независими от модела умения, които помагат на AI асистенти да създават съобразени със стандартите учебни материали за K-12, като обединяват инструкции, препратки и [[guardrails|предпазни рамки]] за конкретен учителски работен процес. Текущият набор покрива пет задачи: генериране на кратък математически тест за разбиране, одит и поправка на съществуващ план на урок спрямо стандартите, които цитира, диференциране на урок на нива под, на и над постигнатото ниво, създаване на съобразен със стандартите план на урок и подготовка на учител да предвижда трудностите на учениците в съществуващ урок. Уменията използват отворения формат Agent Skills — инсталират се с `npx skills add learning-commons-org/agent-skills` и работят в Claude Code, Cursor или Codex — и могат да черпят от графа на знанията чрез опционален MCP сървър. Хранилището включва рубрики за оценяване в `evals/`, а [документацията](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) обяснява уменията и случаите на употреба; първоначалните умения и рубрики са разработени съвместно с Anthropic.
 
 **Прехвърлете учебна програма в система за управление на обучението.** Curriculum Sync е платформената стъпка, която превръща карта на стандарти в нещо, което курсът действително може да използва в LMS.
 

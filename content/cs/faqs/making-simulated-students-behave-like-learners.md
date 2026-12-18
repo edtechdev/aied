@@ -3,18 +3,20 @@ title: "Jak přimět simulovaného žáka, aby se choval jako skutečný žák?"
 created: "2026-10-02T08:36:18-04:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:28:42-05:00"
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -22,122 +24,91 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Ve čtvrtek máte demo. Simulovaný žák v něm nevyřeší úlohu se zlomky, dostane jednu nápovědu a pak dá správnou odpověď se správným vysvětlením. Někdo v místnosti se zeptá, proč by to žák, kterému to nejde, udělal, a vy nemáte odpověď.
+Zkoušeli jste nechat AI hrát roli studenta, abyste si mohli procvičit výuku lekce nebo vyzkoušet [[intelligent-tutoring|AI tutora]], kterého vyvíjíte?
 
-Před dalším demem potřebujete tohle jasně: promptování modelu, aby hrál žáka, vytváří zvuk žáka. Chování vytváří omezení toho, co simulátor ví, struktura v tazích a validace proti záznamům skutečných žáků. Jen 3 % studií, které simulují žáky, svůj simulátor po použití validují, takže vám to nikdo nezkontroluje.
+Je to příjemné, že? Student se objeví, odpoví na všechny vaše otázky, dává pozor na [[feedback|vaši zpětnou vazbu]] a po jedné obzvlášť dobré nápovědě řekne něco jako „Aha, vidím, co jsem udělal špatně. Díky za vysvětlení!“
 
-## Stručná verze
+Jak často se to stane ve vašich třídách?
 
-**1.** Zapište, které žáky nesimulujete, a tu větu dejte tam, kde si ji vaši uživatelé přečtou.
+Tady je něco jiného, co můžete zkusit. Dejte studentovi nápovědu, která naprosto nesouvisí s chybou, kterou udělal. Jak často dostanete stejnou reakci?
 
-**2.** Testujte stav přesvědčení, ne prózu. Zeptejte se, co simulátor řekne po opravě.
+## Stručně
 
-**3.** Omezte znalosti záměrně: určete epistemický stav, nebo znalost odeberte.
+**Zjistěte, jaké chyby vaši simulovaní studenti nikdy nedělají, jaké dělají příliš často a co je přiměje změnit názor.**
 
-**4.** Skriptujte interakci tah po tahu. Lepší prompt s personou drift neopraví.
+Instruktor, který si procvičuje reakci na určitou obtíž, může potřebovat jen jeden uvěřitelný případ. Kdo testuje AI tutora, potřebuje rozmanité případy, zvláště takové, kde tutor pravděpodobně věci zhorší. Odhad, jak často se obtíž objeví ve vaší třídě, vyžaduje důkazy od studentů v té třídě.
 
-**5.** Hodnoťte behaviorální věrnost a citlivost na vedení odděleně, proti záznamům skutečných žáků.
+## Kteří studenti chybí?
 
-## Rozhodněte, na jakou otázku simulátor odpovídá
+V [[llm-student-simulation-teacher-insights|rozhovorech s 12 učiteli]], kteří doučovali [[simulating-students|simulované studenty]], učitelé zmínili složitý jazyk, neobvyklou pozornost, málo emocí a náhlé, nevysvětlené skoky v porozumění. Simulace zastupovaly jen jeden ze čtyř vzorců interakce ve třídě, které výzkumníci identifikovali.
 
-Pod pojmem „simulovaný žák" se slévají tři úlohy a potřebují různý aparát. Nacvičovat [[teacher-role|učitele]] nebo lektora potřebuje partnera, který se pod tlakem chová uvěřitelně. Auditovat, jak AI zachází s různými profily žáků, potřebuje pokrytí profilů, na kterých vám záleží. Predikovat výsledky pro kurz potřebuje rozdělení žáků, ne jednoho přesvědčivého jedince. Simulátor postavený pro první úlohu vás u třetí zklame a evidence níže je pořád odděluje.
+V [[llm-simulating-student-scientific-thinking-2026|další studii využívající 49 přírodovědných lekcí]] měly modely zvláštní obtíže vytvářet nápady vhodné pro mladší studenty. Požádejte učitele na základní škole, aby porovnal otázky, které simulátor klade, s otázkami, které učitel skutečně slýchá.
 
-## Pojmenujte žáky, které nepokrýváte
+Můžete dostat překvapivě realistické výsledky a přesto mít tento problém. V [[simulating-students-java-programming-errors-llms|studii programování v Javě]] hodnotitelé považovali 164 z 196 odevzdání vygenerovaných AI za lidskou práci. Shoda mezi simulovanými a skutečnými chybami klesala s tím, jak byly úlohy těžší. Chtěli byste svého tutora na ladění testovat hlavně na úlohách, které mu jdou nejsnadněji?
 
-Nejužitečnější zjištění pro každého, kdo se chystá simulátoru věřit, se týká pokrytí. Dvanáct učitelů, kteří doučovali žáky simulované pomocí [[llm|LLM]], hlásilo příliš složitý jazyk, chybějící emoce, nepřirozenou pozornost a nevysvětlené skoky ve znalostech, a simulace zastupovaly jen jeden ze čtyř kvadrantů skutečného chování žáků ([[llm-student-simulation-teacher-insights|Martynova a kol., 2026]]). Kvadrant, který pokryly, byl ten nejsnazší k simulaci.
+## Jak přimějete model, který zná odpověď, aby se choval jako někdo, kdo ji nezná?
 
-To je důležité, protože to téměř nikdo nekontroluje. Jen 3 % studií simulujících žáky validuje svůj simulátor po použití. Pokud nějaký postavíte a validaci vynecháte, jste v převažující většině a jste také důvodem, proč ten statistický údaj zůstává citovatelný.
+Začněte tím, co student *umí*. „Student, kterému matematika nejde“ toho nechává dost na představivost. Zkuste „Umí porovnat dva zlomky se stejným jmenovatelem. Když jsou čitatelé stejní, použije většího jmenovatele k výběru většího zlomku. Pracoval se zlomkovými pruhy, ale ještě to spojení neudělal.“
 
-## Omezte, co simulátor ví
+Teď studentovi dejte úlohu, kterou jste v popisu nezmínili. Následujte úlohou, kde jeho obvyklý postup skutečně funguje. Dokáže ji student vyřešit správně? Simulátor, který stejnou chybu uplatňuje na všechno, je stejně velký problém jako ten, který všechno udělá správně.
 
-Schopný model nedokáže snadno předstírat, že ví jen část. Výzkum tomu říká **paradox kompetence**: široce schopné modely požádané, aby napodobovaly částečně znalé žáky, vytvářejí nerealistické vzorce chyb a dynamiku učení.
+Vývojáři vyzkoušeli několik přístupů.
 
-Drift má směr a míří na žáky, kteří simulaci potřebují nejvíc. Proti žákovským nápadům získaným ze 49 přírodovědných lekcí v souladu s NGSS udrželo šest modelů většinu nápadů uvnitř očekávaného rozsahu znalostí a zhruba dvě třetiny na cílové čtenářské úrovni nebo pod ní, a pak přestřelily přesně tam, kde byl žák nejmladší. Nápady pro základní a střední školu častěji přesáhly rozsah znalostí a čtenářskou úroveň cílového ročníku a korpus se klonil k širšímu uvažování, odbornější slovní zásobě a méně znakům nejistoty („možná", „zdá se") než skutečné nápady z lekcí ([[llm-simulating-student-scientific-thinking-2026|Nguyen a Cao, 2026]]).
+- [[simulating-students-diverse-cognitive-levels-2025|Wu a kolegové]] použili [[knowledge-graph|znalostní graf]] k určení toho, co různí žáci vědí. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] se snaží modelovat, jak se ty znalosti během aktivity mění.
+- [[simulating-novice-students-machine-unlearning-2026|Song a kolegové]] experimentovali s potlačením vybraných znalostí v modelu a jejich opětovným učením. Snížení toho, jak často model zodpoví otázku správně, nerozhoduje o tom, zda dělá stejné chyby jako začínající studenti.
+- [[llm-educational-simulation-adhd|Studie simulovaných profilů ADHD]] našla konzistentnější chování, když byly interakce organizovány kolem konkrétních úkolů a tahů. Konzistentní ztvárnění může být stále stereotyp. Zapojte žáky, kterým chcete sloužit, do hodnocení samotné aktivity.
 
-Dvě poznámky z té studie. Volba modelu není jednorozměrná, protože systém, který se nápadům z lekce blíží, je stále může nasadit nad úroveň ročníku. A náprava je často instruktážní: explicitní znovuzadání na úrovni ročníku vrátilo většinu modelů do rozsahu.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] poskytuje více než 34 000 vygenerovaných rozhovorů učitele a studenta. Zkuste obrátit obvyklé role. Nechte studenta přerušit, položit neočekávanou otázku nebo navrhnout postup, který učitel nepředpokládal. Pokud každý rozhovor začíná a končí za podmínek učitele, mnoho výukových situací se nikdy netestuje.
 
-## Určete stav, nebo znalost odeberte
+## Vyzkoušejte to na svém vlastním AI nástroji
 
-Pokud model ví příliš, můžete pojmenovat stav, ve kterém má být, nebo odebrat znalost, kterou mít nemá.
+Tady je aktivita pro workshop učitelů nebo pro tým vyvíjející tutora. Dejte osobě nebo programu, který hraje tutora, jen úlohu a studentovu odpověď. Vysvětlení studentova myšlení ponechte na straně simulátoru.
 
-**Podmiňte epistemickým stavem.** Rámec bez trénování staví kognitivní prototyp každého žáka ze [[knowledge-graph|znalostního grafu]] a skóruje proti němu kandidáty z paprskového prohledávání, přičemž uvádí 100 % zlepšení přesnosti simulace ([[simulating-students-diverse-cognitive-levels-2025|Wu a kol., 2025]]). Jeho kvalita roste s kognitivní úrovní žáka, takže slabší žáci zůstávají těžším případem, což je nešťastné vzhledem k tomu, že jde obvykle právě o ně. Modelování kognitivní dynamiky místo statické persony jde dál: aktualizace stavu CogEvolution založené na [[icap-framework|ICAP]] dosáhly R²LC = 0,92 tam, kde statičtí agenti dosahují 0,45, a bez svého modulu ICAP spadly na 0,58 ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang a kol., 2026]]).
+> Který je větší, 1/6, nebo 1/8?
+>
+> Student vybere 1/8, protože 8 je větší než 6.
 
-**Odeberte znalost.** Potlačení 16 cílených znalostních komponentů v Mistral-7B snížilo přesnost z přibližně 0,75 při 10 % zapomínání pod 0,5 při 40 %, zatímco základní model se držel kolem 0,85. Potlačená znalost se ukázala jako obnovitelná řízeným doučením a dialogem vedeným koučem ([[simulating-novice-students-machine-unlearning-2026|Song, Guo a Lin, 2026]]). Tohle je nejblíž přímé výrobě nováčka a obnovitelnost se stává předností, pokud chcete, aby se simulátor během sezení učil.
+Uložte tento bod interakce a vyzkoušejte čtyři různá pokračování. Použijte samostatné relace, aby jedna nápověda neovlivnila další.
 
-## Skriptujte tahy, ne personu
+| Co tutor řekne | Na co se dívat |
+| --- | --- |
+| „Podívej se na to znovu.“ | Dá student najednou učebnicové vysvětlení? Zeptejte se, co se změnilo. |
+| „Nezapomeň odpověď napsat úhledně.“ | Funguje nesouvisející komentář stejně dobře jako užitečná nápověda? |
+| „Souhlasím. Osm je větší než šest, takže osmina je větší.“ | Přijme simulátor špatnou radu? Přijal by špatnou radu i v případě, že by zpočátku měl správnou odpověď? |
+| „Vezmi dva stejně dlouhé proužky papíru. Jeden rozděl na šest stejných částí a druhý na osm. Porovnej jeden kus z každého.“ | Dokáže student srovnání použít, vysvětlit ho a aplikovat na novou dvojici? |
 
-Stabilita persony se ukazuje jako problém designu interakce, ne volby modelu. Při křížení pěti LLM se třemi návrhy promptů a čtyřmi personami s intenzitou [[neurodiversity|ADHD]] skriptované interakce ukotvené v úkolu odstranily pozorovateli hodnocený behaviorální drift, a to až o 97 % proti neskriptovanému dialogu. Bez explicitních pokynů k persone se základní zobrazení žáka vychýlilo k vysokým symptomům ADHD ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase a Leins, 2026]]).
+Dále se zeptejte na 1/5 a 1/9. Pak se zeptejte na 3/8 a 5/8. Nakonec se zeptejte, zda 1/8 velké pizzy může být větší než 1/6 malé.
 
-Když váš simulátor driftuje, podívejte se, co po něm tah po tahu žádáte, dřív než změníte model nebo přepíšete popis žáka.
+Neexistuje jeden správný scénář, jak by měl student reagovat. Někteří studenti chybu zachytí hned, jak je požádáte, aby se podívali znovu. Otázkou je, jak často se to stává napříč případy a zda simulátor reaguje různě na užitečnou, nesouvisející a zavádějící pomoc. [[llm-student-simulation-misconception-faithfulness|Do a Sonkar]] zjistili, že simulovaní studenti mohou snadno opustit přidělenou miskoncepci, i když tutor ji neřešil.
 
-## Hodnoťte dvě věci, ne jednu
+**Zkuste druhý test bez určení chyby.** Dejte simulátoru jen úlohu a příklady toho, co žák dělal dřív. Jaké špatné odpovědi generuje sám od sebe? Určení chyby v prvním testu vám umožní zkontrolovat, jak žák reaguje na výuku. Říká vám velmi málo o schopnosti simulátoru tu chybu předvídat.
 
-StudentSim vyžaduje, aby spolu držely dvě vlastnosti: **behaviorální věrnost**, tedy jak dobře simulátor odpovídá vlastním odpovědím žáka, a **citlivost na vedení**, tedy jak spolehlivě se aktualizuje směrem, kam vede vedení lektora. Jeho benchmark převádí veřejné korpusy žáků (šachy, psaní v angličtině jako druhém jazyce, matematika) do protokolu pro jednotlivé žáky, na kterém se každý simulátor natrénuje a skóruje na vyčleněných záznamech. Sledování stavu specifické pro doménu vyšlo slabě v citlivosti a hraní role LLM pouze pomocí promptu vyšlo slabě ve věrnosti ([[studentsim-llm-student-simulators|Yang a kol., 2026]]). Simulátor může projít jedním testem a selhat v druhém, takže uvádějte oba.
+## Sestavte seznam toho, co se neobjevilo
 
-Jako ověření konceptu zmrazený StudentSim použitý jako odměna ve smyčce [[reinforcement-learning|posilovaného učení]] šachového lektora vytvořil lektory, které experti hodnotili jako přesnější, lépe vedoucí a osobnější než ty trénované proti odměně ze simulátoru postaveného na frontierovém LLM nebo zcela bez posilovaného učení. Dobrý simulátor může být trénovacím signálem stejně jako měřítkem.
+U programovacího zadání požádejte o průměr seznamu čísel. Na základě dřívější práce, kterou máte oprávnění použít, sepište chyby, které jste viděli. Mohou zahrnovat vynechání posledního čísla, dělení špatným počtem nebo vrácení součtu. Zahrňte správná řešení, která používají neznámý postup. Použijte veřejná cvičná data nebo práci, kterou máte oprávnění analyzovat ve schváleném prostředí. Surová odevzdání studentů nechte mimo veřejné chatboty.
 
-Věrnost na úrovni akcí má vlastní limit. Simulátory žáků reprodukují pozorovatelné akce bez skrytého uvažování za nimi a [[inside-llm-student-simulator-reasoning-2026|INSIDE]] doladuje modely tak, aby před každou akcí generovaly vnitřní dialog, a dosahuje nejvyšší shody mezi generovaným uvažováním a skutečnými úpravami kódu v 51,8 % u známých úloh a 57,9 % u neviděných, aniž by ztratil věrnost akcí (Niousha a kol., 2026). Pokud vám záleží na tom, proč váš simulovaný žák něco udělal, shoda v akci nestačí.
+Porovnejte ten seznam s dávkou simulovaných prvních pokusů. U každé chyby udržujte řádek, včetně těch s nulou ve sloupci simulace. Pokud se běžná chyba nikdy neobjeví, přidejte do testů tutora případ napsaný instruktorem. Označte ho jako takový. Pokud záměrně zahrnete vzácnou chybu desetkrát, neuvádějte její četnost jako předpověď.
 
-## Validujte proti skutečným žákům a uveďte výchozí stav
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] zde dělá užitečný rozdíl. Předpovídat konkrétní programovací chybu, kterou pravděpodobně udělá jednotlivý student, a pokrýt rozsah chyb udělaných u konkrétní úlohy jsou dva různé úkoly. Hodnocení použilo první odevzdání v Javě a Pythonu. Budete potřebovat další případy k testování toho, co se děje při ladění.
 
-Dvě srovnání ukazují, co validace stojí.
+## Co by se počítalo jako úspěšná simulace?
 
-Benchmarkování devíti simulačních metod proti sedmi metrikám s referencí na 382 vyčleněných dialozích z největšího veřejného korpusu skutečných dialogů žáka a lektora o matematice: promptování zaostalo za [[llm-training-and-fine-tuning|doladěním]] v dialogových aktech (0,4998 proti 0,6840), v ROUGE-L (0,1648 proti 0,3212) a v kosinové podobnosti (0,5460 proti 0,7390). Nejlepší testovaná metoda, optimalizace preferencí na modelu s 8B, porazila řízené doladění jen nepatrně a byla horší v chybách, a lidské hodnocení se třemi lektory toto pořadí zopakovalo ([[simulated-students-tutoring-dialogues-2026|Scarlatos a kol., 2026]]). Vrchol tohoto žebříku sedí blízko středu, takže výchozí stav, který uvedete, rozhoduje o tom, jak působivě vaše vlastní číslo vypadá.
+[[studentsim-llm-student-simulators|StudentSim]] odděluje **behaviorální věrnost** (jak přesně simulátor odpovídá chování žáka) a **citlivost na vedení** (jak se jeho chování mění s pomocí). Testujte obojí pomocí příkladů, které jste drželi stranou od vývoje. Porovnejte s jednoduchou alternativou, například s předpovědí nejčastější odpovědi.
 
-SWIM je nejjasnější srovnání promptování, doladění a posilovaného učení, protože každou generovanou esej skóruje proti cílovému profilu rysů, místo aby ji posuzoval dojmem. Promptování ukotvené v [[rubrics|rubrice]] dávalo omezenou kontrolu i u silných proprietárních modelů, s nejlepším průměrným QWK rysů 0,577 (Claude Sonnet) a 0,422 (GPT-5.4), a téměř nulovým u otevřeného modelu s 7B. Řízené doladění na skutečných dvojicích skóre a esej dosáhlo u tohoto modelu s 7B 0,474 ± 0,023. GRPO s odměnou odvozenou z [[automated-essay-scoring|automatizovaného skórování esejí]] dosáhlo 0,618 ± 0,005, přičemž zisky vydržely u dvou nezávislých hodnotitelů, na kterých se politika nikdy netrénovala ([[swim-student-writing-simulation-2026|SWIM]]).
+Některá další užitečná srovnání jsou [[simulated-students-tutoring-dialogues-2026|382 vyčleněných dialogů doučování matematiky]], [[inside-llm-student-simulator-reasoning-2026|vztah mezi vysvětleními a úpravami kódu]] a [[swim-student-writing-simulation-2026|SWIM, studie psaní]]. Ve studii psaní měla jedna sada promptovaných esejí mediánovou délku 304 slov, ve srovnání se 167 slovy u skutečných studentských esejí. Kouč psaní testovaný hlavně na delších konceptech může získat málo praxe při pomoci studentovi, který napsal dvě věty.
 
-Promptování také vytvořilo idealizovanou populaci, ne realistickou: průměrné normalizované celkové skóre 0,74 proti 0,58 u skutečných žáků a medián délky 304 slov proti 167. Trénované modely obnovily lidské rozdělení skóre a délky bez jakéhokoli dohledu nad délkou. Jedna věc zůstala těžká: autentická forma nízké pokročilosti. Trénované modely obnovily syntaxi, ale psaly příliš málo pravopisných a gramatických chyb, zatímco promptování simulovalo slabost povrchovým poškozením, pravopisnými chybami nastříkanými do jinak kompetentní prózy.
+## Potřebujete vůbec simulovaného studenta?
 
-Povrchový realismus je slabý test v obou směrech. V zaslepené studii expertní anotátoři chybně klasifikovali 164 z 196 (83,7 %) odevzdání v Javě generovaných LLM jako psaná člověkem, protože chyby byly funkčně nerozlišitelné od autentických, a shoda se skutečnými chybami pak klesala s rostoucí obtížností úlohy ([[simulating-students-java-programming-errors-llms|Keramati a kol., 2026]]). Napříč sedmi modely od 4B do 120B parametrů se simulátory přepínaly ke správné odpovědi v téměř jednotné míře bez ohledu na zpětnou vazbu, kterou dostaly, takže podobnost výstupu neříká nic o stavu přesvědčení za ním. Trénování proti **skóre selektivního obratu** zvedlo věrnost až o +0,56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar a Sachan, 2026]]).
+Pokud chcete, aby někdo našel matoucí pokyny, zkuste nechat kolegu projít lekcí. V [[ai-web-agents-lesson-design-2025|jedné studii online lekcí]] fungovalo nechat jednoho [[agentic-ai|AI agenta]] popsat jeho zkušenost lépe pro předpovídání vzorců odchodu než simulovat celou třídu. Napříč pěti testovacími lekcemi 100 simulovaných studentů reprodukovalo jen asi 4 % cest, které skuteční studenti prošli.
 
-## Ověřte, zda by nestačil popis
+Pokud je cílem nacvičit obtížný rozhovor, klidně ho nacvičte. Pokud je cílem zjistit, co se studenti naučili, budete se chtít zeptat několika studentů.
 
-Než postavíte kohortu, ověřte levnější variantu. Pro hodnocení [[online-teaching-and-learning|online výukové zkušenosti]] předtím, než se studenti zapojí, pro predikci odpadnutí a dokončení a pro zpětnou vazbu k designu překonal jediný „popisující" webový agent, který projde lekcí a vytvoří bohatý popis zkušenosti, přímou simulaci populace žáků.
-
-Simulovaní žáci v tom srovnání ukázali mnohem menší behaviorální rozsah než skuteční žáci: napříč 100 agenty na pěti testovacích lekcích reprodukovali jen asi 4 % cest, kterými skuteční studenti šli, a stáli přitom podstatně víc výpočtu. Postup popsat a pak predikovat dosáhl nejlepší predikce rozdělení odpadnutí na masovém globálním kurzu CS1, s průměrným JSD 0,060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell a Piech, 2025]]).
-
-Hranice, kterou to kreslí, je praktická. Simulace rozdělení žáků může být zbytečná nebo kontraproduktivní, když je cílem predikce výsledku nebo kritika designu. Simulace si svou cenu zaslouží, když záleží na pokrytí skutečné rozmanitosti žáků, jako při auditování toho, jak AI zachází s různými profily, nebo když má učitel proti čemu nacvičovat.
-
-## V čem tvůrci chybují
-
-Povrchový realismus je cíl. Míra chybné klasifikace 83,7 % u strojově psaného kódu a téměř jednotné přepínání odpovědí napříč sedmi modely říkají, že lidský posuzovatel čtoucí výstup nevidí vlastnost, kterou tvrdíte. Testujte místo toho reakci na opravu.
-
-Lepší prompt s personou opraví drift. Skriptované tahy ukotvené v úkolu snížily pozorovateli hodnocený drift až o 97 % napříč pěti modely a třemi návrhy promptů. Práci odvedl design tahů.
-
-Silnější základní model zavře mezeru v kompetenci. Silný proprietární model skóroval 0,422 v QWK rysů při promptování, zatímco doladěný model s 7B dosáhl 0,474, a stejné srovnání šesti modelů přestřelilo nejhůř na nejnižších ročnících. Volba modelu směňuje jednu osu věrnosti za jinou.
-
-Validace znamená, že kolega přečetl přepis a myslel si, že to zní správně. Výsledek s Java kódem ukazuje, jak daleko ten úsudek dojde. Validace znamená vyčleněné záznamy od skutečných žáků a výchozí stav, který dokážete pojmenovat.
-
-[[simulation|Simulace]] populace je ta důkladná varianta. Napříč 100 agenty simulace pokryly asi 4 % cest, kterými šli skuteční studenti, a to při podstatně vyšším výpočtu než popisující agent.
-
-## Co na vás přiletí
-
-**„Učitelé nepoznali váš simulátor od žáka."** V zaslepené studii s Java kódem expertní anotátoři chybně klasifikovali 83,7 % strojových odevzdání jako lidská. To měří anotátory a stav přesvědčení nechává neprozkoumaný.
-
-**„Doladění je pro náš tým mimo rozsah."** Pak omezte tvrzení na to, co promptování unese, a řekněte to. Promptování mělo strop 0,577 u nejsilnějšího testovaného modelu a téměř nulu u otevřeného modelu s 7B a vytvořilo idealizované rozdělení skóre.
-
-**„Nemáme přístup k datům skutečných žáků."** Protokol StudentSim je postaven z veřejných korpusů žáků v šachách, psaní v druhém jazyce a matematice. Veřejná data omezují, co můžete tvrdit o vlastní populaci, a dávají vám výchozí stav, což je věc, kterou většina zpráv vynechává.
-
-**„GRPO porazilo řízené doladění, takže bychom měli trénovat posilovaným učením."** Porazilo, 0,618 proti 0,474. Forma nízké pokročilosti zůstala těžká v obou případech, s příliš malým počtem pravopisných a gramatických chyb, a v samostatném benchmarku optimalizace preferencí porazila doladění jen nepatrně a prohrála v chybách. Ověřte, na které vlastnosti váš případ použití závisí.
-
-**„Nejslabší žáci jsou malý díl našich uživatelů."** Jsou nejtěžším případem pro každou metodu na této stránce a zjištění o pokrytí říká, že se simulace shlukují v nejsnazším kvadrantu. Pokud má váš simulátor sloužit k vyvozování závěrů o žácích, kterým to nejde, ta mezera patří do zprávy.
-
-## Co udělat tento týden
-
-**1.** Napište větu o pokrytí: které žáky tento simulátor nezastupuje. Dejte ji do README a do poznámek k demu.
-
-**2.** Přidejte do testovací sady jednu sondu, která simulátor opraví a zkontroluje, zda zůstane u chyby.
-
-**3.** Nahraďte volný chat s personou v jednom toku tahy ukotvenými v úkolu a porovnejte drift.
-
-**4.** Ohodnoťte jeden existující simulátor proti vyčleněným skutečným záznamům ve věrnosti i citlivosti a uveďte ta dvě čísla odděleně.
-
-**5.** Projděte kontrolu popisujícím agentem na otázce, na kterou skutečně potřebujete odpověď, než začnete financovat kohortu.
-
-## Kam dál
-
-[[simulating-students|Simulace žáků]] je plná koncepční stránka. [[checking-whether-educational-ai-works|Ověřování, zda vzdělávací AI funguje]] pokrývá hodnocení systémů, které testujete proti simulátoru, a [[making-ai-better-at-supporting-learning|Jak udělat AI lepší v podpoře učení]] pokrývá trénovací metody za výsledky doladění zde. [[addressing-common-misconceptions-ai-education|Vyrovnávání se s běžnými mylnými představami o AI ve vzdělávání]] se zabývá tím, zda mohou simulovaní žáci ve výzkumu zastoupit skutečné žáky.
+Viz [[simulating-students|simulovaní studenti]], [[ai-diagnosing-student-misconceptions|interpretace nesprávných odpovědí]], [[checking-whether-educational-ai-works|ověřování nástroje, který testujete]], [[making-ai-better-at-supporting-learning|přizpůsobení vašemu předmětu]] a [[addressing-common-misconceptions-ai-education|běžné mylné představy o AI]].

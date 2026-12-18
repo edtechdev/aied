@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Åpen AI-infrastruktur for utdanningsprodukter: en kunnskapsgraf over standarder og læreplaner, evaluatorer for å vurdere LLM-utdata, modellagnostiske agentferdigheter for lærerarbeidsflyter og Curriculum Sync for å laste læreplaner inn i et læringsstyringssystem."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Poengsett generert utdata før elevene ser det.** **Evaluators** måler egenskaper ved [[llm|LLM-utdata]] — tekstkompleksitet, [[feedback]], standardtilpasning og varige ferdigheter — og leveres som Python- og TypeScript-SDK-er på npm og PyPI. I praksis fungerer de som en regresjonssjekk når en prompt eller modell endres, som en sammenligning mellom kandidatmodeller, eller som et filter på genererte elementer og forklaringer.
 
-**Pakk en lærerarbeidsflyt.** **Agent Skills** samler instruksjoner, referanser og [[guardrails|guardrails]] i et åpent, modellagnostisk format: en forståelsessjekk, nivådelt differensiering av undervisningsopplegg, en standardtilpasset leksjonsplan og leksjonsforberedelse. De kan settes inn i et agentrammeverk eller leses som gjennomarbeidede maler for hvor mye struktur en pålitelig klasseromsarbeidsflyt trenger.
+**Pakk en lærerarbeidsflyt med Agent Skills.** Learning Commons publiserer [Agent Skills](https://github.com/learning-commons-org/agent-skills), åpne, modellagnostiske ferdigheter som hjelper AI-assistenter med å lage standardtilpassede undervisningsmateriell for K-12 ved å samle instruksjoner, referanser og [[guardrails|guardrails]] for en bestemt lærerarbeidsflyt. Det nåværende settet dekker fem oppgaver: å lage en kort matematikksjekk av forståelse, å revidere og rette en eksisterende leksjonsplan mot standardene den viser til, å differensiere en leksjon i nivåene under/på/over forventet mestring, å lage en standardtilpasset leksjonsplan og å forberede en lærer på å forutse elevvansker i en eksisterende leksjon. Ferdighetene bruker det åpne Agent Skills-formatet — installerbare med `npx skills add learning-commons-org/agent-skills` og brukbare i Claude Code, Cursor eller Codex — og kan hente fra Knowledge Graph via en valgfri MCP-server. Repositoriet inneholder vurderingsrubrikker i `evals/`, og [dokumentasjonen](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) forklarer ferdighetene og bruksområdene; de første ferdighetene og rubrikkene ble utviklet i samarbeid med Anthropic.
 
 **Flytt en læreplan inn i et læringsstyringssystem.** Curriculum Sync er plattformtrinnet som gjør et standardkart om til noe et kurs faktisk kan bruke i LMS-et.
 

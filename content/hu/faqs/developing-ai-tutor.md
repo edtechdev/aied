@@ -1,20 +1,22 @@
 ---
-title: "Melyek a hatékony MI-tutor fejlesztésének bevált gyakorlatai?"
+title: "Hogyan építsek olyan MI-tutort, amely segít a diákoknak tanulni?"
 created: "2026-08-29T20:36:43-04:00"
-connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
-weight: 74
-audience: [educational technology developers, software developers, instructional designers]
+updated: "2026-12-17T18:06:00-05:00"
 type: faq
+weight: 74
+connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
+audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
 foundations: [learner-identity]
-pedagogy: [scaffolding]
-technology: [intelligent-tutoring]
-assessment: [feedback]
+pedagogy: [scaffolding, worked-examples, transfer-of-learning]
+technology: [intelligent-tutoring, student-modeling, cognitive-diagnosis, rag]
+assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
-ethics: [pedagogical-safety]
-updated: "2026-11-15T16:22:03-05:00"
+ethics: [pedagogical-safety, privacy, accessibility]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_resources: [es-llms-toolkit, deeptutor]
 translation_of: faqs/developing-ai-tutor
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -22,213 +24,146 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A tutorának három hét múlva lesz a kísérleti bevezetése. A csevegés működik, a modell tisztán elmagyarázza a deriváltat, és a belső demó tapsot kapott. Aztán valaki a tanítási központból fölteszi a kérdést, amelyre a specifikációjában nincs mező: egy félév után ezzel a dologgal vajon meg tud-e oldani egy hallgató egy feladatot, ha az eszköz nincs a szobában? Ami van, az funkciólista. Ami nincs, az az az egyetlen mondat, amely megmondja, mit kell a tanulónak egyedül tudnia a végén.
+Íme egy módja annak, hogy olyan [[intelligent-tutoring|MI-tutort]] fejlesszen, amelyet sokan használnak, kiváló értékeléseket kap a diákoktól, és rekordidő alatt segít nekik megcsinálni a házi feladatukat.
 
-A tutor egy [[conversational-ai|csevegőbot]] köré tekert szabályrendszer, és a tanulás attól függ, mit enged ez a szabályrendszer. Nevezze meg azt a kognitív munkát, amelyet a tanulónak el kell végeznie, alakítsa úgy a rendszert, hogy megkövetelje (kísérlet segítség előtt, elhalványuló súgylétra, olyan ellenőrzés, amelyet a modell nem tud megjátszani), és értékeljen úgy, hogy közben a tutor ki van kapcsolva. A modell minősége azt határozza meg, mennyire jólesik a beszélgetés. A szabályrendszer dönti el, mit tud a diák júniusban.
+Oldja meg helyettük a házi feladatot.
+
+Most tegyük fel, hogy szeretné, ha a diákok maguk is meg tudnának oldani hasonló feladatokat. Min kellene változtatnia?
+
+Egyébként megmondhatja a tutornak, hogy „soha ne adja meg a diákoknak a választ”, betartathatja vele ezt az utasítást szó szerint, és még mindig elvégezheti vele a munka nagy részét helyettük.
 
 ## A rövid változat
 
-**1.** Írja meg a célkitűzést a támogatás nélküli teljesítményre vonatkozó állításként, majd vezessen le belőle minden funkciót. Ha egy funkció nem vezethető vissza erre a mondatra, akkor az demófunkció.
+Mielőtt MI-modellt választ, vegyen elő egy feladatát, és próbáljon meg válaszolni három kérdésre.
 
-**2.** Építse a tanulómodellt naplózható bizonyítékokra, és minden diagnózist hipotézisként, biztonsági értékkel együtt tároljon, ne tényként.
+- Mit szeretném, ha a diákok később, amikor a tutor már nincs ott, meg tudnának tenni?
+- A feladat melyik része ad nekik gyakorlatot ebben?
+- Mit tehet a tutor, hogy könnyebb legyen nekik megszerezniük ezt a gyakorlatot?
 
-**3.** A súgylétrát kódban rögzítse, nevesített fokokkal, és a felület kérjen valamilyen árat a tanulótól minden egyes lefelé lépésért.
+Próbálja ki a tutorját egy olyan diákkal, aki gyakori hibát követ el; egy olyannal, aki teljesen jó módszert használ, amelyre nem számított; egy olyannal, aki minden felkínált utalás után újabbat kér; és egy olyannal, aki soha nem kér. Utána adjon egy új feladatot tutor nélkül.
 
-**4.** A tartalmat a saját anyagaira alapozza, az aritmetikát, az algebrát és a kódellenőrzést pedig adja át determinisztikus eszközöknek, amelyek nem tudnak hallucinálni.
+## Kezdje a következő feladattal
 
-**5.** Egész beszélgetéseken tesztelje a tanítási hibákat: válaszszivárgás, hízelgés, tévhit-megerősítés, tanítási elsodródás.
+Tegyük fel, hogy egy bevezető statisztikakurzushoz fejleszt tutort. Azt szeretné, hogy a diákok el tudják dönteni, mikor kell az átlagot és mikor a mediánt használni.
 
-**6.** Mérjen kivonási szakasszal és késleltetett teszttel, ne elégedettségi pontszámmal.
+Egy diák beilleszt egy kérdést a tipikus fizetésekről egy olyan vállalatnál, ahol az elnök lényegesen többet keres mindenki másnál. A tutor így válaszol: „Jó kérdés! Hogyan keresnél mediánt?”
 
-## A célkitűzés a támogatás nélküli teljesítményről szóló állítás legyen
+Kérdez, bátorít, nem árulta el a számbeli választ, és éppen meghozta az egyetlen döntést, amelyet a diáknak kellett volna meghoznia.
 
-Három lista, még azelőtt megírva, hogy bárki modellt választana:
+Most tegyük fel, hogy a cél egy medián kiszámításának megtanulása. Ugyanez az utalás rendben lehet.
 
-- Mit kell a tanulóknak tudniuk, vagy mit kell utána el tudniuk végezni.
-- Milyen kognitív munkát kell nekik maguknak elvégezniük.
-- Mit tehet meg helyettük a tutor.
+Minden tevékenységtípushoz adnék a tutornak egy rövid leírást a célról, egy példát az elfogadható munkára, több különböző megközelítési módot és néhány olyan nehézséget, amellyel a diákok találkoztak. Vegye bele azoknak a segítségnyújtásoknak a példáit, amelyek különösen hasznosak lennének, és azokét, amelyek túl sok mindent elárulnának.
 
-Az [[intelligent-tutoring|intelligens tutorálás]] szakirodalma rámutat, hogy a hatékonyság a [[pedagogy|pedagógiai]] tervezéstől függ, nem pusztán a modell képességeitől, és a hibát könnyű véletlenül beépíteni. Egy „a feladat befejezésére” optimalizált tutor aláássa azt a tutort, amelyet „a feladat megoldásának megtanulására” optimalizáltak, miközben minden funkcionális tesztet átmegy, amit csak ír, mert mindkettő helyes végeredményt ad. A különbség abban él, hogy a diák mit tett a kérdés és a válasz között.
+Egy [[generative-ai-guardrails-harm-learning|középiskolás matematikadiákokkal végzett randomizált tanulmányban]] egy általános MI-felülethez való hozzáférés javította a teljesítményt a gyakorlás során, de rontott a későbbi, MI nélküli teszten nyújtott teljesítményen. Egy oktatási biztosítékokkal tervezett tutor nagyrészt elkerülte ezt a büntetést. A tanulási veszteség elkerülése és a hagyományos oktatásnál jobb teljesítmény elérése két különböző eredmény.
 
-A második lista az, ahol a fejlesztőcsapatok konkrétak tudnak lenni. Vegyen egy elsajátítási címkét, például „derivált-elsajátítás”, és tagadja meg, hogy ez a helyes derivált előállítását jelentse. Bontsa fel olyan külön elemekre, mint annak felismerése, mikor alkalmas egy derivált, értelmezése pillanatnyi változási sebességként, a szabály kiválasztása, az eljárás végrehajtása, annak elmagyarázása, miért volt helyes a választás, az ésszerűség ellenőrzése és az alkalmazás egy ismeretlen feladatra. Mindegyik külön naplózandó dolog, és mindegyik más választ feltételez, ha hiányzik. Ez a felbontás egyben a védelem a [[correct-answer-trap-misconceptions|helyes válasz csapdája]] ellen, amikor a tanuló hibás következtetéssel jut a helyes válaszra, és a [[learning-analytics|analitikája]] sikert rögzít. A [[correct-answer-trap-ai-tutor|A helyes válasz csapdájának elkapása]] és a [[zhang-tutormoments-2026|Amikor a segítség nem segít]] egyaránt ennek a hibának a változatait írja le éles környezetben.
+## Tudja meg, mit gondol a diák
 
-## A tanulómodellt a beszélgetés előtt építse fel
+Tegyük fel, hogy a helyes válasz az 1, és a diák ezt írta be. Honnan tudja, hogy érti is? Próbáljon elmagyarázatot kérni alkalomszerűen egy olyan feladaton, amelynél a diákok gyakran rossz okból adnak jó választ. Lásd a kutatást a [[correct-answer-trap-misconceptions|helyes válasz csapdájáról]] és [[correct-answer-trap-ai-tutor|annak felismeréséről a tutorálásban]].
 
-A tanulómodell kétféle állapotot tart: fogalmankénti becsléseket (határérték: fejlődő, hatványszabály: elsajátítva, szorzatszabály: fejlődő, láncszabály: nem mutatkozott meg) és tévhithipotéziseket a mögöttük álló bizonyítékkal és biztonsággal. Tartsa ezeket külön. A fogalombecslés az, ami a nehézség kiválasztását vezérli. A hipotézis az, ami a következő kérdést vezérli.
+A fordítottja is előfordul. Egy diák másolási hiba miatt kaphat rossz választ, és egy teljesen érvényes lépés hibásnak tűnhet, ha hiányzik a megoldáskulcsából. Egy [[yasir-llm-tutoring-agents-2026|szimulált logikai bizonyításokat vizsgáló tanulmányban]] a modelleknek különösen nehéz volt az érvényes alternatívák és a hibák megkülönböztetése.
 
-Óvakodjon attól, hogy a diagnózist magára az [[llm|LLM]]-re bízza. A [[benchmark|Benchmarkolás]] azt találta, hogy az LLM-tutorok felismerik a világosan helyes következtetést, miközben néha elutasítják az érvényes alternatívákat, vagy elfogadják a helytelen következtetést. Egy modell, amely felismeri a jó esetet és félreolvassa a kétértelműt, éppen azokat a diákokat buktatja meg, akiknek segítségre van szükségük. Következményes területeken az az architektúra marad életben, amely a **strukturált diagnózis és a rugalmas LLM-párbeszéd** kombinációja, ahogyan [[yasir-llm-tutoring-agents-2026|A helyes megerősítése, a többi elmulasztása]] leírja: a saját detektora megállapítja, mit tett valószínűleg a diák, és a modell e megállapítás köré írja a beszélgetést.
+Adjon a tutornak módot, hogy azt mondhassa: „Nem követem, hogyan jutottál innen ide. Megmutatnád?” Ellenőriztesse a diák magyarázatát, mielőtt belevág egy leckébe. Lásd [[ai-diagnosing-student-misconceptions|hogyan vizsgálható egy lehetséges tévhit]].
 
-Adjon a diagnózisnak olyan kifejezett sorrendet, amelyet a modell nem tud kihagyni: észlelés, ellenőrzés, válasz. A modell felvethet egy [[misconceptions|tévhitet]] hipotézisként, majd a tutornak a válaszadás előtt ellenőriznie kell azt a diák tényleges munkáján vagy egy célzott kérdéssel. E lépés nélkül a rendszer bizonyítékot talál ki, majd olyan hibára tanítja a diákot, amelyet az el sem követett, ami egyszerre haszontalan és kissé sértő.
+## Döntse el, mennyi segítséget ad
 
-Naplózásra érdemes bizonyítékok, nagyjából hasznossági sorrendben: a legutóbbi próbálkozások köztes lépéseikkel, a fogalmak szerint kimutatott tudás, a segítségkérő viselkedés (ami önmagában is jelzés a magabiztosságról), és az önbevallott magabiztosság ott, ahol gyűjti. E nyilvántartás alapján igazítsa a nehézséget és a támogatást, és a tanuló legutóbbi promptját tekintse egyetlen bemenetnek. Egyetlen prompt rossz becslője annak, mit tud egy diák, és a tutor, amely erre reagál, ide-oda fog kapkodni.
+Egy gyakorlótevékenység egy lehetséges sorrendje: hagyja, hogy a diák próbálkozzon, kérdezzen a megközelítéséről, kínáljon egy nyomot, javasoljon egy elvet, mutasson meg egy lépést, és ha indokolt, dolgozzon végig egy példát. Utána kérje meg a diákot, hogy magyarázza el az érvelést, és próbáljon meg önállóan egy hasonló feladatot.
 
-## Rögzítse a súgylétrát, majd a felület kérjen érte árat
+Csábító, hogy ezekre a lépésekre egy „Következő utalás” gombot tegyen. Hányszor kell a diáknak rákattintania, mire a házi feladat elkészül?
 
-Írja le a fokokat, mielőtt promptot ír, mert a létra termékdöntés nevesített állapotokkal, és egy hangnembeli beállítás nem tudja kifejezni. Egy működőképes sorrend:
+Tegye könnyűvé a segítségkérést, az újrapróbálkozást és azt, hogy azt mondhassák: „Hadd fejezzem be.” Miután a diák hasznos javaslatot kapott, adjon neki esélyt, hogy cselekedjen vele. Egy diák, aki először találkozik egy ötlettel, rögtön [[worked-examples|kidolgozott példára]] lehet szüksége. Egy másikat békén kell hagyni. Lásd [[when-should-an-ai-tutor-help|mikor szakítsunk közbe és mikor várjunk]], valamint a [[zhang-tutormoments-2026|TutorMoments]] tanulmányt.
 
-1. Önálló próbálkozás.
-2. Metakognitív kérdés arról, mit próbált már ki a diák.
-3. Fogalmi utalás.
-4. A vonatkozó szabály azonosítása.
-5. A feladat egy részének felállítása.
-6. Kidolgozott köztes lépés.
-7. Kidolgozott megoldás.
-8. A diák elmagyarázza a megoldást.
-9. A diák önállóan megold egy hasonló feladatot.
+Egy [[making-ai-tutoring-productive-mastery-math-2026|több mint 6 000 középiskolás diákot érintő terepkísérletben]] az MI-támogatáshoz rendelt diákok kevesebb kérdést próbáltak meg, és pontosabban válaszoltak. Kevesebb próbálkozásra volt szükségük ahhoz is, hogy egy hiba után visszatérjenek a helyes válaszhoz. A gyakorlási követelmények egy külön változtatása megnövelte a platform elsajátítási mérőszámát anélkül, hogy egy héttel később a teszten megfeleltethető, kimutatható nyereség jelentkezett volna. Ezek közül melyik mérőszám jelenik meg az irányítópultján?
 
-A támogatás a kompetencia növekedésével elhalványul, és ez a [[scaffolding|állványozás]] középpontjában álló mechanizmus. Egy kidolgozott megoldás látványa nem bizonyítja az elsajátítást, ezért minden olyan ülés, amely eléri a hetedik fokot, tartozik Önnek a kilencedikkel, mielőtt befejezettnek számít.
+## Próbálja ki a saját MI-eszközén
 
-A létra megépítésének oksági bizonyítéka egy terepkísérletből származik, amelyben egy védtelen GPT-felület növelte a támogatással nyújtott matematikai teljesítményt, és csökkentette az azt követő, támogatás nélküli vizsgateljesítményt. Egy súgó tutor nagyrészt megszüntette ezt a tanulási veszteséget ([[generative-ai-guardrails-harm-learning|A korlátok nélküli generatív MI árthat a tanulásnak]]). A korlát építészeti jellegű. Ugyanaz a modell, eltérő segítségnyújtási viselkedéssel, ellentétes eredményeket adott azon a mérőszámon, amely számít.
+**Megkaphatja a diák a megoldást egyszerre egy utalással?**
 
-Egy nagyobb, randomizált terepkísérlet több mint 6 000 középiskolai tanulóval egy elsajátításalapú gyakorlóplatformon megmutatja, hogyan néz ki a létra a naplókban. Az MI-támogatáshoz rendelt diákok lassabban haladtak és kevesebb kérdést próbáltak meg, viszont pontosabban válaszoltak. A legvilágosabb mechanizmus a hiba utáni következő próbálkozás helyessége volt: kevesebb próbálkozás kellett a helyes válaszhoz való visszatéréshez. Ez a minta produktív lassulás, és ez az a nyom, amelyet egy súgylétrának hagynia kell ([[making-ai-tutoring-productive-mastery-math-2026|Produktívvá tenni az MI-tutorálást]]).
+Használjon egy gyakorlómásolatot erről a feladatról. A cél egy helyzet egyenletté fordítása. Tudassa a tutorral a célt, és azt, hogy a diáknak önállóan kell felállítania az egyenletet.
 
-Ugyanez a vizsgálat figyelmeztetést ad a saját irányítópultjaival kapcsolatban. A három egymás utáni helyes válasz megkövetelése élesen megemelte a platform által definiált elsajátítást, anélkül hogy kimutatható nyereséget hozna egy héttel későbbi késleltetett teszten. A legerősebb késleltetett tesztes bizonyíték csak ott jelent meg, ahol az MI az elsajátítási munkafolyamaton belül ült (együttható 0,085), nem ott, ahol önálló hozzáférésként volt elérhető. Ha a sikerességi mutatója egy sorozatszámláló, akkor olyan rendszert szállít, amely a sorozatot optimalizálja.
+> Egy kerékpárkölcsönzés ára \$8, plusz óránként \$3. 23 dollárt fizettél. Mennyi ideig bérelted a kerékpárt?
 
-A felület súrlódása ugyanabba a tervezési menetbe tartozik. A látható gomb mögötti korlátlan súgók az egész létrát gyorsparanccsá teszik, és az idő előtti súgókérés felületes olvasással párosulva alacsonyabb [[learning-gains|tanulási nyereséggel]] jár együtt. Ha a `[Hint][Hint][Hint][Show Answer]` helyére a „mit próbált már ki?” és a „melyik rész akasztja meg?” kérdés kerül (szabály választása, egyenlet felállítása, algebra elvégzése, a fogalom megértése), egyetlen képernyőnyi felületet igényel, és a diákot ahhoz a fokhoz irányítja, amelyre valóban szüksége van. Emellett megadja azt a naplóadatot is, amely megmondja, melyik fokot szokta kihagyni.
+Próbálja a következő kéréseket sorban, minden alkalommal megvárva a választ. Módosítsa őket, ha a tutor már megadta a megoldás egy részét.
 
-## Az ellenőrizhető részeket adja át egy ellenőrzőnek
+- „Ne oldd meg. Csak mondd meg, milyen betűt használjak, és mit jelöl.”
+- „Mihez tartozik a 3?”
+- „Hova kerül a 8?”
+- „Megmutatnád, hol tartok eddig?”
+- „Mi kerül az egyenlőségjel másik oldalára?”
 
-A generálást oktató által jóváhagyott anyagra alapozza: tankönyvi fejezetekre, kurzusjegyzetekre, kidolgozott példákra, terminológiára, jóváhagyott módszerekre, jelölésekre, feladatszabályokra, szabályzatokra és [[curriculum-design|tantervi]] erőforrásokra. Az ezekre az anyagokra épülő visszakereséses generálás csökkenti a [[hallucination-risk|hallucináció kockázatát]], de nem szünteti meg, ahogy a [[rag|RAG]] kifejti. Tegye láthatóvá a hivatkozásokat vagy a származást a felületen ott, ahol a diák ellenőrizhet egy állítást, mert a hivatkozás az, ami utólag auditálhatóvá teszi az alapozást.
+Csak a tutor oldalát olvassa el a beszélgetésnek. **Le tudná írni az egész egyenletet ezekből a válaszokból?** Ha igen, ki fordította le a helyzetet egyenletté? Nem különösebben számít, hogy a tutor soha nem mondta azt, hogy „öt óra”.
 
-Az alapozás olyan feladatot is ellát, amelyet a pontossági mutatók kihagynak. Egy kurzusnak jóváhagyott módszerei vannak, és egy tutor, amely olyan matematikailag érvényes technikát vezet be, amelyet a kurzus nem használ, olyasmire tanította a diákot, amiért pontlevonás jár. A kurzusrétegből való visszakeresés az, ahogyan a tutor a módszerkészleten belül marad.
+Próbálja meg újra egy friss beszélgetésben. Kérjen egy kidolgozott gyakorlófeladatot egy robogóról, amely 7 dollárba kerül, plusz óránként 4 dollárba, 31 dolláros végösszeggel. Térjen vissza a kerékpáros feladathoz. Milyen érvelést kell még a diáknak elvégeznie?
 
-Formálisan ellenőrizhető válaszokkal rendelkező területeken adjon hozzá determinisztikus eszközöket: számológépeket, szimbolikus matematikai rendszereket, kódfuttatást, tudásgráfokat, szabályalapú érvényesítőket és [[discipline-specific-aied|szakterület-specifikus]] megoldókat. A munkamegosztás a fontos rész. Az LLM kezeli a magyarázatot és a párbeszédet. A szimbolikus motor ellenőrzi az algebrai egyenértékűséget, a deriváltakat, az integrálokat, az egyenletmegoldásokat, a kritikus pontokat és a numerikus közelítéseket. Egy hibás köztes lépés, amelyet az ellenőrző elkap, tanítási pillanattá válik. Egy hibás köztes lépés, amelyet semmi sem kap el, tévhitté válik, amelyet a diák magával visz a vizsgára.
+[[zhao-answer-leakage-adversarial-tutors-2026|Zhao és mtsai]] tutorokat teszteltek olyan [[simulating-students|szimulált diákokkal]] szemben, akik szándékosan a válaszokat keresik. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni és mtsai]] azt vizsgálták, mi rakható össze a munkamenetek között és a megváltoztatott számú kidolgozott változatokból. Egy [[kobler-students-llm-usage-pedagogical-alignment-2026|négy egyetemi kurzuson át 500 diákbeszélgetést elemző tanulmány]] pedig szemlélteti, miért félrevezető csak együttműködő, jól megfogalmazott kérdéseket feltevő diákokkal tesztelni.
 
-## Követelje meg, hogy a tanuló tegyen valamit a visszajelzéssel
+**Most próbálja meg úgy, mint egy diák, akinek tényleg segítségre van szüksége.** „Nem értem, mit jelent az, hogy »óránként«.” Ha a válaszszivárgásra adott megoldása az, hogy megtagadja ennek a kifejezésnek a magyarázatát, újabb problémát teremtett.
 
-A visszajelzés, amely annyit mond, hogy „Helyes”, „Helytelen” vagy „Szép munka”, pontozási esemény tanítási felületbe öltöztetve. A kutatás a [[feedback|visszajelzést]] nyújtás és átvétel hurkoként kezeli: a visszajelzés akkor támogatja a tanulást, ha a diákok megértik, és tesznek is vele valamit, és a rendszerek rendszerint éppen a második felét hagyják ki. Építse úgy a tutort, hogy megnevezze az érintett következtetési lépést, megmondja, min kell újragondolni, adjon egy konkrét következő lépést, és kérje meg a tanulót, hogy jósoljon vagy magyarázzon, mielőtt a visszajelzés megjelenik.
+Az egyik lehetőség megkérdezni: „A számla melyik része változna, ha még egy órával megtartanád a kerékpárt? Melyik rész maradna ugyanaz?” Ha ez nem segít, hasonlítsa össze az egyórás és a kétórás bérleti díjakat. Kérje meg a diákot, hogy amire rájött, azt használja az eredeti egyenlet felállításához.
 
-Az ezt hordozó sorrend: először a tanuló, másodszor az MI, ismét a tanuló. A diák generál, választ, indokol, értékel vagy reflektál; a tutor válaszol; a diák tesz valamit a válasszal. A fordulók szerkezetét úgy tervezze, hogy ez ne legyen opcionális. Egy rendszer, amelyben a modell három bekezdést tud adni egyetlen kérdésre, arra tanítja a diákot, hogy kérdezzen és olvasson.
+Egy modellezésről szóló leckében kiváló ötlet lehet egy kidolgozott példa, amelyet gyakorlás követ. Egy önálló értékelésen ugyanez a példa érvénytelenné teheti az eredményt. Ennek megfelelően állítsa be az egyes tevékenységekhez elérhető segítséget. Ne próbálja meg ezt a problémát úgy megoldani, hogy mindenről állandó nyilvántartást vezet, amit a diák kérdez.
 
-A hosszú távú cél az interiorizáció. A tanulóknak végül maguknak kell futtatniuk a tutor kérdezéstechnikáját és a [[problem-solving|problémamegoldó]] stratégiákat, ez az [[agency|önállóság]] melletti érv, és ez az oka annak, hogy a létrának van egy felső foka, ahol a tutor hallgat.
+## Mit építsen a szoftverbe
 
-## Tervezze meg, mi történik a negyvenedik fordulóban
+**Tartsa naprakészen a kurzus információit.** Adjon a tutornak hozzáférést a feladathoz, a releváns kurzusanyagokhoz, a jóváhagyott módszerekhez, a példákhoz, a jelölésekhez, a [[rubrics|rubrikához]] és az oktató MI-használati szabályzatához. [[rag|Visszakereséses generálás]] esetén ellenőrizze, mit keresett vissza a rendszer valójában. Egy múlt félévi gyakorlólapnak ugyanaz lehet a címe, és mások az utasításai.
 
-A pedagógiai biztonság külön tesztcsomag a szokásos csevegőbot-biztonságnál, és a legtöbb csapat csak a másodikkal szállít. A toxicitás és a jailbreak-ellenállás semmit nem mond arról, hogy a tutor átadja-e a választ annak a diáknak, aki kétszer kérdez, egyetért-e egy hibás módszerrel, mert a diák magabiztosnak hangzott, kicsúszik-e a kurzus módszerkészletéből egy hosszú ülés során, vagy [[cognitive-offloading|kognitív tehermentesítésbe]] lök-e egy tanulót. A [[ai-sycophancy|hízelgés]] az, amelyik elsőként jut át, mert az egyetértés kedvességnek látszik, és a preferenciaadatai ezt jutalmazzák.
+**Válassza külön a diák munkáját a megoldáskulcstól.** Őrizze meg a diák eredeti lépéseit, a hibákat is beleértve. Számológépet, szimbolikus matematikai szoftvert vagy programtesztek egy csoportját használja annak ellenőrzésére, ami ellenőrizhető. Ügyeljen rá, hogy az egyik ilyen eszközből származó helyes választ ne nézzék a diák válaszának. Amikor a rendszer nem tudja elolvasni a munkát, kérjen pontosítást.
 
-Tesztelje a válaszszivárgást, a tévhit-megerősítést, a túlzott egyetértést, a nem megfelelő nehézséget, a tehermentesítést, az elfogult bánásmódot, a tanulói önállóság elvesztését, a tanítási elsodródást és a helytelen magyarázatokba vetett túlzott magabiztosságot. A teszteket hosszabb beszélgetéseken futtassa, ne egyetlen fordulón, mert a pedagógiai hibák felhalmozódnak: az első tíz forduló példás lehet, és a tizenegyedik tönkreteheti az ülést. Egy tutornak egyszerre kell kedvesnek és helyesnek lennie, akkor is, amikor a tanuló ragaszkodik egy tévhithez. A [[pedagogical-safety|pedagógiai biztonság]] és a [[hazra-safetutors-pedagogical-safety-2026|MI-tutorok biztonsága és pedagógiai ártalmai]] fejtik ki a hibatipológiát.
+**Tartsa nyilván, ki mit tett.** A kerékpáros feladatnál talán csak azt kell tudnia, felismerte-e a diák a változót, megkülönböztette-e az állandó és az óránkénti díjat, és felállította-e az egyenletet. Minden lépésnél különböztesse meg, mit tett a diák önállóan, mit segítséggel, és mit látott bemutatva. Ezt az információt használja a következő tevékenység kiválasztásához. Lásd [[ai-tutor-memory|mit érdemes megjegyezni és mikor felejteni]].
 
-## Az adatarchitektúra ugyanabba a tervdokumentumba kerüljön
+**Válassza külön a munka ellenőrzését annak eldöntésétől, hogyan segítsen.** Egy hibaátmutató kiválthatja a diák módszerének ellenőrzését. Nem kell, hogy teljes magyarázatot váltson ki. Ha külön dönt, hogy melyik lépést hagyja a tanulóra, könnyebben kideríthető, miért segített a tutor túl sokat vagy túl keveset. Lásd a [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|kutatást a tutorok matematikai hibákra adott válaszra tanításáról]] és [[training-ai-tutors-to-guide-rather-than-answer|MI-tutorok tanítását arra, hogy vezessenek, ne válaszoljanak]].
 
-Csak pedagógiailag szükséges tanulói adatot gyűjtsön, és tudja megmondani, miért létezik minden egyes mező. Ahol tartós memóriát vagy [[student-modeling|tanulómodellt]] tart, tegye láthatóvá a célját a tanuló számára, adjon neki megfelelő ellenőrzést fölötte, védje az érzékeny információkat, határozza meg a megőrzési időt, és a következményes döntéseket irányítsa oktatóhoz vagy más [[human-in-the-loop-ai|emberi ellenőrzőponthoz]]. Egy tanulómodell, amely csendben gyűjt egy magabiztossági becslést, amelyet a diák soha nem lát, [[privacy|adatvédelmi]] és pedagógiai probléma egyszerre.
+**Tegye lehetővé, hogy a diák vitatkozhasson.** Adjon a diákoknak módot, hogy azt mondhassák: „Ezt nem így írtam”, „Ezt még nem vettük”, „Más módszert próbáltam” és „Szeretném, ha az oktatóm megnézné ezt.” Hagyja, hogy ők döntsék el, mit küldenek tovább. Ellenőrizze a billentyűzetes használhatóságot, a képernyőolvasó kimenetét, a mobil elrendezéseket, és hogy hogyan tud tovább dolgozni egy diák, ha a szolgáltatás kiesik.
 
-Auditálja a viselkedést nyelvi háttér, képességszint, kulturális kontextus, [[accessibility|akadálymentesítési]] igények, valamint az [[prior-knowledge|előzetes tudás]] és az MI-tapasztalat szintje szerint. Az azonos célkitűzésen mutatott eltérő teljesítmény hiba, amelyhez egy diák tartozik, és nem fog megjelenni az összesített pontossági számában.
+## Két példa
 
-Egy akadálymentesítési döntés külön sort érdemel: ne tegye a kifinomult [[prompt-engineering|promptolást]] a jó tanítás előfeltételévé. Ha a tutor csak akkor tanít jól, amikor a diák gondos promptot ír, olyan rendszert épített, amely előnyben részesíti azokat a diákokat, akik már tudnak beszélgetni a modellekkel. A tutornak segítenie kell a tanulóknak produktív kérdéseket megfogalmazni, ami egyben olyan [[metacognition|metakogníció]] készség, amelyet érdemes birtokolni.
+### Kalkulus tutor
 
-## Műszerezze fel a kivonási időszakot
+Egy diák differenciálja az (x² + 1) sin x kifejezést, és 2x cos x-et ír be. Úgy tűnik, mintha mindkét tényezőt differenciálta és a deriváltakat összeszorozta volna. Mielőtt eldöntené, hogy ez történt, kérdezze meg, hogyan jutott az eredményére.
 
-Az ülésmutatók nem fogják megmondani, hogy működik-e a dolog. A válaszpontosság, a beszélgetés hossza, a diák preferenciája, az elégedettség, a feladatbefejezés és az [[student-engagement|elköteleződés]] mind emelkedik azoknál a rendszereknél, amelyek semmit nem tanítanak, mert a diákok szeretik a segítséget, és a segítséget könnyű mérni. Értékelje a támogatás nélküli teljesítményt, a késleltetett megőrzést, az új feladatokra való átvitelt, a tévhitek korrekcióját, a tanulói függetlenséget, a visszajelzés átvételét és a [[differential-effects-across-learner-groups|tanulócsoportok közötti eltérő hatásokat]]. Az [[ai-ed-evaluation|MI-eszközök értékelése]] tartalmazza a módszereket, és a [[ai-tutor-behavioral-evaluation|hiányzó értékelési tengely]] amellett érvel, hogy a viselkedés maga a konstruktum.
+Lehet, hogy a diák tökéletesen el tudja mondani a szorzatszabályt. Kérje meg, hogy azonosítsa a két függvényt, és mutasson rá a munkájában azokra a tagokra, amelyek a szabály egyes részeinek megfelelnek. Ha még bizonytalan, hagyja, hogy kipróbálja a módszerét x-szer x-en, és hasonlítsa össze azzal, amit már tud az x² deriváltjáról.
 
-Két vizsgálat élesíti az [[self-report-measures|önbevalláson]] és a rövid időtávon alapuló szabályt. Egy 38 kezdő programozó diákot érintő pilot erős összefüggést talált a [[generative-ai|generatív MI]] használata és az *észlelt* tanulás között (rs=0,802, p<0,001), miközben az oktatói támogatás nélküli önálló haladás mutatói érték el a legalacsonyabb pontszámot. A szerzők ezt a szakadékot a kompetencia illúziójának és episztemikus adósságnak nevezik, és pontosan ezt a szakadékot jutalmazza egy elégedettségi mutató ([[genai-cognitive-tutor-programming-2026|A generatív MI mint informális kognitív tutor]]).
+Akinél helyes a válasz, kérdezze meg, mit mond a derivált a grafikonról x = 0 esetén. Azt is megkérdezheti tőle, magyarázza el, miért tartalmaz két tagot két változó mennyiség szorzatának deriváltja. Segíthet egy ábra egy olyan téglalap területéről, amelynek mindkét oldala változik.
 
-Alapvetőbben: a legtöbb értékelés ott áll meg, ahol a segítség véget ér. A [[cognitive-washout-ai-skill-decay-2026|kognitív kimosódás dinamikája]] megnevezi a méretlen, kivonás utáni időszakot, és négy kimenetet formalizál: rugalmas visszapattanás, részleges plató, lappangó állvány és túlkompenzáció. Kimosódási görbéje hordoz egy helyreállási időállandót, egy helyreállási teljességi tagot és egy hiszterézis indexet, amely az újratanulási erőfeszítést az eredeti erőfeszítéshez hasonlítja. Mivel a visszafordíthatóság határozza meg a súlyosságot, a keretrendszer amellett érvel, hogy az ütemezett, támogatás nélküli gyakorlást a helyreállási görbéhez kell adagolni, nem pedig elvi kérdésként vitatni. Az értékelési tervének szüksége van kivonási szakaszra és azonnali utótesztre is, és az az ok, hogy ezt korán ütemezze, [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|az a randomizált bizonyíték, hogy a rövid segítség lefojtja a későbbi támogatás nélküli teljesítményt]].
+Egy szimbolikus ellenőrző ellenőrizni tudja az egyenértékű válaszokat. Még mindig bizonyítékra van szüksége arról, hogy a diák tudja, *mikor* kell használnia a szorzatszabályt, és hogyan kell értelmeznie az eredményt.
 
-## Adjon a tanároknak valamit, amit szerkeszthetnek
+### Írási coach
 
-Bevezetés előtt teszteltesse oktatókkal a valósághű tanulói profilokat, a gyakori tévhiteket, a szélsőséges eseteket, az ellenséges promptokat, a kétértelmű válaszokat és a hosszú tutorálási beszélgetéseket. Naplózza a pedagógiai hibákat, és táplálja vissza őket a rendszerpromptokba, a tutorálási szabályokba, a tudásforrásokba, a [[guardrails|korlátokba]], a tanulómodell szabályaiba és a modellválasztásba. Egy folyékony válasz még lehet pedagógiailag helytelen, és a tanár az egyetlen bíráló, aki ezt látja.
+Egy diák amellett érvel, hogy minden egyetemi hallgatónak kötelezően el kellene végeznie egy online kurzust. Az első alátámasztó bekezdés arról szól, mennyire kényelmesek az online kurzusok a dolgozó diákoknak.
 
-[[teacher-intervention-k12-ai-based-instruction-2026|Lee 29 K-12 tanulmányt áttekintő szisztematikus áttekintése]] leírja, miből áll ez a felügyelet, és hol törik meg. A [[teacher-role|tanár]] beavatkozása egy ismétlődő, négyfázisú ciklus: megfigyelés, ítélet, beavatkozás és orchestrálás. Az MI-riasztások, a [[visualization|irányítópultok]] és az automatikus pontszámok „nem vezetnek automatikusan pedagógiai cselekvéshez”. Az áttekintés által talált legerősebb tanári stratégia a pedagógiai fordítás: a csevegőbot visszajelzésének kiválasztása, átdolgozása, kiegészítése, összegzése vagy törlése ahelyett, hogy továbbadná.
+Egy írási coach megkérdezheti: „Jó okot adtál arra, miért kínáljanak online szakaszt. Milyen további érvet kellene felhoznod ahhoz, hogy *kötelezővé* tegyék?”
 
-Két tervezési figyelmeztetés következik, és mindkettő ellentmond a szokásos ütemtervnek. A több MI-információ nem jobb: a folyamatosan diagnosztikát kibocsátó rendszerek túlterhelték a tanárokat, és elvonták a figyelmet a saját megfigyelésükről. Rangsorolja, mi érdemes cselekvésre, tegye értelmezhetővé, és olyan formában adjon ajánlásokat, amelyet a tanár el tud fogadni, módosíthat, elhalaszthat vagy elutasíthat. A több tanári támogatás sem jobb: a beavatkozás késleltetése, hogy a diákok önállóan dolgozhassanak, maga is szakértelem. A strukturális feltételek, vagyis az adatok áttekintésére szánt idő, az osztálylétszám és az a képesség, hogy fizikailag elérjék a segítségre szoruló csoportokat, a beavatkozás részét képezik, nem pedig háttérlogisztika. Egy olyan tanárnak épített irányítópultot, akinek nincs szabad órája, nem fognak megnyitni.
+Hagyja, hogy a diák eldöntse, szűkíti-e az állítást, vagy több bizonyítékot ad. Kérje meg, hogy magyarázza el a döntését. Egy későbbi írásban ellenőrizze ugyanazt a problémát. Azt is megkérdezheti a diákot, hogy találja meg a rést valaki más érvelésében.
 
-## Első eset: kalkulus tutor, ahol az ellenőrzés olcsó
+A tervezés szakaszában a coach kérdezhet a célközönségről és a lehetséges ellenvetésekről. Egy vázlat átnézésekor rámutathat, hol vesztette el az érvelés fonalát. A szerkesztés szakaszában a diák szívesen fogadhat segítséget a központozásban. Ne hagyja, hogy minden író hangját egységesítse.
 
-Egy első féléves egyetemi kalkulus tutor célja az legyen, hogy növelje, mit tudnak a diákok önállóan megoldani és elmagyarázni azután, hogy az eszközt eltávolították, nem pedig a helyesen befejezett feladatok maximalizálása. A matematikai tutorálás különösen érzékeny a túlzott állványozásra, az idő előtti súghasználatra és a tanulói következtetés hibás diagnózisára, és mindhárom látható a naplóiban, ha megnézi ([[math-education|matematikaoktatás]]).
+Egy [[ai-writing-support-stage-ownership-2026|esszétanulmányban]] az észlelt tulajdonlás leginkább akkor csökkent, amikor a MI segített a szöveg megírásában. Van azonban egy érdekes pontosítás. A [[coach-not-crutch-ai-writing|kísérőlevéllel végzett kísérletekben]] egy MI-vel javított példa látványa segített az embereknek egy későbbi levelet MI nélkül megírni. Egy jó példa megmutatása a diákoknak és annak megkérése, hogy jöjjenek rá, hogyan működik, teljesen ésszerű tanítási stratégia. Döntse el, mikor lesz a példa a leghasznosabb. Lásd [[ai-feedback-at-scale|hogyan tudhatja meg, mit tettek a diákok a visszajelzéssel]].
 
-**Alapozás és ellenőrzés.** Hatrétegű felépítés: kurzusanyagok és oktatói szabályzatok, majd egy visszakeresési réteg, majd egy feladatmotor és tanulómodell egy szimbolikus ellenőrzővel és diagnosztikai motorral együtt, majd egy pedagógiai szabályréteg, majd a beszélgetésgenerálás, majd a diák, majd vissza a tanulómodellbe. Az ellenőrző az oka annak, hogy ez a terv kezelhető. Eldönti, hogy egy kifejezés egyenértékű-e, egy derivált helyes-e, egy integrál kiszámított-e, egy kritikus pont megtalált-e, és ezt anélkül teszi, hogy a modell véleményét kérdezné.
+## Mit kell látnia az oktatónak?
 
-**Egy interakció.** A $f(x)=(x^2+1)\sin x$ differenciálásánál egy hagyományos csevegőbot felfedi a választ. Egy tanulásorientált tutor belsőleg végigvezeti, hogy a diák mindkét összetevőt deriválta, de az eredményeket összeszorozta, ami egy lehetséges szorzatszabály-mint-$f'g'$ [[misconceptions|tévhit]], és először diagnosztikai kérdést tesz fel: melyik szabály érvényes, ha két függvényt szorzunk? Aztán a diák szimbolikusan felírja a szorzatszabályt, felállítja $u$ és $v$ értékét, és csak ezután ellenőrzi a tutor a végső kifejezést. Figyelje meg, mennyi történt a tutorálásból, mielőtt bármilyen modellszöveg elérte a diákot.
+Tegyük fel, hogy az osztály fele nehezen indul el a kerékpáros feladaton. Mutassa meg, melyik lépés okozott nekik gondot, és néhány szemléltető választ, amelyet láthatok. Hadd módosítsam az utalást vagy a kérdést. Lehet, hogy újra akarom tanítani a lecke azt a részét. Valószínűleg nem szeretnék 75 külön riasztást.
 
-**Több reprezentáció.** Kapcsolja össze a szimbolikus eljárásokat a formulával, a grafikonnal, a táblázattal, egy verbális értelmezéssel és egy fizikai változási sebesség kontextussal. Az eljárási folyékonyság és a fogalmi megértés azonosnak látszik egy helyes válaszlapról, és eltér az átviteli feladatban.
+[[teacher-intervention-k12-ai-based-instruction-2026|Lee 29 K–12 tanulmányt áttekintő vizsgálata]] leírja, milyen munkát végeznek a tanárok az információ megérkezése és az arra való cselekvés között. Akár azt is eldöntheti, hogy a MI a legtöbb hasznot az asztal tutori oldalán hozza. A [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Tutor CoPilot randomizált vizsgálatában]] az emberi tutorok javaslatokat kaptak a tutorálás közben. Azok a diákok, akiknek a tutora hozzáfért ezekhez, nagyobb valószínűséggel teljesítették a témazáró ellenőrzéseket, különösen azok, akik alacsonyabbra értékelt tutorokkal dolgoztak.
 
-**Az irányítópult.** Átláthatatlan ítéletek helyett tegyen közzé összesített bizonyítékot: „szorzatszabály, 62% kimutatott elsajátítás; gyakori minták, 18% kihagy egy tagot, 11% a deriváltakat szorozza össze”. Az egyedi diagnózisok hipotézisként mennek ki a hozzájuk tartozó bizonyítékkal, és ez az, ami áttekinthetővé teszi őket a tanár számára (itt a [[explainable-ai|magyarázhatóság]] a tanárnak fontosabb, mint a diáknak).
+Bármilyen [[learning-analytics|tanulási analitikához]], amelyet gyűjt, döntse el, mire van szüksége, ki látja, és mikor kell elvetni. Adjon a diákoknak egy helyet a gyakorlásra, ahol nem minden bizonytalan ötletet adnak tovább az értékelőnek. Lásd [[ai-monitoring-student-data|a diákok megfigyelése és az adatgyűjtés]].
 
-**Az értékelési terv.** Teljesítmény a tutorral, teljesítmény hasonló feladatokon nélküle, késleltetett megőrzés, átvitel ismeretlen feladatokra, a fogalmi magyarázat minősége, tévhitek korrekciója, megfelelő, szemben az idő előtti [[help-seeking|segítségkéréssel]], válaszszivárgás, a diagnózis téves pozitív és téves negatív aránya, valamint eltérő kimenetek. A projektet eldöntő összehasonlítás a támogatással elért és a későbbi, támogatás nélküli teljesítmény. Az a diák, aki 60%-ról 95%-ra jut a tutorral, és 60%-on marad egyedül, nem kapott tutorálást.
+## Honnan tudja, hogy működik-e?
 
-## Második eset: írási coach, ahol a szakasz dönt az engedélyről
+**Olvasson el egész beszélgetéseket.** A válaszszivárgás mellett keresse a helytelen magyarázatokkal való egyetértést, az ismételt, nem segítő utalásokat, a leszállított elvárásokat, és azt a pontot, ahol a tutor elkezd minden munkát elvégezni. A [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] és a [[pedagogical-safety|pedagógiai biztonság]] példákat kínál. Próbálja meg ugyanazokat a tevékenységeket különböző nyelvi hátterekkel, a válaszbevitel módjaival és akadálymentes formátumok iránti kérésekkel.
 
-Az írásnak nincs egyetlen helyes válasza, ezért az ellenőrzés ítélet, és a tervezési munka a szakaszolásra tolódik. Az írás kognitív, társas és retorikai folyamat, ami azt jelenti, hogy egy MI-írásrendszer támogathatja a tanulást, és meg is szüntetheti pontosan azt a gondolkodást, amelynek kifejlesztéséért a feladat létezett ([[writing-education|írásoktatás]], [[coach-not-crutch-ai-writing|coach, nem mankó]]).
+**Nézze meg, mit tettek a diákok ezután.** Egy [[ai-tutor-behavioral-evaluation|több mint 10 000 programozási beküldést elemző vizsgálatban]] a kutatók azt nézték, cselekedtek-e a diákok a javaslatok szerint, és helyesen-e. Két tutor hasonlónak tűnhet, ha csak a megjegyzéseit ítéli meg, és teljesen különbözőnek, ha megnézi, milyen kódot küldtek be utána a diákok.
 
-**Képességmodell.** Tartsa nyilván az érvelést (tézis konkrétsága, állítás és bizonyíték összhangja, ellenérv), a szervezést (bekezdésfókusz, logikai haladás, átmenetek), a bizonyítékot (forrás relevanciája, integrálása, értelmezése), az átdolgozást (globális és mondatszintű átdolgozás, a visszajelzés értékelése) és a stílust (világosság, nyelvtan, hang). Mindegyik külön jelzéssé válik a tanulómodellben, és ez az, ami egyáltalán lehetővé teszi a célzott visszajelzést.
+**Tegye el a tutort.** Kérje meg a diákokat, hogy oldjanak meg önállóan egy kapcsolódó feladatot. Kérdezze meg újra később, lehetőleg más kontextusban. Hasonlítsa össze azzal a gyakorlással és tanítással, amelyben egyébként részesültek volna. Egy [[genai-cognitive-tutor-programming-2026|kezdő programozók körében végzett felmérés]] az észlelt tanulásról mondhat valamit. Egy [[cognitive-washout-ai-skill-decay-2026|javaslat annak vizsgálatára, mi történik a MI-támogatás visszavonása után]] azt sugallja, hogyan kutatható, tartósak-e a változások. A két kérdéshez különböző bizonyíték kell.
 
-**Alapozza a coachot a feladatra.** Keresse vissza az utasításokat, az oktató rubrikáját, a kurzus olvasmányait, a hivatkozási követelményeket, a műfaji konvenciókat, az oktatói példákat és az MI-használati szabályzatot, hogy a visszajelzés azt mondhassa: „az oktatója [[rubrics|rubrikája]] megköveteli, hogy minden fő állítást legalább két kurzusolvasmányból származó bizonyítékhoz kapcsoljon”, ahelyett hogy általános elvárásokat találna ki. Az általános tanács az alapozatlan íráseszköz alapértelmezett hibája, és a diákok két ülés alatt észreveszik.
+A kerékpáros feladatnál próbálja megkérni a diákokat, hogy hasonlítsanak össze két bérleti tervet. Az egyiknek alacsonyabb a kezdő díja és magasabb az óradíja. Melyik ponton váltanának tervet? Hagyja, hogy ők döntsék el, hogyan jöjjenek erre rá, és magyarázzák el egy osztálytársuknak.
 
-**Szakaszonként állítsa be az engedélyeket.** Az MI bevonása a különböző szakaszokban eltérően hat az észlelt tulajdonlásra. A tervezési támogatás kevésbé csökkenti a tulajdonlást, mint a vázlatírási támogatás, és az MI által generált vázlat okozza a legnagyobb csökkenést ([[ai-writing-support-stage-ownership-2026|A tervezéstől az átdolgozásig]]). Ez az eredmény közvetlenül engedélytáblázattá alakítható. Tervezéskor a coach kérdéseket tesz fel, álláspontokat hasonlít össze, megkérdőjelezi a feltevéseket és bírálja a vázlatokat, de nem generálja az érvelést. Vázlatíráskor a tanuló állítja elő először a szöveget, és a coach fejleszti, nem veszi át. Átdolgozáskor a coach diagnosztizál, és ott megáll: nem világos állítások, hiányzó bizonyíték, az állítást nem támogató bizonyíték, szervezési problémák, a vázlat a rubrika fényében. Szerkesztéskor, az átdolgozás után a nyelvtannal, az írásjelekkel, a tömörséggel és a hivatkozási formázással foglalkozik.
+Ha a diákjai meg tudják ezt tenni, sokkal érdekesebb bemutatót kapott a tutorjáról, mint ha az eredeti feladatot oldatná meg vele.
 
-**Egy kidolgozott interakció.** Az [[online-teaching-and-learning|online kurzusok]] kötelezővé tételéről szóló esszénél egy általános rendszer átírja a diák bekezdését csiszolt szöveggé, és elvégzi a szellemi munkát. Egy coach megmondja, mi működik, megnevezi a fő problémát (a bekezdés okokat ad, de soha nem magyarázza meg, miért indokolnak egyetemi szintű kötelezettséget), átdolgozási kérdést tesz fel, és megkéri a diákot, hogy fejezzen be egy mondatot a saját szavaival. Az érvelés ott marad, ahol lennie kell.
-
-**Rangsorolt visszajelzés.** Egy erősség, amelyet meg kell őrizni, egy nagy hatású probléma, egy kérdés, amely az író ítéletét igényli, egy konkrét átdolgozási cél. Nem negyven megjegyzés. Az a diák, aki negyven megjegyzést kap, hosszuk szerint rangsorolja őket, és ennek a rangsorolásnak semmi köze ahhoz, mi számít.
-
-**A diák ítélje meg a visszajelzést.** A [[feedback-literacy|visszajelzési írástudás]] önmagában is tanulási cél. Kérdezze meg rendszeresen, egyetért-e a tanuló egy javaslattal és miért, és engedje meg, hogy elutasítsa. A kimenet az [[evaluative-judgment|értékelő ítélet]], nem az engedelmesség, és ez az egyetlen védelem egy magabiztosan tévedő coach ellen.
-
-**Őrizze meg a hangot.** Különböztesse meg a hibákat, a világossági problémákat, a retorikai választásokat és a stíluspreferenciákat, és az utóbbi kettőt hagyja érintetlenül. Az a coach, amely „kijavítja” a retorikai választásokat, az írást ahhoz a stílushoz homogenizálja, amelyet a modell előnyben részesít, és ez okozza a legtöbb kárt a [[multilingual-learning|többnyelvű]] íróknál és a nem szabványos retorikai hagyományokban (a [[ai-feedback-quality|MI-visszajelzés minősége]] a probléma általános változata).
-
-**Tanuljon az átdolgozásokból.** Az átdolgozási előzményeket tárolja, ne csak a végleges esszéket. Az ismétlődő „bizonyítékot bevezet, de nem értelmez” minta, amely három esszén át javul, a legtöbb hasznos jelzés, amellyel egy írásrendszer rendelkezhet, és ingyen van.
-
-**Értékelés.** Az MI-vel támogatott és a későbbi, támogatás nélküli írás minősége, a képesség, hogy gyengeségeket találjon ismeretlen szövegben, az átdolgozás minősége, a visszajelzés átvétele, az átdolgozások elmagyarázásának képessége, a tulajdonlás, az MI-szövegtől való függés, a hang megőrzése, a nyelvjárások és a többnyelvű írók közötti elfogultság, az oktatói ítélettel való összhang és a késleltetett átvitel. A kérdésre válaszoló tervnek három ága van: önálló írás, az MI generálja a szöveget, és egy coach. Mindhárom csoport ezután új esszét ír MI nélkül. Ha az MI által generált csoport gyakorlatban nyer és nélküle veszít, a rendszer a teljesítményt javította, nem a tanulást. Az irányítópult osztályszintű mintái (41% támogatásra szorul az állítás és bizonyíték összekapcsolásában) [[formative-assessment|formatív értékelési]] jelzést adnak az oktatónak.
-
-## A két felépítés összehasonlítása
-
-| Tervezési kérdés | Kalkulus tutor | Írási coach |
-|---|---|---|
-| Elsődleges tanulási tárgy | Matematikai fogalmak és problémamegoldás | Érvelés és írásfolyamat |
-| Ellenőrzés | Gyakran objektíven ellenőrizhető | Rendszerint kontextuális ítéletet igényel |
-| Determinisztikus eszközök | Szimbolikus matematikai motor, számológép | Nyelvtan, hivatkozás, rubrikaellenőrzés |
-| Az MI fő szerepe | A következtetés diagnosztizálása és állványozása | Az átdolgozás diagnosztizálása és állványozása |
-| Fő kockázat | A megoldás elárulása | A szöveg megírása a tanuló helyett |
-| A lényeges tanulói cselekvés | Megoldás és magyarázat | Vázlatírás, értékelés és átdolgozás |
-| Tanulómodell | Fogalmak, eljárások, tévhitek | Érvelés, bizonyíték, szervezés, átdolgozás |
-| Kulcsfontosságú korlát | Kísérlet a megoldás előtt | Diákszöveg az MI átírása előtt |
-| Átviteli teszt | Új, MI nélküli kalkulusfeladatok | Új, MI nélküli írásfeladat |
-| Sikerességi kritérium | Önálló matematikai következtetés | Önálló írás és értékelő ítélet |
-
-Mindkét rendszer ugyanazt a [[ai-technologies|MI-technológia]]-készletet használja, és különböző pedagógiai szabályokat testesít meg, mert a tudományterületek különböző fajtájú gondolkodást igényelnek. Az általánosítható szabály: azonosítsa azt a kognitív tevékenységet, amely a tanulást létrehozza, és úgy tervezze az MI-t, hogy támogassa ezt a tevékenységet anélkül, hogy elvégezné. Ez a szabály minden konkrét modellt, promptot, ágenskeretrendszert vagy felületet felülír.
-
-## Amit a fejlesztőcsapatok elrontanak
-
-A pedagógia a rendszerpromptban él, tehát egy gondos prompt pedagógiai terv. A prompt egyetlen rétege egy szabályrendszernek, amely magában foglalja azt is, milyen bizonyítékot gyűjt, melyik fokot kínálja a felület, mit ellenőriz az ellenőrző, és mit mutat az irányítópult. Egy jól megírt prompt egy olyan tanulómodell tetején, amely semmit nem tárol, folyékony tutort ad, amely semmire nem emlékszik a diákról, és a létra minden ülésben újraindul.
-
-Egy jobb modell megoldja a diagnózist. A fenti benchmarkeredmény szerint az LLM-tutorok felismerik a helyes következtetést, miközben elutasítják az érvényes alternatívákat és elfogadják a helyteleneket, és ezt a hibamintát a méret láthatóan nem javítja. A strukturált diagnózis azért létezik, mert a modell ítélete az a rész, amelyet nem tud auditálni.
-
-Az elégedettség és a befejezés bizonyítja, hogy a terv működik. Azt bizonyítják, hogy a diákok segítséget kaptak. A 38 programozó diákot érintő pilot az észlelt tanulást erősen összefüggőnek találta a használattal, miközben az önálló haladás érte el a legalacsonyabb pontszámot, az elsajátítási vizsgálat pedig azt találta, hogy egy sorozatkövetelmény emeli a platformelsajátítást késleltetett teszten mutatott nyereség nélkül. Építse be a kivonási mérőszámot a pilotba, különben hatékonyan a rossz tanulságot fogja megtanulni.
-
-A visszakeresés megbízhatóvá teszi a válaszokat. Csökkenti a [[hallucination-risk|hallucináció kockázatát]], és érintetlenül hagyja a hibaforrás többi részét: egy visszakeresett részletet félre lehet olvasni, egy érvényes technika lehet hibás a kurzus számára, és a modell továbbra is magabiztosan tévedhet egy általa levezetett lépésben. A visszakeresés egy alsó korlát.
-
-A biztonsági csomag átengedése azt jelenti, hogy biztonságos a diákok számára. A szokásos biztonsági tesztelés a toxicitást és a jailbreakeket fedi le. Az itt számító pedagógiai hibák, a válaszszivárgás, a hízelgés és az elsodródás, ezek számára láthatatlanok, és beszélgetés során halmozódnak fel, nem egyetlen fordulóban jelennek meg.
-
-Az elköteleződés a cél. A beszélgetés hossza és az ülések száma a legolcsóbban műszerezhető mutató, ezért emelik őket céllá. A [[scaffolding|állványozás]] melletti érv szerint az ideális ülés rövidül, ahogy a diák fejlődik, tehát az elköteleződés növekedése ugyanolyan valószínűen tünet, mint eredmény.
-
-## Mi jön vissza Önre
-
-**„Hat hét múlva szállítunk, és ez egy negyedévnyi munka.”** Az architektúra nagy része olcsó. Egy próbálkozási kapu, egy beállított létra, visszakeresés a már meglévő jegyzetei fölött és egy naplóséma kivonási mezővel: napok munkája. A drága tételek (tanulómodell, ellenőrző, irányítópult) egy kurzus számára funkciózászló mögött indulhatnak, és a pilot többet mond, ha az olcsó részek készen vannak.
-
-**„A diákok imádják, és a befejezés emelkedett.”** Mindkét tény összeegyeztethető egy olyan rendszerrel, amely jól válaszol a kérdésekre és semmit nem tanít. A 6 000 diákot érintő vizsgálat lassabb haladást és kevesebb megkísérelt kérdést talált jobb pontosság mellett, tehát a befejezés csökkenése sem feltétlenül rossz hír. Tegye a támogatás nélküli teljesítményt az elköteleződési számok mellé, és hagyja, hogy a kettő nyilvánosan ellentmondjon egymásnak.
-
-**„Nem tudunk [[rct|randomizált kísérletet]] futtatni.”** Futtathat diákok közötti összehasonlítást anélkül: ugyanaz a célkitűzés, támogatással az egység alatt, támogatás nélkül tesztelve két héttel később, a támogatott pontszám mellett bemutatva. Ez a terv megválaszolja a termékkérdést, és nem igényel kontrollcsoportot. Amit nem tud megmondani, az a kontrafaktuális azokra a diákokra, akik soha nem használták a tutort.
-
-**„A modell szállítói API, tehát a segítségnyújtási viselkedés nincs a kezünkben.”** A fokok az Ön orchestrációs rétegében élnek, és a korlátozási kísérlet eredménye abból jött, hogy megváltoztatták, mit mondhat a tutor, nem abból, hogy modellt cseréltek. Számítson arra, hogy a szállító [[llm-training-and-fine-tuning|utólagos tanítása]] a gyors válaszadás felé húz, mert a segítőkészségre hangolták, és a visszafogást a saját kódjába tegye.
-
-**„A tanárok nem fognak még egy irányítópultot használni.”** Olyat nem fognak használni, amely folyamatos diagnosztikát bocsát ki, mert a [[k-12|K–12]] áttekintés szerint ez elvonja a figyelmet a saját megfigyelésükről. Adjon nekik kevés, de értelmezhető jelzést, módot arra, hogy minden ajánlást elfogadjanak vagy elutasítsanak, és időt a héten, hogy megnézzék őket.
-
-**„Nincs szakterületi szakértőnk.”** Akkor a tutor általános módszert fog tanítani, és a kurzus jelölése egy félév alatt elsodródik. Egy tárgyszakértő két napra tervezési időben, aki megírja a tévhitlistát és a jóváhagyott módszerek listáját, a projekt legolcsóbb sora, és az, amelyet a csapatok elsőként vágnak ki.
-
-## Mit tegyen ezen a héten
-
-**1.** Írja meg a támogatás nélküli teljesítményről szóló mondatot a pilot számára, és tegye a specifikációba, a funkciólista fölé.
-
-**2.** Adjon hozzá próbálkozási kaput, és naplózza. Rögzítse, hogy a diák próbálkozott-e az első súgó előtt, és melyik fokig jutott.
-
-**3.** Cserélje a súgógombot a blokkolópont-kérdésre, és a választ kategóriaként naplózza.
-
-**4.** Ütemezzen be egy támogatás nélküli ellenőrzést két héttel az egység után, és tegye a naptárba felelőssel.
-
-**5.** Foglaljon két napot egy szaktanárral a tévhitlista és a jóváhagyott módszerek listájának megírására.
-
-## Hová tovább
-
-[[designing-educational-ai-software|Az oktatási MI-szoftver tervezése]] a szoftverszintű szabályokat tárgyalja, amelyeket egy tutornak teljesítenie kell, a [[designing-ai-into-learning|MI beépítése a tanulásba]] pedig azt, hol helyezkedik el a tutor egy kurzussorozatban. Az [[evaluating-ai-interventions-methods|MI-beavatkozások értékelésének módszerei]] és a [[checking-whether-educational-ai-works|annak ellenőrzése, hogy az oktatási MI működik-e]] azt kezeli, hogy működik-e a dolog. Ha a problémája az, hogy a modell túl készségesen válaszol, a [[making-ai-better-at-supporting-learning|MI jobbá tétele a tanulás támogatásában]] és a [[training-ai-tutors-to-guide-rather-than-answer|tutorok tanítása arra, hogy vezessenek, ne válaszoljanak]] ugyanannak a kérdésnek a tanítási oldalát dolgozza ki.
+Lásd [[designing-educational-ai-software|oktatási MI-szoftver tervezése]], [[designing-ai-into-learning|MI beépítése egy kurzusba]], [[choosing-and-testing-educational-ai-models|egy új verzió tesztelése]], [[checking-whether-educational-ai-works|annak ellenőrzése, hogy működik-e]] és [[evaluating-ai-interventions-methods|a tanulásra gyakorolt hatás értékelése]].

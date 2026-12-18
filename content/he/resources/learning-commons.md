@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "תשתית AI פתוחה למוצרים חינוכיים: גרף ידע של תקנים ותוכניות לימוד, כלי הערכה לשפיטת פלט מודלי שפה, מיומנויות סוכנים נייטרליות למודל לזרימות עבודה של מורים, ו-Curriculum Sync לטעינת תוכניות לימוד אל מערכת ניהול למידה."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **דרגו פלט מיוצר לפני שהסטודנטים רואים אותו.** ה-**Evaluators** מודדים תכונות של [[llm|פלט מודלי שפה]] — מורכבות טקסט, [[feedback|משוב]], יישור לתקנים ומיומנויות עמידות — ומגיעים כ-SDK-ים ל-Python ול-TypeScript ב-npm וב-PyPI. בפועל הם משמשים כבדיקת רגרסיה כשפרומפט או מודל משתנה, כהשוואה בין מודלים מועמדים, או כמסנן על פריטים והסברים מיוצרים.
 
-**ארזו זרימת עבודה של מורה.** **Agent Skills** אורזות הוראות, מקורות ו[[guardrails|מעקות]] בפורמט פתוח ונייטרלי למודל: בדיקת הבנה, דיפרנציאציה מדורגת של שיעורים, תוכנית שיעור מיושרת לתקנים, והכנת שיעור. אפשר להטיל אותן לתוך מסגרת סוכנים או לקרוא אותן כתבניות מעובדות לכמה מבנה זרימת עבודה אמינה בכיתה צריכה.
+**ארזו זרימת עבודה של מורה עם Agent Skills.** Learning Commons מפרסמת [Agent Skills](https://github.com/learning-commons-org/agent-skills), מיומנויות פתוחות ונייטרליות למודל שעוזרות לעוזרי בינה מלאכותית לייצר חומרי הוראה מיושרים לתקנים ל-K-12 על ידי צירוף הוראות, מקורות ו[[guardrails]] עבור זרימת עבודה מסוימת של מורה. הסט הנוכחי מכסה חמישה תפקידים: יצירת בדיקת הבנה קצרה במתמטיקה, ביקורת ותיקון של תוכנית שיעור קיימת מול התקנים שהיא מצטטת, דיפרנציאציה של שיעור לרמות מיומנות מתחת/בהתאם/מעל, יצירת תוכנית שיעור מיושרת לתקנים, והכנת מורה לצפות קשיים של סטודנטים בשיעור קיים. המיומנויות משתמשות בפורמט Agent Skills הפתוח — אפשר להתקין עם `npx skills add learning-commons-org/agent-skills` ולהשתמש בהן ב-Claude Code, ב-Cursor או ב-Codex — ויכולות להישען על גרף הידע באמצעות שרת MCP אופציונלי. המאגר כולל רובריקות הערכה בתיקייה `evals/`, וה[תיעוד](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) מסביר את המיומנויות ואת מקרי השימוש; המיומנויות והרובריקות הראשוניות פותחו יחד עם Anthropic.
 
 **העבירו תוכנית לימוד אל מערכת ניהול למידה.** Curriculum Sync הוא שלב הפלטפורמה שהופך מפת תקנים למשהו שקורס יכול באמת להשתמש בו ב-LMS.
 

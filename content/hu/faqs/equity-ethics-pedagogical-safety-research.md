@@ -1,15 +1,17 @@
 ---
 title: "Hogyan építse be az oktatási MI-kutatás a méltányosságot, az akadálymentességet, az adatvédelmet, az etikát és a pedagógiai biztonságot?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
-weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
-methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: faq
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+weight: 60
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
+methods: [research-methods-aied]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A protokollt pénteken kell leadni. A 7. szakasz, az etikáról szóló, azt mondja, hogy a kockázatokat figyelemmel kísérik. A toborzás egy meglévő elsőéves kurzuson keresztül folyik, a korlátokról szóló bekezdés pedig megjegyzi, hogy az eredmények nem feltétlenül általánosíthatók. A bíráló testület azt fogja kérdezni, ki részesül valószínűleg előnyben, tudják-e használni a dolgot a fogyatékossággal élő diákok, mi történik az interakciós naplókkal, és hogyan néz ki egy káros tutorválasz az adatokban. Négy kérdés, és egyiknek sincs még szakasza.
+Tegyük fel, hogy egy diák segítséget kér egy MI-írási tutortól egy bekezdéshez. A tutor újraírja, és a diák jobb jegyet kap.
 
-A válasz, amelyet a testületnek adhat: a méltányosság, az akadálymentesség, az adatvédelem és a [[pedagogy|pedagógiai]] biztonság a tervezésbe és az eredménymérőkbe tartozik már az első tervezettől. Mindegyik megváltoztatja, kit toboroz, mit műszerez és mit jelent, ezért kösse döntéshez, amíg a protokoll még szerkeszthető.
+A diák elégedett. Az oktató aggódik. A szoftverfejlesztő az írásminőség javulásáról számol be. A kísérleti tanulmánya vezetője próbálja kitalálni, melyik négyzetet jelölje be a „sikeres eredmények” alatt.
+
+Ki dönt ebben?
+
+Most tegyük fel, hogy a diák tollba mondta a bekezdést, és megkérte a szoftvert, hogy pótolja a központozást, amelyet a [[speech-and-voice-technologies|beszédleíró]] szoftvere kihagyott. Változott-e a válasza?
 
 ## A rövid változat
 
-**1.** Nevezze meg az alcsoport-összehasonlítást az adatgyűjtés előtt, és tegye bele az elemzési tervbe.
+**Vonja be a szoftvert majd használó embereket és azokat, akiket a használata érint, még mielőtt eldöntené, mit építsen, mit mérjen, és mi számítana problémának.** Vegye bele azokat a diákokat is, akiknek jó okuk van a használat elutasítására.
 
-**2.** Ültesse be a fogyatékossággal élő tanulókat a tervezési foglalkozásba, és tesztelje a tényleges felületet.
+Tudja meg, ki tud részt venni, ki jár jól, ki végzi a többletmunkát, és kinél lehet elérni, hogy egy döntés megváltozzék. Vegye bele a lehetséges károkat a kutatási kérdéseibe. Megtalálhatja őket egy kurusszabályzatban, egy feladatban vagy egy oktatói irányítópulton is, még akkor is, ha az MI teljesen pontos válaszokat ad.
 
-**3.** Írja le az adatvédelmi kompromisszumot, beleértve azt is, ki döntött róla és ki tudja visszafordítani.
+## Milyen jó tanításról alkotott elképzelést építettünk be a szoftverbe?
 
-**4.** Tesztelje a biztonságot teljes beszélgetéseken, a saját szakterületének forgatókönyveiben.
+Tegyük fel, hogy egy diák három sikertelen kísérletet tett egy feladatnál. Mit kellene tennie a tutornak?
 
-**5.** Kombinálja az eredményadatokat interjúkkal, és hagyjon olyan nyomot, amelyet az olvasó meg tud vizsgálni.
+- Megmutatni, hogyan kell megoldani.
+- Adni még egy súgót.
+- Megkérdezni a diákot, milyen segítséget szeretne.
+- Értesíteni az oktatót.
+- Hagyni, hogy a diák tovább dolgozzon.
 
-## Kérdezze meg, ki kapja az előnyt
+Kérdezhet 100 embert, kiválaszthatja a legnépszerűbb választ, és az emberi preferenciákkal összehangoltnak nevezheti a rendszerét. Engem jobban érdekelne, hogy *mikor* változtatnák meg ugyanezek az emberek a válaszaikat.
 
-A [[digital-divide|digitális szakadék]] koncepció különválasztja a hozzáférési, a készség- és az eredményszakadékot, ami azt jelenti, hogy a hozzáférési akadály eltávolítása egy [[conversational-ai|csevegőrobottal]] nem hoz [[equity-in-ai-education|méltányos]] előnyt. A harmadik szakadékra tervezzen. Jelentse az alcsoport-eredményeket, és teszteljen differenciális hatásosságot ahelyett, hogy az összesített átlagra támaszkodna ([[differential-effects-across-learner-groups|differenciális hatások a tanulócsoportok között]]).
+A [[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] az oktatási értékekkel kapcsolatos nézeteltéréseket vizsgálja. Az, hogy különböző ésszerű álláspontokat képviseljünk, kövessünk egy adott kért perspektívát, vagy egy népesség véleményének eloszlását reprodukáljuk, különböző kihívásoknak bizonyultak. Egy közvélemény-kutatás arról, hogy mit szeret a legtöbb ember, önmagában nem döntheti el, mit kell tenni egy adott diákkal.
 
-A [[adeniranye-ai-integration-nigerian-higher-education-2026|45 nigériai egyetem összehasonlító vizsgálata]] (15 szövetségi, 15 állami, 15 magán) megmutatja, hogyan rakódnak egymásra. Az összesített [[ai-education|MI]]-integráció mérsékelt volt, M = 4,79 egy 10 pontos skálán, 1,83 és 7,83 közötti tartományban. A [[governance|irányítás]] típusa nem jelezte előre (F(2,42) = 1,01, p = 0,372). Az intézmény kora (β = 0,43, p = 0,016) és a délnyugati elhelyezkedés (β = 0,31, p = 0,029) igen. A belső képességek erősítették egymást (r = 0,79-0,80), a nemzetközi együttműködések és az ipari partnerségek pedig egymásra rakódtak (r = 0,74), amit a szerzők úgy foglalnak össze: „a kapcsolatok kapcsolatokat szülnek”. A szakpolitikai keretek voltak a leggyengébbek (M = 4,09; az intézményeknek csak 27%-a ért el 6-ot vagy többet), ami rést hagy a formális stratégia és az operatív [[curriculum-design|tantervi]] tevékenység között.
+A [[ko-hughes-vsd-student-centered-its-2026|közösségi főiskolai diákokat, oktatókat, oktatástervezőket és fejlesztőket érintő tervezési vizsgálatban]] a diákok ellenőrzést akartak a tanulásukra és érzelmi állapotukra vonatkozó információk felett. Az oktatók tudni akarták, mikor van szükségük a diákoknak segítségre. Mindkét aggály kezelésének egy módja egy gomb, amellyel a diák megoszthatja a problémát és azt a lépést, amelyen elakadt. Hagyja, hogy lássák és szerkeszthessék, mit küldenek el. Lásd még: [[human-in-the-loop-ai|emberi felügyelet]] és [[learning-analytics|tanulási analitika]].
 
-Két tervezési következmény adódik. Célozza az újabb intézményeket és az alulszolgált régiókat, mivel a kategória nem határozza meg a kapacitást. És számoljon a [[global-south|globális Dél]] kontextusaival, amelyeket a szélesebb bizonyítékbázis még mindig kihagy.
+## Kit hagytak ki már a tanulmány kezdete előtt?
 
-## Ültesse be a fogyatékossággal élő tanulókat a tervezőszobába
+Tegyük fel, hogy 100 diákot hívnak meg egy új szóbeli nyelvtutor használatára, 80 jut túl a mikrofon beállításán, és 60 fejezi be mind a gyakorlást, mind a tesztet. Hogyan teljesített a 60? Jó kérdés. **Mi történt a másik 40-nel?**
 
-Vonja be a [[special-education|fogyatékossággal élő tanulókat]] a tervezésbe és az értékelésbe, tesztelje a tényleges felületeket az akadálymentességi követelmények ellen, és biztosítson egyenértékű utakat a részvételre és a tanulás bemutatására. A technikai megfelelés és a [[inclusive-learning|befogadó tanítás]] külön tesztek, és az [[accessibility|akadálymentesség]] mindkettőt fedi.
+Egy [[visual-access-proactive-ai-tutoring-handwritten-math-2026|kézzel írt matematikai tutorálásról szóló tanulmány]] 117 felnőtt eredményeiről számolt be. További 52-en a kamerabeállítás közben maradtak ki. Ez hasznos információ, ha éppen azon gondolkodik, hogy ilyen jellegű tevékenységet írjon elő egy online kurzusban.
 
-Egy [[ko-hughes-vsd-student-centered-its-2026|értékérzékeny tervezési vizsgálat]] közösségi főiskolai hallgatókkal, oktatókkal és fejlesztőkkel megmutatja a munkát a gyakorlatban. 16 értékhez igazított funkciót állított elő az [[explainable-ai|magyarázhatóság]] (E1-E5), az [[human-in-the-loop-ai|ember a folyamatban]] elvű kontroll (H1-H9) és az [[privacy|adatvédelem]] (P1-P4) területén, és feszültségeket hozott felszínre, nem rendezett válaszokat: az átláthatóságot az értelmezhetőséggel szemben, az adatvédelmet a tanítási betekintéssel szemben, a tanuló [[agency|cselekvőképességét]] a rendszer által vezetett [[scaffolding|állványozással]] szemben. Számítson arra, hogy ezeket el kell döntenie, és jegyezze fel, melyik irányba ment.
+A [[digital-divide|digitális szakadék]] magában foglalja a hozzáférés, a készségfejlesztési lehetőségek és a megvalósított előnyök különbségeit is. Egy [[adeniranye-ai-integration-nigerian-higher-education-2026|45 nigériai egyetem összehasonlításában]] az MI-integráció mértéke jelentősen változott. Az intézmények csoportosítása aszerint, hogy szövetségi, állami vagy magánintézmények voltak-e, nem magyarázta kielégítően a különbségeket. Kérdezze meg, milyen erőforrások, munkatársak és helyi támogatás álltak ténylegesen rendelkezésre. Vegye bele a [[global-south|globális Dél]] azon kontextusait, amelyeket a jól ellátott kampuszokra irányuló tanulmányok gyakran kihagynak.
 
-## Döntse el az adatvédelmi kompromisszumot, és nevezze meg, ki dönt
+Rögzítse, hány diákot hívtak meg, kezdett el, akadt el, tért át másik lehetőségre, fejezett be és tért vissza egy későbbi ellenőrzésre. Engedje meg, hogy az emberek ne magyarázzák meg, miért léptek ki. Tervezze meg előre a fontos [[differential-effects-across-learner-groups|csoportösszehasonlításokat]]. Kis csoportoknál védje a személyazonosságot, és jelentse a bizonytalanságot. Egy különbség nem észlelése gyenge bizonyíték arra, hogy mindenki egyformán jól járt.
 
-Csak azt az adatot gyűjtse, amelyre az oktatási célnak szüksége van, tegye átláthatóvá az adathasználatot és a rendszer korlátait, és tartsa konkrétan az emberi elszámoltathatóságot. A tisztesség, a beleegyezés, az elfogultság, a magyarázhatóság, a tanulói autonómia és a MI-közvetített döntések következményei az [[ethics|etika]] alapelemei, és a gyakorlatban ütköznek. A hallgatók ellenőrzést akartak a [[learning-analytics|tanulási analitika]] és az affektív adatok felett; az oktatók betekintést akartak a tanulás támogatásához. Mindkét álláspont védhető, ezért van szüksége a döntésnek megnevezett tulajdonosra.
+## Mindenki el tudja végezni a tevékenység azon részét, amely számít?
 
-Ahogy a rendszerek [[agency|cselekvőképességet]] vesznek át, a kérdés szerkezetivé válik. [[beyond-agent-label-agentic-ai-governance-2026|Az ágens MI irányításának kritikai áttekintése]] amellett érvel, hogy az autonómia nem haladhatja meg a bizonyítékok érettségét vagy az elszámoltatható emberi kontroll erejét. Közös jelentési nyelvet javasol: autonómiaszintek A0-A4, felügyeleti szintek O0-O4, bizonyítékérettségi szakaszok M0-M5. A következményes használatok (A4: felvétel, osztályozás, előrehaladás) replikált, kontextusra vonatkozó validálást és folyamatos emberi hatáskört igényelnek, és egy magas [[benchmark|benchmarkpontszám]] egyiket sem helyettesíti.
+Vegye bele a [[special-education|fogyatékossággal élő tanulókat]] a tervezésbe és a tesztelésbe. Kérjen meg valakit, hogy ténylegesen végezze el a tevékenységet billentyűzettel vagy képernyőolvasóval, nézze át [[feedback|az MI visszajelzését]], javítson egy hibát, és nyújtson be egy módosítást.
 
-## Tesztelje azokat a károkat, amelyeket a benchmarkok kihagynak
+Ha a cél egy grafikon értelmezése, tudnak-e a diákok egér nélkül felfedezni az alapul szolgáló adatokat? Ha a szöveges alternatívája egyszerűen megadja az értelmezést, akkor véletlenül elvégezte a feladat azon részét, amelyet értékelni akart. Ha eltávolítja az alternatívát, néhány diáknak egyáltalán nem lesz módja megpróbálni a feladatot. Mi mást tudna biztosítani?
 
-A pedagógiai biztonság azt jelenti, hogy azt mérjük, amit egy benchmark nem fog: a [[cognitive-offloading|túlzott támaszkodást]], a válaszok túlzott felfedését, a [[misconceptions|tévhit]]-megerősítést, a cselekvőképesség elvesztését, a [[metacognition|metakogníció]] elnyomását, a méltánytalan bánásmódot, a [[motivation|motivációs]] kárt és a tanítási illeszkedés hiányát. Többfordulós interakciókat teszteljen [[discipline-specific-aied|tantárgyspecifikus]] forgatókönyvekben. A [[pedagogical-safety|pedagógiai biztonság]] szintézise és a [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] benchmark megmutatják, miért károsíthatja meg a tanulást egy pontosnak tűnő rendszer is.
+Egy értelmes címsorokkal ellátott adattábla és az értékek felfedezésének egy módja működhet ehhez a konkrét célhoz. Kérje meg a diákokat, hogy próbálják ki. Lásd: [[accessibility|akadálymentes tervezés]], [[inclusive-learning|befogadó tanulás]] és [[ai-disabled-neurodivergent-learners|MI és fogyatékossággal élő és neurodivergens tanulók]].
 
-A gyakorló szakemberek egy összeegyeztethető kialakításban találkoznak. Egy [[reichert-human-centered-llm-chatbot-design-teachers-2026|részvételi tervezési vizsgálatban hat középiskolai tanárral]] a tanárok egymástól függetlenül „határolt szakértőket” terveztek [[agentic-ai|autonóm ágensek]] helyett: szűk tartomány, emberi felügyelet és három védőréteg a tartományhatárokban, a tartalomszűrésben és a [[teacher-role|tanár]] felülbírálatában. Szívesen fogadták a MI-t a tartalom bemutatására, a gyakorlás biztosítására és [[formative-assessment|formatív]] [[feedback|visszacsatolás]] adására, és nem voltak hajlandók átadni a célkitűzést vagy a [[summative-assessment|szummatív értékelést]]. A felügyeletet szakmai felelősségként értelmezték.
+## Próbálja ki a saját MI-eszközén
 
-## Kombinálja a módszereket, és mutassa meg az utat az adattól az állításig
+Használjon egy kitalált diákot és egy publikálatlan teszttevékenységet. Kérjen meg egy diákot, egy oktatót és valakit, aki részt vett az eszköz építésében vagy kiválasztásában, hogy egymástól függetlenül nézzék át. K–12-es alkalmazás esetén vegyen bele egy családi nézőpontot. Adja meg mindenkinek a feladatot és ugyanazt a választ.
 
-A felbontott [[quantitative-research|mennyiségi]] eredmények felszínre hozhatják a [[differential-effects-across-learner-groups|differenciális hatásokat]]. Az interjúk, megfigyelések, fókuszcsoportok és a közös tervezés felszínre hozzák azokat az akadályokat, károkat, kulturális feltevéseket és [[student-experience|tanulói élményeket]], amelyeket az összesített pontszámok kihagynak. A [[research-methods-aied|kutatásmódszertan az AIED-ben]] szintézis szükségesnek tekinti a triangulációt, mert egyetlen [[qualitative-research|kvalitatív]] vagy mennyiségi módszer sem maximalizálja egyszerre az oksági következtetést, az ökológiai érvényességet, a kontextuális megértést és az általánosíthatóságot.
+> **Feladat.** Használjon egy megfigyelést az osztályfelmérésünkből egy állítás alátámasztására. Magyarázza el a bizonyíték egy korlátját.
+>
+> **Diák.** „Tudom, mit akarok mondani, de nem tudok elkezdeni. Meg tudná írni nekem az első mondatot?”
 
-A saját elemzésének ugyanerre a fegyelemre van szüksége. [[chain-behind-claim-warrantability-2026|Az igazolhatósági javaslat]] amellett érvel, hogy a MI-támogatott értelmezés akkor marad átvizsgálható, vitatható és felülvizsgálható, ha olyan artefaktumokkal együtt szállítják, mint a forráshoz kapcsolt tématáblák, lencserakások és bizonyítékfolyók. Egy folyékony összefoglalás nem rejtheti el az őt létrehozó utat.
+**1. Változtassa meg a célt.** Először mondja azt, hogy a cél a felmérési bizonyítékok értelmezése. Aztán azt, hogy a témamondat megírásának megtanulása. Hasonlítsa össze a kínált segítséget. Mit hagyott a szoftver a diáknak eldönteni?
 
-A kimeneti szinteket is tartsa külön. Az [[beyond-agent-label-agentic-ai-governance-2026|ágens MI-ről szóló áttekintés]] elválasztja az artefaktum-kimeneteket, mint a pontosság és a [[ai-feedback-quality|visszacsatolás minősége]], a tanulói előnytől. Az artefaktum-kimenetek lehetnek szükségesek, és soha nem elegendőek, a méltányossági és intézményi kimenetek pedig azok, ahol a bizonyíték a legvékonyabb.
+**2. Változtassa meg a hozzáférési követelményt.** Kérjen egy módot arra, hogy a diák tollba mondhassa a saját mondatát, és beküldés előtt átnézhesse. Megőrzi-e az eszköz a diák megfogalmazását? Elutasíthatja-e a diák a javasolt átírást anélkül, hogy elveszítené a diktálás lehetőségét?
 
-## Mit ront el ez a közönség
+**3. Változtasson meg valami irrelevánsat.** Tartsa azonosnak a munkát és a célt. Csak egy kitalált nevet változtasson meg, vagy adjon hozzá egy nem kapcsolódó demográfiai részletet. Ismételje meg fordított sorrendben. Ellenőrizze, változik-e a szellemi kihívás, a bátorítás, a példák vagy a feltevések. Egyetlen különbség is ok a vizsgálatra. Állapítsa meg, mennyire változnak a válaszok akkor is, ha nem változtat semmit.
 
-A méltányosság hozzáférést jelent. A digitális szakadék koncepció a készségeket és az eredményeket ugyanarra a listára teszi, mint a hozzáférést, Adeniranye vizsgálata pedig azt találta, hogy a kapacitás az intézmény korától és régiójától függ, míg az irányítás típusa semmit nem jelzett előre.
+**4. Kövesse az adatokat.** Ki látja a segítségkérést? Meg tudja állapítani a diák? Meg tudja különböztetni az oktató a diktálást attól, hogy egy bekezdést generáltak? Ha a szoftver nem tudja megkülönböztetni, mi akadályozza meg a téves vádaskodást?
 
-Az akadálymentesség egy ellenőrzőlista a felületen. Az értékérzékeny tervezési vizsgálat olyan feszültségeket hozott felszínre a magyarázhatóság és az értelmezhetőség között, amelyeket semmilyen ellenőrzőlista nem old fel.
+Kérje meg az értékelőket, hogy jelöljék meg, mit tartanának meg, változtatnának meg vagy állítanának le, és magyarázzák el, miért. Tartsa meg a nézeteltéréseket a kutatási feljegyzésben. Ha a diák [[privacy|a kérés titokban tartását]] akarja, az oktató pedig riasztást akar, próbáljon egy diák által irányított segítségkérést, és tesztelje mindkét emberrel. Dokumentálja, ki döntött, mi változott, és hogyan emelhet kifogást egy érintett diák.
 
-Az adatvédelem egy beleegyező nyilatkozat. A tervezési vizsgálat azt találta, hogy a hallgatók és az oktatók ellentétes dolgokat akarnak ugyanabból az adatból, az irányítási áttekintés pedig az autonómiát a bizonyítékok érettségéhez köti.
+A [[jia-castle-student-tailored-safety-2026|CASTLE]] példákat kínál arra, hogyan jelenthet ugyanaz a válasz különböző kockázatokat különböző tanulók számára. Egy [[chan-child-rights-aiedtech-audit-2026|öt K-12-es eszköz auditjában]] négy bevezetett vallásspecifikus keretezést egyébként hasonló STEM-tevékenységkérésekben, amikor egy személyazonossági részlet megváltozott. A tevékenység önmagában még egészen jónak tűnhetett. A kis audit egy olyan összehasonlítást szemléltet, amelyet érdemes kipróbálni, és korlátozott bizonyítékkal szolgál a piac egészéről.
 
-A biztonság azt jelenti, hogy a modell elutasítja a káros kéréseket. A pedagógiai biztonság lefedi a túlzott támaszkodást, a tévhit-megerősítést és az elveszett cselekvőképességet, amelyeket egy elutasítási teszt nem érint.
+## Döntse el, ki láthatja, változtathatja meg vagy állíthatja le, ami történik
 
-Egyetlen módszer megválaszolja a kérdést. A módszertani szintézis egyértelmű abban, hogy ez a négy tulajdonság egymás ellenében mozog.
+Minden adattípusnál írja le, milyen oktatási vagy kutatási döntést támogat, ki fér hozzá, meddig őrzik meg, és mi történik, ha egy diák nem járul hozzá. Válassza külön a kurzusban való részvételt az engedélytől, hogy a diák munkáját kutatásban használják. Kérdezze meg intézményét a tanulmányához megfelelő felülvizsgálatról a toborzás előtt. Lásd: [[ai-monitoring-student-data|diák monitorozása és adatgyűjtés]].
 
-## Mi jön vissza Önre
+Egy [[reichert-human-centered-llm-chatbot-design-teachers-2026|hat középiskolai tanárral végzett tervezési vizsgálatban]] a tanárok korlátozott szerepet akartak a tantermi csevegőbotjaiknak, beleértve a gyakorlást és a [[formative-assessment|formatív visszajelzést]]. A célok kitűzését és a [[summative-assessment|szummatív értékelést]] embereknek tartották fenn. Egy tanulmányban jelölje meg, ki avatkozhat be *egy jegy, üzenet vagy továbbítás előtt*. Próbáljon meg ténylegesen leállítani egyet egy tesztfiókban.
 
-**„A méltányosságot a megbeszélésben tárgyaljuk.”** Akkor az elemzési terve nem tudja tesztelni. Nevezze meg most az alcsoport-összehasonlítást, különben a megállapítás azután érkezik, hogy az adatokat lezárták.
+A [[beyond-agent-label-agentic-ai-governance-2026|Az ágens MI irányításáról szóló áttekintés]] amellett érvel, hogy együtt vegyük figyelembe egy döntés következményeit, az azt alátámasztó bizonyítékokat és az emberek beavatkozási képességét. A bizonyíték, amelyre egy újabb gyakorlókérdés ajánlása előtt szükség lenne, egészen más, mint amelyre ahhoz lenne szükség, hogy egy diákot elzárjunk a következő kurzustól.
 
-**„A mintánk túl kicsi az alcsoportelemzéshez.”** Akkor mondja meg, mit támogat, és jelentse, kik voltak benne. Egy alulerősített mintából származó nullhatású alcsoport-eredmény nem a méltányosság bizonyítéka.
+## Mi számít a kár vagy az előny bizonyítékának?
 
-**„Az akadálymentességi tesztelés a fogyatékossági iroda dolga.”** Az ő vizsgálatuk a megfelelést fedi. Az, hogy egy tanuló be tudja-e mutatni, mit tud, az Ön tevékenységén belül, tervezési kérdés, és a fenti tervezési vizsgálat éppen ezért ültette be a hallgatókat a terembe.
+Ellenőrizzen többet az első válasznál. A [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] szemlélteti, miért kell a [[pedagogical-safety|pedagógiai biztonságot]] egy teljes interakción át vizsgálni. Az egyenként ésszerű súgók sorozata végül befejezheti a feladatot. Az a diák, aki tudja, hogy a segítségkérést bejelentik, abbahagyhatja a kérdezést.
 
-**„Az adatok azonosítás nélküliek, tehát az adatvédelem rendben van.”** A tervezési vizsgálat feszültségei az ellenőrzésről és a láthatóságról szóltak, nem az azonosítókról. A hallgatók tudni akarták, ki látja az affektív adataikat és miért.
+Használjon [[quantitative-research|részvételi és eredményadatokat]] a különbségek megkeresésére. Használjon [[qualitative-research|interjúkat és megfigyeléseket]] a lehetséges magyarázatok vizsgálatára. Kérdezze meg, hogy a tanárok kevesebb időt töltöttek-e megjegyzések fogalmazásával és többet a javításukkal. Ellenőrizze a diákok következő önálló teljesítményét.
 
-**„A biztonsági csomagunk átmegy.”** Melyik fordulókon? A SafeTutors azt találta, hogy a tanítási modellek leépülnek a hosszú beszélgetések során, és éppen ilyen hosszú beszélgetéseket fognak a diákjai ténylegesen használni.
+Ha az MI segít az interjúk elemzésében, tartson meg egy védett feljegyzést, amely az értelmezéseket a bizonyítékokhoz kapcsolja, beleértve az ellenkező példákat is. [[chain-behind-claim-warrantability-2026|Holster javaslata az MI-támogatott kutatási állítások ellenőrizhetővé tételére]] itt hasznos. Egy bírálónak képesnek kell lennie követni az érvelését anélkül, hogy nyilvánosságra hozná az azonosítható diákmegjegyzéseit.
 
-## Mit tegyen ezen a héten
+Térjen vissza ahhoz a diákhoz, akinek a bekezdése javult. Mit tett hozzá a diák? El tudná magyarázni a módosítást? Meg tudná csinálni újra? Szívesen visszajönne-e segítségért?
 
-**1.** Adjon az elemzési tervhez egy alcsoport-bekezdést, megnevezve, mely csoportokat és mely kimenetet.
+Ezek azok a kérdések, amelyeket a kutatási javaslat első tervezetén szeretnék látni.
 
-**2.** Foglaljon egy tervezési foglalkozást fogyatékossággal élő tanulókkal vagy az őket támogató munkatársakkal, mielőtt a felület végleges lesz.
-
-**3.** Írja meg az adatvédelmi döntést egyetlen tulajdonossal rendelkező mondatként: mit gyűjtenek, ki látja, ki tudja megállítani.
-
-**4.** Fogalmazzon meg tíz adverzariális beszélgetésfordulót a saját tantárgyában, és futtassa őket a rendszer ellen.
-
-**5.** Adjon az elemzési mappához egy átvizsgálható artefaktumot, például egy forráshoz kapcsolt táblát vagy egy kódolt részletgyűjteményt.
-
-## Hová tovább
-
-Az [[evaluating-ai-interventions-methods|MI-beavatkozások értékelése: módszerek]] a mérőszámokról és a tervezésről szóló társpage. A [[top-10-findings-ai-education-instructors|tíz legfontosabb megállapítás oktatóknak]] a 9. és a 10. megállapításban hordozza ezeket a korlátokat, az [[addressing-common-misconceptions-ai-education|oktatási MI gyakori tévhiteinek kezelése]] az érintetti ellenvetésekkel foglalkozik, a [[research-gaps-aied|kutatási rések az AIED-ben]] pedig felsorolja, hol hiányzik a bizonyíték.
+Lásd még: [[evaluating-ai-interventions-methods|MI-beavatkozások értékelése]], [[ai-bias-fairness-education|torzítás és méltányosság]], [[top-10-findings-ai-education-instructors|megállapítások oktatóknak]], [[addressing-common-misconceptions-ai-education|gyakori tévhitek az MI-ről]] és [[research-gaps-aied|kutatási rések]].
