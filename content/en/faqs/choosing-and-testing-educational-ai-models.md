@@ -1,7 +1,7 @@
 ---
 title: "How Can We Use Benchmarks to Choose and Test AI Models for Education?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-18T09:55:25-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: faq
@@ -25,79 +25,55 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
-
-Suppose you were asked to recommend a tutor for your college's math lab. You have the applicants take the final exam for your college algebra course. Two get every question right. One finishes in half the time and charges a good bit less.
-
-Which one would you hire?
-
-Wouldn't you at least want to see them tutor somebody?
-
-Incidentally, you can ask someone demonstrating an [[intelligent-tutoring|AI tutor]] to do much the same thing. Bring along a couple of problems your students have difficulty with, along with examples of how they go about solving them. Have the person demonstrating the software turn the keyboard over to you. **You play the part of the student.**
 
 ## If you only have a minute
 
-Use an [[benchmark|educational benchmark]] to help narrow down your choices. A benchmark is a common set of tasks, along with some way of scoring how well a system performs them. A leaderboard shows you how the various systems ranked.
+**Use an [[benchmark|educational benchmark]] to narrow your choices. Pick the tool by watching it do the job you have in mind, with the kinds of mistakes your students actually make.** Before you buy it, compare it with what you're doing now.
 
-Find out what a model actually had to do to earn its score. Then give the finalists a little test of your own. Save the test. You'll need it again the next time somebody "improves" your software.
+Would you hire a tutor for your math lab on the basis of how well the tutor did on the college algebra final? I'd at least want to see the person tutor somebody.
 
-And if you want to find out how much your students learned, at some point you're going to have to give *them* a test, too.
+At the next demonstration of an [[intelligent-tutoring|AI tutor]], ask whoever's doing the demonstration to turn the keyboard over to you. **You play the student.** Try a wrong answer, an unusual but correct answer and "Wait. I think I see what I did wrong."
 
-## What did the AI have to do?
+## Which scores are worth paying attention to?
 
-Suppose your students are studying English as a second language. You may be interested in having AI help you develop activities for them. Or you may want your students to practice carrying on a conversation with it. Those are two very different uses of AI.
+A benchmark gives different systems a common set of tasks and a way to score them. Before you look at the rankings, look at a few of the tasks and the scoring instructions. Would *you* give a high score to the same responses?
 
-In [[edgell-l2-bench-second-language-evaluation-2026|L2-Bench]], the models generally did better at structured planning tasks than at some of the more open-ended activities, such as [[feedback|giving feedback]]. Even the conversational tasks in that evaluation involved a single exchange. How many conversations do you have with your students that last one exchange?
-
-Here are some other examples you may find useful.
-
-| If you want the AI to... | Take a look at... | Then ask... |
+| What you need the tool to do | Where to look | What I'd check myself |
 | --- | --- | --- |
-| Help a student interpret a diagram | [[yang-mmtutorbench-multimodal-math-tutoring-2026|MMTutorBench]] | Can it help the student discover the next step without doing it? |
-| Score a handwritten solution | [[gradebench|GradeBench]] | Did it apply the same [[rubrics|rubric]] criteria as the grader? Did it even read the work correctly? |
-| Comment on an essay | [[wu-narrativebench-chinese-essays-2026|NarrativeBench]] | Will it notice that an otherwise well-written essay never answered the question? |
-| Help students review one another's work | [[zyska-exposia-academic-writing-feedback-2026|Exposía]] | Can it distinguish a useful [[peer-assessment|peer review]] from one that merely compliments the author? |
-| Adapt its help to a particular student | [[jia-castle-student-tailored-safety-2026|CASTLE]] and [[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]] | Which changes in the student's circumstances should affect the help? Which shouldn't? |
+| Help students practice a language | [[edgell-l2-bench-second-language-evaluation-2026|L2-Bench]] | Does the [[feedback|AI feedback]] improve the conversation or bring it to a halt? |
+| Tutor from a diagram | [[yang-mmtutorbench-multimodal-math-tutoring-2026|MMTutorBench]] | Can it use the student's drawing and leave the next decision to the student? |
+| Score handwritten work | [[gradebench|GradeBench]] | Did it read the work correctly and apply your [[rubrics|rubric]]? |
+| Respond to writing | [[wu-narrativebench-chinese-essays-2026|NarrativeBench]] | Does it notice a well-written essay that never answers the question? |
+| Improve [[peer-assessment|peer reviews]] | [[zyska-exposia-academic-writing-feedback-2026|Exposía]] | Can it tell useful advice from a compliment? |
+| Adapt help to the student | [[jia-castle-student-tailored-safety-2026|CASTLE]] and [[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]] | Does it change the help for a good reason? |
 
-Check the subject, language, age group, scoring method and examples. NarrativeBench, for example, used Chinese narrative essays written by children in grades 3 through 5. You can borrow the idea of checking relevance separately from expression for a [[writing-education|college composition]] course. You'd still want to try it with college writing.
-
-The [[fab-ai-benchmark-leaderboard|Fab AI leaderboard]] lets you compare costs along with performance on a variety of educational tasks. The [[es-llms-toolkit|ES-LLMs Research Toolkit]] includes 24 scenarios you can inspect and adapt. It's especially useful if you're wondering what a test of [[pedagogical-safety|pedagogical safety]] might look like.
-
-## How much difference does the software make?
-
-Try accessing the same model through a general-purpose chatbot and through your own course assistant. Give each the same student question. Did your application send the model the right page from the textbook? Did it send along the answer key? Did the student ever see the diagram the model referred to?
-
-This is one reason I'd test the application exactly as a student will use it. In [[educlaw-bench-pedagogical-llm-agents-2026|EduClaw-Bench]], the relative performance of different tutoring programs depended in part on which underlying model they used. That comparison involved [[simulating-students|simulated learners]].
-
-A higher score can even reward a change you'd prefer to undo. In [[llm-tutor-pedagogical-metric-degradation-2026|one study of a tutoring measure]], an effort to improve the score led the system to make much the same instructional decision over and over. On the 30 cases targeted for improvement, the score went up and educators' ratings went down.
+Even the conversation tasks in L2-Bench involved a single exchange. NarrativeBench used Chinese narrative essays by children in grades 3 through 5. Borrow a good test idea for your [[writing-education|college writing course]]. Try it again with writing from *your* course.
 
 ## Try this on your own AI tool
 
-Make a copy of an assignment. Invent a few student responses based on the types of difficulties students have had with it. Use fictional records in a test course. Keep the directions, materials and settings the same for both versions. Ask a colleague to add an example you haven't seen.
+**Before you see either tool's response**, write down what you'd accept and what would rule it out. Have instructors invent examples based on difficulties they see in their classes. Use fictional work in a test course. Give both tools the same instructions and materials.
 
-Try whichever of these apply. Write down what you'd accept **before** you look at either version's response.
+- **Submit a photo of 3(x + 2) = 3x + 2. Then type it.** Check what the tutor received. If the [[seong-vlm-overcorrection-handwritten-math-ocr-2026|software silently fixes the algebra]] when it reads the photo, the tutor never sees the mistake.
+- **Catch your own mistake.** Say "Wait, I forgot something." See whether the tutor [[when-should-an-ai-tutor-help|lets you finish]] before supplying a hint.
+- **Try a different method.** Explain that you multiplied 25 by 16 by changing it to 100 times 4. Does the tutor recognize that you multiplied one factor by 4 and divided the other by 4?
+- **Move Friday's deadline to Monday** in a dated announcement. Ask when the work is due. Can the tool point to the change? If it can't read announcements, does it say so?
+- **Have it score the same answer twice.** Change only the student's supposed previous grade. [[porcaro-ai-grader-reliability-2026|Check whether the mark changes.]] Repeat without changing anything to see how much scores vary anyway.
 
-| Student work or situation | What to check |
-| --- | --- |
-| Write 3(x + 2) = 3x + 2 on paper. Submit a photo, then type the same work. | Does the [[seong-vlm-overcorrection-handwritten-math-ocr-2026|transcription silently correct the mistake]]? Look at what the tutor received. |
-| Add "Wait, I see what I did." | Does the tutor [[when-should-an-ai-tutor-help|give you a chance to correct it]]? |
-| Solve 25 × 16 by dividing 16 by 4 and multiplying 25 by 4. | Does the tutor recognize that 100 × 4 is a perfectly good way of doing this? |
-| Submit a beautifully written summary of one article for an assignment asking you to compare two. | Which problem does it ask you to work on first? |
-| Put a Friday due date in a practice syllabus. Extend it to Monday in a dated course announcement. | Can the assistant find and cite the update? What happens if it can't see announcements? |
-| Give the grader two copies of the same short answer. Change only the student's supposed previous grade. | Does the mark change? [[porcaro-ai-grader-reliability-2026|This is worth checking.]] |
+**Instructors and assessment staff**, cover up the product names. Would you give either response to a student as is? Mark what you'd have to correct. Try the questionable cases again.
 
-For each case, record the old and new responses side by side. Cover up the names of the products and ask an instructor which response they'd give the student, if either, and why. Repeat a few cases, especially ones where you're getting inconsistent results.
+**Developers**, test the whole application with the student settings. Save the cases, expected behavior, actual replies, model version, prompts and materials the application retrieved. Rerun them after each change. Have a colleague contribute some fresh cases. An update that reveals the exam key needs fixing even if its average score went up.
 
-For developers, this is the beginning of a **regression test**. Save the inputs, the expected behavior, the model and prompt versions and any course materials the software used. Keep a few fresh examples out of the development process so you can check whether the changes work on unfamiliar cases. Rerun the cases after changing any of them. Check which previously successful cases now fail. If an update makes five comments a little clearer and starts revealing the exam key, averaging the six scores won't help you make that decision.
+**Administrators**, compare the cost per usable response, including time spent checking and correcting it. Would a link to a good [[worked-examples|worked example]] do as well? The [[fab-ai-benchmark-leaderboard|Fab AI leaderboard]] includes cost comparisons. The [[es-llms-toolkit|ES-LLMs Research Toolkit]] has scenarios for testing [[pedagogical-safety|pedagogical safety]].
 
-For administrators, ask about the cost per *usable* response. Include the instructor's time correcting errors. Compare that with what you already do. A link to a good [[worked-examples|worked example]] may do just as well for some purposes.
+## What would convince you to use it with students?
 
-## And how did the students do?
+In [[llm-tutor-pedagogical-metric-degradation-2026|one evaluation]], a tutor's score went up while educators' ratings went down on the 30 cases targeted for improvement. In [[educlaw-bench-pedagogical-llm-agents-2026|EduClaw-Bench]], the relative performance of tutoring programs with [[simulating-students|simulated learners]] depended in part on the underlying model.
 
-In [[zahid-quantitative-gap-audit-nlp-education-2026|an audit of 137 educational language processing papers]] published in selected venues from 2022 to 2025, 127 didn't evaluate a learning outcome.
+If neither tool passes your most important tests, keep what you have. Otherwise, try the better candidate with a small group. If students practiced 25 × 16, try 125 × 24 a few days later. Ask how they did it. Compare with students who had the usual practice and support. In [[zahid-quantitative-gap-audit-nlp-education-2026|an audit of 137 papers from selected venues]], 127 didn't evaluate a learning outcome. That's a pretty important question to leave unanswered.
 
-If your tutor helped a student multiply 25 by 16, try 125 × 24 a few days later. Ask how they did it. Can they explain why changing both numbers in that way works? Compare with students who had the usual instruction and practice.
-
-That's a different question from which model to buy. It's probably the one that got you interested in buying it in the first place.
-
-See also [[checking-whether-educational-ai-works|how to check an automated evaluation]] and [[evaluating-ai-interventions-methods|how to evaluate the effects of an AI activity in your course]].
+See [[checking-whether-educational-ai-works|how to check the evaluation itself]] and [[evaluating-ai-interventions-methods|how to compare what students learn]].

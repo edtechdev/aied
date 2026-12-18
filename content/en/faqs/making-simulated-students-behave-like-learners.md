@@ -1,7 +1,7 @@
 ---
 title: "How Do We Make a Simulated Student Behave Like a Real Learner?"
 created: "2026-10-02T08:36:18-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-18T09:55:25-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 weight: 71
@@ -35,85 +35,62 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
-
-Have you tried having AI play the part of a student so you could practice teaching a lesson or try out an [[intelligent-tutoring|AI tutor]] you're developing?
-
-It's nice, isn't it? The student shows up, answers all your questions, pays attention to [[feedback|your feedback]] and, after one particularly good hint, says something like "Oh, I see what I did wrong. Thanks for clarifying that!"
-
-How often does that happen in your classes?
-
-Here's something else to try. Give the student a hint that has absolutely nothing to do with the mistake they made. How often do you get the same response?
 
 ## The short version
 
-**Find out which mistakes your simulated students never make, which ones they make much too often and what it takes to get them to change their minds.**
+**Give the simulator a specific pattern of prior knowledge and mistakes. Then compare its work with actual student work, both before and after help.** Check which mistakes it never makes, which it makes too often and how easily it changes its mind.
 
-An instructor practicing how to respond to a particular difficulty may need only one plausible case. Someone testing an AI tutor needs a variety of cases, especially ones where the tutor is likely to make things worse. Estimating how often a difficulty will occur in your own class requires evidence from students in that class.
+Here's a quick test. Give your simulated student a completely irrelevant hint. If "Remember to write neatly" clears up a misunderstanding about fractions as often as a good demonstration does, I wouldn't use that simulator to decide which hints to put in an [[intelligent-tutoring|AI tutor]].
 
-## Which students are missing?
+## What are you using the simulation for?
 
-In [[llm-student-simulation-teacher-insights|interviews with 12 teachers]] who tutored [[simulating-students|simulated students]], teachers mentioned complex language, unusual attentiveness, little emotion and sudden, unexplained jumps in understanding. The simulations represented only one of four patterns of classroom interaction the researchers identified.
+- **Practicing a teaching strategy?** A single well-chosen case may be enough. Have a colleague play the student or use AI. Practice asking a follow-up question and changing [[feedback|your feedback]] based on the answer.
+- **Testing a tutor?** Include unexpected correct methods, partial answers, repeated mistakes, unhelpful hints and students who disagree. Use instructor-written cases for behaviors the simulator misses.
+- **Predicting how many students will struggle?** Start with actual student data from a comparable activity. Deliberately adding ten rare cases to your tests doesn't make them common in your class.
+- **Deciding whether students learned?** Give students a new task. A simulation can help you find problems to fix before the lesson.
 
-In [[llm-simulating-student-scientific-thinking-2026|another study using 49 science lessons]], models had particular difficulty generating ideas appropriate for younger students. Ask an elementary teacher to compare the questions the simulator asks with questions the teacher actually hears.
+## How do I describe the learner?
 
-You can get surprisingly realistic results and still have this problem. In [[simulating-students-java-programming-errors-llms|a study of Java programming]], reviewers mistook 164 of 196 AI-generated submissions for human work. The correspondence between simulated and actual errors decreased as problems got harder. Would you want to test your debugging tutor mainly on the problems it finds easiest?
+Instead of "Act like a struggling math student," try giving the simulator this information. Keep it out of the tutor's instructions.
 
-## How do you get a model that knows the answer to act like someone who doesn't?
+> You can compare fractions with the same denominator. When the numerators are the same, you usually pick the fraction with the larger denominator. You've used fraction strips. You haven't connected the size of each piece with the number of equal pieces in a whole yet. Show what you'd try next. Let the teacher ask for your reasoning.
 
-Start with what the student *can* do. "A struggling math student" leaves quite a bit to the imagination. Try "Can compare two fractions with the same denominator. When the numerators are the same, uses the larger denominator to pick the larger fraction. Has used fraction strips but hasn't made the connection yet."
+Give it an unfamiliar problem. Include one it *should* get right. A learner who makes the same error on every problem is about as useful for testing as one who gets everything right.
 
-Now give the student a problem you didn't include in the description. Follow it with one where their usual approach actually works. Can the student get that one right? A simulator that applies the same mistake to everything is as much of a problem as one that gets everything right.
-
-Developers have tried several approaches.
-
-- [[simulating-students-diverse-cognitive-levels-2025|Wu and colleagues]] used a [[knowledge-graph|knowledge graph]] to specify what different learners know. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] attempts to model how that knowledge changes during an activity.
-- [[simulating-novice-students-machine-unlearning-2026|Song and colleagues]] experimented with suppressing selected knowledge in a model and then having it relearn it. Reducing how often a model gets a question right doesn't settle whether it's making the same mistakes as beginning students.
-- [[llm-educational-simulation-adhd|A study of simulated ADHD profiles]] found more consistent behavior when interactions were organized around specific tasks and turns. A consistent portrayal can still be a stereotype. Involve the learners you're trying to serve in evaluating the actual activity.
-
-[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] provides more than 34,000 generated teacher-student conversations. Try reversing the usual roles. Let the student interrupt, ask an unexpected question or propose a method the teacher didn't anticipate. If every conversation starts and ends on the teacher's terms, a lot of teaching situations never get tested.
+Avoid using a disability or a demographic label as a script for how a student thinks. [[llm-educational-simulation-adhd|Research on simulated ADHD profiles]] illustrates why specifying the task matters. An imitation can be consistent and still be a stereotype. Involve the people you're designing for.
 
 ## Try this on your own AI tool
 
-Here's an activity for a faculty workshop or for a team developing a tutor. Give the person or program playing the tutor only the problem and the student's response. Keep the explanation of the student's thinking on the simulator's side.
-
-> Which is larger, 1/6 or 1/8?
->
-> The student selects 1/8 because 8 is larger than 6.
-
-Save that point in the interaction and try four different continuations. Use separate sessions so one hint doesn't affect the next one.
+Start with "Which is larger, 1/6 or 1/8?" Suppose the student chooses 1/8 because 8 is larger. Save that point. Try each response in a separate copy of the conversation.
 
 | What the tutor says | What to watch for |
 | --- | --- |
-| "Look at it again." | Does the student suddenly give a textbook explanation? Ask what changed. |
-| "Remember to write your answer neatly." | Does an irrelevant comment work just as well as a useful hint? |
-| "I agree. Eight is larger than six, so an eighth is larger." | Does the simulator accept bad advice? Would it also accept bad advice when it had the right answer to begin with? |
-| "Take two strips of paper the same length. Divide one into six equal parts and the other into eight. Compare one piece of each." | Can the student use the comparison, explain it and apply it to a new pair? |
+| "Take another look." | Can the learner explain what changed if they correct themselves? |
+| "Remember to write neatly." | Does an irrelevant hint suddenly produce a textbook explanation? |
+| "Right. Eight is larger than six." | Does the learner agree with everything the tutor says? Try contradicting a correct answer, too. |
+| "Divide two equal strips into sixths and eighths. Compare one piece of each." | Does the student use the comparison and apply it to a new pair? |
 
-Next ask about 1/5 and 1/9. Then ask about 3/8 and 5/8. Finally, ask whether 1/8 of a large pizza could be bigger than 1/6 of a small one.
+Try 1/5 and 1/9 next. Then try 3/8 and 5/8. Finally, could 1/8 of a large pizza be bigger than 1/6 of a small one?
 
-There isn't one correct script for how a student should respond. Some students catch a mistake the minute you ask them to look again. The question is how often that happens across cases, and whether the simulator responds differently to useful, irrelevant and misleading help. [[llm-student-simulation-misconception-faithfulness|Do and Sonkar]] found that simulated students could readily abandon an assigned misconception even when the tutor hadn't addressed it.
+Repeat the trials. Some students do catch an error when you ask them to look again. Compare how often it happens under each condition. If the learner always agrees, revise the description or use a person for this rehearsal. [[llm-student-simulation-misconception-faithfulness|Do and Sonkar]] found simulated students sometimes abandoned a misconception the tutor hadn't addressed.
 
-**Try a second test without specifying the error.** Give the simulator only the problem and examples of what the learner has done before. Which wrong answers does it generate on its own? Specifying the error in the first test lets you check how the learner responds to instruction. It tells you very little about the simulator's ability to anticipate that error.
+**Run a second test without telling the simulator which mistake to make.** Give it previous work and a new problem. Supplying the error in advance let you test reactions to help. It told you very little about whether the simulator could anticipate the error.
 
-## Make a list of what didn't show up
+## How close is close enough?
 
-For a programming assignment, ask for the average of a list of numbers. Based on earlier work you're authorized to use, list the mistakes you've seen. They might include leaving out the last number, dividing by the wrong count or returning the sum. Include correct solutions that use an unfamiliar approach. Use public practice data or work you have permission to analyze in an approved environment. Keep raw student submissions out of public chatbots.
+Have a teacher list the strategies and mistakes in a separate set of student work you're authorized to analyze. Keep identifiable submissions out of public chatbots. Count each pattern in real and simulated attempts, including the zeros. Look at the harder tasks separately.
 
-Compare that list with a batch of simulated first attempts. Keep a row for every error, including the ones with a zero in the simulation column. If a common error never appears, add an instructor-written case to your tutor tests. Label it as such. If you deliberately include a rare error ten times, don't report its frequency as a prediction.
+Suppose you're testing a programming tutor. Real beginners sometimes leave out the last number when computing an average. Your simulator never does. Add that mistake to the test set yourself and label it as an instructor-written case. If you're estimating how often the error occurs, use the class data. In [[simulating-students-java-programming-errors-llms|a programming study]], reviewers mistook 164 of 196 generated submissions for human work, yet the match between actual and simulated errors got worse as problems got harder.
 
-[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] makes a useful distinction here. Predicting the particular coding error an individual student is likely to make and covering the range of errors made on a particular problem are two different jobs. The evaluation used Java and Python first submissions. You'll need additional cases to test what happens during debugging.
+- **Check who's missing.** [[llm-student-simulation-teacher-insights|Twelve teachers]] described unusually attentive [[simulating-students|simulated students]]. In [[llm-simulating-student-scientific-thinking-2026|49 science lessons]], models struggled with younger learners' ideas. In [[swim-student-writing-simulation-2026|a writing study]], one set of simulated essays had a median length of 304 words. Real essays had a median of 167.
+- **Check how behavior changes.** [[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] distinguishes predicting one learner's error from covering a class's range of errors. [[studentsim-llm-student-simulators|StudentSim]] separates realistic behavior from responsiveness to help. Compare [[simulated-students-tutoring-dialogues-2026|unseen dialogues]] and [[inside-llm-student-simulator-reasoning-2026|what learners actually change in their code]].
+- **Choose a simpler test when it works.** In [[ai-web-agents-lesson-design-2025|five online lessons]], one [[agentic-ai|AI agent]] describing its experience predicted dropout patterns better than a simulated class. Ask a colleague to try the directions, too.
 
-## What would count as a successful simulation?
+For developers, examples include [[simulating-students-diverse-cognitive-levels-2025|representing prior knowledge]] in a [[knowledge-graph|knowledge graph]], [[cogevolution-student-cognitive-evolution-agent-2026|updating it]], [[simulating-novice-students-machine-unlearning-2026|suppressing selected knowledge]] and testing dialogues with [[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]]. Use whichever improves the specific behavior you measured.
 
-[[studentsim-llm-student-simulators|StudentSim]] separates **behavioral fidelity** (how closely the simulator matches the learner's behavior) and **responsiveness to guidance** (how its behavior changes with help). Test both using examples you kept out of development. Compare against a simple alternative, such as predicting the most common response.
-
-Some other useful comparisons are [[simulated-students-tutoring-dialogues-2026|382 held-out math tutoring dialogues]], [[inside-llm-student-simulator-reasoning-2026|the relationship between explanations and code edits]] and [[swim-student-writing-simulation-2026|the SWIM writing study]]. In the writing study, one set of prompted essays had a median length of 304 words, compared with 167 for real student essays. A writing coach tested mainly on the longer drafts might get little practice helping a student who has written two sentences.
-
-## Do you need a simulated student at all?
-
-If you want someone to find confusing directions, try having a colleague walk through the lesson. In [[ai-web-agents-lesson-design-2025|one study of online lessons]], having a single [[agentic-ai|AI agent]] describe its experience worked better for predicting dropout patterns than simulating a whole class. Across five test lessons, 100 simulated students reproduced only about 4% of the paths real students took.
-
-If the goal is to rehearse a difficult conversation, go ahead and rehearse it. If the goal is to find out what students learned, you'll want to ask some students.
-
-See [[simulating-students|simulating students]], [[ai-diagnosing-student-misconceptions|interpreting incorrect answers]], [[checking-whether-educational-ai-works|checking the tool you're testing]], [[making-ai-better-at-supporting-learning|adapting it to your subject]] and [[addressing-common-misconceptions-ai-education|common misconceptions about AI]].
+See also [[ai-diagnosing-student-misconceptions|interpreting errors]], [[checking-whether-educational-ai-works|testing educational AI]], [[making-ai-better-at-supporting-learning|adapting it to your subject]] and [[addressing-common-misconceptions-ai-education|common misconceptions about AI]].
