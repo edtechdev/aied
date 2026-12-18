@@ -1,7 +1,7 @@
 ---
 title: "From Time-Saving to Skill-Building: Evaluating a Theory-Informed AI Lesson-Planning Coach in Teacher Education"
-created: "2026-12-18T09:22:00-05:00"
-updated: "2026-12-18T09:22:00-05:00"
+created: "2026-12-18T09:20:15-05:00"
+updated: "2026-12-18T09:51:30-05:00"
 type: article
 authors: ["Sims, C.", "Vernholz, M.", "Treagust, D. F."]
 venue: "Education Sciences"
@@ -25,6 +25,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
