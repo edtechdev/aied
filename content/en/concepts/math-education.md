@@ -1,7 +1,7 @@
 ---
 title: Math Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-18T06:33:13-05:00"
+updated: "2026-12-18T09:44:42-05:00"
 type: concept
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [teacher-dev]
 reviewed_by: [editor]
 connected_concepts: [stem-education, intelligent-tutoring, scaffolding, affective-computing, affective-tutoring, k-12, higher-ed, ai-literacy, metacognition, self-regulated-learning, personalized-learning, adaptive-learning, help-seeking, learning-analytics, knowledge-tracing, assessment-validity, multimodal, hallucination-risk, cognitive-offloading, teacher-role, educational-development, generative-ai, discipline-specific-aied, teacher-education]
-connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-math-homework-offloading-traces-2026, ai-proof-learning-cognitive-offloading-2026, preservice-math-teachers-genai-communication-2026, ai-scaffolding-symbolic-obstacles-calculus-2026, manto-ai-integration-mathematics-education-systematic-review-2026, ai-mathematics-education-prisma-review-2026, automated-scoring-economics-math-items-nigeria-2026, mindful-llm-math-tutoring-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, kar-mathbuddy-affective-math-tutoring-2025, zhang-tutormoments-2026, lak2026-hint-button-unproductive-use, llm-cognitive-diagnosis-handwritten-math, representation-robustness-llm-math-problem-solving, epistemic-proactivity-math, ai-powered-personalized-learning-elementary-fractions-2026, teacher-control-ai-generation-math-visuals, genai-runaway-object-math-higher-ed, generative-ai-reduced-study-time-math, puech-pedagogical-steering-llm-productive-failure-2025, instructional-design-proficiency-masters-math-2026, rule-integrated-llm-tutoring-primary-math-2026, razavi-powers-item-difficulty-llm-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, genai-practice-platform-maths-feedback-2026, ai-generated-responses-achievement-self-efficacy-2026, teachers-instrumental-orchestration-ai-math-2026, decision-making-agent-student-decision-acceptance-2026, genai-learning-motivation-meta-analysis-2026, jita-ai-mathematics-classrooms-inclusion-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, ma-ai-cal-rct-rural-china-2026, astafieva-ai-mathematical-training-2026, davies-undergraduate-mathematics-research-priorities-genai-2026]
+connected_articles: [ledezma-geometry-task-design-genai-preservice-2026, llm-math-homework-offloading-traces-2026, ai-proof-learning-cognitive-offloading-2026, preservice-math-teachers-genai-communication-2026, ai-scaffolding-symbolic-obstacles-calculus-2026, manto-ai-integration-mathematics-education-systematic-review-2026, ai-mathematics-education-prisma-review-2026, automated-scoring-economics-math-items-nigeria-2026, mindful-llm-math-tutoring-2026, making-ai-tutoring-productive-mastery-math-2026, chudziak-ai-math-tutoring-platform, kar-mathbuddy-affective-math-tutoring-2025, zhang-tutormoments-2026, lak2026-hint-button-unproductive-use, llm-cognitive-diagnosis-handwritten-math, representation-robustness-llm-math-problem-solving, epistemic-proactivity-math, ai-powered-personalized-learning-elementary-fractions-2026, teacher-control-ai-generation-math-visuals, genai-runaway-object-math-higher-ed, generative-ai-reduced-study-time-math, puech-pedagogical-steering-llm-productive-failure-2025, instructional-design-proficiency-masters-math-2026, rule-integrated-llm-tutoring-primary-math-2026, razavi-powers-item-difficulty-llm-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, genai-practice-platform-maths-feedback-2026, ai-generated-responses-achievement-self-efficacy-2026, teachers-instrumental-orchestration-ai-math-2026, decision-making-agent-student-decision-acceptance-2026, genai-learning-motivation-meta-analysis-2026, jita-ai-mathematics-classrooms-inclusion-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026, ma-ai-cal-rct-rural-china-2026, astafieva-ai-mathematical-training-2026, davies-undergraduate-mathematics-research-priorities-genai-2026, chiotis-human-ai-workflow-math-lecture-2026]
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: drafting
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -52,6 +56,8 @@ In a registered [[rct|RCT]] of 8,647 students in grades 4-6 across 105 rural pri
 **Task design, not only tutoring.** Analyzing 158 coded text units from 13 prospective primary teachers, Ledezma et al. (2026) found GenAI-designed geometry tasks reached for high cognitive demand yet wrote closed instructions, and one embedded a wrong scale (4 m drawn as 8 cm, stated as 1 m = 4 cm) ([[ledezma-geometry-task-design-genai-preservice-2026|Ledezma et al., 2026]]).
 
 - **Mathematics lecturers see AI as useful for preparation and risky for reasoning.** In a survey of 47 lecturers at five Ukrainian universities, [[astafieva-ai-mathematical-training-2026|Astafieva et al. (2026)]] found most valued AI for examples yet saw it reducing independence, checking and true understanding; they favored harder open problems and [[oral-assessment|oral defense]] of steps over bans.
+
+Preparation is a design task with distinct repair targets. In a retrospective case study of six university mathematics lectures, Chiotis and Trachana (2026) recorded 174 lecturer interventions in AI-generated LaTeX Beamer slides; pedagogical, visual and mathematical revisions were similarly frequent, while technical fixes were rarer, and many changes served both mathematical and pedagogical aims ([[chiotis-human-ai-workflow-math-lecture-2026|Chiotis & Trachana, 2026]]). Their four-category taxonomy makes visible the judgment lecturers retain after generation: correcting or adapting notation and arguments, staging reveals and worked examples, and adjusting layout, not simply checking for errors.
 
 **Perceptual notation is itself a task-design variable:** [[zhang-perceptual-scaffolding-desirable-difficulties-math-2026|Zhang et al. (2026)]] found that visual cue designs on order-of-operations problems split into scaffolds and desirable difficulties. Fitting cue-condition-specific BKT models to 19,952 data points from 688 sixth graders, they found congruent spacing with neutral color (CSNC) a consistent scaffold — the only condition ahead of the no-cue reference at post-test (B = 0.33, p = .011).
 Neutral spacing with incongruent color (NSIC) produced the lowest guessing rate (0.190), the highest learning rate (0.0379), and the lowest forgetting rate (0.0054).
