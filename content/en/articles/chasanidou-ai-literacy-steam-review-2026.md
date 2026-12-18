@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy in STEAM Education: A Systematic Review"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Dimitra Chasanidou", "Michail Kalogiannakis", "Natassa Raikou", "Georgina Stavropoulou", "Eleftheria Beazidou"]
 venue: "Computers"
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Chasanidou et al. (2026) systematically review 32 empirical studies published between 2015 and 2025 to ask how [[ai-literacy|AI literacy]] is integrated into STEAM education. They find that AI literacy is most often developed through active, interdisciplinary learning rather than lecture-based instruction, with AI serving as both a subject and a tool for learners to create, design, and investigate. Arts integration typically supports broader STEM objectives and is rarely assessed as a distinct outcome, while [[ethics|ethical]] and societal dimensions receive less attention than technical and [[computational-thinking|computational thinking]] skills. The authors contribute two analytical tools—a five-cluster framework of learning objectives and a four-cluster framework for the roles of arts—and conclude that non-formal settings and short interventions dominate, leaving limited evidence on long-term progression, scalability, and sustained outcomes. The review matters for [[curriculum-design|curriculum design]] because it maps what the decade tested; [[generative-ai|generative AI]] is arriving faster than the evidence base has caught up.
+> **Synthesis:** Chasanidou et al. (2026) systematically review 32 empirical studies published between 2015 and 2025 to ask how [[ai-literacy|AI literacy]] is integrated into STEAM education. They find that AI literacy is most often developed through active, interdisciplinary learning rather than lecture-based instruction, with AI serving as both a subject and a tool for learners to create, design, and investigate. [[arts-and-media-education|Arts integration]] typically supports broader [[stem-education|STEM]] objectives and is rarely assessed as a distinct outcome, while [[ethics|ethical]] and societal dimensions receive less attention than technical and [[computational-thinking|computational thinking]] skills. The authors contribute two analytical tools—a five-cluster framework of learning objectives and a four-cluster framework for the roles of arts—and conclude that non-formal settings and short interventions dominate, leaving limited evidence on long-term progression, scalability, and sustained outcomes. The review matters for [[curriculum-design|curriculum design]] because it maps what the decade tested; [[generative-ai|generative AI]] is arriving faster than the evidence base has caught up.
 
 *Systematic literature review of 32 empirical studies (2015–2025) following PRISMA guidelines; the review reports no new primary data.*
 

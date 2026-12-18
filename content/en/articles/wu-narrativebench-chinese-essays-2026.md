@@ -1,7 +1,7 @@
 ---
 title: "NarrativeBench: Benchmarking Multi-trait Automated Scoring and Feedback Efficacy of Large Language Models for Chinese Narrative Essays"
 created: "2026-12-16T16:18:00-05:00"
-updated: "2026-12-16T16:18:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Jin Wu"]
 venue: "NeurIPS 2026"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -33,7 +37,7 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **A new benchmark for Chinese primary-school narrative writing.** NarrativeBench contains 4,500 student essays from grades 3–5 across 14 closed- and open-ended prompts, with expert scores on relevance, content, expression, and total quality.
+1. **A new benchmark for Chinese primary-school narrative [[writing-education|writing]].** NarrativeBench contains 4,500 student essays from grades 3–5 across 14 closed- and open-ended prompts, with expert scores on relevance, content, expression, and total quality.
 2. **LLM scoring lags supervised models.** The best zero-shot LLM, Claude-4.6-Sonnet, reached an average QWK of 0.315; a LoRA-fine-tuned Qwen3.5-9B reached 0.680, and even the best few-shot LLM remained at 0.317.
 3. **Relevance is the hardest dimension.** Relevance QWK stayed below 0.15 across all LLM configurations; the authors attribute this to weak prompt adherence and distributional mismatch with elementary writing.
 4. **Chinese and English models have complementary strengths.** Chinese LLMs were relatively stronger on relevance, while English LLMs such as Claude-4.6-Sonnet were stronger on content and total score.

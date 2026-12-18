@@ -1,7 +1,7 @@
 ---
 title: "Students’ AI literacy and student–GenAI interaction patterns during GenAI-integrated scientific practices"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Joonhyeong Park", "Guangji Yuan", "Farhan Ali", "Samuel Tan", "Zhenyi Huang"]
 venue: "International Journal of STEM Education"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -42,7 +46,7 @@ verified: [citation, numbers]
 
 ## Designing GenAI-integrated scientific practices
 
-The intervention ran in three Singapore secondary science classrooms with three teachers and 65 Grade 8 and 9 students; none were trained AI educators. Each class received three one-hour lessons. Lesson 1 built foundational AI literacy: GenAI’s capabilities and limitations, probabilistic outputs, a verification activity on the most stable bottle, prompt engineering, and ethical use. Lessons 2 and 3 embedded GenAI in structured [[inquiry-based-learning|inquiry-based learning]]: Classes A and B investigated Snell’s law and total internal reflection; Class C studied diffusion and phase changes. Groups of two or three shared one account. The “IBL partner” chatbot, built on GPT-4o with retrieval over syllabus materials, gave concise hints one step at a time and prompted students to think before answering; students had to evaluate outputs critically.
+The intervention ran in three Singapore secondary [[science-education|science]] classrooms with three teachers and 65 Grade 8 and 9 students; none were trained AI educators. Each class received three one-hour lessons. Lesson 1 built foundational AI literacy: GenAI’s capabilities and limitations, probabilistic outputs, a verification activity on the most stable bottle, prompt engineering, and ethical use. Lessons 2 and 3 embedded GenAI in structured [[inquiry-based-learning|inquiry-based learning]]: Classes A and B investigated Snell’s law and total internal reflection; Class C studied diffusion and phase changes. Groups of two or three shared one account. The “IBL partner” chatbot, built on GPT-4o with retrieval over syllabus materials, gave concise hints one step at a time and prompted students to think before answering; students had to evaluate outputs critically.
 
 ## What students did with the chatbot
 

@@ -1,7 +1,7 @@
 ---
 title: "Reimagining Pedagogy Transformation in AI-Enhanced Education"
 created: "2026-12-17T05:53:13-05:00"
-updated: "2026-12-17T05:53:13-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["K. Velmurugan", "C. Masilamani", "Smritisikta Mishra", "B. Mariappan"]
 venue: "Proceedings of the International Conference on Rewriting the Human Story: In the Age of AI (ICRHS 2026)"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Velmurugan et al. (2026) ask how AI is woven into language pedagogy for technical students, and test a three-dimension model of that integration with 10 second-year computer science engineering students. The dimensions are teacher positionality, pedagogical relationality, and learning functionality; the paper argues that the [[teacher-role|teacher role]] shifts from transmitting content to facilitating, mentoring, and designing learning, while [[student-ai-interaction|student–AI interaction]] becomes a third relational channel alongside teacher–learner and learner–learner dialogue. Students rated all three dimensions moderately high and the three moved almost in lockstep, with positionality carrying the larger regression weight; the authors label the finding suggestive because the sample is tiny and, by their own statement, the data are simulated. The paper also proposes guided use of agentic tools, warns that the [[digital-divide|digital divide]] and scaling pressures can widen inequity, and recommends larger samples and validated scales. Its contribution is a vocabulary for discussing AI-integrated teaching rather than a test of whether that teaching improves language learning.
+> **Synthesis:** Velmurugan et al. (2026) ask how AI is woven into language pedagogy for technical students, and test a three-dimension model of that integration with 10 second-year [[cs-education|computer science]] engineering students. The dimensions are teacher positionality, pedagogical relationality, and learning functionality; the paper argues that the [[teacher-role|teacher role]] shifts from transmitting content to facilitating, mentoring, and designing learning, while [[student-ai-interaction|student–AI interaction]] becomes a third relational channel alongside teacher–learner and learner–learner dialogue. Students rated all three dimensions moderately high and the three moved almost in lockstep, with positionality carrying the larger regression weight; the authors label the finding suggestive because the sample is tiny and, by their own statement, the data are simulated. The paper also proposes guided use of agentic tools, warns that the [[digital-divide|digital divide]] and scaling pressures can widen inequity, and recommends larger samples and validated scales. Its contribution is a vocabulary for discussing AI-integrated teaching rather than a test of whether that teaching improves language learning.
 
 ## Key Findings
 

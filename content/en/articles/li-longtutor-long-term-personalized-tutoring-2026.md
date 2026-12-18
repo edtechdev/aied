@@ -1,7 +1,7 @@
 ---
 title: "LongTutor: Benchmarking Large Language Models for Long-term Personalized Tutoring"
 created: "2026-12-16T15:16:00-05:00"
-updated: "2026-12-16T15:16:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Ning Li", "Zheng Zhang", "Zhenya Huang", "Rui Li", "Yi Zhan", "Yinbo Luo", "Qi Liu", "Enhong Chen"]
 venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Li et al. (2026) argue that evaluating an [[llm|LLM]] tutor one short dialogue at a time misses the defining feature of learning: it unfolds over a history of practice. Their LongTutor [[benchmark|benchmark]] is built from expert-annotated real-world mathematics logs and organizes tutoring around an Evidence–Diagnosis–Teaching sequence grounded in [[formative-assessment|formative assessment]] theory. For each item, a tutor must find relevant evidence in a pupil's long-term history, diagnose the knowledge state behind a current error, and choose a teaching response that uses that history rather than offering generic hints. Across a large set of closed, open, and education-specialized models, the benchmark finds a consistent mismatch: models retrieve surface records well but struggle to reason across sessions, infer the right diagnosis, and adapt instruction. The paper also tests an automated generator–verifier pipeline for expanding the benchmark. The contribution is an evaluation instrument for long-term [[adaptive-learning|adaptive tutoring]], not evidence that any particular tutor improves learning.
+> **Synthesis:** Li et al. (2026) argue that evaluating an [[llm|LLM]] tutor one short dialogue at a time misses the defining feature of learning: it unfolds over a history of practice. Their LongTutor [[benchmark|benchmark]] is built from expert-annotated real-world [[math-education|mathematics]] logs and organizes tutoring around an Evidence–Diagnosis–Teaching sequence grounded in [[formative-assessment|formative assessment]] theory. For each item, a tutor must find relevant evidence in a pupil's long-term history, diagnose the knowledge state behind a current error, and choose a teaching response that uses that history rather than offering generic hints. Across a large set of closed, open, and education-specialized models, the benchmark finds a consistent mismatch: models retrieve surface records well but struggle to reason across sessions, infer the right diagnosis, and adapt instruction. The paper also tests an automated generator–verifier pipeline for expanding the benchmark. The contribution is an evaluation instrument for long-term [[adaptive-learning|adaptive tutoring]], not evidence that any particular tutor improves learning.
 
 ## Key Findings
 

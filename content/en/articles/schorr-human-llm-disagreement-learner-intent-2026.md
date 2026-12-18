@@ -1,7 +1,7 @@
 ---
 title: "When Humans and LLMs Disagree: Understanding Human-LLM Disagreement in Learner Intent Annotation for Educational Chatbot Dialogues"
 created: "2026-12-16T15:39:00-05:00"
-updated: "2026-12-16T15:39:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Isabel Schorr", "Lisa Bardach", "Haoxiang Gao", "Enkelejda Kasneci"]
 venue: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Schorr et al. (2026) ask whether [[llm|LLMs]] can reliably annotate what learners are trying to do in educational chatbot dialogues. They develop a learning-theory-informed scheme that separates solution seeking, knowledge seeking, cognitive engagement, and mental-model expression, then manually apply it to 2,393 learner-chatbot interactions from an undergraduate programming course. Two zero-shot LLMs agree with each other about as well as human coders do on the final label, yet their agreement with the human reference is substantially lower. Qualitative review of disagreements finds ambiguous intent, competing valid interpretations, and human variation, not only model error. The paper is a measurement caution for [[learning-analytics|learning analytics]]: automated labels for learner intent should be treated as weak supervision, not ground truth.
+> **Synthesis:** Schorr et al. (2026) ask whether [[llm|LLMs]] can reliably annotate what learners are trying to do in educational chatbot dialogues. They develop a learning-theory-informed scheme that separates solution seeking, knowledge seeking, cognitive engagement, and mental-model expression, then manually apply it to 2,393 learner-chatbot interactions from an undergraduate [[cs-education|programming]] course. Two zero-shot LLMs agree with each other about as well as human coders do on the final label, yet their agreement with the human reference is substantially lower. Qualitative review of disagreements finds ambiguous intent, competing valid interpretations, and human variation, not only model error. The paper is a measurement caution for [[learning-analytics|learning analytics]]: automated labels for learner intent should be treated as weak supervision, not ground truth.
 
 ## Key Findings
 

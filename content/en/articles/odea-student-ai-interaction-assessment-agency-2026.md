@@ -1,7 +1,7 @@
 ---
 title: "Exploring student-AI interaction in assessment through the lens of learner agency: case studies in UK higher education"
 created: "2026-12-16T11:55:00-05:00"
-updated: "2026-12-16T11:55:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Xianghan O'Dea", "Yuan-Li Tiffany Chiu", "Richard Bale", "Monika Rossiter"]
 venue: "Studies in Higher Education, 51(13), 3064-3078"
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 verified: [citation, numbers]
 ---
@@ -69,7 +73,7 @@ Whether and how students used AI turned less on a general attitude than on what 
 
 ## Limitations
 
-- Participants came from STEM, medicine, and business at two research-intensive London universities, and the authors warn that the sample does not cover all disciplines, limiting transferability.
+- Participants came from [[stem-education|STEM]], [[medical-education|medicine]], and [[business-education|business]] at two research-intensive London universities, and the authors warn that the sample does not cover all disciplines, limiting transferability.
 - Data focused primarily on assessment rather than students' broader learning experiences.
 - The reported sample count is internally inconsistent: the abstract gives a higher total than the Methods section and participant table, so the exact number of students is uncertain.
 - Focus groups capture students' accounts of practice, not observed behavior or measured learning, and the authors describe the placement of accounts into dimensions as analytical rather than objective.

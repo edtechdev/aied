@@ -1,7 +1,7 @@
 ---
 title: "AI-first help-seeking: development and validation of a scale for measuring instrumental and executive AI help-seeking"
 created: "2026-12-16T09:22:40-05:00"
-updated: "2026-12-16T09:22:40-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 published: "2026-12-15"
 authors: ["Neiroukh, N. M. I.", "Ramouz, H. M. A.-S."]
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -58,7 +62,7 @@ Internal consistency was strong: α = .854 and ω = .854 for instrumental, α = 
 
 ## What the scale can and cannot support yet
 
-The authors interpret the two factors as evidence that classical help-seeking theory applies when AI becomes the primary source of assistance: instrumental AI-first help-seeking functions as a cognitive scaffold, while executive help-seeking delegates the cognitive work and may foreclose [[productive-failure|productive struggle]]. They also note that a learner can move between the two orientations across tasks, and that the high correlation between factors raises the possibility of a broader AI-first help-seeking orientation rather than fully separate constructs.
+The authors interpret the two factors as evidence that classical help-seeking theory applies when AI becomes the primary source of assistance: instrumental AI-first help-seeking functions as a cognitive scaffold, while executive help-seeking delegates the cognitive work and may foreclose [[desirable-difficulties|productive struggle]]. They also note that a learner can move between the two orientations across tasks, and that the high correlation between factors raises the possibility of a broader AI-first help-seeking orientation rather than fully separate constructs.
 
 The study did not test a higher-order factor model, measure external constructs, or collect behavioral data. The authors state plainly that the refined CFA model was evaluated on the same confirmatory subsample from which its items were trimmed, that the "first" temporal priority of AI consultation is not directly measured by some retained items, and that the scale should be regarded as provisionally validated until an independent sample replicates the structure. They also report that no formal ethics committee or IRB approval was obtained, only permission from participating school principals.
 

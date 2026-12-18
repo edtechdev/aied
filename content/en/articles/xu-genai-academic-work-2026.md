@@ -1,7 +1,7 @@
 ---
 title: "Where Does AI Fit? Integrating Generative AI into Academic Work"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 published: "2026-12-12"
 authors: ["Xu, Z."]
@@ -29,9 +29,13 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Xu (2026) interviewed 17 faculty members, [[graduate-education|graduate students]], academic staff and [[libraries|librarians]] at North American [[higher-ed|universities]] about how they fit [[generative-ai|generative AI]] into everyday academic work. Participants treated AI as one source among several, moving between it and scholarly databases, search engines, reference managers and colleagues; the tool proposed candidates and the person chose among them. They took checking seriously — one participant asked ChatGPT for ten references and could locate only two — but verification was uneven because time was short and judging unfamiliar material required expertise they did not yet have. Participants also set boundaries, declining AI where it added little, cost more to repair than it saved, blurred their own voice, or raised concerns about [[privacy|data use]] and provider concentration. The contribution is a selective, effort-sensitive account of AI use, and its design proposals target the gap between trusting an output and doing the work to check it.
+> **Synthesis:** Xu (2026) interviewed 17 faculty members, [[graduate-education|graduate students]], academic staff and [[librarians|librarians]] at North American [[higher-ed|universities]] about how they fit [[generative-ai|generative AI]] into everyday academic work. Participants treated AI as one source among several, moving between it and scholarly databases, search engines, reference managers and colleagues; the tool proposed candidates and the person chose among them. They took checking seriously — one participant asked ChatGPT for ten references and could locate only two — but verification was uneven because time was short and judging unfamiliar material required expertise they did not yet have. Participants also set boundaries, declining AI where it added little, cost more to repair than it saved, blurred their own voice, or raised concerns about [[privacy|data use]] and provider concentration. The contribution is a selective, effort-sensitive account of AI use, and its design proposals target the gap between trusting an output and doing the work to check it.
 
 ## Key Findings
 
@@ -45,7 +49,7 @@ ai_assist:
 
 ## What the study did
 
-Xu conducted 17 semi-structured interviews between June and August 2025 with people engaged in academic work at universities across North America: professors, graduate students, academic consultants and librarians, drawn from software engineering, the humanities, geography, business, literature, library and information science, and other fields. Participants were recruited through professional networks, conferences and direct email, and all had prior experience with generative AI tools such as ChatGPT. Interviews covered participants' information needs, their use of traditional resources such as Google Scholar and commercial databases, the tasks where they applied AI, and their views on agency, academic integrity and trust. Analysis followed a three-round codebook thematic approach, beginning with two coders independently coding five transcripts before refining the codebook across the remaining interviews.
+Xu conducted 17 semi-structured interviews between June and August 2025 with people engaged in academic work at universities across North America: professors, graduate students, academic consultants and librarians, drawn from software engineering, the humanities, geography, business, literature, [[libraries|library and information science]], and other fields. Participants were recruited through professional networks, conferences and direct email, and all had prior experience with generative AI tools such as ChatGPT. Interviews covered participants' information needs, their use of traditional resources such as Google Scholar and commercial databases, the tasks where they applied AI, and their views on agency, academic integrity and trust. Analysis followed a three-round codebook thematic approach, beginning with two coders independently coding five transcripts before refining the codebook across the remaining interviews.
 
 ## How AI fitted into existing academic work
 

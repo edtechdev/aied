@@ -1,7 +1,7 @@
 ---
 title: "Evaluating LLM-Generated Formative Feedback for Undergraduate Mathematics Through the Lens of Feedback Theory"
 created: "2026-12-16T15:50:00-05:00"
-updated: "2026-12-16T15:50:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Aron Gohr", "Marie-Amelie Lawn", "Kevin Gao", "Inigo Serjeant", "Stephen Heslip"]
 venue: "Proceedings of the 21st Workshop on Innovative Use of NLP for Building Educational Applications (BEA 2026)"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Gohr et al. (2026) evaluate whether [[llm|LLMs]] can give undergraduate mathematics students feedback that is mathematically correct and pedagogically useful. They generated feedback on 65 proof-writing exercises using two models and two workflows, one of which supplied a precomputed mark scheme and worked example, and had two independent LLM evaluators rate the feedback against Hattie and Timperley's feedback framework. GPT-5 produced higher-quality feedback on the rated dimensions, and the mark-scheme workflow improved grade correlation with human experts for both generation models. The work is useful evidence that [[feedback|formative feedback]] can be evaluated by theory-grounded dimensions, but it is a small, controlled study with LLM evaluators and no student-outcome data; the authors also find that metacognitive self-regulation support remains a gap.
+> **Synthesis:** Gohr et al. (2026) evaluate whether [[llm|LLMs]] can give undergraduate [[math-education|mathematics]] students feedback that is mathematically correct and pedagogically useful. They generated feedback on 65 proof-writing exercises using two models and two workflows, one of which supplied a precomputed mark scheme and worked example, and had two independent LLM evaluators rate the feedback against Hattie and Timperley's feedback framework. GPT-5 produced higher-quality feedback on the rated dimensions, and the mark-scheme workflow improved grade correlation with human experts for both generation models. The work is useful evidence that [[feedback|formative feedback]] can be evaluated by theory-grounded dimensions, but it is a small, controlled study with LLM evaluators and no student-outcome data; the authors also find that metacognitive self-regulation support remains a gap.
 
 ## Key Findings
 

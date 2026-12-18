@@ -1,7 +1,7 @@
 ---
 title: "DICE: Decoupling Capability from Intervention Necessity in LLM Tutoring"
 created: "2026-12-16T16:18:00-05:00"
-updated: "2026-12-16T16:18:00-05:00"
+updated: "2026-12-18T04:12:50-05:00"
 type: article
 authors: ["Sayantan Pal", "Kaiyi Ji", "Rohini K. Srihari"]
 venue: "NeurIPS 2026"
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Pal et al. (2026) separate two decisions that most [[llm|LLM]] tutors conflate: what pedagogical move to make and whether to intervene at all. Their DICE framework chooses an explicit tutor action before generating language, uses a counterfactual Intervention Value to estimate whether an action helps more than letting the student continue, and is evaluated on DICE-Bench, a multi-variant mathematics tutoring [[benchmark|benchmark]]. In simulated sessions, the calibrated policy cut over-intervention sharply and solved all three variants more often than SocraticLM while using fewer turns. The results are evidence about simulated tutoring behavior, not human learning gains, but they make restraint a measurable target for [[intelligent-tutoring|intelligent tutoring]] design.
+> **Synthesis:** Pal et al. (2026) separate two decisions that most [[llm|LLM]] tutors conflate: what pedagogical move to make and whether to intervene at all. Their DICE framework chooses an explicit tutor action before generating language, uses a counterfactual Intervention Value to estimate whether an action helps more than letting the student continue, and is evaluated on DICE-Bench, a multi-variant [[math-education|mathematics]] tutoring [[benchmark|benchmark]]. In simulated sessions, the calibrated policy cut over-intervention sharply and solved all three variants more often than SocraticLM while using fewer turns. The results are evidence about simulated tutoring behavior, not human learning gains, but they make restraint a measurable target for [[intelligent-tutoring|intelligent tutoring]] design.
 
 ## Key Findings
 
