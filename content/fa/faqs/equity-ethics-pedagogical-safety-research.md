@@ -1,6 +1,6 @@
 ---
 title: "پژوهش هوش مصنوعی در آموزش چگونه باید برابری، دسترس‌پذیری، حریم خصوصی، اخلاق و ایمنی تربیتی را در خود بگنجاند؟"
-created: "2026-11-30T15:47:39-05:00"
+created: "2026-11-30T15:15:38-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]

@@ -1,6 +1,6 @@
 ---
 title: "چگونه یک آموزگار هوش مصنوعی بسازم که به دانشجویان در یادگیری کمک کند؟"
-created: "2026-11-30T15:47:39-05:00"
+created: "2026-11-30T15:15:38-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74

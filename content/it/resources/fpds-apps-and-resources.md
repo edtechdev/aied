@@ -1,6 +1,6 @@
 ---
 title: "FPDS Apps and Resources"
-created: "2026-10-14T21:55:00-04:00"
+created: "2026-10-14T17:32:47-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "La pagina di risorse pubblica dei Faculty Professional Development Services dell'Hillsborough College, che raccoglie in un unico luogo i suoi coach per la progettazione con IA, le skill Gemini, i corsi Canvas e le guide sull'accessibilità."

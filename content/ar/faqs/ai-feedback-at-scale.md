@@ -1,6 +1,6 @@
 ---
 title: "كيف يمكن للذكاء الاصطناعي أن يساعدني في تقديم تغذية راجعة أفضل على نطاق واسع؟"
-created: "2026-10-12T18:26:00-04:00"
+created: "2026-10-12T16:59:06-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

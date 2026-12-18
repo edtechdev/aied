@@ -1,6 +1,6 @@
 ---
 title: "كيف أبني مدرّسًا آليًا يساعد الطلاب على التعلّم؟"
-created: "2026-10-12T20:45:00-04:00"
+created: "2026-10-12T16:59:06-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74

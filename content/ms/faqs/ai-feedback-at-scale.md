@@ -1,6 +1,6 @@
 ---
 title: "Bagaimanakah AI Boleh Membantu Saya Memberi Maklum Balas yang Lebih Baik pada Skala Besar?"
-created: "2026-12-02T21:30:00-05:00"
+created: "2026-12-02T17:30:03-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 translation_of: "faqs/ai-feedback-at-scale"
 source_updated: "2026-12-17T11:19:28-05:00"
