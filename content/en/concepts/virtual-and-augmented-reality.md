@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T06:13:28-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [medical education, stem education]
 reviewed_by: [editor]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
-connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
+connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -59,6 +63,8 @@ Its gaps define the current frontier of the pattern. Evaluation was objective me
 The clearest attempt to date at that missing measurement comes from a vocational [[design-education|design studio]] rather than a clinical setting. In a 12-week interior-design course, a VR environment (headsets plus a 3D modeling tool) with an LLM-backed assistant rendered as a digital human was compared against conventional [[project-based-learning|project-based]] instruction. The assistant was assigned a distinct role per phase — resource recommendation and task decomposition, layered questioning with knowledge maps, simulated design effects and flaw detection, then discourse logging for the teacher ([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2026]]). Across 63 valid responses the immersive-plus-agent condition produced significantly higher design ability (η²p = .138) and [[creativity|creative ability]] (η²p = .111), cognitive (d = 0.90) and behavioral (d = 0.75) [[student-engagement|engagement]], and motivation (d = 0.74) and satisfaction (d = 0.69). Reported [[cognitive-load-theory|cognitive load]] was *lower*, not higher (d = −0.52), which the authors credit to the assistant cutting search and cross-disciplinary integration effort. Two limits keep this from settling the question: ideational novelty and [[affective-computing|affective]] engagement did not move, and every outcome is [[self-report-measures|self-report]], with no artifact ratings or headset logs.
 
 The contrast with a comparable [[design-education|design education]] deployment is instructive. An architectural studio using a [[generative-ai|GenAI]] plus multi-user XR pipeline found *declining* design [[self-efficacy|self-efficacy]] confidence for the teams that used it and no advantage in blinded panel ratings. The difference between the two is less the hardware than the orchestration: the vocational study fixed the phase structure, the assistant's role in each phase, and the evaluation [[rubrics|rubric]] before the intervention, and measured productive ability separately from ideational novelty.
+
+A studio design case shows what that orchestration costs. In a 15-week interior-design studio, [[vo-meta-memoria-genai-vr-interior-design-2026|Vo (2026)]] placed a scoped VR reflection-room model in the second half of the course, after generative AI for early ideation; 11 of 15 students submitted VR models and eight were functional, while four did not meet the requirement. With 86% of the cohort new to VR, students deferred the unfamiliar workflow and ran into file-transfer and material-mapping friction, leading Vo to propose an early low-stakes checkpoint in a future revision. The case adds uptake and workload conditions to the modality's evidence: a scoped VR deliverable can be integrated into a studio, but only if prior experience, timing, and assessment weight support it.
 
 The instructor-facing version of the same pattern is younger and more fragile. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]] let a stage-lighting instructor speak their intent into a VR scene with a laser pointer as the spatial anchor, and had an [[llm|LLM]] turn it into instructor-reviewable spatial annotations, executable lighting demonstrations and on-demand jargon explanations. Over 55 prompts and 531 generated actions, assistance was strongest on expressive, under-specified goals (212 of 245 visual-effect actions applied, 86.5%) and weakest on fixture-level requests, where 26 of the 28 rejected actions traced to directional references such as "left light" that the model resolved to the wrong fixture. Grounding in the scene's spatial reference frame, not executability, was the binding constraint. Instructors used suggestions as a [[human-in-the-loop-ai|controllable refinement process]] rather than an answer: 127 of the 147 rejected or modified actions (86.4%) were followed by a new prompt, and only one by manual adjustment. The study's most cautionary result is representational — annotations that externalized expert reasoning did not reliably align with what novices understood, so immersive AI instruction carries both the grounding problem of the tutoring cases above and a second one, that instructor competence and learner comprehension are not the same target.
 
