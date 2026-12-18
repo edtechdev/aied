@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Socratic Method
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-18T06:13:28-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -13,11 +13,15 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026, tavakoli-tibot-custom-gpt-competency-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -52,6 +56,8 @@ The Socratic approach directly embodies the principle from [[llm-training-and-fi
 Hint design has a documented form in a different domain. In a second-language revision task with 58 [[higher-ed|university]] students at CEFR A1–B1, the design gave guided clues and required learners to infer the correction rather than receive it ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Reduced [[cognitive-load-theory|cognitive load]] and personalized revision paths were reported mainly for learners who already held enough prior knowledge to act on a clue, and feedback depth varied with how well the student prompted. Withholding the correction therefore has a proficiency floor, which is the calibration problem in a form a study can measure.
 
 The dialogic layer can be constrained to cite evidence rather than assert: when ETQ-AI invites teachers to argue with a misconception item, disagreement is the intended response, and holding the argument is what counts ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+A design case in a competency-based teacher licensure program made the Socratic sequence explicit as a four-step prompt protocol: Ask an open-ended question, Wait for the student's response, Engage by affirming or gently redirecting the interpretation, then Explain briefly from program documents ([[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli and Fiock Brown, 2026]]). Formative testing with two students, two TAs, and two faculty on three competencies found that the assistant often asked first but sometimes explained too soon or supplied reusable wording; rewriting prompts from suggestions to questions helped, yet instructions alone could not guarantee the sequence. The case illustrates that Socratic AI is an instructional-design surface, not just a persona prompt.
 
 ## Evidence of effectiveness
 
