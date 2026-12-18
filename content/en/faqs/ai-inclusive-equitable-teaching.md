@@ -1,7 +1,9 @@
 ---
 title: "How Can AI Help or Hinder Inclusive and Equitable Teaching and Learning?"
 created: "2026-12-17T08:55:00-05:00"
-updated: "2026-12-17T09:52:30-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 type: faq
 weight: 85
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-bias-fairness-education, ai-help-hurt-collaborative-learning, adopting-ai-options-and-issues, checking-whether-educational-ai-works]

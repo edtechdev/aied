@@ -1,7 +1,9 @@
 ---
 title: "How Do We Make a Simulated Student Behave Like a Real Learner?"
 created: "2026-10-02T08:36:18-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 weight: 71
 type: faq
 connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]

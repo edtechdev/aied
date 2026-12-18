@@ -2,7 +2,9 @@
 connected_resources: [mglearn]
 title: Inclusive Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T09:52:30-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 type: concept
 foundations: [ai-education, learning-design]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity, universal-design-for-learning]

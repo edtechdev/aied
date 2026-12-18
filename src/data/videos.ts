@@ -370,6 +370,32 @@ export const VIDEOS: Video[] = [
     resources: [],
     articles: [],
   },
+  // The explainer counterparts to episodes 19-20, uploaded 2026-12-17. They copy
+  // the episodes' concept and FAQ lists so the same argument reaches the same pages.
+  {
+    slug: 'ai-in-education-equity',
+    youtubeId: 'P19jTlDa_Uo',
+    title: "AI in Education: Equity",
+    summary:
+      'Why universal access is not the same as equal benefit: free and premium models differ in accuracy, prior knowledge turns the same tutor into a debate partner or an answer key, and default lesson plans flatten culture.',
+    seconds: 618,
+    concepts: ['equity-in-ai-education', 'digital-divide', 'differential-effects-across-learner-groups', 'inclusive-learning', 'culturally-relevant-pedagogy', 'accessibility'],
+    faqs: ['ai-inclusive-equitable-teaching', 'ai-disabled-neurodivergent-learners', 'ai-multilingual-learners'],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'ai-tutor-buyers-guide',
+    youtubeId: 'B6QDk_O9kN4',
+    title: "AI Tutor Buyer's Guide",
+    summary:
+      'How to evaluate an AI tutor past the leaderboard: what static benchmarks miss, why simulated learners fold under pressure, and how to test the interface, the cost and the learning that remains when the tool is taken away.',
+    seconds: 417,
+    concepts: ['benchmark', 'ai-ed-evaluation', 'simulating-students', 'automation-bias'],
+    faqs: ['choosing-and-testing-educational-ai-models', 'checking-whether-educational-ai-works', 'making-simulated-students-behave-like-learners'],
+    resources: [],
+    articles: [],
+  },
 ];
 
 export const VIDEO_BY_SLUG = new Map(VIDEOS.map(v => [v.slug, v]));

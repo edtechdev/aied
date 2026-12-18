@@ -1,7 +1,9 @@
 ---
 title: "How Can We Use Benchmarks to Choose and Test AI Models for Education?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 type: faq
 weight: 73
 connected_faqs: [checking-whether-educational-ai-works, evaluating-ai-interventions-methods, designing-educational-ai-software, adopting-ai-options-and-issues, ai-grading-fairness-reliability, when-should-an-ai-tutor-help]
