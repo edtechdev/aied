@@ -1,7 +1,7 @@
 ---
 title: SAMR Model
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-18T10:30:00-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -12,11 +12,15 @@ confidence: high
 reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -44,6 +48,7 @@ SAMR is frequently paired with the [[icap-framework|ICAP framework]] because the
 ## Evidence from the research
 
 - **AI integration in higher education is largely incremental, not transformative.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et al. (2026)]], in a PRISMA systematic review of 22 intervention studies screened from 959 records, graded AI integration with the SAMR model and found most studies clustered at the **Substitution or Augmentation** level, with fewer at Modification and only one approaching Redefinition. AI was typically introduced to improve existing practice — dominated by [[automated-assessment|assessment automation]] and [[personalized-learning|personalized-learning support]] — rather than to reconceptualize curricula or [[learning-gains|learning outcomes]].
+- **Faculty with AI expertise still mostly augment.** In a survey of 150 U.S. faculty recruited for AI expertise, SAMR coding of their open descriptions put 53.8% of reported uses at Augmentation, 23.7% at Modification and 4.8% at Redefinition ([[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]).
 - **SAMR is a common analytical lens for GenAI-driven [[curriculum-design|curriculum]] change.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] map five curricular shifts (static to dynamic, transmission to capability, local to [[governance|institutional]]) onto established lenses including SAMR and constructive alignment, using the model to clarify the [[pedagogy|pedagogical]] mechanisms by which GenAI reshapes curriculum.
 - **SAMR and TPACK anchor teacher-technology integration standards.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] situate their six faculty technology standards against existing frameworks — [[tpack|TPACK]], RAT, SAMR, SETI — and standards (ISTE, UNESCO, DigCompEdu), most of which target [[k-12]] educators or only the [[teacher-role|teaching]] portion of faculty roles, leaving a gap in higher-education faculty development.
 - **SAMR is a target of the posthumanist critique.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] critiques TPACK, SAMR, and [[ai-literacy|AI literacy]] models for sharing a humanist ontology that presumes a bounded learner whose cognition is fundamentally unchanged by technological mediation, arguing these instrumentalist frameworks cannot address AI's constitutive role in cognition.
