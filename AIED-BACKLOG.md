@@ -7,7 +7,7 @@
 > **Scope of this file:** it lists work in progress only — articles whose full text is still being sought, and pages waiting on a source before their practice and limitations sections can be written. Candidates appear here only while they are being pursued, and no outcome is recorded; items judged unsuitable for the knowledge base are tracked outside this repository.
 
 **Last updated:** 2026-12-18
-**Total backlog:** 8 articles awaiting a full text · 42 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
+**Total backlog:** 7 articles awaiting a full text · 36 candidates ranked for a later run · 52 truncated source texts awaiting PDFs · 19 pages awaiting a full text before their practice and limitations sections can be written
 
 ## Awaiting full text
 
@@ -31,9 +31,7 @@ One item from the 2026-12-11 run was screened in scope and remains abstract-only
 
 - [Effects of artificial intelligence-supported instruction on learner outcomes in diagnostic radiology education: a systematic review and meta-analysis](https://doi.org/10.1186/s12909-026-11008-w) — DOI: 10.1186/s12909-026-11008-w (BMC Medical Education, published 2026-12-10 as an early-access version; the Springer Nature Link page carries the abstract, abbreviations and references only, and the PDF endpoints returned a block page)
 
-One item from the 2026-12-16 scan was screened in scope but is abstract-only; its PDF endpoints returned 404:
-
-- [Expert consensus on artificial intelligence proficiency for medical educators (2025 edition)](https://doi.org/10.1186/s12909-026-10925-0) — DOI: 10.1186/s12909-026-10925-0 (Springer Nature Link serves the abstract only; BMC/Springer PDF endpoints returned 404)
+One item from the 2026-12-16 scan was screened in scope but is abstract-only; its PDF endpoints returned 404. That item was retrieved from its Research Square version and is now recorded in the wiki rather than here.
 
 Nothing else was awaiting a full text as of 2026-12-11. **Resolved 2026-12-04:** the MDPI PDF for Meletiadou, *When AI Acts, How Do Students Experience Interview Practice?* (DOI 10.3390/educsci16122052) was retrieved in full (128,945 characters) and ingested as `meletiadou-ai-interview-agents-employability-2026`. Previously resolved by ingestion on 2026-12-03: `samat-dq-friend-chatbot-digital-intelligence-primary-2026` (previously listed here; page exists in the corpus). Previously resolved 2026-11-29:
 `krebs-educator-roles-higher-education-interviews-2026`,
@@ -96,17 +94,6 @@ Open-access candidates from the 2026-12-13..16 scan screened in scope and ranked
 - [Generative AI in higher education: professional field, teachers and students](https://osf.io/preprints/edarxiv/vkg3n_v2/) — DOI: 10.35542/osf.io/vkg3n_v2
 - [Generative AI dependency and subjective academic wellbeing among Chinese university students: the mediating role of academic procrastination and the moderating role of AI literacy](https://doi.org/10.3389/fpsyg.2026.1965469) — DOI: 10.3389/fpsyg.2026.1965469
 - [Exploring the interplay of intrinsic motivation, digital literacy, and academic integrity in generative AI–driven education](https://doi.org/10.3389/fpsyg.2026.1982894) — DOI: 10.3389/fpsyg.2026.1982894
-
-## Ranked for a later run — 2026-12-18
-
-Open-access candidates from the 2026-12-15..18 scan screened in scope and ranked worth ingesting, held back by the per-run cap of six rather than by any defect. Full texts are retrievable.
-
-- [An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation](https://arxiv.org/abs/2612.28889)
-- [Artificial intelligence literacy and career readiness profiles among Chinese undergraduates](https://doi.org/10.3389/feduc.2026.2011427) — DOI: 10.3389/feduc.2026.2011427
-- [Expert consensus on artificial intelligence proficiency for medical educators (2025 edition)](https://doi.org/10.1186/s12909-026-10925-0) — DOI: 10.1186/s12909-026-10925-0
-- [Preservice Mathematics Teachers’ Interactions with a Chatbot: An Exploratory Onto-Semiotic Analysis](https://doi.org/10.3390/educsci16122168) — DOI: 10.3390/educsci16122168
-- [Task augmentation and formation concerns in generative AI-assisted design learning: a task–trajectory perspective](https://doi.org/10.3389/fpsyg.2026.2018930) — DOI: 10.3389/fpsyg.2026.2018930
-- [EduAgent: A Visual Feedback Agent for Teaching Python to Novices](https://arxiv.org/abs/2612.28067)
 
 ## Backlog cleared — 2026-12-13
 

@@ -1,7 +1,7 @@
 ---
 title: "Design Education"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-18T09:44:42-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -14,11 +14,15 @@ level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -56,6 +60,9 @@ It is also distinct from [[design-thinking|design thinking]], a human-centered [
 - **Dependence type decides whether prompting capability becomes engagement.** [[han-prompt-literacy-ai-dependence-design-2026|Han and Cao (2026)]] surveyed 829 design students in 40 intact classes: self-reported prompt literacy predicted [[student-engagement|learning engagement]] (β = 0.539), and engagement predicted [[self-efficacy|creative self-efficacy]] (0.618) more strongly than creative personal identity (0.474). The literacy–engagement link weakened only under cognitive dependence (B = −0.155), with simple slopes of 0.607 and 0.297; functional (p = 0.396) and emotional (p = 0.941) dependence did not moderate it.
 
 - **The net effect is divergence rather than uplift.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang (2026)]] drew on 24 interviews and a 32-instructor survey in a built-environment faculty to describe *cognitive divergence*: AI amplifies prior differences, letting stronger students extend reasoning while weaker ones delegate formative work and produce coherent outputs without understanding — a "false sense of capability" that collapses under questioning. Loss of process visibility, in a field that relied on visible process as its primary evidence of learning, and erosion of the frictional stages that act as [[desirable-difficulties|desirable difficulties]] compound it. Faculty positivity tracked [[pedagogy|pedagogical]] relevance (β = 0.534, p = .004), not seniority, and the faculty's mitigations do not scale past studio-sized cohorts — which argues for institutionalized process-evidence requirements. Limits: single institution, n = 32, faculty perception.
+
+Students' worries about AI are not all worries about output quality. Gong and Huang (2026) surveyed 290 design students about a recent GenAI-assisted course task and separated AI-output uncertainty from concern that iterative practice—sketching, critique, revision—is being compressed. The practice concern was associated with design-identity threat more than three times as strongly as output uncertainty, and enthusiasm for exploration often coexisted with it ([[gong-task-augmentation-design-learning-2026|Gong & Huang, 2026]]). The distinction locates the risk in the formative work the studio exists to produce, not only in the tool's reliability.
+
 - **Disruption awareness is not simply demoralizing.** Among 568 Chinese design students, awareness that AI may replace parts of design work was positively associated with self-rated innovation competence (β = 0.375), through a promotion-focus path of 0.0929 and a prevention-focus path of -0.0884 that nearly canceled each other ([[wang-ai-disruption-design-innovation-competence-2026|Wang et al. (2026)]]). Every measure came from a single [[self-report-measures|self-report]] wave.
 
 - **Disciplines differ in which behaviours pay off.** [[same-ai-different-pathways|Shen (2026)]] compared 221 design students with 222 business students and found [[ai-literacy|AI literacy]] predicted both [[prompt-engineering|prompting]] proficiency and verification behavior (p < .001). Verification directly predicted task quality in the design cohort, calibration accuracy in business — open-ended ideation against audit-like analytic standards — and verification functioned as a [[metacognition|metacognitive]] safeguard against [[cognitive-offloading|cognitive offloading]].
