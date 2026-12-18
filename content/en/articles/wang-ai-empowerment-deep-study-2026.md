@@ -1,7 +1,7 @@
 ---
 title: "Perceived learning empowerment in generative AI–supported study and deep study strategies among university students: the roles of extraneous cognitive load, intrinsic motivation, and achievement goals"
-created: "2026-12-18T10:12:00-05:00"
-updated: "2026-12-18T10:12:00-05:00"
+created: "2026-12-18T09:20:15-05:00"
+updated: "2026-12-18T09:51:30-05:00"
 type: article
 authors: ["Wang, C."]
 venue: "Frontiers in Psychology"
@@ -24,6 +24,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2026-12-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
