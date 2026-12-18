@@ -1,7 +1,9 @@
 ---
 title: "How Do We Know an Educational AI Is Working Correctly, Not Just Scoring Well?"
 created: "2026-10-02T08:07:09-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq

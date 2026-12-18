@@ -1,7 +1,9 @@
 ---
 title: Benchmark
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-17T20:22:47-05:00"
+connected_podcasts: [the-leaderboard-illusion]
+connected_videos: [ai-tutor-buyers-guide]
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
