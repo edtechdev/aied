@@ -1,6 +1,6 @@
 ---
 title: "Learning Commons"
-created: "2026-12-02T21:30:00-05:00"
+created: "2026-12-02T17:30:03-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 translation_of: "resources/learning-commons"
 source_updated: "2026-12-17T13:51:04-05:00"

@@ -1,6 +1,6 @@
 ---
 title: "Come sappiamo che un'IA educativa funziona correttamente e non solo che ottiene buoni punteggi?"
-created: "2026-10-14T21:55:00-04:00"
+created: "2026-10-14T17:32:47-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/checking-whether-educational-ai-works
 source_updated: "2026-12-17T11:19:28-05:00"

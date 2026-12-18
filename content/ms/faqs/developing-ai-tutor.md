@@ -1,6 +1,6 @@
 ---
 title: "Bagaimanakah Saya Membina Tutor AI yang Membantu Pelajar Belajar?"
-created: "2026-12-02T21:30:00-05:00"
+created: "2026-12-02T18:35:50-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 translation_of: "faqs/developing-ai-tutor"
 source_updated: "2026-12-17T11:19:28-05:00"

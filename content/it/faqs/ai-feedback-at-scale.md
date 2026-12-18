@@ -1,6 +1,6 @@
 ---
 title: "Come può l'IA aiutarmi a dare un feedback migliore su larga scala?"
-created: "2026-10-14T21:55:00-04:00"
+created: "2026-10-14T17:32:47-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]

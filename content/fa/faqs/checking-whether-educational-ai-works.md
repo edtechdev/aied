@@ -1,6 +1,6 @@
 ---
 title: "از کجا بدانیم یک هوش مصنوعی آموزشی درست کار می‌کند، نه فقط نمرهٔ خوب می‌گیرد؟"
-created: "2026-11-30T15:47:39-05:00"
+created: "2026-11-30T15:15:38-05:00"
 updated: "2026-12-17T18:06:00-05:00"
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73

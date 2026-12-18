@@ -1,6 +1,6 @@
 ---
 title: "Come facciamo a far comportare uno studente simulato come un vero studente?"
-created: "2026-10-14T21:55:00-04:00"
+created: "2026-10-14T17:32:47-04:00"
 updated: "2026-12-17T18:06:00-05:00"
 weight: 71
 type: faq
