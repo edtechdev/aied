@@ -1,0 +1,43 @@
+[
+  {
+    "case": "no marker",
+    "locale": "en",
+    "source": "## Ideas for a handout\n\nA paragraph.",
+    "expected": []
+  },
+  {
+    "case": "two separate ranges",
+    "locale": "en",
+    "source": "## Handout for instructors\n\nOne.\n\n### Hints\n\nTwo.\n\n## Students\n\n### Handout for students\n\n| Day | Task |\n| --- | --- |\n| Monday | Read |\n\n### Next\n\nOutside.",
+    "expected": [
+      "Handout for instructors",
+      "Handout for students"
+    ]
+  },
+  {
+    "case": "RTL",
+    "locale": "ar",
+    "source": "## ورقة عمل: اختيار مثال\n\nنص المثال",
+    "expected": [
+      "ورقة عمل: اختيار مثال"
+    ]
+  },
+  {
+    "case": "empty",
+    "locale": "en",
+    "source": "## Handout for students\n\n## Done",
+    "error": "empty"
+  },
+  {
+    "case": "overlap",
+    "locale": "en",
+    "source": "## Handout for one\n\nText.\n\n### Handout for two\n\nText.",
+    "error": "overlap"
+  },
+  {
+    "case": "duplicate",
+    "locale": "en",
+    "source": "## Handout for one\n\nFirst.\n\n## Handout for one\n\nSecond.",
+    "error": "duplicate"
+  }
+]

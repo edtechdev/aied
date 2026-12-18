@@ -17,6 +17,28 @@ Use when the ask is "the main lessons and takeaways from this corpus for each au
 existing page has to become the centrally important answer a reader lands on first. `kb-faq-page-editorial`
 covers the other FAQ genus, the top-N list; this one covers the umbrella page whose H2s are audiences.
 
+## A handout inside an audience section
+
+Keep the public H2 in place. In `takeaways.md`, start each of the eight sections with
+one standalone sheet. A heading of the same rank ends the sheet.
+
+```markdown
+## If you are a student
+
+### Handout for students studying with AI
+
+Ask for one practice question. Predict your answer. Try a new example tomorrow
+without the hints and explain what you did.
+
+### How much are you actually learning?
+```
+
+Write the short version, example and action together once. The next H3 begins
+the longer discussion. Keep its evidence and See also links. Check all eight
+original public fragments, filenames, short downloads and full prints. Readers
+of the website, PDF and EPUB should be able to use the handout without following
+a link. See `wiki-faq-pages` for the optional pattern on any FAQ.
+
 ## Shape
 
 1. **Find the spine before writing a section.** The overview is one argument told seven times, so name the

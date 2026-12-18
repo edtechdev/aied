@@ -1,0 +1,124 @@
+---
+import site from '../config/siteConfig';
+import labels from '../i18n/handouts.json';
+import type { Heading } from '../lib/markdown';
+import { TAKEAWAY_AUDIENCES, TAKEAWAY_SLUG, AUDIENCE_CHOOSER } from '../data/takeawayAudiences';
+import { isMarker } from '../lib/handoutSections';
+
+interface Props {
+  slug: string;
+  headingList: Heading[];
+  title: string;
+  date: string;
+  locale?: string;
+}
+
+const { slug, headingList, title, date, locale = site.i18n.defaultLocale } = Astro.props;
+const ui = labels[locale as keyof typeof labels];
+const translated = locale !== site.i18n.defaultLocale;
+const roles = !translated && slug === TAKEAWAY_SLUG ? TAKEAWAY_AUDIENCES : [];
+const active = ui && headingList.some(h => (h.depth === 2 || h.depth === 3) && isMarker(h.text, ui.prefix));
+const source = site.url.replace(/\/+$/, '') + '/' + (translated ? locale + '/' : '') + 'faqs/' + slug + '/';
+const config = { source, title, date, locale, slug, site: site.name, ui, roles, chooser: AUDIENCE_CHOOSER };
+if (!ui) console.warn('Missing handout labels for ' + locale + ' in ' + slug);
+---
+
+{(active || roles.length > 0) && <template data-faq-handouts={JSON.stringify(config)}></template>}
+
+<script>
+  for (const config of document.querySelectorAll<HTMLTemplateElement>('template[data-faq-handouts]')) {
+    const root = config.closest('article')?.querySelector<HTMLElement>('[data-pagefind-body]');
+    if (root && config.dataset.faqHandouts) {
+      const options = JSON.parse(config.dataset.faqHandouts);
+      import('../lib/faqHandouts').then(({ attach }) => attach(root, options));
+    }
+  }
+</script>
+
+<style is:global>
+  [data-pagefind-body] :is(h2,h3)[data-handout] { scroll-margin-top: 6rem; }
+  .handout-credit { font-size: .86em; margin-block: 1em 2em; padding-block-end: 1em; border-bottom: 1px solid var(--muted-border-color, #999); }
+  .takeaway-tools .takeaway-action:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  .takeaway-tools input { min-width: 0; width: 100%; }
+  .takeaway-tools .takeaway-action:first-child { font-weight: 600; }
+  .takeaway-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+    align-items: center;
+    margin: 0.5rem 0 1.1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+  }
+  .takeaway-action {
+    font: inherit;
+    font-size: 0.82rem;
+    line-height: 1.2;
+    width: auto;
+    display: inline-block;
+    margin: 0;
+    padding: 0.32rem 0.6rem;
+    border: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+    border-radius: 4px;
+    background: var(--card-background-color, rgba(127, 127, 127, 0.1));
+    color: var(--color);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .takeaway-action:hover,
+  .takeaway-action:focus-visible {
+    border-color: var(--primary, #6b4fbb);
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .takeaway-action:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .prediction {
+    margin: 1rem 0 1.4rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+    border-radius: 6px;
+    background: var(--card-background-color, rgba(127, 127, 127, 0.06));
+  }
+  .prediction fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .prediction-option {
+    display: flex;
+    gap: 0.55rem;
+    align-items: flex-start;
+    padding: 0.35rem 0;
+    cursor: pointer;
+  }
+  .prediction-option input {
+    margin-top: 0.3rem;
+  }
+  .prediction-actions {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 0.7rem;
+  }
+  .prediction-feedback {
+    margin: 0.8rem 0 0;
+    font-weight: 500;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  @media print {
+    .takeaway-tools, .prediction, .prediction-feedback { display: none !important; }
+    .prediction-findings[hidden] { display: block !important; }
+  }
+</style>

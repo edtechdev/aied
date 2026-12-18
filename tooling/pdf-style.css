@@ -122,3 +122,21 @@ h1 { page-break-before: always; }
 #introduction, h1#introduction { page-break-before: auto; }
 body > section:first-of-type h1 { page-break-before: auto; }
 h1, h2, h3, h4 { page-break-after: avoid; }
+
+/* Keep a short sheet together. Longer handouts may span pages. */
+.faq-handout {
+  break-inside: avoid;
+  border-block: 1pt solid #567778;
+  margin: 1em 0;
+  padding: .5em 0;
+  overflow-wrap: anywhere;
+}
+.faq-handout h4, .faq-handout h5, .faq-handout h6 {
+  color: #143c43;
+  font-size: 11pt;
+  break-after: avoid;
+}
+.faq-handout h4:first-child, .faq-handout h5:first-child { margin-top: 0; font-size: 12pt; }
+.faq-handout tr, .faq-handout li { break-inside: avoid; }
+.faq-handout table { width: 100%; }
+.faq-handout > p:last-child { font-size: 9pt; break-before: avoid; }

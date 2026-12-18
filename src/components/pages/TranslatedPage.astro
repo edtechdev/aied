@@ -4,6 +4,7 @@
 // page's chrome so a translation looks like the page it translates, and adds a note
 // that the surrounding knowledge base is in English.
 import { getCollection } from 'astro:content';
+import FaqHandouts from '../FaqHandouts.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import ConnectedList from '../ConnectedList.astro';
@@ -143,6 +144,9 @@ const updatedDisplay = (data.updated || data.created || '').split('T')[0];
            the default locale, so the English pages render exactly as before. -->
       <Fragment set:html={localizeHtml(rendered.html, locale)} />
     </div>
+    {pageType === 'faqs' && (
+      <FaqHandouts slug={slug} headingList={rendered.headings} title={data.title} date={updatedDisplay} locale={locale} />
+    )}
 
     <ConnectedList
       id="connected-concepts"
