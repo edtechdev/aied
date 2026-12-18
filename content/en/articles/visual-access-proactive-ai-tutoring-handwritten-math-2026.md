@@ -1,7 +1,7 @@
 ---
 title: Exploring Visual Access and Proactive AI Tutoring for Handwritten Mathematics
 created: "2026-10-20T09:20:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 sources: ['raw/papers/visual-access-proactive-ai-tutoring-handwritten-math-2026.md']
 confidence: high
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 source_depth: full text
 ---
 
-> **Synthesis:** Kotalwar and colleagues (2026) built a paper-and-phone [[multimodal|multimodal]] tutoring platform in which a supported phone camera gives an [[llm|LLM]] tutor a live view of learners' handwritten calculus work, then ran a [[rct|randomized]] online study with 117 adults across three assistance conditions. Text-Reactive saw only what learners typed; Visual-Reactive also received the current paper view with each request; Visual-Proactive could additionally observe the work between requests and initiate help. Comparing 2,140 tutor messages, the authors found that visual access shifted the tutor toward checking work already written, while proactivity added error identification and directive hints. Learners in every condition improved significantly from pre-test to post-test, and adjusted post-test scores did not differ detectably between conditions. Recipients rated proactive help as supportive rather than intrusive, and about a third wanted it more often. The study speaks to [[intelligent-tutoring|intelligent tutoring]], [[help-seeking|help-seeking]], [[feedback|feedback]], and [[human-ai-collaboration|human AI collaboration]], and it argues that a tutor with a view of ordinary paper can preserve the affordances of handwriting while supplying [[adaptive-learning|adaptive]] step-level support to learners with varied [[prior-knowledge|prior knowledge]].
+> **Synthesis:** Kotalwar and colleagues (2026) built a paper-and-phone [[multimodal|multimodal]] tutoring platform in which a supported phone camera gives an [[llm|LLM]] tutor a live view of learners' [[ocr-handwriting-recognition|handwritten calculus work]], then ran a [[rct|randomized]] online study with 117 adults across three assistance conditions. Text-Reactive saw only what learners typed; Visual-Reactive also received the current paper view with each request; Visual-Proactive could additionally observe the work between requests and initiate help. Comparing 2,140 tutor messages, the authors found that visual access shifted the tutor toward checking work already written, while proactivity added error identification and directive hints. Learners in every condition improved significantly from pre-test to post-test, and adjusted post-test scores did not differ detectably between conditions. Recipients rated proactive help as supportive rather than intrusive, and about a third wanted it more often. The study speaks to [[intelligent-tutoring|intelligent tutoring]], [[help-seeking|help-seeking]], [[feedback|feedback]], and [[human-ai-collaboration|human AI collaboration]], and it argues that a tutor with a view of ordinary paper can preserve the affordances of handwriting while supplying [[adaptive-learning|adaptive]] step-level support to learners with varied [[prior-knowledge|prior knowledge]].
 
 ## Key Findings
 

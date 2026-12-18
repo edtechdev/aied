@@ -1,7 +1,7 @@
 ---
 title: "MMTutorBench: The First Multimodal Benchmark for AI Math Tutoring"
 created: "2026-12-16T15:16:00-05:00"
-updated: "2026-12-18T04:12:50-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 authors: ["Tengchao Yang", "Sichen Guo", "Mengzhao Jia", "Jiaming Su", "Yuanyang Liu", "Zhihan Zhang", "Meng Jiang"]
 venue: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
@@ -11,7 +11,7 @@ source_url: "https://aclanthology.org/2026.acl-long.1068/"
 sources: ["raw/papers/yang-mmtutorbench-multimodal-math-tutoring-2026.md"]
 confidence: high
 evidence_context: educational
-technology: [multimodal, llm, intelligent-tutoring]
+technology: [multimodal, llm, intelligent-tutoring, ocr-handwriting-recognition]
 pedagogy: [scaffolding]
 methods: [benchmark, quantitative-research]
 discipline: [math education]
@@ -30,6 +30,10 @@ ai_assist:
     role: revision
     date: "2026-12-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -40,7 +44,7 @@ verified: [citation, numbers]
 1. **Tutoring is harder than solving.** Even the strongest model trails human expert responses by more than a full point on the six-point rubric, and the best open-source model is well behind the top proprietary system.
 2. **Multimodal certainty is not pedagogical skill.** Models can identify useful insights but still fail to withhold the final answer or keep guidance within the intended scope, with study-mode features showing a severe scope-control deficit.
 3. **Human expertise remains the reference standard.** Expert human responses scored 5.85 out of 6, while the top model scored 4.69 and the top open-source model 3.40.
-4. **OCR is a weak link.** Passing diagrams through OCR before tutoring reduces quality; direct visual input is needed for effective multimodal guidance.
+4. **OCR is a weak link.** Passing diagrams through [[ocr-handwriting-recognition|OCR]] before tutoring reduces quality; direct visual input is needed for effective multimodal guidance.
 5. **Few-shot prompting offers limited help.** Adding one or three examples produces small and model-dependent changes rather than closing the tutoring gap.
 6. **The evaluation rubric is reliable enough to scale.** The problem-specific LLM-as-a-judge rubric agrees closely with human ratings, though the authors still call for real classroom transcripts beyond the simulated video-derived questions.
 

@@ -1,7 +1,7 @@
 ---
 title: "On-Premises Multi-Course RAG Tutoring for Business Education: Hardware–Software Trade-offs in a Campus AI Tutor"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/on-premises-rag-tutoring-business-education-2026.md']
 confidence: high
@@ -12,7 +12,7 @@ level: [undergraduate]
 audience: [instructors, educational technology developers]
 foundations: [educational-development, learning-design, human-ai-collaboration]
 pedagogy: [scaffolding, self-regulated-learning, retrieval-spacing-interleaving]
-technology: [rag, llm, conversational-ai, intelligent-tutoring, open-source, edtech-platform]
+technology: [rag, llm, conversational-ai, intelligent-tutoring, open-source, edtech-platform, ocr-handwriting-recognition]
 assessment: [formative-assessment, feedback, automated-question-generation, assessment-validity, learning-gains]
 methods: [ai-ed-evaluation, research-methods-aied]
 ethics: [privacy, hallucination-risk]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -42,7 +46,7 @@ source_depth: full text
 
 ## Hardware–software co-design on campus
 
-Campus deployment forced an explicit hardware–software trade-off. Each of the two serving nodes is a DGX Spark-class appliance with a Grace Blackwell GB10 and on the order of 128 GB unified memory shared by the API workers, the vector database, embedding and rerank models, and Ollama. Two uvicorn workers permit overlapping application requests, but the authors are careful that worker count alone does not establish classroom capacity. The IIS gateway terminates TLS, rewrites course slugs, and routes to the twin nodes. Document extraction and page review run on a Mac workstation, after which reviewed corpora are ingested on Node A with the same encoder the API uses and snapshot-replicated to Node B, keeping OCR engines off the classroom hosts and making A/B parity enforceable on git SHA and health. This arrangement rests on [[open-source|open source]] infrastructure — FastAPI, Qdrant, and Ollama — assembled into a course-isolated [[edtech-platform|platform]]. The organizing claim is that building such a tutor means pushing quality into retrieval, scoping, and evaluation rather than into ever-larger generators.
+Campus deployment forced an explicit hardware–software trade-off. Each of the two serving nodes is a DGX Spark-class appliance with a Grace Blackwell GB10 and on the order of 128 GB unified memory shared by the API workers, the vector database, embedding and rerank models, and Ollama. Two uvicorn workers permit overlapping application requests, but the authors are careful that worker count alone does not establish classroom capacity. The IIS gateway terminates TLS, rewrites course slugs, and routes to the twin nodes. Document extraction and page review run on a Mac workstation, after which reviewed corpora are ingested on Node A with the same encoder the API uses and snapshot-replicated to Node B, keeping [[ocr-handwriting-recognition|OCR]] engines off the classroom hosts and making A/B parity enforceable on git SHA and health. This arrangement rests on [[open-source|open source]] infrastructure — FastAPI, Qdrant, and Ollama — assembled into a course-isolated [[edtech-platform|platform]]. The organizing claim is that building such a tutor means pushing quality into retrieval, scoping, and evaluation rather than into ever-larger generators.
 
 ## Model choice is a serving-contract decision
 

@@ -1,7 +1,7 @@
 ---
 title: "PhysicsMate: A Curriculum-Grounded Bengali Benchmark for Secondary Physics QA with Small-Model Adaptation"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/physicsmate-bengali-secondary-physics-benchmark-2026.md']
 confidence: high
@@ -10,7 +10,7 @@ research_method: [experiment]
 discipline: [physics education]
 level: [secondary]
 audience: [instructors, researchers]
-technology: [llm, llm-training-and-fine-tuning, knowledge-graph, educational-nlp]
+technology: [llm, llm-training-and-fine-tuning, knowledge-graph, educational-nlp, ocr-handwriting-recognition]
 methods: [benchmark]
 ethics: [global-south, multilingual-learning, hallucination-risk]
 foundations: [curriculum-design]
@@ -28,6 +28,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -44,7 +48,7 @@ source_depth: full text
 
 ## A curriculum-grounded benchmark and knowledge graph
 
-The NCTB Grade 9–10 physics textbook spans 13 chapters and 359 pages across mechanics, electromagnetism, optics, and modern physics. The pipeline begins with page-level OCR, converts each page to normalized Markdown, then extracts self-contained curricular knowledge units using three-page context windows with two-page overlaps, yielding 811 semantic units. Each record carries an ontology type, a canonical Bengali title, a formula where applicable, SI units, source pages, a topic, typed relations, and provenance. The resulting multi-relational graph stores 1,760 nodes — concepts (397), questions (252), quantities (224), figures (218), examples (188), entities (176), definitions (136), formulas (83), laws (65), and higher-secondary topics (21) — connected by 2,600 directed edges. Principal relations include part_of, applies_to, illustrates, example_of, depends_on, and derived_from. The [[automated-question-generation|automated question generation]] step then links each of the 1,834 QA pairs to a specific knowledge node and originating semantic unit, so every item can be traced back to a textbook passage.
+The NCTB Grade 9–10 physics textbook spans 13 chapters and 359 pages across mechanics, electromagnetism, optics, and modern physics. The pipeline begins with page-level [[ocr-handwriting-recognition|OCR]], converts each page to normalized Markdown, then extracts self-contained curricular knowledge units using three-page context windows with two-page overlaps, yielding 811 semantic units. Each record carries an ontology type, a canonical Bengali title, a formula where applicable, SI units, source pages, a topic, typed relations, and provenance. The resulting multi-relational graph stores 1,760 nodes — concepts (397), questions (252), quantities (224), figures (218), examples (188), entities (176), definitions (136), formulas (83), laws (65), and higher-secondary topics (21) — connected by 2,600 directed edges. Principal relations include part_of, applies_to, illustrates, example_of, depends_on, and derived_from. The [[automated-question-generation|automated question generation]] step then links each of the 1,834 QA pairs to a specific knowledge node and originating semantic unit, so every item can be traced back to a textbook passage.
 
 ## What adaptation changes, and where
 

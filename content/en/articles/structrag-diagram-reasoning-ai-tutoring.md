@@ -2,10 +2,10 @@
 title: "Advancing diagram-based reasoning in AI tutoring systems: A structural approach for STEM education"
 doi: "10.1186/s40561-026-00459-9"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 pedagogy: [scaffolding]
-technology: [generative-ai, intelligent-tutoring, llm, rag, visualization]
+technology: [generative-ai, intelligent-tutoring, llm, rag, visualization, ocr-handwriting-recognition]
 assessment: [automated-assessment, feedback]
 methods: [benchmark]
 audience: [software developers]
@@ -24,13 +24,17 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Sun and Liao (2026) present **StructRAG**, a pattern-aware framework that improves how [[intelligent-tutoring|AI tutoring systems]] interpret **complex engineering diagrams** (circuit schematics, network topologies, block flowcharts) in [[stem-education|STEM]]. Current AI systems fail on diagrammatic questions because they cannot reliably extract spatial relationships and structural connectivity from noisy real-world diagrams (curved lines, overlapping elements, occluded labels). StructRAG shifts from surface-level visual recognition to **pattern-level structural reasoning**: convert the diagram to a [[knowledge-graph|graph]], retrieve structurally similar canonical patterns, and prompt an [[llm|LLM]] to validate plausibility and completeness — enabling detection of missing connections and [[scaffolding|structure-aware feedback]].
 
 ## Architecture (four components)
 
-1. **Diagram-to-Graph Conversion** — OCR (Tesseract, multi-scale 1.0/1.5/2.0, majority voting) + classical CV (Hough Line Transform, contour detection, Zhang–Suen skeletonisation for curved paths). Edge confidence `Cij = 0.45·scont + 0.25·sprox + 0.20·salign + 0.10·snode`; edges ≥ 0.65 accepted, 0.40–0.65 routed to an *uncertain-edge set* U for pattern-level validation, < 0.40 discarded as noise.
+1. **Diagram-to-Graph Conversion** — [[ocr-handwriting-recognition|OCR]] (Tesseract, multi-scale 1.0/1.5/2.0, majority voting) + classical CV (Hough Line Transform, contour detection, Zhang–Suen skeletonisation for curved paths). Edge confidence `Cij = 0.45·scont + 0.25·sprox + 0.20·salign + 0.10·snode`; edges ≥ 0.65 accepted, 0.40–0.65 routed to an *uncertain-edge set* U for pattern-level validation, < 0.40 discarded as noise.
 2. **Structural Pattern Retrieval** — abstracts the recognized graph into topology patterns (star, ring, chain/bus, bridge/mesh, tree, hybrid, cross-layer) and retrieves similar templates from a curated library using **graph-edit-distance (GED)** matching — a [[rag|retrieval]] strategy that outperforms node-level statistics and example-based retrieval.
 3. **Pattern-Aware Prompt Construction** — feeds the LLM the graph G, uncertain edges U, retrieved templates, and candidate corrections ΔE.
 4. **LLM-Guided Structural Reasoning and Correction** — GPT-4 jointly interprets G, U, T*, and ΔE to decide which uncertain edges to add and which structures to correct, with output ensembling.

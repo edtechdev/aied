@@ -1,7 +1,7 @@
 ---
 title: "From production to verification: generative AI, doctoral formation, and the leadership of digital education"
 created: "2026-11-27T01:13:00-05:00"
-updated: "2026-11-27T01:13:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 published: "2026-07-22"
 doi: "10.3389/feduc.2026.1890769"
@@ -14,7 +14,7 @@ discipline: []
 level: [graduate]
 audience: [instructors, researchers]
 pedagogy: []
-technology: []
+technology: [ocr-handwriting-recognition]
 assessment: []
 methods: []
 institutions: []
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -52,7 +56,7 @@ Coding combined open and focused coding, memo writing, and constant comparison i
 
 ## Verification and self-governance in practice
 
-Verification took different forms across tasks. In writing it meant checking whether AI preserved intended meaning and voice; in reading, returning to original sources; in coding, testing output and understanding why it worked; in literature search, guarding against fabricated references. Participants described AI links that did not exist, character counts that were false, and code that was wrong often enough that it could not be taken on trust. One participant declined to use a tool to extract measures from scanned scales because its optical character recognition and conceptual understanding could not be trusted, and also declined to upload entire datasets because of possible damage to the data set as a whole.
+Verification took different forms across tasks. In writing it meant checking whether AI preserved intended meaning and voice; in reading, returning to original sources; in coding, testing output and understanding why it worked; in literature search, guarding against fabricated references. Participants described AI links that did not exist, character counts that were false, and code that was wrong often enough that it could not be taken on trust. One participant declined to use a tool to extract measures from scanned scales because its [[ocr-handwriting-recognition|optical character recognition]] and conceptual understanding could not be trusted, and also declined to upload entire datasets because of possible damage to the data set as a whole.
 
 The underlying principle was responsibility. A participant with a Hong Kong background said he double-checked output because "AI will not be responsible for my results, but I will be responsible for my results." Another used AI sparingly because of suspicion around accurate information, and checked character counts against Microsoft Word. A dissertation-stage participant cleared even her use of Grammarly with each committee member.
 

@@ -2,11 +2,11 @@
 title: "Transcription is not generation: Distinguishing non-generative AI tool use from academic misconduct in higher education assessment"
 doi: "10.1007/s40979-026-00234-w"
 created: "2026-09-18T04:13:24-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 pedagogy: [cognitive-psychology, desirable-difficulties, professional-training]
-technology: [generative-ai, multimodal, speech-and-voice-technologies]
+technology: [generative-ai, multimodal, speech-and-voice-technologies, ocr-handwriting-recognition]
 assessment: [ai-detection, assessment, assessment-validity, academic-integrity]
 ethics: [accessibility, assistive-technology, equity-in-ai-education]
 institutions: [educational-policy-ai, regulation]
@@ -20,9 +20,13 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
-> **Synthesis:** Wright argues that the [[assessment|assessment]] prohibitions written across [[higher-ed|higher education]] since 2023 target "[[generative-ai|generative AI]]" without the technical precision needed to separate a machine that produces assessed intellectual content from an AI-powered tool that converts the format of content the student has already authored. Optical character recognition, handwritten text recognition and speech-to-text are, on the peer-reviewed computer science literature, recognition [[ai-technologies|technologies]]: they infer what characters or phonemes are present in an input rather than generating new content. The paper is conceptual and legal-analytical, with no original empirical data, and proposes a function-based reading of prohibition language, a three-category typology of AI output, and four operational criteria (fidelity, non-augmentation, traceability, attestation) for misconduct panels. It argues that sanctioning transcription-only use is best characterized as policy misapplication rather than misconduct, and that [[educational-policy-ai|policies]] which punish format conversion and intellectual outsourcing alike lose legitimacy, fall unevenly on disabled and [[equity-in-ai-education|equity]]-exposed students, and do nothing for [[assessment-validity|validity]].
+> **Synthesis:** Wright argues that the [[assessment|assessment]] prohibitions written across [[higher-ed|higher education]] since 2023 target "[[generative-ai|generative AI]]" without the technical precision needed to separate a machine that produces assessed intellectual content from an AI-powered tool that converts the format of content the student has already authored. [[ocr-handwriting-recognition|Optical character recognition]], handwritten text recognition and speech-to-text are, on the peer-reviewed computer science literature, recognition [[ai-technologies|technologies]]: they infer what characters or phonemes are present in an input rather than generating new content. The paper is conceptual and legal-analytical, with no original empirical data, and proposes a function-based reading of prohibition language, a three-category typology of AI output, and four operational criteria (fidelity, non-augmentation, traceability, attestation) for misconduct panels. It argues that sanctioning transcription-only use is best characterized as policy misapplication rather than misconduct, and that [[educational-policy-ai|policies]] which punish format conversion and intellectual outsourcing alike lose legitimacy, fall unevenly on disabled and [[equity-in-ai-education|equity]]-exposed students, and do nothing for [[assessment-validity|validity]].
 
 ## Core Argument
 

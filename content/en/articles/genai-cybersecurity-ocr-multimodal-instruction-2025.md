@@ -1,10 +1,10 @@
 ---
 title: "Integrating generative AI into cybersecurity education: A study of OCR and multimodal LLM-assisted instruction"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 pedagogy: [experiential-learning]
-technology: [ai-technologies, generative-ai, llm, pedagogical-agent]
+technology: [ai-technologies, generative-ai, llm, pedagogical-agent, ocr-handwriting-recognition]
 research_method: [system development]
 page_kind: [design case]
 discipline: [stem education]
@@ -12,6 +12,11 @@ level: [higher ed]
 sources: ['raw/papers/patel-genai-cybersecurity-ocr-multimodal-2025.md']
 confidence: medium
 audience: [instructors, instructional designers]
+ai_assist:
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 > **Synthesis:** Patel et al. (2025) present an [[llm|LLM]]-assisted instructional integration with a virtual cybersecurity lab platform, addressing workforce [[professional-training|reskilling]] needs driven by the digital transformation of Fourth Industrial Revolution (4IR) systems. Recognizing that the workforce must be reskilled and upskilled for STEM skills such as robotics, automation, AI, and security, the authors integrated a generative-AI instructional assistant into a prior [[experiential-learning|experiential learning]] platform. The system assists trainees by acting as an instructional assistant, helping students build skill sets while performing experiential learning exercises.
@@ -20,7 +25,7 @@ audience: [instructors, instructional designers]
 
 - The rapid digital transformation of **4IR systems is transforming workforce needs**, increasing skill-set gaps, especially for older workers, with growing emphasis on robotics, automation, AI, and security skills.
 - **[[generative-ai|Generative AI]] can aid workforce building** by acting as an instructional assistant that helps trainees build skills during experiential learning exercises.
-- The paper presents a **generative-AI-based instructional assistant integrated into a virtual cybersecurity lab platform**, leveraging OCR and [[multimodal|multimodal]] LLM capabilities to assist instruction.
+- The paper presents a **generative-AI-based instructional assistant integrated into a virtual cybersecurity lab platform**, leveraging [[ocr-handwriting-recognition|OCR]] and [[multimodal|multimodal]] LLM capabilities to assist instruction.
 - The approach supports **experiential, hands-on learning** in cybersecurity education.
 
 ## Study Design & Method

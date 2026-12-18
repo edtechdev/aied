@@ -1602,6 +1602,22 @@ concepts:
     - neurodivergent people
     - neurodivergent students
     - neurodiversity
+  ocr-handwriting-recognition:
+    title: OCR and Handwriting Recognition
+    aliases:
+    - ocr
+    - optical character recognition
+    - optical-character-recognition
+    - handwriting recognition
+    - handwritten text recognition
+    - htr
+    - handwritten character recognition
+    - handwriting transcription
+    - handwritten math recognition
+    - handwritten mathematical expression recognition
+    - mathematical ocr
+    - math ocr
+    - digital ink recognition
   online-teaching-and-learning:
     title: Online Teaching and Learning
     aliases:
@@ -2671,6 +2687,7 @@ sections:
     - llm-training-and-fine-tuning
     - vibe-coding
     - multimodal
+    - ocr-handwriting-recognition
     - speech-and-voice-technologies
     - visualization
     - educational-nlp

@@ -1,7 +1,7 @@
 ---
 title: "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams"
 created: "2026-11-11T09:12:03-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-09
@@ -16,7 +16,7 @@ doi: "10.48550/arXiv.2611.13217"
 source_depth: full text
 confidence: high
 assessment: [automated-assessment, assessment-validity, feedback, evaluative-judgment]
-technology: [llm]
+technology: [llm, ocr-handwriting-recognition]
 foundations: [agentic-ai]
 methods: [quantitative-research]
 contributors: [editor]
@@ -29,10 +29,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** AlGhamdi (2026) reports that Can an agentic coding tool grade a stack of scanned handwritten exams as reliably as the instructor who set them? AlGhamdi gave 60 consenting students' 20-mark mid-term papers from a Saudi computer graphics course to Claude Code — an agentic deployment of Claude Opus 4.6 with three [[rubrics|rubric]] files for the marking scheme, the grading rules and the output format — and compared its marks with his own. Agreement on totals was very strong, with a mean absolute error under one mark, a small AI-positive bias, and near-perfect test-retest consistency across two sessions a week apart. The [[automated-assessment|reliability profile]] is more interesting than the headline: weighted kappa ran from 0.98 on multiple choice to 0.65 on evaluative items, and hand-drawn diagram questions reached only 55% exact agreement. The author's conclusion is that [[agentic-ai|agentic]] grading is ready to assist on objective and short-form items under review, but not to replace [[evaluative-judgment|instructor judgment]] at boundaries or on drawings.
+> **Synthesis:** AlGhamdi (2026) reports that Can an agentic coding tool grade a stack of scanned [[ocr-handwriting-recognition|handwritten exams]] as reliably as the instructor who set them? AlGhamdi gave 60 consenting students' 20-mark mid-term papers from a Saudi computer graphics course to Claude Code — an agentic deployment of Claude Opus 4.6 with three [[rubrics|rubric]] files for the marking scheme, the grading rules and the output format — and compared its marks with his own. Agreement on totals was very strong, with a mean absolute error under one mark, a small AI-positive bias, and near-perfect test-retest consistency across two sessions a week apart. The [[automated-assessment|reliability profile]] is more interesting than the headline: weighted kappa ran from 0.98 on multiple choice to 0.65 on evaluative items, and hand-drawn diagram questions reached only 55% exact agreement. The author's conclusion is that [[agentic-ai|agentic]] grading is ready to assist on objective and short-form items under review, but not to replace [[evaluative-judgment|instructor judgment]] at boundaries or on drawings.
 
 ## Key Findings
 

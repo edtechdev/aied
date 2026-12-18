@@ -1,7 +1,7 @@
 ---
 title: "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation"
 created: "2026-12-18T09:35:00-05:00"
-updated: "2026-12-18T09:35:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 authors: ["Chiotis, D.", "Trachana, M."]
 published: "2026-12-17"
@@ -18,7 +18,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, researchers]
 foundations: [human-ai-collaboration, teacher-role, learning-design]
 pedagogy: []
-technology: [generative-ai, llm, visualization]
+technology: [generative-ai, llm, visualization, ocr-handwriting-recognition]
 methods: [qualitative-research]
 contributors: [editor]
 source_depth: full text
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-12-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chiotis and Trachana (2026) report a retrospective case study of how one university mathematics lecturer converted handwritten notes into LaTeX Beamer presentations with [[generative-ai|generative AI]], then reviewed and revised the output across six lectures. By comparing initial and final source files, they recorded 174 unique lecturer interventions and classified them by purpose: mathematical, pedagogical, visual and technical. Some revisions served two purposes at once, most often mathematical and pedagogical. Pedagogical, visual and mathematical revisions appeared at comparable rates, while technical fixes were rare. Preserved lecturer–AI conversations show iterative prompting, staged answer reveals and direct source editing, with the lecturer retaining the [[teacher-role|teacher role]] of final reviewer. The paper contributes a four-category taxonomy and a proposed review framework for [[human-ai-collaboration|human-AI workflows]] in [[learning-design|instructional design]], offered as a guide for lecturer review rather than a validated instrument. It is evidence about where lecturer judgment enters an AI presentation workflow, not a test of student learning or of AI accuracy.
+> **Synthesis:** Chiotis and Trachana (2026) report a retrospective case study of how one university mathematics lecturer converted [[ocr-handwriting-recognition|handwritten notes]] into LaTeX Beamer presentations with [[generative-ai|generative AI]], then reviewed and revised the output across six lectures. By comparing initial and final source files, they recorded 174 unique lecturer interventions and classified them by purpose: mathematical, pedagogical, visual and technical. Some revisions served two purposes at once, most often mathematical and pedagogical. Pedagogical, visual and mathematical revisions appeared at comparable rates, while technical fixes were rare. Preserved lecturer–AI conversations show iterative prompting, staged answer reveals and direct source editing, with the lecturer retaining the [[teacher-role|teacher role]] of final reviewer. The paper contributes a four-category taxonomy and a proposed review framework for [[human-ai-collaboration|human-AI workflows]] in [[learning-design|instructional design]], offered as a guide for lecturer review rather than a validated instrument. It is evidence about where lecturer judgment enters an AI presentation workflow, not a test of student learning or of AI accuracy.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 authors: ["Chowdhury, B. B.", "Yamin, K. B.", "Arefin, M. F."]
 published: "2026"
@@ -15,7 +15,7 @@ discipline: [cs education]
 level: [undergraduate]
 audience: [instructors, assessment professionals, researchers]
 assessment: [automated-assessment, rubrics, assessment-validity]
-technology: [multimodal, llm]
+technology: [multimodal, llm, ocr-handwriting-recognition]
 methods: [quantitative-research]
 evidence_context: educational
 contributors: [editor]
@@ -28,11 +28,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chowdhury et al. (2026) ask whether [[multimodal|multimodal]] [[llm|LLMs]] can grade handwritten programming exams, which are common yet almost invisible to [[automated-assessment|automated assessment]]. Three models graded scanned first-year scripts against a detailed [[rubrics|rubric]], and the study compared that with a two-stage pipeline that extracted the handwriting as text before grading it. Direct grading agreed well to excellently with the instructor, but each model carried its own systematic offset, from nearly three marks below to nearly three marks above on a sixty-mark script. The two-stage pipeline agreed only moderately, mostly because extraction dropped or misfiled some answers. Once those structural failures were excluded, its agreement rose sharply, which is why the authors argue that [[assessment-validity|grading validity]] and extraction performance must be reported separately. The paper reports agreement with a single instructor's marks rather than student learning, and model versions date quickly. The study supports models as a first pass under [[human-in-the-loop-ai|human oversight]], not as autonomous graders.
+> **Synthesis:** Chowdhury et al. (2026) ask whether [[multimodal|multimodal]] [[llm|LLMs]] can grade handwritten programming exams, which are common yet almost invisible to [[automated-assessment|automated assessment]]. Three models graded scanned first-year scripts against a detailed [[rubrics|rubric]], and the study compared that with a two-stage pipeline that [[ocr-handwriting-recognition|extracted the handwriting as text]] before grading it. Direct grading agreed well to excellently with the instructor, but each model carried its own systematic offset, from nearly three marks below to nearly three marks above on a sixty-mark script. The two-stage pipeline agreed only moderately, mostly because extraction dropped or misfiled some answers. Once those structural failures were excluded, its agreement rose sharply, which is why the authors argue that [[assessment-validity|grading validity]] and extraction performance must be reported separately. The paper reports agreement with a single instructor's marks rather than student learning, and model versions date quickly. The study supports models as a first pass under [[human-in-the-loop-ai|human oversight]], not as autonomous graders.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "AIfred: Augmented Learning through Functional Robotic Embodiment at the Desk"
 created: "2026-10-01T09:06:36-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/aifred-desk-robotic-ai-guidance-2026.md']
 confidence: high
@@ -10,7 +10,7 @@ research_method: [system development, user study]
 level: [higher ed]
 audience: [instructors, researchers, educational technology developers]
 pedagogy: [scaffolding, transfer-of-learning, embodied-learning, help-seeking, student-ai-interaction, creativity]
-technology: [educational-robotics, generative-ai, multimodal, llm, virtual-and-augmented-reality]
+technology: [educational-robotics, generative-ai, multimodal, llm, virtual-and-augmented-reality, ocr-handwriting-recognition]
 assessment: [learning-gains, educational-measurement, self-report-measures]
 methods: [mixed-methods-research, quantitative-research, usability-research]
 foundations: [human-ai-collaboration, cognitive-offloading]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Orlando and Groshev (2026) report that [[generative-ai|Generative AI]] reaches students through a screen, so guidance lives in a different place from the handwritten work it is meant to support. AIfred closes that gap physically: a desk-based robotic arm with a projector at its end-effector reads the workspace with an overhead camera, generates task-relevant help with a [[multimodal|multimodal]] model, and projects it beside the user's paper. In a user study comparing AIfred against ChatGPT on a laptop, the two performed comparably while help was available on a quadratic-equation assignment, but once assistance was withdrawn the AIfred group held its score while the ChatGPT group fell sharply — a much higher [[transfer-of-learning|short-term learning transfer]] score. Three independent art and design professors ranked AIfred drawings first in nearly every case. The mechanism is visible in behavior: participants switched between paper and screen dozens of times with ChatGPT and about once with AIfred. The authors conclude that [[educational-robotics|robot-mediated projection]] is a targeted aid for tasks whose guidance shares a spatial frame with the work, not a general replacement for screen-based assistance.
+> **Synthesis:** Orlando and Groshev (2026) report that [[generative-ai|Generative AI]] reaches students through a screen, so guidance lives in a different place from the [[ocr-handwriting-recognition|handwritten work]] it is meant to support. AIfred closes that gap physically: a desk-based robotic arm with a projector at its end-effector reads the workspace with an overhead camera, generates task-relevant help with a [[multimodal|multimodal]] model, and projects it beside the user's paper. In a user study comparing AIfred against ChatGPT on a laptop, the two performed comparably while help was available on a quadratic-equation assignment, but once assistance was withdrawn the AIfred group held its score while the ChatGPT group fell sharply — a much higher [[transfer-of-learning|short-term learning transfer]] score. Three independent art and design professors ranked AIfred drawings first in nearly every case. The mechanism is visible in behavior: participants switched between paper and screen dozens of times with ChatGPT and about once with AIfred. The authors conclude that [[educational-robotics|robot-mediated projection]] is a targeted aid for tasks whose guidance shares a spatial frame with the work, not a general replacement for screen-based assistance.
 
 ## Key Findings
 

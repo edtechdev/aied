@@ -1,10 +1,10 @@
 ---
 title: "Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 foundations: [ai-education]
-technology: [adaptive-learning, generative-ai, knowledge-graph, knowledge-tracing, multimodal, student-modeling]
+technology: [adaptive-learning, generative-ai, knowledge-graph, knowledge-tracing, multimodal, student-modeling, ocr-handwriting-recognition]
 research_method: [system development]
 page_kind: [implementation]
 sources: ['raw/papers/2608.03161v1.md']
@@ -16,9 +16,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Al Farib et al. (2026) introduce an evidence-grounded [[multimodal|multimodal]] pipeline that constructs provenance-rich [[knowledge-graph|knowledge graphs]] from [[video-education|lecture videos]] by integrating speech transcripts, slide OCR, and vision-language model analysis. Processing three neural-network lectures, the pipeline extracted 172 canonical concepts and 282 typed relationships with 90.38% endpoint coverage, achieving perfect retrieval accuracy on a preliminary test. The approach addresses a key challenge in [[ai-education|educational AI]]: converting rich multimodal lecture content into structured, queryable knowledge representations without losing the evidential provenance that makes them trustworthy.
+> **Synthesis:** Al Farib et al. (2026) introduce an evidence-grounded [[multimodal|multimodal]] pipeline that constructs provenance-rich [[knowledge-graph|knowledge graphs]] from [[video-education|lecture videos]] by integrating speech transcripts, slide [[ocr-handwriting-recognition|OCR]], and vision-language model analysis. Processing three neural-network lectures, the pipeline extracted 172 canonical concepts and 282 typed relationships with 90.38% endpoint coverage, achieving perfect retrieval accuracy on a preliminary test. The approach addresses a key challenge in [[ai-education|educational AI]]: converting rich multimodal lecture content into structured, queryable knowledge representations without losing the evidential provenance that makes them trustworthy.
 
 ## Key Findings
 

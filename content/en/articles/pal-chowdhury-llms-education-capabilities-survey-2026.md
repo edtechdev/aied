@@ -1,7 +1,7 @@
 ---
 title: "What LLMs Can and Cannot Do in Education? A Systematic Survey of Capabilities and Evaluations"
 created: "2026-12-15T15:52:21-05:00"
-updated: "2026-12-15T16:42:05-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 authors: ["Chowdhury, S.", "Petukhova, K.", "Nguyen, T.-D.", "Shoer, B.", "Srivatsa, K. V. A.", "Kochmar, E.", "Sachan, M."]
 published: "2026-12-15"
@@ -10,7 +10,7 @@ source_url: "https://doi.org/10.35542/osf.io/c5spr_v1"
 doi: "10.35542/osf.io/c5spr_v1"
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: []
-technology: [generative-ai, llm, intelligent-tutoring, simulating-students]
+technology: [generative-ai, llm, intelligent-tutoring, simulating-students, ocr-handwriting-recognition]
 assessment: [assessment, automated-assessment, automated-question-generation, feedback, assessment-validity]
 methods: [meta-analysis-systematic-review, ai-ed-evaluation]
 discipline: [learning sciences]
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -68,7 +72,7 @@ Interactive tutoring is harder because each response changes the next exchange. 
 
 [[simulating-students|Student simulation]] is the review's most troubling evaluation area because simulated learners are widely used to validate tutoring and feedback while themselves failing to match real learners. Different uses demand different fidelity: tutor training, exercise validation, and synthetic data generation need a plausible student, while evaluating a tutoring system needs behavior that reflects real learners. Success on one behavioral dimension does not generalize to another, and the review highlights a paradox in one validation study: a weaker model served as a better validator because the stronger model repaired faulty explanations even when they were wrong. The broader lesson for [[student-modeling|student modeling]] and [[knowledge-tracing|knowledge tracing]] is that a simulator's output can look fluent without representing a learner's knowledge state.
 
-Automatic error detection shows a similar gap between surface accuracy and diagnosis. The review reports that LLMs perform better on judging correct student solutions than on detecting and classifying errors in incorrect ones, and that handwritten work, diagrams, and visual ambiguity still cause substantial failures. Proprietary models generally outperform open-weight models, though fine-tuning helps open-weight models and offers privacy and control advantages. Studies also show that reference-based metrics can understate performance in language education, because a model may suggest a valid correction that the reference does not list. Together, error detection and student simulation explain why the survey treats [[student-modeling|student modeling]] as a capability question and an evaluation question at once.
+Automatic error detection shows a similar gap between surface accuracy and diagnosis. The review reports that LLMs perform better on judging correct student solutions than on detecting and classifying errors in incorrect ones, and that [[ocr-handwriting-recognition|handwritten work]], diagrams, and visual ambiguity still cause substantial failures. Proprietary models generally outperform open-weight models, though fine-tuning helps open-weight models and offers privacy and control advantages. Studies also show that reference-based metrics can understate performance in language education, because a model may suggest a valid correction that the reference does not list. Together, error detection and student simulation explain why the survey treats [[student-modeling|student modeling]] as a capability question and an evaluation question at once.
 
 ### Adaptation, classroom interaction, and the thinner areas
 

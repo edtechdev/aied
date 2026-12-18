@@ -1,10 +1,10 @@
 ---
 title: "What Should Educators Know About AI Monitoring and Student Data Collection?"
 created: "2026-12-17T08:12:00-05:00"
-updated: "2026-12-17T09:45:30-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 Suppose your department chair asked how many students came to see you during your office hours this semester.
@@ -80,6 +84,7 @@ What a particular tool **observes, infers, saves, and shares** can be four diffe
 | Course activity | Logins, clicks, time on a page, video pauses, attendance, and discussion posts. | Leaving a page open can look like hours of studying. Ask students to apply an idea from the reading. |
 | Student work and practice | Answers, incorrect attempts, requests for hints, drafts, revisions, code, and feedback. | Counting every mistake against students gives them a pretty good incentive to practice elsewhere. Tell them which attempts count and keep practice separate from grading. |
 | Conversations and files | Prompts, responses, chat titles, audio, transcripts, uploaded papers, photos, and documents. | A student may mention a disability, a family problem, or someone else's personal information. Let the student share a selected exchange. Check who can retrieve the rest. |
+| Handwritten work and digital whiteboards | Photos of a page, text from [[ocr-handwriting-recognition]], or a replay of pen strokes, pauses and erasures. | Can a student send one problem without sharing the whole notebook? Ask whether deleting the photo also deletes the transcription and any replay. |
 | Writing and computer activity | Typing rhythm, pauses, pasted text, edits, switching windows, and screen captures. | A student may compose offline, use dictation, or switch to an approved reference. Ask about the work before drawing conclusions about authorship. |
 | Account, device, and location information | Email addresses, IP addresses, device identifiers, cookies, login times, and sometimes location or campus Wi-Fi records. | Records collected to troubleshoot a connection can be combined to track someone's movements. Limit access and rule out unrelated uses. |
 | Exam surroundings | Webcam and microphone recordings, room scans, background voices, and other people who happen to be home. | A roommate never enrolled in your course. Consider a supervised campus option or a different way to demonstrate the skill. |

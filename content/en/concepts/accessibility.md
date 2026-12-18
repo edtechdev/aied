@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibility
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
@@ -12,7 +12,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
+connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education, ocr-handwriting-recognition]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 > **Accessibility** — the design of educational technology, content, and interfaces so that they can be perceived, operated, and understood by people with disabilities and diverse needs. In [[ai-education|AI in education]], accessibility covers concrete, operational barriers to the *medium* of learning: video captions, alt text, transcripts, screen-reader and keyboard compatibility, color contrast, text simplification, tactile output, sign-language support, and compatibility with assistive [[ai-technologies|technologies]].
@@ -62,7 +66,11 @@ A video with accurate captions and a properly tagged transcript is *accessible*;
 
 **Policy and accommodation studies.** **[[shin-ai-policies-sld-2026|Shin et al.]]** analyze U.S. AI policy documents to reveal a void in guidance for students with specific learning disabilities, proposing accommodations and [[educational-policy-ai|policy]] recommendations grounded in the [[assistive-technology|Assistive Technology]] Act and IDEA. **[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** meta-analyze 29 studies of AI-based interventions for students with disabilities, finding a medium positive effect on [[learning-gains|learning outcomes]] (g = 0.588) — and argue AI must do more than ensure accessibility: it must enable [[agentic-ai|agentic]] participation.
 
-**Over-inclusive AI prohibitions and assistive transcription.** **[[wright-transcription-not-generation-2026|Wright (2026)]]** argues that blanket prohibitions on "AI use" are over-inclusive because they fail to distinguish speech-to-text transcription and OCR from generative drafting: recognition technologies convert the format of content the student has already authored rather than producing new content, yet a policy written around platform identity captures both alike. Students with conditions affecting fine motor control, handwriting legibility or typing accuracy — including autism spectrum conditions, dyspraxia, cerebral palsy and repetitive strain injuries — have relied on standalone voice-to-text and OCR, and reports suggest several standalone voice-to-text products have been discontinued or degraded, leaving AI-powered transcription to fill the functional gap. Treating that substitution as misconduct raises fairness concerns under the reasonable-adjustment duty in the UK Equality Act 2010, the anticipatory Public Sector Equality Duty, the US Americans with Disabilities Act and the Australian Disability Discrimination Act 1992, though the paper does not claim the characterization has been tested in a tribunal. It notes that the intersection of disability, assistive technology and AI misconduct policy is underexplored, that the scale of this displacement is unmeasured, and that the same imprecision produces differential false-positive risk, since detectors read the low-perplexity text of non-native English writers as machine authorship. The legal exposure this over-inclusion creates is mapped on [[legal-issues-and-risks|legal issues and risks]].
+**Can students read the scan in the intended order?** After using [[ocr-handwriting-recognition|optical character recognition (OCR)]] on a two-column handout, listen to it with a screen reader. Does the first sentence run into the column next door? Check that students can tell which instructions go with which question.
+
+**Over-inclusive AI prohibitions and assistive transcription.** **[[wright-transcription-not-generation-2026|Wright (2026)]]** argues that blanket prohibitions on "AI use" are over-inclusive because they fail to distinguish speech-to-text transcription and OCR from generative drafting: recognition technologies convert the format of content the student has already authored rather than producing new content, yet a policy written around platform identity captures both alike. Students with conditions affecting fine motor control, handwriting legibility or typing accuracy — including autism spectrum conditions, dyspraxia, cerebral palsy and repetitive strain injuries — have relied on standalone voice-to-text and OCR, and reports suggest several standalone voice-to-text products have been discontinued or degraded, leaving AI-powered transcription to fill the functional gap.
+
+Treating that substitution as misconduct raises fairness concerns under the reasonable-adjustment duty in the UK Equality Act 2010, the anticipatory Public Sector Equality Duty, the US Americans with Disabilities Act and the Australian Disability Discrimination Act 1992, though the paper does not claim the characterization has been tested in a tribunal. It notes that the intersection of disability, assistive technology and AI misconduct policy is underexplored, that the scale of this displacement is unmeasured, and that the same imprecision produces differential false-positive risk, since detectors read the low-perplexity text of non-native English writers as machine authorship. The legal exposure this over-inclusion creates is mapped on [[legal-issues-and-risks|legal issues and risks]].
 
 **Machine resistance carries a [[reading-education|readability cost]].** Stripe overlays degraded extraction most (+35.9% character error, +38.3% word error) yet four typography and design experts judged vertical stripes readable, while diagonal stripes broke letterforms and were judged unreadable, and extreme opacity variation helped only at intensities that also harmed human readability ([[airri-machine-resistant-reading-interface-2026|Salaun et al. (2026)]]).
 

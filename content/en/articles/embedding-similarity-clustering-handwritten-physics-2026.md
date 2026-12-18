@@ -2,7 +2,7 @@
 title: "Testing the validity of embedding-based similarity and clustering for handwritten physics solutions"
 doi: "10.1103/sdnj-cjst"
 created: "2026-10-23T08:02:28-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/10.1103_sdnj-cjst.md']
 confidence: medium
@@ -10,7 +10,7 @@ research_method: [secondary analysis, experiment]
 methods: [quantitative-research, benchmark, ai-ed-evaluation]
 discipline: [physics education]
 level: [higher ed]
-technology: [educational-nlp, machine-learning, llm, generative-ai]
+technology: [educational-nlp, machine-learning, llm, generative-ai, ocr-handwriting-recognition]
 assessment: [assessment-validity, automated-assessment]
 audience: [instructors, researchers, assessment designers, educational technology developers]
 contributors: [editor]
@@ -23,9 +23,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Tauschhuber (2026) asks an [[assessment-validity|assessment validity]] question that most work on [[educational-nlp|text embeddings]] in education skips: not whether student solutions can be clustered, but whether the geometry of the embedding space preserves the distinctions a [[rubrics|rubric]] actually grades. Tauschhuber and Kortemeyer took 992 handwritten student-problem solutions from a high-stakes engineering thermodynamics exam at ETH Zurich, transcribed them under five rubric-blind representations with GPT-5.4, embedded them with nine mechanisms, and compared pairwise similarity and hierarchical clusters against human scores. The signal was real but small — best weighted Spearman correlation 0.198 — and clusters were score-enriched rather than score-equivalent, with a best useful-cluster score standard deviation of 2.547 points against 3.866 before clustering. A synthetic Carnot-engine set suggests why: the embeddings organized statements by wording rather than by physics, behaving, in the authors' phrase, like novices rather than experts. The conclusion is bounded and useful — embeddings can support exploratory organization and [[human-in-the-loop-ai|human-in-the-loop]] review of [[physics-education|physics]] solutions, but they are not an unsupervised basis for [[automated-assessment|grading]].
+> **Synthesis:** Tauschhuber (2026) asks an [[assessment-validity|assessment validity]] question that most work on [[educational-nlp|text embeddings]] in education skips: not whether student solutions can be clustered, but whether the geometry of the embedding space preserves the distinctions a [[rubrics|rubric]] actually grades. Tauschhuber and Kortemeyer took 992 [[ocr-handwriting-recognition|handwritten]] student-problem solutions from a high-stakes engineering thermodynamics exam at ETH Zurich, transcribed them under five rubric-blind representations with GPT-5.4, embedded them with nine mechanisms, and compared pairwise similarity and hierarchical clusters against human scores. The signal was real but small — best weighted Spearman correlation 0.198 — and clusters were score-enriched rather than score-equivalent, with a best useful-cluster score standard deviation of 2.547 points against 3.866 before clustering. A synthetic Carnot-engine set suggests why: the embeddings organized statements by wording rather than by physics, behaving, in the authors' phrase, like novices rather than experts. The conclusion is bounded and useful — embeddings can support exploratory organization and [[human-in-the-loop-ai|human-in-the-loop]] review of [[physics-education|physics]] solutions, but they are not an unsupervised basis for [[automated-assessment|grading]].
 
 ## Key Findings
 1. **Embedding similarity tracked score similarity, weakly.** The best weighted Spearman correlation was low, and the best weighted Pearson was similarly modest.

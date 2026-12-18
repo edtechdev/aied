@@ -1,14 +1,14 @@
 ---
 title: Cognitive Diagnosis
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 reviewed_by: [editor]
 connected_faqs: [ai-diagnosing-student-misconceptions]
-connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics]
+connected_concepts: [knowledge-tracing, knowledge-graph, student-modeling, educational-measurement, item-response-theory, assessment, intelligent-tutoring, adaptive-learning, personalized-learning, automated-assessment, learning-analytics, ocr-handwriting-recognition]
 connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-trap-misconceptions, llm-misconception-difficulty-easy-trap, llm-student-misconception-identification, student-math-competence-clustering, moon-cognitive-agent-compilation-problem-solver-modeling-2026, educlaw-bench-pedagogical-llm-agents-2026, huang-interpretable-knowledge-tracing-2026, xie-hillm-cd-2026, yasir-llm-tutoring-agents-2026, zhang-ct-ai-training-test-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, personalized-neural-cognitive-architecture-search-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, llm-common-modeling-mistakes-formalisms-2026, mechanics-cognitive-diagnostic-physics-2026, exrec-exercise-recommendation-knowledge-tracing-2025, llm-distractor-generation-student-reasoning-2026, misconception-acquisition-dynamics-llms-2026, pivot-generative-video-tutors-stem-2026, colearn-agentic-tutor-co-learning-loop-2026, omniedu-open-educational-foundation-models-2026, culturally-embedded-ai-diagnostic-assessment-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 > **Cognitive diagnosis** — the inference of a learner's latent knowledge state — the specific concepts, skills, and misconceptions they have or lack — from their responses or behavior. It is the assessment-side counterpart to [[knowledge-tracing|knowledge tracing]], focused on characterizing *what* a student knows rather than only predicting their next performance.
@@ -45,6 +49,7 @@ Whereas knowledge tracing typically estimates a scalar mastery over time, cognit
 - **Automated model search:** because no single diagnostic model fits every learner, [[machine-learning|AutoML]]-driven approaches (e.g., personalized neural cognitive architecture search) generate diagnostic models for heterogeneous learner profiles — integrating [[multimodal|multi-modal]] educational data to enable dynamic analysis of learning processes and per-learner cognitive diagnosis, rather than relying on static [[summative-assessment|examination]] outcomes and simple statistical indicators ([[personalized-neural-cognitive-architecture-search-2026|Jia et al., 2026]]).
 - **Response data:** diagnosis draws on responses to assessments, hints, [[help-seeking|help-seeking]], and time-on-task — richer signals than raw scores.
 - **LLM-based diagnosis:** newer approaches use [[llm|large language models]] to diagnose from open-ended or handwritten work, and to identify the specific [[misconceptions|misconceptions]] behind an error (e.g., the "correct answer trap," in which a correct response hides faulty reasoning). Two 2026 results bound how far that diagnosis reaches. [[omniedu-open-educational-foundation-models-2026|OmniEdu (Liang et al., 2026)]] trained diagnostic reasoning as one of four skills, in an open model family of 4B, 9B and 27B variants. Knowledge-state diagnosis came last among them, at 54.04% at 27B and 53.55% at 9B, near enough that three times the parameters did not close the gap. [[colearn-agentic-tutor-co-learning-loop-2026|CoLearn (He et al., 2026)]]'s LLM grader correlated with true mastery at r = 0.68 over pooled answers but only r ≈ 0.15 within the weakest ability tier (r ≈ 0.48 mixed, 0.41 strong). Diagnostic reliability tracks the learner's ability level as much as the model's.
+- **Whose error is it?** If the [[ocr-handwriting-recognition|handwriting recognition]] software reads a crossed-out answer as the final one, the tutor may diagnose a [[misconceptions|misconception]] the student just corrected. Ask the student which answer they kept and why before updating their [[student-modeling|learner profile]].
 - **A generated mastery profile is not automatically a stable one.** Three LLMs estimated mastery across 12 [[cs-education|programming]] skills for 69 students, and their profiles agreed only weakly with a DINA reference, with mean absolute errors of 13.18 to 14.58 percentage points — worse than a constant baseline that predicted the DINA median for every student (9.01 points) ([[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika et al., 2026]]). Repeating the same prompt moved 10 to 34 percent of mastery decisions across the 50 percent threshold, so a single generated profile should be treated as one noisy observation rather than a learner state.
 - **Diagnosing common mistakes at cohort scale, not one response at a time.** [[llm-common-modeling-mistakes-formalisms-2026|Killich et al. (2026)]] reverse the usual direction: rather than diagnosing one learner's error, an [[llm|LLM]] proposes candidate bug-fixing transformations that map incorrect formalizations onto correct ones across an entire educational data set, and every candidate is validated algorithmically before it is kept. On 6,106 pairs of correct and incorrect propositional-logic formalizations the workflow discovered 248 clusters of transformations explaining 5,156 pairs (84.44%), against 4,370 (71.57%) for the hand-picked mistakes of the previous state of the art, and it recovered the mistakes a domain expert had identified by hand in the literature. Clustering orders candidates into single-transformation, equivalent-transformation and hierarchical groups, and the resulting correlation graph can be visualized for instructors; the same pipeline transferred to modal logic and regular expressions, where one disjunction-for-conjunction transformation alone covered 98.80% of its 334-pair cluster. It is a route to the misconception inventory a diagnostic model needs before it can be fit.
 

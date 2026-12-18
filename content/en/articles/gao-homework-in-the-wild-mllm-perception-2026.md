@@ -1,13 +1,13 @@
 ---
 title: "Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 authors: ["Gao, F.", "Liu, Y.", "Zhang, Z.", "Qi, J.", "Yang, J.", "Zhao, D.", "Shi, C.", "Yuan, C.", "Chen, C.", "Chuan, M."]
 published: "2026"
 venue: "arXiv preprint (cs.CV)"
 source_url: "https://arxiv.org/abs/2612.13392"
-technology: [multimodal, llm]
+technology: [multimodal, llm, ocr-handwriting-recognition]
 methods: [benchmark, ai-ed-evaluation]
 assessment: [automated-assessment]
 level: [k 12]
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 source_depth: full text
 ---
 
-> **Synthesis:** Gao and colleagues (2026) test how well frontier multimodal models read homework as students actually photograph it. The [[ai-ed-evaluation|evaluation set]] is built from real homework queries students photographed and sent for help, so the images carry shadows, rotation, handwriting and pencil marks; the authors pair each photograph with a clean digital version of the same problem and evaluate a set of models on both copies. Accuracy fell sharply on the photographs, even though human annotators could read every item from them. Longer reasoning did not close the gap, and a hand audit found that most paired failures were perceptual rather than mathematical: misread glyphs, reversed spatial relations, and student pencil marks taken as part of the printed problem. A training method that pairs a model's own verified clean-image solutions with degraded views recovers part of the loss, at a small cost in clean-image accuracy. For [[multimodal]] homework help and [[intelligent-tutoring]], the finding is that the model's reasoning is not the binding constraint; its reading of the page is.
+> **Synthesis:** Gao and colleagues (2026) test how well frontier multimodal models [[ocr-handwriting-recognition|read homework]] as students actually photograph it. The [[ai-ed-evaluation|evaluation set]] is built from real homework queries students photographed and sent for help, so the images carry shadows, rotation, handwriting and pencil marks; the authors pair each photograph with a clean digital version of the same problem and evaluate a set of models on both copies. Accuracy fell sharply on the photographs, even though human annotators could read every item from them. Longer reasoning did not close the gap, and a hand audit found that most paired failures were perceptual rather than mathematical: misread glyphs, reversed spatial relations, and student pencil marks taken as part of the printed problem. A training method that pairs a model's own verified clean-image solutions with degraded views recovers part of the loss, at a small cost in clean-image accuracy. For [[multimodal]] homework help and [[intelligent-tutoring]], the finding is that the model's reasoning is not the binding constraint; its reading of the page is.
 
 ## Key Findings
 

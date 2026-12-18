@@ -120,7 +120,7 @@ export const FACET_VOCAB = {
     'well-being',
     'worked-examples',
   ],
-  // Technologies and techniques (39 concepts) — registry section: Technologies and techniques
+  // Technologies and techniques (40 concepts) — registry section: Technologies and techniques
   technology: [
     'adaptive-learning',
     'affective-computing',
@@ -142,6 +142,7 @@ export const FACET_VOCAB = {
     'llm-training-and-fine-tuning',
     'machine-learning',
     'multimodal',
+    'ocr-handwriting-recognition',
     'open-education',
     'open-source',
     'pedagogical-agent',

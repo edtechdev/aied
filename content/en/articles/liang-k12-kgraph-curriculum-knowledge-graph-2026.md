@@ -1,7 +1,7 @@
 ---
 title: "K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs"
 created: "2026-09-29T17:53:57-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/liang-k12-kgraph-curriculum-knowledge-graph-2026.md']
 confidence: high
@@ -13,7 +13,7 @@ level: [k 12, primary education, secondary]
 audience: [instructors, researchers, curriculum designers]
 foundations: [curriculum-design]
 pedagogy: [prior-knowledge, transfer-of-learning]
-technology: [knowledge-graph, llm-training-and-fine-tuning, multimodal]
+technology: [knowledge-graph, llm-training-and-fine-tuning, multimodal, ocr-handwriting-recognition]
 methods: [benchmark, ai-ed-evaluation]
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -39,7 +43,7 @@ ai_assist:
 7. **Textual and visual supervision were complementary.** K12-Train-Full, combining text-only and multimodal samples, led Gaokao-MM, MDK12-Bench, and K12Vista among all training configurations.
 
 ## Building K12-KGraph from the textbooks
-K12-KGraph is extracted from textbook PDFs in [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]] and [[biology-education|biology]]. The pipeline runs in five stages: an OCR parser converts the PDFs into Markdown and a table-of-contents parser splits them into section files; GPT-5.2 extracts nodes and edges under a schema-aware prompt that requires an evidence citation or confidence score per edge; per-section graphs are merged bottom-up with deduplication; and depth-first cycle detection enforces a DAG over taxonomic and [[recommender-systems-and-learning-paths|prerequisite relations]]. The multimodal side adds Figure and VisualElement nodes with illustrates, refers_to, requires_figure and supports_edge relations that ground knowledge in textbook images. The merged graph holds 6,579 concepts, 1,364 skills, 652 experiments and 1,171 exercises across 48 books, plus 7,388 figures and 10,203 visual elements. Twelve subject specialists verified every node and edge, with Fleiss' κ = 0.84 overall and weakest agreement on the semantic relates_to relation (0.69).
+K12-KGraph is extracted from textbook PDFs in [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]] and [[biology-education|biology]]. The pipeline runs in five stages: an [[ocr-handwriting-recognition|OCR]] parser converts the PDFs into Markdown and a table-of-contents parser splits them into section files; GPT-5.2 extracts nodes and edges under a schema-aware prompt that requires an evidence citation or confidence score per edge; per-section graphs are merged bottom-up with deduplication; and depth-first cycle detection enforces a DAG over taxonomic and [[recommender-systems-and-learning-paths|prerequisite relations]]. The multimodal side adds Figure and VisualElement nodes with illustrates, refers_to, requires_figure and supports_edge relations that ground knowledge in textbook images. The merged graph holds 6,579 concepts, 1,364 skills, 652 experiments and 1,171 exercises across 48 books, plus 7,388 figures and 10,203 visual elements. Twelve subject specialists verified every node and edge, with Fleiss' κ = 0.84 overall and weakest agreement on the semantic relates_to relation (0.69).
 
 ## What K12-Bench measures
 K12-Bench turns graph neighborhoods into 23,640 four-option multi-select questions in five families named for the relation probed: Ground (tests_concept, tests_skill), Prereq (prerequisites_for), Neighbor (is_a, relates_to), Evidence (verifies) and Locate (appears_in, leads_to). Correct answers are true graph neighbors; distractors are structurally proximate non-answers screened by 3-gram similarity and a GPT-5.2 [[pedagogy|pedagogical]] filter that drops options a careful teacher might accept. Models see the question text alone, with no graph context, so the [[benchmark|benchmark]] probes parametric knowledge of [[curriculum-design|curriculum structure]]. Because items are derived deterministically, their [[educational-measurement|measurement]] quality reduces to graph quality: a stratified spot-check of 15% of items found 98.4% fully correct. Coverage is uneven: Locate's first-appearance subtask supplies 8,456 items against 168 for chapter prerequisites, and Evidence draws no mathematics items because that subgraph has no experiment nodes.

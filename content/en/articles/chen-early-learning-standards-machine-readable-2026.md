@@ -1,14 +1,14 @@
 ---
 title: "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 authors: ["Cheyne, E."]
 published: "2026"
 venue: "arXiv preprint (cs.CY)"
 source_url: "https://arxiv.org/abs/2612.13280"
 foundations: [curriculum-design]
-technology: [llm, educational-nlp]
+technology: [llm, educational-nlp, ocr-handwriting-recognition]
 institutions: [institutional-ai-infrastructure]
 methods: [ai-ed-evaluation]
 level: [preschool]
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -41,7 +45,7 @@ source_depth: full text
 3. **The audit found one [[hallucination-risk|hallucinated]] element.** Auditors found a single fabricated element among the detections, and on the one state with an exhaustive manual annotation the precision figure is a true hallucination rate.
 4. **A single whole-document [[prompt-engineering|prompt]] failed where the pipeline held.** It lost recall in one state and code accuracy in another, and failed outright on California when the response hit a token cap.
 5. **A deterministic rule-based extractor collapsed below the domain level.** It matched the model at the top and then omitted most golden elements in Kentucky, missing structure rather than mislabelling it.
-6. **A complete document costs a few dollars and about ten minutes.** Long documents ran in detection chunks across batches, with OCR adding a small amount, which makes the pipeline cheap enough to run in production.
+6. **A complete document costs a few dollars and about ten minutes.** Long documents ran in detection chunks across batches, with [[ocr-handwriting-recognition|OCR]] adding a small amount, which makes the pipeline cheap enough to run in production.
 
 ## The hierarchy is the problem, not the text
 

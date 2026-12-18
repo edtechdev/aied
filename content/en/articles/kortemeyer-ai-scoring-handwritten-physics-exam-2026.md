@@ -1,7 +1,7 @@
 ---
 title: "What a difference two years make: AI-assisted scoring of a handwritten physics exam"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/kortemeyer-ai-scoring-handwritten-physics-exam-2026.md']
@@ -13,7 +13,7 @@ discipline: [physics education]
 level: [higher ed]
 audience: [instructors, assessment professionals]
 pedagogy: []
-technology: [llm, multimodal]
+technology: [llm, multimodal, ocr-handwriting-recognition]
 assessment: [automated-assessment, assessment-validity, rubrics]
 methods: [quantitative-research]
 institutions: []
@@ -29,11 +29,15 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kortemeyer re-scores one handwritten thermodynamics [[summative-assessment|examination]] from ETH Zurich three times, using the strongest workflow he could assemble across successive years, and reports how closely each system agrees with the teaching assistants who graded it by hand. The latest workflow feeds the complete student PDF and a reference PDF into a [[critical-thinking|reasoning]] model with no separate transcription stage, so [[multimodal|equations and diagrams]] reach the scorer in the form students wrote them. On the same examinations, agreement rose most for the graphical task and least for the numerical part. The object of study is therefore a complete [[automated-assessment|automated scoring]] system, not a model in isolation: [[rubrics|rubric]] wording, available context, and review policy all changed alongside the model. Part-level review flags left most rubric judgments with the AI, and Kortemeyer argues that deciding what incomplete work deserves remains an [[evaluative-judgment|instructor's judgment]] rather than a technical one.
+> **Synthesis:** Kortemeyer re-scores one [[ocr-handwriting-recognition|handwritten]] thermodynamics [[summative-assessment|examination]] from ETH Zurich three times, using the strongest workflow he could assemble across successive years, and reports how closely each system agrees with the teaching assistants who graded it by hand. The latest workflow feeds the complete student PDF and a reference PDF into a [[critical-thinking|reasoning]] model with no separate transcription stage, so [[multimodal|equations and diagrams]] reach the scorer in the form students wrote them. On the same examinations, agreement rose most for the graphical task and least for the numerical part. The object of study is therefore a complete [[automated-assessment|automated scoring]] system, not a model in isolation: [[rubrics|rubric]] wording, available context, and review policy all changed alongside the model. Part-level review flags left most rubric judgments with the AI, and Kortemeyer argues that deciding what incomplete work deserves remains an [[evaluative-judgment|instructor's judgment]] rather than a technical one.
 
 ## Key Findings
 1. **Graphical work improved most.** On the T–s diagram part, R2 rose sharply across the successive workflows, while the slope moved from near zero to close to one.

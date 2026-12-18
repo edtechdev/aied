@@ -2,9 +2,9 @@
 title: "AI-assisted automated short answer grading of handwritten university-level mathematics exam"
 doi: "10.1093/teamat/hrag010"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
-technology: [llm, multimodal]
+technology: [llm, multimodal, ocr-handwriting-recognition]
 assessment: [automated-assessment, assessment-validity, summative-assessment]
 methods: [quantitative-research]
 research_method: [experiment]
@@ -20,9 +20,13 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Liu et al. (2026) report that Automated [[assessment|assessment]] of handwritten mathematics is a two-stage problem, and this study locates the failure in both stages at once. GPT-4 first has to read German-language handwriting that mixes prose, algebra and integrals, then has to apply grading rules that were originally written for teaching assistants. On a voluntary undergraduate mock exam, the best workflows reached an agreement with human graders, measured by Krippendorff's alpha, of only 0.22 to 0.44 and an accuracy of 0.59 to 0.62, which the authors state plainly is not acceptable for high-stakes [[summative-assessment|summative]] use. The paper's most useful contribution is diagnostic rather than technical: it separates transcription failure from grading-rule failure, shows that a probabilistic confidence filter meant to flag doubtful grades for human re-checking did not recover reliability because its average false-positive rate was 0.27, and derives exam-design lessons that any institution planning [[multimodal|multimodal]] grading of pen-and-paper work should read before collecting data.
+> **Synthesis:** Liu et al. (2026) report that Automated [[assessment|assessment]] of [[ocr-handwriting-recognition|handwritten]] mathematics is a two-stage problem, and this study locates the failure in both stages at once. GPT-4 first has to read German-language handwriting that mixes prose, algebra and integrals, then has to apply grading rules that were originally written for teaching assistants. On a voluntary undergraduate mock exam, the best workflows reached an agreement with human graders, measured by Krippendorff's alpha, of only 0.22 to 0.44 and an accuracy of 0.59 to 0.62, which the authors state plainly is not acceptable for high-stakes [[summative-assessment|summative]] use. The paper's most useful contribution is diagnostic rather than technical: it separates transcription failure from grading-rule failure, shows that a probabilistic confidence filter meant to flag doubtful grades for human re-checking did not recover reliability because its average false-positive rate was 0.27, and derives exam-design lessons that any institution planning [[multimodal|multimodal]] grading of pen-and-paper work should read before collecting data.
 
 ## Key Findings
 

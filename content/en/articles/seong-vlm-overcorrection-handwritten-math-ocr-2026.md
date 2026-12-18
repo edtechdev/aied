@@ -1,7 +1,7 @@
 ---
 title: "When VLMs ’Fix’ Students: Identifying and Penalizing Over-Correction in the Evaluation of Multi-line Handwritten Math OCR"
 created: "2026-12-16T15:35:00-05:00"
-updated: "2026-12-16T15:35:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 authors: ["Jin Seong", "Wencke Liermann", "Minho Kim", "Jong-hun Shin", "Soojong Lim"]
 venue: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
@@ -11,7 +11,7 @@ source_url: "https://aclanthology.org/2026.emnlp-main.476/"
 sources: ["raw/papers/seong-vlm-overcorrection-handwritten-math-ocr-2026.md"]
 confidence: high
 evidence_context: educational
-technology: [multimodal, llm, generative-ai]
+technology: [multimodal, llm, generative-ai, ocr-handwriting-recognition]
 assessment: [assessment-validity, automated-assessment]
 methods: [benchmark, quantitative-research]
 discipline: [math education]
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Seong et al. (2026) examine whether [[multimodal|vision-language models]] can faithfully transcribe a student's multi-line handwritten mathematics, not merely produce a plausible correct solution. Existing OCR evaluation relies on lexical metrics such as BLEU, which reward a neat final answer even when the model has changed the student's work. The authors identify a systematic failure they call over-correction: VLMs silently "fix" errors, erasing the very mistakes that educational assessment needs to detect. They propose PINK, a rubric-based [[llm|LLM]] scoring method that compares a transcription with an oracle and penalizes changes that improve the mathematics. Evaluating 15 VLMs on the FERMAT dataset, PINK reverses BLEU's ranking: a model ranked third by BLEU falls sharply when its aggressive corrections are penalized, while Gemini 2.5 Flash rises to first. Human experts preferred PINK over BLEU in judging OCR outputs, but PINK remains one evaluation axis, not a comprehensive measure of tutoring or [[assessment-validity|assessment validity]].
+> **Synthesis:** Seong et al. (2026) examine whether [[multimodal|vision-language models]] can faithfully transcribe a student's multi-line handwritten mathematics, not merely produce a plausible correct solution. Existing [[ocr-handwriting-recognition|OCR]] evaluation relies on lexical metrics such as BLEU, which reward a neat final answer even when the model has changed the student's work. The authors identify a systematic failure they call over-correction: VLMs silently "fix" errors, erasing the very mistakes that educational assessment needs to detect. They propose PINK, a rubric-based [[llm|LLM]] scoring method that compares a transcription with an oracle and penalizes changes that improve the mathematics. Evaluating 15 VLMs on the FERMAT dataset, PINK reverses BLEU's ranking: a model ranked third by BLEU falls sharply when its aggressive corrections are penalized, while Gemini 2.5 Flash rises to first. Human experts preferred PINK over BLEU in judging OCR outputs, but PINK remains one evaluation axis, not a comprehensive measure of tutoring or [[assessment-validity|assessment validity]].
 
 ## Key Findings
 
