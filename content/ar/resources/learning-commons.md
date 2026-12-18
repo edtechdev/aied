@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
-summary: "بنية تحتية مفتوحة للذكاء الاصطناعي لمنتجات التعليم: رسم بياني معرفي للمعايير والمناهج، ومُقيّمات للحكم على مخرجات النماذج اللغوية، ومهارات وكلاء لا ترتبط بنموذج بعينه لسير عمل المعلّمين، وCurriculum Sync لتحميل المناهج في نظام إدارة التعلّم."
+summary: "بنية تحتية مفتوحة للذكاء الاصطناعي لمنتجات التعليم: رسم بياني معرفي للمعايير والمناهج، ومُقيّمات لتقييم مخرجات النماذج اللغوية، ومهارات وكلاء لا ترتبط بنموذج بعينه لسير عمل المعلّمين، وCurriculum Sync لتحميل المناهج في نظام إدارة التعلّم."
 url: https://learningcommons.org/
 source_code: https://github.com/learning-commons-org
 author: "Learning Commons"
@@ -11,14 +11,14 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,12 +26,16 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-تنشر **Learning Commons** ثلاث أدوات مفتوحة لإضافة ميزات الذكاء الاصطناعي إلى محتوى المناهج الحقيقي — **[[knowledge-graph|رسم بياني معرفي]]** للمعايير الأكاديمية والمناهج وأبحاث علوم التعلّم، ومكتبة **مُقيّمات** للحكم على النص المولَّد، و**[[agentic-ai|مهارات وكيل]]** لا ترتبط بنموذج بعينه لسير عمل المعلّمين الشائعة — وتشغّل منصّة تضيف Curriculum Sync لتحميل المناهج في [[edtech-platform|نظام إدارة التعلّم]].
+تنشر **Learning Commons** ثلاث أدوات مفتوحة لإضافة ميزات الذكاء الاصطناعي فوق محتوى المناهج الحقيقي — **[[knowledge-graph|رسم بياني معرفي]]** للمعايير الأكاديمية والمناهج وأبحاث علوم التعلّم، ومكتبة من **المُقيّمات** للحكم على النصّ المولَّد، و**[[agentic-ai|مهارات الوكيل]]** التي لا ترتبط بنموذج بعينه لسير عمل المعلّمين الشائعة — وتشغّل منصّة تضيف Curriculum Sync لتحميل المناهج في [[edtech-platform|نظام إدارة التعلّم]].
 
 ## ما يمكنك فعله بها
 
@@ -39,9 +43,9 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **قيّم المخرجات المولَّدة قبل أن يراها الطلاب.** تقيس **المُقيّمات** سمات [[llm|مخرجات النماذج اللغوية]] — تعقيد النص، و[[feedback|التغذية الراجعة]]، والمحاذاة مع المعايير، والمهارات المتينة — وتأتي كحزم تطوير Python وTypeScript على npm وPyPI. وعمليًا تعمل كفحص انحدار عند تغيّر أحد التوجيهات أو النماذج، أو كمقارنة بين نماذج مرشّحة، أو كمرشّح للعناصر والتفسيرات المولَّدة.
 
-**غلّف سير عمل معلّم.** تجمع **مهارات الوكيل** التعليمات والمراجع و[[guardrails|الضوابط]] في صيغة مفتوحة لا ترتبط بنموذج بعينه: فحص للفهم، وتمايز متدرّج للدروس، وخطة درس متوائمة مع المعايير، والتحضير للدرس. ويمكن إسقاطها في إطار وكيل أو قراءتها كقوالب مُنجَزة تبيّن مقدار البنية التي يحتاجها سير عمل صفّي موثوق.
+**غلّف سير عمل معلّم بمهارات الوكيل.** تنشر Learning Commons [مهارات الوكيل](https://github.com/learning-commons-org/agent-skills)، وهي مهارات مفتوحة لا ترتبط بنموذج بعينه تساعد مساعدي الذكاء الاصطناعي على إنتاج مواد تدريسية للصفوف من الروضة إلى الثاني عشر متوائمة مع المعايير، وذلك بتجميع التعليمات والمراجع و[[guardrails|الضوابط]] لسير عمل معلّم معيّن. وتغطّي المجموعة الحالية خمس مهام: توليد فحص رياضيات قصير للفهم، وتدقيق خطة درس قائمة وإصلاحها مقابل المعايير التي تستشهد بها، وتمايز الدرس إلى مستويات كفاءة أدنى/مطابق/أعلى، وإنشاء خطة درس متوائمة مع المعايير، وإعداد المعلّم لتوقّع صعوبات الطلاب في درس قائم. تستخدم المهارات صيغة مهارات الوكيل المفتوحة — قابلة للتثبيت عبر `npx skills add learning-commons-org/agent-skills` وصالحة للاستخدام في Claude Code أو Cursor أو Codex — ويمكنها الاستعانة بالرسم البياني المعرفي عبر خادم MCP اختياري. ويضمّ المستودع معايير تقييم في `evals/`، وتشرح [الوثائق](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) المهارات وحالات الاستخدام؛ وقد طُوّرت المهارات والمعايير الأولى بالتعاون مع Anthropic.
 
-**انقل منهجًا إلى نظام إدارة التعلّم.** Curriculum Sync هو خطوة المنصّة التي تحوّل خريطة معايير إلى شيء يستطيع المقرر استخدامه فعليًا في نظام إدارة التعلّم.
+**انقل منهجًا إلى نظام إدارة التعلّم.** Curriculum Sync هو خطوة المنصّة التي تحوّل خريطة معايير إلى شيء يستطيع المقرر استخدامه فعلًا في نظام إدارة التعلّم.
 
 ## لمن هي موجَّهة
 

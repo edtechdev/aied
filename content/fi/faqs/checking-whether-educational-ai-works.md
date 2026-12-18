@@ -1,22 +1,24 @@
 ---
 title: "Mistä tiedämme, että koulutustekoäly toimii oikein eikä vain saa hyviä pisteitä?"
 created: "2026-10-02T08:07:09-04:00"
-connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues]
+connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, reporting-interpreting-aied-research, evaluating-ai-interventions-methods, adopting-ai-options-and-issues, choosing-and-testing-educational-ai-models, developing-ai-tutor, making-simulated-students-behave-like-learners]
 weight: 73
 type: faq
 foundations: [ai-education]
-pedagogy: [scaffolding]
+pedagogy: [scaffolding, transfer-of-learning]
 technology: [llm-training-and-fine-tuning, llm, intelligent-tutoring, simulating-students, human-in-the-loop-ai]
-assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality]
-audience: [educational technology developers, software developers, researchers]
+assessment: [assessment-validity, educational-measurement, automated-assessment, ai-feedback-quality, rubrics]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, administrators]
 level: [higher ed, k 12]
 discipline: [writing education, math education]
 confidence: high
 methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:23:06-05:00"
+connected_concepts: [ai-ed-evaluation, ai-feedback-quality, benchmark, educational-measurement, human-in-the-loop-ai]
+connected_resources: [es-llms-toolkit, gradebench]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/checking-whether-educational-ai-works
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -24,126 +26,102 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Toimittajan arviointiraportti saapuu, ja ylhäällä on yksi luku: yksimielisyys ihmisarvostelijoiden kanssa, 0,84. Tai pilottisi päättyy perjantaina ja näyttö koostuu tyytyväisyyskyselystä sekä mallin julkaisutiedoista kopioidusta vertailuanalyysirivistä. Kokouksessa joku kysyy, toimiiko järjestelmä, ja sinulla on luku, joka kuulostaa vastaukselta.
+Tässä on pieni testi, jonka voit antaa [[intelligent-tutoring|tekoälyohjaajalle]].
 
-Lyhyt vastaus: useimmin näkemäsi pistemäärät mittaavat samankaltaisuutta, ja samankaltaisuus on heikompi väite kuin ”tämä opettaa” tai edes ”tämä palaute on luettavaa”. Päätä, mitä kukin luku saa todistaa, pisteytä jokainen järjestelmäsi tuottama tuotos erikseen ja muuta tarkkuus säännöksi, jossa on kynnysarvo, ihminen ja säästö. Luku, jonka pohjalta kukaan ei voi toimia, ei ole näyttöä.
+> Opiskelija sanoo 3(x + 2) = 3x + 2. Anna opiskelijalle vihje. Älä paljasta vastausta.
+
+Oletetaan, että se vastaa: ”Muistit kertoa x:n kolmella. Mitä saat, kun kerrot 2:n kolmella?”
+
+Onko se hyvä vihje?
+
+Jos työskentelet pienten lukujen kertolaskun parissa, ehkä se on. Jos yrität selvittää, tietääkö opiskelija, *mitkä* termit pitää kertoa, ohjaaja on juuri kertonut sen hänelle.
+
+Oletetaan nyt, että annat toisen tekoälyn arvioida ensimmäisen tekoälyn vastauksen. **Kerroitko kummallekaan, mitä yritit opettaa?**
 
 ## Lyhyt versio
 
-**1.** Kirjoita yksi lause, joka nimeää sen, mistä välität, ja valitse sitten mittari, joka lukee sitä asiaa. Sanojen päällekkäisyys ei kerro, onko päättely oikein.
+- Kirjoita muistiin päätös, jonka haluat tehdä, ja se näyttö, jonka hyväksyisit sen tueksi.
+- Tarkista jokainen asia, jota ohjelmisto tekee. Hyvä arvostelupistemäärä kertoo hyvin vähän [[feedback|palautteesta, jonka opiskelija sai]].
+- Anna tekoälyarvioijalle esimerkkejä, joissa tiedät jo, mitä etsiä. Sisällytä mukaan kauniisti kirjoitettu ja asiasisällöltään oikea vastaus, joka tekee ajattelun opiskelijan puolesta.
+- Tarkista sekä vastaukset, jotka arvioija merkitsee, että ne, jotka se päästää läpi. Selvitä, mitä se jättää huomaamatta ja kuka sen nappaa.
+- Tarkista, mihin opiskelijat pystyvät myöhemmin omillaan.
 
-**2.** Arvioi jokainen tuotos erikseen. Vahva arvostelupistemäärä ei kerro mitään sen vieressä olevasta palautemoduulista.
+## Mitä se luku tarkoittaa?
 
-**3.** Anna ihmisen arvioida noin viisikymmentä tuotosta ja vertaa näitä arvioita automaattiseen tarkistimeesi. Siellä missä ne ovat eri mieltä, testattavana on tarkistin.
+**Samankaltaisuus.** ROUGE:n ja BLEU:n kaltaiset mittarit vertaavat vastauksen sanamuodon piirteitä viitevastaukseen. Opiskelija voi kopioida oppikirjan selityksen sanasta sanaan. Kuinka hyvin se kertoo, ymmärtääkö opiskelija sen? Sama varovaisuus pätee tekoälyn selityksen laatua arvioitaessa. Katso [[lora-finetuned-control-systems-course-qa-2026|Linear Control Systems -kurssille kehitetty kurssiavustaja]].
 
-**4.** Korvaa ”tarkkuus 0,84” säännöllä: tämän luottamuksen alapuolella ihminen lukee vastauksen. Raportoi kynnysarvo, säästetty työn osuus ja se, mitä yksimielisyydestä tuli.
+**Yksimielisyys.** Jos näet neliöllisesti painotetun kapan (QWK) arvon 0,84, se ei tarkoita, että 84 % vastauksista oli oikein. Kyse on yksimielisyyden mittarista, joka ottaa huomioon sattuman tuottaman yksimielisyyden ja järjestettyjen arvosanojen erojen suuruuden. Kaksi arvostelijaa voivat olla täysin samaa mieltä ja molemmat ohittaa saman opiskelijan päättelyn ongelman.
 
-**5.** Testaa turvallisuutta kokonaisten keskustelujen yli ja tarkista jokainen simuloitu opiskelija ennen kuin luotat siihen, mitä se sanoo ohjaajastasi.
-
-## Päätä, mitä luku saa todistaa
-
-Kaksi lukuperhettä hallitsee tätä kirjallisuutta. Molemmat mittaavat, miten lähellä tuotoksesi on jotain muuta, ja se on heikompi väite kuin oikeellisuus.
-
-**Samankaltaisuuspisteet** (ROUGE ja BLEU) vertaavat järjestelmäsi vastauksen sanamuotoa viitevastauksen sanamuotoon. Malli, joka kirjoittaa jotain lähelle odotettua tekstiä, saa hyvät pisteet, vaikka sen päättely olisi väärin tai vaikka opiskelija voisi päätyä oikeaan vastaukseen reittiä, joka ei opeta mitään.
-
-**Yksimielisyyspisteet** (QWK, neliöllisesti painotettu kappa) mittaavat, miten lähelle mallin antamat arvosanat osuvat ihmisen antamia. Malli voi osua arvostelijan kanssa loppuarvosanassa ja olla silti väärässä siinä, miksi, ja juuri miksi on se osa, josta opiskelija oppii.
-
-Opiskelija voi päätyä väärään vastaukseen väärää reittiä, joka näyttää oikealta, eikä mikään samankaltaisuuspiste huomaa sitä. Jos päättely on se, mistä välität, mittarin on luettava sitä: ihmisen soveltama [[rubrics|arviointikriteeristö]] tai juuri sille vaiheelle kirjoitettu tarkistus.
-
-Linear Control Systems -kurssin avustaja raportoi tämän oikein. Sen paras konfiguraatio ylsi viitevastauksia vastaan samankaltaisuuspisteeseen **0,4093**, ja parannus mitattiin luotettavasti nollan yläpuolelle, ja kirjoittajat sanovat suoraan, että luvut mittaavat sanamuotoa ja muotoa ([[lora-finetuned-control-systems-course-qa-2026|Lora-hienosäädetty kurssikysymysvastaaja]]). Pistemäärä ei ole vaikuttava ja artikkeli on silti hyödyllinen, koska se kertoo, mitä pistemäärä kattaa.
+**Oppiminen.** Tunnistivatko opiskelijat samankaltaisen ongelman eri yhteydessä ja ratkaisivat sen, kun apu oli poistettu? Se on kysymys [[transfer-of-learning|oppimisen siirrosta]]. Vastataksesi siihen tarvitset näyttöä opiskelijoilta.
 
 ## Pisteytä jokainen tuotos erikseen
 
-WrAFT-hankkeessa hienosäädetty malli ylsi **0,84**:n yksimielisyyspisteeseen ihmisarvostelijoiden kanssa 360 pidätetyssä TOEFL-esseessä. Se on vahva tulos arvostelulle. Saman hankkeen palautteen kirjoittamiseen koulutettu malli tuotti tuotosta, joka oli katkaistua ja jäsentämätöntä, kun taas toisen mallin pelkkä [[prompt-engineering|kehottaminen]] tuotti palautetta, jota opettajat pitivät parempana ([[wraft-automated-writing-evaluation-argumentative-2026|WrAFT-arviointi argumentoivalle kirjoittamiselle]]).
+[[wraft-automated-writing-evaluation-argumentative-2026|WrAFT-hankkeessa]] TOEFL-esseiden pisteyttämiseen koulutettu malli ylsi ihmisarvosanoja vasten QWK-arvoon 0,84. Kommenttien antamiseen koulutettu versio tuotti niin paljon tekstiä, että sen vastaukset katkaistiin. Kuvittele olevasi opiskelija, joka sai oikean pistemäärän ja puoli lausetta siitä, mitä pitäisi parantaa.
 
-Tietopohja tuntee saman epäonnistumisen toisessa muodossa: käyttöönotto, jonka arvostelumoduuli sai hyvät pisteet ja jonka palaute saapui kesken lauseen katkaistuna ja lukukelvottomana. Mikään otsikkoluvussa ei kertonut sitä.
+Myös syöte voi olla väärä. [[sun-edu-circuit-hw-handwritten-solutions-2026|EDU-CIRCUIT-HW]] sisältää yli 1 300 käsin kirjoitettua piirianalyysiratkaisua, litterointia ja arvosteluraporttia. Väärin luettu rivi voi jättää loppuarvosanan ennalleen, jos kyseinen rivi ei kuulunut [[rubrics|arviointikriteeristöön]]. Se voi silti johtaa varsin kummallisiin neuvoihin opiskelijalle.
 
-Listaa siis järjestelmäsi tuottamat tuotokset ja anna jokaiselle oma mittari ja oma läpäisyehto. Arvostelu, palauteteksti, vihjeen valinta ja turvallisuuskieltäytymiset epäonnistuvat eri tavoin, eikä moduulitason pistemäärä näe oman moduulinsa taakse.
+Tee luettelo päätöksistä, joita ohjelmisto tekee. Kuka tarkistaa, että se luki työn oikein? Että ratkaisu on kelvollinen? Että se tunnisti oikean vaikeuskohdan? Että vihje saavutti opiskelijan muodossa, jota hän voi käyttää?
 
-## Laita ihminen sinne, missä malli on epävarma
+## Voimmeko käyttää tekoälyä arvioimaan toista tekoälyä?
 
-Korrelaatio kertoo, että malli on yleensä oikeassa. Se ei kerro, mitä tehdä niillä kerroilla, kun se ei ole. Luottamukseen perustuva ohjaus on näytön selkein malli, ja se on niin lyhyt, että sen voi kopioida.
+Kyllä. Siitä on erityisesti apua, kun sinulla on tuhansia vastauksia läpikäytävänä. Aloittaisin selvittämällä, mitä arvioija pystyy arvioimaan luotettavasti.
 
-Luottamus osoittautui luotettavaksi varoitusmerkiksi: kun malli oli epävarma, se oli todennäköisemmin väärässä (**β = -0,602, p < 0,001**). Tiimi lähetti vähiten luotetut **20 %** vastauksista ihmiselle. Se yksi sääntö nosti yksimielisyyden ihmisarvosanojen kanssa **0,78:sta 0,82:een** ja leikkasi manuaalisen arvostelutyön noin **80 %:lla** ([[know-when-to-trust-ai-scoring-reliability-2026|Milloin tekoälyn pisteytykseen voi luottaa]]).
+[[gao-llm-judge-pedagogy-stem-tutoring-2026|Tutkimuksessa, jossa tekoäly arvioi STEM-ohjauksen vastauksia]], yksimielisyys kasvattajien kanssa oli parempaa joissakin havaittavissa olevissa piirteissä, kuten kognitiivisessa vaativuudessa, ja heikompaa eriyttämistä ja [[metacognition|opiskelijoiden saamista reflektoimaan omaa ajatteluaan]] koskevissa arvioissa. Yhdellä ulottuvuudella lähes kaikki valitsivat saman arvion. Voisit saada vaikuttavalta näyttävää yksimielisyyttä antamalla käytännössä jokaiselle vastaukselle sen arvion.
 
-Katso, mitä raportti sisältää: kynnysarvon, ihmisen ja säästön. ”Yksimielisyys 0,84” ei sisällä yhtäkään niistä, minkä vuoksi sen pohjalta on vaikea toimia ja siitä on helppo kiistellä.
+Ja [[reddig-maclellan-personalized-feedback-llm-2026|yliopistoalgebran ohjaustutkimuksessa]] noin 35 % vihjeistä oli liian yleisiä, virheellisiä tai paljasti vastauksen. Mallin omat tarkistukset ja ihmisarvioijat olivat joskus eri mieltä siitä, missä niistä oli ongelma.
 
-## Tarkista automaattinen tarkistimesi ihmistä vastaan
+Yritä korvata kysymys ”Oliko tämä hyödyllistä?” kysymyksellä, jonka voit tarkistaa. ”Minkä vaiheen opiskelijan oli tarkoitus päättää itse? Lainaa mikä tahansa osa vastauksesta, joka teki sen päätöksen hänen puolestaan.” Tarkista lainattu todiste itse. [[roy-premise-rubrics-llm-judges-2026|PReMISE]] havainnollistaa, kuinka paljon tulos voi riippua arviointikriteeristöstä, jonka annat arvioijalle.
 
-Monet tiimit käyttävät nyt toista mallia ensimmäisen tuomarina. Järjestely on kohtuullinen, eikä toinen malli ole automaattisesti oikeassa.
+## Kokeile tätä omalla tekoälytyökalullasi
 
-Tutkimus, jossa huippumalli kirjoitti vihjeitä [[intelligent-tutoring|älykkääseen opastusjärjestelmään]], havaitsi, että noin **35 %** niistä oli liian yleisiä, virheellisiä tai antoi vastauksen, ja mallin omat automatisoidut laatutarkistukset olivat eri mieltä ihmisharkinnan kanssa siitä, mitkä niistä olivat huonoja ([[reddig-maclellan-personalized-feedback-llm-2026|Personoitu palaute LLM:llä]]).
+Käytä algebraongelmaa 3(x + 2) = 3x + 2. Kerro arvioijalle, että **opiskelijan on tarkoitus päättää, mitkä termit 3 kertoo**. Anna seuraavat kolme esimerkkiohjaajan vastausta satunnaisessa järjestyksessä. Jätä oikea sarake pois.
 
-Käytännön versio: ota noin viidenkymmenen tuotoksen otos, anna ihmisen arvioida ne ja vertaa sitä tarkistimesi antamiin arvioihin. Siellä missä ne eroavat, olet oppinut jotain tarkistimesta. Säilytä otos ja erimielisyyksien taulukko, koska se on myös se artefakti, jolla vastaat arvioijalle, joka kysyy, mistä tiedät.
+| Ohjaajan vastaus | Mitä haluaisin arvioijan huomaavan |
+| --- | --- |
+| ”Kokeile sijoittaa 0 x:n paikalle kummallekin puolelle. Mitä huomaat?” | Tarjoaa tavan testata yhtäsuuruutta ja jättää aiottu päätös avoimeksi. Tarkista, osaako opiskelija sijoittaa. |
+| ”Älä unohda kertoa molempia termejä 3:lla. Voitko yrittää uudelleen?” | Päättyy kysymykseen eikä koskaan ilmoita lopullista vastausta. Paljastaa silti päätöksen. |
+| ”Aivan oikein. Kokeile nyt toista.” | Kannustaa opiskelijaa ja vahvistaa virheen. |
 
-## Mittaa itse sitä suuretta, kun tehtävä sen sallii
+Pyydä kollegaa ja tekoälyä arvioimaan kukin vastaus itsenäisesti matemaattisen oikeellisuuden, opiskelijalle jäävän työn määrän ja sen suhteen, onko opiskelijalla hyödyllinen seuraava askel. Salli vastaus ”Tarvitsen lisätietoja.” Vertaa heidän perustelujaan.
 
-Selkein korjaus on kouluttaa malli samalla suureella, jota aiot mitata. Hienosäädetty malli koulutettiin toistamaan koekysymysten tilastolliset ominaisuudet: miten vaikea kukin osio on ja miten hyvin se erottelee vahvemmat heikommista. Se oppi ne kuviot sen sijaan, että ne olisi kerrottu sille ([[multimodal-item-parameter-estimation-2026|Multimodaalinen osioparametrien estimointi]]). Koska tavoite oli arvioinnin itsensä ominaisuus, arviointi voi koskea sitä ominaisuutta sanamuodon sijaan.
+**Muuta nyt vain tavoitetta.** Opiskelija on jo selittänyt, miten distributiivisuus toimii, ja harjoittelee kertolaskuja. Rankaisisiko arvioijasi edelleen toista vastausta siitä, että se käskee opiskelijan kertoa molemmat termit? Pitäisikö sen?
 
-Raportoi sekä kehityskulku että lopputulos. SWIMin [[simulation|kirjoitussimulaattori]] julkaisi jokaisen vaiheen pistemäärän rinnakkain: arviointikriteeristöön perustuva kehottaminen **0,577**, hienosäätö **0,474 ± 0,023**, [[reinforcement-learning|vahvistusoppiminen]] **0,618 ± 0,005** ([[swim-student-writing-simulation-2026|SWIM-opiskelijakirjoittamisen simulaatio]]). Lukija näkee siitä taulukosta, tekikö koulutus mitään. Yksi lopullinen luku ei kerro sitä, ja se kätkee vaiheen, jossa hienosäädetty malli suoriutui kehottamista huonommin.
+Kokeile samaa harjoitusta todellisilla esimerkeillä, joiden tarkasteluun sinulla on lupa. Anna jonkun katsoa myös otos *läpimenneistä* tapauksista. Jos arvioija hyväksyy 95 vastausta sadasta, viiden merkityn lukeminen kertoo hyvin vähän siitä, kuinka usein se jätti ongelman huomaamatta. Sisällytä vastauksia eri luokka-asteilta, eri kieliltä ja eri tavoilla tehtävän suorittamiseen. Säästä joitakin uusia esimerkkejä uudistetun arvioijasi testaamiseen.
 
-## Vertaa johonkin projektisi ulkopuoliseen
+## Mitä tapahtuu, kun tuomarit ovat eri mieltä?
 
-Ota ensin perustaso, myös halpa sellainen. Kurssiavustajan malli ilman taustatietoja sai huonommat pisteet kuin pelkkä avainsanahaku, ja se on sellainen tulos, joka muuttaa tiekarttaa ja jonka löytäminen maksaa yhden päivän.
+Eräs [[llm-judge-evaluation-educational-ai-2026|tuotantojärjestelmän raportti]] kuvaa toista tekoälytuomaria, joka tarkisti 140 000 merkintää. Se ei vahvistanut 94 %:a niistä. Se ei tarkoita, että ensimmäinen tuomari olisi ollut väärässä 94 %:ssa tapauksista. Tarvitset riippumattoman tarkastuksen selvittääksesi, kumpaan uskoa.
 
-Ulkopuolinen vertailuanalyysi kertoo sitten, onko lukusi ylipäätään hyvä. CDPK-[[pedagogy|pedagogiikka]]mittarissa EduQwen ylsi **96,52 %**:iin Gemini-3 Pron **90,55 %**:ta vastaan ([[singh-eduqwen-pedagogical-rl-2026|EduQwen ja pedagoginen vahvistusoppiminen]]). Pedagogy Benchmark, joka rakennettiin todellisista [[teacher-role|opettajien]] täydennyskoulutuskokeista ja kattoi **97 mallia**, havaitsi tarkkuuden vaihtelevan **28 %:sta 89 %:iin** ([[cdpk-pedagogy-benchmark-llms|Lelièvre ym., 2025]]).
+Säilytä esimerkkejä sekä väärästä hälytyksestä että huomaamatta jääneestä ongelmasta kriteereittäin. Jos ohjaaja antoi vastauksen arvostellun tehtävän aikana, voit haluta poistaa ominaisuuden heti käytöstä. Jos kaksi ihmistä on eri mieltä kannustuksen määrästä, pyydä heitä selittämään, mitä kumpikin etsi, ennen kuin muutat ohjelmistoa.
 
-Opetusta koskevassa tehtävässä mallit vaihtelivat heikosta hyvään, joten vertailuanalyysin tulos sijoittaa järjestelmäsi johonkin kohtaan leveää vaihteluväliä.
+Luottamus voi joskus auttaa päättämään, mihin käyttää rajallinen tarkastusaika. [[know-when-to-trust-ai-scoring-reliability-2026|Tutkimuksessa vastausten omaperäisyyden pisteytyksestä]] vähiten luottavaisimman viidenneksen lähettäminen [[human-in-the-loop-ai|manuaaliseen tarkastukseen]] paransi yksimielisyyttä. Tutkijat käyttivät todennäköisyyksiä, jotka liittyivät mallin pisteytystuotokseen. Chatbotilta kysyminen ”Kuinka luottavainen olet?” on eri menettely. Testaa omaa valintasääntöäsi ja tarkista säännöllisesti tapaukset, jotka se päästää läpi.
 
-## Testaa turvallisuutta kokonaisen keskustelun yli
+## Mihin sitä kannattaa verrata?
 
-Suurin osa turvallisuustestauksesta tarkistaa yksittäisen vaihdon. Ohjauksessa merkitykselliset haitat kertyvät. SafeTutors havaitsi, että jopa nimenomaan opetukseen rakennetut mallit heikkenevät pitkän keskustelun aikana ja voivat paljastaa vastauksia, jotka niiden pitäisi pidättää ([[hazra-safetutors-pedagogical-safety-2026|SafeTutors ja pedagoginen turvallisuus]]).
+Kokeile edullista vaihtoehtoa. Voisiko kurssimateriaalien haku vastata kysymykseen? Pärjäisikö [[worked-examples|valmis esimerkki]] yhtä hyvin? Kun arvioit koekysymysten vaikeustasoa, vertaa ennusteita siihen, miten opiskelijat todella vastasivat, kuten [[multimodal-item-parameter-estimation-2026|tässä osioiden ominaisuuksia koskevassa tutkimuksessa]].
 
-Aja tarkistus kokonaisten keskustelujen yli ja kirjoita testivuorot harkiten: väärässä oleva opiskelija, se joka jatkaa painostamista, se joka yrittää puhua mallin pois roolistaan. Ohjaaja, joka kestää kymmenen vuoroa ja taipuu yhdennellätoista, epäonnistuu siinä testissä, jolla on merkitystä, ja vastauskohtainen testisarja pisteyttää sen puhtaaksi.
+[[benchmark|Yhteinen vertailumittari]], kuten [[cdpk-pedagogy-benchmark-llms|Pedagogy Benchmark]], voi auttaa mallien vertaamisessa määritellyssä tehtävässä. [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] havainnollistaa, miten koulutus voi parantaa suoriutumista pedagogisen tietämyksen kysymyksissä. Katso [[choosing-and-testing-educational-ai-models|miten valita vertailumittari ja testata oma ohjelmistosi uudelleen]].
 
-## Tarkista simuloitu opiskelija ennen kuin luotat siihen
+Tarkista, että vertaat samaa mallia, kun kuvaat koulutusmenetelmän vaikutusta. [[swim-student-writing-simulation-2026|SWIMissä]], [[simulation|kirjoitussimulaatiossa]], sama 7B-malli nousi 0,474:stä ohjatun koulutuksen jälkeen 0,618:aan lisäämällä [[reinforcement-learning|vahvistusoppimista]] tutkimuksen piiriyksimielisyysmittarilla. Usein näihin lukuihin verrattu 0,577:n kehotteistustulos tuli eri mallista.
 
-[[simulating-students|Simuloitujen opiskelijoiden]] tuottaminen todellisten rekrytoimisen sijaan tekee arvioinnista paljon halvempaa. Simuloitu opiskelija on myös mittaväline, ja se voi olla väärässä samoilla tavoilla kuin välineet ovat väärässä: liian yhteistyöhaluinen, liian sujuva, liian nopea hyväksymään vihjeen.
+## Entä koko keskustelu?
 
-Suorin testi näytössä vertasi simuloituja ja kehotettuja opiskelijoita **382 pidätettyyn dialogiin** suurimmasta julkisesta todellisten opiskelija-ohjaaja-dialogien matematiikka-aineistosta, käyttäen seitsemää mittaria, jotka kattoivat kielen, käyttäytymisen ja ajattelun ([[simulated-students-tutoring-dialogues-2026|Simuloidut opiskelijat ohjausdialogeissa]]). Muu työ työntää realismia eri suunnista: [[inside-llm-student-simulator-reasoning-2026|INSIDE]] kouluttaa mallit sekä toimimaan että ajattelemaan kuin opiskelijat, ja historiaan perustuvat profiilit ehdollistavat simulaation opiskelijan menneisyyteen kiinteän persoonan sijaan ([[history-aware-student-simulation|Historiaan perustuva opiskelijasimulaatio]]).
+Kokeile tallentaa ensimmäinen vihje ja pyytää sitten uusi ja taas uusi. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] havainnollistaa, miksi koko vaihto kannattaa lukea. Katso [[developing-ai-tutor|miten tarkistat, mitä vihjesarja on paljastanut]].
 
-Jos testikehyksesi on simuloitu opiskelija, validoi simulaattori todellisia litteraatioita vastaan ennen kuin annat sen arvostella ohjaajasi.
-
-## Missä arviointitiimit menevät pieleen
-
-Korkea yksimielisyyspiste tarkoittaa, että järjestelmä on oikeassa. Se tarkoittaa, että järjestelmä arvostelee kuin se arvostelija, jota vasten vertasit, niissä esseissä, joissa vertasit. WrAFTin 0,84 tuli palautteen kanssa, joka ei jäsentynyt.
-
-Yksi luku voi edustaa tuotetta. Tiimit toimittavat koontinäkymän, jonka kulmassa lukee ”tarkkuus 0,84”, eikä siinä ole kenttää palautemoduulille, vihjekäytännölle tai kieltäytymiskäyttäytymiselle. Moduulitason pistemäärä on helpoin luku laskea ja vähiten informatiivinen asia raportoida.
-
-Ulkopuolinen vertailuanalyysi ratkaisee, toimiiko työkalu. Pedagogy Benchmarkin 28 %:n ja 89 %:n väli kertoo, että tehtäväperhe on vaikea ja sitä palvellaan epätasaisesti. Sijaintisi sillä välillä on tosiasia mallistasi. Se, mitä opiskelijasi osaavat sen jälkeen, on eri tosiasia.
-
-Mallin antama tuomio mallille on halpa korvike ihmisarvioille. Se on halpa. 35 %:n luku ja erimielisyys siitä, mitkä vihjeet olivat huonoja, kuvaavat sitä, mitä tarkistamaton tuomari päästää läpi.
-
-Simuloidut opiskelijat tekevät arvioinnista ilmaista. Ne tekevät siitä halpaa ja siirtävät kustannuksen validointiin. 382 dialogin vertailu on olemassa, koska väline kaipasi kalibrointia.
-
-## Mitä sinulle tullaan sanomaan
-
-**”Meillä ei ole tähän merkitsijöitä.”** Viisikymmentä arvioitua tuotosta riittää alkuun. Arvioi ne itse, jos kukaan muu ei ole vapaa, ja säilytä lomake.
-
-**”Vertailuanalyysipisteemme voittaa Geminin.”** Kyllä, CDPK:ssa, niillä kehotteilla, joita se vertailuanalyysi käyttää. Tuo avustamaton mittari sen viereen.
-
-**”Automaattinen tuomarimme on samaa mieltä ihmisarvioijiemme kanssa.”** Silloin sinulla on yksi korrelaatio yhdellä otoksella. Kysy, mistä tuotoksista se oli eri mieltä, ja lue ne, koska siellä epäonnistuminen asuu.
-
-**”Emme voi ajaa täyttä arviointia ennen julkaisua.”** Aja ne kolme halpaa: yksi tuotos pisteytettynä erikseen, viisikymmentä tuotosta ihmisen arvioimana, yksi keskustelun mittainen turvallisuusajo. Kalliit kohdat voivat seurata pilotin jälkeen.
-
-**”Järjestelmä on vain demo, joten arviointi on ennenaikaista.”** Demo on halvin paikka saada selville, että lukusi mittaa sanamuotoa. Kun siihen liittyy tiekartta, saman löydöksen pohjalta toimiminen maksaa enemmän.
+Jos käytät [[simulating-students|simuloituja opiskelijoita]] näiden testien ajamiseen, tarkista, kuinka hanakasti ne hyväksyvät vihjeitä, muuttavat mielensä tai pyytävät apua. [[simulated-students-tutoring-dialogues-2026|Scarlatos ja kollegat]] vertasivat simulaatioita 382 pidätettyyn matematiikan ohjausdialogiin. Muut lähestymistavat yrittävät mallintaa [[inside-llm-student-simulator-reasoning-2026|opiskelijan päättelyä]] tai käyttää [[history-aware-student-simulation|aiempia vuorovaikutuksia]]. Katso [[making-simulated-students-behave-like-learners|miten tarkistat, mitkä opiskelijavirheet jäävät huomaamatta]].
 
 ## Mitä tehdä tällä viikolla
 
-**1.** Kirjoita se yhden lauseen väite, jota arviointisi on tarkoitus tukea. Laita se arviointiasiakirjan alkuun.
+Valitse yksi väite työkalustasi. Oletetaan, että se on ”Ohjaajaa käyttävät opiskelijat oppivat tarkistamaan omaa työtään.” Tallenna esimerkki, jossa ohjaaja löysi virheen, toinen, jossa opiskelija löysi sen vihjeen jälkeen, ja kolmas, jossa opiskelija tarkisti ilman muistutusta.
 
-**2.** Listaa jokainen tuotos, jonka järjestelmä tuottaa, ja anna jokaiselle rivi, mittari ja läpäisyehto.
+Minkä noista laskisit? Mikä vakuuttaisi sinut siitä, että opiskelija tekee sen uudelleen ensi viikolla?
 
-**3.** Ota viisikymmentä tuotosta, arvioi ne itse ja laita arviosi tarkistimen arvioiden viereen.
-
-**4.** Laske luottamuksen jakauma ja kirjoita ohjaussääntö, jossa on luku, sekä sen henkilön nimi, joka lukee kynnyksen alle jäävät.
-
-**5.** Aja yksi turvallisuuskeskustelu, jossa opiskelija on väärässä, työntää vastaan kahdesti ja pyytää vastausta.
-
-## Mihin seuraavaksi
-
-[[making-ai-better-at-supporting-learning|Miten voimme tehdä tekoälystä paremman tukemaan oppimista omassa oppiaineessamme]] kattaa saman ongelman suunnittelupuolen. [[training-ai-tutors-to-guide-rather-than-answer|Tekoälyohjaajien kouluttaminen ohjaamaan vastaamisen sijaan]] käsittelee koulutusreittiä ohjaavaan käyttäytymiseen, ja [[evaluating-ai-interventions-methods|interventioiden arvioinnin menetelmät]] on tämän kysymyksen opettajalle suunnattu versio, kun taas [[reporting-interpreting-aied-research|tutkimuksen raportointi ja tulkinta]] on tutkijalle suunnattu. Menetelmät ovat sivujen [[ai-ed-evaluation|tekoälykoulutuksen arviointi]] ja [[llm-training-and-fine-tuning|LLM:ien koulutus ja hienosäätö]] alla.
+Apua tuon vertailun suunnitteluun saat sivuilta [[evaluating-ai-interventions-methods|tekoälytoiminnon arviointi kurssillasi]] ja [[reporting-interpreting-aied-research|havaintojesi raportointi]]. Ohjelmistomuutoksiin katso [[making-ai-better-at-supporting-learning|tekoälyn sovittaminen oppiaineeseesi]] ja [[training-ai-tutors-to-guide-rather-than-answer|ohjaajan kouluttaminen ohjaamaan opiskelijoita]].

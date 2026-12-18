@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: "resources/learning-commons"
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Kayan aikin AI na buɗaɗɗen tushe don samfuran ilimi: taswirar ilimi ta maʼaunai da manhajoji, masu kimantawa don ba da maki ga fitowar LLM, ƙwarewar wakilai marasa dogaro kan takamaiman samfuri don ayyukan malamai, da Curriculum Sync don loda manhajoji cikin tsarin sarrafa koyo."
@@ -14,7 +14,7 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -38,7 +42,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Ba da maki ga fitowar da aka ƙirƙira kafin ɗalibai su gan ta.** **Evaluators** suna auna sifofin [[llm|fitowar LLM]] — rikitaccen rubutu, [[feedback|amsa]], daidaitawa da maʼauni da ƙwarewar dawwama — kuma ana fitar da su a matsayin SDK na Python da TypeScript a npm da PyPI. A aikace suna aiki a matsayin duba koma-baya idan prompt ko samfuri ya canza, a matsayin kwatance tsakanin samfuran da ake laʼakari, ko a matsayin tacewa kan abubuwan da aka ƙirƙira da bayaninsu.
 
-**Haɗa aikin malami cikin ƙunshi.** **Agent Skills** suna haɗa umarni, nassoshi da [[guardrails|shingen kariya]] cikin buɗaɗɗen tsari marar dogaro kan takamaiman samfuri: gwajin fahimta, bambance-bambancen darasi mataki-mataki, shirin darasi da ya daidaita da maʼauni, da shirya darasi. Ana iya jefa su cikin tsarin wakili ko karanta su a matsayin samfuran aiki na yadda ake buƙatar tsari mai yawa don aikin aji mai dogaro.
+**Haɗa aikin malami cikin Ƙwarewar Wakilai.** Learning Commons yana wallafa [Agent Skills](https://github.com/learning-commons-org/agent-skills), ƙwarewa buɗaɗɗiya marasa dogaro kan takamaiman samfuri da ke taimaka wa mataimakan AI su samar da kayan koyarwa na K-12 da suka dace da maʼauni ta hanyar haɗa umarni, nassoshi, da [[guardrails]], don wani aikin malami na musamman. Rukunin na yanzu ya ƙunshi ayyuka biyar: samar da gajeren gwajin lissafi na fahimta, duba da gyara shirin darasi da ke akwai bisa maʼaunin da yake ambata, bambance darasi zuwa matakin ƙasa/a tsakiya/sama na ƙwarewa, ƙirƙirar shirin darasi da ya dace da maʼauni, da shirya malami ya yi tsammanin matsalolin ɗalibai a wani darasin da ke akwai. Ƙwarewar tana amfani da buɗaɗɗen tsarin Agent Skills — ana iya shigar da ita da `npx skills add learning-commons-org/agent-skills` kuma ana amfani da ita a Claude Code, Cursor, ko Codex — kuma tana iya jawo bayanai daga Taswirar Ilimi ta hanyar uwar garken MCP na zaɓi. Rumbun ajiyar ya haɗa da ma'aunin kimantawa a cikin `evals/`, kuma [takardun bayani](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) suna bayyana ƙwarewar da wuraren amfani; an haɗa ƙwarewar farko da ma'aunin tare da Anthropic.
 
 **Matsar da manhaja cikin tsarin sarrafa koyo.** Curriculum Sync shine matakin dandamali da ke mai da taswirar maʼauni zuwa wani abu da kwas zai iya amfani da shi a cikin LMS.
 

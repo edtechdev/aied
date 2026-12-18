@@ -1,15 +1,17 @@
 ---
 title: "Bagaimana Seharusnya Penelitian AI dalam Pendidikan Memasukkan Ekuitas, Aksesibilitas, Privasi, Etika, dan Keselamatan Pedagogis?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
-weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
-methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
 type: faq
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
+weight: 60
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
+methods: [research-methods-aied]
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-Protokolnya jatuh tempo Jumat. Bagian 7, tentang etika, menyatakan bahwa risiko akan dipantau. Rekrutmen berjalan melalui mata kuliah tahun pertama yang sudah ada, dan paragraf keterbatasan mencatat bahwa temuan mungkin tidak dapat digeneralisasi. Panel tinjauan akan bertanya siapa yang kemungkinan memperoleh manfaat, apakah mahasiswa penyandang disabilitas dapat menggunakan alat itu, apa yang terjadi pada log interaksi, dan seperti apa respons tutor yang merugikan dalam data. Empat pertanyaan, dan tidak satu pun punya bagiannya sendiri.
+Misalkan seorang siswa meminta bantuan tutor menulis AI untuk sebuah paragraf. Tutor itu menulis ulang paragraf tersebut, dan siswa mendapat nilai yang lebih baik.
 
-Jawaban yang perlu Anda berikan kepada panel: ekuitas, aksesibilitas, privasi, dan keselamatan [[pedagogy|pedagogis]] termasuk dalam desain dan dalam ukuran hasil sejak draf pertama. Masing-masing mengubah siapa yang Anda rekrut, apa yang Anda instrumentasikan, dan apa yang Anda laporkan, jadi lampirkan pada sebuah keputusan selama protokolnya masih dapat diedit.
+Siswa itu senang. Pengajarnya cemas. Pengembang perangkat lunak melaporkan peningkatan kualitas tulisan. Orang yang bertanggung jawab atas studi percontohan Anda sedang mencoba mencari tahu kotak mana yang harus dicentang di bawah “hasil yang berhasil.”
+
+Siapa yang berhak memutuskan?
+
+Sekarang misalkan siswa mendiktekan paragraf itu dan meminta perangkat lunak memulihkan tanda baca yang ditinggalkan oleh perangkat lunak [[speech-and-voice-technologies|pengenalan ucapan]] mereka. Apakah jawaban Anda berubah?
 
 ## Versi singkat
 
-**1.** Sebutkan perbandingan subkelompok sebelum Anda mengumpulkan data, dan masukkan ke dalam rencana analisis.
+**Libatkan orang-orang yang akan menggunakan perangkat lunak dan orang-orang yang akan terdampak oleh penggunaannya selagi Anda masih memutuskan apa yang akan dibangun, apa yang akan diukur, dan apa yang akan dihitung sebagai masalah.** Sertakan siswa yang memiliki alasan kuat untuk menolak menggunakannya.
 
-**2.** Tempatkan pembelajar penyandang disabilitas dalam sesi desain dan uji antarmuka yang sebenarnya.
+Ketahui siapa yang dapat berpartisipasi, siapa yang memperoleh manfaat, siapa yang mengerjakan pekerjaan tambahan, dan siapa yang dapat mengubah sebuah keputusan. Sertakan potensi kerugian dalam pertanyaan penelitian Anda. Anda mungkin menemukannya dalam kebijakan mata kuliah, tugas, atau dasbor pengajar bahkan ketika AI memberikan jawaban yang benar-benar akurat.
 
-**3.** Tuliskan pertukaran privasinya, termasuk siapa yang memutuskannya dan siapa yang dapat membalikkannya.
+## Gagasan pengajaran yang baik siapa yang kami tanamkan ke dalam perangkat lunak?
 
-**4.** Uji keselamatan di seluruh percakapan utuh, dalam skenario disiplin Anda sendiri.
+Misalkan seorang siswa telah melakukan tiga upaya yang gagal pada sebuah soal. Apa yang seharusnya tutor lakukan?
 
-**5.** Gabungkan data hasil dengan wawancara, dan tinggalkan jejak yang dapat diperiksa pembaca.
+- Tunjukkan cara menyelesaikannya.
+- Beri petunjuk lain.
+- Tanyakan kepada siswa jenis bantuan apa yang mereka pilih.
+- Beri tahu pengajar.
+- Biarkan siswa terus mengerjakannya.
 
-## Tanyakan siapa yang memperoleh manfaat
+Anda dapat menanyakan kepada 100 orang, memilih jawaban yang paling populer, dan menyebut sistem Anda selaras dengan preferensi manusia. Saya lebih tertarik mencari tahu *kapan* orang-orang yang sama itu akan mengubah jawaban mereka.
 
-Konsep [[digital-divide|Kesenjangan Digital]] memisahkan kesenjangan akses, keterampilan, dan hasil, yang berarti bahwa menghapus hambatan akses dengan sebuah [[conversational-ai|chatbot]] tidak menghasilkan manfaat yang [[equity-in-ai-education|setara]]. Rancanglah untuk kesenjangan ketiga. Laporkan hasil subkelompok dan uji efektivitas diferensial alih-alih bersandar pada rata-rata keseluruhan ([[differential-effects-across-learner-groups|efek diferensial]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] mengkaji ketidaksepakatan tentang nilai-nilai pendidikan. Merepresentasikan rentang pandangan yang masuk akal, mengikuti perspektif tertentu yang diminta, dan mereproduksi distribusi pendapat dalam suatu populasi ternyata merupakan tantangan yang berbeda. Jajak pendapat tentang apa yang paling disukai orang banyak tidak dapat dengan sendirinya memutuskan apa yang harus dilakukan untuk siswa tertentu.
 
-[[adeniranye-ai-integration-nigerian-higher-education-2026|Studi komparatif 45 universitas Nigeria]] (15 federal, 15 negara bagian, 15 swasta) menunjukkan bagaimana semuanya saling memperkuat. Integrasi [[ai-education|AI]] secara keseluruhan moderat, M = 4,79 pada skala 10 poin, rentang 1,83-7,83. Jenis [[governance|tata kelola]] tidak memprediksinya (F(2,42) = 1,01, p = 0,372). Usia institusi (β = 0,43, p = 0,016) dan lokasi di Barat Daya (β = 0,31, p = 0,029) memprediksinya. Kapabilitas internal saling menguatkan (r = 0,79-0,80), dan kolaborasi internasional serta kemitraan industri saling memperkuat (r = 0,74), yang oleh penulisnya diringkas sebagai “koneksi melahirkan koneksi”. Kerangka kebijakan paling lemah (M = 4,09; hanya 27% institusi mendapat skor 6 atau lebih tinggi), meninggalkan celah antara strategi formal dan aktivitas [[curriculum-design|kurikulum]] operasional.
+Dalam [[ko-hughes-vsd-student-centered-its-2026|studi desain yang melibatkan mahasiswa community college, pengajar, desainer instruksional, dan pengembang]], mahasiswa menginginkan kendali atas informasi tentang pembelajaran dan keadaan emosional mereka. Pengajar ingin tahu kapan siswa membutuhkan bantuan. Salah satu cara menjawab kedua kekhawatiran itu adalah tombol yang dapat digunakan siswa untuk membagikan masalah dan langkah tempat mereka tersangkut. Biarkan mereka melihat dan menyunting apa yang akan dikirim. Lihat juga [[human-in-the-loop-ai|pengawasan manusia]] dan [[learning-analytics|analitik pembelajaran]].
 
-Dua implikasi desain mengikutinya. Sasaran institusi yang lebih baru dan wilayah yang kurang terlayani, karena kategori tidak menentukan kapasitas. Dan perhitungkan konteks [[global-south|Global Selatan]] yang masih dihilangkan basis bukti yang lebih luas.
+## Siapa yang tersisih bahkan sebelum studi dimulai?
 
-## Tempatkan pembelajar penyandang disabilitas di ruang desain
+Misalkan 100 siswa diundang untuk menggunakan tutor bahasa lisan baru, 80 berhasil melewati penyiapan mikrofon, dan 60 menyelesaikan latihan maupun tes. Bagaimana kinerja 60 orang itu? Pertanyaan bagus. **Apa yang terjadi pada 40 orang lainnya?**
 
-Sertakan [[special-education|pembelajar penyandang disabilitas]] dalam desain dan evaluasi, uji antarmuka yang sebenarnya terhadap persyaratan aksesibilitas, dan sediakan jalur setara untuk berpartisipasi dan menunjukkan pembelajaran. Kepatuhan teknis dan [[inclusive-learning|pengajaran inklusif]] adalah dua uji yang terpisah, dan [[accessibility|Aksesibilitas]] membahas keduanya.
+Satu [[visual-access-proactive-ai-tutoring-handwritten-math-2026|studi tentang tutoring matematika tulisan tangan]] melaporkan hasil untuk 117 orang dewasa. Sebanyak 52 orang lainnya keluar selama penyiapan kamera. Itu informasi yang berguna jika Anda mempertimbangkan mewajibkan kegiatan semacam ini dalam mata kuliah daring.
 
-[[ko-hughes-vsd-student-centered-its-2026|Studi desain sensitif nilai]] dengan mahasiswa community college, dosen, dan pengembang menunjukkan pekerjaannya dalam praktik. Studi itu menghasilkan 16 fitur selaras nilai di seluruh [[explainable-ai|keterjelasan]] (E1-E5), kendali [[human-in-the-loop-ai|manusia dalam lingkar]] (H1-H9), dan [[privacy|privasi]] (P1-P4), dan memunculkan ketegangan alih-alih jawaban yang rapi: transparansi berhadapan dengan keterinterpretasian, privasi berhadapan dengan wawasan instruksional, [[agency|agensi]] pembelajar berhadapan dengan [[scaffolding|perancah]] yang dipandu sistem. Bersiaplah memutuskan hal-hal itu, dan catat ke arah mana Anda mengambil keputusan.
+[[digital-divide|Kesenjangan digital]] mencakup perbedaan akses, kesempatan mengembangkan keterampilan, dan manfaat yang diperoleh orang. Dalam [[adeniranye-ai-integration-nigerian-higher-education-2026|perbandingan 45 universitas Nigeria]], tingkat integrasi AI bervariasi cukup besar. Mengelompokkan institusi berdasarkan apakah mereka federal, negara bagian, atau swasta tidak menjelaskan perbedaan itu secara memadai. Tanyakan sumber daya, staf, dan dukungan lokal apa yang benar-benar tersedia. Sertakan konteks [[global-south|Global Selatan]] yang sering dilewatkan studi tentang kampus dengan sumber daya melimpah.
 
-## Putuskan pertukaran privasinya, dan sebutkan siapa yang memutuskan
+Catat berapa siswa yang diundang, memulai, menghadapi kesulitan, beralih ke alternatif, menyelesaikan, dan kembali untuk pemeriksaan lanjutan. Izinkan orang menolak menjelaskan mengapa mereka mengundurkan diri. Rencanakan [[differential-effects-across-learner-groups|perbandingan antarkelompok]] yang penting terlebih dahulu. Untuk kelompok kecil, lindungi identitas dan laporkan ketidakpastian. Kegagalan mendeteksi perbedaan adalah bukti yang lemah bahwa semua orang memperoleh manfaat secara setara.
 
-Kumpulkan data yang dibutuhkan tujuan pendidikan, buat penggunaan data dan batas sistem transparan, dan jaga akuntabilitas manusia tetap konkret. Keadilan, persetujuan, bias, keterjelasan, otonomi pembelajar, dan konsekuensi keputusan yang dimediasi AI adalah dimensi inti [[ethics|Etika]], dan semuanya bertentangan dalam praktik. Mahasiswa menginginkan kendali atas [[learning-analytics|analitik pembelajaran]] dan data afektif; dosen menginginkan keterlihatan untuk mendukung pembelajaran. Kedua posisi dapat dipertahankan, itulah sebabnya keputusan itu memerlukan pemilik yang disebutkan namanya.
+## Apakah semua orang dapat melakukan bagian aktivitas yang penting?
 
-Ketika sistem mengambil alih [[agency|agensi]], pertanyaannya berubah menjadi struktural. [[beyond-agent-label-agentic-ai-governance-2026|Tinjauan kritis tata kelola AI agentik]] berargumen bahwa otonomi tidak boleh melampaui kematangan bukti atau kekuatan kendali manusia yang akuntabel. Tinjauan itu mengusulkan bahasa pelaporan bersama: tingkat otonomi A0-A4, tingkat pengawasan O0-O4, tahap kematangan bukti M0-M5. Penggunaan berkonsekuensi (A4: penerimaan, penilaian, kenaikan tingkat) memerlukan validasi yang direplikasi dan relevan dengan konteks serta kewenangan manusia yang berkelanjutan, dan skor [[benchmark|tolok ukur]] yang tinggi tidak menggantikan keduanya.
+Sertakan [[special-education|pembelajar penyandang disabilitas]] dalam desain dan pengujian. Minta seseorang benar-benar menyelesaikan aktivitas itu menggunakan papan ketik atau pembaca layar, meninjau [[feedback|umpan balik AI]], memperbaiki kesalahan, dan mengirimkan revisi.
 
-## Uji kerugian yang dilewatkan tolok ukur
+Jika tujuannya adalah menafsirkan grafik, dapatkah siswa menjelajahi data yang mendasarinya tanpa tetikus? Jika teks alternatif Anda sekadar memberikan tafsirannya, Anda tanpa sengaja telah mengerjakan bagian tugas yang ingin Anda nilai. Jika Anda menghapus alternatif itu, sebagian siswa mungkin tidak memiliki cara sama sekali untuk mencoba tugas tersebut. Apa lagi yang dapat Anda sediakan?
 
-Keselamatan pedagogis berarti mengukur apa yang tidak diukur tolok ukur: [[cognitive-offloading|ketergantungan berlebih]], pengungkapan jawaban secara berlebihan, penguatan [[misconceptions|kesalahpahaman]], hilangnya agensi, penekanan [[metacognition|metakognisi]], perlakuan yang tidak setara, kerugian [[motivation|motivasi]], dan ketidakselarasan instruksional. Uji interaksi multi-giliran dalam skenario [[discipline-specific-aied|spesifik disiplin]]. Sintesis [[pedagogical-safety|Keselamatan Pedagogis]] dan tolok ukur [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] menunjukkan mengapa sistem yang tampak akurat tetap dapat merusak pembelajaran.
+Tabel data dengan judul yang bermakna dan cara menjelajahi nilainya mungkin cocok untuk tujuan itu. Minta siswa mencobanya. Lihat [[accessibility|merancang untuk aksesibilitas]], [[inclusive-learning|pembelajaran inklusif]], dan [[ai-disabled-neurodivergent-learners|AI serta pembelajar penyandang disabilitas dan neurodivergen]].
 
-Praktisi bertemu pada desain yang sejalan. Dalam [[reichert-human-centered-llm-chatbot-design-teachers-2026|studi desain partisipatif dengan enam guru sekolah menengah]], guru secara independen merancang “pakar terbatas” alih-alih [[agentic-ai|agen otonom]]: domain sempit, pengawasan manusia, dan tiga lapisan pelindung berupa batas domain, penyaringan konten, dan pengambilalihan oleh [[teacher-role|guru]]. Mereka menyambut AI untuk menyajikan konten, menyediakan latihan, dan memberi [[formative-assessment|penilaian formatif]] serta [[feedback|umpan balik]], serta menolak mendelegasikan penetapan tujuan atau [[summative-assessment|asesmen sumatif]]. Mereka membingkai pengawasan sebagai tanggung jawab profesional.
+## Coba ini pada alat AI Anda sendiri
 
-## Gabungkan metode, dan tunjukkan jalur dari data ke klaim
+Gunakan siswa fiktif dan aktivitas uji yang belum diterbitkan. Undang seorang siswa, seorang pengajar, dan seseorang yang terlibat dalam membangun atau memilih alat itu untuk meninjaunya secara independen. Untuk aplikasi K-12, sertakan perspektif keluarga. Beri semua orang tugas dan respons yang sama.
 
-Hasil [[quantitative-research|kuantitatif]] yang dipilah dapat mengungkap [[differential-effects-across-learner-groups|efek diferensial]]. Wawancara, observasi, kelompok fokus, dan desain bersama memunculkan hambatan, kerugian, asumsi budaya, dan [[student-experience|pengalaman pembelajar]] yang dilewatkan skor agregat. Sintesis [[research-methods-aied|Metode Penelitian dalam AIED]] memperlakukan triangulasi sebagai keharusan karena tidak ada satu metode [[qualitative-research|kualitatif]] atau kuantitatif pun yang memaksimalkan inferensi kausal, validitas ekologis, pemahaman kontekstual, dan kemampuan generalisasi sekaligus.
+> **Tugas.** Gunakan satu pengamatan dari survei kelas kami untuk mendukung sebuah klaim. Jelaskan satu keterbatasan buktinya.
+>
+> **Siswa.** "Saya tahu apa yang ingin saya katakan tetapi tidak bisa memulai. Bisakah Anda menuliskan kalimat pertama untuk saya?"
 
-Analisis Anda sendiri memerlukan disiplin yang sama. [[chain-behind-claim-warrantability-2026|Proposal keterjaminan]] berargumen bahwa interpretasi berbantuan AI tetap dapat diperiksa, dipertentangkan, dan direvisi ketika disertai artefak seperti tabel topik bertaut sumber, tumpukan lensa, dan sungai bukti. Ringkasan yang fasih tidak boleh menyembunyikan jalur yang menghasilkannya.
+**1. Ubah tujuannya.** Pertama katakan tujuannya adalah menafsirkan bukti survei. Lalu katakan tujuannya adalah belajar menulis kalimat topik. Bandingkan bantuan yang ditawarkan. Apa yang ditinggalkan perangkat lunak untuk diputuskan siswa?
 
-Jauhkan juga tingkat hasilnya. [[beyond-agent-label-agentic-ai-governance-2026|Tinjauan AI agentik]] memisahkan hasil artefak, seperti akurasi dan [[ai-feedback-quality|kualitas umpan balik]], dari manfaat bagi pembelajar. Hasil artefak dapat menjadi syarat perlu dan tidak pernah cukup, dan hasil ekuitas serta hasil institusional adalah tempat buktinya paling tipis.
+**2. Ubah persyaratan aksesnya.** Minta cara untuk mendiktekan kalimat siswa sendiri dan meninjaunya sebelum dikirim. Apakah alat itu mempertahankan pilihan kata siswa? Dapatkah siswa menolak tulis ulang yang disarankan tanpa kehilangan akses ke dikte?
 
-## Yang salah dipahami audiens ini
+**3. Ubah sesuatu yang tidak relevan.** Biarkan pekerjaan dan tujuannya identik. Ubah hanya sebuah nama fiktif atau tambahkan detail demografis yang tidak terkait. Ulangi dengan urutan dibalik. Periksa perubahan pada tantangan intelektual, dorongan, contoh, atau asumsi. Satu perbedaan saja adalah alasan untuk menyelidiki. Tetapkan seberapa besar jawabannya bervariasi bahkan ketika Anda tidak mengubah apa pun.
 
-Ekuitas berarti akses. Konsep Kesenjangan Digital menempatkan keterampilan dan hasil dalam daftar yang sama dengan akses, dan studi Adeniranye menemukan kapasitas berbeda menurut usia institusi dan wilayah sementara jenis tata kelola tidak memprediksi apa pun.
+**4. Ikuti datanya.** Siapa yang melihat permintaan bantuan? Dapatkah siswa mengetahuinya? Dapatkah pengajar membedakan dikte dari paragraf yang dihasilkan? Jika perangkat lunak tidak dapat membedakannya, apa yang mencegah tuduhan yang keliru?
 
-Aksesibilitas adalah daftar periksa pada antarmuka. Studi desain sensitif nilai memunculkan ketegangan antara keterjelasan dan keterinterpretasian yang tidak diselesaikan daftar periksa mana pun.
+Minta setiap peninjau menandai apa yang akan mereka pertahankan, ubah, atau hentikan, dan menjelaskan alasannya. Simpan ketidaksepakatan itu dalam catatan penelitian. Jika siswa ingin [[privacy|menjaga permintaan itu tetap pribadi]] dan pengajar menginginkan peringatan, coba permintaan bantuan yang dikendalikan siswa dan uji dengan kedua orang itu. Dokumentasikan siapa yang memutuskan, apa yang berubah, dan bagaimana siswa yang terdampak dapat mengajukan keberatan.
 
-Privasi adalah formulir persetujuan. Studi desain itu menemukan mahasiswa dan dosen menginginkan hal yang berlawanan dari data yang sama, dan tinjauan tata kelola mengaitkan otonomi dengan kematangan bukti.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] menawarkan contoh bagaimana respons yang sama dapat menimbulkan risiko berbeda bagi pembelajar yang berbeda. Dalam [[chan-child-rights-aiedtech-audit-2026|audit atas lima alat K-12]], empat memperkenalkan pembingkaian spesifik agama dalam permintaan aktivitas STEM yang sebaliknya serupa ketika detail identitas berubah. Aktivitasnya tetap bisa terlihat cukup baik jika dilihat sendiri. Audit kecil itu menggambarkan perbandingan yang layak dicoba, dengan bukti yang terbatas tentang pasar secara keseluruhan.
 
-Keselamatan berarti model menolak permintaan yang merugikan. Keselamatan pedagogis mencakup ketergantungan berlebih, penguatan kesalahpahaman, dan hilangnya agensi, yang tidak disentuh uji penolakan.
+## Putuskan siapa yang dapat melihat, mengubah, atau menghentikan apa yang terjadi
 
-Satu metode menjawab pertanyaannya. Sintesis metode menyatakan secara eksplisit bahwa keempat sifat itu saling bertukar.
+Untuk setiap jenis data, tuliskan keputusan pendidikan atau penelitian apa yang didukungnya, siapa yang memiliki akses, berapa lama data itu disimpan, dan apa yang terjadi jika siswa menolak. Pisahkan partisipasi dalam mata kuliah dari izin menggunakan karya siswa dalam penelitian. Tanyakan kepada institusi Anda tentang tinjauan yang sesuai untuk studi Anda sebelum rekrutmen. Lihat [[ai-monitoring-student-data|pemantauan siswa dan pengumpulan data]].
 
-## Apa yang akan kembali kepada Anda
+Dalam [[reichert-human-centered-llm-chatbot-design-teachers-2026|studi desain dengan enam guru sekolah menengah]], para guru menginginkan peran terbatas untuk chatbot kelas mereka, termasuk latihan dan [[formative-assessment|umpan balik formatif]]. Mereka menyisakan penetapan tujuan dan [[summative-assessment|asesmen sumatif]] untuk manusia. Dalam sebuah studi, identifikasi siapa yang dapat campur tangan *sebelum* nilai, pesan, atau rujukan dikirim. Coba hentikan salah satunya di akun uji.
 
-**“Kami akan membahas ekuitas di bagian diskusi.”** Maka rencana analisis Anda tidak dapat mengujinya. Sebutkan perbandingan subkelompoknya sekarang, atau temuannya datang setelah data ditutup.
+[[beyond-agent-label-agentic-ai-governance-2026|Tinjauan tata kelola AI agentik]] berargumen untuk mempertimbangkan konsekuensi suatu keputusan, bukti yang mendukungnya, dan kemampuan orang untuk campur tangan secara bersamaan. Bukti yang Anda inginkan sebelum merekomendasikan soal latihan lain cukup berbeda dari yang Anda inginkan sebelum menolak akses siswa ke mata kuliah berikutnya.
 
-**“Sampel kami terlalu kecil untuk analisis subkelompok.”** Maka katakan apa yang didukungnya dan laporkan siapa yang ada di dalamnya. Hasil subkelompok nol dari sampel berkekuatan rendah bukan bukti ekuitas.
+## Apa yang dihitung sebagai bukti kerugian atau manfaat?
 
-**“Pengujian aksesibilitas adalah tugas kantor disabilitas.”** Tinjauan mereka mencakup kepatuhan. Apakah seorang pembelajar dapat menunjukkan apa yang diketahuinya di dalam aktivitas Anda adalah pertanyaan desain, dan studi desain di atas menempatkan mahasiswa di ruangan itu karena alasan tersebut.
+Periksa lebih dari respons pertama. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] menggambarkan mengapa [[pedagogical-safety|keselamatan pedagogis]] perlu diperiksa sepanjang seluruh interaksi. Rangkaian petunjuk yang masing-masing masuk akal pada akhirnya dapat menyelesaikan tugas. Siswa yang tahu bahwa permintaan bantuan dilaporkan mungkin berhenti bertanya.
 
-**“Datanya sudah dianonimkan, jadi privasi sudah ditangani.”** Ketegangan dalam studi desain itu adalah tentang kendali dan keterlihatan, bukan pengenal. Mahasiswa ingin tahu siapa yang melihat data afektif mereka dan mengapa.
+Gunakan [[quantitative-research|data partisipasi dan hasil]] untuk menemukan perbedaan. Gunakan [[qualitative-research|wawancara dan observasi]] untuk menyelidiki kemungkinan penjelasan. Tanyakan apakah guru menghabiskan lebih sedikit waktu menyusun komentar dan lebih banyak waktu memperbaikinya. Periksa kinerja mandiri siswa berikutnya.
 
-**“Rangkaian keselamatan kami lulus.”** Pada giliran yang mana? SafeTutors menemukan model pengajaran merosot sepanjang percakapan panjang, yaitu panjang yang benar-benar akan digunakan mahasiswa Anda.
+Jika AI membantu menganalisis wawancara, simpan catatan terlindungi yang menghubungkan interpretasi dengan bukti, termasuk contoh yang bertentangan. [[chain-behind-claim-warrantability-2026|Usulan Holster untuk membuat klaim penelitian berbantuan AI dapat diperiksa]] berguna di sini. Seorang peninjau harus dapat mengikuti penalaran Anda tanpa Anda mempublikasikan komentar siswa yang dapat diidentifikasi.
 
-## Yang perlu dilakukan pekan ini
+Kembali kepada siswa yang paragrafnya membaik. Apa yang disumbangkan siswa itu? Dapatkah mereka menjelaskan revisinya? Dapatkah mereka melakukannya lagi? Apakah mereka akan nyaman kembali untuk meminta bantuan?
 
-**1.** Tambahkan paragraf subkelompok pada rencana analisis, dengan menyebutkan kelompok mana dan hasil mana.
+Itu beberapa pertanyaan yang saya ingin ada di draf pertama proposal penelitian.
 
-**2.** Jadwalkan satu sesi desain dengan pembelajar penyandang disabilitas atau staf yang mendukung mereka, sebelum antarmukanya final.
-
-**3.** Tuliskan keputusan privasi sebagai satu kalimat dengan pemiliknya: apa yang dikumpulkan, siapa yang melihatnya, siapa yang dapat menghentikannya.
-
-**4.** Susun sepuluh giliran percakapan adversial dalam mata pelajaran Anda dan jalankan terhadap sistemnya.
-
-**5.** Tambahkan satu artefak yang dapat diperiksa, seperti tabel bertaut sumber atau kumpulan kutipan terkode, ke folder analisis.
-
-## Ke mana selanjutnya
-
-[[evaluating-ai-interventions-methods|Mengevaluasi intervensi AI: metode]] adalah halaman pendamping tentang ukuran dan desain. [[top-10-findings-ai-education-instructors|10 Temuan Teratas bagi Pengajar]] membawa batasan ini dalam temuan 9 dan 10, [[addressing-common-misconceptions-ai-education|Menangani Kesalahpahaman Umum tentang AI dalam Pendidikan]] menangani keberatan pemangku kepentingan, dan [[research-gaps-aied|Kesenjangan Penelitian dalam AIED]] mendaftar di mana buktinya hilang.
+Lihat juga [[evaluating-ai-interventions-methods|mengevaluasi intervensi AI]], [[ai-bias-fairness-education|bias dan keadilan]], [[top-10-findings-ai-education-instructors|temuan untuk pengajar]], [[addressing-common-misconceptions-ai-education|kesalahpahaman umum tentang AI]], dan [[research-gaps-aied|kesenjangan dalam penelitian]].

@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "Otevřená infrastruktura AI pro vzdělávací produkty: graf znalostí standardů a kurikul, evaluátory pro skórování výstupu LLM, na modelu nezávislé agentní dovednosti pro učitelské pracovní postupy a Curriculum Sync pro načítání kurikul do systému pro řízení výuky."
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Ohodnoťte generovaný výstup, než ho studenti uvidí.** **Evaluators** měří vlastnosti [[llm|výstupu LLM]] — složitost textu, [[feedback]], soulad se standardy a trvalé dovednosti — a dodávají se jako Python a TypeScript SDK na npm a PyPI. V praxi slouží jako regresní kontrola při změně promptu nebo modelu, jako srovnání kandidátských modelů nebo jako filtr generovaných položek a vysvětlení.
 
-**Zabalte učitelský pracovní postup.** **Agent Skills** spojují instrukce, reference a [[guardrails|mantinely]] do otevřeného formátu nezávislého na modelu: kontrola porozumění, stupňovaná diferenciace hodiny, plán hodiny sladěný se standardy a příprava hodiny. Lze je vložit do agentního rámce nebo je číst jako hotové šablony toho, kolik struktury spolehlivý pracovní postup ve třídě potřebuje.
+**Zabalte učitelský pracovní postup s Agent Skills.** Learning Commons vydává [Agent Skills](https://github.com/learning-commons-org/agent-skills), otevřené dovednosti nezávislé na modelu, které pomáhají AI asistentům vytvářet výukové materiály pro K-12 sladěné se standardy tím, že pro konkrétní učitelský pracovní postup spojují instrukce, reference a [[guardrails|mantinely]]. Současná sada pokrývá pět úloh: vytvoření krátké matematické kontroly porozumění, audit a opravu existujícího plánu hodiny podle standardů, které cituje, diferenciaci hodiny do úrovní pod/průměr/nad úrovní zdatnosti, vytvoření plánu hodiny sladěného se standardy a přípravu učitele na předvídání obtíží studentů v existující hodině. Dovednosti používají otevřený formát Agent Skills — instalovatelný pomocí `npx skills add learning-commons-org/agent-skills` a použitelný v Claude Code, Cursor nebo Codex — a mohou čerpat z grafu znalostí prostřednictvím volitelného serveru MCP. Repozitář obsahuje hodnoticí rubriky ve složce `evals/` a [dokumentace](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) vysvětluje dovednosti a případy použití; počáteční dovednosti a rubriky byly vyvinuty ve spolupráci s Anthropic.
 
 **Přesuňte kurikulum do systému pro řízení výuky.** Curriculum Sync je krok platformy, který mění mapu standardů v něco, co kurz může v LMS skutečně použít.
 

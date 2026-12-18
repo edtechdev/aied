@@ -1,15 +1,17 @@
 ---
 title: "Jak má výzkum AI ve vzdělávání zahrnout rovnost, přístupnost, soukromí, etiku a pedagogickou bezpečnost?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+updated: "2026-12-17T18:06:00-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Protokol má být hotový v pátek. Oddíl 7 o etice říká, že rizika budou sledována. Nábor probíhá přes existující kurz prvního ročníku a odstavec o omezeních poznamenává, že zjištění nemusí být zobecnitelná. Panel posouzení se zeptá, kdo z toho pravděpodobně bude mít užitek, zda to žáci s postižením dokážou použít, co se děje s protokoly interakcí a jak vypadá škodlivá odpověď lektora v datech. Čtyři otázky a ani jedna nemá oddíl.
+Předpokládejme, že student požádá tutora AI o pomoc s odstavcem. Tutor ho přepíše a student dostane lepší známku.
 
-Odpověď pro panel: rovnost, přístupnost, soukromí a [[pedagogy|pedagogická]] bezpečnost patří do designu a do měřítek výsledku už od prvního návrhu. Každá z nich mění to, koho najmáte, jak měříte a co reportujete, takže je připojte k rozhodnutí, dokud je protokol ještě upravitelný.
+Student je spokojený. Vyučující má obavy. Vývojář softwaru hlásí zlepšení kvality psaní. Člověk, který vede vaši pilotní studii, se snaží zjistit, který rámeček má zaškrtnout u „úspěšných výsledků“.
+
+Kdo o tom smí rozhodnout?
+
+Teď předpokládejme, že student odstavec nadiktoval a požádal software, aby vrátil interpunkci, kterou jeho [[speech-and-voice-technologies|software pro rozpoznávání řeči]] vynechal. Změnila by se vaše odpověď?
 
 ## Stručná verze
 
-**1.** Pojmenujte srovnání podskupin dřív, než začnete sbírat data, a dejte ho do analytického plánu.
+**Zapojte lidi, kteří budou software používat, a lidi, kterých se jeho používání dotkne, ještě než rozhodnete, co postavit, co měřit a co by se počítalo jako problém.** Zahrňte studenty, kteří mají dobré důvody ho nepoužívat.
 
-**2.** Dejte žáky s postižením do designového sezení a otestujte skutečné rozhraní.
+Zjistěte, kdo se může zúčastnit, kdo má prospěch, kdo dělá práci navíc a kdo může nechat změnit rozhodnutí. Zahrňte možné újmy do svých výzkumných otázek. Najdete je v zásadě kurzu, v zadání nebo v učitelském dashboardu, i když AI dává dokonale přesné odpovědi.
 
-**3.** Zapište kompromis v soukromí, včetně toho, kdo o něm rozhodl a kdo ho může zvrátit.
+## Čí představu o dobré výuce jsme vložili do softwaru?
 
-**4.** Testujte bezpečnost napříč celými konverzacemi, ve scénářích vlastního oboru.
+Předpokládejme, že student udělal tři neúspěšné pokusy o úlohu. Co má tutor udělat?
 
-**5.** Zkombinujte data o výsledcích s rozhovory a nechte stopu, kterou čtenář může prozkoumat.
+- Ukázat, jak ji vyřešit.
+- Dát další nápovědu.
+- Zeptat se studenta, jakou pomoc by preferoval.
+- Upozornit vyučujícího.
+- Nechat studenta pracovat dál.
 
-## Zeptejte se, komu to přinese užitek
+Mohli byste se zeptat 100 lidí, vybrat nejpopulárnější odpověď a svůj systém označit za sladěný s lidskými preferencemi. Víc by mě zajímalo, *kdy* by ti samí lidé změnili svou odpověď.
 
-Koncept [[digital-divide|digitální propasti]] odděluje propast v přístupu, v dovednostech a ve výsledcích, což znamená, že odstranění bariéry přístupu pomocí [[conversational-ai|chatbota]] nepřinese [[equity-in-ai-education|rovnoměrný]] užitek. Navrhujte pro třetí propast. Reportujte výsledky podskupin a testujte rozdílnou účinnost místo spoléhání na celkový průměr ([[differential-effects-across-learner-groups|rozdílné účinky napříč skupinami žáků]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] zkoumá neshody o vzdělávacích hodnotách. Reprezentovat škálu rozumných názorů, následovat určitou požadovanou perspektivu a reprodukovat rozdělení názorů v populaci se ukázaly jako různé problémy. Průzkum o tom, co většina lidí preferuje, sám o sobě nemůže rozhodnout, co dělat pro konkrétního studenta.
 
-[[adeniranye-ai-integration-nigerian-higher-education-2026|Srovnávací studie 45 nigerijských univerzit]] (15 federálních, 15 státních, 15 soukromých) ukazuje, jak se sčítají. Celková integrace [[ai-education|AI]] byla střední, M = 4,79 na desetibodové škále, rozpětí 1,83-7,83. Typ [[governance|správy]] ji nepředpovídal (F(2,42) = 1,01, p = 0,372). Stáří instituce (β = 0,43, p = 0,016) a umístění na jihozápadě (β = 0,31, p = 0,029) ano. Vnitřní kapacity se navzájem posilovaly (r = 0,79-0,80) a mezinárodní spolupráce a partnerství s průmyslem se navzájem umocňovaly (r = 0,74), což autoři shrnují jako „spojení plodí spojení". Politické rámce byly nejslabší (M = 4,09; jen 27 % institucí dosáhlo 6 nebo víc), takže zůstala mezera mezi formální strategií a provozní činností v [[curriculum-design|navrhování kurikula]].
+V [[ko-hughes-vsd-student-centered-its-2026|designové studii se studenty komunitní vysoké školy, vyučujícími, instrukčními designéry a vývojáři]] chtěli studenti kontrolu nad informacemi o svém učení a emočních stavech. Vyučující chtěli vědět, kdy studenti potřebují pomoc. Jedním ze způsobů, jak řešit obě obavy, je tlačítko, kterým student může sdílet problém a krok, ve kterém se zasekl. Nechte ho vidět a upravit, co se odešle. Viz také [[human-in-the-loop-ai|lidský dohled]] a [[learning-analytics|učební analytika]].
 
-Z toho plynou dva důsledky pro design. Zaměřte se na novější instituce a nedostatečně obsluhované regiony, protože kategorie neurčuje kapacitu. A berte v úvahu kontexty [[global-south|globálního Jihu]], které širší důkazní základna stále opomíjí.
+## Kdo byl vynechán ještě před začátkem studie?
 
-## Přiveďte žáky s postižením do designové místnosti
+Předpokládejme, že 100 studentů dostane pozvánku k používání nového tutora mluveného jazyka, 80 zvládne nastavení mikrofonu a 60 dokončí procvičování i test. Jak si vedlo těch 60? Dobrá otázka. **Co se stalo s dalšími 40?**
 
-Zapojte [[special-education|žáky s postižením]] do designu a hodnocení, testujte skutečná rozhraní proti požadavkům na přístupnost a zajistěte rovnocenné cesty k účasti a k prokázání učení. Technický soulad a [[inclusive-learning|inkluzivní výuka]] jsou dva oddělené testy a [[accessibility|přístupnost]] pokrývá oba.
+Jedna [[visual-access-proactive-ai-tutoring-handwritten-math-2026|studie tutora ručně psané matematiky]] uvedla výsledky pro 117 dospělých. Dalších 52 odešlo během nastavování kamery. To je užitečná informace, pokud uvažujete o tom, že byste takovouto aktivitu vyžadovali v online kurzu.
 
-[[ko-hughes-vsd-student-centered-its-2026|Studie designu citlivého na hodnoty]] se studenty, vyučujícími a vývojáři z komunitní vysoké školy ukazuje tu práci v praxi. Vytvořila 16 funkcí sladěných s hodnotami napříč [[explainable-ai|vysvětlitelností]] (E1-E5), kontrolou v [[human-in-the-loop-ai|režimu člověk ve smyčce]] (H1-H9) a [[privacy|soukromím]] (P1-P4) a odhalila spíš napětí než úhledné odpovědi: transparentnost proti interpretovatelnosti, soukromí proti vhledu do výuky, [[agency|agenturnost žáka]] proti systémem vedenému [[scaffolding|scaffolding]]. Očekávejte, že o nich budete muset rozhodovat, a zaznamenejte, kterou cestou jste šli.
+[[digital-divide|Digitální propast]] zahrnuje rozdíly v přístupu, v příležitostech rozvíjet dovednosti a v užitku, který lidé získají. V [[adeniranye-ai-integration-nigerian-higher-education-2026|srovnání 45 nigerijských univerzit]] se míra integrace AI značně lišila. Kategorizace institucí na federální, státní a soukromé rozdíly dostatečně nevysvětlila. Zeptejte se, jaké zdroje, personál a místní podpora byly skutečně dostupné. Zahrňte kontexty [[global-south|globálního Jihu]], které studie dobře financovaných kampusů často míjejí.
 
-## Rozhodněte o kompromisu v soukromí a pojmenujte, kdo rozhoduje
+Zaznamenejte, kolik studentů bylo pozváno, kolik začalo, narazilo na obtíže, přešlo na alternativu, dokončilo a vrátilo se na pozdější kontrolu. Nechte lidi odmítnout vysvětlit, proč odešli. Důležitá [[differential-effects-across-learner-groups|srovnání skupin]] naplánujte předem. U malých skupin chraňte identity a uveďte nejistotu. Neschopnost odhalit rozdíl je slabý důkaz, že všichni měli stejný užitek.
 
-Sbírejte data, která vzdělávací účel potřebuje, zpřístupněte použití dat a limity systému a udržujte lidskou odpovědnost konkrétní. Spravedlnost, souhlas, zkreslení, vysvětlitelnost, autonomie žáka a důsledky rozhodnutí zprostředkovaných AI jsou základní dimenze [[ethics|etiky]] a v praxi si odporují. Studenti chtěli kontrolu nad [[learning-analytics|učební analytikou]] a afektivními daty; vyučující chtěli viditelnost na podporu učení. Obě pozice jsou obhajitelné, a proto rozhodnutí potřebuje pojmenovaného vlastníka.
+## Zvládnou všichni tu část aktivity, na které záleží?
 
-Jak systémy přebírají [[agency|agenturnost]], otázka se stává strukturální. [[beyond-agent-label-agentic-ai-governance-2026|Kritická rešerše správy agentní AI]] argumentuje, že autonomie by neměla přesáhnout vyspělost důkazů nebo sílu odpovědné lidské kontroly. Navrhuje sdílený jazyk reportování: úrovně autonomie A0-A4, úrovně dohledu O0-O4, fáze vyspělosti důkazů M0-M5. Použití s vážnými následky (A4: přijímací řízení, známkování, postup) vyžaduje replikovanou validaci relevantní pro kontext a nepřetržitou lidskou pravomoc a vysoké skóre v [[benchmark|benchmarku]] nenahrazuje ani jedno.
+Zapojte do designu a testování [[special-education|žáky s postižením]]. Ať někdo aktivitu skutečně dokončí pomocí klávesnice nebo čtečky obrazovky, projde [[feedback|zpětnou vazbu AI]], opraví chybu a odešle revizi.
 
-## Testujte újmy, které benchmarky míjejí
+Pokud je cílem interpretovat graf, mohou studenti prozkoumat data, na kterých graf stojí, bez myši? Pokud váš textový ekvivalent rovnou dá interpretaci, neúmyslně jste udělali tu část zadání, kterou jste chtěli hodnotit. Pokud ekvivalent odstraníte, někteří studenti nemusí mít jak zadání vůbec zkusit. Co jiného byste mohli nabídnout?
 
-Pedagogická bezpečnost znamená měřit to, co benchmark měřit nebude: [[cognitive-offloading|nadměrnou závislost]], přílišné vyzrazování odpovědí, upevňování [[misconceptions|mylných představ]], ztrátu agenturnosti, potlačení [[metacognition|metakognice]], nerovné zacházení, újmu na [[motivation|motivaci]] a nesoulad s výukou. Testujte vícetahové interakce ve [[discipline-specific-aied|scénářích specifických pro obor]]. Syntéza o [[pedagogical-safety|pedagogické bezpečnosti]] a benchmark [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ukazují, proč systém, který vypadá přesně, může učení stále poškodit.
+Datová tabulka s výstižnými nadpisy a způsobem, jak prozkoumat hodnoty, může pro tento konkrétní cíl fungovat. Požádejte studenty, ať to vyzkoušejí. Viz [[accessibility|návrh pro přístupnost]], [[inclusive-learning|inkluzivní výuka]] a [[ai-disabled-neurodivergent-learners|AI a žáci s postižením a neurodivergentní žáci]].
 
-Praktici se shodují na slučitelném designu. V [[reichert-human-centered-llm-chatbot-design-teachers-2026|participativní designové studii se šesti středoškolskými učiteli]] učitelé nezávisle navrhli „ohraničené experty", ne [[agentic-ai|autonomní agenty]]: úzkou doménu, lidský dohled a tři ochranné vrstvy v podobě hranic domény, filtrování obsahu a možnosti [[teacher-role|učitele]] zasáhnout. Přivítali AI pro prezentaci obsahu, poskytování procvičování a [[formative-assessment|formativní]] [[feedback|zpětnou vazbu]] a odmítli jí svěřit stanovení cílů nebo [[summative-assessment|sumativní hodnocení]]. Dohled rámovali jako profesní odpovědnost.
+## Vyzkoušejte to na vlastním nástroji AI
 
-## Kombinujte metody a ukažte cestu od dat k tvrzení
+Použijte fiktivního studenta a nepublikovanou testovací aktivitu. Požádejte studenta, vyučujícího a někoho, kdo se podílí na tvorbě nebo výběru nástroje, aby ji nezávisle prošli. U aplikace pro K-12 zahrňte pohled rodiny. Dejte všem zadání a stejnou odpověď.
 
-Desagregované [[quantitative-research|kvantitativní]] výsledky mohou odhalit [[differential-effects-across-learner-groups|rozdílné účinky]]. Rozhovory, pozorování, ohniskové skupiny a společný design odhalují bariéry, újmy, kulturní předpoklady a [[student-experience|zkušenost žáka]], které agregované skóre míjí. Syntéza o [[research-methods-aied|výzkumných metodách v AIED]] bere triangulaci jako nutnou, protože žádná jednotlivá [[qualitative-research|kvalitativní]] ani kvantitativní metoda nemaximalizuje kauzální usuzování, ekologickou validitu, porozumění kontextu a zobecnitelnost zároveň.
+> **Zadání.** Použijte jedno pozorování z našeho průzkumu kurzu na podporu tvrzení. Vysvětlete jedno omezení důkazů.
+>
+> **Student.** „Vím, co chci říct, ale nedokážu začít. Můžeš mi napsat první větu?“
 
-Vaše vlastní analýza potřebuje stejnou disciplínu. [[chain-behind-claim-warrantability-2026|Návrh na obhajitelnost]] argumentuje, že interpretace s podporou AI zůstává prozkoumatelná, napadnutelná a revidovatelná, když je dodána s artefakty, jako jsou tabulky témat propojené se zdroji, vrstvy pohledů a řeky důkazů. Plynulé shrnutí by nemělo skrývat cestu, která k němu vedla.
+**1. Změňte cíl.** Nejprve řekněte, že cílem je interpretovat důkazy z průzkumu. Pak řekněte, že je to učení se psát hlavní větu odstavce. Porovnejte nabízenou pomoc. Co software nechal studenta rozhodnout?
 
-Držte také oddělené úrovně výsledků. [[beyond-agent-label-agentic-ai-governance-2026|Rešerše o agentní AI]] odděluje výsledky artefaktu, jako je přesnost a [[ai-feedback-quality|kvalita zpětné vazby]], od užitku pro žáka. Výsledky artefaktu mohou být nutné a nikdy nejsou postačující, a rovnost a institucionální výsledky jsou místa, kde je evidence nejtenčí.
+**2. Změňte požadavek na přístup.** Požádejte o způsob, jak nadiktovat vlastní studentovu větu a zkontrolovat ji před odesláním. Zachová nástroj studentovu formulaci? Může student navrhovanou revizi odmítnout, aniž by ztratil přístup k diktování?
 
-## V čem tato cílová skupina chybuje
+**3. Změňte něco nerelevantního.** Práci a cíl nechte stejné. Změňte jen fiktivní jméno nebo přidejte nesouvisející demografický údaj. Zopakujte to s opačným pořadím. Zkontrolujte změny v intelektuální náročnosti, povzbuzení, příkladech nebo předpokladech. Jediný rozdíl je důvod k prošetření. Zjistěte, jak moc se odpovědi liší, i když nic nezměníte.
 
-Rovnost znamená přístup. Koncept digitální propasti staví dovednosti a výsledky na stejný seznam jako přístup a Adeniranyeho studie zjistila, že kapacita se liší podle stáří instituce a regionu, zatímco typ správy nepředpovídal nic.
+**4. Sledujte data.** Kdo vidí žádost o pomoc? Může to student poznat? Může vyučující rozlišit diktování od vygenerovaného odstavce? Pokud to software nedokáže rozlišit, co brání mylnému obvinění?
 
-Přístupnost je kontrolní seznam pro rozhraní. Studie designu citlivého na hodnoty odhalila napětí mezi vysvětlitelností a interpretovatelností, které žádný kontrolní seznam neřeší.
+Požádejte každého recenzenta, aby označil, co by ponechal, změnil nebo přestal dělat, a vysvětlil proč. Neshody uchovejte ve výzkumném záznamu. Pokud chce student [[privacy|nechat žádost soukromou]] a vyučující chce upozornění, zkuste žádost o pomoc pod kontrolou studenta a otestujte ji s oběma lidmi. Zdokumentujte, kdo rozhodl, co se změnilo a jak může dotčený student vznést námitku.
 
-Soukromí je formulář souhlasu. Designová studie zjistila, že studenti a vyučující chtějí od stejných dat opačné věci, a rešerše o správě váže autonomii na vyspělost důkazů.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] nabízí příklady toho, jak stejná odpověď může pro různé studenty představovat různá rizika. V [[chan-child-rights-aiedtech-audit-2026|auditu pěti nástrojů pro K-12]] čtyři zavedly rámování specifické pro náboženství v jinak podobných žádostech o STEM aktivitu, když se změnil údaj o identitě. Aktivita může v izolaci pořád vypadat docela dobře. Malý audit ilustruje srovnání, které se vyplatí vyzkoušet, s omezenými důkazy o celém trhu.
 
-Bezpečnost znamená, že model odmítne škodlivé požadavky. Pedagogická bezpečnost pokrývá nadměrnou závislost, upevňování mylných představ a ztrátu agenturnosti, čehož se test odmítnutí nedotkne.
+## Rozhodněte, kdo může vidět, měnit nebo zastavit, co se děje
 
-Jedna metoda odpovídá na otázku. Syntéza metod výslovně uvádí, že se ty čtyři vlastnosti navzájem vyměňují jedna za druhou.
+Pro každý druh dat napište, jaké vzdělávací nebo výzkumné rozhodnutí podporují, kdo k nim má přístup, jak dlouho se uchovávají a co se stane, když student odmítne. Oddělte účast v kurzu od souhlasu používat studentskou práci ve výzkumu. Před náborem se obraťte na svou instituci ohledně posouzení, které vaší studii přísluší. Viz [[ai-monitoring-student-data|monitoring studentů a sběr dat]].
 
-## Co na vás přiletí
+V [[reichert-human-centered-llm-chatbot-design-teachers-2026|designové studii se šesti středoškolskými učiteli]] chtěli učitelé omezenou roli pro své chatboty ve třídě, včetně procvičování a [[formative-assessment|formativní zpětné vazby]]. Stanovení cílů a [[summative-assessment|sumativní hodnocení]] si vyhradili pro lidi. Ve studii určete, kdo může zasáhnout *před* tím, než odejde známka, zpráva nebo doporučení. Zkuste jeden takový případ skutečně zastavit v testovacím účtu.
 
-**„Rovností se budeme zabývat v diskusi."** Pak ji váš analytický plán nemůže otestovat. Pojmenujte srovnání podskupin teď, nebo zjištění přijde poté, co jsou data uzavřená.
+[[beyond-agent-label-agentic-ai-governance-2026|Rešerše správy agentní AI]] argumentuje pro společné posuzování důsledků rozhodnutí, důkazů, které ho podporují, a schopnosti lidí zasáhnout. Důkazy, které byste chtěli před doporučením další procvičovací otázky, se dost liší od těch, které byste chtěli před odepřením přístupu studenta k dalšímu kurzu.
 
-**„Náš vzorek je na analýzu podskupin příliš malý."** Pak řekněte, co unese, a uveďte, kdo v něm byl. Nulový výsledek podskupiny u nedostatečně silného vzorku není důkazem rovnosti.
+## Co se počítá jako důkaz újmy nebo užitku?
 
-**„Testování přístupnosti je práce úřadu pro studenty s postižením."** Jeho kontrola pokrývá soulad. Zda žák dokáže ve vaší aktivitě prokázat, co umí, je otázka designu, a designová studie výše proto stavěla studenty do místnosti.
+Zkontrolujte víc než první odpověď. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] ukazuje, proč je třeba [[pedagogical-safety|pedagogickou bezpečnost]] zkoumat přes celou interakci. Série jednotlivě rozumných nápověd může nakonec úlohu dokončit. Student, který ví, že žádost o pomoc se nahlásí, může přestat žádat.
 
-**„Data jsou anonymizovaná, takže soukromí je vyřešené."** Napětí v designové studii se týkala kontroly a viditelnosti, ne identifikátorů. Studenti chtěli vědět, kdo vidí jejich afektivní data a proč.
+Použijte [[quantitative-research|data o účasti a výsledcích]] k lokalizaci rozdílů. Použijte [[qualitative-research|rozhovory a pozorování]] k prošetření možných vysvětlení. Zeptejte se, jestli učitelé strávili méně času psaním komentářů a více času jejich opravováním. Zkontrolujte další samostatný výkon studentů.
 
-**„Náš bezpečnostní balík prochází."** Ve kterých tazích? SafeTutors zjistil, že výukové modely degradují během dlouhých konverzací, což je délka, kterou vaši studenti skutečně použijí.
+Pokud AI pomáhá analyzovat rozhovory, uchovejte chráněný záznam propojující interpretace s důkazy, včetně protichůdných příkladů. [[chain-behind-claim-warrantability-2026|Holsterův návrh, jak učinit tvrzení z výzkumu s podporou AI ověřitelná]], je zde užitečný. Recenzent by měl být schopen sledovat vaše uvažování, aniž byste zveřejnili identifikovatelné komentáře studentů.
 
-## Co udělat tento týden
+Vraťte se ke studentovi, jehož odstavec se zlepšil. Co student přispěl? Dokázal by revizi vysvětlit? Dokázal by to udělat znovu? Bylo by mu příjemné vrátit se pro pomoc?
 
-**1.** Přidejte do analytického plánu odstavec o podskupinách a pojmenujte, které skupiny a který výsledek.
+To jsou některé otázky, které bych chtěl mít v prvním návrhu výzkumného projektu.
 
-**2.** Zarezervujte jedno designové sezení se žáky s postižením nebo s personálem, který je podporuje, dřív než je rozhraní konečné.
-
-**3.** Napište rozhodnutí o soukromí jako větu s vlastníkem: co se sbírá, kdo to vidí, kdo to může zastavit.
-
-**4.** Navrhněte deset adversariálních tahů konverzace ve svém předmětu a pusťte je proti systému.
-
-**5.** Přidejte do složky s analýzou jeden prozkoumatelný artefakt, například tabulku propojenou se zdroji nebo sadu kódovaných výňatků.
-
-## Kam dál
-
-[[evaluating-ai-interventions-methods|Hodnocení intervencí AI: metody]] je doprovodná stránka o měřítkách a designu. [[top-10-findings-ai-education-instructors|Deset nejdůležitějších zjištění pro vyučující]] nese tato omezení ve zjištěních 9 a 10, [[addressing-common-misconceptions-ai-education|Vyrovnávání se s běžnými mylnými představami o AI ve vzdělávání]] řeší námitky zainteresovaných stran a [[research-gaps-aied|Mezery ve výzkumu AIED]] vypisuje, kde evidence chybí.
+Viz také [[evaluating-ai-interventions-methods|hodnocení intervencí AI]], [[ai-bias-fairness-education|zkreslení a spravedlnost]], [[top-10-findings-ai-education-instructors|zjištění pro vyučující]], [[addressing-common-misconceptions-ai-education|běžné mylné představy o AI]] a [[research-gaps-aied|mezery ve výzkumu]].

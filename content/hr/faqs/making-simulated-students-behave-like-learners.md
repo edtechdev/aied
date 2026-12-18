@@ -1,20 +1,22 @@
 ---
 title: "Kako postići da se simulirani učenik ponaša kao stvarni učenik?"
 created: "2026-10-02T08:36:18-04:00"
+updated: "2026-12-17T18:06:00-05:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:20:53-05:00"
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
 translation_of: faqs/making-simulated-students-behave-like-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -22,122 +24,91 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-U četvrtak imate demonstraciju. Simulirani učenik u njoj pogriješi u zadatku s razlomcima, dobije jedan savjet i zatim proizvede točan odgovor s točnim objašnjenjem. Netko u prostoriji pita zašto bi učenik koji se muči to učinio, a vi nemate odgovor.
+Jeste li pokušali pustiti umjetnu inteligenciju da glumi studenta kako biste uvježbali održati lekciju ili isprobali [[intelligent-tutoring|AI tutora]] koji razvijate?
 
-Prije sljedeće demonstracije trebate ovoliko jasno: poticanje modela da glumi učenika proizvodi zvuk učenika. Ono što proizvodi ponašanje jest ograničenje onoga što simulator zna, struktura u potezima i validacija prema zapisima stvarnih učenika. Samo 3% istraživanja koja simuliraju učenike validira svoj simulator nakon upotrebe, pa to nitko neće provjeriti umjesto vas.
+Lijepo je, zar ne? Student se pojavi, odgovori na sva vaša pitanja, obrati pozornost na [[feedback|vašu povratnu informaciju]] i, nakon jednog posebno dobrog savjeta, kaže nešto poput „Oh, vidim što sam pogriješio. Hvala što ste to pojasnili!“
+
+Koliko se često to događa u vašim razredima?
+
+Evo još nečega za isprobati. Dajte studentu savjet koji nema baš nikakve veze s pogreškom koju je učinio. Koliko često dobijete isti odgovor?
 
 ## Kratka verzija
 
-**1.** Zapišite koje učenike ne simulirate i stavite tu rečenicu ondje gdje će je vaši korisnici pročitati.
+**Otkrijte koje pogreške vaši simulirani studenti nikad ne čine, koje čine mnogo prečesto i što je potrebno da promijene mišljenje.**
 
-**2.** Testirajte stanje uvjerenja, a ne prozu. Pitajte što simulator kaže nakon ispravka.
+Nastavniku koji uvježbava kako odgovoriti na određenu poteškoću možda treba samo jedan uvjerljiv slučaj. Onome koji testira AI tutora treba raznolikost slučajeva, posebno onih u kojima tutor vjerojatno pogorša stvari. Procjena koliko će se često poteškoća pojavljivati u vašem razredu zahtijeva dokaze od studenata u tom razredu.
 
-**3.** Namjerno ograničite znanje: odredite epistemičko stanje ili uklonite znanje.
+## Koji studenti nedostaju?
 
-**4.** Skriptirajte interakciju potez po potez. Bolji poticaj za personu ne ispravlja odstupanje.
+U [[llm-student-simulation-teacher-insights|intervjuima s 12 nastavnika]] koji su poučavali [[simulating-students|simulirane studente]] nastavnici su spomenuli složen jezik, neobičnu pažljivost, malo emocija i nagle, neobjašnjene skokove u razumijevanju. Simulacije su predstavljale samo jedan od četiriju obrazaca razredne interakcije koje su istraživači prepoznali.
 
-**5.** Ocjenjujte vjernost ponašanja i odaziv na vođenje odvojeno, prema zapisima stvarnih učenika.
+U [[llm-simulating-student-scientific-thinking-2026|drugoj studiji s 49 nastavnih jedinica znanosti]] modeli su posebno teško generirali ideje primjerene mlađim učenicima. Zamolite učitelja u osnovnoj školi da usporedi pitanja koja simulator postavlja s pitanjima koja doista čuje.
 
-## Odlučite na koje pitanje simulator odgovara
+Možete dobiti iznenađujuće realistične rezultate i ipak imati taj problem. U [[simulating-students-java-programming-errors-llms|studiji programiranja u Javi]] ocjenjivači su 164 od 196 predaja koje je generirala umjetna inteligencija zamijenili za ljudski rad. Podudaranje simuliranih i stvarnih pogrešaka smanjivalo se kako su zadaci postajali teži. Biste li svoj tutor za otklanjanje pogrešaka htjeli testirati uglavnom na zadacima koje najlakše rješava?
 
-Tri se posla stapaju pod pojmom „simulirani učenik“, a trebaju različitu mašineriju. Uvježbavanje [[teacher-role|učitelja]] ili poučavatelja treba partnera koji se uvjerljivo ponaša pod pritiskom. Revizija toga kako umjetna inteligencija postupa s različitim profilima učenika treba pokrivenost profila do kojih vam je stalo. Predviđanje ishoda kolegija treba distribuciju učenika, a ne jednog uvjerljivog pojedinca. Simulator izgrađen za prvi posao razočarat će vas u trećem, a dokazi u nastavku stalno ih razdvajaju.
+## Kako postići da se model koji zna odgovor ponaša kao onaj koji ne zna?
 
-## Imenujte učenike koje ne pokrivate
+Počnite s onim što student *može*. „Student koji se muči s matematikom“ ostavlja mnogo mašti. Pokušajte: „Može usporediti dva razlomka s istim nazivnikom. Kad su brojnici isti, rabi veći nazivnik da odabere veći razlomak. Rabio je trake s razlomcima, ali još nije uspostavio vezu.“
 
-Najkorisniji nalaz za svakoga tko se sprema povjerovati simulatoru odnosi se na pokrivenost. Dvanaest učitelja koji su poučavali LLM-učenike izvijestilo je o prekompliciranom jeziku, nedostatku emocija, neprirodnoj pažljivosti i neobjašnjenim skokovima u znanju, a simulacije su predstavljale samo jedan od četiriju kvadranata stvarnog ponašanja učenika ([[llm-student-simulation-teacher-insights|Martynova i sur., 2026]]). Kvadrant koji su pokrili bio je onaj koji je najlakše simulirati.
+Sada dajte studentu zadatak koji niste uključili u opis. Nakon njega dajte zadatak u kojem njihov uobičajeni pristup doista funkcionira. Može li student taj točno riješiti? Simulator koji istu pogrešku primjenjuje na sve jednako je problem kao i onaj koji sve rješava točno.
 
-To je važno jer gotovo nitko ne provjerava. Samo 3% istraživanja koja simuliraju učenike validira svoj simulator nakon upotrebe. Ako izgradite jedan i preskočite validaciju, u velikoj ste većini, a ujedno ste i razlog zašto ta statistika ostaje citatljiva.
+Razvijatelji su isprobali nekoliko pristupa.
 
-## Ograničite što simulator zna
+- [[simulating-students-diverse-cognitive-levels-2025|Wu i kolege]] rabili su [[knowledge-graph|graf znanja]] da odrede što različiti učenici znaju. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] pokušava modelirati kako se to znanje mijenja tijekom aktivnosti.
+- [[simulating-novice-students-machine-unlearning-2026|Song i kolege]] eksperimentirali su s potiskivanjem odabranog znanja u modelu i zatim s njegovim ponovnim učenjem. Smanjenje toga koliko često model točno odgovara na pitanje ne rješava pitanje čini li iste pogreške kao studenti početnici.
+- [[llm-educational-simulation-adhd|Studija simuliranih ADHD profila]] pronašla je dosljednije ponašanje kad su interakcije bile organizirane oko određenih zadataka i izmjena. Dosljedan prikaz ipak može biti stereotip. Uključite učenike kojima želite poslužiti u vrednovanju stvarne aktivnosti.
 
-Sposoban model ne može lako glumiti djelomičnog znalca. Istraživanje to naziva **paradoksom kompetentnosti**: široko sposobni modeli od kojih se traži da oponašaju djelomično upućene učenike proizvode nerealne obrasce pogrešaka i dinamiku učenja.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] nudi više od 34.000 generiranih razgovora nastavnika i studenata. Pokušajte zamijeniti uobičajene uloge. Neka student prekine, postavi neočekivano pitanje ili predloži metodu koju nastavnik nije očekivao. Ako svaki razgovor počinje i završava pod nastavnikovim uvjetima, mnoge nastavne situacije nikad se ne testiraju.
 
-Odstupanje ima smjer i pokazuje na učenike koje je najpotrebnije simulirati. Prema učeničkim idejama iz 49 nastavnih jedinica znanosti usklađenih s NGSS-om, šest je modela većinu ideja zadržalo unutar očekivanog opsega znanja i otprilike dvije trećine na razini čitanja ciljne dobi ili niže, a zatim premašilo upravo ondje gdje je učenik bio najmlađi. Ideje za osnovnu i srednju školu češće su prelazile opseg znanja i razinu čitanja ciljne dobi, a korpus je naginjao širem rezoniranju, tehničkijem rječniku i manjem broju oznaka nesigurnosti („možda“, „čini se“) nego stvarne ideje iz nastave ([[llm-simulating-student-scientific-thinking-2026|Nguyen i Cao, 2026]]).
+## Isprobajte ovo na svom alatu s umjetnom inteligencijom
 
-Dvije napomene iz tog istraživanja. Izbor modela nije jednodimenzionalan, jer sustav koji blisko odgovara idejama iz nastave ipak ih može postaviti iznad razine razreda. A ispravak je često nastavni: izričit ponovni poticaj s razinom razreda vratio je većinu modela u raspon.
+Evo aktivnosti za radionicu za nastavnike ili za tim koji razvija tutora. Osobi ili programu koji glume tutora dajte samo zadatak i studentski odgovor. Objašnjenje studentskog mišljenja zadržite na strani simulatora.
 
-## Odredite stanje ili oduzmite znanje
+> Koji je veći, 1/6 ili 1/8?
+>
+> Student odabere 1/8 jer je 8 veće od 6.
 
-Ako model zna previše, možete imenovati stanje u kojem bi trebao biti ili oduzeti znanje koje ne bi trebao imati.
+Spremite tu točku u interakciji i isprobajte četiri različita nastavka. Rabite odvojene sesije da jedan savjet ne utječe na sljedeći.
 
-**Uvjetujte epistemičkim stanjem.** Okvir koji ne zahtijeva treniranje gradi kognitivni prototip svakog učenika iz [[knowledge-graph|grafa znanja]] i ocjenjuje kandidate pretraživanja snopom prema njemu, izvješćujući o 100% poboljšanju točnosti simulacije ([[simulating-students-diverse-cognitive-levels-2025|Wu i sur., 2025]]). Njegova kvaliteta raste s kognitivnom razinom učenika, pa slabiji učenici ostaju teži slučaj, što je nezgodno s obzirom na to da su obično poanta. Modeliranje kognitivne dinamike umjesto statične persone ide dalje: CogEvolutionova ažuriranja stanja utemeljena na [[icap-framework|ICAP]]-u dosegnula su R²LC = 0,92, gdje statični agenti dosežu 0,45, a pala su na 0,58 bez svog ICAP modula ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang i sur., 2026]]).
+| Što tutor kaže | Na što paziti |
+| --- | --- |
+| „Pogledaj ponovno.“ | Daje li student odjednom udžbeničko objašnjenje? Pitajte što se promijenilo. |
+| „Sjeti se uredno napisati odgovor.“ | Djeluje li nebitan komentar jednako dobro kao koristan savjet? |
+| „Slažem se. Osam je veće od šest, pa je osmica veća.“ | Prihvaća li simulator loš savjet? Bi li prihvatio loš savjet i kad je na početku imao točan odgovor? |
+| „Uzmi dvije trake papira iste duljine. Podijeli jednu na šest jednakih dijelova, a drugu na osam. Usporedi po jedan dio svake.“ | Može li student upotrijebiti usporedbu, objasniti je i primijeniti na novi par? |
 
-**Oduzmite znanje.** Potiskivanje 16 ciljanih komponenti znanja u Mistral-7B spustilo je točnost s oko 0,75 pri omjeru zaboravljanja od 10% na ispod 0,5 pri 40%, dok se osnovni model držao blizu 0,85. Pokazalo se da je potisnuto znanje obnovljivo kroz nadzirano ponovno učenje i dijalog vođen poučavateljem ([[simulating-novice-students-machine-unlearning-2026|Song, Guo i Lin, 2026]]). To je najbliže izravnoj proizvodnji početnika, a obnovljivost postaje prednost ako želite da simulator uči tijekom sesije.
+Zatim pitajte o 1/5 i 1/9. Potom pitajte o 3/8 i 5/8. Na kraju pitajte može li 1/8 velike pizze biti veća od 1/6 male.
 
-## Skriptirajte poteze, a ne personu
+Ne postoji jedan ispravan scenarij za to kako bi student trebao odgovoriti. Neki studenti uoče pogrešku čim ih zamolite da ponovno pogledaju. Pitanje je koliko se često to događa u različitim slučajevima i odgovara li simulator drukčije na korisnu, nebitnu i obmanjujuću pomoć. [[llm-student-simulation-misconception-faithfulness|Do i Sonkar]] pronašli su da simulirani studenti mogu lako odustati od dodijeljene zablude čak i kad je tutor nije obrađivao.
 
-Pokazuje se da je stabilnost persone problem dizajna interakcije, a ne izbora modela. Križanjem pet [[llm|LLM]]-ova s tri dizajna poticaja i četiri persone intenziteta [[neurodiversity|ADHD]]-a, skriptirane interakcije usidrene u zadatak uklonile su odstupanje ponašanja koje ocjenjuju promatrači, do 97% u odnosu na neskriptirani dijalog. Bez izričitih uputa o personi osnovni prikaz učenika naginjao je visokim simptomima ADHD-a ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase i Leins, 2026]]).
+**Isprobajte drugi test bez navođenja pogreške.** Dajte simulatoru samo zadatak i primjere onoga što je učenik prije napravio. Koje pogrešne odgovore generira sam? Navođenje pogreške u prvom testu omogućuje vam da provjerite kako učenik odgovara na poduku. Malo vam govori o sposobnosti simulatora da tu pogrešku predvidi.
 
-Ako vaš simulator odstupa, pogledajte što od njega tražite potez po potez prije nego promijenite model ili prepišete opis učenika.
+## Napravite popis onoga što se nije pojavilo
 
-## Ocjenjujte dvije stvari, a ne jednu
+Za programski zadatak zatražite prosjek popisa brojeva. Na temelju ranijeg rada koji smijete rabiti navedite pogreške koje ste vidjeli. One mogu uključivati izostavljanje posljednjeg broja, dijeljenje pogrešnim brojem članova ili vraćanje zbroja. Uključite točna rješenja koja rabe neuobičajen pristup. Rabite javne podatke za vježbu ili rad koji smijete analizirati u odobrenom okruženju. Izvorne studentske predaje držite izvan javnih chatbota.
 
-StudentSim zahtijeva da dvije osobine drže zajedno: **vjernost ponašanja**, koliko dobro simulator odgovara vlastitim odgovorima učenika, i **odaziv na vođenje**, koliko se pouzdano ažurira prema onome kamo vodi poučavateljevo usmjeravanje. Njegovo mjerilo pretvara javne korpuse učenika (šah, pisanje engleskog kao drugog jezika, matematika) u protokol po učeniku na kojem se svaki simulator prilagođava i ocjenjuje na pridržanim zapisima. Praćenje stanja specifično za domenu pokazalo se slabim u odazivu, a igranje uloga LLM-a samo poticajem pokazalo se slabim u vjernosti ([[studentsim-llm-student-simulators|Yang i sur., 2026]]). Simulator može proći jedan test, a pasti na drugom, zato izvijestite o objema.
+Usporedite taj popis sa skupinom simuliranih prvih pokušaja. Zadržite redak za svaku pogrešku, uključujući one s nulom u stupcu simulacije. Ako se uobičajena pogreška nikad ne pojavi, dodajte u testove tutora slučaj koji je napisao nastavnik. Označite ga kao takvog. Ako namjerno deset puta uključite rijetku pogrešku, nemojte njezinu učestalost navesti kao predviđanje.
 
-Kao dokaz koncepta, zamrznuti StudentSim rabljen kao nagrada u petlji [[reinforcement-learning|učenja pojačavanjem]] šahovskog poučavatelja proizveo je poučavatelje koje su stručnjaci ocijenili točnijima, bolje vođenima i osobnijima od onih treniranih prema nagradi simulatora temeljenog na vrhunskom LLM-u ili posve bez učenja pojačavanjem. Dobar simulator može biti i signal za treniranje i mjera.
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] ovdje pravi korisnu razliku. Predviđanje točne programske pogreške koju će pojedini student vjerojatno napraviti i pokrivanje raspona pogrešaka na određenom zadatku dva su različita posla. Vrednovanje je rabilo prve predaje u Javi i Pythonu. Trebat će vam dodatni slučajevi da testirate što se događa tijekom otklanjanja pogrešaka.
 
-Vjernost na razini radnje ima vlastito ograničenje. Simulatori učenika reproduciraju vidljive radnje bez latentnog rezoniranja iza njih, a [[inside-llm-student-simulator-reasoning-2026|INSIDE]] fino podešava modele da generiraju unutarnji dijalog prije svake radnje, dosežući najviše podudaranje generiranog rezoniranja sa stvarnim izmjenama koda od 51,8% na poznatim problemima i 57,9% na neviđenima, bez gubitka vjernosti radnje (Niousha i sur., 2026). Ako vam je važno zašto je vaš simulirani učenik nešto učinio, podudaranje radnje nije dovoljno.
+## Što bi se računalo kao uspješna simulacija?
 
-## Validirajte prema stvarnim učenicima i navedite osnovnu razinu
+[[studentsim-llm-student-simulators|StudentSim]] razdvaja **vjernost ponašanja** (koliko blizu simulator odgovara učenikovu ponašanju) i **odaziv na usmjeravanje** (kako se njegovo ponašanje mijenja uz pomoć). Testirajte oboje na primjerima koje ste zadržali izvan razvoja. Usporedite s jednostavnom alternativom, primjerice predviđanjem najčešćeg odgovora.
 
-Dvije usporedbe pokazuju koliko validacija stoji.
+Neke druge korisne usporedbe jesu [[simulated-students-tutoring-dialogues-2026|382 pridržana dijaloga matematičkog tutorstva]], [[inside-llm-student-simulator-reasoning-2026|odnos između objašnjenja i izmjena koda]] i [[swim-student-writing-simulation-2026|SWIM studija pisanja]]. U studiji pisanja jedan je skup eseja napisanih na poticaj imao medijalnu duljinu od 304 riječi, u usporedbi sa 167 kod stvarnih studentskih eseja. Trener za pisanje testiran uglavnom na dužim nacrtima mogao bi dobiti malo vježbe u pomaganju studentu koji je napisao dvije rečenice.
 
-Mjerivši devet metoda simulacije prema sedam referentnih mjera na 382 pridržana dijaloga iz najvećeg javnog korpusa stvarnih matematičkih dijaloga učenika i poučavatelja, poticanje je zaostajalo za [[llm-training-and-fine-tuning|finim podešavanjem]] u govornim činovima (0,4998 prema 0,6840), ROUGE-L (0,1648 prema 0,3212) i kosinusnoj sličnosti (0,5460 prema 0,7390). Najbolja testirana metoda, optimizacija preferencija na modelu od 8B, nadmašila je nadzirano fino podešavanje samo neznatno i bila je lošija u pogreškama, a ljudska evaluacija s tri poučavatelja ponovila je taj poredak ([[simulated-students-tutoring-dialogues-2026|Scarlatos i sur., 2026]]). Vrh te ljestvice blizu je sredine, pa osnovna razina o kojoj izvijestite odlučuje koliko impresivno izgleda vaš vlastiti broj.
+## Treba li vam uopće simulirani student?
 
-SWIM je najjasnija usporedba poticanja, finog podešavanja i učenja pojačavanjem, jer ocjenjuje svaki generirani esej prema ciljnom profilu osobine, a ne prosudbom po dojmu. Poticanje utemeljeno na [[rubrics|rubrika]]ma dalo je ograničenu kontrolu čak i kod jakih vlasničkih modela, s najboljim prosječnim QWK-om osobine od 0,577 (Claude Sonnet) i 0,422 (GPT-5.4) te gotovo nula za otvoreni model od 7B. Nadzirano fino podešavanje na stvarnim parovima ocjena i eseja dosegnulo je 0,474 ± 0,023 za taj model od 7B. GRPO s nagradom izvedenom iz [[automated-essay-scoring|automatiziranog ocjenjivanja eseja]] dosegnuo je 0,618 ± 0,005, a dobici su se zadržali i kod dvaju neovisnih ocjenjivača na kojima politika nikada nije trenirana ([[swim-student-writing-simulation-2026|SWIM]]).
+Ako želite da netko pronađe nejasne upute, pokušajte pustiti kolegu da prođe kroz lekciju. U [[ai-web-agents-lesson-design-2025|jednoj studiji online lekcija]] jedan je [[agentic-ai|AI agent]] koji opisuje svoje iskustvo bolje predviđao obrasce odustajanja od simulacije cijelog razreda. Na pet testnih lekcija 100 simuliranih studenata reproduciralo je samo oko 4 % putanja koje su prošli stvarni studenti.
 
-Poticanje je također proizvelo idealiziranu populaciju, a ne realnu: srednji normalizirani ukupni rezultat 0,74 prema 0,58 kod stvarnih učenika i medijalnu duljinu od 304 riječi prema 167. Trenirani modeli obnovili su ljudske distribucije ocjena i duljina bez ikakvog nadzora duljine. Jedno je ostalo teško: autentičan oblik niske kompetentnosti. Trenirani modeli obnovili su sintaksu, ali napisali su premalo pravopisnih i gramatičkih pogrešaka, dok je poticanje simuliralo slabost kroz površinsko kvarenje, pogreške razasute po inače kompetentnoj prozi.
+Ako je cilj uvježbati težak razgovor, slobodno ga uvježbajte. Ako je cilj otkriti što su studenti naučili, morat ćete pitati neke studente.
 
-Površinski realizam slab je test u obama smjerovima. U zaslijepljenoj studiji stručni su označivači pogrešno klasificirali 164 od 196 (83,7%) Java predaja koje je generirao LLM kao ljudske, jer su pogreške funkcionalno bile nerazlučive od autentičnih, a podudaranje sa stvarnim pogreškama zatim je padalo kako je težina problema rasla ([[simulating-students-java-programming-errors-llms|Keramati i sur., 2026]]). Na sedam modela od 4B do 120B parametara simulatori su prelazili na točan odgovor gotovo jednolikim stopama bez obzira na povratnu informaciju koju su dobili, pa sličnost rezultata ne govori ništa o stanju uvjerenja iza njega. Treniranje prema **rezultatu selektivnog preokreta** podiglo je vjernost do +0,56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar i Sachan, 2026]]).
-
-## Provjerite bi li opis bio dovoljan
-
-Prije nego izgradite kohortu, provjerite jeftiniju opciju. Za evaluaciju [[online-teaching-and-learning|online iskustva učenja]] prije nego se studenti uključe, predviđanje odustajanja i dovršetka te davanje povratnih informacija o dizajnu, jedan web-agent koji „opisuje“, prođe kroz lekciju i proizvede bogat opis iskustva nadmašio je izravnu [[simulation|simulaciju]] populacije studenata.
-
-Simulirani učenici u toj usporedbi pokazali su mnogo manji raspon ponašanja od stvarnih učenika: na 100 agenata i pet testnih lekcija reproducirali su samo oko 4% putanja koje su prošli stvarni studenti, uz znatno veći trošak računalnih resursa. Postupak „opiši pa predvidi“ postigao je najbolju predikciju distribucije odustajanja na velikom globalnom kolegiju CS1, sa srednjim JSD-om od 0,060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell i Piech, 2025]]).
-
-Granica koju povlači praktična je. Simuliranje distribucije studenata može biti nepotrebno ili kontraproduktivno kad je cilj predviđanje ishoda ili kritika dizajna. Simulacija opravdava svoj trošak kada je pokrivanje stvarne raznolikosti učenika važno, primjerice pri reviziji toga kako umjetna inteligencija postupa s raznolikim profilima ili kad učitelju treba nešto s čime može uvježbavati.
-
-## U čemu graditelji griješe u vezi s tim
-
-Površinski realizam je cilj. Stopa pogrešne klasifikacije od 83,7% za strojno napisan kod i gotovo jednoliko preokretanje odgovora na sedam modela govore da ljudski prosuditelj koji čita rezultat ne može vidjeti osobinu koju tvrdite. Testirajte umjesto toga odgovor na ispravak.
-
-Bolji poticaj za personu ispravlja odstupanje. Skriptirani potezi usidreni u zadatak smanjili su odstupanje koje ocjenjuju promatrači za do 97% na pet modela i tri dizajna poticaja. Posao je odradio dizajn poteza.
-
-Jači osnovni model zatvara jaz u kompetentnosti. Jak vlasnički model postigao je 0,422 na QWK-u osobine uz poticanje, dok je fino podešeni model od 7B dosegnuo 0,474, a ista usporedba šest modela najviše je premašila upravo na najmlađim razinama razreda. Izbor modela razmjenjuje jednu os vjernosti za drugu.
-
-Validacija znači da je kolega pročitao transkript i pomislio da zvuči ispravno. Java rezultat pokazuje dokle ta prosudba dopire. Validacija znači pridržane zapise stvarnih učenika i osnovnu razinu koju možete imenovati.
-
-Simuliranje populacije temeljita je opcija. Na 100 agenata simulacije su pokrile oko 4% putanja koje su prošli stvarni studenti, uz znatno veći trošak računalnih resursa od agenta koji opisuje.
-
-## Što će vam se vratiti
-
-**„Učitelji nisu mogli razlikovati naš simulator od učenika.“** U zaslijepljenoj Java studiji stručni su označivači pogrešno klasificirali 83,7% strojnih predaja kao ljudske. To mjeri označivače i ostavlja stanje uvjerenja neispitanim.
-
-**„Fino podešavanje je izvan dosega našeg tima.“** Onda suzite tvrdnju na ono što poticanje podupire i recite to. Poticanje je postavilo gornju granicu od 0,577 za najjači testirani model i gotovo nulu za otvoreni model od 7B, a proizvelo je i idealiziranu distribuciju ocjena.
-
-**„Nemamo pristup podacima stvarnih učenika.“** StudentSimov je protokol izgrađen iz javnih korpusa učenika u šahu, pisanju drugog jezika i matematici. Javni podaci ograničavaju što možete tvrditi o vlastitoj populaciji, a daju vam osnovnu razinu, što je stvar koju većina izvješća izostavlja.
-
-**„GRPO je pobijedio nadzirano fino podešavanje, pa bismo trebali trenirati učenjem pojačavanjem.“** Jest, s 0,618 prema 0,474. Oblik niske kompetentnosti ostao je težak u obama slučajevima, s premalo pravopisnih i gramatičkih pogrešaka, a u zasebnom mjerilu optimizacija preferencija nadmašila je fino podešavanje samo neznatno i izgubila u pogreškama. Provjerite o kojoj osobini ovisi vaš slučaj upotrebe.
-
-**„Najslabiji učenici mali su dio naših korisnika.“** Oni su najteži slučaj za svaku metodu na ovoj stranici, a nalaz o pokrivenosti kaže da se simulacije grupiraju u najlakši kvadrant. Ako će se vaš simulator rabiti za izvođenje zaključaka o učenicima koji se muče, taj jaz pripada u izvješće.
-
-## Što učiniti ovog tjedna
-
-**1.** Napišite rečenicu o pokrivenosti: koje učenike ovaj simulator ne predstavlja. Stavite je u README i u bilješke za demonstraciju.
-
-**2.** Dodajte jednu sondu u svoj testni skup koja ispravlja simulator i provjerava ostaje li u pogrešci.
-
-**3.** Zamijenite slobodni razgovor s personom u jednom toku potezima usidrenima u zadatak i usporedite odstupanje.
-
-**4.** Ocijenite jedan postojeći simulator prema pridržanim stvarnim zapisima u pogledu vjernosti i odaziva i izvijestite o tim dvama brojevima odvojeno.
-
-**5.** Provedite provjeru agenta koji opisuje na pitanju na koje doista trebate odgovor prije nego financirate kohortu.
-
-## Kamo dalje
-
-[[simulating-students|Simuliranje učenika]] puna je konceptualna stranica. [[checking-whether-educational-ai-works|Provjera djeluje li obrazovna umjetna inteligencija]] pokriva evaluaciju sustava koje testirate prema simulatoru, a [[making-ai-better-at-supporting-learning|Kako umjetnu inteligenciju učiniti boljom u podršci učenju]] pokriva metode treniranja iza rezultata finog podešavanja ovdje. [[addressing-common-misconceptions-ai-education|Suočavanje s uobičajenim zabludama o umjetnoj inteligenciji u obrazovanju]] bavi se pitanjem mogu li simulirani učenici zamijeniti stvarne učenike u istraživanju.
+Pogledajte [[simulating-students|simuliranje studenata]], [[ai-diagnosing-student-misconceptions|tumačenje pogrešnih odgovora]], [[checking-whether-educational-ai-works|provjeru alata koji testirate]], [[making-ai-better-at-supporting-learning|prilagodbu alata svom predmetu]] i [[addressing-common-misconceptions-ai-education|uobičajene zablude o umjetnoj inteligenciji]].

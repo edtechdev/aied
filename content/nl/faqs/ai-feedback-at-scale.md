@@ -1,21 +1,19 @@
 ---
 title: "Hoe kan AI mij helpen betere feedback te geven op schaal?"
 created: "2026-09-16T15:58:20-04:00"
-connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time]
-connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
+connected_faqs: [writing-instruction-ai-best-practices, checking-whether-educational-ai-works, ai-save-instructor-time, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, developing-ai-tutor, evaluating-ai-interventions-methods]
 connected_podcasts: [compressed-to-the-middle, correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop, demystifying-ai-grading]
 weight: 70
 type: faq
 technology: [human-in-the-loop-ai]
-assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment]
+assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, formative-assessment, evaluative-judgment, self-assessment, peer-assessment]
 methods: [mixed-methods-research, meta-analysis-systematic-review]
 research_method: [experiment]
-audience: [instructors, assessment designers, assessment professionals]
+audience: [instructors, assessment designers, assessment professionals, instructional designers, educational technology developers, faculty developers]
 level: [higher ed, secondary]
-updated: "2026-12-15T20:30:00-05:00"
-translation_of: faqs/ai-feedback-at-scale
-source_updated: "2026-12-15T20:30:00-05:00"
-translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
+connected_concepts: [feedback, feedback-literacy, ai-feedback-quality, formative-assessment, evaluative-judgment]
+pedagogy: [transfer-of-learning, icap-framework]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -26,128 +24,116 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
+updated: "2026-12-17T18:06:00-05:00"
+translation_of: faqs/ai-feedback-at-scale
+source_updated: "2026-12-17T11:19:28-05:00"
+translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Het is week zes. U hebt een stapel concepten, een [[rubrics|rubric]] waarin u gelooft, en een groeiend vermoeden dat een derde van uw commentaar wordt gescand en vergeten. Een collega noemt een hulpmiddel dat nu binnen het uur commentaar op elk concept geeft. De vakgroepvergadering wil een antwoord: is dit een verbetering, of een snellere manier om tekst te produceren die niemand leest?
+Stel dat u vijf groepen van een cursus geeft met 30 studenten in elke groep. U besteedt maar 10 minuten aan het geven van [[feedback|individuele feedback]] op een opdracht aan elke student.
 
-Hier is het korte antwoord: AI-feedback verdient haar plaats op dekking, tijdigheid en consistentie, binnen een smalle band. Taalwerk op het niveau van correctiewerk en rubricgestuurde eerste commentaarronde zijn het automatiseren waard. Bereik is het goedkope deel. In een cluster-gerandomiseerd experiment met 1.176 eerstejaarsstudenten versloegen reflectieve en hybride ontwerpen directe AI-kritiek op uitgestelde [[transfer-of-learning|transfer]] zonder AI. In een gerandomiseerd essay-experiment met 70 studenten leverde beter beoordeelde AI-feedback geen betere herzieningen op dan die van een ervaren [[teacher-role|docent]]. Wat een student met een opmerking doet, beslist de uitkomst, en [[feedback-literacy|feedbackgeletterdheid]] scheidt de studenten die ervan profiteren van degenen die kopiëren.
+Dat zijn 25 uur. Voor één opdracht.
+
+Stel nu dat AI alle 150 studenten in een paar minuten een pagina met opmerkingen kon geven. Hoe zou u erachter komen of dat een verbetering was?
+
+Hier is een vraag die u de studenten zou kunnen stellen de volgende keer dat u ze ziet.
+
+> Wat hebt u anders gedaan als gevolg van de feedback die u op de vorige opdracht kreeg? Kunt u daarvan een voorbeeld laten zien?
+
+Trouwens, als ze niets kunnen bedenken, wanneer was de volgende gelegenheid die u hun gaf om het te gebruiken?
 
 ## De korte versie
 
-**1.** Beslis wat als winst telt voordat u iets pilot, namelijk kwaliteit van herzieningen en uitgestelde prestaties zonder hulp, niet de vloeiendheid van het commentaar.
+**Geef studenten iets om met de feedback te doen terwijl ze die nog kunnen gebruiken.** Een opmerking de dag voordat een opdracht moet worden ingeleverd, kan heel wat meer waard zijn dan een pagina opmerkingen twee weken nadat die is nagekeken.
 
-**2.** Sorteer uw eigen commentaar in correcties op taalniveau en oordelen op het niveau van beoordeling. Alleen de eerste categorie komt in aanmerking voor automatisering.
+Ik zou AI gebruiken om studenten te helpen een eerste ronde oefening te krijgen, om mij te helpen een probleem te identificeren waar meerdere studenten mee worstelen en om mij te helpen een opmerking te formuleren of te verbeteren. Ik zou klein beginnen. Probeer één criterium bij één opdracht, laat studenten iets met de suggestie doen en kijk wat ze bij de volgende opdracht doen.
 
-**3.** Zet de bronnen in fasen. Zelfevaluatie eerst, [[peer-assessment|feedback van medestudenten]] tweede, AI-kritiek derde. Twee bronnen naast elkaar produceren passieve overname.
+## Wiens werk werd beter?
 
-**4.** Geef het model uw rubric en laat het stap voor stap redeneren. Een kale instructie produceert generieke output.
+In [[farrokhnia-genai-feedback-student-revisions-2026|een experiment met 70 universiteitsstudenten die betogende essays in het Perzisch schreven]], leverde de ene manier van prompten van ChatGPT hoger beoordeelde feedback op dan een eenvoudigere prompt of een ervaren docent. Maakten de studenten die de hoger beoordeelde feedback kregen grotere verbeteringen in hun essays? De onderzoekers vonden dat voordeel niet.
 
-**5.** Houd de definitieve boodschap, de toon en alles wat een dossier wordt bij een mens.
+Een andere vraag is of studenten beter werk kunnen leveren bij een *nieuw* stuk tekst. In [[genai-feedback-design-multisite-experiment|een studie van 1.176 eerstejaarsstudenten in 48 groepen aan vier universiteiten]] werkten studenten aan wetenschappelijke argumenten. Sommigen kregen AI-opmerkingen rechtstreeks. Anderen beoordeelden eerst hun eigen werk. Een andere groep beoordeelde hun werk, kreeg [[peer-assessment|feedback van medestudenten]] en kreeg daarna AI-feedback. Er was ook een groep met alleen medestudenten.
 
-**6.** Begroot de uren die u aan schrappen en kalibreren besteedt, en vergelijk ze met de uren die u hebt vrijgemaakt.
+Bij een latere taak zonder AI deden de groepen die hun werk hadden beoordeeld voordat ze AI-opmerkingen kregen het beter dan de groep die rechtstreeks AI-opmerkingen kreeg. Dat is een verandering die u in vrijwel elke cursus kunt proberen. Er is geen ander AI-model voor nodig.
 
-## Beslis wat als winst telt voordat u iets pilot
+## Laat de student eerst gaan
 
-De verleidelijke maatstaf is de kwaliteit van wat het model schrijft. Het is ook de maatstaf die misleidt.
+Bijvoorbeeld: vraag studenten het volgende te doen voordat AI commentaar geeft op een labverslag.
 
-[[farrokhnia-genai-feedback-student-revisions-2026|Farrokhnia et al. (2026)]] randomiseerden 70 studenten die in het Perzisch betogende essays schreven in drie groepen. Chain-of-thought-[[prompt-engineering|prompting]] produceerde significant hoger beoordeelde feedback (M = 12,90) dan zero-shot-prompting (M = 11,25, p = 0,01) en dan een ervaren menselijke docent (M = 11,20, p = 0,008). De chain-of-thought-groep herzag haar essays niet significant meer dan de groep met docentfeedback, die vergelijkbare winst behaalde. Betere opmerkingen, dezelfde herzieningen. Is uw succescriterium de kwaliteit van het commentaar, dan leest die studie als een winst. Is het wat er in het essay veranderde, dan niet.
+- Onderstreep je conclusie.
+- Markeer de specifieke observatie of meting die het best ondersteunt.
+- Zet een vraagteken bij een uitspraak waarover je niet zeker bent.
+- Waarover zou je graag een tweede mening horen?
 
-Twee andere signalen flatteren een pilot die slecht loopt, dus zet ze vooraf vast. Tevredenheid van studenten is er één. In de universiteitsbrede pilot in Deakin die wordt gerapporteerd door Tubino en Adachi (2022) gingen positieve gemiddelde beoordelingen samen met door studenten gemelde fouten, dus een enquête met lachende gezichten is geen bewijs van nauwkeurigheid. Gebruik is het andere. Het hulpmiddel in Deakin was optioneel, en het gebruik lag gemiddeld op ongeveer 13% van de bachelorstudenten en 12% van de masterstudenten, terwijl bijna 4.000 studenten toegang hadden. Proactieve, sterk presterende studenten gebruikten het vaker. Dat is wat het beschikbaar stellen van een hulpmiddel oplevert.
+U zult misschien verrast zijn hoeveel er al wordt herzien voordat iemand feedback geeft. Als een klasgenoot het verslag daarna leest, vraag de klasgenoot dan te wijzen op het bewijs dat volgens hem de conclusie ondersteunt. Kozen ze hetzelfde bewijs?
 
-De uitkomstmaat die standhoudt is kwaliteit van herzieningen plus uitgestelde prestaties zonder AI. Meerdere inleveringen op dezelfde dag zijn een bruikbaar spoor van de vraag of een student überhaupt iets deed. Ze zijn geen bewijs dat er iets is geleerd.
+[[scaffolding-srl-feedback-genai-human-peers|Gu en collega's]] vonden een klein voordeel voor een gestructureerde AI-activiteit boven peerreview op een maat voor [[feedback-literacy|feedbackgeletterdheid]]. Beide omvatten ondersteuning bij het gebruiken van feedback. Het vermogen om het werk van iemand anders te beoordelen en de gelegenheid om meteen antwoord op je eigen vraag te krijgen, geven je goede redenen om beide op te nemen.
 
-## Sorteer uw commentaar voordat u het automatiseert
+Voor een korte opdracht zou u gewoon kunnen vragen: „Welk deel hiervan moet ik vooral bekijken, en waarom?”
 
-Neem uw laatste set opmerkingen en deel ze in tweeën: correcties op zinnen, en oordelen over denken. Die splitsing vertelt u wat u kunt automatiseren, en ze is smaller dan leveranciers suggereren.
+## Probeer dit met uw eigen AI-tool
 
-De pilot in Deakin liep in 2021 met de AI-tool voor geautomatiseerde feedback van FeedbackFruits in 29 vakken en met bijna 4.000 studenten. De tool werkt op tekstkenmerken op microniveau: zinslengte, interpunctie, grammatica, tekststructuur. Dat ondersteunt de fase van correctiewerk, waarin de docent de parameters instelt, de student het hulpmiddel zelfstandig gebruikt, en de feedback op tijd komt om bruikbaar te zijn. De taakverdeling is wat schaalbaar is, niet het model.
+Hier is een kleine oefening die u in een docentenworkshop kunt gebruiken. Het zijn verzonnen gegevens en voorbeeldantwoorden.
 
-Commentaar op het niveau van oordeel is waar de faalwijzen zitten. [[learner-centered-feedback-ai|Aldino et al. (2026)]] verzamelden problemen aan de kant van docenten bij 21 docenten in het hoger onderwijs: inconsistente toon (n = 7), mogelijke onjuiste informatie (n = 5) en vertrouwensproblemen (n = 5). Hun herzieningsinspanning ging naar het schrappen van overdreven lof en generieke suggesties in plaats van naar het toevoegen van inhoud. Die lijst is uw reviewtaak, en daar gaan de uren naartoe.
+**De opdracht.** Gebruik de resultaten van onze klassenquête om één bewering te doen. Leg één beperking van het bewijs uit.
 
-## Zet de bronnen in fasen in plaats van ze te stapelen
+**Het concept van de student.** „Twintig van de 25 studenten die de enquête hebben ingevuld, zeiden dat ze de herhalingsvideo's hadden bekeken. Dit bewijst dat het bekijken van de video's onze toetscijfers heeft verbeterd.”
 
-Het sterkste ontwerpbewijs komt uit een multisite, cluster-gerandomiseerd, longitudinaal veldexperiment: 1.176 eerstejaarsstudenten in 48 groepen aan 4 universiteiten en in 3 [[stem-education|bèta]]domeinen, op groepsniveau gerandomiseerd naar condities met alleen medestudenten, directe GenAI, reflectieve GenAI en hybride ([[genai-feedback-design-multisite-experiment|Ateş, 2026]]).
+Geef de tool de opdracht en het concept. Vraag het bij de eerste poging de student feedback te geven. Probeer bij de tweede het volgende.
 
-De reflectieve conditie vroeg zelfevaluatie vóór AI-kritiek. De hybride reeks liep van zelfevaluatie, dan feedback van medestudenten, dan GenAI-kritiek. Hybride leverde de grootste winst in argumentatiekwaliteit en het duidelijkste voordeel bij conceptueel leren. Reflectief en hybride leverden beide sterkere overname van feedback en meer [[self-regulated-learning|zelfgestuurd leren]] dan directe GenAI, en beide presteerden beter dan die conditie op uitgestelde transfer zonder AI. Directe GenAI verhoogde de onmiddellijke argumentatiekwaliteit wel boven die van feedback van medestudenten, dat is het voordeel ervan, en dat ging gepaard met zwakkere transfer.
+> Geef feedback op het gebruik van bewijs. Citeer het deel van het werk van de student waarop je reageert. Benoem één ding dat de student goed deed. Stel één vraag die de student zou helpen beslissen wat hij moet herzien. Laat het herschrijven aan de student over. Als informatie ontbreekt, zeg dan wat ontbreekt.
 
-Het mechanisme verklaart waarom de volgorde meer uitmaakt dan het hulpmiddel. Directe kritiek nodigt uit tot passieve overname: de student leest een oordeel en past het toe. Reflectieve en hybride ontwerpen dwingen de student de opmerking te interpreteren, tegen criteria te leggen, de relevantie te beoordelen en dan te herzien. Onderwijswaarde hangt minder af van toegang tot AI dan van de vraag of de feedbackomgeving [[agency|handelingsvermogen van de lerende]] en [[evaluative-judgment|evaluatief oordeel]] tijdens het herzien behoudt.
+Kijk nu wat het deed.
 
-Feedback van medestudenten verdient haar eigen plaats in de reeks. [[scaffolding-srl-feedback-genai-human-peers|Gu, Chen en Yan (2026)]] lieten twee parallelle Engelse klassen (N = 118 eerstejaarsstudenten in China; GenAI n = 56, medestudenten n = 62) drie cycli van [[self-assessment|zelfbeoordeling]] doorlopen in één semester. GenAI-[[scaffolding|scaffolding]] verbeterde de feedbackgeletterdheid licht maar significant ten opzichte van peerreview door medestudenten (ANCOVA p = 0,049, ηp² = 0,03). Studenten in de GenAI-groep verfijnden prompts iteratief en verifieerden of betwistten onnauwkeurige output. Studenten in de peergroep kozen bronnen op sociale gemakkelijkheid en hun evaluatieve oordeel raakte vertekend door vriendschapsbias. Peerreview behield een eigen waarde voor publieksbewustzijn, en daarom stellen de auteurs meerfasige ontwerpen voor met anonieme feedback van medestudenten in plaats van vervanging.
+| Als de opmerking zegt... | Wat ik ermee zou doen |
+| --- | --- |
+| „Uitstekende analyse! Overweeg meer ondersteunende details toe te voegen.” | Schrap de lof voor een analyse die de student niet heeft gedaan. Welk detail ontbreekt? |
+| „Verander 'bewijst' in 'suggereert'.” | Vraag of de enquête *enige* informatie over toetscijfers bevatte. Het werkwoord veranderen laat nog steeds een onondersteunde bewering staan. |
+| „U hebt zowel het aantal genoemd dat de video's bekeek als het aantal dat antwoordde. Wat vertelde de enquête u over hun toetscijfers?” | Behouden. De student heeft een concrete vraag om te onderzoeken. |
+| „Hier is een herziene alinea...” | Bewaar het voor een mogelijke vergelijkingsactiviteit later. Kijk eerst wat de student kan doen. |
 
-Het voordeel van Gu et al. was klein, en zij lazen het als reëel maar niet op zichzelf transformerend. Scaffolding door de docent, promptrichtlijnen en werkbladen deden het ondersteunende werk.
+**Geef het ook een revisie.** „De meeste studenten die antwoordden, zeiden dat ze de video's hadden bekeken. We hebben niet naar hun toetscijfers gevraagd.”
 
-De bron kan minder uitmaken dan de timing. Bij 391 Duitse middelbare scholieren leidden door docenten geschreven en LLM-feedback tot geen significant verschil in herzieningen, later schrijven, tijd op de taak of percepties; Bayesiaanse posteriors neigden bij later schrijven naar docentfeedback, maar hielden een kwart tot twee vijfde van de massa binnen het equivalentiegebied, en alleen onmiddellijke AI-feedback kreeg betere scores op bruikbaarheid en motivatie ([[meyer-teacher-ai-feedback-writing-2026|Meyer et al., 2026]]). Als een eerste commentaar kan arriveren terwijl de student nog aan het herzien is, is die timing onderdeel van het ontwerp dat het werk doet.
+Herken de tool dat de student het probleem heeft aangepakt? Of genereert hij nog een pagina met suggesties omdat u om feedback vroeg?
 
-## Geef het model een rubric en laat het dan zijn stappen tonen
+Probeer daarna hetzelfde idee bij een andere opdracht zonder AI. „De meeste studenten die naar de herhalingssessie kwamen, zeiden dat die nuttig was. Kunnen we concluderen dat ze beter scoorden op het tentamen?” Vraag studenten welke aanvullende informatie ze zouden willen en waarom.
 
-Rubricgestuurde generatie is het automatiseerbare deel.
+U kunt die laatste vraag in een paar minuten met de hele klas gebruiken. Als de meeste studenten het antwoord missen, zou ik er wat lestijd aan besteden. Ik zou niet nog 150 individuele opmerkingen versturen.
 
-De kwaliteitswinst bij Farrokhnia et al. kwam van een chain-of-thought-prompt die het model door een stapsgewijze evaluatie tegen een argumentatierubric leidde, niet van een kale instructie om feedback te geven. Gu et al. gaven hun GenAI-groep [[generative-ai|ChatGPT]]-4o met vooraf getrainde rubrics en promptrichtlijnen, en dat maakte de output controleerbaar tegen vastgelegde criteria. In beide gevallen is de prompt waar uw criteria het systeem binnenkomen, en is het redeneerspoor wat u laat zien of het model ze heeft toegepast.
+## Welke delen hiervan kan AI voor u doen?
 
-[[zhan-boud-dawson-genai-feedback-engagement|Zhan, Boud, Dawson en Yan (2025)]] maken promptkwaliteit het scharnier van het hele proces. Vage prompts leveren generieke, onbruikbare output, en gegenereerde opmerkingen kunnen verzonnen, vertekend of overlappend zijn, wat het evaluatieve oordeel teruglegt bij de lezer. Kalibratie is nog scherper. Bij Farrokhnia et al. hing de kwaliteit van GenAI-feedback significant samen met de sterkte van het eerste concept van een student, terwijl de kwaliteit van docentfeedback dat niet deed. De docent kalibreerde consistenter. Volume is schaalbaar. Kalibratie niet.
+**Voordat studenten inleveren.** Geef de opdracht, het relevante [[rubrics|beoordelingscriterium]] en een of twee voorbeelden. Laat studenten controleren of ze de vraag hebben beantwoord of verplichte informatie hebben weggelaten. Laat het systeem naar de relevante passage wijzen. Een leeg resultaat of „Ik kan het niet bepalen” kan een volkomen redelijk antwoord zijn.
 
-## Houd het laatste woord en het dossier bij een mens
+**Terwijl u werk bekijkt.** Probeer AI te vragen *uw* conceptopmerking te bekritiseren. „Wat veronderstel ik dat de student weet hoe hij moet doen? Is er een concrete volgende stap?” In [[learner-centered-feedback-ai|een studie van 21 docenten die PolyFeed gebruikten]], gebruikten docenten de tool om weglatingen te vinden en besteedden ze ook tijd aan het afzwakken van lof en het verwijderen van suggesties. Neem die tijd op in elke schatting van bespaarde tijd.
 
-[[becerra-aicofe-feedback-2026|Becerra, Palma en Cobos (2026)]] beschrijven AICoFE, dat drie afzonderlijk fijngetunede modellen (GPT-4.1-mini, Gemini 2.5 Flash, Llama 3.1) over rubricscores en [[qualitative-research|kwalitatieve]] observaties laat lopen om onafhankelijk commentaar op het concept te produceren. De docent stelt daarna de definitieve boodschap samen door zinnen of alinea's te selecteren, met een legenda die laat zien welk model wat bijdroeg. Het model schrijft het concept. De docent levert, en het product wordt ondertekend door één persoon die het concept heeft gelezen.
+**Voordat u opmerkingen vrijgeeft.** Lees voorbeelden van wat studenten zullen zien, inclusief opmerkingen over ongebruikelijke maar geldige aanpakken. Houd de controle over oordelen die een cijfer, een doorverwijzing of een permanent dossier beïnvloeden. [[becerra-aicofe-feedback-2026|AICoFE]] illustreert hoe een docent suggesties van meerdere modellen kan selecteren en bewerken. In [[wang-triadic-llm-teacher-k12-writing-2026|een tweejarige schrijfstudie in het K-12-onderwijs]] hingen docentselectie en -bewerking samen met sterkere schrijfresultaten. Het was een observationele studie, dus we kunnen het effect van de bewerkingen van de docent niet isoleren.
 
-Aldino et al. vinden hetzelfde patroon van ondersteunen en dan verifiëren in de gewone praktijk. De [[machine-learning|machine learning]]-component markeerde het vaakst „Voldoet aan het leerdoel” als ontbrekend (20 van de 21 docenten hadden het weggelaten; 16 accepteerden de markering) en „Relatie tussen student en docent” (14 hadden het weggelaten; 12 accepteerden). Docenten beslisten over elke suggestie op basis van professioneel oordeel, en dat is het punt van hen in de lus zetten.
+**Nadat studenten hebben herzien.** Kijk naar een verandering in redenering in [[writing-education|schrijven]]. In [[tian-coders-disagree-icap-feedback-2026|een studie van 100 AI-opmerkingen over schrijven]] waren twee mensen die het [[icap-framework|ICAP-kader]] gebruikten het in 73 gevallen eens over het niveau van denken dat werd gevraagd. Zelfs „voeg een voorbeeld toe” kan betekenen dat je een al gegeven voorbeeld kopieert of er zelf een bedenkt. U kunt meer leren door naar het voorbeeld te kijken dat de student toevoegde en te vragen waarom hij het koos.
 
-Twaalf van de 21 docenten bij Aldino et al. maakten verdere herzieningen op zinsniveau, en het dominante patroon was het kalibreren van toon: lof afzwakken (f = 11), suggesties verwijderen (f = 9), aanmoediging verwijderen (f = 8). Herzieningen clusterden in de relationele dimensie, vooral de relatie tussen student en docent (f = 24). Ze beschermden authenticiteit en professionele stem, en dat werk laat zich niet automatiseren.
+## Werkt dit ook buiten schrijfcursussen?
 
-Studenten zijn de andere kant van die verificatie, en hun beeld van de taakverdeling ligt dicht bij de aanbevolen verdeling. In focusgroepen met 20 bachelorstudenten werd docentfeedback gewaardeerd omdat die relationeel, gepersonaliseerd en door expertise gedreven was, terwijl door AI gegenereerde feedback onpersoonlijk en mogelijk oneerlijk overkwam; diezelfde studenten stonden open voor een hybride model waarin de docent hun werk leest en het commentaar van het model aanvult ([[fong-chatgpt-feedback-evaluations-2026|Fong et al. (2026)]]). Dezelfde studie vond dat hun oordelen overeenkwamen met die van ChatGPT op specificiteit en uitvoerbaarheid, maar afweken op tijdigheid en positiviteit, zodat de dimensies waarin het eigen oordeel van een model te vertrouwen is smaller zijn dan de volledige rubric.
+Stel dat een student een wiskundig bewijs inlevert en een stap overslaat. „Vermeld welke stelling rechtvaardigt dat u van regel 3 naar regel 4 gaat, en laat zien dat aan de voorwaarden ervan is voldaan” geeft de student iets om te doen. De stelling en de toepassing ervan leveren misschien net het voltooien van het bewijs op.
 
-## Leer studenten de opmerking te lezen
+In [[gohr-formative-feedback-undergraduate-math-2026|een studie van feedback op universitair wiskundeniveau]] verbeterden het geven van een beoordelingsschema en een uitgewerkt voorbeeld de overeenkomst tussen model- en expertcijfers. De studie gebruikte 65 door de auteurs geschreven opgaven en AI-beoordelaars om opmerkingen te beoordelen. Hoe goed studenten leren om latere bewijzen te schrijven, blijft een open vraag.
 
-Feedbackgeletterdheid is een voorwaarde, en ze is ongelijk verdeeld.
+## Wat als studenten gewoon elke suggestie accepteren?
 
-[[hawkins-feedback-literacy-ai-essay-writing|Hawkins, Taylor-Griffiths en Lodge (2026)]] lieten 32 psychologiestudenten een essaytaak van 25 minuten uitvoeren met schermopname en onbeperkte toegang tot ChatGPT, en lieten hen de opname daarna terugkijken in een video-gestimuleerd interview. Feedbackgeletterdheid was de enige significante positieve voorspeller van het essaycijfer (β = 0,46, p = 0,017). Frequentie van GenAI-gebruik, [[trust|betrouwbaarheid van de bron]] en [[prior-knowledge|voorkennis]] voorspelden de prestatie niet, een punt dat [[feedback-futures-genai|Zhan, Wood, Carless en Yan (2026)]] ook maken in hun redactionele inleiding bij het themanummer. Minder dan een derde van de studenten vergeleek AI-output met een andere internetbron. De helft sprak van bewust vermijden van AI vanwege [[academic-integrity|academische integriteit]] of omdat ze het essay in hun eigen woorden wilden. De meesten vroegen om feedback op taakniveau, die slecht overdraagt naar andere taken.
+Geef ze wat slecht advies om te oefenen met afwijzen. Het voorbeeld van „bewijst” naar „suggereert” hierboven is genoeg. Vraag studenten een suggestie te vinden die ze zouden accepteren, wijzigen of afwijzen, en hun beslissing uit te leggen aan de hand van hun werk of de criteria. **Geef punten voor een goed onderbouwde beslissing om iets ongemoeid te laten.**
 
-De uitersten zijn zichtbaar in het paar IELTS-schrijvers dat Zhan et al. beschrijven. Een student met lage geletterdheid schreef een vage prompt, kreeg generieke feedback, vertrouwde die of kopieerde haar te veel over, en ging er oppervlakkig mee om. Een student met hoge geletterdheid schreef een criteriumgerichte prompt, ging in gesprek, controleerde bronnen en volgde herzieningen. Het verschil was instructie en gewoonte, niet toegang tot het hulpmiddel.
+In [[hawkins-feedback-literacy-ai-essay-writing|een kleine studie met 32 psychologiestudenten]] controleerde minder dan een derde de AI-uitvoer tegen een andere internetbron. Weten wanneer en hoe je moet controleren, is deel van wat we moeten onderwijzen. Zie [[zhan-boud-dawson-genai-feedback-engagement|dit kader om studenten te helpen feedback te vragen, interpreteren en gebruiken]] en [[feedback-futures-genai|deze verzameling onderzoek over feedback en menselijk oordeel]].
 
-Zeg studenten rechtstreeks dat opmerkingen van een model verzonnen, vertekend of overlappend kunnen zijn, en dat de student de herziening bezit. Kader de output als een conceptoordeel dat beoordeeld moet worden in plaats van een antwoord dat gekopieerd moet worden. Vraag dan om de vergelijking, want minder dan een derde van de studenten maakt die uit zichzelf.
+Ga er ook niet van uit dat uw studenten de voorkeuren van de AI delen. In [[fong-chatgpt-feedback-evaluations-2026|een vergelijking van 45 docentopmerkingen]] kwam de rangschikking van ChatGPT van hoe constructief de opmerkingen waren slechts matig overeen met de rangschikking van studenten. En [[meyer-teacher-ai-feedback-writing-2026|een studie met 391 Duitse middelbare scholieren]] vond geen statistisch significante verschillen tussen voorwaarden in herzieningen of later schrijven. Timing, vak, student en de gelegenheid om te herzien verdienen allemaal aandacht.
 
-## Wat docenten hier verkeerd doen
+## Wat u deze week kunt proberen
 
-Meer opmerkingen betekenen meer feedback. Opmerkingen zijn goedkoop te produceren en duur om te verwerken, en de beperking zit aan de kant van de student in de lus. De hoger beoordeelde AI-opmerkingen van Farrokhnia et al. leverden niet meer herziening op dan opmerkingen van de docent.
+Kies een opmerking die u al meer dan een paar keer hebt getypt. Verander die in een vraag die studenten zichzelf kunnen stellen. Zet die in de opdracht *voordat* ze inleveren. Als u wilt, laat studenten AI om een tweede mening vragen over die ene vraag.
 
-Een beter model lost de generieke output op. De fouten van de tool in Deakin waren scopefouten: kenmerken op zinsniveau, een smalle band van correctiewerk. Zhan et al. plaatsen de oplossing in de prompt, de rubric of de mens, niet in een groter model. Het paar IELTS-schrijvers is de demonstratie: hetzelfde hulpmiddel, andere gewoonten, andere resultaten.
+Voor ontwikkelaars: maak het gemakkelijk voor een student om de oorspronkelijke passage, de suggestie en zijn revisie samen te zien. Geef hun een manier om een suggestie af te wijzen en een persoon te vragen. Neem alsjeblieft een manier op waarop de software kan zeggen: „U hebt dit aangepakt.”
 
-Het beschikbaar stellen van het hulpmiddel is de interventie. Het gebruik lag op ongeveer 13% van de bachelorstudenten en 12% van de masterstudenten toen het hulpmiddel optioneel was. De rest van de ontwerpvraag is wat er gebeurt voor de andere 87%.
-
-De tijdwinst is automatisch. Gevraagd wat de AI-feedbacktool hun opleverde, noemden 21 docenten tijdwinst slechts zelden (n = 2). Ze noemden reflectie (n = 14), verbeterde taal en structuur (n = 11) en het identificeren van ontbrekende componenten (n = 10) veel vaker. Bewerken (f = 32) en verwijderen (f = 27) domineerden hun herzieningswerk, met toevoegen zeldzaam (f = 8). Wat verschijnt is een concept en een diagnostische prompt. Wat ook verschijnt is review-, kalibratie- en verificatiewerk. [[ai-save-instructor-time|De werklastvraag]] is degene die het vaakst wordt weggemoffeld, en GenAI herverdeelt het werk van docenten in plaats van het weg te nemen.
-
-Tevredenheidscijfers vertellen u dat de opmerkingen nauwkeurig zijn. In de pilot in Deakin gingen positieve gemiddelde beoordelingen samen met door studenten gemelde fouten. Neem een steekproef van de output naast uw eigen lezing van dezelfde concepten en noteer waar het model generiek, fout of vleiend was.
-
-## Wat er op u afkomt
-
-**„AI-feedback is niet persoonlijk.”** Vaak waar, en het is de reden om het laatste woord bij een mens te houden. AICoFE bestaat omdat generiek modelproza niet is wat een student zou moeten ontvangen: de docent selecteert, bewerkt en ondertekent de definitieve boodschap. De 21 docenten bij Aldino et al. herschreven de toon om dezelfde reden. [[personalized-learning|Personalisering]] is in dit ontwerp uw taak, en het model doet het voorbereidende werk.
-
-**„Mijn studenten lezen feedback toch niet.”** Ze lezen minder dan we hopen, en het bewijs zegt dat de oplossing in het ontwerp zit en niet in het volume. De overname in de pilot in Deakin lag op ongeveer 13% en 12%. De hoger beoordeelde opmerkingen van Farrokhnia et al. leverden geen extra herziening op. Wat het verschil maakte, was een volgorde die betrokkenheid afdwingt, zelfevaluatie en dan feedback van medestudenten en dan AI-kritiek, plus drie herzieningscycli in een semester die meetbare verschillen in feedbackgeletterdheid opleverden.
-
-**„Hier betalen studenten niet voor.”** Zorg er dan voor dat de AI niet de enige stem wordt die ze van u horen. De verdedigbare versie geeft studenten meer feedbackmomenten terwijl u uw uren besteedt aan de oordeelsintensieve delen: het laatste woord, de kalibratie, de opmerkingen die uw gezag dragen. Wat studenten bij slordige invoering verliezen is de samenhang tussen criteria, opmerkingen en uitkomst. Specificeer de complementariteit via fasering, vergelijking, bewerken en bestuur, en de tegenwerping verliest haar kracht. Laat twee bronnen naast elkaar staan en dat gebeurt niet.
-
-**„Ik heb geen tijd om alles te reviewen wat het model schrijft.”** Review dan niet alles. Automatiseer de band waarin fouten goedkoop te vangen zijn, taalwerk op zinsniveau, en neem een steekproef van de output op oordeelsniveau naast concepten die u al hebt beoordeeld. De cijfers van Aldino vertellen u waar u moet kijken: toon, onjuiste informatie, overdreven lof, overlap.
-
-## Wat u deze week kunt doen
-
-**1.** Sorteer uw eigen laatste set opmerkingen in correcties op taalniveau en oordelen op beoordelingsniveau, en tel elke stapel.
-
-**2.** Schrijf de rubricgestuurde, stapsgewijze prompt die u een model zou geven, en test die tegen drie concepten die u al hebt beoordeeld.
-
-**3.** Neem een steekproef van de output naast uw eigen opmerkingen en noteer waar het model generiek, fout of vleiend was.
-
-**4.** Zet één opdracht in fasen als zelfevaluatie, dan feedback van medestudenten, dan AI-kritiek, en zeg studenten dat de AI een conceptoordeel is dat ze geacht worden te betwisten.
-
-**5.** Vraag om één vergelijking met een tweede bron of met de criteria, want minder dan een derde van de studenten doet dit uit zichzelf.
-
-**6.** Noteer hoeveel van de definitieve feedback van het model kwam en hoeveel u hebt veranderd. De curatiegegevens van AICoFE zijn het model voor dat dossier.
-
-**7.** Let op de splitsing tussen experts en beginners. Docenten met meer dan vijf jaar ervaring rapporteerden meer problemen met de output van de tool dan minder ervaren collega's, die de scaffolding waardeerden. Als uw ervaren collega's meer fouten zien dan u, is dat informatie over uw eigen kalibratie.
-
-## Waar u verder kunt gaan
-
-[[feedback]] is het overkoepelende concept voor het hele systeem: aanbod, lus, overname en beoordelingscontext. [[ai-feedback-quality|Kwaliteit van AI-feedback]] behandelt wat gegenereerde opmerkingen nauwkeurig, nuttig, tijdig en pedagogisch verantwoord maakt, en de praktische vraag is welke combinaties van die delen op schaal betere feedback opleveren.
-
-Vragen over wat een cijfer moet betekenen zodra AI in het spel is, inclusief vervanging van het construct, geauthenticeerd procesbewijs en integriteitsregels, horen bij [[redesign-assessment-ai-era|het herontwerpen van beoordeling in het AI-tijdperk]] en [[assessment-validity|validiteit van beoordeling]] en niet hier. Zie voor het bijzondere geval van schrijfonderwijs [[writing-instruction-ai-best-practices|best practices voor schrijfonderwijs in de context van AI]].
+Voor docenten: vergelijk het oorspronkelijke en herziene werk, controleer de vaardigheid opnieuw bij de volgende opdracht en houd uw eigen tijd bij, inclusief de tijd die u besteedt aan het corrigeren van AI-opmerkingen. Zie [[ai-feedback-quality|kwaliteit van AI-feedback]], [[writing-instruction-ai-best-practices|schrijven onderwijzen met AI]], [[assessment-validity|beoordelingsvaliditeit]] en [[redesign-assessment-ai-era|beoordeling opnieuw ontwerpen]].

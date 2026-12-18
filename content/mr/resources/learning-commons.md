@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: "resources/learning-commons"
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: resource
 summary: "शैक्षणिक उत्पादनांसाठी मुक्त AI पायाभूत सुविधा: मानके व पाठ्यक्रम यांचा ज्ञान-आलेख, LLM आउटपुटला गुण देणारे Evaluators, शिक्षकांच्या कार्यप्रवाहांसाठी मॉडेल-निरपेक्ष एजंट कौशल्ये, आणि पाठ्यक्रम अध्ययन व्यवस्थापन प्रणालीत भरण्यासाठी Curriculum Sync."
@@ -14,7 +14,7 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -38,7 +42,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **विद्यार्थ्यांना दिसण्यापूर्वी निर्मित आउटपुटला गुण द्या.** **Evaluators** [[llm|LLM आउटपुट]] चे गुणधर्म — मजकुराची गुंतागुंत, [[feedback|अभिप्राय]], मानकांशी जुळणी आणि टिकाऊ कौशल्ये — मोजतात आणि npm व PyPI वर Python व TypeScript SDK म्हणून उपलब्ध होतात. प्रत्यक्षात ते prompt किंवा मॉडेल बदलल्यावर रीग्रेशन तपासणी म्हणून, उमेदवार मॉडेलांमधील तुलना म्हणून, किंवा निर्मित वस्तू व स्पष्टीकरणांवरील गाळणी म्हणून काम करतात.
 
-**शिक्षकांचा कार्यप्रवाह पॅकेज करा.** **Agent Skills** सूचना, संदर्भ आणि [[guardrails]] एका मुक्त, मॉडेल-निरपेक्ष स्वरूपात एकत्र बांधतात: समज-तपासणी, स्तरित पाठ-विभेदन, मानकांशी जुळलेली पाठयोजना आणि पाठ-तयारी. ते एखाद्या एजंट फ्रेमवर्कमध्ये टाकता येतात, किंवा विश्वासार्ह वर्गातील कार्यप्रवाहाला किती रचना लागते यासाठी तयार नमुन्यांप्रमाणे वाचता येतात.
+**Agent Skills सह शिक्षकांचा कार्यप्रवाह पॅकेज करा.** Learning Commons [Agent Skills](https://github.com/learning-commons-org/agent-skills) प्रकाशित करते — मुक्त, मॉडेल-निरपेक्ष कौशल्ये, जी विशिष्ट शिक्षक-कार्यप्रवाहासाठी सूचना, संदर्भ आणि [[guardrails]] एकत्र बांधून मानकांशी जुळणारी K-12 शिकवण-सामग्री तयार करण्यास AI सहाय्यकांना मदत करतात. सध्याच्या संचात पाच कामे आहेत: समज-तपासणीसाठी छोटी गणिती चाचणी तयार करणे, विद्यमान पाठयोजना ती उद्धृत करते त्या मानकांविरुद्ध तपासून दुरुस्त करणे, पाठाचे स्तरानुसार (कमी/जुळते/जास्त प्रावीण्य) विभेदन करणे, मानकांशी जुळणारी पाठयोजना तयार करणे, आणि विद्यमान पाठात विद्यार्थ्यांना येणाऱ्या अडचणींची अपेक्षा करण्यास शिक्षकाला तयार करणे. ही कौशल्ये मुक्त Agent Skills स्वरूप वापरतात — `npx skills add learning-commons-org/agent-skills` ने स्थापित करता येतात आणि Claude Code, Cursor किंवा Codex मध्ये वापरता येतात — आणि पर्यायी MCP सर्व्हरमार्फत Knowledge Graph वरून माहिती घेऊ शकतात. रेपॉझिटरीत `evals/` मध्ये मूल्यमापन निकष आहेत, आणि [दस्तऐवज](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) या कौशल्यांची व वापर-प्रसंगांची माहिती देतो; सुरुवातीची कौशल्ये व निकष Anthropic सोबत मिळून विकसित केले होते.
 
 **पाठ्यक्रम अध्ययन व्यवस्थापन प्रणालीत न्या.** Curriculum Sync हे व्यासपीठाचे ते पाऊल आहे जे मानक-नकाशाचे असे काहीतरी बनवते जे एखादा अभ्यासक्रम LMS मध्ये प्रत्यक्षात वापरू शकेल.
 

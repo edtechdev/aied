@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
 summary: "শিক্ষা-পণ্যের জন্য খোলা এআই অবকাঠামো: মান ও পাঠ্যক্রমের একটি নলেজ গ্রাফ, এলএলএম আউটপুট স্কোর করার ইভালুয়েটর, শিক্ষকের কর্মপ্রবাহের জন্য মডেল-নিরপেক্ষ এজেন্ট স্কিল, এবং লার্নিং ম্যানেজমেন্ট সিস্টেমে পাঠ্যক্রম লোড করার Curriculum Sync।"
 url: https://learningcommons.org/
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,9 +43,9 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **শিক্ষার্থীরা দেখার আগেই উৎপন্ন আউটপুট মূল্যায়ন করুন।** **Evaluators** [[llm|LLM আউটপুটের]] বৈশিষ্ট্য মাপে — টেক্সটের জটিলতা, [[feedback|ফিডব্যাক]], মানের সঙ্গে সারিবদ্ধতা এবং টেকসই দক্ষতা — এবং npm ও PyPI-তে Python ও TypeScript SDK হিসেবে আসে। বাস্তবে এগুলো প্রম্পট বা মডেল বদলালে রিগ্রেশন-চেক হিসেবে, প্রার্থী মডেলগুলোর মধ্যে তুলনা হিসেবে, বা উৎপন্ন উপাদান ও ব্যাখ্যার ফিল্টার হিসেবে কাজ করে।
 
-**একটি শিক্ষক-কর্মপ্রবাহ প্যাকেজ করুন।** **এজেন্ট স্কিল** নির্দেশনা, রেফারেন্স ও [[guardrails|গার্ডরেল]] একটি খোলা, মডেল-নিরপেক্ষ ফরম্যাটে বেঁধে দেয়: বোঝাপড়ার যাচাই, স্তরভিত্তিক পাঠ-বিভেদ, মান-সারিবদ্ধ পাঠ-পরিকল্পনা এবং পাঠ-প্রস্তুতি। এগুলো একটি এজেন্ট ফ্রেমওয়ার্কে ফেলা যায়, বা নির্ভরযোগ্য শ্রেণিকক্ষ-কর্মপ্রবাহে কতটা কাঠামো দরকার তার কাজ-করা টেমপ্লেট হিসেবে পড়া যায়।
+**Agent Skills দিয়ে একটি শিক্ষক-কর্মপ্রবাহ প্যাকেজ করুন।** Learning Commons [Agent Skills](https://github.com/learning-commons-org/agent-skills) প্রকাশ করে, খোলা ও মডেল-নিরপেক্ষ স্কিল যা একটি নির্দিষ্ট শিক্ষক-কর্মপ্রবাহের জন্য নির্দেশনা, রেফারেন্স ও [[guardrails|গার্ডরেল]] বেঁধে এআই সহায়কদের মান-সারিবদ্ধ K-12 শিক্ষণ-উপাদান তৈরিতে সাহায্য করে। বর্তমান সেটটি পাঁচটি কাজ কভার করে: বোঝাপড়ার জন্য একটি ছোট গণিত-যাচাই তৈরি করা, বিদ্যমান একটি পাঠ-পরিকল্পনা তার উল্লেখ করা মানের বিপরীতে নিরীক্ষা ও ঠিক করা, একটি পাঠকে নিচ/মাঝারি/উপরের দক্ষতা-স্তরে ভিন্ন করা, মান-সারিবদ্ধ একটি পাঠ-পরিকল্পনা তৈরি করা, এবং একজন শিক্ষককে বিদ্যমান একটি পাঠে শিক্ষার্থীদের অসুবিধা আগেই অনুমান করতে প্রস্তুত করা। স্কিলগুলো খোলা Agent Skills ফরম্যাট ব্যবহার করে — `npx skills add learning-commons-org/agent-skills` দিয়ে ইনস্টলযোগ্য এবং Claude Code, Cursor বা Codex-এ ব্যবহারযোগ্য — আর একটি ঐচ্ছিক MCP সার্ভারের মাধ্যমে নলেজ গ্রাফ থেকে সহায়তা নিতে পারে। রিপোজিটরিতে `evals/`-এ মূল্যায়ন-রুব্রিকস রয়েছে, এবং [ডকুমেন্টেশন](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) স্কিল ও ব্যবহারের ক্ষেত্রগুলো ব্যাখ্যা করে; প্রাথমিক স্কিল ও রুব্রিকগুলো Anthropic-এর সঙ্গে যৌথভাবে তৈরি।
 
-**একটি পাঠ্যক্রম লার্নিং ম্যানেজমেন্ট সিস্টেমে নিন।** Curriculum Sync হলো সেই প্ল্যাটফর্ম-ধাপ যা একটি মান-মানচিত্রকে এমন কিছুতে বদলায় যা একটি কোর্স LMS-এ সত্যিই ব্যবহার করতে পারে।
+**একটি পাঠ্যক্রম লার্নিং ম্যানেজমেন্ট সিস্টেমে নিন।** Curriculum Sync হলো সেই প্ল্যাটফর্ম-ধাপ যা একটি মান-মানচিত্রকে এমন কিছুতে বদলায় যা একটি কোর্স তার LMS-এ সত্যিই ব্যবহার করতে পারে।
 
 ## এটি কাদের জন্য
 

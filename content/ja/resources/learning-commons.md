@@ -1,9 +1,9 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-17T18:06:00-05:00"
 type: resource
-summary: "Mark Zuckerberg と Priscilla Chan の教育イニシアチブによるオープンな AI インフラストラクチャ。標準・カリキュラム・学習科学データのナレッジグラフ、LLM の出力を評価する Evaluators、教師のワークフロー向けのモデル非依存な agent skills で構成されます。"
+summary: "教育製品のためのオープンな AI インフラストラクチャ。標準とカリキュラムのナレッジグラフ、LLM の出力を採点する Evaluators、教師のワークフロー向けのモデル非依存なエージェントスキル、そしてカリキュラムを学習管理システムに読み込む Curriculum Sync を提供します。"
 url: https://learningcommons.org/
 source_code: https://github.com/learning-commons-org
 author: "Learning Commons"
@@ -11,20 +11,24 @@ author_url: https://learningcommons.org/about-us/
 resource_type: [collection of tools, dataset or benchmark, agent skill]
 access: [free with account]
 license: "Code MIT (Knowledge Graph, Evaluators) and Apache-2.0 (Agent Skills); educational datasets licensed per publisher and per dataset"
-last_verified: "2026-11-04"
+last_verified: "2026-12-17"
 foundations: [curriculum-design]
 technology: [open-source]
 audience: [software developers, educational technology developers, curriculum designers]
 level: [k 12]
 confidence: high
+source_updated: "2026-12-17T13:51:04-05:00"
 translation_of: resources/learning-commons
-source_updated: "2026-11-05T02:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai, edtech-platform, llm]
 ---
@@ -39,7 +43,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **学生が見る前に生成された出力を採点する。** **Evaluators** は [[llm|LLM 出力]] の属性 — テキストの複雑さ、[[feedback|フィードバック]]、標準への整合、持続的なスキル — を測定し、npm と PyPI で Python と TypeScript の SDK として提供されます。実際には、プロンプトやモデルが変わったときの回帰チェックとして、候補モデル間の比較として、あるいは生成された項目と説明のフィルタとして機能します。
 
-**教師のワークフローをまとめる。** **Agent Skills** は、指示、参照資料、[[guardrails|ガードレール]]を、オープンでモデル非依存の形式にまとめます。理解度チェック、段階的な授業の差別化、標準に整合した授業計画、授業準備です。エージェントの枠組みに落とし込むことも、信頼できる教室のワークフローがどれほどの構造を必要とするかの実例テンプレートとして読むこともできます。
+**教師のワークフローを Agent Skills としてパッケージ化する。** Learning Commons は [Agent Skills](https://github.com/learning-commons-org/agent-skills) を公開しています。特定の教師ワークフロー向けに、指示、参照資料、[[guardrails]] をまとめたオープンでモデル非依存なスキルであり、AI アシスタントが標準に整合した K-12 の教材を作成するのを助けます。現在のセットは五つの業務をカバーしています。短い数学の理解度チェックを生成すること、既存の授業計画を、それが引用する標準と照らして監査・修正すること、授業を習熟度の下位・標準・上位の三層に分化すること、標準に整合した授業計画を作成すること、そして既存の授業で学生がつまずきそうな点を教師があらかじめ予想できるようにすることです。スキルはオープンな Agent Skills 形式を使用しており、`npx skills add learning-commons-org/agent-skills` でインストールでき、Claude Code、Cursor、Codex で利用できます。また、オプションの MCP サーバーを通じて Knowledge Graph を参照できます。リポジトリには `evals/` に評価用ルーブリックが含まれており、[ドキュメント](https://docs.learningcommons.org/agent-skills/understanding-agent-skills/introduction) がスキルとユースケースを説明しています。初期のスキルとルーブリックは Anthropic と共同で開発されました。
 
 **カリキュラムを学習管理システムに移す。** Curriculum Sync は、標準の地図を、コースが LMS で実際に使えるものへと変えるプラットフォームの段階です。
 

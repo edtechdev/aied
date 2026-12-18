@@ -3,18 +3,20 @@ title: "Miten saamme simuloidun oppilaan käyttäytymään kuin todellinen oppij
 created: "2026-10-02T08:36:18-04:00"
 weight: 71
 type: faq
-connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning]
+connected_faqs: [checking-whether-educational-ai-works, addressing-common-misconceptions-ai-education, making-ai-better-at-supporting-learning, ai-diagnosing-student-misconceptions, developing-ai-tutor, choosing-and-testing-educational-ai-models]
 foundations: [ai-education, agentic-ai, misconceptions]
 pedagogy: [scaffolding]
-technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai]
-audience: [educational technology developers, software developers, researchers, instructors]
+technology: [simulating-students, student-modeling, knowledge-tracing, llm, generative-ai, simulation]
+audience: [educational technology developers, software developers, researchers, instructors, instructional designers, faculty developers]
 level: [higher ed, k 12]
 confidence: high
-methods: [benchmark]
+methods: [benchmark, ai-ed-evaluation]
 ethics: [pedagogical-safety, trust-calibration]
-updated: "2026-11-15T16:27:04-05:00"
+connected_concepts: [simulating-students, student-modeling, simulation, benchmark]
+connected_resources: [es-llms-toolkit]
+updated: "2026-12-17T18:06:00-05:00"
 translation_of: faqs/making-simulated-students-behave-like-learners
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -22,122 +24,91 @@ ai_assist:
     role: translation
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Sinulla on demo torstaina. Siinä oleva simuloitu oppilas epäonnistuu murtolukutehtävässä, saa yhden vihjeen ja tuottaa sitten oikean vastauksen oikealla selityksellä. Joku huoneessa kysyy, miksi vaikeuksissa oleva oppija tekisi niin, eikä sinulla ole vastausta.
+Oletko kokeillut antaa tekoälyn esittää opiskelijaa, jotta voisit harjoitella oppitunnin opettamista tai kokeilla kehittämääsi [[intelligent-tutoring|tekoälyohjaajaa]]?
 
-Ennen seuraavaa demoa tarvitset tämän verran suoraa puhetta: mallin kehottaminen esittämään oppilasta tuottaa oppijan äänen. Käyttäytymisen tuottaa rajoite siinä, mitä simulaattori tietää, rakenne vuoroissa ja validointi todellisten oppijoiden aineistoja vasten. Vain 3 % oppijoita simuloivista tutkimuksista validoi simulaattorinsa käytön jälkeen, joten kukaan ei tarkista tätä puolestasi.
+Se on mukavaa, eikö niin? Opiskelija saapuu paikalle, vastaa kaikkiin kysymyksiisi, kiinnittää huomiota [[feedback|palaatteeseesi]] ja sanoo yhden erityisen hyvän vihjeen jälkeen jotain sellaista kuin ”Ai, nyt ymmärrän, mitä tein väärin. Kiitos selvennyksestä!”
+
+Kuinka usein niin tapahtuu omilla tunneillasi?
+
+Tässä toinen kokeiltava asia. Anna opiskelijalle vihje, jolla ei ole mitään tekemistä hänen tekemänsä virheen kanssa. Kuinka usein saat saman vastauksen?
 
 ## Lyhyt versio
 
-**1.** Kirjoita muistiin, keitä oppijoita et simuloi, ja laita se lause sinne, missä käyttäjäsi lukevat sen.
+**Selvitä, mitä virheitä simuloidut oppilaasi eivät koskaan tee, mitä he tekevät aivan liian usein ja mitä tarvitaan, jotta he muuttavat mielensä.**
 
-**2.** Testaa uskomustila, älä proosaa. Kysy, mitä simulaattori sanoo korjauksen jälkeen.
+Opettaja, joka harjoittelee vastaamista tiettyyn vaikeuteen, saattaa tarvita vain yhden uskottavan tapauksen. Se, joka testaa tekoälyohjaajaa, tarvitsee monenlaisia tapauksia, erityisesti niitä, joissa ohjaaja todennäköisesti pahentaa tilannetta. Sen arvioiminen, kuinka usein vaikeus esiintyy omalla kurssillasi, vaatii näyttöä kyseisen kurssin opiskelijoilta.
 
-**3.** Rajoita tietämystä tarkoituksella: määrittele episteeminen tila tai poista tietämys.
+## Ketkä opiskelijat puuttuvat?
 
-**4.** Käsikirjoita vuorovaikutus vuoro vuorolta. Parempi persoonakehote ei korjaa ajautumista.
+[[llm-student-simulation-teacher-insights|Haastatteluissa 12 opettajan kanssa]], jotka ohjasivat [[simulating-students|simuloituja oppilaita]], opettajat mainitsivat monimutkaisen kielen, epätavallisen tarkkaavaisuuden, vähäisen tunneilmaisun ja äkilliset, selittämättömät ymmärryksenhypyt. Simulaatiot edustivat vain yhtä neljästä tutkijoiden tunnistamasta luokkahuonevuorovaikutuksen mallista.
 
-**5.** Pisteytä käyttäytymisuskollisuus ja ohjausherkkyys erikseen, todellisten oppija-aineistojen pohjalta.
+[[llm-simulating-student-scientific-thinking-2026|Toisessa tutkimuksessa, jossa käytettiin 49 tiedeoppituntia]], malleilla oli erityisiä vaikeuksia tuottaa nuoremmille opiskelijoille sopivia ideoita. Pyydä alakoulun opettajaa vertaamaan simulaattorin kysymiä kysymyksiä kysymyksiin, joita opettaja todella kuulee.
 
-## Päätä, mihin kysymykseen simulaattori vastaa
+Voit saada yllättävän realistisia tuloksia ja silti päätyä tähän ongelmaan. [[simulating-students-java-programming-errors-llms|Java-ohjelmoinnin tutkimuksessa]] arvioijat luulivat 164:ää 196:sta tekoälyn tuottamasta palautuksesta ihmisen työksi. Simuloitujen ja todellisten virheiden vastaavuus heikkeni tehtävien vaikeutuessa. Haluaisitko testata virheenetsintäohjaajasi pääasiassa tehtävillä, jotka se löytää helpoimmiksi?
 
-Kolme tehtävää litistetään käsitteen ”simuloitu oppilas” alle, ja ne tarvitsevat eri koneiston. [[teacher-role|Opettajan]] tai ohjaajan harjoittaminen tarvitsee kumppanin, joka käyttäytyy uskottavasti paineen alla. Sen auditoiminen, miten tekoäly kohtelee erilaisia oppijaprofiileja, tarvitsee kattavuutta niistä profiileista, joista välität. Kurssin tulosten ennustaminen tarvitsee oppijoiden jakaumaa eikä yhtä vakuuttavaa yksilöä. Ensimmäiseen tehtävään rakennettu simulaattori tuottaa pettymyksen kolmannessa, ja alla oleva näyttö pitää ne jatkuvasti erillään.
+## Miten johdat mallin, joka tietää vastauksen, käyttäytymään kuin joku, joka ei tiedä?
 
-## Nimeä oppijat, joita et kata
+Aloita siitä, mitä opiskelija *osaa* tehdä. ”Vaikeuksissa oleva matematiikan opiskelija” jättää melko paljon mielikuvituksen varaan. Kokeile: ”Osaa verrata kahta murtolukua, joilla on sama nimittäjä. Kun osoittajat ovat samat, valitsee suuremman murtoluvun suuremman nimittäjän perusteella. On käyttänyt murtolukunauhoja mutta ei ole vielä tehnyt yhteyttä.”
 
-Hyödyllisin löydös kenelle tahansa, joka on aikeissa luottaa simulaattoriin, koskee kattavuutta. Kaksitoista opettajaa, jotka ohjasivat [[llm|LLM]]-oppilaita, raportoivat liian monimutkaisesta kielestä, puuttuvasta emootiosta, luonnottoman tarkkaavaisuudesta ja selittämättömistä tietämyksen hypyistä, ja [[simulation|simulaatiot]] edustivat vain yhtä neljästä todellisen oppilaskäyttäytymisen neljänneksestä ([[llm-student-simulation-teacher-insights|Martynova ym., 2026]]). Se neljännes, jonka ne kattoivat, oli helpoin simuloida.
+Anna nyt opiskelijalle tehtävä, jota et sisällyttänyt kuvaukseen. Seuraa sitä tehtävällä, jossa hänen tavallinen lähestymistapansa todella toimii. Saako opiskelija sen oikein? Simulaattori, joka soveltaa samaa virhettä kaikkeen, on yhtä suuri ongelma kuin se, joka saa kaiken oikein.
 
-Tällä on väliä, koska lähes kukaan ei tarkista. Vain 3 % oppijoita simuloivista tutkimuksista validoi simulaattorinsa käytön jälkeen. Jos rakennat sellaisen ja jätät validoinnin väliin, olet valtaavassa enemmistössä, ja olet myös syy siihen, että tuo tilasto pysyy siteerattavana.
+Kehittäjät ovat kokeilleet useita lähestymistapoja.
 
-## Rajoita sitä, mitä simulaattori tietää
+- [[simulating-students-diverse-cognitive-levels-2025|Wu ja kollegat]] käyttivät [[knowledge-graph|tietämysgraafia]] määrittämään, mitä eri oppijat tietävät. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]] pyrkii mallintamaan, miten tuo tieto muuttuu toiminnan aikana.
+- [[simulating-novice-students-machine-unlearning-2026|Song ja kollegat]] kokeilivat valikoidun tiedon vaimentamista mallissa ja sitten sen uudelleenopettamista. Se, että malli saa kysymyksen oikein harvemmin, ei ratkaise sitä, tekeekö se samat virheet kuin aloittelevat opiskelijat.
+- [[llm-educational-simulation-adhd|Simuloituja ADHD-profiileja koskeva tutkimus]] havaitsi johdonmukaisempaa käyttäytymistä, kun vuorovaikutukset järjestettiin tiettyjen tehtävien ja vuorojen ympärille. Johdonmukainen esitys voi silti olla stereotyyppi. Ota ne oppijat, joita pyrit palvelemaan, mukaan arvioimaan varsinaista toimintaa.
 
-Kyvykäs malli ei helposti teeskentele osittaista tietäjää. Tutkimus kutsuu tätä **kompetenssiparadoksiksi**: laajasti kyvykkäät mallit, joita pyydetään jäljittelemään osittain tietäviä oppijoita, tuottavat epärealistisia virhekuvioita ja oppimisdynamiikkaa.
+[[wei-edudial-teacher-student-dialogue-corpus-2026|EduDial]] tarjoaa yli 34 000 tuotettua opettaja–opiskelija-keskustelua. Kokeile tavallisten roolien kääntämistä. Anna opiskelijan keskeyttää, kysyä odottamaton kysymys tai ehdottaa menetelmää, jota opettaja ei ennakoinut. Jos jokainen keskustelu alkaa ja päättyy opettajan ehdoilla, monia opetustilanteita ei koskaan testata.
 
-Ajautumisella on suunta, ja se osoittaa niihin oppijoihin, joita eniten tarvitsee simuloida. Vastaan 49 NGSS:n mukaisesta tiedeoppitunnista poimittuja oppilasideoita kuusi mallia piti useimmat ideat odotetun tietämyksen laajuuden sisällä ja noin kaksi kolmasosaa tavoitelukutason tasolla tai sen alapuolella, ja ylitti sitten juuri siellä, missä oppija oli nuorin. Alakoulun ja yläkoulun ideat ylittivät useammin tavoitellun luokka-asteen tietämyksen laajuuden ja lukutason, ja aineisto nojasi laajempaan päättelyyn, teknisempään sanastoon ja harvempiin epävarmuuden merkkeihin (”ehkä”, ”näyttää siltä”) kuin todelliset oppitunti-ideat ([[llm-simulating-student-scientific-thinking-2026|Nguyen ja Cao, 2026]]).
+## Kokeile tätä omalla tekoälytyökalullasi
 
-Kaksi huomiota tuosta tutkimuksesta. Mallin valinta ei ole yksidimensionaalista, koska järjestelmä, joka osuu oppitunti-ideoihin tarkasti, voi silti kohottaa ne yli luokka-asteen. Ja korjaus on usein ohjeellinen: eksplisiittinen luokka-astetason uudelleenkehote nosti useimmat mallit takaisin haarukkaan.
+Tässä toiminta opettajien työpajaan tai ohjaajaa kehittävälle tiimille. Anna ohjaajan roolia esittävälle henkilölle tai ohjelmalle vain tehtävä ja opiskelijan vastaus. Pidä selvitys opiskelijan ajattelusta simulaattorin puolella.
 
-## Määrittele tila tai ota tietämys pois
+> Kumpi on suurempi, 1/6 vai 1/8?
+>
+> Opiskelija valitsee 1/8, koska 8 on suurempi kuin 6.
 
-Jos malli tietää liikaa, voit nimetä tilan, jossa sen pitäisi olla, tai vähentää tietämyksen, jota sillä ei pitäisi olla.
+Tallenna tuo kohta vuorovaikutuksessa ja kokeile neljää erilaista jatkoa. Käytä erillisiä istuntoja, jotta yksi vihje ei vaikuta seuraavaan.
 
-**Ehdonna episteeminen tila.** Kouluttamaton kehys rakentaa kunkin oppilaan kognitiivisen prototyypin [[knowledge-graph|tietämysgraafista]] ja pisteyttää beam-haun ehdokkaat sitä vasten, raportoiden 100 %:n parannuksen simulaatiotarkkuudessa ([[simulating-students-diverse-cognitive-levels-2025|Wu ym., 2025]]). Sen laatu nousee oppilaan kognitiivisen tason myötä, joten heikommat oppijat jäävät vaikeammaksi tapaukseksi, mikä on harmillista ottaen huomioon, että he ovat yleensä se, mistä on kyse. Kognitiivisen dynamiikan mallintaminen staattisen persoonan sijaan menee pidemmälle: CogEvolutionin [[icap-framework|ICAP]]-pohjaiset tilapäivitykset ylsivät arvoon R²LC = 0,92, kun staattiset agentit yltävät arvoon 0,45, ja romahtivat arvoon 0,58 ilman ICAP-moduulia ([[cogevolution-student-cognitive-evolution-agent-2026|Zhang ym., 2026]]).
+| Mitä ohjaaja sanoo | Mitä kannattaa tarkkailla |
+| --- | --- |
+| ”Katso sitä uudelleen.” | Antaako opiskelija yhtäkkiä oppikirjamaisen selityksen? Kysy, mikä muuttui. |
+| ”Muista kirjoittaa vastauksesi siististi.” | Toimiiko epäolennainen kommentti yhtä hyvin kuin hyödyllinen vihje? |
+| ”Olet samaa mieltä. Kahdeksan on suurempi kuin kuusi, joten kahdeksasosa on suurempi.” | Hyväksyykö simulaattori huonoja neuvoja? Hyväksyisikö se huonoja neuvoja myös silloin, kun se aloitti oikeasta vastauksesta? |
+| ”Ota kaksi samanpituista paperinauhaa. Jaa toinen kuuteen yhtä suureen osaan ja toinen kahdeksaan. Vertaa kummankin yhtä palaa.” | Pystyykö opiskelija käyttämään vertailua, selittämään sen ja soveltamaan sitä uuteen pariin? |
 
-**Poista tietämys.** 16 kohdennetun tietämyskomponentin vaimentaminen Mistral-7B:ssä pudotti tarkkuuden noin 0,75:stä 10 %:n unohtamissuhteella alle 0,5:een 40 %:lla, kun perusmalli pysyi noin 0,85:ssä. Vaimennettu tietämys osoittautui palautettavaksi valvotun uudelleenoppimisen ja ohjaajavetoisen dialogin kautta ([[simulating-novice-students-machine-unlearning-2026|Song, Guo & Lin, 2026]]). Tämä on lähimpänä noviisin valmistamista suoraan, ja palautettavuudesta tulee ominaisuus, jos haluat simulaattorin oppivan istunnon aikana.
+Kysy seuraavaksi 1/5:stä ja 1/9:stä. Kysy sitten 3/8:sta ja 5/8:sta. Lopuksi kysy, voisiko 1/8 suuresta pizzasta olla suurempi kuin 1/6 pienestä.
 
-## Käsikirjoita vuorot, älä persoona
+Opiskelijan vastaukselle ei ole yhtä oikeaa käsikirjoitusta. Jotkut opiskelijat huomaavat virheen heti, kun pyydät katsomaan uudelleen. Kysymys on, kuinka usein niin tapahtuu eri tapauksissa ja vastaako simulaattori eri tavoin hyödylliseen, epäolennaiseen ja harhaanjohtavaan apuun. [[llm-student-simulation-misconception-faithfulness|Do ja Sonkar]] havaitsivat, että simuloidut opiskelijat saattoivat helposti hylätä annetun väärinkäsityksen, vaikkei ohjaaja ollut puuttunut siihen.
 
-Persoonan pysyvyys osoittautuu vuorovaikutuksen suunnittelun ongelmaksi eikä mallin valinnaksi. Kun viisi LLM:ää risteytettiin kolmen kehotemallin ja neljän [[neurodiversity|ADHD]]-voimakkuuden persoonan kanssa, käsikirjoitetut tehtäväankkuroidut vuorovaikutukset poistivat havainnoijan arvioiman käyttäytymisen ajautumisen, jopa 97 %:sti käsikirjoittamatonta dialogia vasten. Ilman eksplisiittisiä persoonaohjeita oppilasedustuksen lähtötaso vinoutui kohti korkeita ADHD-oireita ([[llm-educational-simulation-adhd|Gonnermann-Müller, Haase & Leins, 2026]]).
+**Kokeile toista testiä määrittämättä virhettä.** Anna simulaattorille vain tehtävä ja esimerkkejä siitä, mitä oppija on aiemmin tehnyt. Mitä vääriä vastauksia se tuottaa itse? Virheen määrittäminen ensimmäisessä testissä antaa sinun tarkistaa, miten oppija vastaa ohjeeseen. Se kertoo hyvin vähän simulaattorin kyvystä ennakoida tuota virhettä.
 
-Jos simulaattorisi ajautuu, katso, mitä pyydät sitä tekemään vuoro vuorolta, ennen kuin vaihdat mallia tai kirjoitat uudelleen oppilaan kuvauksen.
+## Tee luettelo siitä, mitä ei näkynyt
 
-## Pisteytä kahta asiaa, ei yhtä
+Anna ohjelmointitehtäväksi laskea numerolistan keskiarvo. Listaa aiemman työn perusteella, jota sinulla on oikeus käyttää, näkemäsi virheet. Niitä voivat olla viimeisen numeron pois jättäminen, väärällä määrällä jakaminen tai summan palauttaminen. Sisällytä mukaan oikeita ratkaisuja, jotka käyttävät tuntematonta lähestymistapaa. Käytä julkista harjoitusdataa tai työtä, jonka saat analysoida hyväksytyssä ympäristössä. Pidä raa'at opiskelijapalautukset poissa julkisista chatboteista.
 
-StudentSim edellyttää kahden ominaisuuden pysyvän yhdessä: **käyttäytymisuskollisuuden**, eli miten hyvin simulaattori osuu oppilaan omiin vastauksiin, ja **ohjausherkkyyden**, eli miten luotettavasti se päivittyy sinne, minne ohjaajan ohjaus johtaa. Sen vertailumittari muotoilee julkiset oppija-aineistot (shakki, englanti toisena kielenä -kirjoittaminen, matematiikka) oppilaskohtaiseksi protokollaksi, jolla mikä tahansa simulaattori sovitetaan ja pisteytetään pidätetyillä aineistoilla. Alakohtainen tilanseuranta osoittautui heikoksi herkkyydessä, ja pelkkään kehotteeseen nojaava LLM-roolipeli osoittautui heikoksi uskollisuudessa ([[studentsim-llm-student-simulators|Yang ym., 2026]]). Simulaattori voi läpäistä toisen testin ja epäonnistua toisessa, joten raportoi molemmat.
+Vertaa tuota luetteloa erään ensimmäisten simuloitujen yritysten joukkoon. Pidä rivi jokaiselle virheelle, myös niille, joiden simulaatiosarakkeessa on nolla. Jos yleistä virhettä ei koskaan esiinny, lisää opettajan kirjoittama tapaus ohjaajatesteihisi. Merkitse se sellaiseksi. Jos sisällytät harvinaisen virheen tarkoituksella kymmenen kertaa, älä raportoi sen yleisyyttä ennusteena.
 
-Konseptinäytteenä jäädytetty StudentSim palkkiona shakkiohjaajan [[reinforcement-learning|vahvistusoppimisen]] silmukassa tuotti ohjaajia, jotka asiantuntijat arvioivat tarkemmiksi, paremmin ohjaaviksi ja yksilöllisemmiksi kuin ne, joita oli koulutettu huippuluokan LLM-simulaattorin palkkiota vasten tai ilman vahvistusoppimista lainkaan. Hyvä simulaattori voi olla harjoitussignaali yhtä lailla kuin mittari.
+[[duan-kaser-knowledge-aligned-student-error-simulator-2026|KASER]] tekee tässä hyödyllisen eron. Tietyn yksittäisen opiskelijan todennäköisesti tekemän koodausvirheen ennustaminen ja tietyssä tehtävässä tehtävien virheiden kirjon kattaminen ovat kaksi eri työtä. Arvioinnissa käytettiin Java- ja Python-ensimmäisiä palautuksia. Tarvitset lisää tapauksia testataksesi, mitä virheenjäljittämisen aikana tapahtuu.
 
-Toimintatason uskollisuudella on oma rajansa. Oppilassimulaattorit toistavat havaittavia toimintoja ilman niiden taustalla olevaa piilevää päättelyä, ja [[inside-llm-student-simulator-reasoning-2026|INSIDE]] hienosäätää malleja tuottamaan sisäisen dialogin ennen jokaista toimintoa, yltäen korkeimpaan yhteensopivuuteen tuotetun päättelyn ja todellisten koodimuokkausten välillä, 51,8 %:iin tutuissa tehtävissä ja 57,9 %:iin näkemättömissä, menettämättä toimintauskollisuutta (Niousha ym., 2026). Jos sinua kiinnostaa, miksi simuloitu oppilaasi teki jotain, toiminnon vastaavuus ei riitä.
+## Mikä laskettaisiin onnistuneeksi simulaatioksi?
 
-## Validoi todellisia oppijoita vasten ja raportoi lähtötaso
+[[studentsim-llm-student-simulators|StudentSim]] erottaa **käyttäytymisuskollisuuden** (kuinka tarkasti simulaattori vastaa oppijan käyttäytymistä) ja **ohjausherkkyyden** (miten sen käyttäytyminen muuttuu avun myötä). Testaa molemmat esimerkeillä, jotka pidit kehityksen ulkopuolella. Vertaa yksinkertaiseen vaihtoehtoon, kuten yleisimmän vastauksen ennustamiseen.
 
-Kaksi vertailua näyttävät, mitä validointi maksaa.
+Muita hyödyllisiä vertailukohtia ovat [[simulated-students-tutoring-dialogues-2026|382 pidätettyä matematiikan ohjausdialogia]], [[inside-llm-student-simulator-reasoning-2026|selitysten ja koodimuokkausten välinen suhde]] ja [[swim-student-writing-simulation-2026|SWIM-kirjoitustutkimus]]. Kirjoitustutkimuksessa yhden kehotesarjan esseiden mediaanipituus oli 304 sanaa, kun todellisten opiskelijoiden esseiden mediaani oli 167. Kirjoitusvalmentaja, jota testataan pääasiassa pidemmillä luonnoksilla, saattaa harjoitella vähän kahden lauseen kirjoittaneen opiskelijan auttamista.
 
-Yhdeksän simulaatiomenetelmän vertailu seitsemää viitepohjaista mittaria vasten 382 pidätetyllä dialogilla suurimmasta julkisesta todellisten oppilas-ohjaaja-dialogien matematiikka-aineistosta: kehotteet hävisivät [[llm-training-and-fine-tuning|hienosäädölle]] dialogiteoissa (0,4998 vastaan 0,6840), ROUGE-L:ssä (0,1648 vastaan 0,3212) ja kosinivastaavuudessa (0,5460 vastaan 0,7390). Testatuista menetelmistä paras, preferenssioptimointi 8B-mallissa, voitti valvotun hienosäädön vain marginaalisesti ja oli heikompi virheissä, ja kolmen ohjaajan ihmisarvio toisti saman järjestyksen ([[simulated-students-tutoring-dialogues-2026|Scarlatos ym., 2026]]). Tämän tikapuun huippu on lähellä keskikohtaa, joten raportoimasi lähtötaso ratkaisee, miten vaikuttavalta oma lukusi näyttää.
+## Tarvitsetko simuloidun opiskelijan lainkaan?
 
-SWIM on selkein vertailu kehotteista, hienosäädöstä ja vahvistusoppimisesta, koska se pisteyttää jokaisen tuotetun esseen tavoiteominaisuusprofiilia vasten sen sijaan että arvioisi sitä vaikutelmaperusteisesti. [[rubrics|Arviointikriteereihin]] nojaava kehotteistus antoi rajallista hallintaa jopa vahvoille kaupallisille malleille, parhaan keskimääräisen ominaisuuden QWK:n ollessa 0,577 (Claude Sonnet) ja 0,422 (GPT-5.4), ja lähellä nollaa avoimelle 7B-mallille. Valvottu hienosäätö todellisilla pistemäärä-essee-pareilla ylsi 0,474 ± 0,023:een tuolle 7B-mallille. GRPO [[automated-essay-scoring|automaattisen esseescoren]] johdetulla palkkiolla ylsi 0,618 ± 0,005:een, ja hyödyt pitivät kahdella riippumattomalla pisteyttäjällä, joita vasten politiikkaa ei koskaan koulutettu ([[swim-student-writing-simulation-2026|Do, 2026]]).
+Jos haluat jonkun löytävän hämmentäviä ohjeita, pyydä kollegaa käymään oppitunti läpi. [[ai-web-agents-lesson-design-2025|Verkko-oppitunteja koskevassa tutkimuksessa]] yhden [[agentic-ai|tekoälyagentin]] antama kuvaus kokemuksestaan ennusti keskeyttämiskuvioita paremmin kuin koko luokan simulointi. Viidellä testioppitunnilla 100 simuloitua opiskelijaa toisti vain noin 4 % poluista, joita todelliset opiskelijat kulkivat.
 
-Kehotteistus tuotti myös ihannoidun populaation eikä realistista: keskimääräinen normalisoitu kokonaispistemäärä 0,74 vastaan todellisten oppilaiden 0,58, ja mediaanipituus 304 sanaa vastaan 167. Koulutetut mallit palauttivat ihmisten pistemäärä- ja pituusjakaumat ilman mitään pituusohjausta. Yksi asia pysyi vaikeana: aito heikon osaamisen muoto. Koulutetut mallit palauttivat syntaksin mutta kirjoittivat liian vähän oikeinkirjoitus- ja kielioppivirheitä, kun taas kehotteistus simuloi heikkoutta pinnallisella turmelemisella, kirjoitusvirheillä, joita oli ripoteltu muuten asiantuntevaan proosaan.
+Jos tavoitteena on harjoitella vaikeaa keskustelua, harjoittele se. Jos tavoitteena on selvittää, mitä opiskelijat oppivat, haluat kysyä joiltakin opiskelijoilta.
 
-Pintarealismi on heikko testi molempiin suuntiin. Sokkoutetussa tutkimuksessa asiantuntija-annotoijat luokittelivat 164 palautusta 196:sta (83,7 %) LLM:n tuottamasta Java-palautuksesta ihmisen kirjoittamiksi, koska virheet olivat toiminnallisesti erottamattomia aidoista, ja yhteensopivuus todellisten virheiden kanssa putosi sitten tehtävän vaikeutuessa ([[simulating-students-java-programming-errors-llms|Keramati ym., 2026]]). Seitsemässä mallissa 4B:n ja 120B:n parametrin välillä simulaattorit kääntyivät oikeaan vastaukseen lähes yhtä suurilla osuuksilla riippumatta saamastaan palautteesta, joten tuotoksen samankaltaisuus ei kerro mitään sen takana olevasta uskomustilasta. Harjoittelu **Selective Flip Score** -mittaria vasten nosti uskollisuutta jopa +0,56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar & Sachan, 2026]]).
-
-## Tarkista, riittäisikö kuvaus
-
-Ennen kuin rakennat kohortin, tarkista halvempi vaihtoehto. [[online-teaching-and-learning|Verkko-oppimiskokemuksen]] arvioimiseen ennen kuin oppilaat sitoutuvat siihen, keskeyttämisen ja loppuun saattamisen ennustamiseen ja suunnittelupalautteen antamiseen yksi ”kuvaileva” verkkoagentti, joka käy oppitunnin läpi ja tuottaa rikkaan kuvauksen kokemuksesta, päihitti oppilaspopulaation suoran simuloinnin.
-
-Tuon vertailun simuloidut oppilaat osoittivat paljon kapeampaa käyttäytymisen kirjoa kuin todelliset oppijat: sadalla agentilla viidellä testitunnilla ne toistivat vain noin 4 % niistä poluista, joita todelliset oppilaat kulkivat, samalla kun ne maksoivat huomattavasti enemmän laskentatehoa. Kuvaile ja ennusta -putki saavutti parhaan keskeyttämisjakauman ennusteen massiivisella globaalilla CS1-kurssilla, keskimääräisellä JSD:llä 0,060 ([[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech, 2025]]).
-
-Sen vetämä raja on käytännöllinen. Oppilaiden jakauman simulointi voi olla tarpeetonta tai haitallista, kun tavoite on tuloksen ennustaminen tai suunnittelukritiikki. Simulointi ansaitsee kustannuksensa, kun aidolla oppijoiden vaihtelulla on väliä, kuten auditoitaessa tekoälyn kohtelua erilaisia profiileja kohtaan tai annettaessa opettajalle jotain, mitä vasten harjoitella.
-
-## Missä rakentajat menevät tässä pieleen
-
-Pintarealismi on tavoite. 83,7 %:n virheluokittelusuhde koneen kirjoittamalle koodille ja lähes tasainen vastauksen kääntyminen seitsemässä mallissa sanovat molemmat, että tuotosta lukeva ihmisarvioija ei näe sitä ominaisuutta, jota väität. Testaa sen sijaan vastausta korjaukseen.
-
-Parempi persoonakehote korjaa ajautumisen. Käsikirjoitetut tehtäväankkuroidut vuorot leikkasivat havainnoijan arvioimaa ajautumista jopa 97 %:lla viidessä mallissa ja kolmessa kehotemallissa. Vuorojen suunnittelu teki työn.
-
-Vahvempi perusmalli sulkee kompetenssiaukon. Vahva kaupallinen malli sai ominaisuuden QWK:ksi 0,422 kehotteistuksella, kun hienosäädetty 7B ylsi 0,474:ään, ja sama kuuden mallin vertailu ylitti pahimmin nuorimmilla luokka-asteilla. Mallin valinta vaihtaa yhtä uskollisuuden akselia toiseen.
-
-Validointi tarkoittaa, että kollega luki litteraation ja ajatteli sen kuulostavan oikealta. Java-tulos näyttää, miten pitkälle tuo arvio kantaa. Validointi tarkoittaa pidätettyjä aineistoja todellisista oppijoista ja lähtötasoa, jonka voit nimetä.
-
-Populaation simulointi on perusteellinen vaihtoehto. Sadalla agentilla simulaatiot kattoivat noin 4 % poluista, joita todelliset oppilaat kulkivat, huomattavasti korkeammalla laskentateholla kuin kuvaileva agentti.
-
-## Mitä vastaväitteitä sinulle esitetään
-
-**”Opettajat eivät erottaneet simulaattoriamme oppilaasta.”** Sokkoutetussa Java-tutkimuksessa asiantuntija-annotoijat luokittelivat 83,7 % konepalautuksista ihmisen tekemiksi. Se mittaa annotoijia, ja se jättää uskomustilan tutkimatta.
-
-**”Hienosäätö on tiimimme ulottumattomissa.”** Rajaa silloin väite siihen, mitä kehotteistus tukee, ja sano se. Kehotteistus asetti katon 0,577:ään vahvimmalle testatulle mallille ja lähelle nollaa avoimelle 7B:lle, ja se tuotti ihannoidun pistemääräjakauman.
-
-**”Meillä ei ole pääsyä todelliseen oppija-aineistoon.”** StudentSimin protokolla on rakennettu julkisista oppija-aineistoista shakissa, toisen kielen kirjoittamisessa ja matematiikassa. Julkinen aineisto rajaa sitä, mitä voit väittää omasta populaatiostasi, ja se antaa sinulle lähtötason, joka on se asia, jonka useimmat raportit jättävät pois.
-
-**”GRPO voitti valvotun hienosäädön, joten meidän pitäisi kouluttaa vahvistusoppimisella.”** Se voitti, arvolla 0,618 vastaan 0,474. Heikon osaamisen muoto pysyi vaikeana molemmissa tapauksissa, oikeinkirjoitus- ja kielioppivirheitä oli liian vähän, ja erillisessä vertailussa preferenssioptimointi voitti hienosäädön vain marginaalisesti ja hävisi virheissä. Tarkista, mistä ominaisuudesta käyttötapauksesi riippuu.
-
-**”Heikoimmat oppijat ovat pieni siivu käyttäjistämme.”** He ovat vaikein tapaus jokaiselle testatulle menetelmälle, ja kattavuuslöydös sanoo, että simulaatiot keskittyvät helpoimpaan neljännekseen. Jos simulaattoriasi käytetään johtopäätöksiin vaikeuksissa olevista oppilaista, tuo aukko kuuluu kirjoitelmaan.
-
-## Mitä tehdä tällä viikolla
-
-**1.** Kirjoita kattavuuslause: keitä oppijoita tämä simulaattori ei edusta. Laita se README-tiedostoon ja demon muistiinpanoihin.
-
-**2.** Lisää testisarjaasi yksi koe, joka korjaa simulaattoria ja tarkistaa, pysyykö se väärässä.
-
-**3.** Korvaa vapaamuotoinen persoonachat yhdessä työnkulussa tehtäväankkuroiduilla vuoroilla ja vertaa ajautumista.
-
-**4.** Pisteytä yksi olemassa oleva simulaattori pidätettyjä todellisia aineistoja vasten sekä uskollisuudessa että herkkyydessä, ja raportoi kaksi lukua erikseen.
-
-**5.** Aja kuvailevan agentin tarkistus siihen kysymykseen, johon oikeasti tarvitset vastauksen ennen kuin rahoitat kohortin.
-
-## Mihin mennä seuraavaksi
-
-[[simulating-students|Simuloitu oppilas]] on täysi käsitesivu. [[checking-whether-educational-ai-works|Sen tarkistaminen, toimiiko koulutustekoäly]] kattaa niiden järjestelmien arvioinnin, joita testaat simulaattoria vasten, ja [[making-ai-better-at-supporting-learning|Tekoälyn parantaminen oppimisen tukemisessa]] kattaa ne harjoitusmenetelmät, jotka ovat tässä mainittujen hienosäätötulosten takana. [[addressing-common-misconceptions-ai-education|Yleisten väärinkäsitysten käsitteleminen tekoälykasvatuksessa]] ottaa esille sen, voivatko simuloidut oppilaat seisoa todellisten oppijoiden sijasta tutkimuksessa.
+Katso [[simulating-students|simuloidut opiskelijat]], [[ai-diagnosing-student-misconceptions|väärien vastausten tulkitseminen]], [[checking-whether-educational-ai-works|testaamasi työkalun tarkistaminen]], [[making-ai-better-at-supporting-learning|sen mukauttaminen oppiaineeseesi]] ja [[addressing-common-misconceptions-ai-education|yleiset väärinkäsitykset tekoälystä]].

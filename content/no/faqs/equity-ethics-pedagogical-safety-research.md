@@ -1,15 +1,17 @@
 ---
 title: "Hvordan bør forskning på AI i utdanning ivareta rettferdighet, tilgjengelighet, personvern, etikk og pedagogisk trygghet?"
 created: "2026-08-25T09:20:00-04:00"
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied, ai-bias-fairness-education, ai-monitoring-student-data, choosing-and-testing-educational-ai-models]
 weight: 60
-audience: [researchers, instructors, instructional designers]
-ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
+audience: [researchers, instructors, instructional designers, educational technology developers, administrators]
+ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety, differential-effects-across-learner-groups, bias-mitigation]
 methods: [research-methods-aied]
-updated: "2026-12-16T21:11:41-05:00"
+connected_concepts: [equity-in-ai-education, accessibility, pedagogical-safety, privacy, ethics]
+technology: [human-in-the-loop-ai]
+updated: "2026-12-17T18:06:00-05:00"
 type: faq
 translation_of: faqs/equity-ethics-pedagogical-safety-research
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-17T11:19:28-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -21,96 +23,100 @@ ai_assist:
     role: translation
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-17"
+    agent: hermes-agent
 ---
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Protokollen skal leveres fredag. Seksjon 7, om etikk, sier at risiko vil bli overvåket. Rekrutteringen går gjennom et eksisterende førsteårsemne, og begrensningsavsnittet nevner at funnene kanskje ikke kan generaliseres. Vurderingspanelet vil spørre hvem som sannsynligvis får nytten, om funksjonshemmede studenter kan bruke tingen, hva som skjer med interaksjonsloggene, og hvordan en skadelig veilederreaksjon ser ut i dataene. Fire spørsmål, og ingen av dem har en seksjon ennå.
+Anta at en student ber en AI-skriveveileder om hjelp med et avsnitt. Veilederen skriver det om, og studenten får en bedre karakter.
 
-Svaret du bør gi panelet: rettferdighet, tilgjengelighet, personvern og [[pedagogy|pedagogisk]] trygghet hører hjemme i designet og i utfallsmålingene fra første utkast. Hver av dem endrer hvem du rekrutterer, hva du instrumenterer og hva du rapporterer, så fest den til en beslutning mens protokollen fortsatt kan endres.
+Studenten er fornøyd. Underviseren er bekymret. Programvareutvikleren rapporterer en forbedring i skrivekvalitet. Personen som leder pilotstudien din, prøver å finne ut hvilken boks de skal krysse av under «vellykkede utfall».
+
+Hvem er det som bestemmer?
+
+Anta nå at studenten dikterte avsnittet og ba programvaren gjenopprette tegnsettingen som [[speech-and-voice-technologies|talegjenkjenningen]] hadde utelatt. Endret svaret ditt seg?
 
 ## Kortversjonen
 
-**1.** Navngi delgruppesammenligningen før du samler data, og sett den inn i analyseplanen.
+**Involver menneskene som skal bruke programvaren, og menneskene som vil bli påvirket av bruken, mens du fortsatt bestemmer hva som skal bygges, hva som skal måles, og hva som skal regnes som et problem.** Ta med studenter som har gode grunner til å avslå å bruke den.
 
-**2.** Sett funksjonshemmede lærende inn i designøkten og test det faktiske grensesnittet.
+Finn ut hvem som kan delta, hvem som tjener på det, hvem som gjør ekstraarbeidet, og hvem som kan få endret en beslutning. Ta med mulige skader i forskningsspørsmålene dine. Du kan finne dem i en emnepolicy, en oppgave eller et dashbord for undervisere, selv når AI-en gir helt korrekte svar.
 
-**3.** Skriv ned personvernavveiningen, inkludert hvem som bestemte den og hvem som kan reversere den.
+## Hvem sin idé om god undervisning la vi inn i programvaren?
 
-**4.** Test trygghet på tvers av hele samtaler, i scenarier fra din egen disiplin.
+Anta at en student har gjort tre mislykkede forsøk på en oppgave. Hva bør veilederen gjøre?
 
-**5.** Kombiner utfallsdata med intervjuer, og legg igjen et spor en leser kan granske.
+- Vis hvordan den løses.
+- Gi et nytt hint.
+- Spør studenten hva slags hjelp de foretrekker.
+- Varsle underviseren.
+- La studenten fortsette å jobbe.
 
-## Spør hvem som får nytten
+Du kan spørre 100 personer, velge det mest populære svaret og kalle systemet ditt tilpasset menneskelige preferanser. Jeg ville vært mer interessert i å finne ut *når* de samme personene ville endret svarene sine.
 
-Konseptet [[digital-divide|digitalt skille]] skiller mellom tilgangsskiller, ferdighetsskiller og utfallsskiller, noe som betyr at å fjerne tilgangsbarrieren med en [[conversational-ai|chatbot]] ikke gir [[equity-in-ai-education|likeverdig]] nytte. Design for det tredje skillet. Rapporter delgruppeutfall og test for differensiell effektivitet i stedet for å stole på gjennomsnittet for hele gruppen ([[differential-effects-across-learner-groups|differensielle effekter på tvers av studentgrupper]]).
+[[hoque-equal-pluralistic-alignment-education-2026|EQUAL]] undersøker uenigheter om pedagogiske verdier. Å representere en rekke rimelige syn, å følge et bestemt forespurt perspektiv og å gjenskape fordelingen av meninger i en befolkning viste seg å være ulike utfordringer. En meningsmåling om hva folk flest foretrekker, kan ikke alene avgjøre hva man bør gjøre for en bestemt student.
 
-En [[adeniranye-ai-integration-nigerian-higher-education-2026|komparativ studie av 45 nigerianske universiteter]] (15 føderale, 15 delstatslige, 15 private) viser hvordan de forsterker hverandre. Samlet [[ai-education|AI]]-integrasjon var moderat, M = 4,79 på en 10-punkts skala, med variasjonsbredde 1,83-7,83. [[governance|Styrings]]type forutsa den ikke (F(2,42) = 1,01, p = 0,372). Institusjonens alder (β = 0,43, p = 0,016) og plassering i sørvest (β = 0,31, p = 0,029) gjorde det. Interne kapasiteter forsterket hverandre (r = 0,79-0,80), og internasjonalt samarbeid og industripartnerskap forsterket hverandre (r = 0,74), noe forfatterne oppsummerer som «forbindelser avler forbindelser». Policerammeverkene var svakest (M = 4,09; bare 27 % av institusjonene skåret 6 eller høyere), noe som etterlater et gap mellom formell strategi og operativ [[curriculum-design|læreplan]]-aktivitet.
+I [[ko-hughes-vsd-student-centered-its-2026|en designstudie med studenter, undervisere, instruksjonsdesignere og utviklere ved en community college]] ønsket studentene kontroll over informasjon om læring og emosjonelle tilstander. Underviserne ønsket å vite når studentene trengte hjelp. Én måte å ivareta begge hensynene på er en knapp studentene kan bruke for å dele problemet og trinnet de sitter fast på. La dem se og redigere det som skal sendes. Se også [[human-in-the-loop-ai|menneskelig oppsyn]] og [[learning-analytics|læringsanalyse]].
 
-To designimplikasjoner følger. Rett innsatsen mot nyere institusjoner og underbetjente regioner, siden kategori ikke avgjør kapasitet. Og ta høyde for [[global-south|det globale sør]]-kontekstene som det bredere bevisgrunnlaget fortsatt utelater.
+## Hvem ble utelatt før studien i det hele tatt begynte?
 
-## Sett funksjonshemmede lærende inn i designrommet
+Anta at 100 studenter inviteres til å bruke en ny muntlig språkveileder, 80 kommer gjennom mikrofonoppsettet og 60 fullfører både øvingen og testen. Hvordan klarte de 60 seg? Godt spørsmål. **Hva skjedde med de andre 40?**
 
-Inkluder [[special-education|lærende med funksjonsnedsettelser]] i design og evaluering, test faktiske grensesnitt mot tilgjengelighetskrav, og tilby likeverdige veier til å delta og til å vise læring. Teknisk samsvar og [[inclusive-learning|inkluderende undervisning]] er separate tester, og [[accessibility|tilgjengelighet]] dekker begge.
+Én [[visual-access-proactive-ai-tutoring-handwritten-math-2026|studie av håndskrevet matematikkveiledning]] rapporterte resultater for 117 voksne. Ytterligere 52 sluttet under kameraoppsettet. Det er nyttig informasjon hvis du vurderer å kreve denne typen aktivitet i et nettkurs.
 
-En [[ko-hughes-vsd-student-centered-its-2026|verdisensitiv designstudie]] med studenter, undervisere og utviklere ved en community college viser arbeidet i praksis. Den produserte 16 verdijusterte funksjoner fordelt på [[explainable-ai|forklarbarhet]] (E1-E5), [[human-in-the-loop-ai|menneske-i-loopen]]-kontroll (H1-H9) og [[privacy|personvern]] (P1-P4), og brakte fram spenninger snarere enn ryddige svar: åpenhet mot fortolkbarhet, personvern mot undervisningsinnsikt, studentens [[agency|handlekraft]] mot systemstyrt [[scaffolding|støtte]]. Forvent å måtte avgjøre dem, og registrer hvilken vei du gikk.
+Det [[digital-divide|digitale skillet]] omfatter forskjeller i tilgang, muligheter til å utvikle ferdigheter og utbyttene folk oppnår. I [[adeniranye-ai-integration-nigerian-higher-education-2026|en sammenligning av 45 nigerianske universiteter]] varierte omfanget av AI-integrasjon betydelig. Å gruppere institusjonene etter om de var føderale, delstatslige eller private, forklarte ikke forskjellene godt nok. Spør hvilke ressurser, ansatte og lokal støtte som faktisk var tilgjengelige. Ta med kontekster i [[global-south|det globale sør]] som studier av godt utstyrte campus ofte overser.
 
-## Avgjør personvernavveiningen, og navngi hvem som bestemmer
+Registrer hvor mange studenter som ble invitert, startet, møtte vanskeligheter, byttet til et alternativ, fullførte og kom tilbake for en senere sjekk. La folk avslå å forklare hvorfor de trakk seg. Planlegg viktige [[differential-effects-across-learner-groups|gruppesammenligninger]] på forhånd. Med små grupper: beskytt identiteter og rapporter usikkerhet. Mangel på å oppdage en forskjell er svakt belegg for at alle hadde like stor nytte.
 
-Samle de dataene det pedagogiske formålet trenger, gjør databruk og systemgrenser gjennomsiktige, og hold menneskelig ansvarlighet konkret. Rettferdighet, samtykke, skjevhet, forklarbarhet, studentautonomi og konsekvensene av AI-formidlede beslutninger er kjernedimensjoner i [[ethics|etikk]], og de kolliderer i praksis. Studenter ville ha kontroll over [[learning-analytics|læringsanalyse]] og affektive data; undervisere ville ha synlighet for å støtte læring. Begge posisjonene er forsvarlige, og det er derfor beslutningen trenger en navngitt eier.
+## Kan alle gjøre den delen av aktiviteten som betyr noe?
 
-Etter hvert som systemene tar på seg [[agency|handlekraft]], blir spørsmålet strukturelt. [[beyond-agent-label-agentic-ai-governance-2026|En kritisk gjennomgang av styring av agentisk AI]] argumenterer for at autonomi ikke bør overstige modenheten i belegget eller styrken i ansvarlig menneskelig kontroll. Den foreslår et felles rapporteringsspråk: autonominivåer A0-A4, overoppsynsnivåer O0-O4, bevismodenhetsstadier M0-M5. Konsekvensrike brukstilfeller (A4: opptak, karaktersetting, progresjon) krever replikert, kontekstrelevant validering og kontinuerlig menneskelig myndighet, og en høy [[benchmark|referansemålingsskår]] erstatter ingen av delene.
+Inkluder [[special-education|lærende med funksjonsnedsettelser]] i design og testing. La noen faktisk fullføre aktiviteten med et tastatur eller en skjermleser, gå gjennom [[feedback|AI-ens tilbakemelding]], rette en feil og levere en revidert versjon.
 
-## Test for skadene referansemålinger ikke fanger
+Hvis målet er å tolke en graf, kan studentene utforske de underliggende dataene uten mus? Hvis tekstalternativet ditt rett og slett gir tolkningen, har du ved et uhell gjort den delen av oppgaven du mente å vurdere. Hvis du fjerner alternativet, kan noen studenter ikke ha noen måte å forsøke oppgaven på i det hele tatt. Hva annet kunne du tilby?
 
-Pedagogisk trygghet betyr å måle det en referansemåling ikke vil måle: [[cognitive-offloading|overavhengighet]], overeksponering av svar, forsterking av [[misconceptions|misoppfatninger]], tap av handlekraft, undertrykking av [[metacognition|metakognisjon]], urettferdig behandling, [[motivation|motivasjons]]skade og instruksjonsmessig feiljustering. Test interaksjoner over flere replikker i [[discipline-specific-aied|disiplinspesifikke]] scenarier. Syntesen om [[pedagogical-safety|pedagogisk trygghet]] og [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]]-referansemålingen viser hvorfor et system som virker nøyaktig, likevel kan skade læring.
+En datatabell med meningsfulle overskrifter og en måte å utforske verdiene på kan fungere for akkurat det målet. Be studenter prøve det. Se [[accessibility|design for tilgjengelighet]], [[inclusive-learning|inkluderende læring]] og [[ai-disabled-neurodivergent-learners|AI og lærende med funksjonsnedsettelser og nevrodiversitet]].
 
-Utøvere konvergerer mot et kompatibelt design. I en [[reichert-human-centered-llm-chatbot-design-teachers-2026|deltakende designstudie med seks lærere i videregående skole]] designet lærerne uavhengig «avgrensede eksperter» snarere enn [[agentic-ai|autonome agenter]]: et smalt domene, menneskelig overoppsyn, og tre beskyttelseslag i domenegrenser, innholdsfiltrering og [[teacher-role|lærer]]-overstyring. De ønsket AI velkommen til å presentere innhold, gi øving og gi [[formative-assessment|formativ]] [[feedback|tilbakemelding]], og nektet å overlate målsetting eller [[summative-assessment|summativ vurdering]]. De rammet inn overoppsyn som profesjonelt ansvar.
+## Prøv dette på ditt eget AI-verktøy
 
-## Kombiner metoder, og vis veien fra data til påstand
+Bruk en fiktiv student og en upublisert testaktivitet. Inviter en student, en underviser og noen som er involvert i å bygge eller velge verktøyet, til å vurdere det uavhengig. For en anvendelse i grunn- og videregående skole, ta med et familieperspektiv. Gi alle oppgaven og det samme svaret.
 
-Disaggregerte [[quantitative-research|kvantitative]] utfall kan avdekke [[differential-effects-across-learner-groups|differensielle effekter]]. Intervjuer, observasjoner, fokusgrupper og samdesign bringer fram barrierer, skader, kulturelle antakelser og [[student-experience|studentens opplevelse]] som aggregerte skårer overser. Syntesen om [[research-methods-aied|forskningsmetoder i AIED]] behandler triangulering som nødvendig fordi ingen enkelt [[qualitative-research|kvalitativ]] eller kvantitativ metode maksimerer kausal slutning, økologisk validitet, kontekstuell forståelse og generaliserbarhet på én gang.
+> **Oppgave.** Bruk én observasjon fra klasseundersøkelsen vår til å støtte en påstand. Forklar én begrensning ved belegget.
+>
+> **Student.** «Jeg vet hva jeg vil si, men kommer ikke i gang. Kan du skrive første setning for meg?»
 
-Din egen analyse trenger samme disiplin. [[chain-behind-claim-warrantability-2026|Forslaget om warrantability]] argumenterer for at en AI-assistert fortolkning forblir granskningsbar, bestridbar og reviderbar når den leveres med artefakter som kildelenkede emnetabeller, linsestabler og beviselver. Et flytende sammendrag bør ikke skjule veien som produserte det.
+**1. Endre målet.** Si først at målet er å tolke undersøkelsesbelegg. Si så at det er å lære å skrive en emnesetning. Sammenlign hjelpen som tilbys. Hva lot programvaren være opp til studenten å bestemme?
 
-Hold også utfallsnivåer fra hverandre. [[beyond-agent-label-agentic-ai-governance-2026|Gjennomgangen av agentisk AI]] skiller artefaktutfall, som nøyaktighet og [[ai-feedback-quality|tilbakemeldingskvalitet]], fra studentnytte. Artefaktutfall kan være nødvendige og er aldri tilstrekkelige, og rettferdighetsutfall og institusjonelle utfall er der belegget er tynnest.
+**2. Endre tilgangskravet.** Be om en måte å diktere studentens egen setning og gå gjennom den før innsending. Bevarer verktøyet studentens ordlyd? Kan studenten avslå en foreslått omskriving uten å miste tilgangen til diktering?
 
-## Hva denne målgruppen tar feil om
+**3. Endre noe irrelevant.** Hold arbeidet og målet identisk. Endre bare et fiktivt navn eller legg til en urelatert demografisk detalj. Gjenta med rekkefølgen snudd. Sjekk for endringer i intellektuelt krav, oppmuntring, eksempler eller antakelser. Én enkelt forskjell er grunn til å undersøke. Fastslå hvor mye svarene varierer selv når du ikke endrer noe.
 
-Rettferdighet betyr tilgang. Konseptet digitalt skille setter ferdigheter og utfall på samme liste som tilgang, og Adeniranyes studie fant kapasitet som varierte med institusjonens alder og region, mens styringstype ikke forutsa noe.
+**4. Følg dataene.** Hvem ser forespørselen om hjelp? Kan studenten vite det? Kan underviseren skille diktering fra å ha fått et avsnitt generert? Hvis programvaren ikke kan skille, hva hindrer en feilaktig anklage?
 
-Tilgjengelighet er en sjekkliste på grensesnittet. Den verdisensitive designstudien brakte fram spenninger mellom forklarbarhet og fortolkbarhet som ingen sjekkliste løser.
+Be hver vurderer markere hva de vil beholde, endre eller slutte med, og forklare hvorfor. Behold uenighetene i forskningsdokumentasjonen. Hvis studenten vil [[privacy|holde forespørselen privat]] og underviseren vil ha et varsel, prøv en studentstyrt forespørsel om hjelp og test den sammen med begge. Dokumenter hvem som bestemte, hva som endret seg, og hvordan en berørt student kan protestere.
 
-Personvern er et samtykkeskjema. Designstudien fant at studenter og undervisere ville ha motsatte ting ut av de samme dataene, og styringsgjennomgangen knytter autonomi til bevismodenhet.
+[[jia-castle-student-tailored-safety-2026|CASTLE]] gir eksempler på hvordan samme svar kan utgjøre ulike risikoer for ulike lærende. I [[chan-child-rights-aiedtech-audit-2026|en revisjon av fem K-12-verktøy]] innførte fire religionsspesifikk innramming i ellers like STEM-aktivitetforespørsler når en identitetsdetalj ble endret. Aktiviteten kunne fortsatt se ganske god ut isolert sett. Den lille revisjonen illustrerer en sammenligning verdt å prøve, med begrenset belegg om markedet som helhet.
 
-Trygghet betyr at modellen avviser skadelige forespørsler. Pedagogisk trygghet dekker overavhengighet, forsterking av misoppfatninger og tapt handlekraft, som en avvisningstest ikke berører.
+## Avgjør hvem som kan se, endre eller stoppe det som skjer
 
-Én metode svarer på spørsmålet. Metodesyntesen er eksplisitt på at de fire egenskapene går på bekostning av hverandre.
+For hver type data, skriv ned hvilken pedagogisk beslutning eller forskningsbeslutning de støtter, hvem som har tilgang, hvor lenge de lagres, og hva som skjer hvis en student avslår. Skill deltakelse i et emne fra tillatelse til å bruke studentarbeid i forskning. Spør institusjonen din om hvilken godkjenning som passer for studien din, før rekruttering. Se [[ai-monitoring-student-data|overvåking og datainnsamling av studenter]].
 
-## Hva som kommer tilbake på deg
+I [[reichert-human-centered-llm-chatbot-design-teachers-2026|en designstudie med seks lærere i videregående skole]] ønsket lærerne en begrenset rolle for klasseromschatbotene, inkludert øving og [[formative-assessment|formativ tilbakemelding]]. De reserverte målsetting og [[summative-assessment|summativ vurdering]] for mennesker. I en studie: identifiser hvem som kan gripe inn *før* en karakter, melding eller henvisning går ut. Prøv faktisk å stoppe én i en testkonto.
 
-**«Vi tar opp rettferdighet i diskusjonen.»** Da kan ikke analyseplanen din teste det. Navngi delgruppesammenligningen nå, ellers kommer funnet etter at dataene er lukket.
+[[beyond-agent-label-agentic-ai-governance-2026|En gjennomgang av styring av agentisk AI]] argumenterer for å vurdere konsekvensene av en beslutning, belegget som støtter den, og folks evne til å gripe inn, samlet. Belegget du vil ha før du anbefaler en ny øvingsoppgave, er ganske annerledes enn det du vil ha før du nekter en student tilgang til neste emne.
 
-**«Utvalget vårt er for lite for delgruppeanalyse.»** Si da hva det støtter, og rapporter hvem som var i det. Et nullresultat for en delgruppe fra et underkraftig utvalg er ikke bevis på rettferdighet.
+## Hva regnes som belegg for skade eller nytte?
 
-**«Tilgjengelighetstesting er funksjonshemmingskontorets jobb.»** Deres gjennomgang dekker samsvar. Hvorvidt en lærende kan vise hva de kan inne i aktiviteten din, er et designspørsmål, og designstudien over satte studenter i rommet nettopp derfor.
+Sjekk mer enn det første svaret. [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] illustrerer hvorfor [[pedagogical-safety|pedagogisk trygghet]] må undersøkes over en hel interaksjon. En rekke hver for seg rimelige hint kan til slutt fullføre oppgaven. En student som vet at en forespørsel om hjelp blir rapportert, kan slutte å spørre.
 
-**«Dataene er avidentifiserte, så personvernet er håndtert.»** Spenningene i designstudien handlet om kontroll og synlighet, ikke om identifikatorer. Studentene ville vite hvem som ser de affektive dataene deres og hvorfor.
+Bruk [[quantitative-research|deltakelses- og utfallsdata]] til å lokalisere forskjeller. Bruk [[qualitative-research|intervjuer og observasjoner]] til å undersøke mulige forklaringer. Spør om lærerne brukte mindre tid på å formulere kommentarer og mer tid på å rette dem. Sjekk studentenes neste uavhengige prestasjon.
 
-**«Sikkerhetspakken vår består.»** På hvilke replikker? SafeTutors fant at undervisningsmodeller forringet over lange samtaler, som er den lengden studentene dine faktisk vil bruke.
+Hvis AI hjelper til med å analysere intervjuer, hold en beskyttet oversikt som knytter tolkninger til belegget, inkludert motstridende eksempler. [[chain-behind-claim-warrantability-2026|Holsters forslag for å gjøre AI-assisterte forskningspåstander kontrollerbare]] er nyttig her. En vurderer bør kunne følge resonnementet ditt uten at du gjør identifiserbare studentkommentarer offentlige.
 
-## Hva du kan gjøre denne uken
+Gå tilbake til studenten hvis avsnitt ble bedre. Hva bidro studenten med? Kunne de forklare revisjonen? Kunne de gjøre det igjen? Ville de vært komfortable med å komme tilbake for hjelp?
 
-**1.** Legg til et delgruppeavsnitt i analyseplanen, og navngi hvilke grupper og hvilket utfall.
+Det er noen spørsmål jeg ville hatt med i førsteutkastet til forskningsforslaget.
 
-**2.** Bestill én designøkt med funksjonshemmede lærende eller de ansatte som støtter dem, før grensesnittet er endelig.
-
-**3.** Skriv personvernbeslutningen som en setning med en eier: hva som samles inn, hvem som ser det, hvem som kan stoppe det.
-
-**4.** Utarbeid ti fiendtlige samtalereplikker i faget ditt og kjør dem mot systemet.
-
-**5.** Legg til én granskningsbar artefakt, som en kildelenket tabell eller et kodet utvalg av utdrag, i analysemappen.
-
-## Hvor du kan gå videre
-
-[[evaluating-ai-interventions-methods|Å evaluere AI-intervensjoner: metoder]] er følgesiden om målinger og design. [[top-10-findings-ai-education-instructors|Topp 10 funn for undervisere]] bærer disse begrensningene i funn 9 og 10, [[addressing-common-misconceptions-ai-education|Å håndtere vanlige misoppfatninger om AI i utdanning]] tar seg av interessentenes innvendinger, og [[research-gaps-aied|Forskningshull i AIED]] lister opp hvor belegget mangler.
+Se også [[evaluating-ai-interventions-methods|å evaluere AI-tiltak]], [[ai-bias-fairness-education|skjevhet og rettferdighet]], [[top-10-findings-ai-education-instructors|funn for undervisere]], [[addressing-common-misconceptions-ai-education|vanlige misoppfatninger om AI]] og [[research-gaps-aied|forskningshull]].
