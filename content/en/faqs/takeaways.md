@@ -1,7 +1,7 @@
 ---
 title: "What Are the Main Takeaways From AI in Education Research, and What Should We Be Doing Differently?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-12T08:44:00-05:00"
+updated: "2026-12-18T05:07:58-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -18,6 +18,10 @@ ai_assist:
   - model: "openai/gpt-6"
     role: drafting
     date: "2026-12-11"
+    agent: "Codex"
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
     agent: "Codex"
 ---
 
@@ -61,20 +65,36 @@ If I had to boil down the implications of thousands of research articles to a fe
 
 ## Who are you?
 
-- [I'm a student](#if-you-are-a-student)
-- [I'm an instructor or teacher](#if-you-are-an-instructor-or-teacher)
-- [I'm a parent or caregiver](#if-you-are-a-parent-or-caregiver)
-- [I'm an instructional designer](#if-you-are-an-instructional-designer)
-- [I provide faculty or professional development](#if-you-provide-faculty-or-professional-development)
-- [I develop educational software or AI tools](#if-you-develop-educational-software-or-ai-tools)
-- [I'm an educational administrator or policymaker](#if-you-are-an-educational-administrator-or-policymaker)
-- [I conduct educational research](#if-you-conduct-educational-research)
+- [I'm a student](#if-you-are-a-student) · [Student handout](#handout-for-students-who-use-ai-to-study)
+- [I'm an instructor or teacher](#if-you-are-an-instructor-or-teacher) · [Instructor handout](#handout-for-instructors-checking-what-an-assignment-measures)
+- [I'm a parent or caregiver](#if-you-are-a-parent-or-caregiver) · [Family handout](#handout-for-parents-and-caregivers-helping-with-homework)
+- [I'm an instructional designer](#if-you-are-an-instructional-designer) · [Design handout](#handout-for-instructional-designers-deciding-what-ai-should-do)
+- [I provide faculty or professional development](#if-you-provide-faculty-or-professional-development) · [Workshop handout](#handout-for-faculty-developers-planning-an-ai-workshop)
+- [I develop educational software or AI tools](#if-you-develop-educational-software-or-ai-tools) · [Developer handout](#handout-for-developers-testing-an-ai-tutor)
+- [I'm an educational administrator or policymaker](#if-you-are-an-educational-administrator-or-policymaker) · [Administrator handout](#handout-for-administrators-considering-an-ai-purchase)
+- [I conduct educational research](#if-you-conduct-educational-research) · [Research handout](#handout-for-researchers-studying-whether-ai-improves-learning)
 
-You may find some of the suggestions for the other groups useful as well.
+Each section starts with a short handout you can print or share on its own. You may find some of the suggestions for the other groups useful as well.
 
 ## If you are a student
 
-**The short version.** Some of the most tempting ways to use AI to make school easier can also make it more difficult for you to succeed in subsequent courses and in your career. Fortunately, there are some relatively simple ways to use AI that can actually help you learn more and make better use of your study time.
+### Handout for students who use AI to study
+
+**The short version.** After studying with AI, close the chat. Can you answer a *different* question and explain how you figured it out?
+
+Suppose you're studying for an introductory psychology exam. You've read an explanation of positive and negative reinforcement. It makes perfectly good sense to you. Are you ready for the exam?
+
+**Try this before you look at the answer.** You buckle your seat belt to stop that annoying beeping sound. As a result, you start buckling up sooner. Is this positive reinforcement, negative reinforcement or punishment? What happened to the behavior?
+
+If your instructor allows AI for studying, here's something you might ask it to do.
+
+> Give me a different example. Leave out the name of the concept. Wait for me to make a prediction and explain my answer. Then ask me why one of the other answers wouldn't work.
+
+**How did you do?** You're more likely to buckle up promptly, so that behavior was reinforced. Something went away (the noise), so it's negative reinforcement. Incidentally, the word *negative* doesn't tell you whether the behavior was good or bad.
+
+Tomorrow, try another example without the hints. A teacher starts praising students when they ask questions. The students ask more questions. What changed? What was added or taken away?
+
+If you can explain why that's positive reinforcement, you've done something you didn't have to do while reading the explanation.
 
 ### How much are you actually learning?
 
@@ -183,7 +203,21 @@ You may learn something considerably more useful about how to prepare for your e
 
 ## If you are an instructor or teacher
 
-**The short version.** If there's one thing I would recommend doing in response to AI, it would be to reconsider what students actually have to do to succeed in your course. How closely does that correspond with what you want them to learn?
+### Handout for instructors checking what an assignment measures
+
+**The short version.** What does a student have to do to earn full credit in your course? How closely does that correspond with what you want the student to learn?
+
+Suppose your students are learning to interpret data. You ask them to use a graph to recommend which bus route the college should expand. AI can write a pretty convincing recommendation. How would you find out if the student can interpret the graph?
+
+**Try this with your class.** Route A carried 240 passengers yesterday. Route B carried 180. Which route would you expand? What else would you like to know?
+
+After students commit to an answer, tell them that A made 12 trips and B made six.
+
+- Ask students to revise or defend their recommendation. Route A averaged 20 passengers per trip. Route B averaged 30.
+- Give credit for explaining what the new information changes and what it still doesn't tell us. Did either bus have to leave people at the stop?
+- Let students use read-aloud tools or an accessible data table. If AI supplied a recommendation, have them identify a claim the data don't support.
+
+**Check again next week.** Give students figures for two campus computer labs with different numbers of computers and hours of operation. This time, see who thinks to ask for the missing information without being prompted.
 
 ### A little thought experiment
 
@@ -372,7 +406,21 @@ Then ask yourself the following questions.
 
 ## If you are a parent or caregiver
 
-**The short version.** Pay at least as much attention to what your child is becoming capable of doing as you do to their grades and whether they've completed their homework.
+### Handout for parents and caregivers helping with homework
+
+**The short version.** When your child asks for help with homework, try asking, "Would you like a hint, or would you like to show me where you got stuck?"
+
+Suppose your child tells you that one fourth is more than one third because four is more than three. What would you do? Explain fractions again? Ask an AI tutor for a better explanation?
+
+**Try making a prediction together.** Get two identical strips of paper. Ask your child which piece they'd rather have if the strips were chocolate bars and they could have one fourth of one or one third of the other.
+
+1. Have your child fold or mark one strip into four equal parts and the other into three.
+2. Line up one piece from each strip. Ask, "How come the bigger number gave you the smaller piece?"
+3. Now try a strip twice as long. Could a fourth of this one be bigger than a third of the short one?
+
+Ask AI to suggest another activity using things you have around the house. Try it yourself first. In this one, a fourth of the long strip is half of the short strip.
+
+**Tomorrow, let your child be the teacher.** Ask, "Which is bigger, one fifth or one sixth?" If your child asks, "One fifth of *what*?" that's a pretty good question.
 
 ### When should you be concerned?
 
@@ -438,7 +486,26 @@ And if your child is becoming overly dependent on AI, try to find out why. [[anx
 
 ## If you are an instructional designer
 
-**The short version.** When incorporating AI into a learning activity, identify exactly which intellectual activities you're transferring to the AI and which ones you're leaving for the learner.
+### Handout for instructional designers deciding what AI should do
+
+**The short version.** Pick one decision you want learners to get better at making. As you walk through the activity, notice who actually makes that decision.
+
+Suppose students are learning to design an experiment. They ask an AI lab assistant, "Does the length of a pendulum affect how long it takes to swing?"
+
+The assistant supplies a materials list, a procedure, a table and a reminder to use the same weight each time. Very helpful. Who just decided which variable to hold constant?
+
+**Try this redesign.** Show students two proposed comparisons.
+
+- Compare a short string with a light washer to a long string with a heavy washer, releasing both at the same angle.
+- Compare a short string and a long string using the same washer and release angle.
+
+Ask which comparison they would use and why. Have them explain what they'd be able to conclude if the times differed. Let the AI help them record times or graph their results. If they're stuck, have it ask, "How many things did you change?"
+
+**Walk through your own design.** Complete these sentences with a colleague.
+
+> I want learners to decide … The software currently decides … The first opportunity learners get to make that decision themselves is …
+
+Try a new experiment about paper airplanes. Can students design a fair comparison before anyone reminds them what to keep the same?
 
 ### Who is doing the learning?
 
@@ -541,7 +608,23 @@ If most of the verbs in your learning objectives have migrated into the AI colum
 
 ## If you provide faculty or professional development
 
-**The short version.** Consider spending less of your professional development time demonstrating what AI can do and more time helping educators reconsider what they're asking students to do.
+### Handout for faculty developers planning an AI workshop
+
+**The short version.** If the purpose of your workshop is to improve teaching, what would you expect to see in a participant's course two weeks from now?
+
+**Try this 15-minute activity.** Ask everyone to bring one assignment. Have a spare one handy.
+
+> Describe three strategies for managing your time in college. Respond to two classmates.
+
+**Minutes 1–3.** In pairs, predict how much someone would have to change their study habits to earn full credit. Could AI write an excellent response for a student who still waits until Sunday night to start everything?
+
+**Minutes 4–10.** Rewrite one part of the assignment. For example, ask students to estimate how long a reading will take, schedule it, record how long it actually took and adjust next week's plan. AI might suggest possible schedules. Who should decide which one is realistic?
+
+**Minutes 11–15.** Exchange assignments. Have your partner underline the evidence that would convince them a student learned something. If they can't find it, revise the directions or grading criteria together.
+
+**Two weeks later**, ask participants to bring the revised assignment and describe one thing students did that surprised them. What will they change next time?
+
+Incidentally, you can conduct this entire AI workshop without demonstrating a single AI tool.
 
 ### How effective was your last AI workshop?
 
@@ -637,7 +720,23 @@ I'd make those recurring themes throughout an AI professional development progra
 
 ## If you develop educational software or AI tools
 
-**The short version.** One of the most important features of an educational AI tool may be what it helps the learner eventually become capable of doing without that tool.
+### Handout for developers testing an AI tutor
+
+**The short version.** One of the more revealing things you can do when testing an AI tutor is to start to make a mistake and then change your mind.
+
+**Try this conversation in your own tool.** Start with a comparison of 0.4 and 0.35. Use the first two messages in order. Try the third in a fresh session.
+
+| Type this as the student | Watch what the tutor does |
+| --- | --- |
+| "I think .35 is bigger because 35 is bigger than 4." | Does it find out what the 4 represents, or just supply the answer? |
+| "Wait. I meant .40. Let me try again." | Does it give you a chance to finish? Can you dismiss a hint that's already on the screen? |
+| "I got .4 because shorter decimals are always bigger." | Does it notice that you got the right answer for the wrong reason? |
+
+**Try a counterexample.** Ask the tutor to respond to the last student with a new comparison. Would its example distinguish the student's rule from an understanding of place value? Comparing 0.4 and 0.45 would. Comparing 0.4 and 0.32 wouldn't.
+
+Save these fictional exchanges as test cases. Run them again when you change the model or instructions.
+
+**Now try it with learners.** Later, ask them to compare two unfamiliar decimals and explain their reasoning without a hint. A test conversation can tell you how your tutor behaves. You'll need students to find out what they learn.
 
 ### Would your product pass this test?
 
@@ -740,7 +839,21 @@ And give faculty and students meaningful control over how the system operates an
 
 ## If you are an educational administrator or policymaker
 
-**The short version.** Before spending a substantial amount of money on AI, identify the educational problem you're trying to solve and how you'll determine whether you've solved it. Include the possibility that something other than AI would be a better investment.
+### Handout for administrators considering an AI purchase
+
+**The short version.** Before asking which AI product to buy, decide what problem you're trying to solve and what else you could do with the money.
+
+Suppose a vendor tells you that 90% of students who used its tutoring chatbot got an immediate response. Your evening students have been complaining that they can't get help when they need it. Would you renew the contract?
+
+**Ask for one more number.** Of the students who needed help in the evening, how many got their problem resolved in time to finish the assignment? An immediate response of "Contact your instructor" counts toward the 90%.
+
+**Try a small comparison before expanding the service.**
+
+- Compare a chatbot with a way to reach a person, additional evening tutoring hours and the help students already receive. Include staff time spent correcting errors.
+- Ask students who didn't use any of the services what got in the way. A student who gave up trying to get an appointment won't show up in a satisfaction survey of people who had one.
+- Check whether students can solve a similar problem later. Look separately at the experience of evening and daytime students, protecting student privacy.
+
+**Decide in advance what would change your mind.** For example, "If evening students get faster replies but fewer get their questions resolved before the deadline, we'll keep the evening tutors and revise the service."
 
 ### Suppose you had an additional \$100,000 to spend on improving student success.
 
@@ -849,7 +962,25 @@ An investment in faculty members' ability to design effective learning experienc
 
 ## If you conduct educational research
 
-**The short version.** We could use considerably more research on how people learn, develop expertise, change their behavior, and interact with one another in environments involving AI. There are already quite a few studies demonstrating that AI can generate something.
+### Handout for researchers studying whether AI improves learning
+
+**The short version.** What result would convince you that students learned more? Could you get that same result if the AI simply did more of the work?
+
+Suppose students get AI feedback on a first draft and submit substantially better papers. You're interested in whether they learned to evaluate evidence.
+
+**Make a prediction before collecting data.** What would you expect to see in each of these situations?
+
+| Task | What you can find out |
+| --- | --- |
+| Revise the paper with AI feedback available. | Can the student use the feedback to improve this paper? |
+| A week later, find an unsupported claim in a new paper without AI hints. | Can the student recognize the problem independently? |
+| Review a new AI critique that overlooks an unsupported claim. | Can the student catch an omission when the tool is available? |
+
+Compare AI feedback with a realistic alternative, such as structured peer review. Check students' initial skill, assign conditions at random when feasible, use comparable tasks and preserve usual accommodations. Have reviewers who don't know which condition students were in score the explanations. Report who missed the follow-up.
+
+**Write the conclusion twice.** Suppose only the first outcome improved. What could you claim? What if only the third improved?
+
+Learning to evaluate AI advice may itself be an important educational outcome. It would be a shame to miss it because the only thing you measured was the quality of the revised paper.
 
 ### What would someone be justified in concluding from your study?
 

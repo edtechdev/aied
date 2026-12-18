@@ -73,6 +73,28 @@ A title may need a technical word to stay distinct from a neighbouring FAQ. That
 - Verify on the built page, not the source: rebuild and grep `dist/faqs/<slug>/index.html` for a distinct
   phrase from each new paragraph and for the final numbered item.
 
+## Optional printable handouts
+
+Write the complete handout once in the answer. Use an unindented H2 with the reserved
+prefix and a unique, plain title. No upload or frontmatter is needed.
+
+```markdown
+## Handout for students checking AI feedback
+
+Pick a suggestion. Find the sentence it refers to and the relevant grading criterion.
+Explain why you will accept, adapt or reject the suggestion.
+
+## What else can I try?
+```
+
+The next heading of equal or higher rank ends the handout. Use H3 inside an audience
+section and H4 for its subsections. Do not nest handouts. Name the reader and include
+a concrete task that works on its own. Keep established heading links stable. For
+translations use the locale prefix in `src/i18n/handouts.json`. The page supplies tools
+and attribution. The PDF and EPUB include the text inline when next built. Preview the
+first and last lines, the jump target and any table in each format. Do not add manual
+credits, repeat the text or rely on JavaScript to write it.
+
 ## Pitfalls
 
 ### 1. Future-dated `created`/`updated` mis-orders the journal (the maintainer caught this)

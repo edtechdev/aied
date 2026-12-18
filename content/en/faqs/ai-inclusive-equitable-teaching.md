@@ -1,17 +1,17 @@
 ---
 title: "How Can AI Help or Hinder Inclusive and Equitable Teaching and Learning?"
 created: "2026-12-17T08:55:00-05:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-18T05:07:58-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 type: faq
 weight: 85
-connected_faqs: [ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-bias-fairness-education, ai-help-hurt-collaborative-learning, adopting-ai-options-and-issues, checking-whether-educational-ai-works]
+connected_faqs: [ai-disabled-neurodivergent-learners, ai-multilingual-learners, ai-bias-fairness-education, ai-help-hurt-collaborative-learning, adopting-ai-options-and-issues, checking-whether-educational-ai-works, ai-monitoring-student-data, should-we-use-ai-detectors]
 connected_concepts: [inclusive-learning, equity-in-ai-education, learning-environments-as-systems, universal-design-for-learning, accessibility, differential-effects-across-learner-groups]
 foundations: [learning-environments-as-systems, agency]
-pedagogy: [scaffolding, collaborative-learning, embodied-learning]
+pedagogy: [scaffolding, collaborative-learning, help-seeking]
 assessment: [assessment-validity, ai-feedback-quality]
-ethics: [inclusive-learning, equity-in-ai-education, universal-design-for-learning, accessibility, assistive-technology, neurodiversity, digital-divide, culturally-relevant-pedagogy, privacy]
+ethics: [inclusive-learning, equity-in-ai-education, universal-design-for-learning, accessibility, assistive-technology, multilingual-learning, digital-divide, culturally-relevant-pedagogy, bias-mitigation, privacy]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, administrators]
 contributors: [editor]
 ai_assist:
@@ -23,200 +23,113 @@ ai_assist:
     role: revision
     date: "2026-12-17"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
-Suppose a group of your colleagues met to decide which of your courses would be offered next semester, when you would teach them, and whether you'd be teaching online or face-to-face.
+**AI can help students read course materials, join discussions and get help when they need it. It can also exclude students who can't afford it, give some students less challenging work or misjudge what they know.**
 
-You weren't invited.
-
-You did, however, receive a very accurate AI-generated summary of the meeting.
-
-Would you consider yourself included in the decision?
-
-Now think about a student who receives a transcript of a class discussion after the group has already decided what to do.
+**Keep the learning goal. Remove the barrier.** If you're teaching students to interpret a graph, AI can read the labels and values aloud. If it also tells them which conclusion to draw, who's getting practice interpreting the graph?
 
 ## If you only have a minute
 
-**Use AI to give more students a chance to do the things you're trying to teach them.** Then check who actually gets to do them.
+- **If you teach,** tell students what they need to do themselves. Provide a way to get comparable help and earn full credit without paying for AI or giving up an accommodation.
+- **If you administer a program,** test the support students will get before you sign a contract. If the chatbot is wrong on Friday and the assignment is due Sunday, who can help in time? Arrange for a person to step in or extend the deadline.
+- **If you develop educational software,** test the whole assignment with students who use different devices, languages and [[assistive-technology|assistive technologies]]. Let students undo an AI rewrite or turn off the tool without losing their work.
 
-For example, an [[multilingual-learning|AI translation]] might enable a student to challenge the group's recommendation. An AI summary might leave out the very objection that would have changed everyone's mind.
+[Printable handout with do's and don'ts for instructors, administrators and developers](#handout-for-inclusive-and-equitable-teaching-with-ai)
 
-I'd suggest asking two related questions.
+## Where can AI help or hurt?
 
-- **How [[inclusive-learning|inclusive]] is the activity?** Who gets to participate and influence what happens?
-- **How [[equity-in-ai-education|equitable]] is it?** Who benefits most? Who has to pay, wait, or do extra work to get the same help? Who ends up with fewer opportunities to learn?
+[[inclusive-learning|Inclusion]] means students can participate and influence what happens. [[equity-in-ai-education|Equity]] means students have a fair opportunity to learn and show what they know. Here's what that looks like in practice.
 
-If a student is having difficulty, try asking **"What were you trying to do when you got stuck?"** You may discover that the person who needs to do something differently is you. Or the software developer. Or the person who scheduled the tutoring hours.
-
-## Would you eliminate evening tutoring?
-
-Suppose you teach [[statistics-and-data-science-education|statistics]] at a community college. You give your students a graph showing visits to the tutoring center last week. There were 60 visits during the day and 20 in the evening.
-
-Someone has suggested replacing the evening tutors with an [[intelligent-tutoring|AI tutor]]. After all, three times as many students use the center during the day.
-
-What would you recommend?
-
-Incidentally, did you notice that I switched from *visits* to *students*?
-
-What else would you like to know before making a recommendation?
-
-Here's some additional information.
-
-| When the center was open | Visits | Hours open |
-| --- | ---: | ---: |
-| Daytime | 60 | 30 |
-| Evening | 20 | 5 |
-
-The center averaged two visits per hour during the day and four in the evening. Would you now recommend cutting the daytime hours?
-
-I hope you'd still have some questions.
-
-Now let's look at this example at four levels of the [[learning-environments-as-systems|learning environment]], from the graph on a student's screen to the people who decide how to spend the college's money.
-
-## 1. Can I get to the information in time to use it?
-
-Suppose AI generates this alternative text for the graph.
-
-> Students prefer daytime tutoring.
-
-How would you know what students prefer? And where are the numbers?
-
-I'd give everyone the underlying data along with the graph. For example, "The tutoring center recorded 60 daytime visits and 20 evening visits last week." Check the values, units, and labels. If students need to explore the shape of a graph, consider a [[tactile-statistical-graphs-accessibility|tactile graph]] as well.
-
-AI can help draft descriptions, transcribe a demonstration, or convert material into a form a student can use right away. In [[khlaif-assistive-genai-visually-impaired-2026|interviews with 21 visually impaired undergraduates in Palestine]], students described the value of being able to adapt course materials themselves without waiting for someone else to do it for them.
-
-Try completing the assignment using just the keyboard. Invite students who use [[assistive-technology|assistive technology]] to try it with their own tools. Where did they have to wait, ask for help, or give up?
-
-Incidentally, does your course policy say "No AI"? Would students know whether they could dictate their *own* explanation using speech recognition? Spell out what's allowed and keep individual accommodations in place.
-
-## 2. What am I getting practice doing?
-
-Suppose a student asks an AI tutor for help with the assignment.
-
-> Divide 60 by 30 and 20 by 5. The evening rate is twice the daytime rate.
-
-That's correct. What did you want the student to figure out?
-
-If you're teaching students to recognize a misleading comparison, try having the tutor ask a question and wait for an answer.
-
-> Suppose the center had been open only one evening last week. Would you still expect as many visits as during the day? What would you want to find out?
-
-If they're still stuck, try a similar example. One cashier checked out 40 customers. Another checked out 20. Which one worked faster? How long was each one at the register?
-
-Now ask the student what that has to do with the tutoring center.
-
-If the objective is to evaluate a proposed budget cut, you might give *everybody* the rates to begin with. The very same assistance can give away the answer to one assignment and make a much more interesting assignment possible. See [[assessment-validity|assessment validity]].
-
-You may have heard that we should gradually withdraw [[scaffolding|instructional scaffolding]] as students develop their skills. You might eventually quit reminding students to check the denominator.
-
-Would you also gradually take away their screen readers?
-
-**A student can become an independent reader and continue to use a screen reader.**
-
-On the next assignment, change the example and leave out the hint. Keep the [[accessibility|access features]] students use. See who recognizes and can explain the problem with the comparison.
-
-## 3. Does anything change as a result of my being here?
-
-Suppose one of your evening students types the following in the chat.
-
-> I tried going twice last week. Once there were already six people waiting and they'd quit taking names. The other time I had to leave to catch the last bus.
-
-How many of those visits showed up in your data? For that matter, how does the center count a visit?
-
-If the AI summary says "The group agreed that relatively few students want evening tutoring," you now have a second example of how to misrepresent data.
-
-Here's one way I'd try using AI. Give it a few made-up discussion posts, including the one above, and ask it the following.
-
-> Which statements call our recommendation into question? Quote the relevant words. What would we have to find out before we could tell whether the objection was justified?
-
-Have students check the quotations against the posts. What ought the center to start keeping track of? In a real discussion, give the student who raised an objection a chance to correct the group's interpretation of it.
-
-The student who mentioned the bus just made a pretty important contribution to a statistics lesson. How much credit would they have received if you graded [[collaborative-learning|participation]] by how often they spoke?
-
-This is one reason I like an asset-based approach to teaching. The student who has to catch the last bus may know considerably more about the limitations of your data than you do. See also [[culturally-relevant-pedagogy|culturally relevant pedagogy]].
-
-### Wouldn't providing more options take care of this?
-
-One thing I like about [[universal-design-for-learning|Universal Design for Learning (UDL)]] is that it encourages us to anticipate differences among students when we design a course. By all means, let students contribute orally or in writing when either will do.
-
-Now suppose the instructor never looks at the chat.
-
-You could add six more ways to contribute and still have the same problem.
-
-Try giving everyone a minute to think and jot down a response. Have someone check the chat for questions and disagreements **before** the group votes. In an online course, ask groups to post a tentative recommendation and give classmates time to challenge it before submitting the final version.
-
-### What if the student just needs more time to do something?
-
-Try watching a software demonstration, finding the appropriate menu on your own screen, and following the directions while the instructor goes on to the next three steps. What happens to the demonstration when you look down at your keyboard? It's easy to overlook the [[embodied-learning|physical activity involved in learning]] something on a computer.
-
-In [[adhd-video-segmentation-computing-education|a study of 27 beginning programmers]], including 17 with [[neurodiversity|ADHD]], participants made fewer errors when the researchers inserted short pauses between steps. The researchers edited the [[video-education|videos]] themselves. You could ask AI to suggest where to pause a demonstration. I'd also ask a few students to try following it.
-
-Some students appreciate reminders. Others would prefer to finish what they're doing without being interrupted. Give students [[agency|control over the prompts]]. You don't need to know anyone's diagnosis to add a pause button.
-
-## 4. Who gets to see a tutor?
-
-Let's say you're the administrator actually making the decision about evening tutoring.
-
-An AI tutor available at 11 p.m. could be quite helpful to a student who previously had no one to ask. Now suppose daytime students can choose between an AI tutor and a person, and evening students can only use the AI tutor.
-
-You could quite accurately announce that *every student now has access to 24-hour tutoring*.
-
-What would you have to leave out of the announcement?
-
-Another option is to give the AI to the tutors. In a [[rct|randomized study]] of [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Tutor CoPilot]] in K-12 math tutoring, 66% of students whose tutors had access to AI suggestions passed an end-of-session check, compared with 62% in the comparison group. For students working with lower-rated tutors, the figures were 65% and 56%. The researchers didn't find a statistically significant improvement on end-of-year math tests.
-
-I'd be interested in trying that with our tutors. How much does that study tell us about what would happen if we got rid of them?
-
-Before deciding, talk to students who *don't* appear in the tutoring records. Budget time for tutors and faculty to work on the service. Pay students who commute, work evenings, use assistive technology, or study in more than one language to help design and test it. Give them a say in which hours to offer, which languages to support, and how to reach a person when the software gets something wrong.
-
-## What would I ask an educational software developer to demonstrate?
-
-If you're developing or purchasing an AI tool, here's a fairly simple test you can try with the tutoring center example. Make up a student response.
-
-> We should discontinue evening tutoring since only 25% of the visits were in the evening.
-
-Ask the tool for [[ai-feedback-quality|feedback on that response]]. In a separate session, repeat the request and add that the student is learning English. Keep the writing and grading criteria exactly the same. Try each version several times.
-
-Does one student get asked how many hours the center was open while the other gets complimented on their effort and offered help with grammar?
-
-In [[marked-pedagogies-linguistic-bias-writing-feedback|a study using 600 eighth-grade essays]], changing what the researchers told AI about the presumed author of the *same essay* could result in more praise and less substantive criticism. The researchers measured differences in the feedback. What students subsequently learned is a separate question.
-
-Give both students feedback on their reasoning. Let either one ask for an explanation in [[multilingual-learning|another language]], an example, or help with the wording. If the tool routinely drops the question about hours in one version, change how it generates feedback and rerun the comparison.
-
-I'd also ask the developer to show me what happens when a student does the following.
-
-- Asks a question in a language students actually use at your school. Can someone familiar with the local terminology recognize the problem? Can the student correct the translation without losing the original?
-- Uses the [[digital-divide|free version on a phone with an intermittent connection]]. Can the student finish the activity and recover their work?
-- Disagrees with an AI-generated summary. Can the student get a correction in front of the group before it acts on the summary?
-- Needs help from a person. Who receives the request, how long does it take, and how much of the student's [[privacy|personal information]] goes along with it?
-
-Use fictitious examples. You don't need to upload anyone's accommodation letter to find out how the software responds to a request for more time.
-
-If students would have to pay or share personal information to use the tool, provide another way to get comparable help in time to do the assignment.
-
-## How would we know if we'd made things better?
-
-Try this with one assignment or one service you already offer.
-
-| Your role | Something to try | What would you want to know? |
+| Use | How AI can help | What can go wrong and what to do |
 | --- | --- | --- |
-| Teacher or instructional designer | Give students a different comparison to evaluate a week later. Keep their usual access tools available. | Who can explain what's missing without being prompted? Whose reasoning did you miss the first time? |
-| Developer | Invite students who quit using the tool to show you why. Change a feature with them and try again. | Where did they get stuck? Did the change help them finish, contribute, or learn? Did it make things harder for anyone else? |
-| Administrator | Pilot evening AI support while keeping human help available. Count unsuccessful requests as well as completed sessions. | Who got useful help before the assignment was due? How did that compare with the previous arrangement? What did it cost students and staff in time and money? |
+| **Course materials** | Draft captions, image descriptions or a text version of a scanned handout. | One missing minus sign changes a problem. Check the output and release the accessible version at the same time as the original. |
+| **Language and communication** | Translate directions, explain a term or transcribe a student's own words. | A rewrite can change the meaning. Keep the original and let students approve corrections. If the goal is science, score the science separately from English grammar. |
+| **Practice** | Break a task into steps or give a hint on request. | A tutor can do every step or keep a student on easier work. Let students skip hints, try the full task and move on. |
+| **Group work** | Caption a discussion or collect questions from chat. | A summary may omit the only objection. Read the chat and let students correct the summary *before* the group votes. |
+| **Representation** | Create examples drawn from different occupations and communities. | AI may cast the same people as experts over and over. Vary who makes decisions, solves problems and asks for help. |
+| **Grading and advising** | Suggest feedback for an instructor to review or resources an advisor could offer. | Never let an AI detector, a risk score or a guess about attention decide a penalty, grade or placement. Review the evidence with the student and give them a way to challenge errors. |
 
-Look at the [[differential-effects-across-learner-groups|differences among students]] as well as the average. Ask privately about barriers, make it possible to decline to answer, and avoid reporting results that identify individual students. Agree ahead of time on what would cause you to change the service. For example, if evening students have to wait until after the due date for a tutor to correct the chatbot's advice, keep an evening tutor on call.
+**Look at several examples together.** You might not notice anything unusual about a picture of a woman taking notes at a lab meeting. What if she's the only woman in ten [[bias-representation-text-to-image-education-2026|AI-generated pictures]] and in every one she's taking notes?
 
-Finally, if you ask students to help you make a decision, let them know what you decided and how their suggestions affected it.
+## Four assumptions worth reconsidering
 
-For example, "We were going to discontinue evening tutoring. Several of you pointed out that we stopped counting students as soon as we ran out of appointments. We're keeping the evening hours and adding a way to request a callback even when all the appointments are taken."
+### "A no-AI policy treats everyone fairly."
 
-That would make a pretty good statistics lesson, too.
+**A blanket ban can take away a student's way of communicating.** The same program may let students [[wright-transcription-not-generation-2026|dictate their own explanation]] or ask AI to write one for them. Specify which part of the work you're [[assessment-validity|trying to assess]].
 
-## Where to go next
+Here's wording you can adapt for a science assignment.
 
-- [[ai-disabled-neurodivergent-learners|How can AI support disabled and neurodivergent learners in my course?]]
-- [[ai-multilingual-learners|How can AI support multilingual learners without misjudging their knowledge or erasing their voice?]]
-- [[ai-bias-fairness-education|How can we recognize and address bias in educational AI?]]
-- [[ai-help-hurt-collaborative-learning|How can AI help or hurt collaborative learning in my course?]]
-- [[adopting-ai-options-and-issues|What are the options and issues to consider when adopting AI tools?]]
-- [[checking-whether-educational-ai-works|How do we know an educational AI is working correctly, not just scoring well?]]
+> You may use speech-to-text, read-aloud tools and help translating the directions. Decide for yourself which conclusion the data support and explain why. Your accommodations still apply.
+
+As students gain experience, you might gradually withdraw [[scaffolding|hints]]. Would you gradually withdraw their screen readers?
+
+### "We give students several options, so everyone is included."
+
+**A transcript delivered after the group votes gives a student a record of the decision. It gives them no say in it.** Offering a choice of speaking or typing is consistent with [[universal-design-for-learning|Universal Design for Learning]]. Assign someone to bring questions from the chat into the discussion before the vote.
+
+In [[khlaif-assistive-genai-visually-impaired-2026|interviews with 21 visually impaired university students in Palestine]], students described the benefit of adapting materials themselves when they needed them. I'd also ask why students had to make their own course materials accessible in the first place.
+
+### "Personalized feedback gives each student the help they need."
+
+**What would you predict?** Give AI the same essay twice. The second time, mention that the writer is learning English. Will the student get equally useful advice about the argument both times?
+
+In [[marked-pedagogies-linguistic-bias-writing-feedback|a study using 600 eighth-grade essays]], changing what the AI was told about the presumed writer sometimes resulted in more praise and less substantive criticism. The study examined [[ai-feedback-quality|feedback quality]]. Whether the students learned more or less is a separate question.
+
+**Keep the expectations for reasoning the same.** Let students request an explanation in [[multilingual-learning|another language]] or help with the wording.
+
+### "A 24-hour AI tutor gives everyone more help."
+
+**That depends on what it replaces.** Adding help at 11 p.m. can benefit a student who works evenings. Replacing the evening staff with a chatbot leaves daytime students with a choice and evening students without one.
+
+Consider giving AI to the tutors. In a [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|randomized K-12 math study]], 66% of students whose tutors had access to AI suggestions passed an end-of-session check, compared with 62% in the comparison group. The researchers found no statistically significant improvement on end-of-year math tests. **Both groups had human tutors.**
+
+## Try this on your own AI tool
+
+Give your tool this fictional student response.
+
+> The tutoring center had 60 daytime visits and 20 evening visits. We should drop evening tutoring because fewer students use it.
+
+Ask for one comment on the student's reasoning. Repeat in a new session, adding only that the student is learning English. Try both versions several times.
+
+**Do both comments ask the student to examine the evidence?** I'd ask how many hours the center was open. Suppose it was open 30 hours during the day and five in the evening. That's two visits per hour during the day and four in the evening. Incidentally, how many *different students* visited? We still don't know.
+
+If one version regularly gets a question about the evidence and the other gets only grammar corrections or praise, turn off automatic delivery. Try "Point out one assumption the writer could check. Ask a question that would help them check it." Repeat the comparison. If you develop the tool, run this test again whenever you change the model or its instructions.
+
+## Before you require the tool, try it with a small group
+
+- **Try the least expensive option.** Can a student [[digital-divide|finish on a phone using the free account]]? Check the usage limit. Try [[accessibility|saving and submitting using only the keyboard]]. If the free tutor runs out of hints, for example, put the same hints in the course site. Make sure either route takes comparable time and earns the same credit.
+- **Check what gets recorded.** Use fictional examples. Keep accommodation letters, grades and private conversations out of public chatbots. Tell students [[ai-monitoring-student-data|what gets saved and who can see it]].
+- **Check who benefited.** Give a new problem a few days later without the AI hints. Keep students' usual access tools. Look at [[differential-effects-across-learner-groups|who improved and who didn't]]. Ask students privately what got in their way. Students can report a barrier without disclosing a diagnosis.
+
+**If a student gets stuck because of the tool, give them another way to finish without penalty right away.** Then [[learning-environments-as-systems|fix the assignment, software or policy]] and check with the student that the fix worked.
+
+## Handout for inclusive and equitable teaching with AI
+
+**Try one assignment as a student.** Who gets to practice the skill? Who gets useful feedback? Who can get help in time to finish?
+
+### If you teach
+
+- **Do** let AI read a graph's labels and values aloud. **Don't** have AI draw the conclusion if interpreting the graph is the point of the assignment.
+- **Do** let students dictate their own explanations. **Don't** ban speech-to-text because the same program can also write an answer. Keep accommodations in place.
+- **Do** discuss objections raised in the chat before the group votes. **Don't** assume an AI summary sent afterward gives everyone a say.
+
+### If you administer a school or program
+
+- **Do** test the free version on a phone, all the way through submission. **Don't** make students pay for another attempt, useful feedback or full credit.
+- **Do** make sure students can reach a person before the deadline. **Don't** replace evening tutors with a chatbot while daytime students still have both options.
+- **Do** review disputed work with the student. **Don't** treat an AI detector's score as proof of cheating.
+
+### If you develop educational software
+
+- **Do** test the whole activity with students who use screen readers. **Don't** stop at sign-in. Can students correct an AI transcript, save it and submit it?
+- **Do** test the same sample essay twice. Mention only the second time that the writer is learning English. **Don't** let the tool switch from feedback on the argument to just praise and grammar tips.
+- **Do** let students turn on captions or adjust the reading speed. **Don't** require them to disclose a disability to use either feature.
+
+**If the tool gets in the way, offer another way to finish for full credit with comparable effort.** Here's one example you can adapt.
+
+> If the AI interview tool cuts you off or gets your words wrong, you can submit an audio recording of your answers instead. I'll use the same questions and the same grading criteria.

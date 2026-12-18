@@ -13,7 +13,7 @@ import { renderMarkdown, smartTitle } from '../../lib/markdown';
 import { FAQ_SEARCH_ALIASES } from '../../data/searchAliases';
 import ConnectedPodcasts from '../../components/ConnectedPodcasts.astro';
 import ConnectedNotebooks from '../../components/ConnectedNotebooks.astro';
-import TakeawayTools from '../../components/TakeawayTools.astro';
+import FaqHandouts from '../../components/FaqHandouts.astro';
 
 export async function getStaticPaths() {
   const faqs = await getCollection('faqs');
@@ -178,8 +178,8 @@ if (connectedNotebooks.length > 0) {
 
     <div style="line-height:1.8" data-pagefind-body data-pagefind-weight="2">
       <Fragment set:html={rendered.html} />
-      {slug === 'takeaways' && <TakeawayTools />}
     </div>
+    <FaqHandouts slug={faq.id.replace('.md', '')} headingList={rendered.headings} title={title} date={updatedDisplay} />
 
     <ConnectedList
       id="connected-concepts"

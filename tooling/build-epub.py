@@ -42,6 +42,7 @@ os.makedirs(WORK_DIR, exist_ok=True)
 sys.path.insert(0, os.path.join(WIKI, 'tooling', 'scripts'))
 import content_paths  # noqa: E402
 from wikilink_text import smart_title, WIKILINK_RE  # noqa: E402
+from faq_handouts import BookHandouts  # noqa: E402
 import pdf_parallel  # noqa: E402  (parallel chunked parse, see tooling/pdf_parallel.py)
 
 # How many parallel chunks the pandoc parse is split into. 1 (or 0) keeps the
@@ -343,6 +344,14 @@ def strip_frontmatter(txt):
             return parts[1]
     return txt
 
+# Markdown drives both formats. Resolve outgoing links even to a later FAQ.
+handouts = BookHandouts(LOCALE, NAME, SITE_URL.rstrip('/') +
+                        ('' if IS_DEFAULT else '/' + LOCALE) + '/faqs')
+for _slug in sorted(faq_slugs):
+    with open(os.path.join(FAQS_DIR, _slug + '.md'), encoding='utf-8') as _source:
+        handouts.register(_slug, strip_frontmatter(_source.read()))
+
+
 def page_title(txt, slug):
     m = re.search(r'^title:\s*["\']?(.*?)["\']?\s*$', txt, re.M)
     return m.group(1).strip() if m else smart_title(slug.replace('-',' '))
@@ -465,7 +474,7 @@ def _site_link(href, label):
                 # text, so in a translated edition the English fragment
                 # (#if-you-are-a-student) matches nothing. Land on the chapter
                 # rather than on a dead anchor.
-                anchor = frag if (IS_DEFAULT and frag) else slug
+                anchor = handouts.target(slug, frag) or (frag if (IS_DEFAULT and frag) else slug)
                 return f'[{label}](#{anchor})'
             return f'[{label}]({ORIGIN}{href})'
     if href.rstrip('/') in ('/aied/ai', f'/aied/{LOCALE}/ai'):
@@ -504,7 +513,8 @@ def rewrite_root_relative_links(txt):
         slug = seg[1] if len(seg) > 1 else ''
         book = {'concepts': concept_slugs, 'faqs': faq_slugs, 'resources': resource_slugs}.get(coll)
         if slug and book is not None and (slug in book or (coll == 'concepts' and IS_DEFAULT)):
-            anchor = frag if (frag and IS_DEFAULT) else slug
+            target = handouts.target(slug, frag) if coll == 'faqs' else None
+            anchor = target or (frag if (frag and IS_DEFAULT) else slug)
             return f'[{label}](#{anchor})'
         return f'[{label}]({ORIGIN}{BASE}/{"/".join(seg)}/)'
     return re.sub(r'\[([^\]]*)\]\((/[^)\s]+)\)', repl, txt)
@@ -561,6 +571,8 @@ def process_md(path, slug, hlevel):
     raw = open(path, encoding='utf-8').read()
     title = page_title(raw, slug)
     body = strip_frontmatter(raw)
+    if os.path.dirname(os.path.abspath(path)) == os.path.abspath(FAQS_DIR):
+        body = handouts.prepare(slug, title, raw.split('\n---\n', 1)[0], body)
     body = convert_links(body)
     body = separate_headings(body)
 
@@ -1734,6 +1746,13 @@ html, body, div, span, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, li, td, th
 }
 """.replace('__CJK__', CJK_FACE_CODE)
     css_rule = script_rule + """
+/* Handouts stay in chapter reading order. Readers choose type size and colors. */
+.faq-handout { margin-block: 1.2em; overflow-wrap: anywhere; }
+.faq-handout h4, .faq-handout h5 { font-size: 1.1em; break-after: avoid; }
+.faq-handout table { width: 100%; max-width: 100%; }
+.faq-handout pre { white-space: pre-wrap; }
+.faq-handout > p:last-child { font-size: .9em; }
+
 /* ===== EPUB table of contents styling ===== */
 
 /* Left-align the TOC (some readers center it by default). */
