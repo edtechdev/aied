@@ -1,7 +1,7 @@
 ---
 title: "How Can AI Support Disabled and Neurodivergent Learners in My Course?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-17T20:22:47-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 connected_podcasts: [the-illusion-of-universal-access]
 connected_videos: [ai-in-education-equity]
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
@@ -31,11 +31,16 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
+connected_concepts: [ocr-handwriting-recognition]
 ---
 
 The accommodation letter names a student, a course and a tool you have never heard of. Or a student has asked, reasonably, whether they can keep using their speech-to-text software in a timed exam, and your course AI rule says no AI of any kind. Or the accessibility office wants an answer by Friday on whether to license a reading tool, and the vendor's evidence is a testimonial from another campus.
 
-The answer that survives all three: start from the barrier the task creates, use the tools that were actually measured, and teach whatever you adopt. Two rules matter more than any product choice. Name transcription and OCR in your AI policy as accommodations in their own right, and give the assignment structure instead of asking students to infer it. Be clear-eyed about the evidence: the strongest number comes from PK-12 special-education settings using mostly pre-generative AI, and the higher-education literature is a map of what has been tried.
+The answer that survives all three: start from the barrier the task creates, use the tools that were actually measured, and teach whatever you adopt. Two rules matter more than any product choice. Name transcription and [[ocr-handwriting-recognition|OCR]] in your AI policy as accommodations in their own right, and give the assignment structure instead of asking students to infer it. Be clear-eyed about the evidence: the strongest number comes from PK-12 special-education settings using mostly pre-generative AI, and the higher-education literature is a map of what has been tried.
 
 ## The short version
 
@@ -103,7 +108,7 @@ What the evidence cannot give you is a training protocol. No formal evidence-bas
 
 A rule written as "no AI" can therefore withdraw the student's primary means of producing legible work. Nobody has measured the scale of that displacement yet, which is a reason to be explicit rather than to wait for the number. Name transcription and OCR as accommodations in the policy, alongside the drafting prohibitions, so the two questions are decided separately. The exposure this creates for the institution belongs with [[legal-issues-and-risks|legal issues and risks]].
 
-This is a one-line fix in most documents and it is the highest-consequence line in the policy.
+Try the rule on the actual assignment. Can a student convert a handwritten paragraph to text, listen to it, fix a misread word and submit it with rewriting turned off? If the software bundles these functions, offer an accessible way to submit the original.
 
 ## Give structure where the assignment assumes it
 

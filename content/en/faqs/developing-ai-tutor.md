@@ -1,7 +1,7 @@
 ---
 title: "How Do I Build an AI Tutor That Helps Students Learn?"
 created: "2026-08-29T20:36:43-04:00"
-updated: "2026-12-18T09:55:25-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software, when-should-an-ai-tutor-help, ai-diagnosing-student-misconceptions, ai-tutor-memory, choosing-and-testing-educational-ai-models, ai-feedback-at-scale]
 weight: 74
 audience: [educational technology developers, software developers, instructional designers, instructors, faculty developers]
@@ -13,7 +13,7 @@ assessment: [feedback, formative-assessment]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety, privacy, accessibility]
-connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment]
+connected_concepts: [intelligent-tutoring, scaffolding, student-modeling, pedagogical-safety, formative-assessment, ocr-handwriting-recognition]
 connected_resources: [es-llms-toolkit, deeptutor]
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Now try "I don't understand what *per hour* means." Explain that the charge appl
 ## What should we build into the software?
 
 - **Supply the right lesson.** Include the objective, current directions, [[rubrics|rubric]], examples, acceptable methods and instructor's policy. If the tutor [[rag|looks up course materials]], inspect what it found. Keep assessment keys out of student-facing searches.
-- **Preserve the student's work.** Check the transcription. Use calculations or code tests where appropriate. Never substitute the checker's solution for the student's. In [[yasir-llm-tutoring-agents-2026|simulated logic proofs]], tutors had trouble recognizing valid alternatives.
+- **Preserve the student's work.** With [[ocr-handwriting-recognition|handwriting recognition]], let students fix a misread symbol. Then discard any hint or diagnosis that depended on the misreading. Use calculations or code tests where appropriate. Never substitute the checker's solution for the student's. In [[yasir-llm-tutoring-agents-2026|simulated logic proofs]], tutors had trouble recognizing valid alternatives.
 - **Check the reasoning.** Ask "How did you get that?" before [[ai-diagnosing-student-misconceptions|diagnosing a misconception]]. Occasionally ask after a [[correct-answer-trap-misconceptions|correct answer]], too. [[correct-answer-trap-ai-tutor|Test whether the tutor notices faulty reasoning]]. Separate [[petukhova-pedagogically-aligned-math-tutoring-remediation-2026|identifying an error]] from [[training-ai-tutors-to-guide-rather-than-answer|deciding how to teach]].
 - **Record who did what.** Mark each step "Student did it independently," "Student did it with help" or "Tutor demonstrated it." [[ai-tutor-memory|Keep only what helps next time]]. Give students ways to correct the tutor, reject a suggestion and reach an instructor. Test keyboard, screen reader and mobile access.
 - **Show teachers something they can act on.** If half the class confuses the two charges, show the step and a few authorized examples. Let the teacher change the hint. Spare them 75 alerts. See [[teacher-intervention-k12-ai-based-instruction-2026|how teachers use these reports]], [[learning-analytics|learning analytics]] and [[ai-monitoring-student-data|student privacy]].

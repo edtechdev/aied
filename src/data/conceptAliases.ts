@@ -172,6 +172,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'network-analysis': ['ena', 'epistemic network', 'epistemic network analysis', 'network analysis', 'sna', 'social network', 'social network analysis', 'tna', 'transition network', 'transition network analysis'],
   'neurodiversity': ['adhd', 'autism', 'neurodivergence', 'neurodivergent', 'neurodivergent learners', 'neurodivergent people', 'neurodivergent students', 'neurodiversity'],
   'nursing-education': ['nurse education', 'nurse training', 'nursing curricula'],
+  'ocr-handwriting-recognition': ['ocr', 'optical character recognition', 'optical-character-recognition', 'handwriting recognition', 'handwritten text recognition', 'htr', 'handwritten character recognition', 'handwriting transcription', 'handwritten math recognition', 'handwritten mathematical expression recognition', 'mathematical ocr', 'math ocr', 'digital ink recognition'],
   'online-teaching-and-learning': ['distance education', 'distance learning', 'e learning', 'e-learning', 'MOOC', 'online courses', 'online education', 'online learning', 'online teaching', 'remote learning', 'virtual learning'],
   'open-education': ['oer', 'oers', 'oep', 'open content', 'open courseware', 'open education', 'open educational practices', 'open educational resources', 'open pedagogy', 'open textbook', 'open textbooks'],
   'open-source': ['open models', 'open source', 'open weights', 'open-source', 'OSS'],

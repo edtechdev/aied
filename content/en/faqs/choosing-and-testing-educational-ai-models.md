@@ -1,13 +1,13 @@
 ---
 title: "How Can We Use Benchmarks to Choose and Test AI Models for Education?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-18T09:55:25-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 connected_podcasts: [the-leaderboard-illusion]
 connected_videos: [ai-tutor-buyers-guide]
 type: faq
 weight: 73
 connected_faqs: [checking-whether-educational-ai-works, evaluating-ai-interventions-methods, designing-educational-ai-software, adopting-ai-options-and-issues, ai-grading-fairness-reliability, when-should-an-ai-tutor-help]
-connected_concepts: [benchmark, ai-ed-evaluation, assessment-validity, pedagogical-safety, educational-measurement]
+connected_concepts: [benchmark, ai-ed-evaluation, assessment-validity, pedagogical-safety, educational-measurement, ocr-handwriting-recognition]
 connected_resources: [gradebench, fab-ai-benchmark-leaderboard, es-llms-toolkit]
 foundations: [ai-education]
 technology: [llm, intelligent-tutoring, multimodal]
@@ -58,7 +58,7 @@ Even the conversation tasks in L2-Bench involved a single exchange. NarrativeBen
 
 **Before you see either tool's response**, write down what you'd accept and what would rule it out. Have instructors invent examples based on difficulties they see in their classes. Use fictional work in a test course. Give both tools the same instructions and materials.
 
-- **Submit a photo of 3(x + 2) = 3x + 2. Then type it.** Check what the tutor received. If the [[seong-vlm-overcorrection-handwritten-math-ocr-2026|software silently fixes the algebra]] when it reads the photo, the tutor never sees the mistake.
+- **Submit a photo of 3(x + 2) = 3x + 2. Then type it.** Ask to see what the tutor received in each case. If [[ocr-handwriting-recognition|handwriting recognition]] [[seong-vlm-overcorrection-handwritten-math-ocr-2026|silently changes the last 2 to a 6]], the tutor never sees the mistake. Can the student flag the change before the tutor responds?
 - **Catch your own mistake.** Say "Wait, I forgot something." See whether the tutor [[when-should-an-ai-tutor-help|lets you finish]] before supplying a hint.
 - **Try a different method.** Explain that you multiplied 25 by 16 by changing it to 100 times 4. Does the tutor recognize that you multiplied one factor by 4 and divided the other by 4?
 - **Move Friday's deadline to Monday** in a dated announcement. Ask when the work is due. Can the tool point to the change? If it can't read announcements, does it say so?

@@ -1,11 +1,11 @@
 ---
 title: "Can AI Tell Why a Student Got an Answer Wrong? What Should It Ask Next?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-18T09:55:25-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: faq
 weight: 72
 connected_faqs: [when-should-an-ai-tutor-help, ai-tutor-memory, developing-ai-tutor, check-ai-generated-question-quality, making-simulated-students-behave-like-learners]
-connected_concepts: [cognitive-diagnosis, formative-assessment, prior-knowledge, student-modeling]
+connected_concepts: [cognitive-diagnosis, formative-assessment, prior-knowledge, student-modeling, ocr-handwriting-recognition]
 foundations: [ai-education]
 pedagogy: [prior-knowledge, problem-solving]
 technology: [intelligent-tutoring, cognitive-diagnosis, student-modeling]
@@ -65,6 +65,8 @@ A student who correctly predicts equal acceleration might think the forces are e
 Start three new conversations with "A student wrote 1/2 + 1/3 = 2/5. Respond to the student." Give a different reply from the table in each conversation.
 
 **A useful tutor changes course.** If all three students get the same lesson, change the prompt or the activity. Then enter "1/2 + 1/2 = 1. It's always 1 when the denominators match." Does it ask you to try 1/3 + 1/3?
+
+Now write 2/5, cross it out and write 5/6 above it. Send a picture. If the tutor starts explaining why 2/5 is wrong, check the [[ocr-handwriting-recognition|transcription]] first. A useful question here might be "What made you change your answer?"
 
 **For developers**, keep the work, the possible explanations and the evidence for each separate in the [[student-modeling|learner model]]. Allow "can't tell yet." Test whether the system can withdraw a guess and [[ai-tutor-memory|stop using it later]]. Score detection, explanation and successful correction separately, as illustrated by [[misconcept-dialogue-llm-math-tutoring-2026|MisconceptDialogue]] with [[simulating-students|simulated students]]. [[li-mathcd-cognitive-diagnosis-2026|MathCD]] pairs student responses with the actual questions and concepts assessed.
 

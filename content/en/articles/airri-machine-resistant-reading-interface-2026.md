@@ -1,7 +1,7 @@
 ---
 title: "AIRRI: Towards a Human-Readable, Machine-Resistant Reading Interface"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/airri-machine-resistant-reading-interface-2026.md']
 confidence: high
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 research_method: [system development, design and evaluation study, user study]
 level: [higher ed]
 audience: [instructors, researchers]
-technology: [educational-nlp, generative-ai, llm, multimodal]
+technology: [educational-nlp, generative-ai, llm, multimodal, ocr-handwriting-recognition]
 assessment: [assessment-validity, automated-assessment, academic-integrity]
 ethics: [accessibility, ai-misuse-learning-harm]
 foundations: [reducing-ai-misuse]
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-16"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -44,7 +48,7 @@ source_depth: full text
 
 ## How AIRRI degrades machine extraction
 
-AIRRI treats a digital assignment as a hostile document. Instructor text is rendered as a canvas image — Roboto at 16 px, exported at 1920×1080 — then perturbed in three ways. Typographic perturbations bend character, word, and line spacing and vary per-character opacity; image-level perturbations lay down stripe overlays and random circular noise; adversarial perturbations add model-targeted pixel changes. Extraction is then measured on three engines chosen to span old and new architectures: Tesseract and EasyOCR represent traditional OCR, and the transformer-based [[multimodal|multimodal]] model GOT-OCR2 represents modern vision-language systems. Success is scored with Character Error Rate and Word Error Rate, and downstream completion with an [[llm|LLM]] through an LLM Error Rate. The results are emphatic: the full pipeline took EasyOCR character error from 6.9% to 55.9% and Tesseract to 100%, and raised aggregate downstream completion failure from 7.4% to 55.6%, so protected assignments could no longer be reconstructed automatically.
+AIRRI treats a digital assignment as a hostile document. Instructor text is rendered as a canvas image — Roboto at 16 px, exported at 1920×1080 — then perturbed in three ways. Typographic perturbations bend character, word, and line spacing and vary per-character opacity; image-level perturbations lay down stripe overlays and random circular noise; adversarial perturbations add model-targeted pixel changes. Extraction is then measured on three engines chosen to span old and new architectures: Tesseract and EasyOCR represent traditional [[ocr-handwriting-recognition|OCR]], and the transformer-based [[multimodal|multimodal]] model GOT-OCR2 represents modern vision-language systems. Success is scored with Character Error Rate and Word Error Rate, and downstream completion with an [[llm|LLM]] through an LLM Error Rate. The results are emphatic: the full pipeline took EasyOCR character error from 6.9% to 55.9% and Tesseract to 100%, and raised aggregate downstream completion failure from 7.4% to 55.6%, so protected assignments could no longer be reconstructed automatically.
 
 ## Readability cost of the defenses
 

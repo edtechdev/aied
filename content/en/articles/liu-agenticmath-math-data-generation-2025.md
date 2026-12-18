@@ -2,7 +2,7 @@
 title: "AgenticMath: Enhancing LLM Reasoning via Agentic-based Math Data Generation"
 doi: "10.48550/arXiv.2510.19361"
 created: "2026-09-24T02:19:54-04:00"
-updated: "2026-09-24T02:19:54-04:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/liu-agenticmath-math-data-generation-2025.md']
 confidence: medium
@@ -12,10 +12,14 @@ ai_assist:
     role: drafting
     date: "2026-09-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 reviewed_by: [editor]
 foundations: [agentic-ai, theories-and-frameworks]
 pedagogy: [problem-solving]
-technology: [llm, generative-ai, llm-training-and-fine-tuning, educational-nlp]
+technology: [llm, generative-ai, llm-training-and-fine-tuning, educational-nlp, ocr-handwriting-recognition]
 ethics: [hallucination-risk]
 research_method: [experiment, system development]
 discipline: [math education]
@@ -43,7 +47,7 @@ Evaluation covers six benchmarks: GSM8K and MATH as in-domain tests, plus Colleg
 
 ## Possibly related code, not an official release
 
-Readers searching for code will find [a GitHub repository named AgenticMath](https://github.com/hua1100/AgenticMath). Treat it as a lead to inspect rather than as this paper's implementation. The paper never links to it, and the repository makes no claim of its own: it carries no description, no license, a README that says the license is to be determined, zero stars, and a last commit in November 2025. Its contents also differ from the pipeline described here, since it centers on uploading photographs of problems, extracting text with OCR, and generating variants of the extracted problems, while AgenticMath is a four-stage text pipeline for generating and evaluating problem and solution pairs. It may be a separate project that shares the name. Nothing here establishes that the two are connected.
+Readers searching for code will find [a GitHub repository named AgenticMath](https://github.com/hua1100/AgenticMath). Treat it as a lead to inspect rather than as this paper's implementation. The paper never links to it, and the repository makes no claim of its own: it carries no description, no license, a README that says the license is to be determined, zero stars, and a last commit in November 2025. Its contents also differ from the pipeline described here, since it centers on uploading photographs of problems, extracting text with [[ocr-handwriting-recognition|OCR]], and generating variants of the extracted problems, while AgenticMath is a four-stage text pipeline for generating and evaluating problem and solution pairs. It may be a separate project that shares the name. Nothing here establishes that the two are connected.
 
 ## What this means for practice
 

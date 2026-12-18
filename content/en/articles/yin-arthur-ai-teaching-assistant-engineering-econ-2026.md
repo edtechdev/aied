@@ -2,9 +2,9 @@
 title: "Arthur: An artificial intelligence powered teaching assistant system for Engineering Economics class"
 doi: "10.1016/j.ijaied.2026.100003"
 created: "2026-09-03T14:00:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
-technology: [intelligent-tutoring, machine-learning]
+technology: [intelligent-tutoring, machine-learning, ocr-handwriting-recognition]
 assessment: [feedback, formative-assessment]
 methods: [benchmark]
 sources: ['raw/papers/yin-arthur-ai-teaching-assistant-engineering-econ-2026.md']
@@ -14,6 +14,11 @@ page_kind: [implementation]
 audience: [instructors, instructional designers, software developers]
 level: [higher ed]
 discipline: [engineering education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** **Arthur: An artificial intelligence powered teaching assistant system for Engineering Economics class** — Yin, Karakaya, Bass, and Cai (2026) introduce Arthur, an AI-powered [[intelligent-tutoring|teaching assistant]] that delivers real-time, personalized [[feedback|feedback]] on Calculated Formula Questions (CFQs) in an undergraduate Engineering Economics course, a domain where handwritten, unstructured solutions have previously blocked AI support. The authors propose a full life-cycle framework spanning data curation, data augmentation, [[llm-training-and-fine-tuning|model training]], and student-facing deployment, training an [[machine-learning|XGBoost]] "solution diagnosis backbone" per CFQ to predict likely mistakes from students' submitted numerical answers. A dialogue-based interaction scheme and question-bank web interface operationalize the system to balance feedback accuracy against collection efficiency within [[higher-ed|higher education]] [[engineering-education|engineering courses]].
@@ -32,7 +37,7 @@ discipline: [engineering education]
 
 - **Dialogue-based interaction to balance accuracy and efficiency.** Rather than forcing full answers (which can constrain students' [[problem-solving|problem-solving]]), Arthur starts by requesting only the final answer, then iteratively prompts for specific intermediate answers when the backbone's prediction confidence falls below a 0.8 threshold—adaptively reducing false positives and the burden on [[student-ai-interaction|student input]].
 
-- **Operationalization and generalizability.** The system was deployed as a web interface with a curated question bank covering ten Engineering Economics topics, integrating rubric labels into natural-language feedback templates. The framework is designed to generalize to CFQs in other engineering disciplines, with discussion of representation and interaction biases, human annotation error, and opportunities for [[llm|LLMs]] to automate handwriting recognition.
+- **Operationalization and generalizability.** The system was deployed as a web interface with a curated question bank covering ten Engineering Economics topics, integrating rubric labels into natural-language feedback templates. The framework is designed to generalize to CFQs in other engineering disciplines, with discussion of representation and interaction biases, human annotation error, and opportunities for [[llm|LLMs]] to automate [[ocr-handwriting-recognition|handwriting recognition]].
 
 ## What this means for practice
 

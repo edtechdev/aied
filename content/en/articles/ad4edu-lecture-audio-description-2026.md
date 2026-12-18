@@ -1,14 +1,14 @@
 ---
 title: "AD4EDU: Benchmarking University Lecture Audio Description across Accessibility Standards, Metrics, and Learner Preferences"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/ad4edu-lecture-audio-description-2026.md']
 confidence: high
 page_kind: [evaluation]
 research_method: [system development]
 ethics: [accessibility]
-technology: [speech-and-voice-technologies, multimodal]
+technology: [speech-and-voice-technologies, multimodal, ocr-handwriting-recognition]
 level: [higher ed]
 audience: [instructional designers, educational technology developers]
 contributors: [editor]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -46,7 +50,7 @@ The benchmark rests on a 45-rule standard assembled from WCAG 2.2, the DCMP Desc
 
 ## Building a benchmark from real lectures
 
-The corpus draws 66 recordings from ten lecture series across six subjects — anatomy, [[biology-education|biology]], psychology, dentistry, [[machine-learning|machine learning]], and the Oxford Mathematics series — processed with word-level transcription, speech-gap detection, keyframe extraction, and slide OCR. A deterministic detector proposed candidate visual events, and a vision-language model kept the genuinely [[pedagogy|pedagogical]] ones, assigning each a moment type such as slide, transition, reveal, pointing, ink, figure, chart, table, math, code, or animation. Three vision-language models then either generated an audio description or chose to remain silent, producing 6,868 rows over 2,951 moments and 3,070 descriptions across 1,574 moments. Preference data came in two forms: natural pairs between competing generations, ranked by a video-watching judge, and controlled pairs that differ in exactly one rule category such as style, terminology, length, deixis, faithfulness, or non-redundancy. Four blind and low-vision raters then judged 400 sampled pairs.
+The corpus draws 66 recordings from ten lecture series across six subjects — anatomy, [[biology-education|biology]], psychology, dentistry, [[machine-learning|machine learning]], and the Oxford Mathematics series — processed with word-level transcription, speech-gap detection, keyframe extraction, and slide [[ocr-handwriting-recognition|OCR]]. A deterministic detector proposed candidate visual events, and a vision-language model kept the genuinely [[pedagogy|pedagogical]] ones, assigning each a moment type such as slide, transition, reveal, pointing, ink, figure, chart, table, math, code, or animation. Three vision-language models then either generated an audio description or chose to remain silent, producing 6,868 rows over 2,951 moments and 3,070 descriptions across 1,574 moments. Preference data came in two forms: natural pairs between competing generations, ranked by a video-watching judge, and controlled pairs that differ in exactly one rule category such as style, terminology, length, deixis, faithfulness, or non-redundancy. Four blind and low-vision raters then judged 400 sampled pairs.
 
 ## What the training result suggests
 

@@ -2,7 +2,7 @@
 title: "Addressing the void of AI policies in education for students with specific learning disabilities"
 doi: "10.1177/07319487251412879"
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 ethics: [accessibility, equity-in-ai-education, inclusive-learning]
 research_method: [delphi]
@@ -10,12 +10,17 @@ level: [special education]
 sources: ['raw/papers/shin-ai-policies-sld-2026.md']
 confidence: high
 audience: [policymakers, administrators, faculty developers]
+technology: [ocr-handwriting-recognition]
 methods: [mixed-methods-research]
 institutions: [educational-policy-ai]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -33,7 +38,7 @@ Federal law — the U.S. [[assistive-technology|Assistive Technology Act]] (2004
 
 The 36 final policy items cluster into five themes:
 
-1. **Inclusive and personalized learning** (11 items, 30.56%) — AI for multiple ways of knowing, personalized/differentiated resources, neurodiverse- and ELL-specific tools, AI-driven literacy tools, OCR and read-aloud accessibility, and [[learning-design|instructional]] models centered on individual SLD needs.
+1. **Inclusive and personalized learning** (11 items, 30.56%) — AI for multiple ways of knowing, personalized/differentiated resources, neurodiverse- and ELL-specific tools, AI-driven literacy tools, [[ocr-handwriting-recognition|OCR]] and read-aloud accessibility, and [[learning-design|instructional]] models centered on individual SLD needs.
 2. **Ethics, equity, and inclusion** (9 items, 25.00%) — inclusive data representing SLD, co-design with SLD students, equity impact evaluation, [[privacy|data privacy]] protection, government risk-management guidelines, and accessibility prioritized in AI development principles.
 3. **Student empowerment and AI literacy** (6 items, 16.67%) — [[teacher-role|teacher role]] students with SLD to use AI responsibly, ethically, and independently; avoiding [[cognitive-offloading|overreliance]] and [[academic-integrity|plagiarism]]; building [[self-efficacy|self-efficacy]] and [[prompt-engineering|prompt engineering]] skills.
 4. **Assessment and research** (6 items, 16.67%) — evidence-based, accessible, and adaptable AI [[assessment|assessment]] tools; digital accessibility standards; funding for SLD AI research; mandates grounded in rigorous research.

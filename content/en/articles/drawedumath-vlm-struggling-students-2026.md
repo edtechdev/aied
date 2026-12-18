@@ -1,9 +1,9 @@
 ---
 title: "The aftermath of DrawEduMath: Vision language models underperform with struggling students and misdiagnose errors"
 created: "2026-08-15T15:53:50-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
-technology: [llm, multimodal]
+technology: [llm, multimodal, ocr-handwriting-recognition]
 assessment: [assessment-validity, educational-measurement]
 ethics: [equity-in-ai-education]
 pedagogy: []
@@ -15,9 +15,14 @@ confidence: high
 audience: [researchers, instructional designers]
 methods: [ai-ed-evaluation, benchmark]
 foundations: [misconceptions]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Lucy et al. (2026) provide a year-long snapshot of how **11 [[multimodal|vision-language models]] (VLMs)** perform on **DrawEduMath**, a QA [[benchmark|benchmark]] built on real students' handwritten, hand-drawn responses to math problems (drawn largely from Title I / [[digital-divide|low-income]] schools via the ASSISTments platform). Their central finding is that model weaknesses concentrate on the core of [[math-education|math education]]: **[[misconceptions|student error]]**. All evaluated VLMs underperform when describing work from students who need more [[pedagogy|pedagogical]] help, and across all question types they struggle most on questions that require assessing whether the student's work is correct. This holds across text and image inputs, and across open-ended and binary question forms.
+> **Synthesis:** Lucy et al. (2026) provide a year-long snapshot of how **11 [[multimodal|vision-language models]] (VLMs)** perform on **DrawEduMath**, a QA [[benchmark|benchmark]] built on real students' [[ocr-handwriting-recognition|handwritten, hand-drawn]] responses to math problems (drawn largely from Title I / [[digital-divide|low-income]] schools via the ASSISTments platform). Their central finding is that model weaknesses concentrate on the core of [[math-education|math education]]: **[[misconceptions|student error]]**. All evaluated VLMs underperform when describing work from students who need more [[pedagogy|pedagogical]] help, and across all question types they struggle most on questions that require assessing whether the student's work is correct. This holds across text and image inputs, and across open-ended and binary question forms.
 
 ## Key Findings
 

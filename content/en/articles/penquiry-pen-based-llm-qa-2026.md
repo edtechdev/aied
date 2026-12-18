@@ -1,7 +1,7 @@
 ---
 title: "Penquiry: A Pen-based Interactive In-situ Q&A System Leveraging LLMs"
 created: "2026-09-18T09:15:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 technology: [llm, multimodal, conversational-ai]
 pedagogy: [self-directed-learning, help-seeking, active-learning, student-ai-interaction]
@@ -12,6 +12,11 @@ audience: [learners, instructional designers]
 level: [higher ed]
 sources: ['raw/papers/penquiry-pen-based-llm-qa-2026.md']
 confidence: high
+ai_assist:
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 > **Synthesis:** Rhee et al. (2026) start from a mismatch: pen-based digital study is fluid and spatial, while [[llm|LLM]] [[prompt-engineering|prompting]] is discrete and keyboard-bound. **Penquiry** closes the gap with an in-situ question-answering system that lets [[learners|learners]] ask questions directly on digital study materials with a pen. The authors name the two obstacles — a *Referential Barrier* (grounding fine-grained visual elements into the query context) and an *Expressive Barrier* (translating equations and diagrams into typed sentences) — and answer them with Content Snapping and Question Autocompletion. Two iterative studies of 16 participants each found the system significantly reduced the cognitive and physical overhead of inquiry.
@@ -35,7 +40,7 @@ Lowering the cost of asking makes asking easier — including for questions a le
 ## What this means for practice
 
 - **Designers.** Keep the question inside the study material instead of routing learners to a chat window: attach ink marks to specific document elements so a query carries an unambiguous target, since 85% of queries contained at least one visible mark and underlining (45%), circles (29%) and boxes (9%) were the dominant referencing strategies observed.
-- **Designers.** Expand sparse ink keywords into full semantic queries to cut the physical and cognitive cost of handwriting prompts — the Penquiry condition scored 80.78 on the System [[usability-research|Usability]] Scale ("Excellent") and lowered NASA-TLX physical demand while raising reported learning flow (4.06 to 5.63, p = .046).
+- **Designers.** Expand sparse ink keywords into full semantic queries to cut the physical and cognitive cost of [[ocr-handwriting-recognition|handwriting prompts]] — the Penquiry condition scored 80.78 on the System [[usability-research|Usability]] Scale ("Excellent") and lowered NASA-TLX physical demand while raising reported learning flow (4.06 to 5.63, p = .046).
 - **Edtech designers.** Instrument the interaction so scaffolding can fade: the authors' proposed direction is temporally adaptive [[scaffolding|autocompletion]] that moves from foundational fact-checking early in a session toward higher-level prompts later, which is still an [[educational-technology-developers|edtech design]] hypothesis rather than a tested outcome in this work.
 - **Learners.** Use pen-based referencing where spatial precision is the difficulty — part-scoped questions about a specific axis, table row or term were the case in which direct pen marking beat screenshot-and-paste workarounds most clearly, and the gesture approach is worth learning deliberately.
 

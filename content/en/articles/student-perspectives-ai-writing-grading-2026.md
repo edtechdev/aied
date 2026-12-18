@@ -1,9 +1,10 @@
 ---
 title: "Who Should Grade My Work? Student Perspectives on Transparent AI-Assisted Writing Assessment in Higher Education"
 created: "2026-09-11T09:20:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 assessment: [assessment-validity, automated-assessment, evaluative-judgment, feedback-literacy]
+technology: [ocr-handwriting-recognition]
 methods: [qualitative-research]
 ethics: [ai-use-disclosure, trust]
 sources: ['raw/papers/2609.05346.md']
@@ -17,9 +18,13 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** AlGhamdi (2026) reports a [[qualitative-research|qualitative pedagogical inquiry]] in an undergraduate technical communication course for computing students at a Saudi public university, in which 13 male students were told explicitly that ChatGPT—not their instructor—had scored their handwritten writing and generated the [[feedback|feedback]]. All 13 judged the AI feedback clear and useful for surface-level revision, yet almost all separated "this feedback is useful" from "this system should decide my grade," a distinction the paper names as feedback utility versus evaluative authority. The study argues that [[ai-use-disclosure|transparency about AI involvement]] functions as an instructional intervention in its own right, shifting students from appraisal of [[ai-feedback-quality|feedback quality]] toward questions about [[evaluative-judgment|who holds authority to judge]] their work and the [[assessment-validity|legitimacy]] of [[automated-assessment|automated evaluation]]. Because the sample is 13 students in one course section, the findings are offered as bounded, transferable hypotheses rather than generalizable results.
+> **Synthesis:** AlGhamdi (2026) reports a [[qualitative-research|qualitative pedagogical inquiry]] in an undergraduate technical communication course for computing students at a Saudi public university, in which 13 male students were told explicitly that ChatGPT—not their instructor—had scored their [[ocr-handwriting-recognition|handwritten]] writing and generated the [[feedback|feedback]]. All 13 judged the AI feedback clear and useful for surface-level revision, yet almost all separated "this feedback is useful" from "this system should decide my grade," a distinction the paper names as feedback utility versus evaluative authority. The study argues that [[ai-use-disclosure|transparency about AI involvement]] functions as an instructional intervention in its own right, shifting students from appraisal of [[ai-feedback-quality|feedback quality]] toward questions about [[evaluative-judgment|who holds authority to judge]] their work and the [[assessment-validity|legitimacy]] of [[automated-assessment|automated evaluation]]. Because the sample is 13 students in one course section, the findings are offered as bounded, transferable hypotheses rather than generalizable results.
 
 ## Study context and design
 

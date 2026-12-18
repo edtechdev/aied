@@ -2,7 +2,7 @@
 title: "“AI is reducing options I had used”: exploring faculty perceptions of accessible course design in a ChatGPT world"
 doi: "10.35542/osf.io/e4hmv_v1"
 created: "2026-09-21T09:24:09-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/faculty-accessible-course-design-ai-2026.md']
 confidence: medium
@@ -12,7 +12,7 @@ level: [higher ed]
 audience: [instructors, faculty developers, administrators]
 ethics: [universal-design-for-learning, accessibility]
 pedagogy: [pedagogy]
-technology: [generative-ai]
+technology: [generative-ai, ocr-handwriting-recognition]
 methods: [mixed-methods-research]
 reviewed_by: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Sidhu and Atif (2026) report that a [[mixed-methods-research|mixed-methods]] study at one Ontario university asked 69 professors about accessibility and [[universal-design-for-learning|universal design for learning]] at a moment when accommodation demand had outgrown the services designed to meet it: university enrollments in the province rose 17% between 2013 and 2022 while registrations with accessibility services rose 126%. Most respondents knew the vocabulary and believed they already designed accessible courses, but 46% said the institution does not provide sufficient resources, and the [[qualitative-research|qualitative]] themes include a novel complaint — that [[generative-ai|generative AI]] is undoing assessment options faculty had relied on for [[accessibility|accessibility]].
@@ -33,7 +37,7 @@ ai_assist:
 2. **[[self-assessment|self-assessment]] ran ahead of practice.** 87% agreed they actively consider accessibility when designing a course and 90% believed they create an accessible learning environment, yet seven of the 20 techniques showed no uptake even among faculty who knew them.
 3. **Support was the missing piece.** Just 46% agreed the university offers sufficient resources on making courses more accessible, with 25% disagreeing and 29% neutral.
 4. **Assessment variety and pre-posted materials led implementation.** 88.41% actively offered varied assessment forms and 88.41% posted slideshows before the lecture, while 13 of 20 techniques reached at least 66.7% active or beginning implementation.
-5. **The blind spots are concrete and cheap to fix.** 30.43% had never heard of OCR-readable PDFs, 26.09% of high-contrast slides, and 20.29% of not relying on color alone to distinguish links or text.
+5. **The blind spots are concrete and cheap to fix.** 30.43% had never heard of [[ocr-handwriting-recognition|OCR]]-readable PDFs, 26.09% of high-contrast slides, and 20.29% of not relying on color alone to distinguish links or text.
 6. **Generative AI entered the study as an obstacle.** Faculty described AI reversing accessible [[learning-design|course design]] progress — the source of the paper's title quotation — and called for support to keep UDL viable in its face.
 7. **Recorded lectures were contested.** The theme of lecture recordings as an accessibility measure split faculty, and the authors treat the controversy itself as a finding about how faculty [[well-being|wellbeing]] and accommodation demands interact.
 

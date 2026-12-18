@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in mathematics assessment: a systematic review of applications, benefits, and implementation challenges"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 authors: ["Mensah, F. S.", "Enu, J.", "Acheampong, P. A."]
 published: "2026-12-07"
@@ -10,7 +10,7 @@ source_url: "https://doi.org/10.3389/feduc.2026.2025713"
 doi: "10.3389/feduc.2026.2025713"
 foundations: [ai-education, interpreting-and-applying-aied-research, limitations-in-aied-research, human-ai-collaboration]
 pedagogy: [metacognition]
-technology: [generative-ai, llm]
+technology: [generative-ai, llm, ocr-handwriting-recognition]
 assessment: [assessment, automated-assessment, assessment-validity, formative-assessment, feedback, educational-measurement, self-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 discipline: [math education]
@@ -32,6 +32,10 @@ ai_assist:
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -40,7 +44,7 @@ source_depth: full text
 ## Key Findings
 
 1. **Scoring, diagnosis, and feedback absorbed most of the research.** Most studies examined automated scoring or error diagnosis, with formative feedback next; [[automated-question-generation|item generation]], psychometric support, self-assessment, and analytics trailed far behind.
-2. **Agreement with human judgment held, but only locally.** Each strong result — [[agentic-ai|multi-agent]] coding of teacher knowledge, scoring of advanced mathematics, grading of handwritten calculus — was obtained on its own task against its own reference scores.
+2. **Agreement with human judgment held, but only locally.** Each strong result — [[agentic-ai|multi-agent]] coding of teacher knowledge, scoring of advanced mathematics, grading of [[ocr-handwriting-recognition|handwritten]] calculus — was obtained on its own task against its own reference scores.
 3. **Efficiency was claimed far more than measured.** It was the most frequently reported benefit, yet only one study quantified a time saving, and that on generating a single problem type.
 4. **Generated feedback did not reliably produce learning.** In the studies that measured learning, GenAI feedback performed about as well as instructor feedback and produced lower [[cognitive-load-theory|cognitive load]]; error correction elsewhere was short-term.
 5. **Inaccuracy persisted underneath fluent output.** Studies documented wrong calculations, misread notation, inconsistent error detection, and plausible whole-solution grades that concealed invalid reasoning; many reported technical or mathematical accuracy problems.

@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Multimodal AI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T08:15:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,13 +11,17 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
-connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
+connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics, ocr-handwriting-recognition]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
 ---
 
 > **Multimodal AI** — [[ai-technologies|AI systems]] that process, understand, or generate content across multiple modalities — text, images, audio, video, and structured data — and the educational questions these systems raise. In [[ai-education|AI in education]], multimodal AI appears in three distinct roles: as the *learning content* [[learners|learners]] create and engage with ([[multimodal-learning-genai|multimodal learning]]), as the *capability boundary* of tutoring systems that must interpret diagrams and graphs ([[syal-multimodal-dialogue-stem-2026|multimodal tutoring]]), and as the *assessment signal* used to evaluate understanding ([[multimodal-item-parameter-estimation-2026|multimodal measurement]]).
@@ -95,7 +99,7 @@ Multimodal systems also expand access and [[personalized-learning|personalizatio
 3. **Preserve human meaning-making.** Multimodal AI should augment, not replace, the learner's own construction and evaluation of meaning across modes.([[multimodal-learning-genai|Varga-Atkins et al., 2026]]) 
 4. **Extend evaluation to multimodal validity.** [[assessment-validity|Assessment validity]], bias, and reliability must be examined when AI scores or generates multimodal artifacts.([[multimodal-item-parameter-estimation-2026|Ormerod et al., 2026]])([[ai-ed-evaluation|AI ed evaluation]])
 5. **Watch equity and privacy.** Unreliable support on image-rich problems and the data demands of multimodal sensing both carry equity and privacy implications.([[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]])([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]])
-6. **Match the pipeline to the content.** A cybersecurity lab assistant's multimodal LLM handled dense visual slides better, while an OCR-plus-LLM pipeline delivered comparable instructional value on text-centric slides at significantly lower computational cost.([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al. (2025)]])
+6. **Match the pipeline to the content.** A cybersecurity lab assistant's multimodal LLM handled dense visual slides better, while a combination of [[ocr-handwriting-recognition|OCR]] and a language model delivered comparable instructional value on text-centric slides at significantly lower computational cost ([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al., 2025]]).
 7. **Collecting several streams is not integrating them.** A review of 23 AI-for-[[embodied-learning|embodied learning]] studies sorted multimodal work into three levels — streams gathered in parallel, streams aligned on a shared timeline, streams fused inside one model that estimates the learner's state — and placed most studies at the first, pairing image with text or motion with text without ever joining them. One study aligned facial affect, gaze and face detection after the fact; the closest approach to fusion modeled joint states from wristband and skeletal signals with a Markov process, and ran after the session rather than informing the feedback learners received. No reviewed system fused its inputs during use ([[kim-ai-embodied-learning-review-2026|Kim and Han (2026)]]).
 
 ## Implications for Practice
@@ -103,6 +107,8 @@ Multimodal systems also expand access and [[personalized-learning|personalizatio
 Instructors can require a visual grounding checkpoint in diagram-heavy tutoring, where the system describes what it sees and where before solving and the student corrects any misreading. Assessment designers can route graphical items to human review, since multimodal grading of drawings and diagrams falls below random while textual answers score reliably, and keep the final grade with the instructor. Curriculum designers can mark where AI support is weakest, because accuracy drops on the image-rich problems that build deep conceptual understanding in a discipline. Teacher educators can teach modality-specific prompting, including coherence across modes and critical evaluation of generated visual and audio output. Researchers can validate a multimodal tool at the dimension level on the imagery a course actually uses, rather than importing an aggregate benchmark score for the whole model. Administrators can require consent and privacy review before adopting classroom sensing, whose validity and consent problems differ from those raised by multimodal content.
 
 ## Common Misconceptions
+
+**"The model got the answer right, so it must have read the question correctly."** Present the same problem as a clean digital copy and as a student's phone photo. Ask the model to show which symbols go together before it solves either version. [[gao-homework-in-the-wild-mllm-perception-2026|Gao and colleagues]] found that models often misread the spatial relationships in a photo.
 
 **"A multimodal model handles multimodal problems."** Accuracy degrades sharply when meaning is carried by the figure rather than the text. A [[physics-education|physics]] tutor answers text-based problems about **96%** of the time but drops to about **74%** on problems that embed meaning in diagrams — the **Multimodal Interference Effect**. Twenty-two points of capability disappear exactly where the disciplinary content lives.
 

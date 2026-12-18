@@ -1,9 +1,9 @@
 ---
 title: "From design to classroom adoption: Teachers' perspectives on AI-powered writing analytics in resource-constrained contexts"
 created: "2026-11-02T12:39:28-05:00"
-updated: "2026-11-02T13:35:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
-technology: [learning-analytics, technology-acceptance-model]
+technology: [learning-analytics, technology-acceptance-model, ocr-handwriting-recognition]
 assessment: [automated-essay-scoring, feedback]
 methods: [mixed-methods-research, usability-research]
 research_method: [user study]
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Ribeiro and colleagues (2026) put an AI-powered essay-scoring app in front of nine experienced Brazilian high-school writing teachers and asked whether it fit their working lives. The tool, Escreva Mais, is built on the [[ai-education|AIED]]-Unplugged design stance: a phone photographs a handwritten essay, [[automated-essay-scoring|automatic scoring]] returns five ENEM competency scores, and the [[teacher-role|teacher]] gets a summary on the device plus a detailed PDF. Across think-aloud sessions, interviews, [[technology-acceptance-model|TAM]] and SUS [[self-report-measures|questionnaires]] run remotely between June and August 2025, the app scored a median SUS of 92.5 (range 62.5–100) and TAM medians of 7 for intent to use, perceived usefulness, ease of use and relevance, with 6 for result quality. The reason the paper is worth more than its acceptance scores is what the teachers asked for next. They wanted reports that name the specific errors and weak competencies, a field for their own comments, concrete examples of how the student should improve, and a warning telling them the [[feedback|feedback]] is not fully reliable and must be reviewed. [[learning-analytics|Learning analytics]] built for a low-infrastructure classroom was accepted precisely because it kept the teacher in the interpretive seat, and the teachers' own requests were about making that seat better equipped, not about automating it away.
+> **Synthesis:** Ribeiro and colleagues (2026) put an AI-powered essay-scoring app in front of nine experienced Brazilian high-school writing teachers and asked whether it fit their working lives. The tool, Escreva Mais, is built on the [[ai-education|AIED]]-Unplugged design stance: a phone photographs a [[ocr-handwriting-recognition|handwritten]] essay, [[automated-essay-scoring|automatic scoring]] returns five ENEM competency scores, and the [[teacher-role|teacher]] gets a summary on the device plus a detailed PDF. Across think-aloud sessions, interviews, [[technology-acceptance-model|TAM]] and SUS [[self-report-measures|questionnaires]] run remotely between June and August 2025, the app scored a median SUS of 92.5 (range 62.5–100) and TAM medians of 7 for intent to use, perceived usefulness, ease of use and relevance, with 6 for result quality. The reason the paper is worth more than its acceptance scores is what the teachers asked for next. They wanted reports that name the specific errors and weak competencies, a field for their own comments, concrete examples of how the student should improve, and a warning telling them the [[feedback|feedback]] is not fully reliable and must be reviewed. [[learning-analytics|Learning analytics]] built for a low-infrastructure classroom was accepted precisely because it kept the teacher in the interpretive seat, and the teachers' own requests were about making that seat better equipped, not about automating it away.
 
 ## Key Findings
 

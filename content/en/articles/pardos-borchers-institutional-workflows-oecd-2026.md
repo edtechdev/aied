@@ -2,7 +2,7 @@
 title: "AI in institutional workflows: Learning from higher education to unlock new affordances for education systems and institutions"
 doi: "10.1787/bbeca162-en"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/pardos-borchers-institutional-workflows-oecd-2026.md']
@@ -13,7 +13,7 @@ discipline: [information technology]
 level: [higher ed]
 audience: [administrators, faculty developers]
 foundations: [human-ai-collaboration]
-technology: [llm, generative-ai]
+technology: [llm, generative-ai, ocr-handwriting-recognition]
 methods: [ai-ed-evaluation]
 ethics: [privacy]
 contributors: [editor]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -56,7 +60,7 @@ Advising repeats the shape at smaller scale. First-year students (n = 33) descri
 
 ## Curriculum analytics and the workload correction
 
-The curriculum [[learning-analytics|analytics]] section carries the strongest empirical correction. Credit hours explained only 6% of the variance in perceived workload, while LMS features describing forum, assignment, and submission activity explained 36%. Course Load Analytics, applied across an entire catalog, showed first-semester students — particularly in STEM — carrying some of the heaviest predicted workloads despite low credit counts, a hidden load the authors link to attrition. This AI personalizes nothing; it corrects an administrative fiction that had governed sequencing for decades. Differential Course Functioning, applied to more than 20 000 undergraduates, detects course-specific success gaps between groups after controlling for overall performance, and a companion IRT analysis traced a marked downward shift in difficulty during the COVID-19 pandemic. Transcript processing closes the loop: OCR paired with semantic reasoning through [[multimodal|multimodal]] models reached extraction accuracies above 90 percent, the precondition for every equivalence claim above.
+The curriculum [[learning-analytics|analytics]] section carries the strongest empirical correction. Credit hours explained only 6% of the variance in perceived workload, while LMS features describing forum, assignment, and submission activity explained 36%. Course Load Analytics, applied across an entire catalog, showed first-semester students — particularly in STEM — carrying some of the heaviest predicted workloads despite low credit counts, a hidden load the authors link to attrition. This AI personalizes nothing; it corrects an administrative fiction that had governed sequencing for decades. Differential Course Functioning, applied to more than 20 000 undergraduates, detects course-specific success gaps between groups after controlling for overall performance, and a companion IRT analysis traced a marked downward shift in difficulty during the COVID-19 pandemic. Transcript processing closes the loop: [[ocr-handwriting-recognition|OCR]] paired with semantic reasoning through [[multimodal|multimodal]] models reached extraction accuracies above 90 percent, the precondition for every equivalence claim above.
 
 ## Assessment production and its quality gate
 

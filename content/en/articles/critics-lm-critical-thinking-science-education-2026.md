@@ -1,10 +1,10 @@
 ---
 title: "CRITICS - Critical Science Without Borders: Language Models to Promote Critical Thinking in Science Education"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-12-15T17:21:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 foundations: [critical-thinking]
-technology: [educational-nlp]
+technology: [educational-nlp, ocr-handwriting-recognition]
 assessment: [assessment, feedback]
 ethics: [digital-divide, equity-in-ai-education, multilingual-learning]
 sources: ['raw/papers/critics-lm-critical-thinking-science-education-2026.md']
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 ---
 
@@ -31,7 +35,7 @@ ai_assist:
 5. Approximately 500 competency-based assessments in [[higher-ed|higher education]] already held in-house at UPV/EHU — [[self-report-measures|questionnaires]] with student responses and corresponding [[teacher-role|teacher]] assessments — will be annotated and form the basis for developing and evaluating the Teacher Evaluator tool; they will be fully anonymized and released under privacy and open science policies.
 6. The project targets [[benchmark|benchmark]]-driven evaluation rather than learning-outcome measurement: MT evaluation via BLEU, ChrF++, TER and COMET plus human evaluation, and expert assessment of critical questions and feedback on grammatical correctness, relevance, semantic soundness, evidence-based argumentation quality and alignment with cognitive frameworks such as [[bloom-taxonomy|Bloom's taxonomy]].
 7. The stated validation level is TRL 5 — technology validated in relevant environments — with [[qualitative-research|qualitative]] evaluation by domain experts, specifically science education teachers and researchers in the two targeted fields, natural sciences ([[biology-education|biology]], [[chemistry-education|chemistry]], [[physics-education|physics]]) and Artificial Intelligence.
-8. Data sources already identified under open science criteria include Biorxiv, PubMed Central, chemrxiv, arXiv (physics and AI), the ACL Anthology Corpus, and evidence-based science education resources such as Scientix, the [[stem-education|STEM]] Learning Center and e-bug, most offering API access to avoid OCR of PDF articles.
+8. Data sources already identified under open science criteria include Biorxiv, PubMed Central, chemrxiv, arXiv (physics and AI), the ACL Anthology Corpus, and evidence-based science education resources such as Scientix, the [[stem-education|STEM]] Learning Center and e-bug, most offering API access to avoid [[ocr-handwriting-recognition|OCR]] of PDF articles.
 9. The project builds on prior consortium assets including Latxa, a state-of-the-art [[open-source|open source]] LLM for Basque, a circa 1.4-billion-token Basque corpus, the first [[multilingual-learning|multilingual]] medical-domain dataset annotated with argument structures, and the first publicly available dataset of Critical Questions linked to Argument Schemes.
 10. The paper concedes that automatic evaluation of text generation remains an open problem — automated metrics disagree with human feedback and disproportionately prefer certain systems — and that the automatic Critical Questions Generation task it depends on is itself "largely unexplored".
 

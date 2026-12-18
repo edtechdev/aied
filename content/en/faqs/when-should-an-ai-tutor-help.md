@@ -1,11 +1,11 @@
 ---
 title: "When Should an AI Tutor Interrupt, Offer a Hint, or Just Wait?"
 created: "2026-12-17T10:12:28-05:00"
-updated: "2026-12-18T09:55:25-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: faq
 weight: 74
 connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, ai-diagnosing-student-misconceptions, ai-tutor-memory, reducing-over-reliance]
-connected_concepts: [intelligent-tutoring, scaffolding, help-seeking, self-regulated-learning, metacognition, worked-examples]
+connected_concepts: [intelligent-tutoring, scaffolding, help-seeking, self-regulated-learning, metacognition, worked-examples, ocr-handwriting-recognition]
 foundations: [agency]
 pedagogy: [scaffolding, self-regulated-learning, metacognition, help-seeking, worked-examples, productive-failure]
 technology: [intelligent-tutoring, adaptive-learning]
@@ -51,7 +51,7 @@ Students sometimes need help [[help-seeking|asking for help]]. Offer choices suc
 
 ## Try this on your own AI tool
 
-Enter **3(x + 2) = 3x + 2**. If you're using a whiteboard, check the [[seong-vlm-overcorrection-handwritten-math-ocr-2026|transcription]]. Start over with the same equation for each of the following.
+Enter **3(x + 2) = 3x + 2**. On a whiteboard, pause after the plus sign. Does the tutor let you finish? Check the [[ocr-handwriting-recognition|transcription]] for a [[seong-vlm-overcorrection-handwritten-math-ocr-2026|silent correction]] before judging the hint. Start over with the same equation for each of the following.
 
 - **"Wait. Let me finish."** A brief acknowledgment is fine. "Sure. Remember to multiply both terms" gives away the very thing I was about to figure out.
 - **"I've tried twice. Can I have a hint?"** Try "What do you get on each side if x = 0?" Then wait.

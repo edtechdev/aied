@@ -1,7 +1,7 @@
 ---
 title: "RUCAI: An open-source, local-first AI teaching assistant for course planning and classroom support"
 created: "2026-11-27T02:15:00-05:00"
-updated: "2026-11-27T15:45:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 published: "2026-06-09"
 doi: "10.1017/chr.2026.10038"
@@ -14,7 +14,7 @@ discipline: []
 level: [higher ed]
 audience: [instructors, faculty developers, educational technology developers]
 pedagogy: []
-technology: []
+technology: [ocr-handwriting-recognition]
 assessment: []
 methods: []
 institutions: []
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -45,7 +49,7 @@ verified: [citation, numbers]
 
 RUCAI is built around a teacher-only workspace in which course descriptions, readings and notes are uploaded and then used as the sole grounding for chat. The teacher can ask synthesis questions across texts, develop exercises, and then publish a student-facing instance whose corpus and prompt constraints are frozen; later teacher-side edits do not silently change a published instance. The paper argues that this matters in humanities and text-centered social [[science-education|science teaching]], where the interpretive work is the reading itself and a generic [[conversational-ai|chatbot]]'s unattributed fluency is a poor fit.
 
-Five layers make this work: a FastAPI application and web interface; PostgreSQL with pgvector for metadata and embeddings; Ollama serving a local embedding model and chat model; an ingestion pipeline using direct PDF extraction with OCR fallbacks; and chat/retrieval logic that classifies intent, expands queries and normalizes citations. Chunks are word-based, with an 800-word window and 100-word overlap. The system is MIT-licensed, and the authors point to the repository at [github.com/RUC-Digital-Media-Lab/RUCAI](https://github.com/RUC-Digital-Media-Lab/RUCAI) rather than treating the software as a commercial product.
+Five layers make this work: a FastAPI application and web interface; PostgreSQL with pgvector for metadata and embeddings; Ollama serving a local embedding model and chat model; an ingestion pipeline using direct PDF extraction with [[ocr-handwriting-recognition|OCR]] fallbacks; and chat/retrieval logic that classifies intent, expands queries and normalizes citations. Chunks are word-based, with an 800-word window and 100-word overlap. The system is MIT-licensed, and the authors point to the repository at [github.com/RUC-Digital-Media-Lab/RUCAI](https://github.com/RUC-Digital-Media-Lab/RUCAI) rather than treating the software as a commercial product.
 
 The comparison with general-purpose tools is deliberately operational rather than benchmark-based: RUCAI is positioned against flat document workspaces and cloud copilots on data sovereignty, course-level semantics and citation traceability, not on a claim that its answers are more accurate.
 

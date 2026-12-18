@@ -1,7 +1,7 @@
 ---
 title: "HANS: A Handwritten Answer Sheet Dataset for Noisy Hybrid Document Parsing"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 sources: ['raw/papers/hans-handwritten-answer-sheet-parsing-2026.md']
 confidence: high
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 research_method: [system development, experiment]
 level: [k 12, higher ed]
 audience: [researchers, educational technology developers]
-technology: [educational-nlp, machine-learning, multimodal]
+technology: [educational-nlp, machine-learning, multimodal, ocr-handwriting-recognition]
 assessment: [automated-assessment, automated-essay-scoring, educational-measurement]
 methods: [benchmark, ai-ed-evaluation]
 ethics: [privacy]
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 source_depth: full text
 ---
 
@@ -35,7 +39,7 @@ source_depth: full text
 ## Key Findings
 1. HANS is the first dataset built for real-world student answer sheets: 5,213 answer images from 745 students, 18 problem types, and three semesters of eighth-grade mathematics quality assessments.
 2. Noise is annotated explicitly for the first time in this setting, with JSON region labels for strikethroughs, erasures, and overwriting stored as rectangles or polygons, which prior handwriting datasets omit entirely.
-3. A single HANS sample mixes handwritten mathematical expressions, natural language text, and hand-drawn tables, unlike IAM (text lines) or CROHME (isolated expressions), which are single-modality.
+3. A single HANS sample mixes [[ocr-handwriting-recognition|handwritten mathematical expressions]], natural language text, and hand-drawn tables, unlike IAM (text lines) or CROHME (isolated expressions), which are single-modality.
 4. The authors propose NA-GOT, an end-to-end framework with two-stage noise suppression: a Lightweight Noise Suppression Module at the feature level plus Weighted Attention Correction in the decoder.
 5. Fine-tuned NA-GOT scores a BLEU of 0.594, METEOR of 0.701, Edit Distance of 0.306, and F1-score of 0.810, edging out fine-tuned GOT (0.577 BLEU, 0.801 F1) on every metric.
 6. Ablations show token gating matters more than attention correction alone (BLEU 0.580 without gating versus 0.589 without correction), and performance peaks at a moderate gating strength, where both weaker and stronger suppression do worse, and at an attention penalty of 2.0.

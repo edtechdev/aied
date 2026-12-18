@@ -1,7 +1,7 @@
 ---
 title: "EDU-CIRCUIT-HW: Evaluating Multimodal Large Language Models on Real-World University-Level STEM Student Handwritten Solutions"
 created: "2026-12-16T15:35:00-05:00"
-updated: "2026-12-16T15:35:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: article
 authors: ["Weiyu Sun", "Liangliang Chen", "Yongnuo Cai", "Huiru Xie", "Yi Zeng", "Ying Zhang"]
 venue: "Findings of the Association for Computational Linguistics: ACL 2026"
@@ -11,7 +11,7 @@ source_url: "https://aclanthology.org/2026.findings-acl.751/"
 sources: ["raw/papers/sun-edu-circuit-hw-handwritten-solutions-2026.md"]
 confidence: high
 evidence_context: educational
-technology: [multimodal, llm, generative-ai]
+technology: [multimodal, llm, generative-ai, ocr-handwriting-recognition]
 assessment: [assessment-validity, automated-assessment]
 methods: [benchmark, quantitative-research]
 discipline: [engineering education]
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-16"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: link classification
+    date: "2026-12-18"
+    agent: "Codex"
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sun et al. (2026) release EDU-CIRCUIT-HW, a dataset of more than 1,300 authentic handwritten solutions from a university-level circuit-analysis course, with expert-verified verbatim transcriptions and grading reports. Their aim is to test [[multimodal|multimodal language models]] on both halves of an [[automated-assessment|auto-grading]] pipeline: recognizing a student's handwritten formulas, diagrams, and reasoning, and assigning the resulting grade. Current evaluations often look only at the downstream grade, which can hide serious recognition errors that happen to fall outside the rubric. The authors compare upstream recognition fidelity with downstream grading and expose a wide gap: models can produce a plausible grade while misreading the student's work. A case study then uses identified error patterns to route a small fraction of assignments to human graders and improve reliability on unseen solutions. The paper is an evaluation resource for [[engineering-education|engineering education]] and a warning about trusting a polished grading report without checking the transcription beneath it.
+> **Synthesis:** Sun et al. (2026) release EDU-CIRCUIT-HW, a dataset of more than 1,300 authentic handwritten solutions from a university-level circuit-analysis course, with expert-verified verbatim transcriptions and grading reports. Their aim is to test [[multimodal|multimodal language models]] on both halves of an [[automated-assessment|auto-grading]] pipeline: recognizing a student's handwritten formulas, diagrams, and reasoning, and assigning the resulting grade. Current evaluations often look only at the downstream grade, which can hide serious recognition errors that happen to fall outside the rubric. The authors compare upstream [[ocr-handwriting-recognition|recognition fidelity]] with downstream grading and expose a wide gap: models can produce a plausible grade while misreading the student's work. A case study then uses identified error patterns to route a small fraction of assignments to human graders and improve reliability on unseen solutions. The paper is an evaluation resource for [[engineering-education|engineering education]] and a warning about trusting a polished grading report without checking the transcription beneath it.
 
 ## Key Findings
 

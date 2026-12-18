@@ -1,10 +1,10 @@
 ---
 title: "AI-assisted assessment and instruction in higher education: Foundations, applications, and implications for exam design"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 assessment: [assessment, authentic-assessment, automated-assessment, summative-assessment, academic-integrity]
-technology: [generative-ai, llm]
+technology: [generative-ai, llm, ocr-handwriting-recognition]
 institutions: [educational-policy-ai]
 foundations: [ai-literacy]
 methods: [research-methods-aied]
@@ -14,6 +14,11 @@ audience: [instructors, administrators, assessment designers]
 page_kind: [framework]
 sources: ['raw/papers/ai-assisted-assessment-instruction-higher-ed-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Klapproth's preprint argues that [[llm|large language models]] capable of completing conventional academic tasks at or above passing thresholds make the assumption behind much text-based [[assessment|assessment]] untenable, and that the response should be principled redesign rather than detection and restriction. It moves in three stages. The foundations set out what LLMs are and what they cannot be relied on for: probabilistic continuation engines that hallucinate, shift with prompt wording, lack embodied understanding of causality, and vary systematically by task type, complexity and domain. The applications review how [[teacher-role|educators]] can use the same systems in their own workflow — structured prompting, [[rag|retrieval-augmented generation]], [[agentic-ai|agentic]] item construction, [[automated-assessment|automated scoring]] and formative [[feedback|feedback]]. The exam-design implications join the two through constructive alignment: assessment should target the competences LLMs perform worst at. The practical upshot is a shift from AI-resistant to AI-robust design, formats that stay valid when AI is available because genuine student competence is required to complete them — practical and experimental tasks, oral and interactive formats, contextually situated assignments, and process documentation — with AI used openly for item generation, scoring support and feedback, and final grading decisions left to a qualified human examiner. The paper states plainly that it is a preprint, not peer reviewed, and discloses that a model was used for language editing only.
@@ -32,7 +37,7 @@ confidence: high
 
 ### What the evidence says AI can and cannot be relied on for
 
-The technical foundation is stated briskly. LLMs are transformer-based systems trained on next-token prediction over very large corpora: they produce a reasonable continuation of the text so far, calibrated against patterns observed across billions of pages, which the paper takes to mean they are not reasoning systems in any classical sense. The capabilities it credits are substantial — analyzing and generating complex academic texts, multi-step [[problem-solving|problem solving]] over several hundred pages of context, interpreting tables and figures, processing handwriting, maintaining coherence across long conversations.
+The technical foundation is stated briskly. LLMs are transformer-based systems trained on next-token prediction over very large corpora: they produce a reasonable continuation of the text so far, calibrated against patterns observed across billions of pages, which the paper takes to mean they are not reasoning systems in any classical sense. The capabilities it credits are substantial — analyzing and generating complex academic texts, multi-step [[problem-solving|problem solving]] over several hundred pages of context, interpreting tables and figures, processing [[ocr-handwriting-recognition|handwriting]], maintaining coherence across long conversations.
 
 The limitations it lists are the ones assessment design has to work around. Probabilistic generation does not guarantee factual accuracy, and [[hallucination-risk|hallucination]] is treated as a structural property rather than a bug to be patched. Outputs are sensitive to prompt structure, so superficially similar queries yield substantially different results. Models lack genuine understanding of physical causality and embodied experience. Most consequentially, performance varies systematically with task type, complexity and domain specificity, which is what makes the cognitive gradient in the benchmark evidence meaningful rather than anecdotal.
 

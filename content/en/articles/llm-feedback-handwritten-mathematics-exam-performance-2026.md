@@ -1,7 +1,7 @@
 ---
 title: "Evaluating LLM-Generated Feedback on Handwritten Mathematics: Feedback Quality and Subsequent Exam Performance"
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-12-16T03:20:22-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/llm-feedback-handwritten-mathematics-exam-performance-2026.md']
 confidence: high
@@ -12,7 +12,7 @@ discipline: [math education]
 level: [higher ed, undergraduate]
 audience: [instructors, assessment designers, researchers]
 pedagogy: [self-regulated-learning]
-technology: [llm, multimodal, generative-ai]
+technology: [llm, multimodal, generative-ai, ocr-handwriting-recognition]
 assessment: [ai-feedback-quality, automated-assessment, feedback, feedback-literacy, assessment-validity]
 methods: [mixed-methods-research, ai-ed-evaluation]
 foundations: [human-ai-collaboration]
@@ -31,10 +31,14 @@ ai_assist:
     role: revision
     date: "2026-12-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Vanhoyweghen et al. (2026) report that Can a [[llm|large language model]] turn a student's photographed handwritten mathematics into feedback worth reading? This evaluation reports a semester-long deployment in one [[undergraduate-education|undergraduate]] mathematics course at the Vrije Universiteit Brussel, where GPT-5.1 generated individualized comments and two practice exercises from scanned answer sheets and verified [[automated-assessment|LLM-assisted grades]], for an English cohort (n = 343) and a Dutch cohort (n = 236). Six reviewers scored 157 messages on six criteria from 0 to 3; the practice exercises drew the strongest [[ai-feedback-quality|feedback quality]] ratings, while diagnostic specificity and clarity lagged, and feedback on the weakest answers was judged less actionable. A randomized crossover on two of the six weekly bonus tests found no statistically significant difference on linked exam questions after adjustment, and the two cohorts sat separate exams graded by different people. Attendance and cumulative feedback exposure tracked higher exam scores, but the authors could not separate that contribution from attendance and practice, so the [[feedback|feedback]] effect on later performance stays unresolved.
+> **Synthesis:** Vanhoyweghen et al. (2026) report that Can a [[llm|large language model]] turn a student's photographed [[ocr-handwriting-recognition|handwritten]] mathematics into feedback worth reading? This evaluation reports a semester-long deployment in one [[undergraduate-education|undergraduate]] mathematics course at the Vrije Universiteit Brussel, where GPT-5.1 generated individualized comments and two practice exercises from scanned answer sheets and verified [[automated-assessment|LLM-assisted grades]], for an English cohort (n = 343) and a Dutch cohort (n = 236). Six reviewers scored 157 messages on six criteria from 0 to 3; the practice exercises drew the strongest [[ai-feedback-quality|feedback quality]] ratings, while diagnostic specificity and clarity lagged, and feedback on the weakest answers was judged less actionable. A randomized crossover on two of the six weekly bonus tests found no statistically significant difference on linked exam questions after adjustment, and the two cohorts sat separate exams graded by different people. Attendance and cumulative feedback exposure tracked higher exam scores, but the authors could not separate that contribution from attendance and practice, so the [[feedback|feedback]] effect on later performance stays unresolved.
 
 ## Key Findings
 1. **Practice exercises were the strongest output.** Reviewers gave the highest rating to almost all exercise ratings, with one weak and no deficient ratings.

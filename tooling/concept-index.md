@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 264
+**Total concepts:** 265
 
 ## Foundations of AI in education
 
@@ -149,6 +149,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`llm-training-and-fine-tuning`** — LLM Training and Fine-Tuning — phrases: fine-tuning; fine tuning; llm fine-tuning; fine-tuning tutors; llm training; model adaptation; model training; parameter-efficient fine-tuning; pedagogical fine-tuning; pedagogical training; post-training; pretraining; instruction tuning; LoRA; training pedagogical LLMs
 - **`machine-learning`** — Machine Learning — phrases: deep learning; machine learning; ML model; neural network; neural networks; predictive modeling; predictive modelling; supervised learning
 - **`multimodal`** — Multimodal AI — phrases: multi-modal; multimodal; multimodal AI; multimodal learning; multimodal learning analytics
+- **`ocr-handwriting-recognition`** — OCR and Handwriting Recognition — phrases: ocr; optical character recognition; optical-character-recognition; handwriting recognition; handwritten text recognition; htr; handwritten character recognition; handwriting transcription; handwritten math recognition; handwritten mathematical expression recognition; mathematical ocr; math ocr; digital ink recognition
 - **`prompt-engineering`** — Prompt Engineering — phrases: prompt design; prompt engineering; prompt literacy; prompting; prompting strategies; prompting strategy
 - **`rag`** — RAG (Retrieval-Augmented Generation) — phrases: rag; retrieval augmentation; retrieval augmented; retrieval-augmented; retrieval-augmented generation
 - **`reinforcement-learning`** — Reinforcement Learning — phrases: reinforcement learning; reward model; RLHF

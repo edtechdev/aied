@@ -1,7 +1,7 @@
 ---
 title: "Can I Use AI to Grade Student Work Fairly and Reliably?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-12-02T10:05:00-05:00"
+updated: "2026-12-18T11:04:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_podcasts: [compressed-to-the-middle]
@@ -24,6 +24,11 @@ ai_assist:
     role: revision
     date: "2026-11-29"
     agent: hermes-agent
+  - model: "openai/gpt-6"
+    role: revision
+    date: "2026-12-18"
+    agent: "Codex"
+connected_concepts: [ocr-handwriting-recognition]
 ---
 
 You have a [[rubrics|rubric]] you believe in, more submissions than hours, and a tool that returns a score plus several confident paragraphs in the time it takes to read one essay. You try it on work you already graded. Half the scores look right. One is strangely generous, one strangely harsh, and you cannot yet tell whether that is the tool or the essay.
@@ -69,6 +74,8 @@ Consistency and sound judgment diverge. A model can return near-identical scores
 ## Validate the procedure before it touches a grade
 
 Work through this on previously assessed, appropriately protected submissions that span the responses you actually receive: strong, weak, borderline, incomplete, unusually structured, and correct answers expressed in an unfamiliar way.
+
+**If the work is scanned, check for missing answers first.** One [[ocr-handwriting-recognition|handwriting recognition]] system [[chowdhury-rubric-grading-handwritten-programming-2026|lost or misplaced 13% of the answers]] on a set of programming exams. Put a correct answer on the back of a sample exam and draw an arrow to it. Does the grader award credit? Who checks before a student gets a zero?
 
 **1. Specify criteria and demand evidence.** Give the assignment, rubric, scoring rules and examples of how legitimate alternative answers earn credit. Ask for concise criterion-level justifications tied to identifiable passages. Then check those justifications against the submission yourself.
 

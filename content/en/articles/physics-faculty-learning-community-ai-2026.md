@@ -1,7 +1,7 @@
 ---
 title: "A Workshop Series for Effective Use of AI in Uncertain Times: Building a Physics Faculty Learning Community"
 created: "2026-09-22T09:38:05-04:00"
-updated: "2026-09-22T09:38:05-04:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 published: "2026-09-20"
 sources: ['raw/papers/physics-faculty-learning-community-ai-2026.md']
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [faculty developers, administrators, instructors]
 foundations: [educational-development, teacher-ai-competency]
 pedagogy: [pedagogical-partnerships, self-directed-learning]
-technology: [generative-ai]
+technology: [generative-ai, ocr-handwriting-recognition]
 assessment: [authentic-assessment, formative-assessment, summative-assessment, academic-integrity]
 institutions: [change-management, educational-policy-ai, governance]
 ethics: [ai-use-disclosure, equity-in-ai-education]
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 reviewed_by: [editor]
 ---
@@ -44,7 +48,7 @@ The structure is the argument. Rather than presenting evidence-based AI practice
 The second session put [[student-ai-interaction|student data]] in front of faculty before any prescription. Campus and physics-specific surveys showed students asking for disciplinary guidance and mostly using the tools when stuck rather than to complete graded work. That evidence changed both tone and practice: the department re-issued the survey in five courses, reaching roughly 350 students from middle to upper division, and used the results as a standing agenda item. Faculty rated their own engagement with students on a 0-to-3 scale from merely having a policy to soliciting student feedback, then named the support they would need to move up. [[pedagogical-partnerships|Treating students as partners]] here was not a slogan but a data-collection decision that shaped every later session.
 
 ## Assessment as the site of disruption
-Faculty raised assessment concerns in almost every session, and the fifth addressed them directly, in [[formative-assessment|formative]] and [[summative-assessment|summative]] forms. The formative example was oral: short scheduled defenses of a randomly chosen homework problem, scored pass or fail in the moment, which faculty judged valuable, AI-resistant, and conducive to student reasoning, though labor-intensive. The summative example was the opposite: an external [[automated-assessment|AI grading]] system for handwritten exams whose rubric-and-solution structure constrains how problems may be posed and how students may write — a trade-off the department has not settled. Faculty also reported the department's first case of a student using smart glasses during an exam, undercutting the appeal of simply reverting to supervised in-class testing.
+Faculty raised assessment concerns in almost every session, and the fifth addressed them directly, in [[formative-assessment|formative]] and [[summative-assessment|summative]] forms. The formative example was oral: short scheduled defenses of a randomly chosen homework problem, scored pass or fail in the moment, which faculty judged valuable, AI-resistant, and conducive to student reasoning, though labor-intensive. The summative example was the opposite: an external [[automated-assessment|AI grading]] system for [[ocr-handwriting-recognition|handwritten exams]] whose rubric-and-solution structure constrains how problems may be posed and how students may write — a trade-off the department has not settled. Faculty also reported the department's first case of a student using smart glasses during an exam, undercutting the appeal of simply reverting to supervised in-class testing.
 
 ## What this means for practice
 - **Faculty developers.** Start a learning community with your own students' data and your own colleagues' materials; the session structure matters more than any content you could import.

@@ -2,7 +2,7 @@
 title: "Exploring Teachers' Instrumental Orchestration and Roles in High School Mathematics Classes Using AI-Based Digital Tools"
 doi: "10.63311/mathedu.26.6525"
 created: "2026-10-04T05:12:00-04:00"
-updated: "2026-12-15T17:42:00-05:00"
+updated: "2026-12-18T15:17:04-05:00"
 type: article
 sources: ['raw/papers/teachers-instrumental-orchestration-ai-math-2026.md']
 confidence: medium
@@ -12,7 +12,7 @@ discipline: [math education]
 level: [secondary]
 audience: [instructors]
 pedagogy: [student-engagement, scaffolding]
-technology: [generative-ai, learning-analytics, adaptive-learning]
+technology: [generative-ai, learning-analytics, adaptive-learning, ocr-handwriting-recognition]
 assessment: [feedback, formative-assessment]
 methods: [qualitative-research]
 foundations: [teacher-role, teacher-ai-competency, human-ai-collaboration]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-18"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -48,7 +52,7 @@ Three data sources were combined: video recordings of the six lessons, screen re
 
 ## Three types the framework did not have
 
-The four inherited types describe a teacher handling a tool that does what it is told: demonstrating features, explaining what is on screen, guiding work, or spotting and displaying a student's solution. AI-based tools change the object of that management, because the tool acts on its own. Dashboard-monitoring covers the teacher reading live [[learning-analytics|analytics]] on individual students and adjusting what happens next. AI-correcting covers the teacher overriding or repairing the tool's judgment — necessary because AI recognition of handwritten mathematics is unreliable, and a correct solution can be marked wrong. AI-mediating covers the teacher positioning the AI's output for the class, including telling students how much weight to give it.
+The four inherited types describe a teacher handling a tool that does what it is told: demonstrating features, explaining what is on screen, guiding work, or spotting and displaying a student's solution. AI-based tools change the object of that management, because the tool acts on its own. Dashboard-monitoring covers the teacher reading live [[learning-analytics|analytics]] on individual students and adjusting what happens next. AI-correcting covers the teacher overriding or repairing the tool's judgment — necessary because AI recognition of [[ocr-handwriting-recognition|handwritten]] mathematics is unreliable, and a correct solution can be marked wrong. AI-mediating covers the teacher positioning the AI's output for the class, including telling students how much weight to give it.
 
 That last pair is where the roles concentrate. When the teacher intervened in AI-generated feedback, the analysis found his content-related and ethical roles at their most prominent: he was not merely operating software but adjudicating mathematical correctness and setting norms for how AI output should be treated. The authors note the double edge explicitly. Inaccurate feedback can confuse students and seed [[misconceptions|misconceptions]]; but a teacher who names the error out loud turns it into a lesson about checking machine output, which they read as AI literacy instruction arising naturally inside the mathematics lesson.
 
