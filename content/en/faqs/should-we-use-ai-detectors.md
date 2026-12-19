@@ -1,10 +1,10 @@
 ---
 title: "Should We Use AI Detectors?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-19T10:51:21-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
-connected_podcasts: [design-dont-detect]
+connected_podcasts: [design-dont-detect, the-async-vacuum]
 weight: 85
 assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
