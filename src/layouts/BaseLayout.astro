@@ -26,6 +26,8 @@ import { TRANSLATED_ROUTES, localeHref, localizeHref, setTranslationMap, transla
 import { buildNavItems } from '../lib/nav';
 import { conceptContext, facetConceptSlugs, compactFaqs, sectionAnchor, orderFaqsForSidebar } from '../lib/compactNav';
 import siteConfig from '../config/siteConfig';
+import { channelFor, enabled, publicationFor } from '../lib/standardSite';
+import { documentLink } from '../lib/standardContent';
 import { rssIcon } from '../lib/pageTypeIcons';
 import 'katex/dist/katex.min.css';
 
@@ -56,6 +58,15 @@ const routeFromUrl = (() => {
   return '/' + segs.join('/');
 })();
 const pageRoute = route ?? (routeFromUrl === '/' ? '/' : routeFromUrl);
+// Readers that accept just one alternate should find the current section first.
+const channel = channelFor(pageRoute);
+const discover = enabled && locale === DEFAULT_LOCALE;
+const documentUri = discover ? await documentLink(pageRoute) : undefined;
+const feeds = [
+  { channel: 'site', path: '/rss.xml', title: `${siteConfig.name} RSS` },
+  { channel: 'news', path: '/news/rss.xml', title: 'AIEd Research Weekly Update' },
+  { channel: 'audio', path: '/audio/rss.xml', title: 'AIEd Audio podcast' },
+].sort((a, b) => Number(b.channel === channel) - Number(a.channel === channel));
 // Translated content pages (es/fr/zh folders). The map drives the language
 // switcher and the hreflang alternates, so a translated FAQ links to its
 // counterparts in the other languages and an untranslated page does not.
@@ -408,9 +419,11 @@ const recentConceptItems = recentConcepts.map(c => {
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={`${siteConfig.url}/og-concept-map.png`} />
-  <link rel="alternate" type="application/rss+xml" title={`${siteConfig.name} RSS`} href={`${siteConfig.basePath}/rss.xml`} />
-  <link rel="alternate" type="application/rss+xml" title="AIEd Research Weekly Update" href={`${siteConfig.basePath}/news/rss.xml`} />
-  <link rel="alternate" type="application/rss+xml" title="AIEd Audio podcast" href={`${siteConfig.basePath}/audio/rss.xml`} />
+  {discover && <link rel="site.standard.publication" href={publicationFor(channel).uri} />}
+  {documentUri && <link rel="site.standard.document" href={documentUri} />}
+  {feeds.map(feed => (
+    <link rel="alternate" type="application/rss+xml" title={feed.title} href={siteConfig.basePath + feed.path} />
+  ))}
   {['es', 'fr'].includes(locale) && translationMap[locale]?.some((route) => route.startsWith('/news/')) && (
     <link rel="alternate" type="application/rss+xml" hreflang={locale} title={`AIEd Research Weekly Update (${locale.toUpperCase()})`} href={`${siteConfig.basePath}/${locale}/news/rss.xml`} />
   )}
@@ -1932,6 +1945,7 @@ const recentConceptItems = recentConcepts.map(c => {
         <a href={`${siteConfig.basePath}/journal`}>{ui.journalLink}</a>{' | '}
         <a href={`${siteConfig.basePath}/ai`}>{chrome.useWithAi}</a>{' | '}
         <a href={`${siteConfig.basePath}/resources`}>{chrome.resources}</a>{' | '}
+        {locale === DEFAULT_LOCALE && <><a href={`${siteConfig.basePath}/#feeds-heading`}>Subscribe</a>{' | '}</>}
         <a href={siteConfig.repoUrl}>GitHub</a>{' | '}
         <a href={`${siteConfig.basePath}/rss.xml`}><Fragment set:html={rssIcon(14)} />{chrome.rss}</a>
       </div>

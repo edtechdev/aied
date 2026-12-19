@@ -8,9 +8,11 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageTypeIcon from '../../components/PageTypeIcon.astro';
 import SourceButtons from '../../components/SourceButtons.astro';
+import Subscribe from '../../components/Subscribe.astro';
 import AudioPlayer from '../../components/AudioPlayer.astro';
 import { NEWSLETTER_AUDIO, newsletterAudioUrl } from '../../data/podcast';
 import { renderMarkdown } from '../../lib/markdown';
+import { newsletterBody } from '../../lib/newsletterBody';
 import { strings } from '../../i18n';
 import siteConfig from '../../config/siteConfig';
 
@@ -50,7 +52,7 @@ for (const list of [articles, concepts, faqs]) {
   for (const p of list) titles[p.id.replace('.md', '')] = p.data.title;
 }
 
-const { html: rawHtml, headings } = renderMarkdown(issue.body ?? '', {
+const { html, headings } = renderMarkdown(newsletterBody(issue.body), {
   pageTitle: issue.data.title,
   articleSlugs: new Set(articles.map(a => a.id.replace('.md', ''))),
   conceptSlugs: new Set(concepts.map(c => c.id.replace('.md', ''))),
@@ -58,14 +60,6 @@ const { html: rawHtml, headings } = renderMarkdown(issue.body ?? '', {
   resourceSlugs: new Set(resources.map(r => r.id.replace('.md', ''))),
   titles,
 });
-
-// The byline at the foot of an issue is expanded from site.config.json instead of
-// being written into the markdown: the config is the repo's one allowed carrier of
-// the attribution name (check-push-safety.py enforces that), so the issue names a
-// token and both this page and the RSS feed resolve it from the same source.
-const html = rawHtml
-  .replaceAll('{{editor.name}}', siteConfig.editor.name)
-  .replaceAll('{{editor.contactUrl}}', siteConfig.editor.contactUrl);
 
 const base = siteConfig.basePath;
 // The issue read aloud: the same text, minus the table of contents and the "also
@@ -89,13 +83,15 @@ const s = strings('en').news;
     </span>
   </h1>
 
+  <Subscribe channel="news" />
+
   {reading && (
     <AudioPlayer
       src={newsletterAudioUrl(reading.file)}
       title={issue.data.title}
       duration={reading.duration}
       eyebrow="Audio reading"
-      pageHref="/aied/audio/rss.xml"
+      pageHref={`${base}/audio/`}
       pageLabel="Subscribe to the audio"
     />
   )}

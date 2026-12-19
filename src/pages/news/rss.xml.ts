@@ -1,6 +1,7 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import { renderMarkdown } from '../../lib/markdown';
+import { newsletterBody } from '../../lib/newsletterBody';
 import siteConfig from '../../config/siteConfig';
 
 // The newsletter-only feed: /aied/news/rss.xml. One item per issue, dated by the
@@ -54,7 +55,7 @@ export async function GET() {
 
   const items = await Promise.all(
     issues.map(async (n) => {
-      const { html: rawHtml } = renderMarkdown(n.body ?? '', {
+      const { html } = renderMarkdown(newsletterBody(n.body), {
         pageTitle: n.data.title,
         articleSlugs,
         conceptSlugs,
@@ -68,9 +69,7 @@ export async function GET() {
         pubDate: new Date(n.data.created),
         customData: `<pubDate>${toRfc822Local(n.data.created)}</pubDate>`,
         description: n.data.summary,
-        content: rawHtml
-          .replaceAll('{{editor.name}}', siteConfig.editor.name)
-          .replaceAll('{{editor.contactUrl}}', siteConfig.editor.contactUrl),
+        content: html,
       };
     })
   );

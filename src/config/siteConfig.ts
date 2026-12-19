@@ -15,6 +15,7 @@ export interface SiteConfig {
   lang: string;
   url: string;
   basePath: string;
+  standardSite: typeof raw.standardSite;
   repoUrl: string;
   issuesUrl: string;
   /**

@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import AudioPlayer from '../../../components/AudioPlayer.astro';
+import Subscribe from '../../../components/Subscribe.astro';
+import siteConfig from '../../../config/siteConfig';
+import { NEWSLETTER_AUDIO, newsletterAudioUrl } from '../../../data/podcast';
+import { enabled } from '../../../lib/standardSite';
+import { standardContent } from '../../../lib/standardContent';
+
+export async function getStaticPaths() {
+  if (!enabled) return [];
+  return (await standardContent()).readings.map(({ slug, title, summary }) => ({
+    params: { slug }, props: { title, summary },
+  }));
+}
+const { title, summary } = Astro.props;
+const { slug } = Astro.params;
+const reading = NEWSLETTER_AUDIO[slug];
+const base = siteConfig.basePath;
+---
+<BaseLayout title={`${title} (audio reading)`} description={summary}>
+  <p><a href={`${base}/audio/`}>← AIEd Audio</a></p>
+  <h1>{title} (audio reading)</h1>
+  <p>{summary}</p>
+  <AudioPlayer src={newsletterAudioUrl(reading.file)} duration={reading.duration} title={title}
+    eyebrow="Audio reading" pageHref={`${base}/news/${slug}/`} pageLabel="Read the full issue" />
+  <Subscribe channel="audio" />
+</BaseLayout>

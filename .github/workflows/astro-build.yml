@@ -12,6 +12,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      manifest: ${{ steps.standard.outputs.digest }}
     permissions:
       contents: read
     steps:
@@ -86,9 +88,17 @@ jobs:
       # build-site-sharded.sh once the full site fits the ceiling again; the
       # full multilingual build stays available locally and is what the
       # offline-edition exporters use.
+      - run: npm run test:atproto
       - run: bash tooling/scripts/build-site-lean.sh
         env:
           NODE_OPTIONS: --max-old-space-size=8192
+          AIED_ATPROTO: ${{ vars.AIED_ATPROTO }}
+      - name: Check subscription pages and record the manifest digest
+        id: standard
+        if: vars.AIED_ATPROTO == 'true'
+        run: |
+          npm run atproto -- plan
+          echo "digest=$(sha256sum dist/standard-site.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Verify output
         run: |
           echo "Articles built: $(find dist/articles -name 'index.html' | wc -l)"
@@ -175,3 +185,35 @@ jobs:
           # maximum"). A deploy that hangs that long is a Pages-side stall — check
           # the deployment's status before rerunning; a rerun of the same commit
           # reuses the same pages_build_version.
+
+  publish-standard-site:
+    needs: [build, deploy]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.AIED_ATPROTO == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: aied-standard-site
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /site.config.json
+            /src/lib/standardSite.ts
+            /tooling/scripts/standard-site.mjs
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Publish only the verified live build
+        env:
+          AIED_MANIFEST_SHA256: ${{ needs.build.outputs.manifest }}
+          ATPROTO_APP_PASSWORD: ${{ secrets.ATPROTO_APP_PASSWORD }}
+        run: |
+          test -n "$AIED_MANIFEST_SHA256"
+          node --experimental-strip-types tooling/scripts/standard-site.mjs publish --write

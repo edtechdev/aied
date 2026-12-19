@@ -11,6 +11,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageTypeIcon from '../../../components/PageTypeIcon.astro';
 import SourceButtons from '../../../components/SourceButtons.astro';
 import { renderMarkdown } from '../../../lib/markdown';
+import { newsletterBody } from '../../../lib/newsletterBody';
 import { strings } from '../../../i18n';
 import siteConfig from '../../../config/siteConfig';
 
@@ -61,7 +62,7 @@ for (const list of [articles, concepts, faqs]) {
   for (const p of list) titles[p.id.replace('.md', '')] = p.data.title;
 }
 
-const { html: rawHtml, headings } = renderMarkdown(issue.body ?? '', {
+const { html, headings } = renderMarkdown(newsletterBody(issue.body), {
   pageTitle: issue.data.title,
   articleSlugs: new Set(articles.map((a) => a.id.replace('.md', ''))),
   conceptSlugs: new Set(concepts.map((c) => c.id.replace('.md', ''))),
@@ -69,10 +70,6 @@ const { html: rawHtml, headings } = renderMarkdown(issue.body ?? '', {
   resourceSlugs: new Set(resources.map((r) => r.id.replace('.md', ''))),
   titles,
 });
-
-const html = rawHtml
-  .replaceAll('{{editor.name}}', siteConfig.editor.name)
-  .replaceAll('{{editor.contactUrl}}', siteConfig.editor.contactUrl);
 
 const base = siteConfig.basePath;
 const s = strings(locale!).news;
