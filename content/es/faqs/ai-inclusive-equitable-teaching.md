@@ -40,7 +40,7 @@ ai_assist:
 - **Si administra un programa,** pruebe el apoyo que recibirán los estudiantes antes de firmar un contrato. Si el chatbot se equivoca el viernes y la tarea vence el domingo, ¿quién puede ayudar a tiempo? Haga que una persona intervenga o amplíe la fecha límite.
 - **Si desarrolla software educativo,** pruebe toda la tarea con estudiantes que usan distintos dispositivos, idiomas y [[assistive-technology|tecnologías de asistencia]]. Deje que los estudiantes deshagan una reescritura de la IA o apaguen la herramienta sin perder su trabajo.
 
-[Folleto imprimible con recomendaciones de qué hacer y qué evitar para profesorado, administración y desarrolladores](#handout-for-inclusive-and-equitable-teaching-with-ai)
+[Folleto imprimible con recomendaciones de qué hacer y qué evitar para profesorado, administración y desarrolladores](#folleto-para-la-enseñanza-inclusiva-y-equitativa-con-ia)
 
 ## ¿Dónde puede ayudar o perjudicar la IA?
 
