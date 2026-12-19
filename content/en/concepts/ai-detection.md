@@ -2,7 +2,8 @@
 connected_resources: [process-feedback]
 title: AI Detection
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-19T10:51:21-05:00"
+connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]

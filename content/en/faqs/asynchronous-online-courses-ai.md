@@ -1,7 +1,8 @@
 ---
 title: "How Should We Design and Facilitate Asynchronous Online Courses When AI Can Do the Work?"
 created: "2026-09-17T03:40:00-04:00"
-updated: "2026-12-15T17:05:00-05:00"
+updated: "2026-12-19T10:51:21-05:00"
+connected_podcasts: [the-async-vacuum]
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
 type: faq

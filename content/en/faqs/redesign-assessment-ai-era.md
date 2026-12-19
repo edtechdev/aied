@@ -1,10 +1,10 @@
 ---
 title: "How Do I Redesign Assessment So That a Grade Still Tells Me Something Defensible About What the Student Knows or Can Do?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-16T11:29:00-05:00"
+updated: "2026-12-19T10:51:21-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruction-ai-best-practices, course-ai-policy]
-connected_podcasts: [photo-at-the-finish-line]
+connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai]
 weight: 84
 audience: [instructors, assessment designers]

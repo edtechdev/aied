@@ -1,8 +1,8 @@
 ---
 title: Process-Oriented Assessment
 created: "2026-09-26T06:54:53-04:00"
-updated: "2026-12-16T11:29:00-05:00"
-connected_podcasts: [photo-at-the-finish-line]
+updated: "2026-12-19T10:51:21-05:00"
+connected_podcasts: [photo-at-the-finish-line, the-async-vacuum]
 connected_videos: [authentic-assessment-ai]
 type: concept
 pedagogy: [self-regulated-learning]

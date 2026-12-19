@@ -2,7 +2,8 @@
 connected_resources: [student-guide-to-ai]
 title: Metacognition
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-17T11:19:28-05:00"
+updated: "2026-12-19T10:51:21-05:00"
+connected_podcasts: [the-async-vacuum]
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
