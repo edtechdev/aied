@@ -242,30 +242,30 @@ const groups = GROUP_ORDER.map((type, index) => ({
     const app = document.getElementById('resources-app');
     if (!app) return;
 
-    const groupsRoot = app.querySelector('#resource-groups');
-    const grid = app.querySelector('#resource-grid');
-    const toolbar = app.querySelector('#resource-toolbar');
-    const categoryInputs = Array.from(app.querySelectorAll('input[name="resource-category"]'));
-    const searchInput = app.querySelector('#resource-search');
-    const costSelect = app.querySelector('#resource-cost');
-    const openSelect = app.querySelector('#resource-open');
-    const sortSelect = app.querySelector('#resource-sort');
-    const clearButton = app.querySelector('#resource-clear');
-    const status = app.querySelector('#resource-status');
+    const groupsRoot = app.querySelector<HTMLDivElement>('#resource-groups');
+    const grid = app.querySelector<HTMLDivElement>('#resource-grid');
+    const toolbar = app.querySelector<HTMLDivElement>('#resource-toolbar');
+    const categoryInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="resource-category"]'));
+    const searchInput = app.querySelector<HTMLInputElement>('#resource-search');
+    const costSelect = app.querySelector<HTMLSelectElement>('#resource-cost');
+    const openSelect = app.querySelector<HTMLSelectElement>('#resource-open');
+    const sortSelect = app.querySelector<HTMLSelectElement>('#resource-sort');
+    const clearButton = app.querySelector<HTMLButtonElement>('#resource-clear');
+    const status = app.querySelector<HTMLParagraphElement>('#resource-status');
     if (!groupsRoot || !grid || !toolbar || categoryInputs.length === 0 || !searchInput || !costSelect || !openSelect || !sortSelect || !clearButton || !status) return;
 
-    const cards = Array.from(app.querySelectorAll('#resource-groups .resource-card'));
+    const cards = Array.from(app.querySelectorAll<HTMLElement>('#resource-groups .resource-card'));
     if (cards.length === 0) return;
 
     const locale = app.getAttribute('data-locale') || undefined;
-    let collator;
+    let collator: Intl.Collator;
     try {
       collator = new Intl.Collator(locale, { sensitivity: 'base', numeric: true });
     } catch {
       collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
     }
 
-    const normalize = (value) =>
+    const normalize = (value: string) =>
       (value || '').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     const items = cards.map((card) => ({
       el: card,
@@ -292,7 +292,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
     const emptyText = status.getAttribute('data-empty') || '';
 
     let selectedType = '';
-    function setCategory(value) {
+    function setCategory(value: string) {
       selectedType = value || '';
       categoryInputs.forEach((input) => {
         input.checked = input.value === selectedType;
@@ -301,7 +301,8 @@ const groups = GROUP_ORDER.map((type, index) => ({
     setCategory('');
     if (!sortSelect.value) sortSelect.value = 'added';
 
-    function compareAdded(a, b) {
+    type ResourceItem = (typeof items)[number];
+    function compareAdded(a: ResourceItem, b: ResourceItem) {
       const da = Date.parse(a.created);
       const db = Date.parse(b.created);
       const na = Number.isNaN(da) ? 0 : da;
@@ -309,7 +310,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
       return nb - na;
     }
 
-    function compareUpdated(a, b) {
+    function compareUpdated(a: ResourceItem, b: ResourceItem) {
       const da = Date.parse(a.updated);
       const db = Date.parse(b.updated);
       const na = Number.isNaN(da) ? 0 : da;
@@ -317,7 +318,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
       return nb - na;
     }
 
-    function sortItems() {
+    const sortItems = () => {
       const mode = sortSelect.value;
       const sorted = items.slice().sort((a, b) => {
         if (mode === 'name') return collator.compare(a.title, b.title);
@@ -326,9 +327,9 @@ const groups = GROUP_ORDER.map((type, index) => ({
         return a.order - b.order || collator.compare(a.title, b.title);
       });
       sorted.forEach((item) => grid.appendChild(item.el));
-    }
+    };
 
-    function update() {
+    const update = () => {
       const query = normalize(searchInput.value.trim());
       const selectedCost = costSelect.value;
       const selectedOpen = openSelect.value;
@@ -346,7 +347,7 @@ const groups = GROUP_ORDER.map((type, index) => ({
         ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
         : emptyText;
       clearButton.hidden = !(query || selectedType || selectedCost || selectedOpen);
-    }
+    };
 
     searchInput.addEventListener('input', update);
     categoryInputs.forEach((input) => {
@@ -374,13 +375,13 @@ const groups = GROUP_ORDER.map((type, index) => ({
 
     // Every tag is a quick filter once the list is enhanced.
     const selects = { cost: costSelect, open: openSelect };
-    app.querySelectorAll('.resource-tag').forEach((tag) => {
+    app.querySelectorAll<HTMLSpanElement>('.resource-tag').forEach((tag) => {
       const kind = tag.getAttribute('data-filter-kind') || '';
       const value = tag.getAttribute('data-filter-value') || '';
       if (!value) return;
       if (kind === 'type') {
         if (!categoryInputs.some((input) => input.value === value)) return;
-      } else if (!selects[kind]) return;
+      } else if (kind !== 'cost' && kind !== 'open') return;
       tag.setAttribute('role', 'button');
       tag.setAttribute('tabindex', '0');
       const activate = () => {

@@ -223,28 +223,28 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     const app = document.getElementById('faq-app');
     if (!app) return;
 
-    const toolbar = app.querySelector('#faq-toolbar');
-    const categoryInputs = Array.from(app.querySelectorAll('input[name="faq-category"]'));
-    const searchInput = app.querySelector('#faq-search');
-    const sortSelect = app.querySelector('#faq-sort');
-    const clearButton = app.querySelector('#faq-clear');
-    const status = app.querySelector('#faq-status');
+    const toolbar = app.querySelector<HTMLDivElement>('#faq-toolbar');
+    const categoryInputs = Array.from(app.querySelectorAll<HTMLInputElement>('input[name="faq-category"]'));
+    const searchInput = app.querySelector<HTMLInputElement>('#faq-search');
+    const sortSelect = app.querySelector<HTMLSelectElement>('#faq-sort');
+    const clearButton = app.querySelector<HTMLButtonElement>('#faq-clear');
+    const status = app.querySelector<HTMLParagraphElement>('#faq-status');
     if (!toolbar || categoryInputs.length === 0 || !searchInput || !sortSelect || !clearButton || !status) return;
 
-    const cards = Array.from(app.querySelectorAll('.faq-card'));
+    const cards = Array.from(app.querySelectorAll<HTMLElement>('.faq-card'));
     if (cards.length === 0) return;
 
-    const restList = app.querySelector('[data-faq-list="rest"]');
-    const sections = Array.from(app.querySelectorAll('[data-faq-section]'));
+    const restList = app.querySelector<HTMLDivElement>('[data-faq-list="rest"]');
+    const sections = Array.from(app.querySelectorAll<HTMLElement>('[data-faq-section]'));
     const locale = app.getAttribute('data-locale') || undefined;
-    let collator;
+    let collator: Intl.Collator;
     try {
       collator = new Intl.Collator(locale, { sensitivity: 'base', numeric: true });
     } catch {
       collator = new Intl.Collator(undefined, { sensitivity: 'base', numeric: true });
     }
 
-    const normalize = (value) =>
+    const normalize = (value: string) =>
       (value || '').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     const items = cards.map((card) => {
       const categories = (card.dataset.categories || '').split('|').filter(Boolean);
@@ -270,7 +270,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
     const emptyText = status.getAttribute('data-empty') || '';
 
     let selectedCategory = '';
-    function setCategory(value) {
+    function setCategory(value: string) {
       selectedCategory = value || '';
       categoryInputs.forEach((input) => {
         input.checked = input.value === selectedCategory;
@@ -295,13 +295,13 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
       'policymakers',
       'researchers',
     ];
-    const audienceRank = (item) => {
+    const audienceRank = (item: (typeof items)[number]) => {
       const first = (item.audience[0] || '').toLocaleLowerCase();
       const index = AUDIENCE_ORDER.indexOf(first);
       return index === -1 ? AUDIENCE_ORDER.length : index;
     };
 
-    function sortItems() {
+    const sortItems = () => {
       if (!restList) return;
       const mode = sortSelect.value;
       const sorted = restItems.slice().sort((a, b) => {
@@ -315,9 +315,9 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
         return b.weight - a.weight || (a.created || '').localeCompare(b.created || '') || collator.compare(a.title, b.title);
       });
       sorted.forEach((item) => restList.appendChild(item.el));
-    }
+    };
 
-    function update() {
+    const update = () => {
       const query = normalize(searchInput.value.trim());
       let shown = 0;
       for (const item of items) {
@@ -328,14 +328,14 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
         if (visible) shown += 1;
       }
       for (const section of sections) {
-        const visibleInSection = Array.from(section.querySelectorAll('.faq-card')).some((card) => !card.hidden);
+        const visibleInSection = Array.from(section.querySelectorAll<HTMLElement>('.faq-card')).some((card) => !card.hidden);
         section.hidden = !visibleInSection;
       }
       status.textContent = shown
         ? showingTemplate.replace(/\{shown\}/g, String(shown)).replace(/\{total\}/g, String(items.length))
         : emptyText;
       clearButton.hidden = !(query || selectedCategory);
-    }
+    };
 
     searchInput.addEventListener('input', update);
     categoryInputs.forEach((input) => {
@@ -357,7 +357,7 @@ const toc = displaySections.map((section) => ({ text: section.heading, slug: sec
       searchInput.focus();
     });
 
-    app.querySelectorAll('.faq-tag').forEach((tag) => {
+    app.querySelectorAll<HTMLSpanElement>('.faq-tag').forEach((tag) => {
       const value = tag.getAttribute('data-filter-value') || '';
       if (!value || !categoryInputs.some((input) => input.value === value)) return;
       tag.setAttribute('role', 'button');
