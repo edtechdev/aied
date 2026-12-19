@@ -683,6 +683,8 @@ GENERATED_DATE = datetime.date.today().strftime('%B %d, %Y')
 _LOCALIZED_MONTHS = {
     'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
            'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+    'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
+           'août', 'septembre', 'octobre', 'novembre', 'décembre'],
     'zh': ['1月', '2月', '3月', '4月', '5月', '6月', '7月',
            '8月', '9月', '10月', '11月', '12月'],
     # Malay and Tagalog write the month in their own language; the order differs,
@@ -697,6 +699,9 @@ if LOCALE in _LOCALIZED_MONTHS:
     if LOCALE == 'zh':
         # Chinese writes the year first: 2026年10月9日, not 10月9日, 2026.
         GENERATED_DATE = f'{_d.year}年{_d.month}月{_d.day}日'
+    elif LOCALE == 'fr':
+        # French: 19 décembre 2026.
+        GENERATED_DATE = f'{_d.day} {_LOCALIZED_MONTHS[LOCALE][_d.month - 1]} {_d.year}'
     elif LOCALE == 'ms':
         # Malay: 14 Disember 2026.
         GENERATED_DATE = f'{_d.day} {_LOCALIZED_MONTHS[LOCALE][_d.month - 1]} {_d.year}'
