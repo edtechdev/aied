@@ -1,7 +1,7 @@
 ---
 title: "Quels sont les principaux enseignements de la recherche sur l'IA en éducation, et que devrions-nous faire différemment ?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -15,6 +15,10 @@ audience: [learners, instructors, parents and families, instructional designers,
 contributors: [editor]
 confidence: high
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: "openai/gpt-6"
     role: drafting
     date: "2026-12-11"
@@ -23,7 +27,7 @@ ai_assist:
     role: translation
     date: "2026-12-12"
     agent: hermes-agent
-source_updated: "2026-12-12T08:44:00-05:00"
+source_updated: "2026-12-18T09:45:11-05:00"
 translation_of: faqs/takeaways
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
@@ -70,20 +74,34 @@ S'il fallait réduire les implications de milliers d'articles de recherche à qu
 
 ## Qui êtes-vous ?
 
-- [Je suis étudiant](#si-vous-êtes-étudiant)
-- [Je suis enseignant ou formateur](#si-vous-êtes-enseignant-ou-formateur)
-- [Je suis parent ou proche aidant](#si-vous-êtes-parent-ou-proche-aidant)
-- [Je suis concepteur de dispositifs de formation](#si-vous-concevez-des-dispositifs-de-formation)
-- [J'assure le développement professionnel des enseignants](#si-vous-assurez-le-développement-professionnel-des-enseignants)
-- [Je développe des logiciels éducatifs ou des outils d'IA](#si-vous-développez-des-logiciels-éducatifs-ou-des-outils-dia)
-- [Je suis administrateur ou décideur politique](#si-vous-êtes-administrateur-ou-décideur-politique-en-éducation)
-- [Je mène des recherches en éducation](#si-vous-menez-des-recherches-en-éducation)
+- [Je suis étudiant](#si-vous-êtes-étudiant) · [Fiche pour les étudiants](#fiche-pour-les-étudiants-qui-utilisent-lia-pour-étudier)
+- [Je suis enseignant ou formateur](#si-vous-êtes-enseignant-ou-formateur) · [Fiche pour les enseignants](#fiche-pour-les-enseignants-qui-aident-les-étudiants-à-apprendre-avec-lia)
+- [Je suis parent ou proche aidant](#si-vous-êtes-parent-ou-proche-aidant) · [Fiche pour les familles](#fiche-pour-les-parents-et-proches-aidants-qui-aident-leurs-enfants-à-apprendre-avec-lia)
+- [Je suis concepteur de dispositifs de formation](#si-vous-concevez-des-dispositifs-de-formation) · [Fiche pour la conception](#fiche-pour-les-concepteurs-de-dispositifs-de-formation-qui-décident-de-ce-que-lia-doit-faire)
+- [J'assure le développement professionnel des enseignants](#si-vous-assurez-le-développement-professionnel-des-enseignants) · [Fiche pour le développement professionnel](#fiche-pour-les-responsables-du-développement-professionnel-qui-aident-les-enseignants-à-prendre-des-décisions-sur-lia)
+- [Je développe des logiciels éducatifs ou des outils d'IA](#si-vous-développez-des-logiciels-éducatifs-ou-des-outils-dia) · [Fiche pour les développeurs](#fiche-pour-les-développeurs-de-logiciels-éducatifs-qui-conçoivent-des-outils-dia)
+- [Je suis administrateur ou décideur politique](#si-vous-êtes-administrateur-ou-décideur-politique-en-éducation) · [Fiche pour les administrateurs](#fiche-pour-les-administrateurs-et-décideurs-politiques-qui-prennent-des-décisions-sur-lia)
+- [Je mène des recherches en éducation](#si-vous-menez-des-recherches-en-éducation) · [Fiche pour les chercheurs](#fiche-pour-les-chercheurs-qui-étudient-si-lia-améliore-lapprentissage)
 
-Certaines suggestions destinées aux autres groupes pourront aussi vous être utiles.
+Si vous n'avez que quelques minutes, essayez la fiche correspondant à votre rôle. Chacune présente un résultat de recherche, quelques pratiques à réexaminer et des suggestions immédiatement utilisables. La discussion plus longue suit chaque fiche.
 
 ## Si vous êtes étudiant
 
-**La version courte.** Certaines des façons les plus tentantes d'utiliser l'IA pour rendre l'école plus facile peuvent aussi vous rendre plus difficile de réussir les cours suivants et votre carrière. Heureusement, il existe des façons relativement simples d'utiliser l'IA qui peuvent réellement vous aider à apprendre davantage et à mieux employer votre temps d'étude.
+### Fiche pour les étudiants qui utilisent l'IA pour étudier
+
+**La version courte.** Vous pouvez passer une heure à étudier avec l'IA, comprendre tout ce qu'elle vous dit et pourtant obtenir une mauvaise note à l'examen. Combien de cette heure avez-vous consacré à essayer de vous souvenir, d'expliquer ou d'utiliser quelque chose par vous-même ? Pour changer, demandez à l'IA de vous poser quelques-unes des questions.
+
+Dans [[kreijkes-llm-note-taking-reading-comprehension-2026|une expérience menée dans sept établissements du secondaire]], les élèves préféraient généralement utiliser un agent conversationnel que prendre des notes. Trois jours plus tard, les élèves obtenaient de meilleurs résultats sur les trois mesures de l'apprentissage après avoir pris des notes qu'après avoir utilisé seul l'agent conversationnel.
+
+**Comment j'utiliserais l'IA pour étudier**
+
+- **Avant de demander une explication, essayez d'en donner une.** Fermez le livre. Notez ce dont vous vous souvenez. Dessinez un schéma. Commencez le problème. Vous avez alors une bien meilleure idée de ce qu'il convient de demander.
+- **Si vous êtes perdu, demandez de l'aide.** Demandez qu'on vous montre un exemple résolu d'un problème *similaire*. Cachez l'étape suivante et voyez si vous pouvez deviner quoi faire et pourquoi.
+- **Demandez à l'IA de vous interroger.** « Pose-moi une question à la fois. Fais-moi utiliser ce que j'ai appris dans une situation nouvelle. Attends ma réponse. Demande-moi pourquoi une autre réponse pourrait sembler correcte. »
+- **Ne laissez pas l'IA avoir le dernier mot.** Quand elle est d'accord avec vous, vérifiez dans vos supports de cours la partie dont vous êtes le moins sûr. Si vous ne parvenez pas à trancher un désaccord, montrez les deux explications à votre enseignant ou à un tuteur.
+- **Renseignez-vous sur ce qui est autorisé pour chaque travail.** Si vous êtes en retard, demandez à votre enseignant ce qu'il faut traiter en priorité. Laisser l'IA terminer le travail de cette semaine à votre place risque de rendre le travail de la semaine prochaine considérablement plus difficile.
+
+**Avant votre prochain examen**, prédisez combien de questions sur dix vous réussirez. Faites-les dans des conditions d'examen. Quelques jours plus tard, essayez d'autres questions sur ce que vous avez raté. Quelles habitudes de travail méritent d'être conservées ?
 
 ### Combien apprenez-vous réellement ?
 
@@ -192,7 +210,20 @@ Vous apprendrez peut-être quelque chose de bien plus utile sur la façon de pr�
 
 ## Si vous êtes enseignant ou formateur
 
-**La version courte.** S'il y a une chose que je recommanderais de faire face à l'IA, ce serait de réexaminer ce que les étudiants doivent réellement faire pour réussir dans votre cours. Dans quelle mesure cela correspond-il à ce que vous voulez qu'ils apprennent ?
+### Fiche pour les enseignants qui aident les étudiants à apprendre avec l'IA
+
+**La version courte.** Supposez que vous puissiez empêcher chaque étudiant de votre cours d'utiliser l'IA pour tricher. Se mettraient-ils alors à commencer plus tôt, à lire plus attentivement, à demander de l'aide et à utiliser votre rétroaction ? Intégrez ces occasions à votre cours. Par exemple, permettez aux étudiants d'utiliser votre rétroaction pour améliorer leur note.
+
+Dans une [[generative-ai-guardrails-harm-learning|expérience en mathématiques au lycée]], les élèves disposant d'un agent conversationnel généraliste ont obtenu des résultats **48% meilleurs aux problèmes d'entraînement et 17% moins bons à un examen ultérieur sans IA** que le groupe de comparaison. Les élèves utilisant un tuteur IA conçu avec l'aide de leurs enseignants ne présentaient pas de différence significative à l'examen par rapport au groupe de comparaison.
+
+**Ce que je réexaminerais dans mon propre cours**
+
+- **Qu'est-ce qui rapporte les points ?** Essayez un travail avec l'IA. Qu'est-ce qui pourrait vous valoir la note maximale sans que vous sachiez le faire ? Si les étudiants sont censés évaluer des preuves, accordez des points pour l'explication des raisons pour lesquelles ils ont rejeté une source plausible.
+- **Quand les étudiants doivent-ils utiliser l'IA ?** Distinguez ce qu'ils devront faire de façon autonome, ce qu'ils feront avec l'IA et le moment où ils devront la mettre en doute. Donnez des exemples pour chaque travail. « Vous pouvez demander à l'IA des objections à votre argument. Vous décidez laquelle mérite une réponse et vous expliquez pourquoi. »
+- **Pourquoi les étudiants confient-ils le travail à l'IA ?** Demandez-leur. S'ils attendent minuit pour commencer, faites ensemble les cinq premières minutes une semaine plus tôt. S'ils ne savent pas comment commencer, accompagnez-les à travers un exemple.
+- **À quoi utilisez-vous l'IA ?** Demandez à l'IA de rédiger des exemples contrastés pour la discussion. Vérifiez-les vous-même. Relisez toute rétroaction générée par l'IA avant de la transmettre. N'utilisez pas un [[should-we-use-ai-detectors|score de détecteur]] comme preuve de tricherie.
+
+**Vérifiez une semaine plus tard.** Les étudiants peuvent-ils évaluer une nouvelle source, expliquer un résultat surprenant ou adapter une solution ? Maintenez les aménagements en place. Si l'objectif est de juger des conseils donnés par l'IA, incluez quelques conseils douteux.
 
 ### Une petite expérience de pensée
 
@@ -381,7 +412,20 @@ Posez-vous ensuite les questions suivantes.
 
 ## Si vous êtes parent ou proche aidant
 
-**La version courte.** Accordez au moins autant d'attention à ce que votre enfant devient capable de faire qu'à ses notes et au fait qu'il ait terminé ses devoirs.
+### Fiche pour les parents et proches aidants qui aident leurs enfants à apprendre avec l'IA
+
+**La version courte.** Vous n'avez pas besoin de connaître la réponse pour être utile. Si vous utilisez l'IA, demandez-lui des façons de découvrir ce que pense votre enfant. Donnez à votre enfant l'occasion de vous apprendre quelque chose.
+
+Pensez à la dernière fois que vous avez aidé votre enfant. Qui a lu les consignes, décidé quoi essayer, remarqué une erreur et trouvé comment la corriger ? Vous ? Votre enfant ? L'agent conversationnel ?
+
+Dans [[paratutor-parent-child-tutoring|une petite étude portant sur 23 familles travaillant des problèmes de mathématiques]], les enfants de 10 à 12 ans restaient plus impliqués dans le raisonnement lorsque l'IA aidait les parents à les guider que lorsque les familles utilisaient un agent conversationnel généraliste. Les chercheurs ont étudié les conversations. Ils n'ont pas établi combien les enfants se souvenaient par la suite.
+
+- **Demandez : « Montre-moi où tu as bloqué. »** Laissez à votre enfant le temps d'expliquer. Demandez-lui s'il aimerait un indice, un exemple ou quelqu'un pour l'écouter pendant qu'il réfléchit.
+- **Ne prenez pas le relais quand vous êtes pressé.** Cela vaut aussi pour le fait de demander à l'IA de réécrire l'histoire de votre enfant ou de terminer les derniers problèmes. Si cela se répète, dites à l'enseignant combien de temps le travail prend.
+- **Utilisez l'IA ensemble quand c'est pertinent.** Choisissez un sujet qui intrigue votre enfant. Demandez à l'IA une prédiction que vous pourrez tester ensemble. « Lequel de ces objets va flotter ? » Vérifiez ses suggestions ensemble. Demandez : « Comment pourrions-nous savoir si c'est vrai ? »
+- **Ne partez pas du principe que les mêmes règles s'appliquent partout.** Vérifiez avec l'enseignant ce qui est autorisé. Choisissez des outils adaptés à l'âge de l'enfant et gardez les noms, les notes et les informations familiales privées hors des échanges.
+
+**Qu'est-ce que vous valorisez ?** Si la première chose que nous demandons chaque jour est « As-tu terminé ? », nous ne devrions pas être trop surpris que terminer devienne l'objectif. Essayez de temps en temps : « Que peux-tu m'apprendre à faire maintenant que tu ne savais pas faire la semaine dernière ? »
 
 ### Quand faut-il s'inquiéter ?
 
@@ -447,7 +491,22 @@ Et si votre enfant devient excessivement dépendant de l'IA, cherchez à compren
 
 ## Si vous concevez des dispositifs de formation
 
-**La version courte.** Lorsque vous intégrez l'IA à une activité d'apprentissage, identifiez précisément quelles activités intellectuelles vous transférez à l'IA et lesquelles vous laissez à l'apprenant.
+### Fiche pour les concepteurs de dispositifs de formation qui décident de ce que l'IA doit faire
+
+**La version courte.** Repérez les verbes de vos objectifs d'apprentissage. Regardez maintenant l'activité. Qui, réellement, a l'occasion de *comparer*, de *diagnostiquer*, d'*interpréter*, de *concevoir* ou de *défendre* quoi que ce soit ? Laissez l'IA écarter les obstacles à la pratique de ces compétences. La pratique, elle, doit rester.
+
+Un étudiant peut avoir une longue conversation avec un tuteur IA tout en apportant très peu de réflexion originale. Compter le nombre d'interactions ne vous dira pas dans quelle mesure l'étudiant était engagé intellectuellement.
+
+Dans [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|deux leçons de physique universitaire]], les étudiants ont obtenu des gains immédiats plus importants avec un tuteur IA spécialement conçu que dans une classe en apprentissage actif. Cela nous apprend quelque chose sur ces leçons. Cela ne nous dit pas ce qui se passera si nous plaçons une fenêtre de discussion à côté d'un texte à lire.
+
+**Quatre décisions de conception à réexaminer**
+
+- **Quelles difficultés devraient disparaître ?** Laissez l'IA aider les étudiants à se repérer dans les supports, à écouter un passage ou à traduire des consignes. Si l'objectif consiste à concilier des récits contradictoires, laissez le désaccord aux étudiants.
+- **Qu'apporte l'apprenant ?** Si les étudiants cliquent pour afficher une explication, essayez de leur demander d'écrire d'abord la leur. Demandez ensuite à des binômes de résoudre une divergence entre leurs explications. Voir le [[icap-framework|cadre ICAP]].
+- **Qui a besoin de quelle quantité d'aide ?** Donnez un exemple résolu aux débutants. Laissez-leur terminer une partie du suivant. Rendez les indices disponibles sur demande. Retirez progressivement les indices à mesure que les apprenants progressent. Maintenez la disponibilité des sous-titres, des lecteurs d'écran et des autres aménagements.
+- **Que se passe-t-il après la rétroaction ?** Donnez aux étudiants l'occasion de réviser, d'expliquer une décision et de réessayer dans une situation différente. Une explication qui apparaît au dernier écran d'une leçon arrive peut-être trop tard pour être très utile.
+
+**Ajoutez deux colonnes à votre storyboard.** « Que fait l'apprenant ? » et « Que fait l'IA ? » Si un verbe de votre objectif n'apparaît que dans la colonne de l'IA, vous avez trouvé un bon point de départ pour reconcevoir.
 
 ### Qui fait l'apprentissage ?
 
@@ -471,7 +530,7 @@ Vous venez peut-être de réussir à automatiser la majeure partie de l'activit�
 
 Réduire la [[cognitive-load-theory|charge cognitive]] peut certainement être utile, en particulier pour les étudiants qui ne connaissent pas un sujet.
 
-Cependant, les implications pédagogiques dépendent beaucoup des activités cognitives que vous supprimez.
+Cependant, les implications pédagogiques dépendent beaucoup de la question de savoir *quelles* activités cognitives vous supprimez.
 
 Par exemple, considérez deux usages de l'IA dans un cours d'histoire.
 
@@ -550,7 +609,21 @@ Si la plupart des verbes de vos objectifs d'apprentissage ont migré dans la col
 
 ## Si vous assurez le développement professionnel des enseignants
 
-**La version courte.** Envisagez de consacrer moins de temps de développement professionnel à démontrer ce que l'IA sait faire et davantage à aider les acteurs de l'éducation à réexaminer ce qu'ils demandent aux étudiants.
+### Fiche pour les responsables du développement professionnel qui aident les enseignants à prendre des décisions sur l'IA
+
+**La version courte.** Si des enseignants quittent un atelier plus à l'aise avec l'IA, est-ce nécessairement une bonne nouvelle pour les étudiants ? Demandez aux enseignants d'apporter un élément qu'ils enseignent, de le réviser, de l'essayer et de revenir avec des preuves de ce que leurs étudiants ont appris.
+
+Dans une [[ai-literacy-assessment-misalignment|prépublication portant sur 288 enseignants du primaire et du secondaire]], 43 enseignants évaluaient systématiquement leur littératie de l'IA comme relativement élevée et obtenaient des résultats plus faibles à une évaluation. 59 autres présentaient le schéma inverse. Certains d'entre nous auraient peut-être besoin d'un peu *moins* de confiance dans leur façon d'utiliser l'IA.
+
+**Ce que je changerais au développement professionnel des enseignants**
+
+- **Partez d'un problème que rencontrent les enseignants.** Les étudiants remettent-ils des travaux qu'ils ne savent pas expliquer ? Ignorent-ils la rétroaction ? Attendent-ils trop longtemps avant de demander de l'aide ? Ces problèmes appellent des changements différents dans l'enseignement. Certains n'exigeront pas d'IA.
+- **Laissez les gens découvrir ce qu'ils supposent.** Avant de montrer les résultats d'une étude, demandez aux participants de les prédire. Avant de faire la démonstration d'un outil, demandez-leur ce qu'un étudiant pourrait sauter s'il l'utilisait pour l'un de ses travaux.
+- **Faites pratiquer la prise de décision aux participants.** Donnez-leur une explication d'IA plausible mais trompeuse, une rétroaction qui passe à côté d'une conception erronée ou une accusation de tricherie contestée. Que feraient-ils ensuite ? Quelle preuve les ferait changer d'avis ?
+- **Donnez aux collègues le temps de travailler sur leurs propres cours.** Associez des personnes qui enseignent des compétences semblables. Demandez-leur de réviser un travail, de concevoir une pratique ou de planifier une vérification de la compréhension. Donnez-leur le temps d'essayer les révisions des autres.
+- **Assurez un suivi après qu'ils ont donné la leçon.** Demandez aux collègues de comparer quelques échantillons anonymisés de travaux d'étudiants. Qu'ont fait les étudiants différemment ? Qui rencontrait encore des difficultés ? Que changeriez-vous la prochaine fois ?
+
+**Un changement à apporter à votre formulaire d'évaluation.** Demandez : « Qu'est-ce que vos étudiants vont s'entraîner à faire qu'ils ne pratiquaient pas auparavant ? » Fixez une date au calendrier pour découvrir ce qui s'est passé.
 
 ### Quelle a été l'efficacité de votre dernier atelier sur l'IA ?
 
@@ -646,7 +719,20 @@ J'en ferais des thèmes récurrents tout au long d'un programme de développemen
 
 ## Si vous développez des logiciels éducatifs ou des outils d'IA
 
-**La version courte.** L'une des caractéristiques les plus importantes d'un outil d'IA éducatif est peut-être ce qu'il aide l'apprenant à devenir finalement capable de faire sans cet outil.
+### Fiche pour les développeurs de logiciels éducatifs qui conçoivent des outils d'IA
+
+**La version courte.** Une fonctionnalité peut fonctionner exactement comme prévu et faciliter les façons pour les étudiants d'éviter d'apprendre. Avant de la livrer, demandez-vous ce que les étudiants s'entraîneront *davantage* à faire et ce qu'ils s'entraîneront *moins* à faire.
+
+Remarquez au passage que la personne qui pourrait tirer le meilleur parti de votre fonctionnalité d'IA est peut-être un enseignant ou un tuteur. Dans une [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|étude randomisée sur Tutor CoPilot]], 66% des étudiants dont les tuteurs humains avaient accès à des suggestions d'IA ont réussi une vérification de fin de séance, contre 62% dans le groupe de comparaison. Il n'y avait pas de différence significative aux tests de mathématiques de fin d'année.
+
+**Décisions à réexaminer avant votre prochaine version**
+
+- **Regardez l'action par défaut.** « Améliorer mon texte » remplace-t-il un paragraphe ? Essayez de signaler une phrase ambiguë et de laisser l'auteur la réviser. Si la saisie clavier est l'obstacle, proposez la dictée.
+- **Ne partez pas du principe que vous savez pourquoi quelqu'un a fait une erreur.** La personne a peut-être mal compris le concept, les consignes ou l'interface. Posez une question qui permette de distinguer ces possibilités. Laissez les gens corriger les suppositions de l'outil.
+- **Donnez aux apprenants le contrôle de l'aide.** Proposez des exemples, des indices, l'annulation et un moyen de recommencer. N'enfermez pas un débutant dans une série interminable de questions. Laissez un étudiant qui dit « Attends, je vois » terminer.
+- **Testez ce qui pourrait mal tourner pour différents utilisateurs.** Essayez une réponse correcte avec un raisonnement fautif et une solution valide absente du corrigé. Un étudiant qui utilise un lecteur d'écran peut-il relire et corriger la rétroaction ? Donnez aux étudiants un moyen de joindre une personne. La fonctionnalité peut-elle fonctionner sans stocker leurs conversations ?
+
+**Qu'est-ce qui vous convaincrait que la fonctionnalité a aidé ?** Faites essayer une nouvelle tâche plus tard. Rendez compte séparément de ce que les étudiants savent faire seuls, de ce qu'ils savent faire avec de l'aide et de leur capacité à reconnaître une erreur de l'IA. Un seul score de « maîtrise » peut masquer ces trois distinctions.
 
 ### Votre produit passerait-il ce test ?
 
@@ -749,7 +835,21 @@ Et donnez aux enseignants et aux étudiants un contrôle réel sur le fonctionne
 
 ## Si vous êtes administrateur ou décideur politique en éducation
 
-**La version courte.** Avant de consacrer une somme importante à l'IA, identifiez le problème éducatif que vous cherchez à résoudre et la manière dont vous déterminerez si vous l'avez résolu. Envisagez aussi la possibilité qu'autre chose que l'IA constitue un meilleur investissement.
+### Fiche pour les administrateurs et décideurs politiques qui prennent des décisions sur l'IA
+
+**La version courte.** Si tout le monde dans votre établissement utilisait l'IA deux fois plus souvent l'an prochain, considéreriez-vous cela comme une réussite ? Décidez quel résultat étudiant vous voulez améliorer. Essayez un petit projet pilote et comparez-le avec l'aide que les étudiants reçoivent déjà.
+
+**Si les étudiants ne reçoivent pas d'aide, cherchez pourquoi.** Un agent conversationnel disponible à minuit pourrait aider un étudiant qui travaille le soir. Il fera peut-être très peu pour quelqu'un qui ne se rend pas compte qu'il prend du retard.
+
+**Avant d'adopter, d'imposer ou de renouveler un outil**
+
+- **Comparez les façons de résoudre le même problème.** Que permettrait d'acheter la même somme en heures de tutorat, en accompagnement académique, en supports accessibles ou en temps d'enseignement pour améliorer les cours ? Tenez compte de la formation, du soutien technique et du temps consacré à corriger des erreurs.
+- **Demandez ce qui s'est amélioré et pour qui.** Demandez une comparaison avec ce que font les étudiants actuellement. Regardez l'apprentissage ultérieur, l'achèvement des études et l'accès à l'aide. Cherchez qui a cessé d'utiliser le service et pourquoi.
+- **Mettez votre politique à l'épreuve de décisions réelles.** Demandez séparément aux étudiants, aux enseignants et aux conseillers si traduire des consignes, réviser un brouillon et générer une solution sont autorisés. Si leurs réponses diffèrent, donnez des exemples et précisez qui décide.
+- **Donnez aux étudiants un moyen de contester les erreurs.** Dans une [[ai-scoring-language-bias-physics|étude portant sur 116 explications de physique]], les 11 approches automatisées avaient tendance à sous-estimer la compréhension lorsque les étudiants s'exprimaient moins clairement. Vérifiez les erreurs entre les groupes. Désignez une personne capable de renverser une décision à temps pour qu'elle compte.
+- **Protégez l'accès et la vie privée.** Cherchez ce qui est enregistré, qui peut le voir et ce qui se passe lorsque des étudiants ne peuvent pas payer, ne peuvent pas utiliser l'interface ou refusent de fournir des informations personnelles. Proposez un autre moyen d'obtenir la même aide sans pénalité ni attente plus longue.
+
+**Convenez d'une raison de changer de cap avant de commencer.** Par exemple : « Si nous obtenons des réponses plus rapides mais que moins d'étudiants voient leur problème résolu avant l'échéance, nous rétablirons le personnel en soirée. » Donnez aux étudiants une voix dans cette décision.
 
 ### Supposez que vous disposiez de \$100,000 supplémentaires pour améliorer la réussite des étudiants.
 
@@ -858,7 +958,23 @@ Un investissement dans la capacité des enseignants à concevoir des expérience
 
 ## Si vous menez des recherches en éducation
 
-**La version courte.** Nous aurions bien besoin de davantage de recherches sur la manière dont les gens apprennent, développent une expertise, changent de comportement et interagissent les uns avec les autres dans des environnements impliquant l'IA. Il existe déjà pas mal d'études montrant que l'IA peut générer quelque chose.
+### Fiche pour les chercheurs qui étudient si l'IA améliore l'apprentissage
+
+**La version courte.** Les étudiants pourraient-ils remettre de meilleurs travaux, obtenir de meilleures notes et déclarer avoir davantage appris, tout en apprenant moins ? Incluez une tâche qui montre ce que les étudiants savent faire avec ce qu'ils ont appris une semaine ou un mois plus tard.
+
+Dans une [[generative-ai-guardrails-harm-learning|expérience en mathématiques au lycée]], les élèves utilisant un agent conversationnel généraliste ont mieux réussi pendant l'entraînement et moins bien réussi à un examen sans assistance que les élèves sans IA. Dans [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|deux leçons de physique universitaire]], les étudiants utilisant un tuteur spécialement conçu ont obtenu des gains immédiats plus importants que les étudiants d'une classe en apprentissage actif. Quelle étude nous dit si l'IA fonctionne ?
+
+Aucune des deux ne répond à cette question de manière générale. Ce qui m'intéresserait davantage, c'est *ce que les étudiants et les enseignants ont fait différemment* et la manière dont cela pourrait expliquer les résultats.
+
+**Questions à trancher avant de recueillir des données**
+
+- **Quelle compétence étudiez-vous ?** Distinguez le fait de faire le travail seul, celui de bien le faire avec l'IA et celui de reconnaître quand il faut mettre l'IA en doute. Chacun appelle une évaluation différente.
+- **Que comparez-vous ?** Si un seul groupe bénéficie de pratique, d'indices et d'occasions de réviser, vous comparez deux approches pédagogiques. Ajoutez un groupe bénéficiant d'un soutien similaire si vous voulez isoler ce qu'apporte l'IA.
+- **Que s'est-il réellement passé ?** Documentez le modèle, les consignes, le matériel et l'implication des enseignants. Examinez comment les étudiants ont demandé de l'aide, utilisé la rétroaction ou écarté des conseils. Deux étudiants ayant accès au même outil peuvent avoir vécu des expériences très différentes.
+- **Qu'est-ce qui a duré ?** Incluez une tâche inconnue et une vérification différée. Si l'objectif est la collaboration avec l'IA, incluez des situations où ses suggestions sont plausibles mais fausses.
+- **Quelle expérience manque ?** Cherchez des différences selon les connaissances préalables et l'accès. Rendez compte de qui a abandonné et du degré d'incertitude des estimations. Protégez la vie privée lorsque vous rendez compte de petits groupes.
+
+**Avant de soumettre l'article**, remplacez « l'IA a amélioré l'apprentissage » par une phrase qui nomme les apprenants, l'activité, la comparaison, ce qui s'est amélioré, le moment où vous l'avez mesuré et l'aide disponible.
 
 ### Que serait-on en droit de conclure de votre étude ?
 
@@ -888,7 +1004,7 @@ Considérez les distinctions suivantes.
 | La métacognition | L'amélioration perçue | L'exactitude des prédictions sur sa propre performance |
 | L'engagement | Les clics, les messages et le temps passé sur la tâche | Les explications, les révisions, les questions et le raisonnement |
 | L'[[ai-feedback-quality|efficacité de la rétroaction]] | La qualité de la rétroaction générée | La manière dont les apprenants utilisent la rétroaction et réussissent ensuite |
-| La [[creativity|créativité]] | La qualité d'un produit généré | La production autonome d'idées et la diversité des solutions ultérieures |
+| La [[creativity]] | La qualité d'un produit généré | La production autonome d'idées et la diversité des solutions ultérieures |
 | Le développement professionnel des enseignants | La participation et la satisfaction | Les changements de [[pedagogy|pratiques pédagogiques]] et d'[[student-experience|expérience étudiante]] |
 | L'équité | La performance moyenne | Les différences de bénéfices, d'erreurs et d'accès entre les groupes |
 

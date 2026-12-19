@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibilité
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners, ai-inclusive-equitable-teaching]
 type: concept
 foundations: [learning-design]
@@ -10,10 +10,14 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -30,8 +34,10 @@ ai_assist:
     role: translation
     date: "2026-12-17"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
+connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education, ocr-handwriting-recognition]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026, teach-access-ai-accessibility-higher-education-2025]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -69,7 +75,11 @@ Une vidéo dotée de sous-titres exacts et d'une transcription correctement bali
 
 **Études sur les politiques publiques et les aménagements.** **[[shin-ai-policies-sld-2026|Shin et al.]]** analysent des documents américains de politique publique relatifs à l'IA pour mettre au jour un vide d'orientation concernant les élèves présentant des troubles spécifiques de l'apprentissage, et proposent des aménagements et des recommandations de [[educational-policy-ai|politique publique]] fondés sur l'[[assistive-technology|Assistive Technology Act]] et sur l'IDEA. **[[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]** réalisent une méta-analyse de 29 études portant sur des interventions fondées sur l'IA auprès d'élèves handicapés, et constatent un effet positif moyen sur les [[learning-gains|résultats d'apprentissage]] (g = 0.588) — tout en soutenant que l'IA doit faire davantage que garantir l'accessibilité : elle doit permettre une participation [[agentic-ai|agente]].
 
-**Interdictions excessivement larges de l'IA et transcription assistive.** **[[wright-transcription-not-generation-2026|Wright (2026)]]** soutient que les interdictions générales de « l'usage de l'IA » sont excessivement inclusives, parce qu'elles ne distinguent pas la transcription de la parole en texte et l'OCR de la rédaction générative : les technologies de reconnaissance convertissent le format d'un contenu que l'élève a déjà produit, au lieu de produire un contenu nouveau, alors qu'une politique rédigée autour de l'identité de la plateforme englobe les deux de la même manière. Les élèves présentant des troubles affectant le contrôle de la motricité fine, la lisibilité de l'écriture manuscrite ou la précision de la frappe — notamment les troubles du spectre de l'autisme, la dyspraxie, l'infirmité motrice cérébrale et les troubles musculosquelettiques dus à des mouvements répétitifs — ont compté sur des outils autonomes de dictée vocale et d'OCR, et plusieurs signalements laissent penser que des produits autonomes de dictée vocale ont été abandonnés ou dégradés, laissant à la transcription assistée par l'IA le soin de combler ce manque fonctionnel. Traiter cette substitution comme une faute soulève des inquiétudes d'équité au regard de l'obligation d'aménagements raisonnables prévue par l'Equality Act 2010 au Royaume-Uni, de l'obligation préventive du Public Sector Equality Duty, de l'Americans with Disabilities Act aux États-Unis et du Disability Discrimination Act 1992 en Australie, bien que l'article n'affirme pas que cette qualification ait été mise à l'épreuve devant une juridiction. Il relève que l'intersection du handicap, des technologies d'assistance et des politiques de lutte contre les mauvais usages de l'IA reste insuffisamment explorée, que l'ampleur de ce déplacement n'est pas mesurée, et que cette même imprécision produit un risque différentiel de faux positifs, puisque les détecteurs interprètent le texte à faible perplexité des rédacteurs non natifs de l'anglais comme une production machinique. L'exposition juridique que crée cette inclusion excessive est cartographiée sur [[legal-issues-and-risks|la page Questions juridiques et risques]].
+**Les étudiants peuvent-ils lire le scan dans l'ordre prévu ?** Après avoir utilisé l'[[ocr-handwriting-recognition|reconnaissance optique de caractères (OCR)]] sur un document à deux colonnes, écoutez-le avec un lecteur d'écran. La première phrase se prolonge-t-elle dans la colonne voisine ? Vérifiez que les étudiants savent quelles consignes vont avec quelle question.
+
+**Interdictions excessivement larges de l'IA et transcription assistive.** **[[wright-transcription-not-generation-2026|Wright (2026)]]** soutient que les interdictions générales de « l'usage de l'IA » sont excessivement inclusives, parce qu'elles ne distinguent pas la transcription de la parole en texte et l'OCR de la rédaction générative : les technologies de reconnaissance convertissent le format d'un contenu que l'élève a déjà produit, au lieu de produire un contenu nouveau, alors qu'une politique rédigée autour de l'identité de la plateforme englobe les deux de la même manière. Les élèves présentant des troubles affectant le contrôle de la motricité fine, la lisibilité de l'écriture manuscrite ou la précision de la frappe — notamment les troubles du spectre de l'autisme, la dyspraxie, l'infirmité motrice cérébrale et les troubles musculosquelettiques dus à des mouvements répétitifs — ont compté sur des outils autonomes de dictée vocale et d'OCR, et plusieurs signalements laissent penser que des produits autonomes de dictée vocale ont été abandonnés ou dégradés, laissant à la transcription assistée par l'IA le soin de combler ce manque fonctionnel.
+
+Traiter cette substitution comme une faute soulève des inquiétudes d'équité au regard de l'obligation d'aménagements raisonnables prévue par l'Equality Act 2010 au Royaume-Uni, de l'obligation préventive du Public Sector Equality Duty, de l'Americans with Disabilities Act aux États-Unis et du Disability Discrimination Act 1992 en Australie, bien que l'article n'affirme pas que cette qualification ait été mise à l'épreuve devant une juridiction. Il relève que l'intersection du handicap, des technologies d'assistance et des politiques de lutte contre les mauvais usages de l'IA reste insuffisamment explorée, que l'ampleur de ce déplacement n'est pas mesurée, et que cette même imprécision produit un risque différentiel de faux positifs, puisque les détecteurs interprètent le texte à faible perplexité des rédacteurs non natifs de l'anglais comme une production machinique. L'exposition juridique que crée cette inclusion excessive est cartographiée sur [[legal-issues-and-risks|la page Questions juridiques et risques]].
 
 **La résistance à la machine a un coût en [[reading-education|lisibilité]].** Les superpositions de bandes ont le plus dégradé l'extraction (+35,9 % d'erreur sur les caractères, +38,3 % d'erreur sur les mots), mais quatre experts en typographie et en design ont jugé les bandes verticales lisibles, tandis que les bandes diagonales déformaient les lettres et étaient jugées illisibles, et la variation extrême d'opacité n'aidait qu'à des intensités qui nuisaient aussi à la lisibilité humaine ([[airri-machine-resistant-reading-interface-2026|Salaun et al. (2026)]]).
 

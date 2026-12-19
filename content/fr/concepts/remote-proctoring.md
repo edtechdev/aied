@@ -1,7 +1,7 @@
 ---
 title: Surveillance à distance des examens
 created: "2026-08-20T04:50:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning]
 assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
@@ -11,6 +11,10 @@ confidence: high
 connected_concepts: [anxiety-and-stress, academic-integrity, summative-assessment, assessment, automated-assessment, online-teaching-and-learning, ai-misuse-learning-harm, privacy, equity-in-ai-education, digital-divide, student-experience, trust, governance, legal-issues-and-risks, higher-ed]
 connected_articles: [corbin-ai-glasses-wearable-ai-assessment-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, biology-degree-integrity-genai-cheating-2026, harerimana-remote-proctoring-nursing-scoping-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, chibwinja-agentic-ai-exam-proctoring-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -25,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/remote-proctoring
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 contributors: [editor]
 ---
 
@@ -73,6 +77,7 @@ La surveillance à distance existe sur un spectre. La **surveillance en ligne** 
 - **Les enseignants ne voient aucun bénéfice à la surveillance d'examens passés hors de la classe.** [[biology-degree-integrity-genai-cheating-2026|Chan et coll. (2026)]] ont enquêté auprès de 56 enseignants (47% de taux de réponse) d'un département de [[biology-education|biologie]] après avoir codé les 38 syllabus de tous ses cours obligatoires fondamentaux, et leur ont demandé de noter chaque catégorie de travaux notés qu'ils utilisent selon sa vulnérabilité à la malhonnêteté académique (0 = minimalement à 4 = hautement vulnérable). Les examens hors de la classe, surveillés et non surveillés, ont été notés de manière *identique* à une médiane de 3 (modérément vulnérables), tandis que les examens en présentiel surveillés étaient la seule catégorie notée minimalement vulnérable (médiane de 0) et étaient significativement moins vulnérables que toutes les autres catégories (p_adj < 0,01). Parce que des navigateurs verrouillés étaient disponibles pour les examens hors de la classe, le résultat traduit une perception selon laquelle les outils n'ont pas réduit l'exposition — ce qui concorde avec les preuves de la revue ci-dessus, selon lesquelles la surveillance en ligne n'est efficace que de manière inégale, et avec les coûts documentés en matière d'anxiété, de confidentialité et de fausses accusations, qui rendent l'arbitrage contesté. Les enjeux sont visibles dans la comptabilité des points de la même étude : les examens hors de la classe portaient en moyenne 54,2% de la note dans les cours en présentiel qui les utilisaient et 59,2% dans les cours en ligne, où chaque offre de cours s'appuyait sur eux.
 - Une revue de portée de la surveillance à distance dans l'[[nursing-education|soins infirmiers]] en matière d'[[assessment|évaluation des étudiants]] cartographie un spectre de modalités plutôt qu'une pratique unique — surveillance humaine en direct (ProctorU), surveillance par extension de navigateur et IA avec webcam, microphone et signalement de comportements (Honorlock), contrôle par webcam et navigateur verrouillé (Respondus Monitor), une application mobile de surveillance déployée institutionnellement, et ordinateurs de bureau fixes de centre de test sous surveillance centrale — et soutient que la diversité traduit des disparités d'infrastructures et de capacités institutionnelles plutôt qu'une norme partagée. Six études seulement remplissaient ses critères d'inclusion (1 567 étudiants en soins infirmiers aux États-Unis, au Royaume-Uni, en Afrique australe et en Égypte), et aucune n'a été publiée avant 2021. Ce que la revue établit, c'est que la surveillance produit des *perceptions* de dissuasion et une lourde charge de revue pour le corps professoral : l'accord de 98 à 100% selon lequel la surveillance par webcam et les navigateurs verrouillés dissuadent la triche est [[self-report-measures|auto-déclaré]] et provient d'un seul programme de praticiens infirmiers diplômés, les alertes IA à haut risque étaient rares, ne dépassant pas 5%, mais les alertes mineures fréquentes produisaient des faux positifs exigeant une revue coûteuse en temps, et des chargés de cours sud-africains ont rendu compte d'une malhonnêteté persistante sous contrôle actif. La seule étude comparative de performance va dans l'autre sens — une cohorte surveillée en présentiel a obtenu des scores significativement plus élevés au HESI Exit Exam et en préparation au NCLEX que la cohorte ProctorU — et la revue traite le lien entre surveillance et apprentissage plus honnête comme une question ouverte plutôt que comme un bénéfice établi. ([[harerimana-remote-proctoring-nursing-scoping-2026|Harerimana et al., 2026]])
 - **Un examen surveillé et en présentiel a tout de même produit 44,2% d'étudiants à haut risque.** Dans un cours d'[[cs-education|introduction à la programmation]] d'une université publique turque, 23 des 52 étudiants de première année ont été étiquetés à haut risque à partir des journaux d'examen enregistrant des événements de copie, de perte de focus et de clic droit, bien que l'examen fût surveillé et passé dans un laboratoire informatique ; la même étude prédit ce risque à partir des traces du LMS en début de semestre plutôt qu'à partir du comportement pendant l'examen. ([[akcapinar-ai-cheating-risk-lms-prediction-2026|Akçapınar, 2026]])
+- **La coordination agentique est proposée comme une couche de supervision, non comme un remplacement du jugement humain.** Chibwinja et Mtonga (2026) examinent les données probantes sur la surveillance par IA et proposent un modèle à quatre couches dans lequel des agents de surveillance spécialisés, un agent d'accessibilité et d'équité, et un agent orchestrateur préparent des preuves pour des surveillants humains, qui conservent l'autorité de décision finale. La revue note que les alertes automatisées peuvent lire à tort des aménagements ou des défaillances de connectivité comme des fautes, et que la surveillance agentique reste non testée dans de vrais examens ([[chibwinja-agentic-ai-exam-proctoring-2026|Chibwinja et Mtonga, 2026]]).
 
 ## Directions recommandées
 

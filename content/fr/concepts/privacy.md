@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "La vie privée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy, ai-monitoring-student-data, ai-tutor-memory]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -10,9 +10,13 @@ ethics: [equity-in-ai-education, ethics]
 level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
-connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
+connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success, ocr-handwriting-recognition]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026, ironsi-emotional-data-privacy-ai-elt-2026, karran-multi-stakeholder-responsible-ai-2025]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -35,7 +39,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/privacy
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 contributors: [editor]
 ---
 
@@ -105,6 +109,7 @@ Les contextes du [[k-12|primaire et du secondaire]] exigent des garanties de pro
 
 - **Traiter la vie privée comme une exigence de conception, non une réflexion politique après coup.** L'exemple de [[teachlm-post-training-llms-education|TeachLM]] montre que le consentement, l'anonymisation et le traitement sécurisé des données peuvent être intégrés au pipeline de données lui-même — un modèle pour sourcer éthiquement les données authentiques qui rendent les [[intelligent-tutoring|tuteurs d'IA]] efficaces.
 - **Concevoir pour la minimisation des données.** Privilégiez les approches qui ne collectent que ce que l'adaptation exige (IA en périphérie ou fédérée, traitement sur l'appareil) plutôt que d'accumuler par défaut les données d'interaction. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati et coll. (2026)]] en démontrent une forme fédérée concrète pour le [[cognitive-diagnosis|diagnostic cognitif]] : plusieurs API commerciales de [[llm|grands modèles de langue]] collaborent au diagnostic tout en ajoutant localement un bruit de confidentialité différentielle ε-local à la prédiction de chaque modèle avant agrégation, si bien qu'aucun fournisseur ne voit les données brutes des étudiants — une architecture préservant la vie privée qui maintient fonctionnel le [[intelligent-tutoring|tutorat par IA]] sans centraliser les trajectoires sensibles des apprenants. L'apprentissage fédéré permet aussi une **analytique interinstitutionnelle sans partage de données** : [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et coll. (2026)]] entraînent un modèle de risque académique multitâche à travers les institutions par agrégation fédérée, si bien que les données brutes des apprenants restent en local et que seuls les paramètres du modèle sont partagés — une alternative collaborative et préservant la vie privée à l'[[learning-analytics|analytique de l'apprentissage]] centralisée, qui préserve la souveraineté des données tout en capturant les motifs interinstitutionnels.
+- **Limiter ce qu'un tuteur peut voir.** Pour la [[ocr-handwriting-recognition|reconnaissance de l'écriture manuscrite]], laissez l'étudiant recadrer une photo sur le problème pour lequel il demande de l'aide. Une vue complète de la caméra peut inclure un nom, le papier d'un autre étudiant ou une note privée. Vérifiez séparément ce qui advient de la photo, du texte extrait et de tout enregistrement des traits de stylo.
 - **Supprimer l'identité plutôt que la gérer.** [[intelligent-tutoring|AI Tutor Pro]] est conçu pour que les étudiants n'aient besoin d'aucun compte et ne laissent aucun profil : le modèle de confidentialité est un choix de conception qui élimine le risque d'identité au lieu de le gouverner après coup ([[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]). La plupart des conseils sur la vie privée demandent aux institutions d'auditer, de minimiser et de recueillir le consentement ; il s'agit de l'alternative structurelle moins coûteuse, applicable partout où un outil n'a pas besoin de savoir qui est l'apprenant.
 - **Désidentifier la vidéo, pas seulement l'enregistrement.** La caricaturisation en temps réel du flux de chaque étudiant pendant des discussions sur des sujets sensibles augmentait le ton émotionnel exprimé tout en supprimant le visage identifiable, une conception du côté de la capture qui préserve un signal d'[[learning-analytics|analytique de l'apprentissage]] qu'un formulaire de consentement ne fournit pas ([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson et Worsley, 2026]]).
 - **Choisir le mode d'hébergement avant la pédagogie.** Wells (2026) a mené un pilote d'assistant de recherche en sociologie sur un Copilot sous licence universitaire plutôt qu'un chatbot public, afin que le travail des étudiants demeure dans l'environnement Microsoft 365 de l'institution, et a conditionné l'accès à un module de formation de cinq unités et à un quiz de cinq items à 80 % de réussite ([[wells-genai-research-assistant-sociology-2026|Wells (2026)]]). Le contrôle de confidentialité et le seuil de compétence ont été livrés comme une seule décision de déploiement.

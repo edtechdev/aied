@@ -1,7 +1,7 @@
 ---
 title: Arts et enseignement des médias
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -11,10 +11,14 @@ confidence: medium
 audience: [instructors, learners, instructional designers, curriculum designers]
 level: [higher ed]
 translation_of: concepts/arts-and-media-education
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T04:12:50-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -32,7 +36,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [creativity, design-thinking, generative-ai, project-based-learning, embodied-learning, authentic-assessment, ai-literacy, equity-in-ai-education, virtual-and-augmented-reality, discipline-specific-aied, design-education, music-education, humanities-education]
-connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026]
+connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, luminote-llm-vr-stage-lighting-education-2026, playing-bias-epistemic-games-text-to-image-2026, zhu-creative-agency-trust-genai-art-2026, chasanidou-ai-literacy-steam-review-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -50,6 +54,8 @@ connected_articles: [project-based-digital-storytelling-art-design-2026, t2i-com
 Ce que ces disciplines partagent, c'est l'atelier ou la salle de répétition comme cadre d'apprentissage, avec un artefact fabriqué et le processus qui le sous-tend comme objet d'évaluation. L'IA entre sous plusieurs formes : un générateur d'images dans l'atelier d'architecture et de design d'intérieur, un outil de composition et d'analyse en musique, un partenaire spatial à l'intérieur d'environnements immersifs, un notateur automatisé d'analyses écrites, et — en éclairage de scène — une aide destinée à l'enseignant qui transforme une intention pédagogique parlée en démonstrations exécutables. Les sections ci-dessous retracent ce que les études rapportent, puis en dégagent les questions transverses du métier, de l'évaluation et de l'accès.
 
 La discipline elle-même est l'enseignement des arts d'atelier et du spectacle, plus étroite que ses voisines. La [[discipline-specific-aied|spécificité disciplinaire en IAEd]] porte l'argument général selon lequel la recherche sur l'[[ai-education|IA en éducation]] doit être consciente du domaine dans toutes les matières ; ce qui est spécifique à la fabrication est le sujet. La [[creativity|créativité]] couvre le construit cognitif partout où il apparaît, y compris la pensée divergente, le risque d'homogénéisation d'une assistance fondée sur un seul modèle, la protection de l'acte génératif de l'apprenant, et son rôle en [[math-education|mathématiques]] et en codage créatif ; l'éducation artistique couvre les disciplines dans lesquelles la production créative *est* le [[curriculum-design|programme]]. La [[design-thinking|pensée design]] couvre l'idéation et la formulation de problèmes centrée sur l'utilisateur comme pédagogie générale ; l'éducation en atelier couvre les ateliers où ce processus est enseigné, encadré et jugé. L'[[humanities-education|enseignement des lettres et sciences humaines]] traite l'interprétation, la paternité et l'argumentation dans des champs centrés sur le texte et compte les arts parmi ses domaines constitutifs ; l'enseignement des arts et des médias les extrait de ce cadre interprétatif et les centre sur la pratique matérielle, spatiale, sonore et performative. Le [[design-education|design]] découpe la moitié professionnelle de ce même territoire et possède désormais les ateliers d'architecture, spatiaux et d'intérieur, l'argument de la critique d'atelier, l'étude GenARch XR, l'étude [[longitudinal-research|longitudinale]] d'atelier et le cas de formation professionnelle en design d'intérieur. Ce qui reste ici, ce sont l'art visuel, les médias numériques et la technologie de la performance. Les arts d'atelier et du spectacle partagent la fabrication comme trait définitoire. L'enseignement du design suit au contraire le pipeline de formation plus étroit destiné aux concepteurs de produits, de services, d'interaction, d'intérieur et d'architecture — [[eportfolio|évaluation par portfolio]], attentes d'accréditation, [[career-development-and-readiness|employabilité]]. Il traite aussi le processus d'atelier derrière un artefact, plutôt que l'artefact lui-même, comme l'objet d'évaluation.
+
+La frontière entre les arts comme matière et les arts comme service est aussi un résultat empirique. Dans une revue systématique de 32 études STEAM, [[chasanidou-ai-literacy-steam-review-2026|Chasanidou et al. (2026)]] ont constaté que l'apprentissage par les arts était présent dans la plupart des interventions mais rarement évalué comme un résultat distinct, les arts soutenant généralement des objectifs STIM ou d'IA. Ce schéma laisse ouverte la question centrale du champ : quand la fabrication est une voie vers une autre matière, quelles preuves restent que les arts eux-mêmes ont été enseignés ?
 
 ## Arts visuels, génération d'images et médias numériques
 

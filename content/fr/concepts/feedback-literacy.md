@@ -1,7 +1,7 @@
 ---
 title: "Littératie en rétroaction"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -14,6 +14,10 @@ confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [yu-ai-recommendation-disagreement-revision-2026, ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026, nguyen-human-ai-collaborative-assessment-transfer-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -36,7 +40,7 @@ ai_assist:
     agent: hermes-agent
 translation_of: concepts/feedback-literacy
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-source_updated: "2026-12-17T09:30:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -96,6 +100,8 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 L'IA fait évoluer la rétroaction dans deux directions qui renforcent l'une et l'autre les enjeux de la littératie en rétroaction. Premièrement, l'IA accroît considérablement le *volume et l'immédiateté* de la rétroaction ([[ai-feedback-quality|qualité de la rétroaction par IA]], [[feedback|boucle de rétroaction]]), si bien que les étudiants se trouvent confrontés à une quantité bien plus grande de rétroactions qu'ils doivent trier et évaluer. Deuxièmement, la rétroaction générée par l'IA comporte des risques spécifiques — inexactitude, [[hallucination-risk|hallucination]], et « illusion de la maîtrise » — qui exigent des compétences de [[critical-thinking|pensée critique]] et une vigilance face à la dépendance excessive et à la [[llm-fallacy-misattribution|mauvaise attribution]]. La littératie en rétroaction devient donc une composante centrale de [[ai-literacy|la littératie en IA]] : savoir non seulement comment formuler à une IA une demande de rétroaction, mais comment juger si cette rétroaction mérite d'être exploitée, et comment la convertir en apprentissage réel plutôt qu'en simple achèvement de la tâche.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman et ses collègues (2026)]] ajoutent une exigence supplémentaire à cette liste. Dans leur étude en atelier, les étudiants ne géraient pas une seule source de rétroaction mais un réseau : ils mettaient en balance les commentaires de l'enseignant, les productions de l'IA, les grilles, les supports de cours et les pairs, et lorsque la rétroaction humaine tardait, ils poursuivaient avec l'IA comme solution d'attente, en révisant plus tard si celle-ci les avait égarés. Les auteurs suggèrent que les étudiants peuvent se comporter comme leur propre « humain dans la boucle » en gérant ces relations, de la tâche granulaire jusqu'à la trajectoire d'ensemble, ce qui constitue lui-même une capacité de littératie en rétroaction. Leur avertissement est que ce sont les commentaires enseignants maigres ou tardifs qui poussent les étudiants vers des sources non vérifiées.
+
+- **La qualité de l'évaluation suivait deux voies distinctes.** Nguyen (2026) a suivi 556 étudiants universitaires sur trois vagues et a constaté qu'une qualité plus élevée de l'évaluation collaborative humain-IA était associée à une littératie en rétroaction plus forte, elle-même associée à l'apprentissage autorégulé et à un transfert perçu et objectivement mesuré. La même note de qualité était aussi associée à une moindre dépendance excessive à l'IA. Le dispositif est observationnel, si bien que ces associations restent un modèle testable plutôt qu'une preuve d'effet ([[nguyen-human-ai-collaborative-assessment-transfer-2026|Nguyen, 2026]]).
 
 ## Connexions avec les concepts voisins
 

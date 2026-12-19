@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -11,9 +11,13 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 contributors: [editor]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-15T20:30:00-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash
     role: revision
     date: "2026-09-22"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, trust-reliance-overreliance-experiment-2024, vals-ai-teen-conversation-safety-2026]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, trust-reliance-overreliance-experiment-2024, vals-ai-teen-conversation-safety-2026, kimura-verbatim-ai-output-submission-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -71,6 +75,7 @@ L'ordre du jugement compte autant que l'habitude. Dans une expérience de superv
 - **L'ajustement aux enjeux :** appliquer davantage de scrutin là où les erreurs coûtent cher (travaux remis, affirmations médicales ou juridiques) et moins là où elles sont bénignes.
 - **La surveillance métacognitive :** suivre quand et pourquoi l'on fait excessivement confiance, ce qui relie le calibrage à la [[metacognition|métacognition]] et à l'[[self-regulated-learning|apprentissage autorégulé]].
 - Le calibrage a aussi un budget. Dans sept entretiens et 331 commentaires libres, les étudiants intégraient le coût de la vérification à la tâche plutôt que de juger les enjeux de l'erreur une fois la production arrivée. L'IA gagnait sa place là où le résultat pouvait être vérifié rapidement : un format de référence, une correction grammaticale, une erreur de compilation. Une étudiante a abandonné l'outil, disant qu'elle ne pouvait pas savoir si ses informations étaient vraies. Lorsque la vérification coûtait autant que la tâche, le temps gagné s'annulait et l'outil restait inutilisé. Ce que les étudiants évaluaient était le coût de la vérification, non celui de l'erreur, si bien que décliner l'outil est un verdict de calibrage plutôt qu'un manque de cran ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+- **Comparer des outils n'est pas vérifier.** Parmi 535 étudiants universitaires japonais, comparer fréquemment les productions entre outils d'IA était indépendamment associé à des probabilités plus élevées de soumettre une production d'IA non modifiée, et les étudiants qui faisaient confiance et comparaient ont soumis mot pour mot dans 47,8 % des cas, contre 13,8 % parmi ceux qui ne faisaient pas confiance et comparaient rarement ([[kimura-verbatim-ai-output-submission-2026|Kimura & Ishikawa, 2026]]).
 
 ### Où se situe réellement la limite de la dépendance
 

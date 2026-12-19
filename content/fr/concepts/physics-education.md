@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement de la physique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -12,10 +12,14 @@ level: [higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/physics-education
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T09:52:53-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -92,6 +96,8 @@ La formulation de problèmes fait de l'apprenant l'auteur du problème : 76% des
 **Les cadres de conception pédagogique pour l'enseignement augmenté par l'IA.** **[[airis-cognitively-activated-ai-physics-2026|Kuhn et coll.]]** proposent le cadre **AIRIS** (Activate–Inquire–Reflect with Intelligent Support) — une structure en trois phases pour un usage cognitivement activé de l'IA en physique : les étudiants prédisent et esquissent les résultats attendus avant l'IA (Activate), délèguent à l'IA les étapes computationnelles et représentationnelles tout en comparant de façon critique sa sortie à leurs propres prédictions (Inquire), puis interprètent, vérifient la cohérence entre représentations et réfléchissent à ce que l'IA a apporté (Reflect). Fondé sur l'[[self-regulated-learning|apprentissage autorégulé]], la théorie de la [[cognitive-load-theory|charge cognitive]], les représentations externes multiples et la [[human-ai-collaboration|collaboration humain-IA]], il pose le défi central comme relevant de la [[learning-design|conception pédagogique]] plutôt que de la tricherie ou du choix d'outil, et appelle à des expériences en « condition de retrait » testant si l'apprentissage survit au retrait du soutien de l'IA.
 - **Enseigner la critique des solutions d'IA avec une [[rubrics|grille]].** Vingt-quatre groupes de travaux pratiques de physique introductifs qui ont critiqué une solution d'IA avec une [[reflection|réflexion]] guidée par MAPS ont identifié une intégration numérique escamotée, une notation non définie et des tracés qualitatifs au lieu de quantitatifs, tandis que les groupes qui ne faisaient que résoudre un problème connexe acceptaient la sortie polie ou la rejetaient au nom de leurs propres idées fausses ([[probing-ai-generated-physics-solutions-2026|Borse et coll. (2026)]]).
 - **Les préconceptions sur l'énergie décident si l'IA devient une conversation conceptuelle ou un annuaire.** [[wang-genai-metacognitive-prompting-preconceptions-2026|Wang et coll. (2026)]] ont fait passer quatorze groupes d'enseignants en formation initiale par les formes et la conservation de l'énergie dans Go-Lab, avec un agent conversationnel [[metacognition|métacognitif]] disponible à la demande. Les groupes dont les membres avaient répondu différemment à un pré-test sur l'énergie posaient les mêmes types de questions que les groupes assortis, mais plaçaient la négociation des requêtes à l'IA au centre de leur réseau d'interaction et maintenaient une évaluation positive ou neutre de ses réponses, tandis que les groupes assortis suivaient un chemin linéaire d'interrogation puis de lecture. La confusion conceptuelle atteignait f = 87 contre 36, avec une couverture des cas de 88,9 % contre 57,1 %.
+
+**Un cadre de restructuration à trois niveaux pour la physique universitaire.** Ma et al. situent l'intégration de l'IA à trois niveaux : ajuster les méthodes d'enseignement avec des outils d'efficacité, réorganiser les processus d'enseignement pour que le temps de classe libéré soit consacré à la discussion, et réexaminer les objectifs d'enseignement vers la modélisation, le raisonnement qualitatif et l'évaluation critique des solutions d'IA. S'appuyant sur la [[constructivist|théorie constructiviste de l'apprentissage]], la [[cognitive-load-theory|théorie de la charge cognitive]] et le [[tpack|TPACK]], les auteurs soutiennent que l'effet de retour de l'évaluation ramènera les niveaux supérieurs en arrière à moins que les examens ne changent aussi ; le cadre est une proposition, non une intervention testée ([[ma-ai-college-physics-restructuring-2026|Ma et al., 2026]]).
 
 **La vidéo générative comme données expérimentales synthétiques.** [[genai-video-engineering-physics-workflow-2026|Alvarado-Cruz et coll. (2026)]] génèrent des scénarios vidéo avec PixVerse, Grok Imagine et Pippit pour trois régimes de force de résistance — frottement constant, traînée linéaire et traînée quadratique — en extraient la cinématique avec l'outil [[open-source|libre]] Tracker, et ajustent les modèles analytiques par moindres carrés non linéaires. Les données synthétiques concordaient avec les équations classiques du mouvement et retrouvaient des paramètres physiquement signifiants, et le constat pratique récurrent est que la spécificité de l'invite gouverne la cohérence physique : des descriptions plus détaillées produisaient des dynamiques plus cohérentes. Le flux de travail reflète la pratique expérimentale de la construction du modèle à la validation [[quantitative-research|quantitative]], et recadre la [[prompt-engineering|formulation d'invite]] comme une étape de la conception expérimentale plutôt qu'un commodité. Ce qu'il ne démontre pas encore, c'est l'apprentissage : la validation ici est l'accord entre le mouvement généré et les modèles des auteurs, et non le jugement de mesure des étudiants, si bien que l'approche hérite de la question de [[assessment-validity|validité]] que toute donnée générée utilisée comme preuve doit affronter.
 

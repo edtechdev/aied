@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de l'ingénierie"
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -14,6 +14,10 @@ confidence: high
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
 connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026, olanipekun-ai-construction-education-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -32,7 +36,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/engineering-education
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T09:52:53-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -65,6 +69,7 @@ La recherche sur l'enseignement de l'ingénierie est distinctive parce qu'elle s
 - **Intégrer l'IA dans la discipline, et non à côté d'elle :** un [[curriculum-design|programme]] d'ingénierie thermique par projets a plié l'apprentissage automatique dans les sujets thermiques existants, aux niveaux introductif, appliqué et avancé, plutôt que d'ajouter des cours d'informatique, et des [[undergraduate-education|étudiants de premier cycle]] ne satisfaisant qu'aux exigences d'entrée minimales ont produit des projets plus faibles que leurs pairs de troisième cycle ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
 - **Le [[intelligent-tutoring|tutorat par l'IA]] et la rétroaction pour les cours d'ingénierie [[quantitative-research|quantitatifs]] :** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] présentent Arthur, un assistant d'enseignement par l'IA qui délivre une rétroaction personnalisée en temps réel sur des questions à formule calculée dans un cours d'économie de l'ingénierie de premier cycle — un domaine où des solutions manuscrites et non structurées ont jusqu'ici bloqué le soutien de l'IA. Son pipeline complet de cycle de vie (curation de soumissions manuscrites déjà notées, augmentation de [[machine-learning|données]] par masquage aléatoire, ossatures de diagnostic XGBoost par question, et interface web de banque de questions fondée sur le dialogue) offre une voie extensible pour une [[ai-feedback-quality|rétroaction par l'IA]] dans les cours d'ingénierie dépourvus de données numériques structurées, et le cadre est conçu pour se généraliser aux questions à formule calculée d'autres disciplines d'ingénierie.
 - **Un tutorat contraint par l'invite peut faire passer les étudiants des correctifs aux mécanismes.** Dans une étude [[design-based-research|de conception]] à bras unique, 18 étudiants d'ingénierie en dernière année travaillant avec un assistant guidé par des [[socratic-method|invites socratiques]] se sont orientés vers des explications par la cause racine dans des scénarios d'énergie renouvelable, sans condition de comparaison ni test de rétention ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer et al., 2026]]).
+- **L'enseignement de la construction dispose d'une carte systématique, et il s'agit surtout de modules.** Une revue systématique de 65 études sur l'IA dans l'enseignement et la formation à la construction a constaté une croissance annuelle de 28,5 %, 60 % des études d'intervention dans des programmes américains, la dominance de l'IA générative et de la vision par ordinateur, et une IA presque toujours intégrée comme court module plutôt que comme cours autonome. Les étudiants rapportaient une pertinence professionnelle et de l'enthousiasme, mais les [[learning-gains|gains d'apprentissage]] mesurés restaient minces et la rétroaction de l'IA était plus faible sur le contenu technique que sur la forme rédactionnelle ([[olanipekun-ai-construction-education-2026|Olanipekun et Abraham, 2026]]).
 - **L'IA pour la durabilité, intégrée plutôt que modulaire.** Le cadre AI-SEE à quatre piliers (intelligence-driven, green-empowered, responsibility-leading, practice-integrated) répartit l'IA dans les travaux d'ingénierie ; dans un cas de 144 étudiants en ingénierie des transports, les étudiants ont rapporté un engagement aux niveaux personnel, académique, professionnel et social, le raisonnement sur la durabilité étant porté jusque dans les familles et les réseaux de pairs ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]).
 - **Un atelier riche en outils peut déprimer l'auto-efficacité sans améliorer le produit.** Dans un [[design-education|atelier de conception architecturale]] de 27 étudiants, les équipes employant un pipeline d'IA générative et de [[virtual-and-augmented-reality|XR]] ont montré des déclins pré–post plus importants de l'[[self-efficacy|auto-efficacité]] en conception (β = −1.675) et de l'attente de résultats (β = −2.088) que les contrôles, tandis qu'un casque par étudiant n'a produit aucune collaboration coordonnée ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]).
 

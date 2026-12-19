@@ -1,10 +1,10 @@
 ---
 title: "Que doivent savoir les acteurs de l'éducation sur la surveillance par IA et la collecte de données des étudiants ?"
 created: "2026-12-17T13:44:20-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [ai-bias-fairness-education, ai-anxiety-wellbeing, institutional-ai-policy, equity-ethics-pedagogical-safety-research, checking-whether-educational-ai-works, should-we-use-ai-detectors, adopting-ai-options-and-issues]
-connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance]
+connected_concepts: [learning-analytics, privacy, trust, ethics, affective-computing, sensor-and-gaze-analytics, remote-proctoring, governance, ocr-handwriting-recognition]
 weight: 70
 foundations: [ai-education, agency]
 pedagogy: [help-seeking, student-engagement]
@@ -13,11 +13,15 @@ assessment: [assessment-validity, remote-proctoring, ai-detection]
 ethics: [privacy, trust, ethics, equity-in-ai-education, bias-mitigation, pedagogical-safety]
 institutions: [governance, regulation, educational-policy-ai]
 audience: [instructors, instructional designers, faculty developers, educational technology developers, learning analytics designers, administrators, policymakers, researchers]
-source_updated: "2026-12-17T09:45:30-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-monitoring-student-data
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
     role: translation
     date: "2026-12-17"
@@ -77,6 +81,7 @@ Ce qu'un outil donné **observe, infère, conserve et partage** peut être quatr
 | Activité du cours | Connexions, clics, temps passé sur une page, pauses vidéo, présence et messages de discussion. | Laisser une page ouverte peut ressembler à des heures d'étude. Demandez aux étudiants d'appliquer une idée de la lecture. |
 | Travail et exercices des étudiants | Réponses, tentatives erronées, demandes d'indices, brouillons, révisions, code et rétroactions. | Compter chaque erreur contre les étudiants leur donne une assez bonne incitation à s'entraîner ailleurs. Dites-leur quelles tentatives comptent et séparez l'entraînement de la notation. |
 | Conversations et fichiers | Invites, réponses, titres des conversations, audio, transcriptions, copies téléversées, photos et documents. | Un étudiant peut mentionner un handicap, un problème familial ou les informations personnelles de quelqu'un d'autre. Laissez l'étudiant partager un échange choisi. Vérifiez qui peut récupérer le reste. |
+| Travail manuscrit et tableaux blancs numériques | Photos d'une page, texte issu de [[ocr-handwriting-recognition]], ou rejeu des traits de stylo, des pauses et des effacements. | Un étudiant peut-il envoyer un seul problème sans partager tout le cahier ? Demandez si supprimer la photo supprime aussi la transcription et tout rejeu. |
 | Écriture et activité informatique | Rythme de frappe, pauses, texte collé, modifications, changements de fenêtre et captures d'écran. | Un étudiant peut rédiger hors ligne, utiliser la dictée ou consulter une référence autorisée. Interrogez-le sur son travail avant de tirer des conclusions sur la paternité. |
 | Informations de compte, d'appareil et de localisation | Adresses électroniques, adresses IP, identifiants d'appareil, cookies, heures de connexion et parfois localisation ou journaux du Wi-Fi du campus. | Des données collectées pour diagnostiquer une connexion peuvent être combinées pour suivre les déplacements de quelqu'un. Limitez l'accès et excluez les usages sans rapport. |
 | Environnement de l'examen | Enregistrements de la webcam et du micro, scans de la pièce, voix en arrière-plan et autres personnes présentes chez l'étudiant. | Un colocataire n'est jamais inscrit à votre cours. Envisagez une option encadrée sur le campus ou une autre façon de démontrer la compétence. |

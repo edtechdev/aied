@@ -1,7 +1,7 @@
 ---
 title: Modèle SAMR
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -10,10 +10,14 @@ audience: [instructors, curriculum designers, researchers]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/samr-model
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-18T10:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -28,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
-connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026, an-faculty-genai-adoption-samr-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -57,6 +61,7 @@ SAMR est fréquemment associé au [[icap-framework|cadre ICAP]] parce que les de
 ## Preuves issues de la recherche
 
 - **L'intégration de l'IA dans l'enseignement supérieur est largement incrémentale, non transformative.** [[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh et coll. (2026)]], dans une revue systématique PRISMA de 22 études d'intervention triées parmi 959 enregistrements, ont noté l'intégration de l'IA avec le modèle SAMR et ont constaté que la plupart des études se regroupaient au niveau **Substitution ou Augmentation**, moins nombreuses à la Modification, et une seule approchant la Redefinition. L'IA était typiquement introduite pour améliorer la pratique existante — dominée par l'[[automated-assessment|automatisation de l'évaluation]] et le soutien à l'[[personalized-learning|apprentissage personnalisé]] — plutôt que pour reconceptualiser les curricula ou les [[learning-gains|résultats d'apprentissage]].
+- **Les enseignants-chercheurs experts de l'IA font encore surtout de l'augmentation.** Dans une enquête auprès de 150 enseignants-chercheurs américains recrutés pour leur expertise en IA, le codage SAMR de leurs descriptions ouvertes place 53,8 % des usages déclarés au niveau Augmentation, 23,7 % à Modification et 4,8 % à Redefinition ([[an-faculty-genai-adoption-samr-2026|An, Oh & Schlitz, 2026]]).
 - **SAMR est une lentille analytique courante pour le changement de [[curriculum-design|programme]] mené par l'IA générative.** [[rewriting-curriculum-genai-pedagogy-2026|Sabani et coll. (2026)]] projettent cinq glissements curriculaires (du statique au dynamique, de la transmission à la capacité, du local à l'[[governance|institutionnel]]) sur des lentilles établies, dont SAMR et l'alignement constructif, en utilisant le modèle pour clarifier les mécanismes [[pedagogy|pédagogiques]] par lesquels l'IA générative remodèle le curriculum.
 - **SAMR et TPACK ancrent les standards d'intégration technologie-enseignant.** [[crompton-faculty-technology-integration-standards-2026|Crompton et coll. (2026)]] situent leurs six standards technologiques pour le corps professoral face à des cadres existants — [[tpack|TPACK]], RAT, SAMR, SETI — et à des standards (ISTE, UNESCO, DigCompEdu), dont la plupart visent les éducateurs du [[k-12|primaire et du secondaire]] ou seulement la portion [[teacher-role|d'enseignement]] des rôles du corps professoral, laissant un manque dans le développement professionnel du corps professoral de l'enseignement supérieur.
 - **SAMR est une cible de la critique posthumaniste.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] critique les modèles TPACK, SAMR et de [[ai-literacy|littératie en IA]] pour partager une ontologie humaniste qui présume un apprenant borné dont la cognition est fondamentalement inchangée par la médiation technologique, soutenant que ces cadres instrumentalistes ne peuvent traiter le rôle constitutif de l'IA dans la cognition.

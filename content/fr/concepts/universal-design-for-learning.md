@@ -1,7 +1,7 @@
 ---
 title: "Conception universelle de l'apprentissage"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,8 +10,12 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026, jamil-inclusia-ai-inclusive-education-2026, pieterson-inclusive-ai-neurodivergent-neurotypical-2026, korakakis-ai-prompt-architect-pro-2026]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -30,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-17T09:52:30-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -65,6 +69,8 @@ L'[[generative-ai|IA générative]] crée de nouvelles opportunités et de nouve
 **Le rythme est une propriété de l'accessibilité, et non un détail de livraison.** Quatre [[teacher-role|enseignants]] en formation initiale ont placé des agents Gemini sur un [[educational-robotics|robot Raspberry Pi 5]] pour la [[language-learning|pratique de l'anglais]] avec des apprenants lents, et constatent que la cadence décide de la participation avant le contenu : une réponse trop rapide, ou une relance déclenchée immédiatement, met fin à l'échange. Ils mettent aussi en œuvre l'UDL à l'intérieur d'un cadre fourni plutôt qu'en l'inventant, à partir d'une référence de prompt système orientée UDL couvrant un vocabulaire simple, des réponses courtes, la répétition, une [[feedback|rétroaction]] encourageante et des options de voix, ce qui étaye une thèse d'adaptation contextuelle plutôt que de conception indépendante ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee et Kim, 2026]]).
 
 L'équité par la conception est une manière concrète d'opérationnaliser cette position. Wenzel, Geiger et Liening (2026) fondent leur cadre CAIS-GBL pour les [[conversational-ai|agents conversationnels]] d'IA dans des jeux de [[simulation]] en gestion sur une approche explicite d'**équité par la conception** alignée sur la conception universelle de l'apprentissage, et en dérivent des méta-exigences couvrant l'engagement cognitif, [[motivation|motivationnel]], [[affective-computing|affectif]] et [[sociocultural-learning|socioculturel]]. Leurs principes et fonctionnalités de conception visent à prendre en charge les différences individuelles de forces, de difficultés et d'intérêts — une application concrète des principes de l'UDL à la conception d'un [[game-based-learning|apprentissage par le jeu]] adaptatif et assisté par l'IA.
+
+Les paramètres par défaut peuvent mettre en œuvre la CUA avant qu'un enseignant pense à la demander. Dans un outil sans code pour des enseignants de chimie grecs, [[korakakis-ai-prompt-architect-pro-2026|Korakakis et al. (2026)]] ont présélectionné dans les applications générées le contraste élevé, la navigation au clavier, la compatibilité avec les lecteurs d'écran et les options de contraste WCAG 2.1 AA, de sorte que les enseignants devaient les désélectionner pour omettre l'accès. Les concepteurs rapportent que les enseignants demandaient rarement ces fonctionnalités sans y être incités ; les rendre par défaut a changé qui recevait des matériaux accessibles sans exiger de connaissances spécialisées. Le cas est un compte rendu de conception sans données de résultats, mais il montre comment une posture de CUA peut être intégrée dans une interface de génération d'invites plutôt qu'ajoutée après la construction.
 Un outil peut servir les trois principes de la CUA et néanmoins restreindre ce qu'un enseignant décide. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] soutient pour cette raison que rattacher un outil à un principe de la CUA est nécessaire mais non suffisant, et propose un audit annuel de déprofessionnalisation ainsi qu'un registre de dépendance aux fournisseurs parmi ses contrôles.
 
 L'IA apparaît aussi dans cette littérature comme un obstacle à l'UDL plutôt que comme un instrument de celui-ci. Dans l'étude [[mixed-methods-research|à méthodes mixtes]] de [[faculty-accessible-course-design-ai-2026|Sidhu, Atif et Newland (2026)]] portant sur 69 professeurs d'une université ontarienne, l'un des quatre thèmes clés est que l'[[generative-ai|IA générative]] inverse les progrès réalisés en matière de conception de cours accessibles ; la citation qui donne son titre à l'article, « AI is reducing options I had used », vient de leurs entretiens, parce que les devoirs fondés sur la prise à domicile et la rédaction étaient précisément ceux qui faisaient le travail d'inclusion que l'IA peut désormais accomplir entièrement. Leurs résultats au niveau des enseignants montrent pourquoi ce revers s'abat sur une base déjà mince : 90 % des répondants estiment créer un environnement d'apprentissage accessible et 87 % disent prendre activement en compte l'accessibilité, mais moins de la moitié (46 %) pensent que l'université offre des ressources suffisantes à cet égard, et environ un cinquième n'avait jamais entendu parler de techniques aussi élémentaires que les PDF lisibles par OCR ou les liens indépendants de la couleur. La demande dépasse l'offre — les inscriptions dans les universités ontariennes ont augmenté de 17 % entre 2013 et 2022, tandis que les inscriptions aux services d'accessibilité progressaient de 126 % — si bien que la thèse de l'étude est que le soutien à l'UDL doit être doté en ressources pour compenser les options d'évaluation que l'IA a supprimées.

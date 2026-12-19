@@ -1,7 +1,7 @@
 ---
 title: RAG (génération augmentée par récupération)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,12 +9,16 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 connected_concepts: [llm, generative-ai, hallucination-risk, knowledge-graph, edtech-platform, intelligent-tutoring, llm-training-and-fine-tuning, pedagogical-safety, k-12, higher-ed, ai-technologies]
-connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026]
+connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedback-implementation-2026, roy-aila-lesson-planning-teacher-choices-2026, eduguard-safe-rag-llm-tutor, eduzone-llm-safety-k12, retrieval-augmented-tutoring-algorithm-kite, structrag-diagram-reasoning-ai-tutoring, book-level-synthetic-textbook-organization, veriforge-narrative-drafting-scaffolding-2026, pchl-he-framework-genai-content-creation-2026, algorag-rag-theoretical-cs-education-2026, course-specific-rag-help-seeking-higher-ed-2026, wiki-llm-indexing-ml-classes-2026, on-premises-rag-tutoring-business-education-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-multifactorial-virology-lab-teaching-2026, henriksen-rucai-local-first-teaching-assistant-2026, yan-domain-grounded-heritage-chatbot-2026, wright-llm-compiled-wiki-vs-rag-2026, tavakoli-tibot-custom-gpt-competency-2026]
 translation_of: concepts/rag
-source_updated: "2026-12-16T17:44:59-05:00"
+source_updated: "2026-12-18T06:13:14-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -69,6 +73,8 @@ Une variante locale du schéma est documentée pour l'[[physics-education|enseig
 - **La récupération ancrée dans le curriculum ne s'est pas distinguée sur le temps.** Aila récupère dans les plans de curriculum contrôlés qualité d'Oak National Academy, et les enseignants de son essai ont passé 0,76 du temps de préparation de leçon du groupe de comparaison ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). Le rapport y voit un résultat proche du 0,69 de l'essai général sur [[generative-ai|ChatGPT]], si bien que l'ancrage dans des contenus de curriculum vérifiés n'est pas ce qui les séparait.
 - **Indexation des manuels et des matériaux :** l'[[book-level-synthetic-textbook-organization|organisation synthétique de manuels]] indexe les contenus éducatifs pour la récupération. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] étend la récupération aux diagrammes structurés.
 - **Intégration à la chaîne d'entraînement :** l'[[llm-training-and-fine-tuning|entraînement des LLM pédagogiques]] utilise la RAG pour ancrer la formation des tuteurs dans les meilleures pratiques éducatives.
+
+- **Les documents réécrits d'un point de vue pédagogique sont la surface de conception.** Dans un programme de certification des enseignants fondé sur les compétences, [[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli et Fiock Brown (2026)]] ont téléversé un document de référence destiné aux étudiants par compétence dans un Custom GPT après avoir réécrit des grilles denses en invites explicatives et des rappels « ne pas faire ce travail à la place de l'étudiant ». Ils décrivent la configuration comme une configuration ancrée dans des documents et augmentée par récupération plutôt qu'un entraînement ; les étudiants avaient encore besoin d'une orientation sur la manière de formuler des invites, et les instructions d'invite ne pouvaient pas garantir le rôle socratique voulu.
 - **[[student-support-and-success|Soutien académique]] propre au cours :** [[course-specific-rag-help-seeking-higher-ed-2026|Beacon]] récupère dans les matériaux pédagogiques approuvés d'un unique module de programmation pour servir les étudiants qui hésitent à aborder un enseignant, et 89% des 15 étudiants évaluateurs ont jugé ses réponses fortement alignées sur les matériaux du cours. L'enjeu de conception est que l'ancrage constitue une réponse institutionnelle au décalage entre les [[llm|LLM]] généralistes et les attentes au niveau du module.
 - **Le travail de déploiement est une affaire de curation d'index et de réglage du périmètre.** Gupta et ses collègues (2026) ont configuré un assistant de cours en téléversant des matériaux dotés de métadonnées claires et en réglant un prompt de persona dont le périmètre maintenait les réponses à l'intérieur de la base de connaissances du cours ; l'inexactitude était la préoccupation principale pour 54 % des 294 utilisateurs ayant répondu aux questions ouvertes ([[gupta-ai-virtual-assistant-adoption-engineering-2026|Gupta et al. (2026)]]).
 - **Structure au moment de l'ingestion versus récupération au moment de la requête :** [[wiki-llm-indexing-ml-classes-2026|Wright (2026)]] a compilé les mêmes supports de cours d'[[machine-learning|apprentissage automatique]] DS3001 en sept pages de concepts wiki entre-référencées portant des citations de sources, et l'a confronté à une référence RAG vectorielle ajustée fondée sur une récupération par découpage et vectorisation. Sur 59 questions rédigées par des humains, le wiki compilé a mieux répondu que l'index ajusté, 9,95 contre 9,05 sur 10, avec un intervalle de confiance bootstrap sur la différence excluant zéro. Il s'est aussi plus souvent appuyé sur le matériau que le répondant avait réellement vu (98% contre 81%), les deux écarts triplant à peu près sur les questions qui exigeaient du matériau de plus d'une page (scores inter-pages 9,93 contre 8,14, là où le taux d'ancrage de la RAG tombait de 87% à 64%). L'écart d'ancrage n'était pas un échec de récupération : seules 2 des 11 réponses non ancrées de la RAG vectorielle étaient des ratés de récupération, tandis que les 9 autres avaient en contexte les extraits pertinents et ajoutaient quand même des détails non étayés — la preuve que la structure au moment de l'ingestion contraint l'élaboration, et pas seulement l'accès.

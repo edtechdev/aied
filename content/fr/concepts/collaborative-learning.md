@@ -1,7 +1,7 @@
 ---
 title: "Apprentissage collaboratif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -12,10 +12,14 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
 connected_resources: [nowcomment]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T10:05:25-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -59,7 +63,7 @@ L'apprentissage collaboratif est ancré dans les [[sociocultural-learning|théor
 
 **La collaboration comme construit contre le travail de groupe comme structure.** L'apprentissage collaboratif est la théorie plus large : la connaissance se co-construit par l'activité et le dialogue conjoints. Le [[group-work|travail en groupe]] en est la mise en œuvre formelle la plus concrète — une équipe produisant un résultat partagé, et souvent une note partagée. Les deux sont étroitement liés mais non identiques : un groupe peut fonctionner sans collaboration véritable (tâche découpée en parties indépendantes, travaux simplement fusionnés), et la collaboration peut avoir lieu sans groupes formels (paires, dialogue de classe entière, ou interaction humain–[[student-ai-interaction|IA]]). L'IA fait porter la plus forte pression exactement sur cet écart — [[chen-zou-genai-group-assessment-agency-2026|Chen et Zou (2026)]] ont trouvé des groupes dont la pratique individuelle de l'[[generative-ai|IA générative]] ne devenait jamais une capacité collective parce que la tâche n'exigeait jamais de travail conjoint, à côté de groupes où la note partagée faisait de l'usage de l'IA générative un problème de coordination. La page sur le [[group-work|travail en groupe]] examine ces dynamiques en profondeur, tandis que l'apprentissage collaboratif reste le cadre plus large.
 
-**L'IA comme partenaire de collaboration** explore le rôle de l'IA dans l'apprentissage en groupe. **[[polished-artifacts-fragile-engagement-2026|Kimmerle]]** conceptualise le risque de réduction de l'effort épistémique lorsque les apprenants utilisent l'IA pour produire des artefacts de connaissances polis, préconisant une IA structurée comme un partenaire argumentatif qui préserve le conflit cognitif. En éprouvant cela à l'échelle d'une classe, [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash et Connell Pensky (2025)]] ont fait rédiger des dissertations argumentatives à des étudiants de sciences sociales de premier cycle (n = 154), recevoir des critiques de [[llm|LLM]] comme ChatGPT, Gemini ou Claude, puis les intégrer ou les réfuter ; des codeurs en aveugle ont trouvé de la réflexion dans 92.7% et une réfutation active des affirmations des LLM dans 87.8% des réponses (κ inter-évaluateurs = 0.81–0.89), preuve que les apprenants se sont comportés en consommateurs [[critical-thinking|critiques]] qui préservaient plutôt qu'abandonnaient le conflit cognitif de la critique. **[[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]** examine comment les émotions façonnent la [[problem-solving|résolution de problèmes]] collaborative avec l'IA. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]** explore les approches collaboratives du développement de l'[[ai-literacy|IA literacy]].
+**L'IA comme partenaire de collaboration** explore le rôle de l'IA dans l'apprentissage en groupe. **[[polished-artifacts-fragile-engagement-2026|Cress et Kimmerle]]** conceptualise le risque de réduction de l'effort épistémique lorsque les apprenants utilisent l'IA pour produire des artefacts de connaissances polis, préconisant une IA structurée comme un partenaire argumentatif qui préserve le conflit cognitif. En éprouvant cela à l'échelle d'une classe, [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash et Connell Pensky (2025)]] ont fait rédiger des dissertations argumentatives à des étudiants de sciences sociales de premier cycle (n = 154), recevoir des critiques de [[llm|LLM]] comme ChatGPT, Gemini ou Claude, puis les intégrer ou les réfuter ; des codeurs en aveugle ont trouvé de la réflexion dans 92.7% et une réfutation active des affirmations des LLM dans 87.8% des réponses (κ inter-évaluateurs = 0.81–0.89), preuve que les apprenants se sont comportés en consommateurs [[critical-thinking|critiques]] qui préservaient plutôt qu'abandonnaient le conflit cognitif de la critique. **[[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]** examine comment les émotions façonnent la [[problem-solving|résolution de problèmes]] collaborative avec l'IA. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]** explore les approches collaboratives du développement de l'[[ai-literacy|IA literacy]].
 
 **Le support lui-même peut composer.** Chen (2026) soutient que l'IA générative change le substrat de l'apprentissage collaboratif : le support interprète et formule désormais les idées, et ne se contente plus de contenir les contributions des apprenants, si bien que traiter l'IA comme un pair manque une partie du changement. Cela peut déstabiliser l'interdépendance positive, l'intersubjectivité, la transactivité, la régulation socialement partagée et la responsabilité cognitive collective ; l'article propose de présenter la production du modèle comme un artefact inspectable et annotable plutôt que comme un tour de conversation ([[chen-medium-composes-collaborative-learning-2026|Chen (2026)]]).
 

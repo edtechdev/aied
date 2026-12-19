@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: "IA agentique"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-13"
@@ -109,6 +113,7 @@ La [[research-methods-aied|recherche]] couvre la conception et l'évaluation :
 - **Tests de robustesse adverses :** les [[adversarial-stress-testing-role-playing-agents|tests de résistance multi-agents]] coordonnent des agents Interrogateur, Cible et Juge pour révéler des modes de défaillance invisibles aux tests à stratégie unique, réduisant les scores de robustesse de 0.17–0.20 points — ce qui est critique pour la cohérence des personas et le [[pedagogical-safety|déploiement sûr]] auprès des apprenants.
 - **Applications par domaine :** les systèmes agentiques apparaissent dans tous les domaines, notamment les [[learnmate2-llm-adaptive-learning|agents d'apprentissage adaptatif]], les [[educlaw-bench-pedagogical-llm-agents-2026|agents LLM pédagogiques]], l'[[guided-llm-scaffolding-independent-learning|étayage LLM guidé]], les [[cyberagents-gamified-cybersecurity-learning-2026|agents d'apprentissage de la cybersécurité par le jeu]] et les [[hdr-brachytherapy-agentic-ai-simulation-2026|agents de simulation clinique]].
 - **La notation agentique est une question de fiabilité avant d'être une question de charge de travail.** Un déploiement agentique de Claude Code a reçu trois fichiers de [[rubrics|grilles d'évaluation]] et 60 copies manuscrites scannées d'un examen de mi-session dans un cours d'infographie. Ses notes concordaient avec celles de l'enseignant à r = 0.97, avec une erreur absolue moyenne de 0.85 point sur une copie notée sur 20, un biais moyen positif en faveur de l'IA de 0.68, et un ICC de fidélité test-retest de 0.96 entre deux sessions séparées d'une semaine. L'agrégat masque les endroits où elle échoue : le kappa pondéré allait de 0.98 sur les questions à choix multiples à 0.65 sur les items évaluatifs, les schémas dessinés à la main constituant le cas le plus faible ([[alghamdi-claude-code-agentic-grading-2026|AlGhamdi, 2026]]). Un cours, un enseignant et un jeu de grilles circonscrivent la variance ; ils n'établissent pas que la notation agentique se généralise.
+- **Séparer le raisonnement probabiliste de l'exécution déterministe.** Marshall, Cardon et Fowler (2026) proposent une architecture en trois couches pour l'enseignement des systèmes agentiques : une couche directive de procédures écrites, une couche d'orchestration où le modèle décide, et une couche d'exécution de code déterministe pour le calcul et les appels d'API. Ils soutiennent que les erreurs s'accumulent lorsque chaque étape est probabiliste, et que les programmes de systèmes d'information devraient apprendre aux étudiants à architecturer de tels systèmes plutôt qu'à seulement utiliser des outils d'IA ([[marshall-automated-skills-orchestration-agentic-ai-2026|Marshall et al., 2026]]).
 - **Les agents web comme évaluateurs de l'expérience d'apprentissage :** un agent web « descripteur » autonome unique qui parcourt une [[learning-design|leçon]] en ligne comme un étudiant — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — produit une description assez riche pour prédire l'abandon des étudiants et donner au concepteur une rétroaction exploitable avant que de vrais apprenants ne s'y engagent, surpassant une cohorte simulée complète et chaque ligne de base sur un cours mondial de CS1. Cela positionne l'évaluation agentique (un agent comme critique remplaçant une expérience d'apprentissage) comme un usage distinct et peu coûteux de l'IA agentique, aux côtés des agents qui enseignent ou conçoivent.
 - **Un agent web peut apprendre un contexte sans apprendre ce qui compte comme preuve.** DiscoAgent a exploré six environnements d'apprentissage, répondu correctement à 92.6% des questions de contexte sélectionnées par des experts et rédigé des implémentations d'indicateurs pour des construits théoriques ; pourtant, 58% de ses indicateurs liés à des construits ont soulevé une réserve sur la fidélité des preuves, et les experts ont fait davantage confiance à son code (3.6 à 4.2) qu'à ses jugements sur les construits (3.2 à 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). L'exploration de l'interface achète une connaissance du contexte ; décider quelles traces constituent une preuve valide d'un construit est un problème distinct, du côté de la validité, que l'exploration ne fournit pas.
 

@@ -1,11 +1,12 @@
 ---
 title: "Puis-je utiliser l'IA pour noter le travail des étudiants de façon équitable et fiable ?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-12-02T20:30:00-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale, should-we-use-ai-detectors, checking-whether-educational-ai-works, ai-bias-fairness-education]
 connected_videos: [demystifying-ai-grading]
 connected_podcasts: [compressed-to-the-middle]
+connected_concepts: [ocr-handwriting-recognition]
 weight: 84
 technology: [generative-ai, llm, human-in-the-loop-ai]
 assessment: [automated-assessment, assessment-validity, ai-feedback-quality, summative-assessment, feedback]
@@ -13,11 +14,15 @@ methods: [quantitative-research, mixed-methods-research]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, assessment professionals, administrators]
 level: [higher ed]
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_of: faqs/ai-grading-fairness-reliability
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -77,6 +82,8 @@ Cohérence et jugement solide divergent. Un modèle peut rendre des notes quasi 
 ## Valider la procédure avant qu'elle ne touche une note
 
 Faites cet exercice sur des copies déjà évaluées et protégées de façon appropriée, qui couvrent les réponses que vous recevez réellement : fortes, faibles, limites, incomplètes, de structure inhabituelle, et des réponses correctes exprimées d'une manière inhabituelle.
+
+**Si le travail est numérisé, vérifiez d'abord les réponses manquantes.** Un système de [[ocr-handwriting-recognition|reconnaissance de l'écriture manuscrite]] a [[chowdhury-rubric-grading-handwritten-programming-2026|perdu ou mal placé 13% des réponses]] sur un ensemble d'examens de programmation. Mettez une réponse correcte au verso d'un examen type et tracez-lui une flèche. Le correcteur accorde-t-il le crédit ? Qui vérifie avant qu'un étudiant ne reçoive un zéro ?
 
 **1. Spécifiez les critères et exigez des preuves.** Donnez le devoir, la grille, les règles de notation et des exemples de la façon dont des réponses alternatives légitimes obtiennent des points. Demandez des justifications concises au niveau du critère, rattachées à des passages identifiables. Puis vérifiez vous-même ces justifications contre la copie.
 

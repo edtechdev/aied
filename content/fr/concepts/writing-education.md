@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop, teaching-ai]
 title: "L'écriture"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -13,10 +13,14 @@ connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 connected_videos: [does-ai-make-you-a-better-writer]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-12-16T16:20:00-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -99,6 +103,8 @@ La littérature s'organise en six fils, qui répondent à des questions différe
 **Le volume d'invites suit la paternité du texte.** Dans une tâche de synthèse, la part du texte écrite par l'apprenant atteignait 80 % dans le groupe à sollicitation minimale, contre 2 % dans le groupe le plus sollicitant, tandis que la densité de connecteurs corrélait négativement avec les [[prior-knowledge|connaissances antérieures]] plutôt qu'avec le nombre d'invites (r = -0,30, p = 0,007 ; [[cognitive-offloading-llm-synthesis-writing|Poquet et al., 2026]]).
 
 **La régulation est un construit mesurable.** Une validation en deux vagues menée auprès d'apprenants chinois d'EFL (AEF N = 305 ; AFC N = 342) distingue six dimensions régulatrices et ajoute la *régulation environnementale* — vérifier le contenu généré, filtrer les ressources proposées et limiter la dépendance — une facette que les échelles antérieures sur l'écriture en L2 ne comportaient pas ([[genai-srl-l2-writing-scale-2026|Wang, Zhang et Zhang, 2026]]).
+
+**La co-régulation avec l'IA générative est inégale selon les étapes de l'écriture.** Zhang, Zhou et Dai (2026) ont combiné des journaux d'interaction à des entretiens de rappel stimulé auprès de 20 étudiants de premier cycle dans une université à enseignement en anglais. Les échanges invite-réponse se concentraient pendant l'écriture, avec beaucoup moins en pré-écriture et en post-écriture, et les étudiants ont rapporté six stratégies co-régulées à travers les étapes. Les auteurs décrivent un modèle préliminaire dans lequel l'IA générative peut étayer la planification, l'analyse et la révision lorsque les étudiants évaluent sa production par rapport à leurs objectifs ([[zhang-collaborative-coregulated-writing-genai-2026|Zhang et al., 2026]]).
 
 **Le soutien au raisonnement et la production de texte sont séparables.** Maike, un agent conversationnel [[socratic-method|socratique]] qui diagnostique les arguments et cible ses questions sans générer de texte de dissertation, a produit davantage de dialogue au niveau des idées (56 % contre 44 % des tours) qu'un agent conversationnel témoin ([[favero-thinking-not-writing-chatbot-2026|Favero et al., 2026]]). Les transitions entre les idées discutées et les modifications étaient positivement associées aux gains de score, environ 40 % des 65 élèves du secondaire ayant amélioré leur dissertation.
 

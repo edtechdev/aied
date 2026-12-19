@@ -1,7 +1,7 @@
 ---
 title: "Grilles d'évaluation"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,10 +11,14 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/rubrics
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -28,7 +32,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
-connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
+connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026, vo-meta-memoria-genai-vr-interior-design-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -56,6 +60,8 @@ Les grilles ont toujours fait double fonction. Elles sont un instrument de mesur
 La prémisse qu'une grille centrée sur le produit suppose silencieusement est que l'artefact porte la preuve de la personne qui l'a fabriqué. [[rubrics-genai-process-based-assessment-2026|Oviedo et Díaz (2026)]] soutiennent que l'[[generative-ai|IA générative]] brise exactement cette prémisse : parce qu'un modèle peut produire sans aide un résultat fluide et bien structuré, une note attachée au résultat ne distingue plus la compétence de l'étudiant de la contribution du modèle. Leur réponse consiste à déplacer l'objet de l'évaluation du produit vers le processus, en lisant le modèle 3P de Biggs de sorte que la phase de processus — jusque-là la moins mesurée — devienne la chose principale qu'une grille doit saisir. Trois dimensions s'ensuivent : l'agence humaine et la supervision critique, l'[[scaffolding|étayage]] dialogique lié à l'[[prompt-engineering|ingénierie des invites]], et la souveraineté cognitive ancrée dans l'[[academic-integrity|intégrité académique]] et la transparence.
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo et collègues (2026)]] situent la perte dans un seul critère : la rédaction de leurs étudiants a gagné 14,9 points Flesch de lisibilité en deux semestres sans aucune IA, tandis que des réponses de modèle zéro-tir appariées en longueur aux mêmes invites obtenaient 22,9 points de moins que les textes étudiants. Une case de grille qui récompense un vocabulaire sophistiqué paie donc ce qu'une délégation non éditée fournit gratuitement et pénalise la clarté que le cours construisait, ce qui fait de ce critère un commutateur de délégation plutôt qu'un signal de qualité.
+
+Une étude de cas de conception montre comment une grille pondérée par le produit peut rendre l'exploration facultative même lorsque le cours entend l'itération. Dans un studio de design d'intérieur de 15 semaines, [[vo-meta-memoria-genai-vr-interior-design-2026|Vo (2026)]] a pondéré les critères liés à l'IA générative à 64 % de la note du premier projet et les critères liés à la RV à 59 % de celle du second, mais aucun ne récompensait la qualité de l'itération à l'intérieur de ces critères. Les étudiants pouvaient réutiliser une seule approche d'invite fonctionnelle et traiter les itérations exigées comme des cases à cocher ; Vo désigne la grille comme la principale restriction et propose des repères explicites séparant l'exécution de base de l'exploration substantielle. Le cas soutient l'argument processus-contre-produit d'une autre direction : ce qu'une grille ne récompense pas disparaît de l'effort des étudiants même lorsque l'outil est présent.
 
 L'endroit où se situent les pondérations d'une grille décide de ce qu'un modèle peut obtenir à peu de frais, de sorte que les pondérations sont une propriété d'intégrité plutôt qu'une échelle neutre. La refonte de High en études cinématographiques les a déplacées : la grille de dissertation retirée pondérait le résumé à 20 % et la discussion à 25 %, et la grille de remplacement met 10 % sur un titre, 25 % sur un synopsis et 15 % sur une affiche. Elle ajoute aussi la [[creativity|nouveauté]] du titre, du synopsis et de l'affiche comme critère dont la fonction est de séparer un travail supérieur à la moyenne d'un travail moyen plutôt que de récompenser la qualité, ce qui fait d'un critère un discriminateur entre bandes au lieu d'un signal de qualité ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 

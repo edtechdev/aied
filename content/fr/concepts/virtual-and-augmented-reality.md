@@ -1,7 +1,7 @@
 ---
 title: "Réalité virtuelle et augmentée"
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,10 +9,14 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -30,7 +34,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
-connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
+connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026, vo-meta-memoria-genai-vr-interior-design-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -72,6 +76,8 @@ Ses lacunes définissent la frontière actuelle de ce schéma. L'évaluation por
 La tentative la plus aboutie à ce jour pour combler cette mesure manquante vient d'un [[design-education|studio de design professionnel]] plutôt que d'un cadre clinique. Dans un cours de design d'intérieur de 12 semaines, un environnement en RV (casques plus outil de modélisation 3D) doté d'un assistant adossé à un LLM, rendu comme un humain numérique, a été comparé à un enseignement conventionnel [[project-based-learning|par projets]]. L'assistant s'est vu attribuer un rôle distinct par phase — recommandation de ressources et décomposition des tâches, questionnement à niveaux avec cartes de connaissances, effets de design simulés et détection de défauts, puis journalisation du discours pour l'enseignant ([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2026]]). Sur 63 réponses valides, la condition immersive-plus-agent a produit une capacité de design significativement plus élevée (η²p = ,138) et une [[creativity|capacité créative]] plus élevée (η²p = ,111), un [[student-engagement|engagement]] cognitif (d = 0,90) et comportemental (d = 0,75), ainsi qu'une motivation (d = 0,74) et une satisfaction (d = 0,69). La [[cognitive-load-theory|charge cognitive]] déclarée était *inférieure*, et non supérieure (d = −0,52), ce que les auteurs attribuent au fait que l'assistant réduisait l'effort de recherche et d'intégration interdisciplinaire. Deux limites empêchent cela de trancher la question : la nouveauté idéationnelle et l'engagement [[affective-computing|affectif]] n'ont pas bougé, et chaque résultat est une [[self-report-measures|mesure auto-déclarée]], sans notation d'artefacts ni journaux de casque.
 
 Le contraste avec un déploiement comparable en [[design-education|enseignement du design]] est instructif. Un studio d'architecture utilisant un pipeline [[generative-ai|IA générative]] plus XR multi-utilisateurs a montré une confiance en [[self-efficacy|efficacité personnelle]] en design *en déclin* pour les équipes qui l'utilisaient, et aucun avantage dans les notations par un jury à l'aveugle. La différence entre les deux tient moins au matériel qu'à l'orchestration : l'étude professionnelle avait fixé à l'avance la structure des phases, le rôle de l'assistant dans chaque phase, et les [[rubrics|grilles d'évaluation]] avant l'intervention, et mesurait la capacité productive séparément de la nouveauté idéationnelle.
+
+Une étude de cas de conception en studio montre ce que cette orchestration coûte. Dans un studio de design d'intérieur de 15 semaines, [[vo-meta-memoria-genai-vr-interior-design-2026|Vo (2026)]] a placé un modèle de salle de réflexion en RV à périmètre délimité dans la seconde moitié du cours, après l'IA générative pour l'idéation précoce ; 11 des 15 étudiants ont soumis des modèles en RV et huit étaient fonctionnels, tandis que quatre n'ont pas satisfait à l'exigence. Avec 86 % de la cohorte nouvelle face à la RV, les étudiants ont reporté le flux de travail peu familier et se sont heurtés à des frictions de transfert de fichiers et de mappage de matériaux, ce qui a conduit Vo à proposer un point de contrôle précoce à faibles enjeux dans une révision future. Le cas ajoute des conditions d'appropriation et de charge de travail aux données probantes sur la modalité : un livrable en RV à périmètre délimité peut être intégré à un studio, mais seulement si l'expérience préalable, le calendrier et le poids dans l'évaluation le soutiennent.
 
 La version destinée à l'enseignant du même schéma est plus récente et plus fragile. [[luminote-llm-vr-stage-lighting-education-2026|Liang et al. (2026)]] ont laissé un enseignant en éclairage de scène énoncer son intention dans une scène en RV avec un pointeur laser comme ancrage spatial, et ont fait convertir celle-ci par un [[llm|grands modèles de langue]] en annotations spatiales revues par l'enseignant, en démonstrations d'éclairage exécutables et en explications de jargon à la demande. Sur 55 invites et 531 actions générées, l'assistance était la plus forte sur des objectifs expressifs et sous-spécifiés (212 des 245 actions d'effets visuels appliquées, 86,5%) et la plus faible sur les requêtes au niveau des projecteurs, où 26 des 28 actions rejetées provenaient de références directionnelles telles que « le projecteur de gauche » que le modèle rattachait au mauvais appareil — l'ancrage dans le référentiel spatial de la scène, et non l'exécutabilité, était la contrainte limitante. Les enseignants utilisaient les suggestions comme un [[human-in-the-loop-ai|processus d'affinement contrôlable]] plutôt que comme une réponse : 127 des 147 actions rejetées ou modifiées (86,4%) étaient suivies d'une nouvelle invite, et une seule d'un ajustement manuel. Le résultat le plus édifiant de l'étude est représentationnel : des annotations qui extériorisaient le raisonnement expert ne s'alignaient pas de façon fiable sur ce que les novices comprenaient, si bien que l'enseignement immersif par IA porte à la fois le problème d'ancrage des cas de tutorat ci-dessus et un second, à savoir que la compétence de l'enseignant et la compréhension de l'apprenant ne sont pas la même cible.
 

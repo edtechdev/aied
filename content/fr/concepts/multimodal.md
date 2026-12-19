@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "IA multimodale"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -10,13 +10,17 @@ assessment: [assessment, educational-measurement]
 discipline: [stem education]
 level: [higher ed]
 confidence: high
-connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
+connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics, ocr-handwriting-recognition]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 translation_of: concepts/multimodal
-source_updated: "2026-12-15T08:15:00-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -115,7 +119,7 @@ Les systèmes multimodaux élargissent aussi l'accès et l'[[personalized-learni
 3. **Préserver la construction de sens par l'humain.** L'IA multimodale devrait augmenter, et non remplacer, la construction et l'évaluation du sens par l'apprenant à travers les modes.([[multimodal-learning-genai|Varga-Atkins, 2026]])
 4. **Étendre l'évaluation à la validité multimodale.** L'[[assessment-validity|évaluation de la validité]], les biais et la fiabilité doivent être examinés lorsque l'IA note ou génère des artefacts multimodaux.([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]])([[ai-ed-evaluation|évaluation de l'IA en éducation]])
 5. **Surveiller l'équité et la vie privée.** Le soutien peu fiable sur les problèmes riches en images et les exigences de données de la détection multimodale portent tous deux des implications d'équité et de vie privée.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])([[privacy-aware-classroom-incident-recognition-2026|Parmar et al., 2026]])
-6. **Adapter le pipeline au contenu.** Le grand modèle de langue multimodal d'un assistant de laboratoire de cybersécurité traitait mieux les diapositives visuelles denses, tandis qu'un pipeline OCR-plus-grands-modèles-de-langue offrait une valeur pédagogique comparable sur des diapositives centrées sur le texte pour un coût computationnel significativement plus faible.([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al. (2025)]])
+6. **Adapter le pipeline au contenu.** Le grand modèle de langue multimodal d'un assistant de laboratoire de cybersécurité traitait mieux les diapositives visuelles denses, tandis qu'une combinaison d'[[ocr-handwriting-recognition|OCR]] et d'un modèle de langue offrait une valeur pédagogique comparable sur des diapositives centrées sur le texte pour un coût computationnel significativement plus faible ([[genai-cybersecurity-ocr-multimodal-instruction-2025|Patel et al., 2025]]).
 7. **Collecter plusieurs flux, ce n'est pas les intégrer.** Une revue de 23 études d'IA pour l'[[embodied-learning|apprentissage incarné]] a classé les travaux multimodaux en trois niveaux — flux recueillis en parallèle, flux alignés sur une chronologie partagée, flux fusionnés dans un modèle unique qui estime l'état de l'apprenant — et a placé la plupart des études au premier niveau, appariant l'image au texte ou le mouvement au texte sans jamais les joindre. Une étude alignait l'affect facial, le regard et la détection du visage après coup ; l'approche la plus proche de la fusion modélisait des états conjoints à partir de signaux de bracelet et de squelette avec un processus de Markov, et s'exécutait après la session plutôt que d'informer la rétroaction reçue par les apprenants. Aucun système examiné n'a fusionné ses entrées pendant l'usage ([[kim-ai-embodied-learning-review-2026|Kim et Han (2026)]]).
 
 ## Implications pour la pratique
@@ -123,6 +127,8 @@ Les systèmes multimodaux élargissent aussi l'accès et l'[[personalized-learni
 Les enseignants peuvent exiger un point de contrôle d'ancrage visuel dans le tutorat riche en diagrammes, où le système décrit ce qu'il voit et où avant de résoudre et l'étudiant corrige toute mauvaise lecture. Les concepteurs d'évaluation peuvent acheminer les items graphiques vers un examen humain, puisque la notation multimodale des dessins et des diagrammes tombe sous le hasard tandis que les réponses textuelles sont notées de manière fiable, et laisser la note finale à l'enseignant. Les concepteurs de programmes peuvent signaler les endroits où le soutien de l'IA est le plus faible, car l'exactitude chute sur les problèmes riches en images qui construisent une compréhension conceptuelle profonde dans une discipline. Les formateurs d'enseignants peuvent enseigner la sollicitation propre à chaque modalité, y compris la cohérence entre les modes et l'évaluation critique des productions visuelles et audio générées. Les chercheurs peuvent valider un outil multimodal au niveau des dimensions sur l'imagerie qu'un cours utilise réellement, plutôt que d'importer un score agrégé de repère pour le modèle entier. Les administrateurs peuvent exiger un examen du consentement et de la vie privée avant d'adopter la détection en classe, dont les problèmes de validité et de consentement diffèrent de ceux que soulève le contenu multimodal.
 
 ## Idées fausses courantes
+
+**« Le modèle a obtenu la bonne réponse, il a donc forcément lu correctement la question. »** Présentez le même problème sous forme de copie numérique propre et de photo prise au téléphone par un étudiant. Demandez au modèle de montrer quels symboles vont ensemble avant de résoudre l'une ou l'autre version. [[gao-homework-in-the-wild-mllm-perception-2026|Gao et collègues]] ont constaté que les modèles se trompent souvent sur les relations spatiales dans une photo.
 
 **« Un modèle multimodal traite les problèmes multimodaux. »** La précision se dégrade fortement quand le sens est porté par la figure plutôt que par le texte. Un tuteur de [[physics-education|physique]] répond aux problèmes textuels dans environ **96 %** des cas mais tombe à environ **74 %** sur les problèmes qui inscrivent le sens dans des diagrammes — l'**effet d'interférence multimodale**. Vingt-deux points de capacité disparaissent exactement là où réside le contenu disciplinaire.
 

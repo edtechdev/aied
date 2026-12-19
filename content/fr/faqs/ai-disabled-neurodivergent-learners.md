@@ -1,7 +1,7 @@
 ---
 title: "Comment l'IA peut-elle soutenir les apprenants en situation de handicap et neurodivergents dans mon cours ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-16T21:11:41-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 weight: 65
 type: faq
 methods: [meta-analysis-systematic-review]
@@ -9,11 +9,15 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 research_method: [case study]
 audience: [instructors, instructional designers]
 level: [higher ed, k 12, special education]
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T15:17:04-05:00"
 translation_of: faqs/ai-disabled-neurodivergent-learners
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -35,13 +39,16 @@ ai_assist:
     date: "2026-12-16"
     agent: hermes-agent
 connected_faqs: [equity-ethics-pedagogical-safety-research, reducing-over-reliance]
+connected_concepts: [ocr-handwriting-recognition]
+connected_podcasts: [the-illusion-of-universal-access]
+connected_videos: [ai-in-education-equity]
 ---
 
 *Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
 
 La lettre d'aménagement nomme un étudiant, un cours et un outil dont vous n'avez jamais entendu parler. Ou bien un étudiant a demandé, raisonnablement, s'il peut continuer d'utiliser son logiciel de reconnaissance vocale pendant un examen chronométré, et la règle de votre cours sur l'IA dit aucune IA de quelque sorte que ce soit. Ou encore le bureau de l'accessibilité veut une réponse d'ici vendredi sur l'opportunité d'acheter une licence pour un outil de lecture, et les preuves du fournisseur se résument à un témoignage venu d'un autre campus.
 
-La réponse qui survit aux trois situations : partez de la barrière que la tâche crée, utilisez les outils qui ont réellement été mesurés, et enseignez tout ce que vous adoptez. Deux règles importent plus que tout choix de produit. Nommez la transcription et l'OCR dans votre politique sur l'IA comme des aménagements à part entière, et donnez de la structure au devoir au lieu de demander aux étudiants de la déduire. Soyez lucide sur les preuves : le chiffre le plus solide vient de contextes d'éducation spécialisée de la prématernelle à la 12e année utilisant surtout de l'IA antérieure aux modèles génératifs, et la littérature du supérieur est une carte de ce qui a été tenté.
+La réponse qui survit aux trois situations : partez de la barrière que la tâche crée, utilisez les outils qui ont réellement été mesurés, et enseignez tout ce que vous adoptez. Deux règles importent plus que tout choix de produit. Nommez la transcription et l'[[ocr-handwriting-recognition|OCR]] dans votre politique sur l'IA comme des aménagements à part entière, et donnez de la structure au devoir au lieu de demander aux étudiants de la déduire. Soyez lucide sur les preuves : le chiffre le plus solide vient de contextes d'éducation spécialisée de la prématernelle à la 12e année utilisant surtout de l'IA antérieure aux modèles génératifs, et la littérature du supérieur est une carte de ce qui a été tenté.
 
 ## La version courte
 
@@ -109,7 +116,7 @@ Ce que les preuves ne peuvent pas vous donner, c'est un protocole de formation. 
 
 Une règle rédigée comme « aucune IA » peut donc retirer à l'étudiant son principal moyen de produire un travail lisible. Personne n'a encore mesuré l'ampleur de ce déplacement, ce qui est une raison d'être explicite plutôt que d'attendre le chiffre. Nommez la transcription et l'OCR comme aménagements dans la politique, à côté des interdictions de rédaction générative, afin que les deux questions soient tranchées séparément. L'exposition que cela crée pour l'institution relève de [[legal-issues-and-risks|Questions et risques juridiques]].
 
-C'est une correction d'une ligne dans la plupart des documents, et c'est la ligne aux conséquences les plus lourdes de la politique.
+Essayez la règle sur le devoir réel. Un étudiant peut-il convertir un paragraphe manuscrit en texte, l'écouter, corriger un mot mal lu et le remettre avec la réécriture désactivée ? Si le logiciel regroupe ces fonctions, offrez un moyen accessible de remettre l'original.
 
 ## Donnez de la structure là où le devoir la suppose
 

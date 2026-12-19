@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Conception par le design"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,10 +10,14 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-12-16T03:20:22-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -31,7 +35,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
-connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
+connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey, gong-task-augmentation-design-learning-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -56,6 +60,8 @@ Le design thinking se situe à l'intersection de la créativité, de l'artisanat
 - **L'IA générative dans les ateliers de design et l'architecture.** Deux études centrées sur l'architecture ancrent le concept dans la [[design-education|pédagogie d'atelier]]. [[genai-architecture-education|Gen-AI-tecture]] a montré qu'un outil exécuté localement et [[discipline-specific-aied|propre à la discipline]] renforçait la fluidité créative, élargissait la participation parmi des profils d'apprenants diversifiés, et consolidait la confiance dans les workflows soutenus par l'IA — un signal important pour l'[[equity-in-ai-education|équité]] à mesure que le design visuospatial devient plus accessible. [[genai-architectural-design-studios|GenAI in architectural design studios]] a de même montré que les étudiants utilisaient l'IA générative comme stimuli visuels et ressources d'inspiration dans l'idéation précoce, et comme méthode combinatoire pour élargir l'espace des solutions pendant le développement. Surtout, les deux avertissent que, sans discernement critique, les étudiants risquent la **design fixation** ou l'enfermement esthétique, ce qui reformule le [[teacher-role|l'enseignement]] dans l'[[higher-ed|enseignement supérieur]] : transmettre l'artisanat cède la place à l'accompagnement sur comment, quand et pourquoi déléguer l'exploration créative aux modèles génératifs. La [[creativity|créativité]] s'en trouve ainsi préservée, et même amplifiée — mais seulement sous une orchestration pédagogique soigneuse.
 
 - **Des agents d'IA adversarial incitant à la reconsidération.** [[ai-agents-constructive-conflict-design-education-2026|Constructive conflicts with AI agents]] oriente le design thinking vers l'[[agentic-ai|IA agentique]], en testant des rôles d'IA adversarial contre coopératif auprès de concepteurs d'interactions novices (N=48). La condition adversarial a produit significativement plus d'itérations de conception, une exploration plus large des alternatives et des designs finals mieux notés — les participants ont trouvé l'agent conflictuel frustrant mais finalement utile. Cette dynamique de friction productive, qui fait écho à la [[socratic-method|méthode socratique]] et à l'[[scaffolding|étayage]], montre que le design thinking bénéficie du défi plutôt que de la seule assistance, un résultat qui a des implications pour la façon dont l'[[student-experience|expérience étudiante]] est conçue dans les contextes d'atelier augmentés par l'IA.
+
+- **La crainte de la formation est un axe distinct de la qualité de la production.** Chez 290 étudiants en design qui rendaient compte d'une tâche de cours assistée par GenAI, la crainte que la pratique itérative soit compressée était associée à la menace à l'identité de designer plus de trois fois plus fortement que l'incertitude liée à la production de l'IA, et une exploration élevée et une crainte élevée coexistaient ([[gong-task-augmentation-design-learning-2026|Gong & Huang, 2026]]). Pour le design thinking, le risque n'est pas seulement une production erronée ou polie, mais le raccourcissement du cycle d'esquisse, de critique et de révision par lequel le processus s'apprend.
 
 - **Le design thinking comme compétence étudiante en développement.** [[genai-usage-design-students-survey|GenAI usage by design students]] au Politecnico di Milano fait état d'un usage très fréquent concentré dans les étapes précoces et riches en idéation — or une forte adoption n'a pas réduit la paternité perçue du projet ni la créativité, ce qui éclaire directement les débats sur l'[[ai-literacy|littératie en IA]] et l'[[academic-integrity|intégrité académique]] au sujet de la paternité de l'œuvre et de la transparence du processus.
 

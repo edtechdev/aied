@@ -1,7 +1,7 @@
 ---
 title: "Enseignement du design"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,10 +12,14 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-12-15T07:57:47-05:00"
+source_updated: "2026-12-18T09:44:42-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -33,7 +37,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026, gong-task-augmentation-design-learning-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -67,6 +71,9 @@ Il se distingue aussi du [[design-thinking|conception par le design]], une méth
 
 - **Le type de dépendance décide si la capacité de formulation d'invites devient un engagement.** [[han-prompt-literacy-ai-dependence-design-2026|Han et Cao (2026)]] ont enquêté sur 829 étudiants en design répartis en 40 classes intactes : la littératie en formulation d'invites auto-déclarée prédisait l'[[student-engagement|engagement d'apprentissage]] (β = 0.539), et l'engagement prédisait l'[[self-efficacy|auto-efficacité créative]] (0.618) plus fortement que l'identité personnelle créative (0.474). Le lien littératie–engagement ne s'affaiblissait que sous dépendance cognitive (B = −0.155), avec des pentes simples de 0.607 et 0.297 ; la dépendance fonctionnelle (p = 0.396) et la dépendance émotionnelle (p = 0.941) ne le modéraient pas.
 - **L'effet net est une divergence plutôt qu'une élévation.** [[ai-mediated-cognitive-divergence-2026|Crolla, Xia & Jiang (2026)]] se sont appuyés sur 24 entretiens et une enquête menée auprès de 32 enseignants dans une faculté de l'environnement bâti pour décrire une *divergence cognitive* : l'IA amplifie les différences préexistantes, laissant les étudiants plus forts prolonger leur raisonnement tandis que les plus faibles délèguent le travail formatif et produisent des résultats cohérents sans les comprendre — un « faux sentiment de capacité » qui s'effondre sous le questionnement. La perte de visibilité du processus, dans un champ qui s'appuyait sur le processus visible comme preuve principale de l'apprentissage, et l'érosion des étapes de friction qui agissent comme [[desirable-difficulties|les difficultés souhaitables]] la renforcent. La positivité des enseignants suivait la pertinence [[pedagogy|pédagogique]] (β = 0.534, p = .004), et non l'ancienneté, et les mesures d'atténuation adoptées par la faculté ne passent pas à l'échelle au-delà de cohortes de la taille d'un atelier — ce qui plaide pour des exigences institutionnalisées en matière de traces de processus. Limites : une seule institution, n = 32, perception des enseignants.
+
+Les inquiétudes des étudiants à l'égard de l'IA ne portent pas toutes sur la qualité des productions. Gong et Huang (2026) ont interrogé 290 étudiants en design sur une récente tâche de cours assistée par GenAI et ont distingué l'incertitude liée à la production de l'IA de la crainte que la pratique itérative — esquisser, critiquer, réviser — ne soit compressée. La crainte liée à la pratique était associée à la menace à l'identité de designer plus de trois fois plus fortement que l'incertitude liée à la production, et l'enthousiasme pour l'exploration coexistait souvent avec elle ([[gong-task-augmentation-design-learning-2026|Gong & Huang, 2026]]). La distinction situe le risque dans le travail formatif que l'atelier a pour vocation de produire, et non seulement dans la fiabilité de l'outil.
+
 - **La conscience de la perturbation n'est pas simplement démoralisante.** Chez 568 étudiants chinois en design, la conscience que l'IA peut remplacer certaines parties du travail de design était positivement associée à la compétence d'innovation auto-évaluée (β = 0.375), par une voie de focalisation sur la promotion de 0.0929 et une voie de focalisation sur la prévention de -0.0884 qui s'annulaient presque ([[wang-ai-disruption-design-innovation-competence-2026|Wang et coll. (2026)]]). Toutes les mesures provenaient d'une seule vague [[self-report-measures|auto-déclarée]].
 - **Les disciplines diffèrent quant aux comportements qui paient.** [[same-ai-different-pathways|Shen (2026)]] a comparé 221 étudiants en design à 222 étudiants en gestion et a montré que l'[[ai-literacy|littératie en IA]] prédisait à la fois la maîtrise de la [[prompt-engineering|formulation d'invites]] et le comportement de vérification (p < .001). La vérification prédisait directement la qualité de la tâche dans la cohorte design, l'exactitude de la calibration dans celle de gestion — idéation ouverte contre normes analytiques de type audit — et la vérification fonctionnait comme une garantie [[metacognition|métacognitive]] contre le [[cognitive-offloading|délestage cognitif]].
 - **Le jugement d'atelier peut être approché lorsqu'une [[rubrics|grille d'évaluation]] fait office de médiation.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] ont porté l'accord LLM-humain sur 80 posters de design de 54.75% à 81.25% en affinant itérativement les descripteurs de la grille ; les invites formulées du point de vue de l'enseignant, de l'évaluateur par les pairs et de l'évaluateur de subventions produisaient des [[feedback|rétroactions]] épistémiquement différentes sur un même travail. Les auteurs traitent la grille comme une interface révisable entre l'intention pédagogique et l'inférence de la machine, conservant la [[human-in-the-loop-ai|supervision humaine]] contre les justifications hallucinées.

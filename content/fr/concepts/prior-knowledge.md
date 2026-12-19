@@ -1,17 +1,21 @@
 ---
 title: Connaissances antérieures
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
 technology: [personalized-learning, student-modeling]
 confidence: high
 translation_of: concepts/prior-knowledge
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-19T10:04:58-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -72,6 +76,7 @@ L'IA générative a fait des connaissances antérieures une considération centr
 - **Un levier de personnalisation-adaptation.** Parce que les apprenants diffèrent largement par leurs connaissances antérieures, l'adaptation doit être accordée à l'individu — un argument central en faveur d'un [[personalized-learning|apprentissage personnalisé]] et d'un [[scaffolding|étayage]] adaptatif qui rencontrent les apprenants à leur état réel actuel plutôt qu'à une hypothèse de moyenne de classe.
 - **Les connaissances antérieures étaient la seule caractéristique de l'apprenant à modérer le soutien adaptatif.** Les apprenants qui connaissaient déjà le contenu ont davantage progressé (g = 0,74, IC à 95 % [0,42, 1,05]) que ceux qui ne le connaissaient pas (g = 0,63 [0,46, 0,80]), et les deux groupes en ont bénéficié, ce qui correspond à une [[adaptive-learning|adaptativité]] qui retire l'aide redondante plutôt qu'à un renversement d'expertise ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **Un cadre qui part de l'écart.** [[bridging-instructional-design-framework-math|Un cadre de conception pédagogique de raccordement]] pour les mathématiques traite les critères pédagogiques manquants, et non les outils manquants, comme le problème, et séquence les ressources numériques en fonction des connaissances antérieures que chacune est censée bâtir.
+- **Vérifier les fondations avant la délégation.** Soobedar de Villeneuve (2026) soutient que les tâches augmentées par l'IA supposent des connaissances antérieures que les cours vérifient rarement, et appelle l'écart entre ce qu'un étudiant soumet et ce qu'il comprend l'écart de compétence. Le séquençage « connaissances d'abord » demande une vérification à faibles enjeux des concepts dont dépend une tâche avant que la tâche d'IA ne commence, par un format tel qu'une brève explication orale, une tâche mixte à livre fermé et ouvert, ou un exemple travaillé annoté. La proposition est un argument assorti d'un essai proposé, pas encore une intervention testée ([[soobedar-de-villeneuve-knowledge-first-sequencing-2026|Soobedar de Villeneuve, 2026]]).
 
 ## Implications pour la pratique
 

@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: "Tutorat intelligent"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, when-should-an-ai-tutor-help, ai-tutor-memory]
 type: concept
 pedagogy: [scaffolding]
@@ -12,10 +12,14 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-17T11:19:28-05:00"
+source_updated: "2026-12-18T11:04:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -44,7 +48,7 @@ ai_assist:
     role: translation
     date: "2026-12-17"
     agent: hermes-agent
-connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies]
+connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies, ocr-handwriting-recognition]
 connected_articles: [tararina-its-educational-achievement-systematic-review-2026, rai-calibrating-tutor-initiation-2026, rotter-access-timing-scaffolding-2026, west-spark-support-clarity-asynchronous-2026, owston-ai-tutor-pro-pedagogy-privacy-trust-2026, leite-its-k12-meta-analysis-2025, learnlm-eedi-expanded-rct-2026, cen-sonkar-muse-llm-tutors-multi-solution-2026, ai-proof-learning-cognitive-offloading-2026, tutor-case-bench-challenging-behaviors-2026, visual-access-proactive-ai-tutoring-handwritten-math-2026, rho-disengaged-conversational-behaviors-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-standardized-patient-scaffolding-medical-2026, ko-hughes-vsd-student-centered-its-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, real-time-ai-feedback-technical-skills-2026, mishra-control-vs-agency-history-2025, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, yasir-llm-tutoring-agents-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, measuring-llm-tutors-teach-vs-solve, ai-tutoring-quality-k12-methodologies-2026, zhang-tutormoments-2026, graph-its-adaptive-algorithms-2026, adaptive-scaffolding-cognitive-engagement-its, stanford-evidence-base-ai-k12-2026, hazra-safetutors-pedagogical-safety-2026, kar-mathbuddy-affective-math-tutoring-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, pradeesh-outcome-knowledge-tracing-affinity-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, ai-tutoring-micro-rct-gcse-science-2026, misconception-acquisition-dynamics-llms-2026, studentbench-ai-human-tutoring-gre-2026, guardrails-ai-teaching-assistants-programming-2026, liu-course-integrated-ai-tutoring-rct-2026, guided-ai-tutor-impasse-resolution-2026, lyu-data-driven-redesign-tutoring-2026, regulatutor-long-term-personalized-tutoring-2026, alam-goblins-math-platform-2026, llm-tutors-process-synthesis-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, multi-sourced-ai-tutor-non-native-english-2026, wu-hybrid-human-ai-tutoring-architecture-2026, gnadlinger-educator-perspectives-its-design-2026, asher-llm-tutoring-scaffolded-error-correction-2026, muttineni-llm-tutor-cross-session-leakage-2026, li-ai-vs-human-tutor-mathematics-2026, robledo-ai-tutoring-foundational-literacy-2026, hooshyar-neuro-symbolic-ai-education-third-wave-2026, nguyen-deepe-f-vietnamese-agentic-llm-2026, watanabe-dialogue-format-learner-characteristics-2026, li-tutor-engagement-rl-2026, lyu-ai-learning-modes-gemini-2026]
 ---
 
@@ -164,6 +168,7 @@ Pour les enseignants qui déploient des tuteurs d'IA et les développeurs qui le
 
 - **Les références réduites à des numéros font échouer la récupération.** Dans un tuteur RAG bilingue pour un cours de science des données de 400 étudiants, les messages citant « P2 Q10 » se récupéraient mal jusqu'à ce qu'une étape d'extraction les réécrive en questions autonomes, après quoi 97.46% des références de programmation étaient résolues ([[multi-sourced-ai-tutor-non-native-english-2026|Shen et al. (2026)]]).
 
+- **Laisser l'étudiant finir une ligne.** Essayez d'écrire une fraction sur un tableau blanc partagé. Faites une pause après avoir tracé la barre. Si le tuteur s'objecte au dénominateur manquant, donnez à l'étudiant un moyen de signaler quand vérifier le travail. Testez à nouveau la [[ocr-handwriting-recognition|reconnaissance d'écriture manuscrite]] une fois la fraction complète.
 - **Un canal visuel déplace le tutorat vers la vérification du travail, et la proactivité vers la réparation.** Avec une caméra de téléphone posée sur la feuille, la rétroaction de justesse est passée de 40% des messages du tuteur à 63-69% et l'identification des erreurs de 20-22% à 41%, tandis qu'un tuteur proactif qui attendait après 96% des 5,047 analyses papier était jugé soutenant (5.53 sur 7) plutôt qu'interruptif (2.45) ([[visual-access-proactive-ai-tutoring-handwritten-math-2026|Kotalwar et al. (2026)]]).
 
 **Séparer le diagnostic de la rétroaction.** Les tuteurs à base de LLM confirment de façon fiable les étapes correctes mais rejettent à l'excès les raisonnements valides quoique sous-optimaux et valident à l'excès les solutions incorrectes — et un diagnostic exact ne produit pas de façon fiable une rétroaction actionnable.([[yasir-llm-tutoring-agents-2026|Yasir, 2026]]) Le couplage joue aussi en sens inverse : [[reddig-maclellan-personalized-feedback-llm-2026|Reddig et al. (2025)]] ont trouvé que GPT-4 produisait encore une rétroaction pertinente, générale mais correcte, ~74% du temps même après avoir mal diagnostiqué une erreur (en reformulant le concept ou le format de réponse attendu), alors que presque toutes les rétroactions factuellement incorrectes suivaient un diagnostic erroné — l'identification des erreurs reste donc le nœud d'un tutorat actionnable. Une architecture hybride fonctionne le mieux : laisser un classifieur fondé sur les connaissances traiter le diagnostic de solution pendant que le LLM se concentre sur l'étayage ouvert et le dialogue.

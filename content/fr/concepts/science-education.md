@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement des sciences"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [inquiry-based-learning]
 technology: [generative-ai]
@@ -9,10 +9,14 @@ discipline: [science education, stem education]
 confidence: medium
 connected_resources: [teacher-dev]
 translation_of: concepts/science-education
-source_updated: "2026-12-17T06:06:33-05:00"
+source_updated: "2026-12-19T10:25:39-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -87,6 +91,8 @@ La préparation des enseignants est décisive. [[pre-service-science-teachers-ai
 **Les enseignants du préscolaire voient un remède partiel et un risque.** Parmi 33 enseignants de sciences du préscolaire en Türkiye, dont 22 en milieu rural, [[ugras-chatgpt-early-childhood-science-2025|Uğraş et al. (2025)]] ont constaté que leurs opinions sont passées de 30 sur 33 négatives avant la formation à un optimisme prudent après. Les enseignants disaient que ChatGPT fournissait des solutions peu coûteuses pour le matériel rare et des activités pour des niveaux de développement mixtes, tout en craignant qu'une dépendance excessive ne déplace leur rôle de mentor et leur rôle émotionnel. Cela ajoute la perspective des enseignants du préscolaire, absente des échantillons du secondaire, de la formation initiale et de l'université ci-dessus.
 
 **Le confort général face à l'IA ne s'est pas transféré aux outils propres à la discipline.** Parmi 100 étudiants en géographie d'une université kazakhe, la disposition à enseigner avec l'IA et le SIG suivait la familiarité avec le SIG (ρ = 0.508) et les connaissances en GeoAI (ρ = 0.425), mais pas la familiarité générale avec l'IA (ρ = 0.071, p = 0.485) — une leçon pour la [[teacher-education|formation des enseignants]] dans toute discipline façonnée par un outil ([[laiskhanov-ai-gis-geography-education-2026|Laiskhanov et al. (2026)]]). Soixante-sept pour cent se disaient prêts sous une forme ou une autre, mais seuls 6% avaient utilisé la combinaison en pratique et 43% jugeaient la formation disponible adéquate. L'évaluation est [[self-report-measures|auto-déclarée]] et non validée, si bien qu'elle décrit ce que ces étudiants disent d'eux-mêmes.
+
+**Les enseignants du primaire voient surtout l'IA générative comme un outil de préparation.** Parmi 319 futurs enseignants du primaire et enseignants en exercice en Grèce, Batzos et al. (2026) ont constaté une compétence perçue et des attitudes modérées, mais des scores de formation inférieurs au milieu de l'échelle et des obstacles perçus considérables. Les entretiens avec 18 enseignants portaient sur la planification de leçons et d'autres tâches tournées vers l'enseignant, les affordances et les risques propres aux sciences n'étant soulevés que par quelques participants ([[batzos-primary-science-teachers-genai-readiness-2026|Batzos et al., 2026]]).
 
 [[llm-benchmark-secondary-science-topics-2026|Schroeder et al. (2026)]] se demandent dans quelle mesure les modèles généraux traitent le contenu scientifique lui-même : sur des ensembles d'items alignés sur les normes NGSS pour le [[secondary-education|collège]] (1,078 items) et le lycée (1,150 items), neuf modèles à poids ouverts ont pour la plupart dépassé les 90%, la taille du modèle n'étant pas liée à l'exactitude, et un enseignant de sciences a jugé 236 items sur 240 échantillonnés (98.3%) alignés tout en signalant l'absence de schémas, d'interprétation de données et de représentation mathématique — les items purement textuels ne peuvent exercer toutes les attentes de performance des NGSS. La [[item-response-theory|difficulté élevée des items]] et leur faible pouvoir discriminant laissent ouverte la question de savoir si ce sont les items qui doivent être améliorés ou si l'enseignement des sciences au secondaire est devenu accessible pour cette classe de modèles, et les auteurs considèrent la [[feedback|rétroaction]] multitour fondée sur les preuves comme la norme manquante.
 

@@ -1,7 +1,7 @@
 ---
 title: "Éducation musicale"
 created: "2026-11-23T14:30:00-05:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,10 +11,14 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T04:12:50-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -24,7 +28,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
-connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026]
+connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026, kong-genai-collaborative-music-composition-2026, li-genai-music-lesson-planning-tpack-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -44,6 +48,8 @@ La musique se situe au croisement de deux récits sur l'IA que l'on raconte habi
 ## Ce que les modèles génératifs changent dans le travail musical
 
 [[musical-education-ai-digital-transformation-2026|Briot (2026)]] dresse d'abord la carte de l'économie : la dématérialisation a fait s'effondrer la valeur unitaire de la musique enregistrée d'environ deux ordres de grandeur bien avant que les modèles génératifs ne soient commercialement pertinents, et les rémunérations par diffusion demeurent de l'ordre de 0,003 à 0,005 $. Pour lui, l'IA générative prolonge un modèle de valeur déjà rompu. Sa distinction, qui compte pour l'enseignement, sépare les générateurs autonomes des assistants interactifs. Des générateurs comme Suno et Udio produisent des pièces complètes, stylistiquement cohérentes, à partir d'une invite textuelle, à structure opaque et incontrôlable ; des assistants comme FlowComposer et le Continuator, où le musicien impose des contraintes, conservent l'intentionnalité, et le Continuator apprend le style d'un instrumentiste en temps réel comme partenaire d'improvisation. Seule la seconde catégorie est, selon son argument, productive sur le plan pédagogique, parce que la première place les étudiants en consommateurs de productions machine. Le [[curriculum-design|curriculum]] qu'il recommande fait de la maîtrise de la production et des stations de travail audio numériques des compétences centrales et défend le jeu d'ensemble comme la dimension incarnée et sociale la plus résistante à la substitution.
+
+[[kong-genai-collaborative-music-composition-2026|Kong (2026)]] a testé cette frontière dans deux classes intactes de 62 étudiants chinois en musique composant avec ou sans Suno. Les œuvres soutenues par l'IA ont obtenu de meilleures notes pour l'artisanat musical (20,63 contre 17,67) et l'attrait esthétique, mais des notes plus basses pour l'intégration des traditions musicales du Fujian (13,85 contre 19,30), tandis que la qualité totale et l'originalité ne différaient pas. La discussion de groupe reliait rarement les critères culturels à la formulation des invites, si bien que l'accès au générateur a amélioré le rendu sans développer le jugement culturel ; une classe par condition limite les affirmations causales.
 
 ## Rétroaction, incarnation et oreille
 
@@ -66,6 +72,8 @@ Les [[adaptive-learning|systèmes adaptatifs]] promettent la boucle que la prati
 Les études en classe se regroupent autour de la motivation plutôt que de la réussite. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang et Tang (2026)]] ont interrogé 850 [[undergraduate-education|étudiants de premier cycle]] en musique de quatre [[higher-ed|universités]] chinoises cinq fois au cours d'un semestre et modélisé l'engagement en classe, le flux et l'intelligence émotionnelle musicale auto-perçue comme des processus de croissance parallèles, ce qui constitue la conception la plus solide du groupe tout en restant auto-déclarée. [[chatgpt-music-education-junior-high-2026|Weng et Chiang (2026)]] ont demandé à 508 élèves taïwanais de [[secondary-education|collège]] ce qui façonnait leur attitude envers ChatGPT pour l'apprentissage des paroles, en articulant le Sens, le Sentir, la Pensée, l'Action et le Relationnel du marketing expérientiel avec le [[technology-acceptance-model|modèle d'acceptation de la technologie]]. [[middle-school-genai-steam-interactions-2026|Zhao et Li (2026)]] ont observé douze [[k-12|élèves de troisième]] dans six groupes [[collaborative-learning|collaboratifs]] au sein de deux modules STIAM, l'un [[math-education|mathématiques]] et ingénierie, l'autre mathématiques et musique, avec le plus petit échantillon et la seule observation directe de l'usage.
 
 **Le corpus de preuves est plus petit et plus étroit que le volume des affirmations ne le suggère.** Une [[meta-analysis-systematic-review|revue systématique]] du domaine a retenu dix études empiriques publiées entre 2020 et 2025, dont neuf jugées de haute qualité au MMAT, concentrées dans des universités chinoises et réparties entre deux questions rarement posées ensemble : l'IA modifie-t-elle l'apprentissage, et les étudiants l'acceptent-ils ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Presque tous les résultats sont [[self-report-measures|auto-déclarés]], et la conclusion de la revue est conditionnelle : des gains apparaissent là où l'outil est apparié à une tâche qui en a besoin. L'acceptation tenait à l'[[self-efficacy|auto-efficacité]] et à la préparation plutôt qu'à un bénéfice mesuré.
+
+La préparation des enseignants est le versant planification de la même question. [[li-genai-music-lesson-planning-tpack-2026|Li (2026)]] a suivi 59 enseignants de musique en formation initiale dans un cours de six semaines sur la planification de leçons avec l'IA générative en Chine. Le GenAI-TPACK auto-déclaré a progressé sur ses quatre dimensions, mais les 12 plans produits en groupe ont obtenu les scores les plus faibles sur les garde-fous d'usage responsable de l'IA et l'adaptation au contexte, tandis que les entretiens insistaient sur la vérification et la démonstration incarnée. Aucune leçon n'a été enseignée, de sorte que le résultat décrit la confiance en planification et les artefacts plutôt que la pratique de classe.
 
 ## Implications pour la pratique
 

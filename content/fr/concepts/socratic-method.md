@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "La méthode socratique"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-17T13:44:20-05:00"
+updated: "2026-12-19T13:30:44-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,10 +12,14 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-12-15T17:05:00-05:00"
+source_updated: "2026-12-18T06:13:28-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: translation
+    date: "2026-12-19"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-29"
@@ -41,7 +45,7 @@ ai_assist:
     date: "2026-12-17"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
-connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
+connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026, tavakoli-tibot-custom-gpt-competency-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -77,6 +81,8 @@ L'approche socratique incarne directement le principe énoncé par [[llm-trainin
 La conception des indices a une forme documentée dans un autre domaine. Dans une tâche de révision en langue seconde auprès de 58 étudiants [[higher-ed|universitaires]] de niveaux CECRL A1 à B1, la conception fournissait des indices guidés et exigeait des apprenants qu'ils infèrent la correction plutôt qu'ils la reçoivent ([[lukesova-clue-before-correction-2026|Lukešová et Jennings, 2026]]). La [[cognitive-load-theory|charge cognitive]] réduite et les parcours de révision personnalisés ont été rapportés principalement pour les apprenants qui disposaient déjà de suffisamment de connaissances antérieures pour agir sur un indice, et la profondeur de la rétroaction variait selon la qualité de l'invite formulée par l'étudiant. Retenir la correction a donc un plancher de compétence, ce qui est le problème de calibrage sous une forme qu'une étude peut mesurer.
 
 La couche dialogique peut être contrainte à citer des preuves plutôt qu'à affirmer : lorsque ETQ-AI invite les enseignants à argumenter contre un item contenant une idée fausse, le désaccord est la réponse attendue, et c'est le fait de soutenir l'argumentation qui compte ([[etq-ai-conversational-teacher-training-2026|Miranda et Calvani, 2026]]).
+
+Une étude de cas de conception dans un programme de certification des enseignants fondé sur les compétences a rendu explicite la séquence socratique sous forme de protocole d'invite en quatre étapes : poser une question ouverte, attendre la réponse de l'étudiant, s'engager en affirmant ou en redirigeant doucement l'interprétation, puis expliquer brièvement à partir des documents du programme ([[tavakoli-tibot-custom-gpt-competency-2026|Tavakoli et Fiock Brown, 2026]]). Des tests formatifs avec deux étudiants, deux assistants d'enseignement et deux membres du corps professoral sur trois compétences ont montré que l'assistant posait souvent la question d'abord mais expliquait parfois trop tôt ou fournissait une formulation réutilisable ; réécrire les invites pour les transformer en questions a aidé, mais les instructions seules ne pouvaient pas garantir la séquence. Le cas illustre que l'IA socratique est une surface de conception pédagogique, pas seulement une invite de persona.
 
 ## Preuves d'efficacité
 
